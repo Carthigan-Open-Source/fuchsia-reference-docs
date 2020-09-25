@@ -314,14 +314,14 @@ terminated differently, in which case the error is <code>ZX_ERR_BAD_STATE</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AddressRange.start">
             <td><code>start</code></td>
             <td>
                 <code>uint64</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="AddressRange.end">
             <td><code>end</code></td>
             <td>
                 <code>uint64</code>
@@ -338,14 +338,14 @@ terminated differently, in which case the error is <code>ZX_ERR_BAD_STATE</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Allocation.mode">
             <td><code>mode</code></td>
             <td>
                 <code><a class='link' href='#Mode'>Mode</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Allocation.num_traces">
             <td><code>num_traces</code></td>
             <td>
                 <code>uint16</code>
@@ -362,7 +362,7 @@ terminated differently, in which case the error is <code>ZX_ERR_BAD_STATE</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BufferConfig.num_chunks">
             <td><code>num_chunks</code></td>
             <td>
                 <code>uint32</code>
@@ -371,7 +371,7 @@ terminated differently, in which case the error is <code>ZX_ERR_BAD_STATE</code>
 size <code>1&lt;&lt;chunk_order</code> pages.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="BufferConfig.chunk_order">
             <td><code>chunk_order</code></td>
             <td>
                 <code>uint32</code>
@@ -379,7 +379,7 @@ size <code>1&lt;&lt;chunk_order</code> pages.</p>
             <td><p>log2 of the number of pages</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="BufferConfig.is_circular">
             <td><code>is_circular</code></td>
             <td>
                 <code>bool</code>
@@ -387,7 +387,7 @@ size <code>1&lt;&lt;chunk_order</code> pages.</p>
             <td><p>If true then use circular buffering.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="BufferConfig.ctl">
             <td><code>ctl</code></td>
             <td>
                 <code>uint64</code>
@@ -395,7 +395,7 @@ size <code>1&lt;&lt;chunk_order</code> pages.</p>
             <td><p>The value of the control register.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="BufferConfig.address_space_match">
             <td><code>address_space_match</code></td>
             <td>
                 <code>uint64</code>
@@ -405,7 +405,7 @@ order for the instruction to be traced. On x86 architectures the
 address space is specified by CR3.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="BufferConfig.address_range_0">
             <td><code>address_range_0</code></td>
             <td>
                 <code><a class='link' href='#AddressRange'>AddressRange</a></code>
@@ -415,7 +415,7 @@ TODO(dje): There's only two, and vectors don't currently work here,
 so spell these out individually</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="BufferConfig.address_range_1">
             <td><code>address_range_1</code></td>
             <td>
                 <code><a class='link' href='#AddressRange'>AddressRange</a></code>
@@ -432,7 +432,7 @@ so spell these out individually</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BufferState.capture_end">
             <td><code>capture_end</code></td>
             <td>
                 <code>uint64</code>
@@ -452,7 +452,7 @@ wrapped without scanning records.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Controller_AllocateBuffer_Response.descriptor">
             <td><code>descriptor</code></td>
             <td>
                 <code><a class='link' href='#BufferDescriptor'>BufferDescriptor</a></code>
@@ -511,11 +511,11 @@ Type: <code>uint8</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Mode.CPU">
             <td><code>CPU</code></td>
             <td><code>0</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Mode.THREAD">
             <td><code>THREAD</code></td>
             <td><code>1</code></td>
             <td></td>
@@ -532,13 +532,13 @@ Type: <code>uint8</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Controller_AllocateBuffer_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Controller_AllocateBuffer_Response'>Controller_AllocateBuffer_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Controller_AllocateBuffer_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -551,13 +551,13 @@ Type: <code>uint8</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Controller_AssignThreadBuffer_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Controller_AssignThreadBuffer_Response'>Controller_AssignThreadBuffer_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Controller_AssignThreadBuffer_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -570,13 +570,13 @@ Type: <code>uint8</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Controller_Initialize_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Controller_Initialize_Response'>Controller_Initialize_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Controller_Initialize_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -589,13 +589,13 @@ Type: <code>uint8</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Controller_ReleaseThreadBuffer_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Controller_ReleaseThreadBuffer_Response'>Controller_ReleaseThreadBuffer_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Controller_ReleaseThreadBuffer_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -608,13 +608,13 @@ Type: <code>uint8</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Controller_Terminate_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Controller_Terminate_Response'>Controller_Terminate_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Controller_Terminate_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>

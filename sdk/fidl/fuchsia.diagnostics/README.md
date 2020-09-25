@@ -116,7 +116,7 @@ FormattedDataHierarchies.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BatchIterator_GetNext_Response.batch">
             <td><code>batch</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#FormattedContent'>FormattedContent</a>&gt;[64]</code>
@@ -134,7 +134,7 @@ propperties to match.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PropertySelector.node_path">
             <td><code>node_path</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#StringSelector'>StringSelector</a>&gt;[100]</code>
@@ -152,7 +152,7 @@ root/a/b/c</em>
 will match all nodes below b which start with the character &quot;c&quot;.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="PropertySelector.target_properties">
             <td><code>target_properties</code></td>
             <td>
                 <code><a class='link' href='#StringSelector'>StringSelector</a></code>
@@ -174,7 +174,7 @@ those nodes are selected.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SubtreeSelector.node_path">
             <td><code>node_path</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#StringSelector'>StringSelector</a>&gt;[100]</code>
@@ -207,17 +207,17 @@ Type: <code>uint8</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="DataType.INSPECT">
             <td><code>INSPECT</code></td>
             <td><code>1</code></td>
             <td><p>Complete inspect hierarchies on the system.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="DataType.LIFECYCLE">
             <td><code>LIFECYCLE</code></td>
             <td><code>2</code></td>
             <td><p>Start|Stop|Running|DiagnosticsReady events on the system.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="DataType.LOGS">
             <td><code>LOGS</code></td>
             <td><code>3</code></td>
             <td><p>Log streams on the system.</p>
@@ -234,13 +234,13 @@ Reader results.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Format.JSON">
             <td><code>JSON</code></td>
             <td><code>1</code></td>
             <td><p>Dump read results per the Diagnostics Json
 Schema specifications.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Format.TEXT">
             <td><code>TEXT</code></td>
             <td><code>2</code></td>
             <td><p>Dump read results per the Iquery text specifications.</p>
@@ -257,7 +257,7 @@ to the client over the result iterator.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ReaderError.IO">
             <td><code>IO</code></td>
             <td><code>1</code></td>
             <td></td>
@@ -272,32 +272,32 @@ Type: <code>uint8</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Severity.TRACE">
             <td><code>TRACE</code></td>
             <td><code>16</code></td>
             <td><p>Trace records include detailed information about program execution.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Severity.DEBUG">
             <td><code>DEBUG</code></td>
             <td><code>32</code></td>
             <td><p>Debug records include development-facing information about program execution.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Severity.INFO">
             <td><code>INFO</code></td>
             <td><code>48</code></td>
             <td><p>Info records include general information about program execution. (default)</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Severity.WARN">
             <td><code>WARN</code></td>
             <td><code>64</code></td>
             <td><p>Warning records include information about potentially problematic operations.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Severity.ERROR">
             <td><code>ERROR</code></td>
             <td><code>80</code></td>
             <td><p>Error records include information about failed operations.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Severity.FATAL">
             <td><code>FATAL</code></td>
             <td><code>96</code></td>
             <td><p>Fatal records convey information about operations which cause a program's termination.</p>
@@ -313,20 +313,20 @@ Type: <code>uint8</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="StreamMode.SNAPSHOT">
             <td><code>SNAPSHOT</code></td>
             <td><code>1</code></td>
             <td><p>The stream will serve a snapshot of the diagnostics data at the time of
 connection, then end.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="StreamMode.SNAPSHOT_THEN_SUBSCRIBE">
             <td><code>SNAPSHOT_THEN_SUBSCRIBE</code></td>
             <td><code>2</code></td>
             <td><p>The stream will serve a snapshot of the diagnostics data at the time of
 connection, then subsequent calls to the stream will hang until
 new diagnostics data is available.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="StreamMode.SUBSCRIBE">
             <td><code>SUBSCRIBE</code></td>
             <td><code>3</code></td>
             <td><p>Calls to the stream will hang until new diagnostics data is available. Between calls to
@@ -354,7 +354,7 @@ nested further.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="ComponentSelector.moniker_segments">
             <td>1</td>
             <td><code>moniker_segments</code></td>
             <td>
@@ -380,7 +380,7 @@ e.g. for filtering messages or controlling their generation.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="Interest.min_severity">
             <td>1</td>
             <td><code>min_severity</code></td>
             <td>
@@ -413,7 +413,7 @@ realm1/realm2/echo.cmx:root/active_users:user_count</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="Selector.component_selector">
             <td>1</td>
             <td><code>component_selector</code></td>
             <td>
@@ -422,7 +422,7 @@ realm1/realm2/echo.cmx:root/active_users:user_count</p>
             <td><p>The selector defining a pattern of component monikers to match
 against.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Selector.tree_selector">
             <td>2</td>
             <td><code>tree_selector</code></td>
             <td>
@@ -444,7 +444,7 @@ within the data hierarchies owned by components matched by
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="StreamParameters.data_type">
             <td>1</td>
             <td><code>data_type</code></td>
             <td>
@@ -454,7 +454,7 @@ within the data hierarchies owned by components matched by
 to stream to the client.
 NOTE: REQUIRED</p>
 </td>
-        </tr><tr>
+        </tr><tr id="StreamParameters.stream_mode">
             <td>2</td>
             <td><code>stream_mode</code></td>
             <td>
@@ -464,7 +464,7 @@ NOTE: REQUIRED</p>
 streaming server provides streamed results.
 NOTE: REQUIRED</p>
 </td>
-        </tr><tr>
+        </tr><tr id="StreamParameters.format">
             <td>3</td>
             <td><code>format</code></td>
             <td>
@@ -474,7 +474,7 @@ NOTE: REQUIRED</p>
 diagnostics data.
 NOTE: REQUIRED</p>
 </td>
-        </tr><tr>
+        </tr><tr id="StreamParameters.client_selector_configuration">
             <td>4</td>
             <td><code>client_selector_configuration</code></td>
             <td>
@@ -485,7 +485,7 @@ connection. The client can request a specific subset of data using a vector
 of provided selectors, or can specify that they want all available data.
 NOTE: REQUIRED</p>
 </td>
-        </tr><tr>
+        </tr><tr id="StreamParameters.batch_retrieval_timeout_seconds">
             <td>5</td>
             <td><code>batch_retrieval_timeout_seconds</code></td>
             <td>
@@ -510,13 +510,13 @@ NOTE: OPTIONAL</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="BatchIterator_GetNext_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#BatchIterator_GetNext_Response'>BatchIterator_GetNext_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="BatchIterator_GetNext_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#ReaderError'>ReaderError</a></code>
@@ -529,7 +529,7 @@ NOTE: OPTIONAL</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="ClientSelectorConfiguration.selectors">
             <td><code>selectors</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#SelectorArgument'>SelectorArgument</a>&gt;</code>
@@ -538,7 +538,7 @@ NOTE: OPTIONAL</p>
 provide additional filters to scope data streams with. An empty vector is considered
 a misconfiguration and will result in an epitaph signaling incorrect parameters.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ClientSelectorConfiguration.select_all">
             <td><code>select_all</code></td>
             <td>
                 <code>bool</code>
@@ -555,7 +555,7 @@ all data that their connection is able to expose.</p>
 data, such that the content can be parsed into a file by itself.</p>
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="FormattedContent.json">
             <td><code>json</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
@@ -563,7 +563,7 @@ data, such that the content can be parsed into a file by itself.</p>
             <td><p>A diagnostics schema encoded as json.
 The VMO will contain up to 1mb of diagnostics data.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="FormattedContent.text">
             <td><code>text</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
@@ -580,7 +580,7 @@ The VMO will contain up to 1mb of diagnostics data.</p>
 fidl struct or string representation.</p>
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="SelectorArgument.structured_selector">
             <td><code>structured_selector</code></td>
             <td>
                 <code><a class='link' href='#Selector'>Selector</a></code>
@@ -588,7 +588,7 @@ fidl struct or string representation.</p>
             <td><p>A Selector defining a pattern-matcher which selects for components within a hierarchy
 and properties in a data hierarchy namespaced by component.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="SelectorArgument.raw_selector">
             <td><code>raw_selector</code></td>
             <td>
                 <code>string[1024]</code>
@@ -609,7 +609,7 @@ TODO(4601): Link to in-tree documentation for raw selector strings.</p>
 strings against.</p>
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="StringSelector.string_pattern">
             <td><code>string_pattern</code></td>
             <td>
                 <code>string[100]</code>
@@ -628,7 +628,7 @@ eg: a<em>b will match any string that starts with a and ends with b.
 eg: a</em>b*c will match any string that starts with a and ends with c, with <code>b</code>
 in the middle.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="StringSelector.exact_match">
             <td><code>exact_match</code></td>
             <td>
                 <code>string[100]</code>
@@ -645,7 +645,7 @@ characters are treated as special, or carry special syntax.</p>
 named properties on those nodes.</p>
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="TreeSelector.subtree_selector">
             <td><code>subtree_selector</code></td>
             <td>
                 <code><a class='link' href='#SubtreeSelector'>SubtreeSelector</a></code>
@@ -653,7 +653,7 @@ named properties on those nodes.</p>
             <td><p>A selector defining a set of nodes to match, for which the entire subtree including
 those nodes are selected.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="TreeSelector.property_selector">
             <td><code>property_selector</code></td>
             <td>
                 <code><a class='link' href='#PropertySelector'>PropertySelector</a></code>

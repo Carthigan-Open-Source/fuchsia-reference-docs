@@ -48,11 +48,11 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="LifecycleState.INITIALIZING">
             <td><code>INITIALIZING</code></td>
             <td><code>0</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="LifecycleState.READY">
             <td><code>READY</code></td>
             <td><code>1</code></td>
             <td></td>

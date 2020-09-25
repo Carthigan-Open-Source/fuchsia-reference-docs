@@ -248,14 +248,14 @@ The device is to enter the &quot;running&quot; state.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ConfigureBssArgs.wlanmac_id">
             <td><code>wlanmac_id</code></td>
             <td>
                 <code>uint16</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="ConfigureBssArgs.config">
             <td><code>config</code></td>
             <td>
                 <code><a class='link' href='#WlanBssConfig'>WlanBssConfig</a></code>
@@ -271,14 +271,14 @@ The device is to enter the &quot;running&quot; state.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SetChannelArgs.wlanmac_id">
             <td><code>wlanmac_id</code></td>
             <td>
                 <code>uint16</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="SetChannelArgs.chan">
             <td><code>chan</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.common/'>fuchsia.wlan.common</a>/<a class='link' href='../fuchsia.wlan.common/#WlanChan'>WlanChan</a></code>
@@ -297,7 +297,7 @@ See also phy.fidl CountryCode.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SetCountryArgs.alpha2">
             <td><code>alpha2</code></td>
             <td>
                 <code>uint8[2]</code>
@@ -313,14 +313,14 @@ See also phy.fidl CountryCode.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SetKeyArgs.wlanmac_id">
             <td><code>wlanmac_id</code></td>
             <td>
                 <code>uint16</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="SetKeyArgs.config">
             <td><code>config</code></td>
             <td>
                 <code><a class='link' href='#WlanKeyConfig'>WlanKeyConfig</a></code>
@@ -336,14 +336,14 @@ See also phy.fidl CountryCode.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TxArgs.wlanmac_id">
             <td><code>wlanmac_id</code></td>
             <td>
                 <code>uint16</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="TxArgs.packet">
             <td><code>packet</code></td>
             <td>
                 <code><a class='link' href='#WlanTxPacket'>WlanTxPacket</a></code>
@@ -362,21 +362,21 @@ See wlan_bss_config_t for details about each field.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanBssConfig.bssid">
             <td><code>bssid</code></td>
             <td>
                 <code>uint8[6]</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="WlanBssConfig.bss_type">
             <td><code>bss_type</code></td>
             <td>
                 <code>uint8</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="WlanBssConfig.remote">
             <td><code>remote</code></td>
             <td>
                 <code>bool</code>
@@ -395,49 +395,49 @@ See wlan_key_config_t for details about each field.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanKeyConfig.protection">
             <td><code>protection</code></td>
             <td>
                 <code>uint8</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="WlanKeyConfig.cipher_oui">
             <td><code>cipher_oui</code></td>
             <td>
                 <code>uint8[3]</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="WlanKeyConfig.cipher_type">
             <td><code>cipher_type</code></td>
             <td>
                 <code>uint8</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="WlanKeyConfig.key_type">
             <td><code>key_type</code></td>
             <td>
                 <code>uint8</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="WlanKeyConfig.peer_addr">
             <td><code>peer_addr</code></td>
             <td>
                 <code>uint8[6]</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="WlanKeyConfig.key_idx">
             <td><code>key_idx</code></td>
             <td>
                 <code>uint8</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="WlanKeyConfig.key">
             <td><code>key</code></td>
             <td>
                 <code>vector&lt;uint8&gt;[32]</code>
@@ -456,63 +456,63 @@ See wlan_rx_info_t for details about each field.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanRxInfo.rx_flags">
             <td><code>rx_flags</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="WlanRxInfo.valid_fields">
             <td><code>valid_fields</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="WlanRxInfo.phy">
             <td><code>phy</code></td>
             <td>
                 <code>uint16</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="WlanRxInfo.data_rate">
             <td><code>data_rate</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="WlanRxInfo.chan">
             <td><code>chan</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.common/'>fuchsia.wlan.common</a>/<a class='link' href='../fuchsia.wlan.common/#WlanChan'>WlanChan</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="WlanRxInfo.mcs">
             <td><code>mcs</code></td>
             <td>
                 <code>uint8</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="WlanRxInfo.rssi_dbm">
             <td><code>rssi_dbm</code></td>
             <td>
                 <code>int8</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="WlanRxInfo.rcpi_dbmh">
             <td><code>rcpi_dbmh</code></td>
             <td>
                 <code>int16</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="WlanRxInfo.snr_dbh">
             <td><code>snr_dbh</code></td>
             <td>
                 <code>int16</code>
@@ -531,42 +531,42 @@ See wlan_tx_info_t for details about each field.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanTxInfo.tx_flags">
             <td><code>tx_flags</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="WlanTxInfo.valid_fields">
             <td><code>valid_fields</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="WlanTxInfo.tx_vector_idx">
             <td><code>tx_vector_idx</code></td>
             <td>
                 <code>uint16</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="WlanTxInfo.phy">
             <td><code>phy</code></td>
             <td>
                 <code>uint16</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="WlanTxInfo.cbw">
             <td><code>cbw</code></td>
             <td>
                 <code>uint8</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="WlanTxInfo.mcs">
             <td><code>mcs</code></td>
             <td>
                 <code>uint8</code>
@@ -584,14 +584,14 @@ in its wire format.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanTxPacket.data">
             <td><code>data</code></td>
             <td>
                 <code>vector&lt;uint8&gt;</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="WlanTxPacket.info">
             <td><code>info</code></td>
             <td>
                 <code><a class='link' href='#WlanTxInfo'>WlanTxInfo</a></code>
@@ -610,21 +610,21 @@ See wlan_tx_status_t for details about each field.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanTxStatus.peer_addr">
             <td><code>peer_addr</code></td>
             <td>
                 <code>uint8[6]</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="WlanTxStatus.tx_status_entries">
             <td><code>tx_status_entries</code></td>
             <td>
                 <code>[8]</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="WlanTxStatus.success">
             <td><code>success</code></td>
             <td>
                 <code>bool</code>
@@ -643,14 +643,14 @@ See wlan_tx_status_entry_t for details about each field.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanTxStatusEntry.tx_vec_idx">
             <td><code>tx_vec_idx</code></td>
             <td>
                 <code>uint16</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="WlanTxStatusEntry.attempts">
             <td><code>attempts</code></td>
             <td>
                 <code>uint8</code>
@@ -666,7 +666,7 @@ See wlan_tx_status_entry_t for details about each field.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanmacStartArgs.wlanmac_id">
             <td><code>wlanmac_id</code></td>
             <td>
                 <code>uint16</code>
@@ -683,21 +683,21 @@ See wlan_tx_status_entry_t for details about each field.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlantapPhyConfig.phy_info">
             <td><code>phy_info</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.device/'>fuchsia.wlan.device</a>/<a class='link' href='../fuchsia.wlan.device/#PhyInfo'>PhyInfo</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="WlantapPhyConfig.name">
             <td><code>name</code></td>
             <td>
                 <code>string</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="WlantapPhyConfig.quiet">
             <td><code>quiet</code></td>
             <td>
                 <code>bool</code>

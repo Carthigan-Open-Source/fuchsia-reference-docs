@@ -183,7 +183,7 @@ A client can register as many listeners as it wishes.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FamilyInfo.name">
             <td><code>name</code></td>
             <td>
                 <code>string[128]</code>
@@ -194,7 +194,7 @@ font aliases and ignores case. For example GetFamilyInfo(&quot;robotoslab&quot;)
 will FamilyInfo.name = &quot;Robot Slab&quot;.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="FamilyInfo.styles">
             <td><code>styles</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#Style'>Style</a>&gt;[300]</code>
@@ -213,7 +213,7 @@ will FamilyInfo.name = &quot;Robot Slab&quot;.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FamilyName.name">
             <td><code>name</code></td>
             <td>
                 <code>string[128]</code>
@@ -231,7 +231,7 @@ will FamilyInfo.name = &quot;Robot Slab&quot;.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Request.family">
             <td><code>family</code></td>
             <td>
                 <code>string[128]?</code>
@@ -243,7 +243,7 @@ a font from another family may be returned. This behavior can be disabled
 using <code>REQUEST_FLAG_NO_FALLBACK</code>.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Request.weight">
             <td><code>weight</code></td>
             <td>
                 <code>uint32</code>
@@ -251,7 +251,7 @@ using <code>REQUEST_FLAG_NO_FALLBACK</code>.</p>
             <td><p>For example, 400 is normal, 700 is bold.</p>
 </td>
             <td>400</td>
-        </tr><tr>
+        </tr><tr id="Request.width">
             <td><code>width</code></td>
             <td>
                 <code>uint32</code>
@@ -261,14 +261,14 @@ https://www.microsoft.com/typography/otspec/os2.htm
 For example, 5 is normal.</p>
 </td>
             <td>5</td>
-        </tr><tr>
+        </tr><tr id="Request.slant">
             <td><code>slant</code></td>
             <td>
                 <code><a class='link' href='#Slant'>Slant</a></code>
             </td>
             <td></td>
             <td><a class='link' href='#Slant.UPRIGHT'>Slant.UPRIGHT</a></td>
-        </tr><tr>
+        </tr><tr id="Request.language">
             <td><code>language</code></td>
             <td>
                 <code>vector&lt;string&gt;[8]?</code>
@@ -277,7 +277,7 @@ For example, 5 is normal.</p>
 https://tools.ietf.org/html/bcp47 .</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Request.character">
             <td><code>character</code></td>
             <td>
                 <code>uint32</code>
@@ -288,7 +288,7 @@ the result and cache it in order to avoid calling the API more than
 necessary.</p>
 </td>
             <td>0</td>
-        </tr><tr>
+        </tr><tr id="Request.fallback_group">
             <td><code>fallback_group</code></td>
             <td>
                 <code><a class='link' href='#FallbackGroup'>FallbackGroup</a></code>
@@ -298,7 +298,7 @@ that case the font provider will use fallback group of the specified font
 family.</p>
 </td>
             <td><a class='link' href='#FallbackGroup.NONE'>FallbackGroup.NONE</a></td>
-        </tr><tr>
+        </tr><tr id="Request.flags">
             <td><code>flags</code></td>
             <td>
                 <code>uint32</code>
@@ -314,14 +314,14 @@ family.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Response.buffer">
             <td><code>buffer</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Response.buffer_id">
             <td><code>buffer_id</code></td>
             <td>
                 <code>uint32</code>
@@ -331,7 +331,7 @@ guaranteed to contain the same data in the buffer. Clients may use this
 value to detect if they already have the font cached in parsed form.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Response.font_index">
             <td><code>font_index</code></td>
             <td>
                 <code>uint32</code>
@@ -351,21 +351,21 @@ See <code>Style2</code>.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Style.weight">
             <td><code>weight</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Style.width">
             <td><code>width</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Style.slant">
             <td><code>slant</code></td>
             <td>
                 <code><a class='link' href='#Slant'>Slant</a></code>
@@ -389,7 +389,7 @@ cached.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="CacheMissPolicy.BLOCK_UNTIL_DOWNLOADED">
             <td><code>BLOCK_UNTIL_DOWNLOADED</code></td>
             <td><code>1</code></td>
             <td><p>The server will attempt to load the uncached typeface before providing a response. This is
@@ -397,7 +397,7 @@ the <em>default</em> behavior.</p>
 <p>This option is not recommended for synchronous clients that block rendering while waiting
 for a font.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="CacheMissPolicy.RETURN_EMPTY_RESPONSE">
             <td><code>RETURN_EMPTY_RESPONSE</code></td>
             <td><code>2</code></td>
             <td><p>The server will tell the client that the uncached typeface is unavailable, by returning an
@@ -405,7 +405,7 @@ empty <a class='link' href='#TypefaceResponse'>TypefaceResponse</a>. The uncache
 asynchronously to be available for future requests.</p>
 <p>This is similar to <code>font-display: block</code> in CSS.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="CacheMissPolicy.RETURN_FALLBACK">
             <td><code>RETURN_FALLBACK</code></td>
             <td><code>3</code></td>
             <td><p>The server will attempt to provide a cached fallback typeface (if allowed by the fallback
@@ -424,27 +424,27 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="FallbackGroup.NONE">
             <td><code>NONE</code></td>
             <td><code>0</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="FallbackGroup.SERIF">
             <td><code>SERIF</code></td>
             <td><code>1</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="FallbackGroup.SANS_SERIF">
             <td><code>SANS_SERIF</code></td>
             <td><code>2</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="FallbackGroup.MONOSPACE">
             <td><code>MONOSPACE</code></td>
             <td><code>3</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="FallbackGroup.CURSIVE">
             <td><code>CURSIVE</code></td>
             <td><code>4</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="FallbackGroup.FANTASY">
             <td><code>FANTASY</code></td>
             <td><code>5</code></td>
             <td></td>
@@ -466,37 +466,37 @@ https://www.w3.org/TR/css-fonts-4/#generic-font-families</p>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="GenericFontFamily.SERIF">
             <td><code>SERIF</code></td>
             <td><code>1</code></td>
             <td><p>Glyphs have little &quot;serifs&quot;, hooks, or notches at the ends of most strokes.
 Examples: Georgia, Noto Serif, Times New Roman.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="GenericFontFamily.SANS_SERIF">
             <td><code>SANS_SERIF</code></td>
             <td><code>2</code></td>
             <td><p>Glyphs that have no serifs at the ends of most strokes.
 Examples: Arial, Noto Sans, Roboto, Tahoma.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="GenericFontFamily.MONOSPACE">
             <td><code>MONOSPACE</code></td>
             <td><code>3</code></td>
             <td><p>Fixed-width fonts.
 Examples: Consolas, Courier New, Inconsolata.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="GenericFontFamily.CURSIVE">
             <td><code>CURSIVE</code></td>
             <td><code>4</code></td>
             <td><p>Handwritten or cursive fonts.
 Examples: Brush Script, Comic Sans, Lucida Calligraphy.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="GenericFontFamily.FANTASY">
             <td><code>FANTASY</code></td>
             <td><code>5</code></td>
             <td><p>Decorative fonts.
 Examples: Impact, Papyrus.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="GenericFontFamily.SYSTEM_UI">
             <td><code>SYSTEM_UI</code></td>
             <td><code>6</code></td>
             <td><p>The default user interface font on the target platform.
@@ -505,19 +505,19 @@ declare that a font belongs to the <code>SYSTEM_UI</code> generic family, but in
 more specific option (e.g. <code>SERIF</code> for Roboto).</p>
 <p>Not commonly used.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="GenericFontFamily.EMOJI">
             <td><code>EMOJI</code></td>
             <td><code>7</code></td>
             <td><p>Fonts that are used specifically for rendering emoji code points.
 Examples: Noto Color Emoji.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="GenericFontFamily.MATH">
             <td><code>MATH</code></td>
             <td><code>8</code></td>
             <td><p>Fonts that are used primarily for rendering mathematical expressions.</p>
 <p>Not commonly used.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="GenericFontFamily.FANGSONG">
             <td><code>FANGSONG</code></td>
             <td><code>9</code></td>
             <td><p>A group of Chinese fonts between serif and cursive, often used for official Chinese
@@ -535,17 +535,17 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Slant.UPRIGHT">
             <td><code>UPRIGHT</code></td>
             <td><code>1</code></td>
             <td><p>The default; upright glyphs.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Slant.ITALIC">
             <td><code>ITALIC</code></td>
             <td><code>2</code></td>
             <td><p>Specially designed, slanted and slightly calligraphic glyphs.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Slant.OBLIQUE">
             <td><code>OBLIQUE</code></td>
             <td><code>3</code></td>
             <td><p>Skewed glyphs. Oblique usually means an geometric transformation of the upright variant,
@@ -563,47 +563,47 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Width.ULTRA_CONDENSED">
             <td><code>ULTRA_CONDENSED</code></td>
             <td><code>1</code></td>
             <td><p>50% of normal width</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Width.EXTRA_CONDENSED">
             <td><code>EXTRA_CONDENSED</code></td>
             <td><code>2</code></td>
             <td><p>62.5% of normal width</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Width.CONDENSED">
             <td><code>CONDENSED</code></td>
             <td><code>3</code></td>
             <td><p>75% of normal width</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Width.SEMI_CONDENSED">
             <td><code>SEMI_CONDENSED</code></td>
             <td><code>4</code></td>
             <td><p>87.5% of normal width</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Width.NORMAL">
             <td><code>NORMAL</code></td>
             <td><code>5</code></td>
             <td><p>Normal width</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Width.SEMI_EXPANDED">
             <td><code>SEMI_EXPANDED</code></td>
             <td><code>6</code></td>
             <td><p>112.5% of normal width</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Width.EXPANDED">
             <td><code>EXPANDED</code></td>
             <td><code>7</code></td>
             <td><p>125% of normal width</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Width.EXTRA_EXPANDED">
             <td><code>EXTRA_EXPANDED</code></td>
             <td><code>8</code></td>
             <td><p>150% of normal width</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Width.ULTRA_EXPANDED">
             <td><code>ULTRA_EXPANDED</code></td>
             <td><code>9</code></td>
             <td><p>200% of normal width</p>
@@ -625,7 +625,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="FontFamilyInfo.name">
             <td>1</td>
             <td><code>name</code></td>
             <td>
@@ -635,7 +635,7 @@ Type: <code>uint32</code>
 <code>GetFontFamilyInfo()</code> due to the resolution of font aliases, and/or differences in
 whitespace and capitalization.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="FontFamilyInfo.styles">
             <td>2</td>
             <td><code>styles</code></td>
             <td>
@@ -669,7 +669,7 @@ re-requesting fonts and re-rendering any displayed text.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="Style2.slant">
             <td>1</td>
             <td><code>slant</code></td>
             <td>
@@ -677,7 +677,7 @@ re-requesting fonts and re-rendering any displayed text.</p>
             </td>
             <td><p>See <code>Slant</code>.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Style2.weight">
             <td>2</td>
             <td><code>weight</code></td>
             <td>
@@ -690,7 +690,7 @@ most real-world font families only support some integer multiples of 100:
 https://developer.mozilla.org/en-US/docs/Web/CSS/font-weight#Common_weight_name_mapping
 https://docs.microsoft.com/en-us/typography/opentype/spec/os2#usweightclass</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Style2.width">
             <td>3</td>
             <td><code>width</code></td>
             <td>
@@ -710,7 +710,7 @@ https://docs.microsoft.com/en-us/typography/opentype/spec/os2#usweightclass</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="TypefaceQuery.family">
             <td>1</td>
             <td><code>family</code></td>
             <td>
@@ -721,7 +721,7 @@ https://docs.microsoft.com/en-us/typography/opentype/spec/os2#usweightclass</p>
 have a glyph for the requested <code>code_point</code>, a face from another family may be returned.
 This behavior can be disabled using <code>TypefaceRequestFlags.EXACT_FAMILY</code>.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="TypefaceQuery.style">
             <td>2</td>
             <td><code>style</code></td>
             <td>
@@ -729,7 +729,7 @@ This behavior can be disabled using <code>TypefaceRequestFlags.EXACT_FAMILY</cod
             </td>
             <td><p>Style properties of the desired typeface.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="TypefaceQuery.languages">
             <td>3</td>
             <td><code>languages</code></td>
             <td>
@@ -739,7 +739,7 @@ This behavior can be disabled using <code>TypefaceRequestFlags.EXACT_FAMILY</cod
 to different glyphs in different languages (e.g. CJK code points).</p>
 <p>See <code>fuchsia.intl.LocaleId</code>.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="TypefaceQuery.code_points">
             <td>4</td>
             <td><code>code_points</code></td>
             <td>
@@ -749,7 +749,7 @@ to different glyphs in different languages (e.g. CJK code points).</p>
 <p>Callers that specify this field are expected to extract the character set from the result
 and cache it in order to avoid calling the API more than necessary.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="TypefaceQuery.fallback_family">
             <td>5</td>
             <td><code>fallback_family</code></td>
             <td>
@@ -775,7 +775,7 @@ that would be used as a fallback.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="TypefaceRequest.query">
             <td>1</td>
             <td><code>query</code></td>
             <td>
@@ -783,7 +783,7 @@ that would be used as a fallback.</p>
             </td>
             <td><p>Parameters for looking up a typeface.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="TypefaceRequest.flags">
             <td>2</td>
             <td><code>flags</code></td>
             <td>
@@ -791,7 +791,7 @@ that would be used as a fallback.</p>
             </td>
             <td><p>Flags for how to process the request, such as which kinds of substitutions are permitted.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="TypefaceRequest.cache_miss_policy">
             <td>3</td>
             <td><code>cache_miss_policy</code></td>
             <td>
@@ -819,7 +819,7 @@ returned typeface. Clients are expected to cache the results if they plan to reu
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="TypefaceResponse.buffer">
             <td>1</td>
             <td><code>buffer</code></td>
             <td>
@@ -829,7 +829,7 @@ returned typeface. Clients are expected to cache the results if they plan to reu
 It is the client's responsibility to identify the type of file and to parse it (usually by
 delegating to FreeType or a similar library).</p>
 </td>
-        </tr><tr>
+        </tr><tr id="TypefaceResponse.buffer_id">
             <td>2</td>
             <td><code>buffer_id</code></td>
             <td>
@@ -839,7 +839,7 @@ delegating to FreeType or a similar library).</p>
 same data in the buffer. Clients may use this value to detect if they already have the font
 cached in parsed form.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="TypefaceResponse.font_index">
             <td>3</td>
             <td><code>font_index</code></td>
             <td>
@@ -865,13 +865,13 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="TypefaceRequestFlags.EXACT_FAMILY">
             <td>EXACT_FAMILY</td>
             <td>1</td>
             <td><p>Disables font family fallback. The service won't try to search the fallback font set if the
 requested font family doesn't exist or if it doesn't contain the requested code point.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="TypefaceRequestFlags.EXACT_STYLE">
             <td>EXACT_STYLE</td>
             <td>2</td>
             <td><p>Disables approximate style matching. The service will only return a face that matches the

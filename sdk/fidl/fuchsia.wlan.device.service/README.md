@@ -498,7 +498,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ClearCountryRequest.phy_id">
             <td><code>phy_id</code></td>
             <td>
                 <code>uint16</code>
@@ -514,21 +514,21 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CreateIfaceRequest.phy_id">
             <td><code>phy_id</code></td>
             <td>
                 <code>uint16</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="CreateIfaceRequest.role">
             <td><code>role</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.device/'>fuchsia.wlan.device</a>/<a class='link' href='../fuchsia.wlan.device/#MacRole'>MacRole</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="CreateIfaceRequest.mac_addr">
             <td><code>mac_addr</code></td>
             <td>
                 <code>vector&lt;uint8&gt;[6]?</code>
@@ -544,7 +544,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CreateIfaceResponse.iface_id">
             <td><code>iface_id</code></td>
             <td>
                 <code>uint16</code>
@@ -560,7 +560,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DestroyIfaceRequest.iface_id">
             <td><code>iface_id</code></td>
             <td>
                 <code>uint16</code>
@@ -576,7 +576,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DeviceService_GetCountry_Response.resp">
             <td><code>resp</code></td>
             <td>
                 <code><a class='link' href='#GetCountryResponse'>GetCountryResponse</a></code>
@@ -592,7 +592,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="GetCountryResponse.alpha2">
             <td><code>alpha2</code></td>
             <td>
                 <code>uint8[2]</code>
@@ -608,7 +608,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="IfaceListItem.iface_id">
             <td><code>iface_id</code></td>
             <td>
                 <code>uint16</code>
@@ -624,7 +624,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ListIfacesResponse.ifaces">
             <td><code>ifaces</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#IfaceListItem'>IfaceListItem</a>&gt;</code>
@@ -640,7 +640,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ListPhysResponse.phys">
             <td><code>phys</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#PhyListItem'>PhyListItem</a>&gt;</code>
@@ -656,14 +656,14 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PhyListItem.phy_id">
             <td><code>phy_id</code></td>
             <td>
                 <code>uint16</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="PhyListItem.path">
             <td><code>path</code></td>
             <td>
                 <code>string</code>
@@ -679,7 +679,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="QueryIfaceResponse.role">
             <td><code>role</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.device/'>fuchsia.wlan.device</a>/<a class='link' href='../fuchsia.wlan.device/#MacRole'>MacRole</a></code>
@@ -687,7 +687,7 @@
             <td><p>The role the iface is currently operating in, e.g., client role.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="QueryIfaceResponse.id">
             <td><code>id</code></td>
             <td>
                 <code>uint16</code>
@@ -695,7 +695,7 @@
             <td><p>The iface's global ID.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="QueryIfaceResponse.phy_id">
             <td><code>phy_id</code></td>
             <td>
                 <code>uint16</code>
@@ -703,7 +703,7 @@
             <td><p>Iface's PHY ID.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="QueryIfaceResponse.phy_assigned_id">
             <td><code>phy_assigned_id</code></td>
             <td>
                 <code>uint16</code>
@@ -711,7 +711,7 @@
             <td><p>Local ID assigned by this iface's PHY.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="QueryIfaceResponse.mac_addr">
             <td><code>mac_addr</code></td>
             <td>
                 <code>uint8[6]</code>
@@ -728,7 +728,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="QueryPhyRequest.phy_id">
             <td><code>phy_id</code></td>
             <td>
                 <code>uint16</code>
@@ -744,7 +744,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="QueryPhyResponse.info">
             <td><code>info</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.device/'>fuchsia.wlan.device</a>/<a class='link' href='../fuchsia.wlan.device/#PhyInfo'>PhyInfo</a></code>
@@ -760,14 +760,14 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SetCountryRequest.phy_id">
             <td><code>phy_id</code></td>
             <td>
                 <code>uint16</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="SetCountryRequest.alpha2">
             <td><code>alpha2</code></td>
             <td>
                 <code>uint8[2]</code>
@@ -790,13 +790,13 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="DeviceService_GetCountry_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#DeviceService_GetCountry_Response'>DeviceService_GetCountry_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="DeviceService_GetCountry_Result.err">
             <td><code>err</code></td>
             <td>
                 <code>int32</code>

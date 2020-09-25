@@ -75,7 +75,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="IpAddressInfo.ipv4_addrs">
             <td><code>ipv4_addrs</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#Ipv4Address'>Ipv4Address</a>&gt;[256]</code>
@@ -83,7 +83,7 @@
             <td><p>All of the IPv4 addresses for the requested hostname.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="IpAddressInfo.ipv6_addrs">
             <td><code>ipv6_addrs</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#Ipv6Address'>Ipv6Address</a>&gt;[256]</code>
@@ -91,7 +91,7 @@
             <td><p>All of the IPv6 addresses for the requested hostname.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="IpAddressInfo.canonical_name">
             <td><code>canonical_name</code></td>
             <td>
                 <code>string[256]?</code>
@@ -110,7 +110,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Ipv4Address.addr">
             <td><code>addr</code></td>
             <td>
                 <code>uint8[4]</code>
@@ -128,7 +128,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Ipv4SocketAddress.address">
             <td><code>address</code></td>
             <td>
                 <code><a class='link' href='#Ipv4Address'>Ipv4Address</a></code>
@@ -136,7 +136,7 @@
             <td><p>IPv4 Address.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Ipv4SocketAddress.port">
             <td><code>port</code></td>
             <td>
                 <code>uint16</code>
@@ -155,7 +155,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Ipv6Address.addr">
             <td><code>addr</code></td>
             <td>
                 <code>uint8[16]</code>
@@ -173,7 +173,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Ipv6SocketAddress.address">
             <td><code>address</code></td>
             <td>
                 <code><a class='link' href='#Ipv6Address'>Ipv6Address</a></code>
@@ -181,7 +181,7 @@
             <td><p>IPv6 Address.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Ipv6SocketAddress.port">
             <td><code>port</code></td>
             <td>
                 <code>uint16</code>
@@ -189,7 +189,7 @@
             <td><p>Transport-layer port.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Ipv6SocketAddress.zone_index">
             <td><code>zone_index</code></td>
             <td>
                 <code><a class='link' href='#interface_id'>interface_id</a></code>
@@ -212,7 +212,7 @@ interface identifier.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MacAddress.octets">
             <td><code>octets</code></td>
             <td>
                 <code>uint8[6]</code>
@@ -228,7 +228,7 @@ interface identifier.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="NameLookup_LookupHostname_Response.hostname">
             <td><code>hostname</code></td>
             <td>
                 <code><a class='link' href='#Hostname'>Hostname</a></code>
@@ -244,7 +244,7 @@ interface identifier.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="NameLookup_LookupIp_Response.addr">
             <td><code>addr</code></td>
             <td>
                 <code><a class='link' href='#IpAddressInfo'>IpAddressInfo</a></code>
@@ -261,7 +261,7 @@ interface identifier.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Subnet.addr">
             <td><code>addr</code></td>
             <td>
                 <code><a class='link' href='#IpAddress'>IpAddress</a></code>
@@ -269,7 +269,7 @@ interface identifier.</p>
             <td><p>The Ipv4 or Ipv6 address.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Subnet.prefix_len">
             <td><code>prefix_len</code></td>
             <td>
                 <code>uint8</code>
@@ -295,24 +295,24 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="LookupError.NOT_FOUND">
             <td><code>NOT_FOUND</code></td>
             <td><code>1</code></td>
             <td><p>No result was found for this query.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="LookupError.TRANSIENT">
             <td><code>TRANSIENT</code></td>
             <td><code>2</code></td>
             <td><p>The lookup failed, but may succeed at a later time. For instance, the
 network or DNS server may be unreachable.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="LookupError.INVALID_ARGS">
             <td><code>INVALID_ARGS</code></td>
             <td><code>3</code></td>
             <td><p>The lookup failed due to an invalid argument (for instance, the hostname was not encoded
 correctly, or was too long).</p>
 </td>
-        </tr><tr>
+        </tr><tr id="LookupError.INTERNAL_ERROR">
             <td><code>INTERNAL_ERROR</code></td>
             <td><code>4</code></td>
             <td><p>The lookup failed due to an internal error.</p>
@@ -331,13 +331,13 @@ correctly, or was too long).</p>
 <p>Represents an IP address that may be either v4 or v6.</p>
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="IpAddress.ipv4">
             <td><code>ipv4</code></td>
             <td>
                 <code><a class='link' href='#Ipv4Address'>Ipv4Address</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="IpAddress.ipv6">
             <td><code>ipv6</code></td>
             <td>
                 <code><a class='link' href='#Ipv6Address'>Ipv6Address</a></code>
@@ -350,13 +350,13 @@ correctly, or was too long).</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="NameLookup_LookupHostname_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#NameLookup_LookupHostname_Response'>NameLookup_LookupHostname_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="NameLookup_LookupHostname_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#LookupError'>LookupError</a></code>
@@ -369,13 +369,13 @@ correctly, or was too long).</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="NameLookup_LookupIp_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#NameLookup_LookupIp_Response'>NameLookup_LookupIp_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="NameLookup_LookupIp_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#LookupError'>LookupError</a></code>
@@ -389,13 +389,13 @@ correctly, or was too long).</p>
 <p>Represents an IP socket address that may be either v4 or v6.</p>
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="SocketAddress.ipv4">
             <td><code>ipv4</code></td>
             <td>
                 <code><a class='link' href='#Ipv4SocketAddress'>Ipv4SocketAddress</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="SocketAddress.ipv6">
             <td><code>ipv6</code></td>
             <td>
                 <code><a class='link' href='#Ipv6SocketAddress'>Ipv6SocketAddress</a></code>
@@ -415,17 +415,17 @@ Type: <code>uint8</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="LookupIpOptions.V4_ADDRS">
             <td>V4_ADDRS</td>
             <td>1</td>
             <td><p>If the lookup should return IPv4 addresses.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="LookupIpOptions.V6_ADDRS">
             <td>V6_ADDRS</td>
             <td>2</td>
             <td><p>If the lookup should return IPv6 addresses.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="LookupIpOptions.CNAME_LOOKUP">
             <td>CNAME_LOOKUP</td>
             <td>4</td>
             <td><p>If the lookup should return a canonical_name, if one exists.</p>

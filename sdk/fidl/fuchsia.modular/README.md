@@ -1271,7 +1271,7 @@ when the state changes.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AddMod.mod_name">
             <td><code>mod_name</code></td>
             <td>
                 <code>vector&lt;string&gt;</code>
@@ -1285,7 +1285,7 @@ inside the framework, they are vector<a href="string:MAX">string:MAX</a>:MAX her
 If both are provided, <code>mod_name</code> is ignored.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="AddMod.mod_name_transitional">
             <td><code>mod_name_transitional</code></td>
             <td>
                 <code>string?</code>
@@ -1295,14 +1295,14 @@ If both are provided, <code>mod_name</code> is ignored.</p>
 a single item. If both are provided, <code>mod_name</code> is ignored.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="AddMod.intent">
             <td><code>intent</code></td>
             <td>
                 <code><a class='link' href='#Intent'>Intent</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="AddMod.surface_relation">
             <td><code>surface_relation</code></td>
             <td>
                 <code><a class='link' href='#SurfaceRelation'>SurfaceRelation</a></code>
@@ -1311,7 +1311,7 @@ a single item. If both are provided, <code>mod_name</code> is ignored.</p>
 mod at <code>surface_parent_mod_name</code>.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="AddMod.surface_parent_mod_name">
             <td><code>surface_parent_mod_name</code></td>
             <td>
                 <code>vector&lt;string&gt;?</code>
@@ -1328,7 +1328,7 @@ mod at <code>surface_parent_mod_name</code>.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Annotation.key">
             <td><code>key</code></td>
             <td>
                 <code><a class='link' href='#AnnotationKey'>AnnotationKey</a></code>
@@ -1336,7 +1336,7 @@ mod at <code>surface_parent_mod_name</code>.</p>
             <td><p>An identfier for this annotation.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Annotation.value">
             <td><code>value</code></td>
             <td>
                 <code><a class='link' href='#AnnotationValue'>AnnotationValue</a>?</code>
@@ -1353,21 +1353,21 @@ mod at <code>surface_parent_mod_name</code>.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ExecuteResult.status">
             <td><code>status</code></td>
             <td>
                 <code><a class='link' href='#ExecuteStatus'>ExecuteStatus</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="ExecuteResult.story_id">
             <td><code>story_id</code></td>
             <td>
                 <code>string?</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="ExecuteResult.error_message">
             <td><code>error_message</code></td>
             <td>
                 <code>string?</code>
@@ -1385,7 +1385,7 @@ in Fuchsia. For details please see docs/intent.md.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Intent.action">
             <td><code>action</code></td>
             <td>
                 <code>string?</code>
@@ -1394,7 +1394,7 @@ in Fuchsia. For details please see docs/intent.md.</p>
 <p>This is nullable for backwards compatibility.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Intent.handler">
             <td><code>handler</code></td>
             <td>
                 <code>string?</code>
@@ -1403,7 +1403,7 @@ in Fuchsia. For details please see docs/intent.md.</p>
 module.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Intent.parameters">
             <td><code>parameters</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#IntentParameter'>IntentParameter</a>&gt;?</code>
@@ -1421,7 +1421,7 @@ module.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="IntentFilter.action">
             <td><code>action</code></td>
             <td>
                 <code>string</code>
@@ -1429,7 +1429,7 @@ module.</p>
             <td><p>The action this module is able to handle.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="IntentFilter.parameter_constraints">
             <td><code>parameter_constraints</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#ParameterConstraint'>ParameterConstraint</a>&gt;</code>
@@ -1438,7 +1438,7 @@ module.</p>
 execute specified [action].</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="IntentFilter.action_display">
             <td><code>action_display</code></td>
             <td>
                 <code><a class='link' href='#ActionDisplay'>ActionDisplay</a></code>
@@ -1458,7 +1458,7 @@ Action.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="IntentParameter.name">
             <td><code>name</code></td>
             <td>
                 <code>string?</code>
@@ -1467,7 +1467,7 @@ Action.</p>
 with the data for this parameter under a link called <code>name</code>.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="IntentParameter.data">
             <td><code>data</code></td>
             <td>
                 <code><a class='link' href='#IntentParameterData'>IntentParameterData</a></code>
@@ -1485,7 +1485,7 @@ with the data for this parameter under a link called <code>name</code>.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ModuleManifest.binary">
             <td><code>binary</code></td>
             <td>
                 <code>string</code>
@@ -1496,7 +1496,7 @@ TODO(fxbug.dev/16039): Extract a module's URL from its cmx manifest instead of
 here.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="ModuleManifest.suggestion_headline">
             <td><code>suggestion_headline</code></td>
             <td>
                 <code>string?</code>
@@ -1505,7 +1505,7 @@ here.</p>
 DEPRECATED.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="ModuleManifest.intent_filters">
             <td><code>intent_filters</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#IntentFilter'>IntentFilter</a>&gt;?</code>
@@ -1513,7 +1513,7 @@ DEPRECATED.</p>
             <td><p>A list of intents that this module is able to handle.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="ModuleManifest.composition_pattern">
             <td><code>composition_pattern</code></td>
             <td>
                 <code>string?</code>
@@ -1521,7 +1521,7 @@ DEPRECATED.</p>
             <td><p>Identifies the pattern with which to compose this module with others.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="ModuleManifest.placeholder_color">
             <td><code>placeholder_color</code></td>
             <td>
                 <code>string?</code>
@@ -1538,14 +1538,14 @@ DEPRECATED.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ParameterConstraint.name">
             <td><code>name</code></td>
             <td>
                 <code>string</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="ParameterConstraint.type">
             <td><code>type</code></td>
             <td>
                 <code>string</code>
@@ -1563,7 +1563,7 @@ DEPRECATED.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RemoveMod.mod_name">
             <td><code>mod_name</code></td>
             <td>
                 <code>vector&lt;string&gt;</code>
@@ -1573,7 +1573,7 @@ DEPRECATED.</p>
 If both are provided, <code>mod_name</code> is ignored.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="RemoveMod.mod_name_transitional">
             <td><code>mod_name_transitional</code></td>
             <td>
                 <code>string?</code>
@@ -1602,7 +1602,7 @@ a single item. If both are provided, <code>mod_name</code> is ignored.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StoryInfo.url">
             <td><code>url</code></td>
             <td>
                 <code>string?</code>
@@ -1611,7 +1611,7 @@ a single item. If both are provided, <code>mod_name</code> is ignored.</p>
 run more modules in the story. Used for display purposes only.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="StoryInfo.id">
             <td><code>id</code></td>
             <td>
                 <code>string</code>
@@ -1619,7 +1619,7 @@ run more modules in the story. Used for display purposes only.</p>
             <td><p>The ID of the Story, used to reference it in method arguments.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="StoryInfo.last_focus_time">
             <td><code>last_focus_time</code></td>
             <td>
                 <code>int64</code>
@@ -1629,7 +1629,7 @@ run more modules in the story. Used for display purposes only.</p>
 <p>A value of zero means the story has never been focused.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="StoryInfo.extra">
             <td><code>extra</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#StoryInfoExtraEntry'>StoryInfoExtraEntry</a>&gt;?</code>
@@ -1647,14 +1647,14 @@ title, a color, or a display rank.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StoryInfoExtraEntry.key">
             <td><code>key</code></td>
             <td>
                 <code>string</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="StoryInfoExtraEntry.value">
             <td><code>value</code></td>
             <td>
                 <code>string</code>
@@ -1670,7 +1670,7 @@ title, a color, or a display rank.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StoryOptions.kind_of_proto_story">
             <td><code>kind_of_proto_story</code></td>
             <td>
                 <code>bool</code>
@@ -1706,7 +1706,7 @@ StoryProvider#GetStories.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StoryPuppetMaster_WatchAnnotations_Response.annotations">
             <td><code>annotations</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#Annotation'>Annotation</a>&gt;[100]</code>
@@ -1723,7 +1723,7 @@ StoryProvider#GetStories.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SurfaceInfo.parent_id">
             <td><code>parent_id</code></td>
             <td>
                 <code>string</code>
@@ -1731,7 +1731,7 @@ StoryProvider#GetStories.</p>
             <td><p>ID of the view that is parent of this Surface.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="SurfaceInfo.surface_relation">
             <td><code>surface_relation</code></td>
             <td>
                 <code><a class='link' href='#SurfaceRelation'>SurfaceRelation</a>?</code>
@@ -1740,7 +1740,7 @@ StoryProvider#GetStories.</p>
 for layout optimization.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="SurfaceInfo.module_manifest">
             <td><code>module_manifest</code></td>
             <td>
                 <code><a class='link' href='#ModuleManifest'>ModuleManifest</a>?</code>
@@ -1748,7 +1748,7 @@ for layout optimization.</p>
             <td><p>Information about the module populates the view.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="SurfaceInfo.module_source">
             <td><code>module_source</code></td>
             <td>
                 <code><a class='link' href='#ModuleSource'>ModuleSource</a></code>
@@ -1768,7 +1768,7 @@ Provides information to the StoryShell for layout optimization.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SurfaceRelation.arrangement">
             <td><code>arrangement</code></td>
             <td>
                 <code><a class='link' href='#SurfaceArrangement'>SurfaceArrangement</a></code>
@@ -1776,7 +1776,7 @@ Provides information to the StoryShell for layout optimization.</p>
             <td><p>Advice on arranging these surfaces on the screen together.</p>
 </td>
             <td><a class='link' href='#SurfaceArrangement.NONE'>SurfaceArrangement.NONE</a></td>
-        </tr><tr>
+        </tr><tr id="SurfaceRelation.dependency">
             <td><code>dependency</code></td>
             <td>
                 <code><a class='link' href='#SurfaceDependency'>SurfaceDependency</a></code>
@@ -1784,7 +1784,7 @@ Provides information to the StoryShell for layout optimization.</p>
             <td><p>Advice for dismissal of surfaces to be linked.</p>
 </td>
             <td><a class='link' href='#SurfaceDependency.NONE'>SurfaceDependency.NONE</a></td>
-        </tr><tr>
+        </tr><tr id="SurfaceRelation.emphasis">
             <td><code>emphasis</code></td>
             <td>
                 <code>float32</code>
@@ -1803,7 +1803,7 @@ Influences relative areas of surfaces on screen.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ViewConnection.surface_id">
             <td><code>surface_id</code></td>
             <td>
                 <code>string</code>
@@ -1811,7 +1811,7 @@ Influences relative areas of surfaces on screen.</p>
             <td><p>The ID for the surface</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="ViewConnection.view_holder_token">
             <td><code>view_holder_token</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.ui.views/'>fuchsia.ui.views</a>/<a class='link' href='../fuchsia.ui.views/#ViewHolderToken'>ViewHolderToken</a></code>
@@ -1829,7 +1829,7 @@ Influences relative areas of surfaces on screen.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ViewConnection2.surface_id">
             <td><code>surface_id</code></td>
             <td>
                 <code>string</code>
@@ -1837,7 +1837,7 @@ Influences relative areas of surfaces on screen.</p>
             <td><p>The ID for the surface</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="ViewConnection2.view_holder_token">
             <td><code>view_holder_token</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.ui.views/'>fuchsia.ui.views</a>/<a class='link' href='../fuchsia.ui.views/#ViewHolderToken'>ViewHolderToken</a></code>
@@ -1859,7 +1859,7 @@ the identifier without changing the <code>SessionShell</code> API itself.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ViewIdentifier.story_id">
             <td><code>story_id</code></td>
             <td>
                 <code>string</code>
@@ -1882,19 +1882,19 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="AnnotationError.VALUE_TOO_BIG">
             <td><code>VALUE_TOO_BIG</code></td>
             <td><code>1</code></td>
             <td><p>The <code>AnnotationValue.buffer</code> size exceeds the maximum length,
 <code>MAX_ANNOTATION_VALUE_BUFFER_LENGTH_BYTES</code>.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="AnnotationError.TOO_MANY_ANNOTATIONS">
             <td><code>TOO_MANY_ANNOTATIONS</code></td>
             <td><code>2</code></td>
             <td><p>The total number of annotations on the story or module being annotated
 exceeds <code>MAX_ANNOTATIONS_PER_STORY</code> or <code>MAX_ANNOTATIONS_PER_MODULE</code>.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="AnnotationError.NOT_FOUND">
             <td><code>NOT_FOUND</code></td>
             <td><code>3</code></td>
             <td><p>The resource to be annotated was not found and could not be resolved
@@ -1912,7 +1912,7 @@ Type: <code>int32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ConfigureStoryError.ERR_STORY_ALREADY_CREATED">
             <td><code>ERR_STORY_ALREADY_CREATED</code></td>
             <td><code>1</code></td>
             <td><p>The story cannot be (re)configured because it was already created.</p>
@@ -1927,31 +1927,31 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ExecuteStatus.OK">
             <td><code>OK</code></td>
             <td><code>0</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ExecuteStatus.INVALID_COMMAND">
             <td><code>INVALID_COMMAND</code></td>
             <td><code>1</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ExecuteStatus.INVALID_STORY_ID">
             <td><code>INVALID_STORY_ID</code></td>
             <td><code>2</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ExecuteStatus.STORY_MUST_HAVE_MODS">
             <td><code>STORY_MUST_HAVE_MODS</code></td>
             <td><code>3</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ExecuteStatus.INVALID_MOD">
             <td><code>INVALID_MOD</code></td>
             <td><code>4</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ExecuteStatus.NO_MODULES_FOUND">
             <td><code>NO_MODULES_FOUND</code></td>
             <td><code>5</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ExecuteStatus.INTERNAL_ERROR">
             <td><code>INTERNAL_ERROR</code></td>
             <td><code>6</code></td>
             <td></td>
@@ -1965,14 +1965,14 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ModuleSource.INTERNAL">
             <td><code>INTERNAL</code></td>
             <td><code>0</code></td>
             <td><p>Module that was added to the story from within the story by another
 module using ModuleContext.AddModuleToStory() or
 ModuleContext.EmbedModule().</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ModuleSource.EXTERNAL">
             <td><code>EXTERNAL</code></td>
             <td><code>1</code></td>
             <td><p>Module that was added to the story from outside the story using
@@ -2001,18 +2001,18 @@ RUNNING  -&gt; ERROR       application exits</p>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ModuleState.RUNNING">
             <td><code>RUNNING</code></td>
             <td><code>2</code></td>
             <td><p>Module instance was created.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ModuleState.STOPPED">
             <td><code>STOPPED</code></td>
             <td><code>4</code></td>
             <td><p>Module instance is stopped after Module.Stop(). No further transitions are
 to be expected.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ModuleState.ERROR">
             <td><code>ERROR</code></td>
             <td><code>5</code></td>
             <td><p>Connection to the Module instance was closed without Stop() request. No
@@ -2028,15 +2028,15 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="OngoingActivityType.UNSPECIFIED">
             <td><code>UNSPECIFIED</code></td>
             <td><code>0</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="OngoingActivityType.VIDEO">
             <td><code>VIDEO</code></td>
             <td><code>1</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="OngoingActivityType.AUDIO">
             <td><code>AUDIO</code></td>
             <td><code>2</code></td>
             <td></td>
@@ -2057,18 +2057,18 @@ STOPPING -&gt; STOPPED</p>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="StoryState.RUNNING">
             <td><code>RUNNING</code></td>
             <td><code>1</code></td>
             <td><p>Story was started using StoryController.Start().</p>
 </td>
-        </tr><tr>
+        </tr><tr id="StoryState.STOPPING">
             <td><code>STOPPING</code></td>
             <td><code>2</code></td>
             <td><p>Story is in the middle of stopping after StoryController.Stop() was
 called.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="StoryState.STOPPED">
             <td><code>STOPPED</code></td>
             <td><code>3</code></td>
             <td><p>Story was not yet run, or Story was stopped after StoryController.Stop()
@@ -2084,11 +2084,11 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="StoryVisibilityState.DEFAULT">
             <td><code>DEFAULT</code></td>
             <td><code>1</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="StoryVisibilityState.IMMERSIVE">
             <td><code>IMMERSIVE</code></td>
             <td><code>2</code></td>
             <td></td>
@@ -2103,15 +2103,15 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="StoryVisualState.MINIMIZED">
             <td><code>MINIMIZED</code></td>
             <td><code>0</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="StoryVisualState.MAXIMIZED">
             <td><code>MAXIMIZED</code></td>
             <td><code>1</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="StoryVisualState.MAXIMIZED_OVERLAYED">
             <td><code>MAXIMIZED_OVERLAYED</code></td>
             <td><code>2</code></td>
             <td></td>
@@ -2126,24 +2126,24 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="SurfaceArrangement.NONE">
             <td><code>NONE</code></td>
             <td><code>0</code></td>
             <td><p>No arrangement specified.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="SurfaceArrangement.COPRESENT">
             <td><code>COPRESENT</code></td>
             <td><code>1</code></td>
             <td><p>Desire to present simultaneously.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="SurfaceArrangement.SEQUENTIAL">
             <td><code>SEQUENTIAL</code></td>
             <td><code>2</code></td>
             <td><p>The parent prefers to not be presented simultaneously with its child.
 (The child may still become part of a simultaneous presentation depending
 on the relationships between it and subsequently added surfaces).</p>
 </td>
-        </tr><tr>
+        </tr><tr id="SurfaceArrangement.ONTOP">
             <td><code>ONTOP</code></td>
             <td><code>3</code></td>
             <td><p>Place this surface on top of and obscuring the parent surface. This is a
@@ -2160,12 +2160,12 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="SurfaceDependency.NONE">
             <td><code>NONE</code></td>
             <td><code>0</code></td>
             <td><p>No dependency specified.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="SurfaceDependency.DEPENDENT">
             <td><code>DEPENDENT</code></td>
             <td><code>1</code></td>
             <td><p>Child is dependent on parent.
@@ -2187,7 +2187,7 @@ If parent is dismissed, child is dismissed as well.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="ActionDisplay.display_info">
             <td>1</td>
             <td><code>display_info</code></td>
             <td>
@@ -2197,7 +2197,7 @@ If parent is dismissed, child is dismissed as well.</p>
 templated and will be filled from data in <code>parameter_mapping</code>.
 For example: &quot;Listen to $artistName&quot;</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ActionDisplay.parameter_mapping">
             <td>2</td>
             <td><code>parameter_mapping</code></td>
             <td>
@@ -2220,7 +2220,7 @@ of it.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="AgentServiceRequest.service_name">
             <td>1</td>
             <td><code>service_name</code></td>
             <td>
@@ -2228,7 +2228,7 @@ of it.</p>
             </td>
             <td><p>The name of the requested service.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="AgentServiceRequest.channel">
             <td>2</td>
             <td><code>channel</code></td>
             <td>
@@ -2236,7 +2236,7 @@ of it.</p>
             </td>
             <td><p>The channel that will be used to communicate with the requested service.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="AgentServiceRequest.handler">
             <td>3</td>
             <td><code>handler</code></td>
             <td>
@@ -2246,7 +2246,7 @@ of it.</p>
 If no handler is specified, the framework will perform resolution to
 find an appropriate handler.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="AgentServiceRequest.agent_controller">
             <td>4</td>
             <td><code>agent_controller</code></td>
             <td>
@@ -2267,7 +2267,7 @@ will be kept open until the agent providing <code>service_name</code> is termina
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="DisplayInfo.title">
             <td>1</td>
             <td><code>title</code></td>
             <td>
@@ -2275,7 +2275,7 @@ will be kept open until the agent providing <code>service_name</code> is termina
             </td>
             <td><p>The title of the suggestion.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="DisplayInfo.subtitle">
             <td>2</td>
             <td><code>subtitle</code></td>
             <td>
@@ -2283,7 +2283,7 @@ will be kept open until the agent providing <code>service_name</code> is termina
             </td>
             <td><p>A subtitle for the suggestion.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="DisplayInfo.icon">
             <td>3</td>
             <td><code>icon</code></td>
             <td>
@@ -2303,7 +2303,7 @@ will be kept open until the agent providing <code>service_name</code> is termina
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="ModuleData.module_url">
             <td>1</td>
             <td><code>module_url</code></td>
             <td>
@@ -2311,7 +2311,7 @@ will be kept open until the agent providing <code>service_name</code> is termina
             </td>
             <td><p>The URL of the Module binary.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ModuleData.module_path">
             <td>2</td>
             <td><code>module_path</code></td>
             <td>
@@ -2321,14 +2321,14 @@ will be kept open until the agent providing <code>service_name</code> is termina
 array is the name by which the Module was started by the parent Module
 instance calling StartModule().</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ModuleData.">
             <td>3</td>
             <td><code></code></td>
             <td>
                 <code></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ModuleData.module_source">
             <td>4</td>
             <td><code>module_source</code></td>
             <td>
@@ -2338,7 +2338,7 @@ instance calling StartModule().</p>
 either by request from another Module instance (INTERNAL) or by request
 from outside the story (i.e. by suggestion from an agent - EXTERNAL).</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ModuleData.surface_relation">
             <td>5</td>
             <td><code>surface_relation</code></td>
             <td>
@@ -2349,7 +2349,7 @@ The same is used when re-inflating the Module instance when the story is
 resumed. A SurfaceRelation value of null represents an embedded Module
 instance (started by EmbedModule()) that is not managed by the story shell.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ModuleData.module_deleted">
             <td>6</td>
             <td><code>module_deleted</code></td>
             <td>
@@ -2358,7 +2358,7 @@ instance (started by EmbedModule()) that is not managed by the story shell.</p>
             <td><p>True if this module was removed from its story either through
 ModuleController.Stop() or ModuleContext.RemoveSelfFromStory().</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ModuleData.intent">
             <td>7</td>
             <td><code>intent</code></td>
             <td>
@@ -2371,7 +2371,7 @@ the initial module of a story. For those the field may be null.</p>
 required once the framework is cleaned up enough to guarantee this
 statement.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ModuleData.is_embedded">
             <td>8</td>
             <td><code>is_embedded</code></td>
             <td>
@@ -2381,7 +2381,7 @@ statement.</p>
 ModuleContext.EmbedModule(), and its view is not managed by the
 StoryShell.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ModuleData.annotations">
             <td>9</td>
             <td><code>annotations</code></td>
             <td>
@@ -2402,7 +2402,7 @@ StoryShell.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="ParameterMapping.name">
             <td>1</td>
             <td><code>name</code></td>
             <td>
@@ -2410,7 +2410,7 @@ StoryShell.</p>
             </td>
             <td><p>The name of the variable to be replaced in the template.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ParameterMapping.parameter_property">
             <td>2</td>
             <td><code>parameter_property</code></td>
             <td>
@@ -2434,7 +2434,7 @@ For transition purposes only.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="StoryInfo2.id">
             <td>1</td>
             <td><code>id</code></td>
             <td>
@@ -2442,7 +2442,7 @@ For transition purposes only.</p>
             </td>
             <td><p>The ID of the Story, used to reference it in method arguments.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="StoryInfo2.last_focus_time">
             <td>2</td>
             <td><code>last_focus_time</code></td>
             <td>
@@ -2452,7 +2452,7 @@ For transition purposes only.</p>
 ZX_CLOCK_UTC, thus nanoseconds since UNIX epoch (1970-01-01 00:00 UTC).</p>
 <p>A value of zero means the story has never been focused.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="StoryInfo2.annotations">
             <td>3</td>
             <td><code>annotations</code></td>
             <td>
@@ -2474,7 +2474,7 @@ this story.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="SurfaceInfo2.parent_id">
             <td>1</td>
             <td><code>parent_id</code></td>
             <td>
@@ -2482,7 +2482,7 @@ this story.</p>
             </td>
             <td><p>ID of the view that is parent of this Surface.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="SurfaceInfo2.surface_relation">
             <td>2</td>
             <td><code>surface_relation</code></td>
             <td>
@@ -2491,7 +2491,7 @@ this story.</p>
             <td><p>The relationship between the parent Surface and this new Surface. Used
 for layout optimization.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="SurfaceInfo2.module_manifest">
             <td>3</td>
             <td><code>module_manifest</code></td>
             <td>
@@ -2499,7 +2499,7 @@ for layout optimization.</p>
             </td>
             <td><p>Information about the module populates the view.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="SurfaceInfo2.module_source">
             <td>4</td>
             <td><code>module_source</code></td>
             <td>
@@ -2508,7 +2508,7 @@ for layout optimization.</p>
             <td><p>How the Surface was generated. By an action internal to the story or by
 an external action.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="SurfaceInfo2.annotations">
             <td>5</td>
             <td><code>annotations</code></td>
             <td>
@@ -2517,7 +2517,7 @@ an external action.</p>
             <td><p>Collection of user-defined key-value attributes that describe this surface (module).</p>
 <p>The <code>Annotation.value</code> field of each <code>Annotation</code> is always set.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="SurfaceInfo2.view_ref">
             <td>6</td>
             <td><code>view_ref</code></td>
             <td>
@@ -2541,19 +2541,19 @@ user-defined, and not enforced by the framework.</p>
 <code>MAX_ANNOTATION_VALUE_BUFFER_LENGTH_BYTES</code> bytes.</p>
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="AnnotationValue.text">
             <td><code>text</code></td>
             <td>
                 <code>string[1024]</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="AnnotationValue.bytes">
             <td><code>bytes</code></td>
             <td>
                 <code>vector&lt;uint8&gt;[1024]</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="AnnotationValue.buffer">
             <td><code>buffer</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
@@ -2568,7 +2568,7 @@ user-defined, and not enforced by the framework.</p>
 <code>IntentParameter</code>'s ABI compatibility.</p>
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="IntentParameterData.entity_reference">
             <td><code>entity_reference</code></td>
             <td>
                 <code>string</code>
@@ -2577,7 +2577,7 @@ user-defined, and not enforced by the framework.</p>
 Entity.getTypes() will be used to set the constraints for this noun during
 resolution.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="IntentParameterData.json">
             <td><code>json</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
@@ -2588,7 +2588,7 @@ We need to decide if we want to keep this in place, or deprecate this
 eventually and move entirely to using Entity references.</p>
 <p>DEPRECATED: Use <code>entity_reference</code>.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="IntentParameterData.entity_type">
             <td><code>entity_type</code></td>
             <td>
                 <code>vector&lt;string&gt;</code>
@@ -2615,39 +2615,39 @@ operations to watchers of a story (through SessionWatcher) as are used
 to control a story.</p>
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="StoryCommand.">
             <td><code></code></td>
             <td>
                 <code></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="StoryCommand.add_mod">
             <td><code>add_mod</code></td>
             <td>
                 <code><a class='link' href='#AddMod'>AddMod</a></code>
             </td>
             <td><p>Adds a Mod.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="StoryCommand.remove_mod">
             <td><code>remove_mod</code></td>
             <td>
                 <code><a class='link' href='#RemoveMod'>RemoveMod</a></code>
             </td>
             <td><p>Removes an existing Mod.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="StoryCommand.">
             <td><code></code></td>
             <td>
                 <code></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="StoryCommand.">
             <td><code></code></td>
             <td>
                 <code></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="StoryCommand.">
             <td><code></code></td>
             <td>
                 <code></code>
@@ -2660,13 +2660,13 @@ to control a story.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="StoryController_Annotate_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#StoryController_Annotate_Response'>StoryController_Annotate_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="StoryController_Annotate_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#AnnotationError'>AnnotationError</a></code>
@@ -2679,13 +2679,13 @@ to control a story.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="StoryPuppetMaster_Annotate_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#StoryPuppetMaster_Annotate_Response'>StoryPuppetMaster_Annotate_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="StoryPuppetMaster_Annotate_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#AnnotationError'>AnnotationError</a></code>
@@ -2698,13 +2698,13 @@ to control a story.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="StoryPuppetMaster_SetStoryInfoExtra_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#StoryPuppetMaster_SetStoryInfoExtra_Response'>StoryPuppetMaster_SetStoryInfoExtra_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="StoryPuppetMaster_SetStoryInfoExtra_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#ConfigureStoryError'>ConfigureStoryError</a></code>
@@ -2717,13 +2717,13 @@ to control a story.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="StoryPuppetMaster_WatchAnnotations_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#StoryPuppetMaster_WatchAnnotations_Response'>StoryPuppetMaster_WatchAnnotations_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="StoryPuppetMaster_WatchAnnotations_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#AnnotationError'>AnnotationError</a></code>

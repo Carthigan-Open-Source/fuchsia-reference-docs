@@ -84,7 +84,7 @@ always return an error.
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SnoopPacket.is_received">
             <td><code>is_received</code></td>
             <td>
                 <code>bool</code>
@@ -92,14 +92,14 @@ always return an error.
             <td><p>true if this packet is sent from the controller to the host.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="SnoopPacket.type">
             <td><code>type</code></td>
             <td>
                 <code><a class='link' href='#PacketType'>PacketType</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="SnoopPacket.timestamp">
             <td><code>timestamp</code></td>
             <td>
                 <code><a class='link' href='#Timestamp'>Timestamp</a></code>
@@ -108,7 +108,7 @@ always return an error.
 by the host system.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="SnoopPacket.original_len">
             <td><code>original_len</code></td>
             <td>
                 <code>uint32</code>
@@ -116,7 +116,7 @@ by the host system.</p>
             <td><p>Original length of the packet before truncation.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="SnoopPacket.payload">
             <td><code>payload</code></td>
             <td>
                 <code>vector&lt;uint8&gt;</code>
@@ -134,7 +134,7 @@ by the host system.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Timestamp.subsec_nanos">
             <td><code>subsec_nanos</code></td>
             <td>
                 <code>uint32</code>
@@ -146,7 +146,7 @@ seconds elapsed since the epoch is defined by the value of <code>seconds</code> 
 A client or server should reject such data as malformed.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Timestamp.seconds">
             <td><code>seconds</code></td>
             <td>
                 <code>uint64</code>
@@ -169,17 +169,17 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="PacketType.CMD">
             <td><code>CMD</code></td>
             <td><code>0</code></td>
             <td><p>Command sent from the host to the controller.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="PacketType.EVENT">
             <td><code>EVENT</code></td>
             <td><code>1</code></td>
             <td><p>Event sent from the controller to the host.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="PacketType.DATA">
             <td><code>DATA</code></td>
             <td><code>2</code></td>
             <td><p>Data sent from the controller to the host.</p>

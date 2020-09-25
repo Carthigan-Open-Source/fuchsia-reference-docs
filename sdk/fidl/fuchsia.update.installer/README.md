@@ -264,7 +264,7 @@ timing of the reboot, behaving as if the update attempt was not given a
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Installer_StartUpdate_Response.attempt_id">
             <td><code>attempt_id</code></td>
             <td>
                 <code><a class='link' href='#AttemptId'>AttemptId</a></code>
@@ -287,13 +287,13 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Initiator.USER">
             <td><code>USER</code></td>
             <td><code>0</code></td>
             <td><p>The install was initiated by an interactive user, or the user is
 otherwise blocked and waiting for the result of this update.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Initiator.SERVICE">
             <td><code>SERVICE</code></td>
             <td><code>1</code></td>
             <td><p>The install was initiated by a service, in the background.</p>
@@ -309,7 +309,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="UpdateNotStartedReason.ALREADY_IN_PROGRESS">
             <td><code>ALREADY_IN_PROGRESS</code></td>
             <td><code>1</code></td>
             <td><p>There was already another update attempt in progress when this request was
@@ -331,14 +331,14 @@ made.  A new update attempt will not be started.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="CompleteData.info">
             <td>1</td>
             <td><code>info</code></td>
             <td>
                 <code><a class='link' href='#UpdateInfo'>UpdateInfo</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="CompleteData.progress">
             <td>2</td>
             <td><code>progress</code></td>
             <td>
@@ -357,14 +357,14 @@ made.  A new update attempt will not be started.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="DeferRebootData.info">
             <td>1</td>
             <td><code>info</code></td>
             <td>
                 <code><a class='link' href='#UpdateInfo'>UpdateInfo</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="DeferRebootData.progress">
             <td>2</td>
             <td><code>progress</code></td>
             <td>
@@ -383,14 +383,14 @@ made.  A new update attempt will not be started.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="FailFetchData.info">
             <td>1</td>
             <td><code>info</code></td>
             <td>
                 <code><a class='link' href='#UpdateInfo'>UpdateInfo</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="FailFetchData.progress">
             <td>2</td>
             <td><code>progress</code></td>
             <td>
@@ -421,14 +421,14 @@ made.  A new update attempt will not be started.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="FailStageData.info">
             <td>1</td>
             <td><code>info</code></td>
             <td>
                 <code><a class='link' href='#UpdateInfo'>UpdateInfo</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="FailStageData.progress">
             <td>2</td>
             <td><code>progress</code></td>
             <td>
@@ -447,14 +447,14 @@ made.  A new update attempt will not be started.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="FetchData.info">
             <td>1</td>
             <td><code>info</code></td>
             <td>
                 <code><a class='link' href='#UpdateInfo'>UpdateInfo</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="FetchData.progress">
             <td>2</td>
             <td><code>progress</code></td>
             <td>
@@ -473,7 +473,7 @@ made.  A new update attempt will not be started.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="InstallationProgress.fraction_completed">
             <td>1</td>
             <td><code>fraction_completed</code></td>
             <td>
@@ -481,7 +481,7 @@ made.  A new update attempt will not be started.</p>
             </td>
             <td><p>The fraction [0-1.0f] of the installation that has been completed.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="InstallationProgress.bytes_downloaded">
             <td>2</td>
             <td><code>bytes_downloaded</code></td>
             <td>
@@ -503,7 +503,7 @@ field is also present.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="Options.initiator">
             <td>1</td>
             <td><code>initiator</code></td>
             <td>
@@ -511,7 +511,7 @@ field is also present.</p>
             </td>
             <td><p>What initiated this update attempt. Required.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Options.allow_attach_to_existing_attempt">
             <td>2</td>
             <td><code>allow_attach_to_existing_attempt</code></td>
             <td>
@@ -524,7 +524,7 @@ that would have resulted in the ALREADY_IN_PROGRESS to be treated as
 non-error cases. A controller, if provided, will be ignored if the
 running update attempt already has a controller.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Options.should_write_recovery">
             <td>3</td>
             <td><code>should_write_recovery</code></td>
             <td>
@@ -557,14 +557,14 @@ update is available.  Defaults to true.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="RebootData.info">
             <td>1</td>
             <td><code>info</code></td>
             <td>
                 <code><a class='link' href='#UpdateInfo'>UpdateInfo</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="RebootData.progress">
             <td>2</td>
             <td><code>progress</code></td>
             <td>
@@ -583,14 +583,14 @@ update is available.  Defaults to true.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="StageData.info">
             <td>1</td>
             <td><code>info</code></td>
             <td>
                 <code><a class='link' href='#UpdateInfo'>UpdateInfo</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="StageData.progress">
             <td>2</td>
             <td><code>progress</code></td>
             <td>
@@ -610,7 +610,7 @@ attempt, the value will not change.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="UpdateInfo.download_size">
             <td>1</td>
             <td><code>download_size</code></td>
             <td>
@@ -631,7 +631,7 @@ Optional, the installer may not be able to provide this value.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="UpdateResult.attempt_id">
             <td>1</td>
             <td><code>attempt_id</code></td>
             <td>
@@ -639,7 +639,7 @@ Optional, the installer may not be able to provide this value.</p>
             </td>
             <td><p>Unique identifier for this specific update attempt. Always present.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="UpdateResult.url">
             <td>2</td>
             <td><code>url</code></td>
             <td>
@@ -648,7 +648,7 @@ Optional, the installer may not be able to provide this value.</p>
             <td><p>fuchsia-pkg:// url for the update package associated with this update
 attempt. Always present.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="UpdateResult.options">
             <td>3</td>
             <td><code>options</code></td>
             <td>
@@ -656,7 +656,7 @@ attempt. Always present.</p>
             </td>
             <td><p>Configuration options for this update attempt. Always present.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="UpdateResult.state">
             <td>4</td>
             <td><code>state</code></td>
             <td>
@@ -677,14 +677,14 @@ failed. None if the update succeeded.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="WaitToRebootData.info">
             <td>1</td>
             <td><code>info</code></td>
             <td>
                 <code><a class='link' href='#UpdateInfo'>UpdateInfo</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="WaitToRebootData.progress">
             <td>2</td>
             <td><code>progress</code></td>
             <td>
@@ -702,13 +702,13 @@ failed. None if the update succeeded.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Installer_StartUpdate_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Installer_StartUpdate_Response'>Installer_StartUpdate_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Installer_StartUpdate_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#UpdateNotStartedReason'>UpdateNotStartedReason</a></code>
@@ -753,7 +753,7 @@ out of them.</p>
 </code></pre>
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="State.prepare">
             <td><code>prepare</code></td>
             <td>
                 <code><a class='link' href='#PrepareData'>PrepareData</a></code>
@@ -766,7 +766,7 @@ state.</p>
 <li><code>fail_prepare</code> on error.</li>
 </ul>
 </td>
-        </tr><tr>
+        </tr><tr id="State.fetch">
             <td><code>fetch</code></td>
             <td>
                 <code><a class='link' href='#FetchData'>FetchData</a></code>
@@ -778,7 +778,7 @@ state.</p>
 <li><code>fail_fetch</code> on error.</li>
 </ul>
 </td>
-        </tr><tr>
+        </tr><tr id="State.stage">
             <td><code>stage</code></td>
             <td>
                 <code><a class='link' href='#StageData'>StageData</a></code>
@@ -791,7 +791,7 @@ state.</p>
 <li><code>fail_stage</code> on error.</li>
 </ul>
 </td>
-        </tr><tr>
+        </tr><tr id="State.wait_to_reboot">
             <td><code>wait_to_reboot</code></td>
             <td>
                 <code><a class='link' href='#WaitToRebootData'>WaitToRebootData</a></code>
@@ -804,7 +804,7 @@ installer is waiting for the trigger to reboot the system.</p>
 <li><code>defer_reboot</code> if the initiator specifically requests to not reboot.</li>
 </ul>
 </td>
-        </tr><tr>
+        </tr><tr id="State.reboot">
             <td><code>reboot</code></td>
             <td>
                 <code><a class='link' href='#RebootData'>RebootData</a></code>
@@ -812,7 +812,7 @@ installer is waiting for the trigger to reboot the system.</p>
             <td><p>The installer has initiated a system reboot into the updated OS.</p>
 <p><strong>This is a terminal state</strong></p>
 </td>
-        </tr><tr>
+        </tr><tr id="State.defer_reboot">
             <td><code>defer_reboot</code></td>
             <td>
                 <code><a class='link' href='#DeferRebootData'>DeferRebootData</a></code>
@@ -821,7 +821,7 @@ installer is waiting for the trigger to reboot the system.</p>
 still required to complete the update.</p>
 <p><strong>This is a terminal state</strong></p>
 </td>
-        </tr><tr>
+        </tr><tr id="State.complete">
             <td><code>complete</code></td>
             <td>
                 <code><a class='link' href='#CompleteData'>CompleteData</a></code>
@@ -829,7 +829,7 @@ still required to complete the update.</p>
             <td><p>The update is complete and no reboot was required.</p>
 <p><strong>This is a terminal state</strong></p>
 </td>
-        </tr><tr>
+        </tr><tr id="State.fail_prepare">
             <td><code>fail_prepare</code></td>
             <td>
                 <code><a class='link' href='#FailPrepareData'>FailPrepareData</a></code>
@@ -837,7 +837,7 @@ still required to complete the update.</p>
             <td><p>An error occured while preparing the install.</p>
 <p><strong>This is a terminal state</strong></p>
 </td>
-        </tr><tr>
+        </tr><tr id="State.fail_fetch">
             <td><code>fail_fetch</code></td>
             <td>
                 <code><a class='link' href='#FailFetchData'>FailFetchData</a></code>
@@ -845,7 +845,7 @@ still required to complete the update.</p>
             <td><p>An error occured while fetching the required artifacts.</p>
 <p><strong>This is a terminal state</strong></p>
 </td>
-        </tr><tr>
+        </tr><tr id="State.fail_stage">
             <td><code>fail_stage</code></td>
             <td>
                 <code><a class='link' href='#FailStageData'>FailStageData</a></code>

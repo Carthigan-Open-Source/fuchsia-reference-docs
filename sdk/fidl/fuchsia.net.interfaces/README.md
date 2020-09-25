@@ -115,7 +115,7 @@ if the property has changed.</li>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="Address.addr">
             <td>1</td>
             <td><code>addr</code></td>
             <td>
@@ -135,7 +135,7 @@ if the property has changed.</li>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="Properties.id">
             <td>1</td>
             <td><code>id</code></td>
             <td>
@@ -144,7 +144,7 @@ if the property has changed.</li>
             <td><p>An opaque identifier for the interface. Its value will not be reused
 even if the device is removed and subsequently re-added. Immutable.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Properties.addresses">
             <td>2</td>
             <td><code>addresses</code></td>
             <td>
@@ -152,7 +152,7 @@ even if the device is removed and subsequently re-added. Immutable.</p>
             </td>
             <td><p>The addresses currently assigned to the interface.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Properties.online">
             <td>3</td>
             <td><code>online</code></td>
             <td>
@@ -160,7 +160,7 @@ even if the device is removed and subsequently re-added. Immutable.</p>
             </td>
             <td><p>The device is enabled and its physical state is online.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Properties.device_class">
             <td>4</td>
             <td><code>device_class</code></td>
             <td>
@@ -168,7 +168,7 @@ even if the device is removed and subsequently re-added. Immutable.</p>
             </td>
             <td><p>The device class of the interface. Immutable.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Properties.has_default_ipv4_route">
             <td>5</td>
             <td><code>has_default_ipv4_route</code></td>
             <td>
@@ -176,7 +176,7 @@ even if the device is removed and subsequently re-added. Immutable.</p>
             </td>
             <td><p>Whether there is a default IPv4 route through this interface.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Properties.has_default_ipv6_route">
             <td>6</td>
             <td><code>has_default_ipv6_route</code></td>
             <td>
@@ -184,7 +184,7 @@ even if the device is removed and subsequently re-added. Immutable.</p>
             </td>
             <td><p>Whether there is a default IPv6 route through this interface.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Properties.name">
             <td>7</td>
             <td><code>name</code></td>
             <td>
@@ -216,14 +216,14 @@ even if the device is removed and subsequently re-added. Immutable.</p>
 <p>An interface's device class.</p>
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="DeviceClass.loopback">
             <td><code>loopback</code></td>
             <td>
                 <code><a class='link' href='#Empty'>Empty</a></code>
             </td>
             <td><p>The interface is loopback.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="DeviceClass.device">
             <td><code>device</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.network</a>/<a class='link' href='../fuchsia.hardware.network/#DeviceClass'>DeviceClass</a></code>
@@ -238,7 +238,7 @@ even if the device is removed and subsequently re-added. Immutable.</p>
 <p>An interface-state change event.</p>
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Event.existing">
             <td><code>existing</code></td>
             <td>
                 <code><a class='link' href='#Properties'>Properties</a></code>
@@ -246,7 +246,7 @@ even if the device is removed and subsequently re-added. Immutable.</p>
             <td><p>Properties of an interface that existed when watching started.</p>
 <p>All fields are set.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Event.added">
             <td><code>added</code></td>
             <td>
                 <code><a class='link' href='#Properties'>Properties</a></code>
@@ -254,14 +254,14 @@ even if the device is removed and subsequently re-added. Immutable.</p>
             <td><p>Properties of an interface that was added while watching.</p>
 <p>All fields are set.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Event.removed">
             <td><code>removed</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#interface_id'>interface_id</a></code>
             </td>
             <td><p>ID of an interface that was removed while watching.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Event.changed">
             <td><code>changed</code></td>
             <td>
                 <code><a class='link' href='#Properties'>Properties</a></code>
@@ -269,7 +269,7 @@ even if the device is removed and subsequently re-added. Immutable.</p>
             <td><p>Properties of an interface that changed while watching.</p>
 <p>Only <a class='link' href='#Properties.id'>Properties.id</a> and changed fields are set.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Event.idle">
             <td><code>idle</code></td>
             <td>
                 <code><a class='link' href='#Empty'>Empty</a></code>

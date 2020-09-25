@@ -19,7 +19,7 @@ and its size.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Buffer.vmo">
             <td><code>vmo</code></td>
             <td>
                 <code>handle&lt;vmo&gt;</code>
@@ -27,7 +27,7 @@ and its size.</p>
             <td><p>The vmo that contains the buffer.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Buffer.size">
             <td><code>size</code></td>
             <td>
                 <code>uint64</code>
@@ -49,7 +49,7 @@ the beginning of the VMO, use <code>Range</code> rather than buffer.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Range.vmo">
             <td><code>vmo</code></td>
             <td>
                 <code>handle&lt;vmo&gt;</code>
@@ -57,7 +57,7 @@ the beginning of the VMO, use <code>Range</code> rather than buffer.</p>
             <td><p>The vmo that contains the bytes.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Range.offset">
             <td><code>offset</code></td>
             <td>
                 <code>uint64</code>
@@ -68,7 +68,7 @@ the VMO.</p>
 the first byte in the VMO.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Range.size">
             <td><code>size</code></td>
             <td>
                 <code>uint64</code>
@@ -101,14 +101,14 @@ amounts of binary data (i.e., which is more efficient to provide using
 need to be provided out-of-line in a <code>Buffer</code>).</p>
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Data.bytes">
             <td><code>bytes</code></td>
             <td>
                 <code>vector&lt;uint8&gt;</code>
             </td>
             <td><p>The binary data provided inline in the message.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Data.buffer">
             <td><code>buffer</code></td>
             <td>
                 <code><a class='link' href='#Buffer'>Buffer</a></code>

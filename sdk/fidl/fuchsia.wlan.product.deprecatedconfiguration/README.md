@@ -63,11 +63,11 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="SuggestMacAddressError.NOT_SUPPORTED">
             <td><code>NOT_SUPPORTED</code></td>
             <td><code>1</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="SuggestMacAddressError.INVALID_ARGUMENTS">
             <td><code>INVALID_ARGUMENTS</code></td>
             <td><code>2</code></td>
             <td></td>
@@ -84,13 +84,13 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="DeprecatedConfigurator_SuggestAccessPointMacAddress_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#DeprecatedConfigurator_SuggestAccessPointMacAddress_Response'>DeprecatedConfigurator_SuggestAccessPointMacAddress_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="DeprecatedConfigurator_SuggestAccessPointMacAddress_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#SuggestMacAddressError'>SuggestMacAddressError</a></code>

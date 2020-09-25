@@ -132,7 +132,7 @@ conditions above.</li>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="DhcpDnsServerSource.source_interface">
             <td>1</td>
             <td><code>source_interface</code></td>
             <td>
@@ -152,7 +152,7 @@ conditions above.</li>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="Dhcpv6DnsServerSource.source_interface">
             <td>1</td>
             <td><code>source_interface</code></td>
             <td>
@@ -172,7 +172,7 @@ conditions above.</li>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="DnsServer.address">
             <td>1</td>
             <td><code>address</code></td>
             <td>
@@ -180,7 +180,7 @@ conditions above.</li>
             </td>
             <td><p>The server's address, must be provided.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="DnsServer.source">
             <td>2</td>
             <td><code>source</code></td>
             <td>
@@ -201,7 +201,7 @@ conditions above.</li>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="NdpDnsServerSource.source_interface">
             <td>1</td>
             <td><code>source_interface</code></td>
             <td>
@@ -233,7 +233,7 @@ conditions above.</li>
 <p>The configuration source for a <a class='link' href='#DnsServer'>DnsServer</a>.</p>
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="DnsServerSource.static_source">
             <td><code>static_source</code></td>
             <td>
                 <code><a class='link' href='#StaticDnsServerSource'>StaticDnsServerSource</a></code>
@@ -241,21 +241,21 @@ conditions above.</li>
             <td><p>The server is statically configured through
 <a class='link' href='#LookupAdmin.SetDefaultServers'>LookupAdmin.SetDefaultServers</a>.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="DnsServerSource.dhcp">
             <td><code>dhcp</code></td>
             <td>
                 <code><a class='link' href='#DhcpDnsServerSource'>DhcpDnsServerSource</a></code>
             </td>
             <td><p>The server was discovered through DHCPv4.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="DnsServerSource.ndp">
             <td><code>ndp</code></td>
             <td>
                 <code><a class='link' href='#NdpDnsServerSource'>NdpDnsServerSource</a></code>
             </td>
             <td><p>The server was discovered through an NDP Router Advertisement.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="DnsServerSource.dhcpv6">
             <td><code>dhcpv6</code></td>
             <td>
                 <code><a class='link' href='#Dhcpv6DnsServerSource'>Dhcpv6DnsServerSource</a></code>
@@ -269,13 +269,13 @@ conditions above.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="LookupAdmin_SetDnsServers_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#LookupAdmin_SetDnsServers_Response'>LookupAdmin_SetDnsServers_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="LookupAdmin_SetDnsServers_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>

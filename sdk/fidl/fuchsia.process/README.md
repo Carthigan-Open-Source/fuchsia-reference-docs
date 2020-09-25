@@ -232,7 +232,7 @@ identifier.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="HandleInfo.handle">
             <td><code>handle</code></td>
             <td>
                 <code>handle&lt;handle&gt;</code>
@@ -240,7 +240,7 @@ identifier.</p>
             <td><p>The handle to use for this process argument.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="HandleInfo.id">
             <td><code>id</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#procarg'>procarg</a></code>
@@ -260,7 +260,7 @@ arguments.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="LaunchInfo.executable">
             <td><code>executable</code></td>
             <td>
                 <code>handle&lt;vmo&gt;</code>
@@ -268,7 +268,7 @@ arguments.</p>
             <td><p>The executable to run in the process.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="LaunchInfo.job">
             <td><code>job</code></td>
             <td>
                 <code>handle&lt;job&gt;</code>
@@ -276,7 +276,7 @@ arguments.</p>
             <td><p>The job in which to create the process.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="LaunchInfo.name">
             <td><code>name</code></td>
             <td>
                 <code>string[32]</code>
@@ -298,7 +298,7 @@ their intended use by the new process as namespace entries.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="NameInfo.path">
             <td><code>path</code></td>
             <td>
                 <code>string[4096]</code>
@@ -307,7 +307,7 @@ their intended use by the new process as namespace entries.</p>
 <p>Must be an absolute path (i.e., start with '/').</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="NameInfo.directory">
             <td><code>directory</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a></code>
@@ -326,7 +326,7 @@ their intended use by the new process as namespace entries.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ProcessStartData.process">
             <td><code>process</code></td>
             <td>
                 <code>handle&lt;process&gt;</code>
@@ -334,7 +334,7 @@ their intended use by the new process as namespace entries.</p>
             <td><p>The process that was created.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="ProcessStartData.root_vmar">
             <td><code>root_vmar</code></td>
             <td>
                 <code>handle&lt;vmar&gt;</code>
@@ -343,7 +343,7 @@ their intended use by the new process as namespace entries.</p>
 <p>See <a href="https://fuchsia.dev/fuchsia-src/reference/syscalls/process_create.md">https://fuchsia.dev/fuchsia-src/reference/syscalls/process_create.md</a>.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="ProcessStartData.thread">
             <td><code>thread</code></td>
             <td>
                 <code>handle&lt;thread&gt;</code>
@@ -352,7 +352,7 @@ their intended use by the new process as namespace entries.</p>
 <p>Should be passed to <code>zx_process_start</code> when starting the process.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="ProcessStartData.entry">
             <td><code>entry</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#vaddr'>vaddr</a></code>
@@ -361,7 +361,7 @@ their intended use by the new process as namespace entries.</p>
 <p>Should be passed to <code>zx_process_start</code> when starting the process.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="ProcessStartData.stack">
             <td><code>stack</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#vaddr'>vaddr</a></code>
@@ -370,7 +370,7 @@ their intended use by the new process as namespace entries.</p>
 <p>Should be passed to <code>zx_process_start</code> when starting the process.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="ProcessStartData.bootstrap">
             <td><code>bootstrap</code></td>
             <td>
                 <code>handle&lt;channel&gt;</code>
@@ -379,7 +379,7 @@ their intended use by the new process as namespace entries.</p>
 <p>Should be passed to <code>zx_process_start</code> when starting the process.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="ProcessStartData.vdso_base">
             <td><code>vdso_base</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#vaddr'>vaddr</a></code>
@@ -388,7 +388,7 @@ their intended use by the new process as namespace entries.</p>
 <p>Should be passed to <code>zx_process_start</code> when starting the process.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="ProcessStartData.base">
             <td><code>base</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#vaddr'>vaddr</a></code>

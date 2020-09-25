@@ -13,7 +13,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FramePresentedInfo.actual_presentation_time">
             <td><code>actual_presentation_time</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
@@ -23,7 +23,7 @@ after the fact, differentiating it from the <code>presentation_time</code>s
 included in <code>FuturePresentationTimes</code>.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="FramePresentedInfo.presentation_infos">
             <td><code>presentation_infos</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#PresentReceivedInfo'>PresentReceivedInfo</a>&gt;[32]</code>
@@ -32,7 +32,7 @@ included in <code>FuturePresentationTimes</code>.</p>
 content of this frame. These are ordered by present submission order.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="FramePresentedInfo.num_presents_allowed">
             <td><code>num_presents_allowed</code></td>
             <td>
                 <code>uint64</code>
@@ -51,7 +51,7 @@ that method description for more information.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FuturePresentationTimes.future_presentations">
             <td><code>future_presentations</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#PresentationInfo'>PresentationInfo</a>&gt;[8]</code>
@@ -63,7 +63,7 @@ These values may change after they are queried.</p>
 their work accordingly.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="FuturePresentationTimes.remaining_presents_in_flight_allowed">
             <td><code>remaining_presents_in_flight_allowed</code></td>
             <td>
                 <code>int64</code>
@@ -95,7 +95,7 @@ OnFramePresented() event.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="PresentReceivedInfo.present_received_time">
             <td>1</td>
             <td><code>present_received_time</code></td>
             <td>
@@ -103,7 +103,7 @@ OnFramePresented() event.</p>
             </td>
             <td><p>The time Scenic receives the Present2 call.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="PresentReceivedInfo.latched_time">
             <td>2</td>
             <td><code>latched_time</code></td>
             <td>
@@ -125,7 +125,7 @@ the <code>CLOCK_MONOTONIC</code> timebase.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="PresentationInfo.latch_point">
             <td>1</td>
             <td><code>latch_point</code></td>
             <td>
@@ -137,7 +137,7 @@ and acquire fences reached in order to have their  content be
 presented at the corresponding <code>presentation_time</code>. The <code>latch_point</code>
 is guaranteed to be less than <code>presentation_time</code>.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="PresentationInfo.presentation_time">
             <td>2</td>
             <td><code>presentation_time</code></td>
             <td>

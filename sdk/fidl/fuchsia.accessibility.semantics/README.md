@@ -209,33 +209,33 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Action.DEFAULT">
             <td><code>DEFAULT</code></td>
             <td><code>1</code></td>
             <td><p>The default action associated with the element.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Action.SECONDARY">
             <td><code>SECONDARY</code></td>
             <td><code>2</code></td>
             <td><p>The secondary action associated with the element. This may correspond to a long press
 (touchscreens) or right click (mouse).</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Action.SET_FOCUS">
             <td><code>SET_FOCUS</code></td>
             <td><code>3</code></td>
             <td><p>Set (input/non-accessibility) focus on this element.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Action.SET_VALUE">
             <td><code>SET_VALUE</code></td>
             <td><code>4</code></td>
             <td><p>Set the element's value.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Action.SHOW_ON_SCREEN">
             <td><code>SHOW_ON_SCREEN</code></td>
             <td><code>5</code></td>
             <td><p>Scroll node to make it visible.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Action.DECREMENT">
             <td><code>DECREMENT</code></td>
             <td><code>6</code></td>
             <td><p>Decrement a slider by one step value. The step size is defined by the
@@ -243,7 +243,7 @@ owner of the semantic node that executes this action. For example, a
 volume slider may want to make steps 1, 2, 3, while a time slider may
 want to skip 30 seconds each step change.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Action.INCREMENT">
             <td><code>INCREMENT</code></td>
             <td><code>7</code></td>
             <td><p>Increment a slider by one step value. The step size is defined by the
@@ -262,22 +262,22 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="CheckedState.NONE">
             <td><code>NONE</code></td>
             <td><code>1</code></td>
             <td><p>Used when no data is entered or the element is not a check box.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="CheckedState.CHECKED">
             <td><code>CHECKED</code></td>
             <td><code>2</code></td>
             <td><p>Checked</p>
 </td>
-        </tr><tr>
+        </tr><tr id="CheckedState.UNCHECKED">
             <td><code>UNCHECKED</code></td>
             <td><code>3</code></td>
             <td><p>Unchecked</p>
 </td>
-        </tr><tr>
+        </tr><tr id="CheckedState.MIXED">
             <td><code>MIXED</code></td>
             <td><code>4</code></td>
             <td><p>Indeterminate state</p>
@@ -293,47 +293,47 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Role.UNKNOWN">
             <td><code>UNKNOWN</code></td>
             <td><code>1</code></td>
             <td><p>Role used to represent elements which role is not currently supported.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Role.BUTTON">
             <td><code>BUTTON</code></td>
             <td><code>2</code></td>
             <td><p>Something on screen that can be clicked/activated, that has a single function.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Role.HEADER">
             <td><code>HEADER</code></td>
             <td><code>3</code></td>
             <td><p>Header text, e.g. something tagged <h1> in HTML.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Role.IMAGE">
             <td><code>IMAGE</code></td>
             <td><code>4</code></td>
             <td><p>An image or graphic.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Role.TEXT_FIELD">
             <td><code>TEXT_FIELD</code></td>
             <td><code>5</code></td>
             <td><p>A field containing text that is not a header.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Role.SLIDER">
             <td><code>SLIDER</code></td>
             <td><code>6</code></td>
             <td><p>A slider, e.g. a volume slider or a time slider of a video.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Role.LINK">
             <td><code>LINK</code></td>
             <td><code>7</code></td>
             <td><p>A link, e.g. a link on a webpage.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Role.CHECK_BOX">
             <td><code>CHECK_BOX</code></td>
             <td><code>8</code></td>
             <td><p>A check box that can be toggled.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Role.RADIO_BUTTON">
             <td><code>RADIO_BUTTON</code></td>
             <td><code>9</code></td>
             <td><p>A radio button that selects an option among a group of options.</p>
@@ -357,7 +357,7 @@ the same element.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="Attributes.label">
             <td>1</td>
             <td><code>label</code></td>
             <td>
@@ -366,7 +366,7 @@ the same element.</p>
             <td><p>The primary label for an element. If longer than MAX_LABEL_SIZE the client is responsible
 for truncating the label.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Attributes.secondary_label">
             <td>2</td>
             <td><code>secondary_label</code></td>
             <td>
@@ -375,7 +375,7 @@ for truncating the label.</p>
             <td><p>The secondary label for an element. If longer than MAX_LABEL_SIZE the client is responsible
 for truncating the label.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Attributes.secondary_action_description">
             <td>3</td>
             <td><code>secondary_action_description</code></td>
             <td>
@@ -383,7 +383,7 @@ for truncating the label.</p>
             </td>
             <td><p>A description of what the secondary action on a node (equivalent to long press or right click) should do.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Attributes.range">
             <td>4</td>
             <td><code>range</code></td>
             <td>
@@ -392,7 +392,7 @@ for truncating the label.</p>
             <td><p>The range attributes are filled if the element is a slider / a range
 control.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Attributes.set">
             <td>5</td>
             <td><code>set</code></td>
             <td>
@@ -414,7 +414,7 @@ Runtimes(like Flutter/Chrome) and sent to Accessibility.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="Hit.node_id">
             <td>1</td>
             <td><code>node_id</code></td>
             <td>
@@ -424,7 +424,7 @@ Runtimes(like Flutter/Chrome) and sent to Accessibility.</p>
 Zero is assumed to be the root node and the only entry point to the tree.
 node_id will not be filled when there is no hit.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Hit.path_from_root">
             <td>2</td>
             <td><code>path_from_root</code></td>
             <td>
@@ -446,7 +446,7 @@ semantic meaning so that assistive technology can understand the current UI.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="Node.node_id">
             <td>1</td>
             <td><code>node_id</code></td>
             <td>
@@ -456,7 +456,7 @@ semantic meaning so that assistive technology can understand the current UI.</p>
 Zero is assumed to be the root node and the only entry point to the tree.
 No forest is allowed.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Node.role">
             <td>2</td>
             <td><code>role</code></td>
             <td>
@@ -464,7 +464,7 @@ No forest is allowed.</p>
             </td>
             <td><p>Role of this element, e.g. button, checkbox, etc.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Node.states">
             <td>3</td>
             <td><code>states</code></td>
             <td>
@@ -472,7 +472,7 @@ No forest is allowed.</p>
             </td>
             <td><p>A table of states of this object, e.g. checked, editable, etc.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Node.attributes">
             <td>4</td>
             <td><code>attributes</code></td>
             <td>
@@ -480,7 +480,7 @@ No forest is allowed.</p>
             </td>
             <td><p>A table of attributes of this node.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Node.actions">
             <td>5</td>
             <td><code>actions</code></td>
             <td>
@@ -488,7 +488,7 @@ No forest is allowed.</p>
             </td>
             <td><p>A list of actions that can be performed on this node.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Node.child_ids">
             <td>6</td>
             <td><code>child_ids</code></td>
             <td>
@@ -498,7 +498,7 @@ No forest is allowed.</p>
 information are responsible for ensuring the tree does not contain cycles. Each node may
 have only one parent.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Node.location">
             <td>7</td>
             <td><code>location</code></td>
             <td>
@@ -506,7 +506,7 @@ have only one parent.</p>
             </td>
             <td><p>Local bounding box of this element.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Node.transform">
             <td>8</td>
             <td><code>transform</code></td>
             <td>
@@ -533,7 +533,7 @@ the x, y, and z components</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="RangeAttributes.min_value">
             <td>1</td>
             <td><code>min_value</code></td>
             <td>
@@ -541,7 +541,7 @@ the x, y, and z components</p>
             </td>
             <td><p>The minimum value a range control element can take.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="RangeAttributes.max_value">
             <td>2</td>
             <td><code>max_value</code></td>
             <td>
@@ -549,7 +549,7 @@ the x, y, and z components</p>
             </td>
             <td><p>The maximum value a range control element can take.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="RangeAttributes.step_delta">
             <td>3</td>
             <td><code>step_delta</code></td>
             <td>
@@ -572,7 +572,7 @@ name attribute are part of the same set.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="SetAttributes.size">
             <td>1</td>
             <td><code>size</code></td>
             <td>
@@ -580,7 +580,7 @@ name attribute are part of the same set.</p>
             </td>
             <td><p>Size of the set.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="SetAttributes.index">
             <td>2</td>
             <td><code>index</code></td>
             <td>
@@ -588,7 +588,7 @@ name attribute are part of the same set.</p>
             </td>
             <td><p>Element index in the set, starting from one.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="SetAttributes.set_element_ids">
             <td>3</td>
             <td><code>set_element_ids</code></td>
             <td>
@@ -610,7 +610,7 @@ in an important point, which is frequency of change.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="States.checked">
             <td>1</td>
             <td><code>checked</code></td>
             <td>
@@ -618,7 +618,7 @@ in an important point, which is frequency of change.</p>
             </td>
             <td><p>DEPRECATED</p>
 </td>
-        </tr><tr>
+        </tr><tr id="States.checked_state">
             <td>2</td>
             <td><code>checked_state</code></td>
             <td>
@@ -626,7 +626,7 @@ in an important point, which is frequency of change.</p>
             </td>
             <td><p>State of a checkbox.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="States.selected">
             <td>3</td>
             <td><code>selected</code></td>
             <td>
@@ -634,7 +634,7 @@ in an important point, which is frequency of change.</p>
             </td>
             <td><p>Whether the element is currently selected.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="States.hidden">
             <td>4</td>
             <td><code>hidden</code></td>
             <td>
@@ -642,7 +642,7 @@ in an important point, which is frequency of change.</p>
             </td>
             <td><p>Whether the element is currently hidden or marked invisible by the framework.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="States.value">
             <td>5</td>
             <td><code>value</code></td>
             <td>
@@ -651,7 +651,7 @@ in an important point, which is frequency of change.</p>
             <td><p>The user-entered value of the element, if applicable. If longer than MAX_VALUE_SIZE the
 client is responsible for truncating.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="States.range_value">
             <td>6</td>
             <td><code>range_value</code></td>
             <td>

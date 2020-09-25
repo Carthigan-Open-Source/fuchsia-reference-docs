@@ -2029,7 +2029,7 @@ the intent to update the corresponding attribute.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DirectoryIterator_GetNext_Response.entries">
             <td><code>entries</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#DirectoryEntry'>DirectoryEntry</a>&gt;[8192]</code>
@@ -2072,7 +2072,7 @@ the intent to update the corresponding attribute.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="File_GetMemRange_Response.buffer">
             <td><code>buffer</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Range'>Range</a></code>
@@ -2088,7 +2088,7 @@ the intent to update the corresponding attribute.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="File_ReadAt_Response.data">
             <td><code>data</code></td>
             <td>
                 <code><a class='link' href='#Transfer'>Transfer</a></code>
@@ -2104,7 +2104,7 @@ the intent to update the corresponding attribute.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="File_Read_Response.data">
             <td><code>data</code></td>
             <td>
                 <code><a class='link' href='#Transfer'>Transfer</a></code>
@@ -2129,7 +2129,7 @@ the intent to update the corresponding attribute.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="File_Seek_Response.offset_from_start">
             <td><code>offset_from_start</code></td>
             <td>
                 <code>uint64</code>
@@ -2145,7 +2145,7 @@ the intent to update the corresponding attribute.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="File_WriteAt_Response.actual_count">
             <td><code>actual_count</code></td>
             <td>
                 <code>uint64</code>
@@ -2161,7 +2161,7 @@ the intent to update the corresponding attribute.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="File_Write_Response.actual_count">
             <td><code>actual_count</code></td>
             <td>
                 <code>uint64</code>
@@ -2186,7 +2186,7 @@ the intent to update the corresponding attribute.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Node_GetAttributes_Response.attributes">
             <td><code>attributes</code></td>
             <td>
                 <code><a class='link' href='#NodeAttributes'>NodeAttributes</a></code>
@@ -2202,7 +2202,7 @@ the intent to update the corresponding attribute.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Node_GetToken_Response.token">
             <td><code>token</code></td>
             <td>
                 <code><a class='link' href='#Token'>Token</a></code>
@@ -2254,7 +2254,7 @@ We recommend client libraries to define a helper function like follows:</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RightsRequest.at_most">
             <td><code>at_most</code></td>
             <td>
                 <code><a class='link' href='#Rights'>Rights</a></code>
@@ -2274,7 +2274,7 @@ but update <code>at_most</code> with the shrunk rights.</li>
 </ul>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="RightsRequest.at_least">
             <td><code>at_least</code></td>
             <td>
                 <code><a class='link' href='#Rights'>Rights</a></code>
@@ -2299,7 +2299,7 @@ rights_on_connection_where_open_is_received ⊃ at_least
 and empty set (<code>{}</code>) notations.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="RightsRequest.resolution">
             <td><code>resolution</code></td>
             <td>
                 <code><a class='link' href='#RightsResolution'>RightsResolution</a></code>
@@ -2324,24 +2324,24 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="OpenMode.OPEN_EXISTING">
             <td><code>OPEN_EXISTING</code></td>
             <td><code>1</code></td>
             <td><p>Only succeed if the object exists.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="OpenMode.MAYBE_CREATE">
             <td><code>MAYBE_CREATE</code></td>
             <td><code>2</code></td>
             <td><p>Create the object if it does not exist, otherwise open existing.
 The check and the creation are performed in one atomic step.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="OpenMode.ALWAYS_CREATE">
             <td><code>ALWAYS_CREATE</code></td>
             <td><code>3</code></td>
             <td><p>Assert that the object does not exist, then create it.
 The assertion and creation are performed in one atomic step.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="OpenMode.OPEN_MOUNT_POINT">
             <td><code>OPEN_MOUNT_POINT</code></td>
             <td><code>268435456</code></td>
             <td><p>If the object is a mount point, open the local directory
@@ -2360,14 +2360,14 @@ assign rights on the new connection based on one of these modes.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="RightsResolution.MAXIMIZE">
             <td><code>MAXIMIZE</code></td>
             <td><code>1</code></td>
             <td><p>The rights will be the intersection between <a class='link' href='#RightsRequest.at_most'>RightsRequest.at_most</a>
 and the connection where the <code>Open</code>/<code>Reopen</code> request was received,
 closing <code>object_request</code> with <code>ZX_ERR_ACCESS_DENIED</code> if it is empty.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="RightsResolution.POSIX">
             <td><code>POSIX</code></td>
             <td><code>2</code></td>
             <td><p>The rights will be determined by the following rules:</p>
@@ -2398,20 +2398,20 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="SeekOrigin.START">
             <td><code>START</code></td>
             <td><code>0</code></td>
             <td><p>Seek from the start of the file.
 The seek offset will be set to <code>offset</code> bytes.
 The seek offset cannot be negative in this case.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="SeekOrigin.CURRENT">
             <td><code>CURRENT</code></td>
             <td><code>1</code></td>
             <td><p>Seek from the current position in the file.
 The seek offset will be the current seek offset plus <code>offset</code> bytes.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="SeekOrigin.END">
             <td><code>END</code></td>
             <td><code>2</code></td>
             <td><p>Seek from the end of the file.
@@ -2434,7 +2434,7 @@ current connection.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="ConnectionInfo.representation">
             <td>1</td>
             <td><code>representation</code></td>
             <td>
@@ -2444,7 +2444,7 @@ current connection.</p>
 of the node, and represents the result of the connection-time
 negotiation. Provides auxiliary handles if applicable.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ConnectionInfo.rights">
             <td>2</td>
             <td><code>rights</code></td>
             <td>
@@ -2457,7 +2457,7 @@ the <a class='link' href='#Rights.EXECUTE'>Rights.EXECUTE</a> right on a file co
 does not have the <code>EXECUTE</code> ability, and hence cannot be executed.
 See <a class='link' href='#ConnectionOptions.rights'>ConnectionOptions.rights</a>.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ConnectionInfo.available_operations">
             <td>3</td>
             <td><code>available_operations</code></td>
             <td>
@@ -2481,7 +2481,7 @@ See <a class='link' href='#ConnectionOptions.rights'>ConnectionOptions.rights</a
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="ConnectionOptions.flags">
             <td>1</td>
             <td><code>flags</code></td>
             <td>
@@ -2490,7 +2490,7 @@ See <a class='link' href='#ConnectionOptions.rights'>ConnectionOptions.rights</a
             <td><p>Flags which can affect the behavior when opening and reopening.
 If absent, assumes a default of zero.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ConnectionOptions.protocols">
             <td>2</td>
             <td><code>protocols</code></td>
             <td>
@@ -2522,7 +2522,7 @@ protocol may become any one of them. Clients should specify
 <p>If absent, indicates that the caller accepts any type of node, and
 the resulting protocol is unspecified.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ConnectionOptions.rights_request">
             <td>3</td>
             <td><code>rights_request</code></td>
             <td>
@@ -2605,7 +2605,7 @@ connection speaks the <a class='link' href='#Debuglog'>Debuglog</a> protocol.</p
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="DebuglogInfo.debuglog">
             <td>1</td>
             <td><code>debuglog</code></td>
             <td>
@@ -2625,7 +2625,7 @@ connection speaks the <a class='link' href='#Debuglog'>Debuglog</a> protocol.</p
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="DeviceInfo.event">
             <td>1</td>
             <td><code>event</code></td>
             <td>
@@ -2648,7 +2648,7 @@ implementations should leave the corresponding field absent.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="DirectoryEntry.name">
             <td>1</td>
             <td><code>name</code></td>
             <td>
@@ -2656,7 +2656,7 @@ implementations should leave the corresponding field absent.</p>
             </td>
             <td><p>Name of the node. This field must be present.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="DirectoryEntry.protocols">
             <td>2</td>
             <td><code>protocols</code></td>
             <td>
@@ -2664,7 +2664,7 @@ implementations should leave the corresponding field absent.</p>
             </td>
             <td><p>Describes the kinds of representations supported by the node.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="DirectoryEntry.abilities">
             <td>3</td>
             <td><code>abilities</code></td>
             <td>
@@ -2672,7 +2672,7 @@ implementations should leave the corresponding field absent.</p>
             </td>
             <td><p>Describes the kinds of operations supported by the node.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="DirectoryEntry.id">
             <td>4</td>
             <td><code>id</code></td>
             <td>
@@ -2732,7 +2732,7 @@ connection speaks the <a class='link' href='#File'>File</a> protocol.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="FileInfo.observer">
             <td>1</td>
             <td><code>observer</code></td>
             <td>
@@ -2750,7 +2750,7 @@ the capability to read.</p>
 </ul>
 <p>The <a class='link' href='#FileSignal'>FileSignal</a> values may be observed on this event.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="FileInfo.is_append">
             <td>2</td>
             <td><code>is_append</code></td>
             <td>
@@ -2760,7 +2760,7 @@ the capability to read.</p>
 In append mode, the seek offset is moved to the end before every
 write, the two steps performed in an atomic manner.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="FileInfo.stream">
             <td>3</td>
             <td><code>stream</code></td>
             <td>
@@ -2787,7 +2787,7 @@ connection speaks the <a class='link' href='#Memory'>Memory</a> protocol.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="MemoryInfo.buffer">
             <td>1</td>
             <td><code>buffer</code></td>
             <td>
@@ -2820,7 +2820,7 @@ filesystems should leave the corresponding field absent.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="NodeAttributes.protocols">
             <td>1</td>
             <td><code>protocols</code></td>
             <td>
@@ -2831,7 +2831,7 @@ Note: This is not the result of the connection-time negotiation,
 which is conveyed via <code>representation</code>.</p>
 <p>This attribute is read-only.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="NodeAttributes.abilities">
             <td>2</td>
             <td><code>abilities</code></td>
             <td>
@@ -2841,7 +2841,7 @@ which is conveyed via <code>representation</code>.</p>
 Note: This is distinct from the rights used at connection time.</p>
 <p>This attribute is read-only.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="NodeAttributes.content_size">
             <td>3</td>
             <td><code>content_size</code></td>
             <td>
@@ -2850,7 +2850,7 @@ Note: This is distinct from the rights used at connection time.</p>
             <td><p>Node size, in bytes.</p>
 <p>This attribute is read-only.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="NodeAttributes.storage_size">
             <td>4</td>
             <td><code>storage_size</code></td>
             <td>
@@ -2859,7 +2859,7 @@ Note: This is distinct from the rights used at connection time.</p>
             <td><p>Space needed to store the node (possibly larger than size), in bytes.</p>
 <p>This attribute is read-only.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="NodeAttributes.link_count">
             <td>5</td>
             <td><code>link_count</code></td>
             <td>
@@ -2868,7 +2868,7 @@ Note: This is distinct from the rights used at connection time.</p>
             <td><p>Number of hard links to the node. It must be at least one.</p>
 <p>This attribute is read-only.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="NodeAttributes.creation_time">
             <td>6</td>
             <td><code>creation_time</code></td>
             <td>
@@ -2877,7 +2877,7 @@ Note: This is distinct from the rights used at connection time.</p>
             <td><p>Time of creation in nanoseconds since the Unix epoch, UTC.
 It may be updated manually after creation.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="NodeAttributes.modification_time">
             <td>7</td>
             <td><code>modification_time</code></td>
             <td>
@@ -2885,7 +2885,7 @@ It may be updated manually after creation.</p>
             </td>
             <td><p>Time of last modification in nanoseconds since the Unix epoch, UTC.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="NodeAttributes.id">
             <td>8</td>
             <td><code>id</code></td>
             <td>
@@ -2911,7 +2911,7 @@ connection speaks the <a class='link' href='#Pipe'>Pipe</a> protocol.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="PipeInfo.socket">
             <td>1</td>
             <td><code>socket</code></td>
             <td>
@@ -2935,7 +2935,7 @@ connection speaks the <a class='link' href='../fuchsia.posix.socket/'>fuchsia.po
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="PosixSocketInfo.socket">
             <td>1</td>
             <td><code>socket</code></td>
             <td>
@@ -2957,7 +2957,7 @@ node connection.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="TtyInfo.event">
             <td>1</td>
             <td><code>event</code></td>
             <td>
@@ -2977,13 +2977,13 @@ node connection.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="DirectoryIterator_GetNext_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#DirectoryIterator_GetNext_Response'>DirectoryIterator_GetNext_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="DirectoryIterator_GetNext_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -2997,21 +2997,21 @@ node connection.</p>
 <p>Events returned from <a class='link' href='#DirectoryWatcher.GetNext'>DirectoryWatcher.GetNext</a>.</p>
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="DirectoryWatchedEvent.existing">
             <td><code>existing</code></td>
             <td>
                 <code><a class='link' href='#DirectoryEntry'>DirectoryEntry</a></code>
             </td>
             <td><p>Indicates a node already existed in the directory when watching started.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="DirectoryWatchedEvent.idle">
             <td><code>idle</code></td>
             <td>
                 <code><a class='link' href='#IdleEvent'>IdleEvent</a></code>
             </td>
             <td><p>Indicates that no more <code>existing</code> events will be sent.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="DirectoryWatchedEvent.added">
             <td><code>added</code></td>
             <td>
                 <code><a class='link' href='#DirectoryEntry'>DirectoryEntry</a></code>
@@ -3019,7 +3019,7 @@ node connection.</p>
             <td><p>Indicates a node has been created (either new or moved) into a
 directory.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="DirectoryWatchedEvent.removed">
             <td><code>removed</code></td>
             <td>
                 <code><a class='link' href='#Name'>Name</a></code>
@@ -3034,13 +3034,13 @@ directory.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Directory_Link_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Directory_Link_Response'>Directory_Link_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Directory_Link_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -3053,13 +3053,13 @@ directory.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Directory_Rename_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Directory_Rename_Response'>Directory_Rename_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Directory_Rename_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -3072,13 +3072,13 @@ directory.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Directory_Unlink_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Directory_Unlink_Response'>Directory_Unlink_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Directory_Unlink_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -3091,13 +3091,13 @@ directory.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="File_GetMemRange_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#File_GetMemRange_Response'>File_GetMemRange_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="File_GetMemRange_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -3110,13 +3110,13 @@ directory.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="File_ReadAt_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#File_ReadAt_Response'>File_ReadAt_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="File_ReadAt_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -3129,13 +3129,13 @@ directory.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="File_Read_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#File_Read_Response'>File_Read_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="File_Read_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -3148,13 +3148,13 @@ directory.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="File_Resize_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#File_Resize_Response'>File_Resize_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="File_Resize_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -3167,13 +3167,13 @@ directory.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="File_Seek_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#File_Seek_Response'>File_Seek_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="File_Seek_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -3186,13 +3186,13 @@ directory.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="File_WriteAt_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#File_WriteAt_Response'>File_WriteAt_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="File_WriteAt_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -3205,13 +3205,13 @@ directory.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="File_Write_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#File_Write_Response'>File_Write_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="File_Write_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -3224,13 +3224,13 @@ directory.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Node_GetAttributes_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Node_GetAttributes_Response'>Node_GetAttributes_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Node_GetAttributes_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -3243,13 +3243,13 @@ directory.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Node_GetToken_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Node_GetToken_Response'>Node_GetToken_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Node_GetToken_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -3262,13 +3262,13 @@ directory.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Node_Sync_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Node_Sync_Response'>Node_Sync_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Node_Sync_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -3281,13 +3281,13 @@ directory.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Node_UpdateAttributes_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Node_UpdateAttributes_Response'>Node_UpdateAttributes_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Node_UpdateAttributes_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -3310,62 +3310,62 @@ additionally the result of the connection-time negotiation via its tag.</p>
 <a class='link' href='#NodeProtocols'>NodeProtocols</a>.</p>
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Representation.connector">
             <td><code>connector</code></td>
             <td>
                 <code><a class='link' href='#ConnectorInfo'>ConnectorInfo</a></code>
             </td>
             <td><p>See <a class='link' href='#NodeProtocols.CONNECTOR'>NodeProtocols.CONNECTOR</a>.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Representation.directory">
             <td><code>directory</code></td>
             <td>
                 <code><a class='link' href='#DirectoryInfo'>DirectoryInfo</a></code>
             </td>
             <td><p>See <a class='link' href='#NodeProtocols.DIRECTORY'>NodeProtocols.DIRECTORY</a>.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Representation.file">
             <td><code>file</code></td>
             <td>
                 <code><a class='link' href='#FileInfo'>FileInfo</a></code>
             </td>
             <td><p>See <a class='link' href='#NodeProtocols.FILE'>NodeProtocols.FILE</a>.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Representation.memory">
             <td><code>memory</code></td>
             <td>
                 <code><a class='link' href='#MemoryInfo'>MemoryInfo</a></code>
             </td>
             <td><p>See <a class='link' href='#NodeProtocols.MEMORY'>NodeProtocols.MEMORY</a>.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Representation.posix_socket">
             <td><code>posix_socket</code></td>
             <td>
                 <code><a class='link' href='#PosixSocketInfo'>PosixSocketInfo</a></code>
             </td>
             <td><p>See <a class='link' href='#NodeProtocols.POSIX_SOCKET'>NodeProtocols.POSIX_SOCKET</a>.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Representation.pipe">
             <td><code>pipe</code></td>
             <td>
                 <code><a class='link' href='#PipeInfo'>PipeInfo</a></code>
             </td>
             <td><p>See <a class='link' href='#NodeProtocols.PIPE'>NodeProtocols.PIPE</a>.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Representation.debuglog">
             <td><code>debuglog</code></td>
             <td>
                 <code><a class='link' href='#DebuglogInfo'>DebuglogInfo</a></code>
             </td>
             <td><p>See <a class='link' href='#NodeProtocols.DEBUGLOG'>NodeProtocols.DEBUGLOG</a>.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Representation.device">
             <td><code>device</code></td>
             <td>
                 <code><a class='link' href='#DeviceInfo'>DeviceInfo</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Representation.tty">
             <td><code>tty</code></td>
             <td>
                 <code><a class='link' href='#TtyInfo'>TtyInfo</a></code>
@@ -3386,7 +3386,7 @@ Type: <code>uint64</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ConnectionFlags.GET_CONNECTION_INFO">
             <td>GET_CONNECTION_INFO</td>
             <td>1</td>
             <td><p>Requests that an <a class='link' href='#Node.OnConnectionInfo'>Node.OnConnectionInfo</a> event be sent as the first
@@ -3394,7 +3394,7 @@ message on the protocol request. Requests all fields in the
 <a class='link' href='#ConnectionInfo'>ConnectionInfo</a> table. Doing so is more efficient than calling
 <a class='link' href='#Node.Describe'>Node.Describe</a> later on the connection.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ConnectionFlags.CONNECT">
             <td>CONNECT</td>
             <td>2</td>
             <td><p>Connects to the exposed protocol if the node is a Connector.
@@ -3408,7 +3408,7 @@ are queued and processed after the protocol switch.</p>
 <code>CONNECT</code> cannot be supplied together with <code>TRUNCATE</code>.</p>
 <p>Requires the <a class='link' href='#Rights.CONNECT'>Rights.CONNECT</a> right on the connection.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ConnectionFlags.APPEND">
             <td>APPEND</td>
             <td>4</td>
             <td><p>Opens the node in append mode, i.e. the connection should seek to the
@@ -3418,7 +3418,7 @@ end of the node before every write.</p>
 Currently, only <a class='link' href='#NodeProtocols.FILE'>NodeProtocols.FILE</a> connections
 may be configured for appending.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ConnectionFlags.TRUNCATE">
             <td>TRUNCATE</td>
             <td>8</td>
             <td><p>Truncates the object before usage, by setting its length to 0.
@@ -3438,17 +3438,17 @@ during <a class='link' href='#Node.Describe'>Node.Describe</a>.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ConnectionInfoQuery.REPRESENTATION">
             <td>REPRESENTATION</td>
             <td>1</td>
             <td><p>Requests <a class='link' href='#ConnectionInfo.representation'>ConnectionInfo.representation</a>.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ConnectionInfoQuery.RIGHTS">
             <td>RIGHTS</td>
             <td>2</td>
             <td><p>Requests <a class='link' href='#ConnectionInfo.rights'>ConnectionInfo.rights</a>.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ConnectionInfoQuery.AVAILABLE_OPERATIONS">
             <td>AVAILABLE_OPERATIONS</td>
             <td>4</td>
             <td><p>Requests <a class='link' href='#ConnectionInfo.available_operations'>ConnectionInfo.available_operations</a>.</p>
@@ -3463,27 +3463,27 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="DeviceSignal.READABLE">
             <td>READABLE</td>
             <td>16777216</td>
             <td><p>Indicates the device is ready for reading.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="DeviceSignal.WRITABLE">
             <td>WRITABLE</td>
             <td>33554432</td>
             <td><p>Indicates the device is ready for writing.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="DeviceSignal.ERROR">
             <td>ERROR</td>
             <td>67108864</td>
             <td><p>Indicates the device has encountered an error state.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="DeviceSignal.HANGUP">
             <td>HANGUP</td>
             <td>134217728</td>
             <td><p>Indicates the device has hung up on the current connection.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="DeviceSignal.OOB">
             <td>OOB</td>
             <td>268435456</td>
             <td><p>Indicates an out-of-band state transition has occurred.</p>
@@ -3500,22 +3500,22 @@ interested by a watcher.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="DirectoryWatchMask.EXISTING">
             <td>EXISTING</td>
             <td>1</td>
             <td><p>Requests transmission of <code>existing</code> events.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="DirectoryWatchMask.IDLE">
             <td>IDLE</td>
             <td>2</td>
             <td><p>Requests transmission of <code>idle</code> events.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="DirectoryWatchMask.ADDED">
             <td>ADDED</td>
             <td>4</td>
             <td><p>Requests transmission of <code>added</code> events.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="DirectoryWatchMask.REMOVED">
             <td>REMOVED</td>
             <td>8</td>
             <td><p>Requests transmission of <code>removed</code> events.</p>
@@ -3530,12 +3530,12 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="FileSignal.READABLE">
             <td>READABLE</td>
             <td>16777216</td>
             <td><p>Indicates the file is ready for reading.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="FileSignal.WRITABLE">
             <td>WRITABLE</td>
             <td>33554432</td>
             <td><p>Indicates the file is ready for writing.</p>
@@ -3553,42 +3553,42 @@ The elements here correspond one-to-one with <a class='link' href='#NodeAttribut
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="NodeAttributesQuery.PROTOCOLS">
             <td>PROTOCOLS</td>
             <td>1</td>
             <td><p>Requests <a class='link' href='#NodeAttributes.protocols'>NodeAttributes.protocols</a>.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="NodeAttributesQuery.ABILITIES">
             <td>ABILITIES</td>
             <td>2</td>
             <td><p>Requests <a class='link' href='#NodeAttributes.abilities'>NodeAttributes.abilities</a>.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="NodeAttributesQuery.CONTENT_SIZE">
             <td>CONTENT_SIZE</td>
             <td>4</td>
             <td><p>Requests <a class='link' href='#NodeAttributes.content_size'>NodeAttributes.content_size</a>.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="NodeAttributesQuery.STORAGE_SIZE">
             <td>STORAGE_SIZE</td>
             <td>8</td>
             <td><p>Requests <a class='link' href='#NodeAttributes.storage_size'>NodeAttributes.storage_size</a>.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="NodeAttributesQuery.LINK_COUNT">
             <td>LINK_COUNT</td>
             <td>16</td>
             <td><p>Requests <a class='link' href='#NodeAttributes.link_count'>NodeAttributes.link_count</a>.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="NodeAttributesQuery.CREATION_TIME">
             <td>CREATION_TIME</td>
             <td>32</td>
             <td><p>Requests <a class='link' href='#NodeAttributes.creation_time'>NodeAttributes.creation_time</a>.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="NodeAttributesQuery.MODIFICATION_TIME">
             <td>MODIFICATION_TIME</td>
             <td>64</td>
             <td><p>Requests <a class='link' href='#NodeAttributes.modification_time'>NodeAttributes.modification_time</a>.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="NodeAttributesQuery.ID">
             <td>ID</td>
             <td>128</td>
             <td><p>Requests <a class='link' href='#NodeAttributes.id'>NodeAttributes.id</a>.</p>
@@ -3616,26 +3616,26 @@ negotiation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="NodeProtocols.CONNECTOR">
             <td>CONNECTOR</td>
             <td>1</td>
             <td><p>The connector representation of a node.
 The connection will speak either <a class='link' href='#Node'>Node</a>, or some custom
 protocol, depending on the flags used during opening and reopening.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="NodeProtocols.DIRECTORY">
             <td>DIRECTORY</td>
             <td>2</td>
             <td><p>The directory representation of a node.
 The connection will speak the <a class='link' href='#Directory'>Directory</a> protocol.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="NodeProtocols.FILE">
             <td>FILE</td>
             <td>4</td>
             <td><p>The file representation of a node.
 The connection will speak the <a class='link' href='#File'>File</a> protocol.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="NodeProtocols.MEMORY">
             <td>MEMORY</td>
             <td>8</td>
             <td><p>The memory representation of a node. A memory object is a file whose
@@ -3644,29 +3644,29 @@ The connection will speak the <a class='link' href='#Memory'>Memory</a> protocol
 <a class='link' href='#Representation'>Representation</a> would contain a <a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Range'>Range</a> object
 representing the contents of the file.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="NodeProtocols.POSIX_SOCKET">
             <td>POSIX_SOCKET</td>
             <td>16</td>
             <td><p>The POSIX socket representation of a node.
 The connection will speak the <a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#Control'>Control</a> protocol.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="NodeProtocols.PIPE">
             <td>PIPE</td>
             <td>32</td>
             <td><p>The pipe representation of a node.
 The connection will speak the <a class='link' href='#Pipe'>Pipe</a> protocol.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="NodeProtocols.DEBUGLOG">
             <td>DEBUGLOG</td>
             <td>64</td>
             <td><p>The debuglog representation of a node.
 The connection will speak the <a class='link' href='#Debuglog'>Debuglog</a> protocol.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="NodeProtocols.DEVICE">
             <td>DEVICE</td>
             <td>268435456</td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="NodeProtocols.TTY">
             <td>TTY</td>
             <td>536870912</td>
             <td></td>
@@ -3684,42 +3684,42 @@ underlying <a class='link' href='#Node'>Node</a>.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Operations.CONNECT">
             <td>CONNECT</td>
             <td>1</td>
             <td><p>Connecting to a service.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Operations.READ_BYTES">
             <td>READ_BYTES</td>
             <td>2</td>
             <td><p>Reading from the byte contents of a node.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Operations.WRITE_BYTES">
             <td>WRITE_BYTES</td>
             <td>4</td>
             <td><p>Writing to the byte contents of a node.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Operations.EXECUTE">
             <td>EXECUTE</td>
             <td>8</td>
             <td><p>Execute the byte contents of a node.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Operations.GET_ATTRIBUTES">
             <td>GET_ATTRIBUTES</td>
             <td>16</td>
             <td><p>Reading the attributes of a node.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Operations.UPDATE_ATTRIBUTES">
             <td>UPDATE_ATTRIBUTES</td>
             <td>32</td>
             <td><p>Updating the attributes of a node.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Operations.ENUMERATE">
             <td>ENUMERATE</td>
             <td>64</td>
             <td><p>Reading the list of entries in a directory.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Operations.TRAVERSE">
             <td>TRAVERSE</td>
             <td>128</td>
             <td><p>Opening a node from a directory.</p>
@@ -3727,7 +3727,7 @@ underlying <a class='link' href='#Node'>Node</a>.</p>
 with <a class='link' href='#Rights.ENUMERATE'>Rights.ENUMERATE</a>, since one can always probe the directory
 contents by opening children.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Operations.MODIFY_DIRECTORY">
             <td>MODIFY_DIRECTORY</td>
             <td>256</td>
             <td><p>Modifying the list of entries in a directory.
@@ -3736,7 +3736,7 @@ For example: node creation, renaming, linking, unlinking, etc.</p>
 with <a class='link' href='#Rights.ENUMERATE'>Rights.ENUMERATE</a>, since one can always probe the directory
 contents by triggering name conflicts during node creation.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Operations.ADMIN">
             <td>ADMIN</td>
             <td>72057594037927936</td>
             <td></td>
@@ -3750,29 +3750,29 @@ Type: <code>uint64</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="VmoFlags.READ">
             <td>READ</td>
             <td>1</td>
             <td><p>Requests that the VMO be readable.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="VmoFlags.WRITE">
             <td>WRITE</td>
             <td>2</td>
             <td><p>Requests that the VMO be writable.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="VmoFlags.EXECUTE">
             <td>EXECUTE</td>
             <td>4</td>
             <td><p>Request that the VMO be executable.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="VmoFlags.PRIVATE_CLONE">
             <td>PRIVATE_CLONE</td>
             <td>65536</td>
             <td><p>Require a copy-on-write clone of the underlying VMO.
 The request should fail if the VMO cannot be cloned.
 May not be supplied with <code>SHARED_BUFFER</code>.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="VmoFlags.SHARED_BUFFER">
             <td>SHARED_BUFFER</td>
             <td>131072</td>
             <td><p>Require an exact (non-cloned) handle to the underlying VMO.

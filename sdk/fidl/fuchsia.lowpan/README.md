@@ -13,7 +13,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BeaconInfo.identity">
             <td><code>identity</code></td>
             <td>
                 <code><a class='link' href='#Identity'>Identity</a></code>
@@ -22,7 +22,7 @@
 this beacon.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="BeaconInfo.rssi">
             <td><code>rssi</code></td>
             <td>
                 <code>int32</code>
@@ -31,7 +31,7 @@ this beacon.</p>
 If unspecified, set to -128 (<code>RSSI_UNSPECIFIED</code>).</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="BeaconInfo.lqi">
             <td><code>lqi</code></td>
             <td>
                 <code>uint8</code>
@@ -52,7 +52,7 @@ indicating a worse quality than higher values.</li>
 </ul>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="BeaconInfo.address">
             <td><code>address</code></td>
             <td>
                 <code>vector&lt;uint8&gt;[16]</code>
@@ -60,7 +60,7 @@ indicating a worse quality than higher values.</li>
             <td><p>The MAC address associated with this beacon.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="BeaconInfo.flags">
             <td><code>flags</code></td>
             <td>
                 <code>vector&lt;int32&gt;[32]</code>
@@ -79,7 +79,7 @@ flags associated with this beacon, like
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ProvisioningParams.identity">
             <td><code>identity</code></td>
             <td>
                 <code><a class='link' href='#Identity'>Identity</a></code>
@@ -87,7 +87,7 @@ flags associated with this beacon, like
             <td><p>The identity of the network.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="ProvisioningParams.credential">
             <td><code>credential</code></td>
             <td>
                 <code><a class='link' href='#Credential'>Credential</a>?</code>
@@ -114,7 +114,7 @@ by a device.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ConnectivityState.INACTIVE">
             <td><code>INACTIVE</code></td>
             <td><code>1</code></td>
             <td><p>Inactive state.</p>
@@ -123,7 +123,7 @@ disabled (inactive).</p>
 <p>This state can always be explicitly entered by calling <code>Leave</code>
 followed by <code>SetActive(false)</code>.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ConnectivityState.READY">
             <td><code>READY</code></td>
             <td><code>2</code></td>
             <td><p>Ready state.</p>
@@ -136,7 +136,7 @@ based on the current connectivity state:</p>
 <li><code>ATTACHING</code>, <code>ATTACHED</code>, <code>ISOLATED</code>, <code>COMMISSIONING</code>: by calling <code>SetActive(false)</code>.</li>
 </ul>
 </td>
-        </tr><tr>
+        </tr><tr id="ConnectivityState.OFFLINE">
             <td><code>OFFLINE</code></td>
             <td><code>3</code></td>
             <td><p>Offline state.</p>
@@ -149,7 +149,7 @@ based on the current connectivity state:</p>
 <li><code>ATTACHING</code>, <code>ATTACHED</code>, <code>ISOLATED</code>, <code>COMMISSIONING</code>: by calling <code>Leave()</code>.</li>
 </ul>
 </td>
-        </tr><tr>
+        </tr><tr id="ConnectivityState.ATTACHING">
             <td><code>ATTACHING</code></td>
             <td><code>4</code></td>
             <td><p>Attaching state.</p>
@@ -169,7 +169,7 @@ based on the current connectivity state:</p>
 by calling <code>ProvisionNetwork(...)</code>, <code>FormNetwork(...)</code>, or <code>JoinNetwork(...)</code></li>
 </ul>
 </td>
-        </tr><tr>
+        </tr><tr id="ConnectivityState.ATTACHED">
             <td><code>ATTACHED</code></td>
             <td><code>5</code></td>
             <td><p>Attached state.</p>
@@ -185,7 +185,7 @@ the device will enter this state automatically from the
 <code>ATTACHING</code> or <code>ISOLATED</code> states once connectivity has been
 (re)established.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ConnectivityState.ISOLATED">
             <td><code>ISOLATED</code></td>
             <td><code>6</code></td>
             <td><p>Isolated state.</p>
@@ -201,7 +201,7 @@ one peer.</p>
 the device may enter this state automatically from the
 <code>ATTACHING</code> or <code>ATTACHED</code> states.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ConnectivityState.COMMISSIONING">
             <td><code>COMMISSIONING</code></td>
             <td><code>7</code></td>
             <td><p>Commissioning state.</p>
@@ -222,20 +222,20 @@ Type: <code>int32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Role.DETACHED">
             <td><code>DETACHED</code></td>
             <td><code>1</code></td>
             <td><p>Detached role. The interface is not
 currently participating on the network,
 either because it cannot find a parent</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Role.END_DEVICE">
             <td><code>END_DEVICE</code></td>
             <td><code>2</code></td>
             <td><p>End-device role. End devices do not route
 traffic on behalf of other nodes.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Role.ROUTER">
             <td><code>ROUTER</code></td>
             <td><code>3</code></td>
             <td><p>Router role. Routers help route traffic
@@ -244,7 +244,7 @@ around the mesh network.</p>
 device being a &quot;border router&quot;.</p>
 <p>Not all network types support this role.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Role.SLEEPY_END_DEVICE">
             <td><code>SLEEPY_END_DEVICE</code></td>
             <td><code>4</code></td>
             <td><p>Sleepy End-Device role.</p>
@@ -258,7 +258,7 @@ the node is configured). Not all network types
 support this role.</p>
 <p>Not all network types support this role.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Role.SLEEPY_ROUTER">
             <td><code>SLEEPY_ROUTER</code></td>
             <td><code>5</code></td>
             <td><p>Sleepy-router role.</p>
@@ -267,7 +267,7 @@ waking up periodically to check in with
 other routers and their children.</p>
 <p>Not all network types support this role.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Role.LEADER">
             <td><code>LEADER</code></td>
             <td><code>6</code></td>
             <td><p>Leader role.</p>
@@ -278,7 +278,7 @@ all network data. In most cases this role can be
 considered as a synonym to Role::ROUTER.</p>
 <p>Not all network types support this role.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Role.COORDINATOR">
             <td><code>COORDINATOR</code></td>
             <td><code>7</code></td>
             <td><p>Coordinator role.</p>
@@ -299,7 +299,7 @@ considered as a synonym to Role::ROUTER.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="ChannelInfo.index">
             <td>1</td>
             <td><code>index</code></td>
             <td>
@@ -308,7 +308,7 @@ considered as a synonym to Role::ROUTER.</p>
             <td><p>The index used by the interface to identify
 this channel.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ChannelInfo.id">
             <td>2</td>
             <td><code>id</code></td>
             <td>
@@ -329,7 +329,7 @@ under such circumstances.</p>
 <li>Letters (<code>a</code>-<code>z</code>, <code>A</code>-<code>Z</code>)</li>
 </ul>
 </td>
-        </tr><tr>
+        </tr><tr id="ChannelInfo.max_transmit_power">
             <td>3</td>
             <td><code>max_transmit_power</code></td>
             <td>
@@ -338,7 +338,7 @@ under such circumstances.</p>
             <td><p>The maximum transmit power allowed on
 this channel, in dBm.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ChannelInfo.spectrum_center_frequency">
             <td>4</td>
             <td><code>spectrum_center_frequency</code></td>
             <td>
@@ -365,7 +365,7 @@ this channel, in dBm.</p>
 25      | 2,475,000,000
 26      | 2,480,000,000</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ChannelInfo.spectrum_bandwidth">
             <td>5</td>
             <td><code>spectrum_bandwidth</code></td>
             <td>
@@ -377,7 +377,7 @@ be higher than -20dBr, in Hz.</p>
 <p>For example, 802.15.4 channels 11 thru 26 would
 have the value 2,000,000 (2 MHz).</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ChannelInfo.masked_by_regulatory_domain">
             <td>6</td>
             <td><code>masked_by_regulatory_domain</code></td>
             <td>
@@ -398,7 +398,7 @@ to be used.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="Identity.raw_name">
             <td>1</td>
             <td><code>raw_name</code></td>
             <td>
@@ -411,7 +411,7 @@ this value to users, since there are many ways
 to make visually similar UTF8 strings that
 have differing bytecode representations.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Identity.xpanid">
             <td>2</td>
             <td><code>xpanid</code></td>
             <td>
@@ -419,7 +419,7 @@ have differing bytecode representations.</p>
             </td>
             <td><p>Extended PANID.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Identity.net_type">
             <td>3</td>
             <td><code>net_type</code></td>
             <td>
@@ -434,7 +434,7 @@ the string will map to something like
 the value of the protocol id from a 802.14.5 beacon.
 This field is optional when joining, forming, or provisioning.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Identity.channel">
             <td>4</td>
             <td><code>channel</code></td>
             <td>
@@ -442,7 +442,7 @@ This field is optional when joining, forming, or provisioning.</p>
             </td>
             <td><p>Channel Index.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Identity.panid">
             <td>5</td>
             <td><code>panid</code></td>
             <td>
@@ -467,7 +467,7 @@ secrets, or a reference to a certificate/private-key
 pair.</p>
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Credential.master_key">
             <td><code>master_key</code></td>
             <td>
                 <code>vector&lt;uint8&gt;[32]</code>

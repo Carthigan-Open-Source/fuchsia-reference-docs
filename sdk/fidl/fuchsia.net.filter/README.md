@@ -264,28 +264,28 @@ the address of an outgoing packet.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Nat.proto">
             <td><code>proto</code></td>
             <td>
                 <code><a class='link' href='#SocketProtocol'>SocketProtocol</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Nat.src_subnet">
             <td><code>src_subnet</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#Subnet'>Subnet</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Nat.new_src_addr">
             <td><code>new_src_addr</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#IpAddress'>IpAddress</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Nat.nic">
             <td><code>nic</code></td>
             <td>
                 <code>uint32</code>
@@ -302,14 +302,14 @@ the address of an outgoing packet.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PortRange.start">
             <td><code>start</code></td>
             <td>
                 <code>uint16</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="PortRange.end">
             <td><code>end</code></td>
             <td>
                 <code>uint16</code>
@@ -327,42 +327,42 @@ to a machine inside the firewall.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Rdr.proto">
             <td><code>proto</code></td>
             <td>
                 <code><a class='link' href='#SocketProtocol'>SocketProtocol</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Rdr.dst_addr">
             <td><code>dst_addr</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#IpAddress'>IpAddress</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Rdr.dst_port_range">
             <td><code>dst_port_range</code></td>
             <td>
                 <code><a class='link' href='#PortRange'>PortRange</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Rdr.new_dst_addr">
             <td><code>new_dst_addr</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#IpAddress'>IpAddress</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Rdr.new_dst_port_range">
             <td><code>new_dst_port_range</code></td>
             <td>
                 <code><a class='link' href='#PortRange'>PortRange</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Rdr.nic">
             <td><code>nic</code></td>
             <td>
                 <code>uint32</code>
@@ -379,21 +379,21 @@ to a machine inside the firewall.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Rule.action">
             <td><code>action</code></td>
             <td>
                 <code><a class='link' href='#Action'>Action</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Rule.direction">
             <td><code>direction</code></td>
             <td>
                 <code><a class='link' href='#Direction'>Direction</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Rule.quick">
             <td><code>quick</code></td>
             <td>
                 <code>bool</code>
@@ -401,21 +401,21 @@ to a machine inside the firewall.</p>
             <td><p>If true, no more rules will be tested.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Rule.proto">
             <td><code>proto</code></td>
             <td>
                 <code><a class='link' href='#SocketProtocol'>SocketProtocol</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Rule.src_subnet">
             <td><code>src_subnet</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#Subnet'>Subnet</a>?</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Rule.src_subnet_invert_match">
             <td><code>src_subnet_invert_match</code></td>
             <td>
                 <code>bool</code>
@@ -423,21 +423,21 @@ to a machine inside the firewall.</p>
             <td><p>If true, matches any address that is NOT contained in the subnet.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Rule.src_port_range">
             <td><code>src_port_range</code></td>
             <td>
                 <code><a class='link' href='#PortRange'>PortRange</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Rule.dst_subnet">
             <td><code>dst_subnet</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#Subnet'>Subnet</a>?</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Rule.dst_subnet_invert_match">
             <td><code>dst_subnet_invert_match</code></td>
             <td>
                 <code>bool</code>
@@ -445,28 +445,28 @@ to a machine inside the firewall.</p>
             <td><p>If true, matches any address that is NOT contained in the subnet.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Rule.dst_port_range">
             <td><code>dst_port_range</code></td>
             <td>
                 <code><a class='link' href='#PortRange'>PortRange</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Rule.nic">
             <td><code>nic</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Rule.log">
             <td><code>log</code></td>
             <td>
                 <code>bool</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Rule.keep_state">
             <td><code>keep_state</code></td>
             <td>
                 <code>bool</code>
@@ -488,15 +488,15 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Action.PASS">
             <td><code>PASS</code></td>
             <td><code>0</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Action.DROP">
             <td><code>DROP</code></td>
             <td><code>1</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Action.DROP_RESET">
             <td><code>DROP_RESET</code></td>
             <td><code>2</code></td>
             <td></td>
@@ -511,11 +511,11 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Direction.INCOMING">
             <td><code>INCOMING</code></td>
             <td><code>0</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Direction.OUTGOING">
             <td><code>OUTGOING</code></td>
             <td><code>1</code></td>
             <td></td>
@@ -529,23 +529,23 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="SocketProtocol.ANY">
             <td><code>ANY</code></td>
             <td><code>0</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="SocketProtocol.ICMP">
             <td><code>ICMP</code></td>
             <td><code>1</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="SocketProtocol.TCP">
             <td><code>TCP</code></td>
             <td><code>2</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="SocketProtocol.UDP">
             <td><code>UDP</code></td>
             <td><code>3</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="SocketProtocol.ICMPV6">
             <td><code>ICMPV6</code></td>
             <td><code>4</code></td>
             <td></td>
@@ -560,19 +560,19 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Status.OK">
             <td><code>OK</code></td>
             <td><code>0</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Status.ERR_INTERNAL">
             <td><code>ERR_INTERNAL</code></td>
             <td><code>1</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Status.ERR_GENERATION_MISMATCH">
             <td><code>ERR_GENERATION_MISMATCH</code></td>
             <td><code>2</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Status.ERR_BAD_RULE">
             <td><code>ERR_BAD_RULE</code></td>
             <td><code>3</code></td>
             <td></td>

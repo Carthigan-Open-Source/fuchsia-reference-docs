@@ -601,21 +601,21 @@ index: a number between 0 inclusive and the count received from GetNumLights.</p
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="GroupInfo.name">
             <td><code>name</code></td>
             <td>
                 <code>string[32]</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="GroupInfo.count">
             <td><code>count</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="GroupInfo.capability">
             <td><code>capability</code></td>
             <td>
                 <code><a class='link' href='#Capability'>Capability</a></code>
@@ -631,14 +631,14 @@ index: a number between 0 inclusive and the count received from GetNumLights.</p
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Info.name">
             <td><code>name</code></td>
             <td>
                 <code>string[32]</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Info.capability">
             <td><code>capability</code></td>
             <td>
                 <code><a class='link' href='#Capability'>Capability</a></code>
@@ -654,7 +654,7 @@ index: a number between 0 inclusive and the count received from GetNumLights.</p
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Light_GetCurrentBrightnessValue2_Response.value">
             <td><code>value</code></td>
             <td>
                 <code>uint8</code>
@@ -670,7 +670,7 @@ index: a number between 0 inclusive and the count received from GetNumLights.</p
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Light_GetCurrentBrightnessValue_Response.value">
             <td><code>value</code></td>
             <td>
                 <code>uint8</code>
@@ -686,7 +686,7 @@ index: a number between 0 inclusive and the count received from GetNumLights.</p
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Light_GetCurrentRgbValue_Response.value">
             <td><code>value</code></td>
             <td>
                 <code><a class='link' href='#Rgb'>Rgb</a></code>
@@ -702,7 +702,7 @@ index: a number between 0 inclusive and the count received from GetNumLights.</p
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Light_GetCurrentSimpleValue_Response.value">
             <td><code>value</code></td>
             <td>
                 <code>bool</code>
@@ -718,7 +718,7 @@ index: a number between 0 inclusive and the count received from GetNumLights.</p
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Light_GetGroupCurrentBrightnessValue2_Response.values">
             <td><code>values</code></td>
             <td>
                 <code>vector&lt;uint8&gt;?</code>
@@ -734,7 +734,7 @@ index: a number between 0 inclusive and the count received from GetNumLights.</p
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Light_GetGroupCurrentBrightnessValue_Response.values">
             <td><code>values</code></td>
             <td>
                 <code>vector&lt;uint8&gt;?</code>
@@ -750,7 +750,7 @@ index: a number between 0 inclusive and the count received from GetNumLights.</p
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Light_GetGroupCurrentRgbValue_Response.values">
             <td><code>values</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#Rgb'>Rgb</a>&gt;?</code>
@@ -766,7 +766,7 @@ index: a number between 0 inclusive and the count received from GetNumLights.</p
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Light_GetGroupCurrentSimpleValue_Response.values">
             <td><code>values</code></td>
             <td>
                 <code>vector&lt;bool&gt;?</code>
@@ -782,7 +782,7 @@ index: a number between 0 inclusive and the count received from GetNumLights.</p
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Light_GetGroupInfo_Response.info">
             <td><code>info</code></td>
             <td>
                 <code><a class='link' href='#GroupInfo'>GroupInfo</a></code>
@@ -798,7 +798,7 @@ index: a number between 0 inclusive and the count received from GetNumLights.</p
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Light_GetInfo_Response.info">
             <td><code>info</code></td>
             <td>
                 <code><a class='link' href='#Info'>Info</a></code>
@@ -886,21 +886,21 @@ index: a number between 0 inclusive and the count received from GetNumLights.</p
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Rgb.red">
             <td><code>red</code></td>
             <td>
                 <code>uint8</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Rgb.green">
             <td><code>green</code></td>
             <td>
                 <code>uint8</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Rgb.blue">
             <td><code>blue</code></td>
             <td>
                 <code>uint8</code>
@@ -922,18 +922,18 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Capability.BRIGHTNESS">
             <td><code>BRIGHTNESS</code></td>
             <td><code>1</code></td>
             <td><p>This capability indicates that the light supports setting brightness to a uint8_t value.
 If this capability is not supported, the light only supports off and on state.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Capability.RGB">
             <td><code>RGB</code></td>
             <td><code>2</code></td>
             <td><p>This capability indicates that the light supports setting an RGB value.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Capability.SIMPLE">
             <td><code>SIMPLE</code></td>
             <td><code>3</code></td>
             <td><p>No capabilities</p>
@@ -948,19 +948,19 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="LightError.OK">
             <td><code>OK</code></td>
             <td><code>0</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="LightError.NOT_SUPPORTED">
             <td><code>NOT_SUPPORTED</code></td>
             <td><code>1</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="LightError.INVALID_INDEX">
             <td><code>INVALID_INDEX</code></td>
             <td><code>2</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="LightError.FAILED">
             <td><code>FAILED</code></td>
             <td><code>3</code></td>
             <td></td>
@@ -977,13 +977,13 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Light_GetCurrentBrightnessValue2_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Light_GetCurrentBrightnessValue2_Response'>Light_GetCurrentBrightnessValue2_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Light_GetCurrentBrightnessValue2_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#LightError'>LightError</a></code>
@@ -996,13 +996,13 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Light_GetCurrentBrightnessValue_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Light_GetCurrentBrightnessValue_Response'>Light_GetCurrentBrightnessValue_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Light_GetCurrentBrightnessValue_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#LightError'>LightError</a></code>
@@ -1015,13 +1015,13 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Light_GetCurrentRgbValue_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Light_GetCurrentRgbValue_Response'>Light_GetCurrentRgbValue_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Light_GetCurrentRgbValue_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#LightError'>LightError</a></code>
@@ -1034,13 +1034,13 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Light_GetCurrentSimpleValue_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Light_GetCurrentSimpleValue_Response'>Light_GetCurrentSimpleValue_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Light_GetCurrentSimpleValue_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#LightError'>LightError</a></code>
@@ -1053,13 +1053,13 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Light_GetGroupCurrentBrightnessValue2_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Light_GetGroupCurrentBrightnessValue2_Response'>Light_GetGroupCurrentBrightnessValue2_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Light_GetGroupCurrentBrightnessValue2_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#LightError'>LightError</a></code>
@@ -1072,13 +1072,13 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Light_GetGroupCurrentBrightnessValue_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Light_GetGroupCurrentBrightnessValue_Response'>Light_GetGroupCurrentBrightnessValue_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Light_GetGroupCurrentBrightnessValue_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#LightError'>LightError</a></code>
@@ -1091,13 +1091,13 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Light_GetGroupCurrentRgbValue_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Light_GetGroupCurrentRgbValue_Response'>Light_GetGroupCurrentRgbValue_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Light_GetGroupCurrentRgbValue_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#LightError'>LightError</a></code>
@@ -1110,13 +1110,13 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Light_GetGroupCurrentSimpleValue_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Light_GetGroupCurrentSimpleValue_Response'>Light_GetGroupCurrentSimpleValue_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Light_GetGroupCurrentSimpleValue_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#LightError'>LightError</a></code>
@@ -1129,13 +1129,13 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Light_GetGroupInfo_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Light_GetGroupInfo_Response'>Light_GetGroupInfo_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Light_GetGroupInfo_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#LightError'>LightError</a></code>
@@ -1148,13 +1148,13 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Light_GetInfo_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Light_GetInfo_Response'>Light_GetInfo_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Light_GetInfo_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#LightError'>LightError</a></code>
@@ -1167,13 +1167,13 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Light_SetBrightnessValue2_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Light_SetBrightnessValue2_Response'>Light_SetBrightnessValue2_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Light_SetBrightnessValue2_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#LightError'>LightError</a></code>
@@ -1186,13 +1186,13 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Light_SetBrightnessValue_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Light_SetBrightnessValue_Response'>Light_SetBrightnessValue_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Light_SetBrightnessValue_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#LightError'>LightError</a></code>
@@ -1205,13 +1205,13 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Light_SetGroupBrightnessValue2_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Light_SetGroupBrightnessValue2_Response'>Light_SetGroupBrightnessValue2_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Light_SetGroupBrightnessValue2_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#LightError'>LightError</a></code>
@@ -1224,13 +1224,13 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Light_SetGroupBrightnessValue_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Light_SetGroupBrightnessValue_Response'>Light_SetGroupBrightnessValue_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Light_SetGroupBrightnessValue_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#LightError'>LightError</a></code>
@@ -1243,13 +1243,13 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Light_SetGroupRgbValue_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Light_SetGroupRgbValue_Response'>Light_SetGroupRgbValue_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Light_SetGroupRgbValue_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#LightError'>LightError</a></code>
@@ -1262,13 +1262,13 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Light_SetGroupSimpleValue_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Light_SetGroupSimpleValue_Response'>Light_SetGroupSimpleValue_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Light_SetGroupSimpleValue_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#LightError'>LightError</a></code>
@@ -1281,13 +1281,13 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Light_SetRgbValue_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Light_SetRgbValue_Response'>Light_SetRgbValue_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Light_SetRgbValue_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#LightError'>LightError</a></code>
@@ -1300,13 +1300,13 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Light_SetSimpleValue_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Light_SetSimpleValue_Response'>Light_SetSimpleValue_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Light_SetSimpleValue_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#LightError'>LightError</a></code>

@@ -983,13 +983,13 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="AudioStreamSettingSource.USER">
             <td><code>USER</code></td>
             <td><code>0</code></td>
             <td><p>The volume is set by the user. When the <code>source</code> in AudioStreamSettings is
 set to this, the audio volume is set to <code>user_volume</code>.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="AudioStreamSettingSource.SYSTEM">
             <td><code>SYSTEM</code></td>
             <td><code>1</code></td>
             <td><p>The system takes control of the volume. This is used when the system constantly
@@ -1006,35 +1006,35 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="CaptionFontFamily.UNKNOWN">
             <td><code>UNKNOWN</code></td>
             <td><code>0</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="CaptionFontFamily.MONOSPACED_SERIF">
             <td><code>MONOSPACED_SERIF</code></td>
             <td><code>1</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="CaptionFontFamily.PROPORTIONAL_SERIF">
             <td><code>PROPORTIONAL_SERIF</code></td>
             <td><code>2</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="CaptionFontFamily.MONOSPACED_SANS_SERIF">
             <td><code>MONOSPACED_SANS_SERIF</code></td>
             <td><code>3</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="CaptionFontFamily.PROPORTIONAL_SANS_SERIF">
             <td><code>PROPORTIONAL_SANS_SERIF</code></td>
             <td><code>4</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="CaptionFontFamily.CASUAL">
             <td><code>CASUAL</code></td>
             <td><code>5</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="CaptionFontFamily.CURSIVE">
             <td><code>CURSIVE</code></td>
             <td><code>6</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="CaptionFontFamily.SMALL_CAPITALS">
             <td><code>SMALL_CAPITALS</code></td>
             <td><code>7</code></td>
             <td></td>
@@ -1048,22 +1048,22 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ColorBlindnessType.NONE">
             <td><code>NONE</code></td>
             <td><code>0</code></td>
             <td><p>No color blindness.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ColorBlindnessType.PROTANOMALY">
             <td><code>PROTANOMALY</code></td>
             <td><code>1</code></td>
             <td><p>Red-green color blindness due to reduced sensitivity to red light.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ColorBlindnessType.DEUTERANOMALY">
             <td><code>DEUTERANOMALY</code></td>
             <td><code>2</code></td>
             <td><p>Red-green color blindness due to reduced sensitivity to green light.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ColorBlindnessType.TRITANOMALY">
             <td><code>TRITANOMALY</code></td>
             <td><code>3</code></td>
             <td><p>Blue-yellow color blindness. It is due to reduced sensitivity to blue
@@ -1080,27 +1080,27 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="EdgeStyle.NONE">
             <td><code>NONE</code></td>
             <td><code>0</code></td>
             <td><p>No border around fonts.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="EdgeStyle.DROP_SHADOW">
             <td><code>DROP_SHADOW</code></td>
             <td><code>1</code></td>
             <td><p>A shadow &quot;behind&quot; and slightly offset from each edge.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="EdgeStyle.RAISED">
             <td><code>RAISED</code></td>
             <td><code>2</code></td>
             <td><p>A bevel that mimics a 3D raised effect.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="EdgeStyle.DEPRESSED">
             <td><code>DEPRESSED</code></td>
             <td><code>3</code></td>
             <td><p>A bevel that mimics a 3D depressed effect.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="EdgeStyle.OUTLINE">
             <td><code>OUTLINE</code></td>
             <td><code>4</code></td>
             <td><p>A plain border around each shapes.</p>
@@ -1116,11 +1116,11 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Error.FAILED">
             <td><code>FAILED</code></td>
             <td><code>1</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Error.UNSUPPORTED">
             <td><code>UNSUPPORTED</code></td>
             <td><code>2</code></td>
             <td></td>
@@ -1136,26 +1136,26 @@ maximum number that the hour indicator will ever show.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="HourCycle.UNKNOWN">
             <td><code>UNKNOWN</code></td>
             <td><code>0</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="HourCycle.H11">
             <td><code>H11</code></td>
             <td><code>1</code></td>
             <td><p>12-hour clock, 0:10am after midnight.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="HourCycle.H12">
             <td><code>H12</code></td>
             <td><code>2</code></td>
             <td><p>12-hour clock, 12:10am after midnight.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="HourCycle.H23">
             <td><code>H23</code></td>
             <td><code>3</code></td>
             <td><p>24-hour clock, 0:10 after midnight.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="HourCycle.H24">
             <td><code>H24</code></td>
             <td><code>4</code></td>
             <td><p>24-hour clock, 24:10 after midnight.</p>
@@ -1170,22 +1170,22 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="LightError.FAILED">
             <td><code>FAILED</code></td>
             <td><code>1</code></td>
             <td><p>Call failed for unspecified reasons.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="LightError.UNSUPPORTED">
             <td><code>UNSUPPORTED</code></td>
             <td><code>2</code></td>
             <td><p>Call not supported, this setting may not be present on this .</p>
 </td>
-        </tr><tr>
+        </tr><tr id="LightError.INVALID_NAME">
             <td><code>INVALID_NAME</code></td>
             <td><code>3</code></td>
             <td><p>An invalid/unknown light group name was provided.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="LightError.INVALID_VALUE">
             <td><code>INVALID_VALUE</code></td>
             <td><code>4</code></td>
             <td><p>An invalid LightValue was provided that did not match the light group's
@@ -1202,17 +1202,17 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="LightType.BRIGHTNESS">
             <td><code>BRIGHTNESS</code></td>
             <td><code>1</code></td>
             <td><p>This type of light supports setting brightness to a uint8_t value.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="LightType.RGB">
             <td><code>RGB</code></td>
             <td><code>2</code></td>
             <td><p>This type of light supports setting an RGB value.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="LightType.SIMPLE">
             <td><code>SIMPLE</code></td>
             <td><code>3</code></td>
             <td><p>Light can only be turned on or off.</p>
@@ -1227,18 +1227,18 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="LowLightMode.DISABLE">
             <td><code>DISABLE</code></td>
             <td><code>0</code></td>
             <td><p>Device should not be in low-light mode.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="LowLightMode.DISABLE_IMMEDIATELY">
             <td><code>DISABLE_IMMEDIATELY</code></td>
             <td><code>1</code></td>
             <td><p>Device should not be in low-light mode and should transition
 out of it immediately.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="LowLightMode.ENABLE">
             <td><code>ENABLE</code></td>
             <td><code>2</code></td>
             <td><p>Device should be in low-light mode.</p>
@@ -1254,19 +1254,19 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="SettingsEpitaph.REQUEST_NOT_SUPPORTED">
             <td><code>REQUEST_NOT_SUPPORTED</code></td>
             <td><code>1</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="SettingsEpitaph.INTERNAL_SERVICE_ERROR">
             <td><code>INTERNAL_SERVICE_ERROR</code></td>
             <td><code>2</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="SettingsEpitaph.PERSISTENT_STORAGE_ERROR">
             <td><code>PERSISTENT_STORAGE_ERROR</code></td>
             <td><code>3</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="SettingsEpitaph.FILE_READ_ERROR">
             <td><code>FILE_READ_ERROR</code></td>
             <td><code>4</code></td>
             <td></td>
@@ -1286,7 +1286,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="AccessibilitySettings.audio_description">
             <td>1</td>
             <td><code>audio_description</code></td>
             <td>
@@ -1295,7 +1295,7 @@ Type: <code>uint32</code>
             <td><p>For videos, use an alternative audio track (akin to changing languages)
 that explains what is happening visually while there is no dialogue.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="AccessibilitySettings.screen_reader">
             <td>2</td>
             <td><code>screen_reader</code></td>
             <td>
@@ -1303,7 +1303,7 @@ that explains what is happening visually while there is no dialogue.</p>
             </td>
             <td><p>Read aloud elements of the screen selected by the user.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="AccessibilitySettings.color_inversion">
             <td>3</td>
             <td><code>color_inversion</code></td>
             <td>
@@ -1311,7 +1311,7 @@ that explains what is happening visually while there is no dialogue.</p>
             </td>
             <td><p>Invert colors on the screen.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="AccessibilitySettings.enable_magnification">
             <td>4</td>
             <td><code>enable_magnification</code></td>
             <td>
@@ -1319,7 +1319,7 @@ that explains what is happening visually while there is no dialogue.</p>
             </td>
             <td><p>Interpret triple-tap on the touchscreen as a command to zoom in.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="AccessibilitySettings.color_correction">
             <td>5</td>
             <td><code>color_correction</code></td>
             <td>
@@ -1327,7 +1327,7 @@ that explains what is happening visually while there is no dialogue.</p>
             </td>
             <td><p>What type of color-blindness, if any, to correct for.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="AccessibilitySettings.captions_settings">
             <td>6</td>
             <td><code>captions_settings</code></td>
             <td>
@@ -1346,7 +1346,7 @@ that explains what is happening visually while there is no dialogue.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="AudioInput.muted">
             <td>1</td>
             <td><code>muted</code></td>
             <td>
@@ -1365,7 +1365,7 @@ that explains what is happening visually while there is no dialogue.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="AudioSettings.streams">
             <td>1</td>
             <td><code>streams</code></td>
             <td>
@@ -1374,7 +1374,7 @@ that explains what is happening visually while there is no dialogue.</p>
             <td><p>Contains the volume setting for all audio stream settings. There should only be
 one AudioStreamSettings for each fuchsia.media.AudioRenderUsage.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="AudioSettings.input">
             <td>2</td>
             <td><code>input</code></td>
             <td>
@@ -1393,7 +1393,7 @@ one AudioStreamSettings for each fuchsia.media.AudioRenderUsage.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="AudioStreamSettings.stream">
             <td>1</td>
             <td><code>stream</code></td>
             <td>
@@ -1401,7 +1401,7 @@ one AudioStreamSettings for each fuchsia.media.AudioRenderUsage.</p>
             </td>
             <td><p>The audio stream which the settings are applying to.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="AudioStreamSettings.source">
             <td>2</td>
             <td><code>source</code></td>
             <td>
@@ -1409,7 +1409,7 @@ one AudioStreamSettings for each fuchsia.media.AudioRenderUsage.</p>
             </td>
             <td><p>The volume of <code>stream</code> is set according to the volume settings from <code>source</code>.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="AudioStreamSettings.user_volume">
             <td>3</td>
             <td><code>user_volume</code></td>
             <td>
@@ -1430,14 +1430,14 @@ one AudioStreamSettings for each fuchsia.media.AudioRenderUsage.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="CaptionFontStyle.family">
             <td>1</td>
             <td><code>family</code></td>
             <td>
                 <code><a class='link' href='#CaptionFontFamily'>CaptionFontFamily</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="CaptionFontStyle.color">
             <td>2</td>
             <td><code>color</code></td>
             <td>
@@ -1446,7 +1446,7 @@ one AudioStreamSettings for each fuchsia.media.AudioRenderUsage.</p>
             <td><p>47 CFR §79.103(c)(2) requires at least 3-bit RGB for user override of
 closed-captions color.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="CaptionFontStyle.relative_size">
             <td>3</td>
             <td><code>relative_size</code></td>
             <td>
@@ -1456,7 +1456,7 @@ closed-captions color.</p>
 range of [0.5, 2] is guaranteed to be supported (as 47 CFR §79.103(c)(4)
 establishes).</p>
 </td>
-        </tr><tr>
+        </tr><tr id="CaptionFontStyle.char_edge_style">
             <td>4</td>
             <td><code>char_edge_style</code></td>
             <td>
@@ -1475,7 +1475,7 @@ establishes).</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="CaptionsSettings.for_media">
             <td>1</td>
             <td><code>for_media</code></td>
             <td>
@@ -1483,7 +1483,7 @@ establishes).</p>
             </td>
             <td><p>Closed captions enabled for media sources of audio.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="CaptionsSettings.for_tts">
             <td>2</td>
             <td><code>for_tts</code></td>
             <td>
@@ -1491,7 +1491,7 @@ establishes).</p>
             </td>
             <td><p>Closed captions enabled for Text-To-Speech sources of audio.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="CaptionsSettings.font_style">
             <td>3</td>
             <td><code>font_style</code></td>
             <td>
@@ -1499,7 +1499,7 @@ establishes).</p>
             </td>
             <td><p>Font style and color used for the closed captions text.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="CaptionsSettings.window_color">
             <td>4</td>
             <td><code>window_color</code></td>
             <td>
@@ -1507,7 +1507,7 @@ establishes).</p>
             </td>
             <td><p>Border color used around the closed captions window.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="CaptionsSettings.background_color">
             <td>5</td>
             <td><code>background_color</code></td>
             <td>
@@ -1527,7 +1527,7 @@ establishes).</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="DeviceSettings.build_tag">
             <td>1</td>
             <td><code>build_tag</code></td>
             <td>
@@ -1554,7 +1554,7 @@ settings for either mode.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="DisplaySettings.auto_brightness">
             <td>1</td>
             <td><code>auto_brightness</code></td>
             <td>
@@ -1562,7 +1562,7 @@ settings for either mode.</p>
             </td>
             <td><p>Auto brightness enabled</p>
 </td>
-        </tr><tr>
+        </tr><tr id="DisplaySettings.brightness_value">
             <td>2</td>
             <td><code>brightness_value</code></td>
             <td>
@@ -1570,7 +1570,7 @@ settings for either mode.</p>
             </td>
             <td><p>Manually set brightness value [0.0 - 1.0]</p>
 </td>
-        </tr><tr>
+        </tr><tr id="DisplaySettings.user_brightness_offset">
             <td>3</td>
             <td><code>user_brightness_offset</code></td>
             <td>
@@ -1578,7 +1578,7 @@ settings for either mode.</p>
             </td>
             <td><p>User defined offset to the total auto brightness output [-1.0 - 1.0]</p>
 </td>
-        </tr><tr>
+        </tr><tr id="DisplaySettings.low_light_mode">
             <td>4</td>
             <td><code>low_light_mode</code></td>
             <td>
@@ -1586,7 +1586,7 @@ settings for either mode.</p>
             </td>
             <td><p>The low light mode state of the device.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="DisplaySettings.screen_enabled">
             <td>5</td>
             <td><code>screen_enabled</code></td>
             <td>
@@ -1606,7 +1606,7 @@ settings for either mode.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="DoNotDisturbSettings.user_initiated_do_not_disturb">
             <td>1</td>
             <td><code>user_initiated_do_not_disturb</code></td>
             <td>
@@ -1620,7 +1620,7 @@ actually disable DND mode, set both fields to <code>false</code>.</p>
 <p>To know whether DND is enabled, you need to do a boolean OR of both
 fields.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="DoNotDisturbSettings.night_mode_initiated_do_not_disturb">
             <td>2</td>
             <td><code>night_mode_initiated_do_not_disturb</code></td>
             <td>
@@ -1647,7 +1647,7 @@ fields.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="InputDeviceSettings.microphone">
             <td>1</td>
             <td><code>microphone</code></td>
             <td>
@@ -1666,7 +1666,7 @@ fields.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="IntlSettings.locales">
             <td>1</td>
             <td><code>locales</code></td>
             <td>
@@ -1674,7 +1674,7 @@ fields.</p>
             </td>
             <td><p>An ordered list of preferred locales.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="IntlSettings.temperature_unit">
             <td>2</td>
             <td><code>temperature_unit</code></td>
             <td>
@@ -1682,7 +1682,7 @@ fields.</p>
             </td>
             <td><p>The preferred temperature unit.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="IntlSettings.time_zone_id">
             <td>3</td>
             <td><code>time_zone_id</code></td>
             <td>
@@ -1690,7 +1690,7 @@ fields.</p>
             </td>
             <td><p>The currently set time zone.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="IntlSettings.hour_cycle">
             <td>4</td>
             <td><code>hour_cycle</code></td>
             <td>
@@ -1711,7 +1711,7 @@ lights.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="LightGroup.name">
             <td>1</td>
             <td><code>name</code></td>
             <td>
@@ -1720,7 +1720,7 @@ lights.</p>
             <td><p>Identifier for this light group, clients should pass this back into the
 service to set the group's light values.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="LightGroup.enabled">
             <td>2</td>
             <td><code>enabled</code></td>
             <td>
@@ -1731,7 +1731,7 @@ user. False if the light group is forced off by hardware. If the light
 group is disabled, its value can still be set, but the change may not be
 visible until the light group is back on.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="LightGroup.type">
             <td>3</td>
             <td><code>type</code></td>
             <td>
@@ -1739,7 +1739,7 @@ visible until the light group is back on.</p>
             </td>
             <td><p>Defines the acceptable value type for controlling this light group.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="LightGroup.lights">
             <td>4</td>
             <td><code>lights</code></td>
             <td>
@@ -1758,7 +1758,7 @@ visible until the light group is back on.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="LightSensorData.illuminance_lux">
             <td>1</td>
             <td><code>illuminance_lux</code></td>
             <td>
@@ -1766,7 +1766,7 @@ visible until the light group is back on.</p>
             </td>
             <td><p>Brightness from the light sensor measured in lux.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="LightSensorData.color">
             <td>2</td>
             <td><code>color</code></td>
             <td>
@@ -1786,7 +1786,7 @@ visible until the light group is back on.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="LightState.value">
             <td>1</td>
             <td><code>value</code></td>
             <td>
@@ -1805,7 +1805,7 @@ visible until the light group is back on.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="Microphone.muted">
             <td>1</td>
             <td><code>muted</code></td>
             <td>
@@ -1830,7 +1830,7 @@ turns the microphone off.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="NightModeSettings.night_mode_enabled">
             <td>1</td>
             <td><code>night_mode_enabled</code></td>
             <td>
@@ -1849,7 +1849,7 @@ turns the microphone off.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="PrivacySettings.user_data_sharing_consent">
             <td>1</td>
             <td><code>user_data_sharing_consent</code></td>
             <td>
@@ -1869,7 +1869,7 @@ metrics collection and crash reporting.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="SetupSettings.enabled_configuration_interfaces">
             <td>1</td>
             <td><code>enabled_configuration_interfaces</code></td>
             <td>
@@ -1889,7 +1889,7 @@ over during setup.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="Volume.level">
             <td>1</td>
             <td><code>level</code></td>
             <td>
@@ -1898,7 +1898,7 @@ over during setup.</p>
             <td><p>The volume level ranged [0.0, 1.0]. The level maps to a dbfs value from a volume
 curve in the setting service.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Volume.muted">
             <td>2</td>
             <td><code>muted</code></td>
             <td>
@@ -1918,13 +1918,13 @@ regardless of <code>level</code>.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Accessibility_Set_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Accessibility_Set_Response'>Accessibility_Set_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Accessibility_Set_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -1937,13 +1937,13 @@ regardless of <code>level</code>.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Audio_Set_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Audio_Set_Response'>Audio_Set_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Audio_Set_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -1956,13 +1956,13 @@ regardless of <code>level</code>.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Display_Set_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Display_Set_Response'>Display_Set_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Display_Set_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -1975,13 +1975,13 @@ regardless of <code>level</code>.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="DoNotDisturb_Set_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#DoNotDisturb_Set_Response'>DoNotDisturb_Set_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="DoNotDisturb_Set_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -1994,13 +1994,13 @@ regardless of <code>level</code>.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Input_Set_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Input_Set_Response'>Input_Set_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Input_Set_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -2013,13 +2013,13 @@ regardless of <code>level</code>.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Intl_Set_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Intl_Set_Response'>Intl_Set_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Intl_Set_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -2034,14 +2034,14 @@ regardless of <code>level</code>.</p>
 depending on the light's LightType.</p>
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="LightValue.on">
             <td><code>on</code></td>
             <td>
                 <code>bool</code>
             </td>
             <td><p>Lights with LightType.SIMPLE will have this value.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="LightValue.brightness">
             <td><code>brightness</code></td>
             <td>
                 <code>float64</code>
@@ -2049,7 +2049,7 @@ depending on the light's LightType.</p>
             <td><p>Lights with LightType.BRIGHTNESS will have this value, a floating point
 value 0.0 to 1.0 inclusive, where 0.0 means the light is off.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="LightValue.color">
             <td><code>color</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.ui.types/'>fuchsia.ui.types</a>/<a class='link' href='../fuchsia.ui.types/#ColorRgb'>ColorRgb</a></code>
@@ -2066,13 +2066,13 @@ INVALID_VALUE.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Light_SetLightGroupValues_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Light_SetLightGroupValues_Response'>Light_SetLightGroupValues_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Light_SetLightGroupValues_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#LightError'>LightError</a></code>
@@ -2085,13 +2085,13 @@ INVALID_VALUE.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="NightMode_Set_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#NightMode_Set_Response'>NightMode_Set_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="NightMode_Set_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -2104,13 +2104,13 @@ INVALID_VALUE.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Privacy_Set_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Privacy_Set_Response'>Privacy_Set_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Privacy_Set_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -2123,13 +2123,13 @@ INVALID_VALUE.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Setup_Set2_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Setup_Set2_Response'>Setup_Set2_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Setup_Set2_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -2142,13 +2142,13 @@ INVALID_VALUE.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Setup_Set_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Setup_Set_Response'>Setup_Set_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Setup_Set_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -2168,11 +2168,11 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ConfigurationInterfaces.ETHERNET">
             <td>ETHERNET</td>
             <td>1</td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ConfigurationInterfaces.WIFI">
             <td>WIFI</td>
             <td>2</td>
             <td></td>

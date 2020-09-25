@@ -118,39 +118,39 @@ Type: <code>uint8</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ButtonType.VOLUME_UP">
             <td><code>VOLUME_UP</code></td>
             <td><code>0</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ButtonType.VOLUME_DOWN">
             <td><code>VOLUME_DOWN</code></td>
             <td><code>1</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ButtonType.RESET">
             <td><code>RESET</code></td>
             <td><code>2</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ButtonType.MUTE">
             <td><code>MUTE</code></td>
             <td><code>3</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ButtonType.PLAY_PAUSE">
             <td><code>PLAY_PAUSE</code></td>
             <td><code>4</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ButtonType.KEY_A">
             <td><code>KEY_A</code></td>
             <td><code>5</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ButtonType.KEY_M">
             <td><code>KEY_M</code></td>
             <td><code>6</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ButtonType.CAM_MUTE">
             <td><code>CAM_MUTE</code></td>
             <td><code>7</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ButtonType.MAX">
             <td><code>MAX</code></td>
             <td><code>8</code></td>
             <td></td>
@@ -167,13 +167,13 @@ Type: <code>uint8</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Buttons_RegisterNotify_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Buttons_RegisterNotify_Response'>Buttons_RegisterNotify_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Buttons_RegisterNotify_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>

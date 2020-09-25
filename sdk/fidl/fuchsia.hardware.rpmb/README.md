@@ -62,7 +62,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="EmmcDeviceInfo.cid">
             <td><code>cid</code></td>
             <td>
                 <code>uint8[16]</code>
@@ -70,7 +70,7 @@
             <td><p>The device's CID register.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="EmmcDeviceInfo.rpmb_size">
             <td><code>rpmb_size</code></td>
             <td>
                 <code>uint8</code>
@@ -78,7 +78,7 @@
             <td><p>RPMB_SIZE_MULT from the device's EXT_CSD register.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="EmmcDeviceInfo.reliable_write_sector_count">
             <td><code>reliable_write_sector_count</code></td>
             <td>
                 <code>uint8</code>
@@ -103,7 +103,7 @@ performed.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Request.tx_frames">
             <td><code>tx_frames</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Range'>Range</a></code>
@@ -112,7 +112,7 @@ performed.</p>
 a multiple of and at least FRAME_SIZE.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Request.rx_frames">
             <td><code>rx_frames</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Range'>Range</a>?</code>
@@ -146,7 +146,7 @@ FRAME_SIZE if rx_frames is not null.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="DeviceInfo.emmc_info">
             <td><code>emmc_info</code></td>
             <td>
                 <code><a class='link' href='#EmmcDeviceInfo'>EmmcDeviceInfo</a></code>
@@ -159,13 +159,13 @@ FRAME_SIZE if rx_frames is not null.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Rpmb_Request_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Rpmb_Request_Response'>Rpmb_Request_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Rpmb_Request_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>

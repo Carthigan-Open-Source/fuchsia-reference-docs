@@ -101,13 +101,13 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="EventHandling.CONSUMED">
             <td><code>CONSUMED</code></td>
             <td><code>1</code></td>
             <td><p>The listener consumes all the pointer events for (device_id, pointer_id)
 until the next UP event.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="EventHandling.REJECTED">
             <td><code>REJECTED</code></td>
             <td><code>2</code></td>
             <td><p>The listener rejects the remaining pointer events for (device_id,
@@ -131,7 +131,7 @@ screen coordinates as well as some metadata about the event type.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="PointerEvent.event_time">
             <td>1</td>
             <td><code>event_time</code></td>
             <td>
@@ -140,7 +140,7 @@ screen coordinates as well as some metadata about the event type.</p>
             <td><p>Time the event was delivered. The time is in nanoseconds and corresponds
 to the uptime of the machine.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="PointerEvent.device_id">
             <td>2</td>
             <td><code>device_id</code></td>
             <td>
@@ -148,7 +148,7 @@ to the uptime of the machine.</p>
             </td>
             <td><p>ID of the device that captured this event.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="PointerEvent.pointer_id">
             <td>3</td>
             <td><code>pointer_id</code></td>
             <td>
@@ -156,7 +156,7 @@ to the uptime of the machine.</p>
             </td>
             <td><p>ID of the pointer that identifies this event.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="PointerEvent.type">
             <td>4</td>
             <td><code>type</code></td>
             <td>
@@ -164,7 +164,7 @@ to the uptime of the machine.</p>
             </td>
             <td><p>Type of this event, e.g. touch, mouse, etc.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="PointerEvent.phase">
             <td>5</td>
             <td><code>phase</code></td>
             <td>
@@ -172,7 +172,7 @@ to the uptime of the machine.</p>
             </td>
             <td><p>Phase of this event, e.g. add, down, etc.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="PointerEvent.ndc_point">
             <td>6</td>
             <td><code>ndc_point</code></td>
             <td>
@@ -183,7 +183,7 @@ Normalized device coordinates have dimensions in the range [-1, 1],
 with (0, 0) being the center of the device and axes aligned with the
 native display.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="PointerEvent.viewref_koid">
             <td>7</td>
             <td><code>viewref_koid</code></td>
             <td>
@@ -193,7 +193,7 @@ native display.</p>
 This field is set to <code>ZX_KOID_INVALID</code> when there is no view hit and
 <code>local_point</code> is undefined.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="PointerEvent.local_point">
             <td>8</td>
             <td><code>local_point</code></td>
             <td>

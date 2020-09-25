@@ -198,7 +198,7 @@ retrieve stats, which will be an un-recoverable error, it will close the channel
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CpuStats.actual_num_cpus">
             <td><code>actual_num_cpus</code></td>
             <td>
                 <code>uint64</code>
@@ -208,7 +208,7 @@ of the vector <code>per_cpu_stats</code> as it is possible the underlying syscal
 for all CPUs.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="CpuStats.per_cpu_stats">
             <td><code>per_cpu_stats</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#PerCpuStats'>PerCpuStats</a>&gt;[512]?</code>
@@ -233,63 +233,63 @@ for all CPUs.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="MemoryStats.total_bytes">
             <td>1</td>
             <td><code>total_bytes</code></td>
             <td>
                 <code>uint64</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="MemoryStats.free_bytes">
             <td>2</td>
             <td><code>free_bytes</code></td>
             <td>
                 <code>uint64</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="MemoryStats.wired_bytes">
             <td>3</td>
             <td><code>wired_bytes</code></td>
             <td>
                 <code>uint64</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="MemoryStats.total_heap_bytes">
             <td>4</td>
             <td><code>total_heap_bytes</code></td>
             <td>
                 <code>uint64</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="MemoryStats.free_heap_bytes">
             <td>5</td>
             <td><code>free_heap_bytes</code></td>
             <td>
                 <code>uint64</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="MemoryStats.vmo_bytes">
             <td>6</td>
             <td><code>vmo_bytes</code></td>
             <td>
                 <code>uint64</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="MemoryStats.mmu_overhead_bytes">
             <td>7</td>
             <td><code>mmu_overhead_bytes</code></td>
             <td>
                 <code>uint64</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="MemoryStats.ipc_bytes">
             <td>8</td>
             <td><code>ipc_bytes</code></td>
             <td>
                 <code>uint64</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="MemoryStats.other_bytes">
             <td>9</td>
             <td><code>other_bytes</code></td>
             <td>
@@ -307,105 +307,105 @@ for all CPUs.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="PerCpuStats.cpu_number">
             <td>1</td>
             <td><code>cpu_number</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="PerCpuStats.flags">
             <td>2</td>
             <td><code>flags</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="PerCpuStats.idle_time">
             <td>3</td>
             <td><code>idle_time</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="PerCpuStats.reschedules">
             <td>4</td>
             <td><code>reschedules</code></td>
             <td>
                 <code>uint64</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="PerCpuStats.context_switches">
             <td>5</td>
             <td><code>context_switches</code></td>
             <td>
                 <code>uint64</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="PerCpuStats.irq_preempts">
             <td>6</td>
             <td><code>irq_preempts</code></td>
             <td>
                 <code>uint64</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="PerCpuStats.yields">
             <td>7</td>
             <td><code>yields</code></td>
             <td>
                 <code>uint64</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="PerCpuStats.ints">
             <td>8</td>
             <td><code>ints</code></td>
             <td>
                 <code>uint64</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="PerCpuStats.timer_ints">
             <td>9</td>
             <td><code>timer_ints</code></td>
             <td>
                 <code>uint64</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="PerCpuStats.timers">
             <td>10</td>
             <td><code>timers</code></td>
             <td>
                 <code>uint64</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="PerCpuStats.page_faults">
             <td>11</td>
             <td><code>page_faults</code></td>
             <td>
                 <code>uint64</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="PerCpuStats.exceptions">
             <td>12</td>
             <td><code>exceptions</code></td>
             <td>
                 <code>uint64</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="PerCpuStats.syscalls">
             <td>13</td>
             <td><code>syscalls</code></td>
             <td>
                 <code>uint64</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="PerCpuStats.reschedule_ipis">
             <td>14</td>
             <td><code>reschedule_ipis</code></td>
             <td>
                 <code>uint64</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="PerCpuStats.generic_ipis">
             <td>15</td>
             <td><code>generic_ipis</code></td>
             <td>

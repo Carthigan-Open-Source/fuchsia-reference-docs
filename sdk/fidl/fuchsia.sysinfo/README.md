@@ -144,7 +144,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="InterruptControllerInfo.type">
             <td><code>type</code></td>
             <td>
                 <code><a class='link' href='#InterruptControllerType'>InterruptControllerType</a></code>
@@ -166,19 +166,19 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="InterruptControllerType.UNKNOWN">
             <td><code>UNKNOWN</code></td>
             <td><code>0</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="InterruptControllerType.APIC">
             <td><code>APIC</code></td>
             <td><code>1</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="InterruptControllerType.GIC_V2">
             <td><code>GIC_V2</code></td>
             <td><code>2</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="InterruptControllerType.GIC_V3">
             <td><code>GIC_V3</code></td>
             <td><code>3</code></td>
             <td></td>

@@ -14,14 +14,14 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DictionaryEntry.key">
             <td><code>key</code></td>
             <td>
                 <code>string[1024]</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="DictionaryEntry.value">
             <td><code>value</code></td>
             <td>
                 <code><a class='link' href='#DictionaryValue'>DictionaryValue</a>?</code>
@@ -48,7 +48,7 @@ Keys must be unique and sorted in lexicographically increasing order.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="Dictionary.entries">
             <td>1</td>
             <td><code>entries</code></td>
             <td>
@@ -67,13 +67,13 @@ Keys must be unique and sorted in lexicographically increasing order.</p>
 <p>A dictionary's value is a string, or a list of strings.</p>
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="DictionaryValue.str">
             <td><code>str</code></td>
             <td>
                 <code>string[1024]</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="DictionaryValue.str_vec">
             <td><code>str_vec</code></td>
             <td>
                 <code>vector&lt;string&gt;[1024]</code>

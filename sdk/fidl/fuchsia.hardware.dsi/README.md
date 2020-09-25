@@ -391,7 +391,7 @@ for debug purposes during development stages.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DsiBase_SendCmd_Response.rxdata">
             <td><code>rxdata</code></td>
             <td>
                 <code>vector&lt;uint8&gt;[64]</code>
@@ -443,7 +443,7 @@ for debug purposes during development stages.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DsiExtended_ReadReg_Response.val">
             <td><code>val</code></td>
             <td>
                 <code>uint32</code>
@@ -475,19 +475,19 @@ Type: <code>uint8</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ColorCode.PACKED_16BIT_565">
             <td><code>PACKED_16BIT_565</code></td>
             <td><code>1</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ColorCode.PACKED_18BIT_666">
             <td><code>PACKED_18BIT_666</code></td>
             <td><code>2</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ColorCode.LOOSE_24BIT_666">
             <td><code>LOOSE_24BIT_666</code></td>
             <td><code>3</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ColorCode.PACKED_24BIT_888">
             <td><code>PACKED_24BIT_888</code></td>
             <td><code>4</code></td>
             <td></td>
@@ -501,11 +501,11 @@ Type: <code>uint8</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="DsiMode.VIDEO">
             <td><code>VIDEO</code></td>
             <td><code>1</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="DsiMode.COMMAND">
             <td><code>COMMAND</code></td>
             <td><code>2</code></td>
             <td></td>
@@ -519,15 +519,15 @@ Type: <code>uint8</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="VideoMode.NON_BURST_PULSE">
             <td><code>NON_BURST_PULSE</code></td>
             <td><code>1</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="VideoMode.NON_BURST_EVENT">
             <td><code>NON_BURST_EVENT</code></td>
             <td><code>2</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="VideoMode.BURST">
             <td><code>BURST</code></td>
             <td><code>3</code></td>
             <td></td>
@@ -547,98 +547,98 @@ Type: <code>uint8</code>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="DisplaySetting.lane_num">
             <td>1</td>
             <td><code>lane_num</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="DisplaySetting.bit_rate_max">
             <td>2</td>
             <td><code>bit_rate_max</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="DisplaySetting.clock_factor">
             <td>3</td>
             <td><code>clock_factor</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="DisplaySetting.lcd_clock">
             <td>4</td>
             <td><code>lcd_clock</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="DisplaySetting.h_active">
             <td>5</td>
             <td><code>h_active</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="DisplaySetting.v_active">
             <td>6</td>
             <td><code>v_active</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="DisplaySetting.h_period">
             <td>7</td>
             <td><code>h_period</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="DisplaySetting.v_period">
             <td>8</td>
             <td><code>v_period</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="DisplaySetting.hsync_width">
             <td>9</td>
             <td><code>hsync_width</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="DisplaySetting.hsync_bp">
             <td>10</td>
             <td><code>hsync_bp</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="DisplaySetting.hsync_pol">
             <td>11</td>
             <td><code>hsync_pol</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="DisplaySetting.vsync_width">
             <td>12</td>
             <td><code>vsync_width</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="DisplaySetting.vsync_bp">
             <td>13</td>
             <td><code>vsync_bp</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="DisplaySetting.vsync_pol">
             <td>14</td>
             <td><code>vsync_pol</code></td>
             <td>
@@ -657,28 +657,28 @@ Type: <code>uint8</code>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="DsiConfig.display_setting">
             <td>1</td>
             <td><code>display_setting</code></td>
             <td>
                 <code><a class='link' href='#DisplaySetting'>DisplaySetting</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="DsiConfig.video_mode_type">
             <td>2</td>
             <td><code>video_mode_type</code></td>
             <td>
                 <code><a class='link' href='#VideoMode'>VideoMode</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="DsiConfig.color_coding">
             <td>3</td>
             <td><code>color_coding</code></td>
             <td>
                 <code><a class='link' href='#ColorCode'>ColorCode</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="DsiConfig.vendor_config">
             <td>4</td>
             <td><code>vendor_config</code></td>
             <td>
@@ -697,35 +697,35 @@ Type: <code>uint8</code>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="MipiDsiCmd.virtual_channel_id">
             <td>1</td>
             <td><code>virtual_channel_id</code></td>
             <td>
                 <code>uint8</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="MipiDsiCmd.dsi_data_type">
             <td>2</td>
             <td><code>dsi_data_type</code></td>
             <td>
                 <code>uint8</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="MipiDsiCmd.write_length">
             <td>3</td>
             <td><code>write_length</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="MipiDsiCmd.expected_read_length">
             <td>4</td>
             <td><code>expected_read_length</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="MipiDsiCmd.flags">
             <td>5</td>
             <td><code>flags</code></td>
             <td>
@@ -744,49 +744,49 @@ Type: <code>uint8</code>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="VendorConfig.lp_escape_time">
             <td>1</td>
             <td><code>lp_escape_time</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="VendorConfig.lp_cmd_pkt_size">
             <td>2</td>
             <td><code>lp_cmd_pkt_size</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="VendorConfig.phy_timer_clkhs_to_lp">
             <td>3</td>
             <td><code>phy_timer_clkhs_to_lp</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="VendorConfig.phy_timer_clklp_to_hs">
             <td>4</td>
             <td><code>phy_timer_clklp_to_hs</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="VendorConfig.phy_timer_hs_to_lp">
             <td>5</td>
             <td><code>phy_timer_hs_to_lp</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="VendorConfig.phy_timer_lp_to_hs">
             <td>6</td>
             <td><code>phy_timer_lp_to_hs</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="VendorConfig.auto_clklane">
             <td>7</td>
             <td><code>auto_clklane</code></td>
             <td>
@@ -804,13 +804,13 @@ Type: <code>uint8</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="DsiBase_SendCmd_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#DsiBase_SendCmd_Response'>DsiBase_SendCmd_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="DsiBase_SendCmd_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -823,13 +823,13 @@ Type: <code>uint8</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="DsiExtended_Config_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#DsiExtended_Config_Response'>DsiExtended_Config_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="DsiExtended_Config_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -842,13 +842,13 @@ Type: <code>uint8</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="DsiExtended_EnableBist_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#DsiExtended_EnableBist_Response'>DsiExtended_EnableBist_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="DsiExtended_EnableBist_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -861,13 +861,13 @@ Type: <code>uint8</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="DsiExtended_PhyConfig_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#DsiExtended_PhyConfig_Response'>DsiExtended_PhyConfig_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="DsiExtended_PhyConfig_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -880,13 +880,13 @@ Type: <code>uint8</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="DsiExtended_PhyWaitForReady_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#DsiExtended_PhyWaitForReady_Response'>DsiExtended_PhyWaitForReady_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="DsiExtended_PhyWaitForReady_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -899,13 +899,13 @@ Type: <code>uint8</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="DsiExtended_ReadReg_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#DsiExtended_ReadReg_Response'>DsiExtended_ReadReg_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="DsiExtended_ReadReg_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -918,13 +918,13 @@ Type: <code>uint8</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="DsiExtended_WriteReg_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#DsiExtended_WriteReg_Response'>DsiExtended_WriteReg_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="DsiExtended_WriteReg_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>

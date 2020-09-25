@@ -55,7 +55,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Stats.total_bytes">
             <td><code>total_bytes</code></td>
             <td>
                 <code>uint64</code>
@@ -63,7 +63,7 @@
             <td><p>The total amount of physical memory available to the system.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Stats.free_bytes">
             <td><code>free_bytes</code></td>
             <td>
                 <code>uint64</code>
@@ -71,7 +71,7 @@
             <td><p>The amount of unallocated memory.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Stats.wired_bytes">
             <td><code>wired_bytes</code></td>
             <td>
                 <code>uint64</code>
@@ -81,7 +81,7 @@ not covered by other fields in this struct. Typically for readonly data
 like the ram disk and kernel image, and for early-boot dynamic memory.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Stats.total_heap_bytes">
             <td><code>total_heap_bytes</code></td>
             <td>
                 <code>uint64</code>
@@ -89,7 +89,7 @@ like the ram disk and kernel image, and for early-boot dynamic memory.</p>
             <td><p>The amount of memory allocated to the kernel heap.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Stats.free_heap_bytes">
             <td><code>free_heap_bytes</code></td>
             <td>
                 <code>uint64</code>
@@ -97,7 +97,7 @@ like the ram disk and kernel image, and for early-boot dynamic memory.</p>
             <td><p>The portion of <code>total_heap_bytes</code> that is not in use.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Stats.vmo_bytes">
             <td><code>vmo_bytes</code></td>
             <td>
                 <code>uint64</code>
@@ -107,7 +107,7 @@ A superset of all userspace memory.
 Does not include certain VMOs that fall under <code>wired_bytes</code>.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Stats.mmu_overhead_bytes">
             <td><code>mmu_overhead_bytes</code></td>
             <td>
                 <code>uint64</code>
@@ -116,7 +116,7 @@ Does not include certain VMOs that fall under <code>wired_bytes</code>.</p>
 like page tables.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Stats.ipc_bytes">
             <td><code>ipc_bytes</code></td>
             <td>
                 <code>uint64</code>
@@ -124,7 +124,7 @@ like page tables.</p>
             <td><p>The amount of memory in use by IPC.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Stats.other_bytes">
             <td><code>other_bytes</code></td>
             <td>
                 <code>uint64</code>

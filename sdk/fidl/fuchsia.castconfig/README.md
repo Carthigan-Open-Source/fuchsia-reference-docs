@@ -71,7 +71,7 @@ https://fuchsia.dev/fuchsia-src/development/api/fidl.md#delay-responses-using-ha
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Provider_Watch_Response.config">
             <td><code>config</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
@@ -94,12 +94,12 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ErrorCode.NO_CAST_CONFIG">
             <td><code>NO_CAST_CONFIG</code></td>
             <td><code>1</code></td>
             <td><p>Error when there is no cast config available.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ErrorCode.INTERNAL">
             <td><code>INTERNAL</code></td>
             <td><code>2</code></td>
             <td><p>Generic error.</p>
@@ -117,13 +117,13 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Provider_Watch_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Provider_Watch_Response'>Provider_Watch_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Provider_Watch_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#ErrorCode'>ErrorCode</a></code>

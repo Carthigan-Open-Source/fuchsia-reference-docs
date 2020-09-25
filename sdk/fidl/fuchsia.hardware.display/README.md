@@ -1021,7 +1021,7 @@ will return <code>ZX_ERR_ALREADY_BOUND</code>.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ClientCompositionOp.display_id">
             <td><code>display_id</code></td>
             <td>
                 <code>uint64</code>
@@ -1030,7 +1030,7 @@ will return <code>ZX_ERR_ALREADY_BOUND</code>.</p>
 opcode.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="ClientCompositionOp.layer_id">
             <td><code>layer_id</code></td>
             <td>
                 <code>uint64</code>
@@ -1039,7 +1039,7 @@ opcode.</p>
 conversion and gamma tables.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="ClientCompositionOp.opcode">
             <td><code>opcode</code></td>
             <td>
                 <code><a class='link' href='#ClientCompositionOpcode'>ClientCompositionOpcode</a></code>
@@ -1055,7 +1055,7 @@ conversion and gamma tables.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Controller_ImportImageForCapture_Response.image_id">
             <td><code>image_id</code></td>
             <td>
                 <code>uint64</code>
@@ -1071,7 +1071,7 @@ conversion and gamma tables.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Controller_IsCaptureSupported_Response.supported">
             <td><code>supported</code></td>
             <td>
                 <code>bool</code>
@@ -1114,21 +1114,21 @@ conversion and gamma tables.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CursorInfo.width">
             <td><code>width</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="CursorInfo.height">
             <td><code>height</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="CursorInfo.pixel_format">
             <td><code>pixel_format</code></td>
             <td>
                 <code>uint32</code>
@@ -1144,28 +1144,28 @@ conversion and gamma tables.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Frame.x_pos">
             <td><code>x_pos</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Frame.y_pos">
             <td><code>y_pos</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Frame.width">
             <td><code>width</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Frame.height">
             <td><code>height</code></td>
             <td>
                 <code>uint32</code>
@@ -1181,28 +1181,28 @@ conversion and gamma tables.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ImageConfig.width">
             <td><code>width</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="ImageConfig.height">
             <td><code>height</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="ImageConfig.pixel_format">
             <td><code>pixel_format</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="ImageConfig.type">
             <td><code>type</code></td>
             <td>
                 <code>uint32</code>
@@ -1218,56 +1218,56 @@ conversion and gamma tables.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Info.id">
             <td><code>id</code></td>
             <td>
                 <code>uint64</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Info.modes">
             <td><code>modes</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#Mode'>Mode</a>&gt;</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Info.pixel_format">
             <td><code>pixel_format</code></td>
             <td>
                 <code>vector&lt;uint32&gt;</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Info.cursor_configs">
             <td><code>cursor_configs</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#CursorInfo'>CursorInfo</a>&gt;</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Info.manufacturer_name">
             <td><code>manufacturer_name</code></td>
             <td>
                 <code>string[128]</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Info.monitor_name">
             <td><code>monitor_name</code></td>
             <td>
                 <code>string[128]</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Info.monitor_serial">
             <td><code>monitor_serial</code></td>
             <td>
                 <code>string[128]</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Info.horizontal_size_mm">
             <td><code>horizontal_size_mm</code></td>
             <td>
                 <code>uint32</code>
@@ -1276,7 +1276,7 @@ conversion and gamma tables.</p>
 If this value is not available, set to a best guess value and set the flag</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Info.vertical_size_mm">
             <td><code>vertical_size_mm</code></td>
             <td>
                 <code>uint32</code>
@@ -1285,7 +1285,7 @@ If this value is not available, set to a best guess value and set the flag</p>
 If this value is not available, set to a best guess value and set the flag</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Info.using_fallback_size">
             <td><code>using_fallback_size</code></td>
             <td>
                 <code>bool</code>
@@ -1303,28 +1303,28 @@ to actual values reported by the display.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Mode.horizontal_resolution">
             <td><code>horizontal_resolution</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Mode.vertical_resolution">
             <td><code>vertical_resolution</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Mode.refresh_rate_e2">
             <td><code>refresh_rate_e2</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Mode.flags">
             <td><code>flags</code></td>
             <td>
                 <code>uint32</code>
@@ -1346,15 +1346,15 @@ Type: <code>uint8</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="AlphaMode.DISABLE">
             <td><code>DISABLE</code></td>
             <td><code>0</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="AlphaMode.PREMULTIPLIED">
             <td><code>PREMULTIPLIED</code></td>
             <td><code>1</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="AlphaMode.HW_MULTIPLY">
             <td><code>HW_MULTIPLY</code></td>
             <td><code>2</code></td>
             <td></td>
@@ -1368,39 +1368,39 @@ Type: <code>uint8</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ClientCompositionOpcode.CLIENT_USE_PRIMARY">
             <td><code>CLIENT_USE_PRIMARY</code></td>
             <td><code>0</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ClientCompositionOpcode.CLIENT_MERGE_BASE">
             <td><code>CLIENT_MERGE_BASE</code></td>
             <td><code>1</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ClientCompositionOpcode.CLIENT_MERGE_SRC">
             <td><code>CLIENT_MERGE_SRC</code></td>
             <td><code>2</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ClientCompositionOpcode.CLIENT_FRAME_SCALE">
             <td><code>CLIENT_FRAME_SCALE</code></td>
             <td><code>3</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ClientCompositionOpcode.CLIENT_SRC_FRAME">
             <td><code>CLIENT_SRC_FRAME</code></td>
             <td><code>4</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ClientCompositionOpcode.CLIENT_TRANSFORM">
             <td><code>CLIENT_TRANSFORM</code></td>
             <td><code>5</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ClientCompositionOpcode.CLIENT_COLOR_CONVERSION">
             <td><code>CLIENT_COLOR_CONVERSION</code></td>
             <td><code>6</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ClientCompositionOpcode.CLIENT_ALPHA">
             <td><code>CLIENT_ALPHA</code></td>
             <td><code>7</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ClientCompositionOpcode.CLIENT_GAMMA">
             <td><code>CLIENT_GAMMA</code></td>
             <td><code>8</code></td>
             <td></td>
@@ -1414,23 +1414,23 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ConfigResult.OK">
             <td><code>OK</code></td>
             <td><code>0</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ConfigResult.INVALID_CONFIG">
             <td><code>INVALID_CONFIG</code></td>
             <td><code>1</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ConfigResult.UNSUPPORTED_CONFIG">
             <td><code>UNSUPPORTED_CONFIG</code></td>
             <td><code>2</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ConfigResult.TOO_MANY_DISPLAYS">
             <td><code>TOO_MANY_DISPLAYS</code></td>
             <td><code>3</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ConfigResult.UNSUPPORTED_DISPLAY_MODES">
             <td><code>UNSUPPORTED_DISPLAY_MODES</code></td>
             <td><code>4</code></td>
             <td></td>
@@ -1444,35 +1444,35 @@ Type: <code>uint8</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Transform.IDENTITY">
             <td><code>IDENTITY</code></td>
             <td><code>0</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Transform.REFLECT_X">
             <td><code>REFLECT_X</code></td>
             <td><code>1</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Transform.REFLECT_Y">
             <td><code>REFLECT_Y</code></td>
             <td><code>2</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Transform.ROT_90">
             <td><code>ROT_90</code></td>
             <td><code>3</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Transform.ROT_180">
             <td><code>ROT_180</code></td>
             <td><code>4</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Transform.ROT_270">
             <td><code>ROT_270</code></td>
             <td><code>5</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Transform.ROT_90_REFLECT_X">
             <td><code>ROT_90_REFLECT_X</code></td>
             <td><code>6</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Transform.ROT_90_REFLECT_Y">
             <td><code>ROT_90_REFLECT_Y</code></td>
             <td><code>7</code></td>
             <td></td>
@@ -1486,15 +1486,15 @@ Type: <code>uint8</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="VirtconMode.INACTIVE">
             <td><code>INACTIVE</code></td>
             <td><code>0</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="VirtconMode.FALLBACK">
             <td><code>FALLBACK</code></td>
             <td><code>1</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="VirtconMode.FORCED">
             <td><code>FORCED</code></td>
             <td><code>2</code></td>
             <td></td>
@@ -1511,13 +1511,13 @@ Type: <code>uint8</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Controller_ImportImageForCapture_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Controller_ImportImageForCapture_Response'>Controller_ImportImageForCapture_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Controller_ImportImageForCapture_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -1530,13 +1530,13 @@ Type: <code>uint8</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Controller_IsCaptureSupported_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Controller_IsCaptureSupported_Response'>Controller_IsCaptureSupported_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Controller_IsCaptureSupported_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -1549,13 +1549,13 @@ Type: <code>uint8</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Controller_ReleaseCapture_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Controller_ReleaseCapture_Response'>Controller_ReleaseCapture_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Controller_ReleaseCapture_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -1568,13 +1568,13 @@ Type: <code>uint8</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Controller_SetMinimumRgb_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Controller_SetMinimumRgb_Response'>Controller_SetMinimumRgb_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Controller_SetMinimumRgb_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -1587,13 +1587,13 @@ Type: <code>uint8</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Controller_StartCapture_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Controller_StartCapture_Response'>Controller_StartCapture_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Controller_StartCapture_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>

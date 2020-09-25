@@ -220,14 +220,14 @@ Ambient_lux and nits must be positive values.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BrightnessPoint.ambient_lux">
             <td><code>ambient_lux</code></td>
             <td>
                 <code>float32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="BrightnessPoint.display_nits">
             <td><code>display_nits</code></td>
             <td>
                 <code>float32</code>
@@ -245,7 +245,7 @@ The ambient_lux values must be monotonically increasing.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BrightnessTable.points">
             <td><code>points</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#BrightnessPoint'>BrightnessPoint</a>&gt;[50]</code>
@@ -261,7 +261,7 @@ The ambient_lux values must be monotonically increasing.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Control_GetMaxAbsoluteBrightness_Response.max_brightness">
             <td><code>max_brightness</code></td>
             <td>
                 <code>float64</code>
@@ -287,7 +287,7 @@ The ambient_lux values must be monotonically increasing.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="ColorAdjustmentTable.matrix">
             <td>1</td>
             <td><code>matrix</code></td>
             <td>
@@ -308,13 +308,13 @@ This field may be omitted to disable color adjustment.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Control_GetMaxAbsoluteBrightness_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Control_GetMaxAbsoluteBrightness_Response'>Control_GetMaxAbsoluteBrightness_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Control_GetMaxAbsoluteBrightness_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>

@@ -699,7 +699,7 @@ provider (i.e., the framework) and no one else.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ChildRef.name">
             <td><code>name</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
@@ -709,7 +709,7 @@ provider (i.e., the framework) and no one else.</p>
 Required.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="ChildRef.collection">
             <td><code>collection</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
@@ -729,7 +729,7 @@ a component declaration. Optional.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CollectionRef.name">
             <td><code>name</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
@@ -746,14 +746,14 @@ a component declaration. Optional.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Entry.key">
             <td><code>key</code></td>
             <td>
                 <code>string</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Entry.value">
             <td><code>value</code></td>
             <td>
                 <code><a class='link' href='#Value'>Value</a>?</code>
@@ -790,7 +790,7 @@ Keys must be unique and sorted in lexicographically increasing order.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Object.entries">
             <td><code>entries</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#Entry'>Entry</a>&gt;</code>
@@ -863,7 +863,7 @@ Keys must be unique and sorted in lexicographically increasing order.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StorageRef.name">
             <td><code>name</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
@@ -880,7 +880,7 @@ Keys must be unique and sorted in lexicographically increasing order.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Vector.values">
             <td><code>values</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#Value'>Value</a>&gt;</code>
@@ -896,7 +896,7 @@ Keys must be unique and sorted in lexicographically increasing order.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WorkSchedulerControl_GetBatchPeriod_Response.batch_period">
             <td><code>batch_period</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
@@ -955,12 +955,12 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="DependencyType.STRONG">
             <td><code>STRONG</code></td>
             <td><code>1</code></td>
             <td><p>A strong dependency which may be required by components that use it.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="DependencyType.WEAK_FOR_MIGRATION">
             <td><code>WEAK_FOR_MIGRATION</code></td>
             <td><code>2</code></td>
             <td><p>A weak dependency specifically used to mark cyclic dependencies of
@@ -978,12 +978,12 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Durability.PERSISTENT">
             <td><code>PERSISTENT</code></td>
             <td><code>1</code></td>
             <td><p>An instance exists until either it or its parent is destroyed.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Durability.TRANSIENT">
             <td><code>TRANSIENT</code></td>
             <td><code>2</code></td>
             <td><p>An instance exists until either its parent instance is stopped
@@ -1000,12 +1000,12 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="EnvironmentExtends.NONE">
             <td><code>NONE</code></td>
             <td><code>0</code></td>
             <td><p>The environment has no initial set of properties.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="EnvironmentExtends.REALM">
             <td><code>REALM</code></td>
             <td><code>1</code></td>
             <td><p>The environment's initial set of properties are inherited from its realm.
@@ -1024,31 +1024,31 @@ the same meaning.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="EventType.CAPABILITY_READY">
             <td><code>CAPABILITY_READY</code></td>
             <td><code>1</code></td>
             <td><p>A capability exposed to the framework by a component is available.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="EventType.CAPABILITY_REQUESTED">
             <td><code>CAPABILITY_REQUESTED</code></td>
             <td><code>2</code></td>
             <td><p>A capability provided by this component has been requested. The event
 payload carries the request channel.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="EventType.CAPABILITY_ROUTED">
             <td><code>CAPABILITY_ROUTED</code></td>
             <td><code>3</code></td>
             <td><p>A capability is being requested by a component and its routing
 has also been determined.
 The event propagation system is used to supply the capability being requested.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="EventType.DESTROYED">
             <td><code>DESTROYED</code></td>
             <td><code>4</code></td>
             <td><p>An instance was destroyed successfully. The instance is stopped and no longer
 exists in the parent's realm.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="EventType.DISCOVERED">
             <td><code>DISCOVERED</code></td>
             <td><code>5</code></td>
             <td><p>A component instance was discovered. This is the first stage in the lifecycle
@@ -1056,31 +1056,31 @@ of components. Dispatched for dynamic children when they're created, for static
 children when their parent is resolved, and for the root when the component manager
 starts.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="EventType.MARKED_FOR_DESTRUCTION">
             <td><code>MARKED_FOR_DESTRUCTION</code></td>
             <td><code>6</code></td>
             <td><p>Destruction of an instance has begun. The instance may/may not be stopped by this point.
 The instance still exists in the parent's realm but will soon be removed.
 TODO(fxbug.dev/39417): Ensure the instance is stopped before this event.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="EventType.RESOLVED">
             <td><code>RESOLVED</code></td>
             <td><code>7</code></td>
             <td><p>An instance's declaration was resolved successfully for the first time.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="EventType.STARTED">
             <td><code>STARTED</code></td>
             <td><code>8</code></td>
             <td><p>This instance has started, according to component manager. However, if this is an
 executable component, the runner has further work to do to launch the component.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="EventType.STOPPED">
             <td><code>STOPPED</code></td>
             <td><code>9</code></td>
             <td><p>An instance was stopped successfully.
 This event must occur before Destroyed.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="EventType.RUNNING">
             <td><code>RUNNING</code></td>
             <td><code>10</code></td>
             <td><p>If requested, this event is dispatched on subscription and indicates
@@ -1097,12 +1097,12 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="StartupMode.LAZY">
             <td><code>LAZY</code></td>
             <td><code>0</code></td>
             <td><p>Start component instance only when another instance binds to it.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="StartupMode.EAGER">
             <td><code>EAGER</code></td>
             <td><code>1</code></td>
             <td><p>Start component instance as soon as parent starts. This mode is only
@@ -1120,17 +1120,17 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="StorageType.DATA">
             <td><code>DATA</code></td>
             <td><code>1</code></td>
             <td><p>Persistent data storage.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="StorageType.CACHE">
             <td><code>CACHE</code></td>
             <td><code>2</code></td>
             <td><p>Cache storage that may be deleted at any time by the system.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="StorageType.META">
             <td><code>META</code></td>
             <td><code>3</code></td>
             <td><p>Meta storage that will be used by component manager to persist metadata
@@ -1165,7 +1165,7 @@ root.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="CapabilityReadyError.path">
             <td>1</td>
             <td><code>path</code></td>
             <td>
@@ -1185,7 +1185,7 @@ root.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="CapabilityReadyPayload.path">
             <td>1</td>
             <td><code>path</code></td>
             <td>
@@ -1193,7 +1193,7 @@ root.</p>
             </td>
             <td><p>The path of the capability.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="CapabilityReadyPayload.node">
             <td>2</td>
             <td><code>node</code></td>
             <td>
@@ -1213,7 +1213,7 @@ root.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="CapabilityRequestedError.path">
             <td>1</td>
             <td><code>path</code></td>
             <td>
@@ -1235,7 +1235,7 @@ For a runner capability, this is the name.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="CapabilityRequestedPayload.path">
             <td>1</td>
             <td><code>path</code></td>
             <td>
@@ -1243,7 +1243,7 @@ For a runner capability, this is the name.</p>
             </td>
             <td><p>The path of the capability.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="CapabilityRequestedPayload.capability">
             <td>2</td>
             <td><code>capability</code></td>
             <td>
@@ -1264,7 +1264,7 @@ capability.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="CapabilityRoutedError.capability_id">
             <td>1</td>
             <td><code>capability_id</code></td>
             <td>
@@ -1286,7 +1286,7 @@ For a runner capability, this is the name.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="CapabilityRoutedPayload.routing_protocol">
             <td>1</td>
             <td><code>routing_protocol</code></td>
             <td>
@@ -1296,7 +1296,7 @@ For a runner capability, this is the name.</p>
 CapabilityRouted events
 This will not be available with an async event.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="CapabilityRoutedPayload.capability_id">
             <td>2</td>
             <td><code>capability_id</code></td>
             <td>
@@ -1306,7 +1306,7 @@ This will not be available with an async event.</p>
 For a path-based capability, this is the path.
 For a runner capability, this is the name.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="CapabilityRoutedPayload.source">
             <td>3</td>
             <td><code>source</code></td>
             <td>
@@ -1326,7 +1326,7 @@ For a runner capability, this is the name.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="ChildDecl.name">
             <td>1</td>
             <td><code>name</code></td>
             <td>
@@ -1336,7 +1336,7 @@ For a runner capability, this is the name.</p>
 <p>Must be non-empty, unique among all siblings, and contain only the
 following characters: [a-z0-9-_.].</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ChildDecl.url">
             <td>2</td>
             <td><code>url</code></td>
             <td>
@@ -1345,7 +1345,7 @@ following characters: [a-z0-9-_.].</p>
             <td><p>The child component's URL.</p>
 <p>Must be non-empty and a well-formed URL.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ChildDecl.startup">
             <td>3</td>
             <td><code>startup</code></td>
             <td>
@@ -1353,7 +1353,7 @@ following characters: [a-z0-9-_.].</p>
             </td>
             <td><p>The startup mode for the component instance.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ChildDecl.environment">
             <td>4</td>
             <td><code>environment</code></td>
             <td>
@@ -1376,7 +1376,7 @@ following characters: [a-z0-9-_.].</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="CollectionDecl.name">
             <td>1</td>
             <td><code>name</code></td>
             <td>
@@ -1385,7 +1385,7 @@ following characters: [a-z0-9-_.].</p>
             <td><p>The name of the collection. Instances created in the collection are
 scoped to this name.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="CollectionDecl.durability">
             <td>2</td>
             <td><code>durability</code></td>
             <td>
@@ -1393,7 +1393,7 @@ scoped to this name.</p>
             </td>
             <td><p>The durability of instances in the collection.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="CollectionDecl.environment">
             <td>3</td>
             <td><code>environment</code></td>
             <td>
@@ -1418,7 +1418,7 @@ content, and relevant metadata.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="Component.resolved_url">
             <td>1</td>
             <td><code>resolved_url</code></td>
             <td>
@@ -1428,7 +1428,7 @@ content, and relevant metadata.</p>
 This is the canonical URL obtained by the component resolver after
 following redirects and resolving relative paths.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Component.decl">
             <td>2</td>
             <td><code>decl</code></td>
             <td>
@@ -1438,7 +1438,7 @@ following redirects and resolving relative paths.</p>
 This information is typically obtained from the component's manifest
 or generated by the component resolver.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Component.package">
             <td>3</td>
             <td><code>package</code></td>
             <td>
@@ -1467,7 +1467,7 @@ rights in order to run the resolved component.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="ComponentCapability.source_moniker">
             <td>1</td>
             <td><code>source_moniker</code></td>
             <td>
@@ -1490,7 +1490,7 @@ those that don't.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="ComponentDecl.program">
             <td>1</td>
             <td><code>program</code></td>
             <td>
@@ -1518,7 +1518,7 @@ The environment variables to provide to the executable at runtime.</p>
 </ul>
 <p>Other runners may define different entries.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ComponentDecl.uses">
             <td>2</td>
             <td><code>uses</code></td>
             <td>
@@ -1529,7 +1529,7 @@ capabilities offered to the component that are installed in its incoming
 namespace.</p>
 <p>The used capabilities must be unique and non-overlapping.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ComponentDecl.exposes">
             <td>3</td>
             <td><code>exposes</code></td>
             <td>
@@ -1540,7 +1540,7 @@ capabilities that are made visible to the containing realm. The parent
 may <code>offer</code> these capabilities to its children, but not <code>use</code> them.</p>
 <p>The exposed capabilities must be unique and non-overlapping.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ComponentDecl.offers">
             <td>4</td>
             <td><code>offers</code></td>
             <td>
@@ -1551,7 +1551,7 @@ of capabilities that the given children may <code>use</code>, which may come fro
 child, the containing realm, or the component's own outgoing namespace.</p>
 <p>The offered capabilities must be unique and non-overlapping.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ComponentDecl.capabilities">
             <td>5</td>
             <td><code>capabilities</code></td>
             <td>
@@ -1559,7 +1559,7 @@ child, the containing realm, or the component's own outgoing namespace.</p>
             </td>
             <td><p>List of capabilities defined by the component.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ComponentDecl.children">
             <td>6</td>
             <td><code>children</code></td>
             <td>
@@ -1568,7 +1568,7 @@ child, the containing realm, or the component's own outgoing namespace.</p>
             <td><p>The component's statically instantiated children. The children must have
 unique names.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ComponentDecl.collections">
             <td>7</td>
             <td><code>collections</code></td>
             <td>
@@ -1576,7 +1576,7 @@ unique names.</p>
             </td>
             <td><p>The component's collections. The collections must have unique names.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ComponentDecl.environments">
             <td>8</td>
             <td><code>environments</code></td>
             <td>
@@ -1586,7 +1586,7 @@ unique names.</p>
 Environments are assigned to children and control aspects of a child component's
 runtime.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ComponentDecl.facets">
             <td>9</td>
             <td><code>facets</code></td>
             <td>
@@ -1606,7 +1606,7 @@ runtime.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="ComponentDescriptor.moniker">
             <td>1</td>
             <td><code>moniker</code></td>
             <td>
@@ -1614,7 +1614,7 @@ runtime.</p>
             </td>
             <td><p>Relative moniker identifying the component instance. Relative to the scope of the event.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ComponentDescriptor.component_url">
             <td>2</td>
             <td><code>component_url</code></td>
             <td>
@@ -1660,7 +1660,7 @@ https://fuchsia.dev/fuchsia-src/glossary#directory</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="DirectoryDecl.name">
             <td>1</td>
             <td><code>name</code></td>
             <td>
@@ -1668,7 +1668,7 @@ https://fuchsia.dev/fuchsia-src/glossary#directory</p>
             </td>
             <td><p>The name of this directory.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="DirectoryDecl.source_path">
             <td>2</td>
             <td><code>source_path</code></td>
             <td>
@@ -1676,7 +1676,7 @@ https://fuchsia.dev/fuchsia-src/glossary#directory</p>
             </td>
             <td><p>The path to the directory in the component's outgoing directory.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="DirectoryDecl.rights">
             <td>3</td>
             <td><code>rights</code></td>
             <td>
@@ -1720,7 +1720,7 @@ https://fuchsia.dev/fuchsia-src/glossary#directory</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="EnvironmentDecl.name">
             <td>1</td>
             <td><code>name</code></td>
             <td>
@@ -1728,7 +1728,7 @@ https://fuchsia.dev/fuchsia-src/glossary#directory</p>
             </td>
             <td><p>The name of this environment.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="EnvironmentDecl.extends">
             <td>2</td>
             <td><code>extends</code></td>
             <td>
@@ -1736,7 +1736,7 @@ https://fuchsia.dev/fuchsia-src/glossary#directory</p>
             </td>
             <td><p>Specifies how the initial state of this environment is constructed.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="EnvironmentDecl.runners">
             <td>3</td>
             <td><code>runners</code></td>
             <td>
@@ -1746,7 +1746,7 @@ https://fuchsia.dev/fuchsia-src/glossary#directory</p>
 <p>This list determines the total set of runners that are available for any
 component in the environment to use.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="EnvironmentDecl.resolvers">
             <td>4</td>
             <td><code>resolvers</code></td>
             <td>
@@ -1757,7 +1757,7 @@ These registrations determine how components are resolved in the realm.
 If the component URL scheme does not match any of these resolvers, URL resolution
 is delegated to the parent environment, if this environment <code>extends</code> from <code>REALM</code>.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="EnvironmentDecl.stop_timeout_ms">
             <td>5</td>
             <td><code>stop_timeout_ms</code></td>
             <td>
@@ -1778,7 +1778,7 @@ it is killed.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="Event.event_type">
             <td>1</td>
             <td><code>event_type</code></td>
             <td>
@@ -1786,7 +1786,7 @@ it is killed.</p>
             </td>
             <td><p>Event type corresponding to the event</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Event.descriptor">
             <td>2</td>
             <td><code>descriptor</code></td>
             <td>
@@ -1794,7 +1794,7 @@ it is killed.</p>
             </td>
             <td><p>Information about the component for which this event was generated.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Event.handler">
             <td>3</td>
             <td><code>handler</code></td>
             <td>
@@ -1803,7 +1803,7 @@ it is killed.</p>
             <td><p>Handler for resuming from event
 This will be absent if this is an async event.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Event.event_result">
             <td>4</td>
             <td><code>event_result</code></td>
             <td>
@@ -1811,7 +1811,7 @@ This will be absent if this is an async event.</p>
             </td>
             <td><p>Optional payload for some event types</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Event.timestamp">
             <td>5</td>
             <td><code>timestamp</code></td>
             <td>
@@ -1831,7 +1831,7 @@ This will be absent if this is an async event.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="EventError.description">
             <td>1</td>
             <td><code>description</code></td>
             <td>
@@ -1841,7 +1841,7 @@ This will be absent if this is an async event.</p>
 TODO(fxbug.dev/49792): We should be sending structured errors, and not simply strings.
 This is a placeholder pending further internal component manager refactors.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="EventError.error_payload">
             <td>2</td>
             <td><code>error_payload</code></td>
             <td>
@@ -1862,7 +1862,7 @@ directory exposed by the component or one of its children at runtime.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="ExposeDirectoryDecl.source">
             <td>1</td>
             <td><code>source</code></td>
             <td>
@@ -1871,7 +1871,7 @@ directory exposed by the component or one of its children at runtime.</p>
             <td><p>The provider of the capability relative to the component itself. Must
 be <code>self</code> or <code>child</code>.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ExposeDirectoryDecl.source_path">
             <td>2</td>
             <td><code>source_path</code></td>
             <td>
@@ -1880,7 +1880,7 @@ be <code>self</code> or <code>child</code>.</p>
             <td><p>Path identifying the directory, by which it was presented to this
 component.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ExposeDirectoryDecl.target">
             <td>3</td>
             <td><code>target</code></td>
             <td>
@@ -1889,7 +1889,7 @@ component.</p>
             <td><p>The destination to which the directory is exposed: either the component's realm or the
 framework.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ExposeDirectoryDecl.target_path">
             <td>4</td>
             <td><code>target_path</code></td>
             <td>
@@ -1898,7 +1898,7 @@ framework.</p>
             <td><p>The path by which the capability is being exposed.</p>
 <p>Must be an absolute path starting with /.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ExposeDirectoryDecl.rights">
             <td>5</td>
             <td><code>rights</code></td>
             <td>
@@ -1907,7 +1907,7 @@ framework.</p>
             <td><p>The maximum rights that can be set by a component using this directory,
 required iff <code>source == self</code>.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ExposeDirectoryDecl.subdir">
             <td>6</td>
             <td><code>subdir</code></td>
             <td>
@@ -1930,7 +1930,7 @@ https://fuchsia.dev/fuchsia-src/glossary#protocol</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="ExposeProtocolDecl.source">
             <td>1</td>
             <td><code>source</code></td>
             <td>
@@ -1939,7 +1939,7 @@ https://fuchsia.dev/fuchsia-src/glossary#protocol</p>
             <td><p>The provider of the capability relative to the component itself. Must
 be <code>self</code> or <code>child</code>.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ExposeProtocolDecl.source_path">
             <td>2</td>
             <td><code>source_path</code></td>
             <td>
@@ -1948,7 +1948,7 @@ be <code>self</code> or <code>child</code>.</p>
             <td><p>Path identifying the protocol, by which it was presented to this
 component.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ExposeProtocolDecl.target">
             <td>3</td>
             <td><code>target</code></td>
             <td>
@@ -1957,7 +1957,7 @@ component.</p>
             <td><p>The destination to which the protocol is exposed: either the component's
 realm or the framework.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ExposeProtocolDecl.target_path">
             <td>4</td>
             <td><code>target_path</code></td>
             <td>
@@ -1979,7 +1979,7 @@ resolver exposed by the component or one of its children at runtime.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="ExposeResolverDecl.source">
             <td>1</td>
             <td><code>source</code></td>
             <td>
@@ -1988,7 +1988,7 @@ resolver exposed by the component or one of its children at runtime.</p>
             <td><p>The provider of the capability relative to the component itself. Must
 be <code>self</code> or <code>child</code>.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ExposeResolverDecl.source_name">
             <td>2</td>
             <td><code>source_name</code></td>
             <td>
@@ -1996,7 +1996,7 @@ be <code>self</code> or <code>child</code>.</p>
             </td>
             <td><p>The name of the resolver, by which it was presented to this component.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ExposeResolverDecl.target">
             <td>3</td>
             <td><code>target</code></td>
             <td>
@@ -2005,7 +2005,7 @@ be <code>self</code> or <code>child</code>.</p>
             <td><p>The destination to which the resolver is exposed: either the component's realm or the
 framework.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ExposeResolverDecl.target_name">
             <td>4</td>
             <td><code>target_name</code></td>
             <td>
@@ -2026,7 +2026,7 @@ runner exposed by the component or one of its children at runtime.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="ExposeRunnerDecl.source">
             <td>1</td>
             <td><code>source</code></td>
             <td>
@@ -2035,7 +2035,7 @@ runner exposed by the component or one of its children at runtime.</p>
             <td><p>The provider of the capability relative to the component itself. Must
 be <code>self</code> or <code>child</code>.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ExposeRunnerDecl.source_name">
             <td>2</td>
             <td><code>source_name</code></td>
             <td>
@@ -2043,7 +2043,7 @@ be <code>self</code> or <code>child</code>.</p>
             </td>
             <td><p>The name of the runner, by which it was presented to this component.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ExposeRunnerDecl.target">
             <td>3</td>
             <td><code>target</code></td>
             <td>
@@ -2052,7 +2052,7 @@ be <code>self</code> or <code>child</code>.</p>
             <td><p>The destination to which the runner is exposed: either the component's realm or the
 framework.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ExposeRunnerDecl.target_name">
             <td>4</td>
             <td><code>target_name</code></td>
             <td>
@@ -2075,7 +2075,7 @@ https://fuchsia.dev/fuchsia-src/glossary#service</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="ExposeServiceDecl.source">
             <td>1</td>
             <td><code>source</code></td>
             <td>
@@ -2084,7 +2084,7 @@ https://fuchsia.dev/fuchsia-src/glossary#service</p>
             <td><p>The provider of the capability relative to the component itself. Must
 be <code>self</code> or <code>child</code>.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ExposeServiceDecl.source_name">
             <td>2</td>
             <td><code>source_name</code></td>
             <td>
@@ -2093,7 +2093,7 @@ be <code>self</code> or <code>child</code>.</p>
             <td><p>Name identifying the service, by which it was presented to this
 component.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ExposeServiceDecl.target">
             <td>3</td>
             <td><code>target</code></td>
             <td>
@@ -2102,7 +2102,7 @@ component.</p>
             <td><p>The destination to which the service is exposed: either the component's realm or the
 framework.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ExposeServiceDecl.target_name">
             <td>4</td>
             <td><code>target_name</code></td>
             <td>
@@ -2122,7 +2122,7 @@ framework.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="FrameworkCapability.scope_moniker">
             <td>1</td>
             <td><code>scope_moniker</code></td>
             <td>
@@ -2168,7 +2168,7 @@ itself, or one of its other children.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="OfferDirectoryDecl.source">
             <td>1</td>
             <td><code>source</code></td>
             <td>
@@ -2177,7 +2177,7 @@ itself, or one of its other children.</p>
             <td><p>The provider of the capability relative to the component itself. Must be
 <code>parent</code>, <code>self</code>, or <code>child</code>.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="OfferDirectoryDecl.source_path">
             <td>2</td>
             <td><code>source_path</code></td>
             <td>
@@ -2185,7 +2185,7 @@ itself, or one of its other children.</p>
             </td>
             <td><p>Path identifying the directory being offered.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="OfferDirectoryDecl.target">
             <td>3</td>
             <td><code>target</code></td>
             <td>
@@ -2194,7 +2194,7 @@ itself, or one of its other children.</p>
             <td><p>Reference to the target of the capability. Must be <code>child</code> or
 <code>collection</code>.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="OfferDirectoryDecl.target_path">
             <td>4</td>
             <td><code>target_path</code></td>
             <td>
@@ -2203,7 +2203,7 @@ itself, or one of its other children.</p>
             <td><p>The path under which the capability is being offered.</p>
 <p>Must be an absolute path starting with /.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="OfferDirectoryDecl.rights">
             <td>5</td>
             <td><code>rights</code></td>
             <td>
@@ -2212,7 +2212,7 @@ itself, or one of its other children.</p>
             <td><p>The maximum rights that can be set by a component using this directory,
 required iff <code>source == self</code>.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="OfferDirectoryDecl.subdir">
             <td>6</td>
             <td><code>subdir</code></td>
             <td>
@@ -2220,7 +2220,7 @@ required iff <code>source == self</code>.</p>
             </td>
             <td><p>The subdirectory of this directory to offer instead of the root. Optional.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="OfferDirectoryDecl.dependency_type">
             <td>7</td>
             <td><code>dependency_type</code></td>
             <td>
@@ -2242,7 +2242,7 @@ point.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="OfferEventDecl.source">
             <td>1</td>
             <td><code>source</code></td>
             <td>
@@ -2250,7 +2250,7 @@ point.</p>
             </td>
             <td><p>The provider of the event. Must be <code>parent</code>.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="OfferEventDecl.source_name">
             <td>2</td>
             <td><code>source_name</code></td>
             <td>
@@ -2258,7 +2258,7 @@ point.</p>
             </td>
             <td><p>Name of the event being offered.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="OfferEventDecl.target">
             <td>3</td>
             <td><code>target</code></td>
             <td>
@@ -2266,7 +2266,7 @@ point.</p>
             </td>
             <td><p>Reference to the target of the event. Must be <code>child</code> or <code>collection</code>.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="OfferEventDecl.target_name">
             <td>4</td>
             <td><code>target_name</code></td>
             <td>
@@ -2274,7 +2274,7 @@ point.</p>
             </td>
             <td><p>Name under which the event is being offered.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="OfferEventDecl.filter">
             <td>5</td>
             <td><code>filter</code></td>
             <td>
@@ -2299,7 +2299,7 @@ https://fuchsia.dev/fuchsia-src/glossary#protocol</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="OfferProtocolDecl.source">
             <td>1</td>
             <td><code>source</code></td>
             <td>
@@ -2308,7 +2308,7 @@ https://fuchsia.dev/fuchsia-src/glossary#protocol</p>
             <td><p>The provider of the capability relative to the component itself. Must be
 <code>parent</code>, <code>self</code>, or <code>child</code>.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="OfferProtocolDecl.source_path">
             <td>2</td>
             <td><code>source_path</code></td>
             <td>
@@ -2316,7 +2316,7 @@ https://fuchsia.dev/fuchsia-src/glossary#protocol</p>
             </td>
             <td><p>Path identifying the legacy service being offered.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="OfferProtocolDecl.target">
             <td>3</td>
             <td><code>target</code></td>
             <td>
@@ -2324,7 +2324,7 @@ https://fuchsia.dev/fuchsia-src/glossary#protocol</p>
             </td>
             <td><p>Reference to the target. Must be <code>child</code> or <code>collection</code>.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="OfferProtocolDecl.target_path">
             <td>4</td>
             <td><code>target_path</code></td>
             <td>
@@ -2333,7 +2333,7 @@ https://fuchsia.dev/fuchsia-src/glossary#protocol</p>
             <td><p>The path under which the capability is being offered.</p>
 <p>Must be an absolute path starting with /.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="OfferProtocolDecl.dependency_type">
             <td>5</td>
             <td><code>dependency_type</code></td>
             <td>
@@ -2357,7 +2357,7 @@ or one of its other children.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="OfferResolverDecl.source">
             <td>1</td>
             <td><code>source</code></td>
             <td>
@@ -2366,7 +2366,7 @@ or one of its other children.</p>
             <td><p>The provider of the capability relative to the component itself. Must be
 <code>parent</code>, <code>self</code>, or <code>child</code>.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="OfferResolverDecl.source_name">
             <td>2</td>
             <td><code>source_name</code></td>
             <td>
@@ -2374,7 +2374,7 @@ or one of its other children.</p>
             </td>
             <td><p>Name of the resolver being offered.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="OfferResolverDecl.target">
             <td>3</td>
             <td><code>target</code></td>
             <td>
@@ -2383,7 +2383,7 @@ or one of its other children.</p>
             <td><p>Reference to the target of the capability. Must be <code>child</code> or
 <code>collection</code>.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="OfferResolverDecl.target_name">
             <td>4</td>
             <td><code>target_name</code></td>
             <td>
@@ -2405,7 +2405,7 @@ or one of its other children.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="OfferRunnerDecl.source">
             <td>1</td>
             <td><code>source</code></td>
             <td>
@@ -2414,7 +2414,7 @@ or one of its other children.</p>
             <td><p>The provider of the capability relative to the component itself. Must be
 <code>parent</code>, <code>self</code>, or <code>child</code>.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="OfferRunnerDecl.source_name">
             <td>2</td>
             <td><code>source_name</code></td>
             <td>
@@ -2422,7 +2422,7 @@ or one of its other children.</p>
             </td>
             <td><p>Name of the runner being offered.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="OfferRunnerDecl.target">
             <td>3</td>
             <td><code>target</code></td>
             <td>
@@ -2431,7 +2431,7 @@ or one of its other children.</p>
             <td><p>Reference to the target of the capability. Must be <code>child</code> or
 <code>collection</code>.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="OfferRunnerDecl.target_name">
             <td>4</td>
             <td><code>target_name</code></td>
             <td>
@@ -2455,7 +2455,7 @@ https://fuchsia.dev/fuchsia-src/glossary#service</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="OfferServiceDecl.source">
             <td>1</td>
             <td><code>source</code></td>
             <td>
@@ -2464,7 +2464,7 @@ https://fuchsia.dev/fuchsia-src/glossary#service</p>
             <td><p>The provider of the capability relative to the component itself. Must be
 <code>parent</code>, <code>self</code>, or <code>child</code>.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="OfferServiceDecl.source_name">
             <td>2</td>
             <td><code>source_name</code></td>
             <td>
@@ -2472,7 +2472,7 @@ https://fuchsia.dev/fuchsia-src/glossary#service</p>
             </td>
             <td><p>Name identifying the service being offered.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="OfferServiceDecl.target">
             <td>3</td>
             <td><code>target</code></td>
             <td>
@@ -2480,7 +2480,7 @@ https://fuchsia.dev/fuchsia-src/glossary#service</p>
             </td>
             <td><p>Reference to the target. Must be <code>child</code> or <code>collection</code>.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="OfferServiceDecl.target_name">
             <td>4</td>
             <td><code>target_name</code></td>
             <td>
@@ -2502,7 +2502,7 @@ storage offered by the component itself.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="OfferStorageDecl.type">
             <td>1</td>
             <td><code>type</code></td>
             <td>
@@ -2510,7 +2510,7 @@ storage offered by the component itself.</p>
             </td>
             <td><p>The type of storage being offered.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="OfferStorageDecl.source">
             <td>2</td>
             <td><code>source</code></td>
             <td>
@@ -2518,7 +2518,7 @@ storage offered by the component itself.</p>
             </td>
             <td><p>The source of the storage capability. Must be <code>parent</code> or <code>storage</code>.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="OfferStorageDecl.target">
             <td>3</td>
             <td><code>target</code></td>
             <td>
@@ -2540,7 +2540,7 @@ storage offered by the component itself.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="Package.package_url">
             <td>1</td>
             <td><code>package_url</code></td>
             <td>
@@ -2548,7 +2548,7 @@ storage offered by the component itself.</p>
             </td>
             <td><p>The URL of the package itself.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Package.package_dir">
             <td>2</td>
             <td><code>package_dir</code></td>
             <td>
@@ -2570,7 +2570,7 @@ https://fuchsia.dev/fuchsia-src/glossary#protocol</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="ProtocolDecl.name">
             <td>1</td>
             <td><code>name</code></td>
             <td>
@@ -2578,7 +2578,7 @@ https://fuchsia.dev/fuchsia-src/glossary#protocol</p>
             </td>
             <td><p>The name of this protocol.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ProtocolDecl.source_path">
             <td>2</td>
             <td><code>source_path</code></td>
             <td>
@@ -2623,7 +2623,7 @@ See <code>fuchsia.sys2.ComponentResolver</code> for the protocol resolvers are e
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="ResolverDecl.name">
             <td>1</td>
             <td><code>name</code></td>
             <td>
@@ -2633,7 +2633,7 @@ See <code>fuchsia.sys2.ComponentResolver</code> for the protocol resolvers are e
 Must be non-empty, unique among resolvers declared in the same <code>ComponentDecl</code>, and
 contain only the following characters: [a-z0-9-_.].</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ResolverDecl.source_path">
             <td>2</td>
             <td><code>source_path</code></td>
             <td>
@@ -2653,7 +2653,7 @@ contain only the following characters: [a-z0-9-_.].</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="ResolverRegistration.resolver">
             <td>1</td>
             <td><code>resolver</code></td>
             <td>
@@ -2661,7 +2661,7 @@ contain only the following characters: [a-z0-9-_.].</p>
             </td>
             <td><p>The name of the resolver.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ResolverRegistration.source">
             <td>2</td>
             <td><code>source</code></td>
             <td>
@@ -2670,7 +2670,7 @@ contain only the following characters: [a-z0-9-_.].</p>
             <td><p>The provider of the capability relative to the component itself. Must be
 <code>parent</code>, <code>self</code>, or <code>child</code>.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ResolverRegistration.scheme">
             <td>3</td>
             <td><code>scheme</code></td>
             <td>
@@ -2693,7 +2693,7 @@ lowercase ASCII letters, digits, <code>+</code>, <code>-</code>, and <code>.</co
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="RunnerDecl.name">
             <td>1</td>
             <td><code>name</code></td>
             <td>
@@ -2701,7 +2701,7 @@ lowercase ASCII letters, digits, <code>+</code>, <code>-</code>, and <code>.</co
             </td>
             <td><p>The name of this runner.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="RunnerDecl.source">
             <td>2</td>
             <td><code>source</code></td>
             <td>
@@ -2710,7 +2710,7 @@ lowercase ASCII letters, digits, <code>+</code>, <code>-</code>, and <code>.</co
             <td><p>The provider of the underlying service relative to the component itself.
 Must be <code>parent</code>, <code>self</code>, or <code>child</code>.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="RunnerDecl.source_path">
             <td>3</td>
             <td><code>source_path</code></td>
             <td>
@@ -2730,7 +2730,7 @@ Must be <code>parent</code>, <code>self</code>, or <code>child</code>.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="RunnerRegistration.source_name">
             <td>1</td>
             <td><code>source_name</code></td>
             <td>
@@ -2739,7 +2739,7 @@ Must be <code>parent</code>, <code>self</code>, or <code>child</code>.</p>
             <td><p>The name of the runner capability as it's exposed to, offered, or
 defined by this component.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="RunnerRegistration.source">
             <td>2</td>
             <td><code>source</code></td>
             <td>
@@ -2748,7 +2748,7 @@ defined by this component.</p>
             <td><p>The provider of the capability relative to the component itself. Must be
 <code>parent</code>, <code>self</code>, or <code>child</code>.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="RunnerRegistration.target_name">
             <td>3</td>
             <td><code>target_name</code></td>
             <td>
@@ -2768,7 +2768,7 @@ defined by this component.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="RunningError.started_timestamp">
             <td>1</td>
             <td><code>started_timestamp</code></td>
             <td>
@@ -2788,7 +2788,7 @@ defined by this component.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="RunningPayload.started_timestamp">
             <td>1</td>
             <td><code>started_timestamp</code></td>
             <td>
@@ -2810,7 +2810,7 @@ https://fuchsia.dev/fuchsia-src/glossary#service</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="ServiceDecl.name">
             <td>1</td>
             <td><code>name</code></td>
             <td>
@@ -2818,7 +2818,7 @@ https://fuchsia.dev/fuchsia-src/glossary#service</p>
             </td>
             <td><p>The name of this service.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ServiceDecl.source_path">
             <td>2</td>
             <td><code>source_path</code></td>
             <td>
@@ -2874,7 +2874,7 @@ https://fuchsia.dev/fuchsia-src/glossary#service</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="StoppedPayload.status">
             <td>1</td>
             <td><code>status</code></td>
             <td>
@@ -2898,7 +2898,7 @@ or meta storage can be offered.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="StorageDecl.name">
             <td>1</td>
             <td><code>name</code></td>
             <td>
@@ -2906,7 +2906,7 @@ or meta storage can be offered.</p>
             </td>
             <td><p>The name of this storage</p>
 </td>
-        </tr><tr>
+        </tr><tr id="StorageDecl.source">
             <td>2</td>
             <td><code>source</code></td>
             <td>
@@ -2915,7 +2915,7 @@ or meta storage can be offered.</p>
             <td><p>The provider of the underlying directory capability relative to the
 component itself. Must be <code>parent</code>, <code>self</code>, or <code>child</code>.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="StorageDecl.source_path">
             <td>3</td>
             <td><code>source_path</code></td>
             <td>
@@ -2938,7 +2938,7 @@ component's environment.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="UseDirectoryDecl.source">
             <td>1</td>
             <td><code>source</code></td>
             <td>
@@ -2947,7 +2947,7 @@ component's environment.</p>
             <td><p>The provider of the directory relative to the component itself. Must
 be <code>parent</code> or <code>framework</code>.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="UseDirectoryDecl.source_path">
             <td>2</td>
             <td><code>source_path</code></td>
             <td>
@@ -2956,7 +2956,7 @@ be <code>parent</code> or <code>framework</code>.</p>
             <td><p>Path identifying the directory, by which it was presented to this
 component.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="UseDirectoryDecl.target_path">
             <td>3</td>
             <td><code>target_path</code></td>
             <td>
@@ -2966,7 +2966,7 @@ component.</p>
 namespace.</p>
 <p>Must be an absolute path starting with /.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="UseDirectoryDecl.rights">
             <td>4</td>
             <td><code>rights</code></td>
             <td>
@@ -2974,7 +2974,7 @@ namespace.</p>
             </td>
             <td><p>The rights required by the component to use this directory.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="UseDirectoryDecl.subdir">
             <td>5</td>
             <td><code>subdir</code></td>
             <td>
@@ -2994,7 +2994,7 @@ namespace.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="UseEventDecl.source">
             <td>1</td>
             <td><code>source</code></td>
             <td>
@@ -3002,7 +3002,7 @@ namespace.</p>
             </td>
             <td><p>The provider of the event. Must be |realm| or |framework|.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="UseEventDecl.source_name">
             <td>2</td>
             <td><code>source_name</code></td>
             <td>
@@ -3010,7 +3010,7 @@ namespace.</p>
             </td>
             <td><p>Name identifying the event which was presented to this component.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="UseEventDecl.target_name">
             <td>3</td>
             <td><code>target_name</code></td>
             <td>
@@ -3018,7 +3018,7 @@ namespace.</p>
             </td>
             <td><p>The name which the component will use to refer to this event.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="UseEventDecl.filter">
             <td>4</td>
             <td><code>filter</code></td>
             <td>
@@ -3039,7 +3039,7 @@ for some events.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="UseEventStreamDecl.target_path">
             <td>1</td>
             <td><code>target_path</code></td>
             <td>
@@ -3048,7 +3048,7 @@ for some events.</p>
             <td><p>The path where the EventStream protocol will be served.</p>
 <p>Must be an absolute path starting with /.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="UseEventStreamDecl.events">
             <td>2</td>
             <td><code>events</code></td>
             <td>
@@ -3072,7 +3072,7 @@ FIDL protocol.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="UseProtocolDecl.source">
             <td>1</td>
             <td><code>source</code></td>
             <td>
@@ -3081,7 +3081,7 @@ FIDL protocol.</p>
             <td><p>The provider of the legacy service relative to the component itself.
 Must be <code>parent</code> or <code>framework</code>.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="UseProtocolDecl.source_path">
             <td>2</td>
             <td><code>source_path</code></td>
             <td>
@@ -3090,7 +3090,7 @@ Must be <code>parent</code> or <code>framework</code>.</p>
             <td><p>Path identifying the legacy service, by which it was presented to this
 component.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="UseProtocolDecl.target_path">
             <td>3</td>
             <td><code>target_path</code></td>
             <td>
@@ -3113,7 +3113,7 @@ environment.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="UseRunnerDecl.source_name">
             <td>1</td>
             <td><code>source_name</code></td>
             <td>
@@ -3137,7 +3137,7 @@ https://fuchsia.dev/fuchsia-src/glossary#service</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="UseServiceDecl.source">
             <td>1</td>
             <td><code>source</code></td>
             <td>
@@ -3146,7 +3146,7 @@ https://fuchsia.dev/fuchsia-src/glossary#service</p>
             <td><p>The provider of the service relative to the component itself. Must
 be <code>parent</code> or <code>framework</code>.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="UseServiceDecl.source_name">
             <td>2</td>
             <td><code>source_name</code></td>
             <td>
@@ -3155,7 +3155,7 @@ be <code>parent</code> or <code>framework</code>.</p>
             <td><p>Name identifying the service, by which it was presented to this
 component.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="UseServiceDecl.target_path">
             <td>3</td>
             <td><code>target_path</code></td>
             <td>
@@ -3178,7 +3178,7 @@ environment.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="UseStorageDecl.type">
             <td>1</td>
             <td><code>type</code></td>
             <td>
@@ -3186,7 +3186,7 @@ environment.</p>
             </td>
             <td><p>Type of storage used by the component.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="UseStorageDecl.target_path">
             <td>2</td>
             <td><code>target_path</code></td>
             <td>
@@ -3208,7 +3208,7 @@ namespace. Must not be set if <code>type</code> is <code>META</code>.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="WorkRequest.start">
             <td>1</td>
             <td><code>start</code></td>
             <td>
@@ -3216,7 +3216,7 @@ namespace. Must not be set if <code>type</code> is <code>META</code>.</p>
             </td>
             <td><p>Time when corresponding work item should be <em>first</em> scheduled.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="WorkRequest.period">
             <td>2</td>
             <td><code>period</code></td>
             <td>
@@ -3238,37 +3238,37 @@ until it is canceled.</p>
 <p>Declares a capability defined by this component.</p>
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="CapabilityDecl.service">
             <td><code>service</code></td>
             <td>
                 <code><a class='link' href='#ServiceDecl'>ServiceDecl</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="CapabilityDecl.protocol">
             <td><code>protocol</code></td>
             <td>
                 <code><a class='link' href='#ProtocolDecl'>ProtocolDecl</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="CapabilityDecl.directory">
             <td><code>directory</code></td>
             <td>
                 <code><a class='link' href='#DirectoryDecl'>DirectoryDecl</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="CapabilityDecl.storage">
             <td><code>storage</code></td>
             <td>
                 <code><a class='link' href='#StorageDecl'>StorageDecl</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="CapabilityDecl.runner">
             <td><code>runner</code></td>
             <td>
                 <code><a class='link' href='#RunnerDecl'>RunnerDecl</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="CapabilityDecl.resolver">
             <td><code>resolver</code></td>
             <td>
                 <code><a class='link' href='#ResolverDecl'>ResolverDecl</a></code>
@@ -3282,14 +3282,14 @@ until it is canceled.</p>
 <p>Describes the source of a routed capability.</p>
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="CapabilitySource.component">
             <td><code>component</code></td>
             <td>
                 <code><a class='link' href='#ComponentCapability'>ComponentCapability</a></code>
             </td>
             <td><p>The capability is provided by another component.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="CapabilitySource.framework">
             <td><code>framework</code></td>
             <td>
                 <code><a class='link' href='#FrameworkCapability'>FrameworkCapability</a></code>
@@ -3297,7 +3297,7 @@ until it is canceled.</p>
             <td><p>The capability is provided by the framework and is scoped to a
 realm.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="CapabilitySource.above_root">
             <td><code>above_root</code></td>
             <td>
                 <code><a class='link' href='#AboveRootCapability'>AboveRootCapability</a></code>
@@ -3312,70 +3312,70 @@ realm.</p>
 <p>Encapsulates additional data for some event errors.</p>
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="EventErrorPayload.capability_ready">
             <td><code>capability_ready</code></td>
             <td>
                 <code><a class='link' href='#CapabilityReadyError'>CapabilityReadyError</a></code>
             </td>
             <td><p>Payload for CapabilityReady events</p>
 </td>
-        </tr><tr>
+        </tr><tr id="EventErrorPayload.capability_requested">
             <td><code>capability_requested</code></td>
             <td>
                 <code><a class='link' href='#CapabilityRequestedError'>CapabilityRequestedError</a></code>
             </td>
             <td><p>Payload for CapabilityRequested events</p>
 </td>
-        </tr><tr>
+        </tr><tr id="EventErrorPayload.capability_routed">
             <td><code>capability_routed</code></td>
             <td>
                 <code><a class='link' href='#CapabilityRoutedError'>CapabilityRoutedError</a></code>
             </td>
             <td><p>Payload for CapabilityRouted events</p>
 </td>
-        </tr><tr>
+        </tr><tr id="EventErrorPayload.destroyed">
             <td><code>destroyed</code></td>
             <td>
                 <code><a class='link' href='#DestroyedError'>DestroyedError</a></code>
             </td>
             <td><p>Payload for Destroyed events.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="EventErrorPayload.discovered">
             <td><code>discovered</code></td>
             <td>
                 <code><a class='link' href='#DiscoveredError'>DiscoveredError</a></code>
             </td>
             <td><p>Payload for Discovered events.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="EventErrorPayload.marked_for_destruction">
             <td><code>marked_for_destruction</code></td>
             <td>
                 <code><a class='link' href='#MarkedForDestructionError'>MarkedForDestructionError</a></code>
             </td>
             <td><p>Payload for MarkedForDestruction events.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="EventErrorPayload.resolved">
             <td><code>resolved</code></td>
             <td>
                 <code><a class='link' href='#ResolvedError'>ResolvedError</a></code>
             </td>
             <td><p>Payload for Resolved events</p>
 </td>
-        </tr><tr>
+        </tr><tr id="EventErrorPayload.running">
             <td><code>running</code></td>
             <td>
                 <code><a class='link' href='#RunningError'>RunningError</a></code>
             </td>
             <td><p>Payload for Running events</p>
 </td>
-        </tr><tr>
+        </tr><tr id="EventErrorPayload.started">
             <td><code>started</code></td>
             <td>
                 <code><a class='link' href='#StartedError'>StartedError</a></code>
             </td>
             <td><p>Payload for Started events</p>
 </td>
-        </tr><tr>
+        </tr><tr id="EventErrorPayload.stopped">
             <td><code>stopped</code></td>
             <td>
                 <code><a class='link' href='#StoppedError'>StoppedError</a></code>
@@ -3390,70 +3390,70 @@ realm.</p>
 <p>Encapsulates additional data/protocols for some event types.</p>
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="EventPayload.capability_ready">
             <td><code>capability_ready</code></td>
             <td>
                 <code><a class='link' href='#CapabilityReadyPayload'>CapabilityReadyPayload</a></code>
             </td>
             <td><p>Payload for CapabilityReady events</p>
 </td>
-        </tr><tr>
+        </tr><tr id="EventPayload.capability_requested">
             <td><code>capability_requested</code></td>
             <td>
                 <code><a class='link' href='#CapabilityRequestedPayload'>CapabilityRequestedPayload</a></code>
             </td>
             <td><p>Payload for CapabilityRequested events</p>
 </td>
-        </tr><tr>
+        </tr><tr id="EventPayload.capability_routed">
             <td><code>capability_routed</code></td>
             <td>
                 <code><a class='link' href='#CapabilityRoutedPayload'>CapabilityRoutedPayload</a></code>
             </td>
             <td><p>Payload for CapabilityRouted events</p>
 </td>
-        </tr><tr>
+        </tr><tr id="EventPayload.destroyed">
             <td><code>destroyed</code></td>
             <td>
                 <code><a class='link' href='#DestroyedPayload'>DestroyedPayload</a></code>
             </td>
             <td><p>Payload for Destroyed events.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="EventPayload.discovered">
             <td><code>discovered</code></td>
             <td>
                 <code><a class='link' href='#DiscoveredPayload'>DiscoveredPayload</a></code>
             </td>
             <td><p>Payload for Discovered events.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="EventPayload.marked_for_destruction">
             <td><code>marked_for_destruction</code></td>
             <td>
                 <code><a class='link' href='#MarkedForDestructionPayload'>MarkedForDestructionPayload</a></code>
             </td>
             <td><p>Payload for MarkedForDestruction events.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="EventPayload.resolved">
             <td><code>resolved</code></td>
             <td>
                 <code><a class='link' href='#ResolvedPayload'>ResolvedPayload</a></code>
             </td>
             <td><p>Payload for Resolved events</p>
 </td>
-        </tr><tr>
+        </tr><tr id="EventPayload.running">
             <td><code>running</code></td>
             <td>
                 <code><a class='link' href='#RunningPayload'>RunningPayload</a></code>
             </td>
             <td><p>Payload for Running events</p>
 </td>
-        </tr><tr>
+        </tr><tr id="EventPayload.started">
             <td><code>started</code></td>
             <td>
                 <code><a class='link' href='#StartedPayload'>StartedPayload</a></code>
             </td>
             <td><p>Payload for Started events</p>
 </td>
-        </tr><tr>
+        </tr><tr id="EventPayload.stopped">
             <td><code>stopped</code></td>
             <td>
                 <code><a class='link' href='#StoppedPayload'>StoppedPayload</a></code>
@@ -3468,7 +3468,7 @@ realm.</p>
 <p>Describes the result of a state transition.</p>
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="EventResult.payload">
             <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#EventPayload'>EventPayload</a></code>
@@ -3476,7 +3476,7 @@ realm.</p>
             <td><p>The payload of the event if the state transition described by the event
 succeeds.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="EventResult.error">
             <td><code>error</code></td>
             <td>
                 <code><a class='link' href='#EventError'>EventError</a></code>
@@ -3491,13 +3491,13 @@ fail.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="EventSource_Subscribe_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#EventSource_Subscribe_Response'>EventSource_Subscribe_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="EventSource_Subscribe_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#Error'>Error</a></code>
@@ -3512,31 +3512,31 @@ fail.</p>
 For example, a legacy service exposed by the component at runtime.</p>
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="ExposeDecl.service">
             <td><code>service</code></td>
             <td>
                 <code><a class='link' href='#ExposeServiceDecl'>ExposeServiceDecl</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ExposeDecl.protocol">
             <td><code>protocol</code></td>
             <td>
                 <code><a class='link' href='#ExposeProtocolDecl'>ExposeProtocolDecl</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ExposeDecl.directory">
             <td><code>directory</code></td>
             <td>
                 <code><a class='link' href='#ExposeDirectoryDecl'>ExposeDirectoryDecl</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ExposeDecl.runner">
             <td><code>runner</code></td>
             <td>
                 <code><a class='link' href='#ExposeRunnerDecl'>ExposeRunnerDecl</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ExposeDecl.resolver">
             <td><code>resolver</code></td>
             <td>
                 <code><a class='link' href='#ExposeResolverDecl'>ExposeResolverDecl</a></code>
@@ -3552,43 +3552,43 @@ may have been offered by the component's containing realm, the component
 itself, or one of its other children.</p>
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="OfferDecl.service">
             <td><code>service</code></td>
             <td>
                 <code><a class='link' href='#OfferServiceDecl'>OfferServiceDecl</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="OfferDecl.protocol">
             <td><code>protocol</code></td>
             <td>
                 <code><a class='link' href='#OfferProtocolDecl'>OfferProtocolDecl</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="OfferDecl.directory">
             <td><code>directory</code></td>
             <td>
                 <code><a class='link' href='#OfferDirectoryDecl'>OfferDirectoryDecl</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="OfferDecl.storage">
             <td><code>storage</code></td>
             <td>
                 <code><a class='link' href='#OfferStorageDecl'>OfferStorageDecl</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="OfferDecl.runner">
             <td><code>runner</code></td>
             <td>
                 <code><a class='link' href='#OfferRunnerDecl'>OfferRunnerDecl</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="OfferDecl.resolver">
             <td><code>resolver</code></td>
             <td>
                 <code><a class='link' href='#OfferResolverDecl'>OfferResolverDecl</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="OfferDecl.event">
             <td><code>event</code></td>
             <td>
                 <code><a class='link' href='#OfferEventDecl'>OfferEventDecl</a></code>
@@ -3601,13 +3601,13 @@ itself, or one of its other children.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Realm_BindChild_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Realm_BindChild_Response'>Realm_BindChild_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Realm_BindChild_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#Error'>Error</a></code>
@@ -3620,13 +3620,13 @@ itself, or one of its other children.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Realm_CreateChild_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Realm_CreateChild_Response'>Realm_CreateChild_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Realm_CreateChild_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#Error'>Error</a></code>
@@ -3639,13 +3639,13 @@ itself, or one of its other children.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Realm_DestroyChild_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Realm_DestroyChild_Response'>Realm_DestroyChild_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Realm_DestroyChild_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#Error'>Error</a></code>
@@ -3658,13 +3658,13 @@ itself, or one of its other children.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Realm_ListChildren_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Realm_ListChildren_Response'>Realm_ListChildren_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Realm_ListChildren_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#Error'>Error</a></code>
@@ -3679,37 +3679,37 @@ itself, or one of its other children.</p>
 component.</p>
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Ref.parent">
             <td><code>parent</code></td>
             <td>
                 <code><a class='link' href='#ParentRef'>ParentRef</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Ref.self">
             <td><code>self</code></td>
             <td>
                 <code><a class='link' href='#SelfRef'>SelfRef</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Ref.child">
             <td><code>child</code></td>
             <td>
                 <code><a class='link' href='#ChildRef'>ChildRef</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Ref.collection">
             <td><code>collection</code></td>
             <td>
                 <code><a class='link' href='#CollectionRef'>CollectionRef</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Ref.storage">
             <td><code>storage</code></td>
             <td>
                 <code><a class='link' href='#StorageRef'>StorageRef</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Ref.framework">
             <td><code>framework</code></td>
             <td>
                 <code><a class='link' href='#FrameworkRef'>FrameworkRef</a></code>
@@ -3723,14 +3723,14 @@ component.</p>
 <p>Different ways to specify when to schedule a work item for the first time.</p>
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Start.delay">
             <td><code>delay</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
             </td>
             <td><p>A non-negative delay to wait before scheduling work.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Start.monotonic_time">
             <td><code>monotonic_time</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
@@ -3747,43 +3747,43 @@ number of nanoseconds since the system was powered on.</p>
 component's environment.</p>
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="UseDecl.service">
             <td><code>service</code></td>
             <td>
                 <code><a class='link' href='#UseServiceDecl'>UseServiceDecl</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="UseDecl.protocol">
             <td><code>protocol</code></td>
             <td>
                 <code><a class='link' href='#UseProtocolDecl'>UseProtocolDecl</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="UseDecl.directory">
             <td><code>directory</code></td>
             <td>
                 <code><a class='link' href='#UseDirectoryDecl'>UseDirectoryDecl</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="UseDecl.storage">
             <td><code>storage</code></td>
             <td>
                 <code><a class='link' href='#UseStorageDecl'>UseStorageDecl</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="UseDecl.runner">
             <td><code>runner</code></td>
             <td>
                 <code><a class='link' href='#UseRunnerDecl'>UseRunnerDecl</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="UseDecl.event">
             <td><code>event</code></td>
             <td>
                 <code><a class='link' href='#UseEventDecl'>UseEventDecl</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="UseDecl.event_stream">
             <td><code>event_stream</code></td>
             <td>
                 <code><a class='link' href='#UseEventStreamDecl'>UseEventStreamDecl</a></code>
@@ -3797,37 +3797,37 @@ component's environment.</p>
 <p>A value is a boolean, integer, float, string, vector, or object.</p>
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Value.bit">
             <td><code>bit</code></td>
             <td>
                 <code>bool</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Value.inum">
             <td><code>inum</code></td>
             <td>
                 <code>int64</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Value.fnum">
             <td><code>fnum</code></td>
             <td>
                 <code>float64</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Value.str">
             <td><code>str</code></td>
             <td>
                 <code>string</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Value.vec">
             <td><code>vec</code></td>
             <td>
                 <code><a class='link' href='#Vector'>Vector</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Value.obj">
             <td><code>obj</code></td>
             <td>
                 <code><a class='link' href='#Object'>Object</a></code>
@@ -3840,13 +3840,13 @@ component's environment.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="WorkSchedulerControl_GetBatchPeriod_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#WorkSchedulerControl_GetBatchPeriod_Response'>WorkSchedulerControl_GetBatchPeriod_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="WorkSchedulerControl_GetBatchPeriod_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#Error'>Error</a></code>
@@ -3859,13 +3859,13 @@ component's environment.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="WorkSchedulerControl_SetBatchPeriod_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#WorkSchedulerControl_SetBatchPeriod_Response'>WorkSchedulerControl_SetBatchPeriod_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="WorkSchedulerControl_SetBatchPeriod_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#Error'>Error</a></code>
@@ -3878,13 +3878,13 @@ component's environment.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="WorkScheduler_CancelWork_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#WorkScheduler_CancelWork_Response'>WorkScheduler_CancelWork_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="WorkScheduler_CancelWork_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#Error'>Error</a></code>
@@ -3897,13 +3897,13 @@ component's environment.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="WorkScheduler_ScheduleWork_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#WorkScheduler_ScheduleWork_Response'>WorkScheduler_ScheduleWork_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="WorkScheduler_ScheduleWork_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#Error'>Error</a></code>
@@ -3916,13 +3916,13 @@ component's environment.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Worker_DoWork_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Worker_DoWork_Response'>Worker_DoWork_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Worker_DoWork_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#Error'>Error</a></code>

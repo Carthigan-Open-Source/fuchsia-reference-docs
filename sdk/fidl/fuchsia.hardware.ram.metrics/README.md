@@ -86,35 +86,35 @@ Other errors indicate internal failure.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BandwidthInfo.timestamp">
             <td><code>timestamp</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="BandwidthInfo.frequency">
             <td><code>frequency</code></td>
             <td>
                 <code>uint64</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="BandwidthInfo.bytes_per_cycle">
             <td><code>bytes_per_cycle</code></td>
             <td>
                 <code>uint64</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="BandwidthInfo.channels">
             <td><code>channels</code></td>
             <td>
                 <code>[8]</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="BandwidthInfo.total">
             <td><code>total</code></td>
             <td>
                 <code><a class='link' href='#GrantedCyclesResult'>GrantedCyclesResult</a></code>
@@ -131,7 +131,7 @@ Other errors indicate internal failure.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BandwidthMeasurementConfig.cycles_to_measure">
             <td><code>cycles_to_measure</code></td>
             <td>
                 <code>uint64</code>
@@ -139,7 +139,7 @@ Other errors indicate internal failure.</p>
             <td><p>How many bus cycles to perform the measurement over.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="BandwidthMeasurementConfig.channels">
             <td><code>channels</code></td>
             <td>
                 <code>uint64[8]</code>
@@ -156,7 +156,7 @@ Other errors indicate internal failure.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Device_GetDdrWindowingResults_Response.value">
             <td><code>value</code></td>
             <td>
                 <code>uint32</code>
@@ -172,7 +172,7 @@ Other errors indicate internal failure.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Device_MeasureBandwidth_Response.info">
             <td><code>info</code></td>
             <td>
                 <code><a class='link' href='#BandwidthInfo'>BandwidthInfo</a></code>
@@ -191,21 +191,21 @@ returned is zero.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="GrantedCyclesResult.read_cycles">
             <td><code>read_cycles</code></td>
             <td>
                 <code>uint64</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="GrantedCyclesResult.write_cycles">
             <td><code>write_cycles</code></td>
             <td>
                 <code>uint64</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="GrantedCyclesResult.readwrite_cycles">
             <td><code>readwrite_cycles</code></td>
             <td>
                 <code>uint64</code>
@@ -228,13 +228,13 @@ returned is zero.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Device_GetDdrWindowingResults_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Device_GetDdrWindowingResults_Response'>Device_GetDdrWindowingResults_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Device_GetDdrWindowingResults_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -247,13 +247,13 @@ returned is zero.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Device_MeasureBandwidth_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Device_MeasureBandwidth_Response'>Device_MeasureBandwidth_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Device_MeasureBandwidth_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>

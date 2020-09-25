@@ -58,12 +58,12 @@ A2DP v1.3.2 profile specification, section 2.2.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Role.SOURCE">
             <td><code>SOURCE</code></td>
             <td><code>1</code></td>
             <td><p>Act as a source of digital audio streams, sending audio to peers.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Role.SINK">
             <td><code>SINK</code></td>
             <td><code>2</code></td>
             <td><p>Act as a sink of digital audio streams and play audio sent from peers.</p>

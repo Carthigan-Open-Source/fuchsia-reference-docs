@@ -305,7 +305,7 @@ bytes. For more detailed information see //zircon/driver_interfaces/audio_stream
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PcmFormat.number_of_channels">
             <td><code>number_of_channels</code></td>
             <td>
                 <code>uint8</code>
@@ -313,7 +313,7 @@ bytes. For more detailed information see //zircon/driver_interfaces/audio_stream
             <td><p>Number of channels.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="PcmFormat.channels_to_use_bitmask">
             <td><code>channels_to_use_bitmask</code></td>
             <td>
                 <code>uint64</code>
@@ -322,7 +322,7 @@ bytes. For more detailed information see //zircon/driver_interfaces/audio_stream
 The least significant bit corresponds to index 0.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="PcmFormat.sample_format">
             <td><code>sample_format</code></td>
             <td>
                 <code><a class='link' href='#SampleFormat'>SampleFormat</a></code>
@@ -330,7 +330,7 @@ The least significant bit corresponds to index 0.</p>
             <td><p>The format of all samples.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="PcmFormat.bytes_per_sample">
             <td><code>bytes_per_sample</code></td>
             <td>
                 <code>uint8</code>
@@ -339,7 +339,7 @@ The least significant bit corresponds to index 0.</p>
 <code>valid_bits_per_sample</code>.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="PcmFormat.valid_bits_per_sample">
             <td><code>valid_bits_per_sample</code></td>
             <td>
                 <code>uint8</code>
@@ -349,7 +349,7 @@ If smaller, bits are left justified, and any additional bits must be ignored by 
 receiver.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="PcmFormat.frame_rate">
             <td><code>frame_rate</code></td>
             <td>
                 <code>uint32</code>
@@ -372,7 +372,7 @@ For more detailed information see //zircon/driver_interfaces/audio_streaming.md.
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PcmSupportedFormats.number_of_channels">
             <td><code>number_of_channels</code></td>
             <td>
                 <code>vector&lt;uint8&gt;[64]</code>
@@ -380,7 +380,7 @@ For more detailed information see //zircon/driver_interfaces/audio_streaming.md.
             <td><p>Vector of possible number of channels supported in ascending order.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="PcmSupportedFormats.sample_formats">
             <td><code>sample_formats</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#SampleFormat'>SampleFormat</a>&gt;[3]</code>
@@ -388,7 +388,7 @@ For more detailed information see //zircon/driver_interfaces/audio_streaming.md.
             <td><p>Vector of possible <code>SampleFormat</code>s supported.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="PcmSupportedFormats.bytes_per_sample">
             <td><code>bytes_per_sample</code></td>
             <td>
                 <code>vector&lt;uint8&gt;[8]</code>
@@ -397,7 +397,7 @@ For more detailed information see //zircon/driver_interfaces/audio_streaming.md.
 equal or bigger than the actual sample size in <code>valid_bits_per_sample</code> in ascending order.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="PcmSupportedFormats.valid_bits_per_sample">
             <td><code>valid_bits_per_sample</code></td>
             <td>
                 <code>vector&lt;uint8&gt;[8]</code>
@@ -407,7 +407,7 @@ than <code>bytes_per_channel</code> for samples to fit. If smaller, bits are lef
 additional bits will be ignored.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="PcmSupportedFormats.frame_rates">
             <td><code>frame_rates</code></td>
             <td>
                 <code>vector&lt;uint32&gt;[64]</code>
@@ -424,7 +424,7 @@ additional bits will be ignored.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RingBufferPositionInfo.timestamp">
             <td><code>timestamp</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
@@ -433,7 +433,7 @@ additional bits will be ignored.</p>
 position indicated by <code>position</code>.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="RingBufferPositionInfo.position">
             <td><code>position</code></td>
             <td>
                 <code>uint32</code>
@@ -451,14 +451,14 @@ position indicated by <code>position</code>.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RingBuffer_GetVmo_Response.num_frames">
             <td><code>num_frames</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="RingBuffer_GetVmo_Response.ring_buffer">
             <td><code>ring_buffer</code></td>
             <td>
                 <code>handle&lt;vmo&gt;</code>
@@ -480,12 +480,12 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="GetVmoError.INVALID_ARGS">
             <td><code>INVALID_ARGS</code></td>
             <td><code>1</code></td>
             <td><p>The ring buffer setup failed due to an invalid argument, e.g. min_frames is too big.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="GetVmoError.INTERNAL_ERROR">
             <td><code>INTERNAL_ERROR</code></td>
             <td><code>2</code></td>
             <td><p>The ring buffer setup failed due to an internal error.</p>
@@ -500,12 +500,12 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="PlugDetectCapabilities.HARDWIRED">
             <td><code>HARDWIRED</code></td>
             <td><code>0</code></td>
             <td><p>Stream is hardwired (will always be plugged in).</p>
 </td>
-        </tr><tr>
+        </tr><tr id="PlugDetectCapabilities.CAN_ASYNC_NOTIFY">
             <td><code>CAN_ASYNC_NOTIFY</code></td>
             <td><code>1</code></td>
             <td><p>Stream is able to asynchronously notify of plug state changes.</p>
@@ -520,17 +520,17 @@ Type: <code>uint8</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="SampleFormat.PCM_SIGNED">
             <td><code>PCM_SIGNED</code></td>
             <td><code>1</code></td>
             <td><p>Signed Linear Pulse Code Modulation samples at the host endianness.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="SampleFormat.PCM_UNSIGNED">
             <td><code>PCM_UNSIGNED</code></td>
             <td><code>2</code></td>
             <td><p>Unsigned Linear Pulse Code Modulation samples at the host endianness.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="SampleFormat.PCM_FLOAT">
             <td><code>PCM_FLOAT</code></td>
             <td><code>3</code></td>
             <td><p>Floating point samples IEEE-754 encoded.</p>
@@ -550,7 +550,7 @@ Type: <code>uint8</code>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="Format.pcm_format">
             <td>1</td>
             <td><code>pcm_format</code></td>
             <td>
@@ -570,7 +570,7 @@ Type: <code>uint8</code>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="GainState.muted">
             <td>1</td>
             <td><code>muted</code></td>
             <td>
@@ -578,7 +578,7 @@ Type: <code>uint8</code>
             </td>
             <td><p>Current mute state. If not included, the state is unmuted.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="GainState.agc_enabled">
             <td>2</td>
             <td><code>agc_enabled</code></td>
             <td>
@@ -586,7 +586,7 @@ Type: <code>uint8</code>
             </td>
             <td><p>Current Automatic Gain Control (AGC) state. If not included, AGC is disabled.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="GainState.gain_db">
             <td>3</td>
             <td><code>gain_db</code></td>
             <td>
@@ -606,7 +606,7 @@ Type: <code>uint8</code>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="PlugState.plugged">
             <td>1</td>
             <td><code>plugged</code></td>
             <td>
@@ -614,7 +614,7 @@ Type: <code>uint8</code>
             </td>
             <td><p>Stream is currently plugged in. Must be included.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="PlugState.plug_state_time">
             <td>2</td>
             <td><code>plug_state_time</code></td>
             <td>
@@ -634,7 +634,7 @@ Must be included.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="RingBufferProperties.external_delay">
             <td>1</td>
             <td><code>external_delay</code></td>
             <td>
@@ -644,7 +644,7 @@ Must be included.</p>
 presentation pipeline for the chosen format. When precisely synchronizing presentation
 across multiple entities (e.g. devices), the external delay should be taken into account.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="RingBufferProperties.fifo_depth">
             <td>2</td>
             <td><code>fifo_depth</code></td>
             <td>
@@ -677,7 +677,7 @@ delays added by any software interfacing with the audio hardware do not occur un
 scenarios, and must detect and report underruns. How an underrun is reported is not defined
 in this API.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="RingBufferProperties.needs_cache_flush_or_invalidate">
             <td>3</td>
             <td><code>needs_cache_flush_or_invalidate</code></td>
             <td>
@@ -698,7 +698,7 @@ buffer will need to be invalidated before read (in the case of capture).</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="StreamProperties.unique_id">
             <td>1</td>
             <td><code>unique_id</code></td>
             <td>
@@ -706,7 +706,7 @@ buffer will need to be invalidated before read (in the case of capture).</p>
             </td>
             <td><p>A unique identifier. If not included, there is no unique id for the StreamConfig.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="StreamProperties.is_input">
             <td>2</td>
             <td><code>is_input</code></td>
             <td>
@@ -714,7 +714,7 @@ buffer will need to be invalidated before read (in the case of capture).</p>
             </td>
             <td><p>Stream type is input or output. Must be included.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="StreamProperties.can_mute">
             <td>3</td>
             <td><code>can_mute</code></td>
             <td>
@@ -722,7 +722,7 @@ buffer will need to be invalidated before read (in the case of capture).</p>
             </td>
             <td><p>Gain mute capability. If not included, the StreamConfig can't mute.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="StreamProperties.can_agc">
             <td>4</td>
             <td><code>can_agc</code></td>
             <td>
@@ -730,7 +730,7 @@ buffer will need to be invalidated before read (in the case of capture).</p>
             </td>
             <td><p>Automatic Gain Control (AGC) capability. If not included, the StreamConfig can't AGC.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="StreamProperties.min_gain_db">
             <td>5</td>
             <td><code>min_gain_db</code></td>
             <td>
@@ -738,7 +738,7 @@ buffer will need to be invalidated before read (in the case of capture).</p>
             </td>
             <td><p>Minimum gain in decibels. Must be included.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="StreamProperties.max_gain_db">
             <td>6</td>
             <td><code>max_gain_db</code></td>
             <td>
@@ -746,7 +746,7 @@ buffer will need to be invalidated before read (in the case of capture).</p>
             </td>
             <td><p>Maximum gain in decibels. Must be included.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="StreamProperties.gain_step_db">
             <td>7</td>
             <td><code>gain_step_db</code></td>
             <td>
@@ -756,7 +756,7 @@ buffer will need to be invalidated before read (in the case of capture).</p>
 effectively continuous range of values. Must not exceed <code>max_gain_db</code> - <code>min_gain_db</code>.
 Must be included.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="StreamProperties.plug_detect_capabilities">
             <td>8</td>
             <td><code>plug_detect_capabilities</code></td>
             <td>
@@ -764,7 +764,7 @@ Must be included.</p>
             </td>
             <td><p>Plug Detect Capabilities. Must be included.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="StreamProperties.manufacturer">
             <td>9</td>
             <td><code>manufacturer</code></td>
             <td>
@@ -772,7 +772,7 @@ Must be included.</p>
             </td>
             <td><p>UI string for the manufacturer name. If not included, the manufacturer is unspecified.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="StreamProperties.product">
             <td>10</td>
             <td><code>product</code></td>
             <td>
@@ -780,7 +780,7 @@ Must be included.</p>
             </td>
             <td><p>UI string for the product name. If not included, the product name is unspecified.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="StreamProperties.clock_domain">
             <td>11</td>
             <td><code>clock_domain</code></td>
             <td>
@@ -809,7 +809,7 @@ system wide entity. Must be included.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="SupportedFormats.pcm_supported_formats">
             <td>1</td>
             <td><code>pcm_supported_formats</code></td>
             <td>
@@ -828,13 +828,13 @@ system wide entity. Must be included.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="RingBuffer_GetVmo_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#RingBuffer_GetVmo_Response'>RingBuffer_GetVmo_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="RingBuffer_GetVmo_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#GetVmoError'>GetVmoError</a></code>

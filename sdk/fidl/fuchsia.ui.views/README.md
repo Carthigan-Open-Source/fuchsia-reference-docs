@@ -280,7 +280,7 @@ a <code>View</code> resource using the corresponding <code>ViewToken</code>.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ViewHolderToken.value">
             <td><code>value</code></td>
             <td>
                 <code>handle&lt;eventpair&gt;</code>
@@ -312,7 +312,7 @@ Scenic signals to all FocusChain holders that the ViewRef is now invalid.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ViewRef.reference">
             <td><code>reference</code></td>
             <td>
                 <code>handle&lt;eventpair&gt;</code>
@@ -340,7 +340,7 @@ is not created.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ViewRefControl.reference">
             <td><code>reference</code></td>
             <td>
                 <code>handle&lt;eventpair&gt;</code>
@@ -371,7 +371,7 @@ create a <code>ViewHolder</code> resource using the corresponding <code>ViewHold
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ViewToken.value">
             <td><code>value</code></td>
             <td>
                 <code>handle&lt;eventpair&gt;</code>
@@ -394,7 +394,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Error.DENIED">
             <td><code>DENIED</code></td>
             <td><code>1</code></td>
             <td><p>Value returned when RequestFocus is denied.</p>
@@ -410,7 +410,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ViewRefInstalledError.INVALID_VIEW_REF">
             <td><code>INVALID_VIEW_REF</code></td>
             <td><code>1</code></td>
             <td><p>The ViewRef being watched is invalid, or has become invalid.</p>
@@ -431,7 +431,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="FocusState.focused">
             <td>1</td>
             <td><code>focused</code></td>
             <td>
@@ -453,7 +453,7 @@ Type: <code>uint32</code>
 <p>DO NOT USE</p>
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Command.empty">
             <td><code>empty</code></td>
             <td>
                 <code>int32</code>
@@ -466,13 +466,13 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Focuser_RequestFocus_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Focuser_RequestFocus_Response'>Focuser_RequestFocus_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Focuser_RequestFocus_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -485,13 +485,13 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="ViewRefInstalled_Watch_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#ViewRefInstalled_Watch_Response'>ViewRefInstalled_Watch_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ViewRefInstalled_Watch_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#ViewRefInstalledError'>ViewRefInstalledError</a></code>

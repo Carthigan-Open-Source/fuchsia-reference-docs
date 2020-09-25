@@ -77,18 +77,18 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="UtcSource.BACKSTOP">
             <td><code>BACKSTOP</code></td>
             <td><code>2</code></td>
             <td><p>The clock has been initialized to a known-prior reference time but may be highly inaccurate.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="UtcSource.UNVERIFIED">
             <td><code>UNVERIFIED</code></td>
             <td><code>4</code></td>
             <td><p>The clock has been initialized from a time source that is believed to be to accurate but
 that could not be verified. An example might be a battery-backed real time clock.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="UtcSource.EXTERNAL">
             <td><code>EXTERNAL</code></td>
             <td><code>3</code></td>
             <td><p>The clock has been initialized from a suitably accurate and verified external time source.
@@ -111,7 +111,7 @@ protocol with cryptographic authentication such as Roughtime or HTTPSdate.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="UtcState.timestamp">
             <td>1</td>
             <td><code>timestamp</code></td>
             <td>
@@ -119,7 +119,7 @@ protocol with cryptographic authentication such as Roughtime or HTTPSdate.</p>
             </td>
             <td><p>The monotonic time at which this <code>UtcState</code> was observed.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="UtcState.source">
             <td>2</td>
             <td><code>source</code></td>
             <td>

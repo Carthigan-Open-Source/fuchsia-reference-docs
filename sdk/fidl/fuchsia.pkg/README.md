@@ -816,7 +816,7 @@ packaging system.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BlobId.merkle_root">
             <td><code>merkle_root</code></td>
             <td>
                 <code>uint8[32]</code>
@@ -834,14 +834,14 @@ artifact's length in bytes.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BlobInfo.blob_id">
             <td><code>blob_id</code></td>
             <td>
                 <code><a class='link' href='#BlobId'>BlobId</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="BlobInfo.length">
             <td><code>length</code></td>
             <td>
                 <code>uint64</code>
@@ -921,14 +921,14 @@ artifact's length in bytes.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PackageIndexEntry.package_url">
             <td><code>package_url</code></td>
             <td>
                 <code><a class='link' href='#PackageUrl'>PackageUrl</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="PackageIndexEntry.meta_far_blob_id">
             <td><code>meta_far_blob_id</code></td>
             <td>
                 <code><a class='link' href='#BlobId'>BlobId</a></code>
@@ -944,7 +944,7 @@ artifact's length in bytes.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PackageResolver_GetHash_Response.meta_far_blob_id">
             <td><code>meta_far_blob_id</code></td>
             <td>
                 <code><a class='link' href='#BlobId'>BlobId</a></code>
@@ -971,7 +971,7 @@ https://fuchsia.dev/fuchsia-src/concepts/packages/package_url#package_identity</
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PackageUrl.url">
             <td><code>url</code></td>
             <td>
                 <code>string[2048]</code>
@@ -1025,7 +1025,7 @@ https://fuchsia.dev/fuchsia-src/concepts/packages/package_url#repository_identit
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RepositoryUrl.url">
             <td><code>url</code></td>
             <td>
                 <code>string[2048]</code>
@@ -1042,7 +1042,7 @@ https://fuchsia.dev/fuchsia-src/concepts/packages/package_url#repository_identit
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="UpdatePolicy.fetch_if_absent">
             <td><code>fetch_if_absent</code></td>
             <td>
                 <code>bool</code>
@@ -1050,7 +1050,7 @@ https://fuchsia.dev/fuchsia-src/concepts/packages/package_url#repository_identit
             <td><p>Whether the resolver should fetch the package if it is not present on the local system.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="UpdatePolicy.allow_old_versions">
             <td><code>allow_old_versions</code></td>
             <td>
                 <code>bool</code>
@@ -1074,7 +1074,7 @@ Type: <code>uint64</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ExperimentToggle.LIGHTBULB">
             <td><code>LIGHTBULB</code></td>
             <td><code>0</code></td>
             <td><p>This does nothing, but is visible in inspect.</p>
@@ -1090,7 +1090,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="GetBlobError.ERROR_OPENING_BLOB">
             <td><code>ERROR_OPENING_BLOB</code></td>
             <td><code>1</code></td>
             <td><p>An error occurred when opening the requested blob. This may (though
@@ -1107,7 +1107,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="GetMetadataError.ERROR_OPENING_METADATA">
             <td><code>ERROR_OPENING_METADATA</code></td>
             <td><code>1</code></td>
             <td><p>An error occurred when opening the requested metadata file. This may (though
@@ -1129,7 +1129,7 @@ does not necessarily) indicate the metadata directory does not exist.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="MirrorConfig.mirror_url">
             <td>1</td>
             <td><code>mirror_url</code></td>
             <td>
@@ -1137,7 +1137,7 @@ does not necessarily) indicate the metadata directory does not exist.</p>
             </td>
             <td><p>The base URL of the TUF metadata on this mirror. Required.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="MirrorConfig.subscribe">
             <td>2</td>
             <td><code>subscribe</code></td>
             <td>
@@ -1145,14 +1145,14 @@ does not necessarily) indicate the metadata directory does not exist.</p>
             </td>
             <td><p>Whether or not to automatically monitor the mirror for updates. Required.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="MirrorConfig.">
             <td>3</td>
             <td><code></code></td>
             <td>
                 <code></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="MirrorConfig.blob_mirror_url">
             <td>4</td>
             <td><code>blob_mirror_url</code></td>
             <td>
@@ -1173,7 +1173,7 @@ Defaults to <code>mirror_url + &quot;/blobs&quot;</code>.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="RepositoryConfig.repo_url">
             <td>1</td>
             <td><code>repo_url</code></td>
             <td>
@@ -1182,7 +1182,7 @@ Defaults to <code>mirror_url + &quot;/blobs&quot;</code>.</p>
             <td><p>A fuchsia-pkg URL identifying the repository. Required.</p>
 <p>Example: fuchsia-pkg://example.com/</p>
 </td>
-        </tr><tr>
+        </tr><tr id="RepositoryConfig.root_keys">
             <td>2</td>
             <td><code>root_keys</code></td>
             <td>
@@ -1192,7 +1192,7 @@ Defaults to <code>mirror_url + &quot;/blobs&quot;</code>.</p>
 metadata. Required.</p>
 <p>These keys must match one of the trusted keys known to the system.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="RepositoryConfig.mirrors">
             <td>3</td>
             <td><code>mirrors</code></td>
             <td>
@@ -1200,7 +1200,7 @@ metadata. Required.</p>
             </td>
             <td><p>The repository mirrors that serve the package contents. Required.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="RepositoryConfig.update_package_url">
             <td>4</td>
             <td><code>update_package_url</code></td>
             <td>
@@ -1209,7 +1209,7 @@ metadata. Required.</p>
             <td><p>The package URL of the system update package. Optional.</p>
 <p>Only used for the fuchsia-pkg://fuchsia.com/ repo.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="RepositoryConfig.root_version">
             <td>5</td>
             <td><code>root_version</code></td>
             <td>
@@ -1225,7 +1225,7 @@ kept reasonably in sync with the most recent published version of the
 root metadata, as that avoids the risk of an old and unused root key
 being used to compromise resolvers during the trust initialization.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="RepositoryConfig.root_threshold">
             <td>6</td>
             <td><code>root_threshold</code></td>
             <td>
@@ -1235,7 +1235,7 @@ being used to compromise resolvers during the trust initialization.</p>
 to be considered trusted. This value must be greater than or equal to 1.
 Optional, defaulting to 1.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="RepositoryConfig.use_local_mirror">
             <td>7</td>
             <td><code>use_local_mirror</code></td>
             <td>
@@ -1255,13 +1255,13 @@ repository metadata.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="FontResolver_Resolve_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#FontResolver_Resolve_Response'>FontResolver_Resolve_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="FontResolver_Resolve_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -1274,13 +1274,13 @@ repository metadata.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="LocalMirror_GetBlob_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#LocalMirror_GetBlob_Response'>LocalMirror_GetBlob_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="LocalMirror_GetBlob_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#GetBlobError'>GetBlobError</a></code>
@@ -1293,13 +1293,13 @@ repository metadata.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="LocalMirror_GetMetadata_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#LocalMirror_GetMetadata_Response'>LocalMirror_GetMetadata_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="LocalMirror_GetMetadata_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#GetMetadataError'>GetMetadataError</a></code>
@@ -1312,13 +1312,13 @@ repository metadata.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="NeededBlobs_Open_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#NeededBlobs_Open_Response'>NeededBlobs_Open_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="NeededBlobs_Open_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -1331,13 +1331,13 @@ repository metadata.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="PackageCache_Get_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#PackageCache_Get_Response'>PackageCache_Get_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="PackageCache_Get_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -1350,13 +1350,13 @@ repository metadata.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="PackageCache_Open_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#PackageCache_Open_Response'>PackageCache_Open_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="PackageCache_Open_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -1369,13 +1369,13 @@ repository metadata.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="PackageCache_Sync_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#PackageCache_Sync_Response'>PackageCache_Sync_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="PackageCache_Sync_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -1388,13 +1388,13 @@ repository metadata.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="PackageResolver_GetHash_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#PackageResolver_GetHash_Response'>PackageResolver_GetHash_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="PackageResolver_GetHash_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -1407,13 +1407,13 @@ repository metadata.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="PackageResolver_Resolve_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#PackageResolver_Resolve_Response'>PackageResolver_Resolve_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="PackageResolver_Resolve_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -1428,7 +1428,7 @@ repository metadata.</p>
 <p>The only supported algorithm at the moment is ed25519.</p>
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="RepositoryKeyConfig.ed25519_key">
             <td><code>ed25519_key</code></td>
             <td>
                 <code>vector&lt;uint8&gt;</code>
@@ -1442,13 +1442,13 @@ repository metadata.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="RepositoryManager_AddMirror_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#RepositoryManager_AddMirror_Response'>RepositoryManager_AddMirror_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="RepositoryManager_AddMirror_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -1461,13 +1461,13 @@ repository metadata.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="RepositoryManager_Add_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#RepositoryManager_Add_Response'>RepositoryManager_Add_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="RepositoryManager_Add_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -1480,13 +1480,13 @@ repository metadata.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="RepositoryManager_RemoveMirror_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#RepositoryManager_RemoveMirror_Response'>RepositoryManager_RemoveMirror_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="RepositoryManager_RemoveMirror_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -1499,13 +1499,13 @@ repository metadata.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="RepositoryManager_Remove_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#RepositoryManager_Remove_Response'>RepositoryManager_Remove_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="RepositoryManager_Remove_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>

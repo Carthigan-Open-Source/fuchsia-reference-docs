@@ -563,7 +563,7 @@ channel being closed.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Publication.port">
             <td><code>port</code></td>
             <td>
                 <code>uint16</code>
@@ -571,7 +571,7 @@ channel being closed.</p>
             <td><p>The port at which the service instance is addressable.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Publication.text">
             <td><code>text</code></td>
             <td>
                 <code>vector&lt;string&gt;[256]</code>
@@ -579,7 +579,7 @@ channel being closed.</p>
             <td><p>Text strings describing the instance.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Publication.srv_priority">
             <td><code>srv_priority</code></td>
             <td>
                 <code>uint16</code>
@@ -588,7 +588,7 @@ channel being closed.</p>
 <a href="https://tools.ietf.org/html/rfc6763">RFC6763</a> for details.</p>
 </td>
             <td><a class='link' href='#DEFAULT_SRV_PRIORITY'>DEFAULT_SRV_PRIORITY</a></td>
-        </tr><tr>
+        </tr><tr id="Publication.srv_weight">
             <td><code>srv_weight</code></td>
             <td>
                 <code>uint16</code>
@@ -597,7 +597,7 @@ channel being closed.</p>
 <a href="https://tools.ietf.org/html/rfc6763">RFC6763</a> for details.</p>
 </td>
             <td><a class='link' href='#DEFAULT_SRV_WEIGHT'>DEFAULT_SRV_WEIGHT</a></td>
-        </tr><tr>
+        </tr><tr id="Publication.ptr_ttl">
             <td><code>ptr_ttl</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
@@ -605,7 +605,7 @@ channel being closed.</p>
             <td><p>Time-to-live for PTR resource records.</p>
 </td>
             <td><a class='link' href='#DEFAULT_PTR_TTL'>DEFAULT_PTR_TTL</a></td>
-        </tr><tr>
+        </tr><tr id="Publication.srv_ttl">
             <td><code>srv_ttl</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
@@ -613,7 +613,7 @@ channel being closed.</p>
             <td><p>Time-to-live for SRV resource records.</p>
 </td>
             <td><a class='link' href='#DEFAULT_SRV_TTL'>DEFAULT_SRV_TTL</a></td>
-        </tr><tr>
+        </tr><tr id="Publication.txt_ttl">
             <td><code>txt_ttl</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
@@ -655,17 +655,17 @@ Type: <code>int32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Error.INVALID_SERVICE_NAME">
             <td><code>INVALID_SERVICE_NAME</code></td>
             <td><code>1</code></td>
             <td><p>The specified service name is invalid.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Error.INVALID_INSTANCE_NAME">
             <td><code>INVALID_INSTANCE_NAME</code></td>
             <td><code>2</code></td>
             <td><p>The specified instance name is invalid.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Error.ALREADY_PUBLISHED_LOCALLY">
             <td><code>ALREADY_PUBLISHED_LOCALLY</code></td>
             <td><code>3</code></td>
             <td><p>The specified service instance is already being published by this
@@ -673,7 +673,7 @@ mDNS implementation.
 NOTE: This value isn't used currently. It appears here for backward
 compatibility.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Error.ALREADY_PUBLISHED_ON_SUBNET">
             <td><code>ALREADY_PUBLISHED_ON_SUBNET</code></td>
             <td><code>4</code></td>
             <td><p>The specified service instance is already being published by another
@@ -691,12 +691,12 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ResourceType.PTR">
             <td><code>PTR</code></td>
             <td><code>12</code></td>
             <td><p>Domain name pointer.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ResourceType.ANY">
             <td><code>ANY</code></td>
             <td><code>255</code></td>
             <td><p>Any (wildcard) type.</p>
@@ -717,7 +717,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="ServiceInstance.service">
             <td>1</td>
             <td><code>service</code></td>
             <td>
@@ -725,7 +725,7 @@ Type: <code>uint32</code>
             </td>
             <td><p>The name of the service.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ServiceInstance.instance">
             <td>2</td>
             <td><code>instance</code></td>
             <td>
@@ -733,7 +733,7 @@ Type: <code>uint32</code>
             </td>
             <td><p>The name of the service instance.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ServiceInstance.ipv4_endpoint">
             <td>3</td>
             <td><code>ipv4_endpoint</code></td>
             <td>
@@ -741,7 +741,7 @@ Type: <code>uint32</code>
             </td>
             <td><p>IPv4 socket address for the service. May be unset.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ServiceInstance.ipv6_endpoint">
             <td>4</td>
             <td><code>ipv6_endpoint</code></td>
             <td>
@@ -749,7 +749,7 @@ Type: <code>uint32</code>
             </td>
             <td><p>IPv6 socket address for the service. May be unset.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ServiceInstance.text">
             <td>5</td>
             <td><code>text</code></td>
             <td>
@@ -757,7 +757,7 @@ Type: <code>uint32</code>
             </td>
             <td><p>Text strings describing the instance.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ServiceInstance.srv_priority">
             <td>6</td>
             <td><code>srv_priority</code></td>
             <td>
@@ -766,7 +766,7 @@ Type: <code>uint32</code>
             <td><p>The priority of the SRV resource record for this publication. See
 <a href="https://tools.ietf.org/html/rfc6763">RFC6763</a> for details.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ServiceInstance.srv_weight">
             <td>7</td>
             <td><code>srv_weight</code></td>
             <td>
@@ -787,7 +787,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="ServiceInstance2.service">
             <td>1</td>
             <td><code>service</code></td>
             <td>
@@ -795,7 +795,7 @@ Type: <code>uint32</code>
             </td>
             <td><p>The name of the service.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ServiceInstance2.instance">
             <td>2</td>
             <td><code>instance</code></td>
             <td>
@@ -803,7 +803,7 @@ Type: <code>uint32</code>
             </td>
             <td><p>The name of the service instance.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ServiceInstance2.ipv4_endpoint">
             <td>3</td>
             <td><code>ipv4_endpoint</code></td>
             <td>
@@ -811,7 +811,7 @@ Type: <code>uint32</code>
             </td>
             <td><p>IPv4 socket address for the service. May be unset.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ServiceInstance2.ipv6_endpoint">
             <td>4</td>
             <td><code>ipv6_endpoint</code></td>
             <td>
@@ -819,7 +819,7 @@ Type: <code>uint32</code>
             </td>
             <td><p>IPv6 socket address for the service. May be unset.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ServiceInstance2.text">
             <td>5</td>
             <td><code>text</code></td>
             <td>
@@ -827,7 +827,7 @@ Type: <code>uint32</code>
             </td>
             <td><p>Text strings describing the instance.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ServiceInstance2.srv_priority">
             <td>6</td>
             <td><code>srv_priority</code></td>
             <td>
@@ -836,7 +836,7 @@ Type: <code>uint32</code>
             <td><p>The priority of the SRV resource record for this publication. See
 <a href="https://tools.ietf.org/html/rfc6763">RFC6763</a> for details.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ServiceInstance2.srv_weight">
             <td>7</td>
             <td><code>srv_weight</code></td>
             <td>
@@ -856,13 +856,13 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Publisher_PublishServiceInstance2_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Publisher_PublishServiceInstance2_Response'>Publisher_PublishServiceInstance2_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Publisher_PublishServiceInstance2_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -875,13 +875,13 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Publisher_PublishServiceInstance_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Publisher_PublishServiceInstance_Response'>Publisher_PublishServiceInstance_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Publisher_PublishServiceInstance_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>

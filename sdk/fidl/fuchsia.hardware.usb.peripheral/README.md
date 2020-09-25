@@ -120,84 +120,84 @@ except for the string fields.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DeviceDescriptor.bcd_usb">
             <td><code>bcd_usb</code></td>
             <td>
                 <code>uint16</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="DeviceDescriptor.b_device_class">
             <td><code>b_device_class</code></td>
             <td>
                 <code>uint8</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="DeviceDescriptor.b_device_sub_class">
             <td><code>b_device_sub_class</code></td>
             <td>
                 <code>uint8</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="DeviceDescriptor.b_device_protocol">
             <td><code>b_device_protocol</code></td>
             <td>
                 <code>uint8</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="DeviceDescriptor.b_max_packet_size0">
             <td><code>b_max_packet_size0</code></td>
             <td>
                 <code>uint8</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="DeviceDescriptor.id_vendor">
             <td><code>id_vendor</code></td>
             <td>
                 <code>uint16</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="DeviceDescriptor.id_product">
             <td><code>id_product</code></td>
             <td>
                 <code>uint16</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="DeviceDescriptor.bcd_device">
             <td><code>bcd_device</code></td>
             <td>
                 <code>uint16</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="DeviceDescriptor.manufacturer">
             <td><code>manufacturer</code></td>
             <td>
                 <code>string[127]</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="DeviceDescriptor.product">
             <td><code>product</code></td>
             <td>
                 <code>string[127]</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="DeviceDescriptor.serial">
             <td><code>serial</code></td>
             <td>
                 <code>string[127]</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="DeviceDescriptor.b_num_configurations">
             <td><code>b_num_configurations</code></td>
             <td>
                 <code>uint8</code>
@@ -222,21 +222,21 @@ except for the string fields.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FunctionDescriptor.interface_class">
             <td><code>interface_class</code></td>
             <td>
                 <code>uint8</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="FunctionDescriptor.interface_subclass">
             <td><code>interface_subclass</code></td>
             <td>
                 <code>uint8</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="FunctionDescriptor.interface_protocol">
             <td><code>interface_protocol</code></td>
             <td>
                 <code>uint8</code>
@@ -259,13 +259,13 @@ except for the string fields.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Device_SetConfiguration_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Device_SetConfiguration_Response'>Device_SetConfiguration_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Device_SetConfiguration_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>

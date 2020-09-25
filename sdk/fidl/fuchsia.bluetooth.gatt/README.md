@@ -803,7 +803,7 @@ that can be used to unregister the service.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AttributePermissions.read">
             <td><code>read</code></td>
             <td>
                 <code><a class='link' href='#SecurityRequirements'>SecurityRequirements</a>?</code>
@@ -813,7 +813,7 @@ then the attribute value cannot be read. Otherwise, it can be read only if
 the permissions specified in the Permissions struct are satisfied.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="AttributePermissions.write">
             <td><code>write</code></td>
             <td>
                 <code><a class='link' href='#SecurityRequirements'>SecurityRequirements</a>?</code>
@@ -823,7 +823,7 @@ then the attribute value cannot be written. Otherwise, it be written only
 if the permissions specified in the Permissions struct are satisfied.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="AttributePermissions.update">
             <td><code>update</code></td>
             <td>
                 <code><a class='link' href='#SecurityRequirements'>SecurityRequirements</a>?</code>
@@ -847,7 +847,7 @@ must be left as null.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Characteristic.id">
             <td><code>id</code></td>
             <td>
                 <code>uint64</code>
@@ -855,7 +855,7 @@ must be left as null.</p>
             <td><p>Uniquely identifies this characteristic within a service.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Characteristic.type">
             <td><code>type</code></td>
             <td>
                 <code>string</code>
@@ -864,7 +864,7 @@ must be left as null.</p>
 string in the canonical 8-4-4-4-12 format.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Characteristic.properties">
             <td><code>properties</code></td>
             <td>
                 <code>uint32</code>
@@ -873,7 +873,7 @@ string in the canonical 8-4-4-4-12 format.</p>
 values.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Characteristic.permissions">
             <td><code>permissions</code></td>
             <td>
                 <code><a class='link' href='#AttributePermissions'>AttributePermissions</a>?</code>
@@ -884,7 +884,7 @@ discovered via read and write requests.</p>
 <p>For local characteristics, this value is mandatory.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Characteristic.descriptors">
             <td><code>descriptors</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#Descriptor'>Descriptor</a>&gt;?</code>
@@ -902,7 +902,7 @@ discovered via read and write requests.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Descriptor.id">
             <td><code>id</code></td>
             <td>
                 <code>uint64</code>
@@ -911,7 +911,7 @@ discovered via read and write requests.</p>
 belongs to.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Descriptor.type">
             <td><code>type</code></td>
             <td>
                 <code>string</code>
@@ -920,7 +920,7 @@ belongs to.</p>
 string in the canonical 8-4-4-4-12 format.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Descriptor.permissions">
             <td><code>permissions</code></td>
             <td>
                 <code><a class='link' href='#AttributePermissions'>AttributePermissions</a>?</code>
@@ -940,7 +940,7 @@ discovered via read and write requests.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RemoteService_ReadByType_Response.results">
             <td><code>results</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#ReadByTypeResult'>ReadByTypeResult</a>&gt;[189]</code>
@@ -958,7 +958,7 @@ be assigned to a specific access permission.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SecurityRequirements.encryption_required">
             <td><code>encryption_required</code></td>
             <td>
                 <code>bool</code>
@@ -966,7 +966,7 @@ be assigned to a specific access permission.</p>
             <td><p>If true, the physical link must be encrypted to access this attribute.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="SecurityRequirements.authentication_required">
             <td><code>authentication_required</code></td>
             <td>
                 <code>bool</code>
@@ -975,7 +975,7 @@ be assigned to a specific access permission.</p>
 attribute.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="SecurityRequirements.authorization_required">
             <td><code>authorization_required</code></td>
             <td>
                 <code>bool</code>
@@ -994,7 +994,7 @@ attribute.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ServiceInfo.id">
             <td><code>id</code></td>
             <td>
                 <code>uint64</code>
@@ -1003,7 +1003,7 @@ attribute.</p>
 services. Remote services will always have an identifier.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="ServiceInfo.primary">
             <td><code>primary</code></td>
             <td>
                 <code>bool</code>
@@ -1011,7 +1011,7 @@ services. Remote services will always have an identifier.</p>
             <td><p>Indicates whether this is a primary or secondary service.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="ServiceInfo.type">
             <td><code>type</code></td>
             <td>
                 <code>string</code>
@@ -1020,7 +1020,7 @@ services. Remote services will always have an identifier.</p>
 in the canonical 8-4-4-4-12 format.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="ServiceInfo.characteristics">
             <td><code>characteristics</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#Characteristic'>Characteristic</a>&gt;?</code>
@@ -1028,7 +1028,7 @@ in the canonical 8-4-4-4-12 format.</p>
             <td><p>The characteristics of this service.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="ServiceInfo.includes">
             <td><code>includes</code></td>
             <td>
                 <code>vector&lt;uint64&gt;?</code>
@@ -1052,43 +1052,43 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Error.FAILURE">
             <td><code>FAILURE</code></td>
             <td><code>1</code></td>
             <td><p>A general error occurred that can not be classified as one of the more specific statuses.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Error.INVALID_RESPONSE">
             <td><code>INVALID_RESPONSE</code></td>
             <td><code>2</code></td>
             <td><p>Indicates that the response received from the server was invalid.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Error.TOO_MANY_RESULTS">
             <td><code>TOO_MANY_RESULTS</code></td>
             <td><code>3</code></td>
             <td><p>Indicates that more results were read than can fit in a FIDL response. Consider
 reading attributes individually.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Error.INSUFFICIENT_AUTHORIZATION">
             <td><code>INSUFFICIENT_AUTHORIZATION</code></td>
             <td><code>4</code></td>
             <td><p>This attribute requires authorization, but the client is not authorized.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Error.INSUFFICIENT_AUTHENTICATION">
             <td><code>INSUFFICIENT_AUTHENTICATION</code></td>
             <td><code>5</code></td>
             <td><p>This attribute requires authentication, but the client is not authenticated.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Error.INSUFFICIENT_ENCRYPTION_KEY_SIZE">
             <td><code>INSUFFICIENT_ENCRYPTION_KEY_SIZE</code></td>
             <td><code>6</code></td>
             <td><p>This attribute requires a connection encrypted by a larger encryption key.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Error.INSUFFICIENT_ENCRYPTION">
             <td><code>INSUFFICIENT_ENCRYPTION</code></td>
             <td><code>7</code></td>
             <td><p>This attribute requires encryption, but the connection is not encrypted.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Error.READ_NOT_PERMITTED">
             <td><code>READ_NOT_PERMITTED</code></td>
             <td><code>8</code></td>
             <td><p>This attribute is not readable.</p>
@@ -1105,24 +1105,24 @@ bluetooth.Error.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ErrorCode.NO_ERROR">
             <td><code>NO_ERROR</code></td>
             <td><code>0</code></td>
             <td><p>Indicates that the operation was successful.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ErrorCode.INVALID_OFFSET">
             <td><code>INVALID_OFFSET</code></td>
             <td><code>1</code></td>
             <td><p>Indicates that the offset used in a read or write request exceeds the
 bounds of the value.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ErrorCode.INVALID_VALUE_LENGTH">
             <td><code>INVALID_VALUE_LENGTH</code></td>
             <td><code>2</code></td>
             <td><p>Indicates that the value given in a write request would exceed the maximum
 length allowed for the destionation characteristic or descriptor.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ErrorCode.NOT_PERMITTED">
             <td><code>NOT_PERMITTED</code></td>
             <td><code>3</code></td>
             <td><p>Indicates that a read or write request is not permitted.</p>
@@ -1140,11 +1140,11 @@ The procedure is aborted if a value blob has not been reliably delivered to the 
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ReliableMode.DISABLED">
             <td><code>DISABLED</code></td>
             <td><code>1</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ReliableMode.ENABLED">
             <td><code>ENABLED</code></td>
             <td><code>2</code></td>
             <td></td>
@@ -1163,7 +1163,7 @@ The procedure is aborted if a value blob has not been reliably delivered to the 
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="ReadByTypeResult.id">
             <td>1</td>
             <td><code>id</code></td>
             <td>
@@ -1171,7 +1171,7 @@ The procedure is aborted if a value blob has not been reliably delivered to the 
             </td>
             <td><p>Characteristic or descriptor id.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ReadByTypeResult.value">
             <td>2</td>
             <td><code>value</code></td>
             <td>
@@ -1179,7 +1179,7 @@ The procedure is aborted if a value blob has not been reliably delivered to the 
             </td>
             <td><p>Truncated value of characteristic or descriptor, if it was read successfully.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ReadByTypeResult.error">
             <td>3</td>
             <td><code>error</code></td>
             <td>
@@ -1199,7 +1199,7 @@ The procedure is aborted if a value blob has not been reliably delivered to the 
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="WriteOptions.reliable_mode">
             <td>1</td>
             <td><code>reliable_mode</code></td>
             <td>
@@ -1219,13 +1219,13 @@ The procedure is aborted if a value blob has not been reliably delivered to the 
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="RemoteService_ReadByType_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#RemoteService_ReadByType_Response'>RemoteService_ReadByType_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="RemoteService_ReadByType_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>

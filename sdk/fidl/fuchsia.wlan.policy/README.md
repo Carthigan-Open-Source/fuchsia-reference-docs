@@ -535,7 +535,7 @@ to distinguish between different network protection (or lack thereof) types.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="NetworkIdentifier.ssid">
             <td><code>ssid</code></td>
             <td>
                 <code>vector&lt;uint8&gt;[32]</code>
@@ -543,7 +543,7 @@ to distinguish between different network protection (or lack thereof) types.</p>
             <td><p>Network name, often used by users to choose between networks in the UI.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="NetworkIdentifier.type">
             <td><code>type</code></td>
             <td>
                 <code><a class='link' href='#SecurityType'>SecurityType</a></code>
@@ -560,7 +560,7 @@ to distinguish between different network protection (or lack thereof) types.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ScanResultIterator_GetNext_Response.scan_results">
             <td><code>scan_results</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#ScanResult'>ScanResult</a>&gt;</code>
@@ -586,18 +586,18 @@ privacy concerns.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Compatibility.SUPPORTED">
             <td><code>SUPPORTED</code></td>
             <td><code>1</code></td>
             <td><p>Denotes that the network is supported and connections can be attempted (given
 appropriate credentials when required).</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Compatibility.DISALLOWED_INSECURE">
             <td><code>DISALLOWED_INSECURE</code></td>
             <td><code>2</code></td>
             <td><p>The network uses a deprecated security protocol and is explicitly not supported.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Compatibility.DISALLOWED_NOT_SUPPORTED">
             <td><code>DISALLOWED_NOT_SUPPORTED</code></td>
             <td><code>3</code></td>
             <td><p>The network uses a currently unsupported security protocol.</p>
@@ -613,22 +613,22 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ConnectionState.FAILED">
             <td><code>FAILED</code></td>
             <td><code>1</code></td>
             <td><p>The connection attempt was terminated due to an error.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ConnectionState.DISCONNECTED">
             <td><code>DISCONNECTED</code></td>
             <td><code>2</code></td>
             <td><p>The network is disconnected.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ConnectionState.CONNECTING">
             <td><code>CONNECTING</code></td>
             <td><code>3</code></td>
             <td><p>The device is attempting a connection to a network.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ConnectionState.CONNECTED">
             <td><code>CONNECTED</code></td>
             <td><code>4</code></td>
             <td><p>The connection is now established.  Note: This does not make any guarantees
@@ -645,13 +645,13 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ConnectivityMode.LOCAL_ONLY">
             <td><code>LOCAL_ONLY</code></td>
             <td><code>1</code></td>
             <td><p>Allows for connectivity between co-located devices.  Local only access points do not
 forward traffic to other network connections.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ConnectivityMode.UNRESTRICTED">
             <td><code>UNRESTRICTED</code></td>
             <td><code>2</code></td>
             <td><p>Allows for full connectivity with traffic potentially being forwarded
@@ -668,17 +668,17 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="DisconnectStatus.TIMED_OUT">
             <td><code>TIMED_OUT</code></td>
             <td><code>1</code></td>
             <td><p>The requested connection attempt failed due to timeout.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="DisconnectStatus.CREDENTIALS_FAILED">
             <td><code>CREDENTIALS_FAILED</code></td>
             <td><code>2</code></td>
             <td><p>The requested connection attempt failed due to suspected credential failure.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="DisconnectStatus.CONNECTION_STOPPED">
             <td><code>CONNECTION_STOPPED</code></td>
             <td><code>3</code></td>
             <td><p>The existing connection was explicitly disconnected by an action of wlan
@@ -686,7 +686,7 @@ service on this device.  This can be the result of wlan connections being
 disabled, network configuration being removed or a connection attempt to a
 different network (as examples).</p>
 </td>
-        </tr><tr>
+        </tr><tr id="DisconnectStatus.CONNECTION_FAILED">
             <td><code>CONNECTION_FAILED</code></td>
             <td><code>4</code></td>
             <td><p>The existing connection failed unexpectedly in a way that is not an
@@ -706,7 +706,7 @@ intentionally sparse and will be expanded as use cases develop.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="NetworkConfigChangeError.GENERAL_ERROR">
             <td><code>GENERAL_ERROR</code></td>
             <td><code>1</code></td>
             <td></td>
@@ -721,17 +721,17 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="OperatingBand.ANY">
             <td><code>ANY</code></td>
             <td><code>1</code></td>
             <td><p>Allows for band switching depending on device operating mode and environment.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="OperatingBand.ONLY_2_4GHZ">
             <td><code>ONLY_2_4GHZ</code></td>
             <td><code>2</code></td>
             <td><p>Restricted to 2.4 GHz bands only.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="OperatingBand.ONLY_5GHZ">
             <td><code>ONLY_5GHZ</code></td>
             <td><code>3</code></td>
             <td><p>Restricted to 5 GHz bands only.</p>
@@ -747,19 +747,19 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="OperatingState.FAILED">
             <td><code>FAILED</code></td>
             <td><code>1</code></td>
             <td><p>Access point operation failed.  Access points that enter the failed state will
 have one update informing registered listeners of the failure and then an
 additional update with the access point removed from the list.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="OperatingState.STARTING">
             <td><code>STARTING</code></td>
             <td><code>2</code></td>
             <td><p>Access point operation is starting up.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="OperatingState.ACTIVE">
             <td><code>ACTIVE</code></td>
             <td><code>3</code></td>
             <td><p>Access point operation is active.</p>
@@ -775,12 +775,12 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ScanErrorCode.GENERAL_ERROR">
             <td><code>GENERAL_ERROR</code></td>
             <td><code>1</code></td>
             <td><p>Unexpected scan error without a specific cause.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ScanErrorCode.CANCELLED">
             <td><code>CANCELLED</code></td>
             <td><code>2</code></td>
             <td><p>Scan was cancelled and stopped.  This can happen due to operating state changes,
@@ -799,23 +799,23 @@ to proper scan results.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="SecurityType.NONE">
             <td><code>NONE</code></td>
             <td><code>1</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="SecurityType.WEP">
             <td><code>WEP</code></td>
             <td><code>2</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="SecurityType.WPA">
             <td><code>WPA</code></td>
             <td><code>3</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="SecurityType.WPA2">
             <td><code>WPA2</code></td>
             <td><code>4</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="SecurityType.WPA3">
             <td><code>WPA3</code></td>
             <td><code>5</code></td>
             <td></td>
@@ -830,11 +830,11 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="WlanClientState.CONNECTIONS_DISABLED">
             <td><code>CONNECTIONS_DISABLED</code></td>
             <td><code>1</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="WlanClientState.CONNECTIONS_ENABLED">
             <td><code>CONNECTIONS_ENABLED</code></td>
             <td><code>2</code></td>
             <td></td>
@@ -855,7 +855,7 @@ information about any connected clients.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="AccessPointState.state">
             <td>1</td>
             <td><code>state</code></td>
             <td>
@@ -863,7 +863,7 @@ information about any connected clients.</p>
             </td>
             <td><p>Current access point operating state</p>
 </td>
-        </tr><tr>
+        </tr><tr id="AccessPointState.mode">
             <td>2</td>
             <td><code>mode</code></td>
             <td>
@@ -871,7 +871,7 @@ information about any connected clients.</p>
             </td>
             <td><p>Requested operating connectivity mode</p>
 </td>
-        </tr><tr>
+        </tr><tr id="AccessPointState.band">
             <td>3</td>
             <td><code>band</code></td>
             <td>
@@ -879,7 +879,7 @@ information about any connected clients.</p>
             </td>
             <td><p>Access point operating band.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="AccessPointState.frequency">
             <td>4</td>
             <td><code>frequency</code></td>
             <td>
@@ -887,7 +887,7 @@ information about any connected clients.</p>
             </td>
             <td><p>Access point operating frequency (in MHz).</p>
 </td>
-        </tr><tr>
+        </tr><tr id="AccessPointState.clients">
             <td>5</td>
             <td><code>clients</code></td>
             <td>
@@ -895,7 +895,7 @@ information about any connected clients.</p>
             </td>
             <td><p>Information about connected clients</p>
 </td>
-        </tr><tr>
+        </tr><tr id="AccessPointState.id">
             <td>6</td>
             <td><code>id</code></td>
             <td>
@@ -915,7 +915,7 @@ information about any connected clients.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="Bss.bssid">
             <td>1</td>
             <td><code>bssid</code></td>
             <td>
@@ -923,7 +923,7 @@ information about any connected clients.</p>
             </td>
             <td><p>MAC address for the AP interface.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Bss.rssi">
             <td>2</td>
             <td><code>rssi</code></td>
             <td>
@@ -931,7 +931,7 @@ information about any connected clients.</p>
             </td>
             <td><p>Calculated received signal strength for the beacon/probe response.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Bss.frequency">
             <td>3</td>
             <td><code>frequency</code></td>
             <td>
@@ -939,7 +939,7 @@ information about any connected clients.</p>
             </td>
             <td><p>Operating frequency for this network (in MHz).</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Bss.timestamp_nanos">
             <td>4</td>
             <td><code>timestamp_nanos</code></td>
             <td>
@@ -961,7 +961,7 @@ connections and active connection attempts and their outcomes.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="ClientStateSummary.state">
             <td>1</td>
             <td><code>state</code></td>
             <td>
@@ -969,7 +969,7 @@ connections and active connection attempts and their outcomes.</p>
             </td>
             <td><p>State indicating whether wlan will attempt to connect to networks or not.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ClientStateSummary.networks">
             <td>2</td>
             <td><code>networks</code></td>
             <td>
@@ -990,7 +990,7 @@ connected clients.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="ConnectedClientInformation.count">
             <td>1</td>
             <td><code>count</code></td>
             <td>
@@ -1010,7 +1010,7 @@ connected clients.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="NetworkConfig.id">
             <td>1</td>
             <td><code>id</code></td>
             <td>
@@ -1018,7 +1018,7 @@ connected clients.</p>
             </td>
             <td><p>Identifier used to represent a specific network. No guarantee for uniqueness.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="NetworkConfig.credential">
             <td>2</td>
             <td><code>credential</code></td>
             <td>
@@ -1038,7 +1038,7 @@ connected clients.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="NetworkState.id">
             <td>1</td>
             <td><code>id</code></td>
             <td>
@@ -1046,7 +1046,7 @@ connected clients.</p>
             </td>
             <td><p>Network id for the current connection (or attempt).</p>
 </td>
-        </tr><tr>
+        </tr><tr id="NetworkState.state">
             <td>2</td>
             <td><code>state</code></td>
             <td>
@@ -1054,7 +1054,7 @@ connected clients.</p>
             </td>
             <td><p>Current state for the connection.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="NetworkState.status">
             <td>3</td>
             <td><code>status</code></td>
             <td>
@@ -1076,7 +1076,7 @@ compatibility information.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="ScanResult.id">
             <td>1</td>
             <td><code>id</code></td>
             <td>
@@ -1085,7 +1085,7 @@ compatibility information.</p>
             <td><p>Network properties used to distinguish between networks and to group
 individual APs.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ScanResult.entries">
             <td>2</td>
             <td><code>entries</code></td>
             <td>
@@ -1093,7 +1093,7 @@ individual APs.</p>
             </td>
             <td><p>Individual access points offering the specified network.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ScanResult.compatibility">
             <td>3</td>
             <td><code>compatibility</code></td>
             <td>
@@ -1112,13 +1112,13 @@ individual APs.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="ClientController_RemoveNetwork_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#ClientController_RemoveNetwork_Response'>ClientController_RemoveNetwork_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ClientController_RemoveNetwork_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#NetworkConfigChangeError'>NetworkConfigChangeError</a></code>
@@ -1131,13 +1131,13 @@ individual APs.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="ClientController_SaveNetwork_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#ClientController_SaveNetwork_Response'>ClientController_SaveNetwork_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ClientController_SaveNetwork_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#NetworkConfigChangeError'>NetworkConfigChangeError</a></code>
@@ -1151,21 +1151,21 @@ individual APs.</p>
 <p>Information used to verify access to a target network.</p>
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Credential.none">
             <td><code>none</code></td>
             <td>
                 <code><a class='link' href='#Empty'>Empty</a></code>
             </td>
             <td><p>The network does not use credentials (open networks).</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Credential.password">
             <td><code>password</code></td>
             <td>
                 <code>vector&lt;uint8&gt;</code>
             </td>
             <td><p>Plaintext password (handled as binary data).</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Credential.psk">
             <td><code>psk</code></td>
             <td>
                 <code>vector&lt;uint8&gt;</code>
@@ -1179,13 +1179,13 @@ individual APs.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="ScanResultIterator_GetNext_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#ScanResultIterator_GetNext_Response'>ScanResultIterator_GetNext_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ScanResultIterator_GetNext_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#ScanErrorCode'>ScanErrorCode</a></code>

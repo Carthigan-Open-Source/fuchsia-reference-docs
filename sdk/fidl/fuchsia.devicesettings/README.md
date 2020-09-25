@@ -195,27 +195,27 @@ Type: <code>uint8</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Status.ok">
             <td><code>ok</code></td>
             <td><code>1</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Status.errNotSet">
             <td><code>errNotSet</code></td>
             <td><code>2</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Status.errInvalidSetting">
             <td><code>errInvalidSetting</code></td>
             <td><code>3</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Status.errRead">
             <td><code>errRead</code></td>
             <td><code>4</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Status.errIncorrectType">
             <td><code>errIncorrectType</code></td>
             <td><code>5</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Status.errUnknown">
             <td><code>errUnknown</code></td>
             <td><code>6</code></td>
             <td></td>
@@ -229,11 +229,11 @@ Type: <code>uint8</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ValueType.number">
             <td><code>number</code></td>
             <td><code>1</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ValueType.text">
             <td><code>text</code></td>
             <td><code>2</code></td>
             <td></td>

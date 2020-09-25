@@ -310,42 +310,42 @@ or an error occurred.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DeviceInfo.camera_id">
             <td><code>camera_id</code></td>
             <td>
                 <code>uint64</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="DeviceInfo.vendor_id">
             <td><code>vendor_id</code></td>
             <td>
                 <code>uint16</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="DeviceInfo.vendor_name">
             <td><code>vendor_name</code></td>
             <td>
                 <code>string</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="DeviceInfo.product_id">
             <td><code>product_id</code></td>
             <td>
                 <code>uint16</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="DeviceInfo.product_name">
             <td><code>product_name</code></td>
             <td>
                 <code>string</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="DeviceInfo.max_stream_count">
             <td><code>max_stream_count</code></td>
             <td>
                 <code>uint16</code>
@@ -354,7 +354,7 @@ or an error occurred.</p>
 simultaneously.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="DeviceInfo.output_capabilities">
             <td><code>output_capabilities</code></td>
             <td>
                 <code>uint32</code>
@@ -372,7 +372,7 @@ or an error occurred.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FrameAvailableEvent.frame_status">
             <td><code>frame_status</code></td>
             <td>
                 <code><a class='link' href='#FrameStatus'>FrameStatus</a></code>
@@ -380,7 +380,7 @@ or an error occurred.</p>
             <td><p>Non zero if an error occurred.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="FrameAvailableEvent.buffer_id">
             <td><code>buffer_id</code></td>
             <td>
                 <code>uint32</code>
@@ -388,7 +388,7 @@ or an error occurred.</p>
             <td><p>The index of the buffer in the buffer collection.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="FrameAvailableEvent.metadata">
             <td><code>metadata</code></td>
             <td>
                 <code><a class='link' href='#Metadata'>Metadata</a></code>
@@ -404,7 +404,7 @@ or an error occurred.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FrameRate.frames_per_sec_numerator">
             <td><code>frames_per_sec_numerator</code></td>
             <td>
                 <code>uint32</code>
@@ -412,7 +412,7 @@ or an error occurred.</p>
             <td><p>The frame rate is frames_per_sec_numerator / frames_per_sec_denominator.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="FrameRate.frames_per_sec_denominator">
             <td><code>frames_per_sec_denominator</code></td>
             <td>
                 <code>uint32</code>
@@ -428,7 +428,7 @@ or an error occurred.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Metadata.timestamp">
             <td><code>timestamp</code></td>
             <td>
                 <code>int64</code>
@@ -444,14 +444,14 @@ or an error occurred.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="VideoFormat.format">
             <td><code>format</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.sysmem/'>fuchsia.sysmem</a>/<a class='link' href='../fuchsia.sysmem/#ImageFormat'>ImageFormat</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="VideoFormat.rate">
             <td><code>rate</code></td>
             <td>
                 <code><a class='link' href='#FrameRate'>FrameRate</a></code>
@@ -471,7 +471,7 @@ This is being deprecated - please use VideoStreamV2 (below).</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="VideoStream.camera_id">
             <td><code>camera_id</code></td>
             <td>
                 <code>uint64</code>
@@ -480,7 +480,7 @@ This is being deprecated - please use VideoStreamV2 (below).</p>
 received from GetDevices.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="VideoStream.format">
             <td><code>format</code></td>
             <td>
                 <code><a class='link' href='#VideoFormat'>VideoFormat</a></code>
@@ -505,7 +505,7 @@ dependencies are removed.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="VideoStreamV2.camera_id">
             <td><code>camera_id</code></td>
             <td>
                 <code>uint64</code>
@@ -514,7 +514,7 @@ dependencies are removed.</p>
 received from GetDevices.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="VideoStreamV2.format">
             <td><code>format</code></td>
             <td>
                 <code><a class='link' href='#VideoFormat'>VideoFormat</a></code>
@@ -540,18 +540,18 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="FrameStatus.OK">
             <td><code>OK</code></td>
             <td><code>0</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="FrameStatus.ERROR_FRAME">
             <td><code>ERROR_FRAME</code></td>
             <td><code>1</code></td>
             <td><p>An error occurred during the production of a frame.
 No data will be available in the data buffer corresponding to this
 notification.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="FrameStatus.ERROR_BUFFER_FULL">
             <td><code>ERROR_BUFFER_FULL</code></td>
             <td><code>2</code></td>
             <td><p>No space was available in the data buffer, resulting in a dropped frame.</p>

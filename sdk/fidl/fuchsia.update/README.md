@@ -173,7 +173,7 @@ check for an update.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="CheckNotStartedReason.INTERNAL">
             <td><code>INTERNAL</code></td>
             <td><code>1</code></td>
             <td><p>There was an internal error in starting the update check.  The client
@@ -181,20 +181,20 @@ is not expected to be able to do something meaningful about this error,
 except to try again later (after an appropriate delay and back-off in
 the event of multiple errors.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="CheckNotStartedReason.INVALID_OPTIONS">
             <td><code>INVALID_OPTIONS</code></td>
             <td><code>2</code></td>
             <td><p>If there are required arguments or options (or option values in
 conflict), provided via the CheckOptions table to CheckNow, this error
 will be returned.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="CheckNotStartedReason.ALREADY_IN_PROGRESS">
             <td><code>ALREADY_IN_PROGRESS</code></td>
             <td><code>3</code></td>
             <td><p>There was already another update check in progress when this request was
 made.  A new update check will not be started.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="CheckNotStartedReason.THROTTLED">
             <td><code>THROTTLED</code></td>
             <td><code>4</code></td>
             <td><p>The update check was not started, because too many requests to check for
@@ -215,7 +215,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Initiator.USER">
             <td><code>USER</code></td>
             <td><code>1</code></td>
             <td><p>The update check was initiated by an interactive user, or the user is
@@ -223,7 +223,7 @@ otherwise blocked and waiting for the result of this update check.  This
 SHOULD only be used when there is a UI element or flow that a user has
 interacted with which has initiated this update check.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Initiator.SERVICE">
             <td><code>SERVICE</code></td>
             <td><code>2</code></td>
             <td><p>The update check was initiated by a service, not a user-facing aspect
@@ -245,7 +245,7 @@ of the system.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="CheckOptions.initiator">
             <td>1</td>
             <td><code>initiator</code></td>
             <td>
@@ -255,7 +255,7 @@ of the system.</p>
 Policy, and may influence how the update check is performed.</p>
 <p><strong>This is a required field.</strong></p>
 </td>
-        </tr><tr>
+        </tr><tr id="CheckOptions.allow_attaching_to_existing_update_check">
             <td>2</td>
             <td><code>allow_attaching_to_existing_update_check</code></td>
             <td>
@@ -307,7 +307,7 @@ state.
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="InstallationDeferredData.update">
             <td>1</td>
             <td><code>update</code></td>
             <td>
@@ -327,14 +327,14 @@ state.
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="InstallationErrorData.update">
             <td>1</td>
             <td><code>update</code></td>
             <td>
                 <code><a class='link' href='#UpdateInfo'>UpdateInfo</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="InstallationErrorData.installation_progress">
             <td>2</td>
             <td><code>installation_progress</code></td>
             <td>
@@ -353,7 +353,7 @@ state.
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="InstallationProgress.fraction_completed">
             <td>1</td>
             <td><code>fraction_completed</code></td>
             <td>
@@ -378,14 +378,14 @@ an update:</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="InstallingData.update">
             <td>1</td>
             <td><code>update</code></td>
             <td>
                 <code><a class='link' href='#UpdateInfo'>UpdateInfo</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="InstallingData.installation_progress">
             <td>2</td>
             <td><code>installation_progress</code></td>
             <td>
@@ -417,7 +417,7 @@ an update:</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="UpdateInfo.version_available">
             <td>1</td>
             <td><code>version_available</code></td>
             <td>
@@ -427,7 +427,7 @@ an update:</p>
 either a semantic version (A.B.C.D) or an opaque hash.  Clients MUST
 not attempt to inspect this value, it is for display purposes only.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="UpdateInfo.download_size">
             <td>2</td>
             <td><code>download_size</code></td>
             <td>
@@ -446,13 +446,13 @@ not attempt to inspect this value, it is for display purposes only.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Manager_CheckNow_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Manager_CheckNow_Response'>Manager_CheckNow_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Manager_CheckNow_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#CheckNotStartedReason'>CheckNotStartedReason</a></code>
@@ -490,7 +490,7 @@ them.</p>
 </code></pre>
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="State.checking_for_updates">
             <td><code>checking_for_updates</code></td>
             <td>
                 <code><a class='link' href='#CheckingForUpdatesData'>CheckingForUpdatesData</a></code>
@@ -503,7 +503,7 @@ them.</p>
 <li><code>update_deferred_by_policy</code> update is available but deferred by policy</li>
 </ul>
 </td>
-        </tr><tr>
+        </tr><tr id="State.error_checking_for_update">
             <td><code>error_checking_for_update</code></td>
             <td>
                 <code><a class='link' href='#ErrorCheckingForUpdateData'>ErrorCheckingForUpdateData</a></code>
@@ -512,7 +512,7 @@ them.</p>
 a new update.</p>
 <p><strong>This is a terminal state</strong></p>
 </td>
-        </tr><tr>
+        </tr><tr id="State.no_update_available">
             <td><code>no_update_available</code></td>
             <td>
                 <code><a class='link' href='#NoUpdateAvailableData'>NoUpdateAvailableData</a></code>
@@ -520,7 +520,7 @@ a new update.</p>
             <td><p>There is not update available at this time.</p>
 <p><strong>This is a terminal state</strong></p>
 </td>
-        </tr><tr>
+        </tr><tr id="State.installation_deferred_by_policy">
             <td><code>installation_deferred_by_policy</code></td>
             <td>
                 <code><a class='link' href='#InstallationDeferredData'>InstallationDeferredData</a></code>
@@ -529,7 +529,7 @@ a new update.</p>
 this time due to policy restrictions.</p>
 <p><strong>This is a terminal state</strong></p>
 </td>
-        </tr><tr>
+        </tr><tr id="State.installing_update">
             <td><code>installing_update</code></td>
             <td>
                 <code><a class='link' href='#InstallingData'>InstallingData</a></code>
@@ -541,7 +541,7 @@ this time due to policy restrictions.</p>
 <li><code>installation_error</code> on error</li>
 </ul>
 </td>
-        </tr><tr>
+        </tr><tr id="State.waiting_for_reboot">
             <td><code>waiting_for_reboot</code></td>
             <td>
                 <code><a class='link' href='#InstallingData'>InstallingData</a></code>
@@ -553,7 +553,7 @@ this time due to policy restrictions.</p>
 </ul>
 <p><strong>This is a terminal state</strong></p>
 </td>
-        </tr><tr>
+        </tr><tr id="State.installation_error">
             <td><code>installation_error</code></td>
             <td>
                 <code><a class='link' href='#InstallationErrorData'>InstallationErrorData</a></code>

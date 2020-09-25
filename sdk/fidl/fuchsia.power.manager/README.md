@@ -82,12 +82,12 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="RegistrationError.INTERNAL">
             <td><code>INTERNAL</code></td>
             <td><code>0</code></td>
             <td><p>The component encountered an unspecified error while performing the operation.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="RegistrationError.INVALID_HANDLE">
             <td><code>INVALID_HANDLE</code></td>
             <td><code>1</code></td>
             <td><p>At least one handle provided was invalid.</p>
@@ -105,13 +105,13 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="DriverManagerRegistration_Register_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#DriverManagerRegistration_Register_Response'>DriverManagerRegistration_Register_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="DriverManagerRegistration_Register_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#RegistrationError'>RegistrationError</a></code>

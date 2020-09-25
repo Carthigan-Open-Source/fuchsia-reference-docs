@@ -391,14 +391,14 @@ INSPECT | ENUMERATE | DUPLICATE | TRANSFER</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BoolPair.key">
             <td><code>key</code></td>
             <td>
                 <code>string[64]</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="BoolPair.defaultval">
             <td><code>defaultval</code></td>
             <td>
                 <code>bool</code>

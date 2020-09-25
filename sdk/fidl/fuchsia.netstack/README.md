@@ -410,14 +410,14 @@ table.  Returns true if a transaction can be started.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="InterfaceConfig.name">
             <td><code>name</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#interface_name'>interface_name</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="InterfaceConfig.filepath">
             <td><code>filepath</code></td>
             <td>
                 <code>string</code>
@@ -426,7 +426,7 @@ table.  Returns true if a transaction can be started.</p>
 and destruction of the interface, or in accessing the interface using netdump.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="InterfaceConfig.metric">
             <td><code>metric</code></td>
             <td>
                 <code>uint32</code>
@@ -442,14 +442,14 @@ and destruction of the interface, or in accessing the interface using netdump.</
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="NetErr.status">
             <td><code>status</code></td>
             <td>
                 <code><a class='link' href='#Status'>Status</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="NetErr.message">
             <td><code>message</code></td>
             <td>
                 <code>string</code>
@@ -466,42 +466,42 @@ and destruction of the interface, or in accessing the interface using netdump.</
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="NetInterface.id">
             <td><code>id</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="NetInterface.flags">
             <td><code>flags</code></td>
             <td>
                 <code><a class='link' href='#Flags'>Flags</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="NetInterface.features">
             <td><code>features</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.hardware.ethernet/'>fuchsia.hardware.ethernet</a>/<a class='link' href='../fuchsia.hardware.ethernet/#Features'>Features</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="NetInterface.configuration">
             <td><code>configuration</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="NetInterface.name">
             <td><code>name</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#interface_name'>interface_name</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="NetInterface.addr">
             <td><code>addr</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#IpAddress'>IpAddress</a></code>
@@ -513,7 +513,7 @@ an interface has multiple IPv4 addresses.</p>
 IPv4 address (0.0.0.0).</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="NetInterface.netmask">
             <td><code>netmask</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#IpAddress'>IpAddress</a></code>
@@ -523,7 +523,7 @@ IPv4 address (0.0.0.0).</p>
 (0.0.0.0).</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="NetInterface.broadaddr">
             <td><code>broadaddr</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#IpAddress'>IpAddress</a></code>
@@ -533,14 +533,14 @@ IPv4 address (0.0.0.0).</p>
 unspecified IPv4 address (0.0.0.0).</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="NetInterface.ipv6addrs">
             <td><code>ipv6addrs</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#Subnet'>Subnet</a>&gt;</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="NetInterface.hwaddr">
             <td><code>hwaddr</code></td>
             <td>
                 <code>vector&lt;uint8&gt;</code>
@@ -557,49 +557,49 @@ unspecified IPv4 address (0.0.0.0).</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="NetInterface2.id">
             <td><code>id</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="NetInterface2.flags">
             <td><code>flags</code></td>
             <td>
                 <code><a class='link' href='#Flags'>Flags</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="NetInterface2.features">
             <td><code>features</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.hardware.ethernet/'>fuchsia.hardware.ethernet</a>/<a class='link' href='../fuchsia.hardware.ethernet/#Features'>Features</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="NetInterface2.configuration">
             <td><code>configuration</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="NetInterface2.metric">
             <td><code>metric</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="NetInterface2.name">
             <td><code>name</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#interface_name'>interface_name</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="NetInterface2.addr">
             <td><code>addr</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#IpAddress'>IpAddress</a></code>
@@ -611,7 +611,7 @@ an interface has multiple IPv4 addresses.</p>
 IPv4 address (0.0.0.0).</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="NetInterface2.netmask">
             <td><code>netmask</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#IpAddress'>IpAddress</a></code>
@@ -621,7 +621,7 @@ IPv4 address (0.0.0.0).</p>
 (0.0.0.0).</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="NetInterface2.broadaddr">
             <td><code>broadaddr</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#IpAddress'>IpAddress</a></code>
@@ -631,14 +631,14 @@ IPv4 address (0.0.0.0).</p>
 unspecified IPv4 address (0.0.0.0).</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="NetInterface2.ipv6addrs">
             <td><code>ipv6addrs</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#Subnet'>Subnet</a>&gt;</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="NetInterface2.hwaddr">
             <td><code>hwaddr</code></td>
             <td>
                 <code>vector&lt;uint8&gt;</code>
@@ -654,7 +654,7 @@ unspecified IPv4 address (0.0.0.0).</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Netstack_AddEthernetDevice_Response.nicid">
             <td><code>nicid</code></td>
             <td>
                 <code>uint32</code>
@@ -679,28 +679,28 @@ unspecified IPv4 address (0.0.0.0).</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RouteTableEntry.destination">
             <td><code>destination</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#IpAddress'>IpAddress</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="RouteTableEntry.netmask">
             <td><code>netmask</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#IpAddress'>IpAddress</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="RouteTableEntry.gateway">
             <td><code>gateway</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#IpAddress'>IpAddress</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="RouteTableEntry.nicid">
             <td><code>nicid</code></td>
             <td>
                 <code>uint32</code>
@@ -717,35 +717,35 @@ unspecified IPv4 address (0.0.0.0).</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RouteTableEntry2.destination">
             <td><code>destination</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#IpAddress'>IpAddress</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="RouteTableEntry2.netmask">
             <td><code>netmask</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#IpAddress'>IpAddress</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="RouteTableEntry2.gateway">
             <td><code>gateway</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#IpAddress'>IpAddress</a>?</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="RouteTableEntry2.nicid">
             <td><code>nicid</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="RouteTableEntry2.metric">
             <td><code>metric</code></td>
             <td>
                 <code>uint32</code>
@@ -761,14 +761,14 @@ unspecified IPv4 address (0.0.0.0).</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SocketAddress.addr">
             <td><code>addr</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#IpAddress'>IpAddress</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="SocketAddress.port">
             <td><code>port</code></td>
             <td>
                 <code>uint16</code>
@@ -790,15 +790,15 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Protocol.UNSPECIFIED">
             <td><code>UNSPECIFIED</code></td>
             <td><code>0</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Protocol.UDP">
             <td><code>UDP</code></td>
             <td><code>1</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Protocol.TCP">
             <td><code>TCP</code></td>
             <td><code>2</code></td>
             <td></td>
@@ -812,27 +812,27 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Status.OK">
             <td><code>OK</code></td>
             <td><code>0</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Status.UNKNOWN_ERROR">
             <td><code>UNKNOWN_ERROR</code></td>
             <td><code>1</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Status.DNS_ERROR">
             <td><code>DNS_ERROR</code></td>
             <td><code>2</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Status.PARSE_ERROR">
             <td><code>PARSE_ERROR</code></td>
             <td><code>3</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Status.IPV4_ONLY">
             <td><code>IPV4_ONLY</code></td>
             <td><code>4</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Status.UNKNOWN_INTERFACE">
             <td><code>UNKNOWN_INTERFACE</code></td>
             <td><code>5</code></td>
             <td></td>
@@ -849,13 +849,13 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Netstack_AddEthernetDevice_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Netstack_AddEthernetDevice_Response'>Netstack_AddEthernetDevice_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Netstack_AddEthernetDevice_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -868,13 +868,13 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Netstack_GetDhcpClient_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Netstack_GetDhcpClient_Response'>Netstack_GetDhcpClient_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Netstack_GetDhcpClient_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -895,12 +895,12 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Flags.UP">
             <td>UP</td>
             <td>1</td>
             <td><p>Set if the interface is up.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Flags.DHCP">
             <td>DHCP</td>
             <td>2</td>
             <td></td>

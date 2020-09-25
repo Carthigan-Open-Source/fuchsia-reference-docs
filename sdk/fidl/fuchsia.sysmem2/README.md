@@ -166,15 +166,15 @@ data from the Inaccessible buffers to buffers that are visible to the CPU.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="CoherencyDomain.CPU">
             <td><code>CPU</code></td>
             <td><code>0</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="CoherencyDomain.RAM">
             <td><code>RAM</code></td>
             <td><code>1</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="CoherencyDomain.INACCESSIBLE">
             <td><code>INACCESSIBLE</code></td>
             <td><code>2</code></td>
             <td></td>
@@ -210,47 +210,47 @@ insufficiently-defined combos).</p>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ColorSpaceType.INVALID">
             <td><code>INVALID</code></td>
             <td><code>0</code></td>
             <td><p>Not a valid color space type.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ColorSpaceType.SRGB">
             <td><code>SRGB</code></td>
             <td><code>1</code></td>
             <td><p>sRGB</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ColorSpaceType.REC601_NTSC">
             <td><code>REC601_NTSC</code></td>
             <td><code>2</code></td>
             <td><p>601 NTSC (&quot;525 line&quot;) YCbCr primaries, narrow</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ColorSpaceType.REC601_NTSC_FULL_RANGE">
             <td><code>REC601_NTSC_FULL_RANGE</code></td>
             <td><code>3</code></td>
             <td><p>601 NTSC (&quot;525 line&quot;) YCbCr primaries, wide</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ColorSpaceType.REC601_PAL">
             <td><code>REC601_PAL</code></td>
             <td><code>4</code></td>
             <td><p>601 PAL (&quot;625 line&quot;) YCbCr primaries, narrow</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ColorSpaceType.REC601_PAL_FULL_RANGE">
             <td><code>REC601_PAL_FULL_RANGE</code></td>
             <td><code>5</code></td>
             <td><p>601 PAL (&quot;625 line&quot;) YCbCr primaries, wide</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ColorSpaceType.REC709">
             <td><code>REC709</code></td>
             <td><code>6</code></td>
             <td><p>709 YCbCr (not RGB)</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ColorSpaceType.REC2020">
             <td><code>REC2020</code></td>
             <td><code>7</code></td>
             <td><p>2020 YCbCr (not RGB, not YcCbcCrc)</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ColorSpaceType.REC2100">
             <td><code>REC2100</code></td>
             <td><code>8</code></td>
             <td><p>2100 YCbCr (not RGB, not ICtCp)</p>
@@ -268,26 +268,26 @@ and should not be set.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="HeapType.SYSTEM_RAM">
             <td><code>SYSTEM_RAM</code></td>
             <td><code>0</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="HeapType.AMLOGIC_SECURE">
             <td><code>AMLOGIC_SECURE</code></td>
             <td><code>1152921504606912512</code></td>
             <td><p>Heap used for amlogic protected memory.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="HeapType.AMLOGIC_SECURE_VDEC">
             <td><code>AMLOGIC_SECURE_VDEC</code></td>
             <td><code>1152921504606912513</code></td>
             <td><p>Heap used for amlogic protected memory between decrypt and video decode.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="HeapType.GOLDFISH_DEVICE_LOCAL">
             <td><code>GOLDFISH_DEVICE_LOCAL</code></td>
             <td><code>1152921504606978048</code></td>
             <td><p>Heap used by goldfish vulkan for device-local memory.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="HeapType.GOLDFISH_HOST_VISIBLE">
             <td><code>GOLDFISH_HOST_VISIBLE</code></td>
             <td><code>1152921504606978049</code></td>
             <td><p>Heap used by goldfish vulkan for host-visible memory.</p>
@@ -307,88 +307,88 @@ contained within (in contrast with Vulkan).</p>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="PixelFormatType.INVALID">
             <td><code>INVALID</code></td>
             <td><code>0</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="PixelFormatType.R8G8B8A8">
             <td><code>R8G8B8A8</code></td>
             <td><code>1</code></td>
             <td><p>RGB only, 8 bits per each of R/G/B/A sample
 Compatible with VK_FORMAT_R8G8B8A8_UNORM.
 Compatible with ZX_PIXEL_FORMAT_ABGR_8888 and ZX_PIXEL_FORMAT_BGR_x8888.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="PixelFormatType.BGRA32">
             <td><code>BGRA32</code></td>
             <td><code>101</code></td>
             <td><p>32bpp BGRA, 1 plane.  RGB only, 8 bits per each of B/G/R/A sample.
 Compatible with VK_FORMAT_B8G8R8A8_UNORM.
 Compatible with ZX_PIXEL_FORMAT_RGB_x888 and ZX_PIXEL_FORMAT_ARGB_8888.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="PixelFormatType.I420">
             <td><code>I420</code></td>
             <td><code>102</code></td>
             <td><p>YUV only, 8 bits per Y sample
 Compatible with VK_FORMAT_G8_B8_R8_3PLANE_420_UNORM.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="PixelFormatType.M420">
             <td><code>M420</code></td>
             <td><code>103</code></td>
             <td><p>YUV only, 8 bits per Y sample
 Not compatible with any vulkan format.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="PixelFormatType.NV12">
             <td><code>NV12</code></td>
             <td><code>104</code></td>
             <td><p>YUV only, 8 bits per Y sample
 Compatible with VK_FORMAT_G8_B8R8_2PLANE_420_UNORM.
 Compatible with ZX_PIXEL_FORMAT_NV12.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="PixelFormatType.YUY2">
             <td><code>YUY2</code></td>
             <td><code>105</code></td>
             <td><p>YUV only, 8 bits per Y sample
 Compatible with VK_FORMAT_G8B8G8R8_422_UNORM.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="PixelFormatType.MJPEG">
             <td><code>MJPEG</code></td>
             <td><code>106</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="PixelFormatType.YV12">
             <td><code>YV12</code></td>
             <td><code>107</code></td>
             <td><p>YUV only, 8 bits per Y sample
 Compatible with VK_FORMAT_G8_B8_R8_3PLANE_420_UNORM with B and R swizzled.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="PixelFormatType.BGR24">
             <td><code>BGR24</code></td>
             <td><code>108</code></td>
             <td><p>24bpp BGR, 1 plane. RGB only, 8 bits per each of B/G/R sample
 Compatible with VK_FORMAT_B8G8R8_UNORM.
 Compatible with ZX_PIXEL_FORMAT_RGB_888.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="PixelFormatType.RGB565">
             <td><code>RGB565</code></td>
             <td><code>109</code></td>
             <td><p>16bpp RGB, 1 plane. 5 bits R, 6 bits G, 5 bits B
 Compatible with VK_FORMAT_R5G6B5_UNORM_PACK16.
 Compatible with ZX_PIXEL_FORMAT_RGB_565.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="PixelFormatType.RGB332">
             <td><code>RGB332</code></td>
             <td><code>110</code></td>
             <td><p>8bpp RGB, 1 plane. 3 bits R, 3 bits G, 2 bits B
 Not compatible with any vulkan format.
 Compatible with ZX_PIXEL_FORMAT_RGB_332.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="PixelFormatType.RGB2220">
             <td><code>RGB2220</code></td>
             <td><code>111</code></td>
             <td><p>8bpp RGB, 1 plane. 2 bits R, 2 bits G, 2 bits B
 Not compatible with any vulkan format.
 Compatible with ZX_PIXEL_FORMAT_RGB_2220.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="PixelFormatType.L8">
             <td><code>L8</code></td>
             <td><code>112</code></td>
             <td><p>8bpp, Luminance-only.
@@ -413,7 +413,7 @@ constraints from multiple participants.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="BufferCollectionConstraints.usage">
             <td>1</td>
             <td><code>usage</code></td>
             <td>
@@ -425,7 +425,7 @@ PixelFormat or similar when multiple compatible options exist.</p>
 <p>At least one usage bit must be specified unless the whole
 BufferCollectionConstraints is logically null (no fields set).</p>
 </td>
-        </tr><tr>
+        </tr><tr id="BufferCollectionConstraints.min_buffer_count_for_camping">
             <td>2</td>
             <td><code>min_buffer_count_for_camping</code></td>
             <td>
@@ -445,7 +445,7 @@ significant duration may (ideally will) be flagged as a failure.  In
 testing scenarios, the participant may not be provided with more buffers
 than this concurrently.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="BufferCollectionConstraints.min_buffer_count_for_dedicated_slack">
             <td>3</td>
             <td><code>min_buffer_count_for_dedicated_slack</code></td>
             <td>
@@ -465,7 +465,7 @@ participants are expected to continue to work without getting stuck.  If
 a buffer is needed for forward progress reasons, that buffer should be
 accounted for in min_buffer_count_for_camping.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="BufferCollectionConstraints.min_buffer_count_for_shared_slack">
             <td>4</td>
             <td><code>min_buffer_count_for_shared_slack</code></td>
             <td>
@@ -484,7 +484,7 @@ participants are expected to continue to work without getting stuck.  If
 a buffer is needed for forward progress reasons, that buffer should be
 accounted for in min_buffer_count_for_camping.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="BufferCollectionConstraints.min_buffer_count">
             <td>5</td>
             <td><code>min_buffer_count</code></td>
             <td>
@@ -497,7 +497,7 @@ constrain the overall BufferCollectionInfo_2.buffer_count.  Any such
 participant should still fill out the min_buffer_count_for_* fields.</p>
 <p>If this field is un-set, the logical min_buffer_count is 1.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="BufferCollectionConstraints.max_buffer_count">
             <td>6</td>
             <td><code>max_buffer_count</code></td>
             <td>
@@ -510,7 +510,7 @@ constrain the overall BufferCollectionInfo_2.buffer_count.  Any such
 participant should still fill out the min_buffer_count_for_* fields.</p>
 <p>If this field is un-set, the logical max_buffer_count is 0xFFFFFFFF.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="BufferCollectionConstraints.buffer_memory_constraints">
             <td>7</td>
             <td><code>buffer_memory_constraints</code></td>
             <td>
@@ -524,7 +524,7 @@ via buffer_memory_constraints.</p>
 <p>If un-set, the client is specifying &quot;don't care&quot; re. any buffer memory
 constraints.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="BufferCollectionConstraints.image_format_constraints">
             <td>8</td>
             <td><code>image_format_constraints</code></td>
             <td>
@@ -540,7 +540,7 @@ BufferCollectionConstraints) are retained.</p>
 <p>un-set means no image format constraints.  set but zero length is an
 error.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="BufferCollectionConstraints.need_clear_aux_buffers_for_secure">
             <td>9</td>
             <td><code>need_clear_aux_buffers_for_secure</code></td>
             <td>
@@ -553,7 +553,7 @@ BufferMemoryConstraints specify allow_clear_aux_buffers_for_secure.  If
 with secure memory (depending on supported heaps), without clear aux
 buffers.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="BufferCollectionConstraints.allow_clear_aux_buffers_for_secure">
             <td>10</td>
             <td><code>allow_clear_aux_buffers_for_secure</code></td>
             <td>
@@ -583,7 +583,7 @@ need_clear_aux_buffers_for_secure true.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="BufferCollectionInfo.settings">
             <td>1</td>
             <td><code>settings</code></td>
             <td>
@@ -592,7 +592,7 @@ need_clear_aux_buffers_for_secure true.</p>
             <td><p>These settings apply to all the buffers in the inital buffer allocation.
 This must be set.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="BufferCollectionInfo.buffers">
             <td>2</td>
             <td><code>buffers</code></td>
             <td>
@@ -625,14 +625,14 @@ use to the participant.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="BufferMemoryConstraints.min_size_bytes">
             <td>1</td>
             <td><code>min_size_bytes</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="BufferMemoryConstraints.max_size_bytes">
             <td>2</td>
             <td><code>max_size_bytes</code></td>
             <td>
@@ -640,14 +640,14 @@ use to the participant.</p>
             </td>
             <td><p>un-set is treated as 0xFFFFFFFF.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="BufferMemoryConstraints.physically_contiguous_required">
             <td>3</td>
             <td><code>physically_contiguous_required</code></td>
             <td>
                 <code>bool</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="BufferMemoryConstraints.secure_required">
             <td>4</td>
             <td><code>secure_required</code></td>
             <td>
@@ -656,7 +656,7 @@ use to the participant.</p>
             <td><p>If true, at least one participant requires secure memory.</p>
 <p>When aggregating BufferCollectionConstraints, these values boolean-OR.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="BufferMemoryConstraints.cpu_domain_supported">
             <td>5</td>
             <td><code>cpu_domain_supported</code></td>
             <td>
@@ -670,21 +670,21 @@ incorrect data to RAM), and a consumer reading using the CPU must
 invalidate CPU cache before reading (the producer doesn't guarantee
 zero stale &quot;clean&quot; cache lines)</p>
 </td>
-        </tr><tr>
+        </tr><tr id="BufferMemoryConstraints.ram_domain_supported">
             <td>6</td>
             <td><code>ram_domain_supported</code></td>
             <td>
                 <code>bool</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="BufferMemoryConstraints.inaccessible_domain_supported">
             <td>7</td>
             <td><code>inaccessible_domain_supported</code></td>
             <td>
                 <code>bool</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="BufferMemoryConstraints.heap_permitted">
             <td>8</td>
             <td><code>heap_permitted</code></td>
             <td>
@@ -705,35 +705,35 @@ memory is allocated on should leave this field un-set.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="BufferMemorySettings.size_bytes">
             <td>1</td>
             <td><code>size_bytes</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="BufferMemorySettings.is_physically_contiguous">
             <td>2</td>
             <td><code>is_physically_contiguous</code></td>
             <td>
                 <code>bool</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="BufferMemorySettings.is_secure">
             <td>3</td>
             <td><code>is_secure</code></td>
             <td>
                 <code>bool</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="BufferMemorySettings.coherency_domain">
             <td>4</td>
             <td><code>coherency_domain</code></td>
             <td>
                 <code><a class='link' href='#CoherencyDomain'>CoherencyDomain</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="BufferMemorySettings.heap">
             <td>5</td>
             <td><code>heap</code></td>
             <td>
@@ -753,35 +753,35 @@ See above in this file for heap identifier values.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="BufferUsage.none">
             <td>1</td>
             <td><code>none</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="BufferUsage.cpu">
             <td>2</td>
             <td><code>cpu</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="BufferUsage.vulkan">
             <td>3</td>
             <td><code>vulkan</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="BufferUsage.display">
             <td>4</td>
             <td><code>display</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="BufferUsage.video">
             <td>5</td>
             <td><code>video</code></td>
             <td>
@@ -804,21 +804,21 @@ in the CoherencyDomain enum.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="CoherencyDomainSupport.cpu_supported">
             <td>1</td>
             <td><code>cpu_supported</code></td>
             <td>
                 <code>bool</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="CoherencyDomainSupport.ram_supported">
             <td>2</td>
             <td><code>ram_supported</code></td>
             <td>
                 <code>bool</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="CoherencyDomainSupport.inaccessible_supported">
             <td>3</td>
             <td><code>inaccessible_supported</code></td>
             <td>
@@ -839,7 +839,7 @@ Parametric color spaces may require additional properties.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="ColorSpace.type">
             <td>1</td>
             <td><code>type</code></td>
             <td>
@@ -860,7 +860,7 @@ on which sysmem can select the correct Heap to use.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="HeapProperties.coherency_domain_support">
             <td>1</td>
             <td><code>coherency_domain_support</code></td>
             <td>
@@ -868,7 +868,7 @@ on which sysmem can select the correct Heap to use.</p>
             </td>
             <td><p>Status of support for coherency domains.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="HeapProperties.need_clear">
             <td>2</td>
             <td><code>need_clear</code></td>
             <td>
@@ -888,7 +888,7 @@ on which sysmem can select the correct Heap to use.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="ImageFormat.pixel_format">
             <td>1</td>
             <td><code>pixel_format</code></td>
             <td>
@@ -896,7 +896,7 @@ on which sysmem can select the correct Heap to use.</p>
             </td>
             <td><p>Pixel format.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ImageFormat.coded_width">
             <td>2</td>
             <td><code>coded_width</code></td>
             <td>
@@ -905,7 +905,7 @@ on which sysmem can select the correct Heap to use.</p>
             <td><p>Row width in pixels that exist in the buffer.  Must be &gt;= display_width.
 Can be &lt; the width implied by stride_bytes.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ImageFormat.coded_height">
             <td>3</td>
             <td><code>coded_height</code></td>
             <td>
@@ -913,14 +913,14 @@ Can be &lt; the width implied by stride_bytes.</p>
             </td>
             <td><p>Number of rows.  Must be &gt;= display_height.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ImageFormat.bytes_per_row">
             <td>4</td>
             <td><code>bytes_per_row</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ImageFormat.display_width">
             <td>5</td>
             <td><code>display_width</code></td>
             <td>
@@ -929,7 +929,7 @@ Can be &lt; the width implied by stride_bytes.</p>
             <td><p>Row width in pixels that are to be displayed.  This can be &lt;=
 coded_width.  Any cropping occurs on the right of the image (not left).</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ImageFormat.display_height">
             <td>6</td>
             <td><code>display_height</code></td>
             <td>
@@ -938,7 +938,7 @@ coded_width.  Any cropping occurs on the right of the image (not left).</p>
             <td><p>Number of rows to be displayed.  This can be &lt;= coded_height, with any
 cropping on the bottom (not top).</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ImageFormat.color_space">
             <td>7</td>
             <td><code>color_space</code></td>
             <td>
@@ -946,7 +946,7 @@ cropping on the bottom (not top).</p>
             </td>
             <td><p>Color space.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ImageFormat.pixel_aspect_ratio_width">
             <td>8</td>
             <td><code>pixel_aspect_ratio_width</code></td>
             <td>
@@ -965,7 +965,7 @@ unknown pixel_aspect_ratio.  A default of 1:1 can be appropriate in some
 cases, but a consumer may determine the actual pixel_aspect_ratio by OOB
 means.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ImageFormat.pixel_aspect_ratio_height">
             <td>9</td>
             <td><code>pixel_aspect_ratio_height</code></td>
             <td>
@@ -984,7 +984,7 @@ means.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="ImageFormatConstraints.pixel_format">
             <td>1</td>
             <td><code>pixel_format</code></td>
             <td>
@@ -997,7 +997,7 @@ with an entry per PixelFormat.  It's not uncommon for the other fields
 of ImageFormatConstraints to vary by PixelFormat - for example for a
 linear format to support smaller max size than a tiled format.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ImageFormatConstraints.color_spaces">
             <td>2</td>
             <td><code>color_spaces</code></td>
             <td>
@@ -1006,7 +1006,7 @@ linear format to support smaller max size than a tiled format.</p>
             <td><p>Empty is an error.  Redundant entries are an error.  Arbitrary ordering
 is not an error.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ImageFormatConstraints.min_coded_width">
             <td>3</td>
             <td><code>min_coded_width</code></td>
             <td>
@@ -1021,7 +1021,7 @@ by taking the max, required_min_coded_width aggregates by taking the
 min.</p>
 <p>See also required_min_coded_width.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ImageFormatConstraints.max_coded_width">
             <td>4</td>
             <td><code>max_coded_width</code></td>
             <td>
@@ -1032,7 +1032,7 @@ min.</p>
 composited.
 un-set is treated as 0xFFFFFFFF.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ImageFormatConstraints.min_coded_height">
             <td>5</td>
             <td><code>min_coded_height</code></td>
             <td>
@@ -1041,7 +1041,7 @@ un-set is treated as 0xFFFFFFFF.</p>
             <td><p>Minimum height in pixels.  For example a video decoder participant may
 set this field to the coded_height specified by a stream.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ImageFormatConstraints.max_coded_height">
             <td>6</td>
             <td><code>max_coded_height</code></td>
             <td>
@@ -1052,7 +1052,7 @@ set this field to the coded_height specified by a stream.</p>
 composited.
 un-set is treated as 0xFFFFFFFF.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ImageFormatConstraints.min_bytes_per_row">
             <td>7</td>
             <td><code>min_bytes_per_row</code></td>
             <td>
@@ -1060,7 +1060,7 @@ un-set is treated as 0xFFFFFFFF.</p>
             </td>
             <td><p>Must be &gt;= the value implied by min_coded_width for plane 0.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ImageFormatConstraints.max_bytes_per_row">
             <td>8</td>
             <td><code>max_bytes_per_row</code></td>
             <td>
@@ -1069,7 +1069,7 @@ un-set is treated as 0xFFFFFFFF.</p>
             <td><p>Must be &gt;= the value implied by max_coded_width for plane 0.
 un-set is treated as 0xFFFFFFFF.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ImageFormatConstraints.max_coded_width_times_coded_height">
             <td>9</td>
             <td><code>max_coded_width_times_coded_height</code></td>
             <td>
@@ -1080,7 +1080,7 @@ BufferSettings.size_bytes, and can also be enforced directly via this
 field.
 un-set is treated as 0xFFFFFFFF.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ImageFormatConstraints.coded_width_divisor">
             <td>10</td>
             <td><code>coded_width_divisor</code></td>
             <td>
@@ -1089,7 +1089,7 @@ un-set is treated as 0xFFFFFFFF.</p>
             <td><p>coded_width % width_divisor must be 0.
 un-set is treated as 1.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ImageFormatConstraints.coded_height_divisor">
             <td>11</td>
             <td><code>coded_height_divisor</code></td>
             <td>
@@ -1098,7 +1098,7 @@ un-set is treated as 1.</p>
             <td><p>coded_height % height_divisor must be 0.
 un-set is treated as 1.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ImageFormatConstraints.bytes_per_row_divisor">
             <td>12</td>
             <td><code>bytes_per_row_divisor</code></td>
             <td>
@@ -1107,7 +1107,7 @@ un-set is treated as 1.</p>
             <td><p>bytes_per_row % bytes_per_row_divisor must be 0.
 un-set is treated as 1.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ImageFormatConstraints.start_offset_divisor">
             <td>13</td>
             <td><code>start_offset_divisor</code></td>
             <td>
@@ -1116,7 +1116,7 @@ un-set is treated as 1.</p>
             <td><p>vmo_usable_start % start_offset_divisor must be 0.
 un-set is treated as 1.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ImageFormatConstraints.display_width_divisor">
             <td>14</td>
             <td><code>display_width_divisor</code></td>
             <td>
@@ -1125,7 +1125,7 @@ un-set is treated as 1.</p>
             <td><p>display_width % display_width_divisor must be 0.
 un-set is treated as 1.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ImageFormatConstraints.display_height_divisor">
             <td>15</td>
             <td><code>display_height_divisor</code></td>
             <td>
@@ -1134,7 +1134,7 @@ un-set is treated as 1.</p>
             <td><p>display_height % display_height_divisor must be 0.
 un-set is treated as 1.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ImageFormatConstraints.required_min_coded_width">
             <td>16</td>
             <td><code>required_min_coded_width</code></td>
             <td>
@@ -1169,14 +1169,14 @@ that can (optionally) also handle 90 degree rotated version of the max
 dimensions / alternate required bounds for another main aspect ratio.
 un-set is treated as 0xFFFFFFFF.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ImageFormatConstraints.required_max_coded_width">
             <td>17</td>
             <td><code>required_max_coded_width</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ImageFormatConstraints.required_min_coded_height">
             <td>18</td>
             <td><code>required_min_coded_height</code></td>
             <td>
@@ -1184,14 +1184,14 @@ un-set is treated as 0xFFFFFFFF.</p>
             </td>
             <td><p>un-set is treated as 0xFFFFFFFF.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ImageFormatConstraints.required_max_coded_height">
             <td>19</td>
             <td><code>required_max_coded_height</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ImageFormatConstraints.required_min_bytes_per_row">
             <td>20</td>
             <td><code>required_min_bytes_per_row</code></td>
             <td>
@@ -1199,7 +1199,7 @@ un-set is treated as 0xFFFFFFFF.</p>
             </td>
             <td><p>un-set is treated as 0xFFFFFFFF.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ImageFormatConstraints.required_max_bytes_per_row">
             <td>21</td>
             <td><code>required_max_bytes_per_row</code></td>
             <td>
@@ -1222,14 +1222,14 @@ reasons).</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="PixelFormat.type">
             <td>1</td>
             <td><code>type</code></td>
             <td>
                 <code><a class='link' href='#PixelFormatType'>PixelFormatType</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="PixelFormat.format_modifier_value">
             <td>2</td>
             <td><code>format_modifier_value</code></td>
             <td>
@@ -1253,14 +1253,14 @@ vendor-defined.  See format_modifier.fidl for potentially-valid values.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="SingleBufferSettings.buffer_settings">
             <td>1</td>
             <td><code>buffer_settings</code></td>
             <td>
                 <code><a class='link' href='#BufferMemorySettings'>BufferMemorySettings</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="SingleBufferSettings.image_format_constraints">
             <td>2</td>
             <td><code>image_format_constraints</code></td>
             <td>
@@ -1284,7 +1284,7 @@ buffers.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="VmoBuffer.vmo">
             <td>1</td>
             <td><code>vmo</code></td>
             <td>
@@ -1295,7 +1295,7 @@ buffer_lifetime_ordinal), but each vmo handle must be a separate handle.</p>
 <p>|vmo| can be un-set if a participant has no usage which requires a
 VMO handle.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="VmoBuffer.vmo_usable_start">
             <td>2</td>
             <td><code>vmo_usable_start</code></td>
             <td>
@@ -1305,7 +1305,7 @@ VMO handle.</p>
 size in bytes, and leave sufficient room for
 BufferMemorySettings.size_bytes before the end of the VMO.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="VmoBuffer.aux_vmo">
             <td>3</td>
             <td><code>aux_vmo</code></td>
             <td>

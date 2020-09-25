@@ -548,7 +548,7 @@ Volumes combined.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="VolumeInfo.slice_size">
             <td><code>slice_size</code></td>
             <td>
                 <code>uint64</code>
@@ -556,7 +556,7 @@ Volumes combined.</p>
             <td><p>Size of a single slice, in bytes.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="VolumeInfo.vslice_count">
             <td><code>vslice_count</code></td>
             <td>
                 <code>uint64</code>
@@ -564,7 +564,7 @@ Volumes combined.</p>
             <td><p>Number of addressable slices.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="VolumeInfo.pslice_total_count">
             <td><code>pslice_total_count</code></td>
             <td>
                 <code>uint64</code>
@@ -572,7 +572,7 @@ Volumes combined.</p>
             <td><p>Total number of allocatable slices.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="VolumeInfo.pslice_allocated_count">
             <td><code>pslice_allocated_count</code></td>
             <td>
                 <code>uint64</code>
@@ -592,7 +592,7 @@ to each Volume.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="VolumeManagerInfo.slice_size">
             <td><code>slice_size</code></td>
             <td>
                 <code>uint64</code>
@@ -600,7 +600,7 @@ to each Volume.</p>
             <td><p>Size of a single slice, in bytes.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="VolumeManagerInfo.current_slice_count">
             <td><code>current_slice_count</code></td>
             <td>
                 <code>uint64</code>
@@ -608,7 +608,7 @@ to each Volume.</p>
             <td><p>Size in bytes of the partition the VolumeManager is able to address with respect to the available space.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="VolumeManagerInfo.maximum_slice_count">
             <td><code>maximum_slice_count</code></td>
             <td>
                 <code>uint64</code>
@@ -633,7 +633,7 @@ starting offset, starting from the &quot;index zero&quot; slice.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="VsliceRange.allocated">
             <td><code>allocated</code></td>
             <td>
                 <code>bool</code>
@@ -641,7 +641,7 @@ starting offset, starting from the &quot;index zero&quot; slice.</p>
             <td><p>True if the virtual slices are allocated, false otherwise.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="VsliceRange.count">
             <td><code>count</code></td>
             <td>
                 <code>uint64</code>

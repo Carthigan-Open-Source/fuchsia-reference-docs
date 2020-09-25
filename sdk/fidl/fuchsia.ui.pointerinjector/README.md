@@ -134,7 +134,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="DeviceType.TOUCH">
             <td><code>TOUCH</code></td>
             <td><code>1</code></td>
             <td><p>A device intended for manipulation by direct contact over its surface.</p>
@@ -166,7 +166,7 @@ occluding clients cannot latch, because latched clients must be in
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="DispatchPolicy.EXCLUSIVE_TARGET">
             <td><code>EXCLUSIVE_TARGET</code></td>
             <td><code>1</code></td>
             <td><p>A single client latches onto a pointer event stream, where:</p>
@@ -180,7 +180,7 @@ Ownership is assigned immediately to the client.</li>
 availability of dispatch to the client, but by itself, does <em>not</em>
 confer immunity against UI redress attacks.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="DispatchPolicy.TOP_HIT_AND_ANCESTORS_IN_TARGET">
             <td><code>TOP_HIT_AND_ANCESTORS_IN_TARGET</code></td>
             <td><code>2</code></td>
             <td><p>Multiple clients may latch onto a pointer stream, where:</p>
@@ -215,22 +215,22 @@ ADD - CHANGE* - REMOVE</p>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="EventPhase.ADD">
             <td><code>ADD</code></td>
             <td><code>1</code></td>
             <td><p>The device has started tracking the pointer.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="EventPhase.CHANGE">
             <td><code>CHANGE</code></td>
             <td><code>2</code></td>
             <td><p>The device has reported an update to the pointer state.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="EventPhase.REMOVE">
             <td><code>REMOVE</code></td>
             <td><code>3</code></td>
             <td><p>The device has stopped tracking the pointer.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="EventPhase.CANCEL">
             <td><code>CANCEL</code></td>
             <td><code>4</code></td>
             <td><p>The event stream is no longer available.</p>
@@ -252,7 +252,7 @@ ADD - CHANGE* - REMOVE</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="Config.device_id">
             <td>1</td>
             <td><code>device_id</code></td>
             <td>
@@ -260,7 +260,7 @@ ADD - CHANGE* - REMOVE</p>
             </td>
             <td><p>An identifier for the pointer device that issues pointer event streams.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Config.device_type">
             <td>2</td>
             <td><code>device_type</code></td>
             <td>
@@ -268,7 +268,7 @@ ADD - CHANGE* - REMOVE</p>
             </td>
             <td><p>A characterization of the pointer device.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Config.context">
             <td>3</td>
             <td><code>context</code></td>
             <td>
@@ -278,7 +278,7 @@ ADD - CHANGE* - REMOVE</p>
 <p>Note: To avoid circular injection scenarios, |context| must be a
 strict ancestor of |target|.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Config.target">
             <td>4</td>
             <td><code>target</code></td>
             <td>
@@ -288,7 +288,7 @@ strict ancestor of |target|.</p>
 <p>Note: To avoid circular injection scenarios, |target| must be a strict
 descendant of |context|.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Config.viewport">
             <td>5</td>
             <td><code>viewport</code></td>
             <td>
@@ -297,7 +297,7 @@ descendant of |context|.</p>
             <td><p>The initial viewport for injected events. Subsequent modifications to
 the viewport can also be sent synchronously with injected events.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Config.dispatch_policy">
             <td>6</td>
             <td><code>dispatch_policy</code></td>
             <td>
@@ -320,7 +320,7 @@ as surface occlusion by clients inside and outside of |target|.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="Event.timestamp">
             <td>1</td>
             <td><code>timestamp</code></td>
             <td>
@@ -329,7 +329,7 @@ as surface occlusion by clients inside and outside of |target|.</p>
             <td><p>The time when this event was observed.</p>
 <p>Required.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Event.data">
             <td>2</td>
             <td><code>data</code></td>
             <td>
@@ -338,7 +338,7 @@ as surface occlusion by clients inside and outside of |target|.</p>
             <td><p>The event's data.</p>
 <p>Required.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Event.trace_flow_id">
             <td>3</td>
             <td><code>trace_flow_id</code></td>
             <td>
@@ -360,7 +360,7 @@ All fields are required.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="PointerSample.pointer_id">
             <td>1</td>
             <td><code>pointer_id</code></td>
             <td>
@@ -369,7 +369,7 @@ All fields are required.</p>
             <td><p>An identifier of the pointer that issued this event.
 It is unique only to a specific pointer device.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="PointerSample.phase">
             <td>2</td>
             <td><code>phase</code></td>
             <td>
@@ -377,7 +377,7 @@ It is unique only to a specific pointer device.</p>
             </td>
             <td><p>The state of this event in the pointer event stream's state machine.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="PointerSample.position_in_viewport">
             <td>3</td>
             <td><code>position_in_viewport</code></td>
             <td>
@@ -423,7 +423,7 @@ viewport coordinate system to the dispatch client's coordinate system.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="Viewport.extents">
             <td>1</td>
             <td><code>extents</code></td>
             <td>
@@ -432,7 +432,7 @@ viewport coordinate system to the dispatch client's coordinate system.</p>
             <td><p>The viewport's minimal and maximal extents in the viewport coordinate
 system.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Viewport.viewport_to_context_transform">
             <td>2</td>
             <td><code>viewport_to_context_transform</code></td>
             <td>
@@ -465,7 +465,7 @@ ancestor of the target.
 the viewport's position and size, relative to the target.</p>
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Context.view">
             <td><code>view</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.ui.views/'>fuchsia.ui.views</a>/<a class='link' href='../fuchsia.ui.views/#ViewRef'>ViewRef</a></code>
@@ -485,7 +485,7 @@ the viewport's position and size, relative to the target.</p>
 Each data may have a different issuance policy.</p>
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Data.viewport">
             <td><code>viewport</code></td>
             <td>
                 <code><a class='link' href='#Viewport'>Viewport</a></code>
@@ -496,7 +496,7 @@ interpret the position and scale of pointer events dispatched to it.</p>
 <li>It is issued on every change to the viewport.</li>
 </ul>
 </td>
-        </tr><tr>
+        </tr><tr id="Data.pointer_sample">
             <td><code>pointer_sample</code></td>
             <td>
                 <code><a class='link' href='#PointerSample'>PointerSample</a></code>
@@ -515,7 +515,7 @@ interpret the position and scale of pointer events dispatched to it.</p>
 The particular dispatch policy is specified in |Config|.</p>
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Target.view">
             <td><code>view</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.ui.views/'>fuchsia.ui.views</a>/<a class='link' href='../fuchsia.ui.views/#ViewRef'>ViewRef</a></code>

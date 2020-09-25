@@ -259,7 +259,7 @@ Type: <code>uint16</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="RampType.SCALE_LINEAR">
             <td><code>SCALE_LINEAR</code></td>
             <td><code>1</code></td>
             <td><p>Amplitude scale changes at a fixed rate across the ramp duration.</p>
@@ -274,11 +274,11 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="UpdateEffectError.INVALID_CONFIG">
             <td><code>INVALID_CONFIG</code></td>
             <td><code>1</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="UpdateEffectError.NOT_FOUND">
             <td><code>NOT_FOUND</code></td>
             <td><code>2</code></td>
             <td></td>
@@ -295,13 +295,13 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="EffectsController_UpdateEffect_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#EffectsController_UpdateEffect_Response'>EffectsController_UpdateEffect_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="EffectsController_UpdateEffect_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#UpdateEffectError'>UpdateEffectError</a></code>

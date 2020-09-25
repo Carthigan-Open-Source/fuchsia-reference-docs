@@ -419,7 +419,7 @@ or able to provide the requested service, it should close the <code>channel</cod
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="EnvironmentOptions.inherit_parent_services">
             <td><code>inherit_parent_services</code></td>
             <td>
                 <code>bool</code>
@@ -428,7 +428,7 @@ or able to provide the requested service, it should close the <code>channel</cod
 parent environment.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="EnvironmentOptions.use_parent_runners">
             <td><code>use_parent_runners</code></td>
             <td>
                 <code>bool</code>
@@ -438,7 +438,7 @@ by the parent environment. If false, a new runner will be started
 in this environment for components.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="EnvironmentOptions.kill_on_oom">
             <td><code>kill_on_oom</code></td>
             <td>
                 <code>bool</code>
@@ -448,7 +448,7 @@ situations by setting the <code>ZX_PROP_JOB_KILL_ON_OOM</code> property on this
 environment's job.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="EnvironmentOptions.delete_storage_on_death">
             <td><code>delete_storage_on_death</code></td>
             <td>
                 <code>bool</code>
@@ -467,7 +467,7 @@ be persistent, and instead be deleted when this environment is killed.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FileDescriptor.type0">
             <td><code>type0</code></td>
             <td>
                 <code>int32</code>
@@ -475,21 +475,21 @@ be persistent, and instead be deleted when this environment is killed.</p>
             <td><p>The FDIO types of the handle (e.g., <code>FA_FDIO_REMOTE</code>).</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="FileDescriptor.type1">
             <td><code>type1</code></td>
             <td>
                 <code>int32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="FileDescriptor.type2">
             <td><code>type2</code></td>
             <td>
                 <code>int32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="FileDescriptor.handle0">
             <td><code>handle0</code></td>
             <td>
                 <code>handle&lt;handle&gt;?</code>
@@ -497,14 +497,14 @@ be persistent, and instead be deleted when this environment is killed.</p>
             <td><p>The handles for the file descriptor (e.g., a channel).</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="FileDescriptor.handle1">
             <td><code>handle1</code></td>
             <td>
                 <code>handle&lt;handle&gt;?</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="FileDescriptor.handle2">
             <td><code>handle2</code></td>
             <td>
                 <code>handle&lt;handle&gt;?</code>
@@ -520,7 +520,7 @@ be persistent, and instead be deleted when this environment is killed.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FlatNamespace.paths">
             <td><code>paths</code></td>
             <td>
                 <code>vector&lt;string&gt;</code>
@@ -529,7 +529,7 @@ be persistent, and instead be deleted when this environment is killed.</p>
 <p>For example, [&quot;/pkg&quot;, &quot;/svc&quot;].</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="FlatNamespace.directories">
             <td><code>directories</code></td>
             <td>
                 <code>vector&lt;channel&gt;</code>
@@ -548,7 +548,7 @@ services from it.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="LaunchInfo.url">
             <td><code>url</code></td>
             <td>
                 <code><a class='link' href='#component_url'>component_url</a></code>
@@ -559,7 +559,7 @@ such as an unforgeable token. This field is included in this iteration to
 ease the transition from the previous component interfaces.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="LaunchInfo.arguments">
             <td><code>arguments</code></td>
             <td>
                 <code>vector&lt;string&gt;?</code>
@@ -567,7 +567,7 @@ ease the transition from the previous component interfaces.</p>
             <td><p>The arguments to be provided to the component.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="LaunchInfo.out">
             <td><code>out</code></td>
             <td>
                 <code><a class='link' href='#FileDescriptor'>FileDescriptor</a>?</code>
@@ -576,7 +576,7 @@ ease the transition from the previous component interfaces.</p>
 <p>If null, the component will use the default stdout for the environment.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="LaunchInfo.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#FileDescriptor'>FileDescriptor</a>?</code>
@@ -585,7 +585,7 @@ ease the transition from the previous component interfaces.</p>
 <p>If null, the component will use the default stderr for the environment.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="LaunchInfo.directory_request">
             <td><code>directory_request</code></td>
             <td>
                 <code>handle&lt;channel&gt;?</code>
@@ -596,7 +596,7 @@ to connect to other directories (such as &quot;debug/&quot; or &quot;diagnostics
 publishes in their outgoing directory.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="LaunchInfo.flat_namespace">
             <td><code>flat_namespace</code></td>
             <td>
                 <code><a class='link' href='#FlatNamespace'>FlatNamespace</a>?</code>
@@ -608,7 +608,7 @@ HACK(alhaad): Adding mount points for deprecated default directories like
 '/data' will override the default.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="LaunchInfo.additional_services">
             <td><code>additional_services</code></td>
             <td>
                 <code><a class='link' href='#ServiceList'>ServiceList</a>?</code>
@@ -628,7 +628,7 @@ services are in addition to those coming from Environment.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Package.data">
             <td><code>data</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a>?</code>
@@ -638,7 +638,7 @@ component is intended to run in the Dart virtual machine, this data
 might contain a dartx package.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Package.directory">
             <td><code>directory</code></td>
             <td>
                 <code>handle&lt;channel&gt;?</code>
@@ -648,7 +648,7 @@ component is stored in pkgfs, this directory will be the pkgfs
 directory containing the package.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Package.resolved_url">
             <td><code>resolved_url</code></td>
             <td>
                 <code><a class='link' href='#component_url'>component_url</a></code>
@@ -667,7 +667,7 @@ directory containing the package.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ProgramMetadata.key">
             <td><code>key</code></td>
             <td>
                 <code>string</code>
@@ -676,7 +676,7 @@ directory containing the package.</p>
 component, or &quot;data&quot; for a flutter/dart component.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="ProgramMetadata.value">
             <td><code>value</code></td>
             <td>
                 <code>string</code>
@@ -694,7 +694,7 @@ component, or &quot;data&quot; for a flutter/dart component.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ServiceList.names">
             <td><code>names</code></td>
             <td>
                 <code>vector&lt;string&gt;</code>
@@ -702,7 +702,7 @@ component, or &quot;data&quot; for a flutter/dart component.</p>
             <td><p>A list of services that can be requested from <code>provider</code>.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="ServiceList.provider">
             <td><code>provider</code></td>
             <td>
                 <code><a class='link' href='#ServiceProvider'>ServiceProvider</a>?</code>
@@ -710,7 +710,7 @@ component, or &quot;data&quot; for a flutter/dart component.</p>
             <td><p>A service provider to get the services listed in <code>names</code> from.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="ServiceList.host_directory">
             <td><code>host_directory</code></td>
             <td>
                 <code>handle&lt;channel&gt;?</code>
@@ -730,7 +730,7 @@ message given to <code>libc</code> by <code>fuchsia.process.Launcher</code>.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StartupInfo.launch_info">
             <td><code>launch_info</code></td>
             <td>
                 <code><a class='link' href='#LaunchInfo'>LaunchInfo</a></code>
@@ -738,7 +738,7 @@ message given to <code>libc</code> by <code>fuchsia.process.Launcher</code>.</p>
             <td><p>The launch info for the component to start.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="StartupInfo.flat_namespace">
             <td><code>flat_namespace</code></td>
             <td>
                 <code><a class='link' href='#FlatNamespace'>FlatNamespace</a></code>
@@ -746,7 +746,7 @@ message given to <code>libc</code> by <code>fuchsia.process.Launcher</code>.</p>
             <td><p>The namespace in which to run the component.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="StartupInfo.program_metadata">
             <td><code>program_metadata</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#ProgramMetadata'>ProgramMetadata</a>&gt;?</code>
@@ -770,52 +770,52 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="TerminationReason.UNKNOWN">
             <td><code>UNKNOWN</code></td>
             <td><code>0</code></td>
             <td><p>The channel closed without giving a termination reason.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="TerminationReason.EXITED">
             <td><code>EXITED</code></td>
             <td><code>1</code></td>
             <td><p>Component ran and exited with a given return_code.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="TerminationReason.URL_INVALID">
             <td><code>URL_INVALID</code></td>
             <td><code>2</code></td>
             <td><p>The given URL given to launch was invalid.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="TerminationReason.PACKAGE_NOT_FOUND">
             <td><code>PACKAGE_NOT_FOUND</code></td>
             <td><code>3</code></td>
             <td><p>The requested package could not be found.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="TerminationReason.INTERNAL_ERROR">
             <td><code>INTERNAL_ERROR</code></td>
             <td><code>4</code></td>
             <td><p>An internal error happened during the launch process.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="TerminationReason.PROCESS_CREATION_ERROR">
             <td><code>PROCESS_CREATION_ERROR</code></td>
             <td><code>5</code></td>
             <td><p>Process creation failed.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="TerminationReason.RUNNER_FAILED">
             <td><code>RUNNER_FAILED</code></td>
             <td><code>6</code></td>
             <td><p>A Runner failed to start.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="TerminationReason.RUNNER_TERMINATED">
             <td><code>RUNNER_TERMINATED</code></td>
             <td><code>7</code></td>
             <td><p>A Runner terminated while attempting to run a component.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="TerminationReason.UNSUPPORTED">
             <td><code>UNSUPPORTED</code></td>
             <td><code>8</code></td>
             <td><p>Attempted to use an unsupported feature.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="TerminationReason.REALM_SHUTTING_DOWN">
             <td><code>REALM_SHUTTING_DOWN</code></td>
             <td><code>9</code></td>
             <td><p>Attempted to create a component in a realm which is shutting down.</p>

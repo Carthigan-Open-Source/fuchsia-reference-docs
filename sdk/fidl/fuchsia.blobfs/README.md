@@ -96,14 +96,14 @@ any given time.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BlockRegion.offset">
             <td><code>offset</code></td>
             <td>
                 <code>uint64</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="BlockRegion.length">
             <td><code>length</code></td>
             <td>
                 <code>uint64</code>

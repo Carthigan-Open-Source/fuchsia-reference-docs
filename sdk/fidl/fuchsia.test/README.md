@@ -161,17 +161,17 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Status.PASSED">
             <td><code>PASSED</code></td>
             <td><code>1</code></td>
             <td><p>The test passed.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Status.FAILED">
             <td><code>FAILED</code></td>
             <td><code>2</code></td>
             <td><p>The test failed.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Status.SKIPPED">
             <td><code>SKIPPED</code></td>
             <td><code>3</code></td>
             <td><p>The test was skipped.
@@ -197,7 +197,7 @@ A precondition for running the test was not satisfied.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="Case.name">
             <td>1</td>
             <td><code>name</code></td>
             <td>
@@ -206,7 +206,7 @@ A precondition for running the test was not satisfied.</p>
             <td><p>Uniquely identifies a test case within a test suite.
 This member is required.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Case.enabled">
             <td>2</td>
             <td><code>enabled</code></td>
             <td>
@@ -227,7 +227,7 @@ If the member is omitted, the test is assumed to be enabled.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="Invocation.name">
             <td>1</td>
             <td><code>name</code></td>
             <td>
@@ -236,7 +236,7 @@ If the member is omitted, the test is assumed to be enabled.</p>
             <td><p>Uniquely identifies a test case within a test suite.
 This member is required.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Invocation.tag">
             <td>2</td>
             <td><code>tag</code></td>
             <td>
@@ -257,7 +257,7 @@ This field is not used by Suite protocol.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="Result.status">
             <td>1</td>
             <td><code>status</code></td>
             <td>
@@ -277,7 +277,7 @@ This field is not used by Suite protocol.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="RunOptions.include_disabled_tests">
             <td>1</td>
             <td><code>include_disabled_tests</code></td>
             <td>
@@ -286,7 +286,7 @@ This field is not used by Suite protocol.</p>
             <td><p>If set to true, test cases that have been disabled by the test author will nonetheless be
 executed.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="RunOptions.parallel">
             <td>2</td>
             <td><code>parallel</code></td>
             <td>

@@ -62,21 +62,21 @@ requests.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="HistogramBucket.min">
             <td><code>min</code></td>
             <td>
                 <code>int64</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="HistogramBucket.max">
             <td><code>max</code></td>
             <td>
                 <code>int64</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="HistogramBucket.count">
             <td><code>count</code></td>
             <td>
                 <code>int64</code>
@@ -101,7 +101,7 @@ requests.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="Histogram.name">
             <td>1</td>
             <td><code>name</code></td>
             <td>
@@ -110,14 +110,14 @@ requests.</p>
             <td><p>Required histogram identifier. See these guidelines for more info:
 https://chromium.googlesource.com/chromium/src.git/+/HEAD/tools/metrics/histograms/README.md#naming-your-histogram</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Histogram.buckets">
             <td>2</td>
             <td><code>buckets</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#HistogramBucket'>HistogramBucket</a>&gt;</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Histogram.sum">
             <td>3</td>
             <td><code>sum</code></td>
             <td>
@@ -137,7 +137,7 @@ MetricsRecorder implementation for more details on the payload structure.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="ImplementationDefinedEvent.data">
             <td>1</td>
             <td><code>data</code></td>
             <td>
@@ -147,7 +147,7 @@ MetricsRecorder implementation for more details on the payload structure.</p>
 implementation. For example, it can represent a custom event protocol
 buffer serialized to its wire format.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ImplementationDefinedEvent.name">
             <td>2</td>
             <td><code>name</code></td>
             <td>
@@ -170,14 +170,14 @@ https://chromium.googlesource.com/chromium/src.git/+/HEAD/tools/metrics/actions/
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="UserActionEvent.name">
             <td>1</td>
             <td><code>name</code></td>
             <td>
                 <code>string</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="UserActionEvent.time">
             <td>2</td>
             <td><code>time</code></td>
             <td>
@@ -198,19 +198,19 @@ https://cs.chromium.org/chromium/src/base/time/time.h</p>
 <p>A single metric event to be recorded and sent to the UMA backend.</p>
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Event.user_action_event">
             <td><code>user_action_event</code></td>
             <td>
                 <code><a class='link' href='#UserActionEvent'>UserActionEvent</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Event.histogram">
             <td><code>histogram</code></td>
             <td>
                 <code><a class='link' href='#Histogram'>Histogram</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Event.impl_defined_event">
             <td><code>impl_defined_event</code></td>
             <td>
                 <code><a class='link' href='#ImplementationDefinedEvent'>ImplementationDefinedEvent</a></code>

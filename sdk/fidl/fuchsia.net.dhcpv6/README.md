@@ -92,7 +92,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="RequestableOptionCode.DNS_SERVERS">
             <td><code>DNS_SERVERS</code></td>
             <td><code>23</code></td>
             <td></td>
@@ -112,7 +112,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="NewClientParams.interface_id">
             <td>1</td>
             <td><code>interface_id</code></td>
             <td>
@@ -121,7 +121,7 @@ Type: <code>uint32</code>
             <td><p>The ID of the interface the client will run on.</p>
 <p>Required.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="NewClientParams.address">
             <td>2</td>
             <td><code>address</code></td>
             <td>
@@ -140,7 +140,7 @@ ID).</li>
 <p>Client creation will fail if it fails to bind a socket to this address.</p>
 <p>Required.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="NewClientParams.models">
             <td>3</td>
             <td><code>models</code></td>
             <td>
@@ -165,7 +165,7 @@ ID).</li>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="OperationalModels.stateless">
             <td>1</td>
             <td><code>stateless</code></td>
             <td>
@@ -186,7 +186,7 @@ requests and handles corresponding replies, as defined in
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="Stateless.options_to_request">
             <td>1</td>
             <td><code>options_to_request</code></td>
             <td>

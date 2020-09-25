@@ -612,7 +612,7 @@ transition.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PlayerStatus.duration">
             <td><code>duration</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
@@ -620,7 +620,7 @@ transition.</p>
             <td><p>Duration of the content.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="PlayerStatus.can_pause">
             <td><code>can_pause</code></td>
             <td>
                 <code>bool</code>
@@ -628,7 +628,7 @@ transition.</p>
             <td><p>Whether the player can pause.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="PlayerStatus.can_seek">
             <td><code>can_seek</code></td>
             <td>
                 <code>bool</code>
@@ -636,7 +636,7 @@ transition.</p>
             <td><p>Whether the player can seek.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="PlayerStatus.has_audio">
             <td><code>has_audio</code></td>
             <td>
                 <code>bool</code>
@@ -644,7 +644,7 @@ transition.</p>
             <td><p>Whether the source has an audio stream.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="PlayerStatus.has_video">
             <td><code>has_video</code></td>
             <td>
                 <code>bool</code>
@@ -652,7 +652,7 @@ transition.</p>
             <td><p>Whether the source has a video stream.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="PlayerStatus.ready">
             <td><code>ready</code></td>
             <td>
                 <code>bool</code>
@@ -663,14 +663,14 @@ false until the player is fully prepared to play the content from the
 source.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="PlayerStatus.metadata">
             <td><code>metadata</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.media/'>fuchsia.media</a>/<a class='link' href='../fuchsia.media/#Metadata'>Metadata</a>?</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="PlayerStatus.problem">
             <td><code>problem</code></td>
             <td>
                 <code><a class='link' href='#Problem'>Problem</a>?</code>
@@ -678,7 +678,7 @@ source.</p>
             <td><p>Indicates a problem preventing intended operation.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="PlayerStatus.audio_connected">
             <td><code>audio_connected</code></td>
             <td>
                 <code>bool</code>
@@ -688,7 +688,7 @@ This value will be false if <code>has_audio</code> is false or if the audio stre
 type isn't supported.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="PlayerStatus.video_connected">
             <td><code>video_connected</code></td>
             <td>
                 <code>bool</code>
@@ -698,7 +698,7 @@ This value will be false if <code>has_video</code> is false or if the video stre
 type isn't supported.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="PlayerStatus.video_size">
             <td><code>video_size</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.math/'>fuchsia.math</a>/<a class='link' href='../fuchsia.math/#Size'>Size</a>?</code>
@@ -707,7 +707,7 @@ type isn't supported.</p>
 the video size is currently unknown.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="PlayerStatus.pixel_aspect_ratio">
             <td><code>pixel_aspect_ratio</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.math/'>fuchsia.math</a>/<a class='link' href='../fuchsia.math/#Size'>Size</a>?</code>
@@ -716,7 +716,7 @@ the video size is currently unknown.</p>
 pixel aspect ratio is currently unknown.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="PlayerStatus.timeline_function">
             <td><code>timeline_function</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.media/'>fuchsia.media</a>/<a class='link' href='../fuchsia.media/#TimelineFunction'>TimelineFunction</a>?</code>
@@ -725,7 +725,7 @@ pixel aspect ratio is currently unknown.</p>
 null if the timeline function is currently undefined.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="PlayerStatus.end_of_stream">
             <td><code>end_of_stream</code></td>
             <td>
                 <code>bool</code>
@@ -751,7 +751,7 @@ general means of dismissing a problem.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Problem.type">
             <td><code>type</code></td>
             <td>
                 <code>string</code>
@@ -759,7 +759,7 @@ general means of dismissing a problem.</p>
             <td><p>The type of problem. This is a string for extensibility.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Problem.details">
             <td><code>details</code></td>
             <td>
                 <code>string?</code>
@@ -777,7 +777,7 @@ general means of dismissing a problem.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SourceStatus.duration">
             <td><code>duration</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
@@ -785,7 +785,7 @@ general means of dismissing a problem.</p>
             <td><p>Duration of the content.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="SourceStatus.can_pause">
             <td><code>can_pause</code></td>
             <td>
                 <code>bool</code>
@@ -793,7 +793,7 @@ general means of dismissing a problem.</p>
             <td><p>Whether the source can pause.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="SourceStatus.can_seek">
             <td><code>can_seek</code></td>
             <td>
                 <code>bool</code>
@@ -801,7 +801,7 @@ general means of dismissing a problem.</p>
             <td><p>Whether the source can seek.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="SourceStatus.has_audio">
             <td><code>has_audio</code></td>
             <td>
                 <code>bool</code>
@@ -809,7 +809,7 @@ general means of dismissing a problem.</p>
             <td><p>Whether the source has an audio stream.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="SourceStatus.has_video">
             <td><code>has_video</code></td>
             <td>
                 <code>bool</code>
@@ -817,7 +817,7 @@ general means of dismissing a problem.</p>
             <td><p>Whether the source has a video stream.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="SourceStatus.ready">
             <td><code>ready</code></td>
             <td>
                 <code>bool</code>
@@ -826,7 +826,7 @@ general means of dismissing a problem.</p>
 content has been probed and there are no known problems with it.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="SourceStatus.metadata">
             <td><code>metadata</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.media/'>fuchsia.media</a>/<a class='link' href='../fuchsia.media/#Metadata'>Metadata</a>?</code>
@@ -834,7 +834,7 @@ content has been probed and there are no known problems with it.</p>
             <td><p>Describes the media.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="SourceStatus.problem">
             <td><code>problem</code></td>
             <td>
                 <code><a class='link' href='#Problem'>Problem</a>?</code>

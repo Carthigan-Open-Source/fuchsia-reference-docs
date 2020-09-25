@@ -106,22 +106,22 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Type.THREE_FINGER_SWIPE_UP">
             <td><code>THREE_FINGER_SWIPE_UP</code></td>
             <td><code>1</code></td>
             <td><p>A three-finger swipe up.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Type.THREE_FINGER_SWIPE_DOWN">
             <td><code>THREE_FINGER_SWIPE_DOWN</code></td>
             <td><code>2</code></td>
             <td><p>A three-finger swipe down.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Type.THREE_FINGER_SWIPE_RIGHT">
             <td><code>THREE_FINGER_SWIPE_RIGHT</code></td>
             <td><code>3</code></td>
             <td><p>A three-finger swipe right.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Type.THREE_FINGER_SWIPE_LEFT">
             <td><code>THREE_FINGER_SWIPE_LEFT</code></td>
             <td><code>4</code></td>
             <td><p>A three-finger swipe left.</p>

@@ -474,7 +474,7 @@ the image may still be in use in the presentation queue.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="EncodedImage.vmo">
             <td><code>vmo</code></td>
             <td>
                 <code>handle&lt;vmo&gt;</code>
@@ -482,7 +482,7 @@ the image may still be in use in the presentation queue.</p>
             <td><p>The vmo.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="EncodedImage.size">
             <td><code>size</code></td>
             <td>
                 <code>uint64</code>
@@ -500,7 +500,7 @@ the image may still be in use in the presentation queue.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ImageInfo.transform">
             <td><code>transform</code></td>
             <td>
                 <code><a class='link' href='#Transform'>Transform</a></code>
@@ -508,7 +508,7 @@ the image may still be in use in the presentation queue.</p>
             <td><p>Specifies if the image should be mirrored before displaying.</p>
 </td>
             <td><a class='link' href='#Transform.NORMAL'>Transform.NORMAL</a></td>
-        </tr><tr>
+        </tr><tr id="ImageInfo.width">
             <td><code>width</code></td>
             <td>
                 <code>uint32</code>
@@ -516,14 +516,14 @@ the image may still be in use in the presentation queue.</p>
             <td><p>The width and height of the image in pixels.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="ImageInfo.height">
             <td><code>height</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="ImageInfo.stride">
             <td><code>stride</code></td>
             <td>
                 <code>uint32</code>
@@ -531,7 +531,7 @@ the image may still be in use in the presentation queue.</p>
             <td><p>The number of bytes per row in the image buffer.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="ImageInfo.pixel_format">
             <td><code>pixel_format</code></td>
             <td>
                 <code><a class='link' href='#PixelFormat'>PixelFormat</a></code>
@@ -539,7 +539,7 @@ the image may still be in use in the presentation queue.</p>
             <td><p>The pixel format of the image.</p>
 </td>
             <td><a class='link' href='#PixelFormat.BGRA_8'>PixelFormat.BGRA_8</a></td>
-        </tr><tr>
+        </tr><tr id="ImageInfo.color_space">
             <td><code>color_space</code></td>
             <td>
                 <code><a class='link' href='#ColorSpace'>ColorSpace</a></code>
@@ -547,7 +547,7 @@ the image may still be in use in the presentation queue.</p>
             <td><p>The pixel color space.</p>
 </td>
             <td><a class='link' href='#ColorSpace.SRGB'>ColorSpace.SRGB</a></td>
-        </tr><tr>
+        </tr><tr id="ImageInfo.tiling">
             <td><code>tiling</code></td>
             <td>
                 <code><a class='link' href='#Tiling'>Tiling</a></code>
@@ -555,7 +555,7 @@ the image may still be in use in the presentation queue.</p>
             <td><p>The pixel arrangement in memory.</p>
 </td>
             <td><a class='link' href='#Tiling.LINEAR'>Tiling.LINEAR</a></td>
-        </tr><tr>
+        </tr><tr id="ImageInfo.alpha_format">
             <td><code>alpha_format</code></td>
             <td>
                 <code><a class='link' href='#AlphaFormat'>AlphaFormat</a></code>
@@ -575,7 +575,7 @@ which includes the presented content.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PresentationInfo.presentation_time">
             <td><code>presentation_time</code></td>
             <td>
                 <code>uint64</code>
@@ -587,7 +587,7 @@ timebase.</p>
 increments of the <code>presentation_interval</code>.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="PresentationInfo.presentation_interval">
             <td><code>presentation_interval</code></td>
             <td>
                 <code>uint64</code>
@@ -616,19 +616,19 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="AlphaFormat.OPAQUE">
             <td><code>OPAQUE</code></td>
             <td><code>0</code></td>
             <td><p>Image is considered to be opaque.  Alpha channel is ignored.
 Blend function is: src.RGB</p>
 </td>
-        </tr><tr>
+        </tr><tr id="AlphaFormat.PREMULTIPLIED">
             <td><code>PREMULTIPLIED</code></td>
             <td><code>1</code></td>
             <td><p>Color channels have been premultiplied by alpha.
 Blend function is: src.RGB + (dest.RGB * (1 - src.A))</p>
 </td>
-        </tr><tr>
+        </tr><tr id="AlphaFormat.NON_PREMULTIPLIED">
             <td><code>NON_PREMULTIPLIED</code></td>
             <td><code>2</code></td>
             <td><p>Color channels have not been premultiplied by alpha.
@@ -645,7 +645,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ColorSpace.SRGB">
             <td><code>SRGB</code></td>
             <td><code>0</code></td>
             <td></td>
@@ -660,12 +660,12 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="MemoryType.HOST_MEMORY">
             <td><code>HOST_MEMORY</code></td>
             <td><code>0</code></td>
             <td><p>VMO is regular host CPU memory.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="MemoryType.VK_DEVICE_MEMORY">
             <td><code>VK_DEVICE_MEMORY</code></td>
             <td><code>1</code></td>
             <td><p>VMO can be imported as a VkDeviceMemory by calling VkAllocateMemory with a
@@ -682,7 +682,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="PixelFormat.BGRA_8">
             <td><code>BGRA_8</code></td>
             <td><code>0</code></td>
             <td><p>BGRA_8</p>
@@ -691,7 +691,7 @@ Byte order: B, G, R, A (little-endian ARGB packed 32-bit word).
 Equivalent to Skia <code>kBGRA_8888_SkColorType</code> color type.
 Equivalent to Zircon <code>ARGB_8888</code> pixel format on little-endian arch.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="PixelFormat.YUY2">
             <td><code>YUY2</code></td>
             <td><code>1</code></td>
             <td><p>YUY2</p>
@@ -702,7 +702,7 @@ Unpacks to 2 RGB pixels, where RGB1 = func(Y1, U, V)
 and RGB2 = func(Y2, U, V)
 Equivalent to YUV422</p>
 </td>
-        </tr><tr>
+        </tr><tr id="PixelFormat.NV12">
             <td><code>NV12</code></td>
             <td><code>2</code></td>
             <td><p>NV12</p>
@@ -724,7 +724,7 @@ up-scaling.  See comments in relevant conversion code for approach taken
 by any given convert path.  The precise relative phase of the UV data is
 not presently conveyed.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="PixelFormat.YV12">
             <td><code>YV12</code></td>
             <td><code>3</code></td>
             <td><p>YV12</p>
@@ -739,7 +739,7 @@ Offset height * stride + uv_stride * height / 2:
 <p>Y plane has line stride &gt;= width.</p>
 <p>Both width and height are required to be even.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="PixelFormat.R8G8B8A8">
             <td><code>R8G8B8A8</code></td>
             <td><code>4</code></td>
             <td><p>R8G8B8A8</p>
@@ -760,13 +760,13 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Tiling.LINEAR">
             <td><code>LINEAR</code></td>
             <td><code>0</code></td>
             <td><p>Pixels are packed linearly.
 Equivalent to <code>VK_IMAGE_TILING_LINEAR</code>.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Tiling.GPU_OPTIMAL">
             <td><code>GPU_OPTIMAL</code></td>
             <td><code>1</code></td>
             <td><p>Pixels are packed in a GPU-dependent optimal format.
@@ -782,22 +782,22 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Transform.NORMAL">
             <td><code>NORMAL</code></td>
             <td><code>0</code></td>
             <td><p>Pixels are displayed normally.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Transform.FLIP_HORIZONTAL">
             <td><code>FLIP_HORIZONTAL</code></td>
             <td><code>1</code></td>
             <td><p>Pixels are mirrored left-right.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Transform.FLIP_VERTICAL">
             <td><code>FLIP_VERTICAL</code></td>
             <td><code>2</code></td>
             <td><p>Pixels are flipped vertically.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Transform.FLIP_VERTICAL_AND_HORIZONTAL">
             <td><code>FLIP_VERTICAL_AND_HORIZONTAL</code></td>
             <td><code>3</code></td>
             <td><p>Pixels are flipped vertically and mirrored left-right.</p>

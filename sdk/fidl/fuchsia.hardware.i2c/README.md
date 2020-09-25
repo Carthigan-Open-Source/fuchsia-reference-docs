@@ -100,7 +100,7 @@ read.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Device2_Transfer_Response.read_segments_data">
             <td><code>read_segments_data</code></td>
             <td>
                 <code>vector&lt;vector&lt;uint8&gt;&gt;[8]</code>
@@ -119,14 +119,14 @@ TODO(fxbug.dev/32864): Avoid requiring serialization and have SubordinateTransfe
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Segment.type">
             <td><code>type</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Segment.len">
             <td><code>len</code></td>
             <td>
                 <code>uint32</code>
@@ -148,17 +148,17 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="SegmentType.END">
             <td><code>END</code></td>
             <td><code>1</code></td>
             <td><p>Flags the end of a serialized list of segments.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="SegmentType.READ">
             <td><code>READ</code></td>
             <td><code>2</code></td>
             <td><p>Segment to be read from the I2C device.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="SegmentType.WRITE">
             <td><code>WRITE</code></td>
             <td><code>3</code></td>
             <td><p>Segment to be written to the I2C device.</p>
@@ -176,13 +176,13 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Device2_Transfer_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Device2_Transfer_Response'>Device2_Transfer_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Device2_Transfer_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>

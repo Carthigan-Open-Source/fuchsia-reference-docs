@@ -285,7 +285,7 @@ Use <code>timeout</code> &lt;= 0 for indefinite wait.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="Event.code">
             <td>1</td>
             <td><code>code</code></td>
             <td>
@@ -293,7 +293,7 @@ Use <code>timeout</code> &lt;= 0 for indefinite wait.</p>
             </td>
             <td><p>User-defined event code.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Event.message">
             <td>2</td>
             <td><code>message</code></td>
             <td>
@@ -301,7 +301,7 @@ Use <code>timeout</code> &lt;= 0 for indefinite wait.</p>
             </td>
             <td><p>string:MAX message.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Event.arguments">
             <td>3</td>
             <td><code>arguments</code></td>
             <td>

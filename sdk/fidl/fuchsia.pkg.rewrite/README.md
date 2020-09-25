@@ -288,7 +288,7 @@ vector and then close the channel when there are no more rules.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Engine_TestApply_Response.rewritten">
             <td><code>rewritten</code></td>
             <td>
                 <code>string</code>
@@ -333,7 +333,7 @@ repo would not be rewritten.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="LiteralRule.host_match">
             <td><code>host_match</code></td>
             <td>
                 <code>string</code>
@@ -341,7 +341,7 @@ repo would not be rewritten.</p>
             <td><p>The exact hostname to match.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="LiteralRule.host_replacement">
             <td><code>host_replacement</code></td>
             <td>
                 <code>string</code>
@@ -349,7 +349,7 @@ repo would not be rewritten.</p>
             <td><p>The new hostname to replace the matched <code>host_match</code> with.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="LiteralRule.path_prefix_match">
             <td><code>path_prefix_match</code></td>
             <td>
                 <code>string</code>
@@ -367,7 +367,7 @@ of the repo.  For example, &quot;/example/&quot;, &quot;/example/package&quot; w
 match.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="LiteralRule.path_prefix_replacement">
             <td><code>path_prefix_replacement</code></td>
             <td>
                 <code>string</code>
@@ -395,13 +395,13 @@ allowed.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="EditTransaction_Add_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#EditTransaction_Add_Response'>EditTransaction_Add_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="EditTransaction_Add_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -414,13 +414,13 @@ allowed.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="EditTransaction_Commit_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#EditTransaction_Commit_Response'>EditTransaction_Commit_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="EditTransaction_Commit_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -433,13 +433,13 @@ allowed.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Engine_TestApply_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Engine_TestApply_Response'>Engine_TestApply_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Engine_TestApply_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -453,7 +453,7 @@ allowed.</p>
 <p>A rewrite rule, represented as an xunion for future compatibility.</p>
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Rule.literal">
             <td><code>literal</code></td>
             <td>
                 <code><a class='link' href='#LiteralRule'>LiteralRule</a></code>

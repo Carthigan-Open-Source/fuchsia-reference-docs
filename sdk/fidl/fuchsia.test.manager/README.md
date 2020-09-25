@@ -96,22 +96,22 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="LaunchError.RESOURCE_UNAVAILABLE">
             <td><code>RESOURCE_UNAVAILABLE</code></td>
             <td><code>1</code></td>
             <td><p>There were insufficient resources to perform the operation.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="LaunchError.INSTANCE_CANNOT_RESOLVE">
             <td><code>INSTANCE_CANNOT_RESOLVE</code></td>
             <td><code>2</code></td>
             <td><p>Cannot resolve <code>test_url</code>.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="LaunchError.INVALID_ARGS">
             <td><code>INVALID_ARGS</code></td>
             <td><code>3</code></td>
             <td><p>Invalid argument(s) passed.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="LaunchError.INTERNAL_ERROR">
             <td><code>INTERNAL_ERROR</code></td>
             <td><code>4</code></td>
             <td><p>Some internal error occured. Something wrong with test manager setup. Check logs and report bug.</p>
@@ -144,13 +144,13 @@ Reserved for future</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Harness_LaunchSuite_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Harness_LaunchSuite_Response'>Harness_LaunchSuite_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Harness_LaunchSuite_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#LaunchError'>LaunchError</a></code>

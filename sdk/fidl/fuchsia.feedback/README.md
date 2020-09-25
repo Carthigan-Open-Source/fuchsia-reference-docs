@@ -266,14 +266,14 @@ Annotations are short strings, e.g., the board name or the build version.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Annotation.key">
             <td><code>key</code></td>
             <td>
                 <code>string[128]</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Annotation.value">
             <td><code>value</code></td>
             <td>
                 <code>string[1024]</code>
@@ -291,14 +291,14 @@ Attachments are larger objects, e.g., log files. They may be binary or text data
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Attachment.key">
             <td><code>key</code></td>
             <td>
                 <code>string[128]</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Attachment.value">
             <td><code>value</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
@@ -323,7 +323,7 @@ Attachments are larger objects, e.g., log files. They may be binary or text data
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DeviceIdProvider_GetId_Response.feedback_id">
             <td><code>feedback_id</code></td>
             <td>
                 <code>string[64]</code>
@@ -340,14 +340,14 @@ Attachments are larger objects, e.g., log files. They may be binary or text data
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Screenshot.image">
             <td><code>image</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Screenshot.dimensions_in_px">
             <td><code>dimensions_in_px</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.math/'>fuchsia.math</a>/<a class='link' href='../fuchsia.math/#Size'>Size</a></code>
@@ -373,7 +373,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="DeviceIdError.NOT_FOUND">
             <td><code>NOT_FOUND</code></td>
             <td><code>1</code></td>
             <td></td>
@@ -390,7 +390,7 @@ returned in other encodings if need arises.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ImageEncoding.PNG">
             <td><code>PNG</code></td>
             <td><code>0</code></td>
             <td></td>
@@ -405,70 +405,70 @@ Type: <code>uint16</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="RebootReason.COLD">
             <td><code>COLD</code></td>
             <td><code>2</code></td>
             <td><p>The device booted from a cold state.</p>
 <p>This is most likely the result of an extended period of time without power or a device
 booting with Fuchsia for the first time.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="RebootReason.BRIEF_POWER_LOSS">
             <td><code>BRIEF_POWER_LOSS</code></td>
             <td><code>3</code></td>
             <td><p>The device rebooted due to a brief loss of power.</p>
 <p>On some hardware this could be the result of a user disconnecting, then reconnecting their
 device's power supply in rapid succession.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="RebootReason.BROWNOUT">
             <td><code>BROWNOUT</code></td>
             <td><code>4</code></td>
             <td><p>The device rebooted because its voltage dipped below an allowable level without going to 0.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="RebootReason.KERNEL_PANIC">
             <td><code>KERNEL_PANIC</code></td>
             <td><code>5</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="RebootReason.SYSTEM_OUT_OF_MEMORY">
             <td><code>SYSTEM_OUT_OF_MEMORY</code></td>
             <td><code>6</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="RebootReason.HARDWARE_WATCHDOG_TIMEOUT">
             <td><code>HARDWARE_WATCHDOG_TIMEOUT</code></td>
             <td><code>7</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="RebootReason.SOFTWARE_WATCHDOG_TIMEOUT">
             <td><code>SOFTWARE_WATCHDOG_TIMEOUT</code></td>
             <td><code>8</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="RebootReason.USER_REQUEST">
             <td><code>USER_REQUEST</code></td>
             <td><code>9</code></td>
             <td><p>The device rebooted because a user of the device initiated the reboot. A user can be a
 human or a program that interacts with the device on behalf of a human, such as SL4F or RCS.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="RebootReason.SYSTEM_UPDATE">
             <td><code>SYSTEM_UPDATE</code></td>
             <td><code>10</code></td>
             <td><p>The device rebooted because of an OTA.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="RebootReason.HIGH_TEMPERATURE">
             <td><code>HIGH_TEMPERATURE</code></td>
             <td><code>11</code></td>
             <td><p>The device rebooted because it was determined to be too hot.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="RebootReason.SESSION_FAILURE">
             <td><code>SESSION_FAILURE</code></td>
             <td><code>12</code></td>
             <td><p>The device rebooted because of an issue with a session or because the session manager was
 unable to  recover from an error.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="RebootReason.SYSTEM_FAILURE">
             <td><code>SYSTEM_FAILURE</code></td>
             <td><code>13</code></td>
             <td><p>The device rebooted because a core component was unable to recover from an error, e.g., the
 system manager crashed.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="RebootReason.FACTORY_DATA_RESET">
             <td><code>FACTORY_DATA_RESET</code></td>
             <td><code>14</code></td>
             <td><p>The device rebooted following a data reset to factory defaults.
@@ -490,7 +490,7 @@ See <a class='link' href='#fuchsia.recovery.FactoryReset'>fuchsia.recovery.Facto
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="ComponentData.namespace">
             <td>1</td>
             <td><code>namespace</code></td>
             <td>
@@ -513,7 +513,7 @@ this will result in a ZX_ERR_INVALID_ARGS epitaph. The list of reserved namespac
 internal and subject to change for now.</li>
 </ul>
 </td>
-        </tr><tr>
+        </tr><tr id="ComponentData.annotations">
             <td>2</td>
             <td><code>annotations</code></td>
             <td>
@@ -541,7 +541,7 @@ grouped together (here related to &quot;build&quot;) when sorted lexicographical
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="CrashReport.program_name">
             <td>1</td>
             <td><code>program_name</code></td>
             <td>
@@ -549,7 +549,7 @@ grouped together (here related to &quot;build&quot;) when sorted lexicographical
             </td>
             <td><p>The name of the program that crashed, e.g., the process or component's name.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="CrashReport.program_uptime">
             <td>6</td>
             <td><code>program_uptime</code></td>
             <td>
@@ -557,7 +557,7 @@ grouped together (here related to &quot;build&quot;) when sorted lexicographical
             </td>
             <td><p>How long the program was running before it crashed.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="CrashReport.specific_report">
             <td>2</td>
             <td><code>specific_report</code></td>
             <td>
@@ -565,7 +565,7 @@ grouped together (here related to &quot;build&quot;) when sorted lexicographical
             </td>
             <td><p>The specific report that depends on the type of crashes.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="CrashReport.annotations">
             <td>3</td>
             <td><code>annotations</code></td>
             <td>
@@ -576,7 +576,7 @@ crash report.</p>
 <p>Keys should be unique as only the latest value for a given key in the vector will be
 considered.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="CrashReport.attachments">
             <td>4</td>
             <td><code>attachments</code></td>
             <td>
@@ -587,7 +587,7 @@ attached to a crash report.</p>
 <p>Keys should be unique as only the latest value for a given key in the vector will be
 considered.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="CrashReport.event_id">
             <td>5</td>
             <td><code>event_id</code></td>
             <td>
@@ -611,7 +611,7 @@ server causing a crash in a high-level UI widget.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="CrashReportingProduct.name">
             <td>1</td>
             <td><code>name</code></td>
             <td>
@@ -622,7 +622,7 @@ server causing a crash in a high-level UI widget.</p>
 <li>Missing this required field will result in a ZX_ERR_INVALID_ARGS epitaph.</li>
 </ul>
 </td>
-        </tr><tr>
+        </tr><tr id="CrashReportingProduct.version">
             <td>2</td>
             <td><code>version</code></td>
             <td>
@@ -631,7 +631,7 @@ server causing a crash in a high-level UI widget.</p>
             <td><p>Optional product version of the component.</p>
 <p>If no version is specified then none is reported to the crash server.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="CrashReportingProduct.channel">
             <td>3</td>
             <td><code>channel</code></td>
             <td>
@@ -652,7 +652,7 @@ server causing a crash in a high-level UI widget.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="GenericCrashReport.crash_signature">
             <td>1</td>
             <td><code>crash_signature</code></td>
             <td>
@@ -676,7 +676,7 @@ asked the same request.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="GetSnapshotParameters.collection_timeout_per_data">
             <td>1</td>
             <td><code>collection_timeout_per_data</code></td>
             <td>
@@ -703,7 +703,7 @@ the total time by using a timeout on the call to GetSnapshot() on their side.</p
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="LastReboot.graceful">
             <td>1</td>
             <td><code>graceful</code></td>
             <td>
@@ -718,7 +718,7 @@ evolves to support new RebootReason values and the clients hasn't been updated y
 <p>This field is always has a value if |reason| is provided. However, |reason| might not
 always have a value this field is provided.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="LastReboot.reason">
             <td>2</td>
             <td><code>reason</code></td>
             <td>
@@ -726,7 +726,7 @@ always have a value this field is provided.</p>
             </td>
             <td><p>Why a device last rebooted.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="LastReboot.uptime">
             <td>3</td>
             <td><code>uptime</code></td>
             <td>
@@ -746,7 +746,7 @@ always have a value this field is provided.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="NativeCrashReport.minidump">
             <td>1</td>
             <td><code>minidump</code></td>
             <td>
@@ -766,7 +766,7 @@ always have a value this field is provided.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="RuntimeCrashReport.exception_type">
             <td>1</td>
             <td><code>exception_type</code></td>
             <td>
@@ -774,7 +774,7 @@ always have a value this field is provided.</p>
             </td>
             <td><p>The exception type, e.g., &quot;FileSystemException&quot;.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="RuntimeCrashReport.exception_message">
             <td>2</td>
             <td><code>exception_message</code></td>
             <td>
@@ -782,7 +782,7 @@ always have a value this field is provided.</p>
             </td>
             <td><p>The exception message, e.g., &quot;cannot open file&quot;.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="RuntimeCrashReport.exception_stack_trace">
             <td>3</td>
             <td><code>exception_stack_trace</code></td>
             <td>
@@ -804,7 +804,7 @@ arbitrary key-value pairs that clients can directly forward to the servers.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="Snapshot.archive">
             <td>1</td>
             <td><code>archive</code></td>
             <td>
@@ -815,7 +815,7 @@ arbitrary key-value pairs that clients can directly forward to the servers.</p>
 the platform. There is typically one file for all the annotations (device uptime, build
 version, etc.) and one file per attachment (logs, Inspect data, etc.).</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Snapshot.annotations">
             <td>2</td>
             <td><code>annotations</code></td>
             <td>
@@ -836,13 +836,13 @@ separately to index or augment them so we provide them separately as well.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="CrashReporter_File_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#CrashReporter_File_Response'>CrashReporter_File_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="CrashReporter_File_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -855,13 +855,13 @@ separately to index or augment them so we provide them separately as well.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="DeviceIdProvider_GetId_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#DeviceIdProvider_GetId_Response'>DeviceIdProvider_GetId_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="DeviceIdProvider_GetId_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#DeviceIdError'>DeviceIdError</a></code>
@@ -877,21 +877,21 @@ separately to index or augment them so we provide them separately as well.</p>
 attachments for a given type of crashes, e.g., a <code>RuntimeCrashReport</code> for Javascript.</p>
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="SpecificCrashReport.generic">
             <td><code>generic</code></td>
             <td>
                 <code><a class='link' href='#GenericCrashReport'>GenericCrashReport</a></code>
             </td>
             <td><p>Intended for arbitrary crashes, e.g., OOM, out-of-disk.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="SpecificCrashReport.native">
             <td><code>native</code></td>
             <td>
                 <code><a class='link' href='#NativeCrashReport'>NativeCrashReport</a></code>
             </td>
             <td><p>Intended for a native exception.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="SpecificCrashReport.dart">
             <td><code>dart</code></td>
             <td>
                 <code><a class='link' href='#RuntimeCrashReport'>RuntimeCrashReport</a></code>

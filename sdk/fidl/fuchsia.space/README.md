@@ -54,7 +54,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ErrorCode.INTERNAL">
             <td><code>INTERNAL</code></td>
             <td><code>1</code></td>
             <td></td>
@@ -71,13 +71,13 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Manager_Gc_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Manager_Gc_Response'>Manager_Gc_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Manager_Gc_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#ErrorCode'>ErrorCode</a></code>

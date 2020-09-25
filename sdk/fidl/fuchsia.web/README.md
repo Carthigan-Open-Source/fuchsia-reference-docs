@@ -1114,7 +1114,7 @@ the acknowledgement callback is invoked.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Context_GetRemoteDebuggingPort_Response.port">
             <td><code>port</code></td>
             <td>
                 <code>uint16</code>
@@ -1148,7 +1148,7 @@ the acknowledgement callback is invoked.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Frame_ExecuteJavaScript_Response.result">
             <td><code>result</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
@@ -1199,11 +1199,11 @@ specified <a class='link' href='#InputTypes'>InputTypes</a>.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="AllowInputState.ALLOW">
             <td><code>ALLOW</code></td>
             <td><code>1</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="AllowInputState.DENY">
             <td><code>DENY</code></td>
             <td><code>2</code></td>
             <td></td>
@@ -1217,27 +1217,27 @@ Type: <code>int32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ConsoleLogLevel.NONE">
             <td><code>NONE</code></td>
             <td><code>100</code></td>
             <td><p>No logging.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ConsoleLogLevel.DEBUG">
             <td><code>DEBUG</code></td>
             <td><code>-1</code></td>
             <td><p>Outputs messages from <code>console.debug()</code> and above levels.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ConsoleLogLevel.INFO">
             <td><code>INFO</code></td>
             <td><code>0</code></td>
             <td><p>Outputs messages from <code>console.log()</code>, <code>console.info()</code> and above levels.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ConsoleLogLevel.WARN">
             <td><code>WARN</code></td>
             <td><code>1</code></td>
             <td><p>Outputs messages from <code>console.warn()</code> and <code>console.error()</code>.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ConsoleLogLevel.ERROR">
             <td><code>ERROR</code></td>
             <td><code>2</code></td>
             <td><p>Outputs messages from <code>console.error()</code>.</p>
@@ -1252,7 +1252,7 @@ Type: <code>int32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ContextError.REMOTE_DEBUGGING_PORT_NOT_OPENED">
             <td><code>REMOTE_DEBUGGING_PORT_NOT_OPENED</code></td>
             <td><code>1</code></td>
             <td><p>The remote debugging service was not opened.</p>
@@ -1268,22 +1268,22 @@ Type: <code>int32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="FrameError.INTERNAL_ERROR">
             <td><code>INTERNAL_ERROR</code></td>
             <td><code>1</code></td>
             <td><p>An internal error occured.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="FrameError.BUFFER_NOT_UTF8">
             <td><code>BUFFER_NOT_UTF8</code></td>
             <td><code>2</code></td>
             <td><p>The provided buffer is not UTF-8 encoded.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="FrameError.INVALID_ORIGIN">
             <td><code>INVALID_ORIGIN</code></td>
             <td><code>3</code></td>
             <td><p>The Frame's URL does not match any of the origins provided by the caller.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="FrameError.NO_DATA_IN_MESSAGE">
             <td><code>NO_DATA_IN_MESSAGE</code></td>
             <td><code>4</code></td>
             <td><p>The required <code>data</code> property is missing from a <a class='link' href='#WebMessage'>WebMessage</a>.</p>
@@ -1299,12 +1299,12 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="LoadUrlReason.LINK">
             <td><code>LINK</code></td>
             <td><code>0</code></td>
             <td><p>Navigation was initiated by the user following a link.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="LoadUrlReason.TYPED">
             <td><code>TYPED</code></td>
             <td><code>1</code></td>
             <td><p>Navigation was initiated by a user-provided URL.</p>
@@ -1320,12 +1320,12 @@ Type: <code>int32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="NavigationControllerError.INVALID_URL">
             <td><code>INVALID_URL</code></td>
             <td><code>1</code></td>
             <td><p>The provided URL is invalid.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="NavigationControllerError.INVALID_HEADER">
             <td><code>INVALID_HEADER</code></td>
             <td><code>2</code></td>
             <td><p>At least one of the provided headers was invalid.</p>
@@ -1341,12 +1341,12 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="PageType.NORMAL">
             <td><code>NORMAL</code></td>
             <td><code>0</code></td>
             <td><p>Regular web page.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="PageType.ERROR">
             <td><code>ERROR</code></td>
             <td><code>1</code></td>
             <td><p>Error page.</p>
@@ -1362,12 +1362,12 @@ Type: <code>uint8</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="PermissionState.DENIED">
             <td><code>DENIED</code></td>
             <td><code>1</code></td>
             <td><p>Permission is denied.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="PermissionState.GRANTED">
             <td><code>GRANTED</code></td>
             <td><code>2</code></td>
             <td><p>Permission is granted.</p>
@@ -1383,22 +1383,22 @@ Type: <code>uint16</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="PermissionType.MICROPHONE">
             <td><code>MICROPHONE</code></td>
             <td><code>1</code></td>
             <td><p>Permission to access microphone(s).</p>
 </td>
-        </tr><tr>
+        </tr><tr id="PermissionType.CAMERA">
             <td><code>CAMERA</code></td>
             <td><code>2</code></td>
             <td><p>Permission to access camera(s).</p>
 </td>
-        </tr><tr>
+        </tr><tr id="PermissionType.PROTECTED_MEDIA_IDENTIFIER">
             <td><code>PROTECTED_MEDIA_IDENTIFIER</code></td>
             <td><code>3</code></td>
             <td><p>Permission to use device identifier(s) for EME.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="PermissionType.PERSISTENT_STORAGE">
             <td><code>PERSISTENT_STORAGE</code></td>
             <td><code>4</code></td>
             <td><p>Permission to use persistent storage.</p>
@@ -1414,12 +1414,12 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ReloadType.PARTIAL_CACHE">
             <td><code>PARTIAL_CACHE</code></td>
             <td><code>0</code></td>
             <td><p>Reloads the current entry, bypassing the cache for the main resource.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ReloadType.NO_CACHE">
             <td><code>NO_CACHE</code></td>
             <td><code>1</code></td>
             <td><p>Reloads the current entry, bypassing the cache entirely.</p>
@@ -1434,12 +1434,12 @@ Type: <code>int32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="UrlRequestAction.ALLOW">
             <td><code>ALLOW</code></td>
             <td><code>1</code></td>
             <td><p>Allow the request to be processed.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="UrlRequestAction.DENY">
             <td><code>DENY</code></td>
             <td><code>2</code></td>
             <td><p>Block the request.</p>
@@ -1475,7 +1475,7 @@ they describe with a <code>&quot;._metadata&quot;</code> suffix.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="ContentDirectoryProvider.name">
             <td>1</td>
             <td><code>name</code></td>
             <td>
@@ -1484,7 +1484,7 @@ they describe with a <code>&quot;._metadata&quot;</code> suffix.</p>
             <td><p>Name of the provider. Must be non-empty and composed solely of alphanumerics, dots, and
 dashes.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ContentDirectoryProvider.directory">
             <td>2</td>
             <td><code>directory</code></td>
             <td>
@@ -1503,7 +1503,7 @@ dashes.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="Cookie.id">
             <td>1</td>
             <td><code>id</code></td>
             <td>
@@ -1511,7 +1511,7 @@ dashes.</p>
             </td>
             <td><p>A table with fields to identify a cookie.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Cookie.value">
             <td>2</td>
             <td><code>value</code></td>
             <td>
@@ -1532,7 +1532,7 @@ that at least 4096 bytes are supported.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="CookieId.name">
             <td>1</td>
             <td><code>name</code></td>
             <td>
@@ -1540,7 +1540,7 @@ that at least 4096 bytes are supported.</p>
             </td>
             <td><p>An RFC2616 &quot;token&quot; chosen by the site to identify the cookie.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="CookieId.domain">
             <td>2</td>
             <td><code>domain</code></td>
             <td>
@@ -1549,7 +1549,7 @@ that at least 4096 bytes are supported.</p>
             <td><p>The RFC1034 &quot;subdomain&quot; to which this cookie is scoped.
 e.g. &quot;example.com&quot; allows access from all *.example.com sub-domains.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="CookieId.path">
             <td>3</td>
             <td><code>path</code></td>
             <td>
@@ -1569,7 +1569,7 @@ e.g. &quot;/&quot; allows access from all paths.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="CreateContextParams.service_directory">
             <td>1</td>
             <td><code>service_directory</code></td>
             <td>
@@ -1594,7 +1594,7 @@ using <a class='link' href='#Frame.CreateView'>Frame.CreateView</a>:</p>
 <li><a class='link' href='../fuchsia.ui.scenic/'>fuchsia.ui.scenic</a>/<a class='link' href='../fuchsia.ui.scenic/#Scenic'>Scenic</a></li>
 </ul>
 </td>
-        </tr><tr>
+        </tr><tr id="CreateContextParams.data_directory">
             <td>2</td>
             <td><code>data_directory</code></td>
             <td>
@@ -1605,7 +1605,7 @@ unset, then the created <a class='link' href='#Context'>Context</a> will be stat
 <a class='link' href='#Context'>Context</a> destruction.</p>
 <p>If set, <code>data_directory</code> must not be shared with any other <a class='link' href='#Context'>Context</a>.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="CreateContextParams.user_agent_product">
             <td>3</td>
             <td><code>user_agent_product</code></td>
             <td>
@@ -1616,7 +1616,7 @@ See the specification for the
 <a href="https://tools.ietf.org/html/rfc7231#section-5.5.3">HTTP User-Agent header</a>.
 Requires that <code>user_agent_version</code> is also specified.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="CreateContextParams.user_agent_version">
             <td>4</td>
             <td><code>user_agent_version</code></td>
             <td>
@@ -1625,7 +1625,7 @@ Requires that <code>user_agent_version</code> is also specified.</p>
             <td><p>Optional version for the embedding product to append to the User-Agent string.</p>
 <p>Requires that <code>user_agent_product</code> is also specified.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="CreateContextParams.remote_debugging_port">
             <td>5</td>
             <td><code>remote_debugging_port</code></td>
             <td>
@@ -1635,7 +1635,7 @@ Requires that <code>user_agent_version</code> is also specified.</p>
 <code>port</code> is 0, then an ephemeral port will be used, which can be queried via the
 <a class='link' href='#Context.GetRemoteDebuggingPort'>Context.GetRemoteDebuggingPort</a> API.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="CreateContextParams.content_directories">
             <td>6</td>
             <td><code>content_directories</code></td>
             <td>
@@ -1643,7 +1643,7 @@ Requires that <code>user_agent_version</code> is also specified.</p>
             </td>
             <td><p>List of providers whose contents will be served by <code>fuchsia-dir://</code> URLs.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="CreateContextParams.features">
             <td>7</td>
             <td><code>features</code></td>
             <td>
@@ -1652,7 +1652,7 @@ Requires that <code>user_agent_version</code> is also specified.</p>
             <td><p>Optional features that should be enabled for this context. Some features may also require
 additional services in <code>service_directory</code>.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="CreateContextParams.playready_key_system">
             <td>8</td>
             <td><code>playready_key_system</code></td>
             <td>
@@ -1666,7 +1666,7 @@ string. The string should be a reverse domain name, as required by
 <li>Requires that a <code>cdm_data_directory</code> be specified in <a class='link' href='#CreateContextParams'>CreateContextParams</a>.</li>
 </ul>
 </td>
-        </tr><tr>
+        </tr><tr id="CreateContextParams.unsafely_treat_insecure_origins_as_secure">
             <td>9</td>
             <td><code>unsafely_treat_insecure_origins_as_secure</code></td>
             <td>
@@ -1677,7 +1677,7 @@ string. The string should be a reverse domain name, as required by
 <a href="https://www.w3.org/TR/powerful-features/#is-origin-trustworthy">origin trustworthiness</a>.</p>
 <p>Example value: <code>{&quot;http://a.com&quot;, &quot;http://b.com&quot;}</code>.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="CreateContextParams.cors_exempt_headers">
             <td>10</td>
             <td><code>cors_exempt_headers</code></td>
             <td>
@@ -1686,7 +1686,7 @@ string. The string should be a reverse domain name, as required by
             <td><p>Specifies a set of header names for which <a href="https://www.w3.org/TR/cors/">Cross-Origin Resource Sharing
 (CORS)</a> checks should not be enforced.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="CreateContextParams.cdm_data_directory">
             <td>11</td>
             <td><code>cdm_data_directory</code></td>
             <td>
@@ -1701,7 +1701,7 @@ available to the <a class='link' href='#Context'>Context</a>.</p>
 <p>Note that not all content licensing systems support persistent sessions, regardless of
 whether persistent storage is provided.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="CreateContextParams.cdm_data_quota_bytes">
             <td>12</td>
             <td><code>cdm_data_quota_bytes</code></td>
             <td>
@@ -1722,7 +1722,7 @@ some data to meet the specified quota.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="CreateFrameParams.enable_remote_debugging">
             <td>1</td>
             <td><code>enable_remote_debugging</code></td>
             <td>
@@ -1732,7 +1732,7 @@ some data to meet the specified quota.</p>
 <code>ERR_INVALID_ARGS</code> if <code>remote_debugging_port</code> was not set in
 <a class='link' href='#CreateContextParams'>CreateContextParams</a>.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="CreateFrameParams.debug_name">
             <td>2</td>
             <td><code>debug_name</code></td>
             <td>
@@ -1755,7 +1755,7 @@ Popup Frames created by the Frame will have a name derived from the parent Frame
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="LoadUrlParams.type">
             <td>1</td>
             <td><code>type</code></td>
             <td>
@@ -1763,7 +1763,7 @@ Popup Frames created by the Frame will have a name derived from the parent Frame
             </td>
             <td><p>Provides a hint to the browser UI about how <a class='link' href='#NavigationController.LoadUrl'>NavigationController.LoadUrl</a> was triggered.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="LoadUrlParams.referrer_url">
             <td>2</td>
             <td><code>referrer_url</code></td>
             <td>
@@ -1771,7 +1771,7 @@ Popup Frames created by the Frame will have a name derived from the parent Frame
             </td>
             <td><p>The URL that linked to the resource being requested.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="LoadUrlParams.was_user_activated">
             <td>3</td>
             <td><code>was_user_activated</code></td>
             <td>
@@ -1781,7 +1781,7 @@ Popup Frames created by the Frame will have a name derived from the parent Frame
 that the user is interacting with the web frame. It enables some web features that are not
 available otherwise. For example, autoplay will work only when this flag is set to true.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="LoadUrlParams.headers">
             <td>4</td>
             <td><code>headers</code></td>
             <td>
@@ -1802,7 +1802,7 @@ size of headers.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="NavigationState.url">
             <td>1</td>
             <td><code>url</code></td>
             <td>
@@ -1810,7 +1810,7 @@ size of headers.</p>
             </td>
             <td><p>The page's URL.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="NavigationState.title">
             <td>2</td>
             <td><code>title</code></td>
             <td>
@@ -1819,7 +1819,7 @@ size of headers.</p>
             <td><p>The user-visible page title. While W3C style recommendation is that HTML
 TITLE tags not exceed 64 characters in length, there is no actual limit.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="NavigationState.page_type">
             <td>3</td>
             <td><code>page_type</code></td>
             <td>
@@ -1827,7 +1827,7 @@ TITLE tags not exceed 64 characters in length, there is no actual limit.</p>
             </td>
             <td><p>Indicates whether this was a navigation to an error page.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="NavigationState.can_go_forward">
             <td>4</td>
             <td><code>can_go_forward</code></td>
             <td>
@@ -1835,7 +1835,7 @@ TITLE tags not exceed 64 characters in length, there is no actual limit.</p>
             </td>
             <td><p>Indicates if there is a following navigation.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="NavigationState.can_go_back">
             <td>5</td>
             <td><code>can_go_back</code></td>
             <td>
@@ -1843,7 +1843,7 @@ TITLE tags not exceed 64 characters in length, there is no actual limit.</p>
             </td>
             <td><p>Indicates if there is a previous navigation.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="NavigationState.is_main_document_loaded">
             <td>6</td>
             <td><code>is_main_document_loaded</code></td>
             <td>
@@ -1863,7 +1863,7 @@ TITLE tags not exceed 64 characters in length, there is no actual limit.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="PermissionDescriptor.type">
             <td>1</td>
             <td><code>type</code></td>
             <td>
@@ -1882,7 +1882,7 @@ TITLE tags not exceed 64 characters in length, there is no actual limit.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="PopupFrameCreationInfo.initial_url">
             <td>1</td>
             <td><code>initial_url</code></td>
             <td>
@@ -1890,7 +1890,7 @@ TITLE tags not exceed 64 characters in length, there is no actual limit.</p>
             </td>
             <td><p>The URL to which the popup frame was initially navigated.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="PopupFrameCreationInfo.initiated_by_user">
             <td>2</td>
             <td><code>initiated_by_user</code></td>
             <td>
@@ -1917,7 +1917,7 @@ per <a href="https://tools.ietf.org/html/rfc7230#section-3.2">RFC 7230 section  
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="UrlRequestRewriteAddHeaders.headers">
             <td>1</td>
             <td><code>headers</code></td>
             <td>
@@ -1941,7 +1941,7 @@ appended to it, preceded by <code>&amp;</code>. Otherwise, the URL's query will 
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="UrlRequestRewriteAppendToQuery.query">
             <td>1</td>
             <td><code>query</code></td>
             <td>
@@ -1966,14 +1966,14 @@ appended to it, preceded by <code>&amp;</code>. Otherwise, the URL's query will 
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="UrlRequestRewriteRemoveHeader.query_pattern">
             <td>1</td>
             <td><code>query_pattern</code></td>
             <td>
                 <code><a class='link' href='#Url'>Url</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="UrlRequestRewriteRemoveHeader.header_name">
             <td>2</td>
             <td><code>header_name</code></td>
             <td>
@@ -1998,14 +1998,14 @@ appended to it, preceded by <code>&amp;</code>. Otherwise, the URL's query will 
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="UrlRequestRewriteReplaceUrl.url_ends_with">
             <td>1</td>
             <td><code>url_ends_with</code></td>
             <td>
                 <code><a class='link' href='#Url'>Url</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="UrlRequestRewriteReplaceUrl.new_url">
             <td>2</td>
             <td><code>new_url</code></td>
             <td>
@@ -2023,7 +2023,7 @@ appended to it, preceded by <code>&amp;</code>. Otherwise, the URL's query will 
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="UrlRequestRewriteRule.hosts_filter">
             <td>1</td>
             <td><code>hosts_filter</code></td>
             <td>
@@ -2032,7 +2032,7 @@ appended to it, preceded by <code>&amp;</code>. Otherwise, the URL's query will 
             <td><p>Set of hosts to apply the rules to. If not set, the rule will apply to every request,
 independent of host.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="UrlRequestRewriteRule.schemes_filter">
             <td>2</td>
             <td><code>schemes_filter</code></td>
             <td>
@@ -2041,7 +2041,7 @@ independent of host.</p>
             <td><p>Set of schemes to apply the rules to. If not set, the rule will apply to every request,
 independent of scheme.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="UrlRequestRewriteRule.rewrites">
             <td>3</td>
             <td><code>rewrites</code></td>
             <td>
@@ -2049,7 +2049,7 @@ independent of scheme.</p>
             </td>
             <td><p>URL request rewrites to apply.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="UrlRequestRewriteRule.action">
             <td>4</td>
             <td><code>action</code></td>
             <td>
@@ -2075,14 +2075,14 @@ Requests are allowed by default.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="UrlRequestRewriteSubstituteQueryPattern.pattern">
             <td>1</td>
             <td><code>pattern</code></td>
             <td>
                 <code><a class='link' href='#Url'>Url</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="UrlRequestRewriteSubstituteQueryPattern.substitution">
             <td>2</td>
             <td><code>substitution</code></td>
             <td>
@@ -2100,7 +2100,7 @@ Requests are allowed by default.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="WebMessage.data">
             <td>1</td>
             <td><code>data</code></td>
             <td>
@@ -2108,7 +2108,7 @@ Requests are allowed by default.</p>
             </td>
             <td><p>The message payload, encoded as an UTF-8 string. This is a required property.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="WebMessage.incoming_transfer">
             <td>2</td>
             <td><code>incoming_transfer</code></td>
             <td>
@@ -2116,7 +2116,7 @@ Requests are allowed by default.</p>
             </td>
             <td><p>Optional list of objects transferred into the <a class='link' href='#MessagePort'>MessagePort</a> from the FIDL client.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="WebMessage.outgoing_transfer">
             <td>3</td>
             <td><code>outgoing_transfer</code></td>
             <td>
@@ -2135,13 +2135,13 @@ Requests are allowed by default.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Context_GetRemoteDebuggingPort_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Context_GetRemoteDebuggingPort_Response'>Context_GetRemoteDebuggingPort_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Context_GetRemoteDebuggingPort_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#ContextError'>ContextError</a></code>
@@ -2154,13 +2154,13 @@ Requests are allowed by default.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Frame_AddBeforeLoadJavaScript_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Frame_AddBeforeLoadJavaScript_Response'>Frame_AddBeforeLoadJavaScript_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Frame_AddBeforeLoadJavaScript_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#FrameError'>FrameError</a></code>
@@ -2173,13 +2173,13 @@ Requests are allowed by default.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Frame_ExecuteJavaScriptNoResult_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Frame_ExecuteJavaScriptNoResult_Response'>Frame_ExecuteJavaScriptNoResult_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Frame_ExecuteJavaScriptNoResult_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#FrameError'>FrameError</a></code>
@@ -2192,13 +2192,13 @@ Requests are allowed by default.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Frame_ExecuteJavaScript_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Frame_ExecuteJavaScript_Response'>Frame_ExecuteJavaScript_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Frame_ExecuteJavaScript_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#FrameError'>FrameError</a></code>
@@ -2211,13 +2211,13 @@ Requests are allowed by default.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Frame_PostMessage_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Frame_PostMessage_Response'>Frame_PostMessage_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Frame_PostMessage_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#FrameError'>FrameError</a></code>
@@ -2230,7 +2230,7 @@ Requests are allowed by default.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="IncomingTransferable.message_port">
             <td><code>message_port</code></td>
             <td>
                 <code><a class='link' href='#MessagePort'>MessagePort</a></code>
@@ -2243,13 +2243,13 @@ Requests are allowed by default.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="MessagePort_PostMessage_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#MessagePort_PostMessage_Response'>MessagePort_PostMessage_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="MessagePort_PostMessage_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#FrameError'>FrameError</a></code>
@@ -2262,13 +2262,13 @@ Requests are allowed by default.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="NavigationController_LoadUrl_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#NavigationController_LoadUrl_Response'>NavigationController_LoadUrl_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="NavigationController_LoadUrl_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#NavigationControllerError'>NavigationControllerError</a></code>
@@ -2281,7 +2281,7 @@ Requests are allowed by default.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="OutgoingTransferable.message_port">
             <td><code>message_port</code></td>
             <td>
                 <code>request&lt;<a class='link' href='#MessagePort'>MessagePort</a>&gt;</code>
@@ -2294,35 +2294,35 @@ Requests are allowed by default.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="UrlRequestRewrite.add_headers">
             <td><code>add_headers</code></td>
             <td>
                 <code><a class='link' href='#UrlRequestRewriteAddHeaders'>UrlRequestRewriteAddHeaders</a></code>
             </td>
             <td><p>Adds a set of headers to a URL request.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="UrlRequestRewrite.remove_header">
             <td><code>remove_header</code></td>
             <td>
                 <code><a class='link' href='#UrlRequestRewriteRemoveHeader'>UrlRequestRewriteRemoveHeader</a></code>
             </td>
             <td><p>Removes a header based on the presence of a pattern in the URL query.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="UrlRequestRewrite.substitute_query_pattern">
             <td><code>substitute_query_pattern</code></td>
             <td>
                 <code><a class='link' href='#UrlRequestRewriteSubstituteQueryPattern'>UrlRequestRewriteSubstituteQueryPattern</a></code>
             </td>
             <td><p>Substitutes a pattern in the URL query.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="UrlRequestRewrite.replace_url">
             <td><code>replace_url</code></td>
             <td>
                 <code><a class='link' href='#UrlRequestRewriteReplaceUrl'>UrlRequestRewriteReplaceUrl</a></code>
             </td>
             <td><p>Replaces a URL if the original URL ends with a pattern.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="UrlRequestRewrite.append_to_query">
             <td><code>append_to_query</code></td>
             <td>
                 <code><a class='link' href='#UrlRequestRewriteAppendToQuery'>UrlRequestRewriteAppendToQuery</a></code>
@@ -2346,7 +2346,7 @@ in the service directory provided during context initialization. See
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ContextFeatureFlags.NETWORK">
             <td>NETWORK</td>
             <td>1</td>
             <td><p>Enables network access. Requires the following services:</p>
@@ -2356,7 +2356,7 @@ in the service directory provided during context initialization. See
 <li><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#Provider'>Provider</a></li>
 </ul>
 </td>
-        </tr><tr>
+        </tr><tr id="ContextFeatureFlags.AUDIO">
             <td>AUDIO</td>
             <td>2</td>
             <td><p>Enables audio input and output. Requires the following services:</p>
@@ -2365,7 +2365,7 @@ in the service directory provided during context initialization. See
 <li><a class='link' href='../fuchsia.media/'>fuchsia.media</a>/<a class='link' href='../fuchsia.media/#SessionAudioConsumerFactory'>SessionAudioConsumerFactory</a></li>
 </ul>
 </td>
-        </tr><tr>
+        </tr><tr id="ContextFeatureFlags.VULKAN">
             <td>VULKAN</td>
             <td>4</td>
             <td><p>Enables GPU-accelerated rendering of the web content. Requires the following services:</p>
@@ -2374,7 +2374,7 @@ in the service directory provided during context initialization. See
 <li><a class='link' href='../fuchsia.vulkan.loader/'>fuchsia.vulkan.loader</a>/<a class='link' href='../fuchsia.vulkan.loader/#Loader'>Loader</a></li>
 </ul>
 </td>
-        </tr><tr>
+        </tr><tr id="ContextFeatureFlags.HARDWARE_VIDEO_DECODER">
             <td>HARDWARE_VIDEO_DECODER</td>
             <td>8</td>
             <td><p>Enables hardware video decoding. <code>VULKAN</code> must be enabled as well. Requires the following
@@ -2383,27 +2383,27 @@ service:</p>
 <li><a class='link' href='../fuchsia.mediacodec/'>fuchsia.mediacodec</a>/<a class='link' href='../fuchsia.mediacodec/#CodecFactory'>CodecFactory</a></li>
 </ul>
 </td>
-        </tr><tr>
+        </tr><tr id="ContextFeatureFlags.HARDWARE_VIDEO_DECODER_ONLY">
             <td>HARDWARE_VIDEO_DECODER_ONLY</td>
             <td>16</td>
             <td><p>Disables all software video decoders. Videos will be rendered only if they can be decoded
 in hardware using <a class='link' href='../fuchsia.mediacodec/'>fuchsia.mediacodec</a>/<a class='link' href='../fuchsia.mediacodec/#CodecFactory'>CodecFactory</a>. Requires the
 <code>HARDWARE_VIDEO_DECODER</code> flag.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ContextFeatureFlags.WIDEVINE_CDM">
             <td>WIDEVINE_CDM</td>
             <td>32</td>
             <td><p>Enables Widevine CDM modules for EME API. <code>VULKAN</code> feature must be enabled as well.
 Requires <a class='link' href='../fuchsia.media.drm/'>fuchsia.media.drm</a>/<a class='link' href='../fuchsia.media.drm/#Widevine'>Widevine</a> service. Requires that a <code>cdm_data_directory</code> be
 specified in <a class='link' href='#CreateContextParams'>CreateContextParams</a>.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ContextFeatureFlags.HEADLESS">
             <td>HEADLESS</td>
             <td>64</td>
             <td><p>Allows embedders to render web content without graphical output or Scenic.
 Not compatible with the <code>VULKAN</code> flag.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ContextFeatureFlags.LEGACYMETRICS">
             <td>LEGACYMETRICS</td>
             <td>128</td>
             <td><p>Report telemetry data to the <a class='link' href='../fuchsia.legacymetrics/'>fuchsia.legacymetrics</a>/<a class='link' href='../fuchsia.legacymetrics/#MetricsRecorder'>MetricsRecorder</a>.</p>
@@ -2419,42 +2419,42 @@ Type: <code>uint64</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="InputTypes.KEY">
             <td>KEY</td>
             <td>1</td>
             <td><p>Keyboard events.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="InputTypes.MOUSE_CLICK">
             <td>MOUSE_CLICK</td>
             <td>2</td>
             <td><p>Mouse button events, for any button.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="InputTypes.MOUSE_WHEEL">
             <td>MOUSE_WHEEL</td>
             <td>4</td>
             <td><p>Mouse scroll wheel events.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="InputTypes.MOUSE_MOVE">
             <td>MOUSE_MOVE</td>
             <td>8</td>
             <td><p>Mouse movement events.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="InputTypes.GESTURE_TAP">
             <td>GESTURE_TAP</td>
             <td>16</td>
             <td><p>Single tapping with one finger.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="InputTypes.GESTURE_PINCH">
             <td>GESTURE_PINCH</td>
             <td>32</td>
             <td><p>Pinching (for zooming).</p>
 </td>
-        </tr><tr>
+        </tr><tr id="InputTypes.GESTURE_DRAG">
             <td>GESTURE_DRAG</td>
             <td>64</td>
             <td><p>Dragging a finger (for scrolling).</p>
 </td>
-        </tr><tr>
+        </tr><tr id="InputTypes.ALL">
             <td>ALL</td>
             <td>9223372036854775808</td>
             <td><p>Matches all input types.</p>

@@ -165,7 +165,7 @@ the socket set by SetOutputSocket().</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TestReport.test_count">
             <td><code>test_count</code></td>
             <td>
                 <code>uint32</code>
@@ -173,7 +173,7 @@ the socket set by SetOutputSocket().</p>
             <td><p>Total number of tests</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="TestReport.success_count">
             <td><code>success_count</code></td>
             <td>
                 <code>uint32</code>
@@ -181,7 +181,7 @@ the socket set by SetOutputSocket().</p>
             <td><p>Number of successful tests</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="TestReport.failure_count">
             <td><code>failure_count</code></td>
             <td>
                 <code>uint32</code>

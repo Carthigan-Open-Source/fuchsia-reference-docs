@@ -469,14 +469,14 @@ struct.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ScreenshotData.info">
             <td><code>info</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.images/'>fuchsia.images</a>/<a class='link' href='../fuchsia.images/#ImageInfo'>ImageInfo</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="ScreenshotData.data">
             <td><code>data</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
@@ -502,7 +502,7 @@ struct.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="Present2Args.requested_presentation_time">
             <td>1</td>
             <td><code>requested_presentation_time</code></td>
             <td>
@@ -525,7 +525,7 @@ the scene manager applies all enqueued operations associated with all
 prior calls to Present2 whose <code>requested_presentation_time</code> is on or
 before the frame's target presentation time.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Present2Args.acquire_fences">
             <td>2</td>
             <td><code>acquire_fences</code></td>
             <td>
@@ -534,7 +534,7 @@ before the frame's target presentation time.</p>
             <td><p>Scenic will wait until all of a session's <code>acquire_fences</code> are ready
 before it will execute the presented commands.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Present2Args.release_fences">
             <td>3</td>
             <td><code>release_fences</code></td>
             <td>
@@ -546,7 +546,7 @@ the updated session state has been fully committed: future frames will be
 rendered using this state, and all frames generated using previous session
 states have been fully-rendered and presented to the display.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Present2Args.requested_prediction_span">
             <td>4</td>
             <td><code>requested_prediction_span</code></td>
             <td>
@@ -567,25 +567,25 @@ least one future time.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Command.gfx">
             <td><code>gfx</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.ui.gfx/'>fuchsia.ui.gfx</a>/<a class='link' href='../fuchsia.ui.gfx/#Command'>Command</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Command.">
             <td><code></code></td>
             <td>
                 <code></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Command.views">
             <td><code>views</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.ui.views/'>fuchsia.ui.views</a>/<a class='link' href='../fuchsia.ui.views/#Command'>Command</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Command.input">
             <td><code>input</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.ui.input/'>fuchsia.ui.input</a>/<a class='link' href='../fuchsia.ui.input/#Command'>Command</a></code>
@@ -598,19 +598,19 @@ least one future time.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Event.gfx">
             <td><code>gfx</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.ui.gfx/'>fuchsia.ui.gfx</a>/<a class='link' href='../fuchsia.ui.gfx/#Event'>Event</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Event.input">
             <td><code>input</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.ui.input/'>fuchsia.ui.input</a>/<a class='link' href='../fuchsia.ui.input/#InputEvent'>InputEvent</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Event.unhandled">
             <td><code>unhandled</code></td>
             <td>
                 <code><a class='link' href='#Command'>Command</a></code>

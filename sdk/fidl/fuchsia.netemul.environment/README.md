@@ -113,7 +113,7 @@ to setup the testing environment.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="LaunchService.name">
             <td><code>name</code></td>
             <td>
                 <code>string</code>
@@ -121,7 +121,7 @@ to setup the testing environment.</p>
             <td><p>Service name.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="LaunchService.url">
             <td><code>url</code></td>
             <td>
                 <code>string</code>
@@ -129,7 +129,7 @@ to setup the testing environment.</p>
             <td><p>Service launch url (fuchsia component url).</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="LaunchService.arguments">
             <td><code>arguments</code></td>
             <td>
                 <code>vector&lt;string&gt;</code>
@@ -148,7 +148,7 @@ Virtual devices are mounted on /vdev.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="VirtualDevice.path">
             <td><code>path</code></td>
             <td>
                 <code>string</code>
@@ -156,7 +156,7 @@ Virtual devices are mounted on /vdev.</p>
             <td><p>Relative path to /vdev.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="VirtualDevice.device">
             <td><code>device</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.netemul.network/'>fuchsia.netemul.network</a>/<a class='link' href='../fuchsia.netemul.network/#DeviceProxy'>DeviceProxy</a></code>
@@ -183,7 +183,7 @@ Virtual devices are mounted on /vdev.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="EnvironmentOptions.name">
             <td>1</td>
             <td><code>name</code></td>
             <td>
@@ -192,7 +192,7 @@ Virtual devices are mounted on /vdev.</p>
             <td><p>Environment name, for debugging purposes.
 If none provided, a random name will be generated.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="EnvironmentOptions.services">
             <td>2</td>
             <td><code>services</code></td>
             <td>
@@ -203,7 +203,7 @@ If none provided, no additional services will be registered.
 However, a ManagedEnvironment may still register some default
 services.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="EnvironmentOptions.devices">
             <td>3</td>
             <td><code>devices</code></td>
             <td>
@@ -212,7 +212,7 @@ services.</p>
             <td><p>Devices to make available.
 If none provided, no devices will be made available.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="EnvironmentOptions.inherit_parent_launch_services">
             <td>4</td>
             <td><code>inherit_parent_launch_services</code></td>
             <td>
@@ -221,7 +221,7 @@ If none provided, no devices will be made available.</p>
             <td><p>Whether to inherit service launch options from parent environment.
 If none provided, assume false.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="EnvironmentOptions.logger_options">
             <td>5</td>
             <td><code>logger_options</code></td>
             <td>
@@ -242,7 +242,7 @@ If none provided, log printing is disabled by default.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="LoggerOptions.enabled">
             <td>1</td>
             <td><code>enabled</code></td>
             <td>
@@ -250,7 +250,7 @@ If none provided, log printing is disabled by default.</p>
             </td>
             <td><p>Enable printing logs.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="LoggerOptions.klogs_enabled">
             <td>2</td>
             <td><code>klogs_enabled</code></td>
             <td>
@@ -258,7 +258,7 @@ If none provided, log printing is disabled by default.</p>
             </td>
             <td><p>Enable kernel logs (no effect if <code>enabled</code> is false).</p>
 </td>
-        </tr><tr>
+        </tr><tr id="LoggerOptions.filter_options">
             <td>3</td>
             <td><code>filter_options</code></td>
             <td>
@@ -270,7 +270,7 @@ function of the fuchsia.logger.Log service without any
 modification. If none provided, assume null. See <code>Listen</code> of
 fuchsia.logger.Log for more information.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="LoggerOptions.syslog_output">
             <td>4</td>
             <td><code>syslog_output</code></td>
             <td>

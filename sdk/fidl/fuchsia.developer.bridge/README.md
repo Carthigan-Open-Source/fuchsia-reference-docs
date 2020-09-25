@@ -229,14 +229,14 @@ TODO(fxbug.dev/52798): Use an iterator instead of a limited vector.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TargetIp.ip">
             <td><code>ip</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#IpAddress'>IpAddress</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="TargetIp.scope_id">
             <td><code>scope_id</code></td>
             <td>
                 <code>uint32</code>
@@ -258,15 +258,15 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="DaemonError.TARGET_CACHE_ERROR">
             <td><code>TARGET_CACHE_ERROR</code></td>
             <td><code>1</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="DaemonError.TARGET_STATE_ERROR">
             <td><code>TARGET_STATE_ERROR</code></td>
             <td><code>2</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="DaemonError.RCS_CONNECTION_ERROR">
             <td><code>RCS_CONNECTION_ERROR</code></td>
             <td><code>3</code></td>
             <td></td>
@@ -280,7 +280,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="FastbootError.GENERIC">
             <td><code>GENERIC</code></td>
             <td><code>1</code></td>
             <td></td>
@@ -295,15 +295,15 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="RemoteControlState.UP">
             <td><code>UP</code></td>
             <td><code>1</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="RemoteControlState.DOWN">
             <td><code>DOWN</code></td>
             <td><code>2</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="RemoteControlState.UNKNOWN">
             <td><code>UNKNOWN</code></td>
             <td><code>3</code></td>
             <td></td>
@@ -317,7 +317,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="TargetState.UNKNOWN">
             <td><code>UNKNOWN</code></td>
             <td><code>1</code></td>
             <td></td>
@@ -331,7 +331,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="TargetType.UNKNOWN">
             <td><code>UNKNOWN</code></td>
             <td><code>1</code></td>
             <td></td>
@@ -350,42 +350,42 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="Target.nodename">
             <td>1</td>
             <td><code>nodename</code></td>
             <td>
                 <code>string[255]</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Target.addresses">
             <td>2</td>
             <td><code>addresses</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#TargetAddrInfo'>TargetAddrInfo</a>&gt;[256]</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Target.age_ms">
             <td>3</td>
             <td><code>age_ms</code></td>
             <td>
                 <code>uint64</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Target.rcs_state">
             <td>4</td>
             <td><code>rcs_state</code></td>
             <td>
                 <code><a class='link' href='#RemoteControlState'>RemoteControlState</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Target.target_type">
             <td>5</td>
             <td><code>target_type</code></td>
             <td>
                 <code><a class='link' href='#TargetType'>TargetType</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Target.target_state">
             <td>6</td>
             <td><code>target_state</code></td>
             <td>
@@ -403,13 +403,13 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Daemon_GetFastboot_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Daemon_GetFastboot_Response'>Daemon_GetFastboot_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Daemon_GetFastboot_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#FastbootError'>FastbootError</a></code>
@@ -422,13 +422,13 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Daemon_GetRemoteControl_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Daemon_GetRemoteControl_Response'>Daemon_GetRemoteControl_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Daemon_GetRemoteControl_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#DaemonError'>DaemonError</a></code>
@@ -441,13 +441,13 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Fastboot_Flash_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Fastboot_Flash_Response'>Fastboot_Flash_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Fastboot_Flash_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#FastbootError'>FastbootError</a></code>
@@ -460,7 +460,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="TargetAddrInfo.ip">
             <td><code>ip</code></td>
             <td>
                 <code><a class='link' href='#TargetIp'>TargetIp</a></code>

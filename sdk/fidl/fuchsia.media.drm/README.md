@@ -1308,7 +1308,7 @@ implementation.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="LicenseInitData.type">
             <td><code>type</code></td>
             <td>
                 <code><a class='link' href='#LicenseInitDataType'>LicenseInitDataType</a></code>
@@ -1318,7 +1318,7 @@ data. Common types include &quot;cenc&quot;, &quot;keyids&quot;, &quot;webm&quot
 also define their own.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="LicenseInitData.data">
             <td><code>data</code></td>
             <td>
                 <code>vector&lt;uint8&gt;</code>
@@ -1336,14 +1336,14 @@ to the license server.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="LicenseMessage.type">
             <td><code>type</code></td>
             <td>
                 <code><a class='link' href='#LicenseMessageType'>LicenseMessageType</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="LicenseMessage.message">
             <td><code>message</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
@@ -1361,7 +1361,7 @@ to the <a class='link' href='#LicenseSession'>LicenseSession</a> via <code>Proce
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="LicenseServerMessage.message">
             <td><code>message</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
@@ -1424,7 +1424,7 @@ the provisioning server.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ProvisioningRequest.default_provisioning_server_url">
             <td><code>default_provisioning_server_url</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.url/'>fuchsia.url</a>/<a class='link' href='../fuchsia.url/#Url'>Url</a></code>
@@ -1432,7 +1432,7 @@ the provisioning server.</p>
             <td><p>A suggested server to send the <code>message</code> to.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="ProvisioningRequest.message">
             <td><code>message</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
@@ -1455,7 +1455,7 @@ ZX_RIGHT_TRANSFER</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ProvisioningResponse.message">
             <td><code>message</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
@@ -1487,20 +1487,20 @@ https://www.w3.org/TR/encrypted-media</p>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Error.TYPE">
             <td><code>TYPE</code></td>
             <td><code>1</code></td>
             <td><p>An error that occurs when the client provides invalid parameter data to
 the server, such as an invalid license response message.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Error.NOT_SUPPORTED">
             <td><code>NOT_SUPPORTED</code></td>
             <td><code>2</code></td>
             <td><p>An error that occurs when a requested operation is not supported by the
 CDM, such as a license generation request with an unknown initialization
 data type.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Error.INVALID_STATE">
             <td><code>INVALID_STATE</code></td>
             <td><code>3</code></td>
             <td><p>An error that occurs when the CDM is not in a proper state to perform
@@ -1508,18 +1508,18 @@ the requested operation, such as calling
 <a class='link' href='#LicenseSession.GenerateLicenseRequest'>LicenseSession.GenerateLicenseRequest</a> when the <a class='link' href='#LicenseSession'>LicenseSession</a>
 has already started the license release process.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Error.QUOTA_EXCEEDED">
             <td><code>QUOTA_EXCEEDED</code></td>
             <td><code>4</code></td>
             <td><p>An error that occurs when a requested action would exceed allowable
 limits, such as attempting to load an already opened session. </p>
 </td>
-        </tr><tr>
+        </tr><tr id="Error.INTERNAL">
             <td><code>INTERNAL</code></td>
             <td><code>100</code></td>
             <td><p>An internal, unexpected error that is not actionable by the client.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Error.NOT_PROVISIONED">
             <td><code>NOT_PROVISIONED</code></td>
             <td><code>101</code></td>
             <td><p>An error that occurs when the CDM is not usable because it requires
@@ -1535,40 +1535,40 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="KeyStatus.USABLE">
             <td><code>USABLE</code></td>
             <td><code>0</code></td>
             <td><p>The key is currently usable for decryption.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="KeyStatus.EXPIRED">
             <td><code>EXPIRED</code></td>
             <td><code>1</code></td>
             <td><p>The Key is no longer usable for decryption because it has expired.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="KeyStatus.RELEASED">
             <td><code>RELEASED</code></td>
             <td><code>2</code></td>
             <td><p>The Key is no longer usable for decryption, but is still known to the
 CDM.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="KeyStatus.OUTPUT_RESTRICTED">
             <td><code>OUTPUT_RESTRICTED</code></td>
             <td><code>3</code></td>
             <td><p>The Key has output restrictions that cannot currently be met and may be
 unusable for decryption.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="KeyStatus.OUTPUT_DOWNSCALED">
             <td><code>OUTPUT_DOWNSCALED</code></td>
             <td><code>4</code></td>
             <td><p>The Key has output restrictions that cannot currently be met. The Key
 may be usable for decryption with lower quality content.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="KeyStatus.STATUS_PENDING">
             <td><code>STATUS_PENDING</code></td>
             <td><code>5</code></td>
             <td><p>The Key is not yet known or usable for decryption.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="KeyStatus.INTERNAL_ERROR">
             <td><code>INTERNAL_ERROR</code></td>
             <td><code>6</code></td>
             <td><p>The Key is not usable for decryption because of an internal error.</p>
@@ -1583,15 +1583,15 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="LicenseMessageType.REQUEST">
             <td><code>REQUEST</code></td>
             <td><code>1</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="LicenseMessageType.RENEWAL">
             <td><code>RENEWAL</code></td>
             <td><code>2</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="LicenseMessageType.RELEASE">
             <td><code>RELEASE</code></td>
             <td><code>3</code></td>
             <td></td>
@@ -1605,20 +1605,20 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="LicenseSessionType.TEMPORARY">
             <td><code>TEMPORARY</code></td>
             <td><code>1</code></td>
             <td><p>A session for which the license, keys, and record of the session are not
 persisted.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="LicenseSessionType.PERSISTENT_LICENSE">
             <td><code>PERSISTENT_LICENSE</code></td>
             <td><code>2</code></td>
             <td><p>A session for which the license, keys, and record of the session will be
 persisted for offline use and can subsequently be loaded using
 LoadSession().</p>
 </td>
-        </tr><tr>
+        </tr><tr id="LicenseSessionType.PERSISTENT_USAGE_RECORD">
             <td><code>PERSISTENT_USAGE_RECORD</code></td>
             <td><code>3</code></td>
             <td><p>A session for which the the record of the session will be persisted, but
@@ -1634,11 +1634,11 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ProvisioningStatus.NOT_PROVISIONED">
             <td><code>NOT_PROVISIONED</code></td>
             <td><code>1</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ProvisioningStatus.PROVISIONED">
             <td><code>PROVISIONED</code></td>
             <td><code>2</code></td>
             <td></td>
@@ -1652,15 +1652,15 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Requirement.NOT_SUPPORTED">
             <td><code>NOT_SUPPORTED</code></td>
             <td><code>1</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Requirement.OPTIONAL">
             <td><code>OPTIONAL</code></td>
             <td><code>2</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Requirement.REQUIRED">
             <td><code>REQUIRED</code></td>
             <td><code>3</code></td>
             <td></td>
@@ -1679,7 +1679,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="DataStoreParams.data_directory">
             <td>1</td>
             <td><code>data_directory</code></td>
             <td>
@@ -1688,7 +1688,7 @@ Type: <code>uint32</code>
             <td><p>Directory into which this data store should write persistent
 provisioning and licenses, or their proxy. This field is required.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="DataStoreParams.provision_server_certificate">
             <td>2</td>
             <td><code>provision_server_certificate</code></td>
             <td>
@@ -1697,7 +1697,7 @@ provisioning and licenses, or their proxy. This field is required.</p>
             <td><p>Certificate to use for encrypting provisioning messages. This field is
 optional.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="DataStoreParams.provisioning_fetcher">
             <td>3</td>
             <td><code>provisioning_fetcher</code></td>
             <td>
@@ -1719,7 +1719,7 @@ optional.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="DecryptorParams.require_secure_mode">
             <td>1</td>
             <td><code>require_secure_mode</code></td>
             <td>
@@ -1728,7 +1728,7 @@ optional.</p>
             <td><p>Requires the decryptor <a class='link' href='../fuchsia.media/'>fuchsia.media</a>/<a class='link' href='../fuchsia.media/#StreamProcessor'>StreamProcessor</a> to only output
 to secure buffers.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="DecryptorParams.input_details">
             <td>2</td>
             <td><code>input_details</code></td>
             <td>
@@ -1747,14 +1747,14 @@ to secure buffers.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="KeyState.key_id">
             <td>1</td>
             <td><code>key_id</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.media/'>fuchsia.media</a>/<a class='link' href='../fuchsia.media/#KeyId'>KeyId</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="KeyState.status">
             <td>2</td>
             <td><code>status</code></td>
             <td>
@@ -1772,7 +1772,7 @@ to secure buffers.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="KeySystemProperties.features">
             <td>1</td>
             <td><code>features</code></td>
             <td>
@@ -1781,7 +1781,7 @@ to secure buffers.</p>
             <td><p>Various flags indicating supported features of the <a class='link' href='#KeySystem'>KeySystem</a>. This
 field is required.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="KeySystemProperties.data_store_requirement">
             <td>2</td>
             <td><code>data_store_requirement</code></td>
             <td>
@@ -1791,7 +1791,7 @@ field is required.</p>
 <p>See <a class='link' href='#KeySystem.ContentDecryptionModule2'>KeySystem.ContentDecryptionModule2</a> for implications of different
 values. This field is required.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="KeySystemProperties.license_session_types">
             <td>3</td>
             <td><code>license_session_types</code></td>
             <td>
@@ -1800,7 +1800,7 @@ values. This field is required.</p>
             <td><p>Indicates the supported license session types. This field is required
 and the list must not be empty.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="KeySystemProperties.init_data_types">
             <td>4</td>
             <td><code>init_data_types</code></td>
             <td>
@@ -1809,7 +1809,7 @@ and the list must not be empty.</p>
             <td><p>Indicates the supported init data types. This field is required and the
 list must not be empty.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="KeySystemProperties.encryption_schemes">
             <td>5</td>
             <td><code>encryption_schemes</code></td>
             <td>
@@ -1829,13 +1829,13 @@ the list must not be empty.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="ContentDecryptionModule_SetServerCertificate_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#ContentDecryptionModule_SetServerCertificate_Response'>ContentDecryptionModule_SetServerCertificate_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ContentDecryptionModule_SetServerCertificate_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -1848,13 +1848,13 @@ the list must not be empty.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="KeySystem_AddDataStore_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#KeySystem_AddDataStore_Response'>KeySystem_AddDataStore_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="KeySystem_AddDataStore_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -1867,13 +1867,13 @@ the list must not be empty.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="LicenseSession_GenerateLicenseRelease_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#LicenseSession_GenerateLicenseRelease_Response'>LicenseSession_GenerateLicenseRelease_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="LicenseSession_GenerateLicenseRelease_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -1886,13 +1886,13 @@ the list must not be empty.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="LicenseSession_GenerateLicenseRequest_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#LicenseSession_GenerateLicenseRequest_Response'>LicenseSession_GenerateLicenseRequest_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="LicenseSession_GenerateLicenseRequest_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -1905,13 +1905,13 @@ the list must not be empty.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="LicenseSession_ProcessLicenseResponse_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#LicenseSession_ProcessLicenseResponse_Response'>LicenseSession_ProcessLicenseResponse_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="LicenseSession_ProcessLicenseResponse_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -1924,13 +1924,13 @@ the list must not be empty.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Provisioner_ProcessProvisioningResponse_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Provisioner_ProcessProvisioningResponse_Response'>Provisioner_ProcessProvisioningResponse_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Provisioner_ProcessProvisioningResponse_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -1943,13 +1943,13 @@ the list must not be empty.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Provisioner_SetServerCertificate_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Provisioner_SetServerCertificate_Response'>Provisioner_SetServerCertificate_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Provisioner_SetServerCertificate_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -1969,14 +1969,14 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Features.HARDWARE_CRYPTO">
             <td>HARDWARE_CRYPTO</td>
             <td>1</td>
             <td><p>All key management and crypto operations are performed in a hardware
 based trusted execution environment. If not set, a software
 implementation is used.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Features.SECURE_OUTPUT">
             <td>SECURE_OUTPUT</td>
             <td>2</td>
             <td><p>Decrypted data can be written to hardware secure buffers.</p>

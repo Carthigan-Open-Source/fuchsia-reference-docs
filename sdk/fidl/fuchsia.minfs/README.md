@@ -125,14 +125,14 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BlockRegion.offset">
             <td><code>offset</code></td>
             <td>
                 <code>uint64</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="BlockRegion.length">
             <td><code>length</code></td>
             <td>
                 <code>uint64</code>
@@ -149,14 +149,14 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Metrics.fs_metrics">
             <td><code>fs_metrics</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.storage.metrics/'>fuchsia.storage.metrics</a>/<a class='link' href='../fuchsia.storage.metrics/#FsMetrics'>FsMetrics</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Metrics.initialized_vmos">
             <td><code>initialized_vmos</code></td>
             <td>
                 <code>uint64</code>
@@ -165,7 +165,7 @@
 The following fields track this information.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Metrics.init_dnum_count">
             <td><code>init_dnum_count</code></td>
             <td>
                 <code>uint32</code>
@@ -173,7 +173,7 @@ The following fields track this information.</p>
             <td><p>Top-level direct blocks only</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Metrics.init_inum_count">
             <td><code>init_inum_count</code></td>
             <td>
                 <code>uint32</code>
@@ -181,28 +181,28 @@ The following fields track this information.</p>
             <td><p>Top-level indirect blocks only</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Metrics.init_dinum_count">
             <td><code>init_dinum_count</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Metrics.init_user_data_size">
             <td><code>init_user_data_size</code></td>
             <td>
                 <code>uint64</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Metrics.init_user_data_ticks">
             <td><code>init_user_data_ticks</code></td>
             <td>
                 <code>uint64</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Metrics.vnodes_opened_cache_hit">
             <td><code>vnodes_opened_cache_hit</code></td>
             <td>
                 <code>uint64</code>
@@ -220,7 +220,7 @@ The following fields track this information.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MountState.readonly_after_initialization">
             <td><code>readonly_after_initialization</code></td>
             <td>
                 <code>bool</code>
@@ -229,7 +229,7 @@ The following fields track this information.</p>
 writes during mount or during replaying journal.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="MountState.collect_metrics">
             <td><code>collect_metrics</code></td>
             <td>
                 <code>bool</code>
@@ -237,7 +237,7 @@ writes during mount or during replaying journal.</p>
             <td><p>True if the mounted filesystem is collecting metrics.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="MountState.verbose">
             <td><code>verbose</code></td>
             <td>
                 <code>bool</code>
@@ -245,7 +245,7 @@ writes during mount or during replaying journal.</p>
             <td><p>True if the mounted filesystem is in verbose mode.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="MountState.repair_filesystem">
             <td><code>repair_filesystem</code></td>
             <td>
                 <code>bool</code>
@@ -253,7 +253,7 @@ writes during mount or during replaying journal.</p>
             <td><p>True if the journalled writes were allowed during mount.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="MountState.use_journal">
             <td><code>use_journal</code></td>
             <td>
                 <code>bool</code>

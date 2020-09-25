@@ -43,7 +43,7 @@ controls than more general location services.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="EmergencyProvider_GetCurrent_Response.position">
             <td><code>position</code></td>
             <td>
                 <code><a class='link' href='#Position'>Position</a></code>
@@ -66,21 +66,21 @@ within <code>extras</code>.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Position.latitude">
             <td><code>latitude</code></td>
             <td>
                 <code>float64</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Position.longitude">
             <td><code>longitude</code></td>
             <td>
                 <code>float64</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Position.extras">
             <td><code>extras</code></td>
             <td>
                 <code><a class='link' href='#PositionExtras'>PositionExtras</a></code>
@@ -111,14 +111,14 @@ motion compensation.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="PositionExtras.accuracy_meters">
             <td>1</td>
             <td><code>accuracy_meters</code></td>
             <td>
                 <code>float64</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="PositionExtras.altitude_meters">
             <td>2</td>
             <td><code>altitude_meters</code></td>
             <td>
@@ -136,13 +136,13 @@ motion compensation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="EmergencyProvider_GetCurrent_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#EmergencyProvider_GetCurrent_Response'>EmergencyProvider_GetCurrent_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="EmergencyProvider_GetCurrent_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.location/'>fuchsia.location</a>/<a class='link' href='../fuchsia.location/#Error'>Error</a></code>

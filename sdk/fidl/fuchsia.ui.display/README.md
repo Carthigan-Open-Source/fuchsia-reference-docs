@@ -104,7 +104,7 @@ operations on displays in the DisplayManager protocol and other protocols
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DisplayRef.reference">
             <td><code>reference</code></td>
             <td>
                 <code>handle&lt;event&gt;</code>
@@ -129,28 +129,28 @@ operations on displays in the DisplayManager protocol and other protocols
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="Info.display_ref">
             <td>1</td>
             <td><code>display_ref</code></td>
             <td>
                 <code><a class='link' href='#DisplayRef'>DisplayRef</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Info.modes">
             <td>2</td>
             <td><code>modes</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='../fuchsia.hardware.display/'>fuchsia.hardware.display</a>/<a class='link' href='../fuchsia.hardware.display/#Mode'>Mode</a>&gt;[256]</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Info.manufacturer_name">
             <td>3</td>
             <td><code>manufacturer_name</code></td>
             <td>
                 <code><a class='link' href='#DisplayIdentifier'>DisplayIdentifier</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Info.monitor_name">
             <td>4</td>
             <td><code>monitor_name</code></td>
             <td>

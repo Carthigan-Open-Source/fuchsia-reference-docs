@@ -94,7 +94,7 @@ domain.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CpuPerformanceStateInfo.frequency_hz">
             <td><code>frequency_hz</code></td>
             <td>
                 <code>int64</code>
@@ -102,7 +102,7 @@ domain.</p>
             <td><p>Frequency the core is operating at in hertz.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="CpuPerformanceStateInfo.voltage_uv">
             <td><code>voltage_uv</code></td>
             <td>
                 <code>int64</code>
@@ -118,7 +118,7 @@ domain.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Device_GetPerformanceStateInfo_Response.info">
             <td><code>info</code></td>
             <td>
                 <code><a class='link' href='#CpuPerformanceStateInfo'>CpuPerformanceStateInfo</a></code>
@@ -141,13 +141,13 @@ domain.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Device_GetPerformanceStateInfo_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Device_GetPerformanceStateInfo_Response'>Device_GetPerformanceStateInfo_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Device_GetPerformanceStateInfo_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>

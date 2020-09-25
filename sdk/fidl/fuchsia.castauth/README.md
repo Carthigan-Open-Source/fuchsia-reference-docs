@@ -73,7 +73,7 @@ succeeds. The signature algorithm is RSA-2048-PKCS1.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CastKeySigner_GetCertificateChain_Response.cert_chain">
             <td><code>cert_chain</code></td>
             <td>
                 <code>vector&lt;vector&lt;uint8&gt;&gt;[16]</code>
@@ -89,7 +89,7 @@ succeeds. The signature algorithm is RSA-2048-PKCS1.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CastKeySigner_SignHash_Response.signature">
             <td><code>signature</code></td>
             <td>
                 <code>uint8[256]</code>
@@ -112,12 +112,12 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ErrorCode.FILE_NOT_FOUND">
             <td><code>FILE_NOT_FOUND</code></td>
             <td><code>1</code></td>
             <td><p>Key/cert not found in storage.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ErrorCode.CRYPTO_ERROR">
             <td><code>CRYPTO_ERROR</code></td>
             <td><code>2</code></td>
             <td><p>Error occurred during signing operation.</p>
@@ -137,13 +137,13 @@ Type: <code>uint32</code>
 It must be ASN1-encoded SHA1 or SHA256 hash, with sizes 35 or 51 bytes.</p>
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Asn1EncodedHash.sha1">
             <td><code>sha1</code></td>
             <td>
                 <code>uint8[35]</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Asn1EncodedHash.sha256">
             <td><code>sha256</code></td>
             <td>
                 <code>uint8[51]</code>
@@ -156,13 +156,13 @@ It must be ASN1-encoded SHA1 or SHA256 hash, with sizes 35 or 51 bytes.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="CastKeySigner_GetCertificateChain_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#CastKeySigner_GetCertificateChain_Response'>CastKeySigner_GetCertificateChain_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="CastKeySigner_GetCertificateChain_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#ErrorCode'>ErrorCode</a></code>
@@ -175,13 +175,13 @@ It must be ASN1-encoded SHA1 or SHA256 hash, with sizes 35 or 51 bytes.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="CastKeySigner_SignHash_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#CastKeySigner_SignHash_Response'>CastKeySigner_SignHash_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="CastKeySigner_SignHash_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#ErrorCode'>ErrorCode</a></code>

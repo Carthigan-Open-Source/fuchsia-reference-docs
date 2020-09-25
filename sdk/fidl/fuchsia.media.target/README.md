@@ -497,7 +497,7 @@ for the lifetime of the target.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="GroupEditor_AddTarget_Response.target_change">
             <td><code>target_change</code></td>
             <td>
                 <code><a class='link' href='#TargetChange'>TargetChange</a>?</code>
@@ -513,7 +513,7 @@ for the lifetime of the target.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="GroupEditor_RemoveTarget_Response.target_change">
             <td><code>target_change</code></td>
             <td>
                 <code><a class='link' href='#TargetChange'>TargetChange</a>?</code>
@@ -529,7 +529,7 @@ for the lifetime of the target.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Selector_BindGroupTarget_Response.target_id">
             <td><code>target_id</code></td>
             <td>
                 <code><a class='link' href='#Id'>Id</a></code>
@@ -556,14 +556,14 @@ is rendered on the target.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SessionBinding.session_id">
             <td><code>session_id</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.media.sessions2/'>fuchsia.media.sessions2</a>/<a class='link' href='../fuchsia.media.sessions2/#SessionId'>SessionId</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="SessionBinding.target_id">
             <td><code>target_id</code></td>
             <td>
                 <code><a class='link' href='#Id'>Id</a></code>
@@ -579,7 +579,7 @@ is rendered on the target.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TargetChange.new_target_id">
             <td><code>new_target_id</code></td>
             <td>
                 <code><a class='link' href='#Id'>Id</a></code>
@@ -601,31 +601,31 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Error.NOT_A_GROUP">
             <td><code>NOT_A_GROUP</code></td>
             <td><code>0</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Error.UNKNOWN_ON_DOMAIN">
             <td><code>UNKNOWN_ON_DOMAIN</code></td>
             <td><code>1</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Error.CANNOT_BE_GROUPED">
             <td><code>CANNOT_BE_GROUPED</code></td>
             <td><code>2</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Error.NOT_MEMBER_OF_GROUP">
             <td><code>NOT_MEMBER_OF_GROUP</code></td>
             <td><code>3</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Error.TRANSFER_FROM_TARGET_UNSUPPORTED">
             <td><code>TRANSFER_FROM_TARGET_UNSUPPORTED</code></td>
             <td><code>4</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Error.TRANSFER_TO_TARGET_UNSUPPORTED">
             <td><code>TRANSFER_TO_TARGET_UNSUPPORTED</code></td>
             <td><code>5</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Error.MULTI_TARGET_PLAYBACK_UNSUPPORTED">
             <td><code>MULTI_TARGET_PLAYBACK_UNSUPPORTED</code></td>
             <td><code>6</code></td>
             <td></td>
@@ -645,7 +645,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="Description.target_id">
             <td>1</td>
             <td><code>target_id</code></td>
             <td>
@@ -653,7 +653,7 @@ Type: <code>uint32</code>
             </td>
             <td><p>Identifies the target.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Description.capability_flags">
             <td>2</td>
             <td><code>capability_flags</code></td>
             <td>
@@ -661,14 +661,14 @@ Type: <code>uint32</code>
             </td>
             <td><p>Enumerates of the interoperability features the device supports.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Description.display_name">
             <td>3</td>
             <td><code>display_name</code></td>
             <td>
                 <code><a class='link' href='#DisplayName'>DisplayName</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Description.metadata">
             <td>4</td>
             <td><code>metadata</code></td>
             <td>
@@ -686,7 +686,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="SessionBindingsWatchEvent.updated">
             <td>1</td>
             <td><code>updated</code></td>
             <td>
@@ -695,7 +695,7 @@ Type: <code>uint32</code>
             <td><p>A list of active session bindings added or updated in the network
 at any point in time.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="SessionBindingsWatchEvent.removed">
             <td>2</td>
             <td><code>removed</code></td>
             <td>
@@ -715,7 +715,7 @@ notified.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="TargetsWatchEvent.updated">
             <td>1</td>
             <td><code>updated</code></td>
             <td>
@@ -723,7 +723,7 @@ notified.</p>
             </td>
             <td><p>Targets added or updated on the network at any point in time.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="TargetsWatchEvent.removed">
             <td>2</td>
             <td><code>removed</code></td>
             <td>
@@ -742,13 +742,13 @@ notified.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="GroupEditor_AddTarget_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#GroupEditor_AddTarget_Response'>GroupEditor_AddTarget_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="GroupEditor_AddTarget_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -761,13 +761,13 @@ notified.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="GroupEditor_RemoveTarget_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#GroupEditor_RemoveTarget_Response'>GroupEditor_RemoveTarget_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="GroupEditor_RemoveTarget_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -780,13 +780,13 @@ notified.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Selector_BindGroupTarget_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Selector_BindGroupTarget_Response'>Selector_BindGroupTarget_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Selector_BindGroupTarget_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -799,13 +799,13 @@ notified.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Selector_BindTarget_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Selector_BindTarget_Response'>Selector_BindTarget_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Selector_BindTarget_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -826,25 +826,25 @@ Type: <code>uint64</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="CapabilityFlags.TRANSFER_TO">
             <td>TRANSFER_TO</td>
             <td>1</td>
             <td><p>Indicates the target can receive a transfer of a
 media session from another target.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="CapabilityFlags.TRANSFER_FROM">
             <td>TRANSFER_FROM</td>
             <td>2</td>
             <td><p>Indicates the target can transfer a media session
 to another target.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="CapabilityFlags.MULTI_TARGET_PLAYBACK">
             <td>MULTI_TARGET_PLAYBACK</td>
             <td>4</td>
             <td><p>Indicates the target can participate in rendering
 media with other devices.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="CapabilityFlags.VIDEO">
             <td>VIDEO</td>
             <td>8</td>
             <td><p>Indicates the target can render video.</p>

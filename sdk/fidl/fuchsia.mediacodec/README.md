@@ -74,56 +74,56 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CodecDescription.codec_type">
             <td><code>codec_type</code></td>
             <td>
                 <code><a class='link' href='#CodecType'>CodecType</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="CodecDescription.mime_type">
             <td><code>mime_type</code></td>
             <td>
                 <code>string</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="CodecDescription.can_stream_bytes_input">
             <td><code>can_stream_bytes_input</code></td>
             <td>
                 <code>bool</code>
             </td>
             <td></td>
             <td>true</td>
-        </tr><tr>
+        </tr><tr id="CodecDescription.can_find_start">
             <td><code>can_find_start</code></td>
             <td>
                 <code>bool</code>
             </td>
             <td></td>
             <td>true</td>
-        </tr><tr>
+        </tr><tr id="CodecDescription.can_re_sync">
             <td><code>can_re_sync</code></td>
             <td>
                 <code>bool</code>
             </td>
             <td></td>
             <td>true</td>
-        </tr><tr>
+        </tr><tr id="CodecDescription.will_report_all_detected_errors">
             <td><code>will_report_all_detected_errors</code></td>
             <td>
                 <code>bool</code>
             </td>
             <td></td>
             <td>true</td>
-        </tr><tr>
+        </tr><tr id="CodecDescription.is_hw">
             <td><code>is_hw</code></td>
             <td>
                 <code>bool</code>
             </td>
             <td></td>
             <td>true</td>
-        </tr><tr>
+        </tr><tr id="CodecDescription.split_header_handling">
             <td><code>split_header_handling</code></td>
             <td>
                 <code>bool</code>
@@ -145,11 +145,11 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="CodecType.DECODER">
             <td><code>DECODER</code></td>
             <td><code>0</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="CodecType.ENCODER">
             <td><code>ENCODER</code></td>
             <td><code>1</code></td>
             <td></td>
@@ -168,11 +168,11 @@ warnings/errors when a new value is added.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="SecureMemoryMode.OFF">
             <td><code>OFF</code></td>
             <td><code>0</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="SecureMemoryMode.ON">
             <td><code>ON</code></td>
             <td><code>1</code></td>
             <td></td>
@@ -191,7 +191,7 @@ warnings/errors when a new value is added.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="CreateDecoder_Params.input_details">
             <td>1</td>
             <td><code>input_details</code></td>
             <td>
@@ -208,7 +208,7 @@ audio/sbc
 input_details.oob_bytes must be Codec Specific Information Elements
 for SBC as defined by the A2DP spec.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="CreateDecoder_Params.promise_separate_access_units_on_input">
             <td>2</td>
             <td><code>promise_separate_access_units_on_input</code></td>
             <td>
@@ -224,7 +224,7 @@ propagate timestamp values.</p>
 channel will close.</p>
 <p>If not set, defaults to false.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="CreateDecoder_Params.require_can_stream_bytes_input">
             <td>3</td>
             <td><code>require_can_stream_bytes_input</code></td>
             <td>
@@ -248,7 +248,7 @@ separate AUs.  This means the client cannot have parts of two separate AUs
 in the same packet, unless require_can_stream_bytes_input is true.</p>
 <p>If not set, defaults to false.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="CreateDecoder_Params.require_can_find_start">
             <td>4</td>
             <td><code>require_can_find_start</code></td>
             <td>
@@ -263,7 +263,7 @@ the client must start the first packet with the start of an AU, but can
 send a stream of bytes after that.</p>
 <p>If not set, defaults to false.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="CreateDecoder_Params.require_can_re_sync">
             <td>5</td>
             <td><code>require_can_re_sync</code></td>
             <td>
@@ -278,7 +278,7 @@ Codec is encouraged, but not required, to also satisfy requirements of
 require_report_all_detected_errors.</p>
 <p>If not set, defaults to false.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="CreateDecoder_Params.require_report_all_detected_errors">
             <td>6</td>
             <td><code>require_report_all_detected_errors</code></td>
             <td>
@@ -313,7 +313,7 @@ the codec will set error_detected_* bools to true when appropriate.</p>
 are guaranteed to show up on output.</p>
 <p>If not set, defaults to false.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="CreateDecoder_Params.require_hw">
             <td>7</td>
             <td><code>require_hw</code></td>
             <td>
@@ -323,7 +323,7 @@ are guaranteed to show up on output.</p>
 <code>require_sw</code>.</p>
 <p>If not set, defaults to false.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="CreateDecoder_Params.permit_lack_of_split_header_handling">
             <td>8</td>
             <td><code>permit_lack_of_split_header_handling</code></td>
             <td>
@@ -355,7 +355,7 @@ headers.  This is not an attempt at a mechanism to fully work around a
 codec that doesn't handle split headers.</p>
 <p>If not set, defaults to false.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="CreateDecoder_Params.secure_output_mode">
             <td>9</td>
             <td><code>secure_output_mode</code></td>
             <td>
@@ -367,7 +367,7 @@ must reject non-secure buffers on output.</p>
 on output by closing the StreamProcessor channel.</p>
 <p>If secure_input_mode ON, secure_output_mode must also be ON.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="CreateDecoder_Params.secure_input_mode">
             <td>10</td>
             <td><code>secure_input_mode</code></td>
             <td>
@@ -379,7 +379,7 @@ reject non-secure buffers on input.</p>
 on input by closing the StreamProcessor channel.</p>
 <p>If secure_input_mode ON, secure_output_mode must also be ON.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="CreateDecoder_Params.require_sw">
             <td>11</td>
             <td><code>require_sw</code></td>
             <td>
@@ -405,7 +405,7 @@ builds may lack a SW-based decoder for some formats.  See also
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="CreateEncoder_Params.input_details">
             <td>1</td>
             <td><code>input_details</code></td>
             <td>
@@ -416,7 +416,7 @@ builds may lack a SW-based decoder for some formats.  See also
 format details for the encoder to use when reading buffers.</p>
 <p>To be elibigible an encoder must support the input format.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="CreateEncoder_Params.require_hw">
             <td>2</td>
             <td><code>require_hw</code></td>
             <td>

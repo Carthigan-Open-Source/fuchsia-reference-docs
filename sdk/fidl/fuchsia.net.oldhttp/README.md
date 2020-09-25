@@ -107,14 +107,14 @@ redirected, or has a response body to be consumed.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="HttpError.code">
             <td><code>code</code></td>
             <td>
                 <code>int32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="HttpError.description">
             <td><code>description</code></td>
             <td>
                 <code>string?</code>
@@ -130,14 +130,14 @@ redirected, or has a response body to be consumed.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="HttpHeader.name">
             <td><code>name</code></td>
             <td>
                 <code>string</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="HttpHeader.value">
             <td><code>value</code></td>
             <td>
                 <code>string</code>
@@ -153,7 +153,7 @@ redirected, or has a response body to be consumed.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="URLLoaderStatus.error">
             <td><code>error</code></td>
             <td>
                 <code><a class='link' href='#HttpError'>HttpError</a>?</code>
@@ -162,7 +162,7 @@ redirected, or has a response body to be consumed.</p>
 set.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="URLLoaderStatus.is_loading">
             <td><code>is_loading</code></td>
             <td>
                 <code>bool</code>
@@ -181,7 +181,7 @@ body stream.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="URLRequest.url">
             <td><code>url</code></td>
             <td>
                 <code>string</code>
@@ -189,7 +189,7 @@ body stream.</p>
             <td><p>The URL to load.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="URLRequest.method">
             <td><code>method</code></td>
             <td>
                 <code>string</code>
@@ -197,7 +197,7 @@ body stream.</p>
             <td><p>The HTTP method if applicable.</p>
 </td>
             <td>GET</td>
-        </tr><tr>
+        </tr><tr id="URLRequest.headers">
             <td><code>headers</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#HttpHeader'>HttpHeader</a>&gt;?</code>
@@ -205,7 +205,7 @@ body stream.</p>
             <td><p>Additional HTTP request headers.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="URLRequest.body">
             <td><code>body</code></td>
             <td>
                 <code><a class='link' href='#URLBody'>URLBody</a>?</code>
@@ -215,7 +215,7 @@ to &quot;POST&quot; or &quot;PUT&quot;. If a buffer is used for the body, a Cont
 header will automatically be added.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="URLRequest.response_body_buffer_size">
             <td><code>response_body_buffer_size</code></td>
             <td>
                 <code>uint32</code>
@@ -225,7 +225,7 @@ A value of 0 indicates that the default buffer size should be used.  This
 value is just a suggestion. The URLLoader may choose to ignore this value.</p>
 </td>
             <td>0</td>
-        </tr><tr>
+        </tr><tr id="URLRequest.auto_follow_redirects">
             <td><code>auto_follow_redirects</code></td>
             <td>
                 <code>bool</code>
@@ -234,7 +234,7 @@ value is just a suggestion. The URLLoader may choose to ignore this value.</p>
 when a redirect is encounterd, FollowRedirect must be called to proceed.</p>
 </td>
             <td>false</td>
-        </tr><tr>
+        </tr><tr id="URLRequest.cache_mode">
             <td><code>cache_mode</code></td>
             <td>
                 <code><a class='link' href='#CacheMode'>CacheMode</a></code>
@@ -242,7 +242,7 @@ when a redirect is encounterd, FollowRedirect must be called to proceed.</p>
             <td><p>The cache behavior for the request.</p>
 </td>
             <td><a class='link' href='#CacheMode.DEFAULT'>CacheMode.DEFAULT</a></td>
-        </tr><tr>
+        </tr><tr id="URLRequest.response_body_mode">
             <td><code>response_body_mode</code></td>
             <td>
                 <code><a class='link' href='#ResponseBodyMode'>ResponseBodyMode</a></code>
@@ -259,7 +259,7 @@ when a redirect is encounterd, FollowRedirect must be called to proceed.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="URLResponse.error">
             <td><code>error</code></td>
             <td>
                 <code><a class='link' href='#HttpError'>HttpError</a>?</code>
@@ -267,7 +267,7 @@ when a redirect is encounterd, FollowRedirect must be called to proceed.</p>
             <td><p>If the response resulted in a network level error, this field will be set.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="URLResponse.body">
             <td><code>body</code></td>
             <td>
                 <code><a class='link' href='#URLBody'>URLBody</a>?</code>
@@ -275,7 +275,7 @@ when a redirect is encounterd, FollowRedirect must be called to proceed.</p>
             <td><p>The response body.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="URLResponse.url">
             <td><code>url</code></td>
             <td>
                 <code>string?</code>
@@ -283,7 +283,7 @@ when a redirect is encounterd, FollowRedirect must be called to proceed.</p>
             <td><p>The final URL of the response, after redirects have been followed.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="URLResponse.status_code">
             <td><code>status_code</code></td>
             <td>
                 <code>uint32</code>
@@ -291,7 +291,7 @@ when a redirect is encounterd, FollowRedirect must be called to proceed.</p>
             <td><p>The HTTP status code. 0 if not applicable.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="URLResponse.status_line">
             <td><code>status_line</code></td>
             <td>
                 <code>string?</code>
@@ -299,7 +299,7 @@ when a redirect is encounterd, FollowRedirect must be called to proceed.</p>
             <td><p>The HTTP status line.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="URLResponse.headers">
             <td><code>headers</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#HttpHeader'>HttpHeader</a>&gt;?</code>
@@ -307,7 +307,7 @@ when a redirect is encounterd, FollowRedirect must be called to proceed.</p>
             <td><p>The HTTP response headers.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="URLResponse.mime_type">
             <td><code>mime_type</code></td>
             <td>
                 <code>string?</code>
@@ -315,7 +315,7 @@ when a redirect is encounterd, FollowRedirect must be called to proceed.</p>
             <td><p>The MIME type of the response body.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="URLResponse.charset">
             <td><code>charset</code></td>
             <td>
                 <code>string?</code>
@@ -323,7 +323,7 @@ when a redirect is encounterd, FollowRedirect must be called to proceed.</p>
             <td><p>The character set of the response body.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="URLResponse.redirect_method">
             <td><code>redirect_method</code></td>
             <td>
                 <code>string?</code>
@@ -333,14 +333,14 @@ redirect.  Call the <code>FollowRedirect</code> method on the URLLoader instance
 follow this redirect.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="URLResponse.redirect_url">
             <td><code>redirect_url</code></td>
             <td>
                 <code>string?</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="URLResponse.redirect_referrer">
             <td><code>redirect_referrer</code></td>
             <td>
                 <code>string?</code>
@@ -363,12 +363,12 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="CacheMode.DEFAULT">
             <td><code>DEFAULT</code></td>
             <td><code>0</code></td>
             <td><p>Default behavior.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="CacheMode.BYPASS_CACHE">
             <td><code>BYPASS_CACHE</code></td>
             <td><code>1</code></td>
             <td><p>The HTTP request will bypass the local cache and will have a
@@ -376,7 +376,7 @@ Type: <code>uint32</code>
 to also not satisfy the request from their cache.  This has the effect
 of forcing a full end-to-end fetch.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="CacheMode.ONLY_FROM_CACHE">
             <td><code>ONLY_FROM_CACHE</code></td>
             <td><code>2</code></td>
             <td><p>The HTTP request will fail if it cannot serve the requested resource
@@ -393,19 +393,19 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ResponseBodyMode.BUFFER">
             <td><code>BUFFER</code></td>
             <td><code>0</code></td>
             <td><p>The complete response body should be returned in the <code>buffer</code> field of
 the response body.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ResponseBodyMode.STREAM">
             <td><code>STREAM</code></td>
             <td><code>1</code></td>
             <td><p>The response body should be streamed through the <code>stream</code> field of the
 response body.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ResponseBodyMode.BUFFER_OR_STREAM">
             <td><code>BUFFER_OR_STREAM</code></td>
             <td><code>2</code></td>
             <td><p>The response body may be returned as a buffer or stream.</p>
@@ -423,14 +423,14 @@ response body.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="URLBody.stream">
             <td><code>stream</code></td>
             <td>
                 <code>handle&lt;socket&gt;</code>
             </td>
             <td><p>A socket that will contain the streaming request or response body.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="URLBody.buffer">
             <td><code>buffer</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
