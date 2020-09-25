@@ -15,7 +15,7 @@ after it is closed. Calling close twice doesn't cause exception.</p>
 
 ```dart
 Outgoing() {
-  // TODO(CF-540): remove 'public' after transition is complete
+  // TODO(fxbug.dev/4427): remove 'public' after transition is complete
   _root
     ..addNode('public', _public)
     ..addNode('svc', _public)
