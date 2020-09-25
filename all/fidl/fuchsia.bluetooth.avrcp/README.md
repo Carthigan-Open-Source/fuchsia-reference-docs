@@ -368,7 +368,7 @@ that were successfully set on the remote target.</p>
 
 <p>Returns a controller client to a remote target (TG) service at the peer specified by
 <code>peer_id</code>.
-TODO (BT-305): change peer_id to fuchsia.bluetooth.PeerId type after BrEdr profile service
+TODO (fxbug.dev/898): change peer_id to fuchsia.bluetooth.PeerId type after BrEdr profile service
 switches.</p>
 
 #### Request

@@ -11,7 +11,7 @@
 <p>An interface to produce speech output.
 Assistive technology use an Engine to start producing speech output and
 set configuration parameters that control the speech.
-TODO(MI4-2452): Implement pause, stop and resume.</p>
+TODO(fxbug.dev/17829): Implement pause, stop and resume.</p>
 
 ### Cancel {#fuchsia.accessibility.tts/Engine.Cancel}
 
@@ -260,7 +260,7 @@ splitting when necessary into several utterances.</p>
 *Defined in [fuchsia.accessibility.tts/tts.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.accessibility.tts/tts.fidl#23)*
 
 <p>Parameters of a voice.
-TODO(MI4-2453): Add extra voice parameters such as speech rate and  pitch.</p>
+TODO(fxbug.dev/16795): Add extra voice parameters such as speech rate and  pitch.</p>
 
 
 <table>

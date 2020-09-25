@@ -122,7 +122,7 @@ Look at zx_debug_send_command syscall handling to find valid values.</p>
 ### PerformMexec {#fuchsia.kernel/MexecBroker.PerformMexec}
 
 <p>Perform an mexec with the given kernel and bootdata.
-See ZX-2069 for the thoughts on deprecating mexec.</p>
+See fxbug.dev/31931 for the thoughts on deprecating mexec.</p>
 
 #### Request
 <table>

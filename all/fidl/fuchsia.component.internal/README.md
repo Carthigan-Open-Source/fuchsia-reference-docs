@@ -82,12 +82,21 @@ has to use the fuchsia.process.Launcher service provided through its namespace i
 an instance of <code>fuchsia.time.Maintenance</code>. This flag should only be used with the top-level
 component_manager.</p>
 </td>
+        </tr><tr>
+            <td>7</td>
+            <td><code>num_threads</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The number of threads to use for running component_manager's executor.
+Value defaults to 1.</p>
+</td>
         </tr></table>
 
 ### JobPolicyAllowlists {#JobPolicyAllowlists}
 
 
-*Defined in [fuchsia.component.internal/config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component.internal/config.fidl#56)*
+*Defined in [fuchsia.component.internal/config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component.internal/config.fidl#60)*
 
 <p>Allowlists for Zircon job policy.</p>
 
@@ -122,7 +131,7 @@ their CML's <code>program</code> section and must be using the ELF runner.</p>
 ### SecurityPolicy {#SecurityPolicy}
 
 
-*Defined in [fuchsia.component.internal/config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component.internal/config.fidl#50)*
+*Defined in [fuchsia.component.internal/config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component.internal/config.fidl#54)*
 
 <p>Runtime security policy.</p>
 

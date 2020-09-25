@@ -900,7 +900,7 @@ interfaces are served by separate dispatching code primarily because we want
 to be able to establish channels async by sending the server channel toward
 the driver without needing a round-trip open and without managing the channel
 as a file descriptor.</p>
-<p>A secondary current reason tracked by ZX-3091 is that the current devhost
+<p>A secondary current reason tracked by fxbug.dev/32924 is that the current devhost
 dispatching code doesn't permit async processing of requests, which we want
 for proper functionining of at least the BufferCollection interface since
 that interface has requests that don't complete until the devhost has
