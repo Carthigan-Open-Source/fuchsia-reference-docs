@@ -318,7 +318,7 @@ device will notify on an event.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="OperatingPoint.opp">
             <td><code>opp</code></td>
             <td>
                 <code>[16]</code>
@@ -326,7 +326,7 @@ device will notify on an event.</p>
             <td><p>The device's operating points.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="OperatingPoint.latency">
             <td><code>latency</code></td>
             <td>
                 <code>uint32</code>
@@ -334,7 +334,7 @@ device will notify on an event.</p>
             <td><p>In microseconds.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="OperatingPoint.count">
             <td><code>count</code></td>
             <td>
                 <code>uint32</code>
@@ -352,7 +352,7 @@ device will notify on an event.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="OperatingPointEntry.freq_hz">
             <td><code>freq_hz</code></td>
             <td>
                 <code>uint32</code>
@@ -360,7 +360,7 @@ device will notify on an event.</p>
             <td><p>The operating point frequency in Hz.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="OperatingPointEntry.volt_uv">
             <td><code>volt_uv</code></td>
             <td>
                 <code>uint32</code>
@@ -377,7 +377,7 @@ device will notify on an event.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ThermalDeviceInfo.active_cooling">
             <td><code>active_cooling</code></td>
             <td>
                 <code>bool</code>
@@ -385,7 +385,7 @@ device will notify on an event.</p>
             <td><p>Active cooling support.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="ThermalDeviceInfo.passive_cooling">
             <td><code>passive_cooling</code></td>
             <td>
                 <code>bool</code>
@@ -393,7 +393,7 @@ device will notify on an event.</p>
             <td><p>Passive cooling support.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="ThermalDeviceInfo.gpu_throttling">
             <td><code>gpu_throttling</code></td>
             <td>
                 <code>bool</code>
@@ -401,7 +401,7 @@ device will notify on an event.</p>
             <td><p>GPU throttling support.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="ThermalDeviceInfo.num_trip_points">
             <td><code>num_trip_points</code></td>
             <td>
                 <code>uint32</code>
@@ -409,7 +409,7 @@ device will notify on an event.</p>
             <td><p>Number of trip points.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="ThermalDeviceInfo.big_little">
             <td><code>big_little</code></td>
             <td>
                 <code>bool</code>
@@ -417,7 +417,7 @@ device will notify on an event.</p>
             <td><p>Big-little architecture.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="ThermalDeviceInfo.critical_temp_celsius">
             <td><code>critical_temp_celsius</code></td>
             <td>
                 <code>float32</code>
@@ -425,7 +425,7 @@ device will notify on an event.</p>
             <td><p>Critical temperature in degrees Celsius.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="ThermalDeviceInfo.trip_point_info">
             <td><code>trip_point_info</code></td>
             <td>
                 <code>[16]</code>
@@ -433,7 +433,7 @@ device will notify on an event.</p>
             <td><p>Trip point information.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="ThermalDeviceInfo.opps">
             <td><code>opps</code></td>
             <td>
                 <code>[2]</code>
@@ -451,7 +451,7 @@ device will notify on an event.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ThermalInfo.state">
             <td><code>state</code></td>
             <td>
                 <code>uint32</code>
@@ -459,7 +459,7 @@ device will notify on an event.</p>
             <td><p>State is a bitmask of <code>THERMAL_STATE_</code>* values.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="ThermalInfo.passive_temp_celsius">
             <td><code>passive_temp_celsius</code></td>
             <td>
                 <code>float32</code>
@@ -467,7 +467,7 @@ device will notify on an event.</p>
             <td><p>The sensor temperature at which the system should activate passive cooling policy.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="ThermalInfo.critical_temp_celsius">
             <td><code>critical_temp_celsius</code></td>
             <td>
                 <code>float32</code>
@@ -475,7 +475,7 @@ device will notify on an event.</p>
             <td><p>The sensor temperature at which the system should perform critical shutdown.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="ThermalInfo.max_trip_count">
             <td><code>max_trip_count</code></td>
             <td>
                 <code>uint32</code>
@@ -483,7 +483,7 @@ device will notify on an event.</p>
             <td><p>The number of trip points supported.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="ThermalInfo.active_trip">
             <td><code>active_trip</code></td>
             <td>
                 <code>float32[16]</code>
@@ -501,7 +501,7 @@ device will notify on an event.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ThermalTemperatureInfo.up_temp_celsius">
             <td><code>up_temp_celsius</code></td>
             <td>
                 <code>float32</code>
@@ -509,7 +509,7 @@ device will notify on an event.</p>
             <td><p>The temperature must rise to up_temp to get to this trip point.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="ThermalTemperatureInfo.down_temp_celsius">
             <td><code>down_temp_celsius</code></td>
             <td>
                 <code>float32</code>
@@ -517,7 +517,7 @@ device will notify on an event.</p>
             <td><p>The temperature must fall to down_temp to get to this trip point.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="ThermalTemperatureInfo.fan_level">
             <td><code>fan_level</code></td>
             <td>
                 <code>uint32</code>
@@ -525,7 +525,7 @@ device will notify on an event.</p>
             <td><p>The fan level for this trip point.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="ThermalTemperatureInfo.big_cluster_dvfs_opp">
             <td><code>big_cluster_dvfs_opp</code></td>
             <td>
                 <code>uint16</code>
@@ -533,7 +533,7 @@ device will notify on an event.</p>
             <td><p>The operating point index of the big cluster.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="ThermalTemperatureInfo.little_cluster_dvfs_opp">
             <td><code>little_cluster_dvfs_opp</code></td>
             <td>
                 <code>uint16</code>
@@ -541,7 +541,7 @@ device will notify on an event.</p>
             <td><p>The operating point index of the little cluster.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="ThermalTemperatureInfo.gpu_clk_freq_source">
             <td><code>gpu_clk_freq_source</code></td>
             <td>
                 <code>uint32</code>
@@ -566,11 +566,11 @@ Other devices use <code>BIG_CLUSTER_POWER_DOMAIN</code> for getting/setting the 
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="PowerDomain.BIG_CLUSTER_POWER_DOMAIN">
             <td><code>BIG_CLUSTER_POWER_DOMAIN</code></td>
             <td><code>0</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="PowerDomain.LITTLE_CLUSTER_POWER_DOMAIN">
             <td><code>LITTLE_CLUSTER_POWER_DOMAIN</code></td>
             <td><code>1</code></td>
             <td></td>

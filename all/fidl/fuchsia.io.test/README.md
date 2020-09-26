@@ -191,7 +191,7 @@ and directory entires should be read-only.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="Directory.name">
             <td>1</td>
             <td><code>name</code></td>
             <td>
@@ -199,7 +199,7 @@ and directory entires should be read-only.</p>
             </td>
             <td><p>Name not required for root directory.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Directory.flags">
             <td>2</td>
             <td><code>flags</code></td>
             <td>
@@ -207,7 +207,7 @@ and directory entires should be read-only.</p>
             </td>
             <td><p>fuchsia.io OPEN_RIGHT_* flags for the directory.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Directory.entries">
             <td>3</td>
             <td><code>entries</code></td>
             <td>
@@ -226,14 +226,14 @@ and directory entires should be read-only.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="File.name">
             <td>1</td>
             <td><code>name</code></td>
             <td>
                 <code>string</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="File.flags">
             <td>2</td>
             <td><code>flags</code></td>
             <td>
@@ -241,7 +241,7 @@ and directory entires should be read-only.</p>
             </td>
             <td><p>fuchsia.io OPEN_RIGHT_* flags for the file.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="File.contents">
             <td>3</td>
             <td><code>contents</code></td>
             <td>
@@ -278,7 +278,7 @@ support mutation.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="Io1Config.immutable_file">
             <td>1</td>
             <td><code>immutable_file</code></td>
             <td>
@@ -286,7 +286,7 @@ support mutation.</p>
             </td>
             <td><p>Files are read-only.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Io1Config.immutable_dir">
             <td>2</td>
             <td><code>immutable_dir</code></td>
             <td>
@@ -294,7 +294,7 @@ support mutation.</p>
             </td>
             <td><p>Directories are read-only.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Io1Config.no_exec">
             <td>3</td>
             <td><code>no_exec</code></td>
             <td>
@@ -302,7 +302,7 @@ support mutation.</p>
             </td>
             <td><p>The exec rights is not supported.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Io1Config.no_vmofile">
             <td>4</td>
             <td><code>no_vmofile</code></td>
             <td>
@@ -310,7 +310,7 @@ support mutation.</p>
             </td>
             <td><p>Vmofiles are not supported.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Io1Config.no_remote_dir">
             <td>5</td>
             <td><code>no_remote_dir</code></td>
             <td>
@@ -329,14 +329,14 @@ support mutation.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="VmoFile.name">
             <td>1</td>
             <td><code>name</code></td>
             <td>
                 <code>string</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="VmoFile.flags">
             <td>2</td>
             <td><code>flags</code></td>
             <td>
@@ -344,7 +344,7 @@ support mutation.</p>
             </td>
             <td><p>fuchsia.io OPEN_RIGHT_* flags for the VMO file.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="VmoFile.buffer">
             <td>3</td>
             <td><code>buffer</code></td>
             <td>
@@ -362,19 +362,19 @@ support mutation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="DirectoryEntry.directory">
             <td><code>directory</code></td>
             <td>
                 <code><a class='link' href='#Directory'>Directory</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="DirectoryEntry.file">
             <td><code>file</code></td>
             <td>
                 <code><a class='link' href='#File'>File</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="DirectoryEntry.vmo_file">
             <td><code>vmo_file</code></td>
             <td>
                 <code><a class='link' href='#VmoFile'>VmoFile</a></code>

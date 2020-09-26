@@ -112,7 +112,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Point.x">
             <td><code>x</code></td>
             <td>
                 <code>uint64</code>
@@ -134,7 +134,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Enum.x">
             <td><code>x</code></td>
             <td><code>23</code></td>
             <td></td>
@@ -148,11 +148,11 @@ Type: <code>uint64</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Enum2.enum_0">
             <td><code>enum_0</code></td>
             <td><code>0</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Enum2.enum_1">
             <td><code>enum_1</code></td>
             <td><code>23</code></td>
             <td></td>
@@ -166,11 +166,11 @@ Type: <code>int32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Enum23.enum_3">
             <td><code>enum_3</code></td>
             <td><code>0</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Enum23.enum_4">
             <td><code>enum_4</code></td>
             <td><code>-23</code></td>
             <td></td>
@@ -187,19 +187,19 @@ Type: <code>int32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="NotAPoint.x">
             <td><code>x</code></td>
             <td>
                 <code>uint64</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="NotAPoint.y">
             <td><code>y</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="NotAPoint.z">
             <td><code>z</code></td>
             <td>
                 <code>uint16</code>

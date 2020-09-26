@@ -62,7 +62,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ProtectedOperations_AmbientReplaceAsExecutable_Response.vmo">
             <td><code>vmo</code></td>
             <td>
                 <code>handle&lt;vmo&gt;</code>
@@ -85,13 +85,13 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="ProtectedOperations_AmbientReplaceAsExecutable_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#ProtectedOperations_AmbientReplaceAsExecutable_Response'>ProtectedOperations_AmbientReplaceAsExecutable_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ProtectedOperations_AmbientReplaceAsExecutable_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>

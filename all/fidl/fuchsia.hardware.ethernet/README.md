@@ -360,28 +360,28 @@ obtained and an io buffer vmo has been registered.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Fifos.rx">
             <td><code>rx</code></td>
             <td>
                 <code>handle&lt;fifo&gt;</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Fifos.tx">
             <td><code>tx</code></td>
             <td>
                 <code>handle&lt;fifo&gt;</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Fifos.rx_depth">
             <td><code>rx_depth</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Fifos.tx_depth">
             <td><code>tx_depth</code></td>
             <td>
                 <code>uint32</code>
@@ -397,21 +397,21 @@ obtained and an io buffer vmo has been registered.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Info.features">
             <td><code>features</code></td>
             <td>
                 <code><a class='link' href='#Features'>Features</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Info.mtu">
             <td><code>mtu</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Info.mac">
             <td><code>mac</code></td>
             <td>
                 <code><a class='link' href='#MacAddress'>MacAddress</a></code>
@@ -427,7 +427,7 @@ obtained and an io buffer vmo has been registered.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MacAddress.octets">
             <td><code>octets</code></td>
             <td>
                 <code>uint8[6]</code>
@@ -455,7 +455,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="DeviceStatus.ONLINE">
             <td>ONLINE</td>
             <td>1</td>
             <td></td>
@@ -470,15 +470,15 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Features.WLAN">
             <td>WLAN</td>
             <td>1</td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Features.SYNTHETIC">
             <td>SYNTHETIC</td>
             <td>2</td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Features.LOOPBACK">
             <td>LOOPBACK</td>
             <td>4</td>
             <td></td>

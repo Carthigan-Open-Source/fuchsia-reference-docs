@@ -639,14 +639,14 @@ by the LoWPAN service.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DeviceChanges.removed">
             <td><code>removed</code></td>
             <td>
                 <code>vector&lt;string&gt;[8]</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="DeviceChanges.added">
             <td><code>added</code></td>
             <td>
                 <code>vector&lt;string&gt;[8]</code>
@@ -671,7 +671,7 @@ by the LoWPAN service.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ProvisioningMonitor_WatchProgress_Response.progress">
             <td><code>progress</code></td>
             <td>
                 <code><a class='link' href='#ProvisioningProgress'>ProvisioningProgress</a></code>
@@ -704,20 +704,20 @@ Type: <code>int32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ProvisionError.CREDENTIAL_REJECTED">
             <td><code>CREDENTIAL_REJECTED</code></td>
             <td><code>1</code></td>
             <td><p>Provisioning did not successfully complete because the
 credential was rejected. For example, the key was incorrect.</p>
 <p>This may be interpreted as an argument error.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ProvisionError.NETWORK_NOT_FOUND">
             <td><code>NETWORK_NOT_FOUND</code></td>
             <td><code>2</code></td>
             <td><p>Provisioning did not successfully complete because the
 no peers on the requested network are in range.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ProvisionError.NETWORK_ALREADY_EXISTS">
             <td><code>NETWORK_ALREADY_EXISTS</code></td>
             <td><code>3</code></td>
             <td><p>Forming a new network did not successfully complete because the
@@ -733,30 +733,30 @@ Type: <code>int32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ServiceError.INVALID_ARGUMENT">
             <td><code>INVALID_ARGUMENT</code></td>
             <td><code>1</code></td>
             <td><p>One of the arguments to this method was invalid.</p>
 <p>This error is only returned if none of the other
 error codes would be a better description.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ServiceError.DEVICE_NOT_FOUND">
             <td><code>DEVICE_NOT_FOUND</code></td>
             <td><code>2</code></td>
             <td><p>A device with this interface name has not been registered.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ServiceError.DEVICE_ALREADY_EXISTS">
             <td><code>DEVICE_ALREADY_EXISTS</code></td>
             <td><code>3</code></td>
             <td><p>A device with this interface name has already been registered.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ServiceError.INVALID_INTERFACE_NAME">
             <td><code>INVALID_INTERFACE_NAME</code></td>
             <td><code>4</code></td>
             <td><p>The given interface name was invalid.</p>
 <p>See the documentation for <code>InterfaceName</code> for more details.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ServiceError.TOO_MANY_DEVICES">
             <td><code>TOO_MANY_DEVICES</code></td>
             <td><code>5</code></td>
             <td><p>Too many LoWPAN devices have already been registered.</p>
@@ -782,7 +782,7 @@ invocations of that method will return deltas.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="DeviceState.connectivity_state">
             <td>1</td>
             <td><code>connectivity_state</code></td>
             <td>
@@ -792,7 +792,7 @@ invocations of that method will return deltas.</p>
 <p>This field describes the current level of connectivity being
 provided by this device.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="DeviceState.role">
             <td>2</td>
             <td><code>role</code></td>
             <td>
@@ -814,7 +814,7 @@ on the current network.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="EnergyScanParameters.channels">
             <td>1</td>
             <td><code>channels</code></td>
             <td>
@@ -823,7 +823,7 @@ on the current network.</p>
             <td><p>Subset of channels to scan.</p>
 <p>If unspecified, all channels will be scanned.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="EnergyScanParameters.dwell_time_ms">
             <td>2</td>
             <td><code>dwell_time_ms</code></td>
             <td>
@@ -856,14 +856,14 @@ device is capable of.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="EnergyScanResult.channel_index">
             <td>1</td>
             <td><code>channel_index</code></td>
             <td>
                 <code><a class='link' href='#ChannelIndex'>ChannelIndex</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="EnergyScanResult.max_rssi">
             <td>2</td>
             <td><code>max_rssi</code></td>
             <td>
@@ -871,7 +871,7 @@ device is capable of.</p>
             </td>
             <td><p>The maximum RSSI detected on this channel.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="EnergyScanResult.min_rssi">
             <td>3</td>
             <td><code>min_rssi</code></td>
             <td>
@@ -891,7 +891,7 @@ device is capable of.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="NetworkScanParameters.channels">
             <td>1</td>
             <td><code>channels</code></td>
             <td>
@@ -900,7 +900,7 @@ device is capable of.</p>
             <td><p>Subset of channels to scan.</p>
 <p>If unspecified, all channels will be scanned.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="NetworkScanParameters.tx_power_dbm">
             <td>2</td>
             <td><code>tx_power_dbm</code></td>
             <td>
@@ -929,21 +929,21 @@ and <code>Driver.GetProtocols()</code>.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="Protocols.device">
             <td>1</td>
             <td><code>device</code></td>
             <td>
                 <code>request&lt;<a class='link' href='#Device'>Device</a>&gt;</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Protocols.device_extra">
             <td>2</td>
             <td><code>device_extra</code></td>
             <td>
                 <code>request&lt;<a class='link' href='#DeviceExtra'>DeviceExtra</a>&gt;</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Protocols.device_test">
             <td>3</td>
             <td><code>device_test</code></td>
             <td>
@@ -961,13 +961,13 @@ and <code>Driver.GetProtocols()</code>.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Lookup_LookupDevice_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Lookup_LookupDevice_Response'>Lookup_LookupDevice_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Lookup_LookupDevice_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#ServiceError'>ServiceError</a></code>
@@ -980,13 +980,13 @@ and <code>Driver.GetProtocols()</code>.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="ProvisioningMonitor_WatchProgress_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#ProvisioningMonitor_WatchProgress_Response'>ProvisioningMonitor_WatchProgress_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ProvisioningMonitor_WatchProgress_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#ProvisionError'>ProvisionError</a></code>
@@ -1001,14 +1001,14 @@ and <code>Driver.GetProtocols()</code>.</p>
 <p>Returned by <code>ProvisioningMonitor.WatchProgress()</code>.</p>
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="ProvisioningProgress.progress">
             <td><code>progress</code></td>
             <td>
                 <code>float32</code>
             </td>
             <td><p>Approximate percent complete indication for a user interface.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ProvisioningProgress.identity">
             <td><code>identity</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.lowpan/'>fuchsia.lowpan</a>/<a class='link' href='../fuchsia.lowpan/#Identity'>Identity</a></code>
@@ -1022,13 +1022,13 @@ and <code>Driver.GetProtocols()</code>.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Register_RegisterDevice_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Register_RegisterDevice_Response'>Register_RegisterDevice_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Register_RegisterDevice_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#ServiceError'>ServiceError</a></code>

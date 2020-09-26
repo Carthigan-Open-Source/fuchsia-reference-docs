@@ -13,21 +13,21 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="foo.u8_0">
             <td><code>u8_0</code></td>
             <td>
                 <code>uint8</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="foo.u64_0">
             <td><code>u64_0</code></td>
             <td>
                 <code>uint64</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="foo.u8_1">
             <td><code>u8_1</code></td>
             <td>
                 <code>uint8</code>

@@ -163,13 +163,13 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="InstanceDevice_SubscribeToLifecycle_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#InstanceDevice_SubscribeToLifecycle_Response'>InstanceDevice_SubscribeToLifecycle_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="InstanceDevice_SubscribeToLifecycle_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -182,13 +182,13 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="TestDevice_CreateDevice_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#TestDevice_CreateDevice_Response'>TestDevice_CreateDevice_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="TestDevice_CreateDevice_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>

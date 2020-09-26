@@ -141,7 +141,7 @@ this event, containing the set parameters request arguments.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Config.options">
             <td><code>options</code></td>
             <td>
                 <code>uint32</code>
@@ -149,7 +149,7 @@ this event, containing the set parameters request arguments.</p>
             <td><p>Ethertap options, a bit mask of OPT_* constants.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Config.features">
             <td><code>features</code></td>
             <td>
                 <code>uint32</code>
@@ -157,7 +157,7 @@ this event, containing the set parameters request arguments.</p>
             <td><p>Features that will be reported to Ethernet protocol.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Config.mtu">
             <td><code>mtu</code></td>
             <td>
                 <code>uint32</code>
@@ -166,7 +166,7 @@ this event, containing the set parameters request arguments.</p>
 device will fail.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Config.mac">
             <td><code>mac</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.hardware.ethernet/'>fuchsia.hardware.ethernet</a>/<a class='link' href='../fuchsia.hardware.ethernet/#MacAddress'>MacAddress</a></code>

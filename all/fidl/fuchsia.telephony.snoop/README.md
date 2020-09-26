@@ -76,28 +76,28 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="QmiMessage.timestamp">
             <td><code>timestamp</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="QmiMessage.direction">
             <td><code>direction</code></td>
             <td>
                 <code><a class='link' href='#Direction'>Direction</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="QmiMessage.is_partial_copy">
             <td><code>is_partial_copy</code></td>
             <td>
                 <code>bool</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="QmiMessage.opaque_bytes">
             <td><code>opaque_bytes</code></td>
             <td>
                 <code>uint8[256]</code>
@@ -119,11 +119,11 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Direction.FROM_MODEM">
             <td><code>FROM_MODEM</code></td>
             <td><code>1</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Direction.TO_MODEM">
             <td><code>TO_MODEM</code></td>
             <td><code>2</code></td>
             <td></td>
@@ -140,7 +140,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Message.qmi_message">
             <td><code>qmi_message</code></td>
             <td>
                 <code><a class='link' href='#QmiMessage'>QmiMessage</a></code>

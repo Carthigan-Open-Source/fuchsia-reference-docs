@@ -280,7 +280,7 @@ a response as soon as there is a change to the connection state.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AclBufferSettings.data_packet_length">
             <td><code>data_packet_length</code></td>
             <td>
                 <code>uint16</code>
@@ -288,7 +288,7 @@ a response as soon as there is a change to the connection state.</p>
             <td><p>ACL frame MTU in bytes.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="AclBufferSettings.total_num_data_packets">
             <td><code>total_num_data_packets</code></td>
             <td>
                 <code>uint8</code>
@@ -305,7 +305,7 @@ a response as soon as there is a change to the connection state.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AdvertisingData.data">
             <td><code>data</code></td>
             <td>
                 <code>vector&lt;uint8&gt;[31]</code>
@@ -354,11 +354,11 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ConnectionState.CONNECTED">
             <td><code>CONNECTED</code></td>
             <td><code>1</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ConnectionState.DISCONNECTED">
             <td><code>DISCONNECTED</code></td>
             <td><code>2</code></td>
             <td></td>
@@ -373,11 +373,11 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="EmulatorError.FAILED">
             <td><code>FAILED</code></td>
             <td><code>1</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="EmulatorError.HCI_ALREADY_PUBLISHED">
             <td><code>HCI_ALREADY_PUBLISHED</code></td>
             <td><code>2</code></td>
             <td></td>
@@ -392,15 +392,15 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="EmulatorPeerError.ADDRESS_REPEATED">
             <td><code>ADDRESS_REPEATED</code></td>
             <td><code>1</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="EmulatorPeerError.PARAMETERS_INVALID">
             <td><code>PARAMETERS_INVALID</code></td>
             <td><code>2</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="EmulatorPeerError.NOT_FOUND">
             <td><code>NOT_FOUND</code></td>
             <td><code>3</code></td>
             <td></td>
@@ -415,12 +415,12 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="HciConfig.DUAL_MODE">
             <td><code>DUAL_MODE</code></td>
             <td><code>1</code></td>
             <td><p>Support both BR/EDR and LE in LMP features.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="HciConfig.LE_ONLY">
             <td><code>LE_ONLY</code></td>
             <td><code>2</code></td>
             <td><p>Limits supported features and HCI commands to those that are required for LE only.</p>
@@ -437,279 +437,279 @@ values are taken from Bluetooth Core Specification v5.1, Vol 2, Part D.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="HciError.SUCCESS">
             <td><code>SUCCESS</code></td>
             <td><code>0</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="HciError.UNKNOWN_COMMAND">
             <td><code>UNKNOWN_COMMAND</code></td>
             <td><code>1</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="HciError.UNKNOWN_CONNECTION_ID">
             <td><code>UNKNOWN_CONNECTION_ID</code></td>
             <td><code>2</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="HciError.HARDWARE_FAILURE">
             <td><code>HARDWARE_FAILURE</code></td>
             <td><code>3</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="HciError.PAGE_TIMEOUT">
             <td><code>PAGE_TIMEOUT</code></td>
             <td><code>4</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="HciError.AUTHENTICATION_FAILURE">
             <td><code>AUTHENTICATION_FAILURE</code></td>
             <td><code>5</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="HciError.PIN_OR_KEY_MISSING">
             <td><code>PIN_OR_KEY_MISSING</code></td>
             <td><code>6</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="HciError.MEMORY_CAPACITY_EXCEEDED">
             <td><code>MEMORY_CAPACITY_EXCEEDED</code></td>
             <td><code>7</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="HciError.CONNECTION_TIMEOUT">
             <td><code>CONNECTION_TIMEOUT</code></td>
             <td><code>8</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="HciError.CONNECTION_LIMIT_EXCEEDED">
             <td><code>CONNECTION_LIMIT_EXCEEDED</code></td>
             <td><code>9</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="HciError.SYNCHRONOUS_CONNECTION_LIMIT_EXCEEDED">
             <td><code>SYNCHRONOUS_CONNECTION_LIMIT_EXCEEDED</code></td>
             <td><code>10</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="HciError.CONNECTION_ALREADY_EXISTS">
             <td><code>CONNECTION_ALREADY_EXISTS</code></td>
             <td><code>11</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="HciError.COMMAND_DISALLOWED">
             <td><code>COMMAND_DISALLOWED</code></td>
             <td><code>12</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="HciError.CONNECTION_REJECTED_LIMITED_RESOURCES">
             <td><code>CONNECTION_REJECTED_LIMITED_RESOURCES</code></td>
             <td><code>13</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="HciError.CONNECTION_REJECTED_SECURITY">
             <td><code>CONNECTION_REJECTED_SECURITY</code></td>
             <td><code>14</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="HciError.CONNECTION_REJECTED_BAD_BD_ADDR">
             <td><code>CONNECTION_REJECTED_BAD_BD_ADDR</code></td>
             <td><code>15</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="HciError.CONNECTION_ACCEPT_TIMEOUT_EXCEEDED">
             <td><code>CONNECTION_ACCEPT_TIMEOUT_EXCEEDED</code></td>
             <td><code>16</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="HciError.UNSUPPORTED_FEATURE_OR_PARAMETER">
             <td><code>UNSUPPORTED_FEATURE_OR_PARAMETER</code></td>
             <td><code>17</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="HciError.INVALID_HCICOMMAND_PARAMETERS">
             <td><code>INVALID_HCICOMMAND_PARAMETERS</code></td>
             <td><code>18</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="HciError.REMOTE_USER_TERMINATED_CONNECTION">
             <td><code>REMOTE_USER_TERMINATED_CONNECTION</code></td>
             <td><code>19</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="HciError.REMOTE_DEVICE_TERMINATED_CONNECTION_LOW_RESOURCES">
             <td><code>REMOTE_DEVICE_TERMINATED_CONNECTION_LOW_RESOURCES</code></td>
             <td><code>20</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="HciError.REMOTE_DEVICE_TERMINATED_CONNECTION_POWER_OFF">
             <td><code>REMOTE_DEVICE_TERMINATED_CONNECTION_POWER_OFF</code></td>
             <td><code>21</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="HciError.CONNECTION_TERMINATED_BY_LOCAL_HOST">
             <td><code>CONNECTION_TERMINATED_BY_LOCAL_HOST</code></td>
             <td><code>22</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="HciError.REPEATED_ATTEMPTS">
             <td><code>REPEATED_ATTEMPTS</code></td>
             <td><code>23</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="HciError.PAIRING_NOT_ALLOWED">
             <td><code>PAIRING_NOT_ALLOWED</code></td>
             <td><code>24</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="HciError.UNKNOWN_LMP_PDU">
             <td><code>UNKNOWN_LMP_PDU</code></td>
             <td><code>25</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="HciError.UNSUPPORTED_REMOTE_FEATURE">
             <td><code>UNSUPPORTED_REMOTE_FEATURE</code></td>
             <td><code>26</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="HciError.SCO_OFFSET_REJECTED">
             <td><code>SCO_OFFSET_REJECTED</code></td>
             <td><code>27</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="HciError.SCO_INTERVAL_REJECTED">
             <td><code>SCO_INTERVAL_REJECTED</code></td>
             <td><code>28</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="HciError.SCO_AIR_MODE_REJECTED">
             <td><code>SCO_AIR_MODE_REJECTED</code></td>
             <td><code>29</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="HciError.INVALID_LMP_OR_LL_PARAMETERS">
             <td><code>INVALID_LMP_OR_LL_PARAMETERS</code></td>
             <td><code>30</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="HciError.UNSPECIFIED_ERROR">
             <td><code>UNSPECIFIED_ERROR</code></td>
             <td><code>31</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="HciError.UNSUPPORTED_LMP_OR_LL_PARAMETER_VALUE">
             <td><code>UNSUPPORTED_LMP_OR_LL_PARAMETER_VALUE</code></td>
             <td><code>32</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="HciError.ROLE_CHANGE_NOT_ALLOWED">
             <td><code>ROLE_CHANGE_NOT_ALLOWED</code></td>
             <td><code>33</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="HciError.LMP_OR_LL_RESPONSE_TIMEOUT">
             <td><code>LMP_OR_LL_RESPONSE_TIMEOUT</code></td>
             <td><code>34</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="HciError.LMP_ERROR_TRANSACTION_COLLISION">
             <td><code>LMP_ERROR_TRANSACTION_COLLISION</code></td>
             <td><code>35</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="HciError.LMP_PDU_NOT_ALLOWED">
             <td><code>LMP_PDU_NOT_ALLOWED</code></td>
             <td><code>36</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="HciError.ENCRYPTION_MODE_NOT_ACCEPTABLE">
             <td><code>ENCRYPTION_MODE_NOT_ACCEPTABLE</code></td>
             <td><code>37</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="HciError.LINK_KEY_CANNOT_BE_CHANGED">
             <td><code>LINK_KEY_CANNOT_BE_CHANGED</code></td>
             <td><code>38</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="HciError.REQUESTED_QOS_NOT_SUPPORTED">
             <td><code>REQUESTED_QOS_NOT_SUPPORTED</code></td>
             <td><code>39</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="HciError.INSTANT_PASSED">
             <td><code>INSTANT_PASSED</code></td>
             <td><code>40</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="HciError.PAIRING_WITH_UNIT_KEY_NOT_SUPPORTED">
             <td><code>PAIRING_WITH_UNIT_KEY_NOT_SUPPORTED</code></td>
             <td><code>41</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="HciError.DIFFERENT_TRANSACTION_COLLISION">
             <td><code>DIFFERENT_TRANSACTION_COLLISION</code></td>
             <td><code>42</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="HciError.RESERVED0">
             <td><code>RESERVED0</code></td>
             <td><code>43</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="HciError.QOS_UNACCEPTABLE_PARAMETER">
             <td><code>QOS_UNACCEPTABLE_PARAMETER</code></td>
             <td><code>44</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="HciError.QOS_REJECTED">
             <td><code>QOS_REJECTED</code></td>
             <td><code>45</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="HciError.CHANNEL_CLASSIFICATION_NOT_SUPPORTED">
             <td><code>CHANNEL_CLASSIFICATION_NOT_SUPPORTED</code></td>
             <td><code>46</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="HciError.INSUFFICIENT_SECURITY">
             <td><code>INSUFFICIENT_SECURITY</code></td>
             <td><code>47</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="HciError.PARAMETER_OUT_OF_MANDATORY_RANGE">
             <td><code>PARAMETER_OUT_OF_MANDATORY_RANGE</code></td>
             <td><code>48</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="HciError.RESERVED1">
             <td><code>RESERVED1</code></td>
             <td><code>49</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="HciError.ROLE_SWITCH_PENDING">
             <td><code>ROLE_SWITCH_PENDING</code></td>
             <td><code>50</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="HciError.RESERVED2">
             <td><code>RESERVED2</code></td>
             <td><code>51</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="HciError.RESERVED_SLOT_VIOLATION">
             <td><code>RESERVED_SLOT_VIOLATION</code></td>
             <td><code>52</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="HciError.ROLE_SWITCH_FAILED">
             <td><code>ROLE_SWITCH_FAILED</code></td>
             <td><code>53</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="HciError.EXTENDED_INQUIRY_RESPONSE_TOO_LARGE">
             <td><code>EXTENDED_INQUIRY_RESPONSE_TOO_LARGE</code></td>
             <td><code>54</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="HciError.SECURE_SIMPLE_PAIRING_NOT_SUPPORTED_BY_HOST">
             <td><code>SECURE_SIMPLE_PAIRING_NOT_SUPPORTED_BY_HOST</code></td>
             <td><code>55</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="HciError.HOST_BUSY_PAIRING">
             <td><code>HOST_BUSY_PAIRING</code></td>
             <td><code>56</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="HciError.CONNECTION_REJECTED_NO_SUITABLE_CHANNEL_FOUND">
             <td><code>CONNECTION_REJECTED_NO_SUITABLE_CHANNEL_FOUND</code></td>
             <td><code>57</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="HciError.CONTROLLER_BUSY">
             <td><code>CONTROLLER_BUSY</code></td>
             <td><code>58</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="HciError.UNACCEPTABLE_CONNECTION_PARAMETERS">
             <td><code>UNACCEPTABLE_CONNECTION_PARAMETERS</code></td>
             <td><code>59</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="HciError.DIRECTED_ADVERTISING_TIMEOUT">
             <td><code>DIRECTED_ADVERTISING_TIMEOUT</code></td>
             <td><code>60</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="HciError.CONNECTION_TERMINATED_MIC_FAILURE">
             <td><code>CONNECTION_TERMINATED_MIC_FAILURE</code></td>
             <td><code>61</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="HciError.CONNECTION_FAILED_TO_BE_ESTABLISHED">
             <td><code>CONNECTION_FAILED_TO_BE_ESTABLISHED</code></td>
             <td><code>62</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="HciError.MAC_CONNECTION_FAILED">
             <td><code>MAC_CONNECTION_FAILED</code></td>
             <td><code>63</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="HciError.COARSE_CLOCK_ADJUSTMENT_REJECTED">
             <td><code>COARSE_CLOCK_ADJUSTMENT_REJECTED</code></td>
             <td><code>64</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="HciError.TYPE0_SUBMAP_NOT_DEFINED">
             <td><code>TYPE0_SUBMAP_NOT_DEFINED</code></td>
             <td><code>65</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="HciError.UNKNOWN_ADVERTISING_IDENTIFIER">
             <td><code>UNKNOWN_ADVERTISING_IDENTIFIER</code></td>
             <td><code>66</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="HciError.LIMIT_REACHED">
             <td><code>LIMIT_REACHED</code></td>
             <td><code>67</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="HciError.OPERATION_CANCELLED_BY_HOST">
             <td><code>OPERATION_CANCELLED_BY_HOST</code></td>
             <td><code>68</code></td>
             <td></td>
@@ -724,27 +724,27 @@ Type: <code>uint8</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="LegacyAdvertisingType.ADV_IND">
             <td><code>ADV_IND</code></td>
             <td><code>0</code></td>
             <td><p>Connectable and scannable.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="LegacyAdvertisingType.ADV_DIRECT_IND">
             <td><code>ADV_DIRECT_IND</code></td>
             <td><code>1</code></td>
             <td><p>Connectable, high-duty cycle, directed.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="LegacyAdvertisingType.ADV_SCAN_IND">
             <td><code>ADV_SCAN_IND</code></td>
             <td><code>2</code></td>
             <td><p>Scannable, undirected.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="LegacyAdvertisingType.ADV_NONCONN_IND">
             <td><code>ADV_NONCONN_IND</code></td>
             <td><code>3</code></td>
             <td><p>Non-connectable, undirected</p>
 </td>
-        </tr><tr>
+        </tr><tr id="LegacyAdvertisingType.SCAN_RSP">
             <td><code>SCAN_RSP</code></td>
             <td><code>4</code></td>
             <td><p>Scan response</p>
@@ -765,7 +765,7 @@ Type: <code>uint8</code>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="BredrPeerParameters.address">
             <td>1</td>
             <td><code>address</code></td>
             <td>
@@ -773,7 +773,7 @@ Type: <code>uint8</code>
             </td>
             <td><p>The BD_ADDR of the peer. This field is mandatory.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="BredrPeerParameters.connectable">
             <td>2</td>
             <td><code>connectable</code></td>
             <td>
@@ -782,7 +782,7 @@ Type: <code>uint8</code>
             <td><p>When present and true, the peer will accept connection requests. The peer will ignore
 connection requests if not connectable.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="BredrPeerParameters.device_class">
             <td>3</td>
             <td><code>device_class</code></td>
             <td>
@@ -790,7 +790,7 @@ connection requests if not connectable.</p>
             </td>
             <td><p>The device class reported in the inquiry response for this peer during device discovery.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="BredrPeerParameters.service_definition">
             <td>4</td>
             <td><code>service_definition</code></td>
             <td>
@@ -810,7 +810,7 @@ fall under a particular procedural category (as are those defined below).</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="ControllerParameters.local_name">
             <td>1</td>
             <td><code>local_name</code></td>
             <td>
@@ -820,7 +820,7 @@ fall under a particular procedural category (as are those defined below).</p>
 for the BR/EDR transport. In LE, the local name is provided as an advertising parameter and
 via GATT.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ControllerParameters.device_class">
             <td>2</td>
             <td><code>device_class</code></td>
             <td>
@@ -840,7 +840,7 @@ via GATT.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="EmulatorSettings.address">
             <td>1</td>
             <td><code>address</code></td>
             <td>
@@ -848,7 +848,7 @@ via GATT.</p>
             </td>
             <td><p>The <code>BD_ADDR</code> (BR/EDR) or LE Public Device Address. Defaults to &quot;00:00:00:00:00:00&quot;.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="EmulatorSettings.hci_config">
             <td>2</td>
             <td><code>hci_config</code></td>
             <td>
@@ -856,7 +856,7 @@ via GATT.</p>
             </td>
             <td><p>Supported HCI command configuration. Defaults to &quot;<code>DUAL_MODE</code>&quot;.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="EmulatorSettings.extended_advertising">
             <td>3</td>
             <td><code>extended_advertising</code></td>
             <td>
@@ -864,7 +864,7 @@ via GATT.</p>
             </td>
             <td><p>True if the 5.0 extended advertising features are supported. Defaults to &quot;false&quot;.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="EmulatorSettings.acl_buffer_settings">
             <td>4</td>
             <td><code>acl_buffer_settings</code></td>
             <td>
@@ -875,7 +875,7 @@ data_packet_length: 1024
 total_num_data_packets: 5
 IF <code>hci_config</code> is set to <code>DUAL_MODE</code>. Defaults to null otherwise.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="EmulatorSettings.le_acl_buffer_settings">
             <td>5</td>
             <td><code>le_acl_buffer_settings</code></td>
             <td>
@@ -898,7 +898,7 @@ configured.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="LeScanState.enabled">
             <td>1</td>
             <td><code>enabled</code></td>
             <td>
@@ -906,7 +906,7 @@ configured.</p>
             </td>
             <td><p>True if a scan is enabled.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="LeScanState.active">
             <td>2</td>
             <td><code>active</code></td>
             <td>
@@ -914,7 +914,7 @@ configured.</p>
             </td>
             <td><p>True if an active scan is enabled. Otherwise the scan is passive.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="LeScanState.interval">
             <td>3</td>
             <td><code>interval</code></td>
             <td>
@@ -924,14 +924,14 @@ configured.</p>
 &quot;timeslices&quot; where 1 slice = 0.625 ms. Valid values range from 0x4 (2.5 ms) to 0x4000 (10.24
 ms).</p>
 </td>
-        </tr><tr>
+        </tr><tr id="LeScanState.window">
             <td>4</td>
             <td><code>window</code></td>
             <td>
                 <code>uint16</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="LeScanState.filter_duplicates">
             <td>5</td>
             <td><code>filter_duplicates</code></td>
             <td>
@@ -939,7 +939,7 @@ ms).</p>
             </td>
             <td><p>True if duplicate filtering has been enabled.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="LeScanState.address_type">
             <td>6</td>
             <td><code>address_type</code></td>
             <td>
@@ -959,7 +959,7 @@ ms).</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="LegacyAdvertisingState.enabled">
             <td>1</td>
             <td><code>enabled</code></td>
             <td>
@@ -968,7 +968,7 @@ ms).</p>
             <td><p>True if advertising has been enabled using the HCI_LE_Set_Advertising_Enable command.
 This field is always present.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="LegacyAdvertisingState.type">
             <td>2</td>
             <td><code>type</code></td>
             <td>
@@ -977,7 +977,7 @@ This field is always present.</p>
             <td><p>The most recently configured advertising type. This field is always present. Defaults to
 <a class='link' href='#LegacyAdvertisingType.ADV_IND'>LegacyAdvertisingType.ADV_IND</a>.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="LegacyAdvertisingState.address_type">
             <td>3</td>
             <td><code>address_type</code></td>
             <td>
@@ -986,7 +986,7 @@ This field is always present.</p>
             <td><p>The LE address type being used for advertising. This field is always present. Defaults to
 <a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#AddressType.PUBLIC'>AddressType.PUBLIC</a>.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="LegacyAdvertisingState.interval_min">
             <td>4</td>
             <td><code>interval_min</code></td>
             <td>
@@ -994,14 +994,14 @@ This field is always present.</p>
             </td>
             <td><p>The host-specified advertising interval range parameters. Present only if configured.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="LegacyAdvertisingState.interval_max">
             <td>5</td>
             <td><code>interval_max</code></td>
             <td>
                 <code>uint16</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="LegacyAdvertisingState.advertising_data">
             <td>6</td>
             <td><code>advertising_data</code></td>
             <td>
@@ -1009,7 +1009,7 @@ This field is always present.</p>
             </td>
             <td><p>Any configured advertising and scan response data. Present only if either field is non-zero.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="LegacyAdvertisingState.scan_response">
             <td>7</td>
             <td><code>scan_response</code></td>
             <td>
@@ -1028,7 +1028,7 @@ This field is always present.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="LowEnergyPeerParameters.address">
             <td>1</td>
             <td><code>address</code></td>
             <td>
@@ -1036,7 +1036,7 @@ This field is always present.</p>
             </td>
             <td><p>The LE identity address of the peer. This field is mandatory.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="LowEnergyPeerParameters.connectable">
             <td>2</td>
             <td><code>connectable</code></td>
             <td>
@@ -1045,7 +1045,7 @@ This field is always present.</p>
             <td><p>When present and true, the peer will send connectable advertisements and accept connection
 requests. The peer will ignore connection requests if not connectable.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="LowEnergyPeerParameters.advertisement">
             <td>3</td>
             <td><code>advertisement</code></td>
             <td>
@@ -1054,7 +1054,7 @@ requests. The peer will ignore connection requests if not connectable.</p>
             <td><p>The advertising data contents. If not present, the advertising data sent by this peer will
 be empty.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="LowEnergyPeerParameters.scan_response">
             <td>4</td>
             <td><code>scan_response</code></td>
             <td>
@@ -1074,13 +1074,13 @@ advertising packets and scan response events.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="HciEmulator_AddBredrPeer_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#HciEmulator_AddBredrPeer_Response'>HciEmulator_AddBredrPeer_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="HciEmulator_AddBredrPeer_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#EmulatorPeerError'>EmulatorPeerError</a></code>
@@ -1093,13 +1093,13 @@ advertising packets and scan response events.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="HciEmulator_AddLowEnergyPeer_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#HciEmulator_AddLowEnergyPeer_Response'>HciEmulator_AddLowEnergyPeer_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="HciEmulator_AddLowEnergyPeer_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#EmulatorPeerError'>EmulatorPeerError</a></code>
@@ -1112,13 +1112,13 @@ advertising packets and scan response events.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="HciEmulator_Publish_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#HciEmulator_Publish_Response'>HciEmulator_Publish_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="HciEmulator_Publish_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#EmulatorError'>EmulatorError</a></code>

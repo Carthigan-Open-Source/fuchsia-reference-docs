@@ -423,7 +423,7 @@ details are used in the OAuth authorization step.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AppConfig.auth_provider_type">
             <td><code>auth_provider_type</code></td>
             <td>
                 <code>string</code>
@@ -432,7 +432,7 @@ details are used in the OAuth authorization step.</p>
 AuthProviderConfig.auth_provider_type.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="AppConfig.client_id">
             <td><code>client_id</code></td>
             <td>
                 <code>string?</code>
@@ -440,7 +440,7 @@ AuthProviderConfig.auth_provider_type.</p>
             <td><p>OAuth client id.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="AppConfig.client_secret">
             <td><code>client_secret</code></td>
             <td>
                 <code>string?</code>
@@ -449,7 +449,7 @@ AuthProviderConfig.auth_provider_type.</p>
 This field is optional and will only be used on calls to Authorize.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="AppConfig.redirect_uri">
             <td><code>redirect_uri</code></td>
             <td>
                 <code>string?</code>
@@ -470,7 +470,7 @@ during startup.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AuthProviderConfig.auth_provider_type">
             <td><code>auth_provider_type</code></td>
             <td>
                 <code>string</code>
@@ -486,7 +486,7 @@ requires a working network connection and a web view.
 Spotify: Uses Spotify as an identity provider.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="AuthProviderConfig.url">
             <td><code>url</code></td>
             <td>
                 <code>string</code>
@@ -494,7 +494,7 @@ Spotify: Uses Spotify as an identity provider.</p>
             <td><p>Url of the Fuchsia component implementing the AuthProvider.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="AuthProviderConfig.params">
             <td><code>params</code></td>
             <td>
                 <code>vector&lt;string&gt;?</code>
@@ -514,7 +514,7 @@ service provider.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ServiceProviderAccount.identity_provider_domain">
             <td><code>identity_provider_domain</code></td>
             <td>
                 <code>string</code>
@@ -522,7 +522,7 @@ service provider.</p>
             <td><p>The primary domain of the identity provider, such as &quot;www.google.com&quot;.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="ServiceProviderAccount.user_profile_id">
             <td><code>user_profile_id</code></td>
             <td>
                 <code>string</code>
@@ -544,7 +544,7 @@ user profile apis.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="UserProfileInfo.id">
             <td><code>id</code></td>
             <td>
                 <code>string</code>
@@ -555,7 +555,7 @@ send verified email address as the identifier, and some send an opaque
 string as the user identifier.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="UserProfileInfo.display_name">
             <td><code>display_name</code></td>
             <td>
                 <code>string?</code>
@@ -565,7 +565,7 @@ name is fetched from user profile attributes as configured by the user at
 the given identity provider.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="UserProfileInfo.url">
             <td><code>url</code></td>
             <td>
                 <code>string?</code>
@@ -575,7 +575,7 @@ Profile url is fetched from user profile attributes as configured by the
 user at the given identity provider.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="UserProfileInfo.image_url">
             <td><code>image_url</code></td>
             <td>
                 <code>string?</code>
@@ -604,17 +604,17 @@ attestation based authentication.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="AttestationSignerStatus.OK">
             <td><code>OK</code></td>
             <td><code>0</code></td>
             <td><p>The command completed successfully</p>
 </td>
-        </tr><tr>
+        </tr><tr id="AttestationSignerStatus.INVALID_ARGUMENT">
             <td><code>INVALID_ARGUMENT</code></td>
             <td><code>1</code></td>
             <td><p>The command referred to a missing, or an invalid argument.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="AttestationSignerStatus.SIGNING_ERROR">
             <td><code>SIGNING_ERROR</code></td>
             <td><code>2</code></td>
             <td><p>There was an error in generating crypto signatures for the given
@@ -632,72 +632,72 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Status.OK">
             <td><code>OK</code></td>
             <td><code>0</code></td>
             <td><p>The command completed successfully</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Status.AUTH_PROVIDER_SERVICE_UNAVAILABLE">
             <td><code>AUTH_PROVIDER_SERVICE_UNAVAILABLE</code></td>
             <td><code>1</code></td>
             <td><p>The command referred to a missing, misconfigured, or failed auth provider.
 Retrying is not recommended.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Status.AUTH_PROVIDER_SERVER_ERROR">
             <td><code>AUTH_PROVIDER_SERVER_ERROR</code></td>
             <td><code>2</code></td>
             <td><p>The auth server was reachable but responded with an error. These errors
 are typically caused by a configuration problem or a revoked token and so
 should not be retried.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Status.INTERNAL_ERROR">
             <td><code>INTERNAL_ERROR</code></td>
             <td><code>3</code></td>
             <td><p>An internal error occurred. This usually indicates a bug within the Token
 Manager itself. Retry is optional.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Status.INVALID_AUTH_CONTEXT">
             <td><code>INVALID_AUTH_CONTEXT</code></td>
             <td><code>4</code></td>
             <td><p>An invalid or non-functional AuthContextProvider was provided. Retrying is
 unlikely to correct this error.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Status.INVALID_REQUEST">
             <td><code>INVALID_REQUEST</code></td>
             <td><code>5</code></td>
             <td><p>The request was malformed in some way, such as using an empty string for
 the user_profile_id. The request should not be retried.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Status.USER_NOT_FOUND">
             <td><code>USER_NOT_FOUND</code></td>
             <td><code>6</code></td>
             <td><p>The requested user profile could not be found in the database. The request
 should not be retried.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Status.IO_ERROR">
             <td><code>IO_ERROR</code></td>
             <td><code>7</code></td>
             <td><p>A local error occurred such as disk I/O or memory allocation. Retry, after
 a delay, is recommended.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Status.UNKNOWN_ERROR">
             <td><code>UNKNOWN_ERROR</code></td>
             <td><code>8</code></td>
             <td><p>Some other problem occurred that cannot be classified using one of the more
 specific statuses. Retry is optional.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Status.REAUTH_REQUIRED">
             <td><code>REAUTH_REQUIRED</code></td>
             <td><code>9</code></td>
             <td><p>The auth server requires that the user reauthenticate. The client should
 call the Authorize method.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Status.USER_CANCELLED">
             <td><code>USER_CANCELLED</code></td>
             <td><code>10</code></td>
             <td><p>The user cancelled the flow. User consent is required before any retry.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Status.NETWORK_ERROR">
             <td><code>NETWORK_ERROR</code></td>
             <td><code>11</code></td>
             <td><p>A network error occurred while communicating with the auth server. Retry,

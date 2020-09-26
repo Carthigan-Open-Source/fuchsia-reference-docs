@@ -51,21 +51,21 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SimpleStruct.field">
             <td><code>field</code></td>
             <td>
                 <code>int32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="SimpleStruct.ep">
             <td><code>ep</code></td>
             <td>
                 <code>handle&lt;eventpair&gt;</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="SimpleStruct.arr">
             <td><code>arr</code></td>
             <td>
                 <code>[5]</code>

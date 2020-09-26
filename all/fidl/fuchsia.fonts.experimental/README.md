@@ -143,7 +143,7 @@ list of fonts matching <code>request</code>.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Provider_GetTypefaceById_Response.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.fonts/'>fuchsia.fonts</a>/<a class='link' href='../fuchsia.fonts/#TypefaceResponse'>TypefaceResponse</a></code>
@@ -159,7 +159,7 @@ list of fonts matching <code>request</code>.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Provider_GetTypefacesByFamily_Response.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#TypefaceInfoResponse'>TypefaceInfoResponse</a></code>
@@ -185,14 +185,14 @@ list of fonts matching <code>request</code>.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SlantRange.lower">
             <td><code>lower</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.fonts/'>fuchsia.fonts</a>/<a class='link' href='../fuchsia.fonts/#Slant'>Slant</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="SlantRange.upper">
             <td><code>upper</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.fonts/'>fuchsia.fonts</a>/<a class='link' href='../fuchsia.fonts/#Slant'>Slant</a></code>
@@ -209,14 +209,14 @@ list of fonts matching <code>request</code>.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WeightRange.lower">
             <td><code>lower</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.fonts/'>fuchsia.fonts</a>/<a class='link' href='../fuchsia.fonts/#Weight'>Weight</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="WeightRange.upper">
             <td><code>upper</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.fonts/'>fuchsia.fonts</a>/<a class='link' href='../fuchsia.fonts/#Weight'>Weight</a></code>
@@ -233,14 +233,14 @@ list of fonts matching <code>request</code>.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WidthRange.lower">
             <td><code>lower</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.fonts/'>fuchsia.fonts</a>/<a class='link' href='../fuchsia.fonts/#Width'>Width</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="WidthRange.upper">
             <td><code>upper</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.fonts/'>fuchsia.fonts</a>/<a class='link' href='../fuchsia.fonts/#Width'>Width</a></code>
@@ -262,11 +262,11 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Error.NOT_FOUND">
             <td><code>NOT_FOUND</code></td>
             <td><code>1</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Error.INTERNAL">
             <td><code>INTERNAL</code></td>
             <td><code>2</code></td>
             <td></td>
@@ -287,7 +287,7 @@ fields. All fields are optional; omitted fields will match any font.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="ListTypefacesRequest.flags">
             <td>1</td>
             <td><code>flags</code></td>
             <td>
@@ -296,7 +296,7 @@ fields. All fields are optional; omitted fields will match any font.</p>
             <td><p>Optional flags to modify matching behavior. Ignored if no other fields
 are set.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ListTypefacesRequest.family">
             <td>2</td>
             <td><code>family</code></td>
             <td>
@@ -306,7 +306,7 @@ are set.</p>
 exactly matches<code>family</code>. For substring matching, set the request's
 <code>MATCH_FAMILY_NAME_SUBSTRING</code> flag.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ListTypefacesRequest.slant">
             <td>3</td>
             <td><code>slant</code></td>
             <td>
@@ -314,7 +314,7 @@ exactly matches<code>family</code>. For substring matching, set the request's
             </td>
             <td><p>Results must have a slant within this inclusive range.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ListTypefacesRequest.weight">
             <td>4</td>
             <td><code>weight</code></td>
             <td>
@@ -322,7 +322,7 @@ exactly matches<code>family</code>. For substring matching, set the request's
             </td>
             <td><p>Results must have a weight within this inclusive range.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ListTypefacesRequest.width">
             <td>5</td>
             <td><code>width</code></td>
             <td>
@@ -330,7 +330,7 @@ exactly matches<code>family</code>. For substring matching, set the request's
             </td>
             <td><p>Results must have a width within this inclusive range.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ListTypefacesRequest.languages">
             <td>6</td>
             <td><code>languages</code></td>
             <td>
@@ -339,7 +339,7 @@ exactly matches<code>family</code>. For substring matching, set the request's
             <td><p>Languages that results must support.
 Each result must support all requested languages.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ListTypefacesRequest.code_points">
             <td>7</td>
             <td><code>code_points</code></td>
             <td>
@@ -348,7 +348,7 @@ Each result must support all requested languages.</p>
             <td><p>Code points that results must include.
 Each result must include all requested code points.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ListTypefacesRequest.generic_family">
             <td>8</td>
             <td><code>generic_family</code></td>
             <td>
@@ -371,7 +371,7 @@ perform some kind of selection (likely via human) and request an exact font.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="TypefaceInfo.asset_id">
             <td>1</td>
             <td><code>asset_id</code></td>
             <td>
@@ -381,7 +381,7 @@ perform some kind of selection (likely via human) and request an exact font.</p>
 font service. May be used in conjunction with <code>font_index</code> to directly
 request this font.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="TypefaceInfo.font_index">
             <td>2</td>
             <td><code>font_index</code></td>
             <td>
@@ -390,28 +390,28 @@ request this font.</p>
             <td><p>Index of the font within its parent asset. May be used in conjunction
 with <code>asset_id</code> to directly request this font.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="TypefaceInfo.family">
             <td>3</td>
             <td><code>family</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.fonts/'>fuchsia.fonts</a>/<a class='link' href='../fuchsia.fonts/#FamilyName'>FamilyName</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="TypefaceInfo.style">
             <td>4</td>
             <td><code>style</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.fonts/'>fuchsia.fonts</a>/<a class='link' href='../fuchsia.fonts/#Style2'>Style2</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="TypefaceInfo.languages">
             <td>5</td>
             <td><code>languages</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='../fuchsia.intl/'>fuchsia.intl</a>/<a class='link' href='../fuchsia.intl/#LocaleId'>LocaleId</a>&gt;</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="TypefaceInfo.generic_family">
             <td>6</td>
             <td><code>generic_family</code></td>
             <td>
@@ -429,7 +429,7 @@ with <code>asset_id</code> to directly request this font.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="TypefaceInfoResponse.results">
             <td>1</td>
             <td><code>results</code></td>
             <td>
@@ -447,13 +447,13 @@ with <code>asset_id</code> to directly request this font.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Provider_GetTypefaceById_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Provider_GetTypefaceById_Response'>Provider_GetTypefaceById_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Provider_GetTypefaceById_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -466,13 +466,13 @@ with <code>asset_id</code> to directly request this font.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Provider_GetTypefacesByFamily_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Provider_GetTypefacesByFamily_Response'>Provider_GetTypefacesByFamily_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Provider_GetTypefacesByFamily_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -485,13 +485,13 @@ with <code>asset_id</code> to directly request this font.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Provider_ListTypefaces_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Provider_ListTypefaces_Response'>Provider_ListTypefaces_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Provider_ListTypefaces_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -511,7 +511,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ListTypefacesFlags.MATCH_FAMILY_NAME_SUBSTRING">
             <td>MATCH_FAMILY_NAME_SUBSTRING</td>
             <td>1</td>
             <td><p>Match families whose name or alias exactly contains the requested

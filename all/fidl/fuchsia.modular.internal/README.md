@@ -172,7 +172,7 @@ data necessary to run a story: see story_model.fidl for that.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="StoryData.story_info">
             <td>1</td>
             <td><code>story_info</code></td>
             <td>
@@ -180,7 +180,7 @@ data necessary to run a story: see story_model.fidl for that.</p>
             </td>
             <td><p>Metadata available to the SessionShell.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="StoryData.story_name">
             <td>2</td>
             <td><code>story_name</code></td>
             <td>
@@ -188,7 +188,7 @@ data necessary to run a story: see story_model.fidl for that.</p>
             </td>
             <td><p>A client-supplied name for this story.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="StoryData.story_options">
             <td>3</td>
             <td><code>story_options</code></td>
             <td>
@@ -196,7 +196,7 @@ data necessary to run a story: see story_model.fidl for that.</p>
             </td>
             <td><p>Story metadata and configuration.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="StoryData.story_page_id">
             <td>4</td>
             <td><code>story_page_id</code></td>
             <td>

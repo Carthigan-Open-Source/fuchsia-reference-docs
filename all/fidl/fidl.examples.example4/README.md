@@ -38,7 +38,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Point.x">
             <td><code>x</code></td>
             <td>
                 <code>uint64</code>
@@ -60,7 +60,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Enum.x">
             <td><code>x</code></td>
             <td><code>23</code></td>
             <td></td>

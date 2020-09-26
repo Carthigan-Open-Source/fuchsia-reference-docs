@@ -203,31 +203,31 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="DisplayUsage.kUnknown">
             <td><code>kUnknown</code></td>
             <td><code>0</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="DisplayUsage.kHandheld">
             <td><code>kHandheld</code></td>
             <td><code>1</code></td>
             <td><p>Display is held in one or both hands.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="DisplayUsage.kClose">
             <td><code>kClose</code></td>
             <td><code>2</code></td>
             <td><p>Display is used well within arm's reach.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="DisplayUsage.kNear">
             <td><code>kNear</code></td>
             <td><code>3</code></td>
             <td><p>Display is used at arm's reach.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="DisplayUsage.kMidrange">
             <td><code>kMidrange</code></td>
             <td><code>4</code></td>
             <td><p>Display is used beyond arm's reach.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="DisplayUsage.kFar">
             <td><code>kFar</code></td>
             <td><code>5</code></td>
             <td><p>Display is used well beyond arm's reach.</p>

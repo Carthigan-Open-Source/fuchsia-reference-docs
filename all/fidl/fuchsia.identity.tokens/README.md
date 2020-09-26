@@ -460,7 +460,7 @@ authentication and authorization flows.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TokenManager_AddAccount_Response.account_id">
             <td><code>account_id</code></td>
             <td>
                 <code><a class='link' href='#AccountId'>AccountId</a></code>
@@ -485,7 +485,7 @@ authentication and authorization flows.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TokenManager_GetOauthAccessToken_Response.access_token">
             <td><code>access_token</code></td>
             <td>
                 <code><a class='link' href='#OauthAccessToken'>OauthAccessToken</a></code>
@@ -501,7 +501,7 @@ authentication and authorization flows.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TokenManager_GetOpenIdToken_Response.id_token">
             <td><code>id_token</code></td>
             <td>
                 <code><a class='link' href='#OpenIdToken'>OpenIdToken</a></code>
@@ -517,7 +517,7 @@ authentication and authorization flows.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TokenManager_GetOpenIdUserInfo_Response.user_info">
             <td><code>user_info</code></td>
             <td>
                 <code><a class='link' href='#OpenIdUserInfo'>OpenIdUserInfo</a></code>
@@ -533,7 +533,7 @@ authentication and authorization flows.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TokenManager_ListAccounts_Response.account_ids">
             <td><code>account_ids</code></td>
             <td>
                 <code>vector&lt;string&gt;[128]</code>
@@ -549,7 +549,7 @@ authentication and authorization flows.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TokenManager_ListServiceProviders_Response.service_providers">
             <td><code>service_providers</code></td>
             <td>
                 <code>vector&lt;string&gt;[128]</code>
@@ -581,75 +581,75 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Error.UNKNOWN">
             <td><code>UNKNOWN</code></td>
             <td><code>1</code></td>
             <td><p>Some other problem occurred that cannot be classified using one of the
 more specific statuses. Retry is optional.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Error.INTERNAL">
             <td><code>INTERNAL</code></td>
             <td><code>2</code></td>
             <td><p>An internal error occurred. This usually indicates a bug within the
 Token Manager itself. Retry is optional.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Error.UNSUPPORTED_OPERATION">
             <td><code>UNSUPPORTED_OPERATION</code></td>
             <td><code>3</code></td>
             <td><p>The requested operation is not supported for the requested entity. For
 example, some service providers may not support some types of token.
 The request should not be retried.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Error.INVALID_REQUEST">
             <td><code>INVALID_REQUEST</code></td>
             <td><code>4</code></td>
             <td><p>The request was malformed in some way, such as using an empty string for
 service provider. The request should not be retried.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Error.RESOURCE">
             <td><code>RESOURCE</code></td>
             <td><code>5</code></td>
             <td><p>A local resource error occurred such as I/O, FIDL, or memory allocation
 failure. Retry, after a delay, is recommended.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Error.NETWORK">
             <td><code>NETWORK</code></td>
             <td><code>6</code></td>
             <td><p>A network error occurred while communicating with a server or the server
 was unreachable.  Retry, after a delay, is recommended.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Error.INVALID_SERVICE_PROVIDER">
             <td><code>INVALID_SERVICE_PROVIDER</code></td>
             <td><code>7</code></td>
             <td><p>The request referred to a missing service provider or one where the auth
 provider component is misconfigured or failed.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Error.INVALID_ACCOUNT">
             <td><code>INVALID_ACCOUNT</code></td>
             <td><code>8</code></td>
             <td><p>The request referred to an account that is not found for the specified
 service provider. The request should not be retried.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Error.SERVICE_PROVIDER_ERROR">
             <td><code>SERVICE_PROVIDER_ERROR</code></td>
             <td><code>10</code></td>
             <td><p>The service provider returned a error that indicates a failure within
 the service provider itself. Retry, after a delay, is recommended.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Error.SERVICE_PROVIDER_DENIED">
             <td><code>SERVICE_PROVIDER_DENIED</code></td>
             <td><code>11</code></td>
             <td><p>The service provider refused to grant the requested token. The request
 should not be retried.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Error.SERVICE_PROVIDER_REAUTHORIZE">
             <td><code>SERVICE_PROVIDER_REAUTHORIZE</code></td>
             <td><code>12</code></td>
             <td><p>The service provider requires that the user reauthenticate before
 supplying the requested token. The client should call the
 <code>ReauthorizeAccount</code> method before retrying the request.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Error.ABORTED">
             <td><code>ABORTED</code></td>
             <td><code>13</code></td>
             <td><p>The user cancelled or failed an interactive flow. The caller should
@@ -671,7 +671,7 @@ gather user consent before any retry of the request.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="OauthAccessToken.content">
             <td>1</td>
             <td><code>content</code></td>
             <td>
@@ -679,7 +679,7 @@ gather user consent before any retry of the request.</p>
             </td>
             <td><p>The content of the token.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="OauthAccessToken.expiry_time">
             <td>2</td>
             <td><code>expiry_time</code></td>
             <td>
@@ -700,7 +700,7 @@ is absent the token does not have a fixed expiry time.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="OauthRefreshToken.content">
             <td>1</td>
             <td><code>content</code></td>
             <td>
@@ -708,7 +708,7 @@ is absent the token does not have a fixed expiry time.</p>
             </td>
             <td><p>The content of the token.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="OauthRefreshToken.account_id">
             <td>2</td>
             <td><code>account_id</code></td>
             <td>
@@ -729,7 +729,7 @@ specified by the authorization server.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="OpenIdToken.content">
             <td>1</td>
             <td><code>content</code></td>
             <td>
@@ -737,7 +737,7 @@ specified by the authorization server.</p>
             </td>
             <td><p>The content of the JSON Web Token.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="OpenIdToken.expiry_time">
             <td>2</td>
             <td><code>expiry_time</code></td>
             <td>
@@ -758,7 +758,7 @@ is absent the token does not have a fixed expiry time.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="OpenIdUserInfo.subject">
             <td>1</td>
             <td><code>subject</code></td>
             <td>
@@ -766,7 +766,7 @@ is absent the token does not have a fixed expiry time.</p>
             </td>
             <td><p>The subject to which this info applies.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="OpenIdUserInfo.name">
             <td>2</td>
             <td><code>name</code></td>
             <td>
@@ -774,7 +774,7 @@ is absent the token does not have a fixed expiry time.</p>
             </td>
             <td><p>The user's full name.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="OpenIdUserInfo.email">
             <td>3</td>
             <td><code>email</code></td>
             <td>
@@ -782,7 +782,7 @@ is absent the token does not have a fixed expiry time.</p>
             </td>
             <td><p>The user's email address.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="OpenIdUserInfo.picture">
             <td>4</td>
             <td><code>picture</code></td>
             <td>
@@ -801,13 +801,13 @@ is absent the token does not have a fixed expiry time.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="TokenManager_AddAccount_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#TokenManager_AddAccount_Response'>TokenManager_AddAccount_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="TokenManager_AddAccount_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -820,13 +820,13 @@ is absent the token does not have a fixed expiry time.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="TokenManager_DeleteAccount_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#TokenManager_DeleteAccount_Response'>TokenManager_DeleteAccount_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="TokenManager_DeleteAccount_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -839,13 +839,13 @@ is absent the token does not have a fixed expiry time.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="TokenManager_GetOauthAccessToken_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#TokenManager_GetOauthAccessToken_Response'>TokenManager_GetOauthAccessToken_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="TokenManager_GetOauthAccessToken_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -858,13 +858,13 @@ is absent the token does not have a fixed expiry time.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="TokenManager_GetOpenIdToken_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#TokenManager_GetOpenIdToken_Response'>TokenManager_GetOpenIdToken_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="TokenManager_GetOpenIdToken_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -877,13 +877,13 @@ is absent the token does not have a fixed expiry time.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="TokenManager_GetOpenIdUserInfo_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#TokenManager_GetOpenIdUserInfo_Response'>TokenManager_GetOpenIdUserInfo_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="TokenManager_GetOpenIdUserInfo_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -896,13 +896,13 @@ is absent the token does not have a fixed expiry time.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="TokenManager_ListAccounts_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#TokenManager_ListAccounts_Response'>TokenManager_ListAccounts_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="TokenManager_ListAccounts_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -915,13 +915,13 @@ is absent the token does not have a fixed expiry time.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="TokenManager_ListServiceProviders_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#TokenManager_ListServiceProviders_Response'>TokenManager_ListServiceProviders_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="TokenManager_ListServiceProviders_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -934,13 +934,13 @@ is absent the token does not have a fixed expiry time.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="TokenManager_ReauthorizeAccount_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#TokenManager_ReauthorizeAccount_Response'>TokenManager_ReauthorizeAccount_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="TokenManager_ReauthorizeAccount_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>

@@ -131,14 +131,14 @@ appropriate driver to bind the child to.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DriverIndex_Match_Response.url">
             <td><code>url</code></td>
             <td>
                 <code>string[4096]</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="DriverIndex_Match_Response.matched_args">
             <td><code>matched_args</code></td>
             <td>
                 <code><a class='link' href='#NodeAddArgs'>NodeAddArgs</a></code>
@@ -164,7 +164,7 @@ appropriate driver to bind the child to.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="BanjoProtocol.name">
             <td>1</td>
             <td><code>name</code></td>
             <td>
@@ -172,7 +172,7 @@ appropriate driver to bind the child to.</p>
             </td>
             <td><p>Fully-qualified name of the protocol.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="BanjoProtocol.address">
             <td>2</td>
             <td><code>address</code></td>
             <td>
@@ -192,7 +192,7 @@ appropriate driver to bind the child to.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="DriverStartArgs.node">
             <td>1</td>
             <td><code>node</code></td>
             <td>
@@ -200,7 +200,7 @@ appropriate driver to bind the child to.</p>
             </td>
             <td><p>The node that the driver is being bound to.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="DriverStartArgs.protocols">
             <td>2</td>
             <td><code>protocols</code></td>
             <td>
@@ -210,7 +210,7 @@ appropriate driver to bind the child to.</p>
 the driver that added the node, and are filtered to the protocols
 requested in the bind program.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="DriverStartArgs.program">
             <td>3</td>
             <td><code>program</code></td>
             <td>
@@ -218,7 +218,7 @@ requested in the bind program.</p>
             </td>
             <td><p>Information about the driver to start.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="DriverStartArgs.ns">
             <td>4</td>
             <td><code>ns</code></td>
             <td>
@@ -226,7 +226,7 @@ requested in the bind program.</p>
             </td>
             <td><p>The incoming namespace provided to the driver.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="DriverStartArgs.outgoing_dir">
             <td>5</td>
             <td><code>outgoing_dir</code></td>
             <td>
@@ -246,7 +246,7 @@ requested in the bind program.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="NodeAddArgs.name">
             <td>1</td>
             <td><code>name</code></td>
             <td>
@@ -254,7 +254,7 @@ requested in the bind program.</p>
             </td>
             <td><p>The name of the node.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="NodeAddArgs.offers">
             <td>2</td>
             <td><code>offers</code></td>
             <td>
@@ -262,7 +262,7 @@ requested in the bind program.</p>
             </td>
             <td><p>FIDL services to offer to the driver that is bound to this node.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="NodeAddArgs.protocols">
             <td>3</td>
             <td><code>protocols</code></td>
             <td>
@@ -281,13 +281,13 @@ requested in the bind program.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="DriverIndex_Match_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#DriverIndex_Match_Response'>DriverIndex_Match_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="DriverIndex_Match_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>

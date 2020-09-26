@@ -13,7 +13,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CopyableStruct.x">
             <td><code>x</code></td>
             <td>
                 <code>int32</code>
@@ -38,7 +38,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MoveOnlyStruct.h">
             <td><code>h</code></td>
             <td>
                 <code>handle&lt;handle&gt;</code>
@@ -54,21 +54,21 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StructWithArrays.array_of_struct">
             <td><code>array_of_struct</code></td>
             <td>
                 <code>[32]</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="StructWithArrays.array_of_int">
             <td><code>array_of_int</code></td>
             <td>
                 <code>int32[64]</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="StructWithArrays.x">
             <td><code>x</code></td>
             <td>
                 <code>int32</code>
@@ -84,7 +84,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StructWithSubStruct.s">
             <td><code>s</code></td>
             <td>
                 <code><a class='link' href='#CopyableStruct'>CopyableStruct</a></code>

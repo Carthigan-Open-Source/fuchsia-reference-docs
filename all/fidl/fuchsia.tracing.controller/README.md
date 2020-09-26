@@ -223,14 +223,14 @@ until finished, then closes the output.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="KnownCategory.name">
             <td><code>name</code></td>
             <td>
                 <code>string[100]</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="KnownCategory.description">
             <td><code>description</code></td>
             <td>
                 <code>string[400]</code>
@@ -261,7 +261,7 @@ discarded in circular buffering mode when the (non-durable) buffer fills.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="BufferDisposition.CLEAR_ALL">
             <td><code>CLEAR_ALL</code></td>
             <td><code>1</code></td>
             <td><p>Clear the entire buffer, including durable buffer contents.
@@ -271,7 +271,7 @@ will be gone. To prevent this save buffer contents before clearing.</p>
 <p>This is typically used when buffer contents were saved after the
 preceding Stop.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="BufferDisposition.CLEAR_NONDURABLE">
             <td><code>CLEAR_NONDURABLE</code></td>
             <td><code>2</code></td>
             <td><p>Clear the non-durable portion of the buffer, retaining the durable
@@ -279,7 +279,7 @@ portion.</p>
 <p>This is typically used when buffer contents were not saved after the
 preceding Stop and the current contents are to be discarded.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="BufferDisposition.RETAIN">
             <td><code>RETAIN</code></td>
             <td><code>3</code></td>
             <td><p>Retain buffer contents. New trace data is added whether the previous
@@ -297,15 +297,15 @@ Type: <code>uint8</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="BufferingMode.ONESHOT">
             <td><code>ONESHOT</code></td>
             <td><code>0</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="BufferingMode.CIRCULAR">
             <td><code>CIRCULAR</code></td>
             <td><code>1</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="BufferingMode.STREAMING">
             <td><code>STREAMING</code></td>
             <td><code>2</code></td>
             <td></td>
@@ -321,38 +321,38 @@ A &quot;session&quot; is everything between <code>Initialize</code> and <code>Te
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="SessionState.READY">
             <td><code>READY</code></td>
             <td><code>1</code></td>
             <td><p>The tracing system is ready for a new session.
 There can be only one session at a time.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="SessionState.INITIALIZED">
             <td><code>INITIALIZED</code></td>
             <td><code>2</code></td>
             <td><p>A new tracing session has been initialized.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="SessionState.STARTING">
             <td><code>STARTING</code></td>
             <td><code>3</code></td>
             <td><p>Tracing is in the midst of starting.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="SessionState.STARTED">
             <td><code>STARTED</code></td>
             <td><code>4</code></td>
             <td><p>Tracing has started.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="SessionState.STOPPING">
             <td><code>STOPPING</code></td>
             <td><code>5</code></td>
             <td><p>Tracing is in the midst of being stopped.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="SessionState.STOPPED">
             <td><code>STOPPED</code></td>
             <td><code>6</code></td>
             <td><p>Tracing has fully stopped.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="SessionState.TERMINATING">
             <td><code>TERMINATING</code></td>
             <td><code>7</code></td>
             <td><p>Tracing is in the midst of being terminated.
@@ -370,22 +370,22 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="StartErrorCode.NOT_INITIALIZED">
             <td><code>NOT_INITIALIZED</code></td>
             <td><code>1</code></td>
             <td><p>Tracing hasn't been initialized, not ready to start.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="StartErrorCode.ALREADY_STARTED">
             <td><code>ALREADY_STARTED</code></td>
             <td><code>2</code></td>
             <td><p>Tracing has already been started.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="StartErrorCode.STOPPING">
             <td><code>STOPPING</code></td>
             <td><code>3</code></td>
             <td><p>Tracing is currently being stopped.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="StartErrorCode.TERMINATING">
             <td><code>TERMINATING</code></td>
             <td><code>4</code></td>
             <td><p>Tracing is currently being terminated.</p>
@@ -406,7 +406,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="ProviderInfo.id">
             <td>1</td>
             <td><code>id</code></td>
             <td>
@@ -414,7 +414,7 @@ Type: <code>uint32</code>
             </td>
             <td><p>The provider's ID, assigned by trace-manager.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ProviderInfo.pid">
             <td>2</td>
             <td><code>pid</code></td>
             <td>
@@ -422,7 +422,7 @@ Type: <code>uint32</code>
             </td>
             <td><p>The provider's pid.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ProviderInfo.name">
             <td>3</td>
             <td><code>name</code></td>
             <td>
@@ -441,14 +441,14 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="ProviderSpec.name">
             <td>1</td>
             <td><code>name</code></td>
             <td>
                 <code>string[100]</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ProviderSpec.buffer_size_megabytes_hint">
             <td>2</td>
             <td><code>buffer_size_megabytes_hint</code></td>
             <td>
@@ -467,7 +467,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="StartOptions.buffer_disposition">
             <td>1</td>
             <td><code>buffer_disposition</code></td>
             <td>
@@ -480,7 +480,7 @@ collected in the same buffer.</p>
 then this value is overridden to CLEAR_ENTIRE_BUFFER to avoid
 duplicate data being saved.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="StartOptions.additional_categories">
             <td>2</td>
             <td><code>additional_categories</code></td>
             <td>
@@ -502,7 +502,7 @@ limit then the extra categories past the limit are discarded.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="StopOptions.write_results">
             <td>1</td>
             <td><code>write_results</code></td>
             <td>
@@ -525,7 +525,7 @@ trace and start a new one.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="TerminateOptions.write_results">
             <td>1</td>
             <td><code>write_results</code></td>
             <td>
@@ -558,7 +558,7 @@ If false then discard trace results.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="TraceConfig.categories">
             <td>1</td>
             <td><code>categories</code></td>
             <td>
@@ -566,7 +566,7 @@ If false then discard trace results.</p>
             </td>
             <td><p>The trace categories to record, or an empty array for all.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="TraceConfig.buffer_size_megabytes_hint">
             <td>2</td>
             <td><code>buffer_size_megabytes_hint</code></td>
             <td>
@@ -574,7 +574,7 @@ If false then discard trace results.</p>
             </td>
             <td><p>Suggested size of trace buffer which each provider should receive.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="TraceConfig.start_timeout_milliseconds">
             <td>3</td>
             <td><code>start_timeout_milliseconds</code></td>
             <td>
@@ -582,14 +582,14 @@ If false then discard trace results.</p>
             </td>
             <td><p>Acknowledge start request after at most <code>start_timeout_milliseconds</code>.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="TraceConfig.buffering_mode">
             <td>4</td>
             <td><code>buffering_mode</code></td>
             <td>
                 <code><a class='link' href='#BufferingMode'>BufferingMode</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="TraceConfig.provider_specs">
             <td>5</td>
             <td><code>provider_specs</code></td>
             <td>
@@ -608,13 +608,13 @@ If false then discard trace results.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Controller_StartTracing_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Controller_StartTracing_Response'>Controller_StartTracing_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Controller_StartTracing_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#StartErrorCode'>StartErrorCode</a></code>

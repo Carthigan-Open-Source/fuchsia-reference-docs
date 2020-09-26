@@ -291,21 +291,21 @@ Maps to <code>zx_exception_info_t</code>.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ExceptionInfo.process_koid">
             <td><code>process_koid</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#koid'>koid</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="ExceptionInfo.thread_koid">
             <td><code>thread_koid</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#koid'>koid</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="ExceptionInfo.type">
             <td><code>type</code></td>
             <td>
                 <code><a class='link' href='#ExceptionType'>ExceptionType</a></code>
@@ -348,7 +348,7 @@ Maps to <code>zx_exception_info_t</code>.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ProcessLimbo_RetrieveException_Response.process_exception">
             <td><code>process_exception</code></td>
             <td>
                 <code><a class='link' href='#ProcessException'>ProcessException</a></code>
@@ -364,7 +364,7 @@ Maps to <code>zx_exception_info_t</code>.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ProcessLimbo_WatchProcessesWaitingOnException_Response.exception_list">
             <td><code>exception_list</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#ProcessExceptionMetadata'>ProcessExceptionMetadata</a>&gt;[32]</code>
@@ -390,43 +390,43 @@ reflect that.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ExceptionType.GENERAL">
             <td><code>GENERAL</code></td>
             <td><code>8</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ExceptionType.FATAL_PAGE_FAULT">
             <td><code>FATAL_PAGE_FAULT</code></td>
             <td><code>264</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ExceptionType.UNDEFINED_INSTRUCTION">
             <td><code>UNDEFINED_INSTRUCTION</code></td>
             <td><code>520</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ExceptionType.SW_BREAKPOINT">
             <td><code>SW_BREAKPOINT</code></td>
             <td><code>776</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ExceptionType.HW_BREAKPOINT">
             <td><code>HW_BREAKPOINT</code></td>
             <td><code>1032</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ExceptionType.UNALIGNED_ACCESS">
             <td><code>UNALIGNED_ACCESS</code></td>
             <td><code>1288</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ExceptionType.THREAD_STARTING">
             <td><code>THREAD_STARTING</code></td>
             <td><code>32776</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ExceptionType.THREAD_EXITING">
             <td><code>THREAD_EXITING</code></td>
             <td><code>33032</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ExceptionType.POLICY_ERROR">
             <td><code>POLICY_ERROR</code></td>
             <td><code>33288</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ExceptionType.PROCESS_STARTING">
             <td><code>PROCESS_STARTING</code></td>
             <td><code>33544</code></td>
             <td></td>
@@ -448,7 +448,7 @@ Both |process| and |thread| will be valid if present.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="ProcessException.exception">
             <td>1</td>
             <td><code>exception</code></td>
             <td>
@@ -456,14 +456,14 @@ Both |process| and |thread| will be valid if present.</p>
             </td>
             <td><p><code>exception</code> is guaranteed to be valid.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ProcessException.info">
             <td>2</td>
             <td><code>info</code></td>
             <td>
                 <code><a class='link' href='#ExceptionInfo'>ExceptionInfo</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ProcessException.process">
             <td>3</td>
             <td><code>process</code></td>
             <td>
@@ -471,7 +471,7 @@ Both |process| and |thread| will be valid if present.</p>
             </td>
             <td><p>Both <code>process</code> and <code>thread</code> will be valid if present.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ProcessException.thread">
             <td>4</td>
             <td><code>thread</code></td>
             <td>
@@ -495,14 +495,14 @@ so no modification can be done to them.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="ProcessExceptionMetadata.info">
             <td>1</td>
             <td><code>info</code></td>
             <td>
                 <code><a class='link' href='#ExceptionInfo'>ExceptionInfo</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ProcessExceptionMetadata.process">
             <td>2</td>
             <td><code>process</code></td>
             <td>
@@ -510,7 +510,7 @@ so no modification can be done to them.</p>
             </td>
             <td><p>Only has ZX_RIGHT_READ and ZX_RIGHT_GET_PROPERTY rights.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ProcessExceptionMetadata.thread">
             <td>3</td>
             <td><code>thread</code></td>
             <td>
@@ -531,13 +531,13 @@ Only has ZX_RIGHT_READ and ZX_RIGHT_GET_PROPERTY rights.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="ProcessLimbo_AppendFilters_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#ProcessLimbo_AppendFilters_Response'>ProcessLimbo_AppendFilters_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ProcessLimbo_AppendFilters_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -550,13 +550,13 @@ Only has ZX_RIGHT_READ and ZX_RIGHT_GET_PROPERTY rights.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="ProcessLimbo_ReleaseProcess_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#ProcessLimbo_ReleaseProcess_Response'>ProcessLimbo_ReleaseProcess_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ProcessLimbo_ReleaseProcess_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -569,13 +569,13 @@ Only has ZX_RIGHT_READ and ZX_RIGHT_GET_PROPERTY rights.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="ProcessLimbo_RemoveFilters_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#ProcessLimbo_RemoveFilters_Response'>ProcessLimbo_RemoveFilters_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ProcessLimbo_RemoveFilters_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -588,13 +588,13 @@ Only has ZX_RIGHT_READ and ZX_RIGHT_GET_PROPERTY rights.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="ProcessLimbo_RetrieveException_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#ProcessLimbo_RetrieveException_Response'>ProcessLimbo_RetrieveException_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ProcessLimbo_RetrieveException_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -607,13 +607,13 @@ Only has ZX_RIGHT_READ and ZX_RIGHT_GET_PROPERTY rights.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="ProcessLimbo_WatchProcessesWaitingOnException_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#ProcessLimbo_WatchProcessesWaitingOnException_Response'>ProcessLimbo_WatchProcessesWaitingOnException_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ProcessLimbo_WatchProcessesWaitingOnException_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>

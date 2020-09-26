@@ -13,21 +13,21 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="OnVsyncEvent.display_id">
             <td><code>display_id</code></td>
             <td>
                 <code>uint64</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="OnVsyncEvent.timestamp">
             <td><code>timestamp</code></td>
             <td>
                 <code>uint64</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="OnVsyncEvent.images">
             <td><code>images</code></td>
             <td>
                 <code>vector&lt;uint64&gt;</code>

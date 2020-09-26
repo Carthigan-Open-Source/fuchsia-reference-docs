@@ -165,12 +165,12 @@ Enumerates keyboard interaction options for shortcuts' activations.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Trigger.KEY_PRESSED">
             <td><code>KEY_PRESSED</code></td>
             <td><code>1</code></td>
             <td><p>Activate shortcut on key press.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Trigger.KEY_PRESSED_AND_RELEASED">
             <td><code>KEY_PRESSED_AND_RELEASED</code></td>
             <td><code>2</code></td>
             <td><p>Activate shortcut on key release which is preceded by a key press.</p>
@@ -191,7 +191,7 @@ Enumerates keyboard interaction options for shortcuts' activations.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="Shortcut.id">
             <td>1</td>
             <td><code>id</code></td>
             <td>
@@ -199,7 +199,7 @@ Enumerates keyboard interaction options for shortcuts' activations.</p>
             </td>
             <td><p>Client-generated identifier, to distinguish activated shortcuts.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Shortcut.modifiers">
             <td>2</td>
             <td><code>modifiers</code></td>
             <td>
@@ -208,7 +208,7 @@ Enumerates keyboard interaction options for shortcuts' activations.</p>
             <td><p>Modifier keys to be enabled for the shortcut activation.
 @deprecated</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Shortcut.key">
             <td>3</td>
             <td><code>key</code></td>
             <td>
@@ -218,7 +218,7 @@ Enumerates keyboard interaction options for shortcuts' activations.</p>
 If not set, shortcut is interpreted as a modifiers-only shortcut.
 @deprecated</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Shortcut.use_priority">
             <td>4</td>
             <td><code>use_priority</code></td>
             <td>
@@ -228,7 +228,7 @@ If not set, shortcut is interpreted as a modifiers-only shortcut.
 and are matched before those of its children.
 When use_priority is not set, shortcut uses use_priority == false.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Shortcut.trigger">
             <td>5</td>
             <td><code>trigger</code></td>
             <td>
@@ -245,7 +245,7 @@ Shortcuts registered for:
 In this case, pressing Left Meta + Q will activate only shortcut (1), while
 pressing and releasing Meta key alone will activate shortcut (2).</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Shortcut.key3">
             <td>6</td>
             <td><code>key3</code></td>
             <td>
@@ -253,7 +253,7 @@ pressing and releasing Meta key alone will activate shortcut (2).</p>
             </td>
             <td><p>Key to be pressed to activate the shortcut.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Shortcut.keys_required">
             <td>7</td>
             <td><code>keys_required</code></td>
             <td>

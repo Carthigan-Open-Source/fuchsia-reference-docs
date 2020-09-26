@@ -1698,21 +1698,21 @@ For example, setting filter rules that come into effect on startup.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AddressPool.element">
             <td><code>element</code></td>
             <td>
                 <code><a class='link' href='#Id'>Id</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="AddressPool.from">
             <td><code>from</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#Ipv4Address'>Ipv4Address</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="AddressPool.to">
             <td><code>to</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#Ipv4Address'>Ipv4Address</a></code>
@@ -1728,7 +1728,7 @@ For example, setting filter rules that come into effect on startup.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Channel.ch">
             <td><code>ch</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#ChannelNumber'>ChannelNumber</a>&gt;[2]</code>
@@ -1736,7 +1736,7 @@ For example, setting filter rules that come into effect on startup.</p>
             <td><p>[0] is primary channel, [1] (if provided) is secondary for HT/VHT.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Channel.width">
             <td><code>width</code></td>
             <td>
                 <code><a class='link' href='#ChannelWidth'>ChannelWidth</a></code>
@@ -1753,28 +1753,28 @@ For example, setting filter rules that come into effect on startup.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DhcpReservation.element">
             <td><code>element</code></td>
             <td>
                 <code><a class='link' href='#Id'>Id</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="DhcpReservation.name">
             <td><code>name</code></td>
             <td>
                 <code>string</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="DhcpReservation.address">
             <td><code>address</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#Ipv4Address'>Ipv4Address</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="DhcpReservation.mac">
             <td><code>mac</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#MacAddress'>MacAddress</a></code>
@@ -1790,21 +1790,21 @@ For example, setting filter rules that come into effect on startup.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DhcpServerConfig.options">
             <td><code>options</code></td>
             <td>
                 <code><a class='link' href='#DhcpServerOptions'>DhcpServerOptions</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="DhcpServerConfig.pool">
             <td><code>pool</code></td>
             <td>
                 <code><a class='link' href='#AddressPool'>AddressPool</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="DhcpServerConfig.reservations">
             <td><code>reservations</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#DhcpReservation'>DhcpReservation</a>&gt;</code>
@@ -1821,28 +1821,28 @@ For example, setting filter rules that come into effect on startup.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DmzHost.element">
             <td><code>element</code></td>
             <td>
                 <code><a class='link' href='#Id'>Id</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="DmzHost.enabled">
             <td><code>enabled</code></td>
             <td>
                 <code>bool</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="DmzHost.wan_addr">
             <td><code>wan_addr</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#Ipv4Address'>Ipv4Address</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="DmzHost.lan_addr">
             <td><code>lan_addr</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#Ipv4Address'>Ipv4Address</a></code>
@@ -1859,7 +1859,7 @@ For example, setting filter rules that come into effect on startup.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DnsForwarder.config">
             <td><code>config</code></td>
             <td>
                 <code><a class='link' href='#DnsForwarderConfig'>DnsForwarderConfig</a></code>
@@ -1867,7 +1867,7 @@ For example, setting filter rules that come into effect on startup.</p>
             <td><p>Forwarder configuration.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="DnsForwarder.resolver">
             <td><code>resolver</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#DnsForwarderEntry'>DnsForwarderEntry</a>&gt;</code>
@@ -1875,7 +1875,7 @@ For example, setting filter rules that come into effect on startup.</p>
             <td><p>Local Names.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="DnsForwarder.interfaces">
             <td><code>interfaces</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#Id'>Id</a>&gt;</code>
@@ -1893,14 +1893,14 @@ For example, setting filter rules that come into effect on startup.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DnsForwarderConfig.element">
             <td><code>element</code></td>
             <td>
                 <code><a class='link' href='#Id'>Id</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="DnsForwarderConfig.search">
             <td><code>search</code></td>
             <td>
                 <code><a class='link' href='#DnsSearch'>DnsSearch</a></code>
@@ -1918,21 +1918,21 @@ For example, setting filter rules that come into effect on startup.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DnsForwarderEntry.element">
             <td><code>element</code></td>
             <td>
                 <code><a class='link' href='#Id'>Id</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="DnsForwarderEntry.address">
             <td><code>address</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#Ipv4Address'>Ipv4Address</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="DnsForwarderEntry.names">
             <td><code>names</code></td>
             <td>
                 <code>vector&lt;string&gt;</code>
@@ -1949,14 +1949,14 @@ For example, setting filter rules that come into effect on startup.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DnsResolverConfig.element">
             <td><code>element</code></td>
             <td>
                 <code><a class='link' href='#Id'>Id</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="DnsResolverConfig.search">
             <td><code>search</code></td>
             <td>
                 <code><a class='link' href='#DnsSearch'>DnsSearch</a></code>
@@ -1964,7 +1964,7 @@ For example, setting filter rules that come into effect on startup.</p>
             <td><p>DNS search configuration.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="DnsResolverConfig.policy">
             <td><code>policy</code></td>
             <td>
                 <code><a class='link' href='#DnsPolicy'>DnsPolicy</a></code>
@@ -1982,7 +1982,7 @@ For example, setting filter rules that come into effect on startup.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DnsSearch.servers">
             <td><code>servers</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#IpAddress'>IpAddress</a>&gt;</code>
@@ -1990,7 +1990,7 @@ For example, setting filter rules that come into effect on startup.</p>
             <td><p>List of DNS servers to consult.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="DnsSearch.domain_name">
             <td><code>domain_name</code></td>
             <td>
                 <code>string?</code>
@@ -2007,14 +2007,14 @@ For example, setting filter rules that come into effect on startup.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Error.code">
             <td><code>code</code></td>
             <td>
                 <code><a class='link' href='#ErrorCode'>ErrorCode</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Error.description">
             <td><code>description</code></td>
             <td>
                 <code>string?</code>
@@ -2033,21 +2033,21 @@ selectively block traffic from LAN devices to services on the WAN side.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FilterRule.element">
             <td><code>element</code></td>
             <td>
                 <code><a class='link' href='#Id'>Id</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="FilterRule.action">
             <td><code>action</code></td>
             <td>
                 <code><a class='link' href='#FilterAction'>FilterAction</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="FilterRule.selector">
             <td><code>selector</code></td>
             <td>
                 <code><a class='link' href='#FlowSelector'>FlowSelector</a></code>
@@ -2065,7 +2065,7 @@ eg. LIF, rules, reservations, clients, etc.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Id.uuid">
             <td><code>uuid</code></td>
             <td>
                 <code>uint8[16]</code>
@@ -2073,7 +2073,7 @@ eg. LIF, rules, reservations, clients, etc.</p>
             <td><p>Time-independent unique identifier of the element.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Id.version">
             <td><code>version</code></td>
             <td>
                 <code>uint64</code>
@@ -2096,42 +2096,42 @@ from WAN to LAN.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Ipv6PinHoleRule.element">
             <td><code>element</code></td>
             <td>
                 <code><a class='link' href='#Id'>Id</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Ipv6PinHoleRule.nickname">
             <td><code>nickname</code></td>
             <td>
                 <code>string</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Ipv6PinHoleRule.enabled">
             <td><code>enabled</code></td>
             <td>
                 <code>bool</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Ipv6PinHoleRule.source_address">
             <td><code>source_address</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#Ipv6Address'>Ipv6Address</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Ipv6PinHoleRule.ports">
             <td><code>ports</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#PortRange'>PortRange</a>&gt;</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Ipv6PinHoleRule.protocol">
             <td><code>protocol</code></td>
             <td>
                 <code><a class='link' href='#Protocol'>Protocol</a></code>
@@ -2147,21 +2147,21 @@ from WAN to LAN.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Port.element">
             <td><code>element</code></td>
             <td>
                 <code><a class='link' href='#Id'>Id</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Port.id">
             <td><code>id</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Port.path">
             <td><code>path</code></td>
             <td>
                 <code>string</code>
@@ -2180,56 +2180,56 @@ the incoming ports, to the target address and port. Target address must be on on
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PortForwardingRule.element">
             <td><code>element</code></td>
             <td>
                 <code><a class='link' href='#Id'>Id</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="PortForwardingRule.name">
             <td><code>name</code></td>
             <td>
                 <code>string?</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="PortForwardingRule.enabled">
             <td><code>enabled</code></td>
             <td>
                 <code>bool</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="PortForwardingRule.source_address">
             <td><code>source_address</code></td>
             <td>
                 <code><a class='link' href='#CidrAddress'>CidrAddress</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="PortForwardingRule.destination_ports">
             <td><code>destination_ports</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#PortRange'>PortRange</a>&gt;</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="PortForwardingRule.target_address">
             <td><code>target_address</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#IpAddress'>IpAddress</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="PortForwardingRule.target_port">
             <td><code>target_port</code></td>
             <td>
                 <code><a class='link' href='#port_number'>port_number</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="PortForwardingRule.protocol">
             <td><code>protocol</code></td>
             <td>
                 <code><a class='link' href='#Protocol'>Protocol</a></code>
@@ -2245,14 +2245,14 @@ the incoming ports, to the target address and port. Target address must be on on
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PortRange.from">
             <td><code>from</code></td>
             <td>
                 <code><a class='link' href='#port_number'>port_number</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="PortRange.to">
             <td><code>to</code></td>
             <td>
                 <code><a class='link' href='#port_number'>port_number</a></code>
@@ -2274,42 +2274,42 @@ port on the target device.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PortTriggerRule.element">
             <td><code>element</code></td>
             <td>
                 <code><a class='link' href='#Id'>Id</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="PortTriggerRule.name">
             <td><code>name</code></td>
             <td>
                 <code>string?</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="PortTriggerRule.enabled">
             <td><code>enabled</code></td>
             <td>
                 <code>bool</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="PortTriggerRule.incoming_ports">
             <td><code>incoming_ports</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#PortRange'>PortRange</a>&gt;</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="PortTriggerRule.protocol">
             <td><code>protocol</code></td>
             <td>
                 <code><a class='link' href='#Protocol'>Protocol</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="PortTriggerRule.trigger_port">
             <td><code>trigger_port</code></td>
             <td>
                 <code><a class='link' href='#port_number'>port_number</a></code>
@@ -2325,21 +2325,21 @@ port on the target device.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Radio.element">
             <td><code>element</code></td>
             <td>
                 <code><a class='link' href='#Id'>Id</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Radio.phy">
             <td><code>phy</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Radio.channel">
             <td><code>channel</code></td>
             <td>
                 <code><a class='link' href='#Channel'>Channel</a></code>
@@ -2355,14 +2355,14 @@ port on the target device.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Regulatory.element">
             <td><code>element</code></td>
             <td>
                 <code><a class='link' href='#Id'>Id</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Regulatory.county_code">
             <td><code>county_code</code></td>
             <td>
                 <code>string</code>
@@ -2379,42 +2379,42 @@ port on the target device.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Route.element">
             <td><code>element</code></td>
             <td>
                 <code><a class='link' href='#Id'>Id</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Route.name">
             <td><code>name</code></td>
             <td>
                 <code>string</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Route.subnet">
             <td><code>subnet</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#Subnet'>Subnet</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Route.metric">
             <td><code>metric</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Route.gateway">
             <td><code>gateway</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#IpAddress'>IpAddress</a>?</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Route.if_id">
             <td><code>if_id</code></td>
             <td>
                 <code><a class='link' href='#Id'>Id</a>?</code>
@@ -2430,35 +2430,35 @@ port on the target device.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanNetwork.element">
             <td><code>element</code></td>
             <td>
                 <code><a class='link' href='#Id'>Id</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="WlanNetwork.name">
             <td><code>name</code></td>
             <td>
                 <code>string</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="WlanNetwork.psk">
             <td><code>psk</code></td>
             <td>
                 <code>string</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="WlanNetwork.radio_phys">
             <td><code>radio_phys</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#Id'>Id</a>&gt;</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="WlanNetwork.enable_band_steering">
             <td><code>enable_band_steering</code></td>
             <td>
                 <code>bool</code>
@@ -2480,17 +2480,17 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="AclAction.PERMIT">
             <td><code>PERMIT</code></td>
             <td><code>1</code></td>
             <td><p>Allows traffic to pass.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="AclAction.DENY">
             <td><code>DENY</code></td>
             <td><code>2</code></td>
             <td><p>Blocks traffic, dropping the packets.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="AclAction.REDIRECT">
             <td><code>REDIRECT</code></td>
             <td><code>3</code></td>
             <td><p>Redirects packets to the destination port.</p>
@@ -2505,12 +2505,12 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="AclType.INGRESS">
             <td><code>INGRESS</code></td>
             <td><code>1</code></td>
             <td><p>Ingress ACL is applied on the ingress port, before packet enters the forwarding path.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="AclType.EGRESS">
             <td><code>EGRESS</code></td>
             <td><code>2</code></td>
             <td><p>Egress ACL is applied on the egress port, after packet has passed the forwarding path.</p>
@@ -2525,23 +2525,23 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ChannelWidth.AUTO">
             <td><code>AUTO</code></td>
             <td><code>0</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ChannelWidth.WIDTH_20_MHZ">
             <td><code>WIDTH_20_MHZ</code></td>
             <td><code>1</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ChannelWidth.WIDTH_40_MHZ">
             <td><code>WIDTH_40_MHZ</code></td>
             <td><code>2</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ChannelWidth.WIDTH_80_MHZ">
             <td><code>WIDTH_80_MHZ</code></td>
             <td><code>3</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ChannelWidth.WIDTH_160_MHZ">
             <td><code>WIDTH_160_MHZ</code></td>
             <td><code>4</code></td>
             <td></td>
@@ -2556,21 +2556,21 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="DnsPolicy.NOT_SET">
             <td><code>NOT_SET</code></td>
             <td><code>0</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="DnsPolicy.STATIC">
             <td><code>STATIC</code></td>
             <td><code>1</code></td>
             <td><p>Can not be replaced by dynamically learned DNS configuration, will overwrite existing configuration.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="DnsPolicy.REPLACEABLE">
             <td><code>REPLACEABLE</code></td>
             <td><code>2</code></td>
             <td><p>Can be replaced by dynamically learned DNS configuration, will not overwrite existing configuration.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="DnsPolicy.MERGE">
             <td><code>MERGE</code></td>
             <td><code>3</code></td>
             <td><p>Will merge with existing configuration.</p>
@@ -2585,23 +2585,23 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ErrorCode.INTERNAL">
             <td><code>INTERNAL</code></td>
             <td><code>1</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ErrorCode.NOT_FOUND">
             <td><code>NOT_FOUND</code></td>
             <td><code>2</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ErrorCode.NOT_SUPPORTED">
             <td><code>NOT_SUPPORTED</code></td>
             <td><code>3</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ErrorCode.INVALID_ARGS">
             <td><code>INVALID_ARGS</code></td>
             <td><code>4</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ErrorCode.ALREADY_EXISTS">
             <td><code>ALREADY_EXISTS</code></td>
             <td><code>5</code></td>
             <td></td>
@@ -2615,11 +2615,11 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="FilterAction.DROP">
             <td><code>DROP</code></td>
             <td><code>0</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="FilterAction.ALLOW">
             <td><code>ALLOW</code></td>
             <td><code>1</code></td>
             <td></td>
@@ -2633,23 +2633,23 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="LifType.INVALID">
             <td><code>INVALID</code></td>
             <td><code>0</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="LifType.WAN">
             <td><code>WAN</code></td>
             <td><code>1</code></td>
             <td><p>WAN interfaces, by default, will not be allowed to start a DHCP server.
 The default is interface up, DHCP client enabled. IPv6 SLAAC.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="LifType.LAN">
             <td><code>LAN</code></td>
             <td><code>2</code></td>
             <td><p>LAN interface by default is up with the ports are up and bridged together, until an IP is statically
 configured. A DHCP server can be started or not.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="LifType.LAG">
             <td><code>LAG</code></td>
             <td><code>3</code></td>
             <td><p>LAG interface is a Link aggregation interface.</p>
@@ -2664,15 +2664,15 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Protocol.BOTH">
             <td><code>BOTH</code></td>
             <td><code>0</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Protocol.TCP">
             <td><code>TCP</code></td>
             <td><code>1</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Protocol.UDP">
             <td><code>UDP</code></td>
             <td><code>2</code></td>
             <td></td>
@@ -2686,11 +2686,11 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="WanAddressMethod.AUTOMATIC">
             <td><code>AUTOMATIC</code></td>
             <td><code>1</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="WanAddressMethod.MANUAL">
             <td><code>MANUAL</code></td>
             <td><code>2</code></td>
             <td></td>
@@ -2704,19 +2704,19 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="WanConnection.DIRECT">
             <td><code>DIRECT</code></td>
             <td><code>1</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="WanConnection.PPPoE">
             <td><code>PPPoE</code></td>
             <td><code>2</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="WanConnection.PPTP">
             <td><code>PPTP</code></td>
             <td><code>3</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="WanConnection.L2TP">
             <td><code>L2TP</code></td>
             <td><code>4</code></td>
             <td></td>
@@ -2730,15 +2730,15 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="WanIpV6ConnectionMode.STATIC">
             <td><code>STATIC</code></td>
             <td><code>1</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="WanIpV6ConnectionMode.PASSTHROUGH">
             <td><code>PASSTHROUGH</code></td>
             <td><code>2</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="WanIpV6ConnectionMode.DELEGATION">
             <td><code>DELEGATION</code></td>
             <td><code>3</code></td>
             <td></td>
@@ -2757,14 +2757,14 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="CidrAddress.address">
             <td>1</td>
             <td><code>address</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#IpAddress'>IpAddress</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="CidrAddress.prefix_length">
             <td>2</td>
             <td><code>prefix_length</code></td>
             <td>
@@ -2782,14 +2782,14 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="Credentials.user">
             <td>1</td>
             <td><code>user</code></td>
             <td>
                 <code>string</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Credentials.password">
             <td>2</td>
             <td><code>password</code></td>
             <td>
@@ -2812,21 +2812,21 @@ configured.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="Device.version">
             <td>1</td>
             <td><code>version</code></td>
             <td>
                 <code>uint64</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Device.topology">
             <td>2</td>
             <td><code>topology</code></td>
             <td>
                 <code><a class='link' href='#Topology'>Topology</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Device.config">
             <td>3</td>
             <td><code>config</code></td>
             <td>
@@ -2844,77 +2844,77 @@ configured.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="DeviceConfig.system">
             <td>1</td>
             <td><code>system</code></td>
             <td>
                 <code><a class='link' href='#SystemConfig'>SystemConfig</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="DeviceConfig.dns_resolver">
             <td>2</td>
             <td><code>dns_resolver</code></td>
             <td>
                 <code><a class='link' href='#DnsResolverConfig'>DnsResolverConfig</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="DeviceConfig.dns_forwarder">
             <td>3</td>
             <td><code>dns_forwarder</code></td>
             <td>
                 <code><a class='link' href='#DnsForwarder'>DnsForwarder</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="DeviceConfig.routing_features">
             <td>4</td>
             <td><code>routing_features</code></td>
             <td>
                 <code><a class='link' href='#RoutingFeatures'>RoutingFeatures</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="DeviceConfig.routes">
             <td>5</td>
             <td><code>routes</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#Route'>Route</a>&gt;</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="DeviceConfig.security_features">
             <td>6</td>
             <td><code>security_features</code></td>
             <td>
                 <code><a class='link' href='#SecurityFeatures'>SecurityFeatures</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="DeviceConfig.dmz_host">
             <td>7</td>
             <td><code>dmz_host</code></td>
             <td>
                 <code><a class='link' href='#DmzHost'>DmzHost</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="DeviceConfig.port_trigger_rulesr">
             <td>8</td>
             <td><code>port_trigger_rulesr</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#PortTriggerRule'>PortTriggerRule</a>&gt;</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="DeviceConfig.port_forwarding_rules">
             <td>9</td>
             <td><code>port_forwarding_rules</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#PortForwardingRule'>PortForwardingRule</a>&gt;</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="DeviceConfig.filtering_rules">
             <td>10</td>
             <td><code>filtering_rules</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#FilterRule'>FilterRule</a>&gt;</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="DeviceConfig.pin_hole_rules">
             <td>11</td>
             <td><code>pin_hole_rules</code></td>
             <td>
@@ -2932,35 +2932,35 @@ configured.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="DhcpServerOptions.element">
             <td>1</td>
             <td><code>element</code></td>
             <td>
                 <code><a class='link' href='#Id'>Id</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="DhcpServerOptions.lease_time_sec">
             <td>2</td>
             <td><code>lease_time_sec</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="DhcpServerOptions.default_gateway">
             <td>3</td>
             <td><code>default_gateway</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#Ipv4Address'>Ipv4Address</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="DhcpServerOptions.dns_server">
             <td>4</td>
             <td><code>dns_server</code></td>
             <td>
                 <code><a class='link' href='#DnsSearch'>DnsSearch</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="DhcpServerOptions.enable">
             <td>5</td>
             <td><code>enable</code></td>
             <td>
@@ -2980,35 +2980,35 @@ a not specified selector represents a match all.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="FlowSelector.src_address">
             <td>1</td>
             <td><code>src_address</code></td>
             <td>
                 <code><a class='link' href='#CidrAddress'>CidrAddress</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="FlowSelector.src_ports">
             <td>2</td>
             <td><code>src_ports</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#PortRange'>PortRange</a>&gt;</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="FlowSelector.dst_address">
             <td>3</td>
             <td><code>dst_address</code></td>
             <td>
                 <code><a class='link' href='#CidrAddress'>CidrAddress</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="FlowSelector.dst_ports">
             <td>4</td>
             <td><code>dst_ports</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#PortRange'>PortRange</a>&gt;</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="FlowSelector.protocol">
             <td>5</td>
             <td><code>protocol</code></td>
             <td>
@@ -3026,14 +3026,14 @@ a not specified selector represents a match all.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="L2tp.credentials">
             <td>1</td>
             <td><code>credentials</code></td>
             <td>
                 <code><a class='link' href='#Credentials'>Credentials</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="L2tp.server">
             <td>2</td>
             <td><code>server</code></td>
             <td>
@@ -3052,42 +3052,42 @@ a not specified selector represents a match all.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="LanProperties.address_v4">
             <td>1</td>
             <td><code>address_v4</code></td>
             <td>
                 <code><a class='link' href='#CidrAddress'>CidrAddress</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="LanProperties.enable_dhcp_server">
             <td>2</td>
             <td><code>enable_dhcp_server</code></td>
             <td>
                 <code>bool</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="LanProperties.dhcp_config">
             <td>3</td>
             <td><code>dhcp_config</code></td>
             <td>
                 <code><a class='link' href='#DhcpServerConfig'>DhcpServerConfig</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="LanProperties.address_v6">
             <td>4</td>
             <td><code>address_v6</code></td>
             <td>
                 <code><a class='link' href='#CidrAddress'>CidrAddress</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="LanProperties.enable_dns_forwarder">
             <td>5</td>
             <td><code>enable_dns_forwarder</code></td>
             <td>
                 <code>bool</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="LanProperties.enable">
             <td>6</td>
             <td><code>enable</code></td>
             <td>
@@ -3116,42 +3116,42 @@ or with no port at all (GRE interface, e.g.).</li>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="Lif.element">
             <td>1</td>
             <td><code>element</code></td>
             <td>
                 <code><a class='link' href='#Id'>Id</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Lif.type">
             <td>2</td>
             <td><code>type</code></td>
             <td>
                 <code><a class='link' href='#LifType'>LifType</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Lif.name">
             <td>3</td>
             <td><code>name</code></td>
             <td>
                 <code>string</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Lif.port_ids">
             <td>4</td>
             <td><code>port_ids</code></td>
             <td>
                 <code>vector&lt;uint32&gt;</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Lif.vlan">
             <td>5</td>
             <td><code>vlan</code></td>
             <td>
                 <code>uint16</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Lif.properties">
             <td>6</td>
             <td><code>properties</code></td>
             <td>
@@ -3169,7 +3169,7 @@ or with no port at all (GRE interface, e.g.).</li>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="Pppoe.credentials">
             <td>1</td>
             <td><code>credentials</code></td>
             <td>
@@ -3187,14 +3187,14 @@ or with no port at all (GRE interface, e.g.).</li>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="Pptp.credentials">
             <td>1</td>
             <td><code>credentials</code></td>
             <td>
                 <code><a class='link' href='#Credentials'>Credentials</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Pptp.server">
             <td>2</td>
             <td><code>server</code></td>
             <td>
@@ -3212,14 +3212,14 @@ or with no port at all (GRE interface, e.g.).</li>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="RoutingFeatures.rip">
             <td>1</td>
             <td><code>rip</code></td>
             <td>
                 <code>bool</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="RoutingFeatures.ospf">
             <td>2</td>
             <td><code>ospf</code></td>
             <td>
@@ -3239,84 +3239,84 @@ For example, NAT, firewall, passthough for common protocols that need it.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="SecurityFeatures.PPTP_PASSTHRU">
             <td>1</td>
             <td><code>PPTP_PASSTHRU</code></td>
             <td>
                 <code>bool</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="SecurityFeatures.L2TP_PASSTHRU">
             <td>2</td>
             <td><code>L2TP_PASSTHRU</code></td>
             <td>
                 <code>bool</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="SecurityFeatures.IPSEC_PASSTHRU">
             <td>3</td>
             <td><code>IPSEC_PASSTHRU</code></td>
             <td>
                 <code>bool</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="SecurityFeatures.RTSP_PASSTHRU">
             <td>4</td>
             <td><code>RTSP_PASSTHRU</code></td>
             <td>
                 <code>bool</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="SecurityFeatures.H323_PASSTHRU">
             <td>5</td>
             <td><code>H323_PASSTHRU</code></td>
             <td>
                 <code>bool</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="SecurityFeatures.SIP_PASSTHRU">
             <td>6</td>
             <td><code>SIP_PASSTHRU</code></td>
             <td>
                 <code>bool</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="SecurityFeatures.ALLOW_MULTICAST">
             <td>7</td>
             <td><code>ALLOW_MULTICAST</code></td>
             <td>
                 <code>bool</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="SecurityFeatures.NAT">
             <td>8</td>
             <td><code>NAT</code></td>
             <td>
                 <code>bool</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="SecurityFeatures.FIREWALL">
             <td>9</td>
             <td><code>FIREWALL</code></td>
             <td>
                 <code>bool</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="SecurityFeatures.V6_FIREWALL">
             <td>10</td>
             <td><code>V6_FIREWALL</code></td>
             <td>
                 <code>bool</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="SecurityFeatures.UPNP">
             <td>11</td>
             <td><code>UPNP</code></td>
             <td>
                 <code>bool</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="SecurityFeatures.DROP_ICMP_ECHO">
             <td>12</td>
             <td><code>DROP_ICMP_ECHO</code></td>
             <td>
@@ -3335,42 +3335,42 @@ For example, NAT, firewall, passthough for common protocols that need it.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="SystemAcl.element">
             <td>1</td>
             <td><code>element</code></td>
             <td>
                 <code><a class='link' href='#Id'>Id</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="SystemAcl.selector">
             <td>2</td>
             <td><code>selector</code></td>
             <td>
                 <code><a class='link' href='#FlowSelector'>FlowSelector</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="SystemAcl.ingress_port">
             <td>3</td>
             <td><code>ingress_port</code></td>
             <td>
                 <code><a class='link' href='#port_number'>port_number</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="SystemAcl.egress_port">
             <td>4</td>
             <td><code>egress_port</code></td>
             <td>
                 <code><a class='link' href='#port_number'>port_number</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="SystemAcl.acl_type">
             <td>5</td>
             <td><code>acl_type</code></td>
             <td>
                 <code><a class='link' href='#AclType'>AclType</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="SystemAcl.acl_action">
             <td>6</td>
             <td><code>acl_action</code></td>
             <td>
@@ -3388,35 +3388,35 @@ For example, NAT, firewall, passthough for common protocols that need it.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="SystemConfig.element">
             <td>1</td>
             <td><code>element</code></td>
             <td>
                 <code><a class='link' href='#Id'>Id</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="SystemConfig.timezone">
             <td>2</td>
             <td><code>timezone</code></td>
             <td>
                 <code>string</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="SystemConfig.daylight_savings_time_enabled">
             <td>3</td>
             <td><code>daylight_savings_time_enabled</code></td>
             <td>
                 <code>bool</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="SystemConfig.leds_enabled">
             <td>4</td>
             <td><code>leds_enabled</code></td>
             <td>
                 <code>bool</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="SystemConfig.hostname">
             <td>5</td>
             <td><code>hostname</code></td>
             <td>
@@ -3440,14 +3440,14 @@ The LAN ports are bridged together.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="Topology.element">
             <td>1</td>
             <td><code>element</code></td>
             <td>
                 <code><a class='link' href='#Id'>Id</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Topology.lifs">
             <td>2</td>
             <td><code>lifs</code></td>
             <td>
@@ -3468,91 +3468,91 @@ the mechanism to use to obtain an IP address and control of the interface state.
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="WanProperties.connection_type">
             <td>1</td>
             <td><code>connection_type</code></td>
             <td>
                 <code><a class='link' href='#WanConnection'>WanConnection</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="WanProperties.connection_parameters">
             <td>2</td>
             <td><code>connection_parameters</code></td>
             <td>
                 <code><a class='link' href='#ConnectionParameters'>ConnectionParameters</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="WanProperties.address_method">
             <td>3</td>
             <td><code>address_method</code></td>
             <td>
                 <code><a class='link' href='#WanAddressMethod'>WanAddressMethod</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="WanProperties.address_v4">
             <td>4</td>
             <td><code>address_v4</code></td>
             <td>
                 <code><a class='link' href='#CidrAddress'>CidrAddress</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="WanProperties.gateway_v4">
             <td>5</td>
             <td><code>gateway_v4</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#IpAddress'>IpAddress</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="WanProperties.connection_v6_mode">
             <td>6</td>
             <td><code>connection_v6_mode</code></td>
             <td>
                 <code><a class='link' href='#WanIpV6ConnectionMode'>WanIpV6ConnectionMode</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="WanProperties.address_v6">
             <td>7</td>
             <td><code>address_v6</code></td>
             <td>
                 <code><a class='link' href='#CidrAddress'>CidrAddress</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="WanProperties.gateway_v6">
             <td>8</td>
             <td><code>gateway_v6</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#IpAddress'>IpAddress</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="WanProperties.hostname">
             <td>9</td>
             <td><code>hostname</code></td>
             <td>
                 <code>string</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="WanProperties.clone_mac">
             <td>10</td>
             <td><code>clone_mac</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#MacAddress'>MacAddress</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="WanProperties.mtu">
             <td>11</td>
             <td><code>mtu</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="WanProperties.enable">
             <td>12</td>
             <td><code>enable</code></td>
             <td>
                 <code>bool</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="WanProperties.metric">
             <td>13</td>
             <td><code>metric</code></td>
             <td>
@@ -3570,13 +3570,13 @@ the mechanism to use to obtain an IP address and control of the interface state.
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="ChannelNumber.number">
             <td><code>number</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ChannelNumber.auto_band">
             <td><code>auto_band</code></td>
             <td>
                 <code><a class='link' href='#Band'>Band</a></code>
@@ -3589,19 +3589,19 @@ the mechanism to use to obtain an IP address and control of the interface state.
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="ConnectionParameters.pppoe">
             <td><code>pppoe</code></td>
             <td>
                 <code><a class='link' href='#Pppoe'>Pppoe</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ConnectionParameters.pptp">
             <td><code>pptp</code></td>
             <td>
                 <code><a class='link' href='#Pptp'>Pptp</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ConnectionParameters.l2tp">
             <td><code>l2tp</code></td>
             <td>
                 <code><a class='link' href='#L2tp'>L2tp</a></code>
@@ -3617,91 +3617,91 @@ The event contains only the object that has changed; for example, if a new forwa
 is added the event only contains that route, not the full routing table.</p>
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Event.deleted_element">
             <td><code>deleted_element</code></td>
             <td>
                 <code><a class='link' href='#Id'>Id</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Event.lif">
             <td><code>lif</code></td>
             <td>
                 <code><a class='link' href='#Lif'>Lif</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Event.port">
             <td><code>port</code></td>
             <td>
                 <code><a class='link' href='#Port'>Port</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Event.route">
             <td><code>route</code></td>
             <td>
                 <code><a class='link' href='#Route'>Route</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Event.security_features">
             <td><code>security_features</code></td>
             <td>
                 <code><a class='link' href='#SecurityFeatures'>SecurityFeatures</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Event.forwarding_rule">
             <td><code>forwarding_rule</code></td>
             <td>
                 <code><a class='link' href='#PortForwardingRule'>PortForwardingRule</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Event.trigger_rule">
             <td><code>trigger_rule</code></td>
             <td>
                 <code><a class='link' href='#PortTriggerRule'>PortTriggerRule</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Event.filter_rule">
             <td><code>filter_rule</code></td>
             <td>
                 <code><a class='link' href='#FilterRule'>FilterRule</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Event.ipv6_pin_hole">
             <td><code>ipv6_pin_hole</code></td>
             <td>
                 <code><a class='link' href='#Ipv6PinHoleRule'>Ipv6PinHoleRule</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Event.dhz_host">
             <td><code>dhz_host</code></td>
             <td>
                 <code><a class='link' href='#DmzHost'>DmzHost</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Event.dhcp_options">
             <td><code>dhcp_options</code></td>
             <td>
                 <code><a class='link' href='#DhcpServerOptions'>DhcpServerOptions</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Event.dhcp_reservation">
             <td><code>dhcp_reservation</code></td>
             <td>
                 <code><a class='link' href='#DhcpReservation'>DhcpReservation</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Event.dns_resolver">
             <td><code>dns_resolver</code></td>
             <td>
                 <code><a class='link' href='#DnsResolverConfig'>DnsResolverConfig</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Event.dns_forwarder">
             <td><code>dns_forwarder</code></td>
             <td>
                 <code><a class='link' href='#DnsForwarder'>DnsForwarder</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Event.system_config">
             <td><code>system_config</code></td>
             <td>
                 <code><a class='link' href='#SystemConfig'>SystemConfig</a></code>
@@ -3714,13 +3714,13 @@ is added the event only contains that route, not the full routing table.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="LifProperties.wan">
             <td><code>wan</code></td>
             <td>
                 <code><a class='link' href='#WanProperties'>WanProperties</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="LifProperties.lan">
             <td><code>lan</code></td>
             <td>
                 <code><a class='link' href='#LanProperties'>LanProperties</a></code>
@@ -3740,11 +3740,11 @@ Type: <code>uint8</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Band.BAND_2400_MHZ">
             <td>BAND_2400_MHZ</td>
             <td>1</td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Band.BAND_5000_MHZ">
             <td>BAND_5000_MHZ</td>
             <td>2</td>
             <td></td>

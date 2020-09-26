@@ -13,7 +13,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="HandleArrayPlain1.handles">
             <td><code>handles</code></td>
             <td>
                 <code>handle[1]</code>
@@ -29,7 +29,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="HandleArrayPlain16.handles">
             <td><code>handles</code></td>
             <td>
                 <code>handle[16]</code>
@@ -45,7 +45,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="HandleArrayPlain64.handles">
             <td><code>handles</code></td>
             <td>
                 <code>handle[64]</code>

@@ -13,49 +13,49 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ErrorSyntaxResponse.ptrs">
             <td><code>ptrs</code></td>
             <td>
                 <code>int64</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="ErrorSyntaxResponse.payload_buffer_id">
             <td><code>payload_buffer_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="ErrorSyntaxResponse.payload_offset">
             <td><code>payload_offset</code></td>
             <td>
                 <code>uint64</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="ErrorSyntaxResponse.payload_size">
             <td><code>payload_size</code></td>
             <td>
                 <code>uint64</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="ErrorSyntaxResponse.flags">
             <td><code>flags</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="ErrorSyntaxResponse.buffer_config">
             <td><code>buffer_config</code></td>
             <td>
                 <code>uint64</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="ErrorSyntaxResponse.stream_segment_id">
             <td><code>stream_segment_id</code></td>
             <td>
                 <code>uint64</code>
@@ -71,7 +71,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ErrorSyntaxResultStruct.result">
             <td><code>result</code></td>
             <td>
                 <code><a class='link' href='#ErrorSyntaxResult'>ErrorSyntaxResult</a></code>
@@ -94,13 +94,13 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="ErrorSyntaxResult.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#ErrorSyntaxResponse'>ErrorSyntaxResponse</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ErrorSyntaxResult.err">
             <td><code>err</code></td>
             <td>
                 <code>uint32</code>

@@ -88,7 +88,7 @@ system update.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Checker_Check_Response.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#CheckSuccess'>CheckSuccess</a></code>
@@ -111,12 +111,12 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="CheckError.INVALID_UPDATE_URL">
             <td><code>INVALID_UPDATE_URL</code></td>
             <td><code>1</code></td>
             <td><p>The <code>update_url</code> parameter was an invalid fuchsia-pkg:// url.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="CheckError.UPDATE_FAILED">
             <td><code>UPDATE_FAILED</code></td>
             <td><code>2</code></td>
             <td><p>A system update was attempted, but the update failed.</p>
@@ -132,13 +132,13 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="CheckSuccess.UPDATE_PERFORMED">
             <td><code>UPDATE_PERFORMED</code></td>
             <td><code>0</code></td>
             <td><p>An update was installed successfully, and the device should be rebooted
 now to switch to the updated system.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="CheckSuccess.UPDATE_NOT_NEEDED">
             <td><code>UPDATE_NOT_NEEDED</code></td>
             <td><code>1</code></td>
             <td><p>The update package's version was equal to or older than the currently
@@ -157,13 +157,13 @@ installed system version, so no update needs to be installed.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Checker_Check_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Checker_Check_Response'>Checker_Check_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Checker_Check_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#CheckError'>CheckError</a></code>

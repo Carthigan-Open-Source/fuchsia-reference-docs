@@ -13,7 +13,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="EnumArray256.values">
             <td><code>values</code></td>
             <td>
                 <code>[256]</code>
@@ -35,11 +35,11 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="EnumArrayElement.A">
             <td><code>A</code></td>
             <td><code>1</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="EnumArrayElement.B">
             <td><code>B</code></td>
             <td><code>2</code></td>
             <td></td>

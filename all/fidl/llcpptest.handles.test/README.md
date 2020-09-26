@@ -758,7 +758,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ArrayStruct.a">
             <td><code>a</code></td>
             <td>
                 <code>[3]</code>
@@ -774,7 +774,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="HandleStruct.h">
             <td><code>h</code></td>
             <td>
                 <code>handle&lt;event&gt;</code>
@@ -790,7 +790,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="HandleStructOptionalStruct.s">
             <td><code>s</code></td>
             <td>
                 <code><a class='link' href='#HandleStruct'>HandleStruct</a>?</code>
@@ -806,7 +806,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="HandleStructStruct.s">
             <td><code>s</code></td>
             <td>
                 <code><a class='link' href='#HandleStruct'>HandleStruct</a></code>
@@ -822,7 +822,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="HandleTableStruct.t">
             <td><code>t</code></td>
             <td>
                 <code><a class='link' href='#HandleTable'>HandleTable</a></code>
@@ -838,7 +838,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="HandleUnionOptionalStruct.u">
             <td><code>u</code></td>
             <td>
                 <code><a class='link' href='#HandleUnion'>HandleUnion</a>?</code>
@@ -854,7 +854,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="HandleUnionStruct.u">
             <td><code>u</code></td>
             <td>
                 <code><a class='link' href='#HandleUnion'>HandleUnion</a></code>
@@ -870,21 +870,21 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MultiFieldStruct.h1">
             <td><code>h1</code></td>
             <td>
                 <code>handle&lt;event&gt;</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="MultiFieldStruct.s">
             <td><code>s</code></td>
             <td>
                 <code><a class='link' href='#HandleStruct'>HandleStruct</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="MultiFieldStruct.h2">
             <td><code>h2</code></td>
             <td>
                 <code>handle&lt;event&gt;</code>
@@ -900,7 +900,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="VectorStruct.v">
             <td><code>v</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#HandleStruct'>HandleStruct</a>&gt;</code>
@@ -925,14 +925,14 @@
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="HandleTable.h1">
             <td>1</td>
             <td><code>h1</code></td>
             <td>
                 <code>handle&lt;event&gt;</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="HandleTable.h2">
             <td>2</td>
             <td><code>h2</code></td>
             <td>
@@ -950,13 +950,13 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="HandleUnion.h1">
             <td><code>h1</code></td>
             <td>
                 <code>handle&lt;event&gt;</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="HandleUnion.h2">
             <td><code>h2</code></td>
             <td>
                 <code><a class='link' href='#HandleStruct'>HandleStruct</a></code>

@@ -181,7 +181,7 @@ provider. Both of these are used in logging and diagnostic messages.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ProviderConfig.buffering_mode">
             <td><code>buffering_mode</code></td>
             <td>
                 <code><a class='link' href='#BufferingMode'>BufferingMode</a></code>
@@ -189,7 +189,7 @@ provider. Both of these are used in logging and diagnostic messages.</p>
             <td><p><code>buffering_mode</code> specifies what happens when the buffer fills.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="ProviderConfig.buffer">
             <td><code>buffer</code></td>
             <td>
                 <code>handle&lt;vmo&gt;</code>
@@ -197,7 +197,7 @@ provider. Both of these are used in logging and diagnostic messages.</p>
             <td><p>The buffer to write trace records into.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="ProviderConfig.fifo">
             <td><code>fifo</code></td>
             <td>
                 <code>handle&lt;fifo&gt;</code>
@@ -208,7 +208,7 @@ was not received as usual) and stop tracing automatically, discarding
 any in-flight trace data.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="ProviderConfig.categories">
             <td><code>categories</code></td>
             <td>
                 <code>vector&lt;string&gt;[100]</code>
@@ -226,7 +226,7 @@ any in-flight trace data.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StartOptions.buffer_disposition">
             <td><code>buffer_disposition</code></td>
             <td>
                 <code><a class='link' href='#BufferDisposition'>BufferDisposition</a></code>
@@ -236,7 +236,7 @@ This allows, for example, multiple Start/Stop trace runs to be
 collected in the same buffer.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="StartOptions.additional_categories">
             <td><code>additional_categories</code></td>
             <td>
                 <code>vector&lt;string&gt;[100]</code>
@@ -268,7 +268,7 @@ discarded in circular buffering mode when the (non-durable) buffer fills.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="BufferDisposition.CLEAR_ENTIRE">
             <td><code>CLEAR_ENTIRE</code></td>
             <td><code>1</code></td>
             <td><p>Clear the entire buffer, including durable buffer contents.
@@ -278,7 +278,7 @@ will be gone. To prevent this save buffer contents before clearing.</p>
 <p>This is typically used when buffer contents were saved after the
 preceding Stop.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="BufferDisposition.CLEAR_NONDURABLE">
             <td><code>CLEAR_NONDURABLE</code></td>
             <td><code>2</code></td>
             <td><p>Clear the non-durable portion of the buffer, retaining the durable
@@ -286,7 +286,7 @@ portion.</p>
 <p>This is typically used when buffer contents were not saved after the
 preceding Stop and the current contents are to be discarded.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="BufferDisposition.RETAIN">
             <td><code>RETAIN</code></td>
             <td><code>3</code></td>
             <td><p>Retain buffer contents. New trace data is added where the previous
@@ -305,7 +305,7 @@ Type: <code>uint8</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="BufferingMode.ONESHOT">
             <td><code>ONESHOT</code></td>
             <td><code>1</code></td>
             <td><p>In oneshot mode there is only one buffer that is not reused. When the
@@ -313,13 +313,13 @@ buffer fills the provider just keeps dropping records, keeping a count,
 and then when tracing stops the header is updated to record final
 state.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="BufferingMode.CIRCULAR">
             <td><code>CIRCULAR</code></td>
             <td><code>2</code></td>
             <td><p>In circular mode, the buffer is continually written to until tracing
 stops. When the buffer fills older records are discarded as needed.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="BufferingMode.STREAMING">
             <td><code>STREAMING</code></td>
             <td><code>3</code></td>
             <td><p>In streaming mode, the buffer is effectively split into two pieces.

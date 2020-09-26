@@ -65,13 +65,13 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Device_WriteRegister_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Device_WriteRegister_Response'>Device_WriteRegister_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Device_WriteRegister_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>

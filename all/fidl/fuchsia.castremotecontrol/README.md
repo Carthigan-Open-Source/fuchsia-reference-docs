@@ -60,11 +60,11 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="LaunchError.NOT_FOUND">
             <td><code>NOT_FOUND</code></td>
             <td><code>1</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="LaunchError.INTERNAL">
             <td><code>INTERNAL</code></td>
             <td><code>2</code></td>
             <td></td>
@@ -81,13 +81,13 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Launcher_Launch_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Launcher_Launch_Response'>Launcher_Launch_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Launcher_Launch_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#LaunchError'>LaunchError</a></code>

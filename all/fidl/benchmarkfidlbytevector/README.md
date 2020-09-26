@@ -62,7 +62,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ByteVector.bytes">
             <td><code>bytes</code></td>
             <td>
                 <code>vector&lt;uint8&gt;</code>

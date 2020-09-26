@@ -330,7 +330,7 @@ initiated. In this case the <code>handle</code> will be closed.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AdvertisingDataDeprecated.name">
             <td><code>name</code></td>
             <td>
                 <code>string?</code>
@@ -338,7 +338,7 @@ initiated. In this case the <code>handle</code> will be closed.</li>
             <td><p>Name of the device.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="AdvertisingDataDeprecated.tx_power_level">
             <td><code>tx_power_level</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Int8'>Int8</a>?</code>
@@ -346,7 +346,7 @@ initiated. In this case the <code>handle</code> will be closed.</li>
             <td><p>The radio transmission power level reported in the advertisement.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="AdvertisingDataDeprecated.appearance">
             <td><code>appearance</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#UInt16'>UInt16</a>?</code>
@@ -354,7 +354,7 @@ initiated. In this case the <code>handle</code> will be closed.</li>
             <td><p>The appearance reported in the advertisemet.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="AdvertisingDataDeprecated.service_uuids">
             <td><code>service_uuids</code></td>
             <td>
                 <code>vector&lt;string&gt;?</code>
@@ -362,7 +362,7 @@ initiated. In this case the <code>handle</code> will be closed.</li>
             <td><p>List of service UUIDs reported in the advertisement.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="AdvertisingDataDeprecated.service_data">
             <td><code>service_data</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#ServiceDataEntry'>ServiceDataEntry</a>&gt;?</code>
@@ -370,7 +370,7 @@ initiated. In this case the <code>handle</code> will be closed.</li>
             <td><p>Service data included in the advertisement.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="AdvertisingDataDeprecated.manufacturer_specific_data">
             <td><code>manufacturer_specific_data</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#ManufacturerSpecificDataEntry'>ManufacturerSpecificDataEntry</a>&gt;?</code>
@@ -378,7 +378,7 @@ initiated. In this case the <code>handle</code> will be closed.</li>
             <td><p>Manufacturer specific data entries.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="AdvertisingDataDeprecated.solicited_service_uuids">
             <td><code>solicited_service_uuids</code></td>
             <td>
                 <code>vector&lt;string&gt;?</code>
@@ -387,7 +387,7 @@ initiated. In this case the <code>handle</code> will be closed.</li>
 expose certain services to connect to them using service solicitation.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="AdvertisingDataDeprecated.uris">
             <td><code>uris</code></td>
             <td>
                 <code>vector&lt;string&gt;?</code>
@@ -406,14 +406,14 @@ These are full URIs (they are encoded/decoded automatically)</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ManufacturerData.company_id">
             <td><code>company_id</code></td>
             <td>
                 <code>uint16</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="ManufacturerData.data">
             <td><code>data</code></td>
             <td>
                 <code>vector&lt;uint8&gt;</code>
@@ -430,14 +430,14 @@ These are full URIs (they are encoded/decoded automatically)</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ManufacturerSpecificDataEntry.company_id">
             <td><code>company_id</code></td>
             <td>
                 <code>uint16</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="ManufacturerSpecificDataEntry.data">
             <td><code>data</code></td>
             <td>
                 <code>vector&lt;uint8&gt;</code>
@@ -465,7 +465,7 @@ broadcaster, or peripheral based on the API from which it was received.
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RemoteDevice.identifier">
             <td><code>identifier</code></td>
             <td>
                 <code>string</code>
@@ -473,7 +473,7 @@ broadcaster, or peripheral based on the API from which it was received.
             <td><p>Identifier that uniquely identifies this device on the current system.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="RemoteDevice.connectable">
             <td><code>connectable</code></td>
             <td>
                 <code>bool</code>
@@ -482,7 +482,7 @@ broadcaster, or peripheral based on the API from which it was received.
 LE broadcaster role.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="RemoteDevice.rssi">
             <td><code>rssi</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Int8'>Int8</a>?</code>
@@ -490,7 +490,7 @@ LE broadcaster role.</p>
             <td><p>The last known RSSI of this device, if known.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="RemoteDevice.advertising_data">
             <td><code>advertising_data</code></td>
             <td>
                 <code><a class='link' href='#AdvertisingDataDeprecated'>AdvertisingDataDeprecated</a>?</code>
@@ -511,7 +511,7 @@ ignored.
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ScanFilter.service_uuids">
             <td><code>service_uuids</code></td>
             <td>
                 <code>vector&lt;string&gt;?</code>
@@ -520,7 +520,7 @@ ignored.
 entries in <code>service_uuids</code> will satisfy this filter.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="ScanFilter.service_data_uuids">
             <td><code>service_data_uuids</code></td>
             <td>
                 <code>vector&lt;string&gt;?</code>
@@ -528,7 +528,7 @@ entries in <code>service_uuids</code> will satisfy this filter.</p>
             <td><p>Filter based on service data containing one of the given UUIDs.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="ScanFilter.manufacturer_identifier">
             <td><code>manufacturer_identifier</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#UInt16'>UInt16</a>?</code>
@@ -538,7 +538,7 @@ is set, then the advertising payload must contain manufacturer specific data wit
 company identifier to satisfy this filter.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="ScanFilter.connectable">
             <td><code>connectable</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Bool'>Bool</a>?</code>
@@ -548,7 +548,7 @@ interested in peripherals that it can connect to can set this to true. Similarly
 scan only for braodcasters by setting this to false.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="ScanFilter.name_substring">
             <td><code>name_substring</code></td>
             <td>
                 <code>string?</code>
@@ -556,7 +556,7 @@ scan only for braodcasters by setting this to false.</p>
             <td><p>Filter results based on a portion of the advertised device name.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="ScanFilter.max_path_loss">
             <td><code>max_path_loss</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Int8'>Int8</a>?</code>
@@ -580,14 +580,14 @@ loss calculation;</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ServiceData.uuid">
             <td><code>uuid</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Uuid'>Uuid</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="ServiceData.data">
             <td><code>data</code></td>
             <td>
                 <code>vector&lt;uint8&gt;</code>
@@ -604,14 +604,14 @@ loss calculation;</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ServiceDataEntry.uuid">
             <td><code>uuid</code></td>
             <td>
                 <code>string</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="ServiceDataEntry.data">
             <td><code>data</code></td>
             <td>
                 <code>vector&lt;uint8&gt;</code>
@@ -639,20 +639,20 @@ request, it is not guaranteed to do so.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="AdvertisingModeHint.VERY_FAST">
             <td><code>VERY_FAST</code></td>
             <td><code>1</code></td>
             <td><p>Advertise with a very short interval and window for fast discovery at the cost of higher
 power consumption. This corresponds to a 30-60ms interval on the 1M PHYs and 90-180ms on the
 coded PHY.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="AdvertisingModeHint.FAST">
             <td><code>FAST</code></td>
             <td><code>2</code></td>
             <td><p>Advertise with a short interval and window that uses less power than <code>VERY_FAST</code>.
 This corresponds to a 100-150ms interval on the 1M PHYs and 300-450ms on the coded PHY.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="AdvertisingModeHint.SLOW">
             <td><code>SLOW</code></td>
             <td><code>3</code></td>
             <td><p>Advertise with a moderate interval and window. This corresponds to 1-1.2s on the 1M PHYs and 3s
@@ -668,33 +668,33 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="PeripheralError.NOT_SUPPORTED">
             <td><code>NOT_SUPPORTED</code></td>
             <td><code>1</code></td>
             <td><p>The operation or parameters requested are not supported on the current hardware.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="PeripheralError.ADVERTISING_DATA_TOO_LONG">
             <td><code>ADVERTISING_DATA_TOO_LONG</code></td>
             <td><code>2</code></td>
             <td><p>The provided advertising data exceeds the maximum allowed length when encoded.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="PeripheralError.SCAN_RESPONSE_DATA_TOO_LONG">
             <td><code>SCAN_RESPONSE_DATA_TOO_LONG</code></td>
             <td><code>3</code></td>
             <td><p>The provided scan response data exceeds the maximum allowed length when encoded.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="PeripheralError.INVALID_PARAMETERS">
             <td><code>INVALID_PARAMETERS</code></td>
             <td><code>4</code></td>
             <td><p>The requested parameters are invalid.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="PeripheralError.ABORTED">
             <td><code>ABORTED</code></td>
             <td><code>5</code></td>
             <td><p>The request to start advertising was aborted, for example by issuing a new request with new
 parameters.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="PeripheralError.FAILED">
             <td><code>FAILED</code></td>
             <td><code>6</code></td>
             <td><p>Advertising could not be initiated due to a hardware or system error.</p>
@@ -716,7 +716,7 @@ broadcaster.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="AdvertisingData.name">
             <td>1</td>
             <td><code>name</code></td>
             <td>
@@ -724,7 +724,7 @@ broadcaster.</p>
             </td>
             <td><p>Long or short name of the device.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="AdvertisingData.appearance">
             <td>2</td>
             <td><code>appearance</code></td>
             <td>
@@ -732,7 +732,7 @@ broadcaster.</p>
             </td>
             <td><p>The appearance of the device.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="AdvertisingData.tx_power_level">
             <td>3</td>
             <td><code>tx_power_level</code></td>
             <td>
@@ -741,7 +741,7 @@ broadcaster.</p>
             <td><p>The radio transmit power level reported by an advertising peer. This field is disallowed
 when used with the Peripheral API.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="AdvertisingData.service_uuids">
             <td>4</td>
             <td><code>service_uuids</code></td>
             <td>
@@ -749,7 +749,7 @@ when used with the Peripheral API.</p>
             </td>
             <td><p>Service UUIDs.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="AdvertisingData.service_data">
             <td>5</td>
             <td><code>service_data</code></td>
             <td>
@@ -757,7 +757,7 @@ when used with the Peripheral API.</p>
             </td>
             <td><p>Service data entries.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="AdvertisingData.manufacturer_data">
             <td>6</td>
             <td><code>manufacturer_data</code></td>
             <td>
@@ -765,7 +765,7 @@ when used with the Peripheral API.</p>
             </td>
             <td><p>Manufacturer-specific data entries.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="AdvertisingData.uris">
             <td>7</td>
             <td><code>uris</code></td>
             <td>
@@ -791,7 +791,7 @@ for code-points used by the system to compress the scheme to save space in the p
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="AdvertisingParameters.data">
             <td>1</td>
             <td><code>data</code></td>
             <td>
@@ -800,7 +800,7 @@ for code-points used by the system to compress the scheme to save space in the p
             <td><p>The fields that will be encoded in the data section of advertising packets.</p>
 <p>This field is required.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="AdvertisingParameters.scan_response">
             <td>2</td>
             <td><code>scan_response</code></td>
             <td>
@@ -811,7 +811,7 @@ additional data that does not fit inside an advertising packet on platforms that
 support the advertising data length extensions.</p>
 <p>If present advertisements will be configured to be scannable.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="AdvertisingParameters.mode_hint">
             <td>3</td>
             <td><code>mode_hint</code></td>
             <td>
@@ -820,7 +820,7 @@ support the advertising data length extensions.</p>
             <td><p>The desired advertising frequency. See <a class='link' href='#AdvertisingModeHint'>AdvertisingModeHint</a>.
 Defaults to <a class='link' href='#AdvertisingModeHint.SLOW'>AdvertisingModeHint.SLOW</a> if not present.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="AdvertisingParameters.connectable">
             <td>4</td>
             <td><code>connectable</code></td>
             <td>
@@ -831,7 +831,7 @@ If present and true then the controller will broadcast connectable advertisement
 allows remote LE centrals to initiate a connection to the Peripheral. If false or otherwise
 not present then the advertisements will be non-connectable.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="AdvertisingParameters.connection_options">
             <td>5</td>
             <td><code>connection_options</code></td>
             <td>
@@ -854,7 +854,7 @@ Low Energy connections.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="ConnectionOptions.bondable_mode">
             <td>1</td>
             <td><code>bondable_mode</code></td>
             <td>
@@ -865,7 +865,7 @@ or persist across disconnections, if the peer is also in bondable mode. When not
 the connection defaults to bondable mode. When false, the connection operates in non-
 bondable mode, which means the local device only allows pairing that does not form a bond.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ConnectionOptions.service_filter">
             <td>2</td>
             <td><code>service_filter</code></td>
             <td>
@@ -887,7 +887,7 @@ role. The peer's role depends on whether it is obtained from the Central or Peri
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="Peer.id">
             <td>1</td>
             <td><code>id</code></td>
             <td>
@@ -896,7 +896,7 @@ role. The peer's role depends on whether it is obtained from the Central or Peri
             <td><p>Uniquely identifies this peer on the current system.</p>
 <p>This field is always present.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Peer.connectable">
             <td>2</td>
             <td><code>connectable</code></td>
             <td>
@@ -906,7 +906,7 @@ role. The peer's role depends on whether it is obtained from the Central or Peri
 broadcaster role.</p>
 <p>This field is always present.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Peer.rssi">
             <td>3</td>
             <td><code>rssi</code></td>
             <td>
@@ -914,7 +914,7 @@ broadcaster role.</p>
             </td>
             <td><p>The last observed RSSI of this peer.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Peer.advertising_data">
             <td>4</td>
             <td><code>advertising_data</code></td>
             <td>
@@ -934,13 +934,13 @@ peripherals.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Peripheral_StartAdvertising_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Peripheral_StartAdvertising_Response'>Peripheral_StartAdvertising_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Peripheral_StartAdvertising_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#PeripheralError'>PeripheralError</a></code>

@@ -62,49 +62,49 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StreamPacket.pts">
             <td><code>pts</code></td>
             <td>
                 <code>int64</code>
             </td>
             <td></td>
             <td>9223372036854775807</td>
-        </tr><tr>
+        </tr><tr id="StreamPacket.payload_buffer_id">
             <td><code>payload_buffer_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="StreamPacket.payload_offset">
             <td><code>payload_offset</code></td>
             <td>
                 <code>uint64</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="StreamPacket.payload_size">
             <td><code>payload_size</code></td>
             <td>
                 <code>uint64</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="StreamPacket.flags">
             <td><code>flags</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>0</td>
-        </tr><tr>
+        </tr><tr id="StreamPacket.buffer_config">
             <td><code>buffer_config</code></td>
             <td>
                 <code>uint64</code>
             </td>
             <td></td>
             <td>0</td>
-        </tr><tr>
+        </tr><tr id="StreamPacket.stream_segment_id">
             <td><code>stream_segment_id</code></td>
             <td>
                 <code>uint64</code>

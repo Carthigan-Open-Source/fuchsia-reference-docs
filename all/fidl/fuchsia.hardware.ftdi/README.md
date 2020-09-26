@@ -43,14 +43,14 @@ to create an I2C bus.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="I2cBusLayout.scl">
             <td><code>scl</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="I2cBusLayout.sda_out">
             <td><code>sda_out</code></td>
             <td>
                 <code>uint32</code>
@@ -60,7 +60,7 @@ SDA. Please specify the two pins here. They <em>must</em> be physically
 tied together on the board with a jumper wire.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="I2cBusLayout.sda_in">
             <td><code>sda_in</code></td>
             <td>
                 <code>uint32</code>
@@ -79,28 +79,28 @@ a driver on the bus with the given VID, PID, DID.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="I2cDevice.address">
             <td><code>address</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="I2cDevice.vid">
             <td><code>vid</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="I2cDevice.pid">
             <td><code>pid</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="I2cDevice.did">
             <td><code>did</code></td>
             <td>
                 <code>uint32</code>

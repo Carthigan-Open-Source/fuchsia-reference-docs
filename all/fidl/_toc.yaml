@@ -729,6 +729,8 @@ toc:
     path: /reference/fidl/fuchsia.session.examples
   - title: fuchsia.settings
     path: /reference/fidl/fuchsia.settings
+  - title: fuchsia.settings.policy
+    path: /reference/fidl/fuchsia.settings.policy
   - title: fuchsia.shell
     path: /reference/fidl/fuchsia.shell
   - title: fuchsia.space

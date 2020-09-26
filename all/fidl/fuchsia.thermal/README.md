@@ -145,7 +145,7 @@ states.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TripPoint.deactivate_below">
             <td><code>deactivate_below</code></td>
             <td>
                 <code>uint32</code>
@@ -153,7 +153,7 @@ states.</p>
             <td><p>The trip point will be deactivated when thermal load drops below this value.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="TripPoint.activate_at">
             <td><code>activate_at</code></td>
             <td>
                 <code>uint32</code>
@@ -178,11 +178,11 @@ leverage this extra information to thermally limit only specific subsystems as n
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ActorType.UNSPECIFIED">
             <td><code>UNSPECIFIED</code></td>
             <td><code>1</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ActorType.AUDIO">
             <td><code>AUDIO</code></td>
             <td><code>2</code></td>
             <td></td>
@@ -197,12 +197,12 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Error.INTERNAL">
             <td><code>INTERNAL</code></td>
             <td><code>1</code></td>
             <td><p>The component encountered an unspecified error while performing the operation.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Error.INVALID_ARGUMENTS">
             <td><code>INVALID_ARGUMENTS</code></td>
             <td><code>2</code></td>
             <td><p>At least one argument was invalid.</p>
@@ -220,13 +220,13 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Controller_Subscribe_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Controller_Subscribe_Response'>Controller_Subscribe_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Controller_Subscribe_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>

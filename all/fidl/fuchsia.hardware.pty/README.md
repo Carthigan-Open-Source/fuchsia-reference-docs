@@ -740,14 +740,14 @@ Does not affect the seek offset.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WindowSize.width">
             <td><code>width</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="WindowSize.height">
             <td><code>height</code></td>
             <td>
                 <code>uint32</code>

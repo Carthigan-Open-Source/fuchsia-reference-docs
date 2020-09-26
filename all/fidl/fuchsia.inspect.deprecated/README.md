@@ -86,14 +86,14 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Metric.key">
             <td><code>key</code></td>
             <td>
                 <code>string[1024]</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Metric.value">
             <td><code>value</code></td>
             <td>
                 <code><a class='link' href='#MetricValue'>MetricValue</a></code>
@@ -109,21 +109,21 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Object.name">
             <td><code>name</code></td>
             <td>
                 <code>string[1024]</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Object.properties">
             <td><code>properties</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#Property'>Property</a>&gt;[256]</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Object.metrics">
             <td><code>metrics</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#Metric'>Metric</a>&gt;[256]</code>
@@ -139,14 +139,14 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Property.key">
             <td><code>key</code></td>
             <td>
                 <code>string[1024]</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Property.value">
             <td><code>value</code></td>
             <td>
                 <code><a class='link' href='#PropertyValue'>PropertyValue</a></code>
@@ -169,19 +169,19 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="MetricValue.int_value">
             <td><code>int_value</code></td>
             <td>
                 <code>int64</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="MetricValue.uint_value">
             <td><code>uint_value</code></td>
             <td>
                 <code>uint64</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="MetricValue.double_value">
             <td><code>double_value</code></td>
             <td>
                 <code>float64</code>
@@ -194,13 +194,13 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="PropertyValue.str">
             <td><code>str</code></td>
             <td>
                 <code>string[16384]</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="PropertyValue.bytes">
             <td><code>bytes</code></td>
             <td>
                 <code>vector&lt;uint8&gt;[16384]</code>

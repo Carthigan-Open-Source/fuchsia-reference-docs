@@ -91,7 +91,7 @@ Otherwise, it does not affect the authentication state.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AttemptedEvent.timestamp">
             <td><code>timestamp</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
@@ -99,7 +99,7 @@ Otherwise, it does not affect the authentication state.</p>
             <td><p>The time on <code>ZX_CLOCK_UTC</code> when the event completed.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="AttemptedEvent.enrollment_id">
             <td><code>enrollment_id</code></td>
             <td>
                 <code><a class='link' href='#EnrollmentId'>EnrollmentId</a></code>
@@ -107,7 +107,7 @@ Otherwise, it does not affect the authentication state.</p>
             <td><p>The id of the enrollment used to produce this attempt.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="AttemptedEvent.updated_enrollment_data">
             <td><code>updated_enrollment_data</code></td>
             <td>
                 <code><a class='link' href='#EnrollmentData'>EnrollmentData</a></code>
@@ -117,7 +117,7 @@ successful authentication. This field is only populated if a
 change in enrollment data is required.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="AttemptedEvent.prekey_material">
             <td><code>prekey_material</code></td>
             <td>
                 <code><a class='link' href='#PrekeyMaterial'>PrekeyMaterial</a></code>
@@ -139,7 +139,7 @@ such as a fingerprint, a password or a security key.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Enrollment.id">
             <td><code>id</code></td>
             <td>
                 <code><a class='link' href='#EnrollmentId'>EnrollmentId</a></code>
@@ -147,7 +147,7 @@ such as a fingerprint, a password or a security key.</p>
             <td><p>A unique identifier associated with the enrollment.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Enrollment.data">
             <td><code>data</code></td>
             <td>
                 <code><a class='link' href='#EnrollmentData'>EnrollmentData</a></code>
@@ -166,7 +166,7 @@ authentication state.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="NegativeEvent.timestamp">
             <td><code>timestamp</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
@@ -189,7 +189,7 @@ authentication state.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PositiveEvent.timestamp">
             <td><code>timestamp</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
@@ -206,7 +206,7 @@ authentication state.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StorageUnlockMechanism_Authenticate_Response.attempt">
             <td><code>attempt</code></td>
             <td>
                 <code><a class='link' href='#AttemptedEvent'>AttemptedEvent</a></code>
@@ -222,14 +222,14 @@ authentication state.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StorageUnlockMechanism_Enroll_Response.enrollment_data">
             <td><code>enrollment_data</code></td>
             <td>
                 <code><a class='link' href='#EnrollmentData'>EnrollmentData</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="StorageUnlockMechanism_Enroll_Response.prekey_material">
             <td><code>prekey_material</code></td>
             <td>
                 <code><a class='link' href='#PrekeyMaterial'>PrekeyMaterial</a></code>
@@ -252,50 +252,50 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Error.UNKNOWN">
             <td><code>UNKNOWN</code></td>
             <td><code>1</code></td>
             <td><p>Some other problem occurred that cannot be classified using one of the
 more specific statuses. Retry is optional.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Error.INTERNAL">
             <td><code>INTERNAL</code></td>
             <td><code>2</code></td>
             <td><p>An internal error occurred. This usually indicates a bug within the
 component implementing the authentication mechanism. Retry is optional.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Error.UNSUPPORTED_OPERATION">
             <td><code>UNSUPPORTED_OPERATION</code></td>
             <td><code>3</code></td>
             <td><p>The requested operation is not supported. This generally indicates that
 implementation of a new feature is not yet complete. The request should
 not be retried.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Error.INVALID_AUTH_CONTEXT">
             <td><code>INVALID_AUTH_CONTEXT</code></td>
             <td><code>4</code></td>
             <td><p>An invalid or non-functional <code>AuthenticationContextProvider</code> was
 provided. Retrying is unlikely to correct this error.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Error.INVALID_REQUEST">
             <td><code>INVALID_REQUEST</code></td>
             <td><code>5</code></td>
             <td><p>The request was malformed in some way, such as supplying duplicate
 enrollment entries. The request should not be retried.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Error.INVALID_DATA_FORMAT">
             <td><code>INVALID_DATA_FORMAT</code></td>
             <td><code>6</code></td>
             <td><p>Data supplied with the request was malformed in some way, such as
 supplying corrupted enrollment data. The request should not be retried.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Error.RESOURCE">
             <td><code>RESOURCE</code></td>
             <td><code>7</code></td>
             <td><p>A local resource error occurred such as I/O, FIDL, or memory allocation
 failure. Retry, after a delay, is recommended.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Error.ABORTED">
             <td><code>ABORTED</code></td>
             <td><code>8</code></td>
             <td><p>An interactive authentication operation was cancelled by the user.</p>
@@ -313,13 +313,13 @@ failure. Retry, after a delay, is recommended.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="StorageUnlockMechanism_Authenticate_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#StorageUnlockMechanism_Authenticate_Response'>StorageUnlockMechanism_Authenticate_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="StorageUnlockMechanism_Authenticate_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -332,13 +332,13 @@ failure. Retry, after a delay, is recommended.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="StorageUnlockMechanism_Enroll_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#StorageUnlockMechanism_Enroll_Response'>StorageUnlockMechanism_Enroll_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="StorageUnlockMechanism_Enroll_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>

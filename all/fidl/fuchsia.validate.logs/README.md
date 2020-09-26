@@ -45,7 +45,7 @@ Returns an error if record contains unsupported type</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Validate_Log_Response.result">
             <td><code>result</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
@@ -67,7 +67,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ValidateError.UnsupportedRecord">
             <td><code>UnsupportedRecord</code></td>
             <td><code>1</code></td>
             <td></td>
@@ -84,13 +84,13 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Validate_Log_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Validate_Log_Response'>Validate_Log_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Validate_Log_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#ValidateError'>ValidateError</a></code>

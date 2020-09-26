@@ -187,7 +187,7 @@ range using either WriteBytes or Write method.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PartitionInfo.partition_guid">
             <td><code>partition_guid</code></td>
             <td>
                 <code>uint8[16]</code>
@@ -195,7 +195,7 @@ range using either WriteBytes or Write method.</p>
             <td><p>Partition type GUID.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="PartitionInfo.block_size_bytes">
             <td><code>block_size_bytes</code></td>
             <td>
                 <code>uint64</code>
@@ -203,7 +203,7 @@ range using either WriteBytes or Write method.</p>
             <td><p>Describes the read/write size.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="PartitionInfo.partition_block_count">
             <td><code>partition_block_count</code></td>
             <td>
                 <code>uint32</code>
@@ -220,7 +220,7 @@ range using either WriteBytes or Write method.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ReadWriteOperation.vmo">
             <td><code>vmo</code></td>
             <td>
                 <code>handle&lt;vmo&gt;</code>
@@ -228,7 +228,7 @@ range using either WriteBytes or Write method.</p>
             <td><p>Memory object describing buffer to read into or write from.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="ReadWriteOperation.vmo_offset">
             <td><code>vmo_offset</code></td>
             <td>
                 <code>uint64</code>
@@ -236,7 +236,7 @@ range using either WriteBytes or Write method.</p>
             <td><p>VMO offset in bytes.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="ReadWriteOperation.block">
             <td><code>block</code></td>
             <td>
                 <code>uint32</code>
@@ -244,7 +244,7 @@ range using either WriteBytes or Write method.</p>
             <td><p>Block # to begin operation from.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="ReadWriteOperation.block_count">
             <td><code>block_count</code></td>
             <td>
                 <code>uint32</code>
@@ -261,7 +261,7 @@ range using either WriteBytes or Write method.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WriteBytesOperation.vmo">
             <td><code>vmo</code></td>
             <td>
                 <code>handle&lt;vmo&gt;</code>
@@ -269,7 +269,7 @@ range using either WriteBytes or Write method.</p>
             <td><p>Memory object describing buffer to write from.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="WriteBytesOperation.vmo_offset">
             <td><code>vmo_offset</code></td>
             <td>
                 <code>uint64</code>
@@ -277,7 +277,7 @@ range using either WriteBytes or Write method.</p>
             <td><p>VMO offset in bytes.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="WriteBytesOperation.offset">
             <td><code>offset</code></td>
             <td>
                 <code>uint64</code>
@@ -286,7 +286,7 @@ range using either WriteBytes or Write method.</p>
 Must be flash page aligned.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="WriteBytesOperation.size">
             <td><code>size</code></td>
             <td>
                 <code>uint64</code>
@@ -295,7 +295,7 @@ Must be flash page aligned.</p>
 Must be flash page aligned.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="WriteBytesOperation.mode">
             <td><code>mode</code></td>
             <td>
                 <code><a class='link' href='#WriteBytesMode'>WriteBytesMode</a></code>
@@ -318,7 +318,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="WriteBytesMode.READ_MODIFY_ERASE_WRITE">
             <td><code>READ_MODIFY_ERASE_WRITE</code></td>
             <td><code>1</code></td>
             <td><p>In this mode, WriteBytes() performs the following steps:</p>
@@ -332,7 +332,7 @@ range [3, 6] is block range [0, 1])</li>
 </ol>
 <p>This mode only changes data in the specified write range on the storage, data out of the</p>
 </td>
-        </tr><tr>
+        </tr><tr id="WriteBytesMode.ERASE_WRITE">
             <td><code>ERASE_WRITE</code></td>
             <td><code>2</code></td>
             <td><p>In this mode, WriteBytes() performs the following steps:</p>

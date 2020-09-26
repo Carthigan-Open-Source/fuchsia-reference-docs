@@ -183,42 +183,42 @@ SME / MSGCF.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AP.bssid">
             <td><code>bssid</code></td>
             <td>
                 <code>vector&lt;uint8&gt;</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="AP.ssid">
             <td><code>ssid</code></td>
             <td>
                 <code>string</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="AP.rssi_dbm">
             <td><code>rssi_dbm</code></td>
             <td>
                 <code>int8</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="AP.is_secure">
             <td><code>is_secure</code></td>
             <td>
                 <code>bool</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="AP.is_compatible">
             <td><code>is_compatible</code></td>
             <td>
                 <code>bool</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="AP.chan">
             <td><code>chan</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.common/'>fuchsia.wlan.common</a>/<a class='link' href='../fuchsia.wlan.common/#WlanChan'>WlanChan</a></code>
@@ -234,28 +234,28 @@ SME / MSGCF.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BssConfig.ssid">
             <td><code>ssid</code></td>
             <td>
                 <code>string</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="BssConfig.beaconPeriod">
             <td><code>beaconPeriod</code></td>
             <td>
                 <code>int32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="BssConfig.dtimPeriod">
             <td><code>dtimPeriod</code></td>
             <td>
                 <code>int32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="BssConfig.channel">
             <td><code>channel</code></td>
             <td>
                 <code>uint8</code>
@@ -271,28 +271,28 @@ SME / MSGCF.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ConnectConfig.ssid">
             <td><code>ssid</code></td>
             <td>
                 <code>string</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="ConnectConfig.passPhrase">
             <td><code>passPhrase</code></td>
             <td>
                 <code>string</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="ConnectConfig.scanInterval">
             <td><code>scanInterval</code></td>
             <td>
                 <code>uint8</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="ConnectConfig.bssid">
             <td><code>bssid</code></td>
             <td>
                 <code>string</code>
@@ -308,14 +308,14 @@ SME / MSGCF.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Error.code">
             <td><code>code</code></td>
             <td>
                 <code><a class='link' href='#ErrCode'>ErrCode</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Error.description">
             <td><code>description</code></td>
             <td>
                 <code>string</code>
@@ -331,7 +331,7 @@ SME / MSGCF.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ScanRequest.timeout">
             <td><code>timeout</code></td>
             <td>
                 <code>uint8</code>
@@ -347,14 +347,14 @@ SME / MSGCF.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ScanResult.error">
             <td><code>error</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="ScanResult.aps">
             <td><code>aps</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#AP'>AP</a>&gt;?</code>
@@ -370,14 +370,14 @@ SME / MSGCF.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanStats.error">
             <td><code>error</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="WlanStats.stats">
             <td><code>stats</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.stats/'>fuchsia.wlan.stats</a>/<a class='link' href='../fuchsia.wlan.stats/#IfaceStats'>IfaceStats</a></code>
@@ -393,21 +393,21 @@ SME / MSGCF.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WlanStatus.error">
             <td><code>error</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="WlanStatus.state">
             <td><code>state</code></td>
             <td>
                 <code><a class='link' href='#State'>State</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="WlanStatus.current_ap">
             <td><code>current_ap</code></td>
             <td>
                 <code><a class='link' href='#AP'>AP</a>?</code>
@@ -429,23 +429,23 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ErrCode.OK">
             <td><code>OK</code></td>
             <td><code>0</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ErrCode.INTERNAL">
             <td><code>INTERNAL</code></td>
             <td><code>1</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ErrCode.NOT_FOUND">
             <td><code>NOT_FOUND</code></td>
             <td><code>2</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ErrCode.NOT_SUPPORTED">
             <td><code>NOT_SUPPORTED</code></td>
             <td><code>3</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ErrCode.INVALID_ARGS">
             <td><code>INVALID_ARGS</code></td>
             <td><code>4</code></td>
             <td></td>
@@ -459,35 +459,35 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="State.UNKNOWN">
             <td><code>UNKNOWN</code></td>
             <td><code>0</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="State.BSS">
             <td><code>BSS</code></td>
             <td><code>1</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="State.QUERYING">
             <td><code>QUERYING</code></td>
             <td><code>2</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="State.SCANNING">
             <td><code>SCANNING</code></td>
             <td><code>3</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="State.JOINING">
             <td><code>JOINING</code></td>
             <td><code>4</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="State.AUTHENTICATING">
             <td><code>AUTHENTICATING</code></td>
             <td><code>5</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="State.ASSOCIATING">
             <td><code>ASSOCIATING</code></td>
             <td><code>6</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="State.ASSOCIATED">
             <td><code>ASSOCIATED</code></td>
             <td><code>7</code></td>
             <td></td>

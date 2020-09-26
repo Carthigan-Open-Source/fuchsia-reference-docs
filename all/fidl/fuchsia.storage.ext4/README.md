@@ -75,7 +75,7 @@ and the <code>root</code> connection will be closed.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BadDirectory.path">
             <td><code>path</code></td>
             <td>
                 <code>string[1024]</code>
@@ -93,7 +93,7 @@ and the <code>root</code> connection will be closed.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BadEntryType.value">
             <td><code>value</code></td>
             <td>
                 <code>uint8</code>
@@ -110,7 +110,7 @@ and the <code>root</code> connection will be closed.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BadFile.path">
             <td><code>path</code></td>
             <td>
                 <code>string[1024]</code>
@@ -128,7 +128,7 @@ and the <code>root</code> connection will be closed.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BannedFeatureIncompat.value">
             <td><code>value</code></td>
             <td>
                 <code>uint32</code>
@@ -145,7 +145,7 @@ and the <code>root</code> connection will be closed.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BlockNumberOutOfBounds.block_number">
             <td><code>block_number</code></td>
             <td>
                 <code>uint64</code>
@@ -162,7 +162,7 @@ and the <code>root</code> connection will be closed.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BlockSizeInvalid.block_size">
             <td><code>block_size</code></td>
             <td>
                 <code>uint32</code>
@@ -179,7 +179,7 @@ and the <code>root</code> connection will be closed.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DirEntry2NonUtf8.data">
             <td><code>data</code></td>
             <td>
                 <code>vector&lt;uint8&gt;[255]</code>
@@ -197,7 +197,7 @@ Limiting to 255 to match with the max filename length.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ExtentUnexpectedLength.size">
             <td><code>size</code></td>
             <td>
                 <code>uint64</code>
@@ -205,7 +205,7 @@ Limiting to 255 to match with the max filename length.</p>
             <td><p>Size received.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="ExtentUnexpectedLength.expected">
             <td><code>expected</code></td>
             <td>
                 <code>uint64</code>
@@ -222,7 +222,7 @@ Limiting to 255 to match with the max filename length.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Incompatible.msg">
             <td><code>msg</code></td>
             <td>
                 <code>string[1024]</code>
@@ -239,7 +239,7 @@ Limiting to 255 to match with the max filename length.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="InvalidAddress.position">
             <td><code>position</code></td>
             <td>
                 <code>uint64</code>
@@ -247,7 +247,7 @@ Limiting to 255 to match with the max filename length.</p>
             <td><p>Byte position in filesystem image.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="InvalidAddress.direction">
             <td><code>direction</code></td>
             <td>
                 <code><a class='link' href='#OutOfBoundsDirection'>OutOfBoundsDirection</a></code>
@@ -255,7 +255,7 @@ Limiting to 255 to match with the max filename length.</p>
             <td><p>Direction of out of bounds.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="InvalidAddress.bound">
             <td><code>bound</code></td>
             <td>
                 <code>uint64</code>
@@ -272,7 +272,7 @@ Limiting to 255 to match with the max filename length.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="InvalidBlockGroupDesc.position">
             <td><code>position</code></td>
             <td>
                 <code>uint64</code>
@@ -289,7 +289,7 @@ Limiting to 255 to match with the max filename length.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="InvalidDirEntry2.position">
             <td><code>position</code></td>
             <td>
                 <code>uint64</code>
@@ -306,7 +306,7 @@ Limiting to 255 to match with the max filename length.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="InvalidExtent.position">
             <td><code>position</code></td>
             <td>
                 <code>uint64</code>
@@ -332,7 +332,7 @@ Limiting to 255 to match with the max filename length.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="InvalidExtentHeaderMagic.value">
             <td><code>value</code></td>
             <td>
                 <code>uint16</code>
@@ -349,7 +349,7 @@ Limiting to 255 to match with the max filename length.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="InvalidINode.inode_number">
             <td><code>inode_number</code></td>
             <td>
                 <code>uint32</code>
@@ -366,7 +366,7 @@ Limiting to 255 to match with the max filename length.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="InvalidInputPath.path">
             <td><code>path</code></td>
             <td>
                 <code>string[1024]</code>
@@ -383,7 +383,7 @@ Limiting to 255 to match with the max filename length.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="InvalidSuperBlock.position">
             <td><code>position</code></td>
             <td>
                 <code>uint64</code>
@@ -400,7 +400,7 @@ Limiting to 255 to match with the max filename length.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="InvalidSuperBlockMagic.value">
             <td><code>value</code></td>
             <td>
                 <code>uint16</code>
@@ -417,7 +417,7 @@ Limiting to 255 to match with the max filename length.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PathNotFound.path">
             <td><code>path</code></td>
             <td>
                 <code>string[1024]</code>
@@ -435,7 +435,7 @@ Limiting to 255 to match with the max filename length.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ReaderOutOfBounds.position">
             <td><code>position</code></td>
             <td>
                 <code>uint64</code>
@@ -443,7 +443,7 @@ Limiting to 255 to match with the max filename length.</p>
             <td><p>Byte position in filesystem image.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="ReaderOutOfBounds.size">
             <td><code>size</code></td>
             <td>
                 <code>uint64</code>
@@ -460,7 +460,7 @@ Limiting to 255 to match with the max filename length.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ReaderReadError.position">
             <td><code>position</code></td>
             <td>
                 <code>uint64</code>
@@ -478,7 +478,7 @@ Limiting to 255 to match with the max filename length.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RequiredFeatureIncompat.value">
             <td><code>value</code></td>
             <td>
                 <code>uint32</code>
@@ -510,11 +510,11 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="OutOfBoundsDirection.BELOW">
             <td><code>BELOW</code></td>
             <td><code>1</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="OutOfBoundsDirection.ABOVE">
             <td><code>ABOVE</code></td>
             <td><code>2</code></td>
             <td></td>
@@ -532,7 +532,7 @@ Type: <code>uint32</code>
 <p>Result of an <a class='link' href='#Ext4Server.MountVmo'>Ext4Server.MountVmo</a> call.</p>
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="MountVmoResult.success">
             <td><code>success</code></td>
             <td>
                 <code><a class='link' href='#Success'>Success</a></code>
@@ -540,14 +540,14 @@ Type: <code>uint32</code>
             <td><p>The server has managed to read the image far enough to load the
 root directory and none of the early validation checks have failed.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="MountVmoResult.vmo_read_failure">
             <td><code>vmo_read_failure</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
             <td><p>Error reading the VMO.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="MountVmoResult.parse_error">
             <td><code>parse_error</code></td>
             <td>
                 <code><a class='link' href='#ParseError'>ParseError</a></code>
@@ -562,139 +562,139 @@ root directory and none of the early validation checks have failed.</p>
 that occurred in the reader.</p>
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="ParseError.invalid_super_block">
             <td><code>invalid_super_block</code></td>
             <td>
                 <code><a class='link' href='#InvalidSuperBlock'>InvalidSuperBlock</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ParseError.invalid_super_block_magic">
             <td><code>invalid_super_block_magic</code></td>
             <td>
                 <code><a class='link' href='#InvalidSuperBlockMagic'>InvalidSuperBlockMagic</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ParseError.block_number_out_of_bounds">
             <td><code>block_number_out_of_bounds</code></td>
             <td>
                 <code><a class='link' href='#BlockNumberOutOfBounds'>BlockNumberOutOfBounds</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ParseError.block_size_invalid">
             <td><code>block_size_invalid</code></td>
             <td>
                 <code><a class='link' href='#BlockSizeInvalid'>BlockSizeInvalid</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ParseError.invalid_block_group_desc">
             <td><code>invalid_block_group_desc</code></td>
             <td>
                 <code><a class='link' href='#InvalidBlockGroupDesc'>InvalidBlockGroupDesc</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ParseError.invalid_inode">
             <td><code>invalid_inode</code></td>
             <td>
                 <code><a class='link' href='#InvalidINode'>InvalidINode</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ParseError.invalid_extent_header">
             <td><code>invalid_extent_header</code></td>
             <td>
                 <code><a class='link' href='#InvalidExtentHeader'>InvalidExtentHeader</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ParseError.invalid_extent_header_magic">
             <td><code>invalid_extent_header_magic</code></td>
             <td>
                 <code><a class='link' href='#InvalidExtentHeaderMagic'>InvalidExtentHeaderMagic</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ParseError.invalid_extent">
             <td><code>invalid_extent</code></td>
             <td>
                 <code><a class='link' href='#InvalidExtent'>InvalidExtent</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ParseError.extent_unexpected_length">
             <td><code>extent_unexpected_length</code></td>
             <td>
                 <code><a class='link' href='#ExtentUnexpectedLength'>ExtentUnexpectedLength</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ParseError.invalid_dir_entry_2">
             <td><code>invalid_dir_entry_2</code></td>
             <td>
                 <code><a class='link' href='#InvalidDirEntry2'>InvalidDirEntry2</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ParseError.dir_entry_2_non_utf8">
             <td><code>dir_entry_2_non_utf8</code></td>
             <td>
                 <code><a class='link' href='#DirEntry2NonUtf8'>DirEntry2NonUtf8</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ParseError.invalid_input_path">
             <td><code>invalid_input_path</code></td>
             <td>
                 <code><a class='link' href='#InvalidInputPath'>InvalidInputPath</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ParseError.path_not_found">
             <td><code>path_not_found</code></td>
             <td>
                 <code><a class='link' href='#PathNotFound'>PathNotFound</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ParseError.bad_entry_type">
             <td><code>bad_entry_type</code></td>
             <td>
                 <code><a class='link' href='#BadEntryType'>BadEntryType</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ParseError.incompatible">
             <td><code>incompatible</code></td>
             <td>
                 <code><a class='link' href='#Incompatible'>Incompatible</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ParseError.bad_file">
             <td><code>bad_file</code></td>
             <td>
                 <code><a class='link' href='#BadFile'>BadFile</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ParseError.bad_directory">
             <td><code>bad_directory</code></td>
             <td>
                 <code><a class='link' href='#BadDirectory'>BadDirectory</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ParseError.reader_read_error">
             <td><code>reader_read_error</code></td>
             <td>
                 <code><a class='link' href='#ReaderReadError'>ReaderReadError</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ParseError.reader_out_of_bounds">
             <td><code>reader_out_of_bounds</code></td>
             <td>
                 <code><a class='link' href='#ReaderOutOfBounds'>ReaderOutOfBounds</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ParseError.required_feature_incompat">
             <td><code>required_feature_incompat</code></td>
             <td>
                 <code><a class='link' href='#RequiredFeatureIncompat'>RequiredFeatureIncompat</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ParseError.banned_feature_incompat">
             <td><code>banned_feature_incompat</code></td>
             <td>
                 <code><a class='link' href='#BannedFeatureIncompat'>BannedFeatureIncompat</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ParseError.invalid_address">
             <td><code>invalid_address</code></td>
             <td>
                 <code><a class='link' href='#InvalidAddress'>InvalidAddress</a></code>

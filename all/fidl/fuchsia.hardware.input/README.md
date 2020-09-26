@@ -323,21 +323,21 @@ will be used instead.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DeviceIds.vendor_id">
             <td><code>vendor_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="DeviceIds.product_id">
             <td><code>product_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="DeviceIds.version">
             <td><code>version</code></td>
             <td>
                 <code>uint32</code>
@@ -353,7 +353,7 @@ will be used instead.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DeviceReportsReader_ReadReports_Response.reports">
             <td><code>reports</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#Report'>Report</a>&gt;[50]</code>
@@ -379,7 +379,7 @@ will be used instead.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Report.time">
             <td><code>time</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
@@ -387,7 +387,7 @@ will be used instead.</p>
             <td><p>The time the report was created, from the view of the monotonic clock.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Report.data">
             <td><code>data</code></td>
             <td>
                 <code>vector&lt;uint8&gt;[8192]</code>
@@ -410,15 +410,15 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="BootProtocol.NONE">
             <td><code>NONE</code></td>
             <td><code>0</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="BootProtocol.KBD">
             <td><code>KBD</code></td>
             <td><code>1</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="BootProtocol.MOUSE">
             <td><code>MOUSE</code></td>
             <td><code>2</code></td>
             <td></td>
@@ -432,15 +432,15 @@ Type: <code>uint8</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ReportType.INPUT">
             <td><code>INPUT</code></td>
             <td><code>1</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ReportType.OUTPUT">
             <td><code>OUTPUT</code></td>
             <td><code>2</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ReportType.FEATURE">
             <td><code>FEATURE</code></td>
             <td><code>3</code></td>
             <td></td>
@@ -457,13 +457,13 @@ Type: <code>uint8</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="DeviceReportsReader_ReadReports_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#DeviceReportsReader_ReadReports_Response'>DeviceReportsReader_ReadReports_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="DeviceReportsReader_ReadReports_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -476,13 +476,13 @@ Type: <code>uint8</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Device_GetDeviceReportsReader_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Device_GetDeviceReportsReader_Response'>Device_GetDeviceReportsReader_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Device_GetDeviceReportsReader_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>

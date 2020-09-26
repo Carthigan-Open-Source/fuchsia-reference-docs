@@ -166,14 +166,14 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TestDevice_GetCurrentDeviceAutoSuspendConfig_Response.enabled">
             <td><code>enabled</code></td>
             <td>
                 <code>bool</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="TestDevice_GetCurrentDeviceAutoSuspendConfig_Response.deepest_sleep_state">
             <td><code>deepest_sleep_state</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.device/'>fuchsia.device</a>/<a class='link' href='../fuchsia.device/#DevicePowerState'>DevicePowerState</a></code>
@@ -189,7 +189,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TestDevice_GetCurrentDevicePowerState_Response.cur_state">
             <td><code>cur_state</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.device/'>fuchsia.device</a>/<a class='link' href='../fuchsia.device/#DevicePowerState'>DevicePowerState</a></code>
@@ -205,7 +205,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TestDevice_GetCurrentSuspendReason_Response.cur_suspend_reason">
             <td><code>cur_suspend_reason</code></td>
             <td>
                 <code>uint8</code>
@@ -221,7 +221,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TestDevice_GetSuspendCompletionEvent_Response.event">
             <td><code>event</code></td>
             <td>
                 <code>handle&lt;event&gt;</code>
@@ -246,7 +246,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TestStatusInfo.suspend_status">
             <td><code>suspend_status</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -254,7 +254,7 @@
             <td><p>Driver will respond to suspend hook with this status.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="TestStatusInfo.resume_status">
             <td><code>resume_status</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -262,7 +262,7 @@
             <td><p>Driver will respond to resume hook with this status.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="TestStatusInfo.out_power_state">
             <td><code>out_power_state</code></td>
             <td>
                 <code>uint8</code>
@@ -270,7 +270,7 @@
             <td><p>This is the out_power_state we want as a reply.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="TestStatusInfo.out_performance_state">
             <td><code>out_performance_state</code></td>
             <td>
                 <code>uint8</code>
@@ -294,13 +294,13 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="TestDevice_AddDeviceWithPowerArgs_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#TestDevice_AddDeviceWithPowerArgs_Response'>TestDevice_AddDeviceWithPowerArgs_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="TestDevice_AddDeviceWithPowerArgs_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -313,13 +313,13 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="TestDevice_GetCurrentDeviceAutoSuspendConfig_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#TestDevice_GetCurrentDeviceAutoSuspendConfig_Response'>TestDevice_GetCurrentDeviceAutoSuspendConfig_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="TestDevice_GetCurrentDeviceAutoSuspendConfig_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -332,13 +332,13 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="TestDevice_GetCurrentDevicePowerState_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#TestDevice_GetCurrentDevicePowerState_Response'>TestDevice_GetCurrentDevicePowerState_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="TestDevice_GetCurrentDevicePowerState_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -351,13 +351,13 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="TestDevice_GetCurrentSuspendReason_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#TestDevice_GetCurrentSuspendReason_Response'>TestDevice_GetCurrentSuspendReason_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="TestDevice_GetCurrentSuspendReason_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -370,13 +370,13 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="TestDevice_GetSuspendCompletionEvent_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#TestDevice_GetSuspendCompletionEvent_Response'>TestDevice_GetSuspendCompletionEvent_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="TestDevice_GetSuspendCompletionEvent_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -389,13 +389,13 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="TestDevice_SetTestStatusInfo_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#TestDevice_SetTestStatusInfo_Response'>TestDevice_SetTestStatusInfo_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="TestDevice_SetTestStatusInfo_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>

@@ -315,35 +315,35 @@ conveyed, clients should emit messages based on their default
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="LogFilterOptions.filter_by_pid">
             <td><code>filter_by_pid</code></td>
             <td>
                 <code>bool</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="LogFilterOptions.pid">
             <td><code>pid</code></td>
             <td>
                 <code>uint64</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="LogFilterOptions.filter_by_tid">
             <td><code>filter_by_tid</code></td>
             <td>
                 <code>bool</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="LogFilterOptions.tid">
             <td><code>tid</code></td>
             <td>
                 <code>uint64</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="LogFilterOptions.verbosity">
             <td><code>verbosity</code></td>
             <td>
                 <code>uint8</code>
@@ -352,7 +352,7 @@ conveyed, clients should emit messages based on their default
 <code>min_severity</code> would be ignored.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="LogFilterOptions.min_severity">
             <td><code>min_severity</code></td>
             <td>
                 <code><a class='link' href='#LogLevelFilter'>LogLevelFilter</a></code>
@@ -360,7 +360,7 @@ conveyed, clients should emit messages based on their default
             <td><p>Severity used as threshold to determine logging level.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="LogFilterOptions.tags">
             <td><code>tags</code></td>
             <td>
                 <code>vector&lt;string&gt;[5]</code>
@@ -383,14 +383,14 @@ specified via a ComponentSelector.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="LogInterestSelector.selector">
             <td><code>selector</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.diagnostics/'>fuchsia.diagnostics</a>/<a class='link' href='../fuchsia.diagnostics/#ComponentSelector'>ComponentSelector</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="LogInterestSelector.interest">
             <td><code>interest</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.diagnostics/'>fuchsia.diagnostics</a>/<a class='link' href='../fuchsia.diagnostics/#Interest'>Interest</a></code>
@@ -406,21 +406,21 @@ specified via a ComponentSelector.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="LogMessage.pid">
             <td><code>pid</code></td>
             <td>
                 <code>uint64</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="LogMessage.tid">
             <td><code>tid</code></td>
             <td>
                 <code>uint64</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="LogMessage.time">
             <td><code>time</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
@@ -428,14 +428,14 @@ specified via a ComponentSelector.</p>
             <td><p>https://fuchsia.dev/fuchsia-src/reference/syscalls/clock_get_monotonic.md</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="LogMessage.severity">
             <td><code>severity</code></td>
             <td>
                 <code>int32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="LogMessage.dropped_logs">
             <td><code>dropped_logs</code></td>
             <td>
                 <code>uint32</code>
@@ -445,14 +445,14 @@ can be served out of order, this should only be logged if more than last
 count.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="LogMessage.tags">
             <td><code>tags</code></td>
             <td>
                 <code>vector&lt;string&gt;[5]</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="LogMessage.msg">
             <td><code>msg</code></td>
             <td>
                 <code>string[32768]</code>
@@ -479,55 +479,55 @@ printable logs.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="LogLevelFilter.DEPRECATED_NONE">
             <td><code>DEPRECATED_NONE</code></td>
             <td><code>-1</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="LogLevelFilter.DEPRECATED_INFO">
             <td><code>DEPRECATED_INFO</code></td>
             <td><code>0</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="LogLevelFilter.DEPRECATED_WARN">
             <td><code>DEPRECATED_WARN</code></td>
             <td><code>1</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="LogLevelFilter.DEPRECATED_ERROR">
             <td><code>DEPRECATED_ERROR</code></td>
             <td><code>2</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="LogLevelFilter.DEPRECATED_FATAL">
             <td><code>DEPRECATED_FATAL</code></td>
             <td><code>3</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="LogLevelFilter.ALL">
             <td><code>ALL</code></td>
             <td><code>-127</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="LogLevelFilter.TRACE">
             <td><code>TRACE</code></td>
             <td><code>16</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="LogLevelFilter.DEBUG">
             <td><code>DEBUG</code></td>
             <td><code>32</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="LogLevelFilter.INFO">
             <td><code>INFO</code></td>
             <td><code>48</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="LogLevelFilter.WARN">
             <td><code>WARN</code></td>
             <td><code>64</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="LogLevelFilter.ERROR">
             <td><code>ERROR</code></td>
             <td><code>80</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="LogLevelFilter.FATAL">
             <td><code>FATAL</code></td>
             <td><code>96</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="LogLevelFilter.NONE">
             <td><code>NONE</code></td>
             <td><code>127</code></td>
             <td></td>

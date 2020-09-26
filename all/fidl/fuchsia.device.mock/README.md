@@ -1036,7 +1036,7 @@ this interface.  Closing the interface causes the thread to exit.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AddDeviceAction.action_id">
             <td><code>action_id</code></td>
             <td>
                 <code>uint64</code>
@@ -1044,7 +1044,7 @@ this interface.  Closing the interface causes the thread to exit.</p>
             <td><p>Value that will be echoed back in the completion message</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="AddDeviceAction.do_bind">
             <td><code>do_bind</code></td>
             <td>
                 <code>bool</code>
@@ -1053,7 +1053,7 @@ this interface.  Closing the interface causes the thread to exit.</p>
 Otherwise, will just create another mock device and skip binding.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="AddDeviceAction.controller">
             <td><code>controller</code></td>
             <td>
                 <code><a class='link' href='#MockDevice'>MockDevice</a>?</code>
@@ -1061,7 +1061,7 @@ Otherwise, will just create another mock device and skip binding.</p>
             <td><p>If creating a mock device, the service the new device will listen to.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="AddDeviceAction.name">
             <td><code>name</code></td>
             <td>
                 <code>string[32]</code>
@@ -1070,7 +1070,7 @@ Otherwise, will just create another mock device and skip binding.</p>
 debug messages.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="AddDeviceAction.properties">
             <td><code>properties</code></td>
             <td>
                 <code>vector&lt;uint64&gt;[32]</code>
@@ -1078,7 +1078,7 @@ debug messages.</p>
             <td><p>The properties to attach the newly created device</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="AddDeviceAction.expect_status">
             <td><code>expect_status</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -1096,7 +1096,7 @@ debug messages.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AddDeviceAction.action_id">
             <td><code>action_id</code></td>
             <td>
                 <code>uint64</code>
@@ -1104,7 +1104,7 @@ debug messages.</p>
             <td><p>Value that will be echoed back in the completion message</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="AddDeviceAction.do_bind">
             <td><code>do_bind</code></td>
             <td>
                 <code>bool</code>
@@ -1113,7 +1113,7 @@ debug messages.</p>
 Otherwise, will just create another mock device and skip binding.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="AddDeviceAction.controller">
             <td><code>controller</code></td>
             <td>
                 <code><a class='link' href='#MockDevice'>MockDevice</a>?</code>
@@ -1121,7 +1121,7 @@ Otherwise, will just create another mock device and skip binding.</p>
             <td><p>If creating a mock device, the service the new device will listen to.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="AddDeviceAction.name">
             <td><code>name</code></td>
             <td>
                 <code>string[32]</code>
@@ -1130,7 +1130,7 @@ Otherwise, will just create another mock device and skip binding.</p>
 debug messages.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="AddDeviceAction.properties">
             <td><code>properties</code></td>
             <td>
                 <code>vector&lt;uint64&gt;[32]</code>
@@ -1138,7 +1138,7 @@ debug messages.</p>
             <td><p>The properties to attach the newly created device</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="AddDeviceAction.expect_status">
             <td><code>expect_status</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -1156,7 +1156,7 @@ debug messages.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="HookInvocation.process_koid">
             <td><code>process_koid</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#koid'>koid</a></code>
@@ -1164,7 +1164,7 @@ debug messages.</p>
             <td><p>Process that the hook was invoked in</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="HookInvocation.thread_koid">
             <td><code>thread_koid</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#koid'>koid</a></code>
@@ -1172,7 +1172,7 @@ debug messages.</p>
             <td><p>Thread that the hook was invoked on</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="HookInvocation.device_id">
             <td><code>device_id</code></td>
             <td>
                 <code>uint64</code>
@@ -1190,7 +1190,7 @@ debug messages.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="HookInvocation.process_koid">
             <td><code>process_koid</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#koid'>koid</a></code>
@@ -1198,7 +1198,7 @@ debug messages.</p>
             <td><p>Process that the hook was invoked in</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="HookInvocation.thread_koid">
             <td><code>thread_koid</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#koid'>koid</a></code>
@@ -1206,7 +1206,7 @@ debug messages.</p>
             <td><p>Thread that the hook was invoked on</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="HookInvocation.device_id">
             <td><code>device_id</code></td>
             <td>
                 <code>uint64</code>
@@ -1224,7 +1224,7 @@ debug messages.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ResumeReplyAction.action_id">
             <td><code>action_id</code></td>
             <td>
                 <code>uint64</code>
@@ -1242,7 +1242,7 @@ debug messages.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ResumeReplyAction.action_id">
             <td><code>action_id</code></td>
             <td>
                 <code>uint64</code>
@@ -1260,7 +1260,7 @@ debug messages.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SuspendReplyAction.action_id">
             <td><code>action_id</code></td>
             <td>
                 <code>uint64</code>
@@ -1278,7 +1278,7 @@ debug messages.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SuspendReplyAction.action_id">
             <td><code>action_id</code></td>
             <td>
                 <code>uint64</code>
@@ -1296,7 +1296,7 @@ debug messages.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="UnbindReplyAction.action_id">
             <td><code>action_id</code></td>
             <td>
                 <code>uint64</code>
@@ -1314,7 +1314,7 @@ debug messages.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="UnbindReplyAction.action_id">
             <td><code>action_id</code></td>
             <td>
                 <code>uint64</code>
@@ -1339,56 +1339,56 @@ debug messages.</p>
 <p>What a hook should do.</p>
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Action.return_status">
             <td><code>return_status</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
             <td><p>Return this status.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Action.write">
             <td><code>write</code></td>
             <td>
                 <code>vector&lt;uint8&gt;[16384]</code>
             </td>
             <td><p>Write these bytes to the buffer associated with the hook.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Action.create_thread">
             <td><code>create_thread</code></td>
             <td>
                 <code>request&lt;<a class='link' href='#MockDeviceThread'>MockDeviceThread</a>&gt;</code>
             </td>
             <td><p>Create a new thread with a processing loop.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Action.async_remove_device">
             <td><code>async_remove_device</code></td>
             <td>
                 <code>bool</code>
             </td>
             <td><p>Invoke device_async_remove() on our device.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Action.unbind_reply">
             <td><code>unbind_reply</code></td>
             <td>
                 <code><a class='link' href='#UnbindReplyAction'>UnbindReplyAction</a></code>
             </td>
             <td><p>Signal that the unbind has completed.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Action.add_device">
             <td><code>add_device</code></td>
             <td>
                 <code><a class='link' href='#AddDeviceAction'>AddDeviceAction</a></code>
             </td>
             <td><p>Create a new child device</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Action.suspend_reply">
             <td><code>suspend_reply</code></td>
             <td>
                 <code><a class='link' href='#SuspendReplyAction'>SuspendReplyAction</a></code>
             </td>
             <td><p>Signal that the suspend has completed.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Action.resume_reply">
             <td><code>resume_reply</code></td>
             <td>
                 <code><a class='link' href='#ResumeReplyAction'>ResumeReplyAction</a></code>
@@ -1402,56 +1402,56 @@ debug messages.</p>
 <p>What a hook should do.</p>
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Action.return_status">
             <td><code>return_status</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
             <td><p>Return this status.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Action.write">
             <td><code>write</code></td>
             <td>
                 <code>vector&lt;uint8&gt;[16384]</code>
             </td>
             <td><p>Write these bytes to the buffer associated with the hook.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Action.create_thread">
             <td><code>create_thread</code></td>
             <td>
                 <code>request&lt;<a class='link' href='#MockDeviceThread'>MockDeviceThread</a>&gt;</code>
             </td>
             <td><p>Create a new thread with a processing loop.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Action.async_remove_device">
             <td><code>async_remove_device</code></td>
             <td>
                 <code>bool</code>
             </td>
             <td><p>Invoke device_async_remove() on our device.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Action.unbind_reply">
             <td><code>unbind_reply</code></td>
             <td>
                 <code><a class='link' href='#UnbindReplyAction'>UnbindReplyAction</a></code>
             </td>
             <td><p>Signal that the unbind has completed.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Action.add_device">
             <td><code>add_device</code></td>
             <td>
                 <code><a class='link' href='#AddDeviceAction'>AddDeviceAction</a></code>
             </td>
             <td><p>Create a new child device</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Action.suspend_reply">
             <td><code>suspend_reply</code></td>
             <td>
                 <code><a class='link' href='#SuspendReplyAction'>SuspendReplyAction</a></code>
             </td>
             <td><p>Signal that the suspend has completed.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Action.resume_reply">
             <td><code>resume_reply</code></td>
             <td>
                 <code><a class='link' href='#ResumeReplyAction'>ResumeReplyAction</a></code>

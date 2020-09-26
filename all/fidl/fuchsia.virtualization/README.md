@@ -610,7 +610,7 @@ contain 1 or more complete Wayland messages.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BlockDevice.id">
             <td><code>id</code></td>
             <td>
                 <code>string[20]</code>
@@ -618,7 +618,7 @@ contain 1 or more complete Wayland messages.</p>
             <td><p>A label used to identify the block device.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="BlockDevice.mode">
             <td><code>mode</code></td>
             <td>
                 <code><a class='link' href='#BlockMode'>BlockMode</a></code>
@@ -626,7 +626,7 @@ contain 1 or more complete Wayland messages.</p>
             <td><p>The access mode for the block backing file.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="BlockDevice.format">
             <td><code>format</code></td>
             <td>
                 <code><a class='link' href='#BlockFormat'>BlockFormat</a></code>
@@ -634,7 +634,7 @@ contain 1 or more complete Wayland messages.</p>
             <td><p>The data format of the backing file.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="BlockDevice.file">
             <td><code>file</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#File'>File</a></code>
@@ -651,21 +651,21 @@ contain 1 or more complete Wayland messages.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BlockSpec.path">
             <td><code>path</code></td>
             <td>
                 <code>string</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="BlockSpec.format">
             <td><code>format</code></td>
             <td>
                 <code><a class='link' href='#BlockFormat'>BlockFormat</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="BlockSpec.mode">
             <td><code>mode</code></td>
             <td>
                 <code><a class='link' href='#BlockMode'>BlockMode</a></code>
@@ -681,7 +681,7 @@ contain 1 or more complete Wayland messages.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="EnvironmentInfo.id">
             <td><code>id</code></td>
             <td>
                 <code>uint32</code>
@@ -689,7 +689,7 @@ contain 1 or more complete Wayland messages.</p>
             <td><p>A globally unique identifier for this environment.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="EnvironmentInfo.label">
             <td><code>label</code></td>
             <td>
                 <code>string</code>
@@ -697,7 +697,7 @@ contain 1 or more complete Wayland messages.</p>
             <td><p>The string provided to <code>Manager.Create</code>.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="EnvironmentInfo.instances">
             <td><code>instances</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#InstanceInfo'>InstanceInfo</a>&gt;</code>
@@ -714,7 +714,7 @@ contain 1 or more complete Wayland messages.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="InstanceInfo.cid">
             <td><code>cid</code></td>
             <td>
                 <code>uint32</code>
@@ -723,7 +723,7 @@ contain 1 or more complete Wayland messages.</p>
 can also be used to uniquely identify a guest within an environment.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="InstanceInfo.label">
             <td><code>label</code></td>
             <td>
                 <code>string</code>
@@ -741,7 +741,7 @@ or, if it was the null, the <code>url</code></p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="LaunchInfo.url">
             <td><code>url</code></td>
             <td>
                 <code>string</code>
@@ -749,7 +749,7 @@ or, if it was the null, the <code>url</code></p>
             <td><p>The URL of the package to launch.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="LaunchInfo.guest_config">
             <td><code>guest_config</code></td>
             <td>
                 <code><a class='link' href='#GuestConfig'>GuestConfig</a></code>
@@ -758,7 +758,7 @@ or, if it was the null, the <code>url</code></p>
 <p>See //src/virtualization/bin/vmm/guest_config.cc for valid options.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="LaunchInfo.label">
             <td><code>label</code></td>
             <td>
                 <code>string?</code>
@@ -766,7 +766,7 @@ or, if it was the null, the <code>url</code></p>
             <td><p>A diagnostic string to associate with this instance.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="LaunchInfo.flat_namespace">
             <td><code>flat_namespace</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.sys/'>fuchsia.sys</a>/<a class='link' href='../fuchsia.sys/#FlatNamespace'>FlatNamespace</a>?</code>
@@ -775,7 +775,7 @@ or, if it was the null, the <code>url</code></p>
 process.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="LaunchInfo.block_devices">
             <td><code>block_devices</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#BlockDevice'>BlockDevice</a>&gt;?</code>
@@ -783,7 +783,7 @@ process.</p>
             <td><p>A set of block devices to add to the virtual machine.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="LaunchInfo.wayland_device">
             <td><code>wayland_device</code></td>
             <td>
                 <code><a class='link' href='#WaylandDevice'>WaylandDevice</a>?</code>
@@ -792,7 +792,7 @@ process.</p>
 <p>If not provided, no virtio_wl device will be created by the VMM.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="LaunchInfo.magma_device">
             <td><code>magma_device</code></td>
             <td>
                 <code><a class='link' href='#MagmaDevice'>MagmaDevice</a>?</code>
@@ -811,7 +811,7 @@ process.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MagmaDevice.memory">
             <td><code>memory</code></td>
             <td>
                 <code>uint64</code>
@@ -831,14 +831,14 @@ buffers.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MemStat.tag">
             <td><code>tag</code></td>
             <td>
                 <code>uint16</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="MemStat.val">
             <td><code>val</code></td>
             <td>
                 <code>uint64</code>
@@ -854,21 +854,21 @@ buffers.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MemorySpec.base">
             <td><code>base</code></td>
             <td>
                 <code>uint64</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="MemorySpec.size">
             <td><code>size</code></td>
             <td>
                 <code>uint64</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="MemorySpec.policy">
             <td><code>policy</code></td>
             <td>
                 <code><a class='link' href='#MemoryPolicy'>MemoryPolicy</a></code>
@@ -884,7 +884,7 @@ buffers.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="NetSpec.mac_address">
             <td><code>mac_address</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.hardware.ethernet/'>fuchsia.hardware.ethernet</a>/<a class='link' href='../fuchsia.hardware.ethernet/#MacAddress'>MacAddress</a></code>
@@ -901,7 +901,7 @@ buffers.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WaylandDevice.memory">
             <td><code>memory</code></td>
             <td>
                 <code>uint64</code>
@@ -911,7 +911,7 @@ buffers.</p>
 <p>Default to a 1GiB allocation.</p>
 </td>
             <td>1073741824</td>
-        </tr><tr>
+        </tr><tr id="WaylandDevice.dispatcher">
             <td><code>dispatcher</code></td>
             <td>
                 <code><a class='link' href='#WaylandDispatcher'>WaylandDispatcher</a></code>
@@ -935,12 +935,12 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="BlockFormat.RAW">
             <td><code>RAW</code></td>
             <td><code>0</code></td>
             <td><p>Raw IO. All reads and writes go directly to disk as a flat file.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="BlockFormat.QCOW">
             <td><code>QCOW</code></td>
             <td><code>1</code></td>
             <td><p>QCOW image. All reads and writes go to a QCOW image.</p>
@@ -956,17 +956,17 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="BlockMode.READ_WRITE">
             <td><code>READ_WRITE</code></td>
             <td><code>0</code></td>
             <td><p>Reads and writes are allowed.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="BlockMode.READ_ONLY">
             <td><code>READ_ONLY</code></td>
             <td><code>1</code></td>
             <td><p>Only reads are allowed.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="BlockMode.VOLATILE_WRITE">
             <td><code>VOLATILE_WRITE</code></td>
             <td><code>2</code></td>
             <td><p>Writes are allowed, but are stored in memory, not to disk.</p>
@@ -981,11 +981,11 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Kernel.ZIRCON">
             <td><code>ZIRCON</code></td>
             <td><code>0</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Kernel.LINUX">
             <td><code>LINUX</code></td>
             <td><code>1</code></td>
             <td></td>
@@ -999,18 +999,18 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="MemoryPolicy.GUEST_CACHED">
             <td><code>GUEST_CACHED</code></td>
             <td><code>0</code></td>
             <td><p>Map a VMO as cached memory into the guest physical address space.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="MemoryPolicy.HOST_CACHED">
             <td><code>HOST_CACHED</code></td>
             <td><code>1</code></td>
             <td><p>Map a VMO with 1:1 correspondence with host memory as cached memory into
 the guest physical address space.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="MemoryPolicy.HOST_DEVICE">
             <td><code>HOST_DEVICE</code></td>
             <td><code>2</code></td>
             <td><p>Map a VMO with 1:1 correspondence with host memory as device memory into
@@ -1032,7 +1032,7 @@ the guest physical address space.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="GuestConfig.kernel">
             <td>1</td>
             <td><code>kernel</code></td>
             <td>
@@ -1040,7 +1040,7 @@ the guest physical address space.</p>
             </td>
             <td><p>Which kernel to use. Cannot be changed from the command-line.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="GuestConfig.kernel_path">
             <td>2</td>
             <td><code>kernel_path</code></td>
             <td>
@@ -1048,7 +1048,7 @@ the guest physical address space.</p>
             </td>
             <td><p>The path to load the kernel from. Cannot be changed from the command-line.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="GuestConfig.ramdisk_path">
             <td>3</td>
             <td><code>ramdisk_path</code></td>
             <td>
@@ -1056,7 +1056,7 @@ the guest physical address space.</p>
             </td>
             <td><p>Load the ramdisk_path as an initial RAM disk. Cannot be changed from the command-line.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="GuestConfig.dtb_overlay_path">
             <td>4</td>
             <td><code>dtb_overlay_path</code></td>
             <td>
@@ -1065,7 +1065,7 @@ the guest physical address space.</p>
             <td><p>The file path to the dtb overlay for a linux kernel. Cannot be changed from the
 command-line.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="GuestConfig.block_devices">
             <td>5</td>
             <td><code>block_devices</code></td>
             <td>
@@ -1073,7 +1073,7 @@ command-line.</p>
             </td>
             <td><p>A list of block devices to give the guest. Cannot be changed from the command-line.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="GuestConfig.cmdline">
             <td>6</td>
             <td><code>cmdline</code></td>
             <td>
@@ -1081,7 +1081,7 @@ command-line.</p>
             </td>
             <td><p>The command to start the client with.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="GuestConfig.cmdline_add">
             <td>7</td>
             <td><code>cmdline_add</code></td>
             <td>
@@ -1089,7 +1089,7 @@ command-line.</p>
             </td>
             <td><p>Any additional arguments to add to the cmdline.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="GuestConfig.memory">
             <td>8</td>
             <td><code>memory</code></td>
             <td>
@@ -1097,7 +1097,7 @@ command-line.</p>
             </td>
             <td><p>The layout of memory to be mapped into the guest.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="GuestConfig.interrupts">
             <td>9</td>
             <td><code>interrupts</code></td>
             <td>
@@ -1105,7 +1105,7 @@ command-line.</p>
             </td>
             <td><p>A list of interrupt vectors.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="GuestConfig.cpus">
             <td>10</td>
             <td><code>cpus</code></td>
             <td>
@@ -1113,7 +1113,7 @@ command-line.</p>
             </td>
             <td><p>The number of CPUs to provide to the guest.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="GuestConfig.net_devices">
             <td>11</td>
             <td><code>net_devices</code></td>
             <td>
@@ -1121,7 +1121,7 @@ command-line.</p>
             </td>
             <td><p>A list of specifications for network devices.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="GuestConfig.default_net">
             <td>12</td>
             <td><code>default_net</code></td>
             <td>
@@ -1129,7 +1129,7 @@ command-line.</p>
             </td>
             <td><p>Whether to add a default network device (default).</p>
 </td>
-        </tr><tr>
+        </tr><tr id="GuestConfig.virtio_balloon">
             <td>13</td>
             <td><code>virtio_balloon</code></td>
             <td>
@@ -1137,7 +1137,7 @@ command-line.</p>
             </td>
             <td><p>Enable virtio-balloon (default).</p>
 </td>
-        </tr><tr>
+        </tr><tr id="GuestConfig.virtio_console">
             <td>14</td>
             <td><code>virtio_console</code></td>
             <td>
@@ -1145,7 +1145,7 @@ command-line.</p>
             </td>
             <td><p>Enable virtio-console (default).</p>
 </td>
-        </tr><tr>
+        </tr><tr id="GuestConfig.virtio_gpu">
             <td>15</td>
             <td><code>virtio_gpu</code></td>
             <td>
@@ -1153,7 +1153,7 @@ command-line.</p>
             </td>
             <td><p>Enable virtio-gpu (default).</p>
 </td>
-        </tr><tr>
+        </tr><tr id="GuestConfig.virtio_magma">
             <td>16</td>
             <td><code>virtio_magma</code></td>
             <td>
@@ -1161,7 +1161,7 @@ command-line.</p>
             </td>
             <td><p>Enable virtio-magma (default).</p>
 </td>
-        </tr><tr>
+        </tr><tr id="GuestConfig.virtio_rng">
             <td>17</td>
             <td><code>virtio_rng</code></td>
             <td>
@@ -1169,7 +1169,7 @@ command-line.</p>
             </td>
             <td><p>Enable virtio-rng (default).</p>
 </td>
-        </tr><tr>
+        </tr><tr id="GuestConfig.virtio_vsock">
             <td>18</td>
             <td><code>virtio_vsock</code></td>
             <td>

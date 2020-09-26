@@ -192,19 +192,19 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="MigrationStatus.UNKNOWN">
             <td><code>UNKNOWN</code></td>
             <td><code>1</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="MigrationStatus.IN_PROGRESS">
             <td><code>IN_PROGRESS</code></td>
             <td><code>2</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="MigrationStatus.COMPLETE">
             <td><code>COMPLETE</code></td>
             <td><code>3</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="MigrationStatus.ENCOUNTERED_ERROR">
             <td><code>ENCOUNTERED_ERROR</code></td>
             <td><code>4</code></td>
             <td></td>
@@ -224,14 +224,14 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="MigrationState.status">
             <td>1</td>
             <td><code>status</code></td>
             <td>
                 <code><a class='link' href='#MigrationStatus'>MigrationStatus</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="MigrationState.progress_percentage">
             <td>2</td>
             <td><code>progress_percentage</code></td>
             <td>

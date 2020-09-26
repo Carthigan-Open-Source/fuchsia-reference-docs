@@ -96,7 +96,7 @@ state is read via <code>GetPowerInfo</code>.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BatteryInfo.unit">
             <td><code>unit</code></td>
             <td>
                 <code><a class='link' href='#BatteryUnit'>BatteryUnit</a></code>
@@ -104,7 +104,7 @@ state is read via <code>GetPowerInfo</code>.</p>
             <td><p>capacity unit. all voltage fields are in millivolts</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="BatteryInfo.design_capacity">
             <td><code>design_capacity</code></td>
             <td>
                 <code>uint32</code>
@@ -112,7 +112,7 @@ state is read via <code>GetPowerInfo</code>.</p>
             <td><p>nominal capacity of a new battery</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="BatteryInfo.last_full_capacity">
             <td><code>last_full_capacity</code></td>
             <td>
                 <code>uint32</code>
@@ -120,7 +120,7 @@ state is read via <code>GetPowerInfo</code>.</p>
             <td><p>predicted battery capacity when fully charged</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="BatteryInfo.design_voltage">
             <td><code>design_voltage</code></td>
             <td>
                 <code>uint32</code>
@@ -128,7 +128,7 @@ state is read via <code>GetPowerInfo</code>.</p>
             <td><p>nominal voltage of a new battery</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="BatteryInfo.capacity_warning">
             <td><code>capacity_warning</code></td>
             <td>
                 <code>uint32</code>
@@ -136,7 +136,7 @@ state is read via <code>GetPowerInfo</code>.</p>
             <td><p>capacity when the device will generate a warning notification</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="BatteryInfo.capacity_low">
             <td><code>capacity_low</code></td>
             <td>
                 <code>uint32</code>
@@ -144,7 +144,7 @@ state is read via <code>GetPowerInfo</code>.</p>
             <td><p>capacity when the device will generate a low battery notification</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="BatteryInfo.capacity_granularity_low_warning">
             <td><code>capacity_granularity_low_warning</code></td>
             <td>
                 <code>uint32</code>
@@ -153,7 +153,7 @@ state is read via <code>GetPowerInfo</code>.</p>
 low and warning capacities</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="BatteryInfo.capacity_granularity_warning_full">
             <td><code>capacity_granularity_warning_full</code></td>
             <td>
                 <code>uint32</code>
@@ -162,7 +162,7 @@ low and warning capacities</p>
 and warning capacities</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="BatteryInfo.present_rate">
             <td><code>present_rate</code></td>
             <td>
                 <code>int32</code>
@@ -172,14 +172,14 @@ charging/discharging rate in the capacity unit. positive is charging,
 negative is discharging</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="BatteryInfo.remaining_capacity">
             <td><code>remaining_capacity</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="BatteryInfo.present_voltage">
             <td><code>present_voltage</code></td>
             <td>
                 <code>uint32</code>
@@ -195,14 +195,14 @@ negative is discharging</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SourceInfo.type">
             <td><code>type</code></td>
             <td>
                 <code><a class='link' href='#PowerType'>PowerType</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="SourceInfo.state">
             <td><code>state</code></td>
             <td>
                 <code>uint8</code>
@@ -224,12 +224,12 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="BatteryUnit.MW">
             <td><code>MW</code></td>
             <td><code>0</code></td>
             <td><p>Milliwatts</p>
 </td>
-        </tr><tr>
+        </tr><tr id="BatteryUnit.MA">
             <td><code>MA</code></td>
             <td><code>1</code></td>
             <td><p>Milliamps</p>
@@ -244,11 +244,11 @@ Type: <code>uint8</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="PowerType.AC">
             <td><code>AC</code></td>
             <td><code>0</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="PowerType.BATTERY">
             <td><code>BATTERY</code></td>
             <td><code>1</code></td>
             <td></td>

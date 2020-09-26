@@ -163,14 +163,14 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="EchoMore.first">
             <td><code>first</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="EchoMore.second">
             <td><code>second</code></td>
             <td>
                 <code>uint64</code>
@@ -192,11 +192,11 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="EchoMe.zero">
             <td><code>zero</code></td>
             <td><code>0</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="EchoMe.one">
             <td><code>one</code></td>
             <td><code>1</code></td>
             <td></td>

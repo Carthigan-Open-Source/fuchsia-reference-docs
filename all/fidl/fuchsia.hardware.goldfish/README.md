@@ -592,49 +592,49 @@ particular child drivers.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AddressSpaceChildDriverPingMessage.offset">
             <td><code>offset</code></td>
             <td>
                 <code>uint64</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="AddressSpaceChildDriverPingMessage.size">
             <td><code>size</code></td>
             <td>
                 <code>uint64</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="AddressSpaceChildDriverPingMessage.metadata">
             <td><code>metadata</code></td>
             <td>
                 <code>uint64</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="AddressSpaceChildDriverPingMessage.data0">
             <td><code>data0</code></td>
             <td>
                 <code>uint64</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="AddressSpaceChildDriverPingMessage.data1">
             <td><code>data1</code></td>
             <td>
                 <code>uint64</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="AddressSpaceChildDriverPingMessage.data2">
             <td><code>data2</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="AddressSpaceChildDriverPingMessage.data3">
             <td><code>data3</code></td>
             <td>
                 <code>uint32</code>
@@ -650,7 +650,7 @@ particular child drivers.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ControlDevice_CreateBuffer2_Response.hw_address_page_offset">
             <td><code>hw_address_page_offset</code></td>
             <td>
                 <code>int32</code>
@@ -672,7 +672,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="AddressSpaceChildDriverType.DEFAULT">
             <td><code>DEFAULT</code></td>
             <td><code>0</code></td>
             <td><p>The DEFAULT child driver type is for graphics.</p>
@@ -687,15 +687,15 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="BufferHandleType.INVALID">
             <td><code>INVALID</code></td>
             <td><code>0</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="BufferHandleType.BUFFER">
             <td><code>BUFFER</code></td>
             <td><code>1</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="BufferHandleType.COLOR_BUFFER">
             <td><code>COLOR_BUFFER</code></td>
             <td><code>2</code></td>
             <td></td>
@@ -710,11 +710,11 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ColorBufferFormatType.RGBA">
             <td><code>RGBA</code></td>
             <td><code>6408</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ColorBufferFormatType.BGRA">
             <td><code>BGRA</code></td>
             <td><code>32993</code></td>
             <td></td>
@@ -735,7 +735,7 @@ Includes necessary properties of a Vulkan-backed data buffer.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="CreateBuffer2Params.size">
             <td>1</td>
             <td><code>size</code></td>
             <td>
@@ -745,7 +745,7 @@ Includes necessary properties of a Vulkan-backed data buffer.</p>
 <p>This argument is mandatory. <code>CreateBuffer2()</code> method returns
 <code>ZX_ERR_INVALID_ARGS</code> if <code>size</code> is missing.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="CreateBuffer2Params.memory_property">
             <td>2</td>
             <td><code>memory_property</code></td>
             <td>
@@ -756,7 +756,7 @@ from <code>fuchsia.hardware.goldfish.MEMORY_PROPERTY_*</code> are allowed.</p>
 <p>This argument is mandatory. <code>CreateBuffer2()</code> method returns
 <code>ZX_ERR_INVALID_ARGS</code> if <code>memory_property</code> is missing.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="CreateBuffer2Params.physical_address">
             <td>3</td>
             <td><code>physical_address</code></td>
             <td>
@@ -787,7 +787,7 @@ Includes necessary properties of a Vulkan-backed color buffer.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="CreateColorBuffer2Params.width">
             <td>1</td>
             <td><code>width</code></td>
             <td>
@@ -797,7 +797,7 @@ Includes necessary properties of a Vulkan-backed color buffer.</p>
 <p>This argument is mandatory. <code>CreateColorBuffer2()</code> method returns
 <code>ZX_ERR_INVALID_ARGS</code> if <code>width</code> is missing.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="CreateColorBuffer2Params.height">
             <td>2</td>
             <td><code>height</code></td>
             <td>
@@ -807,7 +807,7 @@ Includes necessary properties of a Vulkan-backed color buffer.</p>
 <p>This argument is mandatory. <code>CreateColorBuffer2()</code> method returns
 <code>ZX_ERR_INVALID_ARGS</code> if <code>height</code> is missing.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="CreateColorBuffer2Params.format">
             <td>3</td>
             <td><code>format</code></td>
             <td>
@@ -817,7 +817,7 @@ Includes necessary properties of a Vulkan-backed color buffer.</p>
 <p>This argument is mandatory. <code>CreateColorBuffer2()</code> method returns
 <code>ZX_ERR_INVALID_ARGS</code> if <code>format</code> is missing.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="CreateColorBuffer2Params.memory_property">
             <td>4</td>
             <td><code>memory_property</code></td>
             <td>
@@ -828,7 +828,7 @@ from <code>fuchsia.hardware.goldfish.MEMORY_PROPERTY_*</code> are allowed.</p>
 <p>This argument is mandatory. <code>CreateColorBuffer2()</code> method returns
 <code>ZX_ERR_INVALID_ARGS</code> if <code>memory_property</code> is missing.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="CreateColorBuffer2Params.physical_address">
             <td>5</td>
             <td><code>physical_address</code></td>
             <td>
@@ -858,13 +858,13 @@ bit, this argument is ignored.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="ControlDevice_CreateBuffer2_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#ControlDevice_CreateBuffer2_Response'>ControlDevice_CreateBuffer2_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ControlDevice_CreateBuffer2_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>

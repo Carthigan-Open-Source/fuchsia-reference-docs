@@ -348,14 +348,14 @@ queued status change, depending on how many status changed happened since the la
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Device_OpenSession_Response.session">
             <td><code>session</code></td>
             <td>
                 <code><a class='link' href='#Session'>Session</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Device_OpenSession_Response.fifos">
             <td><code>fifos</code></td>
             <td>
                 <code><a class='link' href='#Fifos'>Fifos</a></code>
@@ -372,7 +372,7 @@ queued status change, depending on how many status changed happened since the la
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Fifos.rx">
             <td><code>rx</code></td>
             <td>
                 <code>handle&lt;fifo&gt;</code>
@@ -382,7 +382,7 @@ Clients must write 16-bit descriptor indexes to this FIFO to be able to receive
 frames.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Fifos.tx">
             <td><code>tx</code></td>
             <td>
                 <code>handle&lt;fifo&gt;</code>
@@ -409,7 +409,7 @@ parsing are encouraged to just use the <a class='link' href='#FRAME_FEATURES_RAW
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FrameTypeSupport.type">
             <td><code>type</code></td>
             <td>
                 <code><a class='link' href='#FrameType'>FrameType</a></code>
@@ -417,7 +417,7 @@ parsing are encouraged to just use the <a class='link' href='#FRAME_FEATURES_RAW
             <td><p>The frame type this support entry refers to.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="FrameTypeSupport.features">
             <td><code>features</code></td>
             <td>
                 <code>uint32</code>
@@ -425,7 +425,7 @@ parsing are encouraged to just use the <a class='link' href='#FRAME_FEATURES_RAW
             <td><p>The frame type-specific features supported.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="FrameTypeSupport.supported_flags">
             <td><code>supported_flags</code></td>
             <td>
                 <code><a class='link' href='#TxFlags'>TxFlags</a></code>
@@ -443,7 +443,7 @@ parsing are encouraged to just use the <a class='link' href='#FRAME_FEATURES_RAW
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Info.class">
             <td><code>class</code></td>
             <td>
                 <code><a class='link' href='#DeviceClass'>DeviceClass</a></code>
@@ -451,7 +451,7 @@ parsing are encouraged to just use the <a class='link' href='#FRAME_FEATURES_RAW
             <td><p>Device's class, defined in <a class='link' href='#DeviceClass'>DeviceClass</a>.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Info.min_descriptor_length">
             <td><code>min_descriptor_length</code></td>
             <td>
                 <code>uint8</code>
@@ -462,7 +462,7 @@ with this device. Devices that support extra frame metadata inform larger minimu
 lengths that reflect the minimum space needed to be able to store frame metadata.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Info.descriptor_version">
             <td><code>descriptor_version</code></td>
             <td>
                 <code>uint8</code>
@@ -470,7 +470,7 @@ lengths that reflect the minimum space needed to be able to store frame metadata
             <td><p>Accepted descriptor version.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Info.rx_depth">
             <td><code>rx_depth</code></td>
             <td>
                 <code>uint32</code>
@@ -479,7 +479,7 @@ lengths that reflect the minimum space needed to be able to store frame metadata
 <code>rx_depth</code> is calculated based on the size of the actual backing hardware rx queue.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Info.tx_depth">
             <td><code>tx_depth</code></td>
             <td>
                 <code>uint32</code>
@@ -488,7 +488,7 @@ lengths that reflect the minimum space needed to be able to store frame metadata
 <code>tx_depth</code> is calculated based on the size of the actual backing hardware tx queue.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Info.buffer_alignment">
             <td><code>buffer_alignment</code></td>
             <td>
                 <code>uint32</code>
@@ -497,7 +497,7 @@ lengths that reflect the minimum space needed to be able to store frame metadata
 aligned to <code>buffer_alignment</code> relative to the start of the VMO.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Info.max_buffer_length">
             <td><code>max_buffer_length</code></td>
             <td>
                 <code>uint32</code>
@@ -505,7 +505,7 @@ aligned to <code>buffer_alignment</code> relative to the start of the VMO.</p>
             <td><p>Maximum supported length of buffers in the data VMO, in bytes.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Info.min_rx_buffer_length">
             <td><code>min_rx_buffer_length</code></td>
             <td>
                 <code>uint32</code>
@@ -513,7 +513,7 @@ aligned to <code>buffer_alignment</code> relative to the start of the VMO.</p>
             <td><p>The minimum RX buffer length for correct operation, in bytes.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Info.min_tx_buffer_head">
             <td><code>min_tx_buffer_head</code></td>
             <td>
                 <code>uint16</code>
@@ -522,7 +522,7 @@ aligned to <code>buffer_alignment</code> relative to the start of the VMO.</p>
 may choose to reject Tx buffers that do not satisfy this constraint.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Info.min_tx_buffer_tail">
             <td><code>min_tx_buffer_tail</code></td>
             <td>
                 <code>uint16</code>
@@ -531,7 +531,7 @@ may choose to reject Tx buffers that do not satisfy this constraint.</p>
 may choose to reject Tx buffers that to not satisfy this constraint.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Info.rx_types">
             <td><code>rx_types</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#FrameType'>FrameType</a>&gt;[4]</code>
@@ -541,7 +541,7 @@ may choose to reject Tx buffers that to not satisfy this constraint.</p>
 Clients will only receive the frame types they are subscribed to in this session</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Info.tx_types">
             <td><code>tx_types</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#FrameTypeSupport'>FrameTypeSupport</a>&gt;[4]</code>
@@ -556,7 +556,7 @@ type.</p>
 may only support standard EthernetII frames, and not any &quot;raw&quot; Ethernet frame.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Info.rx_accel">
             <td><code>rx_accel</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#RxAcceleration'>RxAcceleration</a>&gt;[16]</code>
@@ -567,7 +567,7 @@ the frame descriptors with semantic acceleration features described by
 of the <code>RX_ACCEL_n</code> flag.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Info.tx_accel">
             <td><code>tx_accel</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#TxAcceleration'>TxAcceleration</a>&gt;[16]</code>
@@ -588,7 +588,7 @@ of the <code>TX_ACCEL_n</code> flag.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SessionInfo.descriptors">
             <td><code>descriptors</code></td>
             <td>
                 <code>handle&lt;vmo&gt;</code>
@@ -597,7 +597,7 @@ of the <code>TX_ACCEL_n</code> flag.</p>
 in this VMO (byte offset = descriptor_length * 8 * index).</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="SessionInfo.data">
             <td><code>data</code></td>
             <td>
                 <code>handle&lt;vmo&gt;</code>
@@ -606,7 +606,7 @@ in this VMO (byte offset = descriptor_length * 8 * index).</p>
 arbitrary regions in <code>data</code>.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="SessionInfo.descriptor_version">
             <td><code>descriptor_version</code></td>
             <td>
                 <code>uint8</code>
@@ -616,7 +616,7 @@ descriptor version, <a class='link' href='#Device.OpenSession'>Device.OpenSessio
 <code>ZX_ERR_NOT_SUPPORTED</code>.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="SessionInfo.descriptor_length">
             <td><code>descriptor_length</code></td>
             <td>
                 <code>uint8</code>
@@ -626,7 +626,7 @@ This is used as a multiplier to find byte offsets in <code>descriptors</code> gi
 passed through the Rx or Tx FIFOs.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="SessionInfo.descriptor_count">
             <td><code>descriptor_count</code></td>
             <td>
                 <code>uint16</code>
@@ -635,7 +635,7 @@ passed through the Rx or Tx FIFOs.</p>
 through either the Rx or Tx FIFO must be in the range [0, <code>descriptor_count</code>).</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="SessionInfo.options">
             <td><code>options</code></td>
             <td>
                 <code><a class='link' href='#SessionFlags'>SessionFlags</a></code>
@@ -643,7 +643,7 @@ through either the Rx or Tx FIFO must be in the range [0, <code>descriptor_count
             <td><p>Extra options.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="SessionInfo.rx_frames">
             <td><code>rx_frames</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#FrameType'>FrameType</a>&gt;[4]</code>
@@ -671,23 +671,23 @@ does not imply any kind of capabilities or behavior.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="DeviceClass.UNKNOWN">
             <td><code>UNKNOWN</code></td>
             <td><code>0</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="DeviceClass.ETHERNET">
             <td><code>ETHERNET</code></td>
             <td><code>1</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="DeviceClass.WLAN">
             <td><code>WLAN</code></td>
             <td><code>2</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="DeviceClass.PPP">
             <td><code>PPP</code></td>
             <td><code>3</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="DeviceClass.BRIDGE">
             <td><code>BRIDGE</code></td>
             <td><code>4</code></td>
             <td></td>
@@ -702,15 +702,15 @@ Type: <code>uint8</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="FrameType.ETHERNET">
             <td><code>ETHERNET</code></td>
             <td><code>1</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="FrameType.IPV4">
             <td><code>IPV4</code></td>
             <td><code>2</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="FrameType.IPV6">
             <td><code>IPV6</code></td>
             <td><code>3</code></td>
             <td></td>
@@ -725,7 +725,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="InfoType.NO_INFO">
             <td><code>NO_INFO</code></td>
             <td><code>0</code></td>
             <td><p>No extra information is available.</p>
@@ -741,18 +741,18 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="MacFilterMode.MULTICAST_FILTER">
             <td><code>MULTICAST_FILTER</code></td>
             <td><code>0</code></td>
             <td><p>Device accepts only unicast frames addressed to its own unicast address, or multicast frames
 that are part of the multicast address filter list.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="MacFilterMode.MULTICAST_PROMISCUOUS">
             <td><code>MULTICAST_PROMISCUOUS</code></td>
             <td><code>1</code></td>
             <td><p>Device accepts unicast frames addressed to its own unicast address, or any multicast frames.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="MacFilterMode.PROMISCUOUS">
             <td><code>PROMISCUOUS</code></td>
             <td><code>2</code></td>
             <td><p>Device accepts all frames.</p>
@@ -769,22 +769,22 @@ by the available values reported in <a class='link' href='#Info.rx_accel'>Info.r
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="RxAcceleration.VALIDATED_ETHERNET_FCS">
             <td><code>VALIDATED_ETHERNET_FCS</code></td>
             <td><code>0</code></td>
             <td><p>Inbound Rx frame validated the Ethernet Frame Check Sequence.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="RxAcceleration.VALIDATED_IPV4_CHECKSUM">
             <td><code>VALIDATED_IPV4_CHECKSUM</code></td>
             <td><code>1</code></td>
             <td><p>Inbound Rx frame validated the IPv4 checksum.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="RxAcceleration.VALIDATED_TCP_CHECKSUM">
             <td><code>VALIDATED_TCP_CHECKSUM</code></td>
             <td><code>2</code></td>
             <td><p>Inbound Rx frame validated the TCP checksum.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="RxAcceleration.VALIDATED_UDP_CHECKSUM">
             <td><code>VALIDATED_UDP_CHECKSUM</code></td>
             <td><code>3</code></td>
             <td><p>Inbound Rx frame validated the UDP checksum.</p>
@@ -801,22 +801,22 @@ by the available values reported in  <a class='link' href='#Info.tx_accel'>Info.
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="TxAcceleration.COMPUTE_ETHERNET_FCS">
             <td><code>COMPUTE_ETHERNET_FCS</code></td>
             <td><code>0</code></td>
             <td><p>Request that device calculate the Ethernet Frame Check Sequence and write it in place.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="TxAcceleration.COMPUTE_IPV4_CHECKSUM">
             <td><code>COMPUTE_IPV4_CHECKSUM</code></td>
             <td><code>1</code></td>
             <td><p>Request that the device calculate the IPv4 checksum and write it in place.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="TxAcceleration.COMPUTE_TCP_CHECKSUM">
             <td><code>COMPUTE_TCP_CHECKSUM</code></td>
             <td><code>2</code></td>
             <td><p>Request that the device calculate the TCP checksum and write it in place.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="TxAcceleration.COMPUTE_UDP_CHECKSUM">
             <td><code>COMPUTE_UDP_CHECKSUM</code></td>
             <td><code>3</code></td>
             <td><p>Request that the device calculate the UDP checksum and write it in place.</p>
@@ -837,7 +837,7 @@ by the available values reported in  <a class='link' href='#Info.tx_accel'>Info.
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="Status.flags">
             <td>1</td>
             <td><code>flags</code></td>
             <td>
@@ -845,7 +845,7 @@ by the available values reported in  <a class='link' href='#Info.tx_accel'>Info.
             </td>
             <td><p>Device status flags.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Status.mtu">
             <td>2</td>
             <td><code>mtu</code></td>
             <td>
@@ -866,13 +866,13 @@ frame, including any header and trailer bytes for whatever protocol the
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Device_OpenSession_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Device_OpenSession_Response'>Device_OpenSession_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Device_OpenSession_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -893,29 +893,29 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="EthernetFeatures.RAW">
             <td>RAW</td>
             <td>1</td>
             <td><p>Device supports any type of ethernet frame. Same as specifying all other flags. Used by
 devices that do not inspect or parse outbound traffic.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="EthernetFeatures.ETHERNET_II">
             <td>ETHERNET_II</td>
             <td>2</td>
             <td><p>Device supports EthernetII frames.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="EthernetFeatures.E_802_1_Q">
             <td>E_802_1_Q</td>
             <td>4</td>
             <td><p>Device supports 802.1q VLAN additions.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="EthernetFeatures.E_802_1_Q_IN_Q">
             <td>E_802_1_Q_IN_Q</td>
             <td>8</td>
             <td><p>Device supports 802.1 q-in-q Multiple VLAN tagging additions. Only meaningful if <code>E_802_1_Q</code>
 is also present.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="EthernetFeatures.E_802_3_LLC_SNAP">
             <td>E_802_3_LLC_SNAP</td>
             <td>16</td>
             <td><p>Device supports 802.3 LLC + SNAP Ethernet frame format.</p>
@@ -932,74 +932,74 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="RxFlags.RX_ACCEL_0">
             <td>RX_ACCEL_0</td>
             <td>1</td>
             <td><p>Acceleration flag 0. Acceleration flags are mapped to the acceleration features reported by
 the <a class='link' href='#Device'>Device</a> in <a class='link' href='#Info.rx_accel'>Info.rx_accel</a>. The
 n-th feature in <code>rx_accel</code> maps to the <code>RX_ACCEL_n</code> <code>RxFlag</code>.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="RxFlags.RX_ACCEL_1">
             <td>RX_ACCEL_1</td>
             <td>2</td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="RxFlags.RX_ACCEL_2">
             <td>RX_ACCEL_2</td>
             <td>4</td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="RxFlags.RX_ACCEL_3">
             <td>RX_ACCEL_3</td>
             <td>8</td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="RxFlags.RX_ACCEL_4">
             <td>RX_ACCEL_4</td>
             <td>16</td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="RxFlags.RX_ACCEL_5">
             <td>RX_ACCEL_5</td>
             <td>32</td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="RxFlags.RX_ACCEL_6">
             <td>RX_ACCEL_6</td>
             <td>64</td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="RxFlags.RX_ACCEL_7">
             <td>RX_ACCEL_7</td>
             <td>128</td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="RxFlags.RX_ACCEL_8">
             <td>RX_ACCEL_8</td>
             <td>256</td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="RxFlags.RX_ACCEL_9">
             <td>RX_ACCEL_9</td>
             <td>512</td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="RxFlags.RX_ACCEL_10">
             <td>RX_ACCEL_10</td>
             <td>1024</td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="RxFlags.RX_ACCEL_11">
             <td>RX_ACCEL_11</td>
             <td>2048</td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="RxFlags.RX_ACCEL_12">
             <td>RX_ACCEL_12</td>
             <td>4096</td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="RxFlags.RX_ACCEL_13">
             <td>RX_ACCEL_13</td>
             <td>8192</td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="RxFlags.RX_ACCEL_14">
             <td>RX_ACCEL_14</td>
             <td>16384</td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="RxFlags.RX_ACCEL_15">
             <td>RX_ACCEL_15</td>
             <td>32768</td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="RxFlags.RX_OVERRUN">
             <td>RX_OVERRUN</td>
             <td>536870912</td>
             <td><p>Device experienced a hardware Rx overrun. Rx overruns are typically set by hardware
@@ -1007,7 +1007,7 @@ controllers when a frame event was detected but the frame data couldn't be captu
 should clear the controller flag once this is set on an inbound frame, so future overruns
 can be detected and reported.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="RxFlags.RX_VALIDATION_ERROR">
             <td>RX_VALIDATION_ERROR</td>
             <td>1073741824</td>
             <td><p>This bit is set if frame validation is performed (such as by hardware acceleration features)
@@ -1016,7 +1016,7 @@ validation fails and never notify the client. Rx frames that failed validation a
 transmitted to the client if the <code>SessionFlags::REPORT_INVALID_RX</code> option is selected when
 creating a session.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="RxFlags.RX_ECHOED_TX">
             <td>RX_ECHOED_TX</td>
             <td>2147483648</td>
             <td><p>This is an echoed Tx frame, created by a Tx request. Can only be set in sessions that have
@@ -1033,7 +1033,7 @@ Type: <code>uint16</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="SessionFlags.PRIMARY">
             <td>PRIMARY</td>
             <td>1</td>
             <td><p>Sessions marked with the <code>PRIMARY</code> bit get the following different treatment:</p>
@@ -1044,7 +1044,7 @@ sessions.</li>
 the backing hardware, if the underlying implementation supports it.</li>
 </ul>
 </td>
-        </tr><tr>
+        </tr><tr id="SessionFlags.LISTEN_TX">
             <td>LISTEN_TX</td>
             <td>2</td>
             <td><p><code>LISTEN_TX</code> sessions will receive any outgoing frames (from all sessions) on its
@@ -1052,7 +1052,7 @@ Rx path. Can be used for snooping traffic. Sessions marked with <code>LISTEN_TX<
 frames, but they should keep in mind that they'll ALWAYS receive those frames back on their
 Rx path (no origin session filtering is performed).</p>
 </td>
-        </tr><tr>
+        </tr><tr id="SessionFlags.REPORT_INVALID_RX">
             <td>REPORT_INVALID_RX</td>
             <td>4</td>
             <td><p>Sessions marked with <code>REPORT_INVALID_RX</code> are interested in receiving frames that were
@@ -1073,7 +1073,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="StatusFlags.ONLINE">
             <td>ONLINE</td>
             <td>1</td>
             <td><p>Device is online, i.e., data path is open and any ongoing sessions may send
@@ -1091,70 +1091,70 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="TxFlags.TX_ACCEL_0">
             <td>TX_ACCEL_0</td>
             <td>1</td>
             <td><p>Acceleration flag 0. Acceleration flags are mapped to the acceleration features reported by
 the <a class='link' href='#Device'>Device</a> in <a class='link' href='#Info.tx_accel'>Info.tx_accel</a>. The
 n-th feature in <code>tx_accel</code> maps to the <code>TX_ACCEL_n</code> <code>TxFlag</code>.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="TxFlags.TX_ACCEL_1">
             <td>TX_ACCEL_1</td>
             <td>2</td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="TxFlags.TX_ACCEL_2">
             <td>TX_ACCEL_2</td>
             <td>4</td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="TxFlags.TX_ACCEL_3">
             <td>TX_ACCEL_3</td>
             <td>8</td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="TxFlags.TX_ACCEL_4">
             <td>TX_ACCEL_4</td>
             <td>16</td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="TxFlags.TX_ACCEL_5">
             <td>TX_ACCEL_5</td>
             <td>32</td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="TxFlags.TX_ACCEL_6">
             <td>TX_ACCEL_6</td>
             <td>64</td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="TxFlags.TX_ACCEL_7">
             <td>TX_ACCEL_7</td>
             <td>128</td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="TxFlags.TX_ACCEL_8">
             <td>TX_ACCEL_8</td>
             <td>256</td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="TxFlags.TX_ACCEL_9">
             <td>TX_ACCEL_9</td>
             <td>512</td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="TxFlags.TX_ACCEL_10">
             <td>TX_ACCEL_10</td>
             <td>1024</td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="TxFlags.TX_ACCEL_11">
             <td>TX_ACCEL_11</td>
             <td>2048</td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="TxFlags.TX_ACCEL_12">
             <td>TX_ACCEL_12</td>
             <td>4096</td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="TxFlags.TX_ACCEL_13">
             <td>TX_ACCEL_13</td>
             <td>8192</td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="TxFlags.TX_ACCEL_14">
             <td>TX_ACCEL_14</td>
             <td>16384</td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="TxFlags.TX_ACCEL_15">
             <td>TX_ACCEL_15</td>
             <td>32768</td>
             <td></td>
@@ -1170,25 +1170,25 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="TxReturnFlags.TX_RET_NOT_SUPPORTED">
             <td>TX_RET_NOT_SUPPORTED</td>
             <td>1</td>
             <td><p>Requested operation in <code>inbound_flags</code> is not supported; the frame was not sent.
 Always set in conjunction with <code>TX_RET_ERROR</code>.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="TxReturnFlags.TX_RET_OUT_OF_RESOURCES">
             <td>TX_RET_OUT_OF_RESOURCES</td>
             <td>2</td>
             <td><p>Could not allocate resources to send frame.
 Always set in conjunction with <code>TX_RET_ERROR</code>.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="TxReturnFlags.TX_RET_NOT_AVAILABLE">
             <td>TX_RET_NOT_AVAILABLE</td>
             <td>4</td>
             <td><p>Device is not available (offline or disconnected); the frame was not sent.
 Always set in conjunction with <code>TX_RET_ERROR</code>.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="TxReturnFlags.TX_RET_ERROR">
             <td>TX_RET_ERROR</td>
             <td>2147483648</td>
             <td></td>

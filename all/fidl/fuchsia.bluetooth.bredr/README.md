@@ -462,14 +462,14 @@ dropped if results are received while too many results are unacknowledged.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Attribute.id">
             <td><code>id</code></td>
             <td>
                 <code>uint16</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Attribute.element">
             <td><code>element</code></td>
             <td>
                 <code><a class='link' href='#DataElement'>DataElement</a></code>
@@ -496,21 +496,21 @@ See Bluetooth Specification v5.2 Vol 3, Part B, Section 5.1.11</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ProfileDescriptor.profile_id">
             <td><code>profile_id</code></td>
             <td>
                 <code><a class='link' href='#ServiceClassProfileIdentifier'>ServiceClassProfileIdentifier</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="ProfileDescriptor.major_version">
             <td><code>major_version</code></td>
             <td>
                 <code>uint8</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="ProfileDescriptor.minor_version">
             <td><code>minor_version</code></td>
             <td>
                 <code>uint8</code>
@@ -535,7 +535,7 @@ See Bluetooth Specification v5.2 Vol 3, Part B, Section 5.1.11</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Profile_Connect_Response.channel">
             <td><code>channel</code></td>
             <td>
                 <code><a class='link' href='#Channel'>Channel</a></code>
@@ -553,14 +553,14 @@ Usually used to describe a protocol endpoint in a ProtocolDescriptorList</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ProtocolDescriptor.protocol">
             <td><code>protocol</code></td>
             <td>
                 <code><a class='link' href='#ProtocolIdentifier'>ProtocolIdentifier</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="ProtocolDescriptor.params">
             <td><code>params</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#DataElement'>DataElement</a>&gt;[255]</code>
@@ -584,15 +584,15 @@ streaming, and <code>SOURCE</code>/<code>SINK</code> should match the direction 
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="A2dpDirectionPriority.NORMAL">
             <td><code>NORMAL</code></td>
             <td><code>1</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="A2dpDirectionPriority.SOURCE">
             <td><code>SOURCE</code></td>
             <td><code>2</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="A2dpDirectionPriority.SINK">
             <td><code>SINK</code></td>
             <td><code>3</code></td>
             <td></td>
@@ -609,11 +609,11 @@ description of each mode, see Bluetooth Spec v5.2, Vol 3, Part A, Sec 2.4.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ChannelMode.BASIC">
             <td><code>BASIC</code></td>
             <td><code>1</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ChannelMode.ENHANCED_RETRANSMISSION">
             <td><code>ENHANCED_RETRANSMISSION</code></td>
             <td><code>2</code></td>
             <td></td>
@@ -631,59 +631,59 @@ https://www.bluetooth.com/specifications/assigned-numbers/service-discovery</p>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ProtocolIdentifier.SDP">
             <td><code>SDP</code></td>
             <td><code>1</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ProtocolIdentifier.RFCOMM">
             <td><code>RFCOMM</code></td>
             <td><code>3</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ProtocolIdentifier.ATT">
             <td><code>ATT</code></td>
             <td><code>7</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ProtocolIdentifier.OBEX">
             <td><code>OBEX</code></td>
             <td><code>8</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ProtocolIdentifier.BNEP">
             <td><code>BNEP</code></td>
             <td><code>15</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ProtocolIdentifier.HIDP">
             <td><code>HIDP</code></td>
             <td><code>17</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ProtocolIdentifier.HARDCOPY_CONTROL_CHANNEL">
             <td><code>HARDCOPY_CONTROL_CHANNEL</code></td>
             <td><code>18</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ProtocolIdentifier.HARDCOPY_DATA_CHANNEL">
             <td><code>HARDCOPY_DATA_CHANNEL</code></td>
             <td><code>20</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ProtocolIdentifier.HARDCOPY_NOTIFICATION">
             <td><code>HARDCOPY_NOTIFICATION</code></td>
             <td><code>22</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ProtocolIdentifier.AVCTP">
             <td><code>AVCTP</code></td>
             <td><code>23</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ProtocolIdentifier.AVDTP">
             <td><code>AVDTP</code></td>
             <td><code>25</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ProtocolIdentifier.MCAP_CONTROL_CHANNEL">
             <td><code>MCAP_CONTROL_CHANNEL</code></td>
             <td><code>30</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ProtocolIdentifier.MCAP_DATA_CHANNEL">
             <td><code>MCAP_DATA_CHANNEL</code></td>
             <td><code>31</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ProtocolIdentifier.L2CAP">
             <td><code>L2CAP</code></td>
             <td><code>256</code></td>
             <td></td>
@@ -702,151 +702,151 @@ https://www.bluetooth.com/specifications/assigned-numbers/service-discovery</p>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ServiceClassProfileIdentifier.SERIAL_PORT">
             <td><code>SERIAL_PORT</code></td>
             <td><code>4353</code></td>
             <td><p>ServiceDiscoveryService and BrowseGroupDescriptorService claimed by Fuchsia</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ServiceClassProfileIdentifier.DIALUP_NETWORKING">
             <td><code>DIALUP_NETWORKING</code></td>
             <td><code>4355</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ServiceClassProfileIdentifier.OBEX_OBJECT_PUSH">
             <td><code>OBEX_OBJECT_PUSH</code></td>
             <td><code>4357</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ServiceClassProfileIdentifier.OPEX_FILE_TRANSFER">
             <td><code>OPEX_FILE_TRANSFER</code></td>
             <td><code>4358</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ServiceClassProfileIdentifier.HEADSET">
             <td><code>HEADSET</code></td>
             <td><code>4360</code></td>
             <td><p>Headset Profile (HSP)</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ServiceClassProfileIdentifier.HEADSET_AUDIO_GATEWAY">
             <td><code>HEADSET_AUDIO_GATEWAY</code></td>
             <td><code>4370</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ServiceClassProfileIdentifier.HEADSET_HS">
             <td><code>HEADSET_HS</code></td>
             <td><code>4401</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ServiceClassProfileIdentifier.AUDIO_SOURCE">
             <td><code>AUDIO_SOURCE</code></td>
             <td><code>4362</code></td>
             <td><p>Advanced Audio Distribution Profile (A2DP)</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ServiceClassProfileIdentifier.AUDIO_SINK">
             <td><code>AUDIO_SINK</code></td>
             <td><code>4363</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ServiceClassProfileIdentifier.ADVANCED_AUDIO_DISTRIBUTION">
             <td><code>ADVANCED_AUDIO_DISTRIBUTION</code></td>
             <td><code>4365</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ServiceClassProfileIdentifier.AV_REMOTE_CONTROL_TARGET">
             <td><code>AV_REMOTE_CONTROL_TARGET</code></td>
             <td><code>4364</code></td>
             <td><p>Audio/Video Remote Control Profile (AVRCP)</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ServiceClassProfileIdentifier.AV_REMOTE_CONTROL">
             <td><code>AV_REMOTE_CONTROL</code></td>
             <td><code>4366</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ServiceClassProfileIdentifier.AV_REMOTE_CONTROL_CONTROLLER">
             <td><code>AV_REMOTE_CONTROL_CONTROLLER</code></td>
             <td><code>4367</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ServiceClassProfileIdentifier.PANU">
             <td><code>PANU</code></td>
             <td><code>4373</code></td>
             <td><p>Personal Area Networking (PAN)</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ServiceClassProfileIdentifier.NAP">
             <td><code>NAP</code></td>
             <td><code>4374</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ServiceClassProfileIdentifier.GN">
             <td><code>GN</code></td>
             <td><code>4375</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ServiceClassProfileIdentifier.HANDSFREE">
             <td><code>HANDSFREE</code></td>
             <td><code>4382</code></td>
             <td><p>Basic Printing and Basic Imaging Profiles omitted (unsupported)
 Hands-Free Profile (HFP)</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ServiceClassProfileIdentifier.HANDSFREE_AUDIO_GATEWAY">
             <td><code>HANDSFREE_AUDIO_GATEWAY</code></td>
             <td><code>4383</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ServiceClassProfileIdentifier.SIM_ACCESS">
             <td><code>SIM_ACCESS</code></td>
             <td><code>4397</code></td>
             <td><p>Human Interface Device and Hardcopy Cable Replacement Profile omitted (unsupported)</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ServiceClassProfileIdentifier.PHONEBOOK_PCE">
             <td><code>PHONEBOOK_PCE</code></td>
             <td><code>4398</code></td>
             <td><p>Phonebook Access Profile (PBAP)</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ServiceClassProfileIdentifier.PHONEBOOK_PSE">
             <td><code>PHONEBOOK_PSE</code></td>
             <td><code>4399</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ServiceClassProfileIdentifier.PHONEBOOK">
             <td><code>PHONEBOOK</code></td>
             <td><code>4400</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ServiceClassProfileIdentifier.MESSAGE_ACCESS_SERVER">
             <td><code>MESSAGE_ACCESS_SERVER</code></td>
             <td><code>4402</code></td>
             <td><p>Message Access Profile (MAP)</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ServiceClassProfileIdentifier.MESSAGE_NOTIFICATION_SERVER">
             <td><code>MESSAGE_NOTIFICATION_SERVER</code></td>
             <td><code>4403</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ServiceClassProfileIdentifier.MESSAGE_ACCESS_PROFILE">
             <td><code>MESSAGE_ACCESS_PROFILE</code></td>
             <td><code>4404</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ServiceClassProfileIdentifier.MPS_PROFILE">
             <td><code>MPS_PROFILE</code></td>
             <td><code>4410</code></td>
             <td><p>GNSS and 3DSP omitted (unsupported)
 Multi-Profile Specification (MPS)</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ServiceClassProfileIdentifier.MPS_CLASS">
             <td><code>MPS_CLASS</code></td>
             <td><code>4411</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ServiceClassProfileIdentifier.VIDEO_SOURCE">
             <td><code>VIDEO_SOURCE</code></td>
             <td><code>4867</code></td>
             <td><p>Calendar, Task, and Notes Profile omitted (unsupported)
 Device ID used by Fuchsia
 Video Distribution Profile (VDP)</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ServiceClassProfileIdentifier.VIDEO_SINK">
             <td><code>VIDEO_SINK</code></td>
             <td><code>4868</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ServiceClassProfileIdentifier.VIDEO_DISTRIBUTION">
             <td><code>VIDEO_DISTRIBUTION</code></td>
             <td><code>4869</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ServiceClassProfileIdentifier.HDP">
             <td><code>HDP</code></td>
             <td><code>5120</code></td>
             <td><p>Health Device Profile (HDP)</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ServiceClassProfileIdentifier.HDP_SOURCE">
             <td><code>HDP_SOURCE</code></td>
             <td><code>5121</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ServiceClassProfileIdentifier.HDP_SINK">
             <td><code>HDP_SINK</code></td>
             <td><code>5122</code></td>
             <td></td>
@@ -866,7 +866,7 @@ Video Distribution Profile (VDP)</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="Channel.socket">
             <td>1</td>
             <td><code>socket</code></td>
             <td>
@@ -875,7 +875,7 @@ Video Distribution Profile (VDP)</p>
             <td><p>Socket interface for sending/receiving SDUs on the channel.
 Always present.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Channel.channel_mode">
             <td>2</td>
             <td><code>channel_mode</code></td>
             <td>
@@ -884,7 +884,7 @@ Always present.</p>
             <td><p>Channel mode accepted by the peer.
 Always present.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Channel.max_tx_sdu_size">
             <td>3</td>
             <td><code>max_tx_sdu_size</code></td>
             <td>
@@ -893,7 +893,7 @@ Always present.</p>
             <td><p>Maximum SDU size the peer is capable of accepting.
 Always present.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Channel.ext_direction">
             <td>4</td>
             <td><code>ext_direction</code></td>
             <td>
@@ -914,7 +914,7 @@ Present only if supported by the host.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="ChannelParameters.channel_mode">
             <td>1</td>
             <td><code>channel_mode</code></td>
             <td>
@@ -922,7 +922,7 @@ Present only if supported by the host.</p>
             </td>
             <td><p>Optional. If not provided, BASIC will be used.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ChannelParameters.max_rx_sdu_size">
             <td>2</td>
             <td><code>max_rx_sdu_size</code></td>
             <td>
@@ -932,7 +932,7 @@ Present only if supported by the host.</p>
 provided, the size will be determined by the Bluetooth system.  No guarantees are given
 regarding the size selected.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ChannelParameters.security_requirements">
             <td>3</td>
             <td><code>security_requirements</code></td>
             <td>
@@ -956,7 +956,7 @@ See Bluetooth Specification v5.2 Vol 3, Part B, Sections 5.1.15 through 5.1.17</
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="Information.language">
             <td>1</td>
             <td><code>language</code></td>
             <td>
@@ -966,7 +966,7 @@ See Bluetooth Specification v5.2 Vol 3, Part B, Sections 5.1.15 through 5.1.17</
 Must be two characters long and a valid ICO 639:1988 identifier.
 Must be present.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Information.name">
             <td>2</td>
             <td><code>name</code></td>
             <td>
@@ -974,7 +974,7 @@ Must be present.</p>
             </td>
             <td><p>Service name</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Information.description">
             <td>3</td>
             <td><code>description</code></td>
             <td>
@@ -982,7 +982,7 @@ Must be present.</p>
             </td>
             <td><p>A human-readable description</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Information.provider">
             <td>4</td>
             <td><code>provider</code></td>
             <td>
@@ -1002,7 +1002,7 @@ Must be present.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="L2capParameters.psm">
             <td>1</td>
             <td><code>psm</code></td>
             <td>
@@ -1010,7 +1010,7 @@ Must be present.</p>
             </td>
             <td><p>Required. Dynamic PSM for the connection. See the defined PSMs in <code>service.fidl</code>.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="L2capParameters.parameters">
             <td>2</td>
             <td><code>parameters</code></td>
             <td>
@@ -1030,7 +1030,7 @@ Must be present.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="RfcommParameters.channel">
             <td>1</td>
             <td><code>channel</code></td>
             <td>
@@ -1050,7 +1050,7 @@ Must be present.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="SecurityRequirements.authentication_required">
             <td>1</td>
             <td><code>authentication_required</code></td>
             <td>
@@ -1059,7 +1059,7 @@ Must be present.</p>
             <td><p>If present and true, the physical link must be authenticated with man-in-the-middle attack
 protection to access this service.  If missing, authentication is not required.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="SecurityRequirements.secure_connections_required">
             <td>2</td>
             <td><code>secure_connections_required</code></td>
             <td>
@@ -1081,7 +1081,7 @@ support Secure Connections.  See Bluetooth Spec v5.2, Vol 3, Part C, Sec 5.2.2.8
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="ServiceDefinition.service_class_uuids">
             <td>1</td>
             <td><code>service_class_uuids</code></td>
             <td>
@@ -1090,7 +1090,7 @@ support Secure Connections.  See Bluetooth Spec v5.2, Vol 3, Part C, Sec 5.2.2.8
             <td><p>UUIDs of service classes that this service record conforms to.
 This field is required - all advertised services must have at least one service class.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ServiceDefinition.protocol_descriptor_list">
             <td>2</td>
             <td><code>protocol_descriptor_list</code></td>
             <td>
@@ -1100,7 +1100,7 @@ This field is required - all advertised services must have at least one service 
 service, with their protocol-specific identifiers.
 This is ordered from lowest level (typically L2CAP) to highest.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ServiceDefinition.additional_protocol_descriptor_lists">
             <td>3</td>
             <td><code>additional_protocol_descriptor_lists</code></td>
             <td>
@@ -1109,7 +1109,7 @@ This is ordered from lowest level (typically L2CAP) to highest.</p>
             <td><p>Additional protocol descriptor lists, if the service requires more channels
 in addition to the main service.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ServiceDefinition.profile_descriptors">
             <td>4</td>
             <td><code>profile_descriptors</code></td>
             <td>
@@ -1117,7 +1117,7 @@ in addition to the main service.</p>
             </td>
             <td><p>Bluetooth profiles that are supported by this service.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ServiceDefinition.information">
             <td>5</td>
             <td><code>information</code></td>
             <td>
@@ -1126,7 +1126,7 @@ in addition to the main service.</p>
             <td><p>Human-readable service information, in one or more languages.
 The first set of information is considered the primary language.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ServiceDefinition.additional_attributes">
             <td>6</td>
             <td><code>additional_attributes</code></td>
             <td>
@@ -1147,13 +1147,13 @@ All of these attributes should have an Attribute ID above 0x0200.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="AudioDirectionExt_SetPriority_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#AudioDirectionExt_SetPriority_Response'>AudioDirectionExt_SetPriority_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="AudioDirectionExt_SetPriority_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#ErrorCode'>ErrorCode</a></code>
@@ -1167,14 +1167,14 @@ All of these attributes should have an Attribute ID above 0x0200.</p>
 <p>The channel and relevant parameters for a connection.</p>
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="ConnectParameters.l2cap">
             <td><code>l2cap</code></td>
             <td>
                 <code><a class='link' href='#L2capParameters'>L2capParameters</a></code>
             </td>
             <td><p>An L2CAP connection.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ConnectParameters.rfcomm">
             <td><code>rfcomm</code></td>
             <td>
                 <code><a class='link' href='#RfcommParameters'>RfcommParameters</a></code>
@@ -1190,85 +1190,85 @@ All of these attributes should have an Attribute ID above 0x0200.</p>
 expresssed in DataElements.</p>
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="DataElement.int8">
             <td><code>int8</code></td>
             <td>
                 <code>int8</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="DataElement.int16">
             <td><code>int16</code></td>
             <td>
                 <code>int16</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="DataElement.int32">
             <td><code>int32</code></td>
             <td>
                 <code>int32</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="DataElement.int64">
             <td><code>int64</code></td>
             <td>
                 <code>int64</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="DataElement.uint8">
             <td><code>uint8</code></td>
             <td>
                 <code>uint8</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="DataElement.uint16">
             <td><code>uint16</code></td>
             <td>
                 <code>uint16</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="DataElement.uint32">
             <td><code>uint32</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="DataElement.uint64">
             <td><code>uint64</code></td>
             <td>
                 <code>uint64</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="DataElement.str">
             <td><code>str</code></td>
             <td>
                 <code>string[1024]</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="DataElement.url">
             <td><code>url</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.url/'>fuchsia.url</a>/<a class='link' href='../fuchsia.url/#Url'>Url</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="DataElement.uuid">
             <td><code>uuid</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Uuid'>Uuid</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="DataElement.b">
             <td><code>b</code></td>
             <td>
                 <code>bool</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="DataElement.sequence">
             <td><code>sequence</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#DataElement'>DataElement</a>&gt;[255]</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="DataElement.alternatives">
             <td><code>alternatives</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#DataElement'>DataElement</a>&gt;[255]</code>
@@ -1281,13 +1281,13 @@ expresssed in DataElements.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Profile_Advertise_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Profile_Advertise_Response'>Profile_Advertise_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Profile_Advertise_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#ErrorCode'>ErrorCode</a></code>
@@ -1300,13 +1300,13 @@ expresssed in DataElements.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Profile_Connect_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Profile_Connect_Response'>Profile_Connect_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Profile_Connect_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#ErrorCode'>ErrorCode</a></code>

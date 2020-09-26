@@ -17,7 +17,7 @@ units.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Inset.top">
             <td><code>top</code></td>
             <td>
                 <code>int32</code>
@@ -26,7 +26,7 @@ units.</p>
 the rectangle.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Inset.right">
             <td><code>right</code></td>
             <td>
                 <code>int32</code>
@@ -35,7 +35,7 @@ the rectangle.</p>
 the rectangle.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Inset.bottom">
             <td><code>bottom</code></td>
             <td>
                 <code>int32</code>
@@ -44,7 +44,7 @@ the rectangle.</p>
 of the rectangle.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Inset.left">
             <td><code>left</code></td>
             <td>
                 <code>int32</code>
@@ -66,7 +66,7 @@ units.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="InsetF.top">
             <td><code>top</code></td>
             <td>
                 <code>float32</code>
@@ -75,7 +75,7 @@ units.</p>
 the rectangle.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="InsetF.right">
             <td><code>right</code></td>
             <td>
                 <code>float32</code>
@@ -84,7 +84,7 @@ the rectangle.</p>
 the rectangle.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="InsetF.bottom">
             <td><code>bottom</code></td>
             <td>
                 <code>float32</code>
@@ -93,7 +93,7 @@ the rectangle.</p>
 of the rectangle.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="InsetF.left">
             <td><code>left</code></td>
             <td>
                 <code>float32</code>
@@ -115,7 +115,7 @@ units.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Point.x">
             <td><code>x</code></td>
             <td>
                 <code>int32</code>
@@ -123,7 +123,7 @@ units.</p>
             <td><p>The number of units along the x-axis.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Point.y">
             <td><code>y</code></td>
             <td>
                 <code>int32</code>
@@ -144,7 +144,7 @@ units.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Point3F.x">
             <td><code>x</code></td>
             <td>
                 <code>float32</code>
@@ -152,7 +152,7 @@ units.</p>
             <td><p>The number of units along the x-axis.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Point3F.y">
             <td><code>y</code></td>
             <td>
                 <code>float32</code>
@@ -160,7 +160,7 @@ units.</p>
             <td><p>The number of units along the y-axis.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Point3F.z">
             <td><code>z</code></td>
             <td>
                 <code>float32</code>
@@ -181,7 +181,7 @@ units.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PointF.x">
             <td><code>x</code></td>
             <td>
                 <code>float32</code>
@@ -189,7 +189,7 @@ units.</p>
             <td><p>The number of units along the x-axis.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="PointF.y">
             <td><code>y</code></td>
             <td>
                 <code>float32</code>
@@ -215,7 +215,7 @@ units.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RRectF.x">
             <td><code>x</code></td>
             <td>
                 <code>float32</code>
@@ -223,7 +223,7 @@ units.</p>
             <td><p>The location of the origin of the region in the x-axis.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="RRectF.y">
             <td><code>y</code></td>
             <td>
                 <code>float32</code>
@@ -231,7 +231,7 @@ units.</p>
             <td><p>The location of the origin of the region in the y-axis.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="RRectF.width">
             <td><code>width</code></td>
             <td>
                 <code>float32</code>
@@ -242,7 +242,7 @@ increasing along the x-axis. If <code>width</code> is negative, the region inclu
 x values starting at <code>x</code> and decreasing along the x-axis.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="RRectF.height">
             <td><code>height</code></td>
             <td>
                 <code>float32</code>
@@ -253,7 +253,7 @@ and increasing along the y-axis. If <code>height</code> is negative, the region
 includes y values starting at <code>y</code> and decreasing along the y-axis.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="RRectF.top_left_radius_x">
             <td><code>top_left_radius_x</code></td>
             <td>
                 <code>float32</code>
@@ -263,7 +263,7 @@ x-axis.</p>
 <p>Must not be negative.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="RRectF.top_left_radius_y">
             <td><code>top_left_radius_y</code></td>
             <td>
                 <code>float32</code>
@@ -273,7 +273,7 @@ y-axis.</p>
 <p>Must not be negative.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="RRectF.top_right_radius_x">
             <td><code>top_right_radius_x</code></td>
             <td>
                 <code>float32</code>
@@ -283,7 +283,7 @@ x-axis.</p>
 <p>Must not be negative.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="RRectF.top_right_radius_y">
             <td><code>top_right_radius_y</code></td>
             <td>
                 <code>float32</code>
@@ -293,7 +293,7 @@ y-axis.</p>
 <p>Must not be negative.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="RRectF.bottom_left_radius_x">
             <td><code>bottom_left_radius_x</code></td>
             <td>
                 <code>float32</code>
@@ -303,7 +303,7 @@ x-axis.</p>
 <p>Must not be negative.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="RRectF.bottom_left_radius_y">
             <td><code>bottom_left_radius_y</code></td>
             <td>
                 <code>float32</code>
@@ -313,7 +313,7 @@ y-axis.</p>
 <p>Must not be negative.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="RRectF.bottom_right_radius_x">
             <td><code>bottom_right_radius_x</code></td>
             <td>
                 <code>float32</code>
@@ -323,7 +323,7 @@ x-axis.</p>
 <p>Must not be negative.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="RRectF.bottom_right_radius_y">
             <td><code>bottom_right_radius_y</code></td>
             <td>
                 <code>float32</code>
@@ -347,7 +347,7 @@ units.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Rect.x">
             <td><code>x</code></td>
             <td>
                 <code>int32</code>
@@ -355,7 +355,7 @@ units.</p>
             <td><p>The location of the origin of the rectangle in the x-axis.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Rect.y">
             <td><code>y</code></td>
             <td>
                 <code>int32</code>
@@ -363,7 +363,7 @@ units.</p>
             <td><p>The location of the origin of the rectangle in the y-axis.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Rect.width">
             <td><code>width</code></td>
             <td>
                 <code>int32</code>
@@ -374,7 +374,7 @@ increasing along the x-axis. If <code>width</code> is negative, the region inclu
 x values starting at <code>x</code> and decreasing along the x-axis.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Rect.height">
             <td><code>height</code></td>
             <td>
                 <code>int32</code>
@@ -399,7 +399,7 @@ units.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RectF.x">
             <td><code>x</code></td>
             <td>
                 <code>float32</code>
@@ -407,7 +407,7 @@ units.</p>
             <td><p>The location of the origin of the rectangle in the x-axis.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="RectF.y">
             <td><code>y</code></td>
             <td>
                 <code>float32</code>
@@ -415,7 +415,7 @@ units.</p>
             <td><p>The location of the origin of the rectangle in the y-axis.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="RectF.width">
             <td><code>width</code></td>
             <td>
                 <code>float32</code>
@@ -426,7 +426,7 @@ increasing along the x-axis. If <code>width</code> is negative, the region inclu
 x values starting at <code>x</code> and decreasing along the x-axis.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="RectF.height">
             <td><code>height</code></td>
             <td>
                 <code>float32</code>
@@ -453,7 +453,7 @@ dimensions are meaningful, and, if they are meaningful, what they mean.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Size.width">
             <td><code>width</code></td>
             <td>
                 <code>int32</code>
@@ -461,7 +461,7 @@ dimensions are meaningful, and, if they are meaningful, what they mean.</p>
             <td><p>The distance along the x-axis.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Size.height">
             <td><code>height</code></td>
             <td>
                 <code>int32</code>
@@ -486,7 +486,7 @@ dimensions are meaningful, and, if they are meaningful, what they mean.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SizeF.width">
             <td><code>width</code></td>
             <td>
                 <code>float32</code>
@@ -494,7 +494,7 @@ dimensions are meaningful, and, if they are meaningful, what they mean.</p>
             <td><p>The distance along the x-axis.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="SizeF.height">
             <td><code>height</code></td>
             <td>
                 <code>float32</code>
@@ -516,7 +516,7 @@ where <code>(x', y', z', w') = M (x, y, z, 1)</code>.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Transform.matrix">
             <td><code>matrix</code></td>
             <td>
                 <code>float32[16]</code>

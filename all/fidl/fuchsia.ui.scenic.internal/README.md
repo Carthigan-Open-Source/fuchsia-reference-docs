@@ -720,7 +720,7 @@ with an empty array being returned if no compositors were found at all.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ContentLinkToken.value">
             <td><code>value</code></td>
             <td>
                 <code>handle&lt;eventpair&gt;</code>
@@ -736,7 +736,7 @@ with an empty array being returned if no compositors were found at all.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Flatland_Present_Response.num_presents_remaining">
             <td><code>num_presents_remaining</code></td>
             <td>
                 <code>uint32</code>
@@ -753,7 +753,7 @@ with an empty array being returned if no compositors were found at all.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="GraphLinkToken.value">
             <td><code>value</code></td>
             <td>
                 <code>handle&lt;eventpair&gt;</code>
@@ -769,14 +769,14 @@ with an empty array being returned if no compositors were found at all.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SnapshotResult.success">
             <td><code>success</code></td>
             <td>
                 <code>bool</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="SnapshotResult.buffer">
             <td><code>buffer</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
@@ -792,14 +792,14 @@ with an empty array being returned if no compositors were found at all.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Vec2.x">
             <td><code>x</code></td>
             <td>
                 <code>float32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Vec2.y">
             <td><code>y</code></td>
             <td>
                 <code>float32</code>
@@ -821,7 +821,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ContentLinkStatus.CONTENT_HAS_PRESENTED">
             <td><code>CONTENT_HAS_PRESENTED</code></td>
             <td><code>0</code></td>
             <td><p>The underlying Graph has connected its Link, called Present(), and the acquisition fences
@@ -838,7 +838,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Error.BAD_OPERATION">
             <td><code>BAD_OPERATION</code></td>
             <td><code>0</code></td>
             <td></td>
@@ -855,11 +855,11 @@ a display, some pieces of information (such as pixel scale) may be unavailable.<
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="GraphLinkStatus.CONNECTED_TO_DISPLAY">
             <td><code>CONNECTED_TO_DISPLAY</code></td>
             <td><code>0</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="GraphLinkStatus.DISCONNECTED_FROM_DISPLAY">
             <td><code>DISCONNECTED_FROM_DISPLAY</code></td>
             <td><code>1</code></td>
             <td></td>
@@ -873,19 +873,19 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Orientation.CCW_0_DEGREES">
             <td><code>CCW_0_DEGREES</code></td>
             <td><code>0</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Orientation.CCW_90_DEGREES">
             <td><code>CCW_90_DEGREES</code></td>
             <td><code>1</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Orientation.CCW_180_DEGREES">
             <td><code>CCW_180_DEGREES</code></td>
             <td><code>2</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Orientation.CCW_270_DEGREES">
             <td><code>CCW_270_DEGREES</code></td>
             <td><code>3</code></td>
             <td></td>
@@ -906,7 +906,7 @@ uses the backing BufferCollection. See CreateImage() for more information.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="ImageProperties.width">
             <td>1</td>
             <td><code>width</code></td>
             <td>
@@ -914,7 +914,7 @@ uses the backing BufferCollection. See CreateImage() for more information.</p>
             </td>
             <td><p>The width of the Image in pixels.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ImageProperties.height">
             <td>2</td>
             <td><code>height</code></td>
             <td>
@@ -937,7 +937,7 @@ may lay out content properly before their first call to Present().</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="LayoutInfo.logical_size">
             <td>1</td>
             <td><code>logical_size</code></td>
             <td>
@@ -946,7 +946,7 @@ may lay out content properly before their first call to Present().</p>
             <td><p>The layout size of a Graph in logical pixels, defined by the parent’s call to
 SetLinkProperties(). Clients should re-layout their content when this value changes.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="LayoutInfo.pixel_scale">
             <td>2</td>
             <td><code>pixel_scale</code></td>
             <td>
@@ -969,7 +969,7 @@ Transforms, will be used to compute the LayoutInfo for the child of the Link.</p
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="LinkProperties.logical_size">
             <td>1</td>
             <td><code>logical_size</code></td>
             <td>
@@ -989,13 +989,13 @@ LayoutInfo.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Flatland_Present_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Flatland_Present_Response'>Flatland_Present_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Flatland_Present_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>

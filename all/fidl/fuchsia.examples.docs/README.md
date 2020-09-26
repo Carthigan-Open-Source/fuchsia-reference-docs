@@ -1647,14 +1647,14 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Arrays.matrix">
             <td><code>matrix</code></td>
             <td>
                 <code>float32[16]</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Arrays.form">
             <td><code>form</code></td>
             <td>
                 <code>[10]</code>
@@ -1670,14 +1670,14 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Calculator_Divide_Response.quotient">
             <td><code>quotient</code></td>
             <td>
                 <code>int32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Calculator_Divide_Response.remainder">
             <td><code>remainder</code></td>
             <td>
                 <code>int32</code>
@@ -1693,7 +1693,7 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Cart.items">
             <td><code>items</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#Item'>Item</a>&gt;</code>
@@ -1709,35 +1709,35 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Circle.filled">
             <td><code>filled</code></td>
             <td>
                 <code>bool</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Circle.center">
             <td><code>center</code></td>
             <td>
                 <code><a class='link' href='#CirclePoint'>CirclePoint</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Circle.radius">
             <td><code>radius</code></td>
             <td>
                 <code>float32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Circle.color">
             <td><code>color</code></td>
             <td>
                 <code><a class='link' href='#Color'>Color</a>?</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Circle.dashed">
             <td><code>dashed</code></td>
             <td>
                 <code>bool</code>
@@ -1753,14 +1753,14 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CirclePoint.x">
             <td><code>x</code></td>
             <td>
                 <code>float32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="CirclePoint.y">
             <td><code>y</code></td>
             <td>
                 <code>float32</code>
@@ -1785,21 +1785,21 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Color.r">
             <td><code>r</code></td>
             <td>
                 <code>float32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Color.g">
             <td><code>g</code></td>
             <td>
                 <code>float32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Color.b">
             <td><code>b</code></td>
             <td>
                 <code>float32</code>
@@ -1833,14 +1833,14 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Document.title">
             <td><code>title</code></td>
             <td>
                 <code>string[40]</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Document.description">
             <td><code>description</code></td>
             <td>
                 <code>string?</code>
@@ -1865,7 +1865,7 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="File_GetBuffer_Response.buffer">
             <td><code>buffer</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a>?</code>
@@ -1890,7 +1890,7 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Frobinator_Frobinate_Response.value">
             <td><code>value</code></td>
             <td>
                 <code><a class='link' href='#SuccessValue'>SuccessValue</a></code>
@@ -1906,14 +1906,14 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Handles.h">
             <td><code>h</code></td>
             <td>
                 <code>handle&lt;handle&gt;</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Handles.c">
             <td><code>c</code></td>
             <td>
                 <code>handle&lt;channel&gt;?</code>
@@ -1947,7 +1947,7 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Ipv4Address.octets">
             <td><code>octets</code></td>
             <td>
                 <code>uint8[4]</code>
@@ -1963,14 +1963,14 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Item.product">
             <td><code>product</code></td>
             <td>
                 <code><a class='link' href='#Product'>Product</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Item.quantity">
             <td><code>quantity</code></td>
             <td>
                 <code>uint32</code>
@@ -1995,14 +1995,14 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Message.baseline">
             <td><code>baseline</code></td>
             <td>
                 <code><a class='link' href='#StoryID'>StoryID</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Message.chapters">
             <td><code>chapters</code></td>
             <td>
                 <code><a class='link' href='#up_to_five'>up_to_five</a></code>
@@ -2018,21 +2018,21 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MyRequest.serial">
             <td><code>serial</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="MyRequest.key">
             <td><code>key</code></td>
             <td>
                 <code>string</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="MyRequest.options">
             <td><code>options</code></td>
             <td>
                 <code>vector&lt;uint32&gt;</code>
@@ -2058,7 +2058,7 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MyStruct.f">
             <td><code>f</code></td>
             <td>
                 <code>int32</code>
@@ -2083,14 +2083,14 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Order.beverage">
             <td><code>beverage</code></td>
             <td>
                 <code><a class='link' href='#Beverage'>Beverage</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Order.vessel">
             <td><code>vessel</code></td>
             <td>
                 <code><a class='link' href='#Vessel'>Vessel</a></code>
@@ -2106,14 +2106,14 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Point.x">
             <td><code>x</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Point.y">
             <td><code>y</code></td>
             <td>
                 <code>uint32</code>
@@ -2129,14 +2129,14 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PokeCmd.x">
             <td><code>x</code></td>
             <td>
                 <code>int32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="PokeCmd.y">
             <td><code>y</code></td>
             <td>
                 <code>int32</code>
@@ -2152,7 +2152,7 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ProdCmd.message">
             <td><code>message</code></td>
             <td>
                 <code>string[64]</code>
@@ -2168,28 +2168,28 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Product.sku">
             <td><code>sku</code></td>
             <td>
                 <code>string</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Product.name">
             <td><code>name</code></td>
             <td>
                 <code>string</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Product.description">
             <td><code>description</code></td>
             <td>
                 <code>string?</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Product.price">
             <td><code>price</code></td>
             <td>
                 <code>uint32</code>
@@ -2205,14 +2205,14 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RawBytes.head">
             <td><code>head</code></td>
             <td>
                 <code>uint8</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="RawBytes.rest">
             <td><code>rest</code></td>
             <td>
                 <code>vector&lt;uint8&gt;</code>
@@ -2228,21 +2228,21 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Record.c">
             <td><code>c</code></td>
             <td>
                 <code><a class='link' href='#Calculator'>Calculator</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Record.s">
             <td><code>s</code></td>
             <td>
                 <code>request&lt;<a class='link' href='#Science'>Science</a>&gt;</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Record.r">
             <td><code>r</code></td>
             <td>
                 <code><a class='link' href='#RealCalculator'>RealCalculator</a>?</code>
@@ -2258,14 +2258,14 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Rect.top_left">
             <td><code>top_left</code></td>
             <td>
                 <code><a class='link' href='#Point'>Point</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Rect.bottom_right">
             <td><code>bottom_right</code></td>
             <td>
                 <code><a class='link' href='#Point'>Point</a></code>
@@ -2281,7 +2281,7 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Region.rects">
             <td><code>rects</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#Rect'>Rect</a>&gt;</code>
@@ -2315,14 +2315,14 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Scene.background_rgb">
             <td><code>background_rgb</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>16742399</td>
-        </tr><tr>
+        </tr><tr id="Scene.foreground_rgb">
             <td><code>foreground_rgb</code></td>
             <td>
                 <code>uint32</code>
@@ -2338,35 +2338,35 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Sprite.x">
             <td><code>x</code></td>
             <td>
                 <code>float32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Sprite.y">
             <td><code>y</code></td>
             <td>
                 <code>float32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Sprite.index">
             <td><code>index</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Sprite.color">
             <td><code>color</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Sprite.visible">
             <td><code>visible</code></td>
             <td>
                 <code>bool</code>
@@ -2400,7 +2400,7 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Token.opaque">
             <td><code>opaque</code></td>
             <td>
                 <code>uint8[16]</code>
@@ -2416,35 +2416,35 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Vectors.params">
             <td><code>params</code></td>
             <td>
                 <code>vector&lt;int32&gt;[10]</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Vectors.blob">
             <td><code>blob</code></td>
             <td>
                 <code>vector&lt;uint8&gt;</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Vectors.nullable_vector_of_strings">
             <td><code>nullable_vector_of_strings</code></td>
             <td>
                 <code>vector&lt;string&gt;[24]?</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Vectors.vector_of_nullable_strings">
             <td><code>vector_of_nullable_strings</code></td>
             <td>
                 <code>vector&lt;string&gt;</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Vectors.complex">
             <td><code>complex</code></td>
             <td>
                 <code>vector&lt;vector&lt;array&gt;&gt;</code>
@@ -2461,7 +2461,7 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ViolinWidget.id">
             <td><code>id</code></td>
             <td>
                 <code>uint64</code>
@@ -2469,7 +2469,7 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
             <td><p>A monotonically increasing id, uniquely identifying the widget.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="ViolinWidget.location">
             <td><code>location</code></td>
             <td>
                 <code><a class='link' href='#Point'>Point</a></code>
@@ -2487,7 +2487,7 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Widget.id">
             <td><code>id</code></td>
             <td>
                 <code>uint64</code>
@@ -2495,7 +2495,7 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
             <td><p>A monotonically increasing id, uniquely identifying the widget.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Widget.location">
             <td><code>location</code></td>
             <td>
                 <code><a class='link' href='#Point'>Point</a></code>
@@ -2538,19 +2538,19 @@ Type: <code>uint8</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Beverage.WATER">
             <td><code>WATER</code></td>
             <td><code>0</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Beverage.COFFEE">
             <td><code>COFFEE</code></td>
             <td><code>1</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Beverage.TEA">
             <td><code>TEA</code></td>
             <td><code>2</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Beverage.WHISKEY">
             <td><code>WHISKEY</code></td>
             <td><code>3</code></td>
             <td></td>
@@ -2564,7 +2564,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="DivisionError.DIVIDE_BY_ZERO">
             <td><code>DIVIDE_BY_ZERO</code></td>
             <td><code>1</code></td>
             <td></td>
@@ -2578,11 +2578,11 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="MyErrorCode.MISSING_FOO">
             <td><code>MISSING_FOO</code></td>
             <td><code>1</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="MyErrorCode.NO_BAR">
             <td><code>NO_BAR</code></td>
             <td><code>2</code></td>
             <td></td>
@@ -2596,15 +2596,15 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="MyStatusCode.OK">
             <td><code>OK</code></td>
             <td><code>0</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="MyStatusCode.MISSING_FOO">
             <td><code>MISSING_FOO</code></td>
             <td><code>1</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="MyStatusCode.NO_BAR">
             <td><code>NO_BAR</code></td>
             <td><code>2</code></td>
             <td></td>
@@ -2618,19 +2618,19 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Vessel.CUP">
             <td><code>CUP</code></td>
             <td><code>0</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Vessel.BOWL">
             <td><code>BOWL</code></td>
             <td><code>1</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Vessel.TUREEN">
             <td><code>TUREEN</code></td>
             <td><code>2</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Vessel.JUG">
             <td><code>JUG</code></td>
             <td><code>3</code></td>
             <td></td>
@@ -2649,21 +2649,21 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="Profile.locales">
             <td>1</td>
             <td><code>locales</code></td>
             <td>
                 <code>vector&lt;string&gt;</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Profile.calendars">
             <td>2</td>
             <td><code>calendars</code></td>
             <td>
                 <code>vector&lt;string&gt;</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Profile.time_zones">
             <td>3</td>
             <td><code>time_zones</code></td>
             <td>
@@ -2681,42 +2681,42 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="Settings.magnification_enabled">
             <td>1</td>
             <td><code>magnification_enabled</code></td>
             <td>
                 <code>bool</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Settings.magnification_zoom_factor">
             <td>2</td>
             <td><code>magnification_zoom_factor</code></td>
             <td>
                 <code>float32</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Settings.screen_reader_enabled">
             <td>3</td>
             <td><code>screen_reader_enabled</code></td>
             <td>
                 <code>bool</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Settings.color_inversion_enabled">
             <td>4</td>
             <td><code>color_inversion_enabled</code></td>
             <td>
                 <code>bool</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Settings.color_correction">
             <td>5</td>
             <td><code>color_correction</code></td>
             <td>
                 <code><a class='link' href='#ColorCorrection'>ColorCorrection</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Settings.color_adjustment_matrix">
             <td>6</td>
             <td><code>color_adjustment_matrix</code></td>
             <td>
@@ -2734,21 +2734,21 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="Value.command">
             <td>1</td>
             <td><code>command</code></td>
             <td>
                 <code>int16</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Value.data">
             <td>2</td>
             <td><code>data</code></td>
             <td>
                 <code><a class='link' href='#Circle'>Circle</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Value.offset">
             <td>3</td>
             <td><code>offset</code></td>
             <td>
@@ -2766,13 +2766,13 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Calculator_Divide_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Calculator_Divide_Response'>Calculator_Divide_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Calculator_Divide_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#DivisionError'>DivisionError</a></code>
@@ -2785,13 +2785,13 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Command.create_resource">
             <td><code>create_resource</code></td>
             <td>
                 <code><a class='link' href='#CreateResource'>CreateResource</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Command.release_resource">
             <td><code>release_resource</code></td>
             <td>
                 <code><a class='link' href='#ReleaseResource'>ReleaseResource</a></code>
@@ -2804,13 +2804,13 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="File_GetBuffer_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#File_GetBuffer_Response'>File_GetBuffer_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="File_GetBuffer_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -2823,13 +2823,13 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="FlexibleEither.left">
             <td><code>left</code></td>
             <td>
                 <code><a class='link' href='#Left'>Left</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="FlexibleEither.right">
             <td><code>right</code></td>
             <td>
                 <code><a class='link' href='#Right'>Right</a></code>
@@ -2842,13 +2842,13 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Frobinator_Frobinate_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Frobinator_Frobinate_Response'>Frobinator_Frobinate_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Frobinator_Frobinate_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#MyErrorCode'>MyErrorCode</a></code>
@@ -2861,13 +2861,13 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="ImplicitlyStrictEither.left">
             <td><code>left</code></td>
             <td>
                 <code><a class='link' href='#Left'>Left</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ImplicitlyStrictEither.right">
             <td><code>right</code></td>
             <td>
                 <code><a class='link' href='#Right'>Right</a></code>
@@ -2880,13 +2880,13 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="MyCommand.poke">
             <td><code>poke</code></td>
             <td>
                 <code><a class='link' href='#PokeCmd'>PokeCmd</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="MyCommand.prod">
             <td><code>prod</code></td>
             <td>
                 <code><a class='link' href='#ProdCmd'>ProdCmd</a></code>
@@ -2899,13 +2899,13 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="StrictEither.left">
             <td><code>left</code></td>
             <td>
                 <code><a class='link' href='#Left'>Left</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="StrictEither.right">
             <td><code>right</code></td>
             <td>
                 <code><a class='link' href='#Right'>Right</a></code>
@@ -2918,19 +2918,19 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="UnionValue.command">
             <td><code>command</code></td>
             <td>
                 <code>int16</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="UnionValue.data">
             <td><code>data</code></td>
             <td>
                 <code><a class='link' href='#Circle'>Circle</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="UnionValue.offset">
             <td><code>offset</code></td>
             <td>
                 <code>float64</code>
@@ -2950,15 +2950,15 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="InfoFeatures.WLAN">
             <td>WLAN</td>
             <td>1</td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="InfoFeatures.SYNTH">
             <td>SYNTH</td>
             <td>2</td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="InfoFeatures.LOOPBACK">
             <td>LOOPBACK</td>
             <td>4</td>
             <td></td>
@@ -2972,15 +2972,15 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="InfoFeaturesBits.WLAN">
             <td>WLAN</td>
             <td>1</td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="InfoFeaturesBits.SYNTH">
             <td>SYNTH</td>
             <td>2</td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="InfoFeaturesBits.LOOPBACK">
             <td>LOOPBACK</td>
             <td>4</td>
             <td></td>
@@ -2994,15 +2994,15 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="InfoFeaturesHex.WLAN">
             <td>WLAN</td>
             <td>1</td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="InfoFeaturesHex.SYNTH">
             <td>SYNTH</td>
             <td>2</td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="InfoFeaturesHex.LOOPBACK">
             <td>LOOPBACK</td>
             <td>4</td>
             <td></td>
@@ -3016,11 +3016,11 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Mode.Read">
             <td>Read</td>
             <td>1</td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Mode.Write">
             <td>Write</td>
             <td>2</td>
             <td></td>

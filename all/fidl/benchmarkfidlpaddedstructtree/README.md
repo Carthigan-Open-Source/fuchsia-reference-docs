@@ -13,14 +13,14 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PaddedStructTree1.a">
             <td><code>a</code></td>
             <td>
                 <code>uint8</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="PaddedStructTree1.b">
             <td><code>b</code></td>
             <td>
                 <code>uint32</code>
@@ -36,14 +36,14 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PaddedStructTree2.left">
             <td><code>left</code></td>
             <td>
                 <code><a class='link' href='#PaddedStructTree1'>PaddedStructTree1</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="PaddedStructTree2.right">
             <td><code>right</code></td>
             <td>
                 <code><a class='link' href='#PaddedStructTree1'>PaddedStructTree1</a></code>
@@ -59,14 +59,14 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PaddedStructTree3.left">
             <td><code>left</code></td>
             <td>
                 <code><a class='link' href='#PaddedStructTree2'>PaddedStructTree2</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="PaddedStructTree3.right">
             <td><code>right</code></td>
             <td>
                 <code><a class='link' href='#PaddedStructTree2'>PaddedStructTree2</a></code>
@@ -82,14 +82,14 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PaddedStructTree4.left">
             <td><code>left</code></td>
             <td>
                 <code><a class='link' href='#PaddedStructTree3'>PaddedStructTree3</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="PaddedStructTree4.right">
             <td><code>right</code></td>
             <td>
                 <code><a class='link' href='#PaddedStructTree3'>PaddedStructTree3</a></code>
@@ -105,14 +105,14 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PaddedStructTree5.left">
             <td><code>left</code></td>
             <td>
                 <code><a class='link' href='#PaddedStructTree4'>PaddedStructTree4</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="PaddedStructTree5.right">
             <td><code>right</code></td>
             <td>
                 <code><a class='link' href='#PaddedStructTree4'>PaddedStructTree4</a></code>
@@ -128,14 +128,14 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PaddedStructTree6.left">
             <td><code>left</code></td>
             <td>
                 <code><a class='link' href='#PaddedStructTree5'>PaddedStructTree5</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="PaddedStructTree6.right">
             <td><code>right</code></td>
             <td>
                 <code><a class='link' href='#PaddedStructTree5'>PaddedStructTree5</a></code>
@@ -151,14 +151,14 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PaddedStructTree7.left">
             <td><code>left</code></td>
             <td>
                 <code><a class='link' href='#PaddedStructTree6'>PaddedStructTree6</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="PaddedStructTree7.right">
             <td><code>right</code></td>
             <td>
                 <code><a class='link' href='#PaddedStructTree6'>PaddedStructTree6</a></code>
@@ -174,14 +174,14 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PaddedStructTree8.left">
             <td><code>left</code></td>
             <td>
                 <code><a class='link' href='#PaddedStructTree7'>PaddedStructTree7</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="PaddedStructTree8.right">
             <td><code>right</code></td>
             <td>
                 <code><a class='link' href='#PaddedStructTree7'>PaddedStructTree7</a></code>

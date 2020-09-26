@@ -188,7 +188,7 @@ number of work items.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="LatencyHistogram.buckets">
             <td><code>buckets</code></td>
             <td>
                 <code>uint64[10]</code>
@@ -204,7 +204,7 @@ number of work items.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="OwnedChannelDevice_ScheduleWork_Response.histogram">
             <td><code>histogram</code></td>
             <td>
                 <code><a class='link' href='#LatencyHistogram'>LatencyHistogram</a></code>
@@ -229,7 +229,7 @@ number of work items.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TestDevice_GetDoneEvent_Response.event">
             <td><code>event</code></td>
             <td>
                 <code>handle&lt;event&gt;</code>
@@ -270,13 +270,13 @@ number of work items.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="OwnedChannelDevice_ScheduleWork_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#OwnedChannelDevice_ScheduleWork_Response'>OwnedChannelDevice_ScheduleWork_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="OwnedChannelDevice_ScheduleWork_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -289,13 +289,13 @@ number of work items.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="TestDevice_GetChannel_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#TestDevice_GetChannel_Response'>TestDevice_GetChannel_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="TestDevice_GetChannel_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -308,13 +308,13 @@ number of work items.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="TestDevice_GetDoneEvent_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#TestDevice_GetDoneEvent_Response'>TestDevice_GetDoneEvent_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="TestDevice_GetDoneEvent_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -327,13 +327,13 @@ number of work items.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="TestDevice_ScheduleWorkDifferentThread_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#TestDevice_ScheduleWorkDifferentThread_Response'>TestDevice_ScheduleWorkDifferentThread_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="TestDevice_ScheduleWorkDifferentThread_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -346,13 +346,13 @@ number of work items.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="TestDevice_ScheduleWork_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#TestDevice_ScheduleWork_Response'>TestDevice_ScheduleWork_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="TestDevice_ScheduleWork_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>

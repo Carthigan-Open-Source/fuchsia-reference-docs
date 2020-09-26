@@ -93,12 +93,12 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="KeyEventStatus.HANDLED">
             <td><code>HANDLED</code></td>
             <td><code>1</code></td>
             <td><p>The key event was handled and its further propagation should be stopped.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="KeyEventStatus.NOT_HANDLED">
             <td><code>NOT_HANDLED</code></td>
             <td><code>2</code></td>
             <td><p>The key event wasn't handled and should be delivered to other clients or listeners.</p>
@@ -114,24 +114,24 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="KeyEventType.PRESSED">
             <td><code>PRESSED</code></td>
             <td><code>1</code></td>
             <td><p>Key is pressed down.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="KeyEventType.RELEASED">
             <td><code>RELEASED</code></td>
             <td><code>2</code></td>
             <td><p>Key is released.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="KeyEventType.SYNC">
             <td><code>SYNC</code></td>
             <td><code>3</code></td>
             <td><p>Key was pressed while the client wasn't able to receive it, e.g new device connected
 with a key held down or before system was started.
 Client should not handle this as a key press.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="KeyEventType.CANCEL">
             <td><code>CANCEL</code></td>
             <td><code>4</code></td>
             <td><p>Key was released while the client wasn't able to receive it, e.g device was disconnected
@@ -154,7 +154,7 @@ Client should not handle this as a key release.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="KeyEvent.timestamp">
             <td>1</td>
             <td><code>timestamp</code></td>
             <td>
@@ -162,7 +162,7 @@ Client should not handle this as a key release.</p>
             </td>
             <td><p>Time in nanoseconds when the event was recorded, in the <code>CLOCK_MONOTONIC</code> time base.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="KeyEvent.type">
             <td>2</td>
             <td><code>type</code></td>
             <td>
@@ -170,7 +170,7 @@ Client should not handle this as a key release.</p>
             </td>
             <td><p>Type of event.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="KeyEvent.key">
             <td>3</td>
             <td><code>key</code></td>
             <td>
@@ -178,7 +178,7 @@ Client should not handle this as a key release.</p>
             </td>
             <td><p>Identifies the key ignoring modifiers, layout, prior key events, etc.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="KeyEvent.modifiers">
             <td>4</td>
             <td><code>modifiers</code></td>
             <td>
@@ -220,17 +220,17 @@ of other keys when used in combination with them.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Modifiers.CAPS_LOCK">
             <td>CAPS_LOCK</td>
             <td>1</td>
             <td><p>Applies when the <code>CAPS_LOCK</code> modifier is locked.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Modifiers.NUM_LOCK">
             <td>NUM_LOCK</td>
             <td>2</td>
             <td><p>Applies when the <code>NUM_LOCK</code> modifier is locked.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Modifiers.SCROLL_LOCK">
             <td>SCROLL_LOCK</td>
             <td>4</td>
             <td><p>Applies when the <code>SCROLL_LOCK</code> modifier is locked.</p>

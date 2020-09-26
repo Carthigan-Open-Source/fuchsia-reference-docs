@@ -47,7 +47,7 @@ This interface is additionally exported to the Overnet mesh.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BeginTransfer.new_destination_node">
             <td><code>new_destination_node</code></td>
             <td>
                 <code><a class='link' href='#NodeId'>NodeId</a></code>
@@ -55,7 +55,7 @@ This interface is additionally exported to the Overnet mesh.</p>
             <td><p>The new owner of this stream endpoint.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="BeginTransfer.transfer_key">
             <td><code>transfer_key</code></td>
             <td>
                 <code><a class='link' href='#TransferKey'>TransferKey</a></code>
@@ -73,7 +73,7 @@ This interface is additionally exported to the Overnet mesh.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ChannelHandle.rights">
             <td><code>rights</code></td>
             <td>
                 <code><a class='link' href='#ChannelRights'>ChannelRights</a></code>
@@ -81,7 +81,7 @@ This interface is additionally exported to the Overnet mesh.</p>
             <td><p>The handle rights that are given to this handle.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="ChannelHandle.stream_ref">
             <td><code>stream_ref</code></td>
             <td>
                 <code><a class='link' href='#StreamRef'>StreamRef</a></code>
@@ -101,7 +101,7 @@ advertised service <code>service_name</code>.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ConnectToService.service_name">
             <td><code>service_name</code></td>
             <td>
                 <code>string[255]</code>
@@ -109,7 +109,7 @@ advertised service <code>service_name</code>.</p>
             <td><p>Which service to connect to.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="ConnectToService.stream_ref">
             <td><code>stream_ref</code></td>
             <td>
                 <code><a class='link' href='#StreamRef'>StreamRef</a></code>
@@ -117,7 +117,7 @@ advertised service <code>service_name</code>.</p>
             <td><p>On which QUIC stream will this service connection be formed.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="ConnectToService.rights">
             <td><code>rights</code></td>
             <td>
                 <code><a class='link' href='#ChannelRights'>ChannelRights</a></code>
@@ -125,7 +125,7 @@ advertised service <code>service_name</code>.</p>
             <td><p>The channel rights for this connection.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="ConnectToService.options">
             <td><code>options</code></td>
             <td>
                 <code><a class='link' href='#ConnectToServiceOptions'>ConnectToServiceOptions</a></code>
@@ -154,7 +154,7 @@ identified by <code>to</code>.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="LinkStatus.to">
             <td><code>to</code></td>
             <td>
                 <code><a class='link' href='#NodeId'>NodeId</a></code>
@@ -162,7 +162,7 @@ identified by <code>to</code>.</p>
             <td><p>Link target node.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="LinkStatus.local_id">
             <td><code>local_id</code></td>
             <td>
                 <code><a class='link' href='#LinkId'>LinkId</a></code>
@@ -172,7 +172,7 @@ The link owner must guarantee that the tuple (to, local_id) is unique
 for each of it's held links.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="LinkStatus.metrics">
             <td><code>metrics</code></td>
             <td>
                 <code><a class='link' href='#LinkMetrics'>LinkMetrics</a></code>
@@ -190,7 +190,7 @@ for each of it's held links.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="NodeId.id">
             <td><code>id</code></td>
             <td>
                 <code>uint64</code>
@@ -208,7 +208,7 @@ labelled <code>transfer_key</code>.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="OpenTransfer.stream_id">
             <td><code>stream_id</code></td>
             <td>
                 <code><a class='link' href='#StreamId'>StreamId</a></code>
@@ -216,7 +216,7 @@ labelled <code>transfer_key</code>.</p>
             <td><p>On which QUIC stream will this service connection be formed.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="OpenTransfer.transfer_key">
             <td><code>transfer_key</code></td>
             <td>
                 <code><a class='link' href='#TransferKey'>TransferKey</a></code>
@@ -234,7 +234,7 @@ labelled <code>transfer_key</code>.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SocketHandle.rights">
             <td><code>rights</code></td>
             <td>
                 <code><a class='link' href='#SocketRights'>SocketRights</a></code>
@@ -242,7 +242,7 @@ labelled <code>transfer_key</code>.</p>
             <td><p>The handle rights that are given to this handle.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="SocketHandle.stream_ref">
             <td><code>stream_ref</code></td>
             <td>
                 <code><a class='link' href='#StreamRef'>StreamRef</a></code>
@@ -251,7 +251,7 @@ labelled <code>transfer_key</code>.</p>
 The protocol over said stream will be a <code>ZirconSocket</code>.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="SocketHandle.socket_type">
             <td><code>socket_type</code></td>
             <td>
                 <code><a class='link' href='#SocketType'>SocketType</a></code>
@@ -270,7 +270,7 @@ mesh.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StreamId.id">
             <td><code>id</code></td>
             <td>
                 <code>uint64</code>
@@ -287,7 +287,7 @@ mesh.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TransferInitiator.stream_id">
             <td><code>stream_id</code></td>
             <td>
                 <code><a class='link' href='#StreamId'>StreamId</a></code>
@@ -297,7 +297,7 @@ proxy end will be sent via this unidirectional QUIC stream and should
 be processed <em>prior</em> to processing any messages from the new endpoint.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="TransferInitiator.new_destination_node">
             <td><code>new_destination_node</code></td>
             <td>
                 <code><a class='link' href='#NodeId'>NodeId</a></code>
@@ -306,7 +306,7 @@ be processed <em>prior</em> to processing any messages from the new endpoint.</p
 Note that this <em>may</em> be the same node that receives this message.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="TransferInitiator.transfer_key">
             <td><code>transfer_key</code></td>
             <td>
                 <code><a class='link' href='#TransferKey'>TransferKey</a></code>
@@ -324,7 +324,7 @@ Note that this <em>may</em> be the same node that receives this message.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TransferWaiter.stream_id">
             <td><code>stream_id</code></td>
             <td>
                 <code><a class='link' href='#StreamId'>StreamId</a></code>
@@ -334,7 +334,7 @@ proxy end will be sent via this unidirectional QUIC stream and should
 be processed <em>prior</em> to processing any messages from the new endpoint.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="TransferWaiter.transfer_key">
             <td><code>transfer_key</code></td>
             <td>
                 <code><a class='link' href='#TransferKey'>TransferKey</a></code>
@@ -358,7 +358,7 @@ to the link set</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="UpdateLinkStatus.link_status">
             <td><code>link_status</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#LinkStatus'>LinkStatus</a>&gt;</code>
@@ -376,7 +376,7 @@ to the link set</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ZirconChannelMessage.bytes">
             <td><code>bytes</code></td>
             <td>
                 <code>vector&lt;uint8&gt;[65536]</code>
@@ -384,7 +384,7 @@ to the link set</li>
             <td><p>Bytes part of the payload.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="ZirconChannelMessage.handles">
             <td><code>handles</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#ZirconHandle'>ZirconHandle</a>&gt;[64]</code>
@@ -408,22 +408,22 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Implementation.UNIT_TEST">
             <td><code>UNIT_TEST</code></td>
             <td><code>0</code></td>
             <td><p>Some unit test... shouldn't be seen in the wild.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Implementation.OVERNET_STACK">
             <td><code>OVERNET_STACK</code></td>
             <td><code>1</code></td>
             <td><p>The overnetstack daemon on Fuchsia.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Implementation.ASCENDD">
             <td><code>ASCENDD</code></td>
             <td><code>2</code></td>
             <td><p>The non-Fuchsia routing daemon Ascendd.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Implementation.HOIST_RUST_CRATE">
             <td><code>HOIST_RUST_CRATE</code></td>
             <td><code>3</code></td>
             <td><p>The <code>hoist</code> Rust crate embedding Overnet.</p>
@@ -439,17 +439,17 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="OperatingSystem.FUCHSIA">
             <td><code>FUCHSIA</code></td>
             <td><code>0</code></td>
             <td><p>Fuchsia</p>
 </td>
-        </tr><tr>
+        </tr><tr id="OperatingSystem.LINUX">
             <td><code>LINUX</code></td>
             <td><code>1</code></td>
             <td><p>Linux</p>
 </td>
-        </tr><tr>
+        </tr><tr id="OperatingSystem.MAC">
             <td><code>MAC</code></td>
             <td><code>2</code></td>
             <td><p>MacOS</p>
@@ -465,12 +465,12 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="SocketType.DATAGRAM">
             <td><code>DATAGRAM</code></td>
             <td><code>0</code></td>
             <td><p>A datagram oriented socket.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="SocketType.STREAM">
             <td><code>STREAM</code></td>
             <td><code>1</code></td>
             <td><p>A stream oriented socket.</p>
@@ -491,7 +491,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="AscenddLinkConfig.path">
             <td>1</td>
             <td><code>path</code></td>
             <td>
@@ -499,7 +499,7 @@ Type: <code>uint32</code>
             </td>
             <td><p>Path to the ascendd socket.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="AscenddLinkConfig.connection_label">
             <td>2</td>
             <td><code>connection_label</code></td>
             <td>
@@ -556,7 +556,7 @@ message on the connection stream.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="LinkDiagnosticInfo.source">
             <td>1</td>
             <td><code>source</code></td>
             <td>
@@ -564,7 +564,7 @@ message on the connection stream.</p>
             </td>
             <td><p>Source address.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="LinkDiagnosticInfo.destination">
             <td>2</td>
             <td><code>destination</code></td>
             <td>
@@ -572,7 +572,7 @@ message on the connection stream.</p>
             </td>
             <td><p>Destination address.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="LinkDiagnosticInfo.source_local_id">
             <td>3</td>
             <td><code>source_local_id</code></td>
             <td>
@@ -580,7 +580,7 @@ message on the connection stream.</p>
             </td>
             <td><p>Source identifier for this link.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="LinkDiagnosticInfo.received_packets">
             <td>4</td>
             <td><code>received_packets</code></td>
             <td>
@@ -588,7 +588,7 @@ message on the connection stream.</p>
             </td>
             <td><p>Number of packets received.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="LinkDiagnosticInfo.sent_packets">
             <td>5</td>
             <td><code>sent_packets</code></td>
             <td>
@@ -596,7 +596,7 @@ message on the connection stream.</p>
             </td>
             <td><p>Number of packets sent.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="LinkDiagnosticInfo.received_bytes">
             <td>6</td>
             <td><code>received_bytes</code></td>
             <td>
@@ -604,7 +604,7 @@ message on the connection stream.</p>
             </td>
             <td><p>Number of bytes received.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="LinkDiagnosticInfo.sent_bytes">
             <td>7</td>
             <td><code>sent_bytes</code></td>
             <td>
@@ -612,7 +612,7 @@ message on the connection stream.</p>
             </td>
             <td><p>Number of bytes sent.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="LinkDiagnosticInfo.round_trip_time_microseconds">
             <td>8</td>
             <td><code>round_trip_time_microseconds</code></td>
             <td>
@@ -620,7 +620,7 @@ message on the connection stream.</p>
             </td>
             <td><p>Round trip time for the connection in microseconds.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="LinkDiagnosticInfo.pings_sent">
             <td>9</td>
             <td><code>pings_sent</code></td>
             <td>
@@ -628,7 +628,7 @@ message on the connection stream.</p>
             </td>
             <td><p>Number of ping requests sent.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="LinkDiagnosticInfo.packets_forwarded">
             <td>10</td>
             <td><code>packets_forwarded</code></td>
             <td>
@@ -636,7 +636,7 @@ message on the connection stream.</p>
             </td>
             <td><p>Number of packets forwarded.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="LinkDiagnosticInfo.config">
             <td>11</td>
             <td><code>config</code></td>
             <td>
@@ -657,7 +657,7 @@ Note that a link is a uni-directional connection between two nodes.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="LinkMetrics.round_trip_time">
             <td>1</td>
             <td><code>round_trip_time</code></td>
             <td>
@@ -677,7 +677,7 @@ Note that a link is a uni-directional connection between two nodes.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="NodeDescription.operating_system">
             <td>1</td>
             <td><code>operating_system</code></td>
             <td>
@@ -686,7 +686,7 @@ Note that a link is a uni-directional connection between two nodes.</p>
             <td><p>A string saying something about what operating system this node is running on
 Currently used: 'fuchsia', 'linux', 'mac'</p>
 </td>
-        </tr><tr>
+        </tr><tr id="NodeDescription.implementation">
             <td>2</td>
             <td><code>implementation</code></td>
             <td>
@@ -694,7 +694,7 @@ Currently used: 'fuchsia', 'linux', 'mac'</p>
             </td>
             <td><p>A string saying something about the runtime environment of a node</p>
 </td>
-        </tr><tr>
+        </tr><tr id="NodeDescription.binary">
             <td>3</td>
             <td><code>binary</code></td>
             <td>
@@ -702,7 +702,7 @@ Currently used: 'fuchsia', 'linux', 'mac'</p>
             </td>
             <td><p>The name of the binary containing Overnet</p>
 </td>
-        </tr><tr>
+        </tr><tr id="NodeDescription.hostname">
             <td>4</td>
             <td><code>hostname</code></td>
             <td>
@@ -722,7 +722,7 @@ Currently used: 'fuchsia', 'linux', 'mac'</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="PeerConnectionDiagnosticInfo.source">
             <td>1</td>
             <td><code>source</code></td>
             <td>
@@ -730,7 +730,7 @@ Currently used: 'fuchsia', 'linux', 'mac'</p>
             </td>
             <td><p>Source address.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="PeerConnectionDiagnosticInfo.destination">
             <td>2</td>
             <td><code>destination</code></td>
             <td>
@@ -738,7 +738,7 @@ Currently used: 'fuchsia', 'linux', 'mac'</p>
             </td>
             <td><p>Destination address.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="PeerConnectionDiagnosticInfo.is_client">
             <td>3</td>
             <td><code>is_client</code></td>
             <td>
@@ -746,7 +746,7 @@ Currently used: 'fuchsia', 'linux', 'mac'</p>
             </td>
             <td><p>Whether this connection is a client.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="PeerConnectionDiagnosticInfo.is_established">
             <td>4</td>
             <td><code>is_established</code></td>
             <td>
@@ -754,7 +754,7 @@ Currently used: 'fuchsia', 'linux', 'mac'</p>
             </td>
             <td><p>True if the connection established and ready to send traffic.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="PeerConnectionDiagnosticInfo.received_packets">
             <td>5</td>
             <td><code>received_packets</code></td>
             <td>
@@ -762,7 +762,7 @@ Currently used: 'fuchsia', 'linux', 'mac'</p>
             </td>
             <td><p>Number of packets received.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="PeerConnectionDiagnosticInfo.sent_packets">
             <td>6</td>
             <td><code>sent_packets</code></td>
             <td>
@@ -770,7 +770,7 @@ Currently used: 'fuchsia', 'linux', 'mac'</p>
             </td>
             <td><p>Number of packets sent.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="PeerConnectionDiagnosticInfo.lost_packets">
             <td>7</td>
             <td><code>lost_packets</code></td>
             <td>
@@ -778,7 +778,7 @@ Currently used: 'fuchsia', 'linux', 'mac'</p>
             </td>
             <td><p>Number of packets lost.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="PeerConnectionDiagnosticInfo.round_trip_time_microseconds">
             <td>8</td>
             <td><code>round_trip_time_microseconds</code></td>
             <td>
@@ -786,7 +786,7 @@ Currently used: 'fuchsia', 'linux', 'mac'</p>
             </td>
             <td><p>Round trip time for the connection in microseconds.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="PeerConnectionDiagnosticInfo.congestion_window_bytes">
             <td>9</td>
             <td><code>congestion_window_bytes</code></td>
             <td>
@@ -794,7 +794,7 @@ Currently used: 'fuchsia', 'linux', 'mac'</p>
             </td>
             <td><p>Current congestion window in bytes.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="PeerConnectionDiagnosticInfo.messages_sent">
             <td>10</td>
             <td><code>messages_sent</code></td>
             <td>
@@ -802,7 +802,7 @@ Currently used: 'fuchsia', 'linux', 'mac'</p>
             </td>
             <td><p>Number of overnet messages sent.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="PeerConnectionDiagnosticInfo.bytes_sent">
             <td>11</td>
             <td><code>bytes_sent</code></td>
             <td>
@@ -810,7 +810,7 @@ Currently used: 'fuchsia', 'linux', 'mac'</p>
             </td>
             <td><p>Number of bytes sent due to overnet messages.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="PeerConnectionDiagnosticInfo.connect_to_service_sends">
             <td>12</td>
             <td><code>connect_to_service_sends</code></td>
             <td>
@@ -818,7 +818,7 @@ Currently used: 'fuchsia', 'linux', 'mac'</p>
             </td>
             <td><p>Number of connect to service requests.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="PeerConnectionDiagnosticInfo.connect_to_service_send_bytes">
             <td>13</td>
             <td><code>connect_to_service_send_bytes</code></td>
             <td>
@@ -826,7 +826,7 @@ Currently used: 'fuchsia', 'linux', 'mac'</p>
             </td>
             <td><p>Number of bytes sent due to connect to service requests.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="PeerConnectionDiagnosticInfo.update_node_description_sends">
             <td>14</td>
             <td><code>update_node_description_sends</code></td>
             <td>
@@ -834,7 +834,7 @@ Currently used: 'fuchsia', 'linux', 'mac'</p>
             </td>
             <td><p>Number of node description updates.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="PeerConnectionDiagnosticInfo.update_node_description_send_bytes">
             <td>15</td>
             <td><code>update_node_description_send_bytes</code></td>
             <td>
@@ -842,7 +842,7 @@ Currently used: 'fuchsia', 'linux', 'mac'</p>
             </td>
             <td><p>Number of bytes sent due to node description updates.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="PeerConnectionDiagnosticInfo.update_link_status_sends">
             <td>16</td>
             <td><code>update_link_status_sends</code></td>
             <td>
@@ -850,7 +850,7 @@ Currently used: 'fuchsia', 'linux', 'mac'</p>
             </td>
             <td><p>Number of link status updates.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="PeerConnectionDiagnosticInfo.update_link_status_send_bytes">
             <td>17</td>
             <td><code>update_link_status_send_bytes</code></td>
             <td>
@@ -858,7 +858,7 @@ Currently used: 'fuchsia', 'linux', 'mac'</p>
             </td>
             <td><p>Number of bytes sent due to link status updates.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="PeerConnectionDiagnosticInfo.update_link_status_ack_sends">
             <td>18</td>
             <td><code>update_link_status_ack_sends</code></td>
             <td>
@@ -866,7 +866,7 @@ Currently used: 'fuchsia', 'linux', 'mac'</p>
             </td>
             <td><p>Number of link status update acknowledgements sent.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="PeerConnectionDiagnosticInfo.update_link_status_ack_send_bytes">
             <td>19</td>
             <td><code>update_link_status_ack_send_bytes</code></td>
             <td>
@@ -886,7 +886,7 @@ Currently used: 'fuchsia', 'linux', 'mac'</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="PeerDescription.services">
             <td>1</td>
             <td><code>services</code></td>
             <td>
@@ -906,7 +906,7 @@ Currently used: 'fuchsia', 'linux', 'mac'</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="ProbeResult.node_description">
             <td>1</td>
             <td><code>node_description</code></td>
             <td>
@@ -914,7 +914,7 @@ Currently used: 'fuchsia', 'linux', 'mac'</p>
             </td>
             <td><p>Node description, obtained by probing ProbeSelector.NODE_DESCRIPTION</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ProbeResult.peer_connections">
             <td>2</td>
             <td><code>peer_connections</code></td>
             <td>
@@ -922,7 +922,7 @@ Currently used: 'fuchsia', 'linux', 'mac'</p>
             </td>
             <td><p>Peer connections list, obtained by probing ProbeSelector.PEER_CONNECTIONS</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ProbeResult.links">
             <td>3</td>
             <td><code>links</code></td>
             <td>
@@ -942,7 +942,7 @@ Currently used: 'fuchsia', 'linux', 'mac'</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="SocketLinkOptions.connection_label">
             <td>1</td>
             <td><code>connection_label</code></td>
             <td>
@@ -950,7 +950,7 @@ Currently used: 'fuchsia', 'linux', 'mac'</p>
             </td>
             <td><p>A label that might be used for debugging purposes.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="SocketLinkOptions.bytes_per_second">
             <td>2</td>
             <td><code>bytes_per_second</code></td>
             <td>
@@ -973,7 +973,7 @@ If set, must not be 0, or else the receiving MeshController service will close t
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="StreamSocketGreeting.magic_string">
             <td>1</td>
             <td><code>magic_string</code></td>
             <td>
@@ -981,7 +981,7 @@ If set, must not be 0, or else the receiving MeshController service will close t
             </td>
             <td><p>Protocol identification string; different kinds of streams might choose a different value here</p>
 </td>
-        </tr><tr>
+        </tr><tr id="StreamSocketGreeting.node_id">
             <td>2</td>
             <td><code>node_id</code></td>
             <td>
@@ -989,7 +989,7 @@ If set, must not be 0, or else the receiving MeshController service will close t
             </td>
             <td><p>Overnet NodeId of the sender</p>
 </td>
-        </tr><tr>
+        </tr><tr id="StreamSocketGreeting.connection_label">
             <td>3</td>
             <td><code>connection_label</code></td>
             <td>
@@ -997,7 +997,7 @@ If set, must not be 0, or else the receiving MeshController service will close t
             </td>
             <td><p>Optional label for debugging</p>
 </td>
-        </tr><tr>
+        </tr><tr id="StreamSocketGreeting.key">
             <td>4</td>
             <td><code>key</code></td>
             <td>
@@ -1017,7 +1017,7 @@ If set, must not be 0, or else the receiving MeshController service will close t
 <p>A description of the configuration of a given link.</p>
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="LinkConfig.socket">
             <td><code>socket</code></td>
             <td>
                 <code><a class='link' href='#SocketLinkOptions'>SocketLinkOptions</a></code>
@@ -1025,7 +1025,7 @@ If set, must not be 0, or else the receiving MeshController service will close t
             <td><p>A link configured via fuchsia.overnet.MeshController/AttachSocket - these are links
 that are implemented externally to Overnet.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="LinkConfig.udp">
             <td><code>udp</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#Ipv6SocketAddress'>Ipv6SocketAddress</a></code>
@@ -1033,7 +1033,7 @@ that are implemented externally to Overnet.</p>
             <td><p>A link using overnetstack's UDP protocol.
 The content of this config is the address of the peer.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="LinkConfig.serial_server">
             <td><code>serial_server</code></td>
             <td>
                 <code>string[256]</code>
@@ -1041,7 +1041,7 @@ The content of this config is the address of the peer.</p>
             <td><p>A link using Overnet's serial protocol acting as a server.
 The text is the canonicalized unparsed serial descriptor for this serial port.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="LinkConfig.serial_client">
             <td><code>serial_client</code></td>
             <td>
                 <code>string[256]</code>
@@ -1049,14 +1049,14 @@ The text is the canonicalized unparsed serial descriptor for this serial port.</
             <td><p>A link using Overnet's serial protocol acting as a client.
 The text is the canonicalized unparsed serial descriptor for this serial port.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="LinkConfig.ascendd_server">
             <td><code>ascendd_server</code></td>
             <td>
                 <code><a class='link' href='#AscenddLinkConfig'>AscenddLinkConfig</a></code>
             </td>
             <td><p>Ascendd server link. The text is the path to the ascendd socket.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="LinkConfig.ascendd_client">
             <td><code>ascendd_client</code></td>
             <td>
                 <code><a class='link' href='#AscenddLinkConfig'>AscenddLinkConfig</a></code>
@@ -1072,21 +1072,21 @@ The text is the canonicalized unparsed serial descriptor for this serial port.</
 Client QUIC connections send this xunion to servers over QUIC stream 0.</p>
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="PeerMessage.connect_to_service">
             <td><code>connect_to_service</code></td>
             <td>
                 <code><a class='link' href='#ConnectToService'>ConnectToService</a></code>
             </td>
             <td><p>Request to create a channel to a service exported by this peer.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="PeerMessage.update_node_description">
             <td><code>update_node_description</code></td>
             <td>
                 <code><a class='link' href='#PeerDescription'>PeerDescription</a></code>
             </td>
             <td><p>Update this peers description on the server.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="PeerMessage.update_link_status">
             <td><code>update_link_status</code></td>
             <td>
                 <code><a class='link' href='#UpdateLinkStatus'>UpdateLinkStatus</a></code>
@@ -1094,14 +1094,14 @@ Client QUIC connections send this xunion to servers over QUIC stream 0.</p>
             <td><p>Update information about a link that this peer knows about on the
 remote peer.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="PeerMessage.open_transfer">
             <td><code>open_transfer</code></td>
             <td>
                 <code><a class='link' href='#OpenTransfer'>OpenTransfer</a></code>
             </td>
             <td><p>Open a transfered stream.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="PeerMessage.ping">
             <td><code>ping</code></td>
             <td>
                 <code>uint64</code>
@@ -1118,14 +1118,14 @@ Value is echoed back in the PeerReply.pong message.</p>
 The ConfigResponse message must have been sent already.</p>
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="PeerReply.update_link_status_ack">
             <td><code>update_link_status_ack</code></td>
             <td>
                 <code><a class='link' href='#Empty'>Empty</a></code>
             </td>
             <td><p>Acknowledge an UpdateLinkStatus message</p>
 </td>
-        </tr><tr>
+        </tr><tr id="PeerReply.pong">
             <td><code>pong</code></td>
             <td>
                 <code>uint64</code>
@@ -1142,7 +1142,7 @@ type is 1 (StreamControl).
 TODO: consider defining the stream framing format in FIDL also.</p>
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="StreamControl.begin_transfer">
             <td><code>begin_transfer</code></td>
             <td>
                 <code><a class='link' href='#BeginTransfer'>BeginTransfer</a></code>
@@ -1150,7 +1150,7 @@ TODO: consider defining the stream framing format in FIDL also.</p>
             <td><p>A transfer is beginning: the sending node would like to transfer
 control.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="StreamControl.ack_transfer">
             <td><code>ack_transfer</code></td>
             <td>
                 <code><a class='link' href='#Empty'>Empty</a></code>
@@ -1159,7 +1159,7 @@ control.</p>
 begin_transfer, and responded to it.
 This should be the last message sent on a regular stream.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="StreamControl.end_transfer">
             <td><code>end_transfer</code></td>
             <td>
                 <code><a class='link' href='#Empty'>Empty</a></code>
@@ -1167,7 +1167,7 @@ This should be the last message sent on a regular stream.</p>
             <td><p>End a transfer - signal that a drain stream has finished draining.
 This should be the last message sent on a drain stream.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="StreamControl.shutdown">
             <td><code>shutdown</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -1183,7 +1183,7 @@ This should be the last message sent on a drain stream.</p>
 will come to be on the receiving node.</p>
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="StreamRef.creating">
             <td><code>creating</code></td>
             <td>
                 <code><a class='link' href='#StreamId'>StreamId</a></code>
@@ -1192,7 +1192,7 @@ will come to be on the receiving node.</p>
 sending node. This is the simple case, and we just communicate the QUIC
 stream ID that will be used to carry traffic.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="StreamRef.transfer_initiator">
             <td><code>transfer_initiator</code></td>
             <td>
                 <code><a class='link' href='#TransferInitiator'>TransferInitiator</a></code>
@@ -1200,7 +1200,7 @@ stream ID that will be used to carry traffic.</p>
             <td><p>An existing proxy is being transferred to this node. This node should
 initiate communication with the peer.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="StreamRef.transfer_waiter">
             <td><code>transfer_waiter</code></td>
             <td>
                 <code><a class='link' href='#TransferWaiter'>TransferWaiter</a></code>
@@ -1217,14 +1217,14 @@ await contact from the peer.</p>
 Not all Zircon types are supported.</p>
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="ZirconHandle.channel">
             <td><code>channel</code></td>
             <td>
                 <code><a class='link' href='#ChannelHandle'>ChannelHandle</a></code>
             </td>
             <td><p>A proxied channel.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ZirconHandle.socket">
             <td><code>socket</code></td>
             <td>
                 <code><a class='link' href='#SocketHandle'>SocketHandle</a></code>
@@ -1248,11 +1248,11 @@ over its wire format. Transfer rights are always assumed present.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ChannelRights.READ">
             <td>READ</td>
             <td>1</td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ChannelRights.WRITE">
             <td>WRITE</td>
             <td>2</td>
             <td></td>
@@ -1267,17 +1267,17 @@ Type: <code>uint64</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ProbeSelector.NODE_DESCRIPTION">
             <td>NODE_DESCRIPTION</td>
             <td>1</td>
             <td><p>Request ProbeResult.node_description is present in the result</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ProbeSelector.PEER_CONNECTIONS">
             <td>PEER_CONNECTIONS</td>
             <td>2</td>
             <td><p>Request ProbeResult.peer_connections is present in the result</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ProbeSelector.LINKS">
             <td>LINKS</td>
             <td>4</td>
             <td><p>Request ProbeResult.links is present in the result</p>
@@ -1295,11 +1295,11 @@ over its wire format. Transfer rights are always assumed present.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="SocketRights.READ">
             <td>READ</td>
             <td>1</td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="SocketRights.WRITE">
             <td>WRITE</td>
             <td>2</td>
             <td></td>

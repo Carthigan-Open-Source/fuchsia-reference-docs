@@ -3498,7 +3498,7 @@ events will eventually be disconnected.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AacConstantBitRate.bit_rate">
             <td><code>bit_rate</code></td>
             <td>
                 <code>uint32</code>
@@ -3515,28 +3515,28 @@ events will eventually be disconnected.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AacEncoderSettings.transport">
             <td><code>transport</code></td>
             <td>
                 <code><a class='link' href='#AacTransport'>AacTransport</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="AacEncoderSettings.channel_mode">
             <td><code>channel_mode</code></td>
             <td>
                 <code><a class='link' href='#AacChannelMode'>AacChannelMode</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="AacEncoderSettings.bit_rate">
             <td><code>bit_rate</code></td>
             <td>
                 <code><a class='link' href='#AacBitRate'>AacBitRate</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="AacEncoderSettings.aot">
             <td><code>aot</code></td>
             <td>
                 <code><a class='link' href='#AacAudioObjectType'>AacAudioObjectType</a></code>
@@ -3563,7 +3563,7 @@ events will eventually be disconnected.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AacTransportLatm.mux_config_present">
             <td><code>mux_config_present</code></td>
             <td>
                 <code>bool</code>
@@ -3608,42 +3608,42 @@ events will eventually be disconnected.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AudioDeviceInfo.name">
             <td><code>name</code></td>
             <td>
                 <code>string</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="AudioDeviceInfo.unique_id">
             <td><code>unique_id</code></td>
             <td>
                 <code>string</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="AudioDeviceInfo.token_id">
             <td><code>token_id</code></td>
             <td>
                 <code>uint64</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="AudioDeviceInfo.is_input">
             <td><code>is_input</code></td>
             <td>
                 <code>bool</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="AudioDeviceInfo.gain_info">
             <td><code>gain_info</code></td>
             <td>
                 <code><a class='link' href='#AudioGainInfo'>AudioGainInfo</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="AudioDeviceInfo.is_default">
             <td><code>is_default</code></td>
             <td>
                 <code>bool</code>
@@ -3659,14 +3659,14 @@ events will eventually be disconnected.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AudioGainInfo.gain_db">
             <td><code>gain_db</code></td>
             <td>
                 <code>float32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="AudioGainInfo.flags">
             <td><code>flags</code></td>
             <td>
                 <code><a class='link' href='#AudioGainInfoFlags'>AudioGainInfoFlags</a></code>
@@ -3683,21 +3683,21 @@ events will eventually be disconnected.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AudioStreamType.sample_format">
             <td><code>sample_format</code></td>
             <td>
                 <code><a class='link' href='#AudioSampleFormat'>AudioSampleFormat</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="AudioStreamType.channels">
             <td><code>channels</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="AudioStreamType.frames_per_second">
             <td><code>frames_per_second</code></td>
             <td>
                 <code>uint32</code>
@@ -3715,7 +3715,7 @@ events will eventually be disconnected.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Compression.type">
             <td><code>type</code></td>
             <td>
                 <code><a class='link' href='#CompressionType'>CompressionType</a></code>
@@ -3725,7 +3725,7 @@ values, though <code>AUDIO_ENCODING_LPCM</code> and <code>VIDEO_ENCODING_UNCOMPR
 because those encodings are regarded as uncompressed.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Compression.parameters">
             <td><code>parameters</code></td>
             <td>
                 <code>vector&lt;uint8&gt;[8192]?</code>
@@ -3747,14 +3747,14 @@ blocks followed by the number of clear data blocks.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="EncryptionPattern.clear_blocks">
             <td><code>clear_blocks</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="EncryptionPattern.encrypted_blocks">
             <td><code>encrypted_blocks</code></td>
             <td>
                 <code>uint32</code>
@@ -3770,7 +3770,7 @@ blocks followed by the number of clear data blocks.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Metadata.properties">
             <td><code>properties</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#Property'>Property</a>&gt;</code>
@@ -3790,21 +3790,21 @@ defining as many stream-specific parameter semantics as we can.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Parameter.scope">
             <td><code>scope</code></td>
             <td>
                 <code>string</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Parameter.name">
             <td><code>name</code></td>
             <td>
                 <code>string</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Parameter.value">
             <td><code>value</code></td>
             <td>
                 <code><a class='link' href='#Value'>Value</a></code>
@@ -3822,28 +3822,28 @@ defining as many stream-specific parameter semantics as we can.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PcmFormat.pcm_mode">
             <td><code>pcm_mode</code></td>
             <td>
                 <code><a class='link' href='#AudioPcmMode'>AudioPcmMode</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="PcmFormat.bits_per_sample">
             <td><code>bits_per_sample</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="PcmFormat.frames_per_second">
             <td><code>frames_per_second</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="PcmFormat.channel_map">
             <td><code>channel_map</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#AudioChannelId'>AudioChannelId</a>&gt;[16]</code>
@@ -3859,14 +3859,14 @@ defining as many stream-specific parameter semantics as we can.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Property.label">
             <td><code>label</code></td>
             <td>
                 <code>string</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Property.value">
             <td><code>value</code></td>
             <td>
                 <code>string</code>
@@ -3888,35 +3888,35 @@ zero-padded to make a full batch for encoding.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SbcEncoderSettings.sub_bands">
             <td><code>sub_bands</code></td>
             <td>
                 <code><a class='link' href='#SbcSubBands'>SbcSubBands</a></code>
             </td>
             <td></td>
             <td><a class='link' href='#SbcSubBands.SUB_BANDS_8'>SbcSubBands.SUB_BANDS_8</a></td>
-        </tr><tr>
+        </tr><tr id="SbcEncoderSettings.allocation">
             <td><code>allocation</code></td>
             <td>
                 <code><a class='link' href='#SbcAllocation'>SbcAllocation</a></code>
             </td>
             <td></td>
             <td><a class='link' href='#SbcAllocation.ALLOC_LOUDNESS'>SbcAllocation.ALLOC_LOUDNESS</a></td>
-        </tr><tr>
+        </tr><tr id="SbcEncoderSettings.block_count">
             <td><code>block_count</code></td>
             <td>
                 <code><a class='link' href='#SbcBlockCount'>SbcBlockCount</a></code>
             </td>
             <td></td>
             <td><a class='link' href='#SbcBlockCount.BLOCK_COUNT_4'>SbcBlockCount.BLOCK_COUNT_4</a></td>
-        </tr><tr>
+        </tr><tr id="SbcEncoderSettings.channel_mode">
             <td><code>channel_mode</code></td>
             <td>
                 <code><a class='link' href='#SbcChannelMode'>SbcChannelMode</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="SbcEncoderSettings.bit_pool">
             <td><code>bit_pool</code></td>
             <td>
                 <code>uint64</code>
@@ -3934,7 +3934,7 @@ zero-padded to make a full batch for encoding.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StreamPacket.pts">
             <td><code>pts</code></td>
             <td>
                 <code>int64</code>
@@ -3943,7 +3943,7 @@ zero-padded to make a full batch for encoding.</p>
 presentation clock.</p>
 </td>
             <td><a class='link' href='#NO_TIMESTAMP'>NO_TIMESTAMP</a></td>
-        </tr><tr>
+        </tr><tr id="StreamPacket.payload_buffer_id">
             <td><code>payload_buffer_id</code></td>
             <td>
                 <code>uint32</code>
@@ -3955,7 +3955,7 @@ that case, this value must identify a payload buffer in the current set.
 Other interfaces may define different semantics for this field.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="StreamPacket.payload_offset">
             <td><code>payload_offset</code></td>
             <td>
                 <code>uint64</code>
@@ -3965,7 +3965,7 @@ Other interfaces may define different semantics for this field.</p>
 the size of the referenced payload buffer.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="StreamPacket.payload_size">
             <td><code>payload_size</code></td>
             <td>
                 <code>uint64</code>
@@ -3975,7 +3975,7 @@ the size of the referenced payload buffer.</p>
 the size of the referenced payload buffer.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="StreamPacket.flags">
             <td><code>flags</code></td>
             <td>
                 <code>uint32</code>
@@ -3984,7 +3984,7 @@ the size of the referenced payload buffer.</p>
 properties of this packet.</p>
 </td>
             <td>0</td>
-        </tr><tr>
+        </tr><tr id="StreamPacket.buffer_config">
             <td><code>buffer_config</code></td>
             <td>
                 <code>uint64</code>
@@ -3998,7 +3998,7 @@ to a payload buffer in the buffer configuration identified by this
 field.</p>
 </td>
             <td>0</td>
-        </tr><tr>
+        </tr><tr id="StreamPacket.stream_segment_id">
             <td><code>stream_segment_id</code></td>
             <td>
                 <code>uint64</code>
@@ -4020,7 +4020,7 @@ encoding) may differ from segment to segment.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StreamType.medium_specific">
             <td><code>medium_specific</code></td>
             <td>
                 <code><a class='link' href='#MediumSpecificStreamType'>MediumSpecificStreamType</a></code>
@@ -4028,7 +4028,7 @@ encoding) may differ from segment to segment.</p>
             <td><p>Medium-specific type information.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="StreamType.encoding">
             <td><code>encoding</code></td>
             <td>
                 <code>string[255]</code>
@@ -4037,7 +4037,7 @@ encoding) may differ from segment to segment.</p>
 so that new encodings can be introduced without modifying this file.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="StreamType.encoding_parameters">
             <td><code>encoding_parameters</code></td>
             <td>
                 <code>vector&lt;uint8&gt;?</code>
@@ -4072,14 +4072,14 @@ each range in the subsample.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SubsampleEntry.clear_bytes">
             <td><code>clear_bytes</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="SubsampleEntry.encrypted_bytes">
             <td><code>encrypted_bytes</code></td>
             <td>
                 <code>uint32</code>
@@ -4130,7 +4130,7 @@ playback rate.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TimelineFunction.subject_time">
             <td><code>subject_time</code></td>
             <td>
                 <code>int64</code>
@@ -4138,7 +4138,7 @@ playback rate.</p>
             <td><p>A value from the subject timeline that correlates to reference_time.</p>
 </td>
             <td>0</td>
-        </tr><tr>
+        </tr><tr id="TimelineFunction.reference_time">
             <td><code>reference_time</code></td>
             <td>
                 <code>int64</code>
@@ -4146,7 +4146,7 @@ playback rate.</p>
             <td><p>A value from the reference timeline that correlates to subject_time.</p>
 </td>
             <td>0</td>
-        </tr><tr>
+        </tr><tr id="TimelineFunction.subject_delta">
             <td><code>subject_delta</code></td>
             <td>
                 <code>uint32</code>
@@ -4154,7 +4154,7 @@ playback rate.</p>
             <td><p>The change in the subject timeline corresponding to reference_delta.</p>
 </td>
             <td>0</td>
-        </tr><tr>
+        </tr><tr id="TimelineFunction.reference_delta">
             <td><code>reference_delta</code></td>
             <td>
                 <code>uint32</code>
@@ -4173,21 +4173,21 @@ Cannot be zero.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="VideoStreamType.pixel_format">
             <td><code>pixel_format</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.images/'>fuchsia.images</a>/<a class='link' href='../fuchsia.images/#PixelFormat'>PixelFormat</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="VideoStreamType.color_space">
             <td><code>color_space</code></td>
             <td>
                 <code><a class='link' href='#ColorSpace'>ColorSpace</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="VideoStreamType.width">
             <td><code>width</code></td>
             <td>
                 <code>uint32</code>
@@ -4195,14 +4195,14 @@ Cannot be zero.</p>
             <td><p>Dimensions of the video frames as displayed in pixels.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="VideoStreamType.height">
             <td><code>height</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="VideoStreamType.coded_width">
             <td><code>coded_width</code></td>
             <td>
                 <code>uint32</code>
@@ -4211,14 +4211,14 @@ Cannot be zero.</p>
 be equal to or greater than the respective width/height values.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="VideoStreamType.coded_height">
             <td><code>coded_height</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="VideoStreamType.pixel_aspect_ratio_width">
             <td><code>pixel_aspect_ratio_width</code></td>
             <td>
                 <code>uint32</code>
@@ -4227,14 +4227,14 @@ be equal to or greater than the respective width/height values.</p>
 displayed.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="VideoStreamType.pixel_aspect_ratio_height">
             <td><code>pixel_aspect_ratio_height</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="VideoStreamType.stride">
             <td><code>stride</code></td>
             <td>
                 <code>uint32</code>
@@ -4253,140 +4253,140 @@ displayed.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="VideoUncompressedFormat.image_format">
             <td><code>image_format</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.sysmem/'>fuchsia.sysmem</a>/<a class='link' href='../fuchsia.sysmem/#ImageFormat_2'>ImageFormat_2</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="VideoUncompressedFormat.fourcc">
             <td><code>fourcc</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="VideoUncompressedFormat.primary_width_pixels">
             <td><code>primary_width_pixels</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="VideoUncompressedFormat.primary_height_pixels">
             <td><code>primary_height_pixels</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="VideoUncompressedFormat.secondary_width_pixels">
             <td><code>secondary_width_pixels</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="VideoUncompressedFormat.secondary_height_pixels">
             <td><code>secondary_height_pixels</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="VideoUncompressedFormat.planar">
             <td><code>planar</code></td>
             <td>
                 <code>bool</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="VideoUncompressedFormat.swizzled">
             <td><code>swizzled</code></td>
             <td>
                 <code>bool</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="VideoUncompressedFormat.primary_line_stride_bytes">
             <td><code>primary_line_stride_bytes</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="VideoUncompressedFormat.secondary_line_stride_bytes">
             <td><code>secondary_line_stride_bytes</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="VideoUncompressedFormat.primary_start_offset">
             <td><code>primary_start_offset</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="VideoUncompressedFormat.secondary_start_offset">
             <td><code>secondary_start_offset</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="VideoUncompressedFormat.tertiary_start_offset">
             <td><code>tertiary_start_offset</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="VideoUncompressedFormat.primary_pixel_stride">
             <td><code>primary_pixel_stride</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="VideoUncompressedFormat.secondary_pixel_stride">
             <td><code>secondary_pixel_stride</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="VideoUncompressedFormat.primary_display_width_pixels">
             <td><code>primary_display_width_pixels</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="VideoUncompressedFormat.primary_display_height_pixels">
             <td><code>primary_display_height_pixels</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="VideoUncompressedFormat.has_pixel_aspect_ratio">
             <td><code>has_pixel_aspect_ratio</code></td>
             <td>
                 <code>bool</code>
             </td>
             <td></td>
             <td>false</td>
-        </tr><tr>
+        </tr><tr id="VideoUncompressedFormat.pixel_aspect_ratio_width">
             <td><code>pixel_aspect_ratio_width</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>1</td>
-        </tr><tr>
+        </tr><tr id="VideoUncompressedFormat.pixel_aspect_ratio_height">
             <td><code>pixel_aspect_ratio_height</code></td>
             <td>
                 <code>uint32</code>
@@ -4417,7 +4417,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="AacAudioObjectType.MPEG2_AAC_LC">
             <td><code>MPEG2_AAC_LC</code></td>
             <td><code>0</code></td>
             <td><p>MPEG-2 Low Complexity</p>
@@ -4432,11 +4432,11 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="AacChannelMode.MONO">
             <td><code>MONO</code></td>
             <td><code>0</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="AacChannelMode.STEREO">
             <td><code>STEREO</code></td>
             <td><code>2</code></td>
             <td></td>
@@ -4453,23 +4453,23 @@ varies based on input signal and other encoding settings.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="AacVariableBitRate.V1">
             <td><code>V1</code></td>
             <td><code>1</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="AacVariableBitRate.V2">
             <td><code>V2</code></td>
             <td><code>2</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="AacVariableBitRate.V3">
             <td><code>V3</code></td>
             <td><code>3</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="AacVariableBitRate.V4">
             <td><code>V4</code></td>
             <td><code>4</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="AacVariableBitRate.V5">
             <td><code>V5</code></td>
             <td><code>5</code></td>
             <td></td>
@@ -4483,15 +4483,15 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="AudioBitrateMode.UNSPECIFIED">
             <td><code>UNSPECIFIED</code></td>
             <td><code>0</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="AudioBitrateMode.CBR">
             <td><code>CBR</code></td>
             <td><code>1</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="AudioBitrateMode.VBR">
             <td><code>VBR</code></td>
             <td><code>2</code></td>
             <td></td>
@@ -4508,14 +4508,14 @@ interact with each other.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="AudioCaptureUsage.BACKGROUND">
             <td><code>BACKGROUND</code></td>
             <td><code>0</code></td>
             <td><p>Stream is used to capture audio while in the background.  These streams
 may be active at any the time and are considered privileged.
 Example: Listening for Hotwords</p>
 </td>
-        </tr><tr>
+        </tr><tr id="AudioCaptureUsage.FOREGROUND">
             <td><code>FOREGROUND</code></td>
             <td><code>1</code></td>
             <td><p>Stream is intended to be used for normal capture functionality. Streams
@@ -4523,7 +4523,7 @@ that are used for audio capture while the stream creator is in the
 foreground should use this.
 Example: Voice Recorder</p>
 </td>
-        </tr><tr>
+        </tr><tr id="AudioCaptureUsage.SYSTEM_AGENT">
             <td><code>SYSTEM_AGENT</code></td>
             <td><code>2</code></td>
             <td><p>Stream is for interaction with a system agent.  This should only be used
@@ -4531,7 +4531,7 @@ once a user has signalled their intent to have the interaction with an
 interested party.
 Examples: Assistant, Siri, Alexa</p>
 </td>
-        </tr><tr>
+        </tr><tr id="AudioCaptureUsage.COMMUNICATION">
             <td><code>COMMUNICATION</code></td>
             <td><code>3</code></td>
             <td><p>Stream is intended to be used for some form of real time user to user
@@ -4550,55 +4550,55 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="AudioChannelId.SKIP">
             <td><code>SKIP</code></td>
             <td><code>0</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="AudioChannelId.LF">
             <td><code>LF</code></td>
             <td><code>1</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="AudioChannelId.RF">
             <td><code>RF</code></td>
             <td><code>2</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="AudioChannelId.CF">
             <td><code>CF</code></td>
             <td><code>3</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="AudioChannelId.LS">
             <td><code>LS</code></td>
             <td><code>4</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="AudioChannelId.RS">
             <td><code>RS</code></td>
             <td><code>5</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="AudioChannelId.LFE">
             <td><code>LFE</code></td>
             <td><code>6</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="AudioChannelId.CS">
             <td><code>CS</code></td>
             <td><code>7</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="AudioChannelId.LR">
             <td><code>LR</code></td>
             <td><code>8</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="AudioChannelId.RR">
             <td><code>RR</code></td>
             <td><code>9</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="AudioChannelId.END_DEFINED">
             <td><code>END_DEFINED</code></td>
             <td><code>10</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="AudioChannelId.EXTENDED_CHANNEL_ID_BASE">
             <td><code>EXTENDED_CHANNEL_ID_BASE</code></td>
             <td><code>1862270976</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="AudioChannelId.MAX">
             <td><code>MAX</code></td>
             <td><code>2147483647</code></td>
             <td></td>
@@ -4612,11 +4612,11 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="AudioOutputRoutingPolicy.ALL_PLUGGED_OUTPUTS">
             <td><code>ALL_PLUGGED_OUTPUTS</code></td>
             <td><code>0</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="AudioOutputRoutingPolicy.LAST_PLUGGED_OUTPUT">
             <td><code>LAST_PLUGGED_OUTPUT</code></td>
             <td><code>1</code></td>
             <td></td>
@@ -4631,15 +4631,15 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="AudioPcmMode.LINEAR">
             <td><code>LINEAR</code></td>
             <td><code>0</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="AudioPcmMode.ALAW">
             <td><code>ALAW</code></td>
             <td><code>1</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="AudioPcmMode.MULAW">
             <td><code>MULAW</code></td>
             <td><code>2</code></td>
             <td></td>
@@ -4657,32 +4657,32 @@ interact with each other.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="AudioRenderUsage.BACKGROUND">
             <td><code>BACKGROUND</code></td>
             <td><code>0</code></td>
             <td><p>Stream is intended to be used for ambient or background sound. Streams
 that can be interrupted without consequence should use this.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="AudioRenderUsage.MEDIA">
             <td><code>MEDIA</code></td>
             <td><code>1</code></td>
             <td><p>Stream is intended to be used for normal functionality. Streams that
 are part of normal functionality should use this.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="AudioRenderUsage.INTERRUPTION">
             <td><code>INTERRUPTION</code></td>
             <td><code>2</code></td>
             <td><p>Stream is intended to interrupt any ongoing function of the device.
 Streams that are used for interruptions like notifications should use
 this.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="AudioRenderUsage.SYSTEM_AGENT">
             <td><code>SYSTEM_AGENT</code></td>
             <td><code>3</code></td>
             <td><p>Stream is for interaction with a system agent.  This should be used
 in response to a user initiated trigger.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="AudioRenderUsage.COMMUNICATION">
             <td><code>COMMUNICATION</code></td>
             <td><code>4</code></td>
             <td><p>Stream is intended to be used for some form of real time user to user
@@ -4699,22 +4699,22 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="AudioSampleFormat.UNSIGNED_8">
             <td><code>UNSIGNED_8</code></td>
             <td><code>1</code></td>
             <td><p>8-bit unsigned samples, sample size 1 byte.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="AudioSampleFormat.SIGNED_16">
             <td><code>SIGNED_16</code></td>
             <td><code>2</code></td>
             <td><p>16-bit signed samples, host-endian, sample size 2 bytes.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="AudioSampleFormat.SIGNED_24_IN_32">
             <td><code>SIGNED_24_IN_32</code></td>
             <td><code>3</code></td>
             <td><p>24-bit signed samples in 32 bits, host-endian, sample size 4 bytes.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="AudioSampleFormat.FLOAT">
             <td><code>FLOAT</code></td>
             <td><code>4</code></td>
             <td><p>32-bit floating-point samples, sample size 4 bytes.</p>
@@ -4730,17 +4730,17 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Behavior.NONE">
             <td><code>NONE</code></td>
             <td><code>0</code></td>
             <td><p>Mix the streams.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Behavior.DUCK">
             <td><code>DUCK</code></td>
             <td><code>1</code></td>
             <td><p>Apply a gain to duck the volume of one of the streams. (-14.0db)</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Behavior.MUTE">
             <td><code>MUTE</code></td>
             <td><code>2</code></td>
             <td><p>Apply a gain to mute one of the streams. (-160.0db)</p>
@@ -4755,23 +4755,23 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ColorSpace.UNKNOWN">
             <td><code>UNKNOWN</code></td>
             <td><code>0</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ColorSpace.NOT_APPLICABLE">
             <td><code>NOT_APPLICABLE</code></td>
             <td><code>1</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ColorSpace.JPEG">
             <td><code>JPEG</code></td>
             <td><code>2</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ColorSpace.HD_REC709">
             <td><code>HD_REC709</code></td>
             <td><code>3</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ColorSpace.SD_REC601">
             <td><code>SD_REC601</code></td>
             <td><code>4</code></td>
             <td></td>
@@ -4785,11 +4785,11 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="SbcAllocation.ALLOC_LOUDNESS">
             <td><code>ALLOC_LOUDNESS</code></td>
             <td><code>0</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="SbcAllocation.ALLOC_SNR">
             <td><code>ALLOC_SNR</code></td>
             <td><code>1</code></td>
             <td></td>
@@ -4803,19 +4803,19 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="SbcBlockCount.BLOCK_COUNT_4">
             <td><code>BLOCK_COUNT_4</code></td>
             <td><code>4</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="SbcBlockCount.BLOCK_COUNT_8">
             <td><code>BLOCK_COUNT_8</code></td>
             <td><code>8</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="SbcBlockCount.BLOCK_COUNT_12">
             <td><code>BLOCK_COUNT_12</code></td>
             <td><code>12</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="SbcBlockCount.BLOCK_COUNT_16">
             <td><code>BLOCK_COUNT_16</code></td>
             <td><code>16</code></td>
             <td></td>
@@ -4829,19 +4829,19 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="SbcChannelMode.MONO">
             <td><code>MONO</code></td>
             <td><code>0</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="SbcChannelMode.DUAL">
             <td><code>DUAL</code></td>
             <td><code>1</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="SbcChannelMode.STEREO">
             <td><code>STEREO</code></td>
             <td><code>2</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="SbcChannelMode.JOINT_STEREO">
             <td><code>JOINT_STEREO</code></td>
             <td><code>3</code></td>
             <td></td>
@@ -4855,11 +4855,11 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="SbcSubBands.SUB_BANDS_4">
             <td><code>SUB_BANDS_4</code></td>
             <td><code>4</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="SbcSubBands.SUB_BANDS_8">
             <td><code>SUB_BANDS_8</code></td>
             <td><code>8</code></td>
             <td></td>
@@ -4877,53 +4877,53 @@ as an epitaph for the channel.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="StreamError.UNKNOWN">
             <td><code>UNKNOWN</code></td>
             <td><code>1</code></td>
             <td><p>An internal error with an unspecified reason.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="StreamError.INVALID_INPUT_FORMAT_DETAILS">
             <td><code>INVALID_INPUT_FORMAT_DETAILS</code></td>
             <td><code>2</code></td>
             <td><p>The client provided invalid input format details.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="StreamError.INCOMPATIBLE_BUFFERS_PROVIDED">
             <td><code>INCOMPATIBLE_BUFFERS_PROVIDED</code></td>
             <td><code>3</code></td>
             <td><p>The server received buffers that are not suitable for the operation to
 be performed. An example of this would be if a Decoder received output
 buffers that are too small to decode a frame into.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="StreamError.EOS_PROCESSING">
             <td><code>EOS_PROCESSING</code></td>
             <td><code>4</code></td>
             <td><p>Processing of input EOS (end of stream) failed, so the stream failed.
 Currently this can occur if a core codec watchdog fires while processing
 EOS.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="StreamError.DECODER_UNKNOWN">
             <td><code>DECODER_UNKNOWN</code></td>
             <td><code>16777217</code></td>
             <td><p>An internal decoder error with an unspecified reason.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="StreamError.DECODER_DATA_PARSING">
             <td><code>DECODER_DATA_PARSING</code></td>
             <td><code>16777218</code></td>
             <td><p>Input data that can't be parsed.  Only some parsing problems/errors are
 reported this way.  Corrupt input data may be reported as other
 StreamError, or may not cause a StreamError.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="StreamError.ENCODER_UNKNOWN">
             <td><code>ENCODER_UNKNOWN</code></td>
             <td><code>33554433</code></td>
             <td><p>An internal encoder error with an unspecified reason.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="StreamError.DECRYPTOR_UNKNOWN">
             <td><code>DECRYPTOR_UNKNOWN</code></td>
             <td><code>50331649</code></td>
             <td><p>An internal decryptor error with an unspecified reason.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="StreamError.DECRYPTOR_NO_KEY">
             <td><code>DECRYPTOR_NO_KEY</code></td>
             <td><code>50331650</code></td>
             <td><p>The requested KeyId is not available for use by the Decryptor. The
@@ -4939,7 +4939,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="VideoColorSpace.INVALID">
             <td><code>INVALID</code></td>
             <td><code>0</code></td>
             <td></td>
@@ -4960,7 +4960,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="AudioConsumerStatus.error">
             <td>1</td>
             <td><code>error</code></td>
             <td>
@@ -4968,7 +4968,7 @@ Type: <code>uint32</code>
             </td>
             <td><p>If present, indicates an error condition currently in effect. Absent if no error.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="AudioConsumerStatus.presentation_timeline">
             <td>2</td>
             <td><code>presentation_timeline</code></td>
             <td>
@@ -4981,7 +4981,7 @@ indicates there is no relationship. Absent initially.</p>
 This timeline function can be used to determine the local monotonic clock time that a
 packet will be presented based on that packet's <code>pts</code> value.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="AudioConsumerStatus.min_lead_time">
             <td>3</td>
             <td><code>min_lead_time</code></td>
             <td>
@@ -4992,7 +4992,7 @@ packet will be presented based on that packet's <code>pts</code> value.</p>
 <code>media_time</code> provided to <code>AudioConsumer.Start</code> and the pts on the first
 packet can be. Values outside this range will be clipped.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="AudioConsumerStatus.max_lead_time">
             <td>4</td>
             <td><code>max_lead_time</code></td>
             <td>
@@ -5018,7 +5018,7 @@ Currently, there is no additional format details for decrypted output.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="DecryptedFormat.ignore_this_field">
             <td>1</td>
             <td><code>ignore_this_field</code></td>
             <td>
@@ -5041,28 +5041,28 @@ changed, but not an error if the same value is repeated.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="EncryptedFormat.">
             <td>1</td>
             <td><code></code></td>
             <td>
                 <code></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="EncryptedFormat.">
             <td>2</td>
             <td><code></code></td>
             <td>
                 <code></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="EncryptedFormat.">
             <td>7</td>
             <td><code></code></td>
             <td>
                 <code></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="EncryptedFormat.scheme">
             <td>6</td>
             <td><code>scheme</code></td>
             <td>
@@ -5080,7 +5080,7 @@ same initial encrypted scheme. The scheme may be set to
 <code>fuchsia.media.ENCRYPTION_SCHEME_UNENCRYPTED</code> at any point.</li>
 </ul>
 </td>
-        </tr><tr>
+        </tr><tr id="EncryptedFormat.key_id">
             <td>8</td>
             <td><code>key_id</code></td>
             <td>
@@ -5095,7 +5095,7 @@ decryptor.</li>
 <li>This may be changed multiple times during a data stream.</li>
 </ul>
 </td>
-        </tr><tr>
+        </tr><tr id="EncryptedFormat.init_vector">
             <td>3</td>
             <td><code>init_vector</code></td>
             <td>
@@ -5111,7 +5111,7 @@ decryptor.</li>
 <li>This may be changed multiple times during a data stream.</li>
 </ul>
 </td>
-        </tr><tr>
+        </tr><tr id="EncryptedFormat.subsamples">
             <td>4</td>
             <td><code>subsamples</code></td>
             <td>
@@ -5125,7 +5125,7 @@ Usage:</p>
 <li>This may be changed multiple times during a data stream.</li>
 </ul>
 </td>
-        </tr><tr>
+        </tr><tr id="EncryptedFormat.pattern">
             <td>5</td>
             <td><code>pattern</code></td>
             <td>
@@ -5155,42 +5155,42 @@ a decryptor.</li>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="FormatDetails.format_details_version_ordinal">
             <td>1</td>
             <td><code>format_details_version_ordinal</code></td>
             <td>
                 <code>uint64</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="FormatDetails.mime_type">
             <td>2</td>
             <td><code>mime_type</code></td>
             <td>
                 <code>string</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="FormatDetails.oob_bytes">
             <td>3</td>
             <td><code>oob_bytes</code></td>
             <td>
                 <code>vector&lt;uint8&gt;</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="FormatDetails.domain">
             <td>4</td>
             <td><code>domain</code></td>
             <td>
                 <code><a class='link' href='#DomainFormat'>DomainFormat</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="FormatDetails.pass_through_parameters">
             <td>5</td>
             <td><code>pass_through_parameters</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#Parameter'>Parameter</a>&gt;</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="FormatDetails.encoder_settings">
             <td>6</td>
             <td><code>encoder_settings</code></td>
             <td>
@@ -5200,7 +5200,7 @@ a decryptor.</li>
 <p>Decoders may ignore this field but are entitled to rejected requests with
 this field set because it doesn't make sense.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="FormatDetails.timebase">
             <td>7</td>
             <td><code>timebase</code></td>
             <td>
@@ -5230,7 +5230,7 @@ needed or known to be acceptable to the client.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="H264EncoderSettings.bit_rate">
             <td>1</td>
             <td><code>bit_rate</code></td>
             <td>
@@ -5239,7 +5239,7 @@ needed or known to be acceptable to the client.</p>
             <td><p>Target bits per second for encoded stream. Defaults to 200,000 if
 omitted.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="H264EncoderSettings.frame_rate">
             <td>2</td>
             <td><code>frame_rate</code></td>
             <td>
@@ -5247,7 +5247,7 @@ omitted.</p>
             </td>
             <td><p>Target frames per second for encoded stream. Defaults to 30 if omitted.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="H264EncoderSettings.gop_size">
             <td>3</td>
             <td><code>gop_size</code></td>
             <td>
@@ -5257,7 +5257,7 @@ omitted.</p>
 will disable key frame encoding, except for if force_key_frame is set to
 true.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="H264EncoderSettings.variable_frame_rate">
             <td>4</td>
             <td><code>variable_frame_rate</code></td>
             <td>
@@ -5266,7 +5266,7 @@ true.</p>
             <td><p>Whether to enable frame rate adjustments in order to meet target bitrate.
 False if omitted.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="H264EncoderSettings.min_frame_rate">
             <td>5</td>
             <td><code>min_frame_rate</code></td>
             <td>
@@ -5275,7 +5275,7 @@ False if omitted.</p>
             <td><p>Lowest frame rate allowed if <code>variable_frame_rate</code> is enabled. Defaults
 to 10 if omitted.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="H264EncoderSettings.force_key_frame">
             <td>6</td>
             <td><code>force_key_frame</code></td>
             <td>
@@ -5284,7 +5284,7 @@ to 10 if omitted.</p>
             <td><p>If true, next frame encoded will be a key frame. If omitted, defaults to
 false.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="H264EncoderSettings.quantization_params">
             <td>7</td>
             <td><code>quantization_params</code></td>
             <td>
@@ -5313,7 +5313,7 @@ the requested bitrate.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="H264QuantizationParameters.i_base">
             <td>1</td>
             <td><code>i_base</code></td>
             <td>
@@ -5321,7 +5321,7 @@ the requested bitrate.</p>
             </td>
             <td><p>Starting value for quantization of key frames.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="H264QuantizationParameters.i_min">
             <td>2</td>
             <td><code>i_min</code></td>
             <td>
@@ -5329,7 +5329,7 @@ the requested bitrate.</p>
             </td>
             <td><p>Smallest allowed value for quantization of key frames.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="H264QuantizationParameters.i_max">
             <td>3</td>
             <td><code>i_max</code></td>
             <td>
@@ -5337,7 +5337,7 @@ the requested bitrate.</p>
             </td>
             <td><p>Largest allowed value for quantization of key frames.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="H264QuantizationParameters.p_base">
             <td>4</td>
             <td><code>p_base</code></td>
             <td>
@@ -5345,7 +5345,7 @@ the requested bitrate.</p>
             </td>
             <td><p>Starting value for quantization of predicted frames.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="H264QuantizationParameters.p_min">
             <td>5</td>
             <td><code>p_min</code></td>
             <td>
@@ -5353,7 +5353,7 @@ the requested bitrate.</p>
             </td>
             <td><p>Smallest allowed value for quantization of predicted frames.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="H264QuantizationParameters.p_max">
             <td>6</td>
             <td><code>p_max</code></td>
             <td>
@@ -5373,7 +5373,7 @@ the requested bitrate.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="HevcEncoderSettings.bit_rate">
             <td>1</td>
             <td><code>bit_rate</code></td>
             <td>
@@ -5382,7 +5382,7 @@ the requested bitrate.</p>
             <td><p>Target bits per second for encoded stream. Defaults to 200,000 if
 omitted.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="HevcEncoderSettings.frame_rate">
             <td>2</td>
             <td><code>frame_rate</code></td>
             <td>
@@ -5390,7 +5390,7 @@ omitted.</p>
             </td>
             <td><p>Target frames per second for encoded stream. Defaults to 30 if omitted.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="HevcEncoderSettings.gop_size">
             <td>3</td>
             <td><code>gop_size</code></td>
             <td>
@@ -5411,7 +5411,7 @@ input device.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="InputAudioCapturerConfiguration.usage">
             <td>1</td>
             <td><code>usage</code></td>
             <td>
@@ -5454,14 +5454,14 @@ and OnFreeInputPacket().</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="Packet.header">
             <td>1</td>
             <td><code>header</code></td>
             <td>
                 <code><a class='link' href='#PacketHeader'>PacketHeader</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Packet.buffer_index">
             <td>2</td>
             <td><code>buffer_index</code></td>
             <td>
@@ -5479,7 +5479,7 @@ repeatedly instead of the correct buffers).</p>
 complain about !has when accessing the field.  For now the default
 specified here does nothing.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Packet.stream_lifetime_ordinal">
             <td>3</td>
             <td><code>stream_lifetime_ordinal</code></td>
             <td>
@@ -5493,7 +5493,7 @@ messages that are specific to a stream have the stream_lifetime_ordinal
 value and the value is the same for all messages relating to a given
 stream.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Packet.start_offset">
             <td>4</td>
             <td><code>start_offset</code></td>
             <td>
@@ -5515,7 +5515,7 @@ last line).</p>
 types that are not readable by the CPU.  These fields being here don't
 imply there's any way for the CPU to read an uncompressed frame.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Packet.valid_length_bytes">
             <td>5</td>
             <td><code>valid_length_bytes</code></td>
             <td>
@@ -5539,7 +5539,7 @@ boundaries is permitted, including at boundaries that are in AU headers.</p>
 <p>compressed data output - The stream processor is not required to fully
 fill each output packet's buffer.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Packet.timestamp_ish">
             <td>6</td>
             <td><code>timestamp_ish</code></td>
             <td>
@@ -5566,7 +5566,7 @@ input but never show up on output, at least to a reasonable degree
 (not crashing, not treating as an error).</li>
 </ul>
 </td>
-        </tr><tr>
+        </tr><tr id="Packet.start_access_unit">
             <td>7</td>
             <td><code>start_access_unit</code></td>
             <td>
@@ -5582,7 +5582,7 @@ previously-started AU.  (The byte at start_offset is &quot;byte 0&quot;.)</p>
 <p>If promise_separate_access_units_on_input is false, this boolean is
 ignored.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Packet.known_end_access_unit">
             <td>8</td>
             <td><code>known_end_access_unit</code></td>
             <td>
@@ -5598,7 +5598,7 @@ set this boolean to true when it can be set to true.</p>
 <p>If promise_separate_access_units_on_input is false, this boolean is
 ignored.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Packet.key_frame">
             <td>9</td>
             <td><code>key_frame</code></td>
             <td>
@@ -5624,7 +5624,7 @@ offset or length etc.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="PacketHeader.buffer_lifetime_ordinal">
             <td>1</td>
             <td><code>buffer_lifetime_ordinal</code></td>
             <td>
@@ -5639,7 +5639,7 @@ isn't the current input buffer_lifetime_ordinal will close the channel.</p>
 <p>For OnFreeInputPacket() and RecycleOutputPacket(), the receiver (client
 or server) must ignore a message with stale buffer_lifetime_ordinal.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="PacketHeader.packet_index">
             <td>2</td>
             <td><code>packet_index</code></td>
             <td>
@@ -5681,7 +5681,7 @@ packet(s) of the relevant input or output.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="StreamBuffer.buffer_lifetime_ordinal">
             <td>1</td>
             <td><code>buffer_lifetime_ordinal</code></td>
             <td>
@@ -5691,7 +5691,7 @@ packet(s) of the relevant input or output.</p>
 buffer_lifetime_ordinal of the most recent
 SetOutputBufferSettings()/SetInputBufferSettings().</p>
 </td>
-        </tr><tr>
+        </tr><tr id="StreamBuffer.buffer_index">
             <td>2</td>
             <td><code>buffer_index</code></td>
             <td>
@@ -5701,7 +5701,7 @@ SetOutputBufferSettings()/SetInputBufferSettings().</p>
 by buffer_index. The buffer_index is always equal to 0 if
 <code>single_buffer_mode</code> is true.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="StreamBuffer.data">
             <td>3</td>
             <td><code>data</code></td>
             <td>
@@ -5750,7 +5750,7 @@ of packets to determine the constraints on the single buffer.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="StreamBufferConstraints.buffer_constraints_version_ordinal">
             <td>1</td>
             <td><code>buffer_constraints_version_ordinal</code></td>
             <td>
@@ -5770,7 +5770,7 @@ are allowed (in contrast to the stream_lifetime_ordinal, neither the
 client nor server ever has a reason to consider the latest version to be
 stale, so there would be no benefit to disallowing even values).</p>
 </td>
-        </tr><tr>
+        </tr><tr id="StreamBufferConstraints.default_settings">
             <td>2</td>
             <td><code>default_settings</code></td>
             <td>
@@ -5801,7 +5801,7 @@ before sending back to the server.  The 0 initially in this field will
 be rejected by the server if sent back as-is.  See comments on
 StreamBufferSettings.buffer_lifetime_ordinal.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="StreamBufferConstraints.per_packet_buffer_bytes_min">
             <td>3</td>
             <td><code>per_packet_buffer_bytes_min</code></td>
             <td>
@@ -5812,7 +5812,7 @@ this large.  If a client is using single-buffer mode, the one buffer must
 be at least per_packet_buffer_bytes_min * packet_count_for_server_min in
 size.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="StreamBufferConstraints.per_packet_buffer_bytes_recommended">
             <td>4</td>
             <td><code>per_packet_buffer_bytes_recommended</code></td>
             <td>
@@ -5822,7 +5822,7 @@ size.</p>
 this per input packet might not perform any better, and in fact might
 perform worse.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="StreamBufferConstraints.per_packet_buffer_bytes_max">
             <td>5</td>
             <td><code>per_packet_buffer_bytes_max</code></td>
             <td>
@@ -5831,7 +5831,7 @@ perform worse.</p>
             <td><p>Must be &gt;= per_packet_buffer_bytes_recommended.  Can be 0xFFFFFFFF if
 there is no explicitly-enforced limit.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="StreamBufferConstraints.packet_count_for_server_min">
             <td>6</td>
             <td><code>packet_count_for_server_min</code></td>
             <td>
@@ -5863,7 +5863,7 @@ client should specify the extra packets in packets_for_client instead of
 packet_count_for_server, but packet_count_for_server must still be &gt;=
 packet_count_for_server_min.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="StreamBufferConstraints.packet_count_for_server_recommended">
             <td>7</td>
             <td><code>packet_count_for_server_recommended</code></td>
             <td>
@@ -5876,7 +5876,7 @@ additional packet is a big performance win in a large percentage of
 scenarios, it can be good for the server to include that additional
 packet in this value.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="StreamBufferConstraints.packet_count_for_server_recommended_max">
             <td>8</td>
             <td><code>packet_count_for_server_recommended_max</code></td>
             <td>
@@ -5888,7 +5888,7 @@ recommended by the stream processor, but should still work given
 sufficient resources available to both the client and the stream
 processor.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="StreamBufferConstraints.packet_count_for_server_max">
             <td>9</td>
             <td><code>packet_count_for_server_max</code></td>
             <td>
@@ -5899,7 +5899,7 @@ stream processors are encouraged to set a large but still
 plausibly-workable max, and clients are encouraged to request a number
 of packets that isn't excessively large for the client's scenario.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="StreamBufferConstraints.packet_count_for_client_min">
             <td>10</td>
             <td><code>packet_count_for_client_min</code></td>
             <td>
@@ -5909,7 +5909,7 @@ of packets that isn't excessively large for the client's scenario.</p>
 force the total number of packets to be a specific number that we know
 works for the moment.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="StreamBufferConstraints.packet_count_for_client_max">
             <td>11</td>
             <td><code>packet_count_for_client_max</code></td>
             <td>
@@ -5922,7 +5922,7 @@ stream-processor-enforced max.  Clients are encouraged to request a
 number of packets that isn't excessively large for the client's
 scenario.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="StreamBufferConstraints.single_buffer_mode_allowed">
             <td>12</td>
             <td><code>single_buffer_mode_allowed</code></td>
             <td>
@@ -5946,7 +5946,7 @@ optional.  This is more often useful for audio than for video.</p>
 <p>Support for buffer-per-packet mode is always required on both input and
 output, regardless of stream processor type.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="StreamBufferConstraints.is_physically_contiguous_required">
             <td>13</td>
             <td><code>is_physically_contiguous_required</code></td>
             <td>
@@ -5968,7 +5968,7 @@ allocated using zx_vmo_create_contiguous().</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="StreamBufferDataVmo.vmo_handle">
             <td>1</td>
             <td><code>vmo_handle</code></td>
             <td>
@@ -5977,7 +5977,7 @@ allocated using zx_vmo_create_contiguous().</p>
             <td><p>The same VMO can be used by more than one StreamBuffer (only of the same
 buffer_lifetime_ordinal), but each vmo_handle must be a separate handle.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="StreamBufferDataVmo.vmo_usable_start">
             <td>2</td>
             <td><code>vmo_usable_start</code></td>
             <td>
@@ -5986,7 +5986,7 @@ buffer_lifetime_ordinal), but each vmo_handle must be a separate handle.</p>
             <td><p>Offset within the VMO of the first usable byte.  Must be &lt; the VMO's size
 in bytes.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="StreamBufferDataVmo.vmo_usable_size">
             <td>3</td>
             <td><code>vmo_usable_size</code></td>
             <td>
@@ -6013,7 +6013,7 @@ sysmem.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="StreamBufferPartialSettings.buffer_lifetime_ordinal">
             <td>1</td>
             <td><code>buffer_lifetime_ordinal</code></td>
             <td>
@@ -6029,7 +6029,7 @@ CloseCurrentStream() with release_input_buffers/release_output_buffers
 set or SetOutputBufferSettings() with new buffer_lifetime_ordinal in the
 case of mid-stream output config change.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="StreamBufferPartialSettings.buffer_constraints_version_ordinal">
             <td>2</td>
             <td><code>buffer_constraints_version_ordinal</code></td>
             <td>
@@ -6045,7 +6045,7 @@ sufficiently caught up before the server will generate any more output.</p>
 <p>When there is no active stream, a client is permitted to re-configure
 buffers again using the same buffer_constraints_version_ordinal.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="StreamBufferPartialSettings.single_buffer_mode">
             <td>3</td>
             <td><code>single_buffer_mode</code></td>
             <td>
@@ -6063,7 +6063,7 @@ StreamProcessor is the one to ask sysmem for a buffer - the client should
 refrain from doing so or the StreamProcessor will just fail when more
 than one buffer gets allocated by sysmem.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="StreamBufferPartialSettings.packet_count_for_server">
             <td>4</td>
             <td><code>packet_count_for_server</code></td>
             <td>
@@ -6084,14 +6084,14 @@ non-set, or can both be set and consistent with correpsonding fields in
 StreamBufferConstraints.  If not set, the value used for the fields in
 the &quot;max&quot; expression above is 0, so buffer_count.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="StreamBufferPartialSettings.packet_count_for_client">
             <td>5</td>
             <td><code>packet_count_for_client</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="StreamBufferPartialSettings.sysmem_token">
             <td>6</td>
             <td><code>sysmem_token</code></td>
             <td>
@@ -6126,7 +6126,7 @@ include any performance-relevant slack for the server's benefit.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="StreamBufferSettings.buffer_lifetime_ordinal">
             <td>1</td>
             <td><code>buffer_lifetime_ordinal</code></td>
             <td>
@@ -6142,7 +6142,7 @@ CloseCurrentStream() with release_input_buffers/release_output_buffers
 set or SetOutputBufferSettings() with new buffer_lifetime_ordinal in the
 case of mid-stream output config change.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="StreamBufferSettings.buffer_constraints_version_ordinal">
             <td>2</td>
             <td><code>buffer_constraints_version_ordinal</code></td>
             <td>
@@ -6158,7 +6158,7 @@ sufficiently caught up before the server will generate any more output.</p>
 <p>When there is no active stream, a client is permitted to re-configure
 buffers again using the same buffer_constraints_version_ordinal.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="StreamBufferSettings.packet_count_for_server">
             <td>3</td>
             <td><code>packet_count_for_server</code></td>
             <td>
@@ -6175,7 +6175,7 @@ if packet_count_for_server is &gt; packet_count_for_server_min.</p>
 <p>A reasonable value for this is
 StreamBufferConstraints.packet_count_for_server_recommended.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="StreamBufferSettings.packet_count_for_client">
             <td>4</td>
             <td><code>packet_count_for_client</code></td>
             <td>
@@ -6205,7 +6205,7 @@ client unable to recycle any more packets to the stream processor.  That
 situation can be difficult to diagnose, while excessively-large values
 here are wasteful, so care is warranted to set this value properly.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="StreamBufferSettings.per_packet_buffer_bytes">
             <td>5</td>
             <td><code>per_packet_buffer_bytes</code></td>
             <td>
@@ -6221,7 +6221,7 @@ used via the StreamProcessor interface to be size
 (packet_count_for_server + packet_count_for_client) *
 per_packet_buffer_bytes.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="StreamBufferSettings.single_buffer_mode">
             <td>6</td>
             <td><code>single_buffer_mode</code></td>
             <td>
@@ -6244,28 +6244,28 @@ efficient for that case since only one mapping is created.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="StreamOutputConfig.stream_lifetime_ordinal">
             <td>1</td>
             <td><code>stream_lifetime_ordinal</code></td>
             <td>
                 <code>uint64</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="StreamOutputConfig.buffer_constraints_action_required">
             <td>2</td>
             <td><code>buffer_constraints_action_required</code></td>
             <td>
                 <code>bool</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="StreamOutputConfig.buffer_constraints">
             <td>3</td>
             <td><code>buffer_constraints</code></td>
             <td>
                 <code><a class='link' href='#StreamBufferConstraints'>StreamBufferConstraints</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="StreamOutputConfig.format_details">
             <td>4</td>
             <td><code>format_details</code></td>
             <td>
@@ -6285,7 +6285,7 @@ StreamBufferConstraints for the output and FormatDetails for the output.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="StreamOutputConstraints.stream_lifetime_ordinal">
             <td>1</td>
             <td><code>stream_lifetime_ordinal</code></td>
             <td>
@@ -6304,7 +6304,7 @@ buffer_constraints_action_required true, if the most recent completed
 server-side output config isn't what the server wants/needs yet for the
 new stream.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="StreamOutputConstraints.buffer_constraints_action_required">
             <td>2</td>
             <td><code>buffer_constraints_action_required</code></td>
             <td>
@@ -6335,7 +6335,7 @@ efficiently permitted by the formats involved.</p>
 deliver more output data until after output buffers have been configured
 (or re-configured) by the client.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="StreamOutputConstraints.buffer_constraints">
             <td>3</td>
             <td><code>buffer_constraints</code></td>
             <td>
@@ -6353,7 +6353,7 @@ deliver more output data until after output buffers have been configured
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="StreamOutputFormat.stream_lifetime_ordinal">
             <td>1</td>
             <td><code>stream_lifetime_ordinal</code></td>
             <td>
@@ -6371,7 +6371,7 @@ new stream.</p>
 <p>The server is required to send an OnOutputFormat() before the first
 output packet of a stream.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="StreamOutputFormat.format_details">
             <td>2</td>
             <td><code>format_details</code></td>
             <td>
@@ -6479,13 +6479,13 @@ mute the volume of all streams with this usage.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="AacBitRate.constant">
             <td><code>constant</code></td>
             <td>
                 <code><a class='link' href='#AacConstantBitRate'>AacConstantBitRate</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="AacBitRate.variable">
             <td><code>variable</code></td>
             <td>
                 <code><a class='link' href='#AacVariableBitRate'>AacVariableBitRate</a></code>
@@ -6498,19 +6498,19 @@ mute the volume of all streams with this usage.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="AacTransport.raw">
             <td><code>raw</code></td>
             <td>
                 <code><a class='link' href='#AacTransportRaw'>AacTransportRaw</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="AacTransport.latm">
             <td><code>latm</code></td>
             <td>
                 <code><a class='link' href='#AacTransportLatm'>AacTransportLatm</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="AacTransport.adts">
             <td><code>adts</code></td>
             <td>
                 <code><a class='link' href='#AacTransportAdts'>AacTransportAdts</a></code>
@@ -6524,13 +6524,13 @@ mute the volume of all streams with this usage.</p>
 <p>Configuration for an audio Capturer.</p>
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="AudioCapturerConfiguration.loopback">
             <td><code>loopback</code></td>
             <td>
                 <code><a class='link' href='#LoopbackAudioCapturerConfiguration'>LoopbackAudioCapturerConfiguration</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="AudioCapturerConfiguration.input">
             <td><code>input</code></td>
             <td>
                 <code><a class='link' href='#InputAudioCapturerConfiguration'>InputAudioCapturerConfiguration</a></code>
@@ -6543,13 +6543,13 @@ mute the volume of all streams with this usage.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="AudioCompressedFormat.aac">
             <td><code>aac</code></td>
             <td>
                 <code><a class='link' href='#AudioCompressedFormatAac'>AudioCompressedFormatAac</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="AudioCompressedFormat.sbc">
             <td><code>sbc</code></td>
             <td>
                 <code><a class='link' href='#AudioCompressedFormatSbc'>AudioCompressedFormatSbc</a></code>
@@ -6563,7 +6563,7 @@ mute the volume of all streams with this usage.</p>
 <p>Represents a <code>AudioConsumer</code> error condition.</p>
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="AudioConsumerError.place_holder">
             <td><code>place_holder</code></td>
             <td>
                 <code><a class='link' href='#Void'>Void</a></code>
@@ -6577,13 +6577,13 @@ mute the volume of all streams with this usage.</p>
 <p>AudioFormat</p>
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="AudioFormat.compressed">
             <td><code>compressed</code></td>
             <td>
                 <code><a class='link' href='#AudioCompressedFormat'>AudioCompressedFormat</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="AudioFormat.uncompressed">
             <td><code>uncompressed</code></td>
             <td>
                 <code><a class='link' href='#AudioUncompressedFormat'>AudioUncompressedFormat</a></code>
@@ -6597,7 +6597,7 @@ mute the volume of all streams with this usage.</p>
 <p>AudioUncompressedFormat</p>
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="AudioUncompressedFormat.pcm">
             <td><code>pcm</code></td>
             <td>
                 <code><a class='link' href='#PcmFormat'>PcmFormat</a></code>
@@ -6612,13 +6612,13 @@ mute the volume of all streams with this usage.</p>
 <p>Crypto (encrypted or decrypted) format details.</p>
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="CryptoFormat.encrypted">
             <td><code>encrypted</code></td>
             <td>
                 <code><a class='link' href='#EncryptedFormat'>EncryptedFormat</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="CryptoFormat.decrypted">
             <td><code>decrypted</code></td>
             <td>
                 <code><a class='link' href='#DecryptedFormat'>DecryptedFormat</a></code>
@@ -6632,19 +6632,19 @@ mute the volume of all streams with this usage.</p>
 <p>DomainFormat</p>
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="DomainFormat.audio">
             <td><code>audio</code></td>
             <td>
                 <code><a class='link' href='#AudioFormat'>AudioFormat</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="DomainFormat.video">
             <td><code>video</code></td>
             <td>
                 <code><a class='link' href='#VideoFormat'>VideoFormat</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="DomainFormat.crypto">
             <td><code>crypto</code></td>
             <td>
                 <code><a class='link' href='#CryptoFormat'>CryptoFormat</a></code>
@@ -6659,25 +6659,25 @@ mute the volume of all streams with this usage.</p>
 formats.</p>
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="EncoderSettings.sbc">
             <td><code>sbc</code></td>
             <td>
                 <code><a class='link' href='#SbcEncoderSettings'>SbcEncoderSettings</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="EncoderSettings.aac">
             <td><code>aac</code></td>
             <td>
                 <code><a class='link' href='#AacEncoderSettings'>AacEncoderSettings</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="EncoderSettings.h264">
             <td><code>h264</code></td>
             <td>
                 <code><a class='link' href='#H264EncoderSettings'>H264EncoderSettings</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="EncoderSettings.hevc">
             <td><code>hevc</code></td>
             <td>
                 <code><a class='link' href='#HevcEncoderSettings'>HevcEncoderSettings</a></code>
@@ -6691,25 +6691,25 @@ formats.</p>
 <p>A union of all medium-specific stream type structs.</p>
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="MediumSpecificStreamType.audio">
             <td><code>audio</code></td>
             <td>
                 <code><a class='link' href='#AudioStreamType'>AudioStreamType</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="MediumSpecificStreamType.video">
             <td><code>video</code></td>
             <td>
                 <code><a class='link' href='#VideoStreamType'>VideoStreamType</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="MediumSpecificStreamType.text">
             <td><code>text</code></td>
             <td>
                 <code><a class='link' href='#TextStreamType'>TextStreamType</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="MediumSpecificStreamType.subpicture">
             <td><code>subpicture</code></td>
             <td>
                 <code><a class='link' href='#SubpictureStreamType'>SubpictureStreamType</a></code>
@@ -6727,7 +6727,7 @@ the data.  Any multi-domain storage within a gralloc buffer will likely be
 only indirectly represented here.</p>
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="StreamBufferData.vmo">
             <td><code>vmo</code></td>
             <td>
                 <code><a class='link' href='#StreamBufferDataVmo'>StreamBufferDataVmo</a></code>
@@ -6740,13 +6740,13 @@ only indirectly represented here.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Usage.render_usage">
             <td><code>render_usage</code></td>
             <td>
                 <code><a class='link' href='#AudioRenderUsage'>AudioRenderUsage</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Usage.capture_usage">
             <td><code>capture_usage</code></td>
             <td>
                 <code><a class='link' href='#AudioCaptureUsage'>AudioCaptureUsage</a></code>
@@ -6760,19 +6760,19 @@ only indirectly represented here.</p>
 <p>The state of audio policy enforcement on a stream or set of streams.</p>
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="UsageState.unadjusted">
             <td><code>unadjusted</code></td>
             <td>
                 <code><a class='link' href='#UsageStateUnadjusted'>UsageStateUnadjusted</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="UsageState.ducked">
             <td><code>ducked</code></td>
             <td>
                 <code><a class='link' href='#UsageStateDucked'>UsageStateDucked</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="UsageState.muted">
             <td><code>muted</code></td>
             <td>
                 <code><a class='link' href='#UsageStateMuted'>UsageStateMuted</a></code>
@@ -6787,31 +6787,31 @@ only indirectly represented here.</p>
 <p>Generic &quot;value&quot; for use within generic &quot;Parameter&quot; struct.</p>
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Value.bool_value">
             <td><code>bool_value</code></td>
             <td>
                 <code>bool</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Value.uint64_value">
             <td><code>uint64_value</code></td>
             <td>
                 <code>uint64</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Value.int64_value">
             <td><code>int64_value</code></td>
             <td>
                 <code>int64</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Value.string_value">
             <td><code>string_value</code></td>
             <td>
                 <code>string</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Value.bytes_value">
             <td><code>bytes_value</code></td>
             <td>
                 <code>vector&lt;uint8&gt;</code>
@@ -6826,7 +6826,7 @@ only indirectly represented here.</p>
 <p>Compressed video format details.</p>
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="VideoCompressedFormat.temp_field_todo_remove">
             <td><code>temp_field_todo_remove</code></td>
             <td>
                 <code>uint32</code>
@@ -6843,13 +6843,13 @@ only indirectly represented here.</p>
 permit fairly fast random access to image data.</p>
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="VideoFormat.compressed">
             <td><code>compressed</code></td>
             <td>
                 <code><a class='link' href='#VideoCompressedFormat'>VideoCompressedFormat</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="VideoFormat.uncompressed">
             <td><code>uncompressed</code></td>
             <td>
                 <code><a class='link' href='#VideoUncompressedFormat'>VideoUncompressedFormat</a></code>
@@ -6870,12 +6870,12 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="AudioConsumerStartFlags.LOW_LATENCY">
             <td>LOW_LATENCY</td>
             <td>1</td>
             <td><p>Indicates that latency should be kept as low as possible.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="AudioConsumerStartFlags.SUPPLY_DRIVEN">
             <td>SUPPLY_DRIVEN</td>
             <td>2</td>
             <td><p>Indicates that the timing of packet delivery is determined by an external process rather
@@ -6893,15 +6893,15 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="AudioGainInfoFlags.MUTE">
             <td>MUTE</td>
             <td>1</td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="AudioGainInfoFlags.AGC_SUPPORTED">
             <td>AGC_SUPPORTED</td>
             <td>2</td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="AudioGainInfoFlags.AGC_ENABLED">
             <td>AGC_ENABLED</td>
             <td>4</td>
             <td></td>
@@ -6915,15 +6915,15 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="AudioGainValidFlags.GAIN_VALID">
             <td>GAIN_VALID</td>
             <td>1</td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="AudioGainValidFlags.MUTE_VALID">
             <td>MUTE_VALID</td>
             <td>2</td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="AudioGainValidFlags.AGC_VALID">
             <td>AGC_VALID</td>
             <td>4</td>
             <td></td>

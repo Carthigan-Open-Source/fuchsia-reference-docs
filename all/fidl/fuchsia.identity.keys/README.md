@@ -614,21 +614,21 @@ than the previous request.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="KeyManager_WatchKeySingleton_Response.properties">
             <td><code>properties</code></td>
             <td>
                 <code><a class='link' href='#KeySingletonProperties'>KeySingletonProperties</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="KeyManager_WatchKeySingleton_Response.state">
             <td><code>state</code></td>
             <td>
                 <code><a class='link' href='#SynchronizationState'>SynchronizationState</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="KeyManager_WatchKeySingleton_Response.key">
             <td><code>key</code></td>
             <td>
                 <code><a class='link' href='#Key'>Key</a></code>
@@ -644,21 +644,21 @@ than the previous request.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="KeyManager_WatchOrCreateKeySingleton_Response.properties">
             <td><code>properties</code></td>
             <td>
                 <code><a class='link' href='#KeySingletonProperties'>KeySingletonProperties</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="KeyManager_WatchOrCreateKeySingleton_Response.state">
             <td><code>state</code></td>
             <td>
                 <code><a class='link' href='#SynchronizationState'>SynchronizationState</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="KeyManager_WatchOrCreateKeySingleton_Response.key">
             <td><code>key</code></td>
             <td>
                 <code><a class='link' href='#Key'>Key</a></code>
@@ -701,7 +701,7 @@ than the previous request.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="KeySet_WatchAllIds_Response.ids">
             <td><code>ids</code></td>
             <td>
                 <code>vector&lt;uint32&gt;[128]</code>
@@ -717,14 +717,14 @@ than the previous request.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="KeySet_WatchKey_Response.key">
             <td><code>key</code></td>
             <td>
                 <code><a class='link' href='#Key'>Key</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="KeySet_WatchKey_Response.state">
             <td><code>state</code></td>
             <td>
                 <code><a class='link' href='#SynchronizationState'>SynchronizationState</a></code>
@@ -740,7 +740,7 @@ than the previous request.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="KeySet_WatchMaxCommittedMarkedId_Response.id">
             <td><code>id</code></td>
             <td>
                 <code><a class='link' href='#KeyId'>KeyId</a></code>
@@ -756,7 +756,7 @@ than the previous request.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="KeySet_WatchMaxPendingMarkedId_Response.id">
             <td><code>id</code></td>
             <td>
                 <code><a class='link' href='#KeyId'>KeyId</a></code>
@@ -772,7 +772,7 @@ than the previous request.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="KeySet_WatchSynchronizedIds_Response.ids">
             <td><code>ids</code></td>
             <td>
                 <code>vector&lt;uint32&gt;[64]</code>
@@ -795,44 +795,44 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Error.UNKNOWN">
             <td><code>UNKNOWN</code></td>
             <td><code>1</code></td>
             <td><p>Some other problem occurred that cannot be classified using one of the
 more specific statuses. Retry is optional.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Error.INTERNAL">
             <td><code>INTERNAL</code></td>
             <td><code>2</code></td>
             <td><p>An internal error occurred. This usually indicates a bug within the
 account system itself. Retry is optional.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Error.UNSUPPORTED_OPERATION">
             <td><code>UNSUPPORTED_OPERATION</code></td>
             <td><code>3</code></td>
             <td><p>The requested operation is not supported. This generally indicates that
 implementation of a new feature is not yet complete. The request should
 not be retried.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Error.INVALID_REQUEST">
             <td><code>INVALID_REQUEST</code></td>
             <td><code>4</code></td>
             <td><p>The request was malformed in some way, such as using an invalid key
 size. The request should not be retried.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Error.RESOURCE">
             <td><code>RESOURCE</code></td>
             <td><code>5</code></td>
             <td><p>A local resource error occurred such as I/O, FIDL, or memory allocation
 failure. Retry, after a delay, is recommended.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Error.NOT_FOUND">
             <td><code>NOT_FOUND</code></td>
             <td><code>7</code></td>
             <td><p>The requested key or key set is not present.  The request should not be
 retried.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Error.FROZEN">
             <td><code>FROZEN</code></td>
             <td><code>8</code></td>
             <td><p>The request would require an illegal change to an entry that is in a
@@ -909,7 +909,7 @@ states:</p>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="SynchronizationState.PENDING_ADDITION">
             <td><code>PENDING_ADDITION</code></td>
             <td><code>1</code></td>
             <td><p>The item is present and not frozen on the current device but has not yet
@@ -917,7 +917,7 @@ been committed into the master definition. Items in this state might not
 reach other devices and might become invalid if committing the addition
 fails.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="SynchronizationState.PENDING_FROZEN_ADDITION">
             <td><code>PENDING_FROZEN_ADDITION</code></td>
             <td><code>2</code></td>
             <td><p>The item is present and frozen on the current device but has not yet
@@ -926,28 +926,28 @@ reach other devices and might become invalid if committing the addition
 fails. If committing the item succeeds it will enter the <code>FROZEN</code> state
 directly without passing through <code>LIVE</code>.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="SynchronizationState.LIVE">
             <td><code>LIVE</code></td>
             <td><code>3</code></td>
             <td><p>The item is present and not frozen both on the current device and in the
 master definition of the identity. It should eventually be consistent
 across all devices with access to the identity.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="SynchronizationState.PENDING_FREEZE">
             <td><code>PENDING_FREEZE</code></td>
             <td><code>4</code></td>
             <td><p>The item has been frozen on the current device but this operation has
 not yet been committed. Items in this state might return to the <code>LIVE</code>
 state if committing the freeze fails.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="SynchronizationState.FROZEN">
             <td><code>FROZEN</code></td>
             <td><code>5</code></td>
             <td><p>The item is present and frozen both on the current device and in the
 master definition of the identity. Mutations are no longer possible
 but deletions are still allowed.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="SynchronizationState.PENDING_DELETION">
             <td><code>PENDING_DELETION</code></td>
             <td><code>6</code></td>
             <td><p>The item is present in the master definition of the identity, but has
@@ -972,7 +972,7 @@ the <code>KeySet</code> is created and do not change during its lifetime.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="KeySetProperties.name">
             <td>1</td>
             <td><code>name</code></td>
             <td>
@@ -981,7 +981,7 @@ the <code>KeySet</code> is created and do not change during its lifetime.</p>
             <td><p>A name of the <code>KeySet</code>. Unique within the <code>KeyManager</code> that supplied it
 at a single point in time.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="KeySetProperties.uid">
             <td>2</td>
             <td><code>uid</code></td>
             <td>
@@ -994,7 +994,7 @@ have different <code>uid</code> values.</p>
 <p>This field is set by the account system and must not be supplied in
 <code>KeyManager.CreateKeySet</code>.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="KeySetProperties.metadata">
             <td>3</td>
             <td><code>metadata</code></td>
             <td>
@@ -1003,7 +1003,7 @@ have different <code>uid</code> values.</p>
             <td><p>Optional metadata associated with the <code>KeySet</code>. This is supplied by the
 client and is opaque to the account system.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="KeySetProperties.key_length">
             <td>4</td>
             <td><code>key_length</code></td>
             <td>
@@ -1012,7 +1012,7 @@ client and is opaque to the account system.</p>
             <td><p>The size of the keys in this <code>KeySet</code> in bytes. The value must be
 between one and MAX_KEY_LEN inclusive.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="KeySetProperties.max_keys">
             <td>5</td>
             <td><code>max_keys</code></td>
             <td>
@@ -1022,7 +1022,7 @@ between one and MAX_KEY_LEN inclusive.</p>
 automatically deleted to prevent this limit being exceeded. The value
 must be between one and MAX_KEYSET_SIZE inclusive.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="KeySetProperties.automatic_rotation">
             <td>6</td>
             <td><code>automatic_rotation</code></td>
             <td>
@@ -1032,7 +1032,7 @@ must be between one and MAX_KEYSET_SIZE inclusive.</p>
 with access to the identity is remotely revoked.
 <code>automatic_rotation</code> and <code>manual_rotation</code> cannot both be false.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="KeySetProperties.manual_rotation">
             <td>7</td>
             <td><code>manual_rotation</code></td>
             <td>
@@ -1055,7 +1055,7 @@ when the <code>KeySingleton</code> is created and do not change during its lifet
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="KeySingletonProperties.name">
             <td>1</td>
             <td><code>name</code></td>
             <td>
@@ -1064,7 +1064,7 @@ when the <code>KeySingleton</code> is created and do not change during its lifet
             <td><p>A name of the <code>KeySingleton</code>. Unique within the <code>KeyManager</code> that
 supplied it at a single point in time.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="KeySingletonProperties.uid">
             <td>2</td>
             <td><code>uid</code></td>
             <td>
@@ -1077,7 +1077,7 @@ will have different <code>uid</code> values.</p>
 <p>This field is set by the account system and must not be supplied in
 <code>KeyManager.CreateKeySingleton</code>.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="KeySingletonProperties.metadata">
             <td>3</td>
             <td><code>metadata</code></td>
             <td>
@@ -1086,7 +1086,7 @@ will have different <code>uid</code> values.</p>
             <td><p>Optional metadata associated with the <code>KeySingleton</code>. This is supplied
 by the client and is opaque to the account system.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="KeySingletonProperties.key_length">
             <td>4</td>
             <td><code>key_length</code></td>
             <td>
@@ -1110,7 +1110,7 @@ but we use an xunion to potentially allow more structured key types
 in a future version of the API.</p>
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Key.random_key">
             <td><code>random_key</code></td>
             <td>
                 <code>vector&lt;uint8&gt;[64]</code>
@@ -1125,13 +1125,13 @@ in a future version of the API.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="KeyManager_DeleteKeySet_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#KeyManager_DeleteKeySet_Response'>KeyManager_DeleteKeySet_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="KeyManager_DeleteKeySet_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -1144,13 +1144,13 @@ in a future version of the API.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="KeyManager_DeleteKeySingleton_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#KeyManager_DeleteKeySingleton_Response'>KeyManager_DeleteKeySingleton_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="KeyManager_DeleteKeySingleton_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -1163,13 +1163,13 @@ in a future version of the API.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="KeyManager_FreezeKeySet_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#KeyManager_FreezeKeySet_Response'>KeyManager_FreezeKeySet_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="KeyManager_FreezeKeySet_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -1182,13 +1182,13 @@ in a future version of the API.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="KeyManager_GetKeySet_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#KeyManager_GetKeySet_Response'>KeyManager_GetKeySet_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="KeyManager_GetKeySet_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -1201,13 +1201,13 @@ in a future version of the API.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="KeyManager_GetOrCreateKeySet_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#KeyManager_GetOrCreateKeySet_Response'>KeyManager_GetOrCreateKeySet_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="KeyManager_GetOrCreateKeySet_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -1220,13 +1220,13 @@ in a future version of the API.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="KeyManager_WatchKeySingleton_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#KeyManager_WatchKeySingleton_Response'>KeyManager_WatchKeySingleton_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="KeyManager_WatchKeySingleton_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -1239,13 +1239,13 @@ in a future version of the API.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="KeyManager_WatchOrCreateKeySingleton_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#KeyManager_WatchOrCreateKeySingleton_Response'>KeyManager_WatchOrCreateKeySingleton_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="KeyManager_WatchOrCreateKeySingleton_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -1258,13 +1258,13 @@ in a future version of the API.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="KeySet_AddKey_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#KeySet_AddKey_Response'>KeySet_AddKey_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="KeySet_AddKey_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -1277,13 +1277,13 @@ in a future version of the API.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="KeySet_DeleteKey_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#KeySet_DeleteKey_Response'>KeySet_DeleteKey_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="KeySet_DeleteKey_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -1296,13 +1296,13 @@ in a future version of the API.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="KeySet_MarkId_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#KeySet_MarkId_Response'>KeySet_MarkId_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="KeySet_MarkId_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -1315,13 +1315,13 @@ in a future version of the API.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="KeySet_WatchAllIds_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#KeySet_WatchAllIds_Response'>KeySet_WatchAllIds_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="KeySet_WatchAllIds_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -1334,13 +1334,13 @@ in a future version of the API.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="KeySet_WatchKey_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#KeySet_WatchKey_Response'>KeySet_WatchKey_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="KeySet_WatchKey_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -1353,13 +1353,13 @@ in a future version of the API.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="KeySet_WatchMaxCommittedMarkedId_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#KeySet_WatchMaxCommittedMarkedId_Response'>KeySet_WatchMaxCommittedMarkedId_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="KeySet_WatchMaxCommittedMarkedId_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -1372,13 +1372,13 @@ in a future version of the API.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="KeySet_WatchMaxPendingMarkedId_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#KeySet_WatchMaxPendingMarkedId_Response'>KeySet_WatchMaxPendingMarkedId_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="KeySet_WatchMaxPendingMarkedId_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -1391,13 +1391,13 @@ in a future version of the API.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="KeySet_WatchSynchronizedIds_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#KeySet_WatchSynchronizedIds_Response'>KeySet_WatchSynchronizedIds_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="KeySet_WatchSynchronizedIds_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>

@@ -129,7 +129,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CpuSet.mask">
             <td><code>mask</code></td>
             <td>
                 <code>uint64[8]</code>

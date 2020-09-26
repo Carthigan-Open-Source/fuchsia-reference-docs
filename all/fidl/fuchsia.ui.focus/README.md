@@ -79,7 +79,7 @@ captures global information about the scene graph.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="FocusChain.focus_chain">
             <td>1</td>
             <td><code>focus_chain</code></td>
             <td>

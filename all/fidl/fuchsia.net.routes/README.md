@@ -57,7 +57,7 @@ resolved route.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="State_Resolve_Response.result">
             <td><code>result</code></td>
             <td>
                 <code><a class='link' href='#Resolved'>Resolved</a></code>
@@ -84,7 +84,7 @@ resolved route.</li>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="Destination.address">
             <td>1</td>
             <td><code>address</code></td>
             <td>
@@ -92,7 +92,7 @@ resolved route.</li>
             </td>
             <td><p>The IP address of the destination.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Destination.mac">
             <td>2</td>
             <td><code>mac</code></td>
             <td>
@@ -101,7 +101,7 @@ resolved route.</li>
             <td><p>The MAC address of the destination. Only set if the destination is on a link that requires a
 MAC address.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Destination.interface_id">
             <td>3</td>
             <td><code>interface_id</code></td>
             <td>
@@ -123,14 +123,14 @@ MAC address.</p>
 route resolution. A resolved route is only meaningful in the context of a requested destination.</p>
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Resolved.direct">
             <td><code>direct</code></td>
             <td>
                 <code><a class='link' href='#Destination'>Destination</a></code>
             </td>
             <td><p>The requested destination is directly reachable.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Resolved.gateway">
             <td><code>gateway</code></td>
             <td>
                 <code><a class='link' href='#Destination'>Destination</a></code>
@@ -144,13 +144,13 @@ route resolution. A resolved route is only meaningful in the context of a reques
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="State_Resolve_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#State_Resolve_Response'>State_Resolve_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="State_Resolve_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>

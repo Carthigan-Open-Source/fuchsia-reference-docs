@@ -1120,7 +1120,7 @@ callback</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AccountAuthState.account_id">
             <td><code>account_id</code></td>
             <td>
                 <code><a class='link' href='#LocalAccountId'>LocalAccountId</a></code>
@@ -1128,7 +1128,7 @@ callback</p>
             <td><p>A unique identifier for the Fuchsia account on the current device.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="AccountAuthState.auth_state">
             <td><code>auth_state</code></td>
             <td>
                 <code><a class='link' href='#AuthState'>AuthState</a></code>
@@ -1147,7 +1147,7 @@ will receive.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AccountListenerOptions.initial_state">
             <td><code>initial_state</code></td>
             <td>
                 <code>bool</code>
@@ -1157,7 +1157,7 @@ for all accounts. The initial auth states will be populated in this
 event iff the scenario option is set.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="AccountListenerOptions.add_account">
             <td><code>add_account</code></td>
             <td>
                 <code>bool</code>
@@ -1166,7 +1166,7 @@ event iff the scenario option is set.</p>
 to the device.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="AccountListenerOptions.remove_account">
             <td><code>remove_account</code></td>
             <td>
                 <code>bool</code>
@@ -1175,7 +1175,7 @@ to the device.</p>
 from the device.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="AccountListenerOptions.scenario">
             <td><code>scenario</code></td>
             <td>
                 <code><a class='link' href='#Scenario'>Scenario</a>?</code>
@@ -1184,7 +1184,7 @@ from the device.</p>
 scenario is not supplied no AuthState data will be populated.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="AccountListenerOptions.granularity">
             <td><code>granularity</code></td>
             <td>
                 <code><a class='link' href='#AuthChangeGranularity'>AuthChangeGranularity</a>?</code>
@@ -1204,7 +1204,7 @@ sent. May only be populated if a scenario is provided.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AccountManager_GetAccountAuthStates_Response.account_auth_states">
             <td><code>account_auth_states</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#AccountAuthState'>AccountAuthState</a>&gt;[128]</code>
@@ -1229,7 +1229,7 @@ sent. May only be populated if a scenario is provided.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AccountManager_GetAuthenticationMechanisms_Response.auth_mechanisms">
             <td><code>auth_mechanisms</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#AuthMechanismProperties'>AuthMechanismProperties</a>&gt;[16]</code>
@@ -1245,7 +1245,7 @@ sent. May only be populated if a scenario is provided.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AccountManager_ProvisionFromAuthProvider_Response.account_id">
             <td><code>account_id</code></td>
             <td>
                 <code><a class='link' href='#LocalAccountId'>LocalAccountId</a></code>
@@ -1261,7 +1261,7 @@ sent. May only be populated if a scenario is provided.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AccountManager_ProvisionNewAccount_Response.account_id">
             <td><code>account_id</code></td>
             <td>
                 <code><a class='link' href='#LocalAccountId'>LocalAccountId</a></code>
@@ -1295,7 +1295,7 @@ sent. May only be populated if a scenario is provided.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Account_CreateAuthMechanismEnrollment_Response.enrollment_id">
             <td><code>enrollment_id</code></td>
             <td>
                 <code><a class='link' href='#AuthMechanismEnrollmentId'>AuthMechanismEnrollmentId</a></code>
@@ -1311,7 +1311,7 @@ sent. May only be populated if a scenario is provided.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Account_GetAuthMechanismEnrollments_Response.enrollments">
             <td><code>enrollments</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#AuthMechanismEnrollmentMetadata'>AuthMechanismEnrollmentMetadata</a>&gt;[32]</code>
@@ -1336,7 +1336,7 @@ sent. May only be populated if a scenario is provided.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Account_GetDefaultPersona_Response.id">
             <td><code>id</code></td>
             <td>
                 <code><a class='link' href='#LocalPersonaId'>LocalPersonaId</a></code>
@@ -1361,7 +1361,7 @@ sent. May only be populated if a scenario is provided.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Account_GetRecoveryAccount_Response.account">
             <td><code>account</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.auth/'>fuchsia.auth</a>/<a class='link' href='../fuchsia.auth/#ServiceProviderAccount'>ServiceProviderAccount</a>?</code>
@@ -1406,7 +1406,7 @@ reported over listener interfaces. By default no changes will be reported.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AuthChangeGranularity.summary_changes">
             <td><code>summary_changes</code></td>
             <td>
                 <code>bool</code>
@@ -1415,7 +1415,7 @@ reported over listener interfaces. By default no changes will be reported.</p>
 reported.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="AuthChangeGranularity.presence_changes">
             <td><code>presence_changes</code></td>
             <td>
                 <code>bool</code>
@@ -1424,7 +1424,7 @@ reported.</p>
 be reported.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="AuthChangeGranularity.engagement_changes">
             <td><code>engagement_changes</code></td>
             <td>
                 <code>bool</code>
@@ -1443,7 +1443,7 @@ be reported.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AuthMechanismEnrollmentMetadata.id">
             <td><code>id</code></td>
             <td>
                 <code><a class='link' href='#AuthMechanismEnrollmentId'>AuthMechanismEnrollmentId</a></code>
@@ -1451,7 +1451,7 @@ be reported.</p>
             <td><p>A unique identifier associated with the enrollment.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="AuthMechanismEnrollmentMetadata.name">
             <td><code>name</code></td>
             <td>
                 <code>string[128]</code>
@@ -1470,7 +1470,7 @@ fingerprint authenticator.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AuthMechanismProperties.id">
             <td><code>id</code></td>
             <td>
                 <code><a class='link' href='#AuthMechanismId'>AuthMechanismId</a></code>
@@ -1478,7 +1478,7 @@ fingerprint authenticator.</p>
             <td><p>A unique identifier for the authentication mechanism.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="AuthMechanismProperties.storage_unlock">
             <td><code>storage_unlock</code></td>
             <td>
                 <code>bool</code>
@@ -1498,7 +1498,7 @@ assessment and its timeliness.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AuthState.scenario">
             <td><code>scenario</code></td>
             <td>
                 <code><a class='link' href='#Scenario'>Scenario</a></code>
@@ -1507,7 +1507,7 @@ assessment and its timeliness.</p>
 state.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="AuthState.summary">
             <td><code>summary</code></td>
             <td>
                 <code><a class='link' href='#AuthStateSummary'>AuthStateSummary</a></code>
@@ -1516,7 +1516,7 @@ state.</p>
 engaged.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="AuthState.presence">
             <td><code>presence</code></td>
             <td>
                 <code><a class='link' href='#Presence'>Presence</a></code>
@@ -1524,7 +1524,7 @@ engaged.</p>
             <td><p>An assessment of whether the account owner is present.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="AuthState.engagement">
             <td><code>engagement</code></td>
             <td>
                 <code><a class='link' href='#Engagement'>Engagement</a></code>
@@ -1541,7 +1541,7 @@ engaged.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AuthTarget_GetAuthState_Response.auth_state">
             <td><code>auth_state</code></td>
             <td>
                 <code><a class='link' href='#AuthState'>AuthState</a></code>
@@ -1567,7 +1567,7 @@ engaged.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="InitialAccountState.account_id">
             <td><code>account_id</code></td>
             <td>
                 <code><a class='link' href='#LocalAccountId'>LocalAccountId</a></code>
@@ -1575,7 +1575,7 @@ engaged.</p>
             <td><p>A unique identifier for the Fuchsia account on the current device.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="InitialAccountState.auth_state">
             <td><code>auth_state</code></td>
             <td>
                 <code><a class='link' href='#AuthState'>AuthState</a>?</code>
@@ -1613,7 +1613,7 @@ created.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Scenario.include_test">
             <td><code>include_test</code></td>
             <td>
                 <code>bool</code>
@@ -1623,7 +1623,7 @@ authentication states and MUST NOT be used to hand out sensitive user
 information.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Scenario.threat_scenario">
             <td><code>threat_scenario</code></td>
             <td>
                 <code><a class='link' href='#ThreatScenario'>ThreatScenario</a></code>
@@ -1648,25 +1648,25 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="AuthStateSummary.LOCKED">
             <td><code>LOCKED</code></td>
             <td><code>1</code></td>
             <td><p>The account itself is locked and inaccessible.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="AuthStateSummary.NOT_KNOWN_TO_BE_PRESENT_OR_ENGAGED">
             <td><code>NOT_KNOWN_TO_BE_PRESENT_OR_ENGAGED</code></td>
             <td><code>2</code></td>
             <td><p>The account owner is probably physically close to the device but cannot
 be said to be either actively using the device or be physically close
 it.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="AuthStateSummary.PRESENT_WITHOUT_KNOWN_ENGAGEMENT">
             <td><code>PRESENT_WITHOUT_KNOWN_ENGAGEMENT</code></td>
             <td><code>3</code></td>
             <td><p>The account owner is probably physically close to the device but cannot
 be said to be actively using it.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="AuthStateSummary.ENGAGED">
             <td><code>ENGAGED</code></td>
             <td><code>4</code></td>
             <td><p>The account owner is probably actively using the device.</p>
@@ -1682,23 +1682,23 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Engagement.LOCKED">
             <td><code>LOCKED</code></td>
             <td><code>1</code></td>
             <td><p>The account itself is locked and inaccessible.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Engagement.DISENGAGED">
             <td><code>DISENGAGED</code></td>
             <td><code>2</code></td>
             <td><p>The account owner is marked as disengaged.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Engagement.ENGAGEMENT_UNKNOWN">
             <td><code>ENGAGEMENT_UNKNOWN</code></td>
             <td><code>3</code></td>
             <td><p>No information (either affirming or dissenting) is available about the
 current engagement of the account owner.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Engagement.ENGAGED">
             <td><code>ENGAGED</code></td>
             <td><code>4</code></td>
             <td><p>The account owner is marked as engaged.</p>
@@ -1714,64 +1714,64 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Error.UNKNOWN">
             <td><code>UNKNOWN</code></td>
             <td><code>1</code></td>
             <td><p>Some other problem occurred that cannot be classified using one of the
 more specific statuses. Retry is optional.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Error.INTERNAL">
             <td><code>INTERNAL</code></td>
             <td><code>2</code></td>
             <td><p>An internal error occurred. This usually indicates a bug within the
 account system itself. Retry is optional.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Error.UNSUPPORTED_OPERATION">
             <td><code>UNSUPPORTED_OPERATION</code></td>
             <td><code>3</code></td>
             <td><p>The requested operation is not supported. This generally indicates that
 implementation of a new feature is not yet complete. The request should
 not be retried.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Error.INVALID_REQUEST">
             <td><code>INVALID_REQUEST</code></td>
             <td><code>4</code></td>
             <td><p>The request was malformed in some way, such as using an empty string for
 auth_provider_type. The request should not be retried.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Error.RESOURCE">
             <td><code>RESOURCE</code></td>
             <td><code>5</code></td>
             <td><p>A local resource error occurred such as I/O, FIDL, or memory allocation
 failure. Retry, after a delay, is recommended.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Error.NETWORK">
             <td><code>NETWORK</code></td>
             <td><code>6</code></td>
             <td><p>A network error occurred while communicating with an auth server.
 Retry, after a delay, is recommended.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Error.NOT_FOUND">
             <td><code>NOT_FOUND</code></td>
             <td><code>7</code></td>
             <td><p>The requested account or persona is not present on the current device.
 The request should not be retried.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Error.REMOVAL_IN_PROGRESS">
             <td><code>REMOVAL_IN_PROGRESS</code></td>
             <td><code>8</code></td>
             <td><p>The request cannot be processed due to an ongoing account or persona
 removal. The removal is not guaranteed to suceed and so retry, after
 a delay, is recommended.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Error.FAILED_PRECONDITION">
             <td><code>FAILED_PRECONDITION</code></td>
             <td><code>9</code></td>
             <td><p>The server is not in the state required to perform the requested
 operation. The request should not be retried unless the server state
 has been corrected before the retry.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Error.FAILED_AUTHENTICATION">
             <td><code>FAILED_AUTHENTICATION</code></td>
             <td><code>10</code></td>
             <td><p>The request cannot be processed due to a rejected authentication
@@ -1789,13 +1789,13 @@ current device.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Lifetime.EPHEMERAL">
             <td><code>EPHEMERAL</code></td>
             <td><code>1</code></td>
             <td><p>The account lives at the longest to the end of the power cycle it
 was created in.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Lifetime.PERSISTENT">
             <td><code>PERSISTENT</code></td>
             <td><code>2</code></td>
             <td><p>The account lives on the device until it is removed.</p>
@@ -1811,23 +1811,23 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Presence.LOCKED">
             <td><code>LOCKED</code></td>
             <td><code>1</code></td>
             <td><p>The account itself is locked and inaccessible.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Presence.ABSENT">
             <td><code>ABSENT</code></td>
             <td><code>2</code></td>
             <td><p>The account owner is marked as absent.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Presence.PRESENCE_UNKNOWN">
             <td><code>PRESENCE_UNKNOWN</code></td>
             <td><code>3</code></td>
             <td><p>No information (either affirming or dissenting) is available about the
 current presence of the account owner.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Presence.PRESENT">
             <td><code>PRESENT</code></td>
             <td><code>4</code></td>
             <td><p>The account owner is marked as present.</p>
@@ -1843,12 +1843,12 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ThreatScenario.NONE">
             <td><code>NONE</code></td>
             <td><code>1</code></td>
             <td><p>No attackers are considered.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ThreatScenario.BASIC_ATTACKER">
             <td><code>BASIC_ATTACKER</code></td>
             <td><code>2</code></td>
             <td><p>People that may typically and frequently gain access to a user’s device
@@ -1860,7 +1860,7 @@ are considered. We assume these attackers use the standard tools of
 their trade such as password dumps, phishing toolkits, brute forcing, or
 stolen identities.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ThreatScenario.ADVANCED_ATTACKER">
             <td><code>ADVANCED_ATTACKER</code></td>
             <td><code>3</code></td>
             <td><p>Technologically capable people or organizations who are motivated to
@@ -1881,13 +1881,13 @@ government agencies.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="AccountManager_GetAccountAuthStates_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#AccountManager_GetAccountAuthStates_Response'>AccountManager_GetAccountAuthStates_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="AccountManager_GetAccountAuthStates_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -1900,13 +1900,13 @@ government agencies.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="AccountManager_GetAccount_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#AccountManager_GetAccount_Response'>AccountManager_GetAccount_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="AccountManager_GetAccount_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -1919,13 +1919,13 @@ government agencies.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="AccountManager_GetAuthenticationMechanisms_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#AccountManager_GetAuthenticationMechanisms_Response'>AccountManager_GetAuthenticationMechanisms_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="AccountManager_GetAuthenticationMechanisms_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -1938,13 +1938,13 @@ government agencies.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="AccountManager_ProvisionFromAuthProvider_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#AccountManager_ProvisionFromAuthProvider_Response'>AccountManager_ProvisionFromAuthProvider_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="AccountManager_ProvisionFromAuthProvider_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -1957,13 +1957,13 @@ government agencies.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="AccountManager_ProvisionNewAccount_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#AccountManager_ProvisionNewAccount_Response'>AccountManager_ProvisionNewAccount_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="AccountManager_ProvisionNewAccount_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -1976,13 +1976,13 @@ government agencies.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="AccountManager_RegisterAccountListener_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#AccountManager_RegisterAccountListener_Response'>AccountManager_RegisterAccountListener_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="AccountManager_RegisterAccountListener_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -1995,13 +1995,13 @@ government agencies.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="AccountManager_RemoveAccount_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#AccountManager_RemoveAccount_Response'>AccountManager_RemoveAccount_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="AccountManager_RemoveAccount_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -2014,13 +2014,13 @@ government agencies.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Account_CreateAuthMechanismEnrollment_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Account_CreateAuthMechanismEnrollment_Response'>Account_CreateAuthMechanismEnrollment_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Account_CreateAuthMechanismEnrollment_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -2033,13 +2033,13 @@ government agencies.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Account_GetAuthMechanismEnrollments_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Account_GetAuthMechanismEnrollments_Response'>Account_GetAuthMechanismEnrollments_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Account_GetAuthMechanismEnrollments_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -2052,13 +2052,13 @@ government agencies.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Account_GetDataDirectory_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Account_GetDataDirectory_Response'>Account_GetDataDirectory_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Account_GetDataDirectory_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -2071,13 +2071,13 @@ government agencies.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Account_GetDefaultPersona_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Account_GetDefaultPersona_Response'>Account_GetDefaultPersona_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Account_GetDefaultPersona_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -2090,13 +2090,13 @@ government agencies.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Account_GetPersona_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Account_GetPersona_Response'>Account_GetPersona_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Account_GetPersona_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -2109,13 +2109,13 @@ government agencies.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Account_GetRecoveryAccount_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Account_GetRecoveryAccount_Response'>Account_GetRecoveryAccount_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Account_GetRecoveryAccount_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -2128,13 +2128,13 @@ government agencies.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Account_Lock_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Account_Lock_Response'>Account_Lock_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Account_Lock_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -2147,13 +2147,13 @@ government agencies.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Account_RemoveAuthMechanismEnrollment_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Account_RemoveAuthMechanismEnrollment_Response'>Account_RemoveAuthMechanismEnrollment_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Account_RemoveAuthMechanismEnrollment_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -2166,13 +2166,13 @@ government agencies.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Account_SetRecoveryAccount_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Account_SetRecoveryAccount_Response'>Account_SetRecoveryAccount_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Account_SetRecoveryAccount_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -2185,13 +2185,13 @@ government agencies.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="AuthTarget_GetAuthState_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#AuthTarget_GetAuthState_Response'>AuthTarget_GetAuthState_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="AuthTarget_GetAuthState_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -2204,13 +2204,13 @@ government agencies.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="AuthTarget_RegisterAuthListener_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#AuthTarget_RegisterAuthListener_Response'>AuthTarget_RegisterAuthListener_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="AuthTarget_RegisterAuthListener_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -2223,13 +2223,13 @@ government agencies.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Persona_GetKeyManager_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Persona_GetKeyManager_Response'>Persona_GetKeyManager_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Persona_GetKeyManager_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -2242,13 +2242,13 @@ government agencies.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Persona_GetTokenManager_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Persona_GetTokenManager_Response'>Persona_GetTokenManager_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Persona_GetTokenManager_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>

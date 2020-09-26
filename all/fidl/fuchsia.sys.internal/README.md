@@ -186,7 +186,7 @@ in order to allow appmgr to construct and buffer <code>LogConnectionListener</co
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CrashIntrospect_FindComponentByThreadKoid_Response.component_info">
             <td><code>component_info</code></td>
             <td>
                 <code><a class='link' href='#SourceIdentity'>SourceIdentity</a></code>
@@ -203,7 +203,7 @@ in order to allow appmgr to construct and buffer <code>LogConnectionListener</co
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="LogConnection.log_request">
             <td><code>log_request</code></td>
             <td>
                 <code>request&lt;<a class='link' href='../fuchsia.logger/'>fuchsia.logger</a>/<a class='link' href='../fuchsia.logger/#LogSink'>LogSink</a>&gt;</code>
@@ -211,7 +211,7 @@ in order to allow appmgr to construct and buffer <code>LogConnectionListener</co
             <td><p>The incoming request for the LogSink.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="LogConnection.source_identity">
             <td><code>source_identity</code></td>
             <td>
                 <code><a class='link' href='#SourceIdentity'>SourceIdentity</a></code>
@@ -243,7 +243,7 @@ instance_id: 19226</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="SourceIdentity.realm_path">
             <td>1</td>
             <td><code>realm_path</code></td>
             <td>
@@ -251,7 +251,7 @@ instance_id: 19226</p>
             </td>
             <td><p>The path to the component from the observing realm.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="SourceIdentity.component_url">
             <td>2</td>
             <td><code>component_url</code></td>
             <td>
@@ -259,7 +259,7 @@ instance_id: 19226</p>
             </td>
             <td><p>The URL from which the component was loaded.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="SourceIdentity.component_name">
             <td>3</td>
             <td><code>component_name</code></td>
             <td>
@@ -267,7 +267,7 @@ instance_id: 19226</p>
             </td>
             <td><p>The name of the component.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="SourceIdentity.instance_id">
             <td>4</td>
             <td><code>instance_id</code></td>
             <td>
@@ -286,13 +286,13 @@ instance_id: 19226</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="CrashIntrospect_FindComponentByThreadKoid_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#CrashIntrospect_FindComponentByThreadKoid_Response'>CrashIntrospect_FindComponentByThreadKoid_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="CrashIntrospect_FindComponentByThreadKoid_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>

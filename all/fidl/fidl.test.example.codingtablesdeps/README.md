@@ -18,13 +18,13 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="MyXUnionA.a">
             <td><code>a</code></td>
             <td>
                 <code>uint64</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="MyXUnionA.b">
             <td><code>b</code></td>
             <td>
                 <code><a class='link' href='#MyXUnionB'>MyXUnionB</a></code>
@@ -37,13 +37,13 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="MyXUnionB.foo">
             <td><code>foo</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="MyXUnionB.bar">
             <td><code>bar</code></td>
             <td>
                 <code>bool</code>

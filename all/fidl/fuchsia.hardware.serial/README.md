@@ -182,35 +182,35 @@ New drivers should implement this instead of the Device interface above.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Config.character_width">
             <td><code>character_width</code></td>
             <td>
                 <code><a class='link' href='#CharacterWidth'>CharacterWidth</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Config.stop_width">
             <td><code>stop_width</code></td>
             <td>
                 <code><a class='link' href='#StopWidth'>StopWidth</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Config.parity">
             <td><code>parity</code></td>
             <td>
                 <code><a class='link' href='#Parity'>Parity</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Config.control_flow">
             <td><code>control_flow</code></td>
             <td>
                 <code><a class='link' href='#FlowControl'>FlowControl</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Config.baud_rate">
             <td><code>baud_rate</code></td>
             <td>
                 <code>uint32</code>
@@ -226,7 +226,7 @@ New drivers should implement this instead of the Device interface above.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="NewDevice_Read_Response.data">
             <td><code>data</code></td>
             <td>
                 <code>vector&lt;uint8&gt;</code>
@@ -258,19 +258,19 @@ Type: <code>uint8</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="CharacterWidth.BITS_5">
             <td><code>BITS_5</code></td>
             <td><code>1</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="CharacterWidth.BITS_6">
             <td><code>BITS_6</code></td>
             <td><code>2</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="CharacterWidth.BITS_7">
             <td><code>BITS_7</code></td>
             <td><code>3</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="CharacterWidth.BITS_8">
             <td><code>BITS_8</code></td>
             <td><code>4</code></td>
             <td></td>
@@ -285,21 +285,21 @@ Type: <code>uint8</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Class.GENERIC">
             <td><code>GENERIC</code></td>
             <td><code>1</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Class.BLUETOOTH_HCI">
             <td><code>BLUETOOTH_HCI</code></td>
             <td><code>2</code></td>
             <td><p>A Bluetooth host controller</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Class.CONSOLE">
             <td><code>CONSOLE</code></td>
             <td><code>3</code></td>
             <td><p>An interactive console</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Class.KERNEL_DEBUG">
             <td><code>KERNEL_DEBUG</code></td>
             <td><code>4</code></td>
             <td><p>Kernel debug serial</p>
@@ -315,11 +315,11 @@ Type: <code>uint8</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="FlowControl.NONE">
             <td><code>NONE</code></td>
             <td><code>1</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="FlowControl.CTS_RTS">
             <td><code>CTS_RTS</code></td>
             <td><code>2</code></td>
             <td><p>Clear To Send/Request To Send</p>
@@ -335,15 +335,15 @@ Type: <code>uint8</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Parity.NONE">
             <td><code>NONE</code></td>
             <td><code>1</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Parity.EVEN">
             <td><code>EVEN</code></td>
             <td><code>2</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Parity.ODD">
             <td><code>ODD</code></td>
             <td><code>3</code></td>
             <td></td>
@@ -358,11 +358,11 @@ Type: <code>uint8</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="StopWidth.BITS_1">
             <td><code>BITS_1</code></td>
             <td><code>1</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="StopWidth.BITS_2">
             <td><code>BITS_2</code></td>
             <td><code>2</code></td>
             <td></td>
@@ -379,13 +379,13 @@ Type: <code>uint8</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="NewDevice_Read_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#NewDevice_Read_Response'>NewDevice_Read_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="NewDevice_Read_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -398,13 +398,13 @@ Type: <code>uint8</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="NewDevice_Write_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#NewDevice_Write_Response'>NewDevice_Write_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="NewDevice_Write_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>

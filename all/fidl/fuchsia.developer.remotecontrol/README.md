@@ -115,7 +115,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RemoteControl_Connect_Response.match">
             <td><code>match</code></td>
             <td>
                 <code><a class='link' href='#ServiceMatch'>ServiceMatch</a></code>
@@ -131,7 +131,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RemoteControl_IdentifyHost_Response.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#IdentifyHostResponse'>IdentifyHostResponse</a></code>
@@ -156,7 +156,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RemoteControl_Select_Response.matches">
             <td><code>matches</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#ServiceMatch'>ServiceMatch</a>&gt;[250]</code>
@@ -172,21 +172,21 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ServiceMatch.moniker">
             <td><code>moniker</code></td>
             <td>
                 <code>vector&lt;string&gt;[25]</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="ServiceMatch.subdir">
             <td><code>subdir</code></td>
             <td>
                 <code>string[10]</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="ServiceMatch.service">
             <td><code>service</code></td>
             <td>
                 <code>string[150]</code>
@@ -208,19 +208,19 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ConnectError.NO_MATCHING_SERVICES">
             <td><code>NO_MATCHING_SERVICES</code></td>
             <td><code>1</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ConnectError.MULTIPLE_MATCHING_SERVICES">
             <td><code>MULTIPLE_MATCHING_SERVICES</code></td>
             <td><code>2</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ConnectError.SERVICE_DISCOVERY_FAILED">
             <td><code>SERVICE_DISCOVERY_FAILED</code></td>
             <td><code>3</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ConnectError.SERVICE_CONNECT_FAILED">
             <td><code>SERVICE_CONNECT_FAILED</code></td>
             <td><code>4</code></td>
             <td></td>
@@ -234,11 +234,11 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="IdentifyHostError.LIST_INTERFACES_FAILED">
             <td><code>LIST_INTERFACES_FAILED</code></td>
             <td><code>1</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="IdentifyHostError.GET_DEVICE_NAME_FAILED">
             <td><code>GET_DEVICE_NAME_FAILED</code></td>
             <td><code>2</code></td>
             <td></td>
@@ -252,15 +252,15 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="RebootType.REBOOT">
             <td><code>REBOOT</code></td>
             <td><code>1</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="RebootType.RECOVERY">
             <td><code>RECOVERY</code></td>
             <td><code>2</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="RebootType.BOOTLOADER">
             <td><code>BOOTLOADER</code></td>
             <td><code>3</code></td>
             <td></td>
@@ -274,7 +274,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="SelectError.SERVICE_DISCOVERY_FAILED">
             <td><code>SERVICE_DISCOVERY_FAILED</code></td>
             <td><code>1</code></td>
             <td></td>
@@ -293,14 +293,14 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="IdentifyHostResponse.addresses">
             <td>1</td>
             <td><code>addresses</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#Subnet'>Subnet</a>&gt;</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="IdentifyHostResponse.nodename">
             <td>2</td>
             <td><code>nodename</code></td>
             <td>
@@ -318,13 +318,13 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="RemoteControl_Connect_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#RemoteControl_Connect_Response'>RemoteControl_Connect_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="RemoteControl_Connect_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#ConnectError'>ConnectError</a></code>
@@ -337,13 +337,13 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="RemoteControl_IdentifyHost_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#RemoteControl_IdentifyHost_Response'>RemoteControl_IdentifyHost_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="RemoteControl_IdentifyHost_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#IdentifyHostError'>IdentifyHostError</a></code>
@@ -356,13 +356,13 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="RemoteControl_OpenHub_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#RemoteControl_OpenHub_Response'>RemoteControl_OpenHub_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="RemoteControl_OpenHub_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -375,13 +375,13 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="RemoteControl_Select_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#RemoteControl_Select_Response'>RemoteControl_Select_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="RemoteControl_Select_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#SelectError'>SelectError</a></code>

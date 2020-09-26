@@ -200,7 +200,7 @@ If an existing service has the same <code>service_name</code>, it's replaced by 
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Peer.id">
             <td><code>id</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.overnet.protocol/'>fuchsia.overnet.protocol</a>/<a class='link' href='../fuchsia.overnet.protocol/#NodeId'>NodeId</a></code>
@@ -208,7 +208,7 @@ If an existing service has the same <code>service_name</code>, it's replaced by 
             <td><p>The address of the peer on the Overnet mesh.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Peer.is_self">
             <td><code>is_self</code></td>
             <td>
                 <code>bool</code>
@@ -216,7 +216,7 @@ If an existing service has the same <code>service_name</code>, it's replaced by 
             <td><p>A special peer is returned for this device, and is marked with <code>is_self</code> true.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Peer.description">
             <td><code>description</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.overnet.protocol/'>fuchsia.overnet.protocol</a>/<a class='link' href='../fuchsia.overnet.protocol/#PeerDescription'>PeerDescription</a></code>
@@ -243,7 +243,7 @@ If an existing service has the same <code>service_name</code>, it's replaced by 
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="ConnectionInfo.peer">
             <td>1</td>
             <td><code>peer</code></td>
             <td>

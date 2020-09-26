@@ -2117,7 +2117,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DatagramSocket.event">
             <td><code>event</code></td>
             <td>
                 <code>handle&lt;eventpair&gt;</code>
@@ -2135,7 +2135,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Device.event">
             <td><code>event</code></td>
             <td>
                 <code>handle&lt;eventpair&gt;?</code>
@@ -2164,7 +2164,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FileObject.event">
             <td><code>event</code></td>
             <td>
                 <code>handle&lt;event&gt;?</code>
@@ -2176,7 +2176,7 @@ connection that does not have the capability to read.</p>
 <p>The &quot;<code>FILE_SIGNAL_</code>&quot; values may be observed on this event.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="FileObject.stream">
             <td><code>stream</code></td>
             <td>
                 <code>handle&lt;stream&gt;?</code>
@@ -2194,7 +2194,7 @@ connection that does not have the capability to read.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FilesystemInfo.total_bytes">
             <td><code>total_bytes</code></td>
             <td>
                 <code>uint64</code>
@@ -2202,7 +2202,7 @@ connection that does not have the capability to read.</p>
             <td><p>The number of data bytes which may be stored in a filesystem.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="FilesystemInfo.used_bytes">
             <td><code>used_bytes</code></td>
             <td>
                 <code>uint64</code>
@@ -2210,7 +2210,7 @@ connection that does not have the capability to read.</p>
             <td><p>The number of data bytes which are in use by the filesystem.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="FilesystemInfo.total_nodes">
             <td><code>total_nodes</code></td>
             <td>
                 <code>uint64</code>
@@ -2218,7 +2218,7 @@ connection that does not have the capability to read.</p>
             <td><p>The number of nodes which may be stored in the filesystem.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="FilesystemInfo.used_nodes">
             <td><code>used_nodes</code></td>
             <td>
                 <code>uint64</code>
@@ -2226,7 +2226,7 @@ connection that does not have the capability to read.</p>
             <td><p>The number of nodes used by the filesystem.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="FilesystemInfo.free_shared_pool_bytes">
             <td><code>free_shared_pool_bytes</code></td>
             <td>
                 <code>uint64</code>
@@ -2235,7 +2235,7 @@ connection that does not have the capability to read.</p>
 volume manager. If unsupported, this will be zero.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="FilesystemInfo.fs_id">
             <td><code>fs_id</code></td>
             <td>
                 <code>uint64</code>
@@ -2244,7 +2244,7 @@ volume manager. If unsupported, this will be zero.</p>
 across reboots.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="FilesystemInfo.block_size">
             <td><code>block_size</code></td>
             <td>
                 <code>uint32</code>
@@ -2252,7 +2252,7 @@ across reboots.</p>
             <td><p>The size of a single filesystem block.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="FilesystemInfo.max_filename_size">
             <td><code>max_filename_size</code></td>
             <td>
                 <code>uint32</code>
@@ -2260,7 +2260,7 @@ across reboots.</p>
             <td><p>The maximum length of a filesystem name.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="FilesystemInfo.fs_type">
             <td><code>fs_type</code></td>
             <td>
                 <code>uint32</code>
@@ -2268,14 +2268,14 @@ across reboots.</p>
             <td><p>A unique identifier for the type of the underlying filesystem.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="FilesystemInfo.padding">
             <td><code>padding</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="FilesystemInfo.name">
             <td><code>name</code></td>
             <td>
                 <code>int8[32]</code>
@@ -2292,7 +2292,7 @@ across reboots.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="NodeAttributes.mode">
             <td><code>mode</code></td>
             <td>
                 <code>uint32</code>
@@ -2300,7 +2300,7 @@ across reboots.</p>
             <td><p>Protection bits and node type information describe in 'mode'.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="NodeAttributes.id">
             <td><code>id</code></td>
             <td>
                 <code>uint64</code>
@@ -2308,7 +2308,7 @@ across reboots.</p>
             <td><p>A filesystem-unique ID.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="NodeAttributes.content_size">
             <td><code>content_size</code></td>
             <td>
                 <code>uint64</code>
@@ -2316,7 +2316,7 @@ across reboots.</p>
             <td><p>Node size, in bytes.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="NodeAttributes.storage_size">
             <td><code>storage_size</code></td>
             <td>
                 <code>uint64</code>
@@ -2324,7 +2324,7 @@ across reboots.</p>
             <td><p>Space needed to store node (possibly larger than size), in bytes.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="NodeAttributes.link_count">
             <td><code>link_count</code></td>
             <td>
                 <code>uint64</code>
@@ -2332,7 +2332,7 @@ across reboots.</p>
             <td><p>Hard link count.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="NodeAttributes.creation_time">
             <td><code>creation_time</code></td>
             <td>
                 <code>uint64</code>
@@ -2340,7 +2340,7 @@ across reboots.</p>
             <td><p>Time of creation (may be updated manually after creation) in ns since Unix epoch, UTC.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="NodeAttributes.modification_time">
             <td><code>modification_time</code></td>
             <td>
                 <code>uint64</code>
@@ -2358,7 +2358,7 @@ across reboots.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Pipe.socket">
             <td><code>socket</code></td>
             <td>
                 <code>handle&lt;socket&gt;</code>
@@ -2386,7 +2386,7 @@ other way.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StreamSocket.socket">
             <td><code>socket</code></td>
             <td>
                 <code>handle&lt;socket&gt;</code>
@@ -2403,7 +2403,7 @@ other way.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Tty.event">
             <td><code>event</code></td>
             <td>
                 <code>handle&lt;eventpair&gt;?</code>
@@ -2423,7 +2423,7 @@ that represents the single file, an offset and length parameter are also supplie
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Vmofile.vmo">
             <td><code>vmo</code></td>
             <td>
                 <code>handle&lt;vmo&gt;</code>
@@ -2431,7 +2431,7 @@ that represents the single file, an offset and length parameter are also supplie
             <td><p>The VMO which backs this file.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Vmofile.offset">
             <td><code>offset</code></td>
             <td>
                 <code>uint64</code>
@@ -2439,7 +2439,7 @@ that represents the single file, an offset and length parameter are also supplie
             <td><p>The index into <code>vmo</code> which represents the first byte of the file.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Vmofile.length">
             <td><code>length</code></td>
             <td>
                 <code>uint64</code>
@@ -2457,21 +2457,21 @@ that represents the single file, an offset and length parameter are also supplie
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WatchedEvent.event">
             <td><code>event</code></td>
             <td>
                 <code>uint8</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="WatchedEvent.len">
             <td><code>len</code></td>
             <td>
                 <code>uint8</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="WatchedEvent.name">
             <td><code>name</code></td>
             <td>
                 <code>vector&lt;uint8&gt;[255]</code>
@@ -2494,17 +2494,17 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="SeekOrigin.START">
             <td><code>START</code></td>
             <td><code>0</code></td>
             <td><p>Seek from the start of the file.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="SeekOrigin.CURRENT">
             <td><code>CURRENT</code></td>
             <td><code>1</code></td>
             <td><p>Seek from the current position in the file.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="SeekOrigin.END">
             <td><code>END</code></td>
             <td><code>2</code></td>
             <td><p>Seek from the end of the file.</p>
@@ -2525,61 +2525,61 @@ how to interpret the optional handle.</p>
 <p>Refer to <code>Node.Describe()</code> and <code>Node.OnOpen()</code> for usage.</p>
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="NodeInfo.service">
             <td><code>service</code></td>
             <td>
                 <code><a class='link' href='#Service'>Service</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="NodeInfo.file">
             <td><code>file</code></td>
             <td>
                 <code><a class='link' href='#FileObject'>FileObject</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="NodeInfo.directory">
             <td><code>directory</code></td>
             <td>
                 <code><a class='link' href='#DirectoryObject'>DirectoryObject</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="NodeInfo.pipe">
             <td><code>pipe</code></td>
             <td>
                 <code><a class='link' href='#Pipe'>Pipe</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="NodeInfo.vmofile">
             <td><code>vmofile</code></td>
             <td>
                 <code><a class='link' href='#Vmofile'>Vmofile</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="NodeInfo.device">
             <td><code>device</code></td>
             <td>
                 <code><a class='link' href='#Device'>Device</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="NodeInfo.tty">
             <td><code>tty</code></td>
             <td>
                 <code><a class='link' href='#Tty'>Tty</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="NodeInfo.">
             <td><code></code></td>
             <td>
                 <code></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="NodeInfo.datagram_socket">
             <td><code>datagram_socket</code></td>
             <td>
                 <code><a class='link' href='#DatagramSocket'>DatagramSocket</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="NodeInfo.stream_socket">
             <td><code>stream_socket</code></td>
             <td>
                 <code><a class='link' href='#StreamSocket'>StreamSocket</a></code>

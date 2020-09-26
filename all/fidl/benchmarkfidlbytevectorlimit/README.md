@@ -13,7 +13,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ByteVectorLimit1.bytes">
             <td><code>bytes</code></td>
             <td>
                 <code>vector&lt;uint8&gt;[1]</code>

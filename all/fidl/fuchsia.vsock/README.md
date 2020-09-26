@@ -180,7 +180,7 @@ a single port at a time.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ConnectionTransport.data">
             <td><code>data</code></td>
             <td>
                 <code>handle&lt;socket&gt;</code>
@@ -189,7 +189,7 @@ a single port at a time.</p>
 is where all incoming data can be received from.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="ConnectionTransport.con">
             <td><code>con</code></td>
             <td>
                 <code>request&lt;<a class='link' href='#Connection'>Connection</a>&gt;</code>

@@ -224,7 +224,7 @@ This is generally the first call to allocate resources for a trace,
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Allocation.num_buffers">
             <td><code>num_buffers</code></td>
             <td>
                 <code>uint32</code>
@@ -233,7 +233,7 @@ This is generally the first call to allocate resources for a trace,
 This must be #cpus for now.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Allocation.buffer_size_in_pages">
             <td><code>buffer_size_in_pages</code></td>
             <td>
                 <code>uint32</code>
@@ -252,7 +252,7 @@ Each cpu gets same buffer size.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Config.events">
             <td><code>events</code></td>
             <td>
                 <code>[32]</code>
@@ -296,7 +296,7 @@ Each cpu gets same buffer size.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="EventConfig.event">
             <td><code>event</code></td>
             <td>
                 <code><a class='link' href='#EventId'>EventId</a></code>
@@ -306,7 +306,7 @@ The values are architecture specific ids.
 Each event may appear at most once.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="EventConfig.rate">
             <td><code>rate</code></td>
             <td>
                 <code><a class='link' href='#EventRate'>EventRate</a></code>
@@ -323,7 +323,7 @@ Otherwise data for the event is collected once, when tracing stops.</li>
 </ul>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="EventConfig.flags">
             <td><code>flags</code></td>
             <td>
                 <code><a class='link' href='#EventConfigFlags'>EventConfigFlags</a></code>
@@ -341,7 +341,7 @@ Otherwise data for the event is collected once, when tracing stops.</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Properties.api_version">
             <td><code>api_version</code></td>
             <td>
                 <code>uint16</code>
@@ -349,7 +349,7 @@ Otherwise data for the event is collected once, when tracing stops.</li>
             <td><p>S/W API version = <code>API_VERSION</code>.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Properties.pm_version">
             <td><code>pm_version</code></td>
             <td>
                 <code>uint16</code>
@@ -358,7 +358,7 @@ Otherwise data for the event is collected once, when tracing stops.</li>
 This is the version defined by the architecture.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Properties.max_num_events">
             <td><code>max_num_events</code></td>
             <td>
                 <code>uint16</code>
@@ -368,7 +368,7 @@ The combination of events that can be simultaneously supported is
 architecture/model specific.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Properties.max_num_fixed_events">
             <td><code>max_num_fixed_events</code></td>
             <td>
                 <code>uint16</code>
@@ -378,14 +378,14 @@ supported, and their maximum width.
 These values are for informational/display purposes.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Properties.max_fixed_counter_width">
             <td><code>max_fixed_counter_width</code></td>
             <td>
                 <code>uint16</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Properties.max_num_programmable_events">
             <td><code>max_num_programmable_events</code></td>
             <td>
                 <code>uint16</code>
@@ -395,14 +395,14 @@ supported, and their maximum width.
 These values are for informational/display purposes.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Properties.max_programmable_counter_width">
             <td><code>max_programmable_counter_width</code></td>
             <td>
                 <code>uint16</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Properties.max_num_misc_events">
             <td><code>max_num_misc_events</code></td>
             <td>
                 <code>uint16</code>
@@ -412,14 +412,14 @@ supported, and their maximum width.
 These values are for informational/display purposes.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Properties.max_misc_counter_width">
             <td><code>max_misc_counter_width</code></td>
             <td>
                 <code>uint16</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Properties.flags">
             <td><code>flags</code></td>
             <td>
                 <code><a class='link' href='#PropertyFlags'>PropertyFlags</a></code>
@@ -443,13 +443,13 @@ These values are for informational/display purposes.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Controller_Initialize_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Controller_Initialize_Response'>Controller_Initialize_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Controller_Initialize_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -462,13 +462,13 @@ These values are for informational/display purposes.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Controller_StageConfig_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Controller_StageConfig_Response'>Controller_StageConfig_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Controller_StageConfig_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -481,13 +481,13 @@ These values are for informational/display purposes.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Controller_Start_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Controller_Start_Response'>Controller_Start_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Controller_Start_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -508,22 +508,22 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="EventConfigFlags.COLLECT_OS">
             <td>COLLECT_OS</td>
             <td>1</td>
             <td><p>Collect data when running in kernel mode.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="EventConfigFlags.COLLECT_USER">
             <td>COLLECT_USER</td>
             <td>2</td>
             <td><p>Collect data when running in userspace mode.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="EventConfigFlags.COLLECT_PC">
             <td>COLLECT_PC</td>
             <td>4</td>
             <td><p>Collect aspace+pc values.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="EventConfigFlags.IS_TIMEBASE">
             <td>IS_TIMEBASE</td>
             <td>8</td>
             <td><p>If set for an event then the event is used as the &quot;timebase&quot;: data
@@ -532,7 +532,7 @@ event is collected.
 It is an error to have this set and have the event's rate be zero.
 At most one event may be the timebase event.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="EventConfigFlags.COLLECT_LAST_BRANCH">
             <td>COLLECT_LAST_BRANCH</td>
             <td>16</td>
             <td><p>Collect the available set of last branches.
@@ -550,7 +550,7 @@ Type: <code>uint64</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="PropertyFlags.HAS_LAST_BRANCH">
             <td>HAS_LAST_BRANCH</td>
             <td>1</td>
             <td><p>The architecture supports LBR records (Last Branch Records).</p>

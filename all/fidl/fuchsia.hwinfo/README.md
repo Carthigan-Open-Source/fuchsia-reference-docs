@@ -98,14 +98,14 @@ hardware type</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="BoardInfo.name">
             <td>1</td>
             <td><code>name</code></td>
             <td>
                 <code>string</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="BoardInfo.revision">
             <td>2</td>
             <td><code>revision</code></td>
             <td>
@@ -124,21 +124,21 @@ hardware type</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="DeviceInfo.serial_number">
             <td>1</td>
             <td><code>serial_number</code></td>
             <td>
                 <code>string[255]</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="DeviceInfo.is_retail_demo">
             <td>2</td>
             <td><code>is_retail_demo</code></td>
             <td>
                 <code>bool</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="DeviceInfo.retail_sku">
             <td>3</td>
             <td><code>retail_sku</code></td>
             <td>
@@ -158,112 +158,112 @@ product line.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="ProductInfo.sku">
             <td>1</td>
             <td><code>sku</code></td>
             <td>
                 <code>string</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ProductInfo.language">
             <td>2</td>
             <td><code>language</code></td>
             <td>
                 <code>string</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ProductInfo.regulatory_domain">
             <td>3</td>
             <td><code>regulatory_domain</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.intl/'>fuchsia.intl</a>/<a class='link' href='../fuchsia.intl/#RegulatoryDomain'>RegulatoryDomain</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ProductInfo.locale_list">
             <td>4</td>
             <td><code>locale_list</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='../fuchsia.intl/'>fuchsia.intl</a>/<a class='link' href='../fuchsia.intl/#LocaleId'>LocaleId</a>&gt;</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ProductInfo.name">
             <td>5</td>
             <td><code>name</code></td>
             <td>
                 <code>string</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ProductInfo.model">
             <td>6</td>
             <td><code>model</code></td>
             <td>
                 <code>string</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ProductInfo.manufacturer">
             <td>7</td>
             <td><code>manufacturer</code></td>
             <td>
                 <code>string</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ProductInfo.build_date">
             <td>8</td>
             <td><code>build_date</code></td>
             <td>
                 <code>string</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ProductInfo.build_name">
             <td>9</td>
             <td><code>build_name</code></td>
             <td>
                 <code>string[255]</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ProductInfo.colorway">
             <td>10</td>
             <td><code>colorway</code></td>
             <td>
                 <code>string[255]</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ProductInfo.display">
             <td>11</td>
             <td><code>display</code></td>
             <td>
                 <code>string[255]</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ProductInfo.memory">
             <td>12</td>
             <td><code>memory</code></td>
             <td>
                 <code>string[255]</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ProductInfo.nand_storage">
             <td>13</td>
             <td><code>nand_storage</code></td>
             <td>
                 <code>string[255]</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ProductInfo.emmc_storage">
             <td>14</td>
             <td><code>emmc_storage</code></td>
             <td>
                 <code>string[255]</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ProductInfo.microphone">
             <td>15</td>
             <td><code>microphone</code></td>
             <td>
                 <code>string[255]</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ProductInfo.audio_amplifier">
             <td>16</td>
             <td><code>audio_amplifier</code></td>
             <td>

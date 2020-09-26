@@ -255,7 +255,7 @@ cause the channel to be closed with <code>ZX_ERR_BAD_STATE</code>.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FactoryDataManager_GetPairingCode_Response.pairing_code">
             <td><code>pairing_code</code></td>
             <td>
                 <code>vector&lt;uint8&gt;[16]</code>
@@ -271,7 +271,7 @@ cause the channel to be closed with <code>ZX_ERR_BAD_STATE</code>.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FactoryDataManager_GetWeaveCertificate_Response.certificate">
             <td><code>certificate</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
@@ -288,14 +288,14 @@ cause the channel to be closed with <code>ZX_ERR_BAD_STATE</code>.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="HostPort.host">
             <td><code>host</code></td>
             <td>
                 <code><a class='link' href='#Host'>Host</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="HostPort.port">
             <td><code>port</code></td>
             <td>
                 <code>uint16</code>
@@ -312,7 +312,7 @@ cause the channel to be closed with <code>ZX_ERR_BAD_STATE</code>.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="QrCode.data">
             <td><code>data</code></td>
             <td>
                 <code>string[256]</code>
@@ -330,7 +330,7 @@ code should be sufficient for pairing.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Signer_SignHash_Response.signature">
             <td><code>signature</code></td>
             <td>
                 <code>vector&lt;uint8&gt;[139]</code>
@@ -346,7 +346,7 @@ code should be sufficient for pairing.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Stack_GetQrCode_Response.qr_code">
             <td><code>qr_code</code></td>
             <td>
                 <code><a class='link' href='#QrCode'>QrCode</a></code>
@@ -377,27 +377,27 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ErrorCode.FILE_NOT_FOUND">
             <td><code>FILE_NOT_FOUND</code></td>
             <td><code>1</code></td>
             <td><p>Key/pairing code not found in storage.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ErrorCode.CRYPTO_ERROR">
             <td><code>CRYPTO_ERROR</code></td>
             <td><code>2</code></td>
             <td><p>Error occurred during cryptographic operations.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ErrorCode.INVALID_ARGUMENT">
             <td><code>INVALID_ARGUMENT</code></td>
             <td><code>3</code></td>
             <td><p>An invalid argument was supplied.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ErrorCode.INVALID_STATE">
             <td><code>INVALID_STATE</code></td>
             <td><code>4</code></td>
             <td><p>Weave is in an invalid state to support the operation.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ErrorCode.UNSPECIFIED_ERROR">
             <td><code>UNSPECIFIED_ERROR</code></td>
             <td><code>2147483647</code></td>
             <td><p>An unknown or non-specific error occurred.</p>
@@ -421,7 +421,7 @@ from <code>false</code> to <code>true</code> as Weave profiles are provisioned.<
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="PairingState.is_weave_fully_provisioned">
             <td>1</td>
             <td><code>is_weave_fully_provisioned</code></td>
             <td>
@@ -430,7 +430,7 @@ from <code>false</code> to <code>true</code> as Weave profiles are provisioned.<
             <td><p>Has Weave been fully provisioned? This implies that all provisioning
 has been completed as expected as specified in the configuration.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="PairingState.is_wlan_provisioned">
             <td>2</td>
             <td><code>is_wlan_provisioned</code></td>
             <td>
@@ -438,7 +438,7 @@ has been completed as expected as specified in the configuration.</p>
             </td>
             <td><p>Has WiFi been provisioned? Defaults to false.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="PairingState.is_thread_provisioned">
             <td>3</td>
             <td><code>is_thread_provisioned</code></td>
             <td>
@@ -446,7 +446,7 @@ has been completed as expected as specified in the configuration.</p>
             </td>
             <td><p>Has Thread been provisioned? Defaults to false.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="PairingState.is_fabric_provisioned">
             <td>4</td>
             <td><code>is_fabric_provisioned</code></td>
             <td>
@@ -454,7 +454,7 @@ has been completed as expected as specified in the configuration.</p>
             </td>
             <td><p>Has the fabric been provisioned? Defaults to false.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="PairingState.is_service_provisioned">
             <td>5</td>
             <td><code>is_service_provisioned</code></td>
             <td>
@@ -473,13 +473,13 @@ has been completed as expected as specified in the configuration.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="FactoryDataManager_GetPairingCode_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#FactoryDataManager_GetPairingCode_Response'>FactoryDataManager_GetPairingCode_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="FactoryDataManager_GetPairingCode_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#ErrorCode'>ErrorCode</a></code>
@@ -492,13 +492,13 @@ has been completed as expected as specified in the configuration.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="FactoryDataManager_GetWeaveCertificate_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#FactoryDataManager_GetWeaveCertificate_Response'>FactoryDataManager_GetWeaveCertificate_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="FactoryDataManager_GetWeaveCertificate_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#ErrorCode'>ErrorCode</a></code>
@@ -512,13 +512,13 @@ has been completed as expected as specified in the configuration.</p>
 <p>Representation of a host either in the form of a hostname or IP address.</p>
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Host.hostname">
             <td><code>hostname</code></td>
             <td>
                 <code>string[255]</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Host.ip_address">
             <td><code>ip_address</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#IpAddress'>IpAddress</a></code>
@@ -531,13 +531,13 @@ has been completed as expected as specified in the configuration.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Signer_SignHash_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Signer_SignHash_Response'>Signer_SignHash_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Signer_SignHash_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#ErrorCode'>ErrorCode</a></code>
@@ -550,13 +550,13 @@ has been completed as expected as specified in the configuration.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Stack_GetQrCode_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Stack_GetQrCode_Response'>Stack_GetQrCode_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Stack_GetQrCode_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#ErrorCode'>ErrorCode</a></code>
@@ -569,13 +569,13 @@ has been completed as expected as specified in the configuration.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Stack_ResetConfig_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Stack_ResetConfig_Response'>Stack_ResetConfig_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Stack_ResetConfig_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#ErrorCode'>ErrorCode</a></code>
@@ -596,22 +596,22 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ResetConfigFlags.NETWORK_CONFIG">
             <td>NETWORK_CONFIG</td>
             <td>1</td>
             <td><p>Reset network configuration information.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ResetConfigFlags.FABRIC_CONFIG">
             <td>FABRIC_CONFIG</td>
             <td>2</td>
             <td><p>Reset fabric configuration information.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ResetConfigFlags.SERVICE_CONFIG">
             <td>SERVICE_CONFIG</td>
             <td>4</td>
             <td><p>Reset service configuration information.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ResetConfigFlags.OPERATIONAL_CREDENTIALS">
             <td>OPERATIONAL_CREDENTIALS</td>
             <td>8</td>
             <td><p>Reset device operational credentials.</p>

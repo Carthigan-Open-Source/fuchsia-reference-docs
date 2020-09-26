@@ -115,13 +115,13 @@ Currently only sets network up/down</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Qmi_SetChannel_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Qmi_SetChannel_Response'>Qmi_SetChannel_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Qmi_SetChannel_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -134,13 +134,13 @@ Currently only sets network up/down</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Qmi_SetSnoopChannel_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Qmi_SetSnoopChannel_Response'>Qmi_SetSnoopChannel_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Qmi_SetSnoopChannel_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>

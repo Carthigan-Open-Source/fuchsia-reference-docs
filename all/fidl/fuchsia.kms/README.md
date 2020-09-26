@@ -434,7 +434,7 @@ different hardware keys.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AsymmetricPrivateKey_GetKeyAlgorithm_Response.key_algorithm">
             <td><code>key_algorithm</code></td>
             <td>
                 <code><a class='link' href='#AsymmetricKeyAlgorithm'>AsymmetricKeyAlgorithm</a></code>
@@ -450,7 +450,7 @@ different hardware keys.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AsymmetricPrivateKey_GetPublicKey_Response.public_key">
             <td><code>public_key</code></td>
             <td>
                 <code><a class='link' href='#PublicKey'>PublicKey</a></code>
@@ -466,7 +466,7 @@ different hardware keys.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AsymmetricPrivateKey_Sign_Response.signature">
             <td><code>signature</code></td>
             <td>
                 <code><a class='link' href='#Signature'>Signature</a></code>
@@ -527,7 +527,7 @@ different hardware keys.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="KeyManager_SealData_Response.cipher_text">
             <td><code>cipher_text</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
@@ -543,7 +543,7 @@ different hardware keys.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="KeyManager_UnsealData_Response.plain_text">
             <td><code>plain_text</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
@@ -559,7 +559,7 @@ different hardware keys.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Key_GetKeyOrigin_Response.key_origin">
             <td><code>key_origin</code></td>
             <td>
                 <code><a class='link' href='#KeyOrigin'>KeyOrigin</a></code>
@@ -575,7 +575,7 @@ different hardware keys.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Key_GetKeyProvider_Response.key_provider">
             <td><code>key_provider</code></td>
             <td>
                 <code><a class='link' href='#KeyProvider'>KeyProvider</a></code>
@@ -591,7 +591,7 @@ different hardware keys.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PublicKey.bytes">
             <td><code>bytes</code></td>
             <td>
                 <code>vector&lt;uint8&gt;[256]</code>
@@ -607,7 +607,7 @@ different hardware keys.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Signature.bytes">
             <td><code>bytes</code></td>
             <td>
                 <code>vector&lt;uint8&gt;[512]</code>
@@ -623,7 +623,7 @@ different hardware keys.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StatelessKeyManager_GetHardwareDerivedKey_Response.derived_key">
             <td><code>derived_key</code></td>
             <td>
                 <code>vector&lt;uint8&gt;[32]</code>
@@ -645,39 +645,39 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="AsymmetricKeyAlgorithm.RSA_SSA_PSS_SHA256_2048">
             <td><code>RSA_SSA_PSS_SHA256_2048</code></td>
             <td><code>1</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="AsymmetricKeyAlgorithm.RSA_SSA_PSS_SHA256_3072">
             <td><code>RSA_SSA_PSS_SHA256_3072</code></td>
             <td><code>2</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="AsymmetricKeyAlgorithm.RSA_SSA_PSS_SHA512_4096">
             <td><code>RSA_SSA_PSS_SHA512_4096</code></td>
             <td><code>3</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="AsymmetricKeyAlgorithm.RSA_SSA_PKCS1_SHA256_2048">
             <td><code>RSA_SSA_PKCS1_SHA256_2048</code></td>
             <td><code>4</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="AsymmetricKeyAlgorithm.RSA_SSA_PKCS1_SHA256_3072">
             <td><code>RSA_SSA_PKCS1_SHA256_3072</code></td>
             <td><code>5</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="AsymmetricKeyAlgorithm.RSA_SSA_PKCS1_SHA512_4096">
             <td><code>RSA_SSA_PKCS1_SHA512_4096</code></td>
             <td><code>6</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="AsymmetricKeyAlgorithm.ECDSA_SHA256_P256">
             <td><code>ECDSA_SHA256_P256</code></td>
             <td><code>7</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="AsymmetricKeyAlgorithm.ECDSA_SHA512_P384">
             <td><code>ECDSA_SHA512_P384</code></td>
             <td><code>8</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="AsymmetricKeyAlgorithm.ECDSA_SHA512_P521">
             <td><code>ECDSA_SHA512_P521</code></td>
             <td><code>9</code></td>
             <td></td>
@@ -691,27 +691,27 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Error.INTERNAL_ERROR">
             <td><code>INTERNAL_ERROR</code></td>
             <td><code>1</code></td>
             <td><p>Internal unexpected error.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Error.KEY_ALREADY_EXISTS">
             <td><code>KEY_ALREADY_EXISTS</code></td>
             <td><code>2</code></td>
             <td><p>When trying to create/import a new key but a key with the same name already exists.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Error.KEY_NOT_FOUND">
             <td><code>KEY_NOT_FOUND</code></td>
             <td><code>3</code></td>
             <td><p>When the key you are trying to use is not found.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Error.PARSE_KEY_ERROR">
             <td><code>PARSE_KEY_ERROR</code></td>
             <td><code>4</code></td>
             <td><p>When the key material could not be parsed.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Error.INPUT_TOO_LARGE">
             <td><code>INPUT_TOO_LARGE</code></td>
             <td><code>5</code></td>
             <td><p>When the size for input data is larger than <code>MAX_DATA_SIZE</code>.</p>
@@ -726,12 +726,12 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="KeyOrigin.GENERATED">
             <td><code>GENERATED</code></td>
             <td><code>1</code></td>
             <td><p>The key was generated in this KMS instance.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="KeyOrigin.IMPORTED">
             <td><code>IMPORTED</code></td>
             <td><code>2</code></td>
             <td><p>The key was imported.</p>
@@ -746,23 +746,23 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="KeyProvider.MOCK_PROVIDER">
             <td><code>MOCK_PROVIDER</code></td>
             <td><code>1</code></td>
             <td><p>A mock provider only used for unit testing.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="KeyProvider.SOFTWARE_PROVIDER">
             <td><code>SOFTWARE_PROVIDER</code></td>
             <td><code>2</code></td>
             <td><p>A software provider that uses rust AesGcm trait for symmetric key operation and mundane for
 asymmetric key operation.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="KeyProvider.SOFTWARE_ASYMMETRIC_ONLY_PROVIDER">
             <td><code>SOFTWARE_ASYMMETRIC_ONLY_PROVIDER</code></td>
             <td><code>3</code></td>
             <td><p>A software provider that only supports mundane-based asymmetric key operation.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="KeyProvider.OPTEE_PROVIDER">
             <td><code>OPTEE_PROVIDER</code></td>
             <td><code>4</code></td>
             <td><p>A crypto provider based on Keysafe Trusted App in OPTEE.</p>
@@ -780,13 +780,13 @@ asymmetric key operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="AsymmetricPrivateKey_GetKeyAlgorithm_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#AsymmetricPrivateKey_GetKeyAlgorithm_Response'>AsymmetricPrivateKey_GetKeyAlgorithm_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="AsymmetricPrivateKey_GetKeyAlgorithm_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -799,13 +799,13 @@ asymmetric key operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="AsymmetricPrivateKey_GetPublicKey_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#AsymmetricPrivateKey_GetPublicKey_Response'>AsymmetricPrivateKey_GetPublicKey_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="AsymmetricPrivateKey_GetPublicKey_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -818,13 +818,13 @@ asymmetric key operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="AsymmetricPrivateKey_Sign_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#AsymmetricPrivateKey_Sign_Response'>AsymmetricPrivateKey_Sign_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="AsymmetricPrivateKey_Sign_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -837,13 +837,13 @@ asymmetric key operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="KeyManager_DeleteKey_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#KeyManager_DeleteKey_Response'>KeyManager_DeleteKey_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="KeyManager_DeleteKey_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -856,13 +856,13 @@ asymmetric key operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="KeyManager_GenerateAsymmetricKeyWithAlgorithm_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#KeyManager_GenerateAsymmetricKeyWithAlgorithm_Response'>KeyManager_GenerateAsymmetricKeyWithAlgorithm_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="KeyManager_GenerateAsymmetricKeyWithAlgorithm_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -875,13 +875,13 @@ asymmetric key operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="KeyManager_GenerateAsymmetricKey_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#KeyManager_GenerateAsymmetricKey_Response'>KeyManager_GenerateAsymmetricKey_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="KeyManager_GenerateAsymmetricKey_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -894,13 +894,13 @@ asymmetric key operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="KeyManager_GetAsymmetricPrivateKey_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#KeyManager_GetAsymmetricPrivateKey_Response'>KeyManager_GetAsymmetricPrivateKey_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="KeyManager_GetAsymmetricPrivateKey_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -913,13 +913,13 @@ asymmetric key operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="KeyManager_ImportAsymmetricPrivateKey_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#KeyManager_ImportAsymmetricPrivateKey_Response'>KeyManager_ImportAsymmetricPrivateKey_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="KeyManager_ImportAsymmetricPrivateKey_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -932,13 +932,13 @@ asymmetric key operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="KeyManager_SealData_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#KeyManager_SealData_Response'>KeyManager_SealData_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="KeyManager_SealData_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -951,13 +951,13 @@ asymmetric key operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="KeyManager_UnsealData_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#KeyManager_UnsealData_Response'>KeyManager_UnsealData_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="KeyManager_UnsealData_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -970,13 +970,13 @@ asymmetric key operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Key_GetKeyOrigin_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Key_GetKeyOrigin_Response'>Key_GetKeyOrigin_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Key_GetKeyOrigin_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -989,13 +989,13 @@ asymmetric key operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Key_GetKeyProvider_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Key_GetKeyProvider_Response'>Key_GetKeyProvider_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Key_GetKeyProvider_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -1008,13 +1008,13 @@ asymmetric key operation.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="StatelessKeyManager_GetHardwareDerivedKey_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#StatelessKeyManager_GetHardwareDerivedKey_Response'>StatelessKeyManager_GetHardwareDerivedKey_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="StatelessKeyManager_GetHardwareDerivedKey_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>

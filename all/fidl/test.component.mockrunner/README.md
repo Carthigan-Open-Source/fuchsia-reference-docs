@@ -190,14 +190,14 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ComponentInfo.unique_id">
             <td><code>unique_id</code></td>
             <td>
                 <code>uint64</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="ComponentInfo.url">
             <td><code>url</code></td>
             <td>
                 <code>string</code>

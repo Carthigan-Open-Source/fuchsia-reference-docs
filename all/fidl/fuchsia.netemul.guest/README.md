@@ -199,14 +199,14 @@ location on the guest under test.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="EnvironmentVariable.key">
             <td><code>key</code></td>
             <td>
                 <code>string[1024]</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="EnvironmentVariable.value">
             <td><code>value</code></td>
             <td>
                 <code>string[1024]</code>

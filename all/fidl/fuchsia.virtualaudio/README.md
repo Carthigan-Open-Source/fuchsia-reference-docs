@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Configuration {#Configuration}
-*Defined in [fuchsia.virtualaudio/virtual_audio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualaudio/virtual_audio.fidl#204)*
+*Defined in [fuchsia.virtualaudio/virtual_audio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualaudio/virtual_audio.fidl#209)*
 
 <p>This protocol is conceptually a base protocol to Device. It exposes the
 methods used to specify the properties of a virtual audio device (its
@@ -90,20 +90,48 @@ on active devices. In other words, it must be called before calling
 
 ### SetClockDomain {#fuchsia.virtualaudio/Configuration.SetClockDomain}
 
-<p>Set the virtual audio device's clock domain, an int32 provided by the
-clock tree, with special values 0 for the MONOTONIC clock domain and
--1 for EXTERNAL domains that are not controllable  locally. This method
-must be called before calling <code>Add()</code>, or after <code>Remove()</code>. Once the
-device is activated, this value is returned by the driver in response
-to an <code>AUDIO_STREAM_CMD_GET_CLOCK_DOMAIN</code> command. This is not exposed
-to clients by public APIs but is used in AudioCore's clock recovery for
-this device (or more accurately, for this domain).</p>
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
             <td><code>clock_domain</code></td>
+            <td>
+                <code>int32</code>
+            </td>
+        </tr></table>
+
+
+
+### SetClockProperties {#fuchsia.virtualaudio/Configuration.SetClockProperties}
+
+<p>Set properties for this virtual device's clock. These include the clock
+domain and the initial rate difference (in ppm) between its clock and
+the local monotonic clock. The clock domain is an int32 provided by the
+clock tree to an audio driver; special values for CLOCK_DOMAIN_MONOTONIC
+[0], and CLOCK_DOMAIN_EXTERNAL [-1] (not locally controllable) are
+defined in fuchsia.hardware.audio/stream.fidl. Other than -1, any
+negative value for clock_domain is invalid and will be ignored. A
+non-zero value for 'initial_rate_adjustment_ppm' is only valid (and will
+only be accepted) if the clock_domain is NOT equal to 0. This method
+must be called before calling <code>Add()</code>, or after <code>Remove()</code>. Once the
+device is activated, the clock_domain value is returned by the driver in
+response to an <code>AUDIO_STREAM_CMD_GET_CLOCK_DOMAIN</code> command, and the
+clock rate is expressed in the timing, and values, of position
+notifications. Neither clock domain nor position notifications are
+directly exposed to clients by public APIs, but these are both used in
+AudioCore's device (or more accurately, domain) clock recovery.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>clock_domain</code></td>
+            <td>
+                <code>int32</code>
+            </td>
+        </tr><tr>
+            <td><code>initial_rate_adjustment_ppm</code></td>
             <td>
                 <code>int32</code>
             </td>
@@ -227,14 +255,12 @@ in an <code>AudioGainInfo</code> struct by <code>GetDeviceGain()</code> and the
 
 ### SetManufacturer {#fuchsia.virtualaudio/Configuration.SetManufacturer}
 
-<p>Set the virtual audio device's manufacturer name. This must be called
-before calling <code>Add()</code>, or after <code>Remove()</code>. Once a device is activated,
-this value is returned by the driver in response to an
-<code>AUDIO_STREAM_CMD_GET_STRING</code> command of string ID
-<code>AUDIO_STREAM_STR_ID_MANUFACTURER</code>. This information is exposed to
-clients by the <code>fuchsia.media.AudioDeviceEnumerator</code> protocol: returned
-in an <code>AudioDeviceInfo</code> struct by <code>GetDevices()</code> and the
-<code>-&gt;OnDeviceAdded()</code> event.</p>
+<p>Set the virtual audio device's manufacturer name. Must be called before
+<code>Add()</code> or after <code>Remove()</code>. After device activation, the driver returns
+this value in response to an <code>AUDIO_STREAM_CMD_GET_STRING</code> command of ID
+<code>AUDIO_STREAM_STR_ID_MANUFACTURER</code>. This is exposed to clients via the
+<code>fuchsia.media.AudioDeviceEnumerator</code> protocol, in an <code>AudioDeviceInfo</code>
+struct returned from <code>GetDevices()</code> and the <code>-&gt;OnDeviceAdded()</code> event.</p>
 
 #### Request
 <table>
@@ -242,7 +268,7 @@ in an <code>AudioDeviceInfo</code> struct by <code>GetDevices()</code> and the
     <tr>
             <td><code>manufacturer_name</code></td>
             <td>
-                <code>string</code>
+                <code>string[256]</code>
             </td>
         </tr></table>
 
@@ -289,13 +315,11 @@ the <code>-&gt;OnDefaultDeviceChanged()</code> event.</p>
 ### SetProduct {#fuchsia.virtualaudio/Configuration.SetProduct}
 
 <p>Set the virtual audio device's product name. This must be called before
-calling <code>Add()</code>, or after <code>Remove()</code>. Once the device is activated, this
-value is returned by the driver in response to an
-<code>AUDIO_STREAM_CMD_GET_STRING</code> command of string ID
-<code>AUDIO_STREAM_STR_ID_PRODUCT</code>. This information is exposed to clients by
-the <code>fuchsia.media.AudioDeviceEnumerator</code> protocol: returned in an
-<code>AudioDeviceInfo</code> struct by <code>GetDevices()</code> and the <code>-&gt;OnDeviceAdded()</code>
-event.</p>
+<code>Add()</code> or after <code>Remove()</code>. After device activation, the driver returns
+this value in response to an <code>AUDIO_STREAM_CMD_GET_STRING</code> command of ID
+<code>AUDIO_STREAM_STR_ID_PRODUCT</code>. This name is exposed to clients via the
+<code>fuchsia.media.AudioDeviceEnumerator</code> protocol, in an <code>AudioDeviceInfo</code>
+struct returned from <code>GetDevices()</code> and the <code>-&gt;OnDeviceAdded()</code> event.</p>
 
 #### Request
 <table>
@@ -303,7 +327,7 @@ event.</p>
     <tr>
             <td><code>product_name</code></td>
             <td>
-                <code>string</code>
+                <code>string[256]</code>
             </td>
         </tr></table>
 
@@ -362,7 +386,7 @@ returned in an <code>AudioDeviceInfo</code> struct by <code>GetDevices()</code> 
 
 
 ## Control {#Control}
-*Defined in [fuchsia.virtualaudio/virtual_audio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualaudio/virtual_audio.fidl#32)*
+*Defined in [fuchsia.virtualaudio/virtual_audio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualaudio/virtual_audio.fidl#34)*
 
 <p>This protocol provides the caller a high-level ON/OFF switch for overall
 virtual audio functionality at the system level. When virtualaudio is
@@ -434,7 +458,7 @@ other asynchronous in-flight virtualaudio FIDL operations.</p>
         </tr></table>
 
 ## Device {#Device}
-*Defined in [fuchsia.virtualaudio/virtual_audio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualaudio/virtual_audio.fidl#96)*
+*Defined in [fuchsia.virtualaudio/virtual_audio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualaudio/virtual_audio.fidl#98)*
 
 <p>This protocol represents the base functionality of active Input and Output
 audio devices -- methods that are common to both protocols. This protocol,
@@ -499,6 +523,25 @@ constants beginning with <code>ASF_RANGE_FLAG_FPS_</code>. See audio.h for detai
             <td><code>rate_family_flags</code></td>
             <td>
                 <code>uint16</code>
+            </td>
+        </tr></table>
+
+
+
+### AdjustClockRate {#fuchsia.virtualaudio/Device.AdjustClockRate}
+
+<p>Immediately change the virtual device's clock rate, as expressed in the
+timing and content of position notifications the driver emits.
+'ppm_monotonic' cannot exceed [-1000,+1000]. Each rate change in rate is
+standalone; i.e. successive rate changes are not cumulative.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>ppm_from_monotonic</code></td>
+            <td>
+                <code>int32</code>
             </td>
         </tr></table>
 
@@ -863,20 +906,48 @@ on active devices. In other words, it must be called before calling
 
 ### SetClockDomain {#fuchsia.virtualaudio/Device.SetClockDomain}
 
-<p>Set the virtual audio device's clock domain, an int32 provided by the
-clock tree, with special values 0 for the MONOTONIC clock domain and
--1 for EXTERNAL domains that are not controllable  locally. This method
-must be called before calling <code>Add()</code>, or after <code>Remove()</code>. Once the
-device is activated, this value is returned by the driver in response
-to an <code>AUDIO_STREAM_CMD_GET_CLOCK_DOMAIN</code> command. This is not exposed
-to clients by public APIs but is used in AudioCore's clock recovery for
-this device (or more accurately, for this domain).</p>
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
             <td><code>clock_domain</code></td>
+            <td>
+                <code>int32</code>
+            </td>
+        </tr></table>
+
+
+
+### SetClockProperties {#fuchsia.virtualaudio/Device.SetClockProperties}
+
+<p>Set properties for this virtual device's clock. These include the clock
+domain and the initial rate difference (in ppm) between its clock and
+the local monotonic clock. The clock domain is an int32 provided by the
+clock tree to an audio driver; special values for CLOCK_DOMAIN_MONOTONIC
+[0], and CLOCK_DOMAIN_EXTERNAL [-1] (not locally controllable) are
+defined in fuchsia.hardware.audio/stream.fidl. Other than -1, any
+negative value for clock_domain is invalid and will be ignored. A
+non-zero value for 'initial_rate_adjustment_ppm' is only valid (and will
+only be accepted) if the clock_domain is NOT equal to 0. This method
+must be called before calling <code>Add()</code>, or after <code>Remove()</code>. Once the
+device is activated, the clock_domain value is returned by the driver in
+response to an <code>AUDIO_STREAM_CMD_GET_CLOCK_DOMAIN</code> command, and the
+clock rate is expressed in the timing, and values, of position
+notifications. Neither clock domain nor position notifications are
+directly exposed to clients by public APIs, but these are both used in
+AudioCore's device (or more accurately, domain) clock recovery.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>clock_domain</code></td>
+            <td>
+                <code>int32</code>
+            </td>
+        </tr><tr>
+            <td><code>initial_rate_adjustment_ppm</code></td>
             <td>
                 <code>int32</code>
             </td>
@@ -1000,14 +1071,12 @@ in an <code>AudioGainInfo</code> struct by <code>GetDeviceGain()</code> and the
 
 ### SetManufacturer {#fuchsia.virtualaudio/Device.SetManufacturer}
 
-<p>Set the virtual audio device's manufacturer name. This must be called
-before calling <code>Add()</code>, or after <code>Remove()</code>. Once a device is activated,
-this value is returned by the driver in response to an
-<code>AUDIO_STREAM_CMD_GET_STRING</code> command of string ID
-<code>AUDIO_STREAM_STR_ID_MANUFACTURER</code>. This information is exposed to
-clients by the <code>fuchsia.media.AudioDeviceEnumerator</code> protocol: returned
-in an <code>AudioDeviceInfo</code> struct by <code>GetDevices()</code> and the
-<code>-&gt;OnDeviceAdded()</code> event.</p>
+<p>Set the virtual audio device's manufacturer name. Must be called before
+<code>Add()</code> or after <code>Remove()</code>. After device activation, the driver returns
+this value in response to an <code>AUDIO_STREAM_CMD_GET_STRING</code> command of ID
+<code>AUDIO_STREAM_STR_ID_MANUFACTURER</code>. This is exposed to clients via the
+<code>fuchsia.media.AudioDeviceEnumerator</code> protocol, in an <code>AudioDeviceInfo</code>
+struct returned from <code>GetDevices()</code> and the <code>-&gt;OnDeviceAdded()</code> event.</p>
 
 #### Request
 <table>
@@ -1015,7 +1084,7 @@ in an <code>AudioDeviceInfo</code> struct by <code>GetDevices()</code> and the
     <tr>
             <td><code>manufacturer_name</code></td>
             <td>
-                <code>string</code>
+                <code>string[256]</code>
             </td>
         </tr></table>
 
@@ -1083,13 +1152,11 @@ the <code>-&gt;OnDefaultDeviceChanged()</code> event.</p>
 ### SetProduct {#fuchsia.virtualaudio/Device.SetProduct}
 
 <p>Set the virtual audio device's product name. This must be called before
-calling <code>Add()</code>, or after <code>Remove()</code>. Once the device is activated, this
-value is returned by the driver in response to an
-<code>AUDIO_STREAM_CMD_GET_STRING</code> command of string ID
-<code>AUDIO_STREAM_STR_ID_PRODUCT</code>. This information is exposed to clients by
-the <code>fuchsia.media.AudioDeviceEnumerator</code> protocol: returned in an
-<code>AudioDeviceInfo</code> struct by <code>GetDevices()</code> and the <code>-&gt;OnDeviceAdded()</code>
-event.</p>
+<code>Add()</code> or after <code>Remove()</code>. After device activation, the driver returns
+this value in response to an <code>AUDIO_STREAM_CMD_GET_STRING</code> command of ID
+<code>AUDIO_STREAM_STR_ID_PRODUCT</code>. This name is exposed to clients via the
+<code>fuchsia.media.AudioDeviceEnumerator</code> protocol, in an <code>AudioDeviceInfo</code>
+struct returned from <code>GetDevices()</code> and the <code>-&gt;OnDeviceAdded()</code> event.</p>
 
 #### Request
 <table>
@@ -1097,7 +1164,7 @@ event.</p>
     <tr>
             <td><code>product_name</code></td>
             <td>
-                <code>string</code>
+                <code>string[256]</code>
             </td>
         </tr></table>
 
@@ -1156,7 +1223,7 @@ returned in an <code>AudioDeviceInfo</code> struct by <code>GetDevices()</code> 
 
 
 ## Forwarder {#Forwarder}
-*Defined in [fuchsia.virtualaudio/virtual_audio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualaudio/virtual_audio.fidl#17)*
+*Defined in [fuchsia.virtualaudio/virtual_audio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualaudio/virtual_audio.fidl#19)*
 
 <p>Using this Simple Layout (C-bound) protocol, an intermediary (such as the
 virtual audio service) forwards FIDL protocol requests to the virtual audio
@@ -1209,7 +1276,7 @@ with this driver -- specifically the Control, Input and Output protocols.</p>
 
 
 ## Input {#Input}
-*Defined in [fuchsia.virtualaudio/virtual_audio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualaudio/virtual_audio.fidl#66)*
+*Defined in [fuchsia.virtualaudio/virtual_audio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualaudio/virtual_audio.fidl#68)*
 
 <p>This protocol represents an active virtual audio input device. It inherits
 the parent protocols Device and Configuration. This protocol, as well as the
@@ -1274,6 +1341,25 @@ constants beginning with <code>ASF_RANGE_FLAG_FPS_</code>. See audio.h for detai
             <td><code>rate_family_flags</code></td>
             <td>
                 <code>uint16</code>
+            </td>
+        </tr></table>
+
+
+
+### AdjustClockRate {#fuchsia.virtualaudio/Input.AdjustClockRate}
+
+<p>Immediately change the virtual device's clock rate, as expressed in the
+timing and content of position notifications the driver emits.
+'ppm_monotonic' cannot exceed [-1000,+1000]. Each rate change in rate is
+standalone; i.e. successive rate changes are not cumulative.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>ppm_from_monotonic</code></td>
+            <td>
+                <code>int32</code>
             </td>
         </tr></table>
 
@@ -1638,20 +1724,48 @@ on active devices. In other words, it must be called before calling
 
 ### SetClockDomain {#fuchsia.virtualaudio/Input.SetClockDomain}
 
-<p>Set the virtual audio device's clock domain, an int32 provided by the
-clock tree, with special values 0 for the MONOTONIC clock domain and
--1 for EXTERNAL domains that are not controllable  locally. This method
-must be called before calling <code>Add()</code>, or after <code>Remove()</code>. Once the
-device is activated, this value is returned by the driver in response
-to an <code>AUDIO_STREAM_CMD_GET_CLOCK_DOMAIN</code> command. This is not exposed
-to clients by public APIs but is used in AudioCore's clock recovery for
-this device (or more accurately, for this domain).</p>
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
             <td><code>clock_domain</code></td>
+            <td>
+                <code>int32</code>
+            </td>
+        </tr></table>
+
+
+
+### SetClockProperties {#fuchsia.virtualaudio/Input.SetClockProperties}
+
+<p>Set properties for this virtual device's clock. These include the clock
+domain and the initial rate difference (in ppm) between its clock and
+the local monotonic clock. The clock domain is an int32 provided by the
+clock tree to an audio driver; special values for CLOCK_DOMAIN_MONOTONIC
+[0], and CLOCK_DOMAIN_EXTERNAL [-1] (not locally controllable) are
+defined in fuchsia.hardware.audio/stream.fidl. Other than -1, any
+negative value for clock_domain is invalid and will be ignored. A
+non-zero value for 'initial_rate_adjustment_ppm' is only valid (and will
+only be accepted) if the clock_domain is NOT equal to 0. This method
+must be called before calling <code>Add()</code>, or after <code>Remove()</code>. Once the
+device is activated, the clock_domain value is returned by the driver in
+response to an <code>AUDIO_STREAM_CMD_GET_CLOCK_DOMAIN</code> command, and the
+clock rate is expressed in the timing, and values, of position
+notifications. Neither clock domain nor position notifications are
+directly exposed to clients by public APIs, but these are both used in
+AudioCore's device (or more accurately, domain) clock recovery.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>clock_domain</code></td>
+            <td>
+                <code>int32</code>
+            </td>
+        </tr><tr>
+            <td><code>initial_rate_adjustment_ppm</code></td>
             <td>
                 <code>int32</code>
             </td>
@@ -1775,14 +1889,12 @@ in an <code>AudioGainInfo</code> struct by <code>GetDeviceGain()</code> and the
 
 ### SetManufacturer {#fuchsia.virtualaudio/Input.SetManufacturer}
 
-<p>Set the virtual audio device's manufacturer name. This must be called
-before calling <code>Add()</code>, or after <code>Remove()</code>. Once a device is activated,
-this value is returned by the driver in response to an
-<code>AUDIO_STREAM_CMD_GET_STRING</code> command of string ID
-<code>AUDIO_STREAM_STR_ID_MANUFACTURER</code>. This information is exposed to
-clients by the <code>fuchsia.media.AudioDeviceEnumerator</code> protocol: returned
-in an <code>AudioDeviceInfo</code> struct by <code>GetDevices()</code> and the
-<code>-&gt;OnDeviceAdded()</code> event.</p>
+<p>Set the virtual audio device's manufacturer name. Must be called before
+<code>Add()</code> or after <code>Remove()</code>. After device activation, the driver returns
+this value in response to an <code>AUDIO_STREAM_CMD_GET_STRING</code> command of ID
+<code>AUDIO_STREAM_STR_ID_MANUFACTURER</code>. This is exposed to clients via the
+<code>fuchsia.media.AudioDeviceEnumerator</code> protocol, in an <code>AudioDeviceInfo</code>
+struct returned from <code>GetDevices()</code> and the <code>-&gt;OnDeviceAdded()</code> event.</p>
 
 #### Request
 <table>
@@ -1790,7 +1902,7 @@ in an <code>AudioDeviceInfo</code> struct by <code>GetDevices()</code> and the
     <tr>
             <td><code>manufacturer_name</code></td>
             <td>
-                <code>string</code>
+                <code>string[256]</code>
             </td>
         </tr></table>
 
@@ -1858,13 +1970,11 @@ the <code>-&gt;OnDefaultDeviceChanged()</code> event.</p>
 ### SetProduct {#fuchsia.virtualaudio/Input.SetProduct}
 
 <p>Set the virtual audio device's product name. This must be called before
-calling <code>Add()</code>, or after <code>Remove()</code>. Once the device is activated, this
-value is returned by the driver in response to an
-<code>AUDIO_STREAM_CMD_GET_STRING</code> command of string ID
-<code>AUDIO_STREAM_STR_ID_PRODUCT</code>. This information is exposed to clients by
-the <code>fuchsia.media.AudioDeviceEnumerator</code> protocol: returned in an
-<code>AudioDeviceInfo</code> struct by <code>GetDevices()</code> and the <code>-&gt;OnDeviceAdded()</code>
-event.</p>
+<code>Add()</code> or after <code>Remove()</code>. After device activation, the driver returns
+this value in response to an <code>AUDIO_STREAM_CMD_GET_STRING</code> command of ID
+<code>AUDIO_STREAM_STR_ID_PRODUCT</code>. This name is exposed to clients via the
+<code>fuchsia.media.AudioDeviceEnumerator</code> protocol, in an <code>AudioDeviceInfo</code>
+struct returned from <code>GetDevices()</code> and the <code>-&gt;OnDeviceAdded()</code> event.</p>
 
 #### Request
 <table>
@@ -1872,7 +1982,7 @@ event.</p>
     <tr>
             <td><code>product_name</code></td>
             <td>
-                <code>string</code>
+                <code>string[256]</code>
             </td>
         </tr></table>
 
@@ -1931,7 +2041,7 @@ returned in an <code>AudioDeviceInfo</code> struct by <code>GetDevices()</code> 
 
 
 ## Output {#Output}
-*Defined in [fuchsia.virtualaudio/virtual_audio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualaudio/virtual_audio.fidl#85)*
+*Defined in [fuchsia.virtualaudio/virtual_audio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualaudio/virtual_audio.fidl#87)*
 
 <p>This protocol represents an active virtual audio output device. It inherits
 the parent protocols Device and Configuration. This protocol, as well as the
@@ -1996,6 +2106,25 @@ constants beginning with <code>ASF_RANGE_FLAG_FPS_</code>. See audio.h for detai
             <td><code>rate_family_flags</code></td>
             <td>
                 <code>uint16</code>
+            </td>
+        </tr></table>
+
+
+
+### AdjustClockRate {#fuchsia.virtualaudio/Output.AdjustClockRate}
+
+<p>Immediately change the virtual device's clock rate, as expressed in the
+timing and content of position notifications the driver emits.
+'ppm_monotonic' cannot exceed [-1000,+1000]. Each rate change in rate is
+standalone; i.e. successive rate changes are not cumulative.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>ppm_from_monotonic</code></td>
+            <td>
+                <code>int32</code>
             </td>
         </tr></table>
 
@@ -2360,20 +2489,48 @@ on active devices. In other words, it must be called before calling
 
 ### SetClockDomain {#fuchsia.virtualaudio/Output.SetClockDomain}
 
-<p>Set the virtual audio device's clock domain, an int32 provided by the
-clock tree, with special values 0 for the MONOTONIC clock domain and
--1 for EXTERNAL domains that are not controllable  locally. This method
-must be called before calling <code>Add()</code>, or after <code>Remove()</code>. Once the
-device is activated, this value is returned by the driver in response
-to an <code>AUDIO_STREAM_CMD_GET_CLOCK_DOMAIN</code> command. This is not exposed
-to clients by public APIs but is used in AudioCore's clock recovery for
-this device (or more accurately, for this domain).</p>
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
             <td><code>clock_domain</code></td>
+            <td>
+                <code>int32</code>
+            </td>
+        </tr></table>
+
+
+
+### SetClockProperties {#fuchsia.virtualaudio/Output.SetClockProperties}
+
+<p>Set properties for this virtual device's clock. These include the clock
+domain and the initial rate difference (in ppm) between its clock and
+the local monotonic clock. The clock domain is an int32 provided by the
+clock tree to an audio driver; special values for CLOCK_DOMAIN_MONOTONIC
+[0], and CLOCK_DOMAIN_EXTERNAL [-1] (not locally controllable) are
+defined in fuchsia.hardware.audio/stream.fidl. Other than -1, any
+negative value for clock_domain is invalid and will be ignored. A
+non-zero value for 'initial_rate_adjustment_ppm' is only valid (and will
+only be accepted) if the clock_domain is NOT equal to 0. This method
+must be called before calling <code>Add()</code>, or after <code>Remove()</code>. Once the
+device is activated, the clock_domain value is returned by the driver in
+response to an <code>AUDIO_STREAM_CMD_GET_CLOCK_DOMAIN</code> command, and the
+clock rate is expressed in the timing, and values, of position
+notifications. Neither clock domain nor position notifications are
+directly exposed to clients by public APIs, but these are both used in
+AudioCore's device (or more accurately, domain) clock recovery.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>clock_domain</code></td>
+            <td>
+                <code>int32</code>
+            </td>
+        </tr><tr>
+            <td><code>initial_rate_adjustment_ppm</code></td>
             <td>
                 <code>int32</code>
             </td>
@@ -2497,14 +2654,12 @@ in an <code>AudioGainInfo</code> struct by <code>GetDeviceGain()</code> and the
 
 ### SetManufacturer {#fuchsia.virtualaudio/Output.SetManufacturer}
 
-<p>Set the virtual audio device's manufacturer name. This must be called
-before calling <code>Add()</code>, or after <code>Remove()</code>. Once a device is activated,
-this value is returned by the driver in response to an
-<code>AUDIO_STREAM_CMD_GET_STRING</code> command of string ID
-<code>AUDIO_STREAM_STR_ID_MANUFACTURER</code>. This information is exposed to
-clients by the <code>fuchsia.media.AudioDeviceEnumerator</code> protocol: returned
-in an <code>AudioDeviceInfo</code> struct by <code>GetDevices()</code> and the
-<code>-&gt;OnDeviceAdded()</code> event.</p>
+<p>Set the virtual audio device's manufacturer name. Must be called before
+<code>Add()</code> or after <code>Remove()</code>. After device activation, the driver returns
+this value in response to an <code>AUDIO_STREAM_CMD_GET_STRING</code> command of ID
+<code>AUDIO_STREAM_STR_ID_MANUFACTURER</code>. This is exposed to clients via the
+<code>fuchsia.media.AudioDeviceEnumerator</code> protocol, in an <code>AudioDeviceInfo</code>
+struct returned from <code>GetDevices()</code> and the <code>-&gt;OnDeviceAdded()</code> event.</p>
 
 #### Request
 <table>
@@ -2512,7 +2667,7 @@ in an <code>AudioDeviceInfo</code> struct by <code>GetDevices()</code> and the
     <tr>
             <td><code>manufacturer_name</code></td>
             <td>
-                <code>string</code>
+                <code>string[256]</code>
             </td>
         </tr></table>
 
@@ -2580,13 +2735,11 @@ the <code>-&gt;OnDefaultDeviceChanged()</code> event.</p>
 ### SetProduct {#fuchsia.virtualaudio/Output.SetProduct}
 
 <p>Set the virtual audio device's product name. This must be called before
-calling <code>Add()</code>, or after <code>Remove()</code>. Once the device is activated, this
-value is returned by the driver in response to an
-<code>AUDIO_STREAM_CMD_GET_STRING</code> command of string ID
-<code>AUDIO_STREAM_STR_ID_PRODUCT</code>. This information is exposed to clients by
-the <code>fuchsia.media.AudioDeviceEnumerator</code> protocol: returned in an
-<code>AudioDeviceInfo</code> struct by <code>GetDevices()</code> and the <code>-&gt;OnDeviceAdded()</code>
-event.</p>
+<code>Add()</code> or after <code>Remove()</code>. After device activation, the driver returns
+this value in response to an <code>AUDIO_STREAM_CMD_GET_STRING</code> command of ID
+<code>AUDIO_STREAM_STR_ID_PRODUCT</code>. This name is exposed to clients via the
+<code>fuchsia.media.AudioDeviceEnumerator</code> protocol, in an <code>AudioDeviceInfo</code>
+struct returned from <code>GetDevices()</code> and the <code>-&gt;OnDeviceAdded()</code> event.</p>
 
 #### Request
 <table>
@@ -2594,7 +2747,7 @@ event.</p>
     <tr>
             <td><code>product_name</code></td>
             <td>
-                <code>string</code>
+                <code>string[256]</code>
             </td>
         </tr></table>
 
@@ -2665,6 +2818,20 @@ returned in an <code>AudioDeviceInfo</code> struct by <code>GetDevices()</code> 
 
 
 
+
+## **CONSTANTS**
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_UI_STRING_SIZE">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualaudio/virtual_audio.fidl#9">MAX_UI_STRING_SIZE</a></td>
+            <td>
+                    <code>256</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    
+</table>
 
 
 

@@ -20,7 +20,7 @@
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="Config.debug">
             <td>1</td>
             <td><code>debug</code></td>
             <td>
@@ -33,7 +33,7 @@ manager will not start until it is resumed by a call to
 <p>This is done so that an external component (say an integration test) can subscribe
 to events before the root component has started.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Config.list_children_batch_size">
             <td>2</td>
             <td><code>list_children_batch_size</code></td>
             <td>
@@ -41,7 +41,7 @@ to events before the root component has started.</p>
             </td>
             <td><p>How many children, maximum, are returned by a call to <code>Realm.ChildIterator.next()</code>.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Config.security_policy">
             <td>3</td>
             <td><code>security_policy</code></td>
             <td>
@@ -49,7 +49,7 @@ to events before the root component has started.</p>
             </td>
             <td><p>Security policy configuration.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Config.namespace_capabilities">
             <td>4</td>
             <td><code>namespace_capabilities</code></td>
             <td>
@@ -57,7 +57,7 @@ to events before the root component has started.</p>
             </td>
             <td><p>Capabilities offered from component manager's namespace.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Config.use_builtin_process_launcher">
             <td>5</td>
             <td><code>use_builtin_process_launcher</code></td>
             <td>
@@ -72,7 +72,7 @@ job. Otherwise, the component_manager process cannot directly create process thr
 zx_process_create. When we run component_manager elsewhere, like in test environments, it
 has to use the fuchsia.process.Launcher service provided through its namespace instead.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Config.maintain_utc_clock">
             <td>6</td>
             <td><code>maintain_utc_clock</code></td>
             <td>
@@ -82,7 +82,7 @@ has to use the fuchsia.process.Launcher service provided through its namespace i
 an instance of <code>fuchsia.time.Maintenance</code>. This flag should only be used with the top-level
 component_manager.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Config.num_threads">
             <td>7</td>
             <td><code>num_threads</code></td>
             <td>
@@ -103,7 +103,7 @@ Value defaults to 1.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="JobPolicyAllowlists.ambient_mark_vmo_exec">
             <td>1</td>
             <td><code>ambient_mark_vmo_exec</code></td>
             <td>
@@ -115,7 +115,7 @@ policy.</p>
 their CML's <code>program</code> section and must be using the ELF runner.
 This is equivalent to the v1 'deprecated-ambient-replace-as-executable' feature.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="JobPolicyAllowlists.main_process_critical">
             <td>2</td>
             <td><code>main_process_critical</code></td>
             <td>
@@ -138,7 +138,7 @@ their CML's <code>program</code> section and must be using the ELF runner.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="SecurityPolicy.job_policy">
             <td>1</td>
             <td><code>job_policy</code></td>
             <td>

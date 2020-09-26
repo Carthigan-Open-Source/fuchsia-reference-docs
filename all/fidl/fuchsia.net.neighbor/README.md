@@ -381,7 +381,7 @@ items to yield.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="View_GetUnreachabilityConfig_Response.config">
             <td><code>config</code></td>
             <td>
                 <code><a class='link' href='#UnreachabilityConfig'>UnreachabilityConfig</a></code>
@@ -428,7 +428,7 @@ always <a class='link' href='#EntryState.static'>EntryState.static</a>.</li>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="Entry.interface">
             <td>1</td>
             <td><code>interface</code></td>
             <td>
@@ -436,7 +436,7 @@ always <a class='link' href='#EntryState.static'>EntryState.static</a>.</li>
             </td>
             <td><p>Identifier for the interface used for communicating with the neighbor.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Entry.neighbor">
             <td>2</td>
             <td><code>neighbor</code></td>
             <td>
@@ -444,7 +444,7 @@ always <a class='link' href='#EntryState.static'>EntryState.static</a>.</li>
             </td>
             <td><p>IP address of the neighbor.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Entry.state">
             <td>3</td>
             <td><code>state</code></td>
             <td>
@@ -453,7 +453,7 @@ always <a class='link' href='#EntryState.static'>EntryState.static</a>.</li>
             <td><p>State of the entry within the Neighbor Unreachability Detection (NUD)
 state machine defined by RFC 4861 section 7.3.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Entry.mac">
             <td>4</td>
             <td><code>mac</code></td>
             <td>
@@ -462,7 +462,7 @@ state machine defined by RFC 4861 section 7.3.</p>
             <td><p>MAC address of the neighboring device's network interface controller.
 Absent for dynamic entries in <a class='link' href='#EntryState.incomplete'>EntryState.incomplete</a>.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Entry.updated_at">
             <td>5</td>
             <td><code>updated_at</code></td>
             <td>
@@ -515,7 +515,7 @@ Absent for dynamic entries in <a class='link' href='#EntryState.incomplete'>Entr
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="ReachableState.expires_at">
             <td>1</td>
             <td><code>expires_at</code></td>
             <td>
@@ -572,7 +572,7 @@ of generic terminology.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="UnreachabilityConfig.base_reachable_time">
             <td>1</td>
             <td><code>base_reachable_time</code></td>
             <td>
@@ -590,7 +590,7 @@ synchronize with each other.</p>
 <p>Referred to as &quot;BaseReachableTime&quot; by RFC 4861.</p>
 <p>Must be greater than 0.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="UnreachabilityConfig.learn_base_reachable_time">
             <td>2</td>
             <td><code>learn_base_reachable_time</code></td>
             <td>
@@ -599,7 +599,7 @@ synchronize with each other.</p>
             <td><p>Learn <a class='link' href='#base_reachable_time'>base_reachable_time</a> during runtime from the neighbor discovery
 protocol, if supported.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="UnreachabilityConfig.min_random_factor">
             <td>3</td>
             <td><code>min_random_factor</code></td>
             <td>
@@ -611,7 +611,7 @@ time.</p>
 reachable time.</p>
 <p>Must be greater than 0.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="UnreachabilityConfig.max_random_factor">
             <td>4</td>
             <td><code>max_random_factor</code></td>
             <td>
@@ -623,7 +623,7 @@ time.</p>
 reachable time.</p>
 <p>Must be greater than or equal to <a class='link' href='#min_random_factor'>min_random_factor</a>.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="UnreachabilityConfig.retransmit_timer">
             <td>5</td>
             <td><code>retransmit_timer</code></td>
             <td>
@@ -634,7 +634,7 @@ state.</p>
 <p>Referred to as &quot;RetransTimer&quot; by RFC 4861.</p>
 <p>Must be greater than 0.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="UnreachabilityConfig.learn_retransmit_timer">
             <td>6</td>
             <td><code>learn_retransmit_timer</code></td>
             <td>
@@ -643,7 +643,7 @@ state.</p>
             <td><p>Learn <a class='link' href='#retransmit_timer'>retransmit_timer</a> during runtime from the neighbor discovery
 protocol, if supported.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="UnreachabilityConfig.delay_first_probe_time">
             <td>7</td>
             <td><code>delay_first_probe_time</code></td>
             <td>
@@ -655,7 +655,7 @@ a reachability probe will be sent and the entry will transition to the
 PROBE state.</p>
 <p>Must be greater than 0.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="UnreachabilityConfig.max_multicast_probes">
             <td>8</td>
             <td><code>max_multicast_probes</code></td>
             <td>
@@ -666,7 +666,7 @@ reachability and deleting the entry from the INCOMPLETE state.</p>
 <p>Referred to as &quot;MAX_MULTICAST_SOLICIT&quot; by RFC 4861.</p>
 <p>Must be greater than 0.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="UnreachabilityConfig.max_unicast_probes">
             <td>9</td>
             <td><code>max_unicast_probes</code></td>
             <td>
@@ -678,7 +678,7 @@ SHOULD be deleted.</p>
 <p>Referred to as &quot;MAX_UNICAST_SOLICIT&quot; by RFC 4861.</p>
 <p>Must be greater than 0.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="UnreachabilityConfig.max_anycast_delay_time">
             <td>10</td>
             <td><code>max_anycast_delay_time</code></td>
             <td>
@@ -687,7 +687,7 @@ SHOULD be deleted.</p>
             <td><p>If the target address is an anycast address, the stack SHOULD delay
 sending a response for a random time between 0 and this duration.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="UnreachabilityConfig.max_reachability_confirmations">
             <td>11</td>
             <td><code>max_reachability_confirmations</code></td>
             <td>
@@ -709,13 +709,13 @@ determines its link-layer address has changed.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Controller_AddEntry_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Controller_AddEntry_Response'>Controller_AddEntry_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Controller_AddEntry_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -728,13 +728,13 @@ determines its link-layer address has changed.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Controller_ClearEntries_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Controller_ClearEntries_Response'>Controller_ClearEntries_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Controller_ClearEntries_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -747,13 +747,13 @@ determines its link-layer address has changed.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Controller_RemoveEntry_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Controller_RemoveEntry_Response'>Controller_RemoveEntry_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Controller_RemoveEntry_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -766,13 +766,13 @@ determines its link-layer address has changed.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Controller_UpdateUnreachabilityConfig_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Controller_UpdateUnreachabilityConfig_Response'>Controller_UpdateUnreachabilityConfig_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Controller_UpdateUnreachabilityConfig_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -786,7 +786,7 @@ determines its link-layer address has changed.</p>
 <p>Items returned from <a class='link' href='#EntryIterator.GetNext'>EntryIterator.GetNext</a>.</p>
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="EntryIteratorItem.existing">
             <td><code>existing</code></td>
             <td>
                 <code><a class='link' href='#Entry'>Entry</a></code>
@@ -794,28 +794,28 @@ determines its link-layer address has changed.</p>
             <td><p>An existing entry in the neighbor table. Does not indicate that an event
 occurred.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="EntryIteratorItem.idle">
             <td><code>idle</code></td>
             <td>
                 <code><a class='link' href='#IdleEvent'>IdleEvent</a></code>
             </td>
             <td><p>Event indicating the iterator will no longer return <code>existing</code> items.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="EntryIteratorItem.added">
             <td><code>added</code></td>
             <td>
                 <code><a class='link' href='#Entry'>Entry</a></code>
             </td>
             <td><p>Event indicating an entry has been added into the neighbor table.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="EntryIteratorItem.changed">
             <td><code>changed</code></td>
             <td>
                 <code><a class='link' href='#Entry'>Entry</a></code>
             </td>
             <td><p>Event indicating an entry has changed.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="EntryIteratorItem.removed">
             <td><code>removed</code></td>
             <td>
                 <code><a class='link' href='#Entry'>Entry</a></code>
@@ -838,7 +838,7 @@ implementation-independent by using a set of generic terminology.</p>
 `---------------------------+-------------+------------------------'</p>
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="EntryState.incomplete">
             <td><code>incomplete</code></td>
             <td>
                 <code><a class='link' href='#IncompleteState'>IncompleteState</a></code>
@@ -846,7 +846,7 @@ implementation-independent by using a set of generic terminology.</p>
             <td><p>Reachability is in the process of being confirmed for a newly created,
 non-static entry.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="EntryState.reachable">
             <td><code>reachable</code></td>
             <td>
                 <code><a class='link' href='#ReachableState'>ReachableState</a></code>
@@ -854,7 +854,7 @@ non-static entry.</p>
             <td><p>Positive reachability has been confirmed; the path to the neighbor is
 functioning properly.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="EntryState.stale">
             <td><code>stale</code></td>
             <td>
                 <code><a class='link' href='#StaleState'>StaleState</a></code>
@@ -868,7 +868,7 @@ confirmation was received.</li>
 different MAC address than the one cached.</li>
 </ol>
 </td>
-        </tr><tr>
+        </tr><tr id="EntryState.delay">
             <td><code>delay</code></td>
             <td>
                 <code><a class='link' href='#DelayState'>DelayState</a></code>
@@ -878,7 +878,7 @@ different MAC address than the one cached.</li>
 protocols time to confirm reachability after the last confirmation of
 reachability has expired due to lack of recent traffic.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="EntryState.probe">
             <td><code>probe</code></td>
             <td>
                 <code><a class='link' href='#ProbeState'>ProbeState</a></code>
@@ -887,7 +887,7 @@ reachability has expired due to lack of recent traffic.</p>
 retransmitting reachability probes until a reachability confirmation is
 received, or until the max amount of probes has been sent.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="EntryState.static">
             <td><code>static</code></td>
             <td>
                 <code><a class='link' href='#StaticState'>StaticState</a></code>
@@ -903,13 +903,13 @@ do not expire and are not deleted until explicitly removed with
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="View_GetUnreachabilityConfig_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#View_GetUnreachabilityConfig_Response'>View_GetUnreachabilityConfig_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="View_GetUnreachabilityConfig_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>

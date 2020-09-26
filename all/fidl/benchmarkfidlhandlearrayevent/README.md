@@ -62,7 +62,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="HandleArrayEvent1.handles">
             <td><code>handles</code></td>
             <td>
                 <code>event[1]</code>
@@ -78,7 +78,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="HandleArrayEvent16.handles">
             <td><code>handles</code></td>
             <td>
                 <code>event[16]</code>
@@ -94,7 +94,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="HandleArrayEvent64.handles">
             <td><code>handles</code></td>
             <td>
                 <code>event[64]</code>

@@ -381,7 +381,7 @@ revisions.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Position.id">
             <td><code>id</code></td>
             <td>
                 <code>uint64</code>
@@ -401,14 +401,14 @@ ranges to clients, TextField must ensure <code>start</code> is always upstream o
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Range.start">
             <td><code>start</code></td>
             <td>
                 <code><a class='link' href='#Position'>Position</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Range.end">
             <td><code>end</code></td>
             <td>
                 <code><a class='link' href='#Position'>Position</a></code>
@@ -431,21 +431,21 @@ special code is needed to handle crossing the boundary in the model.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Selection.range">
             <td><code>range</code></td>
             <td>
                 <code><a class='link' href='#Range'>Range</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Selection.anchor">
             <td><code>anchor</code></td>
             <td>
                 <code><a class='link' href='#SelectionAnchor'>SelectionAnchor</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Selection.affinity">
             <td><code>affinity</code></td>
             <td>
                 <code><a class='link' href='#Affinity'>Affinity</a></code>
@@ -472,11 +472,11 @@ cases. (Something similar happens with between runs of bidirectional text.)</p>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Affinity.UPSTREAM">
             <td><code>UPSTREAM</code></td>
             <td><code>0</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Affinity.DOWNSTREAM">
             <td><code>DOWNSTREAM</code></td>
             <td><code>1</code></td>
             <td></td>
@@ -493,28 +493,28 @@ all other return data from that method.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Error.OK">
             <td><code>OK</code></td>
             <td><code>0</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Error.BAD_REVISION">
             <td><code>BAD_REVISION</code></td>
             <td><code>1</code></td>
             <td><p>Indicates the revision number passed to the method is no longer valid.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Error.INVALID_EDIT">
             <td><code>INVALID_EDIT</code></td>
             <td><code>2</code></td>
             <td><p>Indicates an edit would be valid, but custom text field code does not allow that change
 to be made, like inserting number into a text field.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Error.BAD_REQUEST">
             <td><code>BAD_REQUEST</code></td>
             <td><code>3</code></td>
             <td><p>Bad request entirely, like an unknown position that doesn't match the edits revision.
 Indicates a bug with client code.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Error.UNKNOWABLE">
             <td><code>UNKNOWABLE</code></td>
             <td><code>4</code></td>
             <td><p>For a contents() request, indicates there is no text between the two position that is known.
@@ -536,11 +536,11 @@ place, and the focus is the edge that moves around.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="SelectionAnchor.ANCHORED_AT_START">
             <td><code>ANCHORED_AT_START</code></td>
             <td><code>1</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="SelectionAnchor.ANCHORED_AT_END">
             <td><code>ANCHORED_AT_END</code></td>
             <td><code>2</code></td>
             <td></td>
@@ -562,7 +562,7 @@ become invalid, and a new TextFieldState is sent through OnUpdate.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="TextFieldState.document">
             <td>1</td>
             <td><code>document</code></td>
             <td>
@@ -570,7 +570,7 @@ become invalid, and a new TextFieldState is sent through OnUpdate.</p>
             </td>
             <td><p>(required) The start and end of the entire text field.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="TextFieldState.selection">
             <td>2</td>
             <td><code>selection</code></td>
             <td>
@@ -578,7 +578,7 @@ become invalid, and a new TextFieldState is sent through OnUpdate.</p>
             </td>
             <td><p>(required) The currently selected range of text.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="TextFieldState.composition">
             <td>3</td>
             <td><code>composition</code></td>
             <td>
@@ -588,7 +588,7 @@ become invalid, and a new TextFieldState is sent through OnUpdate.</p>
 receiving suggestions from the keyboard. It should be displayed in some
 distinct way, such as underlined.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="TextFieldState.composition_highlight">
             <td>4</td>
             <td><code>composition_highlight</code></td>
             <td>
@@ -599,7 +599,7 @@ subset of the composition string for suggestions. It must be equal to or a subse
 of the composition range. If the composition range changes, the TextField may
 discard this and require the keyboard to create a new one.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="TextFieldState.dead_key_highlight">
             <td>5</td>
             <td><code>dead_key_highlight</code></td>
             <td>
@@ -612,7 +612,7 @@ range is that highlighted character. If the selection moves away from this
 highlight range, or if the contents of the highlight range change, the TextField
 may discard this and require the keyboard to create a new one.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="TextFieldState.revision">
             <td>6</td>
             <td><code>revision</code></td>
             <td>

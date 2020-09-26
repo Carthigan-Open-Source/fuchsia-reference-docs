@@ -173,17 +173,17 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="State.UNKNOWN">
             <td><code>UNKNOWN</code></td>
             <td><code>0</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="State.IDLE">
             <td><code>IDLE</code></td>
             <td><code>1</code></td>
             <td><p>IDLE implies that the system is not currently being used by a user.
 In other words, the system is not ACTIVE.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="State.ACTIVE">
             <td><code>ACTIVE</code></td>
             <td><code>2</code></td>
             <td><p>ACTIVE implies that a user has recently or is currently using the
@@ -210,7 +210,7 @@ a keyboard press or an alarm going off.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="GenericActivity.label">
             <td>1</td>
             <td><code>label</code></td>
             <td>
@@ -231,7 +231,7 @@ e.g. &quot;cursor&quot;, &quot;key&quot;, &quot;video&quot;</p>
 <p>DiscreteActivity is an activity which occurs at a point in time.</p>
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="DiscreteActivity.generic">
             <td><code>generic</code></td>
             <td>
                 <code><a class='link' href='#GenericActivity'>GenericActivity</a></code>
@@ -246,7 +246,7 @@ e.g. &quot;cursor&quot;, &quot;key&quot;, &quot;video&quot;</p>
 <p>OngoingActivity is an activity which has a definite start and end time.</p>
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="OngoingActivity.generic">
             <td><code>generic</code></td>
             <td>
                 <code><a class='link' href='#GenericActivity'>GenericActivity</a></code>

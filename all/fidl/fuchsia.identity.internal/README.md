@@ -661,7 +661,7 @@ necessary.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AccountHandlerControl_EncryptAccountData_Response.encrypted_account_data">
             <td><code>encrypted_account_data</code></td>
             <td>
                 <code><a class='link' href='#EncryptedAccountData'>EncryptedAccountData</a></code>
@@ -695,7 +695,7 @@ necessary.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AccountHandlerControl_GetGlobalIdHash_Response.id_hash">
             <td><code>id_hash</code></td>
             <td>
                 <code><a class='link' href='#GlobalIdHash'>GlobalIdHash</a></code>
@@ -711,7 +711,7 @@ necessary.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AccountHandlerControl_GetPublicKey_Response.public_key">
             <td><code>public_key</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.kms/'>fuchsia.kms</a>/<a class='link' href='../fuchsia.kms/#PublicKey'>PublicKey</a></code>
@@ -791,7 +791,7 @@ necessary.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="AccountData.global_id">
             <td>1</td>
             <td><code>global_id</code></td>
             <td>
@@ -810,13 +810,13 @@ necessary.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="AccountHandlerContext_GetOauthOpenIdConnect_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#AccountHandlerContext_GetOauthOpenIdConnect_Response'>AccountHandlerContext_GetOauthOpenIdConnect_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="AccountHandlerContext_GetOauthOpenIdConnect_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.identity.account/'>fuchsia.identity.account</a>/<a class='link' href='../fuchsia.identity.account/#Error'>Error</a></code>
@@ -829,13 +829,13 @@ necessary.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="AccountHandlerContext_GetOauth_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#AccountHandlerContext_GetOauth_Response'>AccountHandlerContext_GetOauth_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="AccountHandlerContext_GetOauth_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.identity.account/'>fuchsia.identity.account</a>/<a class='link' href='../fuchsia.identity.account/#Error'>Error</a></code>
@@ -848,13 +848,13 @@ necessary.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="AccountHandlerContext_GetOpenIdConnect_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#AccountHandlerContext_GetOpenIdConnect_Response'>AccountHandlerContext_GetOpenIdConnect_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="AccountHandlerContext_GetOpenIdConnect_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.identity.account/'>fuchsia.identity.account</a>/<a class='link' href='../fuchsia.identity.account/#Error'>Error</a></code>
@@ -867,13 +867,13 @@ necessary.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="AccountHandlerContext_GetStorageUnlockAuthMechanism_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#AccountHandlerContext_GetStorageUnlockAuthMechanism_Response'>AccountHandlerContext_GetStorageUnlockAuthMechanism_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="AccountHandlerContext_GetStorageUnlockAuthMechanism_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.identity.account/'>fuchsia.identity.account</a>/<a class='link' href='../fuchsia.identity.account/#Error'>Error</a></code>
@@ -886,13 +886,13 @@ necessary.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="AccountHandlerControl_CreateAccount_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#AccountHandlerControl_CreateAccount_Response'>AccountHandlerControl_CreateAccount_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="AccountHandlerControl_CreateAccount_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.identity.account/'>fuchsia.identity.account</a>/<a class='link' href='../fuchsia.identity.account/#Error'>Error</a></code>
@@ -905,13 +905,13 @@ necessary.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="AccountHandlerControl_EncryptAccountData_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#AccountHandlerControl_EncryptAccountData_Response'>AccountHandlerControl_EncryptAccountData_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="AccountHandlerControl_EncryptAccountData_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.identity.account/'>fuchsia.identity.account</a>/<a class='link' href='../fuchsia.identity.account/#Error'>Error</a></code>
@@ -924,13 +924,13 @@ necessary.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="AccountHandlerControl_FinalizeAccountTransfer_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#AccountHandlerControl_FinalizeAccountTransfer_Response'>AccountHandlerControl_FinalizeAccountTransfer_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="AccountHandlerControl_FinalizeAccountTransfer_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.identity.account/'>fuchsia.identity.account</a>/<a class='link' href='../fuchsia.identity.account/#Error'>Error</a></code>
@@ -943,13 +943,13 @@ necessary.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="AccountHandlerControl_GetAccount_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#AccountHandlerControl_GetAccount_Response'>AccountHandlerControl_GetAccount_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="AccountHandlerControl_GetAccount_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.identity.account/'>fuchsia.identity.account</a>/<a class='link' href='../fuchsia.identity.account/#Error'>Error</a></code>
@@ -962,13 +962,13 @@ necessary.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="AccountHandlerControl_GetGlobalIdHash_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#AccountHandlerControl_GetGlobalIdHash_Response'>AccountHandlerControl_GetGlobalIdHash_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="AccountHandlerControl_GetGlobalIdHash_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.identity.account/'>fuchsia.identity.account</a>/<a class='link' href='../fuchsia.identity.account/#Error'>Error</a></code>
@@ -981,13 +981,13 @@ necessary.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="AccountHandlerControl_GetPublicKey_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#AccountHandlerControl_GetPublicKey_Response'>AccountHandlerControl_GetPublicKey_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="AccountHandlerControl_GetPublicKey_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.identity.account/'>fuchsia.identity.account</a>/<a class='link' href='../fuchsia.identity.account/#Error'>Error</a></code>
@@ -1000,13 +1000,13 @@ necessary.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="AccountHandlerControl_LockAccount_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#AccountHandlerControl_LockAccount_Response'>AccountHandlerControl_LockAccount_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="AccountHandlerControl_LockAccount_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.identity.account/'>fuchsia.identity.account</a>/<a class='link' href='../fuchsia.identity.account/#Error'>Error</a></code>
@@ -1019,13 +1019,13 @@ necessary.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="AccountHandlerControl_PerformAccountTransfer_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#AccountHandlerControl_PerformAccountTransfer_Response'>AccountHandlerControl_PerformAccountTransfer_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="AccountHandlerControl_PerformAccountTransfer_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.identity.account/'>fuchsia.identity.account</a>/<a class='link' href='../fuchsia.identity.account/#Error'>Error</a></code>
@@ -1038,13 +1038,13 @@ necessary.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="AccountHandlerControl_Preload_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#AccountHandlerControl_Preload_Response'>AccountHandlerControl_Preload_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="AccountHandlerControl_Preload_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.identity.account/'>fuchsia.identity.account</a>/<a class='link' href='../fuchsia.identity.account/#Error'>Error</a></code>
@@ -1057,13 +1057,13 @@ necessary.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="AccountHandlerControl_PrepareForAccountTransfer_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#AccountHandlerControl_PrepareForAccountTransfer_Response'>AccountHandlerControl_PrepareForAccountTransfer_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="AccountHandlerControl_PrepareForAccountTransfer_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.identity.account/'>fuchsia.identity.account</a>/<a class='link' href='../fuchsia.identity.account/#Error'>Error</a></code>
@@ -1076,13 +1076,13 @@ necessary.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="AccountHandlerControl_RemoveAccount_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#AccountHandlerControl_RemoveAccount_Response'>AccountHandlerControl_RemoveAccount_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="AccountHandlerControl_RemoveAccount_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.identity.account/'>fuchsia.identity.account</a>/<a class='link' href='../fuchsia.identity.account/#Error'>Error</a></code>
@@ -1095,13 +1095,13 @@ necessary.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="AccountHandlerControl_UnlockAccount_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#AccountHandlerControl_UnlockAccount_Response'>AccountHandlerControl_UnlockAccount_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="AccountHandlerControl_UnlockAccount_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.identity.account/'>fuchsia.identity.account</a>/<a class='link' href='../fuchsia.identity.account/#Error'>Error</a></code>

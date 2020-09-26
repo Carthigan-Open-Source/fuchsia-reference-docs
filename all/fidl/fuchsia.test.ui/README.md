@@ -46,7 +46,7 @@
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="PointerData.local_x">
             <td>1</td>
             <td><code>local_x</code></td>
             <td>
@@ -54,7 +54,7 @@
             </td>
             <td><p>The horizontal coordinate reported in the client's coordinate system.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="PointerData.local_y">
             <td>2</td>
             <td><code>local_y</code></td>
             <td>
@@ -62,7 +62,7 @@
             </td>
             <td><p>The vertical coordinate reported in the client's coordinate system.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="PointerData.time_received">
             <td>3</td>
             <td><code>time_received</code></td>
             <td>
@@ -70,7 +70,7 @@
             </td>
             <td><p>The monotonic time (ns) the pointer data was received by the client.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="PointerData.device_pixel_ratio">
             <td>4</td>
             <td><code>device_pixel_ratio</code></td>
             <td>

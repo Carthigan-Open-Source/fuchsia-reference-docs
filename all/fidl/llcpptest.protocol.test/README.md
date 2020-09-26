@@ -199,21 +199,21 @@ e.g. ReturnPrimitiveError will always return the error case.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ErrorMethods_ManyArgsCustomError_Response.a">
             <td><code>a</code></td>
             <td>
                 <code>int32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="ErrorMethods_ManyArgsCustomError_Response.b">
             <td><code>b</code></td>
             <td>
                 <code>int32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="ErrorMethods_ManyArgsCustomError_Response.c">
             <td><code>c</code></td>
             <td>
                 <code>int32</code>
@@ -238,7 +238,7 @@ e.g. ReturnPrimitiveError will always return the error case.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="HandleStruct.h">
             <td><code>h</code></td>
             <td>
                 <code>handle&lt;event&gt;</code>
@@ -254,7 +254,7 @@ e.g. ReturnPrimitiveError will always return the error case.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="HandleUnionStruct.u">
             <td><code>u</code></td>
             <td>
                 <code><a class='link' href='#HandleUnion'>HandleUnion</a></code>
@@ -270,7 +270,7 @@ e.g. ReturnPrimitiveError will always return the error case.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="VectorStruct.v">
             <td><code>v</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#HandleStruct'>HandleStruct</a>&gt;</code>
@@ -292,11 +292,11 @@ Type: <code>int32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="MyError.BAD_ERROR">
             <td><code>BAD_ERROR</code></td>
             <td><code>1</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="MyError.REALLY_BAD_ERROR">
             <td><code>REALLY_BAD_ERROR</code></td>
             <td><code>2</code></td>
             <td></td>
@@ -313,13 +313,13 @@ Type: <code>int32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="ErrorMethods_ManyArgsCustomError_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#ErrorMethods_ManyArgsCustomError_Response'>ErrorMethods_ManyArgsCustomError_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ErrorMethods_ManyArgsCustomError_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#MyError'>MyError</a></code>
@@ -332,13 +332,13 @@ Type: <code>int32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="ErrorMethods_NoArgsPrimitiveError_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#ErrorMethods_NoArgsPrimitiveError_Response'>ErrorMethods_NoArgsPrimitiveError_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ErrorMethods_NoArgsPrimitiveError_Result.err">
             <td><code>err</code></td>
             <td>
                 <code>int32</code>
@@ -351,7 +351,7 @@ Type: <code>int32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="HandleUnion.h">
             <td><code>h</code></td>
             <td>
                 <code>handle&lt;event&gt;</code>

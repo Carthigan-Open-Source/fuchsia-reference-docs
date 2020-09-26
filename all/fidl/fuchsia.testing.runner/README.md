@@ -234,28 +234,28 @@ Put()s to <code>key</code> are queued up until they are read by a <code>Get()</c
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TestResult.name">
             <td><code>name</code></td>
             <td>
                 <code>string</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="TestResult.elapsed">
             <td><code>elapsed</code></td>
             <td>
                 <code>int64</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="TestResult.failed">
             <td><code>failed</code></td>
             <td>
                 <code>bool</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="TestResult.message">
             <td><code>message</code></td>
             <td>
                 <code>string</code>

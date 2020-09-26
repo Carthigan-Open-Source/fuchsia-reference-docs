@@ -84,13 +84,13 @@ is already present on the remote device.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="PrototypeAccountTransferControl_TransferAccount_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#PrototypeAccountTransferControl_TransferAccount_Response'>PrototypeAccountTransferControl_TransferAccount_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="PrototypeAccountTransferControl_TransferAccount_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.identity.account/'>fuchsia.identity.account</a>/<a class='link' href='../fuchsia.identity.account/#Error'>Error</a></code>

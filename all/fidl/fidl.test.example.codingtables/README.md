@@ -241,42 +241,42 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="NumberCollision.a">
             <td><code>a</code></td>
             <td>
                 <code>[11]</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="NumberCollision.b">
             <td><code>b</code></td>
             <td>
                 <code>[1]</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="NumberCollision.c">
             <td><code>c</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#A'>A</a>&gt;[11]</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="NumberCollision.d">
             <td><code>d</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#A1'>A1</a>&gt;[1]</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="NumberCollision.e">
             <td><code>e</code></td>
             <td>
                 <code>string[11]</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="NumberCollision.f">
             <td><code>f</code></td>
             <td>
                 <code>string[1]</code>
@@ -292,14 +292,14 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PaddingAtEndStruct.a">
             <td><code>a</code></td>
             <td>
                 <code>uint16</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="PaddingAtEndStruct.b">
             <td><code>b</code></td>
             <td>
                 <code>uint8</code>
@@ -315,14 +315,14 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SomeStruct.foo">
             <td><code>foo</code></td>
             <td>
                 <code>bool</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="SomeStruct.bar">
             <td><code>bar</code></td>
             <td>
                 <code>int32</code>
@@ -338,21 +338,21 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StructWithAllFieldsRemovedFromCodingTables.a">
             <td><code>a</code></td>
             <td>
                 <code>int8</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="StructWithAllFieldsRemovedFromCodingTables.b">
             <td><code>b</code></td>
             <td>
                 <code>int8</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="StructWithAllFieldsRemovedFromCodingTables.c">
             <td><code>c</code></td>
             <td>
                 <code>int16</code>
@@ -368,14 +368,14 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StructWithPadding.a">
             <td><code>a</code></td>
             <td>
                 <code>int8</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="StructWithPadding.c">
             <td><code>c</code></td>
             <td>
                 <code>int64</code>
@@ -391,49 +391,49 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StructWithSomeFieldsRemovedFromCodingTables.padding_struct">
             <td><code>padding_struct</code></td>
             <td>
                 <code><a class='link' href='#StructWithPadding'>StructWithPadding</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="StructWithSomeFieldsRemovedFromCodingTables.padding_at_end_struct">
             <td><code>padding_at_end_struct</code></td>
             <td>
                 <code><a class='link' href='#PaddingAtEndStruct'>PaddingAtEndStruct</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="StructWithSomeFieldsRemovedFromCodingTables.reset_alignment">
             <td><code>reset_alignment</code></td>
             <td>
                 <code>uint64</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="StructWithSomeFieldsRemovedFromCodingTables.foo">
             <td><code>foo</code></td>
             <td>
                 <code>int8</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="StructWithSomeFieldsRemovedFromCodingTables.arr">
             <td><code>arr</code></td>
             <td>
                 <code>[1]</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="StructWithSomeFieldsRemovedFromCodingTables.bool_array">
             <td><code>bool_array</code></td>
             <td>
                 <code>bool[1]</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="StructWithSomeFieldsRemovedFromCodingTables.bar">
             <td><code>bar</code></td>
             <td>
                 <code>uint16</code>
@@ -455,11 +455,11 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="MyEnum.FOO">
             <td><code>FOO</code></td>
             <td><code>1</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="MyEnum.BAR">
             <td><code>BAR</code></td>
             <td><code>42</code></td>
             <td></td>
@@ -478,35 +478,35 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="MyTable.foo">
             <td>1</td>
             <td><code>foo</code></td>
             <td>
                 <code>bool</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="MyTable.bar">
             <td>2</td>
             <td><code>bar</code></td>
             <td>
                 <code>int32</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="MyTable.">
             <td>3</td>
             <td><code></code></td>
             <td>
                 <code></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="MyTable.baz">
             <td>4</td>
             <td><code>baz</code></td>
             <td>
                 <code>uint64[42]</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="MyTable.qux">
             <td>5</td>
             <td><code>qux</code></td>
             <td>
@@ -524,13 +524,13 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="MyStrictXUnion.foo">
             <td><code>foo</code></td>
             <td>
                 <code>bool</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="MyStrictXUnion.bar">
             <td><code>bar</code></td>
             <td>
                 <code>int32</code>
@@ -543,13 +543,13 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="MyXUnion.foo">
             <td><code>foo</code></td>
             <td>
                 <code>bool</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="MyXUnion.bar">
             <td><code>bar</code></td>
             <td>
                 <code>int32</code>
@@ -569,11 +569,11 @@ Type: <code>uint8</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="MyBits.HELLO">
             <td>HELLO</td>
             <td>1</td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="MyBits.WORLD">
             <td>WORLD</td>
             <td>16</td>
             <td></td>

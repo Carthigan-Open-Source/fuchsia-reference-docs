@@ -1197,7 +1197,7 @@ driver and device have agreed upon.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StartInfo.trap">
             <td><code>trap</code></td>
             <td>
                 <code><a class='link' href='#Trap'>Trap</a></code>
@@ -1206,7 +1206,7 @@ driver and device have agreed upon.</p>
 trap during device setup.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="StartInfo.guest">
             <td><code>guest</code></td>
             <td>
                 <code>handle&lt;guest&gt;?</code>
@@ -1215,7 +1215,7 @@ trap during device setup.</p>
 device traps, and then be released before device operation begins.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="StartInfo.event">
             <td><code>event</code></td>
             <td>
                 <code>handle&lt;event&gt;</code>
@@ -1226,7 +1226,7 @@ notify the guest of events it should process.</p>
 documented by the EVENT_* constants above.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="StartInfo.vmo">
             <td><code>vmo</code></td>
             <td>
                 <code>handle&lt;vmo&gt;</code>
@@ -1244,7 +1244,7 @@ documented by the EVENT_* constants above.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Trap.addr">
             <td><code>addr</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#gpaddr'>gpaddr</a></code>
@@ -1252,7 +1252,7 @@ documented by the EVENT_* constants above.</p>
             <td><p>The address of the device trap. This must be page-aligned.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Trap.size">
             <td><code>size</code></td>
             <td>
                 <code>uint64</code>

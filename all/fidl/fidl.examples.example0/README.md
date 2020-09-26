@@ -13,7 +13,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Bar.f">
             <td><code>f</code></td>
             <td>
                 <code><a class='link' href='#Foo'>Foo</a>?</code>
@@ -29,7 +29,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Foo.b">
             <td><code>b</code></td>
             <td>
                 <code><a class='link' href='#Bar'>Bar</a></code>

@@ -140,21 +140,21 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AccessPointParams.ssid">
             <td><code>ssid</code></td>
             <td>
                 <code>vector&lt;uint8&gt;</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="AccessPointParams.passphrase">
             <td><code>passphrase</code></td>
             <td>
                 <code>vector&lt;uint8&gt;</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="AccessPointParams.band">
             <td><code>band</code></td>
             <td>
                 <code><a class='link' href='#ApBand'>ApBand</a></code>
@@ -170,7 +170,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ApClient.mac">
             <td><code>mac</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#MacAddress'>MacAddress</a></code>
@@ -186,14 +186,14 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Status.status">
             <td><code>status</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.common/'>fuchsia.wlan.common</a>/<a class='link' href='../fuchsia.wlan.common/#RequestStatus'>RequestStatus</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Status.message">
             <td><code>message</code></td>
             <td>
                 <code>string</code>
@@ -215,18 +215,18 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ApBand.BAND_ANY">
             <td><code>BAND_ANY</code></td>
             <td><code>0</code></td>
             <td><p>allows the band to switch depending on device
 operating mode and environment</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ApBand.BAND_2_4GHZ">
             <td><code>BAND_2_4GHZ</code></td>
             <td><code>1</code></td>
             <td><p>restricted to 2.4ghz bands only</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ApBand.BAND_5GHZ">
             <td><code>BAND_5GHZ</code></td>
             <td><code>2</code></td>
             <td><p>restricted to 5ghz bands only</p>
@@ -241,17 +241,17 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ApState.STARTING">
             <td><code>STARTING</code></td>
             <td><code>0</code></td>
             <td><p>confirmation that the softap interface will attempt to be
 created (this can take seconds on some devices)</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ApState.UP">
             <td><code>UP</code></td>
             <td><code>1</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ApState.DOWN">
             <td><code>DOWN</code></td>
             <td><code>2</code></td>
             <td></td>

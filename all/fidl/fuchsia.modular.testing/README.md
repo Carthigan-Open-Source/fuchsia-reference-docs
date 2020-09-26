@@ -209,7 +209,7 @@ twice in <code>spec.env_services</code></li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ComponentService.name">
             <td><code>name</code></td>
             <td>
                 <code>string</code>
@@ -217,7 +217,7 @@ twice in <code>spec.env_services</code></li>
             <td><p>Name of the service.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="ComponentService.url">
             <td><code>url</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.sys/'>fuchsia.sys</a>/<a class='link' href='../fuchsia.sys/#component_url'>component_url</a></code>
@@ -247,7 +247,7 @@ connection is closed with a <code>ZX_ERR_ALREADY_EXISTS</code> epitaph.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="EnvironmentServicesSpec.service_dir">
             <td>1</td>
             <td><code>service_dir</code></td>
             <td>
@@ -256,7 +256,7 @@ connection is closed with a <code>ZX_ERR_ALREADY_EXISTS</code> epitaph.</p>
             <td><p>A directory of services to be provided to the test harness environment.</p>
 <p>Optional.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="EnvironmentServicesSpec.services_from_components">
             <td>2</td>
             <td><code>services_from_components</code></td>
             <td>
@@ -283,7 +283,7 @@ environment's life.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="InterceptSpec.component_url">
             <td>1</td>
             <td><code>component_url</code></td>
             <td>
@@ -292,7 +292,7 @@ environment's life.</p>
             <td><p>Required. Must be a valid component URL (e.g., fuchsia-pkg://..), or is
 considered malformed.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="InterceptSpec.extra_cmx_contents">
             <td>2</td>
             <td><code>extra_cmx_contents</code></td>
             <td>
@@ -335,7 +335,7 @@ default services listed above.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="TestHarnessSpec.basemgr_config">
             <td>1</td>
             <td><code>basemgr_config</code></td>
             <td>
@@ -360,7 +360,7 @@ mods in a story.</li>
 shells and specify that the fake URL be intercepted using
 <code>components_to_intercept</code>.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="TestHarnessSpec.sessionmgr_config">
             <td>2</td>
             <td><code>sessionmgr_config</code></td>
             <td>
@@ -370,7 +370,7 @@ shells and specify that the fake URL be intercepted using
 <code>fuchsia.modular.session.SessionmgrConfig</code> for a description of the
 defaults.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="TestHarnessSpec.components_to_intercept">
             <td>4</td>
             <td><code>components_to_intercept</code></td>
             <td>
@@ -378,7 +378,7 @@ defaults.</p>
             </td>
             <td><p>List of component URLs (and additional .cmx contents) to intercept.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="TestHarnessSpec.env_services">
             <td>6</td>
             <td><code>env_services</code></td>
             <td>
@@ -388,7 +388,7 @@ defaults.</p>
 services into the environment.</p>
 <p>Optional.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="TestHarnessSpec.environment_suffix">
             <td>7</td>
             <td><code>environment_suffix</code></td>
             <td>
@@ -401,7 +401,7 @@ the string to the end of the environment name. The overall name gets
 truncated at 32 characters.</p>
 <p>Optional.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="TestHarnessSpec.env_services_to_inherit">
             <td>3</td>
             <td><code>env_services_to_inherit</code></td>
             <td>
@@ -410,7 +410,7 @@ truncated at 32 characters.</p>
             <td><p>DEPRECATED. Use <code>env_services.service_dir</code> to pass through services from
 parent environment.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="TestHarnessSpec.">
             <td>5</td>
             <td><code></code></td>
             <td>
@@ -429,19 +429,19 @@ parent environment.</p>
 <p>Describes which service to connect to using <code>ConnectToModularService()</code>.</p>
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="ModularService.puppet_master">
             <td><code>puppet_master</code></td>
             <td>
                 <code>request&lt;<a class='link' href='../fuchsia.modular/'>fuchsia.modular</a>/<a class='link' href='../fuchsia.modular/#PuppetMaster'>PuppetMaster</a>&gt;</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ModularService.component_context">
             <td><code>component_context</code></td>
             <td>
                 <code>request&lt;<a class='link' href='../fuchsia.modular/'>fuchsia.modular</a>/<a class='link' href='../fuchsia.modular/#ComponentContext'>ComponentContext</a>&gt;</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ModularService.">
             <td><code></code></td>
             <td>
                 <code></code>

@@ -382,7 +382,7 @@ or an error occurred.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FrameAvailableInfo.frame_status">
             <td><code>frame_status</code></td>
             <td>
                 <code><a class='link' href='#FrameStatus'>FrameStatus</a></code>
@@ -390,7 +390,7 @@ or an error occurred.</p>
             <td><p>Non zero if an error occurred.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="FrameAvailableInfo.buffer_id">
             <td><code>buffer_id</code></td>
             <td>
                 <code>uint32</code>
@@ -398,7 +398,7 @@ or an error occurred.</p>
             <td><p>The index of the buffer in the buffer collection.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="FrameAvailableInfo.metadata">
             <td><code>metadata</code></td>
             <td>
                 <code><a class='link' href='#FrameMetadata'>FrameMetadata</a></code>
@@ -414,7 +414,7 @@ or an error occurred.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FrameRate.frames_per_sec_numerator">
             <td><code>frames_per_sec_numerator</code></td>
             <td>
                 <code>uint32</code>
@@ -422,7 +422,7 @@ or an error occurred.</p>
             <td><p>The frame rate is frames_per_sec_numerator / frames_per_sec_denominator.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="FrameRate.frames_per_sec_denominator">
             <td><code>frames_per_sec_denominator</code></td>
             <td>
                 <code>uint32</code>
@@ -444,11 +444,11 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="DeviceType.BUILTIN">
             <td><code>BUILTIN</code></td>
             <td><code>1</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="DeviceType.VIRTUAL">
             <td><code>VIRTUAL</code></td>
             <td><code>2</code></td>
             <td></td>
@@ -463,18 +463,18 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="FrameStatus.OK">
             <td><code>OK</code></td>
             <td><code>0</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="FrameStatus.ERROR_FRAME">
             <td><code>ERROR_FRAME</code></td>
             <td><code>1</code></td>
             <td><p>An error occurred during the production of a frame.
 No data will be available in the data buffer corresponding to this
 notification.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="FrameStatus.ERROR_BUFFER_FULL">
             <td><code>ERROR_BUFFER_FULL</code></td>
             <td><code>2</code></td>
             <td><p>No space was available in the data buffer, resulting in a dropped frame.</p>
@@ -495,7 +495,7 @@ notification.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="DeviceInfo.vendor_id">
             <td>1</td>
             <td><code>vendor_id</code></td>
             <td>
@@ -503,28 +503,28 @@ notification.</p>
             </td>
             <td><p>Information from physical device enumeration:</p>
 </td>
-        </tr><tr>
+        </tr><tr id="DeviceInfo.vendor_name">
             <td>2</td>
             <td><code>vendor_name</code></td>
             <td>
                 <code>string[255]</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="DeviceInfo.product_id">
             <td>3</td>
             <td><code>product_id</code></td>
             <td>
                 <code>uint16</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="DeviceInfo.product_name">
             <td>4</td>
             <td><code>product_name</code></td>
             <td>
                 <code>string[255]</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="DeviceInfo.type">
             <td>5</td>
             <td><code>type</code></td>
             <td>
@@ -543,14 +543,14 @@ notification.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="FrameMetadata.timestamp">
             <td>1</td>
             <td><code>timestamp</code></td>
             <td>
                 <code>int64</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="FrameMetadata.image_format_index">
             <td>2</td>
             <td><code>image_format_index</code></td>
             <td>
@@ -572,7 +572,7 @@ Camera Manager will use these constraints to match an appropriate stream.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="StreamConstraints.properties">
             <td>1</td>
             <td><code>properties</code></td>
             <td>
@@ -581,7 +581,7 @@ Camera Manager will use these constraints to match an appropriate stream.</p>
             <td><p>A table that describes the properties of the stream. Any properties specified will
 be considered requirements for matching streams.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="StreamConstraints.format_index">
             <td>2</td>
             <td><code>format_index</code></td>
             <td>
@@ -601,7 +601,7 @@ If unspecified, the first stream format will be used.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="StreamProperties.stream_type">
             <td>1</td>
             <td><code>stream_type</code></td>
             <td>
@@ -626,35 +626,35 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="CameraStreamType.MACHINE_LEARNING">
             <td>MACHINE_LEARNING</td>
             <td>1</td>
             <td><p>ML request FR(Full Resolution) stream as well as
 a DS(Down Scaled Resolution) stream for Security Use Case
 which are of fixed resolutions</p>
 </td>
-        </tr><tr>
+        </tr><tr id="CameraStreamType.MONITORING">
             <td>MONITORING</td>
             <td>2</td>
             <td><p>This is Security Video Stream which could support multiple
 resolutions at runtime.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="CameraStreamType.FULL_RESOLUTION">
             <td>FULL_RESOLUTION</td>
             <td>4</td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="CameraStreamType.DOWNSCALED_RESOLUTION">
             <td>DOWNSCALED_RESOLUTION</td>
             <td>8</td>
             <td><p>ML request a DS stream for Video Conferencing which is fixed resolution</p>
 </td>
-        </tr><tr>
+        </tr><tr id="CameraStreamType.VIDEO_CONFERENCE">
             <td>VIDEO_CONFERENCE</td>
             <td>16</td>
             <td><p>This is Video Conferencing Stream which could support
 multiple resolutions at runtime.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="CameraStreamType.EXTENDED_FOV">
             <td>EXTENDED_FOV</td>
             <td>32</td>
             <td><p>Stream with extended field of view.</p>

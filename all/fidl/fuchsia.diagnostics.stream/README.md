@@ -88,7 +88,7 @@ be re-sent via <code>OnBufferInit</code> after they're zeroed.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Argument.name">
             <td><code>name</code></td>
             <td>
                 <code>string[256]</code>
@@ -96,7 +96,7 @@ be re-sent via <code>OnBufferInit</code> after they're zeroed.</p>
             <td><p>The name of the argument.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Argument.value">
             <td><code>value</code></td>
             <td>
                 <code><a class='link' href='#Value'>Value</a></code>
@@ -114,7 +114,7 @@ be re-sent via <code>OnBufferInit</code> after they're zeroed.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Record.timestamp">
             <td><code>timestamp</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
@@ -122,7 +122,7 @@ be re-sent via <code>OnBufferInit</code> after they're zeroed.</p>
             <td><p>The monotonic time at which the record was generated.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Record.severity">
             <td><code>severity</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.diagnostics/'>fuchsia.diagnostics</a>/<a class='link' href='../fuchsia.diagnostics/#Severity'>Severity</a></code>
@@ -130,7 +130,7 @@ be re-sent via <code>OnBufferInit</code> after they're zeroed.</p>
             <td><p>Severity of the record.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Record.arguments">
             <td><code>arguments</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#Argument'>Argument</a>&gt;[15]</code>
@@ -155,28 +155,28 @@ be re-sent via <code>OnBufferInit</code> after they're zeroed.</p>
 <p>An argument value which can be one of several types.</p>
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Value.signed_int">
             <td><code>signed_int</code></td>
             <td>
                 <code>int64</code>
             </td>
             <td><p>A signed integral argument.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Value.unsigned_int">
             <td><code>unsigned_int</code></td>
             <td>
                 <code>uint64</code>
             </td>
             <td><p>An unsigned integral argument.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Value.floating">
             <td><code>floating</code></td>
             <td>
                 <code>float64</code>
             </td>
             <td><p>A double-precision floating-point argument.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Value.text">
             <td><code>text</code></td>
             <td>
                 <code>string[32768]</code>

@@ -2223,7 +2223,7 @@ only a single event code.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CobaltEvent.metric_id">
             <td><code>metric_id</code></td>
             <td>
                 <code>uint32</code>
@@ -2233,7 +2233,7 @@ ProjectProfile used to obtain this Logger, and its type must match the
 <code>payload</code> type.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="CobaltEvent.event_codes">
             <td><code>event_codes</code></td>
             <td>
                 <code>vector&lt;uint32&gt;[5]</code>
@@ -2242,7 +2242,7 @@ ProjectProfile used to obtain this Logger, and its type must match the
 given for each dimension specified in the metric definition.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="CobaltEvent.component">
             <td><code>component</code></td>
             <td>
                 <code>string[64]?</code>
@@ -2252,7 +2252,7 @@ be logged also be logged. Any notion of component that makes sense may be
 used or use the empty string if there is no natural notion of component.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="CobaltEvent.payload">
             <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#EventPayload'>EventPayload</a></code>
@@ -2271,7 +2271,7 @@ struct with LogCobaltEvent() is equivalent to invoking LogEventCount().</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CountEvent.period_duration_micros">
             <td><code>period_duration_micros</code></td>
             <td>
                 <code>int64</code>
@@ -2279,7 +2279,7 @@ struct with LogCobaltEvent() is equivalent to invoking LogEventCount().</p>
             <td><p>The number of microseconds over which this count was observed.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="CountEvent.count">
             <td><code>count</code></td>
             <td>
                 <code>int64</code>
@@ -2297,7 +2297,7 @@ struct with LogCobaltEvent() is equivalent to invoking LogEventCount().</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CustomEventValue.dimension_name">
             <td><code>dimension_name</code></td>
             <td>
                 <code>string</code>
@@ -2305,7 +2305,7 @@ struct with LogCobaltEvent() is equivalent to invoking LogEventCount().</p>
             <td><p>The name of the Metric dimension this value is for.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="CustomEventValue.value">
             <td><code>value</code></td>
             <td>
                 <code><a class='link' href='#Value'>Value</a></code>
@@ -2334,7 +2334,7 @@ LogCobaltEvent() is equivalent to invoking LogEvent().</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Experiment.experiment_id">
             <td><code>experiment_id</code></td>
             <td>
                 <code>uint64</code>
@@ -2342,7 +2342,7 @@ LogCobaltEvent() is equivalent to invoking LogEvent().</p>
             <td><p>The id of the experiment as defined by the A/B Experiment framework.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Experiment.arm_id">
             <td><code>arm_id</code></td>
             <td>
                 <code>uint32</code>
@@ -2361,7 +2361,7 @@ Cobalt 1.0 and LogIntegerHistogram from Cobalt 1.1.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="HistogramBucket.index">
             <td><code>index</code></td>
             <td>
                 <code>uint32</code>
@@ -2371,7 +2371,7 @@ of a sequence of N+1 integer-range buckets that are indexed from
 0, the underflow bucket, to N, the overflow bucket.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="HistogramBucket.count">
             <td><code>count</code></td>
             <td>
                 <code>uint64</code>
@@ -2391,7 +2391,7 @@ in development. Do not use this yet.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MetricEvent.metric_id">
             <td><code>metric_id</code></td>
             <td>
                 <code>uint32</code>
@@ -2402,7 +2402,7 @@ MetricEventLogger being used and its type must match the type of
 <code>payload</code>.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="MetricEvent.event_codes">
             <td><code>event_codes</code></td>
             <td>
                 <code><a class='link' href='#event_vector'>event_vector</a></code>
@@ -2411,7 +2411,7 @@ MetricEventLogger being used and its type must match the type of
 dimensions.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="MetricEvent.payload">
             <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='#MetricEventPayload'>MetricEventPayload</a></code>
@@ -2435,28 +2435,28 @@ Type: <code>int32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Status.OK">
             <td><code>OK</code></td>
             <td><code>0</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Status.INVALID_ARGUMENTS">
             <td><code>INVALID_ARGUMENTS</code></td>
             <td><code>1</code></td>
             <td><p>For example the supplied metric id is invalid.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Status.EVENT_TOO_BIG">
             <td><code>EVENT_TOO_BIG</code></td>
             <td><code>2</code></td>
             <td><p>An attempt was made to log an Event whose serialized size exceeds
 MAX_BYTES_PER_EVENT.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Status.BUFFER_FULL">
             <td><code>BUFFER_FULL</code></td>
             <td><code>3</code></td>
             <td><p>Cobalt's local buffer is temporarily full and cannot handle any more
 Events at this time. Try again later. This condition should be rare</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Status.INTERNAL_ERROR">
             <td><code>INTERNAL_ERROR</code></td>
             <td><code>-1</code></td>
             <td><p>Catch-all for unexpected errors.</p>
@@ -2479,7 +2479,7 @@ in development. Do not use this yet.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="ProjectSpec.customer_id">
             <td>1</td>
             <td><code>customer_id</code></td>
             <td>
@@ -2489,7 +2489,7 @@ in development. Do not use this yet.</p>
 If omitted (i.e. set to 0) then it defaults to
 the customer ID for the &quot;fuchsia&quot; customer.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ProjectSpec.project_id">
             <td>2</td>
             <td><code>project_id</code></td>
             <td>
@@ -2509,7 +2509,7 @@ the customer ID for the &quot;fuchsia&quot; customer.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="SoftwareDistributionInfo.current_channel">
             <td>1</td>
             <td><code>current_channel</code></td>
             <td>
@@ -2519,7 +2519,7 @@ the customer ID for the &quot;fuchsia&quot; customer.</p>
 may be empty to indicate that the device is not currently associated
 with any channel.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="SoftwareDistributionInfo.current_realm">
             <td>2</td>
             <td><code>current_realm</code></td>
             <td>
@@ -2541,48 +2541,48 @@ with any realm.</p>
 <p>The variadic part of a CobaltEvent.</p>
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="EventPayload.event">
             <td><code>event</code></td>
             <td>
                 <code><a class='link' href='#Event'>Event</a></code>
             </td>
             <td><p>This maps to a call to LogEvent().</p>
 </td>
-        </tr><tr>
+        </tr><tr id="EventPayload.event_count">
             <td><code>event_count</code></td>
             <td>
                 <code><a class='link' href='#CountEvent'>CountEvent</a></code>
             </td>
             <td><p>This maps to a call to LogEventCount().</p>
 </td>
-        </tr><tr>
+        </tr><tr id="EventPayload.elapsed_micros">
             <td><code>elapsed_micros</code></td>
             <td>
                 <code>int64</code>
             </td>
             <td><p>This maps to a call to LogElapsedTime().</p>
 </td>
-        </tr><tr>
+        </tr><tr id="EventPayload.fps">
             <td><code>fps</code></td>
             <td>
                 <code>float32</code>
             </td>
             <td><p>This maps to a call to LogFrameRate().</p>
 </td>
-        </tr><tr>
+        </tr><tr id="EventPayload.memory_bytes_used">
             <td><code>memory_bytes_used</code></td>
             <td>
                 <code>int64</code>
             </td>
             <td><p>This maps to a call to LogMemoryUsage().</p>
 </td>
-        </tr><tr>
+        </tr><tr id="EventPayload.">
             <td><code></code></td>
             <td>
                 <code></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="EventPayload.int_histogram">
             <td><code>int_histogram</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#HistogramBucket'>HistogramBucket</a>&gt;[500]</code>
@@ -2599,7 +2599,7 @@ with any realm.</p>
 in development. Do not use this yet.</p>
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="MetricEventPayload.count">
             <td><code>count</code></td>
             <td>
                 <code>uint64</code>
@@ -2607,7 +2607,7 @@ in development. Do not use this yet.</p>
             <td><p>This should be used for metrics of type OCCURRENCE. See
 MetricEventLogger::LogOcurrenceCount().</p>
 </td>
-        </tr><tr>
+        </tr><tr id="MetricEventPayload.integer_value">
             <td><code>integer_value</code></td>
             <td>
                 <code>int64</code>
@@ -2615,7 +2615,7 @@ MetricEventLogger::LogOcurrenceCount().</p>
             <td><p>This should be used for metrics of type INTEGER. See
 MetricEventLogger::LogInteger().</p>
 </td>
-        </tr><tr>
+        </tr><tr id="MetricEventPayload.histogram">
             <td><code>histogram</code></td>
             <td>
                 <code><a class='link' href='#integer_histogram'>integer_histogram</a></code>
@@ -2624,7 +2624,7 @@ MetricEventLogger::LogInteger().</p>
 INTEGER_HISTOGRAM. See
 MetricEventLogger::LogIntegerHistogram().</p>
 </td>
-        </tr><tr>
+        </tr><tr id="MetricEventPayload.string_value">
             <td><code>string_value</code></td>
             <td>
                 <code>string[256]</code>
@@ -2639,25 +2639,25 @@ MetricEventLogger::LogIntegerHistogram().</p>
 <p>A value that may be a string, int, double, or index.</p>
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Value.string_value">
             <td><code>string_value</code></td>
             <td>
                 <code>string</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Value.int_value">
             <td><code>int_value</code></td>
             <td>
                 <code>int64</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Value.double_value">
             <td><code>double_value</code></td>
             <td>
                 <code>float64</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Value.index_value">
             <td><code>index_value</code></td>
             <td>
                 <code>uint32</code>

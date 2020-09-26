@@ -220,7 +220,7 @@ badly formed RandomRange).</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RandomRange.min_rand">
             <td><code>min_rand</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
@@ -228,7 +228,7 @@ badly formed RandomRange).</p>
             <td><p>The lower bound (inclusive) for the random duration.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="RandomRange.max_rand">
             <td><code>max_rand</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
@@ -252,13 +252,13 @@ badly formed RandomRange).</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="FakeClockControl_Advance_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#FakeClockControl_Advance_Response'>FakeClockControl_Advance_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="FakeClockControl_Advance_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -271,13 +271,13 @@ badly formed RandomRange).</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="FakeClockControl_ResumeWithIncrements_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#FakeClockControl_ResumeWithIncrements_Response'>FakeClockControl_ResumeWithIncrements_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="FakeClockControl_ResumeWithIncrements_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -291,14 +291,14 @@ badly formed RandomRange).</p>
 <p>A fake clock increment step.</p>
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Increment.determined">
             <td><code>determined</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
             </td>
             <td><p>Increments the fake clock by the <code>determined</code> duration.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Increment.random">
             <td><code>random</code></td>
             <td>
                 <code><a class='link' href='#RandomRange'>RandomRange</a></code>

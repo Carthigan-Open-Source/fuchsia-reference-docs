@@ -198,22 +198,22 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Error.NOT_IMPLEMENTED">
             <td><code>NOT_IMPLEMENTED</code></td>
             <td><code>1</code></td>
             <td><p>The underlying TTS engine does not support this operation.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Error.OUT_OF_RANGE">
             <td><code>OUT_OF_RANGE</code></td>
             <td><code>2</code></td>
             <td><p>The value is out of range for a particular TTS parameter.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Error.BAD_STATE">
             <td><code>BAD_STATE</code></td>
             <td><code>3</code></td>
             <td><p>The operation is impossible to be completed.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Error.BUSY">
             <td><code>BUSY</code></td>
             <td><code>4</code></td>
             <td><p>This operation can not be completed because the TTS service is in use.</p>
@@ -234,7 +234,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="Utterance.message">
             <td>1</td>
             <td><code>message</code></td>
             <td>
@@ -244,7 +244,7 @@ Type: <code>uint32</code>
 Clients should pay attention to the FIDL maximum size for a message,
 splitting when necessary into several utterances.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Utterance.params">
             <td>2</td>
             <td><code>params</code></td>
             <td>
@@ -265,7 +265,7 @@ TODO(fxbug.dev/16795): Add extra voice parameters such as speech rate and  pitch
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="VoiceParameters.language">
             <td>1</td>
             <td><code>language</code></td>
             <td>
@@ -284,13 +284,13 @@ TODO(fxbug.dev/16795): Add extra voice parameters such as speech rate and  pitch
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="EngineRegistry_RegisterEngine_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#EngineRegistry_RegisterEngine_Response'>EngineRegistry_RegisterEngine_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="EngineRegistry_RegisterEngine_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -303,13 +303,13 @@ TODO(fxbug.dev/16795): Add extra voice parameters such as speech rate and  pitch
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Engine_Enqueue_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Engine_Enqueue_Response'>Engine_Enqueue_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Engine_Enqueue_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -322,13 +322,13 @@ TODO(fxbug.dev/16795): Add extra voice parameters such as speech rate and  pitch
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Engine_Speak_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Engine_Speak_Response'>Engine_Speak_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Engine_Speak_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -341,13 +341,13 @@ TODO(fxbug.dev/16795): Add extra voice parameters such as speech rate and  pitch
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="TtsManager_OpenEngine_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#TtsManager_OpenEngine_Response'>TtsManager_OpenEngine_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="TtsManager_OpenEngine_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>

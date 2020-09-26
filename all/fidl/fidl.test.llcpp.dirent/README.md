@@ -125,21 +125,21 @@ But here we send an eventpair which the server will signal upon receipt of messa
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DirEnt.is_dir">
             <td><code>is_dir</code></td>
             <td>
                 <code>bool</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="DirEnt.name">
             <td><code>name</code></td>
             <td>
                 <code>string[10]</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="DirEnt.some_flags">
             <td><code>some_flags</code></td>
             <td>
                 <code>int32</code>

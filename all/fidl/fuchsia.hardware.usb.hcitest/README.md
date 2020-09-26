@@ -39,7 +39,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Device_Run_Response.results">
             <td><code>results</code></td>
             <td>
                 <code><a class='link' href='#TestResults'>TestResults</a></code>
@@ -55,35 +55,35 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TestResults.received_bulk_packets">
             <td><code>received_bulk_packets</code></td>
             <td>
                 <code>uint64</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="TestResults.bulk_packet_size">
             <td><code>bulk_packet_size</code></td>
             <td>
                 <code>uint64</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="TestResults.received_isoch_packets">
             <td><code>received_isoch_packets</code></td>
             <td>
                 <code>uint64</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="TestResults.isoch_packet_size">
             <td><code>isoch_packet_size</code></td>
             <td>
                 <code>uint64</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="TestResults.got_correct_number_of_bytes_in_short_transfers">
             <td><code>got_correct_number_of_bytes_in_short_transfers</code></td>
             <td>
                 <code>bool</code>
@@ -106,13 +106,13 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Device_Run_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Device_Run_Response'>Device_Run_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Device_Run_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>

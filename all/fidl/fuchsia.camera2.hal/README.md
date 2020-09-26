@@ -135,7 +135,7 @@ Returns ZX_ERR_STOP if no new configurations are available.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Config.stream_configs">
             <td><code>stream_configs</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#StreamConfig'>StreamConfig</a>&gt;[64]</code>
@@ -152,14 +152,14 @@ Returns ZX_ERR_STOP if no new configurations are available.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StreamConfig.frame_rate">
             <td><code>frame_rate</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.camera2/'>fuchsia.camera2</a>/<a class='link' href='../fuchsia.camera2/#FrameRate'>FrameRate</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="StreamConfig.constraints">
             <td><code>constraints</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.sysmem/'>fuchsia.sysmem</a>/<a class='link' href='../fuchsia.sysmem/#BufferCollectionConstraints'>BufferCollectionConstraints</a></code>
@@ -167,7 +167,7 @@ Returns ZX_ERR_STOP if no new configurations are available.</p>
             <td><p><code>constraints</code> should allow for all the image formats listed in image_formats.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="StreamConfig.properties">
             <td><code>properties</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.camera2/'>fuchsia.camera2</a>/<a class='link' href='../fuchsia.camera2/#StreamProperties'>StreamProperties</a></code>
@@ -175,7 +175,7 @@ Returns ZX_ERR_STOP if no new configurations are available.</p>
             <td><p>Properties of the stream:</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="StreamConfig.image_formats">
             <td><code>image_formats</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='../fuchsia.sysmem/'>fuchsia.sysmem</a>/<a class='link' href='../fuchsia.sysmem/#ImageFormat_2'>ImageFormat_2</a>&gt;[256]</code>

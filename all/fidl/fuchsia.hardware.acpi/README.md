@@ -82,7 +82,7 @@ which instance of the named table to return. A value of |n| returns the
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Acpi_ListTableEntries_Response.entries">
             <td><code>entries</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#TableInfo'>TableInfo</a>&gt;[512]</code>
@@ -98,7 +98,7 @@ which instance of the named table to return. A value of |n| returns the
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Acpi_ReadNamedTable_Response.size">
             <td><code>size</code></td>
             <td>
                 <code>uint32</code>
@@ -115,7 +115,7 @@ which instance of the named table to return. A value of |n| returns the
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TableInfo.name">
             <td><code>name</code></td>
             <td>
                 <code><a class='link' href='#AcpiTableSignature'>AcpiTableSignature</a></code>
@@ -123,7 +123,7 @@ which instance of the named table to return. A value of |n| returns the
             <td><p>Name of the table. There may be multiple tables with the same name.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="TableInfo.size">
             <td><code>size</code></td>
             <td>
                 <code>uint32</code>
@@ -147,13 +147,13 @@ which instance of the named table to return. A value of |n| returns the
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Acpi_ListTableEntries_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Acpi_ListTableEntries_Response'>Acpi_ListTableEntries_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Acpi_ListTableEntries_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -166,13 +166,13 @@ which instance of the named table to return. A value of |n| returns the
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Acpi_ReadNamedTable_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Acpi_ReadNamedTable_Response'>Acpi_ReadNamedTable_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Acpi_ReadNamedTable_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>

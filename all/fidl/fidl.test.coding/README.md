@@ -13,7 +13,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BoolStruct.val">
             <td><code>val</code></td>
             <td>
                 <code>bool</code>
@@ -29,7 +29,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Int16BitsStruct.bits">
             <td><code>bits</code></td>
             <td>
                 <code><a class='link' href='#Int16Bits'>Int16Bits</a></code>
@@ -45,7 +45,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Int16EnumStruct.e">
             <td><code>e</code></td>
             <td>
                 <code><a class='link' href='#Int16Enum'>Int16Enum</a></code>
@@ -61,7 +61,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Int32BitsStruct.bits">
             <td><code>bits</code></td>
             <td>
                 <code><a class='link' href='#Int32Bits'>Int32Bits</a></code>
@@ -77,7 +77,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Int32EnumStruct.e">
             <td><code>e</code></td>
             <td>
                 <code><a class='link' href='#Int32Enum'>Int32Enum</a></code>
@@ -93,7 +93,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Int64EnumStruct.e">
             <td><code>e</code></td>
             <td>
                 <code><a class='link' href='#Int64Enum'>Int64Enum</a></code>
@@ -109,7 +109,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Int8EnumStruct.e">
             <td><code>e</code></td>
             <td>
                 <code><a class='link' href='#Int8Enum'>Int8Enum</a></code>
@@ -125,7 +125,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="IntStruct.v">
             <td><code>v</code></td>
             <td>
                 <code>int64</code>
@@ -141,7 +141,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="LLCPPStyleUnionStruct.u">
             <td><code>u</code></td>
             <td>
                 <code><a class='link' href='#LLCPPStyleUnion'>LLCPPStyleUnion</a></code>
@@ -157,7 +157,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RecursiveOptional.inner">
             <td><code>inner</code></td>
             <td>
                 <code><a class='link' href='#RecursiveOptional'>RecursiveOptional</a>?</code>
@@ -173,7 +173,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SampleNullableXUnionStruct.opt_xu">
             <td><code>opt_xu</code></td>
             <td>
                 <code><a class='link' href='#SampleXUnion'>SampleXUnion</a>?</code>
@@ -189,7 +189,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SampleStrictXUnionStruct.xu">
             <td><code>xu</code></td>
             <td>
                 <code><a class='link' href='#SampleStrictXUnion'>SampleStrictXUnion</a></code>
@@ -205,7 +205,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SampleXUnionStruct.xu">
             <td><code>xu</code></td>
             <td>
                 <code><a class='link' href='#SampleXUnion'>SampleXUnion</a></code>
@@ -221,7 +221,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StringStruct.str">
             <td><code>str</code></td>
             <td>
                 <code>string</code>
@@ -237,7 +237,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Uint16EnumStruct.e">
             <td><code>e</code></td>
             <td>
                 <code><a class='link' href='#Uint16Enum'>Uint16Enum</a></code>
@@ -253,7 +253,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Uint32EnumStruct.e">
             <td><code>e</code></td>
             <td>
                 <code><a class='link' href='#Uint32Enum'>Uint32Enum</a></code>
@@ -269,7 +269,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Uint32VectorStruct.vec">
             <td><code>vec</code></td>
             <td>
                 <code>vector&lt;uint32&gt;</code>
@@ -285,7 +285,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Uint64EnumStruct.e">
             <td><code>e</code></td>
             <td>
                 <code><a class='link' href='#Uint64Enum'>Uint64Enum</a></code>
@@ -301,7 +301,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Uint8EnumStruct.e">
             <td><code>e</code></td>
             <td>
                 <code><a class='link' href='#Uint8Enum'>Uint8Enum</a></code>
@@ -323,15 +323,15 @@ Type: <code>int16</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Int16Enum.VALID_MIN">
             <td><code>VALID_MIN</code></td>
             <td><code>-32768</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Int16Enum.VALID_MAX">
             <td><code>VALID_MAX</code></td>
             <td><code>32767</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Int16Enum.VALID_42">
             <td><code>VALID_42</code></td>
             <td><code>42</code></td>
             <td></td>
@@ -345,15 +345,15 @@ Type: <code>int32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Int32Enum.VALID_MIN">
             <td><code>VALID_MIN</code></td>
             <td><code>-2147483648</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Int32Enum.VALID_MAX">
             <td><code>VALID_MAX</code></td>
             <td><code>2147483647</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Int32Enum.VALID_42">
             <td><code>VALID_42</code></td>
             <td><code>42</code></td>
             <td></td>
@@ -367,15 +367,15 @@ Type: <code>int64</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Int64Enum.VALID_MIN">
             <td><code>VALID_MIN</code></td>
             <td><code>-9223372036854775808</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Int64Enum.VALID_MAX">
             <td><code>VALID_MAX</code></td>
             <td><code>9223372036854775807</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Int64Enum.VALID_42">
             <td><code>VALID_42</code></td>
             <td><code>42</code></td>
             <td></td>
@@ -389,15 +389,15 @@ Type: <code>int8</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Int8Enum.VALID_MIN">
             <td><code>VALID_MIN</code></td>
             <td><code>-128</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Int8Enum.VALID_MAX">
             <td><code>VALID_MAX</code></td>
             <td><code>127</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Int8Enum.VALID_42">
             <td><code>VALID_42</code></td>
             <td><code>42</code></td>
             <td></td>
@@ -411,15 +411,15 @@ Type: <code>uint16</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Uint16Enum.VALID_MIN">
             <td><code>VALID_MIN</code></td>
             <td><code>0</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Uint16Enum.VALID_MAX">
             <td><code>VALID_MAX</code></td>
             <td><code>65535</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Uint16Enum.VALID_42">
             <td><code>VALID_42</code></td>
             <td><code>42</code></td>
             <td></td>
@@ -433,15 +433,15 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Uint32Enum.VALID_MIN">
             <td><code>VALID_MIN</code></td>
             <td><code>0</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Uint32Enum.VALID_MAX">
             <td><code>VALID_MAX</code></td>
             <td><code>4294967295</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Uint32Enum.VALID_42">
             <td><code>VALID_42</code></td>
             <td><code>42</code></td>
             <td></td>
@@ -455,15 +455,15 @@ Type: <code>uint64</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Uint64Enum.VALID_MIN">
             <td><code>VALID_MIN</code></td>
             <td><code>0</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Uint64Enum.VALID_MAX">
             <td><code>VALID_MAX</code></td>
             <td><code>18446744073709551615</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Uint64Enum.VALID_42">
             <td><code>VALID_42</code></td>
             <td><code>42</code></td>
             <td></td>
@@ -477,15 +477,15 @@ Type: <code>uint8</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Uint8Enum.VALID_MIN">
             <td><code>VALID_MIN</code></td>
             <td><code>0</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Uint8Enum.VALID_MAX">
             <td><code>VALID_MAX</code></td>
             <td><code>255</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Uint8Enum.VALID_42">
             <td><code>VALID_42</code></td>
             <td><code>42</code></td>
             <td></td>
@@ -504,49 +504,49 @@ Type: <code>uint8</code>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="NewerSimpleTable.x">
             <td>1</td>
             <td><code>x</code></td>
             <td>
                 <code><a class='link' href='#IntStruct'>IntStruct</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="NewerSimpleTable.">
             <td>2</td>
             <td><code></code></td>
             <td>
                 <code></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="NewerSimpleTable.">
             <td>3</td>
             <td><code></code></td>
             <td>
                 <code></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="NewerSimpleTable.">
             <td>4</td>
             <td><code></code></td>
             <td>
                 <code></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="NewerSimpleTable.y">
             <td>5</td>
             <td><code>y</code></td>
             <td>
                 <code><a class='link' href='#IntStruct'>IntStruct</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="NewerSimpleTable.z">
             <td>6</td>
             <td><code>z</code></td>
             <td>
                 <code><a class='link' href='#IntStruct'>IntStruct</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="NewerSimpleTable.">
             <td>7</td>
             <td><code></code></td>
             <td>
@@ -564,14 +564,14 @@ Type: <code>uint8</code>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="OlderSimpleTable.x">
             <td>1</td>
             <td><code>x</code></td>
             <td>
                 <code><a class='link' href='#IntStruct'>IntStruct</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="OlderSimpleTable.">
             <td>2</td>
             <td><code></code></td>
             <td>
@@ -589,7 +589,7 @@ Type: <code>uint8</code>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="RecursiveTable.inner">
             <td>1</td>
             <td><code>inner</code></td>
             <td>
@@ -607,35 +607,35 @@ Type: <code>uint8</code>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="SimpleTable.x">
             <td>1</td>
             <td><code>x</code></td>
             <td>
                 <code><a class='link' href='#IntStruct'>IntStruct</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="SimpleTable.">
             <td>2</td>
             <td><code></code></td>
             <td>
                 <code></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="SimpleTable.">
             <td>3</td>
             <td><code></code></td>
             <td>
                 <code></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="SimpleTable.">
             <td>4</td>
             <td><code></code></td>
             <td>
                 <code></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="SimpleTable.y">
             <td>5</td>
             <td><code>y</code></td>
             <td>
@@ -653,7 +653,7 @@ Type: <code>uint8</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="LLCPPStyleUnion.primitive">
             <td><code>primitive</code></td>
             <td>
                 <code>int32</code>
@@ -666,19 +666,19 @@ Type: <code>uint8</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="SampleStrictXUnion.i">
             <td><code>i</code></td>
             <td>
                 <code><a class='link' href='#IntStruct'>IntStruct</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="SampleStrictXUnion.st">
             <td><code>st</code></td>
             <td>
                 <code><a class='link' href='#SimpleTable'>SimpleTable</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="SampleStrictXUnion.raw_int">
             <td><code>raw_int</code></td>
             <td>
                 <code>int32</code>
@@ -691,19 +691,19 @@ Type: <code>uint8</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="SampleUnion.i">
             <td><code>i</code></td>
             <td>
                 <code><a class='link' href='#IntStruct'>IntStruct</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="SampleUnion.st">
             <td><code>st</code></td>
             <td>
                 <code><a class='link' href='#SimpleTable'>SimpleTable</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="SampleUnion.raw_int">
             <td><code>raw_int</code></td>
             <td>
                 <code>int32</code>
@@ -716,19 +716,19 @@ Type: <code>uint8</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="SampleXUnion.i">
             <td><code>i</code></td>
             <td>
                 <code><a class='link' href='#IntStruct'>IntStruct</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="SampleXUnion.st">
             <td><code>st</code></td>
             <td>
                 <code><a class='link' href='#SimpleTable'>SimpleTable</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="SampleXUnion.raw_int">
             <td><code>raw_int</code></td>
             <td>
                 <code>int32</code>
@@ -748,15 +748,15 @@ Type: <code>uint16</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Int16Bits.BIT_1">
             <td>BIT_1</td>
             <td>1</td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Int16Bits.BIT_3">
             <td>BIT_3</td>
             <td>4</td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Int16Bits.BIT_5">
             <td>BIT_5</td>
             <td>16</td>
             <td></td>
@@ -770,15 +770,15 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Int32Bits.BIT_7">
             <td>BIT_7</td>
             <td>64</td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Int32Bits.BIT_12">
             <td>BIT_12</td>
             <td>2048</td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Int32Bits.BIT_27">
             <td>BIT_27</td>
             <td>67108864</td>
             <td></td>

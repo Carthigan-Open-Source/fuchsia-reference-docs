@@ -113,7 +113,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Level.NORMAL">
             <td><code>NORMAL</code></td>
             <td><code>1</code></td>
             <td><p>The memory pressure level is healthy.</p>
@@ -123,7 +123,7 @@ unrestricted.</p>
 transition back to the NORMAL level, causing a memory spike that immediately
 pushes the level over to WARNING again.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Level.WARNING">
             <td><code>WARNING</code></td>
             <td><code>2</code></td>
             <td><p>The memory pressure level is somewhat constrained, and might cross over to
@@ -136,7 +136,7 @@ order to reclaim memory, and ensure that it does not cause visible
 performance degradation. There exists some memory pressure, but not enough
 to justify trading off user responsiveness to reclaim memory.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Level.CRITICAL">
             <td><code>CRITICAL</code></td>
             <td><code>3</code></td>
             <td><p>The memory pressure level is very constrained.</p>

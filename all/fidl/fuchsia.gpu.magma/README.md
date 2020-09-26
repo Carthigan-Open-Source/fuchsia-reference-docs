@@ -763,21 +763,21 @@ Buffers will also be implicitly unmapped when released.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BufferOffset.buffer_id">
             <td><code>buffer_id</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#koid'>koid</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="BufferOffset.offset">
             <td><code>offset</code></td>
             <td>
                 <code>uint64</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="BufferOffset.size">
             <td><code>size</code></td>
             <td>
                 <code>uint64</code>
@@ -793,7 +793,7 @@ Buffers will also be implicitly unmapped when released.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CommandBuffer.batch_buffer_resource_index">
             <td><code>batch_buffer_resource_index</code></td>
             <td>
                 <code>uint32</code>
@@ -801,7 +801,7 @@ Buffers will also be implicitly unmapped when released.</p>
             <td><p>Index of the resource containing instructions to start the command buffer.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="CommandBuffer.batch_start_offset">
             <td><code>batch_start_offset</code></td>
             <td>
                 <code>uint64</code>
@@ -818,7 +818,7 @@ Buffers will also be implicitly unmapped when released.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Device_Query2_Response.result">
             <td><code>result</code></td>
             <td>
                 <code>uint64</code>
@@ -834,7 +834,7 @@ Buffers will also be implicitly unmapped when released.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Device_QueryReturnsBuffer_Response.buffer">
             <td><code>buffer</code></td>
             <td>
                 <code>handle&lt;vmo&gt;</code>
@@ -850,21 +850,21 @@ Buffers will also be implicitly unmapped when released.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Resource.buffer">
             <td><code>buffer</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#koid'>koid</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Resource.offset">
             <td><code>offset</code></td>
             <td>
                 <code>uint64</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Resource.length">
             <td><code>length</code></td>
             <td>
                 <code>uint64</code>
@@ -886,27 +886,27 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="QueryId.VENDOR_ID">
             <td><code>VENDOR_ID</code></td>
             <td><code>0</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="QueryId.DEVICE_ID">
             <td><code>DEVICE_ID</code></td>
             <td><code>1</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="QueryId.IS_TEST_RESTART_SUPPORTED">
             <td><code>IS_TEST_RESTART_SUPPORTED</code></td>
             <td><code>2</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="QueryId.IS_TOTAL_TIME_SUPPORTED">
             <td><code>IS_TOTAL_TIME_SUPPORTED</code></td>
             <td><code>3</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="QueryId.MINIMUM_MAPPABLE_ADDRESS">
             <td><code>MINIMUM_MAPPABLE_ADDRESS</code></td>
             <td><code>4</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="QueryId.MAXIMUM_INFLIGHT_PARAMS">
             <td><code>MAXIMUM_INFLIGHT_PARAMS</code></td>
             <td><code>5</code></td>
             <td><p>Upper 32bits: max inflight messages, lower 32bits: max inflight memory (MB)</p>
@@ -921,35 +921,35 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Status.INTERNAL_ERROR">
             <td><code>INTERNAL_ERROR</code></td>
             <td><code>1</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Status.INVALID_ARGS">
             <td><code>INVALID_ARGS</code></td>
             <td><code>2</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Status.ACCESS_DENIED">
             <td><code>ACCESS_DENIED</code></td>
             <td><code>3</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Status.MEMORY_ERROR">
             <td><code>MEMORY_ERROR</code></td>
             <td><code>4</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Status.CONTEXT_KILLED">
             <td><code>CONTEXT_KILLED</code></td>
             <td><code>5</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Status.CONNECTION_LOST">
             <td><code>CONNECTION_LOST</code></td>
             <td><code>6</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Status.TIMED_OUT">
             <td><code>TIMED_OUT</code></td>
             <td><code>7</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Status.UNIMPLEMENTED">
             <td><code>UNIMPLEMENTED</code></td>
             <td><code>8</code></td>
             <td></td>
@@ -966,13 +966,13 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Device_Query2_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Device_Query2_Response'>Device_Query2_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Device_Query2_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Status'>Status</a></code>
@@ -985,13 +985,13 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Device_QueryReturnsBuffer_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Device_QueryReturnsBuffer_Response'>Device_QueryReturnsBuffer_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Device_QueryReturnsBuffer_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Status'>Status</a></code>
@@ -1011,7 +1011,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ResultFlags.DISCONTINUITY">
             <td>DISCONTINUITY</td>
             <td>1</td>
             <td><p>This bit is set in result_flags if the performance counters missed some samples, e.g. due to

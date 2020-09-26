@@ -60,7 +60,7 @@ to make requests on the user's behalf.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="Credential.user_id">
             <td>1</td>
             <td><code>user_id</code></td>
             <td>
@@ -69,7 +69,7 @@ to make requests on the user's behalf.</p>
             <td><p>Opaque id for the user with which this credential is associated. It is
 stable across reconnections to the CredentialsProducer protocol.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Credential.access_token">
             <td>2</td>
             <td><code>access_token</code></td>
             <td>

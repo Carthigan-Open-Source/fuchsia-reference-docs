@@ -13,7 +13,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="A.foo">
             <td><code>foo</code></td>
             <td>
                 <code><a class='link' href='#B'>B</a>?</code>
@@ -29,7 +29,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="B.bar">
             <td><code>bar</code></td>
             <td>
                 <code><a class='link' href='#A'>A</a>?</code>
@@ -45,7 +45,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="C.baz">
             <td><code>baz</code></td>
             <td>
                 <code>handle&lt;handle&gt;</code>
@@ -61,7 +61,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="D.qux">
             <td><code>qux</code></td>
             <td>
                 <code><a class='link' href='#C'>C</a></code>

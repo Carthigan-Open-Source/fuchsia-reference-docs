@@ -121,7 +121,7 @@ are set and verified upon <code>OpenEchoSocket</code>.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="EchoPacket.sequence_num">
             <td><code>sequence_num</code></td>
             <td>
                 <code>uint16</code>
@@ -129,7 +129,7 @@ are set and verified upon <code>OpenEchoSocket</code>.</p>
             <td><p>Sequence numbers are used to match requests and replies.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="EchoPacket.payload">
             <td><code>payload</code></td>
             <td>
                 <code>vector&lt;uint8&gt;</code>
@@ -148,7 +148,7 @@ of the network to avoid being fragmented.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="EchoSocket_Watch_Response.reply">
             <td><code>reply</code></td>
             <td>
                 <code><a class='link' href='#EchoPacket'>EchoPacket</a></code>
@@ -174,7 +174,7 @@ of the network to avoid being fragmented.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="EchoSocketConfig.local">
             <td>1</td>
             <td><code>local</code></td>
             <td>
@@ -186,7 +186,7 @@ sent through this EchoSocket.</p>
 effect in the future for source-based routing. It is highly encouraged
 to specify this field, if possible.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="EchoSocketConfig.remote">
             <td>2</td>
             <td><code>remote</code></td>
             <td>
@@ -212,13 +212,13 @@ in error.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="EchoSocket_Watch_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#EchoSocket_Watch_Response'>EchoSocket_Watch_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="EchoSocket_Watch_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>

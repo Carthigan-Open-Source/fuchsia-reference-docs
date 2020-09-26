@@ -370,14 +370,14 @@ for the store is being set.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="KeyValue.key">
             <td><code>key</code></td>
             <td>
                 <code>string[256]</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="KeyValue.val">
             <td><code>val</code></td>
             <td>
                 <code><a class='link' href='#Value'>Value</a></code>
@@ -394,14 +394,14 @@ for the store is being set.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ListItem.key">
             <td><code>key</code></td>
             <td>
                 <code>string[256]</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="ListItem.type">
             <td><code>type</code></td>
             <td>
                 <code><a class='link' href='#ValueType'>ValueType</a></code>
@@ -432,11 +432,11 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="FlushError.READ_ONLY">
             <td><code>READ_ONLY</code></td>
             <td><code>1</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="FlushError.COMMIT_FAILED">
             <td><code>COMMIT_FAILED</code></td>
             <td><code>2</code></td>
             <td></td>
@@ -451,23 +451,23 @@ Type: <code>uint8</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ValueType.INT_VAL">
             <td><code>INT_VAL</code></td>
             <td><code>1</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ValueType.FLOAT_VAL">
             <td><code>FLOAT_VAL</code></td>
             <td><code>2</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ValueType.BOOL_VAL">
             <td><code>BOOL_VAL</code></td>
             <td><code>3</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ValueType.STRING_VAL">
             <td><code>STRING_VAL</code></td>
             <td><code>4</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ValueType.BYTES_VAL">
             <td><code>BYTES_VAL</code></td>
             <td><code>5</code></td>
             <td></td>
@@ -484,13 +484,13 @@ Type: <code>uint8</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="StoreAccessor_Flush_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#StoreAccessor_Flush_Response'>StoreAccessor_Flush_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="StoreAccessor_Flush_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#FlushError'>FlushError</a></code>
@@ -504,31 +504,31 @@ Type: <code>uint8</code>
 <p>Value holds a value for a given key.</p>
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Value.intval">
             <td><code>intval</code></td>
             <td>
                 <code>int64</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Value.floatval">
             <td><code>floatval</code></td>
             <td>
                 <code>float64</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Value.boolval">
             <td><code>boolval</code></td>
             <td>
                 <code>bool</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Value.stringval">
             <td><code>stringval</code></td>
             <td>
                 <code>string[12000]</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Value.bytesval">
             <td><code>bytesval</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>

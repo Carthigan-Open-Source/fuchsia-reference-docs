@@ -160,7 +160,7 @@ or if the sound is not currently playing, this method does nothing. If more than
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Player_AddSoundFromFile_Response.duration">
             <td><code>duration</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
@@ -192,17 +192,17 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="PlaySoundError.NO_SUCH_SOUND">
             <td><code>NO_SUCH_SOUND</code></td>
             <td><code>1</code></td>
             <td><p>The <code>id</code> passed to <code>PlaySound</code> is not recognized.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="PlaySoundError.RENDERER_FAILED">
             <td><code>RENDERER_FAILED</code></td>
             <td><code>2</code></td>
             <td><p>Underlying audio renderer failed.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="PlaySoundError.STOPPED">
             <td><code>STOPPED</code></td>
             <td><code>3</code></td>
             <td><p>Playback of the sound was interrupted by a |StopPlayingSound| method call.</p>
@@ -220,13 +220,13 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Player_AddSoundFromFile_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Player_AddSoundFromFile_Response'>Player_AddSoundFromFile_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Player_AddSoundFromFile_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -239,13 +239,13 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Player_PlaySound_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Player_PlaySound_Response'>Player_PlaySound_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Player_PlaySound_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#PlaySoundError'>PlaySoundError</a></code>

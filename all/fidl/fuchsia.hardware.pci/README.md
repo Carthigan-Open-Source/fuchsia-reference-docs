@@ -57,42 +57,42 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BaseAddress.address">
             <td><code>address</code></td>
             <td>
                 <code>uint64</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="BaseAddress.size">
             <td><code>size</code></td>
             <td>
                 <code>uint64</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="BaseAddress.is_memory">
             <td><code>is_memory</code></td>
             <td>
                 <code>bool</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="BaseAddress.is_prefetchable">
             <td><code>is_prefetchable</code></td>
             <td>
                 <code>bool</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="BaseAddress.is_64bit">
             <td><code>is_64bit</code></td>
             <td>
                 <code>bool</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="BaseAddress.id">
             <td><code>id</code></td>
             <td>
                 <code>uint8</code>
@@ -108,14 +108,14 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Capability.id">
             <td><code>id</code></td>
             <td>
                 <code>uint8</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Capability.offset">
             <td><code>offset</code></td>
             <td>
                 <code>uint8</code>
@@ -131,49 +131,49 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Device.base_addresses">
             <td><code>base_addresses</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#BaseAddress'>BaseAddress</a>&gt;[6]</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Device.capabilities">
             <td><code>capabilities</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#Capability'>Capability</a>&gt;[32]</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Device.ext_capabilities">
             <td><code>ext_capabilities</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#ExtendedCapability'>ExtendedCapability</a>&gt;[32]</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Device.config">
             <td><code>config</code></td>
             <td>
                 <code>vector&lt;uint8&gt;[256]</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Device.bus_id">
             <td><code>bus_id</code></td>
             <td>
                 <code>uint8</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Device.device_id">
             <td><code>device_id</code></td>
             <td>
                 <code>uint8</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Device.function_id">
             <td><code>function_id</code></td>
             <td>
                 <code>uint8</code>
@@ -189,14 +189,14 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ExtendedCapability.id">
             <td><code>id</code></td>
             <td>
                 <code>uint16</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="ExtendedCapability.offset">
             <td><code>offset</code></td>
             <td>
                 <code>uint16</code>
@@ -212,21 +212,21 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="HostBridgeInfo.start_bus_number">
             <td><code>start_bus_number</code></td>
             <td>
                 <code>uint8</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="HostBridgeInfo.end_bus_number">
             <td><code>end_bus_number</code></td>
             <td>
                 <code>uint8</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="HostBridgeInfo.segment_group">
             <td><code>segment_group</code></td>
             <td>
                 <code>uint16</code>

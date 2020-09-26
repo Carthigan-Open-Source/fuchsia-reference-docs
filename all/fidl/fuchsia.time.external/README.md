@@ -196,7 +196,7 @@ that it may use to increase accuracy of time measurements.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PullSource_Sample_Response.sample">
             <td><code>sample</code></td>
             <td>
                 <code><a class='link' href='#TimeSample'>TimeSample</a></code>
@@ -219,47 +219,47 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Error.UNKNOWN">
             <td><code>UNKNOWN</code></td>
             <td><code>1</code></td>
             <td><p>An error occurred that cannot be classified as one of the more specific
 error statuses.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Error.INTERNAL">
             <td><code>INTERNAL</code></td>
             <td><code>2</code></td>
             <td><p>An internal error occurred. This usually indicates a bug in the
 component implementation.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Error.RESOURCE">
             <td><code>RESOURCE</code></td>
             <td><code>3</code></td>
             <td><p>A local resource error occurred such as IO, FIDL, or memory allocation
 failure.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Error.NETWORK">
             <td><code>NETWORK</code></td>
             <td><code>4</code></td>
             <td><p>A network error occurred.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Error.HARDWARE">
             <td><code>HARDWARE</code></td>
             <td><code>5</code></td>
             <td><p>Some hardware that the time source depends on failed.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Error.PROTOCOL">
             <td><code>PROTOCOL</code></td>
             <td><code>6</code></td>
             <td><p>A retriable error specific to the implemented time protocol occurred, such
 as a malformed response from a remote server.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Error.PROTOCOL_UNRECOVERABLE">
             <td><code>PROTOCOL_UNRECOVERABLE</code></td>
             <td><code>7</code></td>
             <td><p>Sampling failed in a nonretriable way. Examples include failed
 authentication, or a missing configuration.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Error.RATE_LIMITED">
             <td><code>RATE_LIMITED</code></td>
             <td><code>8</code></td>
             <td><p>The request was made too soon and the client should wait before making
@@ -276,41 +276,41 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Status.INITIALIZING">
             <td><code>INITIALIZING</code></td>
             <td><code>0</code></td>
             <td><p>The time source is performing setup steps or waiting for dependencies such
 as network to become available.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Status.OK">
             <td><code>OK</code></td>
             <td><code>1</code></td>
             <td><p>The time source is healthy and expects to produce time samples.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Status.UNKNOWN_UNHEALTHY">
             <td><code>UNKNOWN_UNHEALTHY</code></td>
             <td><code>2</code></td>
             <td><p>The time source does not expect to produce time samples for reasons that
 cannot be classified as one of the more specific statuses.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Status.NETWORK">
             <td><code>NETWORK</code></td>
             <td><code>3</code></td>
             <td><p>The time source is unable to produce time samples due to network availability
 issues.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Status.HARDWARE">
             <td><code>HARDWARE</code></td>
             <td><code>4</code></td>
             <td><p>The time source is unable to produce time samples due to hardware issues.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Status.PROTOCOL">
             <td><code>PROTOCOL</code></td>
             <td><code>5</code></td>
             <td><p>The time source is unable to produce time samples due to errors specific to
 the implemented time protocol.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Status.RESOURCE">
             <td><code>RESOURCE</code></td>
             <td><code>6</code></td>
             <td><p>The time source is unable to produce time samples due to local resource errors
@@ -345,7 +345,7 @@ which the time was measured.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="TimeSample.utc">
             <td>1</td>
             <td><code>utc</code></td>
             <td>
@@ -353,7 +353,7 @@ which the time was measured.</p>
             </td>
             <td><p>The UTC time sample. Must always be provided.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="TimeSample.monotonic">
             <td>2</td>
             <td><code>monotonic</code></td>
             <td>
@@ -372,13 +372,13 @@ which the time was measured.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="PullSource_Sample_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#PullSource_Sample_Response'>PullSource_Sample_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="PullSource_Sample_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>

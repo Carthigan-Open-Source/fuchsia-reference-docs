@@ -269,7 +269,7 @@ trigger the destruction and deallocation of the underlying devices.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Device_ReadFrame_Response.frame">
             <td><code>frame</code></td>
             <td>
                 <code><a class='link' href='#Frame'>Frame</a></code>
@@ -297,7 +297,7 @@ frames.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FrameMetadata.info_type">
             <td><code>info_type</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.network</a>/<a class='link' href='../fuchsia.hardware.network/#InfoType'>InfoType</a></code>
@@ -305,7 +305,7 @@ frames.</p>
             <td><p>Additional frame information type.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="FrameMetadata.info">
             <td><code>info</code></td>
             <td>
                 <code>vector&lt;uint8&gt;[4096]</code>
@@ -313,7 +313,7 @@ frames.</p>
             <td><p>Additional frame information value.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="FrameMetadata.flags">
             <td><code>flags</code></td>
             <td>
                 <code>uint32</code>
@@ -340,7 +340,7 @@ frames.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="BaseConfig.mtu">
             <td>1</td>
             <td><code>mtu</code></td>
             <td>
@@ -350,7 +350,7 @@ frames.</p>
 <p>If a value greater than <code>MAX_MTU</code> is provided, creating a device will fail.
 Defaults to <code>MAX_MTU</code>.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="BaseConfig.rx_types">
             <td>2</td>
             <td><code>rx_types</code></td>
             <td>
@@ -359,7 +359,7 @@ Defaults to <code>MAX_MTU</code>.</p>
             <td><p>Supported Rx frame types for device. Required.</p>
 <p>Must be non-empty, otherwise creating the device will fail.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="BaseConfig.tx_types">
             <td>3</td>
             <td><code>tx_types</code></td>
             <td>
@@ -368,7 +368,7 @@ Defaults to <code>MAX_MTU</code>.</p>
             <td><p>Supported Tx frame types on device. Required.</p>
 <p>Must be non-empty, otherwise creating the device will fail.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="BaseConfig.report_metadata">
             <td>4</td>
             <td><code>report_metadata</code></td>
             <td>
@@ -388,7 +388,7 @@ Defaults to <code>MAX_MTU</code>.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="DeviceConfig.base">
             <td>1</td>
             <td><code>base</code></td>
             <td>
@@ -396,7 +396,7 @@ Defaults to <code>MAX_MTU</code>.</p>
             </td>
             <td><p>Common configuration. Required.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="DeviceConfig.online">
             <td>2</td>
             <td><code>online</code></td>
             <td>
@@ -404,7 +404,7 @@ Defaults to <code>MAX_MTU</code>.</p>
             </td>
             <td><p>Start device with link online. Defaults to <code>false</code>.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="DeviceConfig.blocking">
             <td>3</td>
             <td><code>blocking</code></td>
             <td>
@@ -414,7 +414,7 @@ Defaults to <code>MAX_MTU</code>.</p>
 will block returning until the corresponding buffers are available to complete the call.
 Defaults to <code>false</code>.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="DeviceConfig.mac">
             <td>4</td>
             <td><code>mac</code></td>
             <td>
@@ -435,7 +435,7 @@ Defaults to <code>false</code>.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="DevicePairConfig.base">
             <td>1</td>
             <td><code>base</code></td>
             <td>
@@ -443,7 +443,7 @@ Defaults to <code>false</code>.</p>
             </td>
             <td><p>Common configuration. Required.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="DevicePairConfig.fallible_transmit_left">
             <td>2</td>
             <td><code>fallible_transmit_left</code></td>
             <td>
@@ -453,7 +453,7 @@ Defaults to <code>false</code>.</p>
 available on the right end to receive it. Otherwise, transmit buffers will wait until a
 receive buffer is available to copy them to. Defaults to <code>false</code>.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="DevicePairConfig.fallible_transmit_right">
             <td>3</td>
             <td><code>fallible_transmit_right</code></td>
             <td>
@@ -461,7 +461,7 @@ receive buffer is available to copy them to. Defaults to <code>false</code>.</p>
             </td>
             <td><p>Like <code>fallible_transmit_left</code> but allows writes to the right end to be fallible.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="DevicePairConfig.mac_left">
             <td>4</td>
             <td><code>mac_left</code></td>
             <td>
@@ -470,7 +470,7 @@ receive buffer is available to copy them to. Defaults to <code>false</code>.</p>
             <td><p>MAC address to report on the left side of the pair. If provided, the left device will
 support the <a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.network</a>/<a class='link' href='../fuchsia.hardware.network/#MacAddressing'>MacAddressing</a> protocol through <code>ConnectProtocols</code>.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="DevicePairConfig.mac_right">
             <td>5</td>
             <td><code>mac_right</code></td>
             <td>
@@ -491,7 +491,7 @@ support the <a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="DevicePairEnds.left">
             <td>1</td>
             <td><code>left</code></td>
             <td>
@@ -499,7 +499,7 @@ support the <a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware
             </td>
             <td><p>Connection request to protocols on the left end.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="DevicePairEnds.right">
             <td>2</td>
             <td><code>right</code></td>
             <td>
@@ -521,7 +521,7 @@ present when returned by <a class='link' href='#Device.ReadFrame'>Device.ReadFra
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="Frame.frame_type">
             <td>1</td>
             <td><code>frame_type</code></td>
             <td>
@@ -529,7 +529,7 @@ present when returned by <a class='link' href='#Device.ReadFrame'>Device.ReadFra
             </td>
             <td><p>The type identifying this frame's payload. Required.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Frame.data">
             <td>2</td>
             <td><code>data</code></td>
             <td>
@@ -537,7 +537,7 @@ present when returned by <a class='link' href='#Device.ReadFrame'>Device.ReadFra
             </td>
             <td><p>The frame's payload. Required. Must be non-empty.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Frame.meta">
             <td>3</td>
             <td><code>meta</code></td>
             <td>
@@ -557,7 +557,7 @@ present when returned by <a class='link' href='#Device.ReadFrame'>Device.ReadFra
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="InternalState.mac">
             <td>1</td>
             <td><code>mac</code></td>
             <td>
@@ -566,7 +566,7 @@ present when returned by <a class='link' href='#Device.ReadFrame'>Device.ReadFra
             <td><p>Mac addressing state. Will only be provided if <code>mac</code> is provided in the <code>Config</code>
 structure upon creation of the device.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="InternalState.has_session">
             <td>2</td>
             <td><code>has_session</code></td>
             <td>
@@ -590,7 +590,7 @@ through the <a class='link' href='#InternalState'>InternalState</a> structure.</
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="MacState.mode">
             <td>1</td>
             <td><code>mode</code></td>
             <td>
@@ -598,7 +598,7 @@ through the <a class='link' href='#InternalState'>InternalState</a> structure.</
             </td>
             <td><p>The currently configured MAC Address filtering mode.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="MacState.multicast_filters">
             <td>2</td>
             <td><code>multicast_filters</code></td>
             <td>
@@ -618,7 +618,7 @@ through the <a class='link' href='#InternalState'>InternalState</a> structure.</
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="Protocols.network_device">
             <td>1</td>
             <td><code>network_device</code></td>
             <td>
@@ -627,7 +627,7 @@ through the <a class='link' href='#InternalState'>InternalState</a> structure.</
             <td><p>Connection request to the <a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.network</a>/<a class='link' href='../fuchsia.hardware.network/#Device'>Device</a> protocol.</p>
 <p>The request is always fulfilled.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Protocols.mac_addressing">
             <td>2</td>
             <td><code>mac_addressing</code></td>
             <td>
@@ -647,13 +647,13 @@ through the <a class='link' href='#InternalState'>InternalState</a> structure.</
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Device_ReadFrame_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Device_ReadFrame_Response'>Device_ReadFrame_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Device_ReadFrame_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -666,13 +666,13 @@ through the <a class='link' href='#InternalState'>InternalState</a> structure.</
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Device_WriteFrame_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Device_WriteFrame_Response'>Device_WriteFrame_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Device_WriteFrame_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -693,13 +693,13 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Signals.WRITABLE">
             <td>WRITABLE</td>
             <td>16777216</td>
             <td><p>Indicates that write buffers are available to be used through
 <a class='link' href='#Device.WriteFrame'>Device.WriteFrame</a>.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Signals.READABLE">
             <td>READABLE</td>
             <td>33554432</td>
             <td><p>Indicates that read buffers are available to be used through

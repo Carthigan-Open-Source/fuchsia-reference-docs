@@ -198,7 +198,7 @@ Returns an error if the child has no pending init.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TestDevice_AddChild_Response.child_id">
             <td><code>child_id</code></td>
             <td>
                 <code>uint64</code>
@@ -266,13 +266,13 @@ Returns an error if the child has no pending init.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="TestDevice_AddChild_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#TestDevice_AddChild_Response'>TestDevice_AddChild_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="TestDevice_AddChild_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -285,13 +285,13 @@ Returns an error if the child has no pending init.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="TestDevice_AsyncRemoveChild_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#TestDevice_AsyncRemoveChild_Response'>TestDevice_AsyncRemoveChild_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="TestDevice_AsyncRemoveChild_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -304,13 +304,13 @@ Returns an error if the child has no pending init.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="TestDevice_CompleteChildInit_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#TestDevice_CompleteChildInit_Response'>TestDevice_CompleteChildInit_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="TestDevice_CompleteChildInit_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -323,13 +323,13 @@ Returns an error if the child has no pending init.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="TestDevice_CompleteUnbind_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#TestDevice_CompleteUnbind_Response'>TestDevice_CompleteUnbind_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="TestDevice_CompleteUnbind_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -342,13 +342,13 @@ Returns an error if the child has no pending init.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="TestDevice_RemoveChild_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#TestDevice_RemoveChild_Response'>TestDevice_RemoveChild_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="TestDevice_RemoveChild_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -361,13 +361,13 @@ Returns an error if the child has no pending init.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="TestDevice_SubscribeToLifecycle_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#TestDevice_SubscribeToLifecycle_Response'>TestDevice_SubscribeToLifecycle_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="TestDevice_SubscribeToLifecycle_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>

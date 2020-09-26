@@ -585,7 +585,7 @@ wide power manager to manage power for this device</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Controller_GetDevicePowerCaps_Response.dpstates">
             <td><code>dpstates</code></td>
             <td>
                 <code>[5]</code>
@@ -601,7 +601,7 @@ wide power manager to manage power for this device</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Controller_GetPowerStateMapping_Response.mapping">
             <td><code>mapping</code></td>
             <td>
                 <code>[7]</code>
@@ -617,7 +617,7 @@ wide power manager to manage power for this device</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Controller_GetTopologicalPath_Response.path">
             <td><code>path</code></td>
             <td>
                 <code>string[1024]</code>
@@ -671,14 +671,14 @@ when the device is in non-sleeping working device power state.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DevicePerformanceStateInfo.state_id">
             <td><code>state_id</code></td>
             <td>
                 <code>int32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="DevicePerformanceStateInfo.restore_latency">
             <td><code>restore_latency</code></td>
             <td>
                 <code>int64</code>
@@ -686,7 +686,7 @@ when the device is in non-sleeping working device power state.</p>
             <td><p>Restore time for coming out of this state to fully working performance state.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="DevicePerformanceStateInfo.is_supported">
             <td><code>is_supported</code></td>
             <td>
                 <code>bool</code>
@@ -703,14 +703,14 @@ when the device is in non-sleeping working device power state.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DevicePowerStateInfo.state_id">
             <td><code>state_id</code></td>
             <td>
                 <code><a class='link' href='#DevicePowerState'>DevicePowerState</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="DevicePowerStateInfo.is_supported">
             <td><code>is_supported</code></td>
             <td>
                 <code>bool</code>
@@ -718,7 +718,7 @@ when the device is in non-sleeping working device power state.</p>
             <td><p>Is this state supported?</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="DevicePowerStateInfo.restore_latency">
             <td><code>restore_latency</code></td>
             <td>
                 <code>int64</code>
@@ -726,7 +726,7 @@ when the device is in non-sleeping working device power state.</p>
             <td><p>Restore time for coming out of this state to working D0 state.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="DevicePowerStateInfo.wakeup_capable">
             <td><code>wakeup_capable</code></td>
             <td>
                 <code>bool</code>
@@ -734,7 +734,7 @@ when the device is in non-sleeping working device power state.</p>
             <td><p>Is this device wakeup_capable?</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="DevicePowerStateInfo.system_wake_state">
             <td><code>system_wake_state</code></td>
             <td>
                 <code>int32</code>
@@ -751,7 +751,7 @@ when the device is in non-sleeping working device power state.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="NameProvider_GetDeviceName_Response.name">
             <td><code>name</code></td>
             <td>
                 <code>string[255]</code>
@@ -767,14 +767,14 @@ when the device is in non-sleeping working device power state.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SystemPowerStateInfo.suspend_flag">
             <td><code>suspend_flag</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="SystemPowerStateInfo.wakeup_enable">
             <td><code>wakeup_enable</code></td>
             <td>
                 <code>bool</code>
@@ -782,7 +782,7 @@ when the device is in non-sleeping working device power state.</p>
             <td><p>Should wakeup be enabled from this system state?</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="SystemPowerStateInfo.dev_state">
             <td><code>dev_state</code></td>
             <td>
                 <code><a class='link' href='#DevicePowerState'>DevicePowerState</a></code>
@@ -790,7 +790,7 @@ when the device is in non-sleeping working device power state.</p>
             <td><p>Device power state that the device should be in, for this system power state.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="SystemPowerStateInfo.performance_state">
             <td><code>performance_state</code></td>
             <td>
                 <code>uint32</code>
@@ -814,14 +814,14 @@ Type: <code>uint8</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="DevicePowerState.DEVICE_POWER_STATE_D0">
             <td><code>DEVICE_POWER_STATE_D0</code></td>
             <td><code>0</code></td>
             <td><p>Mandatory Working state. Device is fully functional, can take I/O,
 issue interrrupts. This state is mandatory for all devices
 The device enters into this state by default, when powered on.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="DevicePowerState.DEVICE_POWER_STATE_D1">
             <td><code>DEVICE_POWER_STATE_D1</code></td>
             <td><code>1</code></td>
             <td><p>[OPTIONAL] Device is not working when in this state. It cannot process
@@ -832,7 +832,7 @@ Power savings in this state are lesser than other low power states.
 Device may retain some hardware context and full initialization
 may not be needed when resuming from this state.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="DevicePowerState.DEVICE_POWER_STATE_D2">
             <td><code>DEVICE_POWER_STATE_D2</code></td>
             <td><code>2</code></td>
             <td><p>[OPTIONAL] Device is not working when in this state. It cannot process
@@ -845,7 +845,7 @@ than DEVICE_POWER_STATE_D3COLD, DEVICE_POWER_STATE_D3HOT.
 Device may retain some hardware context and full initialization
 may not be needed when resuming from this state.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="DevicePowerState.DEVICE_POWER_STATE_D3HOT">
             <td><code>DEVICE_POWER_STATE_D3HOT</code></td>
             <td><code>3</code></td>
             <td><p>[OPTIONAL] Device is not working when in this state. It cannot process
@@ -858,7 +858,7 @@ than DEVICE_POWER_STATE_D3COLD. Device has no context and full initialization
 by the device driver when resuming from this state.
 Although the device is completely off, it is still powered on and is enumerable.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="DevicePowerState.DEVICE_POWER_STATE_D3COLD">
             <td><code>DEVICE_POWER_STATE_D3COLD</code></td>
             <td><code>4</code></td>
             <td><p>[MANDATORY] Device is not working when in this state. It cannot process
@@ -883,13 +883,13 @@ Device may be powered by other auxiliary supplies to support wake capability.</p
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Controller_Bind_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Controller_Bind_Response'>Controller_Bind_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Controller_Bind_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -902,13 +902,13 @@ Device may be powered by other auxiliary supplies to support wake capability.</p
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Controller_GetDevicePowerCaps_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Controller_GetDevicePowerCaps_Response'>Controller_GetDevicePowerCaps_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Controller_GetDevicePowerCaps_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -921,13 +921,13 @@ Device may be powered by other auxiliary supplies to support wake capability.</p
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Controller_GetPowerStateMapping_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Controller_GetPowerStateMapping_Response'>Controller_GetPowerStateMapping_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Controller_GetPowerStateMapping_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -940,13 +940,13 @@ Device may be powered by other auxiliary supplies to support wake capability.</p
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Controller_GetTopologicalPath_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Controller_GetTopologicalPath_Response'>Controller_GetTopologicalPath_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Controller_GetTopologicalPath_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -959,13 +959,13 @@ Device may be powered by other auxiliary supplies to support wake capability.</p
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Controller_Rebind_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Controller_Rebind_Response'>Controller_Rebind_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Controller_Rebind_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -978,13 +978,13 @@ Device may be powered by other auxiliary supplies to support wake capability.</p
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Controller_ScheduleUnbind_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Controller_ScheduleUnbind_Response'>Controller_ScheduleUnbind_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Controller_ScheduleUnbind_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -997,13 +997,13 @@ Device may be powered by other auxiliary supplies to support wake capability.</p
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Controller_UnbindChildren_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Controller_UnbindChildren_Response'>Controller_UnbindChildren_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Controller_UnbindChildren_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -1016,13 +1016,13 @@ Device may be powered by other auxiliary supplies to support wake capability.</p
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Controller_UpdatePowerStateMapping_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Controller_UpdatePowerStateMapping_Response'>Controller_UpdatePowerStateMapping_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Controller_UpdatePowerStateMapping_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -1035,13 +1035,13 @@ Device may be powered by other auxiliary supplies to support wake capability.</p
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="NameProvider_GetDeviceName_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#NameProvider_GetDeviceName_Response'>NameProvider_GetDeviceName_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="NameProvider_GetDeviceName_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>

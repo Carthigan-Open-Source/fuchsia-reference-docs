@@ -52,7 +52,7 @@ segments. Period '.' is also allowed, to match file extensions.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ComponentIndex_FuzzySearch_Response.uris">
             <td><code>uris</code></td>
             <td>
                 <code>vector&lt;string&gt;</code>
@@ -75,7 +75,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="FuzzySearchError.MALFORMED_INPUT">
             <td><code>MALFORMED_INPUT</code></td>
             <td><code>1</code></td>
             <td></td>
@@ -92,13 +92,13 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="ComponentIndex_FuzzySearch_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#ComponentIndex_FuzzySearch_Response'>ComponentIndex_FuzzySearch_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ComponentIndex_FuzzySearch_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#FuzzySearchError'>FuzzySearchError</a></code>

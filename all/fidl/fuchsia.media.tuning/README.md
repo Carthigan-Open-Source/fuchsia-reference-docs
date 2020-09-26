@@ -186,7 +186,7 @@ a device's media pipeline.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AudioMixGroup.name">
             <td><code>name</code></td>
             <td>
                 <code>string[32]</code>
@@ -194,7 +194,7 @@ a device's media pipeline.</p>
             <td><p>Identifier of the audio effects mix detailed in this object.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="AudioMixGroup.loopback">
             <td><code>loopback</code></td>
             <td>
                 <code>bool</code>
@@ -202,7 +202,7 @@ a device's media pipeline.</p>
             <td><p>True if the device profile is eligible for loopback capture.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="AudioMixGroup.effects">
             <td><code>effects</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#AudioEffectConfig'>AudioEffectConfig</a>&gt;[16]</code>
@@ -210,7 +210,7 @@ a device's media pipeline.</p>
             <td><p>Audio effect configurations applied to the specified <code>streams</code>.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="AudioMixGroup.inputs">
             <td><code>inputs</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#AudioMixGroup'>AudioMixGroup</a>&gt;[16]</code>
@@ -218,7 +218,7 @@ a device's media pipeline.</p>
             <td><p>Set of audio effect mixes, each of which consist of various effects configurations.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="AudioMixGroup.streams">
             <td><code>streams</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#StreamType'>StreamType</a>&gt;[8]</code>
@@ -226,7 +226,7 @@ a device's media pipeline.</p>
             <td><p>Names of the audio streams to which the <code>effects</code> are applied.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="AudioMixGroup.output_rate">
             <td><code>output_rate</code></td>
             <td>
                 <code>uint32</code>
@@ -235,7 +235,7 @@ a device's media pipeline.</p>
 A different rate may be chosen if the specified rate cannot be accommodated by hardware.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="AudioMixGroup.output_channels">
             <td><code>output_channels</code></td>
             <td>
                 <code>uint16</code>
@@ -254,7 +254,7 @@ additional rechannelization.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Volume.level">
             <td><code>level</code></td>
             <td>
                 <code>float32</code>
@@ -262,7 +262,7 @@ additional rechannelization.</p>
             <td><p>Specific volume level identifier in the range [0.0, 1.0].</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Volume.decibel">
             <td><code>decibel</code></td>
             <td>
                 <code>float32</code>
@@ -286,33 +286,33 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="StreamType.RENDER_BACKGROUND">
             <td><code>RENDER_BACKGROUND</code></td>
             <td><code>0</code></td>
             <td><p>Stream is intended to be used for ambient or background renderer audio.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="StreamType.RENDER_MEDIA">
             <td><code>RENDER_MEDIA</code></td>
             <td><code>1</code></td>
             <td><p>Stream is intended to be used for normal renderer functionality.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="StreamType.RENDER_INTERRUPTION">
             <td><code>RENDER_INTERRUPTION</code></td>
             <td><code>2</code></td>
             <td><p>Renderer stream is intended to interrupt any ongoing function of the device.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="StreamType.RENDER_SYSTEM_AGENT">
             <td><code>RENDER_SYSTEM_AGENT</code></td>
             <td><code>3</code></td>
             <td><p>Stream is for interaction with a system agent renderer.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="StreamType.RENDER_COMMUNICATION">
             <td><code>RENDER_COMMUNICATION</code></td>
             <td><code>4</code></td>
             <td><p>Stream is intended to be used for some form of real time user to user
 communication render.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="StreamType.RENDER_ULTRASOUND">
             <td><code>RENDER_ULTRASOUND</code></td>
             <td><code>5</code></td>
             <td><p>Stream is intended to be used for ultrasound-specific renderer streams.
@@ -335,7 +335,7 @@ renderer is explicitly created with fuchsia.ultrasound.Factory.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="AudioDeviceTuningProfile.pipeline">
             <td>1</td>
             <td><code>pipeline</code></td>
             <td>
@@ -343,7 +343,7 @@ renderer is explicitly created with fuchsia.ultrasound.Factory.</p>
             </td>
             <td><p>Details of the media pipeline effects configuration.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="AudioDeviceTuningProfile.volume_curve">
             <td>2</td>
             <td><code>volume_curve</code></td>
             <td>
@@ -366,7 +366,7 @@ name. For example, an 'equalizer' effect type can be instantiated twice as
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="AudioEffectConfig.instance_name">
             <td>1</td>
             <td><code>instance_name</code></td>
             <td>
@@ -374,7 +374,7 @@ name. For example, an 'equalizer' effect type can be instantiated twice as
             </td>
             <td><p>Unique identifier of the audio effect instance.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="AudioEffectConfig.type">
             <td>2</td>
             <td><code>type</code></td>
             <td>
@@ -382,7 +382,7 @@ name. For example, an 'equalizer' effect type can be instantiated twice as
             </td>
             <td><p>Detailed specification of the audio effect type.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="AudioEffectConfig.configuration">
             <td>3</td>
             <td><code>configuration</code></td>
             <td>
@@ -390,7 +390,7 @@ name. For example, an 'equalizer' effect type can be instantiated twice as
             </td>
             <td><p>JSON string of the audio effect configuration to be applied to an audio stream(s).</p>
 </td>
-        </tr><tr>
+        </tr><tr id="AudioEffectConfig.output_channels">
             <td>4</td>
             <td><code>output_channels</code></td>
             <td>
@@ -413,7 +413,7 @@ such as module 'google_audio_effects.so' with name 'equalizer'.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="AudioEffectType.module_name">
             <td>1</td>
             <td><code>module_name</code></td>
             <td>
@@ -421,7 +421,7 @@ such as module 'google_audio_effects.so' with name 'equalizer'.</p>
             </td>
             <td><p>Library module associated with the effect, such as 'my_audio_effects.so'.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="AudioEffectType.effect_name">
             <td>2</td>
             <td><code>effect_name</code></td>
             <td>

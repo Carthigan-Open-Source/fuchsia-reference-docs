@@ -851,21 +851,21 @@ Delinquent watchers who do not reply will eventually be disconnected.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ImageSizeVariant.url">
             <td><code>url</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.url/'>fuchsia.url</a>/<a class='link' href='../fuchsia.url/#Url'>Url</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="ImageSizeVariant.width">
             <td><code>width</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="ImageSizeVariant.height">
             <td><code>height</code></td>
             <td>
                 <code>uint32</code>
@@ -889,32 +889,32 @@ applicable value.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ContentType.OTHER">
             <td><code>OTHER</code></td>
             <td><code>1</code></td>
             <td><p>Content does not qualify for any of the other values.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ContentType.AUDIO">
             <td><code>AUDIO</code></td>
             <td><code>2</code></td>
             <td><p>Audio-only content that does not qualify as music.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ContentType.VIDEO">
             <td><code>VIDEO</code></td>
             <td><code>3</code></td>
             <td><p>Video-only or audio-video content that does not qualify as a TV show or a movie.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ContentType.MUSIC">
             <td><code>MUSIC</code></td>
             <td><code>4</code></td>
             <td><p>Audio-only content generally recognized as music.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ContentType.TV_SHOW">
             <td><code>TV_SHOW</code></td>
             <td><code>5</code></td>
             <td><p>Audio-video content that is part of a television or streaming series.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ContentType.MOVIE">
             <td><code>MOVIE</code></td>
             <td><code>6</code></td>
             <td><p>Audio-video content consisting of a feature film.</p>
@@ -929,7 +929,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Error.OTHER">
             <td><code>OTHER</code></td>
             <td><code>1</code></td>
             <td></td>
@@ -947,13 +947,13 @@ interrupted, such as by an alarm.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="InterruptionBehavior.NONE">
             <td><code>NONE</code></td>
             <td><code>0</code></td>
             <td><p>Interruptions have no effect on the player
 and it may continue in spite of reduced audibility.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="InterruptionBehavior.PAUSE">
             <td><code>PAUSE</code></td>
             <td><code>1</code></td>
             <td><p>With this behavior, when playback is interrupted, the player
@@ -970,12 +970,12 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="MediaImageType.ARTWORK">
             <td><code>ARTWORK</code></td>
             <td><code>0</code></td>
             <td><p>Artwork for the playing media.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="MediaImageType.SOURCE_ICON">
             <td><code>SOURCE_ICON</code></td>
             <td><code>1</code></td>
             <td><p>An icon for the source of the playing media (e.g. the player or
@@ -992,27 +992,27 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="PlayerState.IDLE">
             <td><code>IDLE</code></td>
             <td><code>0</code></td>
             <td><p>The initial state of a session if there is no associated media.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="PlayerState.PLAYING">
             <td><code>PLAYING</code></td>
             <td><code>1</code></td>
             <td><p>The player is playing.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="PlayerState.PAUSED">
             <td><code>PAUSED</code></td>
             <td><code>2</code></td>
             <td><p>The player is paused.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="PlayerState.BUFFERING">
             <td><code>BUFFERING</code></td>
             <td><code>3</code></td>
             <td><p>The player would be playing, but is temporarily paused for buffering.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="PlayerState.ERROR">
             <td><code>ERROR</code></td>
             <td><code>4</code></td>
             <td><p>The player cannot recover from this state and will close.</p>
@@ -1028,17 +1028,17 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="RepeatMode.OFF">
             <td><code>OFF</code></td>
             <td><code>0</code></td>
             <td><p>No repeat.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="RepeatMode.GROUP">
             <td><code>GROUP</code></td>
             <td><code>1</code></td>
             <td><p>Repeat the relevant group of media (e.g. playlist).</p>
 </td>
-        </tr><tr>
+        </tr><tr id="RepeatMode.SINGLE">
             <td><code>SINGLE</code></td>
             <td><code>2</code></td>
             <td><p>Repeat the currently playing media.</p>
@@ -1059,14 +1059,14 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="MediaImage.image_type">
             <td>1</td>
             <td><code>image_type</code></td>
             <td>
                 <code><a class='link' href='#MediaImageType'>MediaImageType</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="MediaImage.sizes">
             <td>2</td>
             <td><code>sizes</code></td>
             <td>
@@ -1086,7 +1086,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="PlayerCapabilities.flags">
             <td>1</td>
             <td><code>flags</code></td>
             <td>
@@ -1108,7 +1108,7 @@ The first emission to a new client should be a snapshot.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="PlayerInfoDelta.local">
             <td>1</td>
             <td><code>local</code></td>
             <td>
@@ -1120,7 +1120,7 @@ from a music service, but false or omitted if this machine is just
 receiving an audio stream to act as a speaker.</p>
 <p>If omitted, the value is unchanged. Initially, this value is <code>true</code>.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="PlayerInfoDelta.player_status">
             <td>2</td>
             <td><code>player_status</code></td>
             <td>
@@ -1131,7 +1131,7 @@ receiving an audio stream to act as a speaker.</p>
 omitted, its value is unchanged. Initial values are indicated for each field in
 <code>player_status</code>.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="PlayerInfoDelta.metadata">
             <td>3</td>
             <td><code>metadata</code></td>
             <td>
@@ -1140,7 +1140,7 @@ omitted, its value is unchanged. Initial values are indicated for each field in
             <td><p>The metadata of the playing media.</p>
 <p>If omitted, the metadata is unchanged. Initially, there is no metadata.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="PlayerInfoDelta.media_images">
             <td>4</td>
             <td><code>media_images</code></td>
             <td>
@@ -1150,7 +1150,7 @@ omitted, its value is unchanged. Initial values are indicated for each field in
 <p>If omitted, the media images are unchanged. An empty
 vector indicates that there are no media images, which is also the initial state.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="PlayerInfoDelta.player_capabilities">
             <td>5</td>
             <td><code>player_capabilities</code></td>
             <td>
@@ -1160,7 +1160,7 @@ vector indicates that there are no media images, which is also the initial state
 <p>If omitted, the capabilities are unchanged. Initially, the player is assumed to have no
 capabilities.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="PlayerInfoDelta.interruption_behavior">
             <td>6</td>
             <td><code>interruption_behavior</code></td>
             <td>
@@ -1184,7 +1184,7 @@ it.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="PlayerRegistration.domain">
             <td>1</td>
             <td><code>domain</code></td>
             <td>
@@ -1193,7 +1193,7 @@ it.</p>
             <td><p>The domain on which the player exists. Unset if it is the native
 Fuchsia domain.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="PlayerRegistration.usage">
             <td>2</td>
             <td><code>usage</code></td>
             <td>
@@ -1214,7 +1214,7 @@ to be MEDIA.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="PlayerStatus.duration">
             <td>1</td>
             <td><code>duration</code></td>
             <td>
@@ -1224,7 +1224,7 @@ to be MEDIA.</p>
 <p>If this value is omitted, the duration is unknown, not applicable or unchanged. Initially,
 the duration is assumed to be unknown.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="PlayerStatus.is_live">
             <td>8</td>
             <td><code>is_live</code></td>
             <td>
@@ -1233,7 +1233,7 @@ the duration is assumed to be unknown.</p>
             <td><p>Whether the playing media is live (such as television or a live stream).</p>
 <p>If this field is omitted, the value is unchanged. Initially, the value is false.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="PlayerStatus.player_state">
             <td>2</td>
             <td><code>player_state</code></td>
             <td>
@@ -1242,7 +1242,7 @@ the duration is assumed to be unknown.</p>
             <td><p>State of the player.</p>
 <p>If this field is omitted, the value is unchanged. Initially, the value is <code>IDLE</code>.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="PlayerStatus.timeline_function">
             <td>3</td>
             <td><code>timeline_function</code></td>
             <td>
@@ -1253,7 +1253,7 @@ play through the media as a function of <code>CLOCK_MONOTONIC</code>.</p>
 <p>If this field is omitted, the value is unchanged. Initially, <code>reference_delta</code> is 1 and
 the remaining constituent fields are 0.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="PlayerStatus.repeat_mode">
             <td>4</td>
             <td><code>repeat_mode</code></td>
             <td>
@@ -1262,7 +1262,7 @@ the remaining constituent fields are 0.</p>
             <td><p>Repeat mode of the player.</p>
 <p>If this field is omitted, the value is unchanged. Initially, the value is <code>NONE</code>.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="PlayerStatus.shuffle_on">
             <td>5</td>
             <td><code>shuffle_on</code></td>
             <td>
@@ -1271,7 +1271,7 @@ the remaining constituent fields are 0.</p>
             <td><p>Shuffle mode of the player.</p>
 <p>If this field is omitted, the value is unchanged. Initially, the value is false.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="PlayerStatus.content_type">
             <td>6</td>
             <td><code>content_type</code></td>
             <td>
@@ -1280,7 +1280,7 @@ the remaining constituent fields are 0.</p>
             <td><p>The type of content playing back.</p>
 <p>If this field is omitted, the value is unchanged. Initially, the value is <code>OTHER</code>.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="PlayerStatus.error">
             <td>7</td>
             <td><code>error</code></td>
             <td>
@@ -1302,7 +1302,7 @@ be rescinded.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="SessionInfoDelta.domain">
             <td>1</td>
             <td><code>domain</code></td>
             <td>
@@ -1313,7 +1313,7 @@ mutually compatible media targets and sessions; sessions on a domain may
 be played back on targets of the same domain.</p>
 <p>This field is always present.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="SessionInfoDelta.is_local">
             <td>2</td>
             <td><code>is_local</code></td>
             <td>
@@ -1322,7 +1322,7 @@ be played back on targets of the same domain.</p>
             <td><p>Whether the source of the media playback is on this device.</p>
 <p>This field is present only if known.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="SessionInfoDelta.is_locally_active">
             <td>3</td>
             <td><code>is_locally_active</code></td>
             <td>
@@ -1334,7 +1334,7 @@ is not. This is only set when the session is playing back; a paused
 session is not active.</p>
 <p>This field is always present.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="SessionInfoDelta.player_status">
             <td>4</td>
             <td><code>player_status</code></td>
             <td>
@@ -1343,7 +1343,7 @@ session is not active.</p>
             <td><p>The status of the player.</p>
 <p>This field is always present.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="SessionInfoDelta.metadata">
             <td>5</td>
             <td><code>metadata</code></td>
             <td>
@@ -1352,7 +1352,7 @@ session is not active.</p>
             <td><p>Metadata describing the media session.</p>
 <p>This field is always present.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="SessionInfoDelta.media_images">
             <td>6</td>
             <td><code>media_images</code></td>
             <td>
@@ -1361,7 +1361,7 @@ session is not active.</p>
             <td><p>Images associated with the media or its source.</p>
 <p>This field is always present.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="SessionInfoDelta.player_capabilities">
             <td>7</td>
             <td><code>player_capabilities</code></td>
             <td>
@@ -1383,7 +1383,7 @@ session is not active.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="WatchOptions.only_active">
             <td>1</td>
             <td><code>only_active</code></td>
             <td>
@@ -1391,7 +1391,7 @@ session is not active.</p>
             </td>
             <td><p>Watch only the active session. Watches all if not set.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="WatchOptions.allowed_sessions">
             <td>2</td>
             <td><code>allowed_sessions</code></td>
             <td>
@@ -1415,60 +1415,60 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="PlayerCapabilityFlags.PLAY">
             <td>PLAY</td>
             <td>1</td>
             <td><p>If set, the player can <code>Play()</code>.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="PlayerCapabilityFlags.PAUSE">
             <td>PAUSE</td>
             <td>4</td>
             <td><p>If set, the player can <code>Pause()</code>.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="PlayerCapabilityFlags.SEEK">
             <td>SEEK</td>
             <td>8</td>
             <td><p>If set, the player can <code>Seek()</code>.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="PlayerCapabilityFlags.SKIP_FORWARD">
             <td>SKIP_FORWARD</td>
             <td>16</td>
             <td><p>If set, the player can <code>SkipForward()</code>.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="PlayerCapabilityFlags.SKIP_REVERSE">
             <td>SKIP_REVERSE</td>
             <td>32</td>
             <td><p>If set, the player can <code>SkipReverse()</code>.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="PlayerCapabilityFlags.SHUFFLE">
             <td>SHUFFLE</td>
             <td>64</td>
             <td><p>If set, the player can shuffle media.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="PlayerCapabilityFlags.CHANGE_TO_NEXT_ITEM">
             <td>CHANGE_TO_NEXT_ITEM</td>
             <td>128</td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="PlayerCapabilityFlags.CHANGE_TO_PREV_ITEM">
             <td>CHANGE_TO_PREV_ITEM</td>
             <td>256</td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="PlayerCapabilityFlags.HAS_GAIN_CONTROL">
             <td>HAS_GAIN_CONTROL</td>
             <td>512</td>
             <td><p>If set, the player can <code>BindGainControl()</code>.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="PlayerCapabilityFlags.REPEAT_GROUPS">
             <td>REPEAT_GROUPS</td>
             <td>1024</td>
             <td><p>If set, the player can repeat groups.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="PlayerCapabilityFlags.REPEAT_SINGLE">
             <td>REPEAT_SINGLE</td>
             <td>2048</td>
             <td><p>If set, the player can repeat single media items.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="PlayerCapabilityFlags.SET_PLAYBACK_RATE">
             <td>SET_PLAYBACK_RATE</td>
             <td>4096</td>
             <td><p>If set, the player can accept playback rate changes.</p>

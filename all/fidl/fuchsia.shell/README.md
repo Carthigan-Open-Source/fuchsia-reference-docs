@@ -309,7 +309,7 @@ empty).</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Addition.with_exceptions">
             <td><code>with_exceptions</code></td>
             <td>
                 <code>bool</code>
@@ -317,7 +317,7 @@ empty).</li>
             <td><p>Throws an exception if we have an overflow or an underflow.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Addition.left">
             <td><code>left</code></td>
             <td>
                 <code><a class='link' href='#NodeId'>NodeId</a></code>
@@ -325,7 +325,7 @@ empty).</li>
             <td><p>Left term.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Addition.right">
             <td><code>right</code></td>
             <td>
                 <code><a class='link' href='#NodeId'>NodeId</a></code>
@@ -343,7 +343,7 @@ empty).</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Assignment.destination">
             <td><code>destination</code></td>
             <td>
                 <code><a class='link' href='#NodeId'>NodeId</a></code>
@@ -351,7 +351,7 @@ empty).</li>
             <td><p>The destination. It must be a L Value.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Assignment.source">
             <td><code>source</code></td>
             <td>
                 <code><a class='link' href='#NodeId'>NodeId</a></code>
@@ -369,7 +369,7 @@ empty).</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="IntegerLiteral.absolute_value">
             <td><code>absolute_value</code></td>
             <td>
                 <code>vector&lt;uint64&gt;</code>
@@ -378,7 +378,7 @@ empty).</li>
 bits.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="IntegerLiteral.negative">
             <td><code>negative</code></td>
             <td>
                 <code>bool</code>
@@ -398,7 +398,7 @@ by another node.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="NodeDefinition.node_id">
             <td><code>node_id</code></td>
             <td>
                 <code><a class='link' href='#NodeId'>NodeId</a></code>
@@ -406,7 +406,7 @@ by another node.</p>
             <td><p>Id of the node.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="NodeDefinition.node">
             <td><code>node</code></td>
             <td>
                 <code><a class='link' href='#Node'>Node</a></code>
@@ -414,7 +414,7 @@ by another node.</p>
             <td><p>The node to be defined.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="NodeDefinition.root_node">
             <td><code>root_node</code></td>
             <td>
                 <code>bool</code>
@@ -441,7 +441,7 @@ ExecuteExecutionContext is called.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="NodeId.file_id">
             <td><code>file_id</code></td>
             <td>
                 <code>uint64</code>
@@ -449,7 +449,7 @@ ExecuteExecutionContext is called.</p>
             <td><p>The id of the file.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="NodeId.node_id">
             <td><code>node_id</code></td>
             <td>
                 <code>uint64</code>
@@ -467,7 +467,7 @@ ExecuteExecutionContext is called.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ObjectDefinition.fields">
             <td><code>fields</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#NodeId'>NodeId</a>&gt;</code>
@@ -475,7 +475,7 @@ ExecuteExecutionContext is called.</p>
             <td><p>A list of nodes of type ObjectFieldDefinition corresponding to the fields of this object.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="ObjectDefinition.object_schema">
             <td><code>object_schema</code></td>
             <td>
                 <code><a class='link' href='#NodeId'>NodeId</a></code>
@@ -491,7 +491,7 @@ ExecuteExecutionContext is called.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ObjectFieldDefinition.object_field_schema">
             <td><code>object_field_schema</code></td>
             <td>
                 <code><a class='link' href='#NodeId'>NodeId</a></code>
@@ -499,7 +499,7 @@ ExecuteExecutionContext is called.</p>
             <td><p>The schema of this field.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="ObjectFieldDefinition.value">
             <td><code>value</code></td>
             <td>
                 <code><a class='link' href='#NodeId'>NodeId</a></code>
@@ -517,7 +517,7 @@ ExecuteExecutionContext is called.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ObjectFieldSchemaDefinition.type">
             <td><code>type</code></td>
             <td>
                 <code><a class='link' href='#ShellType'>ShellType</a></code>
@@ -525,7 +525,7 @@ ExecuteExecutionContext is called.</p>
             <td><p>The type of the field.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="ObjectFieldSchemaDefinition.name">
             <td><code>name</code></td>
             <td>
                 <code>string</code>
@@ -542,7 +542,7 @@ ExecuteExecutionContext is called.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ObjectSchemaDefinition.fields">
             <td><code>fields</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#NodeId'>NodeId</a>&gt;</code>
@@ -559,7 +559,7 @@ ExecuteExecutionContext is called.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="VariableDefinition.name">
             <td><code>name</code></td>
             <td>
                 <code>string</code>
@@ -567,7 +567,7 @@ ExecuteExecutionContext is called.</p>
             <td><p>The name of the variable.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="VariableDefinition.type">
             <td><code>type</code></td>
             <td>
                 <code><a class='link' href='#ShellType'>ShellType</a></code>
@@ -575,7 +575,7 @@ ExecuteExecutionContext is called.</p>
             <td><p>The type of the variable.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="VariableDefinition.mutable_value">
             <td><code>mutable_value</code></td>
             <td>
                 <code>bool</code>
@@ -583,7 +583,7 @@ ExecuteExecutionContext is called.</p>
             <td><p>True if the variable can be modified afterward.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="VariableDefinition.initial_value">
             <td><code>initial_value</code></td>
             <td>
                 <code><a class='link' href='#NodeId'>NodeId</a></code>
@@ -607,72 +607,72 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="BuiltinType.BOOL">
             <td><code>BOOL</code></td>
             <td><code>0</code></td>
             <td><p>A Boolean (true/false).</p>
 </td>
-        </tr><tr>
+        </tr><tr id="BuiltinType.CHAR">
             <td><code>CHAR</code></td>
             <td><code>1</code></td>
             <td><p>An unicode character.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="BuiltinType.STRING">
             <td><code>STRING</code></td>
             <td><code>2</code></td>
             <td><p>A UTF8 string.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="BuiltinType.INT8">
             <td><code>INT8</code></td>
             <td><code>3</code></td>
             <td><p>8 bit signed integer.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="BuiltinType.UINT8">
             <td><code>UINT8</code></td>
             <td><code>4</code></td>
             <td><p>8 bit unsigned integer.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="BuiltinType.INT16">
             <td><code>INT16</code></td>
             <td><code>5</code></td>
             <td><p>16 bit signed integer.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="BuiltinType.UINT16">
             <td><code>UINT16</code></td>
             <td><code>6</code></td>
             <td><p>16 bit unsigned integer.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="BuiltinType.INT32">
             <td><code>INT32</code></td>
             <td><code>7</code></td>
             <td><p>32 bit signed integer.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="BuiltinType.UINT32">
             <td><code>UINT32</code></td>
             <td><code>8</code></td>
             <td><p>32 bit unsigned integer.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="BuiltinType.INT64">
             <td><code>INT64</code></td>
             <td><code>9</code></td>
             <td><p>64 bit signed integer.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="BuiltinType.UINT64">
             <td><code>UINT64</code></td>
             <td><code>10</code></td>
             <td><p>64 bit unsigned integer.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="BuiltinType.INTEGER">
             <td><code>INTEGER</code></td>
             <td><code>11</code></td>
             <td><p>Infinite precision integer (signed).</p>
 </td>
-        </tr><tr>
+        </tr><tr id="BuiltinType.FLOAT32">
             <td><code>FLOAT32</code></td>
             <td><code>12</code></td>
             <td><p>32 bit floating-point.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="BuiltinType.FLOAT64">
             <td><code>FLOAT64</code></td>
             <td><code>13</code></td>
             <td><p>64 bit floating-point.</p>
@@ -688,22 +688,22 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ExecuteResult.UNDEF">
             <td><code>UNDEF</code></td>
             <td><code>0</code></td>
             <td><p>Only used for fields. This will never be used by ExecutePedningInstructions.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ExecuteResult.OK">
             <td><code>OK</code></td>
             <td><code>1</code></td>
             <td><p>Execution finished without error.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ExecuteResult.EXECUTION_ERROR">
             <td><code>EXECUTION_ERROR</code></td>
             <td><code>2</code></td>
             <td><p>Execution finished with errors during the execution.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ExecuteResult.ANALYSIS_ERROR">
             <td><code>ANALYSIS_ERROR</code></td>
             <td><code>3</code></td>
             <td><p>Execution finished with errors during the semantic/analysis passes.</p>
@@ -724,7 +724,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="Location.node_id">
             <td>1</td>
             <td><code>node_id</code></td>
             <td>
@@ -744,52 +744,52 @@ Type: <code>uint32</code>
 <p>Defines a node (expression, instruction, ...).</p>
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Node.integer_literal">
             <td><code>integer_literal</code></td>
             <td>
                 <code><a class='link' href='#IntegerLiteral'>IntegerLiteral</a></code>
             </td>
             <td><p>An integer value.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Node.variable_definition">
             <td><code>variable_definition</code></td>
             <td>
                 <code><a class='link' href='#VariableDefinition'>VariableDefinition</a></code>
             </td>
             <td><p>A variable.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Node.object_schema">
             <td><code>object_schema</code></td>
             <td>
                 <code><a class='link' href='#ObjectSchemaDefinition'>ObjectSchemaDefinition</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Node.field_schema">
             <td><code>field_schema</code></td>
             <td>
                 <code><a class='link' href='#ObjectFieldSchemaDefinition'>ObjectFieldSchemaDefinition</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Node.object">
             <td><code>object</code></td>
             <td>
                 <code><a class='link' href='#ObjectDefinition'>ObjectDefinition</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Node.object_field">
             <td><code>object_field</code></td>
             <td>
                 <code><a class='link' href='#ObjectFieldDefinition'>ObjectFieldDefinition</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Node.string_literal">
             <td><code>string_literal</code></td>
             <td>
                 <code>string</code>
             </td>
             <td><p>A string value.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Node.variable">
             <td><code>variable</code></td>
             <td>
                 <code>string</code>
@@ -797,21 +797,21 @@ Type: <code>uint32</code>
             <td><p>The value of a previously defined variable. It refers to a previously created variable
 definition using its name.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Node.emit_result">
             <td><code>emit_result</code></td>
             <td>
                 <code><a class='link' href='#NodeId'>NodeId</a></code>
             </td>
             <td><p>Emits a result. The value of the expression is sent back to the client using OnResult.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Node.assignment">
             <td><code>assignment</code></td>
             <td>
                 <code><a class='link' href='#Assignment'>Assignment</a></code>
             </td>
             <td><p>Assign an expression (L Value) with the computed value of another expression.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Node.addition">
             <td><code>addition</code></td>
             <td>
                 <code><a class='link' href='#Addition'>Addition</a></code>
@@ -826,21 +826,21 @@ definition using its name.</p>
 <p>Defines a type used by the shell.</p>
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="ShellType.undef">
             <td><code>undef</code></td>
             <td>
                 <code>bool</code>
             </td>
             <td><p>Undefined type (can be used when the type can be inferred).</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ShellType.builtin_type">
             <td><code>builtin_type</code></td>
             <td>
                 <code><a class='link' href='#BuiltinType'>BuiltinType</a></code>
             </td>
             <td><p>A builtin type.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ShellType.object_schema">
             <td><code>object_schema</code></td>
             <td>
                 <code><a class='link' href='#NodeId'>NodeId</a></code>

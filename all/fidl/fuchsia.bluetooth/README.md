@@ -14,7 +14,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Address.type">
             <td><code>type</code></td>
             <td>
                 <code><a class='link' href='#AddressType'>AddressType</a></code>
@@ -22,7 +22,7 @@
             <td><p>Type of the device address.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Address.bytes">
             <td><code>bytes</code></td>
             <td>
                 <code>uint8[6]</code>
@@ -39,7 +39,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Bool.value">
             <td><code>value</code></td>
             <td>
                 <code>bool</code>
@@ -61,7 +61,7 @@ https://www.bluetooth.com/specifications/assigned-numbers/baseband.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DeviceClass.value">
             <td><code>value</code></td>
             <td>
                 <code>uint32</code>
@@ -77,21 +77,21 @@ https://www.bluetooth.com/specifications/assigned-numbers/baseband.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Error.error_code">
             <td><code>error_code</code></td>
             <td>
                 <code><a class='link' href='#ErrorCode'>ErrorCode</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Error.protocol_error_code">
             <td><code>protocol_error_code</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Error.description">
             <td><code>description</code></td>
             <td>
                 <code>string?</code>
@@ -108,7 +108,7 @@ https://www.bluetooth.com/specifications/assigned-numbers/baseband.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="HostId.value">
             <td><code>value</code></td>
             <td>
                 <code>uint64</code>
@@ -124,7 +124,7 @@ https://www.bluetooth.com/specifications/assigned-numbers/baseband.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Int8.value">
             <td><code>value</code></td>
             <td>
                 <code>int8</code>
@@ -141,7 +141,7 @@ https://www.bluetooth.com/specifications/assigned-numbers/baseband.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PeerId.value">
             <td><code>value</code></td>
             <td>
                 <code>uint64</code>
@@ -157,7 +157,7 @@ https://www.bluetooth.com/specifications/assigned-numbers/baseband.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Status.error">
             <td><code>error</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a>?</code>
@@ -173,7 +173,7 @@ https://www.bluetooth.com/specifications/assigned-numbers/baseband.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="UInt16.value">
             <td><code>value</code></td>
             <td>
                 <code>uint16</code>
@@ -192,7 +192,7 @@ be represented in their canonical 128-bit form.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Uuid.value">
             <td><code>value</code></td>
             <td>
                 <code>uint8[16]</code>
@@ -215,12 +215,12 @@ Type: <code>uint8</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="AddressType.PUBLIC">
             <td><code>PUBLIC</code></td>
             <td><code>1</code></td>
             <td><p>LE public device address or <code>BR/EDR</code> <code>BD_ADDR</code>.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="AddressType.RANDOM">
             <td><code>RANDOM</code></td>
             <td><code>2</code></td>
             <td><p>LE private or static random device address.</p>
@@ -239,215 +239,215 @@ https://www.bluetooth.com/specifications/gatt/viewer?attributeXmlFile=org.blueto
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Appearance.UNKNOWN">
             <td><code>UNKNOWN</code></td>
             <td><code>0</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Appearance.PHONE">
             <td><code>PHONE</code></td>
             <td><code>64</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Appearance.COMPUTER">
             <td><code>COMPUTER</code></td>
             <td><code>128</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Appearance.WATCH">
             <td><code>WATCH</code></td>
             <td><code>192</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Appearance.WATCH_SPORTS">
             <td><code>WATCH_SPORTS</code></td>
             <td><code>193</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Appearance.CLOCK">
             <td><code>CLOCK</code></td>
             <td><code>256</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Appearance.DISPLAY">
             <td><code>DISPLAY</code></td>
             <td><code>320</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Appearance.REMOTE_CONTROL">
             <td><code>REMOTE_CONTROL</code></td>
             <td><code>384</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Appearance.EYE_GLASSES">
             <td><code>EYE_GLASSES</code></td>
             <td><code>448</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Appearance.TAG">
             <td><code>TAG</code></td>
             <td><code>512</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Appearance.KEYRING">
             <td><code>KEYRING</code></td>
             <td><code>576</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Appearance.MEDIA_PLAYER">
             <td><code>MEDIA_PLAYER</code></td>
             <td><code>640</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Appearance.BARCODE_SCANNER">
             <td><code>BARCODE_SCANNER</code></td>
             <td><code>704</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Appearance.THERMOMETER">
             <td><code>THERMOMETER</code></td>
             <td><code>768</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Appearance.THERMOMETER_EAR">
             <td><code>THERMOMETER_EAR</code></td>
             <td><code>769</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Appearance.HEART_RATE_SENSOR">
             <td><code>HEART_RATE_SENSOR</code></td>
             <td><code>832</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Appearance.HEART_RATE_SENSOR_BELT">
             <td><code>HEART_RATE_SENSOR_BELT</code></td>
             <td><code>833</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Appearance.BLOOD_PRESSURE">
             <td><code>BLOOD_PRESSURE</code></td>
             <td><code>896</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Appearance.BLOOD_PRESSURE_ARM">
             <td><code>BLOOD_PRESSURE_ARM</code></td>
             <td><code>897</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Appearance.BLOOD_PRESSURE_WRIST">
             <td><code>BLOOD_PRESSURE_WRIST</code></td>
             <td><code>898</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Appearance.HID">
             <td><code>HID</code></td>
             <td><code>960</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Appearance.HID_KEYBOARD">
             <td><code>HID_KEYBOARD</code></td>
             <td><code>961</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Appearance.HID_MOUSE">
             <td><code>HID_MOUSE</code></td>
             <td><code>962</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Appearance.HID_JOYSTICK">
             <td><code>HID_JOYSTICK</code></td>
             <td><code>963</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Appearance.HID_GAMEPAD">
             <td><code>HID_GAMEPAD</code></td>
             <td><code>964</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Appearance.HID_DIGITIZER_TABLET">
             <td><code>HID_DIGITIZER_TABLET</code></td>
             <td><code>965</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Appearance.HID_CARD_READER">
             <td><code>HID_CARD_READER</code></td>
             <td><code>966</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Appearance.HID_DIGITAL_PEN">
             <td><code>HID_DIGITAL_PEN</code></td>
             <td><code>967</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Appearance.HID_BARCODE_SCANNER">
             <td><code>HID_BARCODE_SCANNER</code></td>
             <td><code>968</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Appearance.GLUCOSE_METER">
             <td><code>GLUCOSE_METER</code></td>
             <td><code>1024</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Appearance.RUNNING_WALKING_SENSOR">
             <td><code>RUNNING_WALKING_SENSOR</code></td>
             <td><code>1088</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Appearance.RUNNING_WALKING_SENSOR_IN_SHOE">
             <td><code>RUNNING_WALKING_SENSOR_IN_SHOE</code></td>
             <td><code>1089</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Appearance.RUNNING_WALKING_SENSOR_ON_SHOE">
             <td><code>RUNNING_WALKING_SENSOR_ON_SHOE</code></td>
             <td><code>1090</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Appearance.RUNNING_WALKING_SENSOR_ON_HIP">
             <td><code>RUNNING_WALKING_SENSOR_ON_HIP</code></td>
             <td><code>1091</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Appearance.CYCLING">
             <td><code>CYCLING</code></td>
             <td><code>1152</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Appearance.CYCLING_COMPUTER">
             <td><code>CYCLING_COMPUTER</code></td>
             <td><code>1153</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Appearance.CYCLING_SPEED_SENSOR">
             <td><code>CYCLING_SPEED_SENSOR</code></td>
             <td><code>1154</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Appearance.CYCLING_CADENCE_SENSOR">
             <td><code>CYCLING_CADENCE_SENSOR</code></td>
             <td><code>1155</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Appearance.CYCLING_POWER_SENSOR">
             <td><code>CYCLING_POWER_SENSOR</code></td>
             <td><code>1156</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Appearance.CYCLING_SPEED_AND_CADENCE_SENSOR">
             <td><code>CYCLING_SPEED_AND_CADENCE_SENSOR</code></td>
             <td><code>1157</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Appearance.PULSE_OXIMETER">
             <td><code>PULSE_OXIMETER</code></td>
             <td><code>3136</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Appearance.PULSE_OXIMETER_FINGERTIP">
             <td><code>PULSE_OXIMETER_FINGERTIP</code></td>
             <td><code>3137</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Appearance.PULSE_OXIMETER_WRIST">
             <td><code>PULSE_OXIMETER_WRIST</code></td>
             <td><code>3138</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Appearance.WEIGHT_SCALE">
             <td><code>WEIGHT_SCALE</code></td>
             <td><code>3200</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Appearance.PERSONAL_MOBILITY">
             <td><code>PERSONAL_MOBILITY</code></td>
             <td><code>3264</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Appearance.PERSONAL_MOBILITY_WHEELCHAIR">
             <td><code>PERSONAL_MOBILITY_WHEELCHAIR</code></td>
             <td><code>3265</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Appearance.PERSONAL_MOBILITY_SCOOTER">
             <td><code>PERSONAL_MOBILITY_SCOOTER</code></td>
             <td><code>3266</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Appearance.GLUCOSE_MONITOR">
             <td><code>GLUCOSE_MONITOR</code></td>
             <td><code>3328</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Appearance.SPORTS_ACTIVITY">
             <td><code>SPORTS_ACTIVITY</code></td>
             <td><code>5184</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Appearance.SPORTS_ACTIVITY_LOCATION_DISPLAY">
             <td><code>SPORTS_ACTIVITY_LOCATION_DISPLAY</code></td>
             <td><code>5185</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Appearance.SPORTS_ACTIVITY_LOCATION_AND_NAV_DISPLAY">
             <td><code>SPORTS_ACTIVITY_LOCATION_AND_NAV_DISPLAY</code></td>
             <td><code>5186</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Appearance.SPORTS_ACTIVITY_LOCATION_POD">
             <td><code>SPORTS_ACTIVITY_LOCATION_POD</code></td>
             <td><code>5187</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Appearance.SPORTS_ACTIVITY_LOCATION_AND_NAV_POD">
             <td><code>SPORTS_ACTIVITY_LOCATION_AND_NAV_POD</code></td>
             <td><code>5188</code></td>
             <td></td>
@@ -464,13 +464,13 @@ information.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ConnectionRole.LEADER">
             <td><code>LEADER</code></td>
             <td><code>1</code></td>
             <td><p>The role of the device that defines the piconet physical channel in BR/EDR or the
 &quot;initiating&quot; device in LE.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ConnectionRole.FOLLOWER">
             <td><code>FOLLOWER</code></td>
             <td><code>2</code></td>
             <td><p>The role of a device that synchronizes to the piconet physical channel in BR/EDR or the
@@ -488,51 +488,51 @@ enums and zx.status instead.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ErrorCode.UNKNOWN">
             <td><code>UNKNOWN</code></td>
             <td><code>0</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ErrorCode.FAILED">
             <td><code>FAILED</code></td>
             <td><code>1</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ErrorCode.CANCELED">
             <td><code>CANCELED</code></td>
             <td><code>2</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ErrorCode.IN_PROGRESS">
             <td><code>IN_PROGRESS</code></td>
             <td><code>3</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ErrorCode.TIMED_OUT">
             <td><code>TIMED_OUT</code></td>
             <td><code>4</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ErrorCode.NOT_FOUND">
             <td><code>NOT_FOUND</code></td>
             <td><code>5</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ErrorCode.NOT_SUPPORTED">
             <td><code>NOT_SUPPORTED</code></td>
             <td><code>6</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ErrorCode.BLUETOOTH_NOT_AVAILABLE">
             <td><code>BLUETOOTH_NOT_AVAILABLE</code></td>
             <td><code>7</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ErrorCode.BAD_STATE">
             <td><code>BAD_STATE</code></td>
             <td><code>8</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ErrorCode.INVALID_ARGUMENTS">
             <td><code>INVALID_ARGUMENTS</code></td>
             <td><code>9</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ErrorCode.ALREADY">
             <td><code>ALREADY</code></td>
             <td><code>10</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ErrorCode.PROTOCOL_ERROR">
             <td><code>PROTOCOL_ERROR</code></td>
             <td><code>11</code></td>
             <td></td>

@@ -261,7 +261,7 @@ a partition.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="GUID.value">
             <td><code>value</code></td>
             <td>
                 <code>uint8[16]</code>

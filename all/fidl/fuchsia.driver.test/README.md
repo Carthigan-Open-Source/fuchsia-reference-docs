@@ -57,7 +57,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TestCaseResult.passed">
             <td><code>passed</code></td>
             <td>
                 <code>uint64</code>
@@ -65,7 +65,7 @@
             <td><p>Number of tests that passed.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="TestCaseResult.failed">
             <td><code>failed</code></td>
             <td>
                 <code>uint64</code>
@@ -73,7 +73,7 @@
             <td><p>Number of tests that failed.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="TestCaseResult.skipped">
             <td><code>skipped</code></td>
             <td>
                 <code>uint64</code>

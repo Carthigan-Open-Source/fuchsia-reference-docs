@@ -57,7 +57,7 @@ override it and apply additional customizations.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CalendarId.id">
             <td><code>id</code></td>
             <td>
                 <code>string</code>
@@ -82,7 +82,7 @@ priority.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="LocaleId.id">
             <td><code>id</code></td>
             <td>
                 <code>string</code>
@@ -112,7 +112,7 @@ Egyptian Arabic with &quot;Latin&quot; numerals and first day of week on Monday<
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TimeZoneId.id">
             <td><code>id</code></td>
             <td>
                 <code>string</code>
@@ -136,12 +136,12 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="TemperatureUnit.CELSIUS">
             <td><code>CELSIUS</code></td>
             <td><code>0</code></td>
             <td><p>The temperature should be formatted to show temperature in degrees Celsius.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="TemperatureUnit.FAHRENHEIT">
             <td><code>FAHRENHEIT</code></td>
             <td><code>1</code></td>
             <td><p>The temperature should be formatted to show temperature in degrees Fahrenheit.</p>
@@ -166,7 +166,7 @@ first-day-of-week, time zone) are denormalized into the locale IDs in <code>loca
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="Profile.locales">
             <td>1</td>
             <td><code>locales</code></td>
             <td>
@@ -176,7 +176,7 @@ first-day-of-week, time zone) are denormalized into the locale IDs in <code>loca
 contain at least one element.  For example, locales = [ LocaleId(&quot;en-US&quot;) ] is valid, but
 locales = [], or locales = <unset> is not.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Profile.calendars">
             <td>2</td>
             <td><code>calendars</code></td>
             <td>
@@ -189,7 +189,7 @@ The vector will always contain at least one element.
 The list allows multiple ranked preferences, and is intended for use
 by applications that can display multiple calendar systems.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Profile.time_zones">
             <td>3</td>
             <td><code>time_zones</code></td>
             <td>
@@ -204,7 +204,7 @@ The vector will always contain at least one element.
 On Fuchsia, the default time zone is always <code>DEFAULT_TIME_ZONE_ID</code> when
 no more specific time zones have been defined or selected.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Profile.temperature_unit">
             <td>4</td>
             <td><code>temperature_unit</code></td>
             <td>
@@ -226,7 +226,7 @@ used.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="RegulatoryDomain.country_code">
             <td>1</td>
             <td><code>country_code</code></td>
             <td>

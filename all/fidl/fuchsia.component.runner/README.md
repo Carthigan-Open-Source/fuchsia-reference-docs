@@ -151,7 +151,7 @@ composed inside a vector.  See <code>ComponentStartInfo.ns</code> for more detai
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="ComponentNamespaceEntry.path">
             <td>1</td>
             <td><code>path</code></td>
             <td>
@@ -160,7 +160,7 @@ composed inside a vector.  See <code>ComponentStartInfo.ns</code> for more detai
             <td><p>The mount point for the directory, including a
 leading slash. For example: &quot;/pkg&quot;, &quot;/svc&quot;, or &quot;/config/data&quot;.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ComponentNamespaceEntry.directory">
             <td>2</td>
             <td><code>directory</code></td>
             <td>
@@ -180,7 +180,7 @@ leading slash. For example: &quot;/pkg&quot;, &quot;/svc&quot;, or &quot;/config
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="ComponentStartInfo.resolved_url">
             <td>1</td>
             <td><code>resolved_url</code></td>
             <td>
@@ -190,7 +190,7 @@ leading slash. For example: &quot;/pkg&quot;, &quot;/svc&quot;, or &quot;/config
 <p>This is the canonical URL obtained by the component resolver after
 following redirects and resolving relative paths.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ComponentStartInfo.program">
             <td>2</td>
             <td><code>program</code></td>
             <td>
@@ -199,7 +199,7 @@ following redirects and resolving relative paths.</p>
             <td><p>The component's program declaration.
 This information originates from <code>ComponentDecl.program</code>.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ComponentStartInfo.ns">
             <td>3</td>
             <td><code>ns</code></td>
             <td>
@@ -224,7 +224,7 @@ binaries, libraries, and other assets.</li>
 non-overlapping. For example, [{&quot;/foo&quot;, ..}, {&quot;/foo/bar&quot;, ..}] is
 invalid.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ComponentStartInfo.outgoing_dir">
             <td>4</td>
             <td><code>outgoing_dir</code></td>
             <td>
@@ -232,7 +232,7 @@ invalid.</p>
             </td>
             <td><p>The directory this component serves.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ComponentStartInfo.runtime_dir">
             <td>5</td>
             <td><code>runtime_dir</code></td>
             <td>

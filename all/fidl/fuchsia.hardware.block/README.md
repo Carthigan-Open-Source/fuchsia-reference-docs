@@ -257,7 +257,7 @@ this is going to move into the device FIDL API.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BlockInfo.block_count">
             <td><code>block_count</code></td>
             <td>
                 <code>uint64</code>
@@ -265,7 +265,7 @@ this is going to move into the device FIDL API.</p>
             <td><p>The number of blocks in this block device.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="BlockInfo.block_size">
             <td><code>block_size</code></td>
             <td>
                 <code>uint32</code>
@@ -273,7 +273,7 @@ this is going to move into the device FIDL API.</p>
             <td><p>The size of a single block.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="BlockInfo.max_transfer_size">
             <td><code>max_transfer_size</code></td>
             <td>
                 <code>uint32</code>
@@ -282,7 +282,7 @@ this is going to move into the device FIDL API.</p>
 Set to MAX_TRANSFER_UNBOUNDED if no such maximum exists.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="BlockInfo.flags">
             <td><code>flags</code></td>
             <td>
                 <code>uint32</code>
@@ -290,7 +290,7 @@ Set to MAX_TRANSFER_UNBOUNDED if no such maximum exists.</p>
             <td><p>Identifiers about the device; refer to the &quot;FLAG_*&quot; documentation above.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="BlockInfo.reserved">
             <td><code>reserved</code></td>
             <td>
                 <code>uint32</code>
@@ -309,7 +309,7 @@ to be transferred.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BlockStats.read">
             <td><code>read</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.storage.metrics/'>fuchsia.storage.metrics</a>/<a class='link' href='../fuchsia.storage.metrics/#CallStat'>CallStat</a></code>
@@ -317,7 +317,7 @@ to be transferred.</p>
             <td><p>The stats about read from the device.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="BlockStats.write">
             <td><code>write</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.storage.metrics/'>fuchsia.storage.metrics</a>/<a class='link' href='../fuchsia.storage.metrics/#CallStat'>CallStat</a></code>
@@ -325,7 +325,7 @@ to be transferred.</p>
             <td><p>The stats about write to the device.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="BlockStats.trim">
             <td><code>trim</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.storage.metrics/'>fuchsia.storage.metrics</a>/<a class='link' href='../fuchsia.storage.metrics/#CallStat'>CallStat</a></code>
@@ -333,7 +333,7 @@ to be transferred.</p>
             <td><p>The stats about trim commands.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="BlockStats.flush">
             <td><code>flush</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.storage.metrics/'>fuchsia.storage.metrics</a>/<a class='link' href='../fuchsia.storage.metrics/#CallStat'>CallStat</a></code>
@@ -341,7 +341,7 @@ to be transferred.</p>
             <td><p>The stats about flush commands.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="BlockStats.barrier_before">
             <td><code>barrier_before</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.storage.metrics/'>fuchsia.storage.metrics</a>/<a class='link' href='../fuchsia.storage.metrics/#CallStat'>CallStat</a></code>
@@ -349,7 +349,7 @@ to be transferred.</p>
             <td><p>The stats about barrier before commands.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="BlockStats.barrier_after">
             <td><code>barrier_after</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.storage.metrics/'>fuchsia.storage.metrics</a>/<a class='link' href='../fuchsia.storage.metrics/#CallStat'>CallStat</a></code>
@@ -366,7 +366,7 @@ to be transferred.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="InspectVmoProvider_GetVmo_Response.vmo">
             <td><code>vmo</code></td>
             <td>
                 <code>handle&lt;vmo&gt;</code>
@@ -385,7 +385,7 @@ by a block device server.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="VmoId.id">
             <td><code>id</code></td>
             <td>
                 <code>uint16</code>
@@ -408,13 +408,13 @@ by a block device server.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="InspectVmoProvider_GetVmo_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#InspectVmoProvider_GetVmo_Response'>InspectVmoProvider_GetVmo_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="InspectVmoProvider_GetVmo_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>

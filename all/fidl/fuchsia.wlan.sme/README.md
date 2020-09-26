@@ -292,21 +292,21 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Ap.ssid">
             <td><code>ssid</code></td>
             <td>
                 <code>vector&lt;uint8&gt;[32]</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Ap.channel">
             <td><code>channel</code></td>
             <td>
                 <code>uint8</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Ap.num_clients">
             <td><code>num_clients</code></td>
             <td>
                 <code>uint16</code>
@@ -322,21 +322,21 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ApConfig.ssid">
             <td><code>ssid</code></td>
             <td>
                 <code>vector&lt;uint8&gt;[32]</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="ApConfig.password">
             <td><code>password</code></td>
             <td>
                 <code>vector&lt;uint8&gt;[64]</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="ApConfig.radio_cfg">
             <td><code>radio_cfg</code></td>
             <td>
                 <code><a class='link' href='#RadioConfig'>RadioConfig</a></code>
@@ -352,7 +352,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ApStatusResponse.running_ap">
             <td><code>running_ap</code></td>
             <td>
                 <code><a class='link' href='#Ap'>Ap</a>?</code>
@@ -368,49 +368,49 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BssInfo.bssid">
             <td><code>bssid</code></td>
             <td>
                 <code>uint8[6]</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="BssInfo.ssid">
             <td><code>ssid</code></td>
             <td>
                 <code>vector&lt;uint8&gt;[32]</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="BssInfo.rx_dbm">
             <td><code>rx_dbm</code></td>
             <td>
                 <code>int8</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="BssInfo.snr_db">
             <td><code>snr_db</code></td>
             <td>
                 <code>int8</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="BssInfo.channel">
             <td><code>channel</code></td>
             <td>
                 <code>uint8</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="BssInfo.protection">
             <td><code>protection</code></td>
             <td>
                 <code><a class='link' href='#Protection'>Protection</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="BssInfo.compatible">
             <td><code>compatible</code></td>
             <td>
                 <code>bool</code>
@@ -426,14 +426,14 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ClientStatusResponse.connected_to">
             <td><code>connected_to</code></td>
             <td>
                 <code><a class='link' href='#BssInfo'>BssInfo</a>?</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="ClientStatusResponse.connecting_to_ssid">
             <td><code>connecting_to_ssid</code></td>
             <td>
                 <code>vector&lt;uint8&gt;[32]</code>
@@ -449,28 +449,28 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ConnectRequest.ssid">
             <td><code>ssid</code></td>
             <td>
                 <code>vector&lt;uint8&gt;[32]</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="ConnectRequest.credential">
             <td><code>credential</code></td>
             <td>
                 <code><a class='link' href='#Credential'>Credential</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="ConnectRequest.radio_cfg">
             <td><code>radio_cfg</code></td>
             <td>
                 <code><a class='link' href='#RadioConfig'>RadioConfig</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="ConnectRequest.deprecated_scan_type">
             <td><code>deprecated_scan_type</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.common/'>fuchsia.wlan.common</a>/<a class='link' href='../fuchsia.wlan.common/#ScanType'>ScanType</a></code>
@@ -499,14 +499,14 @@ currently SoftMAC still honor this argument.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MeshConfig.mesh_id">
             <td><code>mesh_id</code></td>
             <td>
                 <code>vector&lt;uint8&gt;[32]</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="MeshConfig.channel">
             <td><code>channel</code></td>
             <td>
                 <code>uint8</code>
@@ -522,42 +522,42 @@ currently SoftMAC still honor this argument.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RadioConfig.override_phy">
             <td><code>override_phy</code></td>
             <td>
                 <code>bool</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="RadioConfig.phy">
             <td><code>phy</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.common/'>fuchsia.wlan.common</a>/<a class='link' href='../fuchsia.wlan.common/#PHY'>PHY</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="RadioConfig.override_cbw">
             <td><code>override_cbw</code></td>
             <td>
                 <code>bool</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="RadioConfig.cbw">
             <td><code>cbw</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.common/'>fuchsia.wlan.common</a>/<a class='link' href='../fuchsia.wlan.common/#CBW'>CBW</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="RadioConfig.override_primary_chan">
             <td><code>override_primary_chan</code></td>
             <td>
                 <code>bool</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="RadioConfig.primary_chan">
             <td><code>primary_chan</code></td>
             <td>
                 <code>uint8</code>
@@ -573,14 +573,14 @@ currently SoftMAC still honor this argument.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ScanError.code">
             <td><code>code</code></td>
             <td>
                 <code><a class='link' href='#ScanErrorCode'>ScanErrorCode</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="ScanError.message">
             <td><code>message</code></td>
             <td>
                 <code>string</code>
@@ -596,14 +596,14 @@ currently SoftMAC still honor this argument.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ScanRequest.timeout">
             <td><code>timeout</code></td>
             <td>
                 <code>uint8</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="ScanRequest.scan_type">
             <td><code>scan_type</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.common/'>fuchsia.wlan.common</a>/<a class='link' href='../fuchsia.wlan.common/#ScanType'>ScanType</a></code>
@@ -625,23 +625,23 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ConnectResultCode.SUCCESS">
             <td><code>SUCCESS</code></td>
             <td><code>0</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ConnectResultCode.CANCELED">
             <td><code>CANCELED</code></td>
             <td><code>1</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ConnectResultCode.FAILED">
             <td><code>FAILED</code></td>
             <td><code>2</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ConnectResultCode.WRONG_CREDENTIAL_TYPE">
             <td><code>WRONG_CREDENTIAL_TYPE</code></td>
             <td><code>3</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ConnectResultCode.CREDENTIAL_REJECTED">
             <td><code>CREDENTIAL_REJECTED</code></td>
             <td><code>4</code></td>
             <td></td>
@@ -655,11 +655,11 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="GetMeshPathTableResultCode.SUCCESS">
             <td><code>SUCCESS</code></td>
             <td><code>0</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="GetMeshPathTableResultCode.INTERNAL_ERROR">
             <td><code>INTERNAL_ERROR</code></td>
             <td><code>1</code></td>
             <td></td>
@@ -673,23 +673,23 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="JoinMeshResultCode.SUCCESS">
             <td><code>SUCCESS</code></td>
             <td><code>0</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="JoinMeshResultCode.CANCELED">
             <td><code>CANCELED</code></td>
             <td><code>1</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="JoinMeshResultCode.INTERNAL_ERROR">
             <td><code>INTERNAL_ERROR</code></td>
             <td><code>2</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="JoinMeshResultCode.INVALID_ARGUMENTS">
             <td><code>INVALID_ARGUMENTS</code></td>
             <td><code>3</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="JoinMeshResultCode.DFS_UNSUPPORTED">
             <td><code>DFS_UNSUPPORTED</code></td>
             <td><code>4</code></td>
             <td></td>
@@ -703,11 +703,11 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="LeaveMeshResultCode.SUCCESS">
             <td><code>SUCCESS</code></td>
             <td><code>0</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="LeaveMeshResultCode.INTERNAL_ERROR">
             <td><code>INTERNAL_ERROR</code></td>
             <td><code>1</code></td>
             <td></td>
@@ -722,43 +722,43 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Protection.UNKNOWN">
             <td><code>UNKNOWN</code></td>
             <td><code>0</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Protection.OPEN">
             <td><code>OPEN</code></td>
             <td><code>1</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Protection.WEP">
             <td><code>WEP</code></td>
             <td><code>2</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Protection.WPA1">
             <td><code>WPA1</code></td>
             <td><code>3</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Protection.WPA1_WPA2_PERSONAL">
             <td><code>WPA1_WPA2_PERSONAL</code></td>
             <td><code>4</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Protection.WPA2_PERSONAL">
             <td><code>WPA2_PERSONAL</code></td>
             <td><code>5</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Protection.WPA2_WPA3_PERSONAL">
             <td><code>WPA2_WPA3_PERSONAL</code></td>
             <td><code>6</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Protection.WPA3_PERSONAL">
             <td><code>WPA3_PERSONAL</code></td>
             <td><code>7</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Protection.WPA2_ENTERPRISE">
             <td><code>WPA2_ENTERPRISE</code></td>
             <td><code>8</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Protection.WPA3_ENTERPRISE">
             <td><code>WPA3_ENTERPRISE</code></td>
             <td><code>9</code></td>
             <td></td>
@@ -772,11 +772,11 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ScanErrorCode.NOT_SUPPORTED">
             <td><code>NOT_SUPPORTED</code></td>
             <td><code>1</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ScanErrorCode.INTERNAL_ERROR">
             <td><code>INTERNAL_ERROR</code></td>
             <td><code>2</code></td>
             <td></td>
@@ -790,35 +790,35 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="StartApResultCode.SUCCESS">
             <td><code>SUCCESS</code></td>
             <td><code>0</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="StartApResultCode.ALREADY_STARTED">
             <td><code>ALREADY_STARTED</code></td>
             <td><code>1</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="StartApResultCode.INTERNAL_ERROR">
             <td><code>INTERNAL_ERROR</code></td>
             <td><code>2</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="StartApResultCode.CANCELED">
             <td><code>CANCELED</code></td>
             <td><code>3</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="StartApResultCode.TIMED_OUT">
             <td><code>TIMED_OUT</code></td>
             <td><code>4</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="StartApResultCode.PREVIOUS_START_IN_PROGRESS">
             <td><code>PREVIOUS_START_IN_PROGRESS</code></td>
             <td><code>5</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="StartApResultCode.INVALID_ARGUMENTS">
             <td><code>INVALID_ARGUMENTS</code></td>
             <td><code>6</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="StartApResultCode.DFS_UNSUPPORTED">
             <td><code>DFS_UNSUPPORTED</code></td>
             <td><code>7</code></td>
             <td></td>
@@ -832,15 +832,15 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="StopApResultCode.SUCCESS">
             <td><code>SUCCESS</code></td>
             <td><code>0</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="StopApResultCode.INTERNAL_ERROR">
             <td><code>INTERNAL_ERROR</code></td>
             <td><code>1</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="StopApResultCode.TIMED_OUT">
             <td><code>TIMED_OUT</code></td>
             <td><code>2</code></td>
             <td></td>
@@ -858,21 +858,21 @@ Type: <code>uint32</code>
 <p>Information required to connect to a protected network.</p>
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Credential.none">
             <td><code>none</code></td>
             <td>
                 <code><a class='link' href='#Empty'>Empty</a></code>
             </td>
             <td><p>The network does not use credentials (open networks).</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Credential.password">
             <td><code>password</code></td>
             <td>
                 <code>vector&lt;uint8&gt;</code>
             </td>
             <td><p>Plaintext password (handled as binary data).</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Credential.psk">
             <td><code>psk</code></td>
             <td>
                 <code>vector&lt;uint8&gt;</code>

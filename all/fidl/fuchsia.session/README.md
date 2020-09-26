@@ -374,7 +374,7 @@ and validate annotation entries based on their own conventions.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Annotation.key">
             <td><code>key</code></td>
             <td>
                 <code>string</code>
@@ -382,7 +382,7 @@ and validate annotation entries based on their own conventions.</p>
             <td><p>An identfier for this annotation.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Annotation.value">
             <td><code>value</code></td>
             <td>
                 <code><a class='link' href='#Value'>Value</a>?</code>
@@ -399,7 +399,7 @@ and validate annotation entries based on their own conventions.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ElementController_GetAnnotations_Response.annotations">
             <td><code>annotations</code></td>
             <td>
                 <code><a class='link' href='#Annotations'>Annotations</a></code>
@@ -458,7 +458,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="AnnotationError.REJECTED">
             <td><code>REJECTED</code></td>
             <td><code>1</code></td>
             <td><p>The session rejected the provided annotations.</p>
@@ -469,7 +469,7 @@ type constraints, such as:</p>
 <li>The total number of annotations on an element exceeds <code>MAX</code></li>
 </ul>
 </td>
-        </tr><tr>
+        </tr><tr id="AnnotationError.NOT_FOUND">
             <td><code>NOT_FOUND</code></td>
             <td><code>2</code></td>
             <td><p>The annotations on an element could not be returned.</p>
@@ -486,12 +486,12 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="LaunchSessionError.NOT_FOUND">
             <td><code>NOT_FOUND</code></td>
             <td><code>1</code></td>
             <td><p>There was an error resolving the session's component URL.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="LaunchSessionError.FAILED">
             <td><code>FAILED</code></td>
             <td><code>2</code></td>
             <td><p>The session failed to launch.</p>
@@ -507,12 +507,12 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ProposeElementError.NOT_FOUND">
             <td><code>NOT_FOUND</code></td>
             <td><code>1</code></td>
             <td><p>The element's component URL could not be resolved.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ProposeElementError.REJECTED">
             <td><code>REJECTED</code></td>
             <td><code>2</code></td>
             <td><p>The session rejected the proposal to add the element.</p>
@@ -529,12 +529,12 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ViewControllerEpitaph.INVALID_VIEW_SPEC">
             <td><code>INVALID_VIEW_SPEC</code></td>
             <td><code>1</code></td>
             <td><p>The provided <code>ViewSpec</code> was missing a valid <code>ViewHolderToken</code>.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ViewControllerEpitaph.REJECTED">
             <td><code>REJECTED</code></td>
             <td><code>2</code></td>
             <td><p>The presenter rejected the request to present the view.</p>
@@ -555,7 +555,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="Annotations.custom_annotations">
             <td>1</td>
             <td><code>custom_annotations</code></td>
             <td>
@@ -575,7 +575,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="ElementSpec.component_url">
             <td>1</td>
             <td><code>component_url</code></td>
             <td>
@@ -583,7 +583,7 @@ Type: <code>uint32</code>
             </td>
             <td><p>The component URL of the element. Required.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ElementSpec.annotations">
             <td>2</td>
             <td><code>annotations</code></td>
             <td>
@@ -591,7 +591,7 @@ Type: <code>uint32</code>
             </td>
             <td><p>Initial annotations on the element. Optional.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ElementSpec.additional_services">
             <td>3</td>
             <td><code>additional_services</code></td>
             <td>
@@ -611,7 +611,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="SessionConfiguration.session_url">
             <td>1</td>
             <td><code>session_url</code></td>
             <td>
@@ -631,7 +631,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="ViewSpec.view_holder_token">
             <td>1</td>
             <td><code>view_holder_token</code></td>
             <td>
@@ -639,7 +639,7 @@ Type: <code>uint32</code>
             </td>
             <td><p>The view holder token for the presented view.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ViewSpec.view_ref">
             <td>2</td>
             <td><code>view_ref</code></td>
             <td>
@@ -647,7 +647,7 @@ Type: <code>uint32</code>
             </td>
             <td><p>The <code>ViewRef</code> of the presented view.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ViewSpec.annotations">
             <td>3</td>
             <td><code>annotations</code></td>
             <td>
@@ -674,13 +674,13 @@ an annotation, the presenter can expect that annotation to be passed back in
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="ElementController_GetAnnotations_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#ElementController_GetAnnotations_Response'>ElementController_GetAnnotations_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ElementController_GetAnnotations_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#AnnotationError'>AnnotationError</a></code>
@@ -693,13 +693,13 @@ an annotation, the presenter can expect that annotation to be passed back in
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="ElementController_SetAnnotations_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#ElementController_SetAnnotations_Response'>ElementController_SetAnnotations_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ElementController_SetAnnotations_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#AnnotationError'>AnnotationError</a></code>
@@ -712,13 +712,13 @@ an annotation, the presenter can expect that annotation to be passed back in
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="ElementManager_ProposeElement_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#ElementManager_ProposeElement_Response'>ElementManager_ProposeElement_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="ElementManager_ProposeElement_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#ProposeElementError'>ProposeElementError</a></code>
@@ -731,13 +731,13 @@ an annotation, the presenter can expect that annotation to be passed back in
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Launcher_LaunchSession_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Launcher_LaunchSession_Response'>Launcher_LaunchSession_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Launcher_LaunchSession_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#LaunchSessionError'>LaunchSessionError</a></code>
@@ -750,13 +750,13 @@ an annotation, the presenter can expect that annotation to be passed back in
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Launcher_RestartSession_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Launcher_RestartSession_Response'>Launcher_RestartSession_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Launcher_RestartSession_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#LaunchSessionError'>LaunchSessionError</a></code>
@@ -771,13 +771,13 @@ an annotation, the presenter can expect that annotation to be passed back in
 <p>The actual field used depends on the type of annotation.</p>
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Value.text">
             <td><code>text</code></td>
             <td>
                 <code>string</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Value.buffer">
             <td><code>buffer</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>

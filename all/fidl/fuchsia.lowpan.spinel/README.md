@@ -297,7 +297,7 @@ Type: <code>int32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Error.UNSPECIFIED">
             <td><code>UNSPECIFIED</code></td>
             <td><code>1</code></td>
             <td><p>An unspecified error has occurred. This error type should be
@@ -307,7 +307,7 @@ will be present in the logs.</p>
 <p>Run-time Remediation: Close and re-open the device and attempt to use it.
 If the error persists, indicate trouble to a higher level and stop.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Error.OUTBOUND_FRAME_TOO_LARGE">
             <td><code>OUTBOUND_FRAME_TOO_LARGE</code></td>
             <td><code>2</code></td>
             <td><p><code>SendFrame()</code> was called with a frame that was larger than what
@@ -319,7 +319,7 @@ frame size supported by the Device.</p>
 <code>fuchsia.lowpan.spinel::Device</code> protocol.</p>
 <p>This error is only emitted via <code>-&gt;OnError()</code>.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Error.INBOUND_FRAME_TOO_LARGE">
             <td><code>INBOUND_FRAME_TOO_LARGE</code></td>
             <td><code>3</code></td>
             <td><p>The remote device tried to send us a frame that was too large.</p>
@@ -328,7 +328,7 @@ misconfiguration of some sort.</p>
 <p>Run-time Remediation: The device should be reset and re-initialized.</p>
 <p>This error is only emitted via <code>-&gt;OnError()</code>.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Error.INBOUND_FRAME_CORRUPT">
             <td><code>INBOUND_FRAME_CORRUPT</code></td>
             <td><code>4</code></td>
             <td><p>Garbage-bytes/corruption detected on inbound frame.</p>
@@ -340,7 +340,7 @@ spinel reset frame or by closing and re-opening) and then
 re-initialized.</p>
 <p>This error is only emitted via <code>-&gt;OnError()</code>.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Error.IO_ERROR">
             <td><code>IO_ERROR</code></td>
             <td><code>5</code></td>
             <td><p>An I/O error has occurred.</p>
@@ -349,7 +349,7 @@ re-initialized.</p>
 the error persists, indicate trouble to a higher level (for example,
 presenting a UI message indicating a malfunction) and stop.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Error.CLOSED">
             <td><code>CLOSED</code></td>
             <td><code>6</code></td>
             <td><p>This operation cannot be performed while the Spinel device is closed.</p>
@@ -370,13 +370,13 @@ presenting a UI message indicating a malfunction) and stop.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="DeviceSetup_SetChannel_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#DeviceSetup_SetChannel_Response'>DeviceSetup_SetChannel_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="DeviceSetup_SetChannel_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -389,13 +389,13 @@ presenting a UI message indicating a malfunction) and stop.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Device_Close_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Device_Close_Response'>Device_Close_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Device_Close_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
@@ -408,13 +408,13 @@ presenting a UI message indicating a malfunction) and stop.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Device_Open_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Device_Open_Response'>Device_Open_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Device_Open_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>

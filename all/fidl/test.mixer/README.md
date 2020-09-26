@@ -13,7 +13,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ExampleStruct.s">
             <td><code>s</code></td>
             <td>
                 <code>string</code>
@@ -35,7 +35,7 @@ Type: <code>uint8</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ExampleEnum.E">
             <td><code>E</code></td>
             <td><code>1</code></td>
             <td></td>
@@ -54,7 +54,7 @@ Type: <code>uint8</code>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="ExampleTable.s">
             <td>1</td>
             <td><code>s</code></td>
             <td>
@@ -72,7 +72,7 @@ Type: <code>uint8</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="ExampleFlexibleUnion.s">
             <td><code>s</code></td>
             <td>
                 <code>string</code>
@@ -85,7 +85,7 @@ Type: <code>uint8</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="ExampleStrictUnion.s">
             <td><code>s</code></td>
             <td>
                 <code>string</code>
@@ -105,7 +105,7 @@ Type: <code>uint8</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ExampleBits.B">
             <td>B</td>
             <td>1</td>
             <td></td>

@@ -127,13 +127,13 @@ which should be used to encrypt the account data sent through
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="AccountTransfer_CompleteAccountTransfer_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#AccountTransfer_CompleteAccountTransfer_Response'>AccountTransfer_CompleteAccountTransfer_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="AccountTransfer_CompleteAccountTransfer_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.identity.account/'>fuchsia.identity.account</a>/<a class='link' href='../fuchsia.identity.account/#Error'>Error</a></code>

@@ -13,21 +13,21 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ExecuteImmediateCommandsRequest.context_id">
             <td><code>context_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="ExecuteImmediateCommandsRequest.command_data">
             <td><code>command_data</code></td>
             <td>
                 <code>vector&lt;uint8&gt;[2048]</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="ExecuteImmediateCommandsRequest.semaphores">
             <td><code>semaphores</code></td>
             <td>
                 <code>vector&lt;uint64&gt;</code>

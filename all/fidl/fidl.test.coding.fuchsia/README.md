@@ -785,21 +785,21 @@ instead.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Inline0.padding">
             <td><code>padding</code></td>
             <td>
                 <code>uint64</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Inline0.L1">
             <td><code>L1</code></td>
             <td>
                 <code><a class='link' href='#Inline1'>Inline1</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Inline0.h">
             <td><code>h</code></td>
             <td>
                 <code>handle&lt;handle&gt;</code>
@@ -815,21 +815,21 @@ instead.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Inline1.h">
             <td><code>h</code></td>
             <td>
                 <code>handle&lt;handle&gt;</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Inline1.l2">
             <td><code>l2</code></td>
             <td>
                 <code><a class='link' href='#Inline2'>Inline2</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Inline1.padding">
             <td><code>padding</code></td>
             <td>
                 <code>uint64</code>
@@ -845,21 +845,21 @@ instead.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Inline2.padding">
             <td><code>padding</code></td>
             <td>
                 <code>uint64</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Inline2.l3">
             <td><code>l3</code></td>
             <td>
                 <code><a class='link' href='#Inline3'>Inline3</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Inline2.h">
             <td><code>h</code></td>
             <td>
                 <code>handle&lt;handle&gt;</code>
@@ -875,14 +875,14 @@ instead.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Inline3.padding">
             <td><code>padding</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Inline3.h">
             <td><code>h</code></td>
             <td>
                 <code>handle&lt;handle&gt;</code>
@@ -898,7 +898,7 @@ instead.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MaybeRecurseHelper.more">
             <td><code>more</code></td>
             <td>
                 <code><a class='link' href='#MaybeRecurse'>MaybeRecurse</a>?</code>
@@ -914,7 +914,7 @@ instead.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="NonnullableHandleArray.handles">
             <td><code>handles</code></td>
             <td>
                 <code>handle[4]</code>
@@ -930,35 +930,35 @@ instead.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="OutOfLine0.padding">
             <td><code>padding</code></td>
             <td>
                 <code>uint64</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="OutOfLine0.l1_absent">
             <td><code>l1_absent</code></td>
             <td>
                 <code><a class='link' href='#OutOfLine1'>OutOfLine1</a>?</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="OutOfLine0.l1_inline">
             <td><code>l1_inline</code></td>
             <td>
                 <code><a class='link' href='#OutOfLine1'>OutOfLine1</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="OutOfLine0.h">
             <td><code>h</code></td>
             <td>
                 <code>handle&lt;handle&gt;</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="OutOfLine0.l1_present">
             <td><code>l1_present</code></td>
             <td>
                 <code><a class='link' href='#OutOfLine1'>OutOfLine1</a>?</code>
@@ -974,35 +974,35 @@ instead.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="OutOfLine1.h">
             <td><code>h</code></td>
             <td>
                 <code>handle&lt;handle&gt;</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="OutOfLine1.l2_present">
             <td><code>l2_present</code></td>
             <td>
                 <code><a class='link' href='#OutOfLine2'>OutOfLine2</a>?</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="OutOfLine1.l2_inline">
             <td><code>l2_inline</code></td>
             <td>
                 <code><a class='link' href='#OutOfLine2'>OutOfLine2</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="OutOfLine1.l2_absent">
             <td><code>l2_absent</code></td>
             <td>
                 <code><a class='link' href='#OutOfLine2'>OutOfLine2</a>?</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="OutOfLine1.padding">
             <td><code>padding</code></td>
             <td>
                 <code>uint64</code>
@@ -1018,28 +1018,28 @@ instead.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="OutOfLine2.padding">
             <td><code>padding</code></td>
             <td>
                 <code>uint64</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="OutOfLine2.l3_present">
             <td><code>l3_present</code></td>
             <td>
                 <code><a class='link' href='#OutOfLine3'>OutOfLine3</a>?</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="OutOfLine2.l3_absent">
             <td><code>l3_absent</code></td>
             <td>
                 <code><a class='link' href='#OutOfLine3'>OutOfLine3</a>?</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="OutOfLine2.l3_inline">
             <td><code>l3_inline</code></td>
             <td>
                 <code><a class='link' href='#OutOfLine3'>OutOfLine3</a></code>
@@ -1055,14 +1055,14 @@ instead.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="OutOfLine3.padding">
             <td><code>padding</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="OutOfLine3.h">
             <td><code>h</code></td>
             <td>
                 <code>handle&lt;handle&gt;</code>
@@ -1078,14 +1078,14 @@ instead.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StructWithHandle.h">
             <td><code>h</code></td>
             <td>
                 <code>handle&lt;handle&gt;</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="StructWithHandle.foo">
             <td><code>foo</code></td>
             <td>
                 <code>int32</code>
@@ -1101,21 +1101,21 @@ instead.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StructWithManyHandles.h1">
             <td><code>h1</code></td>
             <td>
                 <code>handle&lt;handle&gt;</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="StructWithManyHandles.h2">
             <td><code>h2</code></td>
             <td>
                 <code>handle&lt;handle&gt;</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="StructWithManyHandles.hs">
             <td><code>hs</code></td>
             <td>
                 <code>vector&lt;handle&gt;[2]</code>
@@ -1137,7 +1137,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="TestEnum.ONE">
             <td><code>ONE</code></td>
             <td><code>1</code></td>
             <td></td>
@@ -1156,14 +1156,14 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="SmallerTableOfStructWithHandle.">
             <td>1</td>
             <td><code></code></td>
             <td>
                 <code></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="SmallerTableOfStructWithHandle.b">
             <td>2</td>
             <td><code>b</code></td>
             <td>
@@ -1181,14 +1181,14 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="TableOfStructWithHandle.a">
             <td>1</td>
             <td><code>a</code></td>
             <td>
                 <code><a class='link' href='#StructWithHandle'>StructWithHandle</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="TableOfStructWithHandle.b">
             <td>2</td>
             <td><code>b</code></td>
             <td>
@@ -1206,13 +1206,13 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="MaybeRecurse.h">
             <td><code>h</code></td>
             <td>
                 <code>handle&lt;handle&gt;</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="MaybeRecurse.more">
             <td><code>more</code></td>
             <td>
                 <code><a class='link' href='#MaybeRecurseHelper'>MaybeRecurseHelper</a></code>
@@ -1225,19 +1225,19 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="MultipleHandlesUnion.h">
             <td><code>h</code></td>
             <td>
                 <code>handle&lt;handle&gt;</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="MultipleHandlesUnion.hs">
             <td><code>hs</code></td>
             <td>
                 <code>handle[2]</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="MultipleHandlesUnion.hss">
             <td><code>hss</code></td>
             <td>
                 <code>[2]</code>
@@ -1250,7 +1250,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="SingleHandleUnion.h0">
             <td><code>h0</code></td>
             <td>
                 <code>handle&lt;handle&gt;</code>

@@ -189,14 +189,14 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Color.id">
             <td><code>id</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Color.name">
             <td><code>name</code></td>
             <td>
                 <code>string[32]</code>
@@ -227,15 +227,15 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="LocationType.MUSEUM">
             <td><code>MUSEUM</code></td>
             <td><code>1</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="LocationType.AIRPORT">
             <td><code>AIRPORT</code></td>
             <td><code>2</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="LocationType.RESTAURANT">
             <td><code>RESTAURANT</code></td>
             <td><code>3</code></td>
             <td></td>
@@ -254,21 +254,21 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="User.">
             <td>1</td>
             <td><code></code></td>
             <td>
                 <code></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="User.age">
             <td>2</td>
             <td><code>age</code></td>
             <td>
                 <code>uint8</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="User.name">
             <td>3</td>
             <td><code>name</code></td>
             <td>
@@ -286,19 +286,19 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="JsonValue.">
             <td><code></code></td>
             <td>
                 <code></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="JsonValue.int_value">
             <td><code>int_value</code></td>
             <td>
                 <code>int32</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="JsonValue.string_value">
             <td><code>string_value</code></td>
             <td>
                 <code>string[32]</code>
@@ -318,15 +318,15 @@ Type: <code>uint16</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="FileMode.READ">
             <td>READ</td>
             <td>1</td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="FileMode.WRITE">
             <td>WRITE</td>
             <td>2</td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="FileMode.EXECUTE">
             <td>EXECUTE</td>
             <td>4</td>
             <td></td>

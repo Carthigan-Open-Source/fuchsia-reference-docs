@@ -69,14 +69,14 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ArraysOfPoints.p">
             <td><code>p</code></td>
             <td>
                 <code>[4]</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="ArraysOfPoints.more_points">
             <td><code>more_points</code></td>
             <td>
                 <code><a class='link' href='#ArraysOfPoints'>ArraysOfPoints</a>?</code>
@@ -92,14 +92,14 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Point.x">
             <td><code>x</code></td>
             <td>
                 <code>int32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Point.y">
             <td><code>y</code></td>
             <td>
                 <code>int32</code>
@@ -115,7 +115,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="VectorOfDirections.d">
             <td><code>d</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#Direction'>Direction</a>&gt;[4]</code>
@@ -131,7 +131,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="VectorOfPoints.p">
             <td><code>p</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#Point'>Point</a>&gt;[4]</code>
@@ -153,19 +153,19 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Direction.Up">
             <td><code>Up</code></td>
             <td><code>0</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Direction.Down">
             <td><code>Down</code></td>
             <td><code>1</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Direction.Left">
             <td><code>Left</code></td>
             <td><code>2</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Direction.Right">
             <td><code>Right</code></td>
             <td><code>3</code></td>
             <td></td>
@@ -182,13 +182,13 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Points.one_point">
             <td><code>one_point</code></td>
             <td>
                 <code><a class='link' href='#Point'>Point</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Points.many_points">
             <td><code>many_points</code></td>
             <td>
                 <code><a class='link' href='#ArraysOfPoints'>ArraysOfPoints</a></code>

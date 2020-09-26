@@ -38,7 +38,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FailedOutcome.message">
             <td><code>message</code></td>
             <td>
                 <code>string</code>
@@ -54,7 +54,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SuccessOutcome.backstop_nanos">
             <td><code>backstop_nanos</code></td>
             <td>
                 <code>int64</code>
@@ -77,13 +77,13 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="TestOutcome.success">
             <td><code>success</code></td>
             <td>
                 <code><a class='link' href='#SuccessOutcome'>SuccessOutcome</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="TestOutcome.failed">
             <td><code>failed</code></td>
             <td>
                 <code><a class='link' href='#FailedOutcome'>FailedOutcome</a></code>

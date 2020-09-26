@@ -40,7 +40,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Info.is_sink">
             <td><code>is_sink</code></td>
             <td>
                 <code>bool</code>
@@ -48,7 +48,7 @@
             <td><p>Whether or not this device is a MIDI sink</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Info.is_source">
             <td><code>is_source</code></td>
             <td>
                 <code>bool</code>

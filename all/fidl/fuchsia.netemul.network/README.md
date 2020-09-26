@@ -574,7 +574,7 @@ Networks and endpoints created by Setup are tied to the lifecycle of the SetupHa
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="EndpointConfig.mtu">
             <td><code>mtu</code></td>
             <td>
                 <code>uint16</code>
@@ -582,7 +582,7 @@ Networks and endpoints created by Setup are tied to the lifecycle of the SetupHa
             <td><p>Fake ethernet mtu.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="EndpointConfig.mac">
             <td><code>mac</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#MacAddress'>MacAddress</a>?</code>
@@ -591,7 +591,7 @@ Networks and endpoints created by Setup are tied to the lifecycle of the SetupHa
 using endpoint name as seed.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="EndpointConfig.backing">
             <td><code>backing</code></td>
             <td>
                 <code><a class='link' href='#EndpointBacking'>EndpointBacking</a></code>
@@ -609,7 +609,7 @@ using endpoint name as seed.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="EndpointSetup.name">
             <td><code>name</code></td>
             <td>
                 <code>string</code>
@@ -617,7 +617,7 @@ using endpoint name as seed.</p>
             <td><p>Endpoint name, must be unique in network context.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="EndpointSetup.config">
             <td><code>config</code></td>
             <td>
                 <code><a class='link' href='#EndpointConfig'>EndpointConfig</a>?</code>
@@ -626,7 +626,7 @@ using endpoint name as seed.</p>
 Default values are: mtu = 1500, backing = ETHERTAP, mac = randomized.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="EndpointSetup.link_up">
             <td><code>link_up</code></td>
             <td>
                 <code>bool</code>
@@ -644,7 +644,7 @@ Default values are: mtu = 1500, backing = ETHERTAP, mac = randomized.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="LatencyConfig.average">
             <td><code>average</code></td>
             <td>
                 <code>uint64</code>
@@ -652,7 +652,7 @@ Default values are: mtu = 1500, backing = ETHERTAP, mac = randomized.</p>
             <td><p>Average latency, in ms.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="LatencyConfig.std_dev">
             <td><code>std_dev</code></td>
             <td>
                 <code>uint64</code>
@@ -670,7 +670,7 @@ Default values are: mtu = 1500, backing = ETHERTAP, mac = randomized.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="NetworkSetup.name">
             <td><code>name</code></td>
             <td>
                 <code>string</code>
@@ -678,7 +678,7 @@ Default values are: mtu = 1500, backing = ETHERTAP, mac = randomized.</p>
             <td><p>Network name, must be unique in network context.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="NetworkSetup.config">
             <td><code>config</code></td>
             <td>
                 <code><a class='link' href='#NetworkConfig'>NetworkConfig</a></code>
@@ -686,7 +686,7 @@ Default values are: mtu = 1500, backing = ETHERTAP, mac = randomized.</p>
             <td><p>NetworkConfig to use when creating network.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="NetworkSetup.endpoints">
             <td><code>endpoints</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#EndpointSetup'>EndpointSetup</a>&gt;</code>
@@ -704,7 +704,7 @@ Default values are: mtu = 1500, backing = ETHERTAP, mac = randomized.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ReorderConfig.store_buff">
             <td><code>store_buff</code></td>
             <td>
                 <code>uint32</code>
@@ -712,7 +712,7 @@ Default values are: mtu = 1500, backing = ETHERTAP, mac = randomized.</p>
             <td><p>Size of buffer, in packets, to store and forward with randomized order.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="ReorderConfig.tick">
             <td><code>tick</code></td>
             <td>
                 <code>uint64</code>
@@ -737,12 +737,12 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="EndpointBacking.ETHERTAP">
             <td><code>ETHERTAP</code></td>
             <td><code>1</code></td>
             <td><p>Endpoint backed by ethertap device.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="EndpointBacking.NETWORK_DEVICE">
             <td><code>NETWORK_DEVICE</code></td>
             <td><code>2</code></td>
             <td><p>Endpoint backed by a network-tun device.
@@ -764,7 +764,7 @@ The created <code>fuchsia.hardware.network.Device</code> always acts as a virtua
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="NetworkConfig.latency">
             <td>1</td>
             <td><code>latency</code></td>
             <td>
@@ -772,7 +772,7 @@ The created <code>fuchsia.hardware.network.Device</code> always acts as a virtua
             </td>
             <td><p>Latency configuration.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="NetworkConfig.packet_loss">
             <td>2</td>
             <td><code>packet_loss</code></td>
             <td>
@@ -780,7 +780,7 @@ The created <code>fuchsia.hardware.network.Device</code> always acts as a virtua
             </td>
             <td><p>Packet loss configuration.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="NetworkConfig.reorder">
             <td>3</td>
             <td><code>reorder</code></td>
             <td>
@@ -800,14 +800,14 @@ The created <code>fuchsia.hardware.network.Device</code> always acts as a virtua
 <p>A connection to an endpoint's underlying protocol.</p>
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="DeviceConnection.ethernet">
             <td><code>ethernet</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.hardware.ethernet/'>fuchsia.hardware.ethernet</a>/<a class='link' href='../fuchsia.hardware.ethernet/#Device'>Device</a></code>
             </td>
             <td><p>Set if the endpoint's backing is <code>ETHERTAP</code>.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="DeviceConnection.network_device">
             <td><code>network_device</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.network</a>/<a class='link' href='../fuchsia.hardware.network/#DeviceInstance'>DeviceInstance</a></code>
@@ -822,7 +822,7 @@ The created <code>fuchsia.hardware.network.Device</code> always acts as a virtua
 <p>Provides emulated packet loss configuration.</p>
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="LossConfig.random_rate">
             <td><code>random_rate</code></td>
             <td>
                 <code>uint8</code>

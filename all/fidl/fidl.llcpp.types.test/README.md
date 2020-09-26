@@ -164,7 +164,7 @@ do:</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CopyableStruct.x">
             <td><code>x</code></td>
             <td>
                 <code>int32</code>
@@ -190,7 +190,7 @@ do:</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FooRequest.bar">
             <td><code>bar</code></td>
             <td>
                 <code>int32</code>
@@ -206,7 +206,7 @@ do:</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FooResponse.bar">
             <td><code>bar</code></td>
             <td>
                 <code>int32</code>
@@ -222,7 +222,7 @@ do:</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MoveOnlyStruct.h">
             <td><code>h</code></td>
             <td>
                 <code>handle&lt;handle&gt;?</code>
@@ -238,7 +238,7 @@ do:</li>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TestStrictXUnionInStruct.xu">
             <td><code>xu</code></td>
             <td>
                 <code><a class='link' href='#TestStrictXUnion'>TestStrictXUnion</a></code>
@@ -260,7 +260,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Enum.VALUE_0">
             <td><code>VALUE_0</code></td>
             <td><code>0</code></td>
             <td></td>
@@ -292,21 +292,21 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="SampleTable.x">
             <td>1</td>
             <td><code>x</code></td>
             <td>
                 <code>uint8</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="SampleTable.y">
             <td>2</td>
             <td><code>y</code></td>
             <td>
                 <code>uint8</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="SampleTable.vector_of_struct">
             <td>3</td>
             <td><code>vector_of_struct</code></td>
             <td>
@@ -324,21 +324,21 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="TableWithSubTables.t">
             <td>1</td>
             <td><code>t</code></td>
             <td>
                 <code><a class='link' href='#SampleTable'>SampleTable</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="TableWithSubTables.vt">
             <td>2</td>
             <td><code>vt</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#SampleTable'>SampleTable</a>&gt;</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="TableWithSubTables.at">
             <td>3</td>
             <td><code>at</code></td>
             <td>
@@ -356,7 +356,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="TestResourceTable.x">
             <td>1</td>
             <td><code>x</code></td>
             <td>
@@ -374,7 +374,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="TestTable.x">
             <td>1</td>
             <td><code>x</code></td>
             <td>
@@ -392,7 +392,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="TestNonResourceXUnion.primitive">
             <td><code>primitive</code></td>
             <td>
                 <code>int32</code>
@@ -405,13 +405,13 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="TestStrictXUnion.primitive">
             <td><code>primitive</code></td>
             <td>
                 <code>int32</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="TestStrictXUnion.copyable">
             <td><code>copyable</code></td>
             <td>
                 <code><a class='link' href='#CopyableStruct'>CopyableStruct</a></code>
@@ -425,19 +425,19 @@ Type: <code>uint32</code>
 <p>Verifies that user code can manipulate these union payloads.</p>
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="TestUnion.primitive">
             <td><code>primitive</code></td>
             <td>
                 <code>int32</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="TestUnion.copyable">
             <td><code>copyable</code></td>
             <td>
                 <code><a class='link' href='#CopyableStruct'>CopyableStruct</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="TestUnion.move_only">
             <td><code>move_only</code></td>
             <td>
                 <code><a class='link' href='#MoveOnlyStruct'>MoveOnlyStruct</a></code>
@@ -450,19 +450,19 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="TestXUnion.primitive">
             <td><code>primitive</code></td>
             <td>
                 <code>int32</code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="TestXUnion.copyable">
             <td><code>copyable</code></td>
             <td>
                 <code><a class='link' href='#CopyableStruct'>CopyableStruct</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="TestXUnion.h">
             <td><code>h</code></td>
             <td>
                 <code>handle&lt;handle&gt;</code>
@@ -485,15 +485,15 @@ int, and therefore special casting is required to properly compile.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="SampleBits.B">
             <td>B</td>
             <td>2</td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="SampleBits.D">
             <td>D</td>
             <td>4</td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="SampleBits.E">
             <td>E</td>
             <td>8</td>
             <td></td>

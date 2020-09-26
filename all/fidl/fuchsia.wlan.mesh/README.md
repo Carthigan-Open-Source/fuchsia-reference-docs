@@ -13,21 +13,21 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MeshPath.dest_address">
             <td><code>dest_address</code></td>
             <td>
                 <code>uint8[6]</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="MeshPath.next_hop">
             <td><code>next_hop</code></td>
             <td>
                 <code>uint8[6]</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="MeshPath.metric">
             <td><code>metric</code></td>
             <td>
                 <code>uint32</code>
@@ -43,7 +43,7 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MeshPathTable.paths">
             <td><code>paths</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#MeshPath'>MeshPath</a>&gt;</code>

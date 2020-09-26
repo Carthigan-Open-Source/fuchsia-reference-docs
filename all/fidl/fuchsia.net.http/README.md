@@ -109,7 +109,7 @@ underlying channel.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Header.name">
             <td><code>name</code></td>
             <td>
                 <code>vector&lt;uint8&gt;</code>
@@ -117,7 +117,7 @@ underlying channel.</p>
             <td><p>The name of the header field.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="Header.value">
             <td><code>value</code></td>
             <td>
                 <code>vector&lt;uint8&gt;</code>
@@ -141,28 +141,28 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Error.INTERNAL">
             <td><code>INTERNAL</code></td>
             <td><code>1</code></td>
             <td><p>Some other problem occurred that cannot be classified using one of the
 more specific statuses. Retry is optional.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Error.UNABLE_TO_PARSE">
             <td><code>UNABLE_TO_PARSE</code></td>
             <td><code>2</code></td>
             <td><p>An HTTP parse error.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Error.CHANNEL_CLOSED">
             <td><code>CHANNEL_CLOSED</code></td>
             <td><code>3</code></td>
             <td><p>Indicates a channel (client or body sender) is closed.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Error.CONNECT">
             <td><code>CONNECT</code></td>
             <td><code>4</code></td>
             <td><p>Error occurred while connecting.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Error.DEADLINE_EXCEEDED">
             <td><code>DEADLINE_EXCEEDED</code></td>
             <td><code>5</code></td>
             <td><p>The deadline specified in Request has passed</p>
@@ -186,7 +186,7 @@ agree on the interpretation of the redirect response from the server.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="RedirectTarget.method">
             <td>1</td>
             <td><code>method</code></td>
             <td>
@@ -194,7 +194,7 @@ agree on the interpretation of the redirect response from the server.</p>
             </td>
             <td><p>The HTTP method the server suggested for the redirect.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="RedirectTarget.url">
             <td>2</td>
             <td><code>url</code></td>
             <td>
@@ -202,7 +202,7 @@ agree on the interpretation of the redirect response from the server.</p>
             </td>
             <td><p>The URL the server suggested for the redirect.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="RedirectTarget.referrer">
             <td>3</td>
             <td><code>referrer</code></td>
             <td>
@@ -222,7 +222,7 @@ agree on the interpretation of the redirect response from the server.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="Request.method">
             <td>1</td>
             <td><code>method</code></td>
             <td>
@@ -231,7 +231,7 @@ agree on the interpretation of the redirect response from the server.</p>
             <td><p>The HTTP method if applicable.</p>
 <p>Defaults to &quot;GET&quot;.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Request.url">
             <td>2</td>
             <td><code>url</code></td>
             <td>
@@ -240,7 +240,7 @@ agree on the interpretation of the redirect response from the server.</p>
             <td><p>The URL to load.</p>
 <p>Required.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Request.headers">
             <td>3</td>
             <td><code>headers</code></td>
             <td>
@@ -248,7 +248,7 @@ agree on the interpretation of the redirect response from the server.</p>
             </td>
             <td><p>Additional HTTP request headers.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Request.body">
             <td>4</td>
             <td><code>body</code></td>
             <td>
@@ -258,7 +258,7 @@ agree on the interpretation of the redirect response from the server.</p>
 set to &quot;POST&quot; or &quot;PUT&quot;. If a buffer is used for the body, a
 Content-Length header will automatically be added.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Request.deadline">
             <td>5</td>
             <td><code>deadline</code></td>
             <td>
@@ -279,7 +279,7 @@ provided, the implementation will provide a reasonable default.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="Response.error">
             <td>1</td>
             <td><code>error</code></td>
             <td>
@@ -288,7 +288,7 @@ provided, the implementation will provide a reasonable default.</p>
             <td><p>If the response resulted in a network level error, this field will be
 set.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Response.body">
             <td>2</td>
             <td><code>body</code></td>
             <td>
@@ -296,7 +296,7 @@ set.</p>
             </td>
             <td><p>The response body.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Response.final_url">
             <td>3</td>
             <td><code>final_url</code></td>
             <td>
@@ -304,7 +304,7 @@ set.</p>
             </td>
             <td><p>The final URL of the response, after redirects have been followed.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Response.status_code">
             <td>4</td>
             <td><code>status_code</code></td>
             <td>
@@ -312,7 +312,7 @@ set.</p>
             </td>
             <td><p>The HTTP status code.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Response.status_line">
             <td>5</td>
             <td><code>status_line</code></td>
             <td>
@@ -320,7 +320,7 @@ set.</p>
             </td>
             <td><p>The HTTP status line.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Response.headers">
             <td>6</td>
             <td><code>headers</code></td>
             <td>
@@ -328,7 +328,7 @@ set.</p>
             </td>
             <td><p>The HTTP response headers.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Response.redirect">
             <td>7</td>
             <td><code>redirect</code></td>
             <td>
@@ -348,14 +348,14 @@ set.</p>
 <p>The body of an HTTP request.</p>
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Body.buffer">
             <td><code>buffer</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
             </td>
             <td><p>A buffer that will contain the complete request or response body.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="Body.stream">
             <td><code>stream</code></td>
             <td>
                 <code>handle&lt;socket&gt;</code>

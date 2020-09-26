@@ -84,14 +84,14 @@ without sleeps or timeouts.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="LoggerQuerier_WatchLogs_Response.events">
             <td><code>events</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='../fuchsia.cobalt/'>fuchsia.cobalt</a>/<a class='link' href='../fuchsia.cobalt/#CobaltEvent'>CobaltEvent</a>&gt;[64]</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
+        </tr><tr id="LoggerQuerier_WatchLogs_Response.more">
             <td><code>more</code></td>
             <td>
                 <code>bool</code>
@@ -114,35 +114,35 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="LogMethod.LOG_EVENT">
             <td><code>LOG_EVENT</code></td>
             <td><code>1</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="LogMethod.LOG_EVENT_COUNT">
             <td><code>LOG_EVENT_COUNT</code></td>
             <td><code>2</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="LogMethod.LOG_ELAPSED_TIME">
             <td><code>LOG_ELAPSED_TIME</code></td>
             <td><code>3</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="LogMethod.LOG_FRAME_RATE">
             <td><code>LOG_FRAME_RATE</code></td>
             <td><code>4</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="LogMethod.LOG_MEMORY_USAGE">
             <td><code>LOG_MEMORY_USAGE</code></td>
             <td><code>5</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="LogMethod.LOG_INT_HISTOGRAM">
             <td><code>LOG_INT_HISTOGRAM</code></td>
             <td><code>7</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="LogMethod.LOG_COBALT_EVENT">
             <td><code>LOG_COBALT_EVENT</code></td>
             <td><code>8</code></td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="LogMethod.LOG_COBALT_EVENTS">
             <td><code>LOG_COBALT_EVENTS</code></td>
             <td><code>9</code></td>
             <td></td>
@@ -156,7 +156,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="QueryError.LOGGER_NOT_FOUND">
             <td><code>LOGGER_NOT_FOUND</code></td>
             <td><code>0</code></td>
             <td><p>The logger required to complete the current query could not be found.</p>
@@ -174,13 +174,13 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="LoggerQuerier_WatchLogs_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#LoggerQuerier_WatchLogs_Response'>LoggerQuerier_WatchLogs_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="LoggerQuerier_WatchLogs_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#QueryError'>QueryError</a></code>

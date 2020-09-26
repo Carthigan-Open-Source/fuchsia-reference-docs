@@ -41,7 +41,7 @@ available at startup.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Provider_GetSystemInfo_Response.systemInfo">
             <td><code>systemInfo</code></td>
             <td>
                 <code><a class='link' href='#SystemInfo'>SystemInfo</a></code>
@@ -64,12 +64,12 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ErrorCode.ERR_NO_SYSTEM_INFO">
             <td><code>ERR_NO_SYSTEM_INFO</code></td>
             <td><code>1</code></td>
             <td><p>Error when there is no system info available.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="ErrorCode.ERR_INTERNAL">
             <td><code>ERR_INTERNAL</code></td>
             <td><code>2</code></td>
             <td><p>Generic error.</p>
@@ -93,7 +93,7 @@ don't change unless there is a factory reset.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
+    <tr id="SystemInfo.local_device_id">
             <td>1</td>
             <td><code>local_device_id</code></td>
             <td>
@@ -102,7 +102,7 @@ don't change unless there is a factory reset.</p>
             <td><p>Local (CastV2) device ID. Identifies the device on a local network.
 Used by the Home app as the device identifier and for MDNS record matching.</p>
 </td>
-        </tr><tr>
+        </tr><tr id="SystemInfo.cloud_device_id">
             <td>2</td>
             <td><code>cloud_device_id</code></td>
             <td>
@@ -123,13 +123,13 @@ the command is accepted and consumed by the device.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Provider_GetSystemInfo_Result.response">
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Provider_GetSystemInfo_Response'>Provider_GetSystemInfo_Response</a></code>
             </td>
             <td></td>
-        </tr><tr>
+        </tr><tr id="Provider_GetSystemInfo_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#ErrorCode'>ErrorCode</a></code>
