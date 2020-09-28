@@ -259,7 +259,7 @@ acquire_fences.</p>
 <p>Flatland will signal all release_fences when the resources and shared buffers from this
 Present() are no longer in use. Callers should not modify shared resources, such as
 BufferCollections, until after these fences are signaled.</p>
-<p>TODO(36166): Present should stop execution, and kill the channel, when irrecoverable errors
+<p>TODO(fxbug.dev/36166): Present should stop execution, and kill the channel, when irrecoverable errors
 are detected.</p>
 <p>The client may only call Present() a certain number of times before it must wait for this
 function to return. This number or presents remaining is the return value of this function.

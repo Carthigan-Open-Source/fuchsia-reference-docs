@@ -113,7 +113,7 @@ when position began moving, starting at the beginning of the ring buffer.</p>
 ### Stop {#fuchsia.hardware.audio/RingBuffer.Stop}
 
 <p>Stop the ring buffer. Once this call's response is received, no further position
-notifications will be sent until Start() is called again. TODO(39494): Add timestamp
+notifications will be sent until Start() is called again. TODO(fxbug.dev/39494): Add timestamp
 parameter.</p>
 
 #### Request
