@@ -222,9 +222,9 @@ e.g., not intended to be used for telemetry.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>result</code></td>
+            <td><code>feedback_id</code></td>
             <td>
-                <code><a class='link' href='#DeviceIdProvider_GetId_Result'>DeviceIdProvider_GetId_Result</a></code>
+                <code>string[64]</code>
             </td>
         </tr></table>
 
@@ -317,22 +317,6 @@ Attachments are larger objects, e.g., log files. They may be binary or text data
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### DeviceIdProvider_GetId_Response {#DeviceIdProvider_GetId_Response}
-*Defined in [fuchsia.feedback/device_id_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/device_id_provider.fidl#15)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DeviceIdProvider_GetId_Response.feedback_id">
-            <td><code>feedback_id</code></td>
-            <td>
-                <code>string[64]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### Screenshot {#Screenshot}
 *Defined in [fuchsia.feedback/data_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/data_provider.fidl#76)*
 
@@ -360,24 +344,6 @@ Attachments are larger objects, e.g., log files. They may be binary or text data
 
 
 ## **ENUMS**
-
-### DeviceIdError {#DeviceIdError}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.feedback/device_id_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/device_id_provider.fidl#20)*
-
-<p>The DeviceIdError values are returned in the following circumstances:</p>
-<ul>
-<li>NOT_FOUND - a valid feedback id was not found by the server.</li>
-</ul>
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="DeviceIdError.NOT_FOUND">
-            <td><code>NOT_FOUND</code></td>
-            <td><code>1</code></td>
-            <td></td>
-        </tr></table>
 
 ### ImageEncoding {#ImageEncoding}
 Type: <code>uint32</code>
@@ -846,25 +812,6 @@ separately to index or augment them so we provide them separately as well.</p>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-            <td></td>
-        </tr></table>
-
-### DeviceIdProvider_GetId_Result {#DeviceIdProvider_GetId_Result}
-*Defined in [fuchsia.feedback/device_id_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/device_id_provider.fidl#15)*
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="DeviceIdProvider_GetId_Result.response">
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#DeviceIdProvider_GetId_Response'>DeviceIdProvider_GetId_Response</a></code>
-            </td>
-            <td></td>
-        </tr><tr id="DeviceIdProvider_GetId_Result.err">
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='#DeviceIdError'>DeviceIdError</a></code>
             </td>
             <td></td>
         </tr></table>
