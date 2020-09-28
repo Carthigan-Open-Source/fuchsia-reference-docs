@@ -598,7 +598,7 @@ The Selector defines a pattern-matcher which selects for components within a hie
 and properties in a data hierarchy namespaced by component.
 NOTE: All StringSelectors parsed from the raw_selector will be interperetted in
 string_pattern mode, giving significance to special characters.
-TODO(4601): Link to in-tree documentation for raw selector strings.</p>
+TODO(fxbug.dev/4601): Link to in-tree documentation for raw selector strings.</p>
 </td>
         </tr></table>
 
