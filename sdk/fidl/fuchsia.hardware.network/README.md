@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Device {#Device}
-*Defined in [fuchsia.hardware.network/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.network/device.fidl#134)*
+*Defined in [fuchsia.hardware.network/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.network/device.fidl#135)*
 
 <p>A Network Device.</p>
 
@@ -308,7 +308,7 @@ the epitaph is received. Closing the Rx or Tx FIFO is equivalent to calling <cod
 
 
 ## StatusWatcher {#StatusWatcher}
-*Defined in [fuchsia.hardware.network/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.network/device.fidl#121)*
+*Defined in [fuchsia.hardware.network/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.network/device.fidl#122)*
 
 <p>Provides a way to receive updates on device status changes.</p>
 
@@ -343,7 +343,7 @@ queued status change, depending on how many status changed happened since the la
 ## **STRUCTS**
 
 ### Device_OpenSession_Response {#Device_OpenSession_Response}
-*Defined in [fuchsia.hardware.network/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.network/device.fidl#152)*
+*Defined in [fuchsia.hardware.network/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.network/device.fidl#153)*
 
 
 
@@ -494,7 +494,8 @@ lengths that reflect the minimum space needed to be able to store frame metadata
                 <code>uint32</code>
             </td>
             <td><p>Alignment requirement for buffers in the data VMO. All buffers in the data VMO <em>must</em> be
-aligned to <code>buffer_alignment</code> relative to the start of the VMO.</p>
+aligned to <code>buffer_alignment</code> relative to the start of the VMO. <code>buffer_alignment == 0</code> is
+never reported.</p>
 </td>
             <td>No default</td>
         </tr><tr id="Info.max_buffer_length">
@@ -862,7 +863,7 @@ frame, including any header and trailer bytes for whatever protocol the
 ## **UNIONS**
 
 ### Device_OpenSession_Result {#Device_OpenSession_Result}
-*Defined in [fuchsia.hardware.network/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.network/device.fidl#152)*
+*Defined in [fuchsia.hardware.network/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.network/device.fidl#153)*
 
 
 <table>
@@ -1254,7 +1255,7 @@ bitfield.</p>
 </td>
         </tr>
     <tr id="MAX_STATUS_BUFFER">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.network/device.fidl#118">MAX_STATUS_BUFFER</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.network/device.fidl#119">MAX_STATUS_BUFFER</a></td>
             <td>
                     <code>50</code>
                 </td>
