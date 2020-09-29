@@ -11,6 +11,7 @@
 
 ### AllocateBlock {#fuchsia.hardware.goldfish/AddressSpaceChildDriver.AllocateBlock}
 
+<p>Allocates goldfish address space of given size.</p>
 
 #### Request
 <table>
@@ -45,6 +46,11 @@
 
 ### ClaimSharedBlock {#fuchsia.hardware.goldfish/AddressSpaceChildDriver.ClaimSharedBlock}
 
+<p>Claim a region at <code>[offset, offset + size)</code> that is a subregion of a
+larger region managed by hardware.  It is possible to share the same
+regions across different connections, but within a connection, we
+require the claimed regions to be disjoint. Otherwise,
+`ZX_ERROR_INVALID_ARGS1 is returned.</p>
 
 #### Request
 <table>
@@ -79,6 +85,7 @@
 
 ### DeallocateBlock {#fuchsia.hardware.goldfish/AddressSpaceChildDriver.DeallocateBlock}
 
+<p>Free goldfish address space associated with given ID.</p>
 
 #### Request
 <table>
@@ -103,6 +110,7 @@
 
 ### Ping {#fuchsia.hardware.goldfish/AddressSpaceChildDriver.Ping}
 
+<p>Ping (General notification for child drivers)</p>
 
 #### Request
 <table>
@@ -132,6 +140,9 @@
 
 ### UnclaimSharedBlock {#fuchsia.hardware.goldfish/AddressSpaceChildDriver.UnclaimSharedBlock}
 
+<p>Unclaim a hardware-shared region. This must correspond to an existing 
+claimed region in the current connection. Otherwise,
+<code>ZX_ERROR_INVALID_ARGS</code> is returned.</p>
 
 #### Request
 <table>
@@ -155,8 +166,33 @@
         </tr></table>
 
 ## AddressSpaceDevice {#AddressSpaceDevice}
-*Defined in [fuchsia.hardware.goldfish/goldfish_address_space.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.goldfish/goldfish_address_space.fidl#38)*
+*Defined in [fuchsia.hardware.goldfish/goldfish_address_space.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.goldfish/goldfish_address_space.fidl#36)*
 
+<p>State
+The driver consists of three main pieces of state:</p>
+<ol>
+<li>A PCI BAR that clients can suballocate into. This is used for mapping
+coherent memory from the hardware, such as for Vulkan HOST_COHERENT
+memory, or for any other buffer owned by the hardware such as video
+codec buffers. This also includes a mapping where each connection of the
+driver is associated with one or more mappings.</li>
+</ol>
+<p>The next two pieces of state are for child driver connections.</p>
+<ol start="2">
+<li>
+<p>A set of context handles, one per driver connection that the client
+establishes. This is used to support higher-level/VMM-defined (child)
+drivers. Each such driver is considered a &quot;child&quot; driver of goldfish
+address space.</p>
+</li>
+<li>
+<p>A set of command pages, one per connection. This is used as a shared
+device/host memory to support the &quot;Ping&quot; command. The &quot;Ping&quot; command is used
+to run the child driver logic, driven by the app. There is a protocol to
+permanently associate a particular goldfish address space driver connection
+with a particular type of child driver, discussed next.</p>
+</li>
+</ol>
 
 ### OpenChildDriver {#fuchsia.hardware.goldfish/AddressSpaceDevice.OpenChildDriver}
 
@@ -581,14 +617,24 @@ TODO(fxbug.dev/6547): Unify <code>device</code> and <code>pipe</code>.</p>
 ### AddressSpaceChildDriverPingMessage {#AddressSpaceChildDriverPingMessage}
 *Defined in [fuchsia.hardware.goldfish/goldfish_address_space.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.goldfish/goldfish_address_space.fidl#63)*
 
+<p>Child driver protocol</p>
+<p>By default, creating connection to the driver does not associate any child
+driver with the connection.</p>
+<p>The client opens a child driver via OpenChildDriver, giving the type of the
+driver as an argument along with a request for the connection.  The type of
+the driver is a number and the number/drivertype mapping is
+determined/maintained in:
+https://android.googlesource.com/platform/external/qemu/+/refs/heads/emu-master-dev/android/android-emu/android/emulation/AddressSpaceService.h</p>
+<p>In Fuchsia, we currently only support the DEFAULT type, which is used for
+graphics.</p>
 <p>After opening the child driver, the client and hardware communicate via a
-child driver-specific protocol, with notifications driven by
-Ping(), each of which writes and reads messages to the hardware
-that follow this AddressSpaceChildDriverPingMessage struct.
+child driver-specific protocol, with notifications driven by <code>Ping()</code>, each
+of which writes and reads messages to the hardware that follow this
+<code>AddressSpaceChildDriverPingMessage</code> struct.
 Each child driver type will have its own semantics for each field.
-It's common for child drivers to refer to offset/size plus a metadata
-field. We also provide extra data fields for other use cases in
-particular child drivers.</p>
+It's common for child drivers to refer to offset/size plus a metadata field.
+We also provide extra data fields for other use cases in particular child
+drivers.</p>
 
 
 <table>
@@ -667,15 +713,16 @@ particular child drivers.</p>
 ### AddressSpaceChildDriverType {#AddressSpaceChildDriverType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.goldfish/goldfish_address_space.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.goldfish/goldfish_address_space.fidl#11)*
+*Defined in [fuchsia.hardware.goldfish/goldfish_address_space.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.goldfish/goldfish_address_space.fidl#10)*
 
+<p>Interface for the Goldfish address space driver.</p>
 
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="AddressSpaceChildDriverType.DEFAULT">
             <td><code>DEFAULT</code></td>
             <td><code>0</code></td>
-            <td><p>The DEFAULT child driver type is for graphics.</p>
+            <td><p>The <code>DEFAULT</code> child driver type is for graphics.</p>
 </td>
         </tr></table>
 
