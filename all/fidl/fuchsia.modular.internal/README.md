@@ -57,7 +57,7 @@ current session.</p>
 
 
 ## SessionContext {#SessionContext}
-*Defined in [fuchsia.modular.internal/sessionmgr.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.internal/sessionmgr.fidl#33)*
+*Defined in [fuchsia.modular.internal/sessionmgr.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.internal/sessionmgr.fidl#29)*
 
 <p>This interface is provided by basemgr to <code>Sessionmgr</code>.</p>
 
@@ -100,7 +100,7 @@ device.</p>
 
 
 ## Sessionmgr {#Sessionmgr}
-*Defined in [fuchsia.modular.internal/sessionmgr.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.internal/sessionmgr.fidl#14)*
+*Defined in [fuchsia.modular.internal/sessionmgr.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.internal/sessionmgr.fidl#13)*
 
 <p>The basemgr application (there is no <code>Basemgr</code> service) requests
 an instance of this service in order to launch and display a <code>Sessionmgr</code>.</p>
@@ -121,21 +121,6 @@ tries to access won't be available.</p>
             <td><code>session_id</code></td>
             <td>
                 <code>string</code>
-            </td>
-        </tr><tr>
-            <td><code>session_shell</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.modular.session/'>fuchsia.modular.session</a>/<a class='link' href='../fuchsia.modular.session/#AppConfig'>AppConfig</a></code>
-            </td>
-        </tr><tr>
-            <td><code>story_shell</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.modular.session/'>fuchsia.modular.session</a>/<a class='link' href='../fuchsia.modular.session/#AppConfig'>AppConfig</a></code>
-            </td>
-        </tr><tr>
-            <td><code>use_session_shell_for_story_shell_factory</code></td>
-            <td>
-                <code>bool</code>
             </td>
         </tr><tr>
             <td><code>session_context</code></td>
