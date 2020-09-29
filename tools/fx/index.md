@@ -136,6 +136,7 @@ Command | Category | Description
 [gce](cmd/gce.md) | [Other](other) | Google Compute Engine commands
 [gen-cargo](cmd/gen-cargo.md) | [Other](other) | Runs a Rust helper script inside the fx environment
 [gen-cargo](cmd/gen-cargo.md) | [Source tree](source_tree) | generate symlinks to Rust Cargo.toml output files
+[gerrit-submit](cmd/gerrit-submit.md) | [Code submission and review](code_submission_and_review) | Submits chains of CLs to Gerrit
 [goma](cmd/goma.md) | [Build](build) | manage Goma distributed compilation client
 [init-partition-tables](cmd/init-partition-tables.md) | [Other](other) | run bootserver for initializing partition tables
 [iquery](cmd/iquery.md) | [Other](other) | 
@@ -160,6 +161,7 @@ Command | Category | Description
 [rustfmt](cmd/rustfmt.md) | [Source tree](source_tree) | format Rust code
 [save-package-stats](cmd/save-package-stats.md) | [Software delivery](software_delivery) | take a snapshot of all built Fuchsia packages
 [screenshot](cmd/screenshot.md) | [Device management](device_management) | takes a screenshot and copies it to the host
+[scrutiny](cmd/scrutiny.md) | [Run, inspect and debug](run_inspect_and_debug) | Scrutiny security auditing toolkit
 [set-clock](cmd/set-clock.md) | [Device management](device_management) | set the clock on target using host clock
 [set-petal](cmd/set-petal.md) | [Source tree](source_tree) | configure jiri to manage a specific petal
 [set-relay](cmd/set-relay.md) | [Other](other) | Actuates the state of an external relay by writing a single byte to \|tty\|.

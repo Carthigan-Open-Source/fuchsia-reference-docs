@@ -7,6 +7,10 @@ toc:
   path: /reference/tools/fx/build
   section:
   - include: /reference/tools/fx/build_toc.yaml
+- title: "Code submission and review commands"
+  path: /reference/tools/fx/code_submission_and_review
+  section:
+  - include: /reference/tools/fx/code_submission_and_review_toc.yaml
 - title: "Device discovery commands"
   path: /reference/tools/fx/device_discovery
   section:
