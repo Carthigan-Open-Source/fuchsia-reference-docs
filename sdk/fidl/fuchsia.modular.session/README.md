@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Launcher {#Launcher}
-*Defined in [fuchsia.modular.session/launcher.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.session/launcher.fidl#12)*
+*Defined in [fuchsia.modular.session/launcher.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.session/launcher.fidl#13)*
 
 <p>A protocol used to launch sessionmgr.</p>
 <p>basemgr serves this protocol to session components.</p>
@@ -43,6 +43,31 @@ basemgr is shutting down.</p>
             <td><code>config</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
+            </td>
+        </tr></table>
+
+
+
+### LaunchSessionmgrWithServices {#fuchsia.modular.session/Launcher.LaunchSessionmgrWithServices}
+
+<p>Launches an instance of sessionmgr with the given Modular configuration and
+a list of services to be provided to agents in
+ModularConfig.sessionmgr_config.session_agents and .startup_agents.</p>
+<p>|additional_services.host_directory| is required. The channel will close with
+ZX_ERR_INVALID_ARGS if not present.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>config</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
+            </td>
+        </tr><tr>
+            <td><code>additional_services</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.sys/'>fuchsia.sys</a>/<a class='link' href='../fuchsia.sys/#ServiceList'>ServiceList</a></code>
             </td>
         </tr></table>
 
