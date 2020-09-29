@@ -57,7 +57,7 @@ current session.</p>
 
 
 ## SessionContext {#SessionContext}
-*Defined in [fuchsia.modular.internal/sessionmgr.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.internal/sessionmgr.fidl#29)*
+*Defined in [fuchsia.modular.internal/sessionmgr.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.internal/sessionmgr.fidl#31)*
 
 <p>This interface is provided by basemgr to <code>Sessionmgr</code>.</p>
 
@@ -100,7 +100,7 @@ device.</p>
 
 
 ## Sessionmgr {#Sessionmgr}
-*Defined in [fuchsia.modular.internal/sessionmgr.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.internal/sessionmgr.fidl#13)*
+*Defined in [fuchsia.modular.internal/sessionmgr.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.internal/sessionmgr.fidl#14)*
 
 <p>The basemgr application (there is no <code>Basemgr</code> service) requests
 an instance of this service in order to launch and display a <code>Sessionmgr</code>.</p>
@@ -126,6 +126,11 @@ tries to access won't be available.</p>
             <td><code>session_context</code></td>
             <td>
                 <code><a class='link' href='#SessionContext'>SessionContext</a></code>
+            </td>
+        </tr><tr>
+            <td><code>additional_services_for_agents</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.sys/'>fuchsia.sys</a>/<a class='link' href='../fuchsia.sys/#ServiceList'>ServiceList</a></code>
             </td>
         </tr><tr>
             <td><code>view_token</code></td>
