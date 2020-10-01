@@ -2267,7 +2267,7 @@ invoked, otherwise the service will will close the connection.</p>
 
 
 ## StreamProcessor {#StreamProcessor}
-*Defined in [fuchsia.media/stream_processor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#913)*
+*Defined in [fuchsia.media/stream_processor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#826)*
 
 <p>Overview of operation:</p>
 <ol>
@@ -2288,8 +2288,7 @@ stream processor creation.</li>
 <li>Provide input buffers</li>
 </ol>
 <ul>
-<li>SetInputBufferPartialSettings() (current way)</li>
-<li>SetInputBufferSettings() / AddInputBuffer() (old deprecated way)</li>
+<li>SetInputBufferPartialSettings()</li>
 </ul>
 <ol start="4">
 <li>Deliver input data</li>
@@ -2318,10 +2317,7 @@ OnFreeInputPacket().</li>
 <li>Provide output buffers</li>
 </ol>
 <ul>
-<li>SetOutputBufferPartialSettings() / CompleteOutputBufferPartialSettings()
-(current way)</li>
-<li>SetOutputBufferSettings() / AddOutputBuffer()
-(old deprecated way)</li>
+<li>SetOutputBufferPartialSettings() / CompleteOutputBufferPartialSettings()</li>
 </ul>
 <ol start="7">
 <li>Data flows, with optional EndOfStream</li>
@@ -2369,44 +2365,6 @@ for correctness - only potentially required to de-overlap resource usage.</p>
 doing so can sometimes skip over re-allocation of buffers. This can be a
 useful thing to do for cases like seeking to a new location - at the
 StreamProcessor interface that can look like switching to a new stream.</p>
-
-### AddInputBuffer {#fuchsia.media/StreamProcessor.AddInputBuffer}
-
-<p>The client is required to add all the input buffers before sending any
-message that starts a new stream else the stream processor will close
-the StreamProcessor channel.</p>
-<p>When the last buffer is added with this message, all the input packets
-effectively jump from non-existent to free with the client.  The
-StreamProcessor will not generate an OnFreeInputPacket() for each new
-input packet.  The client can immediately start sending
-QueueInputPacket() after sending the last AddInputBuffer().</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>buffer</code></td>
-            <td>
-                <code><a class='link' href='#StreamBuffer'>StreamBuffer</a></code>
-            </td>
-        </tr></table>
-
-
-
-### AddOutputBuffer {#fuchsia.media/StreamProcessor.AddOutputBuffer}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>buffer</code></td>
-            <td>
-                <code><a class='link' href='#StreamBuffer'>StreamBuffer</a></code>
-            </td>
-        </tr></table>
-
-
 
 ### CloseCurrentStream {#fuchsia.media/StreamProcessor.CloseCurrentStream}
 
@@ -3049,41 +3007,6 @@ the information from sysmem.</p>
 
 
 
-### SetInputBufferSettings {#fuchsia.media/StreamProcessor.SetInputBufferSettings}
-
-<p>Clients should use SetInputBufferPartialSettings() instead.</p>
-<p>Configuring input buffers (the old way) consists of calling
-SetInputBufferSettings() followed by a number of calls to
-AddInputBuffer() equal to the number of buffers set via
-SetInputBufferSettings().  In buffer-per-packet mode, this is the same as
-the number of packets.  In single-buffer mode, this is 1.</p>
-<p>After OnInputConstraints(), the client uses these two methods to set up
-input buffers and packets.</p>
-<p>Configuring input buffers is required before QueueInputPacket().</p>
-<p>The client can also re-set-up input buffers any time there is no current
-stream.  The client need not wait until all previously-set-up input
-buffers are with the client via OnFreeInputPacket().  The old
-buffer_lifetime_ordinal just ends.</p>
-<p>The recommended way to de-overlap resource usage (when/if the client
-wants to) is to send CloseCurrentStream() with release_input_buffers
-true then send Sync() and wait for its response before allocating any
-new buffers. How to cause other parts of the system to release their
-references on low-level buffers is outside the scope of this interface.</p>
-<p>This call ends any previous buffer_lifetime_ordinal, and starts a new
-one.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>input_settings</code></td>
-            <td>
-                <code><a class='link' href='#StreamBufferSettings'>StreamBufferSettings</a></code>
-            </td>
-        </tr></table>
-
-
-
 ### SetOutputBufferPartialSettings {#fuchsia.media/StreamProcessor.SetOutputBufferPartialSettings}
 
 <p>This is the replacement for SetOutputBufferSettings().</p>
@@ -3113,38 +3036,6 @@ client knows that there's no longer a current stream.</p>
             <td><code>output_settings</code></td>
             <td>
                 <code><a class='link' href='#StreamBufferPartialSettings'>StreamBufferPartialSettings</a></code>
-            </td>
-        </tr></table>
-
-
-
-### SetOutputBufferSettings {#fuchsia.media/StreamProcessor.SetOutputBufferSettings}
-
-<p>These are not permitted until after the first OnOutputConstraints().</p>
-<p>Roughly speaking, these messages are sent in response to
-OnOutputConstraints() with buffer_constraints_action_required true.</p>
-<p>Configuring output buffers consists of calling SetOutputBufferSettings()
-followed by a number of calls to AddOutputBuffer() equal to the number
-of buffers set via SetOutputBufferSettings().  In buffer-per-packet
-mode, this is the same as the number of packets.  In single-buffer mode,
-this is 1.</p>
-<p>Configuring output buffers is <em>required</em> after OnOutputConstraints() is
-received by the client with buffer_constraints_action_required true and
-stream_lifetime_ordinal equal to the client's current
-stream_lifetime_ordinal (even if there is an active stream), and is
-<em>permitted</em> any time there is no current stream.</p>
-<p>Closing the current stream occurs on the StreamControl ordering domain,
-so after a CloseCurrentStream() or FlushEndOfStreamAndCloseStream(), a
-subsequent Sync() completion must be received by the client before the
-client knows that there's no longer a current stream.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>output_settings</code></td>
-            <td>
-                <code><a class='link' href='#StreamBufferSettings'>StreamBufferSettings</a></code>
             </td>
         </tr></table>
 
@@ -5436,7 +5327,7 @@ a system output.</p>
 ### Packet {#Packet}
 
 
-*Defined in [fuchsia.media/stream_processor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#703)*
+*Defined in [fuchsia.media/stream_processor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#620)*
 
 <p>A Packet represents a chunk of input or output data to or from a stream
 processor.</p>
@@ -5613,7 +5504,7 @@ true, indicates the packet is part of a key frame.</p>
 ### PacketHeader {#PacketHeader}
 
 
-*Defined in [fuchsia.media/stream_processor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#650)*
+*Defined in [fuchsia.media/stream_processor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#567)*
 
 <p>PacketHeader</p>
 <p>When referring to a free packet, we use PacketHeader alone instead of
@@ -5663,71 +5554,10 @@ behavior.</p>
 </td>
         </tr></table>
 
-### StreamBuffer {#StreamBuffer}
-
-
-*Defined in [fuchsia.media/stream_processor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#582)*
-
-<p>The StreamBuffer struct represents a pre-configured buffer.</p>
-<p>Both input and output uses StreamBuffer(s), but the two sets of buffers are
-separate.</p>
-<p>The client uses SetInputBufferSettings() + AddInputBuffer() * N to inform
-the stream processor about all the input buffers.</p>
-<p>The client uses SetOutputBufferSettings() + AddOutputBuffer() * N to inform
-the stream processor about all the output buffers.</p>
-<p>When <code>single_buffer_mode</code> is true, there is only buffer_index 0 shared by all
-packet(s) of the relevant input or output.</p>
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr id="StreamBuffer.buffer_lifetime_ordinal">
-            <td>1</td>
-            <td><code>buffer_lifetime_ordinal</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td><p>When using AddOutputBuffer()/AddInputBuffer(), this must match the
-buffer_lifetime_ordinal of the most recent
-SetOutputBufferSettings()/SetInputBufferSettings().</p>
-</td>
-        </tr><tr id="StreamBuffer.buffer_index">
-            <td>2</td>
-            <td><code>buffer_index</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>Buffers must be added via AddOutputBuffer() / AddInputBuffer() in order
-by buffer_index. The buffer_index is always equal to 0 if
-<code>single_buffer_mode</code> is true.</p>
-</td>
-        </tr><tr id="StreamBuffer.data">
-            <td>3</td>
-            <td><code>data</code></td>
-            <td>
-                <code><a class='link' href='#StreamBufferData'>StreamBufferData</a></code>
-            </td>
-            <td><p>For each new buffer_lifetime_ordinal, a client must use new low-level
-buffers.  This rule exists for multiple very good reasons, and is
-relevant to mid-stream changes, changes on stream boundaries, and both
-input and output buffers.  A new buffer_lifetime_ordinal needs new
-low-level buffers, not just new StreamBuffer(s).  If you find yourself
-copying compressed input data into new low-level input buffers solely
-due to this rule, consider asking the source of the data for the ability
-to directly fill new VMOs.  The rule exists for good reasons, even for
-input buffers.</p>
-<p>The previous paragraph does not prohibit carving up VMOs into sub-pieces
-and using different sub-pieces as different StreamBuffer(s), with some
-VMOs used for more than one StreamBuffer and possibly others used for
-only one StreamBuffer.  While this is permitted and enables some
-optimizations, it's not expected to be particularly common.</p>
-</td>
-        </tr></table>
-
 ### StreamBufferConstraints {#StreamBufferConstraints}
 
 
-*Defined in [fuchsia.media/stream_processor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#36)*
+*Defined in [fuchsia.media/stream_processor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#35)*
 
 <p>This struct helps ensure that packet count and buffer space are sufficient
 to avoid major problems.  For example, a video decoder needs sufficient
@@ -5957,53 +5787,10 @@ allocated using zx_vmo_create_contiguous().</p>
 </td>
         </tr></table>
 
-### StreamBufferDataVmo {#StreamBufferDataVmo}
-
-
-*Defined in [fuchsia.media/stream_processor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#626)*
-
-<p>StreamBufferDataVmo</p>
-<p>Details for a buffer backed by a VMO.</p>
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr id="StreamBufferDataVmo.vmo_handle">
-            <td>1</td>
-            <td><code>vmo_handle</code></td>
-            <td>
-                <code>handle&lt;vmo&gt;</code>
-            </td>
-            <td><p>The same VMO can be used by more than one StreamBuffer (only of the same
-buffer_lifetime_ordinal), but each vmo_handle must be a separate handle.</p>
-</td>
-        </tr><tr id="StreamBufferDataVmo.vmo_usable_start">
-            <td>2</td>
-            <td><code>vmo_usable_start</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td><p>Offset within the VMO of the first usable byte.  Must be &lt; the VMO's size
-in bytes.</p>
-</td>
-        </tr><tr id="StreamBufferDataVmo.vmo_usable_size">
-            <td>3</td>
-            <td><code>vmo_usable_size</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td><p>VMO-relative offset that's one past the last usable byte.  This can point
-one byte beyond the end of the VMO if desired.  In other words, this can
-be equal to the VMO's size, to indicate that the last byte of the VMO is
-usable (and possibly many byte before that, depending on
-vmo_usable_start).</p>
-</td>
-        </tr></table>
-
 ### StreamBufferPartialSettings {#StreamBufferPartialSettings}
 
 
-*Defined in [fuchsia.media/stream_processor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#490)*
+*Defined in [fuchsia.media/stream_processor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#481)*
 
 <p>This struct is used instead of StreamBufferSettings when sysmem is used to
 allocate buffers.  The settings in StreamBufferSettings that are missing from
@@ -6109,7 +5896,7 @@ BufferCollectionEvents.OnDuplicatedTokensKnownByServer()).</p>
 ### StreamBufferSettings {#StreamBufferSettings}
 
 
-*Defined in [fuchsia.media/stream_processor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#388)*
+*Defined in [fuchsia.media/stream_processor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#379)*
 
 <p>See relevant corresponding constraints in StreamBufferConstraints.  The
 settings must satisfy the constraints.</p>
@@ -6235,49 +6022,10 @@ efficient for that case since only one mapping is created.</p>
 </td>
         </tr></table>
 
-### StreamOutputConfig {#StreamOutputConfig}
-
-
-*Defined in [fuchsia.media/stream_processor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#326)*
-
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr id="StreamOutputConfig.stream_lifetime_ordinal">
-            <td>1</td>
-            <td><code>stream_lifetime_ordinal</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td></td>
-        </tr><tr id="StreamOutputConfig.buffer_constraints_action_required">
-            <td>2</td>
-            <td><code>buffer_constraints_action_required</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td></td>
-        </tr><tr id="StreamOutputConfig.buffer_constraints">
-            <td>3</td>
-            <td><code>buffer_constraints</code></td>
-            <td>
-                <code><a class='link' href='#StreamBufferConstraints'>StreamBufferConstraints</a></code>
-            </td>
-            <td></td>
-        </tr><tr id="StreamOutputConfig.format_details">
-            <td>4</td>
-            <td><code>format_details</code></td>
-            <td>
-                <code><a class='link' href='#FormatDetails'>FormatDetails</a></code>
-            </td>
-            <td></td>
-        </tr></table>
-
 ### StreamOutputConstraints {#StreamOutputConstraints}
 
 
-*Defined in [fuchsia.media/stream_processor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#203)*
+*Defined in [fuchsia.media/stream_processor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#202)*
 
 <p>The stream-processor-controlled output configuration, including both
 StreamBufferConstraints for the output and FormatDetails for the output.</p>
@@ -6347,7 +6095,7 @@ deliver more output data until after output buffers have been configured
 ### StreamOutputFormat {#StreamOutputFormat}
 
 
-*Defined in [fuchsia.media/stream_processor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#251)*
+*Defined in [fuchsia.media/stream_processor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#250)*
 
 
 
@@ -6713,24 +6461,6 @@ formats.</p>
             <td><code>subpicture</code></td>
             <td>
                 <code><a class='link' href='#SubpictureStreamType'>SubpictureStreamType</a></code>
-            </td>
-            <td></td>
-        </tr></table>
-
-### StreamBufferData {#StreamBufferData}
-*Defined in [fuchsia.media/stream_processor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#617)*
-
-<p>For the moment, a VMO per buffer is the only type of buffer.</p>
-<p>This is extremely likely to change significantly when adding gralloc stuff,
-but the idea with this union is to have a struct per logical way of storing
-the data.  Any multi-domain storage within a gralloc buffer will likely be
-only indirectly represented here.</p>
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="StreamBufferData.vmo">
-            <td><code>vmo</code></td>
-            <td>
-                <code><a class='link' href='#StreamBufferDataVmo'>StreamBufferDataVmo</a></code>
             </td>
             <td></td>
         </tr></table>
@@ -7306,7 +7036,7 @@ identify packets that contain key frames.</p>
             <td></td>
         </tr>
     <tr id="kDefaultInputIsSingleBufferMode">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#371">kDefaultInputIsSingleBufferMode</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#362">kDefaultInputIsSingleBufferMode</a></td>
             <td>
                     <code>false</code>
                 </td>
@@ -7315,7 +7045,7 @@ identify packets that contain key frames.</p>
 </td>
         </tr>
     <tr id="kDefaultInputPacketCountForClient">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#362">kDefaultInputPacketCountForClient</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#353">kDefaultInputPacketCountForClient</a></td>
             <td>
                     <code>2</code>
                 </td>
@@ -7347,7 +7077,7 @@ only intended to be plausible for some clients, not all clients.</p>
 </td>
         </tr>
     <tr id="kDefaultOutputIsSingleBufferMode">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#372">kDefaultOutputIsSingleBufferMode</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#363">kDefaultOutputIsSingleBufferMode</a></td>
             <td>
                     <code>false</code>
                 </td>
@@ -7355,7 +7085,7 @@ only intended to be plausible for some clients, not all clients.</p>
             <td></td>
         </tr>
     <tr id="kDefaultOutputPacketCountForClient">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#364">kDefaultOutputPacketCountForClient</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#355">kDefaultOutputPacketCountForClient</a></td>
             <td>
                     <code>2</code>
                 </td>
