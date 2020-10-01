@@ -19,16 +19,6 @@ to interact with the underlying framework. The main responsibilities
 of the <a href="../package-fuchsia_modular_module/Module-class.md">Module</a> class are to implement the intent handler
 interface and the lifecycle interface. 
 
-##### [NoopViewProvider](../package-fuchsia_modular_module/NoopViewProvider-class.md)
-
-A concrete implementation of the <a href="../package-fuchsia_modular_module/ViewProvider-class.md">ViewProvider</a> class. This class
-is intended to be used to create a module that explicitly does not
-provide a view. This is typically only the case in tests. [...](../package-fuchsia_modular_module/NoopViewProvider-class.md)
-
-##### [ViewProvider](../package-fuchsia_modular_module/ViewProvider-class.md)
-
-TODO(fxbug.dev/56605): remove. 
-
 
 
 

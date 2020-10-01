@@ -1347,13 +1347,6 @@ toc:
 - heading: fuchsia_logger
 - title: logger
   path: /reference/dart/package-fuchsia_logger_logger/package-fuchsia_logger_logger-library.md
-  section:
-  - heading: Functions
-  - title: setupLogger
-    path: /reference/dart/package-fuchsia_logger_logger/setupLogger.md
-  - heading: Top-level Properties
-  - title: log
-    path: /reference/dart/package-fuchsia_logger_logger/log.md
 - heading: fuchsia_modular
 - title: agent
   path: /reference/dart/package-fuchsia_modular_agent/package-fuchsia_modular_agent-library.md
@@ -1390,6 +1383,13 @@ toc:
       path: /reference/dart/package-fuchsia_modular_lifecycle/Lifecycle/addTerminateListener.md
 - title: logger
   path: /reference/dart/package-fuchsia_modular_logger/package-fuchsia_modular_logger-library.md
+  section:
+  - heading: Functions
+  - title: setupLogger
+    path: /reference/dart/package-fuchsia_logger_logger/setupLogger.md
+  - heading: Top-level Properties
+  - title: log
+    path: /reference/dart/package-fuchsia_logger_logger/log.md
 - title: module
   path: /reference/dart/package-fuchsia_modular_module/package-fuchsia_modular_module-library.md
   section:
@@ -1421,23 +1421,6 @@ toc:
     - heading: Properties
     - title: message
       path: /reference/dart/package-fuchsia_modular_module/ModuleStateException/message.md
-  - title: NoopViewProvider
-    path: /reference/dart/package-fuchsia_modular_module/NoopViewProvider-class.md
-    section:
-    - heading: Constructors
-    - title: NoopViewProvider
-      path: /reference/dart/package-fuchsia_modular_module/NoopViewProvider/NoopViewProvider.md
-    - heading: Methods
-    - title: createView
-      path: /reference/dart/package-fuchsia_modular_module/NoopViewProvider/createView.md
-    - title: createViewWithViewRef
-      path: /reference/dart/package-fuchsia_modular_module/NoopViewProvider/createViewWithViewRef.md
-  - title: ViewProvider
-    path: /reference/dart/package-fuchsia_modular_module/ViewProvider-class.md
-    section:
-    - heading: Constructors
-    - title: ViewProvider
-      path: /reference/dart/package-fuchsia_modular_module/ViewProvider/ViewProvider.md
 - title: service_connection
   path: /reference/dart/package-fuchsia_modular_service_connection/package-fuchsia_modular_service_connection-library.md
   section:
