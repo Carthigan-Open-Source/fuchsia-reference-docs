@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## ComponentController {#ComponentController}
-*Defined in [fuchsia.sys/component_controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys/component_controller.fidl#38)*
+*Defined in [fuchsia.sys/component_controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys/component_controller.fidl#40)*
 
 <p>An interface for controlling components.</p>
 <p>Closing this interface implicitly kills the controlled component unless
@@ -819,6 +819,11 @@ Type: <code>uint32</code>
             <td><code>REALM_SHUTTING_DOWN</code></td>
             <td><code>9</code></td>
             <td><p>Attempted to create a component in a realm which is shutting down.</p>
+</td>
+        </tr><tr id="TerminationReason.ACCESS_DENIED">
+            <td><code>ACCESS_DENIED</code></td>
+            <td><code>10</code></td>
+            <td><p>Insufficient privilege to start the component.</p>
 </td>
         </tr></table>
 
