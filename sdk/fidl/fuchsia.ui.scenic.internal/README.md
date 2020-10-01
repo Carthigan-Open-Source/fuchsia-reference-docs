@@ -252,11 +252,19 @@ information from their parent before calling Present(), if they wish.</p>
 <p>If executing an operation produces an error (e.g., CreateTransform(0)), Present() will
 return an error. Operations that produce errors are ignored. Future operations are still
 executed.</p>
+<p><code>requested_presentation_time</code> specifies the time on or after which the results of the
+Present() should take visible effect, expressed in nanoseconds in the <code>CLOCK_MONOTONIC</code>
+timebase. A <code>requested_presentation_time</code> in the present or past (such as 0) schedules the
+Present() to take visible effect as soon as possible (i.e. during the next frame). A
+<code>requested_presentation_time</code> in the future schedules the Present() to take visible effect
+as closely as possible to or after the stated time, but no earlier. Times must be
+monotonically increasing.</p>
 <p>Flatland will not access any content or shared buffers created since the previous
-Present() until the caller signals all acquire_fences. As a result, the updates associated
-with a Present() will not be visible to the user until the caller signals all
-acquire_fences.</p>
-<p>Flatland will signal all release_fences when the resources and shared buffers from this
+Present() until the caller signals all <code>acquire_fences</code>. As a result, the updates
+associated with a Present() will not be visible to the user until the caller signals all
+<code>acquire_fences</code>. If the <code>acquire_fences</code> are not signalled before the
+<code>requested_presentation_time</code> is reached, the Present() will be delayed.</p>
+<p>Flatland will signal all <code>release_fences</code> when the resources and shared buffers from this
 Present() are no longer in use. Callers should not modify shared resources, such as
 BufferCollections, until after these fences are signaled.</p>
 <p>TODO(fxbug.dev/36166): Present should stop execution, and kill the channel, when irrecoverable errors
@@ -273,6 +281,11 @@ allowed to call Present() again.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
+            <td><code>requested_presentation_time</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
+            </td>
+        </tr><tr>
             <td><code>acquire_fences</code></td>
             <td>
                 <code>vector&lt;event&gt;[16]</code>
@@ -731,7 +744,7 @@ with an empty array being returned if no compositors were found at all.</p>
 </table>
 
 ### Flatland_Present_Response {#Flatland_Present_Response}
-*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl#174)*
+*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl#183)*
 
 
 
@@ -985,7 +998,7 @@ LayoutInfo.</p>
 ## **UNIONS**
 
 ### Flatland_Present_Result {#Flatland_Present_Result}
-*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl#174)*
+*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl#183)*
 
 
 <table>
