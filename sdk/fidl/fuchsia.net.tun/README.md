@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Control {#Control}
-*Defined in [fuchsia.net.tun/tun.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.tun/tun.fidl#235)*
+*Defined in [fuchsia.net.tun/tun.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.tun/tun.fidl#237)*
 
 <p>Control interface.
 <code>Control</code> allows creating an arbitrary number of <code>Device</code>s and <code>DevicePair</code>s.</p>
@@ -58,7 +58,7 @@ with an error epitaph.</p>
 
 
 ## Device {#Device}
-*Defined in [fuchsia.net.tun/tun.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.tun/tun.fidl#159)*
+*Defined in [fuchsia.net.tun/tun.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.tun/tun.fidl#161)*
 
 <p>Provides control over the created device.</p>
 <p>The lifetime of the device is tied to the channel over which this protocol is served; closing a
@@ -229,7 +229,7 @@ enqueued in such a way, after which <code>ZX_ERR_NO_RESOURCES</code> is returned
         </tr></table>
 
 ## DevicePair {#DevicePair}
-*Defined in [fuchsia.net.tun/tun.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.tun/tun.fidl#227)*
+*Defined in [fuchsia.net.tun/tun.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.tun/tun.fidl#229)*
 
 <p>Provides control over a pair of network devices.</p>
 <p>A <code>DevicePair</code> is a simpler version of <code>Device</code> that &quot;shorts&quot; two network device interfaces,
@@ -264,7 +264,7 @@ trigger the destruction and deallocation of the underlying devices.</p>
 ## **STRUCTS**
 
 ### Device_ReadFrame_Response {#Device_ReadFrame_Response}
-*Defined in [fuchsia.net.tun/tun.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.tun/tun.fidl#180)*
+*Defined in [fuchsia.net.tun/tun.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.tun/tun.fidl#182)*
 
 
 
@@ -280,7 +280,7 @@ trigger the destruction and deallocation of the underlying devices.</p>
 </table>
 
 ### Device_WriteFrame_Response {#Device_WriteFrame_Response}
-*Defined in [fuchsia.net.tun/tun.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.tun/tun.fidl#170)*
+*Defined in [fuchsia.net.tun/tun.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.tun/tun.fidl#172)*
 
 
 
@@ -289,7 +289,7 @@ trigger the destruction and deallocation of the underlying devices.</p>
 </table>
 
 ### FrameMetadata {#FrameMetadata}
-*Defined in [fuchsia.net.tun/tun.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.tun/tun.fidl#120)*
+*Defined in [fuchsia.net.tun/tun.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.tun/tun.fidl#122)*
 
 <p>Extra frame metadata.</p>
 <p>This is an opaque holder for extra information that is associated with Network Device data
@@ -376,12 +376,20 @@ Defaults to <code>MAX_MTU</code>.</p>
             </td>
             <td><p>Report frame metadata on receiving frames. Defaults to <code>false</code>.</p>
 </td>
+        </tr><tr id="BaseConfig.min_tx_buffer_length">
+            <td>5</td>
+            <td><code>min_tx_buffer_length</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Minimum requested TX buffer length, in bytes. Defaults to zero.</p>
+</td>
         </tr></table>
 
 ### DeviceConfig {#DeviceConfig}
 
 
-*Defined in [fuchsia.net.tun/tun.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.tun/tun.fidl#60)*
+*Defined in [fuchsia.net.tun/tun.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.tun/tun.fidl#62)*
 
 <p>Configuration used to create a <a class='link' href='#Device'>Device</a>.</p>
 
@@ -428,7 +436,7 @@ Defaults to <code>false</code>.</p>
 ### DevicePairConfig {#DevicePairConfig}
 
 
-*Defined in [fuchsia.net.tun/tun.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.tun/tun.fidl#75)*
+*Defined in [fuchsia.net.tun/tun.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.tun/tun.fidl#77)*
 
 <p>Configuration used to create a <a class='link' href='#DevicePair'>DevicePair</a>.</p>
 
@@ -483,7 +491,7 @@ support the <a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware
 ### DevicePairEnds {#DevicePairEnds}
 
 
-*Defined in [fuchsia.net.tun/tun.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.tun/tun.fidl#208)*
+*Defined in [fuchsia.net.tun/tun.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.tun/tun.fidl#210)*
 
 <p>A collection of connection requests to ends of a <a class='link' href='#DevicePair'>DevicePair</a>.</p>
 <p>Used to connect to a <code>DevicePair</code> through <a class='link' href='#DevicePair.ConnectProtocols'>DevicePair.ConnectProtocols</a>.</p>
@@ -512,7 +520,7 @@ support the <a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware
 ### Frame {#Frame}
 
 
-*Defined in [fuchsia.net.tun/tun.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.tun/tun.fidl#145)*
+*Defined in [fuchsia.net.tun/tun.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.tun/tun.fidl#147)*
 
 <p>A frame written to or read from a <a class='link' href='#Device'>Device</a>.</p>
 <p>Required fields must always be provided to <a class='link' href='#Device.WriteFrame'>Device.WriteFrame</a> and are always
@@ -550,7 +558,7 @@ present when returned by <a class='link' href='#Device.ReadFrame'>Device.ReadFra
 ### InternalState {#InternalState}
 
 
-*Defined in [fuchsia.net.tun/tun.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.tun/tun.fidl#104)*
+*Defined in [fuchsia.net.tun/tun.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.tun/tun.fidl#106)*
 
 <p>Internal device state.</p>
 
@@ -580,7 +588,7 @@ endpoint.</p>
 ### MacState {#MacState}
 
 
-*Defined in [fuchsia.net.tun/tun.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.tun/tun.fidl#96)*
+*Defined in [fuchsia.net.tun/tun.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.tun/tun.fidl#98)*
 
 <p>State associated with Mac Address filtering.</p>
 <p>Devices never perform any MAC address filtering, but they implement the
@@ -611,7 +619,7 @@ through the <a class='link' href='#InternalState'>InternalState</a> structure.</
 ### Protocols {#Protocols}
 
 
-*Defined in [fuchsia.net.tun/tun.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.tun/tun.fidl#130)*
+*Defined in [fuchsia.net.tun/tun.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.tun/tun.fidl#132)*
 
 <p>Collection of request protocols that tun devices can offer.</p>
 
@@ -643,7 +651,7 @@ through the <a class='link' href='#InternalState'>InternalState</a> structure.</
 ## **UNIONS**
 
 ### Device_ReadFrame_Result {#Device_ReadFrame_Result}
-*Defined in [fuchsia.net.tun/tun.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.tun/tun.fidl#180)*
+*Defined in [fuchsia.net.tun/tun.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.tun/tun.fidl#182)*
 
 
 <table>
@@ -662,7 +670,7 @@ through the <a class='link' href='#InternalState'>InternalState</a> structure.</
         </tr></table>
 
 ### Device_WriteFrame_Result {#Device_WriteFrame_Result}
-*Defined in [fuchsia.net.tun/tun.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.tun/tun.fidl#170)*
+*Defined in [fuchsia.net.tun/tun.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.tun/tun.fidl#172)*
 
 
 <table>

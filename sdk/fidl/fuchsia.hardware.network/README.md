@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Device {#Device}
-*Defined in [fuchsia.hardware.network/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.network/device.fidl#135)*
+*Defined in [fuchsia.hardware.network/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.network/device.fidl#140)*
 
 <p>A Network Device.</p>
 
@@ -269,13 +269,21 @@ at one more restrictive).</p>
         </tr></table>
 
 ## Session {#Session}
-*Defined in [fuchsia.hardware.network/session.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.network/session.fidl#14)*
+*Defined in [fuchsia.hardware.network/session.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.network/session.fidl#24)*
 
-<p>Represents a session with a Network device.
-A session has a data plane and a control plane. The <code>Session</code> protocol represents the control
+<p>Represents a session with a Network device.</p>
+<p>A session has a data plane and a control plane. The <code>Session</code> protocol represents the control
 plane of the session and the FIFOs and VMOs exchanged during the
 <a class='link' href='#Device.OpenSession'>Device.OpenSession</a> call are the data plane. Lifetime of the session
 is controlled by a <code>Session</code> protocol handle. Sessions are always created in a paused state.</p>
+<p>The session will be closed with an error epitaph if an invalid buffer descriptor is sent over
+either the Tx or Rx FIFOs. Invalid descriptors include:
+- Descriptor index larger than <a class='link' href='#SessionInfo.descriptor_count'>SessionInfo.descriptor_count</a>.
+- Descriptor chains larger than <a class='link' href='#MAX_DESCRIPTOR_CHAIN'>MAX_DESCRIPTOR_CHAIN</a>.
+- Rx buffers smaller than <a class='link' href='#Info.min_rx_buffer_length'>Info.min_rx_buffer_length</a>.
+- Tx buffers smaller than <a class='link' href='#Info.min_tx_buffer_length'>Info.min_tx_buffer_length</a>.
+- Tx buffers not respecting <a class='link' href='#Info.min_tx_buffer_head'>Info.min_tx_buffer_head</a> or
+<a class='link' href='#Info.min_tx_buffer_tail'>Info.min_tx_buffer_tail</a>.</p>
 
 ### Close {#fuchsia.hardware.network/Session.Close}
 
@@ -308,7 +316,7 @@ the epitaph is received. Closing the Rx or Tx FIFO is equivalent to calling <cod
 
 
 ## StatusWatcher {#StatusWatcher}
-*Defined in [fuchsia.hardware.network/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.network/device.fidl#122)*
+*Defined in [fuchsia.hardware.network/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.network/device.fidl#127)*
 
 <p>Provides a way to receive updates on device status changes.</p>
 
@@ -343,7 +351,7 @@ queued status change, depending on how many status changed happened since the la
 ## **STRUCTS**
 
 ### Device_OpenSession_Response {#Device_OpenSession_Response}
-*Defined in [fuchsia.hardware.network/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.network/device.fidl#153)*
+*Defined in [fuchsia.hardware.network/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.network/device.fidl#158)*
 
 
 
@@ -366,7 +374,7 @@ queued status change, depending on how many status changed happened since the la
 </table>
 
 ### Fifos {#Fifos}
-*Defined in [fuchsia.hardware.network/session.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.network/session.fidl#47)*
+*Defined in [fuchsia.hardware.network/session.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.network/session.fidl#57)*
 
 <p>Data-plane FIFOs.</p>
 
@@ -511,7 +519,18 @@ never reported.</p>
             <td>
                 <code>uint32</code>
             </td>
-            <td><p>The minimum RX buffer length for correct operation, in bytes.</p>
+            <td><p>The minimum RX buffer length required for device.</p>
+</td>
+            <td>No default</td>
+        </tr><tr id="Info.min_tx_buffer_length">
+            <td><code>min_tx_buffer_length</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The minimum TX buffer length required for the device.</p>
+<p>This value accounts only for TX payload length, <code>min_tx_buffer_head</code> and
+<code>min_tx_buffer_tail</code> are not part of this value.</p>
+<p>Clients must zero pad outgoing frames to meet the required minimum length.</p>
 </td>
             <td>No default</td>
         </tr><tr id="Info.min_tx_buffer_head">
@@ -519,8 +538,7 @@ never reported.</p>
             <td>
                 <code>uint16</code>
             </td>
-            <td><p>The number of bytes the device requests be free as <code>head</code> space in a Tx buffer. Devices
-may choose to reject Tx buffers that do not satisfy this constraint.</p>
+            <td><p>The number of bytes the device requests be free as <code>head</code> space in a Tx buffer.</p>
 </td>
             <td>No default</td>
         </tr><tr id="Info.min_tx_buffer_tail">
@@ -528,8 +546,7 @@ may choose to reject Tx buffers that do not satisfy this constraint.</p>
             <td>
                 <code>uint16</code>
             </td>
-            <td><p>The amount of bytes the device requests be free as <code>tail</code> space in a Tx buffer. Devices
-may choose to reject Tx buffers that to not satisfy this constraint.</p>
+            <td><p>The amount of bytes the device requests be free as <code>tail</code> space in a Tx buffer.</p>
 </td>
             <td>No default</td>
         </tr><tr id="Info.rx_types">
@@ -583,7 +600,7 @@ of the <code>TX_ACCEL_n</code> flag.</p>
 </table>
 
 ### SessionInfo {#SessionInfo}
-*Defined in [fuchsia.hardware.network/session.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.network/session.fidl#58)*
+*Defined in [fuchsia.hardware.network/session.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.network/session.fidl#68)*
 
 <p>Session configuration.</p>
 
@@ -863,7 +880,7 @@ frame, including any header and trailer bytes for whatever protocol the
 ## **UNIONS**
 
 ### Device_OpenSession_Result {#Device_OpenSession_Result}
-*Defined in [fuchsia.hardware.network/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.network/device.fidl#153)*
+*Defined in [fuchsia.hardware.network/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.network/device.fidl#158)*
 
 
 <table>
@@ -1028,7 +1045,7 @@ the <code>LISTEN_TX</code> flag.</p>
 ### SessionFlags {#SessionFlags}
 Type: <code>uint16</code>
 
-*Defined in [fuchsia.hardware.network/session.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.network/session.fidl#25)*
+*Defined in [fuchsia.hardware.network/session.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.network/session.fidl#35)*
 
 <p>Additional session options.</p>
 
@@ -1255,7 +1272,7 @@ bitfield.</p>
 </td>
         </tr>
     <tr id="MAX_STATUS_BUFFER">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.network/device.fidl#119">MAX_STATUS_BUFFER</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.network/device.fidl#124">MAX_STATUS_BUFFER</a></td>
             <td>
                     <code>50</code>
                 </td>
