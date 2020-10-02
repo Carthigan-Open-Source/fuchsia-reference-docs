@@ -7,6 +7,37 @@
 
 
 
+## **ENUMS**
+
+### BuiltinPkgResolver {#BuiltinPkgResolver}
+Type: <code>uint8</code>
+
+*Defined in [fuchsia.component.internal/config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component.internal/config.fidl#57)*
+
+<p>The builtin resolver to use, if any.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="BuiltinPkgResolver.NONE">
+            <td><code>NONE</code></td>
+            <td><code>1</code></td>
+            <td><p>No builtin package resolver is used. This is likely the right choice for an environment
+which lacks a pkgfs.</p>
+</td>
+        </tr><tr id="BuiltinPkgResolver.PKGFS_BASE">
+            <td><code>PKGFS_BASE</code></td>
+            <td><code>2</code></td>
+            <td><p>Serve the base package set using a resolver backed by pkgfs. This is the most common option
+and the one that products which include pkgfs probably want.</p>
+</td>
+        </tr><tr id="BuiltinPkgResolver.APPMGR_BRIDGE">
+            <td><code>APPMGR_BRIDGE</code></td>
+            <td><code>3</code></td>
+            <td><p>Try to use the <code>fuchsia.sys.Loader</code> protocol from the namespace, typically this is provided
+by <code>appmgr</code>. Test scenarios commonly use this option.</p>
+</td>
+        </tr></table>
+
 
 
 ## **TABLES**
@@ -91,12 +122,20 @@ component_manager.</p>
             <td><p>The number of threads to use for running component_manager's executor.
 Value defaults to 1.</p>
 </td>
+        </tr><tr id="Config.builtin_pkg_resolver">
+            <td>8</td>
+            <td><code>builtin_pkg_resolver</code></td>
+            <td>
+                <code><a class='link' href='#BuiltinPkgResolver'>BuiltinPkgResolver</a></code>
+            </td>
+            <td><p>Which builtin resolver to use. If not supplied this defaults to the NONE option.</p>
+</td>
         </tr></table>
 
 ### JobPolicyAllowlists {#JobPolicyAllowlists}
 
 
-*Defined in [fuchsia.component.internal/config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component.internal/config.fidl#60)*
+*Defined in [fuchsia.component.internal/config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component.internal/config.fidl#78)*
 
 <p>Allowlists for Zircon job policy.</p>
 
@@ -131,7 +170,7 @@ their CML's <code>program</code> section and must be using the ELF runner.</p>
 ### SecurityPolicy {#SecurityPolicy}
 
 
-*Defined in [fuchsia.component.internal/config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component.internal/config.fidl#54)*
+*Defined in [fuchsia.component.internal/config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component.internal/config.fidl#72)*
 
 <p>Runtime security policy.</p>
 
