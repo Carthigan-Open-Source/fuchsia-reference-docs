@@ -3401,7 +3401,7 @@ events will eventually be disconnected.</p>
 </table>
 
 ### AacEncoderSettings {#AacEncoderSettings}
-*Defined in [fuchsia.media/stream_common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_common.fidl#557)*
+*Defined in [fuchsia.media/stream_common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_common.fidl#559)*
 
 
 
@@ -4313,6 +4313,11 @@ Type: <code>uint32</code>
             <td><code>0</code></td>
             <td><p>MPEG-2 Low Complexity</p>
 </td>
+        </tr><tr id="AacAudioObjectType.MPEG4_AAC_LC">
+            <td><code>MPEG4_AAC_LC</code></td>
+            <td><code>1</code></td>
+            <td><p>MPEG-4 Low Complexity</p>
+</td>
         </tr></table>
 
 ### AacChannelMode {#AacChannelMode}
@@ -5037,7 +5042,7 @@ a decryptor.</li>
 ### FormatDetails {#FormatDetails}
 
 
-*Defined in [fuchsia.media/stream_common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_common.fidl#658)*
+*Defined in [fuchsia.media/stream_common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_common.fidl#660)*
 
 <p>FormatDetails</p>
 <p>This describes/details the format on input or output of a StreamProcessor
@@ -5114,7 +5119,7 @@ needed or known to be acceptable to the client.</p>
 ### H264EncoderSettings {#H264EncoderSettings}
 
 
-*Defined in [fuchsia.media/stream_common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_common.fidl#588)*
+*Defined in [fuchsia.media/stream_common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_common.fidl#590)*
 
 <p>Settings for H264 Encoders.</p>
 
@@ -5190,7 +5195,7 @@ change from encoder defaults is made.</p>
 ### H264QuantizationParameters {#H264QuantizationParameters}
 
 
-*Defined in [fuchsia.media/stream_common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_common.fidl#572)*
+*Defined in [fuchsia.media/stream_common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_common.fidl#574)*
 
 <p>Customization of h264 encoder parameters for macroblock quantization. The values
 can range from 0 to 51, with lower numbers indicating higher
@@ -5257,7 +5262,7 @@ the requested bitrate.</p>
 ### HevcEncoderSettings {#HevcEncoderSettings}
 
 
-*Defined in [fuchsia.media/stream_common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_common.fidl#614)*
+*Defined in [fuchsia.media/stream_common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_common.fidl#616)*
 
 <p>Settings for HEVC/H265 Encoders.</p>
 
@@ -6401,7 +6406,7 @@ mute the volume of all streams with this usage.</p>
         </tr></table>
 
 ### EncoderSettings {#EncoderSettings}
-*Defined in [fuchsia.media/stream_common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_common.fidl#626)*
+*Defined in [fuchsia.media/stream_common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_common.fidl#628)*
 
 <p>Settings for encoders that tell them how to encode raw
 formats.</p>
