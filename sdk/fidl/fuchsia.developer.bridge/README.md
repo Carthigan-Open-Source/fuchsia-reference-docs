@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Daemon {#Daemon}
-*Defined in [fuchsia.developer.bridge/daemon.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.bridge/daemon.fidl#16)*
+*Defined in [fuchsia.developer.bridge/daemon.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.bridge/daemon.fidl#19)*
 
 
 ### Crash {#fuchsia.developer.bridge/Daemon.Crash}
@@ -110,6 +110,49 @@ nodename.</p>
             <td><code>result</code></td>
             <td>
                 <code><a class='link' href='#Daemon_GetRemoteControl_Result'>Daemon_GetRemoteControl_Result</a></code>
+            </td>
+        </tr></table>
+
+### GetSshAddress {#fuchsia.developer.bridge/Daemon.GetSshAddress}
+
+<p>Attempts to get the SSH address for a given target.</p>
+<p>Waits for:
+1.) A target of the given nodename to appear (if it hasn't already).
+2.) For the target to have an SSH-friendly address.</p>
+<p>Returns:</p>
+<ul>
+<li>First address found for the target that satisfies step 2.</li>
+</ul>
+<p>Errors:</p>
+<ul>
+<li>Timeout error if steps 1 and 2 don't happen in time.</li>
+<li>Cache error if a target has appeared but suddenly disappears before
+running the function to completion.</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>target</code></td>
+            <td>
+                <code>string[255]</code>
+            </td>
+        </tr><tr>
+            <td><code>timeout</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Daemon_GetSshAddress_Result'>Daemon_GetSshAddress_Result</a></code>
             </td>
         </tr></table>
 
@@ -371,7 +414,7 @@ bootloader.</p>
 ## **STRUCTS**
 
 ### Daemon_GetFastboot_Response {#Daemon_GetFastboot_Response}
-*Defined in [fuchsia.developer.bridge/daemon.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.bridge/daemon.fidl#42)*
+*Defined in [fuchsia.developer.bridge/daemon.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.bridge/daemon.fidl#45)*
 
 
 
@@ -380,12 +423,28 @@ bootloader.</p>
 </table>
 
 ### Daemon_GetRemoteControl_Response {#Daemon_GetRemoteControl_Response}
-*Defined in [fuchsia.developer.bridge/daemon.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.bridge/daemon.fidl#35)*
+*Defined in [fuchsia.developer.bridge/daemon.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.bridge/daemon.fidl#38)*
 
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### Daemon_GetSshAddress_Response {#Daemon_GetSshAddress_Response}
+*Defined in [fuchsia.developer.bridge/daemon.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.bridge/daemon.fidl#61)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Daemon_GetSshAddress_Response.ip">
+            <td><code>ip</code></td>
+            <td>
+                <code><a class='link' href='#TargetAddrInfo'>TargetAddrInfo</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
 </table>
 
 ### Fastboot_ContinueBoot_Response {#Fastboot_ContinueBoot_Response}
@@ -490,7 +549,7 @@ bootloader.</p>
 ### DaemonError {#DaemonError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.developer.bridge/daemon.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.bridge/daemon.fidl#9)*
+*Defined in [fuchsia.developer.bridge/daemon.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.bridge/daemon.fidl#10)*
 
 
 
@@ -507,6 +566,11 @@ Type: <code>uint32</code>
             <td><code>RCS_CONNECTION_ERROR</code></td>
             <td><code>3</code></td>
             <td></td>
+        </tr><tr id="DaemonError.TIMEOUT">
+            <td><code>TIMEOUT</code></td>
+            <td><code>4</code></td>
+            <td><p>A generic timeout error.</p>
+</td>
         </tr></table>
 
 ### FastbootError {#FastbootError}
@@ -636,7 +700,7 @@ Type: <code>uint32</code>
 ## **UNIONS**
 
 ### Daemon_GetFastboot_Result {#Daemon_GetFastboot_Result}
-*Defined in [fuchsia.developer.bridge/daemon.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.bridge/daemon.fidl#42)*
+*Defined in [fuchsia.developer.bridge/daemon.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.bridge/daemon.fidl#45)*
 
 
 <table>
@@ -655,7 +719,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Daemon_GetRemoteControl_Result {#Daemon_GetRemoteControl_Result}
-*Defined in [fuchsia.developer.bridge/daemon.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.bridge/daemon.fidl#35)*
+*Defined in [fuchsia.developer.bridge/daemon.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.bridge/daemon.fidl#38)*
 
 
 <table>
@@ -666,6 +730,25 @@ Type: <code>uint32</code>
             </td>
             <td></td>
         </tr><tr id="Daemon_GetRemoteControl_Result.err">
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#DaemonError'>DaemonError</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### Daemon_GetSshAddress_Result {#Daemon_GetSshAddress_Result}
+*Defined in [fuchsia.developer.bridge/daemon.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.bridge/daemon.fidl#61)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Daemon_GetSshAddress_Result.response">
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Daemon_GetSshAddress_Response'>Daemon_GetSshAddress_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr id="Daemon_GetSshAddress_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#DaemonError'>DaemonError</a></code>
