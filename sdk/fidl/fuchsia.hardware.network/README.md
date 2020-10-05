@@ -481,7 +481,7 @@ lengths that reflect the minimum space needed to be able to store frame metadata
         </tr><tr id="Info.rx_depth">
             <td><code>rx_depth</code></td>
             <td>
-                <code>uint32</code>
+                <code>uint16</code>
             </td>
             <td><p>Maximum number of items in Rx FIFO (per session).
 <code>rx_depth</code> is calculated based on the size of the actual backing hardware rx queue.</p>
@@ -490,7 +490,7 @@ lengths that reflect the minimum space needed to be able to store frame metadata
         </tr><tr id="Info.tx_depth">
             <td><code>tx_depth</code></td>
             <td>
-                <code>uint32</code>
+                <code>uint16</code>
             </td>
             <td><p>Maximum number of items in Tx FIFO (per session).
 <code>tx_depth</code> is calculated based on the size of the actual backing hardware tx queue.</p>
