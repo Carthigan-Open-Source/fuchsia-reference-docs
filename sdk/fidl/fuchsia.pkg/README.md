@@ -586,7 +586,7 @@ is running.</p>
     </table>
 
 ## RepositoryIterator {#RepositoryIterator}
-*Defined in [fuchsia.pkg/repo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/repo.fidl#133)*
+*Defined in [fuchsia.pkg/repo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/repo.fidl#144)*
 
 <p>The iterator over all the repositories defined in a <code>PackageResolver</code>.</p>
 
@@ -1115,6 +1115,23 @@ does not necessarily) indicate the metadata directory does not exist.</p>
 </td>
         </tr></table>
 
+### RepositoryStorageType {#RepositoryStorageType}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.pkg/repo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/repo.fidl#122)*
+
+<p>Where the repository storage is written to.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="RepositoryStorageType.EPHEMERAL">
+            <td><code>EPHEMERAL</code></td>
+            <td><code>1</code></td>
+            <td><p>Ephemeral, or in-memory storage. This repository metadata will be lost
+when the process or device is restarted. The default type.</p>
+</td>
+        </tr></table>
+
 
 
 ## **TABLES**
@@ -1122,7 +1139,7 @@ does not necessarily) indicate the metadata directory does not exist.</p>
 ### MirrorConfig {#MirrorConfig}
 
 
-*Defined in [fuchsia.pkg/repo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/repo.fidl#118)*
+*Defined in [fuchsia.pkg/repo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/repo.fidl#129)*
 
 <p>The configuration necessary to connect to a mirror.</p>
 
@@ -1243,6 +1260,15 @@ Optional, defaulting to 1.</p>
             </td>
             <td><p>Whether the package resolver should check attached storage for blobs and
 repository metadata.</p>
+</td>
+        </tr><tr id="RepositoryConfig.storage_type">
+            <td>8</td>
+            <td><code>storage_type</code></td>
+            <td>
+                <code><a class='link' href='#RepositoryStorageType'>RepositoryStorageType</a></code>
+            </td>
+            <td><p>Controls how repository metadata is persisted across reboots. Default
+value is EPHEMERAL.</p>
 </td>
         </tr></table>
 
@@ -1422,7 +1448,7 @@ repository metadata.</p>
         </tr></table>
 
 ### RepositoryKeyConfig {#RepositoryKeyConfig}
-*Defined in [fuchsia.pkg/repo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/repo.fidl#112)*
+*Defined in [fuchsia.pkg/repo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/repo.fidl#116)*
 
 <p>The keys used by the repository to authenticate its packages.</p>
 <p>The only supported algorithm at the moment is ed25519.</p>
