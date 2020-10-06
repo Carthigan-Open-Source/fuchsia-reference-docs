@@ -12,7 +12,7 @@
 ### BuiltinPkgResolver {#BuiltinPkgResolver}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.component.internal/config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component.internal/config.fidl#57)*
+*Defined in [fuchsia.component.internal/config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component.internal/config.fidl#61)*
 
 <p>The builtin resolver to use, if any.</p>
 
@@ -35,6 +35,33 @@ and the one that products which include pkgfs probably want.</p>
             <td><code>3</code></td>
             <td><p>Try to use the <code>fuchsia.sys.Loader</code> protocol from the namespace, typically this is provided
 by <code>appmgr</code>. Test scenarios commonly use this option.</p>
+</td>
+        </tr></table>
+
+### OutDirContents {#OutDirContents}
+Type: <code>uint8</code>
+
+*Defined in [fuchsia.component.internal/config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component.internal/config.fidl#101)*
+
+<p>Determine what content to expose through component manager's outgoing
+directory.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="OutDirContents.NONE">
+            <td><code>NONE</code></td>
+            <td><code>1</code></td>
+            <td><p>Don't expose anything through the outgoing directory.</p>
+</td>
+        </tr><tr id="OutDirContents.HUB">
+            <td><code>HUB</code></td>
+            <td><code>2</code></td>
+            <td><p>Expose component manager's <code>hub</code> directory.</p>
+</td>
+        </tr><tr id="OutDirContents.SVC">
+            <td><code>SVC</code></td>
+            <td><code>3</code></td>
+            <td><p>Expose root component's <code>expose/svc</code>.</p>
 </td>
         </tr></table>
 
@@ -130,12 +157,21 @@ Value defaults to 1.</p>
             </td>
             <td><p>Which builtin resolver to use. If not supplied this defaults to the NONE option.</p>
 </td>
+        </tr><tr id="Config.out_dir_contents">
+            <td>9</td>
+            <td><code>out_dir_contents</code></td>
+            <td>
+                <code><a class='link' href='#OutDirContents'>OutDirContents</a></code>
+            </td>
+            <td><p>Determine what content to expose through the component manager's
+outgoing directory. If no value is set, this defaults to NONE.</p>
+</td>
         </tr></table>
 
 ### JobPolicyAllowlists {#JobPolicyAllowlists}
 
 
-*Defined in [fuchsia.component.internal/config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component.internal/config.fidl#78)*
+*Defined in [fuchsia.component.internal/config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component.internal/config.fidl#82)*
 
 <p>Allowlists for Zircon job policy.</p>
 
@@ -170,7 +206,7 @@ their CML's <code>program</code> section and must be using the ELF runner.</p>
 ### SecurityPolicy {#SecurityPolicy}
 
 
-*Defined in [fuchsia.component.internal/config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component.internal/config.fidl#72)*
+*Defined in [fuchsia.component.internal/config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component.internal/config.fidl#76)*
 
 <p>Runtime security policy.</p>
 
