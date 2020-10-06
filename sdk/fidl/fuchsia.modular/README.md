@@ -1624,8 +1624,8 @@ run more modules in the story. Used for display purposes only.</p>
             <td>
                 <code>int64</code>
             </td>
-            <td><p>Wallclock time when the story was last focused. From
-<code>ZX_CLOCK_UTC</code>, thus nanoseconds since UNIX epoch (1970-01-01 00:00 UTC).</p>
+            <td><p>Wallclock time when the story was last focused. A UTC time in
+nanoseconds since UNIX epoch (1970-01-01 00:00).</p>
 <p>A value of zero means the story has never been focused.</p>
 </td>
             <td>No default</td>
@@ -2448,8 +2448,8 @@ For transition purposes only.</p>
             <td>
                 <code>int64</code>
             </td>
-            <td><p>Wallclock time when the story was last focused. From
-ZX_CLOCK_UTC, thus nanoseconds since UNIX epoch (1970-01-01 00:00 UTC).</p>
+            <td><p>Wallclock time when the story was last focused. A UTC time in
+nanoseconds since UNIX epoch (1970-01-01 00:00).</p>
 <p>A value of zero means the story has never been focused.</p>
 </td>
         </tr><tr id="StoryInfo2.annotations">
