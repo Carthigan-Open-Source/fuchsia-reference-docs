@@ -20,19 +20,11 @@
     <td></td>
 </tr>
 <tr>
-    <td><a href="fuchsia.accessibility/index">fuchsia.accessibility</a></td>
-    <td></td>
-</tr>
-<tr>
     <td><a href="fuchsia.accessibility.gesture/index">fuchsia.accessibility.gesture</a></td>
     <td></td>
 </tr>
 <tr>
     <td><a href="fuchsia.accessibility.semantics/index">fuchsia.accessibility.semantics</a></td>
-    <td></td>
-</tr>
-<tr>
-    <td><a href="fuchsia.accessibility.tts/index">fuchsia.accessibility.tts</a></td>
     <td></td>
 </tr>
 <tr>
@@ -469,14 +461,6 @@
 </tr>
 <tr>
     <td><a href="fuchsia.intl/index">fuchsia.intl</a></td>
-    <td></td>
-</tr>
-<tr>
-    <td><a href="fuchsia.intl.l10n/index">fuchsia.intl.l10n</a></td>
-    <td></td>
-</tr>
-<tr>
-    <td><a href="fuchsia.intl.merge/index">fuchsia.intl.merge</a></td>
     <td></td>
 </tr>
 <tr>
@@ -929,10 +913,6 @@
 </tr>
 <tr>
     <td><a href="fuchsia.ui.views/index">fuchsia.ui.views</a></td>
-    <td></td>
-</tr>
-<tr>
-    <td><a href="fuchsia.ui.views.accessibility/index">fuchsia.ui.views.accessibility</a></td>
     <td></td>
 </tr>
 <tr>

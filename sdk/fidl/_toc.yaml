@@ -9,14 +9,10 @@ toc:
     path: /reference/fidl/fidl.examples.routing.echo
   - title: fidl.test.components
     path: /reference/fidl/fidl.test.components
-  - title: fuchsia.accessibility
-    path: /reference/fidl/fuchsia.accessibility
   - title: fuchsia.accessibility.gesture
     path: /reference/fidl/fuchsia.accessibility.gesture
   - title: fuchsia.accessibility.semantics
     path: /reference/fidl/fuchsia.accessibility.semantics
-  - title: fuchsia.accessibility.tts
-    path: /reference/fidl/fuchsia.accessibility.tts
   - title: fuchsia.appmgr
     path: /reference/fidl/fuchsia.appmgr
   - title: fuchsia.auth.oldtokens
@@ -231,10 +227,6 @@ toc:
     path: /reference/fidl/fuchsia.inspect.deprecated
   - title: fuchsia.intl
     path: /reference/fidl/fuchsia.intl
-  - title: fuchsia.intl.l10n
-    path: /reference/fidl/fuchsia.intl.l10n
-  - title: fuchsia.intl.merge
-    path: /reference/fidl/fuchsia.intl.merge
   - title: fuchsia.io
     path: /reference/fidl/fuchsia.io
   - title: fuchsia.io2
@@ -457,8 +449,6 @@ toc:
     path: /reference/fidl/fuchsia.ui.types
   - title: fuchsia.ui.views
     path: /reference/fidl/fuchsia.ui.views
-  - title: fuchsia.ui.views.accessibility
-    path: /reference/fidl/fuchsia.ui.views.accessibility
   - title: fuchsia.ultrasound
     path: /reference/fidl/fuchsia.ultrasound
   - title: fuchsia.update
