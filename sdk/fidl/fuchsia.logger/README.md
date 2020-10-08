@@ -236,7 +236,7 @@ each batch in order to continue receiving future messages.</p>
 ### Connect {#fuchsia.logger/LogSink.Connect}
 
 <p>Send this socket to be drained.</p>
-<p>See //zircon/system/ulib/syslog/include/syslog/wire_format.h for what is expected to be
+<p>See //zircon/system/ulib/syslog/include/lib/syslog/wire_format.h for what is expected to be
 received over the socket.</p>
 
 #### Request
@@ -440,7 +440,7 @@ specified via a ComponentSelector.</p>
             <td>
                 <code>uint32</code>
             </td>
-            <td><p>See //zircon/system/ulib/syslog/include/syslog/wire_format.h. As messages
+            <td><p>See //zircon/system/ulib/syslog/include/lib/syslog/wire_format.h. As messages
 can be served out of order, this should only be logged if more than last
 count.</p>
 </td>
