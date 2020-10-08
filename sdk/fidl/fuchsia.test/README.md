@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## CaseIterator {#CaseIterator}
-*Defined in [fuchsia.test/suite.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test/suite.fidl#89)*
+*Defined in [fuchsia.test/suite.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test/suite.fidl#93)*
 
 <p>Iterator for listing available test cases.</p>
 
@@ -31,7 +31,7 @@
         </tr></table>
 
 ## CaseListener {#CaseListener}
-*Defined in [fuchsia.test/suite.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test/suite.fidl#73)*
+*Defined in [fuchsia.test/suite.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test/suite.fidl#77)*
 
 <p>Listens to updates from an individual test case run.</p>
 
@@ -53,7 +53,7 @@ available.</p>
 
 
 ## RunListener {#RunListener}
-*Defined in [fuchsia.test/suite.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test/suite.fidl#80)*
+*Defined in [fuchsia.test/suite.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test/suite.fidl#84)*
 
 <p>Listens to updates from test runs.</p>
 
@@ -95,7 +95,7 @@ available.</p>
 
 
 ## Suite {#Suite}
-*Defined in [fuchsia.test/suite.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test/suite.fidl#95)*
+*Defined in [fuchsia.test/suite.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test/suite.fidl#99)*
 
 
 ### GetTests {#fuchsia.test/Suite.GetTests}
@@ -243,14 +243,15 @@ This member is required.</p>
                 <code><a class='link' href='#Tag'>Tag</a></code>
             </td>
             <td><p>Optional tag, arbitrarily specified by clients of <code>Suite</code>.
-This field is not used by Suite protocol.</p>
+This field is not used by Suite protocol, but passed
+back as is by <code>OnTestCaseStarted</code>.</p>
 </td>
         </tr></table>
 
 ### Result {#Result}
 
 
-*Defined in [fuchsia.test/suite.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test/suite.fidl#67)*
+*Defined in [fuchsia.test/suite.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test/suite.fidl#71)*
 
 <p>Result of invoking a single test case.</p>
 
@@ -270,7 +271,7 @@ This field is not used by Suite protocol.</p>
 ### RunOptions {#RunOptions}
 
 
-*Defined in [fuchsia.test/suite.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test/suite.fidl#55)*
+*Defined in [fuchsia.test/suite.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test/suite.fidl#56)*
 
 <p>Optional additional instructions for running test cases.</p>
 
@@ -295,6 +296,14 @@ executed.</p>
             <td><p>Defines maximum number of test cases to run simultaneously.
 If unspecified, the default behavior is chosen by the <code>Suite</code>
 implementation.</p>
+</td>
+        </tr><tr id="RunOptions.arguments">
+            <td>3</td>
+            <td><code>arguments</code></td>
+            <td>
+                <code>vector&lt;string&gt;</code>
+            </td>
+            <td><p>Optional arguments to pass to the test.</p>
 </td>
         </tr></table>
 
