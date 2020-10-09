@@ -3,8 +3,8 @@
 
 
 
-[int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html) removeNode
-([String](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/String-class.html) name)
+[int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html) removeNode
+([String](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/String-class.html) name)
 
 
 <p>Removes a directory entry with the given <code>name</code>.</p>

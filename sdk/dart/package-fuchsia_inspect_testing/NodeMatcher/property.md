@@ -4,7 +4,7 @@
 
 
 [PropertyMatcher](../../package-fuchsia_inspect_testing/PropertyMatcher-class.md) property
-([String](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/String-class.html) name)
+([String](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/String-class.html) name)
 
 
 <p>Get a PropertyMatcher for a property on this node.</p>

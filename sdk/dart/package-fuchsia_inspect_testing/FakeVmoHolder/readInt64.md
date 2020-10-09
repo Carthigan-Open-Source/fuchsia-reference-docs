@@ -2,10 +2,10 @@
 # readInt64 method
 
 
-- @override
+- @[override](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/override-constant.html)
 
-[int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html) readInt64
-([int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html) offset)
+[int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html) readInt64
+([int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html) offset)
 
 
 <p>Reads int64 from VMO.</p>

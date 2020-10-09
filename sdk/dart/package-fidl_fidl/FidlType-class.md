@@ -34,7 +34,7 @@
 
 ## Constructors
 
-[FidlType](../package-fidl_fidl/FidlType/FidlType.md) ({[int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html) inlineSize})
+[FidlType](../package-fidl_fidl/FidlType/FidlType.md) ({[int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html) inlineSize})
 
    
 _const_ 
@@ -42,17 +42,17 @@ _const_
 
 ## Properties
 
-##### [hashCode](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Object/hashCode.html) &#8594; [int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html)
+##### [hashCode](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/Object/hashCode.html) &#8594; [int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html)
 
-The hash code for this object. [...](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Object/hashCode.html)  
+The hash code for this object. [...](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/Object/hashCode.html)  
 _read-only, inherited_
 
-##### [inlineSize](../package-fidl_fidl/FidlType/inlineSize.md) &#8594; [int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html)
+##### [inlineSize](../package-fidl_fidl/FidlType/inlineSize.md) &#8594; [int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html)
 
    
 _final_
 
-##### [runtimeType](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Object/runtimeType.html) &#8594; [Type](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Type-class.html)
+##### [runtimeType](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/Object/runtimeType.html) &#8594; [Type](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/Type-class.html)
 
 A representation of the runtime type of the object.   
 _read-only, inherited_
@@ -60,42 +60,42 @@ _read-only, inherited_
 
 ## Methods
 
-##### [decode](../package-fidl_fidl/FidlType/decode.md)([Decoder](../package-fidl_fidl/Decoder-class.md) decoder, [int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html) offset) T
+##### [decode](../package-fidl_fidl/FidlType/decode.md)([Decoder](../package-fidl_fidl/Decoder-class.md) decoder, [int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html) offset) T
 
    
 
 
-##### [decodeArray](../package-fidl_fidl/FidlType/decodeArray.md)([Decoder](../package-fidl_fidl/Decoder-class.md) decoder, [int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html) count, [int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html) offset) [List](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/List-class.html)&lt;T>
+##### [decodeArray](../package-fidl_fidl/FidlType/decodeArray.md)([Decoder](../package-fidl_fidl/Decoder-class.md) decoder, [int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html) count, [int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html) offset) [List](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/List-class.html)&lt;T>
 
    
 
 
-##### [decodingInlineSize](../package-fidl_fidl/FidlType/decodingInlineSize.md)([Decoder](../package-fidl_fidl/Decoder-class.md) decoder) [int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html)
+##### [decodingInlineSize](../package-fidl_fidl/FidlType/decodingInlineSize.md)([Decoder](../package-fidl_fidl/Decoder-class.md) decoder) [int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html)
 
    
 
 
-##### [encode](../package-fidl_fidl/FidlType/encode.md)([Encoder](../package-fidl_fidl/Encoder-class.md) encoder, T value, [int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html) offset) void
+##### [encode](../package-fidl_fidl/FidlType/encode.md)([Encoder](../package-fidl_fidl/Encoder-class.md) encoder, T value, [int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html) offset) void
 
    
 
 
-##### [encodeArray](../package-fidl_fidl/FidlType/encodeArray.md)([Encoder](../package-fidl_fidl/Encoder-class.md) encoder, [List](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/List-class.html)&lt;T> value, [int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html) offset) void
+##### [encodeArray](../package-fidl_fidl/FidlType/encodeArray.md)([Encoder](../package-fidl_fidl/Encoder-class.md) encoder, [List](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/List-class.html)&lt;T> value, [int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html) offset) void
 
    
 
 
-##### [encodingInlineSize](../package-fidl_fidl/FidlType/encodingInlineSize.md)([Encoder](../package-fidl_fidl/Encoder-class.md) encoder) [int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html)
+##### [encodingInlineSize](../package-fidl_fidl/FidlType/encodingInlineSize.md)([Encoder](../package-fidl_fidl/Encoder-class.md) encoder) [int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html)
 
    
 
 
-##### [noSuchMethod](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Object/noSuchMethod.html)([Invocation](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Invocation-class.html) invocation) dynamic
+##### [noSuchMethod](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/Object/noSuchMethod.html)([Invocation](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/Invocation-class.html) invocation) dynamic
 
-Invoked when a non-existent method or property is accessed. [...](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Object/noSuchMethod.html)  
+Invoked when a non-existent method or property is accessed. [...](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/Object/noSuchMethod.html)  
 _inherited_
 
-##### [toString](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Object/toString.html)() [String](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/String-class.html)
+##### [toString](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/Object/toString.html)() [String](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/String-class.html)
 
 Returns a string representation of this object.   
 _inherited_
@@ -103,9 +103,9 @@ _inherited_
 
 ## Operators
 
-##### [operator ==](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Object/operator_equals.html)([Object](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Object-class.html) other) [bool](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/bool-class.html)
+##### [operator ==](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/Object/operator_equals.html)([Object](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/Object-class.html) other) [bool](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/bool-class.html)
 
-The equality operator. [...](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Object/operator_equals.html)  
+The equality operator. [...](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/Object/operator_equals.html)  
 _inherited_
 
 

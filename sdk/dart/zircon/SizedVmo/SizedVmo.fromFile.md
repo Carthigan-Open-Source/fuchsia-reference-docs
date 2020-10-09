@@ -4,7 +4,7 @@
 
 
 
-SizedVmo.fromFile([String](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/String-class.html) path)
+SizedVmo.fromFile([String](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/String-class.html) path)
 
 <p>Uses fdio_get_vmo_clone() to get a VMO for the file at <code>path</code> in the
 current Isolate's namespace.</p>

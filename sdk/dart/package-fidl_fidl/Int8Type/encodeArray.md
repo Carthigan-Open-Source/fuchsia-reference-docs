@@ -2,10 +2,10 @@
 # encodeArray method
 
 
-- @override
+- @[override](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/override-constant.html)
 
 void encodeArray
-([Encoder](../../package-fidl_fidl/Encoder-class.md) encoder, [List](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/List-class.html)&lt;[int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html)> value, [int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html) offset)
+([Encoder](../../package-fidl_fidl/Encoder-class.md) encoder, [List](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/List-class.html)&lt;[int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html)> value, [int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html) offset)
 _override_
 
 

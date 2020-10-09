@@ -4,7 +4,7 @@
 
 
 void connectToServiceByNameWithChannel
-([String](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/String-class.html) serviceName, [Channel](../../zircon/Channel-class.md) channel)
+([String](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/String-class.html) serviceName, [Channel](../../zircon/Channel-class.md) channel)
 
 
 <p>Connects to the incoming service specified by <code>serviceName</code> through the

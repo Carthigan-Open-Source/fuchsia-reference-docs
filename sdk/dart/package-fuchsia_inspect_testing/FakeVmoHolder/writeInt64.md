@@ -2,10 +2,10 @@
 # writeInt64 method
 
 
-- @override
+- @[override](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/override-constant.html)
 
 void writeInt64
-([int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html) offset, [int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html) value)
+([int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html) offset, [int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html) value)
 
 
 <p>Writes int64 to VMO.</p>

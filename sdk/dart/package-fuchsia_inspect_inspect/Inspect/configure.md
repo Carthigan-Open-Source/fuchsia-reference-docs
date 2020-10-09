@@ -4,7 +4,7 @@
 
 
 void configure
-({[int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html) vmoSizeBytes})
+({[int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html) vmoSizeBytes})
 
 
 <p>Optionally configure global settings for inspection.</p>
@@ -12,7 +12,7 @@ void configure
 <p><code>vmoSizeBytes</code>: Sets the maximum size of the virtual memory object (VMO)
 used to store inspection data for this program.
 Must be at least 64 bytes.</p>
-<p>Throws <a href="../../package-fuchsia_inspect_inspect/InspectStateError-class.md">InspectStateError</a> if called after Inspect(), or <a href="https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/ArgumentError-class.html">ArgumentError</a>
+<p>Throws <a href="../../package-fuchsia_inspect_inspect/InspectStateError-class.md">InspectStateError</a> if called after Inspect(), or <a href="https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/ArgumentError-class.html">ArgumentError</a>
 if called with an invalid vmoSizeBytes.</p>
 
 ## Implementation

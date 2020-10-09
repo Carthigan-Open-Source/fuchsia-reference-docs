@@ -3,8 +3,8 @@
 
 
 
-[int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html) filterForNodeReference
-([int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html) flags)
+[int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html) filterForNodeReference
+([int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html) flags)
 
 
 <p>Filter flags when <code>openFlagNodeReference</code> is passed.
