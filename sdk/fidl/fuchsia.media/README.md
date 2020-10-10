@@ -2267,7 +2267,7 @@ invoked, otherwise the service will will close the connection.</p>
 
 
 ## StreamProcessor {#StreamProcessor}
-*Defined in [fuchsia.media/stream_processor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#826)*
+*Defined in [fuchsia.media/stream_processor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#860)*
 
 <p>Overview of operation:</p>
 <ol>
@@ -5332,7 +5332,7 @@ a system output.</p>
 ### Packet {#Packet}
 
 
-*Defined in [fuchsia.media/stream_processor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#620)*
+*Defined in [fuchsia.media/stream_processor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#654)*
 
 <p>A Packet represents a chunk of input or output data to or from a stream
 processor.</p>
@@ -5509,7 +5509,7 @@ true, indicates the packet is part of a key frame.</p>
 ### PacketHeader {#PacketHeader}
 
 
-*Defined in [fuchsia.media/stream_processor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#567)*
+*Defined in [fuchsia.media/stream_processor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#601)*
 
 <p>PacketHeader</p>
 <p>When referring to a free packet, we use PacketHeader alone instead of
@@ -5611,7 +5611,8 @@ stale, so there would be no benefit to disallowing even values).</p>
             <td>
                 <code><a class='link' href='#StreamBufferSettings'>StreamBufferSettings</a></code>
             </td>
-            <td><p>These settings are &quot;default&quot; settings, not &quot;recommended&quot; settings.</p>
+            <td><p>To be deprecated.  Ignore in client code.</p>
+<p>These settings are &quot;default&quot; settings, not &quot;recommended&quot; settings.</p>
 <p>These &quot;default&quot; settings can be passed to SetInputBufferSettings() /
 SetOutputBufferSettings() as-is without modification, but a client doing
 that must still obey the semantics of packet_count_for_client, despite
@@ -5642,7 +5643,8 @@ StreamBufferSettings.buffer_lifetime_ordinal.</p>
             <td>
                 <code>uint32</code>
             </td>
-            <td><p>If a client is using buffer per packet mode, each buffer must be at least
+            <td><p>To be deprecated.  Ignore in client code.</p>
+<p>If a client is using buffer per packet mode, each buffer must be at least
 this large.  If a client is using single-buffer mode, the one buffer must
 be at least per_packet_buffer_bytes_min * packet_count_for_server_min in
 size.</p>
@@ -5653,7 +5655,8 @@ size.</p>
             <td>
                 <code>uint32</code>
             </td>
-            <td><p>Must be &gt;= per_packet_buffer_bytes_min.  Delivering more than
+            <td><p>To be deprecated.  Ignore in client code.</p>
+<p>Must be &gt;= per_packet_buffer_bytes_min.  Delivering more than
 this per input packet might not perform any better, and in fact might
 perform worse.</p>
 </td>
@@ -5663,7 +5666,8 @@ perform worse.</p>
             <td>
                 <code>uint32</code>
             </td>
-            <td><p>Must be &gt;= per_packet_buffer_bytes_recommended.  Can be 0xFFFFFFFF if
+            <td><p>To be deprecated.  Ignore in client code.</p>
+<p>Must be &gt;= per_packet_buffer_bytes_recommended.  Can be 0xFFFFFFFF if
 there is no explicitly-enforced limit.</p>
 </td>
         </tr><tr id="StreamBufferConstraints.packet_count_for_server_min">
@@ -5672,7 +5676,8 @@ there is no explicitly-enforced limit.</p>
             <td>
                 <code>uint32</code>
             </td>
-            <td><p>Minimum number of packet_count_for_server.</p>
+            <td><p>To be deprecated.  Ignore in client code.</p>
+<p>Minimum number of packet_count_for_server.</p>
 <p>Re. input and output:</p>
 <p>This is a strict min for packet_count_for_server, but a client can use
 more packets overall if the client wants to, by using a larger value for
@@ -5704,7 +5709,8 @@ packet_count_for_server_min.</p>
             <td>
                 <code>uint32</code>
             </td>
-            <td><p>This must be at least packet_count_for_server_min and at most
+            <td><p>To be deprecated.  Ignore in client code.</p>
+<p>This must be at least packet_count_for_server_min and at most
 packet_count_for_server_recommended_max.</p>
 <p>This value is likely to be used as-is by most clients, so if having one
 additional packet is a big performance win in a large percentage of
@@ -5717,7 +5723,8 @@ packet in this value.</p>
             <td>
                 <code>uint32</code>
             </td>
-            <td><p>This can be the same as packet_count_for_server_max or can be lower.
+            <td><p>To be deprecated.  Ignore in client code.</p>
+<p>This can be the same as packet_count_for_server_max or can be lower.
 Values above this value and &lt;= packet_count_for_server_max are not
 recommended by the stream processor, but should still work given
 sufficient resources available to both the client and the stream
@@ -5729,7 +5736,8 @@ processor.</p>
             <td>
                 <code>uint32</code>
             </td>
-            <td><p>This can be 0xFFFFFFFF if there's no stream processor-enforced max, but
+            <td><p>To be deprecated.  Ignore in client code.</p>
+<p>This can be 0xFFFFFFFF if there's no stream processor-enforced max, but
 stream processors are encouraged to set a large but still
 plausibly-workable max, and clients are encouraged to request a number
 of packets that isn't excessively large for the client's scenario.</p>
@@ -5740,7 +5748,8 @@ of packets that isn't excessively large for the client's scenario.</p>
             <td>
                 <code>uint32</code>
             </td>
-            <td><p>Normally this would be an implicit 0, but for now we have a min so we can
+            <td><p>To be deprecated.  Ignore in client code.</p>
+<p>Normally this would be an implicit 0, but for now we have a min so we can
 force the total number of packets to be a specific number that we know
 works for the moment.</p>
 </td>
@@ -5750,7 +5759,8 @@ works for the moment.</p>
             <td>
                 <code>uint32</code>
             </td>
-            <td><p>The client must set packet_count_for_client to be &lt;=
+            <td><p>To be deprecated.  Ignore in client code.</p>
+<p>The client must set packet_count_for_client to be &lt;=
 packet_count_for_client_max.</p>
 <p>This value must be at least 1.  This can be 0xFFFFFFFF if there's no
 stream-processor-enforced max.  Clients are encouraged to request a
@@ -5763,7 +5773,9 @@ scenario.</p>
             <td>
                 <code>bool</code>
             </td>
-            <td><p><code>single_buffer_mode_allowed</code> false allows a stream processor that's not
+            <td><p>May be deprecated.  Ignore in client code.  Any new use of
+single_buffer_mode should consult with OWNERS first.</p>
+<p><code>single_buffer_mode_allowed</code> false allows a stream processor that's not
 required to support single-buffer mode for a given input or output the
 ability to decline to support single-buffer mode on that input/output.</p>
 <p>All encoder output, regardless of audio or video: server support for
@@ -5787,7 +5799,8 @@ output, regardless of stream processor type.</p>
             <td>
                 <code>bool</code>
             </td>
-            <td><p>If true, the buffers need to be physically contiguous pages, such as those
+            <td><p>To be deprecated.  Ignore in client code.</p>
+<p>If true, the buffers need to be physically contiguous pages, such as those
 allocated using zx_vmo_create_contiguous().</p>
 </td>
         </tr></table>
@@ -5795,7 +5808,7 @@ allocated using zx_vmo_create_contiguous().</p>
 ### StreamBufferPartialSettings {#StreamBufferPartialSettings}
 
 
-*Defined in [fuchsia.media/stream_processor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#481)*
+*Defined in [fuchsia.media/stream_processor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#508)*
 
 <p>This struct is used instead of StreamBufferSettings when sysmem is used to
 allocate buffers.  The settings in StreamBufferSettings that are missing from
@@ -5843,7 +5856,9 @@ buffers again using the same buffer_constraints_version_ordinal.</p>
             <td>
                 <code>bool</code>
             </td>
-            <td><p>If true, there is only one buffer, but still typically more than one
+            <td><p>To be deprecated.  Ignore in client code (leave un-set).  Any new use
+of single_buffer_mode true should consult with ONWERS first.</p>
+<p>If true, there is only one buffer, but still typically more than one
 packet.  If false, the # of packets == the number of buffers.</p>
 <p>While it's possible to set up <code>single_buffer_mode</code> false with each buffer
 referring to the same underlying VMO, <code>single_buffer_mode</code> true is more
@@ -5861,7 +5876,8 @@ than one buffer gets allocated by sysmem.</p>
             <td>
                 <code>uint32</code>
             </td>
-            <td><p>When <code>single_buffer_mode</code> is false:</p>
+            <td><p>To be deprecated.  Ignore in client code (leave un-set).</p>
+<p>When <code>single_buffer_mode</code> is false:</p>
 <p>The actual packet count will be
 max(packet_count_for_server + packet_count_for_client, sysmem_buffers).
 The sysmem_buffers is BufferCollectionInfo.buffer_count from sysmem if
@@ -5882,7 +5898,8 @@ the &quot;max&quot; expression above is 0, so buffer_count.</p>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td><p>To be deprecated.  Ignore in client code (leave un-set).</p>
+</td>
         </tr><tr id="StreamBufferPartialSettings.sysmem_token">
             <td>6</td>
             <td><code>sysmem_token</code></td>
@@ -5901,8 +5918,9 @@ BufferCollectionEvents.OnDuplicatedTokensKnownByServer()).</p>
 ### StreamBufferSettings {#StreamBufferSettings}
 
 
-*Defined in [fuchsia.media/stream_processor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#379)*
+*Defined in [fuchsia.media/stream_processor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#406)*
 
+<p>To be deprecated.  Do not use in client code.</p>
 <p>See relevant corresponding constraints in StreamBufferConstraints.  The
 settings must satisfy the constraints.</p>
 <p>The client informs the stream processor of these settings and then
@@ -6030,7 +6048,7 @@ efficient for that case since only one mapping is created.</p>
 ### StreamOutputConstraints {#StreamOutputConstraints}
 
 
-*Defined in [fuchsia.media/stream_processor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#202)*
+*Defined in [fuchsia.media/stream_processor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#227)*
 
 <p>The stream-processor-controlled output configuration, including both
 StreamBufferConstraints for the output and FormatDetails for the output.</p>
@@ -6100,7 +6118,7 @@ deliver more output data until after output buffers have been configured
 ### StreamOutputFormat {#StreamOutputFormat}
 
 
-*Defined in [fuchsia.media/stream_processor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#250)*
+*Defined in [fuchsia.media/stream_processor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#275)*
 
 
 
@@ -7041,7 +7059,7 @@ identify packets that contain key frames.</p>
             <td></td>
         </tr>
     <tr id="kDefaultInputIsSingleBufferMode">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#362">kDefaultInputIsSingleBufferMode</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#387">kDefaultInputIsSingleBufferMode</a></td>
             <td>
                     <code>false</code>
                 </td>
@@ -7050,7 +7068,7 @@ identify packets that contain key frames.</p>
 </td>
         </tr>
     <tr id="kDefaultInputPacketCountForClient">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#353">kDefaultInputPacketCountForClient</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#378">kDefaultInputPacketCountForClient</a></td>
             <td>
                     <code>2</code>
                 </td>
@@ -7082,7 +7100,7 @@ only intended to be plausible for some clients, not all clients.</p>
 </td>
         </tr>
     <tr id="kDefaultOutputIsSingleBufferMode">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#363">kDefaultOutputIsSingleBufferMode</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#388">kDefaultOutputIsSingleBufferMode</a></td>
             <td>
                     <code>false</code>
                 </td>
@@ -7090,7 +7108,7 @@ only intended to be plausible for some clients, not all clients.</p>
             <td></td>
         </tr>
     <tr id="kDefaultOutputPacketCountForClient">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#355">kDefaultOutputPacketCountForClient</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#380">kDefaultOutputPacketCountForClient</a></td>
             <td>
                     <code>2</code>
                 </td>
