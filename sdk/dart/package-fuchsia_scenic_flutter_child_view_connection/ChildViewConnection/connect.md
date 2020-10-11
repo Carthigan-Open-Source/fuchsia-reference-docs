@@ -20,7 +20,6 @@ Future<void> connect({bool hitTestable, bool focusable}) async {
     'focusable': focusable,
   };
   await _platformViewChannel.invokeMethod('View.create', args);
-  onAvailable?.call(this);
 }
 ```
 
