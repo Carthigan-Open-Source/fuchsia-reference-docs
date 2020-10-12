@@ -9,6 +9,8 @@ toc:
   path: /reference/tools/fx/cmd/clean-build.md
 - title: "fargo"
   path: /reference/tools/fx/cmd/fargo.md
+- title: "fetch-build-artifacts"
+  path: /reference/tools/fx/cmd/fetch-build-artifacts.md
 - title: "gen"
   path: /reference/tools/fx/cmd/gen.md
 - title: "get-build-dir"

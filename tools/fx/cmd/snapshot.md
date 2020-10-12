@@ -17,9 +17,6 @@ Usage: fx snapshot [(--output-directory|-o)] <DIRECTORY>] -- <TARGET ARGS>
 
    --output-directory    (Optional) Directory where the files will be stored.
                          Must be an existing directory.
-
-   <TARGET ARGS>         Arguments to be passed to the bugreport client within
-                         the target.
 ```
 
 [snapshot source code](https://fuchsia.googlesource.com/fuchsia/+/master/tools/devshell/contrib/snapshot)

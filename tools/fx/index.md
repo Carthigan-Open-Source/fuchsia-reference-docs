@@ -29,10 +29,11 @@ Command | Category | Description
 [exec](cmd/exec.md) | [Other](other) | read the current build config, then exec
 [fargo](cmd/fargo.md) | [Build](build) | Fargo is a prototype Fuchsia-specific wrapper around Cargo
 [fdt](cmd/fdt.md) | [Run, inspect and debug](run_inspect_and_debug) | run fuchsia devtools
+[fetch-build-artifacts](cmd/fetch-build-artifacts.md) | [Build](build) | TODO(fxbug.dev/60881): under construction.
 [flash](cmd/flash.md) | [Device management](device_management) | flash and, optionally, pave a connected device
 [flash-remote](cmd/flash-remote.md) | [Other](other) | Remotely build, fetch and flash
 [gen](cmd/gen.md) | [Build](build) | run `gn gen` against the Zircon and Fuchsia build directories.
-[get-build-artifacts](cmd/get-build-artifacts.md) | [Internal api](internal_api) | Builds and returns a list of a desired set of build artifacts
+[get-build-artifacts](cmd/get-build-artifacts.md) | [Internal api](internal_api) | DEPRECATED! Renamed to `list-build-artifacts`
 [get-build-dir](cmd/get-build-dir.md) | [Build](build) | print the current fuchsia build directory
 [get-device](cmd/get-device.md) | [Device discovery](device_discovery) | print the current selected device name
 [get-device-addr](cmd/get-device-addr.md) | [Device discovery](device_discovery) | print the Fuchsia address of the current selected device
@@ -45,6 +46,7 @@ Command | Category | Description
 [jq](cmd/jq.md) | [Other](other) | jq is a utility for manipulating JSON on the command-line.
 [klog](cmd/klog.md) | [Run, inspect and debug](run_inspect_and_debug) | listen for kernel logs
 [list-boards](cmd/list-boards.md) | [Build](build) | list boards available for building
+[list-build-artifacts](cmd/list-build-artifacts.md) | [Internal api](internal_api) | Builds and returns a list of a desired set of build artifacts
 [list-devices](cmd/list-devices.md) | [Device discovery](device_discovery) | list all nearby devices
 [list-packages](cmd/list-packages.md) | [Build](build) | list packages are built
 [list-products](cmd/list-products.md) | [Build](build) | list products available for building
@@ -94,6 +96,7 @@ Command | Category | Description
 [update](cmd/update.md) | [Software delivery](software_delivery) | alias for fx ota
 [update-if-in-base](cmd/update-if-in-base.md) | [Software delivery](software_delivery) | check if packages are in base and update the device if needed
 [use](cmd/use.md) | [Build](build) | re-use a previous build directory set up by `fx set`
+[vdl](cmd/vdl.md) | [Other](other) | 
 [vendor](cmd/vendor.md) | [Other](other) | forward commands to vendor/\*/scripts/devshell
 [wait](cmd/wait.md) | [Device management](device_management) | wait for a shell to become available
 [zxdb](cmd/zxdb.md) | [Run, inspect and debug](run_inspect_and_debug) | Fuchsia native debugger

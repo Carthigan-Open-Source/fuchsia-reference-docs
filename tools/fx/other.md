@@ -17,6 +17,7 @@ Command | Description
 [setup-macos](cmd/setup-macos.md) | register host tools at MacOS Application Firewall
 [setup-ufw](cmd/setup-ufw.md) | setup Linux firewall rules to allow Fuchsia device and emulator traffic.
 [status](cmd/status.md) | print relevant information about the developer setup
+[vdl](cmd/vdl.md) | 
 [vendor](cmd/vendor.md) | forward commands to vendor/\*/scripts/devshell
 [bt-snoop-from-snapshot](cmd/bt-snoop-from-snapshot.md) | extract a snoop log from a snapshot as pcap formatted data
 [component-surveyor](cmd/component-surveyor.md) | produce a dump of v1 components in CSV form.

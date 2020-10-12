@@ -20,6 +20,9 @@ usage:
  fx metrics disable
       Disable metrics collection in fx tools
 
+If you opt-in to metrics collection, data will be collected and used by
+Google in accordance with the Google privacy policy
+(https://policies.google.com/privacy)
 ```
 
 [metrics source code](https://fuchsia.googlesource.com/fuchsia/+/master/tools/devshell/metrics)

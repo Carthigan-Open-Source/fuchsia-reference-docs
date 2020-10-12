@@ -5,6 +5,10 @@ listen for kernel logs
 ```none
 usage: fx klog [--raw] [-r | --remote-symbols]
 
+   --experimental          use the experimental C++ symbolizer
+
+   --legacy                use the legacy Go symbolizer
+
    --raw                   do not attempt to symbolize the log
 
    --remote-symbols|-r     attemp to resolve symbols using predefined remote
