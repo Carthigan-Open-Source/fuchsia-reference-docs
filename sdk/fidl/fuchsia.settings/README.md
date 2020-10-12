@@ -1222,7 +1222,7 @@ Type: <code>uint32</code>
 ### LowLightMode {#LowLightMode}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.settings/display.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/display.fidl#82)*
+*Defined in [fuchsia.settings/display.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/display.fidl#89)*
 
 
 
@@ -1270,6 +1270,33 @@ Type: <code>uint32</code>
             <td><code>FILE_READ_ERROR</code></td>
             <td><code>4</code></td>
             <td></td>
+        </tr></table>
+
+### ThemeType {#ThemeType}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.settings/display.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/display.fidl#99)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ThemeType.DEFAULT">
+            <td><code>DEFAULT</code></td>
+            <td><code>0</code></td>
+            <td></td>
+        </tr><tr id="ThemeType.LIGHT">
+            <td><code>LIGHT</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr><tr id="ThemeType.DARK">
+            <td><code>DARK</code></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr><tr id="ThemeType.AUTO">
+            <td><code>AUTO</code></td>
+            <td><code>3</code></td>
+            <td><p>Product can choose a theme based on ambient cues.</p>
+</td>
         </tr></table>
 
 
@@ -1594,6 +1621,14 @@ settings for either mode.</p>
             </td>
             <td><p>Whether the screen is enabled.</p>
 </td>
+        </tr><tr id="DisplaySettings.theme">
+            <td>6</td>
+            <td><code>theme</code></td>
+            <td>
+                <code><a class='link' href='#Theme'>Theme</a></code>
+            </td>
+            <td><p>Theme to be used for the device's user interface.</p>
+</td>
         </tr></table>
 
 ### DoNotDisturbSettings {#DoNotDisturbSettings}
@@ -1752,7 +1787,7 @@ visible until the light group is back on.</p>
 ### LightSensorData {#LightSensorData}
 
 
-*Defined in [fuchsia.settings/display.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/display.fidl#74)*
+*Defined in [fuchsia.settings/display.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/display.fidl#76)*
 
 
 
@@ -1878,6 +1913,24 @@ metrics collection and crash reporting.</p>
             <td><p>Specifies the network interfaces that the device can be configured
 over during setup.</p>
 </td>
+        </tr></table>
+
+### Theme {#Theme}
+
+
+*Defined in [fuchsia.settings/display.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/display.fidl#84)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="Theme.theme_type">
+            <td>1</td>
+            <td><code>theme_type</code></td>
+            <td>
+                <code><a class='link' href='#ThemeType'>ThemeType</a></code>
+            </td>
+            <td></td>
         </tr></table>
 
 ### Volume {#Volume}
