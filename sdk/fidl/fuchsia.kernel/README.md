@@ -141,6 +141,31 @@ See fxbug.dev/31931 for the thoughts on deprecating mexec.</p>
 
 
 
+## MmioResource {#MmioResource}
+*Defined in [fuchsia.kernel/mmio-resource.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kernel/mmio-resource.fidl#11)*
+
+<p>Protocol for providing an MMIO resource with access to all valid ranges.</p>
+
+### Get {#fuchsia.kernel/MmioResource.Get}
+
+<p>Get the MMIO resource handle.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>mmio_resource</code></td>
+            <td>
+                <code>handle&lt;resource&gt;</code>
+            </td>
+        </tr></table>
+
 ## Stats {#Stats}
 *Defined in [fuchsia.kernel/kernel-stats.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kernel/kernel-stats.fidl#57)*
 
