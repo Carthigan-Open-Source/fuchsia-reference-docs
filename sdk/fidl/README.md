@@ -221,6 +221,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.diagnostics.internal/index">fuchsia.diagnostics.internal</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.diagnostics.stream/index">fuchsia.diagnostics.stream</a></td>
     <td></td>
 </tr>
