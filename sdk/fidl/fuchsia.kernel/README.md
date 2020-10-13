@@ -166,6 +166,58 @@ See fxbug.dev/31931 for the thoughts on deprecating mexec.</p>
             </td>
         </tr></table>
 
+## RootJob {#RootJob}
+*Defined in [fuchsia.kernel/root-job.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kernel/root-job.fidl#13)*
+
+<p>Protocol for providing the root job.</p>
+<p>TODO(fxbug.dev/33856): Do not use this without first consulting the Zircon team.</p>
+
+### Get {#fuchsia.kernel/RootJob.Get}
+
+<p>Get the root <code>job</code>.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>job</code></td>
+            <td>
+                <code>handle&lt;job&gt;</code>
+            </td>
+        </tr></table>
+
+## RootJobForInspect {#RootJobForInspect}
+*Defined in [fuchsia.kernel/root-job.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kernel/root-job.fidl#21)*
+
+<p>Protocol for providing the root job with restricted rights, specifically:
+INSPECT | ENUMERATE | DUPLICATE | TRANSFER</p>
+
+### Get {#fuchsia.kernel/RootJobForInspect.Get}
+
+<p>Get the root <code>job</code>.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>job</code></td>
+            <td>
+                <code>handle&lt;job&gt;</code>
+            </td>
+        </tr></table>
+
 ## Stats {#Stats}
 *Defined in [fuchsia.kernel/kernel-stats.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kernel/kernel-stats.fidl#57)*
 
