@@ -12,7 +12,7 @@
 ### BuiltinPkgResolver {#BuiltinPkgResolver}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.component.internal/config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component.internal/config.fidl#61)*
+*Defined in [fuchsia.component.internal/config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component.internal/config.fidl#66)*
 
 <p>The builtin resolver to use, if any.</p>
 
@@ -41,7 +41,7 @@ by <code>appmgr</code>. Test scenarios commonly use this option.</p>
 ### OutDirContents {#OutDirContents}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.component.internal/config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component.internal/config.fidl#101)*
+*Defined in [fuchsia.component.internal/config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component.internal/config.fidl#106)*
 
 <p>Determine what content to expose through component manager's outgoing
 directory.</p>
@@ -166,12 +166,22 @@ Value defaults to 1.</p>
             <td><p>Determine what content to expose through the component manager's
 outgoing directory. If no value is set, this defaults to NONE.</p>
 </td>
+        </tr><tr id="Config.root_component_url">
+            <td>10</td>
+            <td><code>root_component_url</code></td>
+            <td>
+                <code>string[100]</code>
+            </td>
+            <td><p>URL of the root component to launch. This field is used if the no URL
+is passed to component manager. If value is passed in both places, then
+an error is raised.</p>
+</td>
         </tr></table>
 
 ### JobPolicyAllowlists {#JobPolicyAllowlists}
 
 
-*Defined in [fuchsia.component.internal/config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component.internal/config.fidl#82)*
+*Defined in [fuchsia.component.internal/config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component.internal/config.fidl#87)*
 
 <p>Allowlists for Zircon job policy.</p>
 
@@ -206,7 +216,7 @@ their CML's <code>program</code> section and must be using the ELF runner.</p>
 ### SecurityPolicy {#SecurityPolicy}
 
 
-*Defined in [fuchsia.component.internal/config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component.internal/config.fidl#76)*
+*Defined in [fuchsia.component.internal/config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component.internal/config.fidl#81)*
 
 <p>Runtime security policy.</p>
 
