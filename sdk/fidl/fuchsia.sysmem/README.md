@@ -1186,7 +1186,7 @@ via buffer_memory_constraints.</p>
             <td><p>Optional constraints on the image format parameters of an image stored
 in a buffer of the BufferCollection.  This includes pixel format and
 image layout.  These constraints are per-pixel-format, so more than one
-is permitted.</p>
+is permitted. Entries in the list must have unique pixel_formats.</p>
 <p>When aggregating, only pixel formats that are specified by all
 particpants with non-zero image_format_constraints_count (and non-Null)
 BufferCollectionConstraints) are retained.</p>
