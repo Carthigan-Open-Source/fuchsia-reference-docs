@@ -1753,6 +1753,8 @@ toc:
     - heading: Constructors
     - title: FuchsiaWebView
       path: /reference/dart/package-fuchsia_webview_flutter_webview/FuchsiaWebView/FuchsiaWebView.md
+    - title: FuchsiaWebView.create
+      path: /reference/dart/package-fuchsia_webview_flutter_webview/FuchsiaWebView/FuchsiaWebView.create.md
     - heading: Methods
     - title: build
       path: /reference/dart/package-fuchsia_webview_flutter_webview/FuchsiaWebView/build.md

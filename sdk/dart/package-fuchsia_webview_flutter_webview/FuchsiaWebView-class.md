@@ -13,6 +13,11 @@ This constructor should only be used to inject a platform controller for
 testing. [...](../package-fuchsia_webview_flutter_webview/FuchsiaWebView/FuchsiaWebView.md)  
  
 
+[FuchsiaWebView.create](../package-fuchsia_webview_flutter_webview/FuchsiaWebView/FuchsiaWebView.create.md) ({[bool](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/bool-class.html) usePlatformView: false, [bool](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/bool-class.html) useSoftwareRendering: false})
+
+This constructor creates a FuchsiaWebView, parameterizing it with the desired features.   
+ 
+
 
 ## Properties
 
