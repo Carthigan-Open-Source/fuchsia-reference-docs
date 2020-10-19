@@ -211,6 +211,8 @@ e.g., not intended to be used for telemetry.</p>
 ### GetId {#fuchsia.feedback/DeviceIdProvider.GetId}
 
 <p>Returns the device's feedback ID.</p>
+<p>This method follows the hanging-get pattern and won't return a value until the ID since the
+last call has changed.</p>
 
 #### Request
 <table>
