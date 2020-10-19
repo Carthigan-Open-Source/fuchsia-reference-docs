@@ -32,7 +32,7 @@ where they are used to generate Reports.</p>
 ## **PROTOCOLS**
 
 ## Controller {#Controller}
-*Defined in [fuchsia.cobalt/cobalt_controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.cobalt/cobalt_controller.fidl#10)*
+*Defined in [fuchsia.cobalt/cobalt_controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.cobalt/cobalt_controller.fidl#25)*
 
 <p>The Controller is primarily useful for testing the Cobalt service.
 Cobalt clients should use the Logger.</p>
@@ -75,9 +75,10 @@ instance of the Cobalt FIDL service that was passed the flag
 --start_event_aggregator_worker=false.</p>
 <p><code>day_index</code> The index of the day for which locally aggregated
 Observations should be generated.</p>
-<p><code>report_ids</code> A vector of report IDs.</p>
+<p><code>report_specs</code> A vector of specifications identifying the reports to
+return the number of observations for.</p>
 <p>Returns a vector whose k-th element is the number of observations
-generated for the k-th element of <code>report_ids</code>. If <code>report_ids</code>
+generated for the k-th element of <code>report_specs</code>. If <code>report_specs</code>
 is the empty vector, then an empty vector is returned.</p>
 
 #### Request
@@ -89,9 +90,9 @@ is the empty vector, then an empty vector is returned.</p>
                 <code>uint32</code>
             </td>
         </tr><tr>
-            <td><code>report_ids</code></td>
+            <td><code>report_specs</code></td>
             <td>
-                <code>vector&lt;uint32&gt;</code>
+                <code>vector&lt;<a class='link' href='#ReportSpec'>ReportSpec</a>&gt;</code>
             </td>
         </tr></table>
 
@@ -2501,6 +2502,50 @@ the customer ID for the &quot;fuchsia&quot; customer.</p>
                 <code>uint32</code>
             </td>
             <td><p>The ID of the project, as specified in Cobalt's metrics registry.</p>
+</td>
+        </tr></table>
+
+### ReportSpec {#ReportSpec}
+
+
+*Defined in [fuchsia.cobalt/cobalt_controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.cobalt/cobalt_controller.fidl#8)*
+
+<p>A specification to identify a single Cobalt report.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="ReportSpec.customer_id">
+            <td>1</td>
+            <td><code>customer_id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The customer ID, as specified in Cobalt's metrics registry.</p>
+</td>
+        </tr><tr id="ReportSpec.project_id">
+            <td>2</td>
+            <td><code>project_id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The ID of the project, as specified in Cobalt's metrics registry.</p>
+</td>
+        </tr><tr id="ReportSpec.metric_id">
+            <td>3</td>
+            <td><code>metric_id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The ID of the metric, as specified in Cobalt's metrics registry.</p>
+</td>
+        </tr><tr id="ReportSpec.report_id">
+            <td>4</td>
+            <td><code>report_id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The ID of the report, as specified in Cobalt's metrics registry.</p>
 </td>
         </tr></table>
 
