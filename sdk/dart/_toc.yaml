@@ -857,6 +857,8 @@ toc:
     - heading: Properties
     - title: $fields
       path: /reference/dart/package-fidl_fidl/Table/$fields.md
+    - title: $unknownData
+      path: /reference/dart/package-fidl_fidl/Table/$unknownData.md
     - title: hashCode
       path: /reference/dart/package-fidl_fidl/Table/hashCode.md
   - title: TableType

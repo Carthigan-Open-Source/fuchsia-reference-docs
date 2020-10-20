@@ -33,11 +33,23 @@ void encode(Encoder encoder, T value, int offset) {
   int envelopeOffset = encoder.alloc(maxOrdinal * _kEnvelopeSize);
 
   // Envelopes, and fields.
+  final unknownDataMap = value.$unknownData;
+  final hasUnknownData = unknownDataMap != null;
   for (int i = 0; i <= maxIndex; i++) {
-    final field = value.$field(i);
+    var field = value.$field(i);
+    var fieldType = members[i];
+    if (hasUnknownData && fieldType == null) {
+      final unknownData = unknownDataMap[i];
+      if (unknownData != null) {
+        field = unknownData;
+        fieldType = UnknownRawDataType(
+            unknownData.data.length, unknownData.handles.length);
+      }
+    }
+
     final fieldPresent = field != null;
     if (fieldPresent) {
-      _encodeEnvelopePresent(encoder, envelopeOffset, field, members[i]);
+      _encodeEnvelopePresent(encoder, envelopeOffset, field, fieldType);
     } else {
       _encodeEnvelopeAbsent(encoder, envelopeOffset);
     }

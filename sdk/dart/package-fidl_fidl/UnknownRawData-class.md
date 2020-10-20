@@ -2,6 +2,9 @@
 # UnknownRawData class
 
 
+<p>UnknownRawData is a container for the raw bytes and handles of an unknown
+envelope. It has an associate UnknownRawDataType that allows encoding/
+decoding instances of this class.</p>
 
 
 ## Constructors

@@ -204,7 +204,9 @@ Exposes the ability to get a hold of the service runtime name and bindings.
 
 ##### [UnknownRawData](../package-fidl_fidl/UnknownRawData-class.md)
 
- 
+UnknownRawData is a container for the raw bytes and handles of an unknown
+envelope. It has an associate UnknownRawDataType that allows encoding/
+decoding instances of this class. 
 
 ##### [UnknownRawDataType](../package-fidl_fidl/UnknownRawDataType-class.md)
 
@@ -328,7 +330,7 @@ The different states that an <a href="../package-fidl_fidl/AsyncBinding-class.md
    
 
 
-##### [TableFactory](../package-fidl_fidl/TableFactory.md)&lt;T>([Map](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/Map-class.html)&lt;[int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html), dynamic> argv) T
+##### [TableFactory](../package-fidl_fidl/TableFactory.md)&lt;T>([Map](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/Map-class.html)&lt;[int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html), dynamic> argv, [[Map](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/Map-class.html)&lt;[int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html), [UnknownRawData](../package-fidl_fidl/UnknownRawData-class.md)> unknownData]) T
 
    
 

@@ -19,6 +19,11 @@ _const_
    
 _read-only_
 
+##### [$unknownData](../package-fidl_fidl/Table/$unknownData.md) &#8594; [Map](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/Map-class.html)&lt;[int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html), [UnknownRawData](../package-fidl_fidl/UnknownRawData-class.md)>
+
+   
+_read-only_
+
 ##### [hashCode](../package-fidl_fidl/Table/hashCode.md) &#8594; [int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html)
 
 The hash code for this object. [...](../package-fidl_fidl/Table/hashCode.md)  
