@@ -1540,7 +1540,7 @@ See above in this file for heap identifier values.</p>
 </table>
 
 ### ColorSpace {#ColorSpace}
-*Defined in [fuchsia.sysmem/image_formats.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/image_formats.fidl#101)*
+*Defined in [fuchsia.sysmem/image_formats.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/image_formats.fidl#109)*
 
 <p>Describes how the pixels within an image are meant to be presented.
 Simple color spaces need only a type.
@@ -2315,7 +2315,7 @@ data from the Inaccessible buffers to buffers that are visible to the CPU.</p>
 ### ColorSpaceType {#ColorSpaceType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.sysmem/image_formats.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/image_formats.fidl#131)*
+*Defined in [fuchsia.sysmem/image_formats.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/image_formats.fidl#139)*
 
 <p>This list has a separate entry for each variant of a color space standard.</p>
 <p>For this reason, should we ever add support for the RGB variant of 709, for
@@ -2523,9 +2523,21 @@ Compatible with ZX_PIXEL_FORMAT_RGB_2220.</p>
         </tr><tr id="PixelFormatType.L8">
             <td><code>L8</code></td>
             <td><code>112</code></td>
-            <td><p>8bpp, Luminance-only.
+            <td><p>8bpp, Luminance-only (red, green and blue have identical values.)
 Compatible with VK_FORMAT_R8_UNORM.
 Compatible with ZX_PIXEL_FORMAT_GRAY_8 and ZX_PIXEL_FORMAT_MONO_8.</p>
+</td>
+        </tr><tr id="PixelFormatType.R8">
+            <td><code>R8</code></td>
+            <td><code>113</code></td>
+            <td><p>8bpp, Red-only (Green and Blue are to be interpreted as 0).
+Compatible with VK_FORMAT_R8_UNORM.</p>
+</td>
+        </tr><tr id="PixelFormatType.R8G8">
+            <td><code>R8G8</code></td>
+            <td><code>114</code></td>
+            <td><p>16bpp RG, 1 plane. 8 bits R, 8 bits G.
+Compatible with VK_FORMAT_R8G8_UNORM.</p>
 </td>
         </tr></table>
 
