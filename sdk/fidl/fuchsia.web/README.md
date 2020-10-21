@@ -735,7 +735,7 @@ should call this method before <a class='link' href='#Frame.GetNavigationControl
 
 <p>Sets the listener for handling page navigation events.</p>
 <ul>
-<li><code>listener</code>: The observer to use. Unregisters any existing listener is null.</li>
+<li><code>listener</code>: The observer to use. Unregisters any existing listener if null.</li>
 </ul>
 
 #### Request
