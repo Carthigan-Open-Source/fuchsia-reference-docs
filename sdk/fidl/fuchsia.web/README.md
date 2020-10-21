@@ -657,22 +657,6 @@ is no JavaScript snippet identified by <code>id</code>.</p>
 
 
 
-### SetAutoplayPolicy {#fuchsia.web/Frame.SetAutoplayPolicy}
-
-<p>Sets the autoplay policy for this page. By default, all media is permitted to autoplay.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>autoplay_policy</code></td>
-            <td>
-                <code><a class='link' href='#AutoplayPolicy'>AutoplayPolicy</a></code>
-            </td>
-        </tr></table>
-
-
-
 ### SetBlockMediaLoading {#fuchsia.web/Frame.SetBlockMediaLoading}
 
 <p>Sets whether to block all HTMLMediaElements in the frame from fetching and loading media
@@ -868,7 +852,7 @@ callback has been processed. If this happens, the <a class='link' href='#Frame'>
 
 
 ## MessagePort {#MessagePort}
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#326)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#323)*
 
 <p>Represents one end of an HTML5 MessageChannel. Can be used to send and exchange Messages with
 the peered MessagePort in the Frame's script context. The port is destroyed when either end of
@@ -1074,7 +1058,7 @@ will be left unset in <code>change</code>.</p>
     </table>
 
 ## PopupFrameCreationListener {#PopupFrameCreationListener}
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#352)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#349)*
 
 
 ### OnPopupFrameCreated {#fuchsia.web/PopupFrameCreationListener.OnPopupFrameCreated}
@@ -1168,7 +1152,7 @@ the acknowledgement callback is invoked.</p>
 </table>
 
 ### MessagePort_PostMessage_Response {#MessagePort_PostMessage_Response}
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#334)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#331)*
 
 
 
@@ -1207,34 +1191,6 @@ specified <a class='link' href='#InputTypes'>InputTypes</a>.</p>
             <td><code>DENY</code></td>
             <td><code>2</code></td>
             <td></td>
-        </tr></table>
-
-### AutoplayPolicy {#AutoplayPolicy}
-Type: <code>int32</code>
-
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#360)*
-
-<p>Determines the policy for automatic (non user-initiated) playback of video or audio content.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="AutoplayPolicy.ALLOW">
-            <td><code>ALLOW</code></td>
-            <td><code>1</code></td>
-            <td><p>All media is permitted to autoplay.</p>
-</td>
-        </tr><tr id="AutoplayPolicy.REQUIRE_USER_GESTURE">
-            <td><code>REQUIRE_USER_GESTURE</code></td>
-            <td><code>2</code></td>
-            <td><p>Only allow autoplay on pages which have received input gestures from the user,
-signifying a minimal amount of engagement with the page content.</p>
-</td>
-        </tr><tr id="AutoplayPolicy.REQUIRE_USER_ACTIVATION">
-            <td><code>REQUIRE_USER_ACTIVATION</code></td>
-            <td><code>3</code></td>
-            <td><p>Only allow autoplay on &quot;user activated&quot; pages, i.e. pages which were loaded as a result
-of an explicit request made by the user.</p>
-</td>
         </tr></table>
 
 ### ConsoleLogLevel {#ConsoleLogLevel}
@@ -1903,7 +1859,7 @@ TITLE tags not exceed 64 characters in length, there is no actual limit.</p>
 ### PopupFrameCreationInfo {#PopupFrameCreationInfo}
 
 
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#343)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#340)*
 
 <p>Specifies additional information about a newly created popup frame.</p>
 
@@ -2122,7 +2078,7 @@ Requests are allowed by default.</p>
 ### WebMessage {#WebMessage}
 
 
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#304)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#301)*
 
 
 
@@ -2254,7 +2210,7 @@ Requests are allowed by default.</p>
         </tr></table>
 
 ### IncomingTransferable {#IncomingTransferable}
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#319)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#316)*
 
 
 <table>
@@ -2267,7 +2223,7 @@ Requests are allowed by default.</p>
         </tr></table>
 
 ### MessagePort_PostMessage_Result {#MessagePort_PostMessage_Result}
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#334)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#331)*
 
 
 <table>
@@ -2305,7 +2261,7 @@ Requests are allowed by default.</p>
         </tr></table>
 
 ### OutgoingTransferable {#OutgoingTransferable}
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#315)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#312)*
 
 
 <table>
