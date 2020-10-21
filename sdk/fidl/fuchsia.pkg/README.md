@@ -586,7 +586,7 @@ is running.</p>
     </table>
 
 ## RepositoryIterator {#RepositoryIterator}
-*Defined in [fuchsia.pkg/repo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/repo.fidl#144)*
+*Defined in [fuchsia.pkg/repo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/repo.fidl#148)*
 
 <p>The iterator over all the repositories defined in a <code>PackageResolver</code>.</p>
 
@@ -1130,6 +1130,12 @@ Type: <code>uint32</code>
             <td><p>Ephemeral, or in-memory storage. This repository metadata will be lost
 when the process or device is restarted. The default type.</p>
 </td>
+        </tr><tr id="RepositoryStorageType.PERSISTENT">
+            <td><code>PERSISTENT</code></td>
+            <td><code>2</code></td>
+            <td><p>Persistent, where the repository metadata is written to mutable storage
+and is available after a reboot.</p>
+</td>
         </tr></table>
 
 
@@ -1139,7 +1145,7 @@ when the process or device is restarted. The default type.</p>
 ### MirrorConfig {#MirrorConfig}
 
 
-*Defined in [fuchsia.pkg/repo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/repo.fidl#129)*
+*Defined in [fuchsia.pkg/repo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/repo.fidl#133)*
 
 <p>The configuration necessary to connect to a mirror.</p>
 
