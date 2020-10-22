@@ -406,6 +406,62 @@ will be closed.</p>
             </td>
         </tr></table>
 
+## FactoryReset {#FactoryReset}
+*Defined in [fuchsia.settings/factory_reset.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/factory_reset.fidl#9)*
+
+<p>Settings related to factory reset.</p>
+
+### Set {#fuchsia.settings/FactoryReset.Set}
+
+<p>Sets factory reset settings. Any field not explicitly set in the table
+performs a no-op, and will not make any changes.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>settings</code></td>
+            <td>
+                <code><a class='link' href='#FactoryResetSettings'>FactoryResetSettings</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#FactoryReset_Set_Result'>FactoryReset_Set_Result</a></code>
+            </td>
+        </tr></table>
+
+### Watch {#fuchsia.settings/FactoryReset.Watch}
+
+<p>Notifies of a change in information about the factory reset settings.</p>
+<p>On a given connection, the first call will return the current <code>settings</code>
+value while subsequent calls will only return the new <code>settings</code> value
+upon a value change. This follows the hanging get pattern.</p>
+<p>If this call fails, it is considered a fatal error and the channel will
+be closed.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>settings</code></td>
+            <td>
+                <code><a class='link' href='#FactoryResetSettings'>FactoryResetSettings</a></code>
+            </td>
+        </tr></table>
+
 ## Input {#Input}
 *Defined in [fuchsia.settings/input.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/input.fidl#12)*
 
@@ -951,6 +1007,15 @@ will be closed.</p>
 
 ### DoNotDisturb_Set_Response {#DoNotDisturb_Set_Response}
 *Defined in [fuchsia.settings/do_not_disturb.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/do_not_disturb.fidl#26)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### FactoryReset_Set_Response {#FactoryReset_Set_Response}
+*Defined in [fuchsia.settings/factory_reset.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/factory_reset.fidl#22)*
 
 
 
@@ -1788,6 +1853,27 @@ fields.</p>
 </td>
         </tr></table>
 
+### FactoryResetSettings {#FactoryResetSettings}
+
+
+*Defined in [fuchsia.settings/factory_reset.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/factory_reset.fidl#26)*
+
+<p>Information about the factory reset settings.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="FactoryResetSettings.is_local_reset_allowed">
+            <td>1</td>
+            <td><code>is_local_reset_allowed</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>When set to true, a user is able to physically perform a factory reset.
+When false, that functionality is disabled.</p>
+</td>
+        </tr></table>
+
 ### InputDevice {#InputDevice}
 
 
@@ -2281,6 +2367,25 @@ regardless of <code>level</code>.</p>
             </td>
             <td></td>
         </tr><tr id="DoNotDisturb_Set_Result.err">
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#Error'>Error</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### FactoryReset_Set_Result {#FactoryReset_Set_Result}
+*Defined in [fuchsia.settings/factory_reset.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/factory_reset.fidl#22)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="FactoryReset_Set_Result.response">
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#FactoryReset_Set_Response'>FactoryReset_Set_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr id="FactoryReset_Set_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
