@@ -588,7 +588,7 @@ has been completed as expected as specified in the configuration.</p>
 ## **BITS**
 
 ### ResetConfigFlags {#ResetConfigFlags}
-Type: <code>uint32</code>
+Type: <code>uint16</code>
 
 *Defined in [fuchsia.weave/weavestack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.weave/weavestack.fidl#38)*
 
@@ -647,7 +647,7 @@ weave indexes HostPortLists by a uint8.</p>
             <td>
                     <code>255</code>
                 </td>
-                <td><code>uint32</code></td>
+                <td><code>uint16</code></td>
             <td><p>Reset all device configuration information.</p>
 </td>
         </tr>
