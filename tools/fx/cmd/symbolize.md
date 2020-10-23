@@ -16,6 +16,8 @@ usage: fx symbolize [--experimental] [--legacy] [-i IDS_TXT_FILE]
                            symbol servers for symbols that cannot be resolved
                            locally.
 
+   --auth                  (C++ symbolizer) start the authentication process.
+
   Converts sybmolizer markup found in stdin to human readable using
   local symbols (and remote if the --remote-symbols option is used).
   This command is usually used on log output from either zx_log or syslog.
@@ -40,7 +42,7 @@ Authentication
 
   When using the C++ implementation, failed or missing authentication will be
   silent. To authenticate, run:
-     `fx zxdb --no-agent` and then `auth`
+     `fx symbolize --experimental --auth`
 ```
 
 [symbolize source code](https://fuchsia.googlesource.com/fuchsia/+/master/tools/devshell/symbolize)

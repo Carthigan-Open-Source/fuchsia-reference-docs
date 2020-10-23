@@ -164,7 +164,7 @@ Command | Category | Description
 [rustfmt](cmd/rustfmt.md) | [Source tree](source_tree) | format Rust code
 [save-package-stats](cmd/save-package-stats.md) | [Software delivery](software_delivery) | take a snapshot of all built Fuchsia packages
 [screenshot](cmd/screenshot.md) | [Device management](device_management) | takes a screenshot and copies it to the host
-[scrutiny](cmd/scrutiny.md) | [Run, inspect and debug](run_inspect_and_debug) | Scrutiny security auditing toolkit
+[scrutiny](cmd/scrutiny.md) | [Run, inspect and debug](run_inspect_and_debug) | An extensible security auditing framework and toolkit for Fuchsia.
 [set-clock](cmd/set-clock.md) | [Device management](device_management) | set the clock on target using host clock
 [set-petal](cmd/set-petal.md) | [Source tree](source_tree) | configure jiri to manage a specific petal
 [set-relay](cmd/set-relay.md) | [Other](other) | Actuates the state of an external relay by writing a single byte to \|tty\|.

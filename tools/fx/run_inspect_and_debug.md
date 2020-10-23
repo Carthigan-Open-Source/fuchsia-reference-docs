@@ -36,7 +36,7 @@ Command | Description
 [run-recovery](cmd/run-recovery.md) | start Fuchsia System Recovery in qemu
 [run-zbi-test](cmd/run-zbi-test.md) | Run a ZBI test
 [run-zbi-test-remote](cmd/run-zbi-test-remote.md) | Remotely build a ZBI test, fetch and run it
-[scrutiny](cmd/scrutiny.md) | Scrutiny security auditing toolkit
+[scrutiny](cmd/scrutiny.md) | An extensible security auditing framework and toolkit for Fuchsia.
 [snapshot](cmd/snapshot.md) | Obtain and parse a snapshot from a connected target.
 [sniff](cmd/sniff.md) | packet capture and display tool
 [traceutil](cmd/traceutil.md) | Fuchsia tracing utility
