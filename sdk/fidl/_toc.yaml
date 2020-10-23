@@ -359,6 +359,8 @@ toc:
     path: /reference/fidl/fuchsia.process.lifecycle
   - title: fuchsia.recovery
     path: /reference/fidl/fuchsia.recovery
+  - title: fuchsia.recovery.policy
+    path: /reference/fidl/fuchsia.recovery.policy
   - title: fuchsia.recovery.ui
     path: /reference/fidl/fuchsia.recovery.ui
   - title: fuchsia.router.config

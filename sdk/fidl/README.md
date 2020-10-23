@@ -735,6 +735,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.recovery.policy/index">fuchsia.recovery.policy</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.recovery.ui/index">fuchsia.recovery.ui</a></td>
     <td></td>
 </tr>
