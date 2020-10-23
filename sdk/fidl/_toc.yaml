@@ -23,6 +23,8 @@ toc:
     path: /reference/fidl/fuchsia.auth.oldtokens
   - title: fuchsia.blobfs
     path: /reference/fidl/fuchsia.blobfs
+  - title: fuchsia.blobfs.internal
+    path: /reference/fidl/fuchsia.blobfs.internal
   - title: fuchsia.bluetooth
     path: /reference/fidl/fuchsia.bluetooth
   - title: fuchsia.bluetooth.a2dp

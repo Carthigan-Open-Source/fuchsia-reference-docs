@@ -48,6 +48,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.blobfs.internal/index">fuchsia.blobfs.internal</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.bluetooth/index">fuchsia.bluetooth</a></td>
     <td></td>
 </tr>
