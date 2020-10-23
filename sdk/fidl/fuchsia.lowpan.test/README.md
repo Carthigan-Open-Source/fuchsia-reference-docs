@@ -90,6 +90,26 @@ differ from the static factory-assigned MAC address.</p>
             </td>
         </tr></table>
 
+### GetMacAddressFilterSettings {#fuchsia.lowpan.test/DeviceTest.GetMacAddressFilterSettings}
+
+<p>Returns the current address filter settings.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>settings</code></td>
+            <td>
+                <code><a class='link' href='#MacAddressFilterSettings'>MacAddressFilterSettings</a></code>
+            </td>
+        </tr></table>
+
 ### GetNcpVersion {#fuchsia.lowpan.test/DeviceTest.GetNcpVersion}
 
 <p>Returns the version string describing the firmware/stack
@@ -170,6 +190,27 @@ network partition.</p>
             </td>
         </tr></table>
 
+### ReplaceMacAddressFilterSettings {#fuchsia.lowpan.test/DeviceTest.ReplaceMacAddressFilterSettings}
+
+<p>Updates the address filter settings.</p>
+<p>Responds once the filter settings have taken effect.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>settings</code></td>
+            <td>
+                <code><a class='link' href='#MacAddressFilterSettings'>MacAddressFilterSettings</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
 ### Reset {#fuchsia.lowpan.test/DeviceTest.Reset}
 
 <p>Resets this network interface, returning
@@ -199,6 +240,107 @@ previous network.</p>
 
 
 
+## **ENUMS**
+
+### MacAddressFilterMode {#MacAddressFilterMode}
+Type: <code>int32</code>
+
+*Defined in [fuchsia.lowpan.test/device_test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan.test/device_test.fidl#90)*
+
+<p>Describes the address filtering mode of the interface.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="MacAddressFilterMode.DISABLED">
+            <td><code>DISABLED</code></td>
+            <td><code>0</code></td>
+            <td><p>Address filtering is disabled. All packets that are
+received are processed normally.</p>
+</td>
+        </tr><tr id="MacAddressFilterMode.ALLOW">
+            <td><code>ALLOW</code></td>
+            <td><code>1</code></td>
+            <td><p>Only packets that have addresses matching an address
+in the filter list will be allowed to be processed.
+All other packets are dropped as if they were never
+received.</p>
+<p>Additionally, if an RSSI value was associated
+with an item, that value will be substituted for internal
+routing considerations.</p>
+</td>
+        </tr><tr id="MacAddressFilterMode.DENY">
+            <td><code>DENY</code></td>
+            <td><code>2</code></td>
+            <td><p>All packets from addresses in the filter list will be
+dropped.</p>
+</td>
+        </tr></table>
+
+
+
+## **TABLES**
+
+### MacAddressFilterItem {#MacAddressFilterItem}
+
+
+*Defined in [fuchsia.lowpan.test/device_test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan.test/device_test.fidl#59)*
+
+<p>An item in the MAC filter list.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="MacAddressFilterItem.mac_address">
+            <td>1</td>
+            <td><code>mac_address</code></td>
+            <td>
+                <code><a class='link' href='#MacAddress'>MacAddress</a></code>
+            </td>
+            <td><p>The MAC address of the item. This field is required.</p>
+</td>
+        </tr><tr id="MacAddressFilterItem.rssi">
+            <td>2</td>
+            <td><code>rssi</code></td>
+            <td>
+                <code>int8</code>
+            </td>
+            <td><p>Replacement RSSI value for packets received from this address.</p>
+<p>This field is ignored unless the mode is set to <code>MacAddressFilterMode::ALLOW</code>.</p>
+<p>This value is substituted for all received packets. This can affect
+what the mesh topology ultimately looks like.</p>
+</td>
+        </tr></table>
+
+### MacAddressFilterSettings {#MacAddressFilterSettings}
+
+
+*Defined in [fuchsia.lowpan.test/device_test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan.test/device_test.fidl#75)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="MacAddressFilterSettings.mode">
+            <td>1</td>
+            <td><code>mode</code></td>
+            <td>
+                <code><a class='link' href='#MacAddressFilterMode'>MacAddressFilterMode</a></code>
+            </td>
+            <td><p>Address filter mode.</p>
+<p>This field is required. If this field is absent when passed to
+<code>ReplaceMacAddressFilterSettings</code>, the channel will be closed with
+the epitaph <code>ZX_ERR_INVALID_ARGUMENT</code>.</p>
+</td>
+        </tr><tr id="MacAddressFilterSettings.items">
+            <td>2</td>
+            <td><code>items</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#MacAddressFilterItem'>MacAddressFilterItem</a>&gt;[100]</code>
+            </td>
+            <td><p>Addresses to be filtered.</p>
+<p>If this field is absent it is assumed to be empty.</p>
+</td>
+        </tr></table>
 
 
 
@@ -206,6 +348,31 @@ previous network.</p>
 
 
 
+## **CONSTANTS**
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_FILTERED">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan.test/device_test.fidl#73">MAX_FILTERED</a></td>
+            <td>
+                    <code>100</code>
+                </td>
+                <td><code>uint16</code></td>
+            <td><p>Maximum number of addresses that can be in the address filter list.</p>
+</td>
+        </tr>
+    
+</table>
 
 
+
+## **TYPE ALIASES**
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="MacAddress">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan.test/device_test.fidl#56">MacAddress</a></td>
+            <td>
+                <code>vector</code>[<code>8</code>]</td>
+            <td><p>LoWPAN MAC address</p>
+</td>
+        </tr></table>
 

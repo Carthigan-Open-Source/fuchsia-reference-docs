@@ -221,6 +221,38 @@ had happened in-between calls.</p>
 monitor aspects of the LoWPAN device that can, either
 directly or indirectly, leak PII or cryptographic keys.</p>
 
+### CommissionNetwork {#fuchsia.lowpan.device/DeviceExtra.CommissionNetwork}
+
+<p>Attempts to find and join a pre-existing nearby network
+that is configured to accept and provision devices with
+the given shared secret. This allows new devices to join
+existing networks without knowing the credentials for the
+specific network.</p>
+<p>Upon success, the device will be active and provisioned
+for the newly created network.</p>
+<p>The progress of the operation can be monitored via
+the <code>ProvisioningMonitor</code> protocol instance. The operation
+may be cancelled by closing the <code>ProvisioningMonitor</code>.</p>
+<p>Calling this method will cause any current form, join, or
+commission operation to be canceled.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>secret</code></td>
+            <td>
+                <code><a class='link' href='#JoinerSecret'>JoinerSecret</a></code>
+            </td>
+        </tr><tr>
+            <td><code>progress</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#ProvisioningMonitor'>ProvisioningMonitor</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
+
 ### FormNetwork {#fuchsia.lowpan.device/DeviceExtra.FormNetwork}
 
 <p>Forms a new network with the given provisioning parameters.</p>
@@ -237,6 +269,8 @@ for the newly created network.</p>
 <p>The progress of the operation can be monitored via
 the <code>ProvisioningMonitor</code> protocol instance. The operation
 may be cancelled by closing the <code>ProvisioningMonitor</code>.</p>
+<p>Calling this method will cause any current form, join, or
+commission operation to be canceled.</p>
 
 #### Request
 <table>
@@ -288,6 +322,8 @@ for the newly created network.</p>
 <p>The progress of the operation can be monitored via
 the <code>ProvisioningMonitor</code> protocol instance. The operation
 may be cancelled by closing the <code>ProvisioningMonitor</code>.</p>
+<p>Calling this method will cause any current form, join, or
+commission operation to be canceled.</p>
 
 #### Request
 <table>
@@ -557,7 +593,7 @@ on the server will always have this behavior.</p>
         </tr></table>
 
 ## ProvisioningMonitor {#ProvisioningMonitor}
-*Defined in [fuchsia.lowpan.device/provisioning_monitor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan.device/provisioning_monitor.fidl#43)*
+*Defined in [fuchsia.lowpan.device/provisioning_monitor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan.device/provisioning_monitor.fidl#47)*
 
 <p>Reports the progress of a provisioning operation like Join or Form.</p>
 <p>If there was a problem with the arguments passed to the originating
@@ -666,7 +702,7 @@ by the LoWPAN service.</p>
 </table>
 
 ### ProvisioningMonitor_WatchProgress_Response {#ProvisioningMonitor_WatchProgress_Response}
-*Defined in [fuchsia.lowpan.device/provisioning_monitor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan.device/provisioning_monitor.fidl#55)*
+*Defined in [fuchsia.lowpan.device/provisioning_monitor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan.device/provisioning_monitor.fidl#59)*
 
 
 
@@ -722,6 +758,12 @@ no peers on the requested network are in range.</p>
             <td><code>3</code></td>
             <td><p>Forming a new network did not successfully complete because the
 a peer with the requested network identity is in range.</p>
+</td>
+        </tr><tr id="ProvisionError.CANCELED">
+            <td><code>CANCELED</code></td>
+            <td><code>4</code></td>
+            <td><p>This operation was canceled due to an incompatible operation
+being started before this one was finished.</p>
 </td>
         </tr></table>
 
@@ -976,7 +1018,7 @@ and <code>Driver.GetProtocols()</code>.</p>
         </tr></table>
 
 ### ProvisioningMonitor_WatchProgress_Result {#ProvisioningMonitor_WatchProgress_Result}
-*Defined in [fuchsia.lowpan.device/provisioning_monitor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan.device/provisioning_monitor.fidl#55)*
+*Defined in [fuchsia.lowpan.device/provisioning_monitor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan.device/provisioning_monitor.fidl#59)*
 
 
 <table>
@@ -995,7 +1037,7 @@ and <code>Driver.GetProtocols()</code>.</p>
         </tr></table>
 
 ### ProvisioningProgress {#ProvisioningProgress}
-*Defined in [fuchsia.lowpan.device/provisioning_monitor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan.device/provisioning_monitor.fidl#31)*
+*Defined in [fuchsia.lowpan.device/provisioning_monitor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan.device/provisioning_monitor.fidl#35)*
 
 <p>Indicates the current status of the form/join operation.</p>
 <p>Returned by <code>ProvisioningMonitor.WatchProgress()</code>.</p>
@@ -1097,6 +1139,12 @@ time by a scan stream.</p>
 <p>Interface names must satisfy the following regular expression:</p>
 <pre><code> ^[a-z_][-_.+0-9a-z]{1,31}$
 </code></pre>
+</td>
+        </tr><tr id="JoinerSecret">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan.device/misc.fidl#26">JoinerSecret</a></td>
+            <td>
+                <code>vector</code>[<code>32</code>]</td>
+            <td><p>Used with <code>DeviceExtra.CommissionNetwork()</code>.</p>
 </td>
         </tr></table>
 
