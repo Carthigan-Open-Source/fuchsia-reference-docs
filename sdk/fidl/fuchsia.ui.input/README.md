@@ -451,7 +451,7 @@ captured pointer events.</p>
 </table>
 
 ### DeviceDescriptor {#DeviceDescriptor}
-*Defined in [fuchsia.ui.input/input_reports.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.input/input_reports.fidl#243)*
+*Defined in [fuchsia.ui.input/input_reports.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.input/input_reports.fidl#244)*
 
 
 
@@ -509,7 +509,7 @@ captured pointer events.</p>
 </table>
 
 ### DeviceInfo {#DeviceInfo}
-*Defined in [fuchsia.ui.input/input_reports.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.input/input_reports.fidl#235)*
+*Defined in [fuchsia.ui.input/input_reports.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.input/input_reports.fidl#236)*
 
 
 
@@ -572,7 +572,7 @@ to the uptime of the machine.</p>
 </table>
 
 ### InputReport {#InputReport}
-*Defined in [fuchsia.ui.input/input_reports.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.input/input_reports.fidl#254)*
+*Defined in [fuchsia.ui.input/input_reports.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.input/input_reports.fidl#255)*
 
 
 
@@ -793,6 +793,13 @@ is being pressed. A single report should be sent on every state change.</p>
             <td>No default</td>
         </tr><tr id="MediaButtonsReport.pause">
             <td><code>pause</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="MediaButtonsReport.camera_disable">
+            <td><code>camera_disable</code></td>
             <td>
                 <code>bool</code>
             </td>
@@ -1795,6 +1802,13 @@ position represents the start of the second line.</p>
                 <code>bool</code>
             </td>
             <td></td>
+        </tr><tr id="MediaButtonsEvent.camera_disable">
+            <td>4</td>
+            <td><code>camera_disable</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td></td>
         </tr></table>
 
 
@@ -1837,7 +1851,7 @@ Structs defined in input_events.fidl.</p>
         </tr></table>
 
 ### InputEvent {#InputEvent}
-*Defined in [fuchsia.ui.input/input_events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.input/input_events.fidl#163)*
+*Defined in [fuchsia.ui.input/input_events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.input/input_events.fidl#164)*
 
 <p>This union does not include MediaButtonsEvent because it's processed differently.</p>
 
@@ -1888,7 +1902,15 @@ Structs defined in input_events.fidl.</p>
 ## **CONSTANTS**
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="kMicMute">
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="kCameraDisable">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.input/usages.fidl#21">kCameraDisable</a></td>
+            <td>
+                    <code>32</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="kMicMute">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.input/usages.fidl#18">kMicMute</a></td>
             <td>
                     <code>4</code>
