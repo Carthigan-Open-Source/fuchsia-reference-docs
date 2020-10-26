@@ -294,7 +294,7 @@ remain open until the <a class='link' href='#Context'>Context</a> is destroyed.<
 
 
 ## Frame {#Frame}
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#108)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#109)*
 
 
 ### AddBeforeLoadJavaScript {#fuchsia.web/Frame.AddBeforeLoadJavaScript}
@@ -683,21 +683,42 @@ appropriate. This includes calls to <code>play()</code> even after media loading
 
 
 
+### SetConsoleLogSink {#fuchsia.web/Frame.SetConsoleLogSink}
+
+<p>Specifies where to emit <code>console</code> log output to. By default log output will be routed to a
+<a class='link' href='../fuchsia.logger/'>fuchsia.logger</a>/<a class='link' href='../fuchsia.logger/#LogSink'>LogSink</a> obtained via the <a class='link' href='#Context'>Context</a>'s service directory.</p>
+<ul>
+<li><code>sink</code>: The <a class='link' href='../fuchsia.logger/'>fuchsia.logger</a>/<a class='link' href='../fuchsia.logger/#LogSink'>LogSink</a> to use to emit logs. Passing a <code>null</code> handle
+resets logging to use the default <a class='link' href='../fuchsia.logger/'>fuchsia.logger</a>/<a class='link' href='../fuchsia.logger/#LogSink'>LogSink</a>.</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>sink</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.logger/'>fuchsia.logger</a>/<a class='link' href='../fuchsia.logger/#LogSink'>LogSink</a>?</code>
+            </td>
+        </tr></table>
+
+
+
 ### SetJavaScriptLogLevel {#fuchsia.web/Frame.SetJavaScriptLogLevel}
 
 <p>If set to a value other than <a class='link' href='#ConsoleLogLevel.NONE'>ConsoleLogLevel.NONE</a>, allows web content to log messages
-to the system logger using the console APIs (<code>debug()</code>, <code>log()</code>, <code>info()</code>, <code>warn()</code> and
+to the <a class='link' href='../fuchsia.logger/'>fuchsia.logger</a>/<a class='link' href='../fuchsia.logger/#LogSink'>LogSink</a> configured for this <a class='link' href='#Frame'>Frame</a>, via the
+<code>console</code> object (e.g. using <code>debug()</code>, <code>log()</code>, <code>info()</code>, <code>warn()</code> and
 <code>error()</code>).
 The default value is <a class='link' href='#ConsoleLogLevel.NONE'>ConsoleLogLevel.NONE</a>.</p>
 <p>As the system log may be persisted, it is recommended that <a class='link' href='#ConsoleLogLevel.NONE'>ConsoleLogLevel.NONE</a> be used
 in Incognito and other private browsing modes.</p>
-<p>When logged to the system logger:</p>
+<p>Log lines are written to the <a class='link' href='../fuchsia.logger/'>fuchsia.logger</a>/<a class='link' href='../fuchsia.logger/#LogsSink'>LogsSink</a> configured
+for this <a class='link' href='#Frame'>Frame</a>, with severities mapped as follows:</p>
 <ul>
-<li><code>debug()</code>, <code>log()</code> and <code>info()</code> logs are logged with <code>INFO</code> severity level in
-<a class='link' href='../fuchsia.logger/'>fuchsia.logger</a>/<a class='link' href='../fuchsia.logger/#LogLevelFilter'>LogLevelFilter</a>.</li>
-<li><code>warn()</code> logs are logged with <code>WARN</code> severity level in <a class='link' href='../fuchsia.logger/'>fuchsia.logger</a>/<a class='link' href='../fuchsia.logger/#LogLevelFilter'>LogLevelFilter</a>.</li>
-<li><code>error()</code> logs are logged with <code>ERROR</code> severity level in
-<a class='link' href='../fuchsia.logger/'>fuchsia.logger</a>/<a class='link' href='../fuchsia.logger/#LogLevelFilter'>LogLevelFilter</a>.</li>
+<li><code>debug()</code>, <code>log()</code> and <code>info()</code> are logged at <code>INFO</code> severity.</li>
+<li><code>warn()</code> is logged at <code>WARN</code> severity.</li>
+<li><code>error()</code> is logged at <code>ERROR</code> severity.</li>
 </ul>
 
 #### Request
@@ -852,7 +873,7 @@ callback has been processed. If this happens, the <a class='link' href='#Frame'>
 
 
 ## MessagePort {#MessagePort}
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#323)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#332)*
 
 <p>Represents one end of an HTML5 MessageChannel. Can be used to send and exchange Messages with
 the peered MessagePort in the Frame's script context. The port is destroyed when either end of
@@ -1058,7 +1079,7 @@ will be left unset in <code>change</code>.</p>
     </table>
 
 ## PopupFrameCreationListener {#PopupFrameCreationListener}
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#349)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#358)*
 
 
 ### OnPopupFrameCreated {#fuchsia.web/PopupFrameCreationListener.OnPopupFrameCreated}
@@ -1109,7 +1130,7 @@ the acknowledgement callback is invoked.</p>
 </table>
 
 ### Frame_AddBeforeLoadJavaScript_Response {#Frame_AddBeforeLoadJavaScript_Response}
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#198)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#199)*
 
 
 
@@ -1118,7 +1139,7 @@ the acknowledgement callback is invoked.</p>
 </table>
 
 ### Frame_ExecuteJavaScriptNoResult_Response {#Frame_ExecuteJavaScriptNoResult_Response}
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#175)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#176)*
 
 
 
@@ -1127,7 +1148,7 @@ the acknowledgement callback is invoked.</p>
 </table>
 
 ### Frame_ExecuteJavaScript_Response {#Frame_ExecuteJavaScript_Response}
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#168)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#169)*
 
 
 
@@ -1143,7 +1164,7 @@ the acknowledgement callback is invoked.</p>
 </table>
 
 ### Frame_PostMessage_Response {#Frame_PostMessage_Response}
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#218)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#219)*
 
 
 
@@ -1152,7 +1173,7 @@ the acknowledgement callback is invoked.</p>
 </table>
 
 ### MessagePort_PostMessage_Response {#MessagePort_PostMessage_Response}
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#331)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#340)*
 
 
 
@@ -1176,7 +1197,7 @@ the acknowledgement callback is invoked.</p>
 ### AllowInputState {#AllowInputState}
 Type: <code>int32</code>
 
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#59)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#60)*
 
 <p>Controls whether <a class='link' href='#Frame.ConfigureInputTypes()'>Frame.ConfigureInputTypes()</a> should allow or deny processing of the
 specified <a class='link' href='#InputTypes'>InputTypes</a>.</p>
@@ -1196,7 +1217,7 @@ specified <a class='link' href='#InputTypes'>InputTypes</a>.</p>
 ### ConsoleLogLevel {#ConsoleLogLevel}
 Type: <code>int32</code>
 
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#13)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#14)*
 
 
 
@@ -1246,7 +1267,7 @@ Type: <code>int32</code>
 ### FrameError {#FrameError}
 Type: <code>int32</code>
 
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#65)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#66)*
 
 <p>Represents the return status of a <a class='link' href='#Frame'>Frame</a> method.</p>
 
@@ -1340,7 +1361,7 @@ Type: <code>uint32</code>
 ### PermissionState {#PermissionState}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#100)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#101)*
 
 <p>A state for a web permission.</p>
 
@@ -1361,7 +1382,7 @@ Type: <code>uint8</code>
 ### PermissionType {#PermissionType}
 Type: <code>uint16</code>
 
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#80)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#81)*
 
 <p>Identifies a type of permission that may be granted to a web origin.</p>
 
@@ -1840,7 +1861,7 @@ TITLE tags not exceed 64 characters in length, there is no actual limit.</p>
 ### PermissionDescriptor {#PermissionDescriptor}
 
 
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#95)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#96)*
 
 <p>Describes a web permission. In the future, it may be extended with type-specific fields.</p>
 
@@ -1859,7 +1880,7 @@ TITLE tags not exceed 64 characters in length, there is no actual limit.</p>
 ### PopupFrameCreationInfo {#PopupFrameCreationInfo}
 
 
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#340)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#349)*
 
 <p>Specifies additional information about a newly created popup frame.</p>
 
@@ -2078,7 +2099,7 @@ Requests are allowed by default.</p>
 ### WebMessage {#WebMessage}
 
 
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#301)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#310)*
 
 
 
@@ -2134,7 +2155,7 @@ Requests are allowed by default.</p>
         </tr></table>
 
 ### Frame_AddBeforeLoadJavaScript_Result {#Frame_AddBeforeLoadJavaScript_Result}
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#198)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#199)*
 
 
 <table>
@@ -2153,7 +2174,7 @@ Requests are allowed by default.</p>
         </tr></table>
 
 ### Frame_ExecuteJavaScriptNoResult_Result {#Frame_ExecuteJavaScriptNoResult_Result}
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#175)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#176)*
 
 
 <table>
@@ -2172,7 +2193,7 @@ Requests are allowed by default.</p>
         </tr></table>
 
 ### Frame_ExecuteJavaScript_Result {#Frame_ExecuteJavaScript_Result}
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#168)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#169)*
 
 
 <table>
@@ -2191,7 +2212,7 @@ Requests are allowed by default.</p>
         </tr></table>
 
 ### Frame_PostMessage_Result {#Frame_PostMessage_Result}
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#218)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#219)*
 
 
 <table>
@@ -2210,7 +2231,7 @@ Requests are allowed by default.</p>
         </tr></table>
 
 ### IncomingTransferable {#IncomingTransferable}
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#316)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#325)*
 
 
 <table>
@@ -2223,7 +2244,7 @@ Requests are allowed by default.</p>
         </tr></table>
 
 ### MessagePort_PostMessage_Result {#MessagePort_PostMessage_Result}
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#331)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#340)*
 
 
 <table>
@@ -2261,7 +2282,7 @@ Requests are allowed by default.</p>
         </tr></table>
 
 ### OutgoingTransferable {#OutgoingTransferable}
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#312)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#321)*
 
 
 <table>
@@ -2397,7 +2418,7 @@ Not compatible with the <code>VULKAN</code> flag.</p>
 ### InputTypes {#InputTypes}
 Type: <code>uint64</code>
 
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#31)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#32)*
 
 <p>Identifies the types of input events which may be handled by a View.</p>
 

@@ -54,6 +54,10 @@
 <p>Gets a fastboot proxy for the given target.
 The target param expects an exact match with a target's
 nodename.</p>
+<p>If the target nodename is not included, this will return the remote
+control instance for the target iff there is only one target in the
+cache, else will return an error. If there are no targets in the cache,
+will wait until the client chooses to time out.</p>
 
 #### Request
 <table>
@@ -61,7 +65,7 @@ nodename.</p>
     <tr>
             <td><code>target</code></td>
             <td>
-                <code>string[255]</code>
+                <code>string[255]?</code>
             </td>
         </tr><tr>
             <td><code>fastboot</code></td>
@@ -86,6 +90,10 @@ nodename.</p>
 <p>Gets a remote control proxy for the given target.
 The target param expects an exact match with a target's
 nodename.</p>
+<p>If the target nodename is not included, this will return the remote
+control instance for the target iff there is only one target in the
+cache, else will return an error. If there are no targets in the cache,
+will wait until the client chooses to time out.</p>
 
 #### Request
 <table>
@@ -93,7 +101,7 @@ nodename.</p>
     <tr>
             <td><code>target</code></td>
             <td>
-                <code>string[255]</code>
+                <code>string[255]?</code>
             </td>
         </tr><tr>
             <td><code>remote</code></td>
@@ -136,7 +144,7 @@ running the function to completion.</li>
     <tr>
             <td><code>target</code></td>
             <td>
-                <code>string[255]</code>
+                <code>string[255]?</code>
             </td>
         </tr><tr>
             <td><code>timeout</code></td>
@@ -414,7 +422,7 @@ bootloader.</p>
 ## **STRUCTS**
 
 ### Daemon_GetFastboot_Response {#Daemon_GetFastboot_Response}
-*Defined in [fuchsia.developer.bridge/daemon.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.bridge/daemon.fidl#45)*
+*Defined in [fuchsia.developer.bridge/daemon.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.bridge/daemon.fidl#55)*
 
 
 
@@ -423,7 +431,7 @@ bootloader.</p>
 </table>
 
 ### Daemon_GetRemoteControl_Response {#Daemon_GetRemoteControl_Response}
-*Defined in [fuchsia.developer.bridge/daemon.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.bridge/daemon.fidl#38)*
+*Defined in [fuchsia.developer.bridge/daemon.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.bridge/daemon.fidl#43)*
 
 
 
@@ -432,7 +440,7 @@ bootloader.</p>
 </table>
 
 ### Daemon_GetSshAddress_Response {#Daemon_GetSshAddress_Response}
-*Defined in [fuchsia.developer.bridge/daemon.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.bridge/daemon.fidl#61)*
+*Defined in [fuchsia.developer.bridge/daemon.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.bridge/daemon.fidl#71)*
 
 
 
@@ -700,7 +708,7 @@ Type: <code>uint32</code>
 ## **UNIONS**
 
 ### Daemon_GetFastboot_Result {#Daemon_GetFastboot_Result}
-*Defined in [fuchsia.developer.bridge/daemon.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.bridge/daemon.fidl#45)*
+*Defined in [fuchsia.developer.bridge/daemon.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.bridge/daemon.fidl#55)*
 
 
 <table>
@@ -719,7 +727,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Daemon_GetRemoteControl_Result {#Daemon_GetRemoteControl_Result}
-*Defined in [fuchsia.developer.bridge/daemon.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.bridge/daemon.fidl#38)*
+*Defined in [fuchsia.developer.bridge/daemon.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.bridge/daemon.fidl#43)*
 
 
 <table>
@@ -738,7 +746,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Daemon_GetSshAddress_Result {#Daemon_GetSshAddress_Result}
-*Defined in [fuchsia.developer.bridge/daemon.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.bridge/daemon.fidl#61)*
+*Defined in [fuchsia.developer.bridge/daemon.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.bridge/daemon.fidl#71)*
 
 
 <table>
