@@ -114,6 +114,31 @@ Look at zx_debug_send_command syscall handling to find valid values.</p>
             </td>
         </tr></table>
 
+## IrqResource {#IrqResource}
+*Defined in [fuchsia.kernel/irq-resource.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kernel/irq-resource.fidl#11)*
+
+<p>Protocol for providing an IRQ resource with access to all valid ranges.</p>
+
+### Get {#fuchsia.kernel/IrqResource.Get}
+
+<p>Get the IRQ resource handle.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>irq_resource</code></td>
+            <td>
+                <code>handle&lt;resource&gt;</code>
+            </td>
+        </tr></table>
+
 ## MexecBroker {#MexecBroker}
 *Defined in [fuchsia.kernel/kernel-mexec.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kernel/kernel-mexec.fidl#11)*
 
