@@ -356,8 +356,9 @@ BufferCollection bounds</li>
 <p>The <code>acquire_fences</code> are a set of fences which must all be signaled by the
 producer before the consumer presents the image.
 The <code>release_fences</code> are set of fences which must all be signaled by the
-consumer before it is safe for the producer to free or modify the image.
-<code>presentation_time</code> specifies the time on or after which the
+consumer before it is safe for the producer to free or modify the image or re-use the
+acquire fences. The acquire fences are not unsignaled by the consumer.</p>
+<p><code>presentation_time</code> specifies the time on or after which the
 client would like the enqueued operations should take visible effect
 (light up pixels on the screen), expressed in nanoseconds in the
 <code>CLOCK_MONOTONIC</code> timebase.  Desired presentation times must be
