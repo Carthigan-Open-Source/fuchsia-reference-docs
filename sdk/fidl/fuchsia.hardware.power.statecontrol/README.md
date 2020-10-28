@@ -325,6 +325,11 @@ Type: <code>uint32</code>
             <td><code>5</code></td>
             <td><p>Some core system component has failed.</p>
 </td>
+        </tr><tr id="RebootReason.CRITICAL_COMPONENT_FAILURE">
+            <td><code>CRITICAL_COMPONENT_FAILURE</code></td>
+            <td><code>7</code></td>
+            <td><p>A critical component managed by sysmgr has failed.</p>
+</td>
         </tr></table>
 
 ### SystemPowerState {#SystemPowerState}
