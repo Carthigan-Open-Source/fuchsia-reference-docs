@@ -10,4 +10,4 @@ in that script, and can be discovered by passing -h or --help.
 
 ```
 
-[qemu source code](https://fuchsia.googlesource.com/fuchsia/+/master/tools/devshell/qemu)
+[qemu source code](https://fuchsia.googlesource.com/fuchsia/+/HEAD/tools/devshell/qemu)

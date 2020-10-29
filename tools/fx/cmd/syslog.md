@@ -8,4 +8,4 @@ usage: fx syslog [--raw] [flags]
 Deprecated: runs fx log
 ```
 
-[syslog source code](https://fuchsia.googlesource.com/fuchsia/+/master/tools/devshell/syslog)
+[syslog source code](https://fuchsia.googlesource.com/fuchsia/+/HEAD/tools/devshell/syslog)

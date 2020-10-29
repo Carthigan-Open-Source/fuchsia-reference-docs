@@ -10,4 +10,4 @@ all input has been collected, it creates a patches.json file in
 integration/, creates a changelist and pushes it to Gerrit.
 ```
 
-[make-integration-patch source code](https://fuchsia.googlesource.com/fuchsia/+/master/tools/devshell/contrib/make-integration-patch)
+[make-integration-patch source code](https://fuchsia.googlesource.com/fuchsia/+/HEAD/tools/devshell/contrib/make-integration-patch)

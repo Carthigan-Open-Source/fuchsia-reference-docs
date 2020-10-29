@@ -6,4 +6,4 @@ generate a compilation database for the current build configuration
 usage: fx compdb
 ```
 
-[compdb source code](https://fuchsia.googlesource.com/fuchsia/+/master/tools/devshell/contrib/compdb)
+[compdb source code](https://fuchsia.googlesource.com/fuchsia/+/HEAD/tools/devshell/contrib/compdb)

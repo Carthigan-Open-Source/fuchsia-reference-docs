@@ -26,4 +26,4 @@ and Fuchsia).
 Run `fx build -h` to see Ninja argument details.
 ```
 
-[build source code](https://fuchsia.googlesource.com/fuchsia/+/master/tools/devshell/build)
+[build source code](https://fuchsia.googlesource.com/fuchsia/+/HEAD/tools/devshell/build)

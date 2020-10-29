@@ -9,4 +9,4 @@ Attempts to SSH to the target repeatedly until the target becomes
 available.
 ```
 
-[wait source code](https://fuchsia.googlesource.com/fuchsia/+/master/tools/devshell/wait)
+[wait source code](https://fuchsia.googlesource.com/fuchsia/+/HEAD/tools/devshell/wait)

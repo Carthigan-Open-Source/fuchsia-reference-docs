@@ -8,4 +8,4 @@ usage:
 
 ```
 
-[status source code](https://fuchsia.googlesource.com/fuchsia/+/master/tools/devshell/status)
+[status source code](https://fuchsia.googlesource.com/fuchsia/+/HEAD/tools/devshell/status)

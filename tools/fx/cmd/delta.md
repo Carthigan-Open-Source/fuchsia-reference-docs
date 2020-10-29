@@ -13,4 +13,4 @@ Compare metadata of all Fuchsia packages with a prior package snapshot.
   DELTA_ARGS       Unknown arguments are passed through to "pm delta"
 ```
 
-[delta source code](https://fuchsia.googlesource.com/fuchsia/+/master/tools/devshell/contrib/delta)
+[delta source code](https://fuchsia.googlesource.com/fuchsia/+/HEAD/tools/devshell/contrib/delta)

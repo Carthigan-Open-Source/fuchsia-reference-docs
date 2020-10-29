@@ -9,4 +9,4 @@ Lists all products that are available for building. These are names that
 can be passed to `fx set`
 ```
 
-[list-products source code](https://fuchsia.googlesource.com/fuchsia/+/master/tools/devshell/list-products)
+[list-products source code](https://fuchsia.googlesource.com/fuchsia/+/HEAD/tools/devshell/list-products)

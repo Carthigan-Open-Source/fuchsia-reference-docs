@@ -6,4 +6,4 @@ TODO(fxbug.dev/60881): under construction.
 No help found. Try `fx fetch-build-artifacts -h`
 ```
 
-[fetch-build-artifacts source code](https://fuchsia.googlesource.com/fuchsia/+/master/tools/devshell/fetch-build-artifacts)
+[fetch-build-artifacts source code](https://fuchsia.googlesource.com/fuchsia/+/HEAD/tools/devshell/fetch-build-artifacts)

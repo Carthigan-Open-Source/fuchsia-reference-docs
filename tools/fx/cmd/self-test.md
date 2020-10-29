@@ -32,4 +32,4 @@ Examples:
    fx self-test fx-internal/fx_test --test TEST_fx-subcommand-run   # run a single test from fx-internal/fx_test
 ```
 
-[self-test source code](https://fuchsia.googlesource.com/fuchsia/+/master/tools/devshell/self-test)
+[self-test source code](https://fuchsia.googlesource.com/fuchsia/+/HEAD/tools/devshell/self-test)

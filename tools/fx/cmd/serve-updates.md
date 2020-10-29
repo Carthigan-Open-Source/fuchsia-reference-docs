@@ -9,4 +9,4 @@ usage: fx serve-updates [-v] [-l host[:port]]
   -v verbose (do not suppress `pm serve` output)
 ```
 
-[serve-updates source code](https://fuchsia.googlesource.com/fuchsia/+/master/tools/devshell/serve-updates)
+[serve-updates source code](https://fuchsia.googlesource.com/fuchsia/+/HEAD/tools/devshell/serve-updates)

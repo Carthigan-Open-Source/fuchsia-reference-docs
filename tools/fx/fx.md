@@ -34,4 +34,4 @@ Global fx options: fx [OPTION]  ...
   -xx                   Print extra logging of the fx tool itself (implies -x)
 ```
 
-[fx source code](https://fuchsia.googlesource.com/fuchsia/+/master/scripts/fx)
+[fx source code](https://fuchsia.googlesource.com/fuchsia/+/HEAD/scripts/fx)

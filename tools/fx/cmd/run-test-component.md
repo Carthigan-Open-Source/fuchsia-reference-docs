@@ -20,4 +20,4 @@ Arguments:
   -d|--device  Target device.
 ```
 
-[run-test-component source code](https://fuchsia.googlesource.com/fuchsia/+/master/tools/devshell/run-test-component)
+[run-test-component source code](https://fuchsia.googlesource.com/fuchsia/+/HEAD/tools/devshell/run-test-component)

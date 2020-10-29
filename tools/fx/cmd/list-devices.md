@@ -6,4 +6,4 @@ list all nearby devices
 usage: fx list-devices
 ```
 
-[list-devices source code](https://fuchsia.googlesource.com/fuchsia/+/master/tools/devshell/list-devices)
+[list-devices source code](https://fuchsia.googlesource.com/fuchsia/+/HEAD/tools/devshell/list-devices)

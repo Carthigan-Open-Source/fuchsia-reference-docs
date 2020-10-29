@@ -26,8 +26,8 @@ It will listen to the device specified with `fx -d DEVICE log` or
 `fx set-device`, otherwise it will try to find a connected device.
 
 For more information on flags supported by on-device log_listener, look at
-the source code in https://fuchsia.googlesource.com/fuchsia/+/master/garnet/bin/log_listener/src/main.rs#314
+the source code in https://fuchsia.googlesource.com/fuchsia/+/HEAD/garnet/bin/log_listener/src/main.rs#314
 
 ```
 
-[log source code](https://fuchsia.googlesource.com/fuchsia/+/master/tools/devshell/log)
+[log source code](https://fuchsia.googlesource.com/fuchsia/+/HEAD/tools/devshell/log)

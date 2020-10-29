@@ -15,4 +15,4 @@ NOTE: This script uses sudo and will thus ask for your password!
   -n|--dry-run         Just print all steps, don't do any configuration
 ```
 
-[setup-ufw source code](https://fuchsia.googlesource.com/fuchsia/+/master/tools/devshell/setup-ufw)
+[setup-ufw source code](https://fuchsia.googlesource.com/fuchsia/+/HEAD/tools/devshell/setup-ufw)

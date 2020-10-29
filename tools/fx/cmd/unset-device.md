@@ -9,4 +9,4 @@ Unset the default device to work with. See "fx set-device" for more
 information.
 ```
 
-[unset-device source code](https://fuchsia.googlesource.com/fuchsia/+/master/tools/devshell/unset-device)
+[unset-device source code](https://fuchsia.googlesource.com/fuchsia/+/HEAD/tools/devshell/unset-device)

@@ -104,7 +104,7 @@ Command | Category | Description
 ## Contrib subcommands
 
 Subcommands that have been contributed by project members that have other levels of support, ownership, or both.
-The [OWNERS file](https://fuchsia.googlesource.com/fuchsia/+/master/tools/devshell/contrib/OWNERS) in the
+The [OWNERS file](https://fuchsia.googlesource.com/fuchsia/+/HEAD/tools/devshell/contrib/OWNERS) in the
 contrib directory provides a pointer to the member that supports each script.
 
 Command | Category | Description
@@ -169,6 +169,7 @@ Command | Category | Description
 [set-petal](cmd/set-petal.md) | [Source tree](source_tree) | configure jiri to manage a specific petal
 [set-relay](cmd/set-relay.md) | [Other](other) | Actuates the state of an external relay by writing a single byte to \|tty\|.
 [setup-usb-ethernet](cmd/setup-usb-ethernet.md) | [Other](other) | Setup udev rules for USB CDC ethernet
+[show-package](cmd/show-package.md) | [Software delivery](software_delivery) | lists package contents
 [smoke-test](cmd/smoke-test.md) | [Other](other) | Runs a Python helper script inside the fx environment
 [smoke-test](cmd/smoke-test.md) | [Build](build) | Finds and runs tests affected by the current change.
 [snapshot](cmd/snapshot.md) | [Run, inspect and debug](run_inspect_and_debug) | Obtain and parse a snapshot from a connected target.

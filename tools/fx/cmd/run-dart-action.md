@@ -9,4 +9,4 @@ Extra flags will be passed to the supporting Dart tool if applicable.
 See --help for flag documentation.
 ```
 
-[run-dart-action source code](https://fuchsia.googlesource.com/fuchsia/+/master/tools/devshell/contrib/run-dart-action)
+[run-dart-action source code](https://fuchsia.googlesource.com/fuchsia/+/HEAD/tools/devshell/contrib/run-dart-action)

@@ -14,4 +14,4 @@ Arguments:
   -h|--help    Print out this message.
 ```
 
-[ota source code](https://fuchsia.googlesource.com/fuchsia/+/master/tools/devshell/ota)
+[ota source code](https://fuchsia.googlesource.com/fuchsia/+/HEAD/tools/devshell/ota)

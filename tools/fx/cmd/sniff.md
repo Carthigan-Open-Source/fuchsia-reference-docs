@@ -17,4 +17,4 @@ usage:
   $ fx sniff --help                  show all command line options
 ```
 
-[sniff source code](https://fuchsia.googlesource.com/fuchsia/+/master/tools/devshell/contrib/sniff)
+[sniff source code](https://fuchsia.googlesource.com/fuchsia/+/HEAD/tools/devshell/contrib/sniff)

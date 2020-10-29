@@ -11,4 +11,4 @@ Save a snapshot of metadata of all Fuchsia packages for later analysis.
   OUTPUT_PATH      Write the snapshot at the specified OUTPUT_PATH (Default: $FUCHSIA_BUILD_DIR/snapshots/$NAME.snapshot)
 ```
 
-[save-package-stats source code](https://fuchsia.googlesource.com/fuchsia/+/master/tools/devshell/contrib/save-package-stats)
+[save-package-stats source code](https://fuchsia.googlesource.com/fuchsia/+/HEAD/tools/devshell/contrib/save-package-stats)

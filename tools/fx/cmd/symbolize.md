@@ -45,4 +45,4 @@ Authentication
      `fx symbolize --experimental --auth`
 ```
 
-[symbolize source code](https://fuchsia.googlesource.com/fuchsia/+/master/tools/devshell/symbolize)
+[symbolize source code](https://fuchsia.googlesource.com/fuchsia/+/HEAD/tools/devshell/symbolize)

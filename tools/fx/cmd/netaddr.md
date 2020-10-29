@@ -6,4 +6,4 @@ get the address of a running fuchsia system
 No help found. Try `fx netaddr -h`
 ```
 
-[netaddr source code](https://fuchsia.googlesource.com/fuchsia/+/master/tools/devshell/netaddr)
+[netaddr source code](https://fuchsia.googlesource.com/fuchsia/+/HEAD/tools/devshell/netaddr)

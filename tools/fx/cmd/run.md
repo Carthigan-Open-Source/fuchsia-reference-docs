@@ -29,4 +29,4 @@ ARG is passed to target without interpretation. All arguments after TARGET
 are passed to TARGET.
 ```
 
-[run source code](https://fuchsia.googlesource.com/fuchsia/+/master/tools/devshell/run)
+[run source code](https://fuchsia.googlesource.com/fuchsia/+/HEAD/tools/devshell/run)

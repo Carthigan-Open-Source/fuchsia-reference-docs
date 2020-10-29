@@ -8,4 +8,4 @@ usage: fx fuzz [subcommand] [...]
 For specific subcommand info, run "fx fuzz help".
 ```
 
-[fuzz source code](https://fuchsia.googlesource.com/fuchsia/+/master/tools/devshell/contrib/fuzz)
+[fuzz source code](https://fuchsia.googlesource.com/fuchsia/+/HEAD/tools/devshell/contrib/fuzz)

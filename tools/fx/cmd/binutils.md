@@ -8,4 +8,4 @@ usage: fx binutils [tool name]
    -h|--help     Shows this help and lists all available llvm tools
 ```
 
-[binutils source code](https://fuchsia.googlesource.com/fuchsia/+/master/tools/devshell/contrib/binutils)
+[binutils source code](https://fuchsia.googlesource.com/fuchsia/+/HEAD/tools/devshell/contrib/binutils)

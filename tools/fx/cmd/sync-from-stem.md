@@ -8,4 +8,4 @@ usage: sync-from-stem.py [-h] [fuchsia_dir]
 Run 'fx sync-from-stem -h' for more information.
 ```
 
-[sync-from-stem source code](https://fuchsia.googlesource.com/fuchsia/+/master/tools/devshell/contrib/sync-from-stem)
+[sync-from-stem source code](https://fuchsia.googlesource.com/fuchsia/+/HEAD/tools/devshell/contrib/sync-from-stem)

@@ -182,4 +182,4 @@ fx fidlcat --remote-name=echo run echo_client_cpp.cmx
 fx fidlcat --remote-name=echo_client --remote-name=echo_server run echo_client_cpp.cmx
 ```
 
-[fidlcat source code](https://fuchsia.googlesource.com/fuchsia/+/master/tools/devshell/contrib/fidlcat)
+[fidlcat source code](https://fuchsia.googlesource.com/fuchsia/+/HEAD/tools/devshell/contrib/fidlcat)

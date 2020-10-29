@@ -18,4 +18,4 @@ the same metadata that is used to create the output of `fx help`
     --no-contrib              do not create docs for contrib scripts in //tools/devshell/contrib/*
 ```
 
-[helpdoc source code](https://fuchsia.googlesource.com/fuchsia/+/master/tools/devshell/helpdoc)
+[helpdoc source code](https://fuchsia.googlesource.com/fuchsia/+/HEAD/tools/devshell/helpdoc)

@@ -6,4 +6,4 @@ start component graph server to map component topology
 No help found. Try `fx component-graph -h`
 ```
 
-[component-graph source code](https://fuchsia.googlesource.com/fuchsia/+/master/tools/devshell/contrib/component-graph)
+[component-graph source code](https://fuchsia.googlesource.com/fuchsia/+/HEAD/tools/devshell/contrib/component-graph)

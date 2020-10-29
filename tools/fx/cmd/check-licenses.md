@@ -7,4 +7,4 @@ USAGE:
     check-licenses
 ```
 
-[check-licenses source code](https://fuchsia.googlesource.com/fuchsia/+/master/tools/devshell/contrib/check-licenses.fx)
+[check-licenses source code](https://fuchsia.googlesource.com/fuchsia/+/HEAD/tools/devshell/contrib/check-licenses.fx)

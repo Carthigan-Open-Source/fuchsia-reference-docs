@@ -6,4 +6,4 @@ generate a report of CPU stats from a snapshot
 No help found. Try `fx cpu-stats -h`
 ```
 
-[cpu-stats source code](https://fuchsia.googlesource.com/fuchsia/+/master/tools/devshell/contrib/cpu-stats)
+[cpu-stats source code](https://fuchsia.googlesource.com/fuchsia/+/HEAD/tools/devshell/contrib/cpu-stats)

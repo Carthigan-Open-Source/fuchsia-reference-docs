@@ -55,4 +55,4 @@ This small webserver provides access to a component graph visualization along
 with some basic UIs for searching package contents.
 ```
 
-[scrutiny source code](https://fuchsia.googlesource.com/fuchsia/+/master/tools/devshell/contrib/scrutiny)
+[scrutiny source code](https://fuchsia.googlesource.com/fuchsia/+/HEAD/tools/devshell/contrib/scrutiny)

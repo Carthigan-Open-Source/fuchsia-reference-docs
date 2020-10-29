@@ -6,4 +6,4 @@ alias for fx ota
 usage: fx update
 ```
 
-[update source code](https://fuchsia.googlesource.com/fuchsia/+/master/tools/devshell/update)
+[update source code](https://fuchsia.googlesource.com/fuchsia/+/HEAD/tools/devshell/update)

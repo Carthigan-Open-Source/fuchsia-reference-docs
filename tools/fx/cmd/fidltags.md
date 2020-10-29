@@ -6,4 +6,4 @@ generate tags for .fidl files
 usage: fx fidltags
 ```
 
-[fidltags source code](https://fuchsia.googlesource.com/fuchsia/+/master/tools/devshell/contrib/fidltags)
+[fidltags source code](https://fuchsia.googlesource.com/fuchsia/+/HEAD/tools/devshell/contrib/fidltags)

@@ -13,4 +13,4 @@ Test runner flags can typically be --gtest_filter=TestSuiteName.TestName
 to restrict to a particular test or set of tests.
 ```
 
-[run-host-tests source code](https://fuchsia.googlesource.com/fuchsia/+/master/tools/devshell/run-host-tests)
+[run-host-tests source code](https://fuchsia.googlesource.com/fuchsia/+/HEAD/tools/devshell/run-host-tests)

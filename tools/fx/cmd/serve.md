@@ -10,4 +10,4 @@ usage: fx serve [-v] [-l host[:port]] [-a target]
   -a target ipv6 address for "fx pave --no-bind"
 ```
 
-[serve source code](https://fuchsia.googlesource.com/fuchsia/+/master/tools/devshell/serve)
+[serve source code](https://fuchsia.googlesource.com/fuchsia/+/HEAD/tools/devshell/serve)

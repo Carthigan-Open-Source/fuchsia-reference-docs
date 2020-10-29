@@ -10,4 +10,4 @@ Usage: fx clang-tidy [--fix] [--verbose] [--target=TARGET|--files=FILES]
   --files  List of files on which to run clang-tidy
 ```
 
-[clang-tidy source code](https://fuchsia.googlesource.com/fuchsia/+/master/tools/devshell/contrib/clang-tidy)
+[clang-tidy source code](https://fuchsia.googlesource.com/fuchsia/+/HEAD/tools/devshell/contrib/clang-tidy)

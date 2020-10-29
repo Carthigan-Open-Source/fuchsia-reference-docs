@@ -9,4 +9,4 @@ usage: fx flash [-s <serial>] [--pave]
   --pave    Pave device after flashing (recommended)
 ```
 
-[flash source code](https://fuchsia.googlesource.com/fuchsia/+/master/tools/devshell/flash)
+[flash source code](https://fuchsia.googlesource.com/fuchsia/+/HEAD/tools/devshell/flash)

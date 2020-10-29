@@ -25,4 +25,4 @@ HOST and DIR are persisted in the file //.fx-remote-config and are reused as
 defaults in future invocations of any 'fx *-remote' tools.
 ```
 
-[emu-remote source code](https://fuchsia.googlesource.com/fuchsia/+/master/tools/devshell/emu-remote)
+[emu-remote source code](https://fuchsia.googlesource.com/fuchsia/+/HEAD/tools/devshell/emu-remote)

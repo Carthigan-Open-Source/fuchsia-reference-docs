@@ -7,4 +7,4 @@ usage: fx mkzedboot [options] <usb device>
  -f            force writing to a non-usb target
 ```
 
-[mkzedboot source code](https://fuchsia.googlesource.com/fuchsia/+/master/tools/devshell/mkzedboot)
+[mkzedboot source code](https://fuchsia.googlesource.com/fuchsia/+/HEAD/tools/devshell/mkzedboot)

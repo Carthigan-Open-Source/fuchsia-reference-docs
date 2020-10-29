@@ -17,4 +17,4 @@ start the flash.
  DIR           defaults to ~/fuchsia, the path to the FUCHSIA_DIR on HOST
 ```
 
-[flash-remote source code](https://fuchsia.googlesource.com/fuchsia/+/master/tools/devshell/flash-remote)
+[flash-remote source code](https://fuchsia.googlesource.com/fuchsia/+/HEAD/tools/devshell/flash-remote)

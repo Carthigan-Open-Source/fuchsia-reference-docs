@@ -6,4 +6,4 @@ run bootserver for paving
 usage: fx pave [extra bootserver arguments]
 ```
 
-[pave source code](https://fuchsia.googlesource.com/fuchsia/+/master/tools/devshell/pave)
+[pave source code](https://fuchsia.googlesource.com/fuchsia/+/HEAD/tools/devshell/pave)

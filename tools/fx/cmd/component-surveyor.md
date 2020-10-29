@@ -11,4 +11,4 @@ This dump includes the following information:
 - cmx features used by components
 ```
 
-[component-surveyor source code](https://fuchsia.googlesource.com/fuchsia/+/master/tools/devshell/contrib/component-surveyor)
+[component-surveyor source code](https://fuchsia.googlesource.com/fuchsia/+/HEAD/tools/devshell/contrib/component-surveyor)

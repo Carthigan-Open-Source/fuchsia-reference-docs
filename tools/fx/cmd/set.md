@@ -119,4 +119,4 @@ Example:
      universe: //bundles:tests (all test packages)
 ```
 
-[set source code](https://fuchsia.googlesource.com/fuchsia/+/master/tools/devshell/set)
+[set source code](https://fuchsia.googlesource.com/fuchsia/+/HEAD/tools/devshell/set)

@@ -8,4 +8,4 @@ usage: fx make-fuchsia-vol [-include-keys]
                 to the Zircon ZBI as authorized_keys
 ```
 
-[make-fuchsia-vol source code](https://fuchsia.googlesource.com/fuchsia/+/master/tools/devshell/contrib/make-fuchsia-vol)
+[make-fuchsia-vol source code](https://fuchsia.googlesource.com/fuchsia/+/HEAD/tools/devshell/contrib/make-fuchsia-vol)

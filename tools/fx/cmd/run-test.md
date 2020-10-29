@@ -23,4 +23,4 @@ packages, it avoids creating new paver artifacts, as such, a pave without a
 fresh build produces a system with inconsistent state.
 ```
 
-[run-test source code](https://fuchsia.googlesource.com/fuchsia/+/master/tools/devshell/run-test)
+[run-test source code](https://fuchsia.googlesource.com/fuchsia/+/HEAD/tools/devshell/run-test)

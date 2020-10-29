@@ -9,4 +9,4 @@ Lists all boards that are available for building. These are names that
 can be passed to `fx set`
 ```
 
-[list-boards source code](https://fuchsia.googlesource.com/fuchsia/+/master/tools/devshell/list-boards)
+[list-boards source code](https://fuchsia.googlesource.com/fuchsia/+/HEAD/tools/devshell/list-boards)

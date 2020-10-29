@@ -7,4 +7,4 @@ usage: fx exec <command> [args, ...]
 The build configuration is sourced and read, then command is executed.
 ```
 
-[exec source code](https://fuchsia.googlesource.com/fuchsia/+/master/tools/devshell/exec)
+[exec source code](https://fuchsia.googlesource.com/fuchsia/+/HEAD/tools/devshell/exec)

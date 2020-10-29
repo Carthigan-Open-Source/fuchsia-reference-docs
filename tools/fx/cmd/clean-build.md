@@ -6,4 +6,4 @@ clean the build directory and then perform a full build
 No help found. Try `fx clean-build -h`
 ```
 
-[clean-build source code](https://fuchsia.googlesource.com/fuchsia/+/master/tools/devshell/clean-build)
+[clean-build source code](https://fuchsia.googlesource.com/fuchsia/+/HEAD/tools/devshell/clean-build)

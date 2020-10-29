@@ -22,4 +22,4 @@ See https://fuchsia.dev/fuchsia-src/development/workflows/package_update
 for more information about using this workflow.
 ```
 
-[push-package source code](https://fuchsia.googlesource.com/fuchsia/+/master/tools/devshell/push-package)
+[push-package source code](https://fuchsia.googlesource.com/fuchsia/+/HEAD/tools/devshell/push-package)

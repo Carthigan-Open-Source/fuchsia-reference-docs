@@ -17,4 +17,4 @@ usage: fx vdl [-a <action>] [-d <device_launcher>] [-c <text>] [-e <directory>] 
   --software-gpu run without host GPU acceleration, default.
 ```
 
-[vdl source code](https://fuchsia.googlesource.com/fuchsia/+/master/tools/devshell/vdl)
+[vdl source code](https://fuchsia.googlesource.com/fuchsia/+/HEAD/tools/devshell/vdl)

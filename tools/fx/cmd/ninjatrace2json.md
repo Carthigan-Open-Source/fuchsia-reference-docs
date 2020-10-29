@@ -11,4 +11,4 @@ for Zircon and Fuchsia build directories). Then use the chrome://tracing view
 to load that file into your browser.
 ```
 
-[ninjatrace2json source code](https://fuchsia.googlesource.com/fuchsia/+/master/tools/devshell/ninjatrace2json)
+[ninjatrace2json source code](https://fuchsia.googlesource.com/fuchsia/+/HEAD/tools/devshell/ninjatrace2json)
