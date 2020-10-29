@@ -422,7 +422,7 @@
         </tr><tr id="BssInfo.channel">
             <td><code>channel</code></td>
             <td>
-                <code>uint8</code>
+                <code><a class='link' href='../fuchsia.wlan.common/'>fuchsia.wlan.common</a>/<a class='link' href='../fuchsia.wlan.common/#WlanChan'>WlanChan</a></code>
             </td>
             <td></td>
             <td>No default</td>
