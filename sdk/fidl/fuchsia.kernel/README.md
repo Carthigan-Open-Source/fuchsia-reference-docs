@@ -114,6 +114,31 @@ Look at zx_debug_send_command syscall handling to find valid values.</p>
             </td>
         </tr></table>
 
+## IoportResource {#IoportResource}
+*Defined in [fuchsia.kernel/ioport-resource.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kernel/ioport-resource.fidl#11)*
+
+<p>Protocol for providing an IO Port resource with access to all valid ranges.</p>
+
+### Get {#fuchsia.kernel/IoportResource.Get}
+
+<p>Get the IO Port resource handle.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>ioport_resource</code></td>
+            <td>
+                <code>handle&lt;resource&gt;</code>
+            </td>
+        </tr></table>
+
 ## IrqResource {#IrqResource}
 *Defined in [fuchsia.kernel/irq-resource.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kernel/irq-resource.fidl#11)*
 
