@@ -2601,7 +2601,7 @@ Compatible with VK_FORMAT_R8G8_UNORM.</p>
             <td></td>
         </tr>
     <tr id="FORMAT_MODIFIER_ARM_AFBC_16X16_SPLIT_BLOCK_SPARSE_YUV">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#80">FORMAT_MODIFIER_ARM_AFBC_16X16_SPLIT_BLOCK_SPARSE_YUV</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#82">FORMAT_MODIFIER_ARM_AFBC_16X16_SPLIT_BLOCK_SPARSE_YUV</a></td>
             <td>
                     <code>576460752303423601</code>
                 </td>
@@ -2609,7 +2609,7 @@ Compatible with VK_FORMAT_R8G8_UNORM.</p>
             <td></td>
         </tr>
     <tr id="FORMAT_MODIFIER_ARM_AFBC_16X16_SPLIT_BLOCK_SPARSE_YUV_TE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#81">FORMAT_MODIFIER_ARM_AFBC_16X16_SPLIT_BLOCK_SPARSE_YUV_TE</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#83">FORMAT_MODIFIER_ARM_AFBC_16X16_SPLIT_BLOCK_SPARSE_YUV_TE</a></td>
             <td>
                     <code>576460752303427697</code>
                 </td>
@@ -2617,7 +2617,7 @@ Compatible with VK_FORMAT_R8G8_UNORM.</p>
             <td></td>
         </tr>
     <tr id="FORMAT_MODIFIER_ARM_AFBC_16X16_SPLIT_BLOCK_SPARSE_YUV_TE_TILED_HEADER">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#84">FORMAT_MODIFIER_ARM_AFBC_16X16_SPLIT_BLOCK_SPARSE_YUV_TE_TILED_HEADER</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#86">FORMAT_MODIFIER_ARM_AFBC_16X16_SPLIT_BLOCK_SPARSE_YUV_TE_TILED_HEADER</a></td>
             <td>
                     <code>576460752303435889</code>
                 </td>
@@ -2625,7 +2625,7 @@ Compatible with VK_FORMAT_R8G8_UNORM.</p>
             <td></td>
         </tr>
     <tr id="FORMAT_MODIFIER_ARM_AFBC_16X16_SPLIT_BLOCK_SPARSE_YUV_TILED_HEADER">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#83">FORMAT_MODIFIER_ARM_AFBC_16X16_SPLIT_BLOCK_SPARSE_YUV_TILED_HEADER</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#85">FORMAT_MODIFIER_ARM_AFBC_16X16_SPLIT_BLOCK_SPARSE_YUV_TILED_HEADER</a></td>
             <td>
                     <code>576460752303431793</code>
                 </td>
@@ -2636,6 +2636,14 @@ Compatible with VK_FORMAT_R8G8_UNORM.</p>
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#77">FORMAT_MODIFIER_ARM_AFBC_16X16_TE</a></td>
             <td>
                     <code>576460752303427585</code>
+                </td>
+                <td><code>uint64</code></td>
+            <td></td>
+        </tr>
+    <tr id="FORMAT_MODIFIER_ARM_AFBC_16X16_YUV_TILED_HEADER">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#80">FORMAT_MODIFIER_ARM_AFBC_16X16_YUV_TILED_HEADER</a></td>
+            <td>
+                    <code>576460752303431697</code>
                 </td>
                 <td><code>uint64</code></td>
             <td></td>

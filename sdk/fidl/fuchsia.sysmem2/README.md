@@ -1400,7 +1400,7 @@ cases that |vmo| can be un-set.</p>
             <td></td>
         </tr>
     <tr id="FORMAT_MODIFIER_ARM_AFBC_16X16_SPLIT_BLOCK_SPARSE_YUV">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/format_modifier.fidl#75">FORMAT_MODIFIER_ARM_AFBC_16X16_SPLIT_BLOCK_SPARSE_YUV</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/format_modifier.fidl#77">FORMAT_MODIFIER_ARM_AFBC_16X16_SPLIT_BLOCK_SPARSE_YUV</a></td>
             <td>
                     <code>576460752303423601</code>
                 </td>
@@ -1408,7 +1408,7 @@ cases that |vmo| can be un-set.</p>
             <td></td>
         </tr>
     <tr id="FORMAT_MODIFIER_ARM_AFBC_16X16_SPLIT_BLOCK_SPARSE_YUV_TE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/format_modifier.fidl#76">FORMAT_MODIFIER_ARM_AFBC_16X16_SPLIT_BLOCK_SPARSE_YUV_TE</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/format_modifier.fidl#78">FORMAT_MODIFIER_ARM_AFBC_16X16_SPLIT_BLOCK_SPARSE_YUV_TE</a></td>
             <td>
                     <code>576460752303427697</code>
                 </td>
@@ -1416,7 +1416,7 @@ cases that |vmo| can be un-set.</p>
             <td></td>
         </tr>
     <tr id="FORMAT_MODIFIER_ARM_AFBC_16X16_SPLIT_BLOCK_SPARSE_YUV_TE_TILED_HEADER">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/format_modifier.fidl#79">FORMAT_MODIFIER_ARM_AFBC_16X16_SPLIT_BLOCK_SPARSE_YUV_TE_TILED_HEADER</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/format_modifier.fidl#81">FORMAT_MODIFIER_ARM_AFBC_16X16_SPLIT_BLOCK_SPARSE_YUV_TE_TILED_HEADER</a></td>
             <td>
                     <code>576460752303435889</code>
                 </td>
@@ -1424,7 +1424,7 @@ cases that |vmo| can be un-set.</p>
             <td></td>
         </tr>
     <tr id="FORMAT_MODIFIER_ARM_AFBC_16X16_SPLIT_BLOCK_SPARSE_YUV_TILED_HEADER">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/format_modifier.fidl#78">FORMAT_MODIFIER_ARM_AFBC_16X16_SPLIT_BLOCK_SPARSE_YUV_TILED_HEADER</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/format_modifier.fidl#80">FORMAT_MODIFIER_ARM_AFBC_16X16_SPLIT_BLOCK_SPARSE_YUV_TILED_HEADER</a></td>
             <td>
                     <code>576460752303431793</code>
                 </td>
@@ -1435,6 +1435,14 @@ cases that |vmo| can be un-set.</p>
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/format_modifier.fidl#72">FORMAT_MODIFIER_ARM_AFBC_16X16_TE</a></td>
             <td>
                     <code>576460752303427585</code>
+                </td>
+                <td><code>uint64</code></td>
+            <td></td>
+        </tr>
+    <tr id="FORMAT_MODIFIER_ARM_AFBC_16X16_YUV_TILED_HEADER">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/format_modifier.fidl#75">FORMAT_MODIFIER_ARM_AFBC_16X16_YUV_TILED_HEADER</a></td>
+            <td>
+                    <code>576460752303431697</code>
                 </td>
                 <td><code>uint64</code></td>
             <td></td>
