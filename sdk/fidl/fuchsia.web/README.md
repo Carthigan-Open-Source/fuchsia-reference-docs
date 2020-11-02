@@ -771,6 +771,33 @@ should call this method before <a class='link' href='#Frame.GetNavigationControl
 
 
 
+### SetNavigationPolicyProvider {#fuchsia.web/Frame.SetNavigationPolicyProvider}
+
+<p>Sets the navigation policy provider for the <a class='link' href='#Frame'>Frame</a>. When set, the <a class='link' href='#Frame'>Frame</a> sends
+<a class='link' href='#NavigationPolicyProvider.EvaluateRequestedNavigation'>NavigationPolicyProvider.EvaluateRequestedNavigation</a> when processing navigation
+requests. <code>params</code> defines when the message is sent. After sending the
+<code>EvaluateRequestedNavigation</code> message, the <a class='link' href='#Frame'>Frame</a> blocks the corresponding navigation
+until it receives a response.</p>
+<p>Should be called before <code>GetNavigationController</code> to ensure that it is applied to all
+navigations including the first <a class='link' href='#NavigationController.LoadURL'>NavigationController.LoadURL</a> request.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>params</code></td>
+            <td>
+                <code><a class='link' href='#NavigationPolicyProviderParams'>NavigationPolicyProviderParams</a></code>
+            </td>
+        </tr><tr>
+            <td><code>provider</code></td>
+            <td>
+                <code><a class='link' href='#NavigationPolicyProvider'>NavigationPolicyProvider</a></code>
+            </td>
+        </tr></table>
+
+
+
 ### SetPermissionState {#fuchsia.web/Frame.SetPermissionState}
 
 <p>Sets the permission state for the specified <code>permission</code> and <code>web_origin</code>. By default, all
@@ -873,7 +900,7 @@ callback has been processed. If this happens, the <a class='link' href='#Frame'>
 
 
 ## MessagePort {#MessagePort}
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#332)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#344)*
 
 <p>Represents one end of an HTML5 MessageChannel. Can be used to send and exchange Messages with
 the peered MessagePort in the Frame's script context. The port is destroyed when either end of
@@ -934,7 +961,7 @@ on the sender's side and bounded by its available resources.</p>
         </tr></table>
 
 ## NavigationController {#NavigationController}
-*Defined in [fuchsia.web/navigation.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/navigation.fidl#31)*
+*Defined in [fuchsia.web/navigation.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/navigation.fidl#39)*
 
 <p>Provides methods for controlling and querying the navigation state of a <a class='link' href='#Frame'>Frame</a>.</p>
 
@@ -1078,8 +1105,39 @@ will be left unset in <code>change</code>.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
+## NavigationPolicyProvider {#NavigationPolicyProvider}
+*Defined in [fuchsia.web/navigation.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/navigation.fidl#21)*
+
+
+### EvaluateRequestedNavigation {#fuchsia.web/NavigationPolicyProvider.EvaluateRequestedNavigation}
+
+<p>Called when the <a class='link' href='#Frame'>Frame</a> is processing a navigation request in one of the phase(s)
+specified in <a class='link' href='#NavigationPolicyProviderParams'>NavigationPolicyProviderParams</a>. Navigation is paused until the result is
+received. The returned <a class='link' href='#NavigationDecision'>NavigationDecision</a> defines how the navigation should proceed.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>requested_navigation</code></td>
+            <td>
+                <code><a class='link' href='#RequestedNavigation'>RequestedNavigation</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>decision</code></td>
+            <td>
+                <code><a class='link' href='#NavigationDecision'>NavigationDecision</a></code>
+            </td>
+        </tr></table>
+
 ## PopupFrameCreationListener {#PopupFrameCreationListener}
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#358)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#370)*
 
 
 ### OnPopupFrameCreated {#fuchsia.web/PopupFrameCreationListener.OnPopupFrameCreated}
@@ -1173,7 +1231,7 @@ the acknowledgement callback is invoked.</p>
 </table>
 
 ### MessagePort_PostMessage_Response {#MessagePort_PostMessage_Response}
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#340)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#352)*
 
 
 
@@ -1182,8 +1240,18 @@ the acknowledgement callback is invoked.</p>
 </table>
 
 ### NavigationController_LoadUrl_Response {#NavigationController_LoadUrl_Response}
-*Defined in [fuchsia.web/navigation.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/navigation.fidl#42)*
+*Defined in [fuchsia.web/navigation.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/navigation.fidl#50)*
 
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### NoArgumentsAction {#NoArgumentsAction}
+*Defined in [fuchsia.web/navigation.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/navigation.fidl#194)*
+
+<p>Empty struct used in NavigationDecision for actions that don't hav any arguments.</p>
 
 
 <table>
@@ -1298,7 +1366,7 @@ Type: <code>int32</code>
 ### LoadUrlReason {#LoadUrlReason}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.web/navigation.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/navigation.fidl#111)*
+*Defined in [fuchsia.web/navigation.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/navigation.fidl#119)*
 
 <p>Characterizes the origin of a <a class='link' href='#NavigationController.LoadUrl'>NavigationController.LoadUrl</a> request.</p>
 
@@ -1319,7 +1387,7 @@ Type: <code>uint32</code>
 ### NavigationControllerError {#NavigationControllerError}
 Type: <code>int32</code>
 
-*Defined in [fuchsia.web/navigation.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/navigation.fidl#22)*
+*Defined in [fuchsia.web/navigation.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/navigation.fidl#30)*
 
 <p>Represents the return status of a <a class='link' href='#NavigationController'>NavigationController</a> method.</p>
 
@@ -1340,7 +1408,7 @@ Type: <code>int32</code>
 ### PageType {#PageType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.web/navigation.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/navigation.fidl#120)*
+*Defined in [fuchsia.web/navigation.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/navigation.fidl#128)*
 
 <p>Characterizes the page type in a <a class='link' href='#NavigationState'>NavigationState</a>.</p>
 
@@ -1413,7 +1481,7 @@ Type: <code>uint16</code>
 ### ReloadType {#ReloadType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.web/navigation.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/navigation.fidl#102)*
+*Defined in [fuchsia.web/navigation.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/navigation.fidl#110)*
 
 <p>Characterizes the type of reload.</p>
 
@@ -1753,7 +1821,7 @@ Popup Frames created by the Frame will have a name derived from the parent Frame
 ### LoadUrlParams {#LoadUrlParams}
 
 
-*Defined in [fuchsia.web/navigation.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/navigation.fidl#62)*
+*Defined in [fuchsia.web/navigation.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/navigation.fidl#70)*
 
 <p>Additional parameters for modifying the behavior of <a class='link' href='#NavigationController.LoadUrl'>NavigationController.LoadUrl</a>.</p>
 
@@ -1797,10 +1865,38 @@ size of headers.</p>
 </td>
         </tr></table>
 
+### NavigationPolicyProviderParams {#NavigationPolicyProviderParams}
+
+
+*Defined in [fuchsia.web/navigation.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/navigation.fidl#157)*
+
+<p>Used to specify which navigation events should be delegated to <a class='link' href='#NavigationPolicyProvider'>NavigationPolicyProvider</a>.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="NavigationPolicyProviderParams.main_frame_phases">
+            <td>1</td>
+            <td><code>main_frame_phases</code></td>
+            <td>
+                <code><a class='link' href='#NavigationPhase'>NavigationPhase</a></code>
+            </td>
+            <td><p>Specifies the set of navigation phases in the main frame that should be evaluated.</p>
+</td>
+        </tr><tr id="NavigationPolicyProviderParams.subframe_phases">
+            <td>2</td>
+            <td><code>subframe_phases</code></td>
+            <td>
+                <code><a class='link' href='#NavigationPhase'>NavigationPhase</a></code>
+            </td>
+            <td><p>Specifies the set of navigation phases in subframes that should be evaluated.</p>
+</td>
+        </tr></table>
+
 ### NavigationState {#NavigationState}
 
 
-*Defined in [fuchsia.web/navigation.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/navigation.fidl#80)*
+*Defined in [fuchsia.web/navigation.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/navigation.fidl#88)*
 
 <p>Contains information about the <a class='link' href='#Frame'>Frame</a>'s navigation state.</p>
 
@@ -1880,7 +1976,7 @@ TITLE tags not exceed 64 characters in length, there is no actual limit.</p>
 ### PopupFrameCreationInfo {#PopupFrameCreationInfo}
 
 
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#349)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#361)*
 
 <p>Specifies additional information about a newly created popup frame.</p>
 
@@ -1903,6 +1999,82 @@ TITLE tags not exceed 64 characters in length, there is no actual limit.</p>
             </td>
             <td><p>Set if the popup frame was created in response to UI interaction from the user (e.g. a
 link was clicked).</p>
+</td>
+        </tr></table>
+
+### RequestedNavigation {#RequestedNavigation}
+
+
+*Defined in [fuchsia.web/navigation.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/navigation.fidl#165)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="RequestedNavigation.id">
+            <td>1</td>
+            <td><code>id</code></td>
+            <td>
+                <code><a class='link' href='#NavigationId'>NavigationId</a></code>
+            </td>
+            <td><p>Unique ID of the navigation.</p>
+</td>
+        </tr><tr id="RequestedNavigation.phase">
+            <td>2</td>
+            <td><code>phase</code></td>
+            <td>
+                <code><a class='link' href='#NavigationPhase'>NavigationPhase</a></code>
+            </td>
+            <td><p>Current navigation phase. Exactly one bit will be set.</p>
+</td>
+        </tr><tr id="RequestedNavigation.is_main_frame">
+            <td>3</td>
+            <td><code>is_main_frame</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Whether the navigation is taking place in the main frame versus in a subframe.</p>
+</td>
+        </tr><tr id="RequestedNavigation.is_same_document">
+            <td>4</td>
+            <td><code>is_same_document</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Whether the navigation happened without changing the document.</p>
+</td>
+        </tr><tr id="RequestedNavigation.is_http_post">
+            <td>5</td>
+            <td><code>is_http_post</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Whether the navigation is a POST request.</p>
+</td>
+        </tr><tr id="RequestedNavigation.url">
+            <td>6</td>
+            <td><code>url</code></td>
+            <td>
+                <code><a class='link' href='#Url'>Url</a></code>
+            </td>
+            <td><p>The current target URL of the navigation. This may change for the same navigation after
+encountering a server redirect.</p>
+</td>
+        </tr><tr id="RequestedNavigation.has_gesture">
+            <td>7</td>
+            <td><code>has_gesture</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Whether the navigation was initiated by a user gesture.</p>
+</td>
+        </tr><tr id="RequestedNavigation.was_server_redirect">
+            <td>8</td>
+            <td><code>was_server_redirect</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Whether the navigation has encountered a server redirect or not.</p>
 </td>
         </tr></table>
 
@@ -2099,7 +2271,7 @@ Requests are allowed by default.</p>
 ### WebMessage {#WebMessage}
 
 
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#310)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#322)*
 
 
 
@@ -2231,7 +2403,7 @@ Requests are allowed by default.</p>
         </tr></table>
 
 ### IncomingTransferable {#IncomingTransferable}
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#325)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#337)*
 
 
 <table>
@@ -2244,7 +2416,7 @@ Requests are allowed by default.</p>
         </tr></table>
 
 ### MessagePort_PostMessage_Result {#MessagePort_PostMessage_Result}
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#340)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#352)*
 
 
 <table>
@@ -2263,7 +2435,7 @@ Requests are allowed by default.</p>
         </tr></table>
 
 ### NavigationController_LoadUrl_Result {#NavigationController_LoadUrl_Result}
-*Defined in [fuchsia.web/navigation.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/navigation.fidl#42)*
+*Defined in [fuchsia.web/navigation.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/navigation.fidl#50)*
 
 
 <table>
@@ -2281,8 +2453,31 @@ Requests are allowed by default.</p>
             <td></td>
         </tr></table>
 
+### NavigationDecision {#NavigationDecision}
+*Defined in [fuchsia.web/navigation.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/navigation.fidl#199)*
+
+<p>Navigation action that should be taken in response to a navigation request. Returned from
+<a class='link' href='#NavigationPolicyProvider.EvaluateRequestedNavigation'>NavigationPolicyProvider.EvaluateRequestedNavigation</a>.</p>
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="NavigationDecision.proceed">
+            <td><code>proceed</code></td>
+            <td>
+                <code><a class='link' href='#NoArgumentsAction'>NoArgumentsAction</a></code>
+            </td>
+            <td><p>Navigation should proceed normally.</p>
+</td>
+        </tr><tr id="NavigationDecision.abort">
+            <td><code>abort</code></td>
+            <td>
+                <code><a class='link' href='#NoArgumentsAction'>NoArgumentsAction</a></code>
+            </td>
+            <td><p>Navigation should be aborted. The frame should stay on the current page.</p>
+</td>
+        </tr></table>
+
 ### OutgoingTransferable {#OutgoingTransferable}
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#321)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#333)*
 
 
 <table>
@@ -2466,6 +2661,38 @@ Type: <code>uint64</code>
 </td>
         </tr></table>
 
+### NavigationPhase {#NavigationPhase}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.web/navigation.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/navigation.fidl#141)*
+
+<p>Identifies a navigation phase.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="NavigationPhase.START">
+            <td>START</td>
+            <td>1</td>
+            <td><p>Navigation is being started.</p>
+</td>
+        </tr><tr id="NavigationPhase.REDIRECT">
+            <td>REDIRECT</td>
+            <td>2</td>
+            <td><p>Navigation was redirected.</p>
+</td>
+        </tr><tr id="NavigationPhase.PROCESS_RESPONSE">
+            <td>PROCESS_RESPONSE</td>
+            <td>4</td>
+            <td><p>Navigation response is being processed. At this point navigation hasn't been committed
+yet, so it is not too late to cancel it.</p>
+</td>
+        </tr><tr id="NavigationPhase.FAIL">
+            <td>FAIL</td>
+            <td>8</td>
+            <td><p>Navigation has failed.</p>
+</td>
+        </tr></table>
+
 
 
 ## **CONSTANTS**
@@ -2532,6 +2759,13 @@ Type: <code>uint64</code>
             <td>
                 <code>string</code>[<code><a class='link' href='#MAX'>MAX</a></code>]</td>
             <td></td>
+        </tr><tr id="NavigationId">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/navigation.fidl#138">NavigationId</a></td>
+            <td>
+                <code>uint64</code></td>
+            <td><p>Unique identifier of a navigation. Can be used to correlate different phases for the
+same navigation. Guaranteed to be unique for all navigations in the same <a class='link' href='#Context'>Context</a>.</p>
+</td>
         </tr><tr id="Url">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/constants.fidl#9">Url</a></td>
             <td>
