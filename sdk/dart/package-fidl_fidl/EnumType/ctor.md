@@ -1,6 +1,7 @@
 
 # ctor property
 
+    *<Null safety>*
 
 [EnumFactory](../../package-fidl_fidl/EnumFactory.md)&lt;T> ctor
   

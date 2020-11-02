@@ -1,10 +1,11 @@
 
 # connect method
 
+    *<Null safety>*
 
 
-[Future](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-async/Future-class.html)&lt;void> connect
-({[bool](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/bool-class.html) hitTestable, [bool](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/bool-class.html) focusable})
+Future&lt;void> connect
+({bool hitTestable, bool focusable})
 
 
 <p>Called by <code>ChildViewRenderBox2</code> when the platform view is ready to

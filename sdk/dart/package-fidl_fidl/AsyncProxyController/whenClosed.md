@@ -1,9 +1,10 @@
 
 # whenClosed property
 
+    *<Null safety>*
 
 
-[Future](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-async/Future-class.html)&lt;void> whenClosed
+Future&lt;void> whenClosed
   
 _inherited_
 

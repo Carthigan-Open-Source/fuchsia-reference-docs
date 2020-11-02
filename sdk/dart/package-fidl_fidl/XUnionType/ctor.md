@@ -1,6 +1,7 @@
 
 # ctor property
 
+    *<Null safety>*
 
 [XUnionFactory](../../package-fidl_fidl/XUnionFactory.md)&lt;T> ctor
   

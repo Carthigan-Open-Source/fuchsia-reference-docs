@@ -1,6 +1,7 @@
 
 # passHandle method
 
+    *<Null safety>*
 
 
 [Handle](../../zircon/Handle-class.md) passHandle

@@ -1,21 +1,22 @@
 
 # inspect library
 
+    *<Null safety>*
 
 
 ## Classes
 
 ##### [BoolProperty](../package-fuchsia_inspect_inspect/BoolProperty-class.md)
 
-A <code>Property</code> holding a <a href="https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/bool-class.html">bool</a>. [...](../package-fuchsia_inspect_inspect/BoolProperty-class.md)
+A <code>Property</code> holding a <code>bool</code>. [...](../package-fuchsia_inspect_inspect/BoolProperty-class.md)
 
 ##### [ByteDataProperty](../package-fuchsia_inspect_inspect/ByteDataProperty-class.md)
 
-A <code>Property</code> holding a <a href="https://api.dart.dev/dev/2.11.0-190.0.dev/dart-typed_data/ByteData-class.html">ByteData</a>. [...](../package-fuchsia_inspect_inspect/ByteDataProperty-class.md)
+A <code>Property</code> holding a <code>ByteData</code>. [...](../package-fuchsia_inspect_inspect/ByteDataProperty-class.md)
 
 ##### [DoubleProperty](../package-fuchsia_inspect_inspect/DoubleProperty-class.md)
 
-A <code>Property</code> holding a <a href="https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/double-class.html">double</a>. [...](../package-fuchsia_inspect_inspect/DoubleProperty-class.md)
+A <code>Property</code> holding a <code>double</code>. [...](../package-fuchsia_inspect_inspect/DoubleProperty-class.md)
 
 ##### [Inspect](../package-fuchsia_inspect_inspect/Inspect-class.md)
 
@@ -23,7 +24,7 @@ A <code>Property</code> holding a <a href="https://api.dart.dev/dev/2.11.0-190.0
 
 ##### [IntProperty](../package-fuchsia_inspect_inspect/IntProperty-class.md)
 
-A <code>Property</code> holding an <a href="https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html">int</a>. [...](../package-fuchsia_inspect_inspect/IntProperty-class.md)
+A <code>Property</code> holding an <code>int</code>. [...](../package-fuchsia_inspect_inspect/IntProperty-class.md)
 
 ##### [Node](../package-fuchsia_inspect_inspect/Node-class.md)
 
@@ -32,7 +33,7 @@ properties under it.
 
 ##### [StringProperty](../package-fuchsia_inspect_inspect/StringProperty-class.md)
 
-A <code>Property</code> holding a <a href="https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/String-class.html">String</a>. [...](../package-fuchsia_inspect_inspect/StringProperty-class.md)
+A <code>Property</code> holding a <code>String</code>. [...](../package-fuchsia_inspect_inspect/StringProperty-class.md)
 
 
 
@@ -41,7 +42,7 @@ A <code>Property</code> holding a <a href="https://api.dart.dev/dev/2.11.0-190.0
 
 ## Functions
 
-##### [uniqueName](../package-fuchsia_inspect_inspect/uniqueName.md)([String](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/String-class.html) prefix) [String](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/String-class.html)
+##### [uniqueName](../package-fuchsia_inspect_inspect/uniqueName.md)(String prefix) String
 
 Utility function to Generate unique names for nodes and properties.   
 

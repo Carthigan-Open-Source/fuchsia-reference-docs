@@ -1,8 +1,9 @@
 
 # RIGHT_DESTROY constant
 
+    *<Null safety>*
 
-[int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html) const RIGHT_DESTROY
+int const RIGHT_DESTROY
   
 
 

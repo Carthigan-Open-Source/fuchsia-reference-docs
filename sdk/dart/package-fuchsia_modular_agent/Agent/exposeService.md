@@ -1,10 +1,11 @@
 
 # exposeService&lt;T extends Service> method
 
+    *<Null safety>*
 
 
 void exposeService
-&lt;T extends Service>([FutureOr](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-async/FutureOr-class.html)&lt;T> serviceImpl)
+&lt;T extends Service>(FutureOr&lt;T> serviceImpl)
 
 
 <p>Associate <code>serviceImpl</code> to this <a href="../../package-fuchsia_modular_agent/Agent-class.md">Agent</a> and exposes it to the rest of the

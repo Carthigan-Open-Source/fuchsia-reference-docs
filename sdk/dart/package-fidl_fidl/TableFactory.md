@@ -1,10 +1,11 @@
 
 # TableFactory&lt;T> typedef
 
+    *<Null safety>*
 
 
 T TableFactory
-([Map](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/Map-class.html)&lt;[int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html), dynamic> argv, [[Map](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/Map-class.html)&lt;[int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html), [UnknownRawData](../package-fidl_fidl/UnknownRawData-class.md)> unknownData])
+(Map&lt;int, dynamic> argv, [Map&lt;int, [UnknownRawData](../package-fidl_fidl/UnknownRawData-class.md)> unknownData])
 
 
 ## Implementation

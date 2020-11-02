@@ -1,8 +1,9 @@
 
 # ERR_NEXT constant
 
+    *<Null safety>*
 
-[int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html) const ERR_NEXT
+int const ERR_NEXT
   
 
 

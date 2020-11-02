@@ -1,6 +1,7 @@
 
 # closeHandles method
 
+    *<Null safety>*
 
 
 void closeHandles

@@ -1,15 +1,16 @@
 
 # map method
 
+    *<Null safety>*
 
 
-[Uint8List](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-typed_data/Uint8List-class.html) map
+Uint8List map
 ()
 
 
 <p>Maps the Vmo into the process's root vmar, and returns it as a typed data
 array.</p>
-<p>The returned <a href="https://api.dart.dev/dev/2.11.0-190.0.dev/dart-typed_data/Uint8List-class.html">Uint8List</a> is read-only. Attempts to write to it will
+<p>The returned <code>Uint8List</code> is read-only. Attempts to write to it will
 result in an UnsupportedError exception.</p>
 
 ## Implementation

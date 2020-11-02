@@ -1,11 +1,12 @@
 
 # fidl library
 
+    *<Null safety>*
 
 
 ## Classes
 
-##### [ArrayType](../package-fidl_fidl/ArrayType-class.md)&lt;T extends [List](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/List-class.html)>
+##### [ArrayType](../package-fidl_fidl/ArrayType-class.md)&lt;T extends List>
 
  
 
@@ -213,7 +214,7 @@ decoding instances of this class.
 This encodes/decodes the UnknowRawData assuming it is in an envelope, i.e.
 payload bytes followed directly by handles. 
 
-##### [VectorType](../package-fidl_fidl/VectorType-class.md)&lt;T extends [List](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/List-class.html)>
+##### [VectorType](../package-fidl_fidl/VectorType-class.md)&lt;T extends List>
 
  
 
@@ -234,57 +235,57 @@ payload bytes followed directly by handles.
 
 ## Constants
 
-##### [epitaphOrdinal](../package-fidl_fidl/epitaphOrdinal-constant.md) const [int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html)
+##### [epitaphOrdinal](../package-fidl_fidl/epitaphOrdinal-constant.md) const int
 
    
 
 
-##### [kAllocAbsent](../package-fidl_fidl/kAllocAbsent-constant.md) const [int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html)
+##### [kAllocAbsent](../package-fidl_fidl/kAllocAbsent-constant.md) const int
 
    
 
 
-##### [kAllocPresent](../package-fidl_fidl/kAllocPresent-constant.md) const [int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html)
+##### [kAllocPresent](../package-fidl_fidl/kAllocPresent-constant.md) const int
 
    
 
 
-##### [kHandleAbsent](../package-fidl_fidl/kHandleAbsent-constant.md) const [int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html)
+##### [kHandleAbsent](../package-fidl_fidl/kHandleAbsent-constant.md) const int
 
    
 
 
-##### [kHandlePresent](../package-fidl_fidl/kHandlePresent-constant.md) const [int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html)
+##### [kHandlePresent](../package-fidl_fidl/kHandlePresent-constant.md) const int
 
    
 
 
-##### [kMagicNumberInitial](../package-fidl_fidl/kMagicNumberInitial-constant.md) const [int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html)
+##### [kMagicNumberInitial](../package-fidl_fidl/kMagicNumberInitial-constant.md) const int
 
    
 
 
-##### [kMessageFlagOffset](../package-fidl_fidl/kMessageFlagOffset-constant.md) const [int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html)
+##### [kMessageFlagOffset](../package-fidl_fidl/kMessageFlagOffset-constant.md) const int
 
    
 
 
-##### [kMessageHeaderSize](../package-fidl_fidl/kMessageHeaderSize-constant.md) const [int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html)
+##### [kMessageHeaderSize](../package-fidl_fidl/kMessageHeaderSize-constant.md) const int
 
    
 
 
-##### [kMessageMagicOffset](../package-fidl_fidl/kMessageMagicOffset-constant.md) const [int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html)
+##### [kMessageMagicOffset](../package-fidl_fidl/kMessageMagicOffset-constant.md) const int
 
    
 
 
-##### [kMessageOrdinalOffset](../package-fidl_fidl/kMessageOrdinalOffset-constant.md) const [int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html)
+##### [kMessageOrdinalOffset](../package-fidl_fidl/kMessageOrdinalOffset-constant.md) const int
 
    
 
 
-##### [kMessageTxidOffset](../package-fidl_fidl/kMessageTxidOffset-constant.md) const [int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html)
+##### [kMessageTxidOffset](../package-fidl_fidl/kMessageTxidOffset-constant.md) const int
 
    
 
@@ -305,17 +306,17 @@ The different states that an <a href="../package-fidl_fidl/AsyncBinding-class.md
 
 ## Typedefs
 
-##### [BitsFactory](../package-fidl_fidl/BitsFactory.md)&lt;T>([int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html) value) T
+##### [BitsFactory](../package-fidl_fidl/BitsFactory.md)&lt;T>(int value) T
 
    
 
 
-##### [EnumFactory](../package-fidl_fidl/EnumFactory.md)&lt;T>([int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html) value) T
+##### [EnumFactory](../package-fidl_fidl/EnumFactory.md)&lt;T>(int value) T
 
    
 
 
-##### [EpitaphHandler](../package-fidl_fidl/EpitaphHandler.md)([int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html) statusCode) void
+##### [EpitaphHandler](../package-fidl_fidl/EpitaphHandler.md)(int statusCode) void
 
    
 
@@ -325,17 +326,17 @@ The different states that an <a href="../package-fidl_fidl/AsyncBinding-class.md
    
 
 
-##### [StructDecode](../package-fidl_fidl/StructDecode.md)&lt;T>([Decoder](../package-fidl_fidl/Decoder-class.md) decoder, [int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html) offset) T
+##### [StructDecode](../package-fidl_fidl/StructDecode.md)&lt;T>([Decoder](../package-fidl_fidl/Decoder-class.md) decoder, int offset) T
 
    
 
 
-##### [TableFactory](../package-fidl_fidl/TableFactory.md)&lt;T>([Map](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/Map-class.html)&lt;[int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html), dynamic> argv, [[Map](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/Map-class.html)&lt;[int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html), [UnknownRawData](../package-fidl_fidl/UnknownRawData-class.md)> unknownData]) T
+##### [TableFactory](../package-fidl_fidl/TableFactory.md)&lt;T>(Map&lt;int, dynamic> argv, [Map&lt;int, [UnknownRawData](../package-fidl_fidl/UnknownRawData-class.md)> unknownData]) T
 
    
 
 
-##### [XUnionFactory](../package-fidl_fidl/XUnionFactory.md)&lt;T>([int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html) index, [Object](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/Object-class.html) data) T
+##### [XUnionFactory](../package-fidl_fidl/XUnionFactory.md)&lt;T>(int index, Object data) T
 
    
 

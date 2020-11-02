@@ -1,8 +1,9 @@
 
 # SOCKET_HAS_CONTROL constant
 
+    *<Null safety>*
 
-[int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html) const SOCKET_HAS_CONTROL
+int const SOCKET_HAS_CONTROL
   
 
 

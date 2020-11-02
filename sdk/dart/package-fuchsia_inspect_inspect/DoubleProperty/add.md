@@ -1,10 +1,11 @@
 
 # add method
 
+    *<Null safety>*
 
 
 void add
-([double](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/double-class.html) delta)
+(double delta)
 _inherited_
 
 <p>Adds <code>delta</code> to the value of this metric.</p>

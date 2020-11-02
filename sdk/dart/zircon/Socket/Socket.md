@@ -1,6 +1,7 @@
 
 # Socket constructor
 
+    *<Null safety>*
 
 
 

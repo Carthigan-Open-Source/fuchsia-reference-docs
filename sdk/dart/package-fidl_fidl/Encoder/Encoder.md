@@ -1,6 +1,7 @@
 
 # Encoder constructor
 
+    *<Null safety>*
 
 
 

@@ -1,6 +1,7 @@
 
 # onStateChanged property
 
+    *<Null safety>*
 
 [ChildViewConnectionStateCallback](../../package-fuchsia_scenic_flutter_child_view_connection/ChildViewConnectionStateCallback.md) onStateChanged
   

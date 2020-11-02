@@ -1,6 +1,7 @@
 
 # removeAllNodes method
 
+    *<Null safety>*
 
 
 void removeAllNodes

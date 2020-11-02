@@ -1,6 +1,7 @@
 
 # cancel method
 
+    *<Null safety>*
 
 
 void cancel

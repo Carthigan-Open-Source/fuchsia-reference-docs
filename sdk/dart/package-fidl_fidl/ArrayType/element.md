@@ -1,6 +1,7 @@
 
 # element property
 
+    *<Null safety>*
 
 [FidlType](../../package-fidl_fidl/FidlType-class.md) element
   

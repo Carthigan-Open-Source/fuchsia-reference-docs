@@ -1,10 +1,11 @@
 
 # sendErrorEvent method
 
+    *<Null safety>*
 
 
 void sendErrorEvent
-([int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html) flags, [int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html) status, [InterfaceRequest](../../package-fidl_fidl/InterfaceRequest-class.md) request)
+(int flags, int status, [InterfaceRequest](../../package-fidl_fidl/InterfaceRequest-class.md) request)
 
 
 <p>Create a error node to send onOpen event with failure status.</p>

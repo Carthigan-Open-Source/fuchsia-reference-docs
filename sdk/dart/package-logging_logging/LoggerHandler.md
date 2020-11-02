@@ -1,8 +1,9 @@
 
 # LoggerHandler typedef
 
+    *<Null safety>*
 
-- @[Deprecated](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/Deprecated-class.html)(&#39;Will be removed in 1.0.0&#39;)
+- @Deprecated(&#39;Will be removed in 1.0.0&#39;)
 
 void ~~LoggerHandler~~
 ([LogRecord](../package-logging_logging/LogRecord-class.md) record)

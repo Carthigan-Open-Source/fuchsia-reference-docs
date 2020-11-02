@@ -1,6 +1,7 @@
 
 # Channel constructor
 
+    *<Null safety>*
 
 
 

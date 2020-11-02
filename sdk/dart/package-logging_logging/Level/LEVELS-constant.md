@@ -1,8 +1,9 @@
 
 # LEVELS constant
 
+    *<Null safety>*
 
-[List](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/List-class.html)&lt;[Level](../../package-logging_logging/Level-class.md)> const LEVELS
+List&lt;[Level](../../package-logging_logging/Level-class.md)> const LEVELS
   
 
 

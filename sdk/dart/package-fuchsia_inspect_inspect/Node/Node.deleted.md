@@ -1,6 +1,7 @@
 
 # Node.deleted constructor
 
+    *<Null safety>*
 
 
 

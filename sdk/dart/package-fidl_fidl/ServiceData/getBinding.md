@@ -1,6 +1,7 @@
 
 # getBinding method
 
+    *<Null safety>*
 
 
 [AsyncBinding](../../package-fidl_fidl/AsyncBinding-class.md) getBinding

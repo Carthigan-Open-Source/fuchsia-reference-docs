@@ -1,9 +1,10 @@
 
 # operator < method
 
+    *<Null safety>*
 
 
-[bool](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/bool-class.html) operator &lt;
+bool operator &lt;
 ([Level](../../package-logging_logging/Level-class.md) other)
 
 

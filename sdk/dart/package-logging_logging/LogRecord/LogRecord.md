@@ -1,10 +1,11 @@
 
 # LogRecord constructor
 
+    *<Null safety>*
 
 
 
-LogRecord([Level](../../package-logging_logging/Level-class.md) level, [String](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/String-class.html) message, [String](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/String-class.html) loggerName, [[Object](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/Object-class.html) error, [StackTrace](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/StackTrace-class.html) stackTrace, [Zone](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-async/Zone-class.html) zone, [Object](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/Object-class.html) object])
+LogRecord([Level](../../package-logging_logging/Level-class.md) level, String message, String loggerName, [Object error, StackTrace stackTrace, Zone zone, Object object])
 
 
 ## Implementation

@@ -1,10 +1,11 @@
 
 # setViewProperties method
 
+    *<Null safety>*
 
 
 void setViewProperties
-({[bool](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/bool-class.html) focusable: true, [bool](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/bool-class.html) hitTestable: true})
+({bool focusable: true, bool hitTestable: true})
 
 
 <p>Sets properties on the remote Scene represented by this connection.</p>

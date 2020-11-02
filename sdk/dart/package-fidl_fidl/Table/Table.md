@@ -1,6 +1,7 @@
 
 # Table constructor
 
+    *<Null safety>*
 
 
 const

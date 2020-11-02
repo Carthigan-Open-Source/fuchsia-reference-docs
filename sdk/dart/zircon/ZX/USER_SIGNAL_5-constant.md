@@ -1,8 +1,9 @@
 
 # USER_SIGNAL_5 constant
 
+    *<Null safety>*
 
-[int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html) const USER_SIGNAL_5
+int const USER_SIGNAL_5
   
 
 

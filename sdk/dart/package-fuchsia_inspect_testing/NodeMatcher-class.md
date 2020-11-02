@@ -1,6 +1,7 @@
 
 # NodeMatcher class
 
+    *<Null safety>*
 
 <p>Matcher for a particular Node in the VMO.</p>
 <p>NodeMatchers may be valid or invalid. A valid NodeMatcher refers to
@@ -13,17 +14,17 @@ no effect.</p>
 
 ## Properties
 
-##### [errors](../package-fuchsia_inspect_testing/NodeMatcher/errors.md) &#8594; [List](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/List-class.html)&lt;[String](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/String-class.html)>
+##### [errors](../package-fuchsia_inspect_testing/NodeMatcher/errors.md) &#8594; List&lt;String>
 
 Gets the list of errors.   
 _read-only_
 
-##### [hashCode](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/Object/hashCode.html) &#8594; [int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html)
+##### [hashCode](../package-fuchsia_inspect_testing/NodeMatcher/hashCode.md) &#8594; int
 
-The hash code for this object. [...](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/Object/hashCode.html)  
+The hash code for this object. [...](../package-fuchsia_inspect_testing/NodeMatcher/hashCode.md)  
 _read-only, inherited_
 
-##### [runtimeType](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/Object/runtimeType.html) &#8594; [Type](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/Type-class.html)
+##### [runtimeType](../package-fuchsia_inspect_testing/NodeMatcher/runtimeType.md) &#8594; Type
 
 A representation of the runtime type of the object.   
 _read-only, inherited_
@@ -31,32 +32,32 @@ _read-only, inherited_
 
 ## Methods
 
-##### [at](../package-fuchsia_inspect_testing/NodeMatcher/at.md)([List](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/List-class.html)&lt;[String](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/String-class.html)> path) [NodeMatcher](../package-fuchsia_inspect_testing/NodeMatcher-class.md)
+##### [at](../package-fuchsia_inspect_testing/NodeMatcher/at.md)(List&lt;String> path) [NodeMatcher](../package-fuchsia_inspect_testing/NodeMatcher-class.md)
 
 Get a NodeMatcher for the node at the given path below this one. [...](../package-fuchsia_inspect_testing/NodeMatcher/at.md)  
 
 
-##### [missingChild](../package-fuchsia_inspect_testing/NodeMatcher/missingChild.md)([String](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/String-class.html) name) void
+##### [missingChild](../package-fuchsia_inspect_testing/NodeMatcher/missingChild.md)(String name) void
 
 Asserts that this Node does not have the named child.   
 
 
-##### [noSuchMethod](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/Object/noSuchMethod.html)([Invocation](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/Invocation-class.html) invocation) dynamic
+##### [noSuchMethod](../package-fuchsia_inspect_testing/NodeMatcher/noSuchMethod.md)(Invocation invocation) dynamic
 
-Invoked when a non-existent method or property is accessed. [...](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/Object/noSuchMethod.html)  
+Invoked when a non-existent method or property is accessed. [...](../package-fuchsia_inspect_testing/NodeMatcher/noSuchMethod.md)  
 _inherited_
 
-##### [property](../package-fuchsia_inspect_testing/NodeMatcher/property.md)([String](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/String-class.html) name) [PropertyMatcher](../package-fuchsia_inspect_testing/PropertyMatcher-class.md)
+##### [property](../package-fuchsia_inspect_testing/NodeMatcher/property.md)(String name) [PropertyMatcher](../package-fuchsia_inspect_testing/PropertyMatcher-class.md)
 
 Get a PropertyMatcher for a property on this node. [...](../package-fuchsia_inspect_testing/NodeMatcher/property.md)  
 
 
-##### [propertyEquals](../package-fuchsia_inspect_testing/NodeMatcher/propertyEquals.md)([String](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/String-class.html) name, dynamic val) [PropertyMatcher](../package-fuchsia_inspect_testing/PropertyMatcher-class.md)
+##### [propertyEquals](../package-fuchsia_inspect_testing/NodeMatcher/propertyEquals.md)(String name, dynamic val) [PropertyMatcher](../package-fuchsia_inspect_testing/PropertyMatcher-class.md)
 
 Checks that a property of this node equals the given value.   
 
 
-##### [propertyNotEquals](../package-fuchsia_inspect_testing/NodeMatcher/propertyNotEquals.md)([String](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/String-class.html) name, dynamic val) [PropertyMatcher](../package-fuchsia_inspect_testing/PropertyMatcher-class.md)
+##### [propertyNotEquals](../package-fuchsia_inspect_testing/NodeMatcher/propertyNotEquals.md)(String name, dynamic val) [PropertyMatcher](../package-fuchsia_inspect_testing/PropertyMatcher-class.md)
 
 Checks that a property of this node exists but does not equal the given value.   
 
@@ -66,7 +67,7 @@ Checks that a property of this node exists but does not equal the given value.
 Resets the recorded errors from the parent matcher.   
 
 
-##### [toString](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/Object/toString.html)() [String](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/String-class.html)
+##### [toString](../package-fuchsia_inspect_testing/NodeMatcher/toString.md)() String
 
 Returns a string representation of this object.   
 _inherited_
@@ -74,9 +75,9 @@ _inherited_
 
 ## Operators
 
-##### [operator ==](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/Object/operator_equals.html)([Object](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/Object-class.html) other) [bool](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/bool-class.html)
+##### [operator ==](../package-fuchsia_inspect_testing/NodeMatcher/operator_equals.md)(Object other) bool
 
-The equality operator. [...](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/Object/operator_equals.html)  
+The equality operator. [...](../package-fuchsia_inspect_testing/NodeMatcher/operator_equals.md)  
 _inherited_
 
 

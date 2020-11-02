@@ -1,6 +1,7 @@
 
 # inspectFromDiagnostic method
 
+    *<Null safety>*
 
 - @visibleForTesting
 

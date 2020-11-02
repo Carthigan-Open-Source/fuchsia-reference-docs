@@ -1,11 +1,12 @@
 
 # setValue method
 
+    *<Null safety>*
 
-- @[override](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/override-constant.html)
+- @override
 
 void setValue
-([ByteData](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-typed_data/ByteData-class.html) value)
+(ByteData value)
 _inherited_
 
 <p>Sets the value of this <code>Property</code>.</p>

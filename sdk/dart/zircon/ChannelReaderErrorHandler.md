@@ -1,6 +1,7 @@
 
 # ChannelReaderErrorHandler typedef
 
+    *<Null safety>*
 
 
 void ChannelReaderErrorHandler

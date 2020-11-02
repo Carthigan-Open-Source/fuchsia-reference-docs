@@ -1,8 +1,9 @@
 
 # CHANNEL_READ_MAY_DISCARD constant
 
+    *<Null safety>*
 
-[int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html) const CHANNEL_READ_MAY_DISCARD
+int const CHANNEL_READ_MAY_DISCARD
   
 
 

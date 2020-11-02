@@ -1,6 +1,7 @@
 
 # Incoming class
 
+    *<Null safety>*
 
 <p>Helper class to connect to incoming services.</p>
 <p><a href="../package-fuchsia_services_services/Incoming-class.md">Incoming</a> is used to connect to the services exposed by a launched component.
@@ -41,12 +42,12 @@ of this component. [...](../package-fuchsia_services_services/Incoming/Incoming.
 
 ## Properties
 
-##### [hashCode](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/Object/hashCode.html) &#8594; [int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html)
+##### [hashCode](../package-fuchsia_services_services/Incoming/hashCode.md) &#8594; int
 
-The hash code for this object. [...](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/Object/hashCode.html)  
+The hash code for this object. [...](../package-fuchsia_services_services/Incoming/hashCode.md)  
 _read-only, inherited_
 
-##### [runtimeType](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/Object/runtimeType.html) &#8594; [Type](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/Type-class.html)
+##### [runtimeType](../package-fuchsia_services_services/Incoming/runtimeType.md) &#8594; Type
 
 A representation of the runtime type of the object.   
 _read-only, inherited_
@@ -54,7 +55,7 @@ _read-only, inherited_
 
 ## Methods
 
-##### [close](../package-fuchsia_services_services/Incoming/close.md)() [Future](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-async/Future-class.html)&lt;[int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html)>
+##### [close](../package-fuchsia_services_services/Incoming/close.md)() Future&lt;int>
 
 Terminates connection and return Zircon status.   
 
@@ -64,7 +65,7 @@ Terminates connection and return Zircon status.
 Connects to the incoming service specified by <code>serviceProxy</code>. [...](../package-fuchsia_services_services/Incoming/connectToService.md)  
 
 
-##### [connectToServiceByNameWithChannel](../package-fuchsia_services_services/Incoming/connectToServiceByNameWithChannel.md)([String](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/String-class.html) serviceName, [Channel](../zircon/Channel-class.md) channel) void
+##### [connectToServiceByNameWithChannel](../package-fuchsia_services_services/Incoming/connectToServiceByNameWithChannel.md)(String serviceName, [Channel](../zircon/Channel-class.md) channel) void
 
 Connects to the incoming service specified by <code>serviceName</code> through the
 <code>channel</code> endpoint supplied by the caller. [...](../package-fuchsia_services_services/Incoming/connectToServiceByNameWithChannel.md)  
@@ -76,9 +77,9 @@ Connects to the incoming service specified by <code>serviceProxy</code> through 
 <code>channel</code> endpoint supplied by the caller. [...](../package-fuchsia_services_services/Incoming/connectToServiceWithChannel.md)  
 
 
-##### [noSuchMethod](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/Object/noSuchMethod.html)([Invocation](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/Invocation-class.html) invocation) dynamic
+##### [noSuchMethod](../package-fuchsia_services_services/Incoming/noSuchMethod.md)(Invocation invocation) dynamic
 
-Invoked when a non-existent method or property is accessed. [...](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/Object/noSuchMethod.html)  
+Invoked when a non-existent method or property is accessed. [...](../package-fuchsia_services_services/Incoming/noSuchMethod.md)  
 _inherited_
 
 ##### [request](../package-fuchsia_services_services/Incoming/request.md)() [InterfaceRequest](../package-fidl_fidl/InterfaceRequest-class.md)
@@ -87,7 +88,7 @@ Takes ownership of the Directory's request object for binding
 to another processes outgoing services. [...](../package-fuchsia_services_services/Incoming/request.md)  
 
 
-##### [toString](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/Object/toString.html)() [String](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/String-class.html)
+##### [toString](../package-fuchsia_services_services/Incoming/toString.md)() String
 
 Returns a string representation of this object.   
 _inherited_
@@ -95,9 +96,9 @@ _inherited_
 
 ## Operators
 
-##### [operator ==](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/Object/operator_equals.html)([Object](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/Object-class.html) other) [bool](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/bool-class.html)
+##### [operator ==](../package-fuchsia_services_services/Incoming/operator_equals.md)(Object other) bool
 
-The equality operator. [...](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/Object/operator_equals.html)  
+The equality operator. [...](../package-fuchsia_services_services/Incoming/operator_equals.md)  
 _inherited_
 
 

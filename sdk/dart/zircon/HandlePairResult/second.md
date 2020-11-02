@@ -1,6 +1,7 @@
 
 # second property
 
+    *<Null safety>*
 
 [Handle](../../zircon/Handle-class.md) second
   

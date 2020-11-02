@@ -1,10 +1,11 @@
 
 # intProperty method
 
+    *<Null safety>*
 
 
 [IntProperty](../../package-fuchsia_inspect_inspect/IntProperty-class.md) intProperty
-([String](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/String-class.html) name)
+(String name)
 
 
 <p>Returns an <a href="../../package-fuchsia_inspect_inspect/IntProperty-class.md">IntProperty</a> with <code>name</code> on this node.</p>

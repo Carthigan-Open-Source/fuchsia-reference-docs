@@ -1,6 +1,7 @@
 
 # onReadable property
 
+    *<Null safety>*
 
 [SocketReaderReadableHandler](../../zircon/SocketReaderReadableHandler.md) onReadable
   

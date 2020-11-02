@@ -1,6 +1,7 @@
 
 # viewHolderToken property
 
+    *<Null safety>*
 
 dynamic viewHolderToken
   

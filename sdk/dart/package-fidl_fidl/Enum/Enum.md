@@ -1,6 +1,7 @@
 
 # Enum constructor
 
+    *<Null safety>*
 
 
 const

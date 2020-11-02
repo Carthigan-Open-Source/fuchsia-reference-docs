@@ -1,6 +1,7 @@
 
 # FINEST constant
 
+    *<Null safety>*
 
 [Level](../../package-logging_logging/Level-class.md) const FINEST
   

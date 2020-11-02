@@ -1,6 +1,7 @@
 
 # Struct constructor
 
+    *<Null safety>*
 
 
 const

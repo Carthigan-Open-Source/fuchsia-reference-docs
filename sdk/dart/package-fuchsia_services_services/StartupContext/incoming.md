@@ -1,6 +1,7 @@
 
 # incoming property
 
+    *<Null safety>*
 
 [Incoming](../../package-fuchsia_services_services/Incoming-class.md) incoming
   

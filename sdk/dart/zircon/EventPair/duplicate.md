@@ -1,10 +1,11 @@
 
 # duplicate method
 
+    *<Null safety>*
 
 
 [EventPair](../../zircon/EventPair-class.md) duplicate
-([int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html) rights)
+(int rights)
 
 
 <p>Duplicate this <a href="../../zircon/EventPair-class.md">EventPair</a> with the given rights.</p>

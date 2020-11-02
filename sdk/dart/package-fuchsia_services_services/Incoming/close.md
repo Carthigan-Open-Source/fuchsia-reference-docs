@@ -1,9 +1,10 @@
 
 # close method
 
+    *<Null safety>*
 
 
-[Future](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-async/Future-class.html)&lt;[int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html)> close
+Future&lt;int> close
 ()
 
 

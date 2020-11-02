@@ -1,8 +1,9 @@
 
 # RIGHTS_BASIC constant
 
+    *<Null safety>*
 
-[int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html) const RIGHTS_BASIC
+int const RIGHTS_BASIC
   
 
 

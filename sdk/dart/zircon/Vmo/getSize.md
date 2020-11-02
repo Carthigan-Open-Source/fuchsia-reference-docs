@@ -1,6 +1,7 @@
 
 # getSize method
 
+    *<Null safety>*
 
 
 [GetSizeResult](../../zircon/GetSizeResult-class.md) getSize

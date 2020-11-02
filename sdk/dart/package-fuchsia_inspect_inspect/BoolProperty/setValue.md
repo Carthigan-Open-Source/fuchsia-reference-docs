@@ -1,11 +1,12 @@
 
 # setValue method
 
+    *<Null safety>*
 
-- @[override](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/override-constant.html)
+- @override
 
 void setValue
-([bool](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/bool-class.html) value)
+(bool value)
 
 
 <p>Sets the value of this <code>Property</code>.</p>

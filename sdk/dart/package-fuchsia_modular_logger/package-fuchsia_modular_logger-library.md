@@ -1,6 +1,7 @@
 
 # logger library
 
+    *<Null safety>*
 
 
 ## Classes
@@ -36,7 +37,7 @@ The default <a href="../package-logging_logging/Level-class.md">Level</a>.
 
 ## Properties
 
-##### [hierarchicalLoggingEnabled](../package-logging_logging/hierarchicalLoggingEnabled.md) &#8596; [bool](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/bool-class.html)
+##### [hierarchicalLoggingEnabled](../package-logging_logging/hierarchicalLoggingEnabled.md) &#8596; bool
 
 Whether to allow fine-grain logging and configuration of loggers in a
 hierarchy. [...](../package-logging_logging/hierarchicalLoggingEnabled.md)  
@@ -55,7 +56,7 @@ _read / write_
 
 ## Functions
 
-##### [setupLogger](../package-fuchsia_logger_logger/setupLogger.md)({[String](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/String-class.html) name, [Level](../package-logging_logging/Level-class.md) level, [List](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/List-class.html)&lt;[String](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/String-class.html)> globalTags, [bool](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/bool-class.html) forceShowCodeLocation}) void
+##### [setupLogger](../package-fuchsia_logger_logger/setupLogger.md)({String name, [Level](../package-logging_logging/Level-class.md) level, List&lt;String> globalTags, bool forceShowCodeLocation}) void
 
 Sets up the default logger for the current Dart application. [...](../package-fuchsia_logger_logger/setupLogger.md)  
 
@@ -67,7 +68,7 @@ Sets up the default logger for the current Dart application. [...](../package-fu
 ##### [~~LoggerHandler~~](../package-logging_logging/LoggerHandler.md)([LogRecord](../package-logging_logging/LogRecord-class.md) record) void
 
 Handler callback to process log entries as they are added to a <a href="../package-logging_logging/Logger-class.md">Logger</a>.   
-_@[Deprecated](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/Deprecated-class.html)(&#39;Will be removed in 1.0.0&#39;)_
+_@Deprecated(&#39;Will be removed in 1.0.0&#39;)_
 
 
 

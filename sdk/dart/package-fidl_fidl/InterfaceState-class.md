@@ -1,6 +1,7 @@
 
 # InterfaceState enum
 
+    *<Null safety>*
 
 <p>The different states that an <a href="../package-fidl_fidl/AsyncBinding-class.md">AsyncBinding</a> or <a href="../package-fidl_fidl/AsyncProxy-class.md">AsyncProxy</a> can be in.</p>
 
@@ -22,7 +23,7 @@
 <p>The binding or proxy has not yet been bound.</p>   
 
 
-##### values const [List](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/List-class.html)&lt;[InterfaceState](../package-fidl_fidl/InterfaceState-class.md)>
+##### values const List&lt;[InterfaceState](../package-fidl_fidl/InterfaceState-class.md)>
 
 <p>A constant List of the values in this enum, in order of their declaration.</p>   
 
@@ -31,17 +32,17 @@
 
 ## Properties
 
-##### [hashCode](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/Object/hashCode.html) &#8594; [int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html)
+##### [hashCode](../package-fidl_fidl/InterfaceState/hashCode.md) &#8594; int
 
-The hash code for this object. [...](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/Object/hashCode.html)  
+The hash code for this object. [...](../package-fidl_fidl/InterfaceState/hashCode.md)  
 _read-only, inherited_
 
-##### index &#8594; [int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html)
+##### index &#8594; int
 
 <p>The integer index of this enum.</p>   
 _final_
 
-##### [runtimeType](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/Object/runtimeType.html) &#8594; [Type](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/Type-class.html)
+##### [runtimeType](../package-fidl_fidl/InterfaceState/runtimeType.md) &#8594; Type
 
 A representation of the runtime type of the object.   
 _read-only, inherited_
@@ -49,12 +50,12 @@ _read-only, inherited_
 
 ## Methods
 
-##### [noSuchMethod](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/Object/noSuchMethod.html)([Invocation](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/Invocation-class.html) invocation) dynamic
+##### [noSuchMethod](../package-fidl_fidl/InterfaceState/noSuchMethod.md)(Invocation invocation) dynamic
 
-Invoked when a non-existent method or property is accessed. [...](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/Object/noSuchMethod.html)  
+Invoked when a non-existent method or property is accessed. [...](../package-fidl_fidl/InterfaceState/noSuchMethod.md)  
 _inherited_
 
-##### [toString](../package-fidl_fidl/InterfaceState/toString.md)() [String](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/String-class.html)
+##### [toString](../package-fidl_fidl/InterfaceState/toString.md)() String
 
 Returns a string representation of this object.   
 _override_
@@ -62,9 +63,9 @@ _override_
 
 ## Operators
 
-##### [operator ==](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/Object/operator_equals.html)([Object](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/Object-class.html) other) [bool](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/bool-class.html)
+##### [operator ==](../package-fidl_fidl/InterfaceState/operator_equals.md)(Object other) bool
 
-The equality operator. [...](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/Object/operator_equals.html)  
+The equality operator. [...](../package-fidl_fidl/InterfaceState/operator_equals.md)  
 _inherited_
 
 

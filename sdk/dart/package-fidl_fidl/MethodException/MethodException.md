@@ -1,6 +1,7 @@
 
 # MethodException&lt;T> constructor
 
+    *<Null safety>*
 
 
 

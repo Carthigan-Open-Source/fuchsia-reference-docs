@@ -1,10 +1,11 @@
 
 # filterForNodeReference method
 
+    *<Null safety>*
 
 
-[int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html) filterForNodeReference
-([int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html) flags)
+int filterForNodeReference
+(int flags)
 
 
 <p>Filter flags when <code>openFlagNodeReference</code> is passed.

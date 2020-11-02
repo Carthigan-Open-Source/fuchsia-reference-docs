@@ -1,9 +1,10 @@
 
 # error property
 
+    *<Null safety>*
 
 
-[Future](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-async/Future-class.html)&lt;[ProxyError](../../package-fidl_fidl/ProxyError-class.md)> error
+Future&lt;[ProxyError](../../package-fidl_fidl/ProxyError-class.md)> error
   
 
 

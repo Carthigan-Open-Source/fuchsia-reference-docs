@@ -1,8 +1,9 @@
 
 # SIGNAL_NONE constant
 
+    *<Null safety>*
 
-[int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html) const SIGNAL_NONE
+int const SIGNAL_NONE
   
 
 

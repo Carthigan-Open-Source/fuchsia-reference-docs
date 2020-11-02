@@ -1,8 +1,9 @@
 
 # ERR_CANCELED constant
 
+    *<Null safety>*
 
-[int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html) const ERR_CANCELED
+int const ERR_CANCELED
   
 
 

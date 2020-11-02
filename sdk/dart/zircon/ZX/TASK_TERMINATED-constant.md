@@ -1,8 +1,9 @@
 
 # TASK_TERMINATED constant
 
+    *<Null safety>*
 
-[int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html) const TASK_TERMINATED
+int const TASK_TERMINATED
   
 
 

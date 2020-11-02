@@ -1,6 +1,7 @@
 
 # vmoMap method
 
+    *<Null safety>*
 
 
 [MapResult](../../zircon/MapResult-class.md) vmoMap

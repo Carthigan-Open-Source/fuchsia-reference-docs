@@ -1,6 +1,7 @@
 
 # VmoFn typedef
 
+    *<Null safety>*
 
 
 [Vmo](../zircon/Vmo-class.md) VmoFn

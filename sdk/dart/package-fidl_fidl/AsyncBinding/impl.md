@@ -1,6 +1,7 @@
 
 # impl property
 
+    *<Null safety>*
 
 
 T impl

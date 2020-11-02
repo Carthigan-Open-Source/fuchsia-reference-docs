@@ -1,10 +1,11 @@
 
 # addNode method
 
+    *<Null safety>*
 
 
-[int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html) addNode
-([String](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/String-class.html) name, [Vnode](../../package-fuchsia_vfs_vfs/Vnode-class.md) node)
+int addNode
+(String name, [Vnode](../../package-fuchsia_vfs_vfs/Vnode-class.md) node)
 
 
 <p>Adds a directory entry associating the given <code>name</code> with <code>node</code>.

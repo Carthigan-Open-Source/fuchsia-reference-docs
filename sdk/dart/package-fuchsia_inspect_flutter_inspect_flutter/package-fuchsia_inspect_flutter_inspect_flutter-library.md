@@ -1,6 +1,7 @@
 
 # inspect_flutter library
 
+    *<Null safety>*
 
 
 ## Classes

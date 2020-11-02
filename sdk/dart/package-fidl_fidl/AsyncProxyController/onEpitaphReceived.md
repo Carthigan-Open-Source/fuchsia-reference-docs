@@ -1,6 +1,7 @@
 
 # onEpitaphReceived property
 
+    *<Null safety>*
 
 [EpitaphHandler](../../package-fidl_fidl/EpitaphHandler.md) onEpitaphReceived
   

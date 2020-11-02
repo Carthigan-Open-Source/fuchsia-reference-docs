@@ -1,6 +1,7 @@
 
 # Int8Type constructor
 
+    *<Null safety>*
 
 
 const

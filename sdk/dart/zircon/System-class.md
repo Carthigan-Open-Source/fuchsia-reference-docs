@@ -1,18 +1,19 @@
 
 # System class
 
+    *<Null safety>*
 
 
 
 
 ## Properties
 
-##### [hashCode](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/Object/hashCode.html) &#8594; [int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html)
+##### [hashCode](../zircon/System/hashCode.md) &#8594; int
 
-The hash code for this object. [...](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/Object/hashCode.html)  
+The hash code for this object. [...](../zircon/System/hashCode.md)  
 _read-only, inherited_
 
-##### [runtimeType](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/Object/runtimeType.html) &#8594; [Type](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/Type-class.html)
+##### [runtimeType](../zircon/System/runtimeType.md) &#8594; Type
 
 A representation of the runtime type of the object.   
 _read-only, inherited_
@@ -20,12 +21,12 @@ _read-only, inherited_
 
 ## Methods
 
-##### [noSuchMethod](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/Object/noSuchMethod.html)([Invocation](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/Invocation-class.html) invocation) dynamic
+##### [noSuchMethod](../zircon/System/noSuchMethod.md)(Invocation invocation) dynamic
 
-Invoked when a non-existent method or property is accessed. [...](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/Object/noSuchMethod.html)  
+Invoked when a non-existent method or property is accessed. [...](../zircon/System/noSuchMethod.md)  
 _inherited_
 
-##### [toString](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/Object/toString.html)() [String](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/String-class.html)
+##### [toString](../zircon/System/toString.md)() String
 
 Returns a string representation of this object.   
 _inherited_
@@ -33,21 +34,21 @@ _inherited_
 
 ## Operators
 
-##### [operator ==](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/Object/operator_equals.html)([Object](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/Object-class.html) other) [bool](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/bool-class.html)
+##### [operator ==](../zircon/System/operator_equals.md)(Object other) bool
 
-The equality operator. [...](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/Object/operator_equals.html)  
+The equality operator. [...](../zircon/System/operator_equals.md)  
 _inherited_
 
 
 
 ## Static Methods
 
-##### [channelCreate](../zircon/System/channelCreate.md)([[int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html) options = 0]) [HandlePairResult](../zircon/HandlePairResult-class.md)
+##### [channelCreate](../zircon/System/channelCreate.md)([int options = 0]) [HandlePairResult](../zircon/HandlePairResult-class.md)
 
    
 
 
-##### [channelFromFile](../zircon/System/channelFromFile.md)([String](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/String-class.html) path) [HandleResult](../zircon/HandleResult-class.md)
+##### [channelFromFile](../zircon/System/channelFromFile.md)(String path) [HandleResult](../zircon/HandleResult-class.md)
 
    
 
@@ -57,47 +58,47 @@ _inherited_
    
 
 
-##### [channelWrite](../zircon/System/channelWrite.md)([Handle](../zircon/Handle-class.md) channel, [ByteData](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-typed_data/ByteData-class.html) data, [List](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/List-class.html)&lt;[Handle](../zircon/Handle-class.md)> handles) [int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html)
+##### [channelWrite](../zircon/System/channelWrite.md)([Handle](../zircon/Handle-class.md) channel, ByteData data, List&lt;[Handle](../zircon/Handle-class.md)> handles) int
 
    
 
 
-##### [clockGet](../zircon/System/clockGet.md)([int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html) clockId) [int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html)
+##### [clockGet](../zircon/System/clockGet.md)(int clockId) int
 
    
 
 
-##### [connectToService](../zircon/System/connectToService.md)([String](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/String-class.html) path, [Handle](../zircon/Handle-class.md) channel) [int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html)
+##### [connectToService](../zircon/System/connectToService.md)(String path, [Handle](../zircon/Handle-class.md) channel) int
 
    
 
 
-##### [eventpairCreate](../zircon/System/eventpairCreate.md)([[int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html) options = 0]) [HandlePairResult](../zircon/HandlePairResult-class.md)
+##### [eventpairCreate](../zircon/System/eventpairCreate.md)([int options = 0]) [HandlePairResult](../zircon/HandlePairResult-class.md)
 
    
 
 
-##### [socketCreate](../zircon/System/socketCreate.md)([[int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html) options = 0]) [HandlePairResult](../zircon/HandlePairResult-class.md)
+##### [socketCreate](../zircon/System/socketCreate.md)([int options = 0]) [HandlePairResult](../zircon/HandlePairResult-class.md)
 
    
 
 
-##### [socketRead](../zircon/System/socketRead.md)([Handle](../zircon/Handle-class.md) socket, [int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html) size) [ReadResult](../zircon/ReadResult-class.md)
+##### [socketRead](../zircon/System/socketRead.md)([Handle](../zircon/Handle-class.md) socket, int size) [ReadResult](../zircon/ReadResult-class.md)
 
    
 
 
-##### [socketWrite](../zircon/System/socketWrite.md)([Handle](../zircon/Handle-class.md) socket, [ByteData](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-typed_data/ByteData-class.html) data, [int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html) options) [WriteResult](../zircon/WriteResult-class.md)
+##### [socketWrite](../zircon/System/socketWrite.md)([Handle](../zircon/Handle-class.md) socket, ByteData data, int options) [WriteResult](../zircon/WriteResult-class.md)
 
    
 
 
-##### [vmoCreate](../zircon/System/vmoCreate.md)([int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html) size, [[int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html) options = 0]) [HandleResult](../zircon/HandleResult-class.md)
+##### [vmoCreate](../zircon/System/vmoCreate.md)(int size, [int options = 0]) [HandleResult](../zircon/HandleResult-class.md)
 
    
 
 
-##### [vmoFromFile](../zircon/System/vmoFromFile.md)([String](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/String-class.html) path) [FromFileResult](../zircon/FromFileResult-class.md)
+##### [vmoFromFile](../zircon/System/vmoFromFile.md)(String path) [FromFileResult](../zircon/FromFileResult-class.md)
 
    
 
@@ -112,17 +113,17 @@ _inherited_
    
 
 
-##### [vmoRead](../zircon/System/vmoRead.md)([Handle](../zircon/Handle-class.md) vmo, [int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html) offset, [int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html) size) [ReadResult](../zircon/ReadResult-class.md)
+##### [vmoRead](../zircon/System/vmoRead.md)([Handle](../zircon/Handle-class.md) vmo, int offset, int size) [ReadResult](../zircon/ReadResult-class.md)
 
    
 
 
-##### [vmoSetSize](../zircon/System/vmoSetSize.md)([Handle](../zircon/Handle-class.md) vmo, [int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html) size) [int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html)
+##### [vmoSetSize](../zircon/System/vmoSetSize.md)([Handle](../zircon/Handle-class.md) vmo, int size) int
 
    
 
 
-##### [vmoWrite](../zircon/System/vmoWrite.md)([Handle](../zircon/Handle-class.md) vmo, [int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html) offset, [ByteData](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-typed_data/ByteData-class.html) bytes) [int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html)
+##### [vmoWrite](../zircon/System/vmoWrite.md)([Handle](../zircon/Handle-class.md) vmo, int offset, ByteData bytes) int
 
    
 

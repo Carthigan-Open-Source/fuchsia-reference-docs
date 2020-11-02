@@ -1,10 +1,11 @@
 
 # log method
 
+    *<Null safety>*
 
 
 void log
-([Level](../../package-logging_logging/Level-class.md) logLevel, dynamic message, [[Object](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/Object-class.html) error, [StackTrace](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/StackTrace-class.html) stackTrace, [Zone](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-async/Zone-class.html) zone])
+([Level](../../package-logging_logging/Level-class.md) logLevel, dynamic message, [Object error, StackTrace stackTrace, Zone zone])
 
 
 <p>Adds a log record for a <code>message</code> at a particular <code>logLevel</code> if
@@ -13,8 +14,8 @@ void log
 message at a predefined level (e.g. <a href="../../package-logging_logging/Level/INFO-constant.md">Level.INFO</a>, <a href="../../package-logging_logging/Level/WARNING-constant.md">Level.WARNING</a>, etc)
 you can use their specialized methods instead (e.g. <a href="../../package-logging_logging/Logger/info.md">info</a>, <a href="../../package-logging_logging/Logger/warning.md">warning</a>,
 etc).</p>
-<p>If <code>message</code> is a <a href="https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/Function-class.html">Function</a>, it will be lazy evaluated. Additionally, if
-<code>message</code> or its evaluated value is not a <a href="https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/String-class.html">String</a>, then 'toString()' will
+<p>If <code>message</code> is a <code>Function</code>, it will be lazy evaluated. Additionally, if
+<code>message</code> or its evaluated value is not a <code>String</code>, then 'toString()' will
 be called on the object and the result will be logged. The log record will
 contain a field holding the original object.</p>
 <p>The log record will also contain a field for the zone in which this call

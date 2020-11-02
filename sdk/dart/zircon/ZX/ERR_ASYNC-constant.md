@@ -1,8 +1,9 @@
 
 # ERR_ASYNC constant
 
+    *<Null safety>*
 
-[int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html) const ERR_ASYNC
+int const ERR_ASYNC
   
 
 

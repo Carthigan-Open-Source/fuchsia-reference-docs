@@ -1,8 +1,9 @@
 
 # RIGHTS_PROPERTY constant
 
+    *<Null safety>*
 
-[int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html) const RIGHTS_PROPERTY
+int const RIGHTS_PROPERTY
   
 
 

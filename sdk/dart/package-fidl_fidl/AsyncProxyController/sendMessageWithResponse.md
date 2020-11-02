@@ -1,10 +1,11 @@
 
 # sendMessageWithResponse method
 
+    *<Null safety>*
 
 
 void sendMessageWithResponse
-([Message](../../package-fidl_fidl/Message-class.md) message, [Completer](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-async/Completer-class.html) completer)
+([Message](../../package-fidl_fidl/Message-class.md) message, Completer completer)
 
 
 <p>Sends the given messages over the bound channel and registers a Completer

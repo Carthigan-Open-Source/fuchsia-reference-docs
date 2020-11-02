@@ -1,6 +1,7 @@
 
 # dispose method
 
+    *<Null safety>*
 
 
 void dispose

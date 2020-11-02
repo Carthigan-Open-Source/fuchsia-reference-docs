@@ -1,6 +1,7 @@
 
 # delete method
 
+    *<Null safety>*
 
 
 void delete

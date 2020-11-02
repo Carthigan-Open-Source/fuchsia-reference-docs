@@ -1,8 +1,9 @@
 
 # OBJ_TYPE_VMO constant
 
+    *<Null safety>*
 
-[int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html) const OBJ_TYPE_VMO
+int const OBJ_TYPE_VMO
   
 
 

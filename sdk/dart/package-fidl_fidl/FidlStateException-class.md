@@ -1,13 +1,14 @@
 
 # FidlStateException class
 
+    *<Null safety>*
 
 <p>An exception that's thrown if an <a href="../package-fidl_fidl/AsyncBinding-class.md">AsyncBinding</a> or <a href="../package-fidl_fidl/AsyncProxy-class.md">AsyncProxy</a> isn't in the required
 state for the requested operation.</p>
 
 **Inheritance**
 
-- [Object](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/Object-class.html)
+- Object
 - [FidlError](../package-fidl_fidl/FidlError-class.md)
 - FidlStateException
 
@@ -18,7 +19,7 @@ state for the requested operation.</p>
 
 ## Constructors
 
-[FidlStateException](../package-fidl_fidl/FidlStateException/FidlStateException.md) ([String](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/String-class.html) message)
+[FidlStateException](../package-fidl_fidl/FidlStateException/FidlStateException.md) (String message)
 
 Create a new <a href="../package-fidl_fidl/FidlStateException-class.md">FidlStateException</a>.   
  
@@ -31,17 +32,17 @@ Create a new <a href="../package-fidl_fidl/FidlStateException-class.md">FidlStat
    
 _final, inherited_
 
-##### [hashCode](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/Object/hashCode.html) &#8594; [int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html)
+##### [hashCode](../package-fidl_fidl/FidlError/hashCode.md) &#8594; int
 
-The hash code for this object. [...](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/Object/hashCode.html)  
+The hash code for this object. [...](../package-fidl_fidl/FidlError/hashCode.md)  
 _read-only, inherited_
 
-##### [message](../package-fidl_fidl/FidlError/message.md) &#8594; [String](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/String-class.html)
+##### [message](../package-fidl_fidl/FidlError/message.md) &#8594; String
 
    
 _final, inherited_
 
-##### [runtimeType](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/Object/runtimeType.html) &#8594; [Type](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/Type-class.html)
+##### [runtimeType](../package-fidl_fidl/FidlError/runtimeType.md) &#8594; Type
 
 A representation of the runtime type of the object.   
 _read-only, inherited_
@@ -49,12 +50,12 @@ _read-only, inherited_
 
 ## Methods
 
-##### [noSuchMethod](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/Object/noSuchMethod.html)([Invocation](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/Invocation-class.html) invocation) dynamic
+##### [noSuchMethod](../package-fidl_fidl/FidlError/noSuchMethod.md)(Invocation invocation) dynamic
 
-Invoked when a non-existent method or property is accessed. [...](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/Object/noSuchMethod.html)  
+Invoked when a non-existent method or property is accessed. [...](../package-fidl_fidl/FidlError/noSuchMethod.md)  
 _inherited_
 
-##### [toString](../package-fidl_fidl/FidlError/toString.md)() [String](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/String-class.html)
+##### [toString](../package-fidl_fidl/FidlError/toString.md)() String
 
 Returns a string representation of this object.   
 _inherited_
@@ -62,9 +63,9 @@ _inherited_
 
 ## Operators
 
-##### [operator ==](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/Object/operator_equals.html)([Object](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/Object-class.html) other) [bool](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/bool-class.html)
+##### [operator ==](../package-fidl_fidl/FidlError/operator_equals.md)(Object other) bool
 
-The equality operator. [...](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/Object/operator_equals.html)  
+The equality operator. [...](../package-fidl_fidl/FidlError/operator_equals.md)  
 _inherited_
 
 

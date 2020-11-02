@@ -1,8 +1,9 @@
 
 # VMO_CLONE_COPY_ON_WRITE constant
 
+    *<Null safety>*
 
-[int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html) const VMO_CLONE_COPY_ON_WRITE
+int const VMO_CLONE_COPY_ON_WRITE
   
 
 

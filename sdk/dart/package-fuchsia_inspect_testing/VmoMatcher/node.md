@@ -1,6 +1,7 @@
 
 # node method
 
+    *<Null safety>*
 
 
 [NodeMatcher](../../package-fuchsia_inspect_testing/NodeMatcher-class.md) node

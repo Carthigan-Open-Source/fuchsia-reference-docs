@@ -1,10 +1,11 @@
 
 # FidlError constructor
 
+    *<Null safety>*
 
 
 
-FidlError([String](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/String-class.html) message, [[FidlErrorCode](../../package-fidl_fidl/FidlErrorCode-class.md) code = FidlErrorCode.unknown])
+FidlError(String message, [[FidlErrorCode](../../package-fidl_fidl/FidlErrorCode-class.md) code = FidlErrorCode.unknown])
 
 
 ## Implementation

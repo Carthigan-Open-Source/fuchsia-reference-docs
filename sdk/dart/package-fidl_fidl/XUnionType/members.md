@@ -1,8 +1,9 @@
 
 # members property
 
+    *<Null safety>*
 
-[Map](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/Map-class.html)&lt;[int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html), [FidlType](../../package-fidl_fidl/FidlType-class.md)> members
+Map&lt;int, [FidlType](../../package-fidl_fidl/FidlType-class.md)> members
   
 _final_
 

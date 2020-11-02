@@ -1,10 +1,11 @@
 
 # stringProperty method
 
+    *<Null safety>*
 
 
 [StringProperty](../../package-fuchsia_inspect_inspect/StringProperty-class.md) stringProperty
-([String](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/String-class.html) name)
+(String name)
 
 
 <p>Returns a <a href="../../package-fuchsia_inspect_inspect/StringProperty-class.md">StringProperty</a> with <code>name</code> on this node.</p>

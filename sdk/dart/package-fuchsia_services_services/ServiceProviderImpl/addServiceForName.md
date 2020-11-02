@@ -1,10 +1,11 @@
 
 # addServiceForName&lt;T> method
 
+    *<Null safety>*
 
 
 void addServiceForName
-&lt;T>(void connector([InterfaceRequest](../../package-fidl_fidl/InterfaceRequest-class.md)&lt;T>), [String](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/String-class.html) serviceName)
+&lt;T>(void connector([InterfaceRequest](../../package-fidl_fidl/InterfaceRequest-class.md)&lt;T>), String serviceName)
 
 
 <p>Registers the <code>connector</code> function with the given <code>serviceName</code>. The

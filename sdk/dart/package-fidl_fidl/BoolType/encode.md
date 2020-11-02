@@ -1,11 +1,12 @@
 
 # encode method
 
+    *<Null safety>*
 
-- @[override](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/override-constant.html)
+- @override
 
 void encode
-([Encoder](../../package-fidl_fidl/Encoder-class.md) encoder, [bool](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/bool-class.html) value, [int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html) offset)
+([Encoder](../../package-fidl_fidl/Encoder-class.md) encoder, bool value, int offset)
 _override_
 
 

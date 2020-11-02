@@ -1,6 +1,7 @@
 
 # addHandle method
 
+    *<Null safety>*
 
 
 void addHandle

@@ -1,6 +1,7 @@
 
 # ctor property
 
+    *<Null safety>*
 
 [TableFactory](../../package-fidl_fidl/TableFactory.md)&lt;T> ctor
   

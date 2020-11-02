@@ -1,8 +1,9 @@
 
 # THREAD_RUNNING constant
 
+    *<Null safety>*
 
-[int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html) const THREAD_RUNNING
+int const THREAD_RUNNING
   
 
 

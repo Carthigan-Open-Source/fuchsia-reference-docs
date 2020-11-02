@@ -1,6 +1,7 @@
 
 # ChannelPair constructor
 
+    *<Null safety>*
 
 
 

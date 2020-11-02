@@ -1,6 +1,7 @@
 
 # Message.fromReadResult constructor
 
+    *<Null safety>*
 
 
 

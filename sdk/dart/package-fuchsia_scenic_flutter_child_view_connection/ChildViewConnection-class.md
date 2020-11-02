@@ -1,6 +1,7 @@
 
 # ChildViewConnection class
 
+    *<Null safety>*
 
 <p>A connection to a child view.  It can be used to construct a <a href="../package-fuchsia_scenic_flutter_child_view/ChildView-class.md">ChildView</a>
 widget that will display the view's contents on their own layer.</p>
@@ -8,7 +9,7 @@ widget that will display the view's contents on their own layer.</p>
 
 ## Constructors
 
-[ChildViewConnection](../package-fuchsia_scenic_flutter_child_view_connection/ChildViewConnection/ChildViewConnection.md) (dynamic viewHolderToken, {dynamic viewRef, [ChildViewConnectionCallback](../package-fuchsia_scenic_flutter_child_view_connection/ChildViewConnectionCallback.md) onAvailable, [ChildViewConnectionCallback](../package-fuchsia_scenic_flutter_child_view_connection/ChildViewConnectionCallback.md) onUnavailable, [ChildViewConnectionStateCallback](../package-fuchsia_scenic_flutter_child_view_connection/ChildViewConnectionStateCallback.md) onStateChanged, [bool](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/bool-class.html) usePlatformView: false})
+[ChildViewConnection](../package-fuchsia_scenic_flutter_child_view_connection/ChildViewConnection/ChildViewConnection.md) (dynamic viewHolderToken, {dynamic viewRef, [ChildViewConnectionCallback](../package-fuchsia_scenic_flutter_child_view_connection/ChildViewConnectionCallback.md) onAvailable, [ChildViewConnectionCallback](../package-fuchsia_scenic_flutter_child_view_connection/ChildViewConnectionCallback.md) onUnavailable, [ChildViewConnectionStateCallback](../package-fuchsia_scenic_flutter_child_view_connection/ChildViewConnectionStateCallback.md) onStateChanged, bool usePlatformView: false})
 
 Creates this connection from a ViewHolderToken.   
  
@@ -16,9 +17,9 @@ Creates this connection from a ViewHolderToken.
 
 ## Properties
 
-##### [hashCode](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/Object/hashCode.html) &#8594; [int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html)
+##### [hashCode](../package-fuchsia_scenic_flutter_child_view_connection/ChildViewConnection/hashCode.md) &#8594; int
 
-The hash code for this object. [...](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/Object/hashCode.html)  
+The hash code for this object. [...](../package-fuchsia_scenic_flutter_child_view_connection/ChildViewConnection/hashCode.md)  
 _read-only, inherited_
 
 ##### [onAvailable](../package-fuchsia_scenic_flutter_child_view_connection/ChildViewConnection/onAvailable.md) &#8594; [ChildViewConnectionCallback](../package-fuchsia_scenic_flutter_child_view_connection/ChildViewConnectionCallback.md)
@@ -36,7 +37,7 @@ _final_
 Callback when the child's view is disconnected.   
 _final_
 
-##### [runtimeType](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/Object/runtimeType.html) &#8594; [Type](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/Type-class.html)
+##### [runtimeType](../package-fuchsia_scenic_flutter_child_view_connection/ChildViewConnection/runtimeType.md) &#8594; Type
 
 A representation of the runtime type of the object.   
 _read-only, inherited_
@@ -46,7 +47,7 @@ _read-only, inherited_
 SceneHost used to reference and render content from a remote Scene.   
 _read-only_
 
-##### [usePlatformView](../package-fuchsia_scenic_flutter_child_view_connection/ChildViewConnection/usePlatformView.md) &#8596; [bool](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/bool-class.html)
+##### [usePlatformView](../package-fuchsia_scenic_flutter_child_view_connection/ChildViewConnection/usePlatformView.md) &#8596; bool
 
 Whether to use <code>PlatformView</code> feature of Flutter.   
 _read / write_
@@ -56,7 +57,7 @@ _read / write_
 <code>ViewHolderToken</code> of the child view.   
 _final_
 
-##### [viewId](../package-fuchsia_scenic_flutter_child_view_connection/ChildViewConnection/viewId.md) &#8594; [int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html)
+##### [viewId](../package-fuchsia_scenic_flutter_child_view_connection/ChildViewConnection/viewId.md) &#8594; int
 
 Gets the view id from <a href="../package-fuchsia_scenic_flutter_child_view_connection/ChildViewConnection/viewHolderToken.md">viewHolderToken</a>.   
 _read-only_
@@ -69,7 +70,7 @@ _final_
 
 ## Methods
 
-##### [connect](../package-fuchsia_scenic_flutter_child_view_connection/ChildViewConnection/connect.md)({[bool](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/bool-class.html) hitTestable, [bool](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/bool-class.html) focusable}) [Future](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-async/Future-class.html)&lt;void>
+##### [connect](../package-fuchsia_scenic_flutter_child_view_connection/ChildViewConnection/connect.md)({bool hitTestable, bool focusable}) Future&lt;void>
 
 Called by <code>ChildViewRenderBox2</code> when the platform view is ready to
 be initialized.   
@@ -80,28 +81,28 @@ be initialized.
 Releases native resources held by <code>SceneHost</code> object in Flutter engine.   
 
 
-##### [noSuchMethod](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/Object/noSuchMethod.html)([Invocation](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/Invocation-class.html) invocation) dynamic
+##### [noSuchMethod](../package-fuchsia_scenic_flutter_child_view_connection/ChildViewConnection/noSuchMethod.md)(Invocation invocation) dynamic
 
-Invoked when a non-existent method or property is accessed. [...](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/Object/noSuchMethod.html)  
+Invoked when a non-existent method or property is accessed. [...](../package-fuchsia_scenic_flutter_child_view_connection/ChildViewConnection/noSuchMethod.md)  
 _inherited_
 
-##### [requestFocus](../package-fuchsia_scenic_flutter_child_view_connection/ChildViewConnection/requestFocus.md)() [Future](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-async/Future-class.html)&lt;void>
+##### [requestFocus](../package-fuchsia_scenic_flutter_child_view_connection/ChildViewConnection/requestFocus.md)() Future&lt;void>
 
 Requests that focus be transferred to the remote Scene represented by
 this connection.   
 
 
-##### [setChildProperties](../package-fuchsia_scenic_flutter_child_view_connection/ChildViewConnection/setChildProperties.md)([double](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/double-class.html) width, [double](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/double-class.html) height, [double](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/double-class.html) insetTop, [double](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/double-class.html) insetRight, [double](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/double-class.html) insetBottom, [double](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/double-class.html) insetLeft, {[bool](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/bool-class.html) focusable: true}) void
+##### [setChildProperties](../package-fuchsia_scenic_flutter_child_view_connection/ChildViewConnection/setChildProperties.md)(double width, double height, double insetTop, double insetRight, double insetBottom, double insetLeft, {bool focusable: true}) void
 
 Sets properties on the remote Scene represented by this connection.   
 
 
-##### [setViewProperties](../package-fuchsia_scenic_flutter_child_view_connection/ChildViewConnection/setViewProperties.md)({[bool](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/bool-class.html) focusable: true, [bool](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/bool-class.html) hitTestable: true}) void
+##### [setViewProperties](../package-fuchsia_scenic_flutter_child_view_connection/ChildViewConnection/setViewProperties.md)({bool focusable: true, bool hitTestable: true}) void
 
 Sets properties on the remote Scene represented by this connection. [...](../package-fuchsia_scenic_flutter_child_view_connection/ChildViewConnection/setViewProperties.md)  
 
 
-##### [toString](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/Object/toString.html)() [String](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/String-class.html)
+##### [toString](../package-fuchsia_scenic_flutter_child_view_connection/ChildViewConnection/toString.md)() String
 
 Returns a string representation of this object.   
 _inherited_
@@ -109,9 +110,9 @@ _inherited_
 
 ## Operators
 
-##### [operator ==](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/Object/operator_equals.html)([Object](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/Object-class.html) other) [bool](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/bool-class.html)
+##### [operator ==](../package-fuchsia_scenic_flutter_child_view_connection/ChildViewConnection/operator_equals.md)(Object other) bool
 
-The equality operator. [...](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/Object/operator_equals.html)  
+The equality operator. [...](../package-fuchsia_scenic_flutter_child_view_connection/ChildViewConnection/operator_equals.md)  
 _inherited_
 
 

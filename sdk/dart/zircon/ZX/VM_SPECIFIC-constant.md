@@ -1,8 +1,9 @@
 
 # VM_SPECIFIC constant
 
+    *<Null safety>*
 
-[int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html) const VM_SPECIFIC
+int const VM_SPECIFIC
   
 
 

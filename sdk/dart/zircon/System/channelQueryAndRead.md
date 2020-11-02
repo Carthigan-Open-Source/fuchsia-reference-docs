@@ -1,6 +1,7 @@
 
 # channelQueryAndRead method
 
+    *<Null safety>*
 
 
 [ReadResult](../../zircon/ReadResult-class.md) channelQueryAndRead

@@ -1,6 +1,7 @@
 
 # Proxy&lt;T> constructor
 
+    *<Null safety>*
 
 
 

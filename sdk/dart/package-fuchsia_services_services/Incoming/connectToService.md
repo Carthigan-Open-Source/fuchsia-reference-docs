@@ -1,6 +1,7 @@
 
 # connectToService&lt;T> method
 
+    *<Null safety>*
 
 
 void connectToService

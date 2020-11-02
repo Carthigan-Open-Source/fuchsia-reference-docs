@@ -1,6 +1,7 @@
 
 # Outgoing constructor
 
+    *<Null safety>*
 
 
 

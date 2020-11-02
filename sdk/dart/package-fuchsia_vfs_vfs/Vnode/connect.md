@@ -1,10 +1,11 @@
 
 # connect method
 
+    *<Null safety>*
 
 
-[int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html) connect
-([int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html) flags, [int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html) mode, [InterfaceRequest](../../package-fidl_fidl/InterfaceRequest-class.md) request, [[int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html) parentFlags = Flags.fsRights])
+int connect
+(int flags, int mode, [InterfaceRequest](../../package-fidl_fidl/InterfaceRequest-class.md) request, [int parentFlags = Flags.fsRights])
 
 
 <p>Connect to this vnode.

@@ -1,6 +1,7 @@
 
 # onConnectionError property
 
+    *<Null safety>*
 
 _VoidCallback onConnectionError
   

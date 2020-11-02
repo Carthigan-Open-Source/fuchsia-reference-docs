@@ -1,6 +1,7 @@
 
 # unbind method
 
+    *<Null safety>*
 
 
 [Socket](../../zircon/Socket-class.md) unbind

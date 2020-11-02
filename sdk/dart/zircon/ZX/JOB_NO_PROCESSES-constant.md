@@ -1,8 +1,9 @@
 
 # JOB_NO_PROCESSES constant
 
+    *<Null safety>*
 
-[int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html) const JOB_NO_PROCESSES
+int const JOB_NO_PROCESSES
   
 
 

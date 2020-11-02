@@ -1,11 +1,12 @@
 
 # decode method
 
+    *<Null safety>*
 
-- @[override](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/override-constant.html)
+- @override
 
-[Null](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/Null-class.html) decode
-([Decoder](../../package-fidl_fidl/Decoder-class.md) decoder, [int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html) offset)
+Null decode
+([Decoder](../../package-fidl_fidl/Decoder-class.md) decoder, int offset)
 _override_
 
 

@@ -1,10 +1,11 @@
 
 # channelCreate method
 
+    *<Null safety>*
 
 
 [HandlePairResult](../../zircon/HandlePairResult-class.md) channelCreate
-([[int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html) options = 0])
+([int options = 0])
 
 
 

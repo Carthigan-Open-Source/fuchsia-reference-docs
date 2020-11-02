@@ -1,6 +1,7 @@
 
 # connectToServiceWithChannel&lt;T> method
 
+    *<Null safety>*
 
 
 void connectToServiceWithChannel

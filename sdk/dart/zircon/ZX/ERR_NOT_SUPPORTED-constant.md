@@ -1,8 +1,9 @@
 
 # ERR_NOT_SUPPORTED constant
 
+    *<Null safety>*
 
-[int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html) const ERR_NOT_SUPPORTED
+int const ERR_NOT_SUPPORTED
   
 
 

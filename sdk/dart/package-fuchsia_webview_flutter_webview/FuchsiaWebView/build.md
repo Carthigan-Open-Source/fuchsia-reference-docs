@@ -1,11 +1,12 @@
 
 # build method
 
+    *<Null safety>*
 
-- @[override](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/override-constant.html)
+- @override
 
 dynamic build
-({@required dynamic webViewPlatformCallbacksHandler, dynamic context, dynamic creationParams, dynamic onWebViewPlatformCreated, [Set](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/Set-class.html) gestureRecognizers})
+({@required dynamic webViewPlatformCallbacksHandler, dynamic context, dynamic creationParams, dynamic onWebViewPlatformCreated, Set gestureRecognizers})
 
 
 

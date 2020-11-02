@@ -1,6 +1,7 @@
 
 # Binding&lt;T> constructor
 
+    *<Null safety>*
 
 
 

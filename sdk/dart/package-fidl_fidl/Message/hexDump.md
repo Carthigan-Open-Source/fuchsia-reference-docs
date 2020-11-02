@@ -1,6 +1,7 @@
 
 # hexDump method
 
+    *<Null safety>*
 
 
 void hexDump

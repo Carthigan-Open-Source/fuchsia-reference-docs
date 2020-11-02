@@ -1,6 +1,7 @@
 
 # proxyError method
 
+    *<Null safety>*
 
 
 void proxyError

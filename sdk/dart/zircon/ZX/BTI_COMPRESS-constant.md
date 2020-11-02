@@ -1,8 +1,9 @@
 
 # BTI_COMPRESS constant
 
+    *<Null safety>*
 
-[int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html) const BTI_COMPRESS
+int const BTI_COMPRESS
   
 
 

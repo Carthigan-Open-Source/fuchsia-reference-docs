@@ -1,10 +1,11 @@
 
 # StructType&lt;T extends Struct> constructor
 
+    *<Null safety>*
 
 
 const
-StructType&lt;T extends Struct>({[int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html) inlineSize, [StructDecode](../../package-fidl_fidl/StructDecode.md)&lt;T> structDecode})
+StructType&lt;T extends Struct>({int inlineSize, [StructDecode](../../package-fidl_fidl/StructDecode.md)&lt;T> structDecode})
 
 
 ## Implementation

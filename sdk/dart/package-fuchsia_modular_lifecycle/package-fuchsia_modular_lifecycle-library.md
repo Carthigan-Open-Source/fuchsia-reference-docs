@@ -1,6 +1,7 @@
 
 # lifecycle library
 
+    *<Null safety>*
 
 
 ## Classes

@@ -1,6 +1,7 @@
 
 # hasNoErrors top-level constant
 
+    *<Null safety>*
 
 dynamic const hasNoErrors
   

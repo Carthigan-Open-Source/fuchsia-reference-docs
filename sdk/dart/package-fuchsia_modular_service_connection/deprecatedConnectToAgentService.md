@@ -1,10 +1,11 @@
 
 # deprecatedConnectToAgentService&lt;T> function
 
+    *<Null safety>*
 
 
 void deprecatedConnectToAgentService
-&lt;T>([String](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/String-class.html) agentUrl, [AsyncProxy](../package-fidl_fidl/AsyncProxy-class.md)&lt;T> serviceProxy, {dynamic componentContextProxy})
+&lt;T>(String agentUrl, [AsyncProxy](../package-fidl_fidl/AsyncProxy-class.md)&lt;T> serviceProxy, {dynamic componentContextProxy})
 
 <p>Connect to the service specified by <code>serviceProxy</code> and implemented by the
 agent with <code>agentUrl</code>. Optionally, provide a <code>componentContextProxy</code> which

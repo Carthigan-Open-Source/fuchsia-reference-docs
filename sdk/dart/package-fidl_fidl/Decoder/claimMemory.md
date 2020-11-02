@@ -1,10 +1,11 @@
 
 # claimMemory method
 
+    *<Null safety>*
 
 
-[int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html) claimMemory
-([int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html) size)
+int claimMemory
+(int size)
 
 
 

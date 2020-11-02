@@ -1,8 +1,9 @@
 
 # ERR_BAD_PATH constant
 
+    *<Null safety>*
 
-[int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html) const ERR_BAD_PATH
+int const ERR_BAD_PATH
   
 
 

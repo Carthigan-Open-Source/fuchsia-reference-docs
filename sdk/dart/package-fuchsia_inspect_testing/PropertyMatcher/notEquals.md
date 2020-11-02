@@ -1,6 +1,7 @@
 
 # notEquals method
 
+    *<Null safety>*
 
 
 void notEquals

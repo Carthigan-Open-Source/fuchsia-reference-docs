@@ -1,10 +1,11 @@
 
 # EnvelopeHeader constructor
 
+    *<Null safety>*
 
 
 
-EnvelopeHeader([int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html) numBytes, [int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html) numHandles, [int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html) fieldPresent)
+EnvelopeHeader(int numBytes, int numHandles, int fieldPresent)
 
 
 ## Implementation

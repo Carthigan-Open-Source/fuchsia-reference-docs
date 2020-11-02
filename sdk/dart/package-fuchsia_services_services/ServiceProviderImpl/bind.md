@@ -1,6 +1,7 @@
 
 # bind method
 
+    *<Null safety>*
 
 
 void bind

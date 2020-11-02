@@ -1,6 +1,7 @@
 
 # MessageSink typedef
 
+    *<Null safety>*
 
 
 void MessageSink

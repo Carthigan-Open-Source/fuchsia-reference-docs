@@ -1,8 +1,9 @@
 
 # FIFO_READABLE constant
 
+    *<Null safety>*
 
-[int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html) const FIFO_READABLE
+int const FIFO_READABLE
   
 
 

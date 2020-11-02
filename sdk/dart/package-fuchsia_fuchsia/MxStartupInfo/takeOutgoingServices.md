@@ -1,6 +1,7 @@
 
 # takeOutgoingServices method
 
+    *<Null safety>*
 
 
 [Handle](../../zircon/Handle-class.md) takeOutgoingServices

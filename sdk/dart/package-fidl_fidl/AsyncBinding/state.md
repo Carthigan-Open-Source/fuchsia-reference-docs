@@ -1,6 +1,7 @@
 
 # state property
 
+    *<Null safety>*
 
 
 [InterfaceState](../../package-fidl_fidl/InterfaceState-class.md) state

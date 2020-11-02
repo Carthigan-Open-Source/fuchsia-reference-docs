@@ -1,6 +1,7 @@
 
 # Uint16Type constructor
 
+    *<Null safety>*
 
 
 const

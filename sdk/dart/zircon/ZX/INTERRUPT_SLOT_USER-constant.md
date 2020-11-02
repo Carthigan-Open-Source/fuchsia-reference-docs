@@ -1,8 +1,9 @@
 
 # INTERRUPT_SLOT_USER constant
 
+    *<Null safety>*
 
-[int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html) const INTERRUPT_SLOT_USER
+int const INTERRUPT_SLOT_USER
   
 
 

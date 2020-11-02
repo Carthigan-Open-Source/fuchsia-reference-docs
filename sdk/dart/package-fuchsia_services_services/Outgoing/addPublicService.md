@@ -1,10 +1,11 @@
 
 # addPublicService&lt;T> method
 
+    *<Null safety>*
 
 
-[int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html) addPublicService
-&lt;T>([Connector](../../package-fuchsia_vfs_vfs/Connector.md)&lt;T> connector, [String](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/String-class.html) serviceName)
+int addPublicService
+&lt;T>([Connector](../../package-fuchsia_vfs_vfs/Connector.md)&lt;T> connector, String serviceName)
 
 
 <p>Add and publish a public service.

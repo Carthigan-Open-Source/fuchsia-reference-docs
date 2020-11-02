@@ -1,8 +1,9 @@
 
 # CLOCK_UTC constant
 
+    *<Null safety>*
 
-[int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html) const CLOCK_UTC
+int const CLOCK_UTC
   
 
 

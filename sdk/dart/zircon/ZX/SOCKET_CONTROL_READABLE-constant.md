@@ -1,8 +1,9 @@
 
 # SOCKET_CONTROL_READABLE constant
 
+    *<Null safety>*
 
-[int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html) const SOCKET_CONTROL_READABLE
+int const SOCKET_CONTROL_READABLE
   
 
 

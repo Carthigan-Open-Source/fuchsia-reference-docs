@@ -1,11 +1,12 @@
 
 # writeInt64Direct method
 
+    *<Null safety>*
 
-- @[override](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/override-constant.html)
+- @override
 
 void writeInt64Direct
-([int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html) offset, [int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html) value)
+(int offset, int value)
 
 
 <p>Writes int64 directly to VMO for immediate visibility.</p>

@@ -1,6 +1,7 @@
 
 # message property
 
+    *<Null safety>*
 
 
 [Message](../../package-fidl_fidl/Message-class.md) message

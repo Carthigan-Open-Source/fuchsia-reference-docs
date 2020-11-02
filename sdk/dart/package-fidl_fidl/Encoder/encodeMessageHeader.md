@@ -1,10 +1,11 @@
 
 # encodeMessageHeader method
 
+    *<Null safety>*
 
 
 void encodeMessageHeader
-([int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html) ordinal, [int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html) txid)
+(int ordinal, int txid)
 
 
 

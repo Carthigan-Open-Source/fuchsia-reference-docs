@@ -1,6 +1,7 @@
 
 # Agent constructor
 
+    *<Null safety>*
 
 
 

@@ -1,8 +1,9 @@
 
 # DEFAULT_VCPU_RIGHTS constant
 
+    *<Null safety>*
 
-[int](https://api.dart.dev/dev/2.11.0-190.0.dev/dart-core/int-class.html) const DEFAULT_VCPU_RIGHTS
+int const DEFAULT_VCPU_RIGHTS
   
 
 
