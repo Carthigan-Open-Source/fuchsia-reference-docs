@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## ContentLink {#ContentLink}
-*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl#87)*
+*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl#88)*
 
 <p>A protocol that provides information about a particular Link to the parent client. Flatland
 instances may contain any number of ContentLinks, each of which may or may not be attached to
@@ -36,7 +36,7 @@ returned ContentLinkStatus.</p>
         </tr></table>
 
 ## Flatland {#Flatland}
-*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl#146)*
+*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl#147)*
 
 <p>Each Flatland instance contains a Graph, which consists of a set of objects, and the
 relationships between those objects. The client can specify a subset of those objects
@@ -245,6 +245,24 @@ information from their parent before calling Present(), if they wish.</p>
         </tr></table>
 
 
+
+### OnFramePresented {#fuchsia.ui.scenic.internal/Flatland.OnFramePresented}
+
+<p>This event is fired whenever a set of one or more Present()s are presented simultaneously,
+and are therefore no longer in flight.
+TODO(fxbug.dev/63305): remove <code>num_presents_allowed</code> from this event.</p>
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>frame_presented_info</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.scenic.scheduling/'>fuchsia.scenic.scheduling</a>/<a class='link' href='../fuchsia.scenic.scheduling/#FramePresentedInfo'>FramePresentedInfo</a></code>
+            </td>
+        </tr></table>
 
 ### OnPresentTokensReturned {#fuchsia.ui.scenic.internal/Flatland.OnPresentTokensReturned}
 
@@ -654,7 +672,7 @@ presented operations have been executed.</p>
         </tr></table>
 
 ## GraphLink {#GraphLink}
-*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl#57)*
+*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl#58)*
 
 <p>A protocol that provides information about a particular Link to the child client. Each Flatland
 instance may only specify a single root transform, so other objects in the graph can only be
@@ -746,7 +764,7 @@ with an empty array being returned if no compositors were found at all.</p>
 ## **STRUCTS**
 
 ### ContentLinkToken {#ContentLinkToken}
-*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl#102)*
+*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl#103)*
 
 <p>A typed wrapper for an eventpair, representing the parent endpoint of a Link.</p>
 
@@ -763,7 +781,7 @@ with an empty array being returned if no compositors were found at all.</p>
 </table>
 
 ### Flatland_Present_Response {#Flatland_Present_Response}
-*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl#184)*
+*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl#185)*
 
 
 
@@ -772,7 +790,7 @@ with an empty array being returned if no compositors were found at all.</p>
 </table>
 
 ### GraphLinkToken {#GraphLinkToken}
-*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl#97)*
+*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl#98)*
 
 <p>A typed wrapper for an eventpair, representing the child endpoint of a Link.</p>
 
@@ -812,7 +830,7 @@ with an empty array being returned if no compositors were found at all.</p>
 </table>
 
 ### Vec2 {#Vec2}
-*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl#17)*
+*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl#18)*
 
 
 
@@ -841,7 +859,7 @@ with an empty array being returned if no compositors were found at all.</p>
 ### ContentLinkStatus {#ContentLinkStatus}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl#77)*
+*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl#78)*
 
 
 
@@ -858,7 +876,7 @@ displayed.</p>
 ### Error {#Error}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl#11)*
+*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl#12)*
 
 
 
@@ -876,7 +894,7 @@ Type: <code>uint32</code>
 ### GraphLinkStatus {#GraphLinkStatus}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl#46)*
+*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl#47)*
 
 <p>GraphLinks will be informed when they are actively attached to a output display (either
 directly, or through a chain of parent links) and when they are not. Until they are connected to
@@ -897,7 +915,7 @@ a display, some pieces of information (such as pixel scale) may be unavailable.<
 ### Orientation {#Orientation}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl#22)*
+*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl#23)*
 
 
 
@@ -927,7 +945,7 @@ Type: <code>uint32</code>
 ### ImageProperties {#ImageProperties}
 
 
-*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl#116)*
+*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl#117)*
 
 <p>The properties of an Image as defined by the client. These properties determine how an Image
 uses the backing BufferCollection. See CreateImage() for more information.</p>
@@ -956,7 +974,7 @@ uses the backing BufferCollection. See CreateImage() for more information.</p>
 ### LayoutInfo {#LayoutInfo}
 
 
-*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl#33)*
+*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl#34)*
 
 <p>The return type of GraphLink::GetLayout(). This table contains most of the information necessary
 for a client to decide how to layout their content in a Flatland instance. This data may be
@@ -990,7 +1008,7 @@ value changes.</p>
 ### LinkProperties {#LinkProperties}
 
 
-*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl#108)*
+*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl#109)*
 
 <p>The properties of a Link as defined by the parent. This data, along with the set of attached
 Transforms, will be used to compute the LayoutInfo for the child of the Link.</p>
@@ -1014,7 +1032,7 @@ LayoutInfo.</p>
 ## **UNIONS**
 
 ### Flatland_Present_Result {#Flatland_Present_Result}
-*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl#184)*
+*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl#185)*
 
 
 <table>
@@ -1042,21 +1060,21 @@ LayoutInfo.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="BufferCollectionId">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl#129">BufferCollectionId</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl#130">BufferCollectionId</a></td>
             <td>
                 <code>uint64</code></td>
             <td><p>A user-defined identifier for a particular BufferCollection. See RegisterBufferCollection()
 for more information.</p>
 </td>
         </tr><tr id="ContentId">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl#133">ContentId</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl#134">ContentId</a></td>
             <td>
                 <code>uint64</code></td>
             <td><p>A user-defined identifier for a particular piece of Content. See Content creation functions
 (e.g. CreateLink(), CreateImage()) for more information.</p>
 </td>
         </tr><tr id="TransformId">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl#125">TransformId</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl#126">TransformId</a></td>
             <td>
                 <code>uint64</code></td>
             <td><p>A user-defined identifier for a particular transform. See CreateTransform() and
