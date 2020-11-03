@@ -73,7 +73,7 @@ instead.</p>
 
 
 ## Example {#Example}
-*Defined in [fidl.test.coding.fuchsia/llcpp.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/c/walker_tests/llcpp.test.fidl#16)*
+*Defined in [fidl.test.coding.fuchsia/llcpp.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/c/walker_tests/llcpp.test.fidl#18)*
 
 
 ### OnEvent {#fidl.test.coding.fuchsia/Example.OnEvent}
@@ -264,7 +264,7 @@ instead.</p>
 
 
 ## Llcpp {#Llcpp}
-*Defined in [fidl.test.coding.fuchsia/llcpp.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/c/walker_tests/llcpp.test.fidl#11)*
+*Defined in [fidl.test.coding.fuchsia/llcpp.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/c/walker_tests/llcpp.test.fidl#13)*
 
 
 ### Action {#fidl.test.coding.fuchsia/Llcpp.Action}
@@ -306,7 +306,7 @@ instead.</p>
         </tr></table>
 
 ## Simple {#Simple}
-*Defined in [fidl.test.coding.fuchsia/llcpp.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/c/walker_tests/llcpp.test.fidl#22)*
+*Defined in [fidl.test.coding.fuchsia/llcpp.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/c/walker_tests/llcpp.test.fidl#24)*
 
 
 ### Close {#fidl.test.coding.fuchsia/Simple.Close}
@@ -487,6 +487,55 @@ instead.</p>
             <td><code>l0</code></td>
             <td>
                 <code><a class='link' href='#OutOfLine0'>OutOfLine0</a></code>
+            </td>
+        </tr></table>
+
+
+
+## TypesTest {#TypesTest}
+*Defined in [fidl.test.coding.fuchsia/llcpp.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/c/walker_tests/llcpp.test.fidl#32)*
+
+
+### NonNullableChannel {#fidl.test.coding.fuchsia/TypesTest.NonNullableChannel}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>channel</code></td>
+            <td>
+                <code>handle&lt;channel&gt;</code>
+            </td>
+        </tr></table>
+
+
+
+### RequestOf512Bytes {#fidl.test.coding.fuchsia/TypesTest.RequestOf512Bytes}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>value</code></td>
+            <td>
+                <code>uint8[496]</code>
+            </td>
+        </tr></table>
+
+
+
+### RequestOf513Bytes {#fidl.test.coding.fuchsia/TypesTest.RequestOf513Bytes}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>value</code></td>
+            <td>
+                <code>uint8[497]</code>
             </td>
         </tr></table>
 
@@ -1132,7 +1181,7 @@ instead.</p>
 ### TestEnum {#TestEnum}
 Type: <code>uint32</code>
 
-*Defined in [fidl.test.coding.fuchsia/llcpp.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/c/walker_tests/llcpp.test.fidl#7)*
+*Defined in [fidl.test.coding.fuchsia/llcpp.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/c/walker_tests/llcpp.test.fidl#9)*
 
 
 

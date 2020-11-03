@@ -104,18 +104,22 @@ or is an unexpected value.</p>
             </td>
         </tr></table>
 
-### SetActiveConfigurationHealthy {#fuchsia.paver/BootManager.SetActiveConfigurationHealthy}
+### SetConfigurationActive {#fuchsia.paver/BootManager.SetConfigurationActive}
 
-<p>Updates persistent metadata identifying that active configuration is stable. Used to signal
-&quot;rollback to previous slot&quot; logic is not needed anymore. Meant to be called in subsequent
-boot attempt after <code>SetActiveConfiguration</code> was called. Will return error if active
-configuration is currently unbootable.</p>
-<p>If the configuration is already marked healthy, no action is taken.</p>
+<p>Updates persistent metadata identifying which configuration should be selected as 'primary'
+for booting purposes. Should only be called after <code>KERNEL</code> as well as optional
+<code>VERIFIED_BOOT_METADATA</code> assets for specified <code>configuration</code> were written successfully.</p>
+<p>Returns <code>ZX_ERR_INVALID_ARGS</code> if <code>Configuration.RECOVERY</code> is passed in via <code>configuration</code>.</p>
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    </table>
+    <tr>
+            <td><code>configuration</code></td>
+            <td>
+                <code><a class='link' href='#Configuration'>Configuration</a></code>
+            </td>
+        </tr></table>
 
 
 #### Response
@@ -128,12 +132,28 @@ configuration is currently unbootable.</p>
             </td>
         </tr></table>
 
-### SetConfigurationActive {#fuchsia.paver/BootManager.SetConfigurationActive}
+### SetConfigurationHealthy {#fuchsia.paver/BootManager.SetConfigurationHealthy}
 
-<p>Updates persistent metadata identifying which configuration should be selected as 'primary'
-for booting purposes. Should only be called after <code>KERNEL</code> as well as optional
-<code>VERIFIED_BOOT_METADATA</code> assets for specified <code>configuration</code> were written successfully.</p>
-<p>Returns <code>ZX_ERR_INVALID_ARGS</code> if <code>Configuration.RECOVERY</code> is passed in via <code>configuration</code>.</p>
+<p>Updates persistent metadata to mark a <a class='link' href='#Configuration'>Configuration</a>
+as successful.</p>
+<p>This function is typically used by the OS update system after having
+confirmed that the configuration works as intended and the &quot;rollback to
+previous slot&quot; logic is not needed anymore.</p>
+<p>Compatibility between the newly successful configuration and the other
+configuration is unknown. Even if the other configuration was
+successful at one point, it may no longer be. This function adds a
+success mark to the given configuration but also removes any success
+mark on the other.</p>
+<p>If <code>configuration</code> is unbootable or is
+<a class='link' href='#Configuration.RECOVERY'>Configuration.RECOVERY</a>, <code>response</code> will be
+<code>ZX_ERR_INVALID_ARGS</code>.</p>
+<ul>
+<li>request <code>configuration</code> the <code>Configuration</code> to mark as healthy. Must
+not be <code>RECOVERY</code>.</li>
+</ul>
+<ul>
+<li>response <code>status</code> a zx_status value indicating success or failure.</li>
+</ul>
 
 #### Request
 <table>
@@ -888,7 +908,7 @@ Any subsequent calls will return ZX_ERR_ALREADY_BOUND.</p>
         </tr></table>
 
 ## Sysconfig {#Sysconfig}
-*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.paver/paver.fidl#271)*
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.paver/paver.fidl#285)*
 
 <p>Protocol that provides access to sysconfig-data sub-partition in sysconfig partition.
 The main user of the protocol are pkg-solver and system update-checker, which need to
@@ -1109,7 +1129,7 @@ read/write sysconfig-data channel.</p>
 </table>
 
 ### Sysconfig_GetPartitionSize_Response {#Sysconfig_GetPartitionSize_Response}
-*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.paver/paver.fidl#279)*
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.paver/paver.fidl#293)*
 
 
 
@@ -1125,7 +1145,7 @@ read/write sysconfig-data channel.</p>
 </table>
 
 ### Sysconfig_Read_Response {#Sysconfig_Read_Response}
-*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.paver/paver.fidl#273)*
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.paver/paver.fidl#287)*
 
 
 
@@ -1345,7 +1365,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Sysconfig_GetPartitionSize_Result {#Sysconfig_GetPartitionSize_Result}
-*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.paver/paver.fidl#279)*
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.paver/paver.fidl#293)*
 
 
 <table>
@@ -1364,7 +1384,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Sysconfig_Read_Result {#Sysconfig_Read_Result}
-*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.paver/paver.fidl#273)*
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.paver/paver.fidl#287)*
 
 
 <table>

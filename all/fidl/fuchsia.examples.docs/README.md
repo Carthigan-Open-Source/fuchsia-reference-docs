@@ -1932,6 +1932,36 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
+### InlineObject {#InlineObject}
+*Defined in [fuchsia.examples.docs/language_reference.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/examples/fidl/fuchsia.examples.docs/language_reference.test.fidl#290)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="InlineObject.content_a">
+            <td><code>content_a</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="InlineObject.vector">
+            <td><code>vector</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#OutOfLineStructAtLevel1'>OutOfLineStructAtLevel1</a>&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="InlineObject.table">
+            <td><code>table</code></td>
+            <td>
+                <code><a class='link' href='#TableInlineAtLevel0'>TableInlineAtLevel0</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### InputEvent {#InputEvent}
 *Defined in [fuchsia.examples.docs/api_rubric.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/examples/fidl/fuchsia.examples.docs/api_rubric.test.fidl#128)*
 
@@ -2094,6 +2124,22 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
             <td><code>vessel</code></td>
             <td>
                 <code><a class='link' href='#Vessel'>Vessel</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### OutOfLineStructAtLevel1 {#OutOfLineStructAtLevel1}
+*Defined in [fuchsia.examples.docs/language_reference.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/examples/fidl/fuchsia.examples.docs/language_reference.test.fidl#296)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="OutOfLineStructAtLevel1.content_b">
+            <td><code>content_b</code></td>
+            <td>
+                <code>string</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -2721,6 +2767,24 @@ Type: <code>uint32</code>
             <td><code>color_adjustment_matrix</code></td>
             <td>
                 <code>float32[9]</code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### TableInlineAtLevel0 {#TableInlineAtLevel0}
+
+
+*Defined in [fuchsia.examples.docs/language_reference.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/examples/fidl/fuchsia.examples.docs/language_reference.test.fidl#300)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="TableInlineAtLevel0.content_c">
+            <td>1</td>
+            <td><code>content_c</code></td>
+            <td>
+                <code>string</code>
             </td>
             <td></td>
         </tr></table>

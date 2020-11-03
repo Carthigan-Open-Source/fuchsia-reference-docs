@@ -124,11 +124,27 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="bottom/index">bottom</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="componentmanager.test/index">componentmanager.test</a></td>
     <td></td>
 </tr>
 <tr>
     <td><a href="conformance/index">conformance</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="dependent/index">dependent</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="example/index">example</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="exampleusing/index">exampleusing</a></td>
     <td></td>
 </tr>
 <tr>
@@ -248,7 +264,23 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fidl.test.arrays/index">fidl.test.arrays</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fidl.test.before/index">fidl.test.before</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.bindingsdenylist/index">fidl.test.bindingsdenylist</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.bits/index">fidl.test.bits</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.byteandbytes/index">fidl.test.byteandbytes</a></td>
     <td></td>
 </tr>
 <tr>
@@ -263,11 +295,19 @@
 </td>
 </tr>
 <tr>
+    <td><a href="fidl.test.collision/index">fidl.test.collision</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fidl.test.compatibility/index">fidl.test.compatibility</a></td>
     <td></td>
 </tr>
 <tr>
     <td><a href="fidl.test.components/index">fidl.test.components</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.consts/index">fidl.test.consts</a></td>
     <td></td>
 </tr>
 <tr>
@@ -431,7 +471,31 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fidl.test.doccomments/index">fidl.test.doccomments</a></td>
+    <td> library comment #1</td>
+</tr>
+<tr>
     <td><a href="fidl.test.during/index">fidl.test.during</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.emptystruct/index">fidl.test.emptystruct</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.encapsulatedstructs/index">fidl.test.encapsulatedstructs</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.enum/index">fidl.test.enum</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.error/index">fidl.test.error</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.escaping/index">fidl.test.escaping</a></td>
     <td></td>
 </tr>
 <tr>
@@ -444,6 +508,22 @@
 </tr>
 <tr>
     <td><a href="fidl.test.frobinator/index">fidl.test.frobinator</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.handles/index">fidl.test.handles</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.handlesintypes/index">fidl.test.handlesintypes</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.inheritance/index">fidl.test.inheritance</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.inheritancewithrecursivedecl/index">fidl.test.inheritancewithrecursivedecl</a></td>
     <td></td>
 </tr>
 <tr>
@@ -463,7 +543,51 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fidl.test.nullable/index">fidl.test.nullable</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.padding/index">fidl.test.padding</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.protocolrequest/index">fidl.test.protocolrequest</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.protocols/index">fidl.test.protocols</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.requestflexibleenvelope/index">fidl.test.requestflexibleenvelope</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.service/index">fidl.test.service</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.structs/index">fidl.test.structs</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.table/index">fidl.test.table</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.union/index">fidl.test.union</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fidl.test.unionmigration/index">fidl.test.unionmigration</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.unionsandwich/index">fidl.test.unionsandwich</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.vectors/index">fidl.test.vectors</a></td>
     <td></td>
 </tr>
 <tr>
@@ -487,6 +611,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.appmgr/index">fuchsia.appmgr</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.auth/index">fuchsia.auth</a></td>
     <td></td>
 </tr>
@@ -496,6 +624,10 @@
 </tr>
 <tr>
     <td><a href="fuchsia.blobfs/index">fuchsia.blobfs</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.blobfs.internal/index">fuchsia.blobfs.internal</a></td>
     <td></td>
 </tr>
 <tr>
@@ -564,6 +696,10 @@
 </tr>
 <tr>
     <td><a href="fuchsia.camera/index">fuchsia.camera</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.camera.gym/index">fuchsia.camera.gym</a></td>
     <td></td>
 </tr>
 <tr>
@@ -716,6 +852,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.diagnostics.internal/index">fuchsia.diagnostics.internal</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.diagnostics.stream/index">fuchsia.diagnostics.stream</a></td>
     <td></td>
 </tr>
@@ -729,6 +869,10 @@
 </tr>
 <tr>
     <td><a href="fuchsia.driver.test/index">fuchsia.driver.test</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.driverhost.test/index">fuchsia.driverhost.test</a></td>
     <td></td>
 </tr>
 <tr>
@@ -830,6 +974,10 @@
 </tr>
 <tr>
     <td><a href="fuchsia.hardware.audio/index">fuchsia.hardware.audio</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.hardware.audio.codec/index">fuchsia.hardware.audio.codec</a></td>
     <td></td>
 </tr>
 <tr>
@@ -942,6 +1090,10 @@
 </tr>
 <tr>
     <td><a href="fuchsia.hardware.power/index">fuchsia.hardware.power</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.hardware.power.sensor/index">fuchsia.hardware.power.sensor</a></td>
     <td></td>
 </tr>
 <tr>
@@ -1441,6 +1593,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.recovery.policy/index">fuchsia.recovery.policy</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.recovery.ui/index">fuchsia.recovery.ui</a></td>
     <td></td>
 </tr>
@@ -1630,6 +1786,10 @@
 </tr>
 <tr>
     <td><a href="fuchsia.thermal/index">fuchsia.thermal</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.thermal.test/index">fuchsia.thermal.test</a></td>
     <td></td>
 </tr>
 <tr>
@@ -1910,6 +2070,14 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="middle/index">middle</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="someotherlibrary/index">someotherlibrary</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="test.appmgr.integration/index">test.appmgr.integration</a></td>
     <td></td>
 </tr>
@@ -1939,6 +2107,10 @@
 </tr>
 <tr>
     <td><a href="test.fidlcodec.sys/index">test.fidlcodec.sys</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="test.fuchsia.flutter/index">test.fuchsia.flutter</a></td>
     <td></td>
 </tr>
 <tr>
@@ -1992,6 +2164,14 @@
 </tr>
 <tr>
     <td><a href="test.sysmgr/index">test.sysmgr</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="test.time/index">test.time</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="top/index">top</a></td>
     <td></td>
 </tr>
 <tr>

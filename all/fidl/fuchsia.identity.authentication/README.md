@@ -83,7 +83,7 @@ against this enrollment.</p>
 ## **STRUCTS**
 
 ### AttemptedEvent {#AttemptedEvent}
-*Defined in [fuchsia.identity.authentication/common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.authentication/common.fidl#120)*
+*Defined in [fuchsia.identity.authentication/common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.authentication/common.fidl#119)*
 
 <p>A attempted authentication event may contribute to an increase in
 authentication state if and only if the pre-key material is correct.
@@ -96,7 +96,7 @@ Otherwise, it does not affect the authentication state.</p>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
             </td>
-            <td><p>The time on <code>ZX_CLOCK_UTC</code> when the event completed.</p>
+            <td><p>The UTC time when the event completed.</p>
 </td>
             <td>No default</td>
         </tr><tr id="AttemptedEvent.enrollment_id">
@@ -159,7 +159,7 @@ such as a fingerprint, a password or a security key.</p>
 </table>
 
 ### NegativeEvent {#NegativeEvent}
-*Defined in [fuchsia.identity.authentication/common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.authentication/common.fidl#109)*
+*Defined in [fuchsia.identity.authentication/common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.authentication/common.fidl#108)*
 
 <p>A negative authentication event may contribute to a decrease in
 authentication state.</p>
@@ -171,7 +171,7 @@ authentication state.</p>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
             </td>
-            <td><p>The time on <code>ZX_CLOCK_UTC</code> when the event completed.</p>
+            <td><p>The UTC time when the event completed.</p>
 </td>
             <td>No default</td>
         </tr>
@@ -194,7 +194,7 @@ authentication state.</p>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
             </td>
-            <td><p>The time on <code>ZX_CLOCK_UTC</code> when the event completed.</p>
+            <td><p>The UTC time when the event completed.</p>
 </td>
             <td>No default</td>
         </tr>

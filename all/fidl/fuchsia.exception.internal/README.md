@@ -13,27 +13,26 @@ crash reporter in an isolated process.</p>
 
 ### Send {#fuchsia.exception.internal/CrashReporter.Send}
 
-<p>A CrashReporter needs at minimum the name of the crashed process and the koid of the crashed
-thread to build a valid crash report. If the exception from the crashed process is provided,
-it will be used as well.</p>
+<p>A CrashReporter needs an optional exception, process, and thread so it can attempt to create
+a crash report with a minidump and annotations on the thread that crashed.</p>
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>crashed_process_name</code></td>
-            <td>
-                <code>string[128]</code>
-            </td>
-        </tr><tr>
-            <td><code>crashed_thread_koid</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#koid'>koid</a></code>
-            </td>
-        </tr><tr>
             <td><code>exception</code></td>
             <td>
                 <code>handle&lt;exception&gt;?</code>
+            </td>
+        </tr><tr>
+            <td><code>crashed_process</code></td>
+            <td>
+                <code>handle&lt;process&gt;?</code>
+            </td>
+        </tr><tr>
+            <td><code>crashed_thread</code></td>
+            <td>
+                <code>handle&lt;thread&gt;?</code>
             </td>
         </tr></table>
 

@@ -14,7 +14,7 @@
 ## **UNIONS**
 
 ### MyXUnionA {#MyXUnionA}
-*Defined in [fidl.test.example.codingtablesdeps/coding_tables_deps.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/c/coding_tables_tests/coding_tables_deps.test.fidl#3)*
+*Defined in [fidl.test.example.codingtablesdeps/coding_tables_deps.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/c/coding_tables_tests/coding_tables_deps.test.fidl#7)*
 
 
 <table>
@@ -33,7 +33,7 @@
         </tr></table>
 
 ### MyXUnionB {#MyXUnionB}
-*Defined in [fidl.test.example.codingtablesdeps/coding_tables_deps.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/c/coding_tables_tests/coding_tables_deps.test.fidl#8)*
+*Defined in [fidl.test.example.codingtablesdeps/coding_tables_deps.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/c/coding_tables_tests/coding_tables_deps.test.fidl#12)*
 
 
 <table>

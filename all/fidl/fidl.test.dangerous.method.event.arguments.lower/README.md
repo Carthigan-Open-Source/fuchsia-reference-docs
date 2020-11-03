@@ -1944,6 +1944,66 @@
             </td>
         </tr></table>
 
+### Event214 {#fidl.test.dangerous.method.event.arguments.lower/DangerousResponseArguments.Event214}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>bytes</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Event215 {#fidl.test.dangerous.method.event.arguments.lower/DangerousResponseArguments.Event215}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>unknown</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Event216 {#fidl.test.dangerous.method.event.arguments.lower/DangerousResponseArguments.Event216}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>unknown_bytes</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Event217 {#fidl.test.dangerous.method.event.arguments.lower/DangerousResponseArguments.Event217}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>unknown_data</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
 ### Event22 {#fidl.test.dangerous.method.event.arguments.lower/DangerousResponseArguments.Event22}
 
 

@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Echo {#Echo}
-*Defined in [fidl.test.misc/fidl_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/lib/fidl/cpp/fidl_test.test.fidl#132)*
+*Defined in [fidl.test.misc/fidl_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/lib/fidl/cpp/test/fidl_test.test.fidl#140)*
 
 
 ### EchoString {#fidl.test.misc/Echo.EchoString}
@@ -33,39 +33,12 @@
             </td>
         </tr></table>
 
-## NameCollision {#NameCollision}
-*Defined in [fidl.test.misc/fidl_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/lib/fidl/cpp/fidl_test.test.fidl#136)*
-
-
-## ReturnsCollision {#ReturnsCollision}
-*Defined in [fidl.test.misc/fidl_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/lib/fidl/cpp/fidl_test.test.fidl#139)*
-
-
-### NameCollision {#fidl.test.misc/ReturnsCollision.NameCollision}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>collision</code></td>
-            <td>
-                <code><a class='link' href='#NameCollision'>NameCollision</a></code>
-            </td>
-        </tr></table>
-
 
 
 ## **STRUCTS**
 
 ### Empty {#Empty}
-*Defined in [fidl.test.misc/fidl_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/lib/fidl/cpp/fidl_test.test.fidl#31)*
+*Defined in [fidl.test.misc/fidl_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/lib/fidl/cpp/test/fidl_test.test.fidl#39)*
 
 
 
@@ -74,7 +47,7 @@
 </table>
 
 ### EmptyStructSandwich {#EmptyStructSandwich}
-*Defined in [fidl.test.misc/fidl_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/lib/fidl/cpp/fidl_test.test.fidl#38)*
+*Defined in [fidl.test.misc/fidl_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/lib/fidl/cpp/test/fidl_test.test.fidl#46)*
 
 
 
@@ -104,7 +77,7 @@
 </table>
 
 ### Has2OptionalFieldStruct {#Has2OptionalFieldStruct}
-*Defined in [fidl.test.misc/fidl_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/lib/fidl/cpp/fidl_test.test.fidl#26)*
+*Defined in [fidl.test.misc/fidl_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/lib/fidl/cpp/test/fidl_test.test.fidl#34)*
 
 
 
@@ -127,7 +100,7 @@
 </table>
 
 ### HasOptionalFieldStruct {#HasOptionalFieldStruct}
-*Defined in [fidl.test.misc/fidl_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/lib/fidl/cpp/fidl_test.test.fidl#22)*
+*Defined in [fidl.test.misc/fidl_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/lib/fidl/cpp/test/fidl_test.test.fidl#30)*
 
 
 
@@ -143,7 +116,7 @@
 </table>
 
 ### InlineXUnionInStruct {#InlineXUnionInStruct}
-*Defined in [fidl.test.misc/fidl_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/lib/fidl/cpp/fidl_test.test.fidl#95)*
+*Defined in [fidl.test.misc/fidl_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/lib/fidl/cpp/test/fidl_test.test.fidl#103)*
 
 
 
@@ -173,7 +146,7 @@
 </table>
 
 ### Int64Struct {#Int64Struct}
-*Defined in [fidl.test.misc/fidl_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/lib/fidl/cpp/fidl_test.test.fidl#18)*
+*Defined in [fidl.test.misc/fidl_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/lib/fidl/cpp/test/fidl_test.test.fidl#26)*
 
 
 
@@ -189,7 +162,7 @@
 </table>
 
 ### OptionalXUnionInStruct {#OptionalXUnionInStruct}
-*Defined in [fidl.test.misc/fidl_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/lib/fidl/cpp/fidl_test.test.fidl#101)*
+*Defined in [fidl.test.misc/fidl_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/lib/fidl/cpp/test/fidl_test.test.fidl#109)*
 
 
 
@@ -219,7 +192,7 @@
 </table>
 
 ### SampleXUnionInStruct {#SampleXUnionInStruct}
-*Defined in [fidl.test.misc/fidl_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/lib/fidl/cpp/fidl_test.test.fidl#91)*
+*Defined in [fidl.test.misc/fidl_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/lib/fidl/cpp/test/fidl_test.test.fidl#99)*
 
 
 
@@ -235,7 +208,7 @@
 </table>
 
 ### VariousDefaults {#VariousDefaults}
-*Defined in [fidl.test.misc/fidl_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/lib/fidl/cpp/fidl_test.test.fidl#125)*
+*Defined in [fidl.test.misc/fidl_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/lib/fidl/cpp/test/fidl_test.test.fidl#133)*
 
 
 
@@ -278,7 +251,7 @@
 ### SampleEnum {#SampleEnum}
 Type: <code>uint32</code>
 
-*Defined in [fidl.test.misc/fidl_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/lib/fidl/cpp/fidl_test.test.fidl#119)*
+*Defined in [fidl.test.misc/fidl_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/lib/fidl/cpp/test/fidl_test.test.fidl#127)*
 
 
 
@@ -304,7 +277,7 @@ Type: <code>uint32</code>
 ### ComplexTable {#ComplexTable}
 
 
-*Defined in [fidl.test.misc/fidl_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/lib/fidl/cpp/fidl_test.test.fidl#79)*
+*Defined in [fidl.test.misc/fidl_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/lib/fidl/cpp/test/fidl_test.test.fidl#87)*
 
 
 
@@ -336,7 +309,7 @@ Type: <code>uint32</code>
 ### NewerSimpleTable {#NewerSimpleTable}
 
 
-*Defined in [fidl.test.misc/fidl_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/lib/fidl/cpp/fidl_test.test.fidl#69)*
+*Defined in [fidl.test.misc/fidl_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/lib/fidl/cpp/test/fidl_test.test.fidl#77)*
 
 
 
@@ -396,7 +369,7 @@ Type: <code>uint32</code>
 ### OlderSimpleTable {#OlderSimpleTable}
 
 
-*Defined in [fidl.test.misc/fidl_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/lib/fidl/cpp/fidl_test.test.fidl#62)*
+*Defined in [fidl.test.misc/fidl_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/lib/fidl/cpp/test/fidl_test.test.fidl#70)*
 
 
 
@@ -421,7 +394,7 @@ Type: <code>uint32</code>
 ### PrimitiveArrayInTable {#PrimitiveArrayInTable}
 
 
-*Defined in [fidl.test.misc/fidl_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/lib/fidl/cpp/fidl_test.test.fidl#113)*
+*Defined in [fidl.test.misc/fidl_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/lib/fidl/cpp/test/fidl_test.test.fidl#121)*
 
 
 
@@ -453,7 +426,7 @@ Type: <code>uint32</code>
 ### SimpleTable {#SimpleTable}
 
 
-*Defined in [fidl.test.misc/fidl_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/lib/fidl/cpp/fidl_test.test.fidl#52)*
+*Defined in [fidl.test.misc/fidl_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/lib/fidl/cpp/test/fidl_test.test.fidl#60)*
 
 
 
@@ -499,7 +472,7 @@ Type: <code>uint32</code>
 ### XUnionInTable {#XUnionInTable}
 
 
-*Defined in [fidl.test.misc/fidl_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/lib/fidl/cpp/fidl_test.test.fidl#107)*
+*Defined in [fidl.test.misc/fidl_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/lib/fidl/cpp/test/fidl_test.test.fidl#115)*
 
 
 
@@ -533,7 +506,7 @@ Type: <code>uint32</code>
 ## **UNIONS**
 
 ### SampleXUnion {#SampleXUnion}
-*Defined in [fidl.test.misc/fidl_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/lib/fidl/cpp/fidl_test.test.fidl#85)*
+*Defined in [fidl.test.misc/fidl_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/lib/fidl/cpp/test/fidl_test.test.fidl#93)*
 
 
 <table>
@@ -558,7 +531,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### SimpleUnion {#SimpleUnion}
-*Defined in [fidl.test.misc/fidl_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/lib/fidl/cpp/fidl_test.test.fidl#44)*
+*Defined in [fidl.test.misc/fidl_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/lib/fidl/cpp/test/fidl_test.test.fidl#52)*
 
 
 <table>
@@ -595,7 +568,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### XUnionContainingEmptyStruct {#XUnionContainingEmptyStruct}
-*Defined in [fidl.test.misc/fidl_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/lib/fidl/cpp/fidl_test.test.fidl#34)*
+*Defined in [fidl.test.misc/fidl_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/lib/fidl/cpp/test/fidl_test.test.fidl#42)*
 
 
 <table>
@@ -611,23 +584,47 @@ Type: <code>uint32</code>
 
 ## **BITS**
 
-### SampleBits {#SampleBits}
-Type: <code>uint32</code>
+### FlexibleBits {#FlexibleBits}
+Type: <code>uint8</code>
 
-*Defined in [fidl.test.misc/fidl_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/lib/fidl/cpp/fidl_test.test.fidl#12)*
+*Defined in [fidl.test.misc/fidl_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/lib/fidl/cpp/test/fidl_test.test.fidl#20)*
+
+<p>The members should be kept in sync with those in <a class='link' href='#StrictBits'>StrictBits</a>, as we have
+tests parameterized on both bits types.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="FlexibleBits.B">
+            <td>B</td>
+            <td>2</td>
+            <td></td>
+        </tr><tr id="FlexibleBits.D">
+            <td>D</td>
+            <td>4</td>
+            <td></td>
+        </tr><tr id="FlexibleBits.E">
+            <td>E</td>
+            <td>8</td>
+            <td></td>
+        </tr></table>
+
+### StrictBits {#StrictBits}
+Type: <code>uint8</code>
+
+*Defined in [fidl.test.misc/fidl_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/lib/fidl/cpp/test/fidl_test.test.fidl#12)*
 
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="SampleBits.B">
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="StrictBits.B">
             <td>B</td>
             <td>2</td>
             <td></td>
-        </tr><tr id="SampleBits.D">
+        </tr><tr id="StrictBits.D">
             <td>D</td>
             <td>4</td>
             <td></td>
-        </tr><tr id="SampleBits.E">
+        </tr><tr id="StrictBits.E">
             <td>E</td>
             <td>8</td>
             <td></td>
@@ -636,7 +633,7 @@ Type: <code>uint32</code>
 ### Uint32Bits {#Uint32Bits}
 Type: <code>uint32</code>
 
-*Defined in [fidl.test.misc/fidl_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/lib/fidl/cpp/fidl_test.test.fidl#7)*
+*Defined in [fidl.test.misc/fidl_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/lib/fidl/cpp/test/fidl_test.test.fidl#7)*
 
 
 

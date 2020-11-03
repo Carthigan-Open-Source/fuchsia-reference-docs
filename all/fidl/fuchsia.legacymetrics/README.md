@@ -12,7 +12,7 @@
 events are batched and uploaded at a regular interval. If this service is
 unable to upload events, it will try persisting them for later re-upload.
 For similar behavior, see Chromium's MetricsService:
-https://chromium.googlesource.com/chromium/src.git/+/refs/heads/master/components/metrics/metrics_service.cc</p>
+https://chromium.googlesource.com/chromium/src.git/+/HEAD/components/metrics/metrics_service.cc</p>
 
 ### OnCloseSoon {#fuchsia.legacymetrics/MetricsRecorder.OnCloseSoon}
 

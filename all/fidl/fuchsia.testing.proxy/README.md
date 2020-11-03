@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## TcpProxy {#TcpProxy}
-*Defined in [fuchsia.testing.proxy/tcp_proxy.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/bin/sl4f/fidl/tcp_proxy.fidl#28)*
+*Defined in [fuchsia.testing.proxy/tcp_proxy.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/testing/sl4f/fidl/tcp_proxy.fidl#28)*
 
 <p>An empty protocol which serves as a token for a proxy started with
 |TcpProxyControl.OpenProxy|. The proxy stays open as long as at least one
@@ -14,7 +14,7 @@
 server may close the channel in the case an error is encountered.</p>
 
 ## TcpProxyControl {#TcpProxyControl}
-*Defined in [fuchsia.testing.proxy/tcp_proxy.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/bin/sl4f/fidl/tcp_proxy.fidl#15)*
+*Defined in [fuchsia.testing.proxy/tcp_proxy.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/testing/sl4f/fidl/tcp_proxy.fidl#15)*
 
 <p>A protocol that enables creating TCP proxies so that host tests may
 access debug services that normally accept only local connections.</p>

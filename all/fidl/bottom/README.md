@@ -1,0 +1,94 @@
+[TOC]
+
+# bottom
+
+
+## **PROTOCOLS**
+
+## Bottom {#Bottom}
+*Defined in [bottom/bottom.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/testdata/transitive_dependencies_compose/bottom.test.fidl#7)*
+
+
+### GetFoo {#bottom/Bottom.GetFoo}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>foo</code></td>
+            <td>
+                <code><a class='link' href='#Foo'>Foo</a></code>
+            </td>
+        </tr></table>
+
+
+
+## **STRUCTS**
+
+### Foo {#Foo}
+*Defined in [bottom/bottom.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/testdata/foreign_type_in_response_used_through_compose/bottom.test.fidl#3)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Foo.a">
+            <td><code>a</code></td>
+            <td>
+                <code>int32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Foo {#Foo}
+*Defined in [bottom/bottom.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/testdata/transitive_dependencies/bottom.test.fidl#3)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Foo.a">
+            <td><code>a</code></td>
+            <td>
+                <code>int32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Foo {#Foo}
+*Defined in [bottom/bottom.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/testdata/transitive_dependencies_compose/bottom.test.fidl#3)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Foo.a">
+            <td><code>a</code></td>
+            <td>
+                <code>int32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+
+
+
+
+
+
+
+
+
+
+
+

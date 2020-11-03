@@ -163,6 +163,257 @@
         </tr>
 </table>
 
+### FidlvizDemo {#FidlvizDemo}
+*Defined in [conformance/mix_and_match.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/mix_and_match.test.fidl#106)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FidlvizDemo.f1">
+            <td><code>f1</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="FidlvizDemo.f2">
+            <td><code>f2</code></td>
+            <td>
+                <code>int8</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="FidlvizDemo.f3">
+            <td><code>f3</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="FidlvizDemo.f4">
+            <td><code>f4</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="FidlvizDemo.f5">
+            <td><code>f5</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="FidlvizDemo.f6">
+            <td><code>f6</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="FidlvizDemo.f7">
+            <td><code>f7</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="FidlvizDemo.f8">
+            <td><code>f8</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="FidlvizDemo.f9">
+            <td><code>f9</code></td>
+            <td>
+                <code>float32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="FidlvizDemo.f10">
+            <td><code>f10</code></td>
+            <td>
+                <code>float64</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="FidlvizDemo.f11">
+            <td><code>f11</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="FidlvizDemo.f12">
+            <td><code>f12</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="FidlvizDemo.f13">
+            <td><code>f13</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="FidlvizDemo.f14">
+            <td><code>f14</code></td>
+            <td>
+                <code>string?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="FidlvizDemo.f15">
+            <td><code>f15</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="FidlvizDemo.f16">
+            <td><code>f16</code></td>
+            <td>
+                <code>handle&lt;handle&gt;?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="FidlvizDemo.f17">
+            <td><code>f17</code></td>
+            <td>
+                <code>handle&lt;handle&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="FidlvizDemo.f18">
+            <td><code>f18</code></td>
+            <td>
+                <code>uint8[3]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="FidlvizDemo.f19">
+            <td><code>f19</code></td>
+            <td>
+                <code>vector&lt;float64&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="FidlvizDemo.f20">
+            <td><code>f20</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="FidlvizDemo.f21">
+            <td><code>f21</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="FidlvizDemo.f22">
+            <td><code>f22</code></td>
+            <td>
+                <code><a class='link' href='#FidlvizBits'>FidlvizBits</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="FidlvizDemo.f23">
+            <td><code>f23</code></td>
+            <td>
+                <code><a class='link' href='#FidlvizEnum'>FidlvizEnum</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="FidlvizDemo.f24">
+            <td><code>f24</code></td>
+            <td>
+                <code><a class='link' href='#FidlvizStruct1'>FidlvizStruct1</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="FidlvizDemo.f25">
+            <td><code>f25</code></td>
+            <td>
+                <code><a class='link' href='#FidlvizStruct2'>FidlvizStruct2</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="FidlvizDemo.f26">
+            <td><code>f26</code></td>
+            <td>
+                <code><a class='link' href='#FidlvizStruct1'>FidlvizStruct1</a>?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="FidlvizDemo.f27">
+            <td><code>f27</code></td>
+            <td>
+                <code><a class='link' href='#FidlvizStruct2'>FidlvizStruct2</a>?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="FidlvizDemo.f28">
+            <td><code>f28</code></td>
+            <td>
+                <code><a class='link' href='#FidlvizTable'>FidlvizTable</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="FidlvizDemo.f29">
+            <td><code>f29</code></td>
+            <td>
+                <code><a class='link' href='#FidlvizTable'>FidlvizTable</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="FidlvizDemo.f30">
+            <td><code>f30</code></td>
+            <td>
+                <code><a class='link' href='#FidlvizUnion'>FidlvizUnion</a>?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="FidlvizDemo.f31">
+            <td><code>f31</code></td>
+            <td>
+                <code><a class='link' href='#FidlvizUnion'>FidlvizUnion</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### FidlvizStruct1 {#FidlvizStruct1}
+*Defined in [conformance/mix_and_match.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/mix_and_match.test.fidl#150)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### FidlvizStruct2 {#FidlvizStruct2}
+*Defined in [conformance/mix_and_match.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/mix_and_match.test.fidl#153)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FidlvizStruct2.x">
+            <td><code>x</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### FileGetAttrResponse {#FileGetAttrResponse}
 *Defined in [conformance/mix_and_match.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/mix_and_match.test.fidl#46)*
 
@@ -2988,7 +3239,7 @@
 </table>
 
 ### SimpleTableThenUint64 {#SimpleTableThenUint64}
-*Defined in [conformance/tables.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/tables.test.fidl#19)*
+*Defined in [conformance/tables.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/tables.test.fidl#31)*
 
 
 
@@ -3627,7 +3878,7 @@
 </table>
 
 ### StructOfReverseOrdinalTable {#StructOfReverseOrdinalTable}
-*Defined in [conformance/tables.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/tables.test.fidl#41)*
+*Defined in [conformance/tables.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/tables.test.fidl#53)*
 
 
 
@@ -3636,6 +3887,22 @@
             <td><code>table</code></td>
             <td>
                 <code><a class='link' href='#ReverseOrdinalTable'>ReverseOrdinalTable</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### StructOfSimpleResourceTable {#StructOfSimpleResourceTable}
+*Defined in [conformance/tables.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/tables.test.fidl#27)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StructOfSimpleResourceTable.table">
+            <td><code>table</code></td>
+            <td>
+                <code><a class='link' href='#SimpleResourceTable'>SimpleResourceTable</a></code>
             </td>
             <td></td>
             <td>No default</td>
@@ -3659,7 +3926,7 @@
 </table>
 
 ### StructOfTableWithStringAndVector {#StructOfTableWithStringAndVector}
-*Defined in [conformance/tables.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/tables.test.fidl#30)*
+*Defined in [conformance/tables.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/tables.test.fidl#42)*
 
 
 
@@ -4077,8 +4344,24 @@
         </tr>
 </table>
 
+### TestFlexibleResourceXUnionInStruct {#TestFlexibleResourceXUnionInStruct}
+*Defined in [conformance/mix_and_match.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/mix_and_match.test.fidl#100)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TestFlexibleResourceXUnionInStruct.xu">
+            <td><code>xu</code></td>
+            <td>
+                <code><a class='link' href='#SampleResourceXUnion'>SampleResourceXUnion</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### TestFlexibleXUnionInStruct {#TestFlexibleXUnionInStruct}
-*Defined in [conformance/mix_and_match.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/mix_and_match.test.fidl#90)*
+*Defined in [conformance/mix_and_match.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/mix_and_match.test.fidl#96)*
 
 
 
@@ -4094,7 +4377,7 @@
 </table>
 
 ### TestInlineXUnionInStruct {#TestInlineXUnionInStruct}
-*Defined in [conformance/mix_and_match.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/mix_and_match.test.fidl#74)*
+*Defined in [conformance/mix_and_match.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/mix_and_match.test.fidl#80)*
 
 
 
@@ -4124,7 +4407,7 @@
 </table>
 
 ### TestOptionalXUnionInStruct {#TestOptionalXUnionInStruct}
-*Defined in [conformance/mix_and_match.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/mix_and_match.test.fidl#80)*
+*Defined in [conformance/mix_and_match.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/mix_and_match.test.fidl#86)*
 
 
 
@@ -4154,7 +4437,7 @@
 </table>
 
 ### TestStrictXUnionInStruct {#TestStrictXUnionInStruct}
-*Defined in [conformance/mix_and_match.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/mix_and_match.test.fidl#86)*
+*Defined in [conformance/mix_and_match.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/mix_and_match.test.fidl#92)*
 
 
 
@@ -4573,6 +4856,20 @@ Type: <code>uint8</code>
             <td></td>
         </tr></table>
 
+### FidlvizEnum {#FidlvizEnum}
+Type: <code>uint8</code>
+
+*Defined in [conformance/mix_and_match.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/mix_and_match.test.fidl#146)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="FidlvizEnum.A">
+            <td><code>A</code></td>
+            <td><code>42</code></td>
+            <td></td>
+        </tr></table>
+
 ### FlexibleEnumInt16 {#FlexibleEnumInt16}
 Type: <code>int16</code>
 
@@ -4944,6 +5241,38 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
+### FidlvizTable {#FidlvizTable}
+
+
+*Defined in [conformance/mix_and_match.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/mix_and_match.test.fidl#157)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="FidlvizTable.f1">
+            <td>1</td>
+            <td><code>f1</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td></td>
+        </tr><tr id="FidlvizTable.">
+            <td>2</td>
+            <td><code></code></td>
+            <td>
+                <code></code>
+            </td>
+            <td></td>
+        </tr><tr id="FidlvizTable.f3">
+            <td>3</td>
+            <td><code>f3</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td></td>
+        </tr></table>
+
 ### PaddedTable {#PaddedTable}
 
 
@@ -5125,7 +5454,7 @@ Type: <code>uint32</code>
 ### ReverseOrdinalTable {#ReverseOrdinalTable}
 
 
-*Defined in [conformance/tables.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/tables.test.fidl#34)*
+*Defined in [conformance/tables.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/tables.test.fidl#46)*
 
 
 
@@ -5155,6 +5484,52 @@ Type: <code>uint32</code>
         </tr><tr id="ReverseOrdinalTable.z">
             <td>1</td>
             <td><code>z</code></td>
+            <td>
+                <code>int64</code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### SimpleResourceTable {#SimpleResourceTable}
+
+
+*Defined in [conformance/tables.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/tables.test.fidl#19)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="SimpleResourceTable.x">
+            <td>1</td>
+            <td><code>x</code></td>
+            <td>
+                <code>int64</code>
+            </td>
+            <td></td>
+        </tr><tr id="SimpleResourceTable.">
+            <td>2</td>
+            <td><code></code></td>
+            <td>
+                <code></code>
+            </td>
+            <td></td>
+        </tr><tr id="SimpleResourceTable.">
+            <td>3</td>
+            <td><code></code></td>
+            <td>
+                <code></code>
+            </td>
+            <td></td>
+        </tr><tr id="SimpleResourceTable.">
+            <td>4</td>
+            <td><code></code></td>
+            <td>
+                <code></code>
+            </td>
+            <td></td>
+        </tr><tr id="SimpleResourceTable.y">
+            <td>5</td>
+            <td><code>y</code></td>
             <td>
                 <code>int64</code>
             </td>
@@ -5285,7 +5660,7 @@ Type: <code>uint32</code>
 ### TableWithStringAndVector {#TableWithStringAndVector}
 
 
-*Defined in [conformance/tables.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/tables.test.fidl#24)*
+*Defined in [conformance/tables.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/tables.test.fidl#36)*
 
 
 
@@ -5685,6 +6060,55 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
+### FidlvizUnion {#FidlvizUnion}
+*Defined in [conformance/mix_and_match.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/mix_and_match.test.fidl#163)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="FidlvizUnion.">
+            <td><code></code></td>
+            <td>
+                <code></code>
+            </td>
+            <td></td>
+        </tr><tr id="FidlvizUnion.">
+            <td><code></code></td>
+            <td>
+                <code></code>
+            </td>
+            <td></td>
+        </tr><tr id="FidlvizUnion.">
+            <td><code></code></td>
+            <td>
+                <code></code>
+            </td>
+            <td></td>
+        </tr><tr id="FidlvizUnion.">
+            <td><code></code></td>
+            <td>
+                <code></code>
+            </td>
+            <td></td>
+        </tr><tr id="FidlvizUnion.">
+            <td><code></code></td>
+            <td>
+                <code></code>
+            </td>
+            <td></td>
+        </tr><tr id="FidlvizUnion.">
+            <td><code></code></td>
+            <td>
+                <code></code>
+            </td>
+            <td></td>
+        </tr><tr id="FidlvizUnion.f7">
+            <td><code>f7</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td></td>
+        </tr></table>
+
 ### IpAddressConfig {#IpAddressConfig}
 *Defined in [conformance/mix_and_match.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/mix_and_match.test.fidl#19)*
 
@@ -5806,8 +6230,33 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### SampleStrictXUnion {#SampleStrictXUnion}
+### SampleResourceXUnion {#SampleResourceXUnion}
 *Defined in [conformance/mix_and_match.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/mix_and_match.test.fidl#68)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="SampleResourceXUnion.u">
+            <td><code>u</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+        </tr><tr id="SampleResourceXUnion.su">
+            <td><code>su</code></td>
+            <td>
+                <code><a class='link' href='#SimpleUnion'>SimpleUnion</a></code>
+            </td>
+            <td></td>
+        </tr><tr id="SampleResourceXUnion.st">
+            <td><code>st</code></td>
+            <td>
+                <code><a class='link' href='#SimpleTable'>SimpleTable</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### SampleStrictXUnion {#SampleStrictXUnion}
+*Defined in [conformance/mix_and_match.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/mix_and_match.test.fidl#74)*
 
 
 <table>
@@ -6418,6 +6867,28 @@ Type: <code>uint8</code>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="BitsUint8.MEMBER">
             <td>MEMBER</td>
             <td>8</td>
+            <td></td>
+        </tr></table>
+
+### FidlvizBits {#FidlvizBits}
+Type: <code>uint8</code>
+
+*Defined in [conformance/mix_and_match.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/mix_and_match.test.fidl#140)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="FidlvizBits.A">
+            <td>A</td>
+            <td>1</td>
+            <td></td>
+        </tr><tr id="FidlvizBits.B">
+            <td>B</td>
+            <td>2</td>
+            <td></td>
+        </tr><tr id="FidlvizBits.C">
+            <td>C</td>
+            <td>4</td>
             <td></td>
         </tr></table>
 

@@ -406,6 +406,62 @@ will be closed.</p>
             </td>
         </tr></table>
 
+## FactoryReset {#FactoryReset}
+*Defined in [fuchsia.settings/factory_reset.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/factory_reset.fidl#9)*
+
+<p>Settings related to factory reset.</p>
+
+### Set {#fuchsia.settings/FactoryReset.Set}
+
+<p>Sets factory reset settings. Any field not explicitly set in the table
+performs a no-op, and will not make any changes.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>settings</code></td>
+            <td>
+                <code><a class='link' href='#FactoryResetSettings'>FactoryResetSettings</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#FactoryReset_Set_Result'>FactoryReset_Set_Result</a></code>
+            </td>
+        </tr></table>
+
+### Watch {#fuchsia.settings/FactoryReset.Watch}
+
+<p>Notifies of a change in information about the factory reset settings.</p>
+<p>On a given connection, the first call will return the current <code>settings</code>
+value while subsequent calls will only return the new <code>settings</code> value
+upon a value change. This follows the hanging get pattern.</p>
+<p>If this call fails, it is considered a fatal error and the channel will
+be closed.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>settings</code></td>
+            <td>
+                <code><a class='link' href='#FactoryResetSettings'>FactoryResetSettings</a></code>
+            </td>
+        </tr></table>
+
 ## Input {#Input}
 *Defined in [fuchsia.settings/input.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/input.fidl#12)*
 
@@ -415,7 +471,7 @@ REQUEST_NOT_SUPPORTED, INTERNAL_SERVICE_ERROR, PERSISTENT_STORAGE_ERROR</p>
 
 ### Set {#fuchsia.settings/Input.Set}
 
-<p>Sets [InputDeviceSettings]. Any field not explicitly set in the table
+<p>Sets |InputDeviceSettings|. Any field not explicitly set in the table
 performs a no-op, and will not make any changes.</p>
 
 #### Request
@@ -439,9 +495,37 @@ performs a no-op, and will not make any changes.</p>
             </td>
         </tr></table>
 
+### SetStates {#fuchsia.settings/Input.SetStates}
+
+<p>Requests software input devices to set their software state. May
+not necessarily change the overall state of the device, depending on the
+hardware state. Will modify the software state of the existing device if a
+known id is passed. Otherwise it will add a new input device.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>input_states</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#InputState'>InputState</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Input_SetStates_Result'>Input_SetStates_Result</a></code>
+            </td>
+        </tr></table>
+
 ### Watch {#fuchsia.settings/Input.Watch}
 
-<p>Gets the current [InputDeviceSettings]. Returns immediately on first call;
+<p>Gets the current |InputDeviceSettings|. Returns immediately on first call;
 subsequent calls return when the value changes.</p>
 <p>If this call fails, it is considered a fatal error and the channel
 will be closed.</p>
@@ -459,6 +543,29 @@ will be closed.</p>
             <td><code>settings</code></td>
             <td>
                 <code><a class='link' href='#InputDeviceSettings'>InputDeviceSettings</a></code>
+            </td>
+        </tr></table>
+
+### Watch2 {#fuchsia.settings/Input.Watch2}
+
+<p>Gets the current |InputSettings|. Returns immediately on first call;
+subsequent calls return when the value changes.</p>
+<p>If this call fails, it is considered a fatal error and the channel
+will be closed.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>settings</code></td>
+            <td>
+                <code><a class='link' href='#InputSettings'>InputSettings</a></code>
             </td>
         </tr></table>
 
@@ -907,8 +1014,26 @@ will be closed.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
+### FactoryReset_Set_Response {#FactoryReset_Set_Response}
+*Defined in [fuchsia.settings/factory_reset.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/factory_reset.fidl#22)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### Input_SetStates_Response {#Input_SetStates_Response}
+*Defined in [fuchsia.settings/input.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/input.fidl#39)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
 ### Input_Set_Response {#Input_Set_Response}
-*Defined in [fuchsia.settings/input.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/input.fidl#22)*
+*Defined in [fuchsia.settings/input.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/input.fidl#24)*
 
 
 
@@ -1071,6 +1196,42 @@ light.</p>
 </td>
         </tr></table>
 
+### DeviceStateSource {#DeviceStateSource}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.settings/input.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/input.fidl#56)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="DeviceStateSource.HARDWARE">
+            <td><code>HARDWARE</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr><tr id="DeviceStateSource.SOFTWARE">
+            <td><code>SOFTWARE</code></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr></table>
+
+### DeviceType {#DeviceType}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.settings/input.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/input.fidl#51)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="DeviceType.MICROPHONE">
+            <td><code>MICROPHONE</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr><tr id="DeviceType.CAMERA">
+            <td><code>CAMERA</code></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr></table>
+
 ### EdgeStyle {#EdgeStyle}
 Type: <code>uint32</code>
 
@@ -1222,7 +1383,7 @@ Type: <code>uint32</code>
 ### LowLightMode {#LowLightMode}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.settings/display.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/display.fidl#82)*
+*Defined in [fuchsia.settings/display.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/display.fidl#89)*
 
 
 
@@ -1270,6 +1431,33 @@ Type: <code>uint32</code>
             <td><code>FILE_READ_ERROR</code></td>
             <td><code>4</code></td>
             <td></td>
+        </tr></table>
+
+### ThemeType {#ThemeType}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.settings/display.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/display.fidl#99)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ThemeType.DEFAULT">
+            <td><code>DEFAULT</code></td>
+            <td><code>0</code></td>
+            <td></td>
+        </tr><tr id="ThemeType.LIGHT">
+            <td><code>LIGHT</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr><tr id="ThemeType.DARK">
+            <td><code>DARK</code></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr><tr id="ThemeType.AUTO">
+            <td><code>AUTO</code></td>
+            <td><code>3</code></td>
+            <td><p>Product can choose a theme based on ambient cues.</p>
+</td>
         </tr></table>
 
 
@@ -1538,6 +1726,26 @@ is currently running. Read-only field, cannot be set by client.</p>
 </td>
         </tr></table>
 
+### DeviceState {#DeviceState}
+
+
+*Defined in [fuchsia.settings/input.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/input.fidl#80)*
+
+<p>Holds the state for an |InputDevice|.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="DeviceState.toggle_flags">
+            <td>1</td>
+            <td><code>toggle_flags</code></td>
+            <td>
+                <code><a class='link' href='#ToggleStateFlags'>ToggleStateFlags</a></code>
+            </td>
+            <td><p>Controls the on/off state of the input device.</p>
+</td>
+        </tr></table>
+
 ### DisplaySettings {#DisplaySettings}
 
 
@@ -1594,6 +1802,14 @@ settings for either mode.</p>
             </td>
             <td><p>Whether the screen is enabled.</p>
 </td>
+        </tr><tr id="DisplaySettings.theme">
+            <td>6</td>
+            <td><code>theme</code></td>
+            <td>
+                <code><a class='link' href='#Theme'>Theme</a></code>
+            </td>
+            <td><p>Theme to be used for the device's user interface.</p>
+</td>
         </tr></table>
 
 ### DoNotDisturbSettings {#DoNotDisturbSettings}
@@ -1637,10 +1853,82 @@ fields.</p>
 </td>
         </tr></table>
 
+### FactoryResetSettings {#FactoryResetSettings}
+
+
+*Defined in [fuchsia.settings/factory_reset.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/factory_reset.fidl#26)*
+
+<p>Information about the factory reset settings.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="FactoryResetSettings.is_local_reset_allowed">
+            <td>1</td>
+            <td><code>is_local_reset_allowed</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>When set to true, a user is able to physically perform a factory reset.
+When false, that functionality is disabled.</p>
+</td>
+        </tr></table>
+
+### InputDevice {#InputDevice}
+
+
+*Defined in [fuchsia.settings/input.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/input.fidl#66)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="InputDevice.device_name">
+            <td>1</td>
+            <td><code>device_name</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td><p>Uniquely identifies a device within a device type.</p>
+</td>
+        </tr><tr id="InputDevice.device_type">
+            <td>2</td>
+            <td><code>device_type</code></td>
+            <td>
+                <code><a class='link' href='#DeviceType'>DeviceType</a></code>
+            </td>
+            <td><p>The type of input device (e.g. camera, microphone).</p>
+</td>
+        </tr><tr id="InputDevice.source_states">
+            <td>3</td>
+            <td><code>source_states</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#SourceState'>SourceState</a>&gt;</code>
+            </td>
+            <td><p>The state for each source (e.g. hardware, software).</p>
+</td>
+        </tr><tr id="InputDevice.mutable_toggle_state">
+            <td>4</td>
+            <td><code>mutable_toggle_state</code></td>
+            <td>
+                <code><a class='link' href='#ToggleStateFlags'>ToggleStateFlags</a></code>
+            </td>
+            <td><p>The software toggle states which are allowed to be changed for a device.</p>
+</td>
+        </tr><tr id="InputDevice.state">
+            <td>5</td>
+            <td><code>state</code></td>
+            <td>
+                <code><a class='link' href='#DeviceState'>DeviceState</a></code>
+            </td>
+            <td><p>The overall state of the device considering the source states.</p>
+</td>
+        </tr></table>
+
 ### InputDeviceSettings {#InputDeviceSettings}
 
 
-*Defined in [fuchsia.settings/input.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/input.fidl#26)*
+*Defined in [fuchsia.settings/input.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/input.fidl#104)*
 
 <p>Settings related to audio input. Replacement for fuchsia.settings.AudioSettings.input.</p>
 
@@ -1652,6 +1940,59 @@ fields.</p>
             <td><code>microphone</code></td>
             <td>
                 <code><a class='link' href='#Microphone'>Microphone</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### InputSettings {#InputSettings}
+
+
+*Defined in [fuchsia.settings/input.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/input.fidl#62)*
+
+<p>Settings related to device input. New format for InputDeviceSettings.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="InputSettings.devices">
+            <td>1</td>
+            <td><code>devices</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#InputDevice'>InputDevice</a>&gt;</code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### InputState {#InputState}
+
+
+*Defined in [fuchsia.settings/input.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/input.fidl#93)*
+
+<p>A subset of |DeviceState|’s properties that clients may pass to change the
+software state of an InputDevice.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="InputState.name">
+            <td>1</td>
+            <td><code>name</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td></td>
+        </tr><tr id="InputState.device_type">
+            <td>2</td>
+            <td><code>device_type</code></td>
+            <td>
+                <code><a class='link' href='#DeviceType'>DeviceType</a></code>
+            </td>
+            <td></td>
+        </tr><tr id="InputState.state">
+            <td>3</td>
+            <td><code>state</code></td>
+            <td>
+                <code><a class='link' href='#DeviceState'>DeviceState</a></code>
             </td>
             <td></td>
         </tr></table>
@@ -1752,7 +2093,7 @@ visible until the light group is back on.</p>
 ### LightSensorData {#LightSensorData}
 
 
-*Defined in [fuchsia.settings/display.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/display.fidl#74)*
+*Defined in [fuchsia.settings/display.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/display.fidl#76)*
 
 
 
@@ -1798,7 +2139,7 @@ visible until the light group is back on.</p>
 ### Microphone {#Microphone}
 
 
-*Defined in [fuchsia.settings/input.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/input.fidl#31)*
+*Defined in [fuchsia.settings/input.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/input.fidl#109)*
 
 <p>Settings related to the microphone.</p>
 
@@ -1878,6 +2219,50 @@ metrics collection and crash reporting.</p>
             <td><p>Specifies the network interfaces that the device can be configured
 over during setup.</p>
 </td>
+        </tr></table>
+
+### SourceState {#SourceState}
+
+
+*Defined in [fuchsia.settings/input.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/input.fidl#86)*
+
+<p>Describes what the |source|’s |state| is.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="SourceState.source">
+            <td>1</td>
+            <td><code>source</code></td>
+            <td>
+                <code><a class='link' href='#DeviceStateSource'>DeviceStateSource</a></code>
+            </td>
+            <td></td>
+        </tr><tr id="SourceState.state">
+            <td>2</td>
+            <td><code>state</code></td>
+            <td>
+                <code><a class='link' href='#DeviceState'>DeviceState</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### Theme {#Theme}
+
+
+*Defined in [fuchsia.settings/display.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/display.fidl#84)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="Theme.theme_type">
+            <td>1</td>
+            <td><code>theme_type</code></td>
+            <td>
+                <code><a class='link' href='#ThemeType'>ThemeType</a></code>
+            </td>
+            <td></td>
         </tr></table>
 
 ### Volume {#Volume}
@@ -1989,8 +2374,46 @@ regardless of <code>level</code>.</p>
             <td></td>
         </tr></table>
 
+### FactoryReset_Set_Result {#FactoryReset_Set_Result}
+*Defined in [fuchsia.settings/factory_reset.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/factory_reset.fidl#22)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="FactoryReset_Set_Result.response">
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#FactoryReset_Set_Response'>FactoryReset_Set_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr id="FactoryReset_Set_Result.err">
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#Error'>Error</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### Input_SetStates_Result {#Input_SetStates_Result}
+*Defined in [fuchsia.settings/input.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/input.fidl#39)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Input_SetStates_Result.response">
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Input_SetStates_Response'>Input_SetStates_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr id="Input_SetStates_Result.err">
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#Error'>Error</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
 ### Input_Set_Result {#Input_Set_Result}
-*Defined in [fuchsia.settings/input.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/input.fidl#22)*
+*Defined in [fuchsia.settings/input.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/input.fidl#24)*
 
 
 <table>
@@ -2175,6 +2598,37 @@ Type: <code>uint32</code>
         </tr><tr id="ConfigurationInterfaces.WIFI">
             <td>WIFI</td>
             <td>2</td>
+            <td></td>
+        </tr></table>
+
+### ToggleStateFlags {#ToggleStateFlags}
+Type: <code>uint64</code>
+
+*Defined in [fuchsia.settings/input.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/input.fidl#43)*
+
+<p>A series of flags determining the state of an input device mute toggle.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ToggleStateFlags.AVAILABLE">
+            <td>AVAILABLE</td>
+            <td>1</td>
+            <td></td>
+        </tr><tr id="ToggleStateFlags.ACTIVE">
+            <td>ACTIVE</td>
+            <td>2</td>
+            <td></td>
+        </tr><tr id="ToggleStateFlags.MUTED">
+            <td>MUTED</td>
+            <td>4</td>
+            <td></td>
+        </tr><tr id="ToggleStateFlags.DISABLED">
+            <td>DISABLED</td>
+            <td>8</td>
+            <td></td>
+        </tr><tr id="ToggleStateFlags.ERROR">
+            <td>ERROR</td>
+            <td>16</td>
             <td></td>
         </tr></table>
 

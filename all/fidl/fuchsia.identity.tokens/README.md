@@ -685,8 +685,8 @@ gather user consent before any retry of the request.</p>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
             </td>
-            <td><p>The time on <code>ZX_CLOCK_UTC</code> at which the token will expire. If the field
-is absent the token does not have a fixed expiry time.</p>
+            <td><p>The UTC time at which the token will expire. If the field is absent the
+token does not have a fixed expiry time.</p>
 </td>
         </tr></table>
 
@@ -743,8 +743,8 @@ specified by the authorization server.</p>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
             </td>
-            <td><p>The time on <code>ZX_CLOCK_UTC</code> at which the token will expire. If the field
-is absent the token does not have a fixed expiry time.</p>
+            <td><p>The UTC time at which the token will expire. If the field is absent the
+token does not have a fixed expiry time.</p>
 </td>
         </tr></table>
 

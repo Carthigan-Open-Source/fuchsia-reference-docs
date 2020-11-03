@@ -327,6 +327,40 @@ be connected.</p>
             </td>
         </tr></table>
 
+### ConnectSco {#fuchsia.bluetooth.bredr/Profile.ConnectSco}
+
+<p>Attempt to establish a synchronous connection to <code>peer_id</code> configured using <code>params</code>.
+If <code>initiator</code> is true, a connection request will be sent. If <code>initiator</code> is false, the host will
+attempt to accept the next connection request.
+The result of the connection attempt will be returned with <code>receiver</code>. Dropping <code>receiver</code> will cancel the request.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>peer_id</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#PeerId'>PeerId</a></code>
+            </td>
+        </tr><tr>
+            <td><code>initiator</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+        </tr><tr>
+            <td><code>params</code></td>
+            <td>
+                <code><a class='link' href='#ScoConnectionParameters'>ScoConnectionParameters</a></code>
+            </td>
+        </tr><tr>
+            <td><code>receiver</code></td>
+            <td>
+                <code><a class='link' href='#ScoConnectionReceiver'>ScoConnectionReceiver</a></code>
+            </td>
+        </tr></table>
+
+
+
 ### Search {#fuchsia.bluetooth.bredr/Profile.Search}
 
 <p>Register a search for services on newly connected peers.  The SearchResults protocol will be
@@ -406,6 +440,44 @@ Dropping the <code>observer</code> will cease the updates from the server for th
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
+
+## ScoConnectionReceiver {#ScoConnectionReceiver}
+*Defined in [fuchsia.bluetooth.bredr/sco.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.bredr/sco.fidl#105)*
+
+<p>Represents an active synchronous connection request by a profile.
+Either <code>Connected()</code> or <code>Error()</code> will be called and then server will close the protocol.</p>
+
+### Connected {#fuchsia.bluetooth.bredr/ScoConnectionReceiver.Connected}
+
+<p>Called upon successful connection establishment.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>connection</code></td>
+            <td>
+                <code><a class='link' href='#ScoConnection'>ScoConnection</a></code>
+            </td>
+        </tr></table>
+
+
+
+### Error {#fuchsia.bluetooth.bredr/ScoConnectionReceiver.Error}
+
+<p>Called when connection establishment fails or is cancelled by the host.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>error</code></td>
+            <td>
+                <code><a class='link' href='#ScoErrorCode'>ScoErrorCode</a></code>
+            </td>
+        </tr></table>
+
+
 
 ## SearchResults {#SearchResults}
 *Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl#120)*
@@ -619,6 +691,111 @@ description of each mode, see Bluetooth Spec v5.2, Vol 3, Part A, Sec 2.4.</p>
             <td></td>
         </tr></table>
 
+### CodingFormat {#CodingFormat}
+Type: <code>uint8</code>
+
+*Defined in [fuchsia.bluetooth.bredr/sco.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.bredr/sco.fidl#29)*
+
+<p>The coding format used for synchronous connection data.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="CodingFormat.MULAW">
+            <td><code>MULAW</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr><tr id="CodingFormat.ALAW">
+            <td><code>ALAW</code></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr><tr id="CodingFormat.CVSD">
+            <td><code>CVSD</code></td>
+            <td><code>3</code></td>
+            <td></td>
+        </tr><tr id="CodingFormat.TRANSPARENT">
+            <td><code>TRANSPARENT</code></td>
+            <td><code>4</code></td>
+            <td></td>
+        </tr><tr id="CodingFormat.LINEAR_PCM">
+            <td><code>LINEAR_PCM</code></td>
+            <td><code>5</code></td>
+            <td></td>
+        </tr><tr id="CodingFormat.MSBC">
+            <td><code>MSBC</code></td>
+            <td><code>6</code></td>
+            <td></td>
+        </tr></table>
+
+### DataPath {#DataPath}
+Type: <code>uint8</code>
+
+*Defined in [fuchsia.bluetooth.bredr/sco.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.bredr/sco.fidl#40)*
+
+<p>Indicates the audio transport that should be used for the data on a synchronous
+connection.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="DataPath.HOST">
+            <td><code>HOST</code></td>
+            <td><code>1</code></td>
+            <td><p>The HCI transport.</p>
+</td>
+        </tr><tr id="DataPath.OFFLOAD">
+            <td><code>OFFLOAD</code></td>
+            <td><code>2</code></td>
+            <td><p>Transport audio data directly between the controller and the audio hardware.</p>
+</td>
+        </tr><tr id="DataPath.TEST">
+            <td><code>TEST</code></td>
+            <td><code>3</code></td>
+            <td><p>The audio test mode transport. See Core Spec v5.2, Vol 4, Part E, Section 7.6.2 for details.</p>
+</td>
+        </tr></table>
+
+### HfpParameterSet {#HfpParameterSet}
+Type: <code>uint8</code>
+
+*Defined in [fuchsia.bluetooth.bredr/sco.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.bredr/sco.fidl#17)*
+
+<p>Codec parameter sets defined in the Hands-Free Profile specification (v1.8, section 5.7).</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="HfpParameterSet.MSBC_T1">
+            <td><code>MSBC_T1</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr><tr id="HfpParameterSet.MSBC_T2">
+            <td><code>MSBC_T2</code></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr><tr id="HfpParameterSet.CVSD_S1">
+            <td><code>CVSD_S1</code></td>
+            <td><code>3</code></td>
+            <td></td>
+        </tr><tr id="HfpParameterSet.CVSD_S2">
+            <td><code>CVSD_S2</code></td>
+            <td><code>4</code></td>
+            <td></td>
+        </tr><tr id="HfpParameterSet.CVSD_S3">
+            <td><code>CVSD_S3</code></td>
+            <td><code>5</code></td>
+            <td></td>
+        </tr><tr id="HfpParameterSet.CVSD_S4">
+            <td><code>CVSD_S4</code></td>
+            <td><code>6</code></td>
+            <td></td>
+        </tr><tr id="HfpParameterSet.CVSD_D0">
+            <td><code>CVSD_D0</code></td>
+            <td><code>7</code></td>
+            <td></td>
+        </tr><tr id="HfpParameterSet.CVSD_D1">
+            <td><code>CVSD_D1</code></td>
+            <td><code>8</code></td>
+            <td></td>
+        </tr></table>
+
 ### ProtocolIdentifier {#ProtocolIdentifier}
 Type: <code>uint16</code>
 
@@ -686,6 +863,28 @@ https://www.bluetooth.com/specifications/assigned-numbers/service-discovery</p>
         </tr><tr id="ProtocolIdentifier.L2CAP">
             <td><code>L2CAP</code></td>
             <td><code>256</code></td>
+            <td></td>
+        </tr></table>
+
+### ScoErrorCode {#ScoErrorCode}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.bluetooth.bredr/sco.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.bredr/sco.fidl#10)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ScoErrorCode.FAILURE">
+            <td><code>FAILURE</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr><tr id="ScoErrorCode.CANCELLED">
+            <td><code>CANCELLED</code></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr><tr id="ScoErrorCode.INVALID_ARGUMENTS">
+            <td><code>INVALID_ARGUMENTS</code></td>
+            <td><code>3</code></td>
             <td></td>
         </tr></table>
 
@@ -1037,6 +1236,125 @@ Must be present.</p>
                 <code><a class='link' href='#RfcommChannel'>RfcommChannel</a></code>
             </td>
             <td><p>Required. RFCOMM channel for the connection.</p>
+</td>
+        </tr></table>
+
+### ScoConnection {#ScoConnection}
+
+
+*Defined in [fuchsia.bluetooth.bredr/sco.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.bredr/sco.fidl#96)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="ScoConnection.socket">
+            <td>1</td>
+            <td><code>socket</code></td>
+            <td>
+                <code>handle&lt;socket&gt;</code>
+            </td>
+            <td><p>Socket for transmitting/receiving data over the synchronous connection.
+Closing the socket will close the connection.
+If audio is offloaded, data written to the socket will be dropped and reads will fail.</p>
+</td>
+        </tr></table>
+
+### ScoConnectionParameters {#ScoConnectionParameters}
+
+
+*Defined in [fuchsia.bluetooth.bredr/sco.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.bredr/sco.fidl#52)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="ScoConnectionParameters.parameter_set">
+            <td>1</td>
+            <td><code>parameter_set</code></td>
+            <td>
+                <code><a class='link' href='#HfpParameterSet'>HfpParameterSet</a></code>
+            </td>
+            <td><p>Set of SCO parameters from the Hands-Free Profile specification.
+Required.</p>
+</td>
+        </tr><tr id="ScoConnectionParameters.air_coding_format">
+            <td>2</td>
+            <td><code>air_coding_format</code></td>
+            <td>
+                <code><a class='link' href='#CodingFormat'>CodingFormat</a></code>
+            </td>
+            <td><p>The over-the-air coding format used for transmitted and received data.
+Required.</p>
+</td>
+        </tr><tr id="ScoConnectionParameters.air_frame_size">
+            <td>3</td>
+            <td><code>air_frame_size</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td><p>Frame size produced by the codec in the context of over-the-air coding.
+Required.</p>
+</td>
+        </tr><tr id="ScoConnectionParameters.io_bandwidth">
+            <td>4</td>
+            <td><code>io_bandwidth</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Host-controller data rate in bytes/second.
+Required.</p>
+</td>
+        </tr><tr id="ScoConnectionParameters.io_coding_format">
+            <td>5</td>
+            <td><code>io_coding_format</code></td>
+            <td>
+                <code><a class='link' href='#CodingFormat'>CodingFormat</a></code>
+            </td>
+            <td><p>The coding format used over the transport.
+Required.</p>
+</td>
+        </tr><tr id="ScoConnectionParameters.io_frame_size">
+            <td>6</td>
+            <td><code>io_frame_size</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td><p>The number of bits in each sample/frame of data.
+Required.</p>
+</td>
+        </tr><tr id="ScoConnectionParameters.io_pcm_data_format">
+            <td>7</td>
+            <td><code>io_pcm_data_format</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.hardware.audio/'>fuchsia.hardware.audio</a>/<a class='link' href='../fuchsia.hardware.audio/#SampleFormat'>SampleFormat</a></code>
+            </td>
+            <td><p>The data format over the transport for linear samples.
+Ignored for non-linear coding formats.
+Optional.
+SIGNED indicates 2’s complement sign encoding.
+FLOAT is not supported.</p>
+</td>
+        </tr><tr id="ScoConnectionParameters.io_pcm_sample_payload_msb_position">
+            <td>8</td>
+            <td><code>io_pcm_sample_payload_msb_position</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+            <td><p>For linear samples, indicates how many bit positions the MSB of the sample is away
+from the MSB of the data.
+Ignored for non-linear coding formats.
+Optional.
+Default: 0.</p>
+</td>
+        </tr><tr id="ScoConnectionParameters.path">
+            <td>9</td>
+            <td><code>path</code></td>
+            <td>
+                <code><a class='link' href='#DataPath'>DataPath</a></code>
+            </td>
+            <td><p>The data transport.
+Required.</p>
 </td>
         </tr></table>
 

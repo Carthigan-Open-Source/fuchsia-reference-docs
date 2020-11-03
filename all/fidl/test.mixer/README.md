@@ -61,6 +61,13 @@ Type: <code>uint8</code>
                 <code>string</code>
             </td>
             <td></td>
+        </tr><tr id="ExampleTable.">
+            <td>2</td>
+            <td><code></code></td>
+            <td>
+                <code></code>
+            </td>
+            <td></td>
         </tr></table>
 
 
@@ -68,7 +75,7 @@ Type: <code>uint8</code>
 ## **UNIONS**
 
 ### ExampleFlexibleUnion {#ExampleFlexibleUnion}
-*Defined in [test.mixer/mixer.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/tools/fidl/gidl/mixer/testdata/mixer.test.fidl#23)*
+*Defined in [test.mixer/mixer.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/tools/fidl/gidl/mixer/testdata/mixer.test.fidl#24)*
 
 
 <table>
@@ -81,7 +88,7 @@ Type: <code>uint8</code>
         </tr></table>
 
 ### ExampleStrictUnion {#ExampleStrictUnion}
-*Defined in [test.mixer/mixer.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/tools/fidl/gidl/mixer/testdata/mixer.test.fidl#19)*
+*Defined in [test.mixer/mixer.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/tools/fidl/gidl/mixer/testdata/mixer.test.fidl#20)*
 
 
 <table>

@@ -183,7 +183,7 @@ data from the Inaccessible buffers to buffers that are visible to the CPU.</p>
 ### ColorSpaceType {#ColorSpaceType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.sysmem2/image_formats.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/image_formats.fidl#139)*
+*Defined in [fuchsia.sysmem2/image_formats.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/image_formats.fidl#147)*
 
 <p>This list has a separate entry for each variant of a color space standard.</p>
 <p>For this reason, should we ever add support for the RGB variant of 709, for
@@ -391,9 +391,21 @@ Compatible with ZX_PIXEL_FORMAT_RGB_2220.</p>
         </tr><tr id="PixelFormatType.L8">
             <td><code>L8</code></td>
             <td><code>112</code></td>
-            <td><p>8bpp, Luminance-only.
+            <td><p>8bpp, Luminance-only (red, green and blue have identical values.)
 Compatible with VK_FORMAT_R8_UNORM.
 Compatible with ZX_PIXEL_FORMAT_GRAY_8 and ZX_PIXEL_FORMAT_MONO_8.</p>
+</td>
+        </tr><tr id="PixelFormatType.R8">
+            <td><code>R8</code></td>
+            <td><code>113</code></td>
+            <td><p>8bpp, Red-only (Green and Blue are to be interpreted as 0).
+Compatible with VK_FORMAT_R8_UNORM.</p>
+</td>
+        </tr><tr id="PixelFormatType.R8G8">
+            <td><code>R8G8</code></td>
+            <td><code>114</code></td>
+            <td><p>16bpp RG, 1 plane. 8 bits R, 8 bits G.
+Compatible with VK_FORMAT_R8G8_UNORM.</p>
 </td>
         </tr></table>
 
@@ -533,7 +545,7 @@ constraints.</p>
             <td><p>Optional constraints on the image format parameters of an image stored
 in a buffer of the BufferCollection.  This includes pixel format and
 image layout.  These constraints are per-pixel-format, so more than one
-is permitted.</p>
+is permitted. Entries in the list must have unique pixel_formats.</p>
 <p>When aggregating, only pixel formats that are specified by all
 particpants with non-zero image_format_constraints_count (and non-Null)
 BufferCollectionConstraints) are retained.</p>
@@ -830,7 +842,7 @@ in the CoherencyDomain enum.</p>
 ### ColorSpace {#ColorSpace}
 
 
-*Defined in [fuchsia.sysmem2/image_formats.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/image_formats.fidl#109)*
+*Defined in [fuchsia.sysmem2/image_formats.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/image_formats.fidl#117)*
 
 <p>Describes how the pixels within an image are meant to be presented.
 Simple color spaces need only a type.
@@ -1380,7 +1392,7 @@ cases that |vmo| can be un-set.</p>
             <td></td>
         </tr>
     <tr id="FORMAT_MODIFIER_ARM_AFBC_16X16">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/format_modifier.fidl#66">FORMAT_MODIFIER_ARM_AFBC_16X16</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/format_modifier.fidl#68">FORMAT_MODIFIER_ARM_AFBC_16X16</a></td>
             <td>
                     <code>576460752303423489</code>
                 </td>
@@ -1388,7 +1400,7 @@ cases that |vmo| can be un-set.</p>
             <td></td>
         </tr>
     <tr id="FORMAT_MODIFIER_ARM_AFBC_16X16_SPLIT_BLOCK_SPARSE_YUV">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/format_modifier.fidl#73">FORMAT_MODIFIER_ARM_AFBC_16X16_SPLIT_BLOCK_SPARSE_YUV</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/format_modifier.fidl#77">FORMAT_MODIFIER_ARM_AFBC_16X16_SPLIT_BLOCK_SPARSE_YUV</a></td>
             <td>
                     <code>576460752303423601</code>
                 </td>
@@ -1396,23 +1408,47 @@ cases that |vmo| can be un-set.</p>
             <td></td>
         </tr>
     <tr id="FORMAT_MODIFIER_ARM_AFBC_16X16_SPLIT_BLOCK_SPARSE_YUV_TE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/format_modifier.fidl#74">FORMAT_MODIFIER_ARM_AFBC_16X16_SPLIT_BLOCK_SPARSE_YUV_TE</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/format_modifier.fidl#78">FORMAT_MODIFIER_ARM_AFBC_16X16_SPLIT_BLOCK_SPARSE_YUV_TE</a></td>
             <td>
                     <code>576460752303427697</code>
                 </td>
                 <td><code>uint64</code></td>
             <td></td>
         </tr>
+    <tr id="FORMAT_MODIFIER_ARM_AFBC_16X16_SPLIT_BLOCK_SPARSE_YUV_TE_TILED_HEADER">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/format_modifier.fidl#81">FORMAT_MODIFIER_ARM_AFBC_16X16_SPLIT_BLOCK_SPARSE_YUV_TE_TILED_HEADER</a></td>
+            <td>
+                    <code>576460752303435889</code>
+                </td>
+                <td><code>uint64</code></td>
+            <td></td>
+        </tr>
+    <tr id="FORMAT_MODIFIER_ARM_AFBC_16X16_SPLIT_BLOCK_SPARSE_YUV_TILED_HEADER">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/format_modifier.fidl#80">FORMAT_MODIFIER_ARM_AFBC_16X16_SPLIT_BLOCK_SPARSE_YUV_TILED_HEADER</a></td>
+            <td>
+                    <code>576460752303431793</code>
+                </td>
+                <td><code>uint64</code></td>
+            <td></td>
+        </tr>
     <tr id="FORMAT_MODIFIER_ARM_AFBC_16X16_TE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/format_modifier.fidl#70">FORMAT_MODIFIER_ARM_AFBC_16X16_TE</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/format_modifier.fidl#72">FORMAT_MODIFIER_ARM_AFBC_16X16_TE</a></td>
             <td>
                     <code>576460752303427585</code>
                 </td>
                 <td><code>uint64</code></td>
             <td></td>
         </tr>
+    <tr id="FORMAT_MODIFIER_ARM_AFBC_16X16_YUV_TILED_HEADER">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/format_modifier.fidl#75">FORMAT_MODIFIER_ARM_AFBC_16X16_YUV_TILED_HEADER</a></td>
+            <td>
+                    <code>576460752303431697</code>
+                </td>
+                <td><code>uint64</code></td>
+            <td></td>
+        </tr>
     <tr id="FORMAT_MODIFIER_ARM_AFBC_32X8">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/format_modifier.fidl#67">FORMAT_MODIFIER_ARM_AFBC_32X8</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/format_modifier.fidl#69">FORMAT_MODIFIER_ARM_AFBC_32X8</a></td>
             <td>
                     <code>576460752303423490</code>
                 </td>
@@ -1420,7 +1456,7 @@ cases that |vmo| can be un-set.</p>
             <td></td>
         </tr>
     <tr id="FORMAT_MODIFIER_ARM_AFBC_32X8_TE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/format_modifier.fidl#71">FORMAT_MODIFIER_ARM_AFBC_32X8_TE</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/format_modifier.fidl#73">FORMAT_MODIFIER_ARM_AFBC_32X8_TE</a></td>
             <td>
                     <code>576460752303427586</code>
                 </td>
@@ -1436,7 +1472,7 @@ cases that |vmo| can be un-set.</p>
             <td></td>
         </tr>
     <tr id="FORMAT_MODIFIER_ARM_LINEAR_TE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/format_modifier.fidl#69">FORMAT_MODIFIER_ARM_LINEAR_TE</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/format_modifier.fidl#71">FORMAT_MODIFIER_ARM_LINEAR_TE</a></td>
             <td>
                     <code>576460752303427584</code>
                 </td>
@@ -1463,6 +1499,14 @@ cases that |vmo| can be un-set.</p>
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/format_modifier.fidl#62">FORMAT_MODIFIER_ARM_TE_BIT</a></td>
             <td>
                     <code>4096</code>
+                </td>
+                <td><code>uint64</code></td>
+            <td></td>
+        </tr>
+    <tr id="FORMAT_MODIFIER_ARM_TILED_HEADER_BIT">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/format_modifier.fidl#64">FORMAT_MODIFIER_ARM_TILED_HEADER_BIT</a></td>
+            <td>
+                    <code>8192</code>
                 </td>
                 <td><code>uint64</code></td>
             <td></td>

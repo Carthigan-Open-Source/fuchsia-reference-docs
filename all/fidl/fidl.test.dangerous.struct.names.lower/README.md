@@ -160,6 +160,13 @@
             </td>
             <td></td>
             <td>No default</td>
+        </tr><tr id="DangerousMembers.bytes">
+            <td><code>bytes</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
         </tr><tr id="DangerousMembers.case">
             <td><code>case</code></td>
             <td>
@@ -1338,6 +1345,27 @@
             <td>No default</td>
         </tr><tr id="DangerousMembers.union">
             <td><code>union</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="DangerousMembers.unknown">
+            <td><code>unknown</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="DangerousMembers.unknown_bytes">
+            <td><code>unknown_bytes</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="DangerousMembers.unknown_data">
+            <td><code>unknown_data</code></td>
             <td>
                 <code>uint32</code>
             </td>

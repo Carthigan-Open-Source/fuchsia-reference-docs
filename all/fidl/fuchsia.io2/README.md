@@ -3825,6 +3825,61 @@ in a batch by a hanging-get pattern.</p>
 byte vectors.</p>
 </td>
         </tr>
+    <tr id="RW_STAR_DIR">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io2/rights-abilities.fidl#63">RW_STAR_DIR</a></td>
+            <td>
+                    <code>503</code>
+                </td>
+                <td><code>uint64</code></td>
+            <td><p>Alias for directory permission alias rw*
+CONNECT | ENUMERATE | TRAVERSE | READ_BYTES | WRITE_BYTES |
+MODIFY_DIRECTORY | GET_ATTRIBUTES | UPDATE_ATTRIBUTES</p>
+</td>
+        </tr>
+    <tr id="RX_STAR_DIR">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io2/rights-abilities.fidl#67">RX_STAR_DIR</a></td>
+            <td>
+                    <code>219</code>
+                </td>
+                <td><code>uint64</code></td>
+            <td><p>Alias for directory permission alias rx*
+CONNECT | ENUMERATE | TRAVERSE | READ_BYTES | GET_ATTRIBUTES | EXECUTE</p>
+</td>
+        </tr>
+    <tr id="R_STAR_DIR">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io2/rights-abilities.fidl#58">R_STAR_DIR</a></td>
+            <td>
+                    <code>211</code>
+                </td>
+                <td><code>uint64</code></td>
+            <td><p>Right Aliases - Useful constants for commonly used collections of
+rights. Currently FIDL doesn't support expressions on assignment so
+these cannot be defined. They are left here as documentation.
+Alias for directory permission alias r*
+CONNECT | ENUMERATE | TRAVERSE | READ_BYTES | GET_ATTRIBUTES</p>
+</td>
+        </tr>
+    <tr id="W_STAR_DIR">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io2/rights-abilities.fidl#72">W_STAR_DIR</a></td>
+            <td>
+                    <code>485</code>
+                </td>
+                <td><code>uint64</code></td>
+            <td><p>Alias for directory permission alias w*
+CONNECT | ENUMERATE | TRAVERSE | WRITE_BYTES | MODIFY_DIRECTORY |
+UPDATE_ATTRIBUTES</p>
+</td>
+        </tr>
+    <tr id="X_STAR_DIR">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io2/rights-abilities.fidl#76">X_STAR_DIR</a></td>
+            <td>
+                    <code>201</code>
+                </td>
+                <td><code>uint64</code></td>
+            <td><p>Alias for directory permission alias x*
+CONNECT | ENUMERATE | TRAVERSE | EXECUTE</p>
+</td>
+        </tr>
     
 </table>
 
@@ -3834,7 +3889,7 @@ byte vectors.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Abilities">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io2/rights-abilities.fidl#83">Abilities</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io2/rights-abilities.fidl#92">Abilities</a></td>
             <td>
                 <code>fuchsia.io2/Operations</code></td>
             <td><p>Abilities are properties intrinsic to a node. They specify which operations
@@ -3900,25 +3955,13 @@ For example, a client should convert <code>&quot;foo/bar/.././baz/&quot;</code> 
 before using it as a path.</p>
 </td>
         </tr><tr id="Rights">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io2/rights-abilities.fidl#74">Rights</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io2/rights-abilities.fidl#83">Rights</a></td>
             <td>
                 <code>fuchsia.io2/Operations</code></td>
             <td><p>Rights are properties specific to a connection. They limit which operations
 are allowed on a connection.</p>
 <p>Invoking an operation without the corresponding right results in a
 <code>ZX_ERR_ACCESS_DENIED</code> error.</p>
-<p>Right Aliases - Useful constants for commonly used collections of rights.
-Currently FIDL doesn't support expressions on assignment so these cannot
-be defined. They are left here as documentation.</p>
-<p>&quot;r*&quot; a collection of rights to read from a directory.
-const Rights R_STAR_DIR = CONNECT | ENUMERATE | TRAVERSE |
-READ_BYTES | GET_ATTRIBUTES;</p>
-<p>&quot;w*&quot; a collection of rights to write to a directory.
-const Rights W_STAR_DIR = CONNECT | ENUMERATE | TRAVERSE |
-MODIFY_DIRECTORY | WRITE_BYTES |
-UPDATE_ATTRIBUTES;</p>
-<p>&quot;x*&quot; a collection of rights to execute from a directory.
-const Rights X_STAR_DIR = CONNECT | ENUMERATE | TRAVERSE | EXECUTE;</p>
 </td>
         </tr><tr id="Token">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io2/io2.fidl#52">Token</a></td>

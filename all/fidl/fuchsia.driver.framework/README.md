@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Driver {#Driver}
-*Defined in [fuchsia.driver.framework/driver_host.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.driver.framework/driver_host.fidl#36)*
+*Defined in [fuchsia.driver.framework/driver_host.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.driver.framework/driver_host.fidl#43)*
 
 <p>Protocol through which a driver's lifecycle can be managed.</p>
 <p>Closing the protocol's channel is used to signal:</p>
@@ -16,7 +16,7 @@
 </ol>
 
 ## DriverHost {#DriverHost}
-*Defined in [fuchsia.driver.framework/driver_host.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.driver.framework/driver_host.fidl#41)*
+*Defined in [fuchsia.driver.framework/driver_host.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.driver.framework/driver_host.fidl#48)*
 
 <p>Protocol through which a driver host can be managed.</p>
 
@@ -154,34 +154,6 @@ appropriate driver to bind the child to.</p>
 
 ## **TABLES**
 
-### BanjoProtocol {#BanjoProtocol}
-
-
-*Defined in [fuchsia.driver.framework/topology.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.driver.framework/topology.fidl#17)*
-
-<p>Definition of a Banjo protocol, that is local to a driver host.</p>
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr id="BanjoProtocol.name">
-            <td>1</td>
-            <td><code>name</code></td>
-            <td>
-                <code>string[128]</code>
-            </td>
-            <td><p>Fully-qualified name of the protocol.</p>
-</td>
-        </tr><tr id="BanjoProtocol.address">
-            <td>2</td>
-            <td><code>address</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#vaddr'>vaddr</a></code>
-            </td>
-            <td><p>Virtual address of the protocol, within a driver host's process.</p>
-</td>
-        </tr></table>
-
 ### DriverStartArgs {#DriverStartArgs}
 
 
@@ -200,15 +172,15 @@ appropriate driver to bind the child to.</p>
             </td>
             <td><p>The node that the driver is being bound to.</p>
 </td>
-        </tr><tr id="DriverStartArgs.protocols">
+        </tr><tr id="DriverStartArgs.symbols">
             <td>2</td>
-            <td><code>protocols</code></td>
+            <td><code>symbols</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#BanjoProtocol'>BanjoProtocol</a>&gt;[64]</code>
+                <code>vector&lt;<a class='link' href='#DriverSymbol'>DriverSymbol</a>&gt;[64]</code>
             </td>
-            <td><p>The Banjo protocols provided to the driver, for |node|. These come from
-the driver that added the node, and are filtered to the protocols
-requested in the bind program.</p>
+            <td><p>The symbols provided to the driver, for |node|. These come from the
+driver that added the node, and are filtered to the symbols requested
+in the bind program.</p>
 </td>
         </tr><tr id="DriverStartArgs.program">
             <td>3</td>
@@ -216,7 +188,16 @@ requested in the bind program.</p>
             <td>
                 <code><a class='link' href='../fuchsia.data/'>fuchsia.data</a>/<a class='link' href='../fuchsia.data/#Dictionary'>Dictionary</a></code>
             </td>
-            <td><p>Information about the driver to start.</p>
+            <td><p>Information about the driver to start. Currently, we support the
+following entries:</p>
+<ol>
+<li>&quot;binary&quot;: a string containing the package-relative path to the
+driver binary.</li>
+<li>&quot;colocate&quot; (optional): a string containing &quot;true&quot; or &quot;false&quot;
+specifying whether the driver should be colocated in the same
+driver host as the driver that added |node|. If not specified, the
+driver will be launched in a new driver host.</li>
+</ol>
 </td>
         </tr><tr id="DriverStartArgs.ns">
             <td>4</td>
@@ -233,6 +214,34 @@ requested in the bind program.</p>
                 <code>request&lt;<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a>&gt;</code>
             </td>
             <td><p>The outgoing directory served by the driver.</p>
+</td>
+        </tr></table>
+
+### DriverSymbol {#DriverSymbol}
+
+
+*Defined in [fuchsia.driver.framework/topology.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.driver.framework/topology.fidl#17)*
+
+<p>Definition of a symbol provided by a driver, local to a driver host.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="DriverSymbol.name">
+            <td>1</td>
+            <td><code>name</code></td>
+            <td>
+                <code>string[128]</code>
+            </td>
+            <td><p>Name of the symbol.</p>
+</td>
+        </tr><tr id="DriverSymbol.address">
+            <td>2</td>
+            <td><code>address</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#vaddr'>vaddr</a></code>
+            </td>
+            <td><p>Virtual address of the symbol, within a driver host's process.</p>
 </td>
         </tr></table>
 
@@ -262,13 +271,13 @@ requested in the bind program.</p>
             </td>
             <td><p>FIDL services to offer to the driver that is bound to this node.</p>
 </td>
-        </tr><tr id="NodeAddArgs.protocols">
+        </tr><tr id="NodeAddArgs.symbols">
             <td>3</td>
-            <td><code>protocols</code></td>
+            <td><code>symbols</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#BanjoProtocol'>BanjoProtocol</a>&gt;[64]</code>
+                <code>vector&lt;<a class='link' href='#DriverSymbol'>DriverSymbol</a>&gt;[64]</code>
             </td>
-            <td><p>Banjo protocols to provide to the driver that is bound to this node.</p>
+            <td><p>Functions to provide to the driver that is bound to this node.</p>
 </td>
         </tr></table>
 
@@ -318,16 +327,16 @@ requested in the bind program.</p>
                 <td><code>uint8</code></td>
             <td></td>
         </tr>
-    <tr id="MAX_PROTOCOL_COUNT">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.driver.framework/topology.fidl#12">MAX_PROTOCOL_COUNT</a></td>
+    <tr id="MAX_SYMBOL_COUNT">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.driver.framework/topology.fidl#12">MAX_SYMBOL_COUNT</a></td>
             <td>
                     <code>64</code>
                 </td>
                 <td><code>uint8</code></td>
             <td></td>
         </tr>
-    <tr id="MAX_PROTOCOL_NAME_LENGTH">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.driver.framework/topology.fidl#13">MAX_PROTOCOL_NAME_LENGTH</a></td>
+    <tr id="MAX_SYMBOL_NAME_LENGTH">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.driver.framework/topology.fidl#13">MAX_SYMBOL_NAME_LENGTH</a></td>
             <td>
                     <code>128</code>
                 </td>

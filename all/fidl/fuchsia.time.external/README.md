@@ -213,7 +213,7 @@ that it may use to increase accuracy of time measurements.</p>
 ### Error {#Error}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.time.external/external.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.time.external/external.fidl#114)*
+*Defined in [fuchsia.time.external/external.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.time.external/external.fidl#116)*
 
 <p>Enum of reasons why producing a time sample failed.</p>
 
@@ -270,7 +270,7 @@ another request.</p>
 ### Status {#Status}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.time.external/external.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.time.external/external.fidl#91)*
+*Defined in [fuchsia.time.external/external.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.time.external/external.fidl#93)*
 
 <p>Enum of states a PullSource may be in.</p>
 
@@ -325,7 +325,7 @@ such as IO, FIDL, or memory allocation.</p>
 ### Properties {#Properties}
 
 
-*Defined in [fuchsia.time.external/external.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.time.external/external.fidl#140)*
+*Defined in [fuchsia.time.external/external.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.time.external/external.fidl#142)*
 
 <p>Device global properties a time source may use to help it sample time.</p>
 
@@ -360,6 +360,15 @@ which the time was measured.</p>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
             </td>
             <td><p>The monotonic time at which the sample was most valid. Must always be provided.</p>
+</td>
+        </tr><tr id="TimeSample.standard_deviation">
+            <td>3</td>
+            <td><code>standard_deviation</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
+            </td>
+            <td><p>The standard deviation representing the error distribution of the UTC measurement.
+Must always be provided.</p>
 </td>
         </tr></table>
 

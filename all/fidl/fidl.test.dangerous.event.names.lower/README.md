@@ -219,6 +219,16 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
+### bytes {#fidl.test.dangerous.event.names.lower/DangerousEvents.bytes}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
 ### case {#fidl.test.dangerous.event.names.lower/DangerousEvents.case}
 
 
@@ -1900,6 +1910,36 @@
     </table>
 
 ### union {#fidl.test.dangerous.event.names.lower/DangerousEvents.union}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+### unknown {#fidl.test.dangerous.event.names.lower/DangerousEvents.unknown}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+### unknown_bytes {#fidl.test.dangerous.event.names.lower/DangerousEvents.unknown_bytes}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+### unknown_data {#fidl.test.dangerous.event.names.lower/DangerousEvents.unknown_data}
 
 
 

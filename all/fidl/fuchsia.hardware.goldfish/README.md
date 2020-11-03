@@ -215,7 +215,7 @@ with a particular type of child driver, discussed next.</p>
 
 
 ## ControlDevice {#ControlDevice}
-*Defined in [fuchsia.hardware.goldfish/goldfish_control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.goldfish/goldfish_control.fidl#113)*
+*Defined in [fuchsia.hardware.goldfish/goldfish_control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.goldfish/goldfish_control.fidl#123)*
 
 <p>Interface for the Goldfish control driver providing color buffers and
 data buffers.</p>
@@ -691,7 +691,7 @@ drivers.</p>
 </table>
 
 ### ControlDevice_CreateBuffer2_Response {#ControlDevice_CreateBuffer2_Response}
-*Defined in [fuchsia.hardware.goldfish/goldfish_control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.goldfish/goldfish_control.fidl#157)*
+*Defined in [fuchsia.hardware.goldfish/goldfish_control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.goldfish/goldfish_control.fidl#167)*
 
 
 
@@ -751,13 +751,24 @@ Type: <code>uint32</code>
 ### ColorBufferFormatType {#ColorBufferFormatType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.goldfish/goldfish_control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.goldfish/goldfish_control.fidl#16)*
+*Defined in [fuchsia.hardware.goldfish/goldfish_control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.goldfish/goldfish_control.fidl#20)*
 
 <p>Color buffer formats.</p>
+<p>Goldfish control device accepts GL format values as &quot;internalFormat&quot;
+argument when creating color buffers. All format types should be
+defined using their format definitions in GL headers.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ColorBufferFormatType.RGBA">
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ColorBufferFormatType.LUMINANCE">
+            <td><code>LUMINANCE</code></td>
+            <td><code>6409</code></td>
+            <td></td>
+        </tr><tr id="ColorBufferFormatType.RG">
+            <td><code>RG</code></td>
+            <td><code>33319</code></td>
+            <td></td>
+        </tr><tr id="ColorBufferFormatType.RGBA">
             <td><code>RGBA</code></td>
             <td><code>6408</code></td>
             <td></td>
@@ -774,7 +785,7 @@ Type: <code>uint32</code>
 ### CreateBuffer2Params {#CreateBuffer2Params}
 
 
-*Defined in [fuchsia.hardware.goldfish/goldfish_control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.goldfish/goldfish_control.fidl#80)*
+*Defined in [fuchsia.hardware.goldfish/goldfish_control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.goldfish/goldfish_control.fidl#90)*
 
 <p>Input arguments of <code>ControlDevice.CreateBuffer2()</code> method.
 Includes necessary properties of a Vulkan-backed data buffer.</p>
@@ -826,7 +837,7 @@ bit, this argument is ignored.</p>
 ### CreateColorBuffer2Params {#CreateColorBuffer2Params}
 
 
-*Defined in [fuchsia.hardware.goldfish/goldfish_control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.goldfish/goldfish_control.fidl#34)*
+*Defined in [fuchsia.hardware.goldfish/goldfish_control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.goldfish/goldfish_control.fidl#44)*
 
 <p>Input arguments of <code>ControlDevice.CreateColorBuffer2()</code> method.
 Includes necessary properties of a Vulkan-backed color buffer.</p>
@@ -901,7 +912,7 @@ bit, this argument is ignored.</p>
 ## **UNIONS**
 
 ### ControlDevice_CreateBuffer2_Result {#ControlDevice_CreateBuffer2_Result}
-*Defined in [fuchsia.hardware.goldfish/goldfish_control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.goldfish/goldfish_control.fidl#157)*
+*Defined in [fuchsia.hardware.goldfish/goldfish_control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.goldfish/goldfish_control.fidl#167)*
 
 
 <table>
@@ -927,7 +938,7 @@ bit, this argument is ignored.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MEMORY_PROPERTY_DEVICE_LOCAL">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.goldfish/goldfish_control.fidl#26">MEMORY_PROPERTY_DEVICE_LOCAL</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.goldfish/goldfish_control.fidl#36">MEMORY_PROPERTY_DEVICE_LOCAL</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -939,7 +950,7 @@ is the most efficient for device access.</p>
 </td>
         </tr>
     <tr id="MEMORY_PROPERTY_HOST_VISIBLE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.goldfish/goldfish_control.fidl#30">MEMORY_PROPERTY_HOST_VISIBLE</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.goldfish/goldfish_control.fidl#40">MEMORY_PROPERTY_HOST_VISIBLE</a></td>
             <td>
                     <code>2</code>
                 </td>

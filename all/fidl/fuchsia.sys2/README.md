@@ -693,7 +693,7 @@ provider (i.e., the framework) and no one else.</p>
 ## **STRUCTS**
 
 ### ChildRef {#ChildRef}
-*Defined in [fuchsia.sys2/relative_refs.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/relative_refs.fidl#29)*
+*Defined in [fuchsia.sys2/relative_refs.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/relative_refs.fidl#28)*
 
 <p>A reference to one of the component's child instances.</p>
 
@@ -723,7 +723,7 @@ a component declaration. Optional.</p>
 </table>
 
 ### CollectionRef {#CollectionRef}
-*Defined in [fuchsia.sys2/relative_refs.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/relative_refs.fidl#41)*
+*Defined in [fuchsia.sys2/relative_refs.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/relative_refs.fidl#40)*
 
 <p>A reference to one of the component's collections.</p>
 
@@ -773,7 +773,7 @@ a component declaration. Optional.</p>
 </table>
 
 ### FrameworkRef {#FrameworkRef}
-*Defined in [fuchsia.sys2/relative_refs.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/relative_refs.fidl#51)*
+*Defined in [fuchsia.sys2/relative_refs.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/relative_refs.fidl#45)*
 
 <p>A reference to the component framework itself.</p>
 
@@ -801,7 +801,7 @@ Keys must be unique and sorted in lexicographically increasing order.</p>
 </table>
 
 ### ParentRef {#ParentRef}
-*Defined in [fuchsia.sys2/relative_refs.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/relative_refs.fidl#21)*
+*Defined in [fuchsia.sys2/relative_refs.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/relative_refs.fidl#20)*
 
 <p>A reference to a component’s parent instance.</p>
 
@@ -847,30 +847,13 @@ Keys must be unique and sorted in lexicographically increasing order.</p>
 </table>
 
 ### SelfRef {#SelfRef}
-*Defined in [fuchsia.sys2/relative_refs.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/relative_refs.fidl#25)*
+*Defined in [fuchsia.sys2/relative_refs.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/relative_refs.fidl#24)*
 
 <p>A reference to the component itself.</p>
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### StorageRef {#StorageRef}
-*Defined in [fuchsia.sys2/relative_refs.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/relative_refs.fidl#46)*
-
-<p>A reference to one of the component's storage sections.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StorageRef.name">
-            <td><code>name</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
 </table>
 
 ### Vector {#Vector}
@@ -1108,33 +1091,6 @@ Type: <code>uint32</code>
             <td><p>Start component instance as soon as parent starts. This mode is only
 supported for statically declared children -- a dynamic instance may only be
 started by binding to it.</p>
-</td>
-        </tr></table>
-
-### StorageType {#StorageType}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.sys2/capability_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/capability_decl.fidl#21)*
-
-<p>The type of storage offered or used by a component.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="StorageType.DATA">
-            <td><code>DATA</code></td>
-            <td><code>1</code></td>
-            <td><p>Persistent data storage.</p>
-</td>
-        </tr><tr id="StorageType.CACHE">
-            <td><code>CACHE</code></td>
-            <td><code>2</code></td>
-            <td><p>Cache storage that may be deleted at any time by the system.</p>
-</td>
-        </tr><tr id="StorageType.META">
-            <td><code>META</code></td>
-            <td><code>3</code></td>
-            <td><p>Meta storage that will be used by component manager to persist metadata
-and other information about the component</p>
 </td>
         </tr></table>
 
@@ -1651,7 +1607,7 @@ runtime.</p>
 ### DirectoryDecl {#DirectoryDecl}
 
 
-*Defined in [fuchsia.sys2/capability_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/capability_decl.fidl#61)*
+*Defined in [fuchsia.sys2/capability_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/capability_decl.fidl#48)*
 
 <p>Declares a directory capability backed by this component.</p>
 <p>To learn more about directories, see:
@@ -1664,7 +1620,7 @@ https://fuchsia.dev/fuchsia-src/glossary#directory</p>
             <td>1</td>
             <td><code>name</code></td>
             <td>
-                <code>string[100]</code>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
             </td>
             <td><p>The name of this directory.</p>
 </td>
@@ -1854,7 +1810,7 @@ This is a placeholder pending further internal component manager refactors.</p>
 ### ExposeDirectoryDecl {#ExposeDirectoryDecl}
 
 
-*Defined in [fuchsia.sys2/expose_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/expose_decl.fidl#68)*
+*Defined in [fuchsia.sys2/expose_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/expose_decl.fidl#66)*
 
 <p>Declares a directory exposed to a component's containing realm, such as a
 directory exposed by the component or one of its children at runtime.</p>
@@ -1871,13 +1827,13 @@ directory exposed by the component or one of its children at runtime.</p>
             <td><p>The provider of the capability relative to the component itself. Must
 be <code>self</code> or <code>child</code>.</p>
 </td>
-        </tr><tr id="ExposeDirectoryDecl.source_path">
+        </tr><tr id="ExposeDirectoryDecl.source_name">
             <td>2</td>
-            <td><code>source_path</code></td>
+            <td><code>source_name</code></td>
             <td>
-                <code>string[1024]</code>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
             </td>
-            <td><p>Path identifying the directory, by which it was presented to this
+            <td><p>Name identifying the directory, by which it was presented to this
 component.</p>
 </td>
         </tr><tr id="ExposeDirectoryDecl.target">
@@ -1889,14 +1845,13 @@ component.</p>
             <td><p>The destination to which the directory is exposed: either the component's realm or the
 framework.</p>
 </td>
-        </tr><tr id="ExposeDirectoryDecl.target_path">
+        </tr><tr id="ExposeDirectoryDecl.target_name">
             <td>4</td>
-            <td><code>target_path</code></td>
+            <td><code>target_name</code></td>
             <td>
-                <code>string[1024]</code>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
             </td>
-            <td><p>The path by which the capability is being exposed.</p>
-<p>Must be an absolute path starting with /.</p>
+            <td><p>The name by which the capability is being exposed.</p>
 </td>
         </tr><tr id="ExposeDirectoryDecl.rights">
             <td>5</td>
@@ -1939,13 +1894,13 @@ https://fuchsia.dev/fuchsia-src/glossary#protocol</p>
             <td><p>The provider of the capability relative to the component itself. Must
 be <code>self</code> or <code>child</code>.</p>
 </td>
-        </tr><tr id="ExposeProtocolDecl.source_path">
+        </tr><tr id="ExposeProtocolDecl.source_name">
             <td>2</td>
-            <td><code>source_path</code></td>
+            <td><code>source_name</code></td>
             <td>
-                <code>string[1024]</code>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
             </td>
-            <td><p>Path identifying the protocol, by which it was presented to this
+            <td><p>Name identifying the protocol, by which it was presented to this
 component.</p>
 </td>
         </tr><tr id="ExposeProtocolDecl.target">
@@ -1957,21 +1912,20 @@ component.</p>
             <td><p>The destination to which the protocol is exposed: either the component's
 realm or the framework.</p>
 </td>
-        </tr><tr id="ExposeProtocolDecl.target_path">
+        </tr><tr id="ExposeProtocolDecl.target_name">
             <td>4</td>
-            <td><code>target_path</code></td>
+            <td><code>target_name</code></td>
             <td>
-                <code>string[1024]</code>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
             </td>
-            <td><p>The path by which the capability is being exposed.</p>
-<p>Must be an absolute path starting with /.</p>
+            <td><p>The name by which the capability is being exposed.</p>
 </td>
         </tr></table>
 
 ### ExposeResolverDecl {#ExposeResolverDecl}
 
 
-*Defined in [fuchsia.sys2/expose_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/expose_decl.fidl#114)*
+*Defined in [fuchsia.sys2/expose_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/expose_decl.fidl#110)*
 
 <p>Declares a resolver exposed to a component's containing realm, such as a
 resolver exposed by the component or one of its children at runtime.</p>
@@ -2018,7 +1972,7 @@ framework.</p>
 ### ExposeRunnerDecl {#ExposeRunnerDecl}
 
 
-*Defined in [fuchsia.sys2/expose_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/expose_decl.fidl#96)*
+*Defined in [fuchsia.sys2/expose_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/expose_decl.fidl#92)*
 
 <p>Declares a runner exposed to a component's containing realm, such as a
 runner exposed by the component or one of its children at runtime.</p>
@@ -2159,7 +2113,7 @@ framework.</p>
 ### OfferDirectoryDecl {#OfferDirectoryDecl}
 
 
-*Defined in [fuchsia.sys2/offer_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/offer_decl.fidl#86)*
+*Defined in [fuchsia.sys2/offer_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/offer_decl.fidl#84)*
 
 <p>Declares a directory offered by a component to one of its children, which
 may have been offered by the component's containing realm, the component
@@ -2177,13 +2131,13 @@ itself, or one of its other children.</p>
             <td><p>The provider of the capability relative to the component itself. Must be
 <code>parent</code>, <code>self</code>, or <code>child</code>.</p>
 </td>
-        </tr><tr id="OfferDirectoryDecl.source_path">
+        </tr><tr id="OfferDirectoryDecl.source_name">
             <td>2</td>
-            <td><code>source_path</code></td>
+            <td><code>source_name</code></td>
             <td>
-                <code>string[1024]</code>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
             </td>
-            <td><p>Path identifying the directory being offered.</p>
+            <td><p>Name identifying the directory being offered.</p>
 </td>
         </tr><tr id="OfferDirectoryDecl.target">
             <td>3</td>
@@ -2194,14 +2148,13 @@ itself, or one of its other children.</p>
             <td><p>Reference to the target of the capability. Must be <code>child</code> or
 <code>collection</code>.</p>
 </td>
-        </tr><tr id="OfferDirectoryDecl.target_path">
+        </tr><tr id="OfferDirectoryDecl.target_name">
             <td>4</td>
-            <td><code>target_path</code></td>
+            <td><code>target_name</code></td>
             <td>
-                <code>string[1024]</code>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
             </td>
-            <td><p>The path under which the capability is being offered.</p>
-<p>Must be an absolute path starting with /.</p>
+            <td><p>The name by which the capability is being offered.</p>
 </td>
         </tr><tr id="OfferDirectoryDecl.rights">
             <td>5</td>
@@ -2235,7 +2188,7 @@ point.</p>
 ### OfferEventDecl {#OfferEventDecl}
 
 
-*Defined in [fuchsia.sys2/offer_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/offer_decl.fidl#170)*
+*Defined in [fuchsia.sys2/offer_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/offer_decl.fidl#169)*
 
 <p>Declares an event offered by a component.</p>
 
@@ -2308,13 +2261,13 @@ https://fuchsia.dev/fuchsia-src/glossary#protocol</p>
             <td><p>The provider of the capability relative to the component itself. Must be
 <code>parent</code>, <code>self</code>, or <code>child</code>.</p>
 </td>
-        </tr><tr id="OfferProtocolDecl.source_path">
+        </tr><tr id="OfferProtocolDecl.source_name">
             <td>2</td>
-            <td><code>source_path</code></td>
+            <td><code>source_name</code></td>
             <td>
-                <code>string[1024]</code>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
             </td>
-            <td><p>Path identifying the legacy service being offered.</p>
+            <td><p>Name identifying the protocol being offered.</p>
 </td>
         </tr><tr id="OfferProtocolDecl.target">
             <td>3</td>
@@ -2324,14 +2277,13 @@ https://fuchsia.dev/fuchsia-src/glossary#protocol</p>
             </td>
             <td><p>Reference to the target. Must be <code>child</code> or <code>collection</code>.</p>
 </td>
-        </tr><tr id="OfferProtocolDecl.target_path">
+        </tr><tr id="OfferProtocolDecl.target_name">
             <td>4</td>
-            <td><code>target_path</code></td>
+            <td><code>target_name</code></td>
             <td>
-                <code>string[1024]</code>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
             </td>
-            <td><p>The path under which the capability is being offered.</p>
-<p>Must be an absolute path starting with /.</p>
+            <td><p>The name by which the capability is being offered.</p>
 </td>
         </tr><tr id="OfferProtocolDecl.dependency_type">
             <td>5</td>
@@ -2348,7 +2300,7 @@ point.</p>
 ### OfferResolverDecl {#OfferResolverDecl}
 
 
-*Defined in [fuchsia.sys2/offer_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/offer_decl.fidl#153)*
+*Defined in [fuchsia.sys2/offer_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/offer_decl.fidl#152)*
 
 <p>Declares a resolver capability offered by a component to one of its children, which
 may have been offered by the component's containing realm, the component itself,
@@ -2396,7 +2348,7 @@ or one of its other children.</p>
 ### OfferRunnerDecl {#OfferRunnerDecl}
 
 
-*Defined in [fuchsia.sys2/offer_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/offer_decl.fidl#134)*
+*Defined in [fuchsia.sys2/offer_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/offer_decl.fidl#133)*
 
 <p>Declares a runner offered by a component to one of its children, which may
 have been offered by the component's containing realm, the component itself,
@@ -2493,7 +2445,7 @@ https://fuchsia.dev/fuchsia-src/glossary#service</p>
 ### OfferStorageDecl {#OfferStorageDecl}
 
 
-*Defined in [fuchsia.sys2/offer_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/offer_decl.fidl#119)*
+*Defined in [fuchsia.sys2/offer_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/offer_decl.fidl#115)*
 
 <p>Declares a storage capability offered by a component to one of its children,
 such as meta storage offered by the component's containing realm or cache
@@ -2502,13 +2454,13 @@ storage offered by the component itself.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr id="OfferStorageDecl.type">
+    <tr id="OfferStorageDecl.source_name">
             <td>1</td>
-            <td><code>type</code></td>
+            <td><code>source_name</code></td>
             <td>
-                <code><a class='link' href='#StorageType'>StorageType</a></code>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
             </td>
-            <td><p>The type of storage being offered.</p>
+            <td><p>The name of the storage capability being offered</p>
 </td>
         </tr><tr id="OfferStorageDecl.source">
             <td>2</td>
@@ -2526,6 +2478,14 @@ storage offered by the component itself.</p>
             </td>
             <td><p>Reference to the target of the capability. Must be <code>child</code> or
 <code>collection</code>.</p>
+</td>
+        </tr><tr id="OfferStorageDecl.target_name">
+            <td>4</td>
+            <td><code>target_name</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
+            </td>
+            <td><p>The name the storage capability is being offered as</p>
 </td>
         </tr></table>
 
@@ -2561,7 +2521,7 @@ storage offered by the component itself.</p>
 ### ProtocolDecl {#ProtocolDecl}
 
 
-*Defined in [fuchsia.sys2/capability_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/capability_decl.fidl#49)*
+*Defined in [fuchsia.sys2/capability_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/capability_decl.fidl#36)*
 
 <p>Declares a protocol capability backed by this component.</p>
 <p>To learn more about protocols, see:
@@ -2574,7 +2534,7 @@ https://fuchsia.dev/fuchsia-src/glossary#protocol</p>
             <td>1</td>
             <td><code>name</code></td>
             <td>
-                <code>string[100]</code>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
             </td>
             <td><p>The name of this protocol.</p>
 </td>
@@ -2615,7 +2575,7 @@ https://fuchsia.dev/fuchsia-src/glossary#protocol</p>
 ### ResolverDecl {#ResolverDecl}
 
 
-*Defined in [fuchsia.sys2/capability_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/capability_decl.fidl#103)*
+*Defined in [fuchsia.sys2/capability_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/capability_decl.fidl#92)*
 
 <p>Declares a resolver which is responsible for resolving component URLs to actual components.
 See <code>fuchsia.sys2.ComponentResolver</code> for the protocol resolvers are expected to implement.</p>
@@ -2686,7 +2646,7 @@ lowercase ASCII letters, digits, <code>+</code>, <code>-</code>, and <code>.</co
 ### RunnerDecl {#RunnerDecl}
 
 
-*Defined in [fuchsia.sys2/capability_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/capability_decl.fidl#89)*
+*Defined in [fuchsia.sys2/capability_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/capability_decl.fidl#78)*
 
 <p>Declares a runner capability backed by a service.</p>
 
@@ -2801,7 +2761,7 @@ defined by this component.</p>
 ### ServiceDecl {#ServiceDecl}
 
 
-*Defined in [fuchsia.sys2/capability_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/capability_decl.fidl#37)*
+*Defined in [fuchsia.sys2/capability_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/capability_decl.fidl#24)*
 
 <p>Declares a service capability backed by this component.</p>
 <p>To learn more about services, see:
@@ -2814,7 +2774,7 @@ https://fuchsia.dev/fuchsia-src/glossary#service</p>
             <td>1</td>
             <td><code>name</code></td>
             <td>
-                <code>string[100]</code>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
             </td>
             <td><p>The name of this service.</p>
 </td>
@@ -2890,7 +2850,7 @@ of the ComponentController protocol.</p>
 ### StorageDecl {#StorageDecl}
 
 
-*Defined in [fuchsia.sys2/capability_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/capability_decl.fidl#74)*
+*Defined in [fuchsia.sys2/capability_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/capability_decl.fidl#61)*
 
 <p>Declares a storage capability backed by a directory from which data, cache,
 or meta storage can be offered.</p>
@@ -2912,18 +2872,25 @@ or meta storage can be offered.</p>
             <td>
                 <code><a class='link' href='#Ref'>Ref</a></code>
             </td>
-            <td><p>The provider of the underlying directory capability relative to the
+            <td><p>The provider of the backing directory capability relative to the
 component itself. Must be <code>parent</code>, <code>self</code>, or <code>child</code>.</p>
 </td>
-        </tr><tr id="StorageDecl.source_path">
+        </tr><tr id="StorageDecl.backing_dir">
             <td>3</td>
-            <td><code>source_path</code></td>
+            <td><code>backing_dir</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
+            </td>
+            <td><p>The name of the directory capability from <code>source</code> that backs the
+storage.</p>
+</td>
+        </tr><tr id="StorageDecl.subdir">
+            <td>4</td>
+            <td><code>subdir</code></td>
             <td>
                 <code>string[1024]</code>
             </td>
-            <td><p>The incoming path to the directory capability. If &quot;source == SELF&quot;, this
-is a path in the component's outgoing directory. Otherwise, it is the
-path by which the capability was presented to the component.</p>
+            <td><p>The subdirectory of the source directory that will back the storage</p>
 </td>
         </tr></table>
 
@@ -2947,13 +2914,13 @@ component's environment.</p>
             <td><p>The provider of the directory relative to the component itself. Must
 be <code>parent</code> or <code>framework</code>.</p>
 </td>
-        </tr><tr id="UseDirectoryDecl.source_path">
+        </tr><tr id="UseDirectoryDecl.source_name">
             <td>2</td>
-            <td><code>source_path</code></td>
+            <td><code>source_name</code></td>
             <td>
-                <code>string[1024]</code>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
             </td>
-            <td><p>Path identifying the directory, by which it was presented to this
+            <td><p>Name identifying the directory, by which it was presented to this
 component.</p>
 </td>
         </tr><tr id="UseDirectoryDecl.target_path">
@@ -2987,7 +2954,7 @@ namespace.</p>
 ### UseEventDecl {#UseEventDecl}
 
 
-*Defined in [fuchsia.sys2/use_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/use_decl.fidl#111)*
+*Defined in [fuchsia.sys2/use_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/use_decl.fidl#112)*
 
 <p>Declares an event used by a component.</p>
 
@@ -3032,7 +2999,7 @@ for some events.</p>
 ### UseEventStreamDecl {#UseEventStreamDecl}
 
 
-*Defined in [fuchsia.sys2/use_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/use_decl.fidl#127)*
+*Defined in [fuchsia.sys2/use_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/use_decl.fidl#128)*
 
 <p>Declares a static EventStream used by a component.</p>
 
@@ -3064,10 +3031,10 @@ Note: This vector must be non-empty.</p>
 
 *Defined in [fuchsia.sys2/use_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/use_decl.fidl#49)*
 
-<p>Declares a legacy service used by a component, which was offered to the
+<p>Declares a protocol used by a component, which was offered to the
 component's environment.</p>
-<p>A legacy service is a service with a single instance, provided by a single
-FIDL protocol.</p>
+<p>A protocol is a service with a single instance, provided by a single FIDL
+protocol.</p>
 
 
 <table>
@@ -3078,16 +3045,16 @@ FIDL protocol.</p>
             <td>
                 <code><a class='link' href='#Ref'>Ref</a></code>
             </td>
-            <td><p>The provider of the legacy service relative to the component itself.
+            <td><p>The provider of the protocol relative to the component itself.
 Must be <code>parent</code> or <code>framework</code>.</p>
 </td>
-        </tr><tr id="UseProtocolDecl.source_path">
+        </tr><tr id="UseProtocolDecl.source_name">
             <td>2</td>
-            <td><code>source_path</code></td>
+            <td><code>source_name</code></td>
             <td>
-                <code>string[1024]</code>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
             </td>
-            <td><p>Path identifying the legacy service, by which it was presented to this
+            <td><p>Name identifying the protocol, by which it was presented to this
 component.</p>
 </td>
         </tr><tr id="UseProtocolDecl.target_path">
@@ -3105,7 +3072,7 @@ namespace.</p>
 ### UseRunnerDecl {#UseRunnerDecl}
 
 
-*Defined in [fuchsia.sys2/use_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/use_decl.fidl#104)*
+*Defined in [fuchsia.sys2/use_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/use_decl.fidl#105)*
 
 <p>Declares a runner used by a component, which was offered to the component's
 environment.</p>
@@ -3178,13 +3145,14 @@ environment.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr id="UseStorageDecl.type">
+    <tr id="UseStorageDecl.source_name">
             <td>1</td>
-            <td><code>type</code></td>
+            <td><code>source_name</code></td>
             <td>
-                <code><a class='link' href='#StorageType'>StorageType</a></code>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
             </td>
-            <td><p>Type of storage used by the component.</p>
+            <td><p>Name identifying the storage, by which it was presented to this
+component.</p>
 </td>
         </tr><tr id="UseStorageDecl.target_path">
             <td>2</td>
@@ -3193,7 +3161,7 @@ environment.</p>
                 <code>string[1024]</code>
             </td>
             <td><p>The path where the capability should be installed in the component's
-namespace. Must not be set if <code>type</code> is <code>META</code>.</p>
+namespace.</p>
 <p>Must be an absolute path starting with /.</p>
 </td>
         </tr></table>
@@ -3701,12 +3669,6 @@ component.</p>
             <td><code>collection</code></td>
             <td>
                 <code><a class='link' href='#CollectionRef'>CollectionRef</a></code>
-            </td>
-            <td></td>
-        </tr><tr id="Ref.storage">
-            <td><code>storage</code></td>
-            <td>
-                <code><a class='link' href='#StorageRef'>StorageRef</a></code>
             </td>
             <td></td>
         </tr><tr id="Ref.framework">

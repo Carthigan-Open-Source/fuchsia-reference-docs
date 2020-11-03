@@ -114,6 +114,56 @@ Look at zx_debug_send_command syscall handling to find valid values.</p>
             </td>
         </tr></table>
 
+## IoportResource {#IoportResource}
+*Defined in [fuchsia.kernel/ioport-resource.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kernel/ioport-resource.fidl#11)*
+
+<p>Protocol for providing an IO Port resource with access to all valid ranges.</p>
+
+### Get {#fuchsia.kernel/IoportResource.Get}
+
+<p>Get the IO Port resource handle.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>ioport_resource</code></td>
+            <td>
+                <code>handle&lt;resource&gt;</code>
+            </td>
+        </tr></table>
+
+## IrqResource {#IrqResource}
+*Defined in [fuchsia.kernel/irq-resource.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kernel/irq-resource.fidl#11)*
+
+<p>Protocol for providing an IRQ resource with access to all valid ranges.</p>
+
+### Get {#fuchsia.kernel/IrqResource.Get}
+
+<p>Get the IRQ resource handle.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>irq_resource</code></td>
+            <td>
+                <code>handle&lt;resource&gt;</code>
+            </td>
+        </tr></table>
+
 ## MexecBroker {#MexecBroker}
 *Defined in [fuchsia.kernel/kernel-mexec.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kernel/kernel-mexec.fidl#11)*
 
@@ -140,6 +190,108 @@ See fxbug.dev/31931 for the thoughts on deprecating mexec.</p>
         </tr></table>
 
 
+
+## MmioResource {#MmioResource}
+*Defined in [fuchsia.kernel/mmio-resource.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kernel/mmio-resource.fidl#11)*
+
+<p>Protocol for providing an MMIO resource with access to all valid ranges.</p>
+
+### Get {#fuchsia.kernel/MmioResource.Get}
+
+<p>Get the MMIO resource handle.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>mmio_resource</code></td>
+            <td>
+                <code>handle&lt;resource&gt;</code>
+            </td>
+        </tr></table>
+
+## RootJob {#RootJob}
+*Defined in [fuchsia.kernel/root-job.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kernel/root-job.fidl#13)*
+
+<p>Protocol for providing the root job.</p>
+<p>TODO(fxbug.dev/33856): Do not use this without first consulting the Zircon team.</p>
+
+### Get {#fuchsia.kernel/RootJob.Get}
+
+<p>Get the root <code>job</code>.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>job</code></td>
+            <td>
+                <code>handle&lt;job&gt;</code>
+            </td>
+        </tr></table>
+
+## RootJobForInspect {#RootJobForInspect}
+*Defined in [fuchsia.kernel/root-job.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kernel/root-job.fidl#21)*
+
+<p>Protocol for providing the root job with restricted rights, specifically:
+INSPECT | ENUMERATE | DUPLICATE | TRANSFER</p>
+
+### Get {#fuchsia.kernel/RootJobForInspect.Get}
+
+<p>Get the root <code>job</code>.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>job</code></td>
+            <td>
+                <code>handle&lt;job&gt;</code>
+            </td>
+        </tr></table>
+
+## SmcResource {#SmcResource}
+*Defined in [fuchsia.kernel/smc-resource.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kernel/smc-resource.fidl#11)*
+
+<p>Protocol for providing an SMC resource with access to all valid ranges.</p>
+
+### Get {#fuchsia.kernel/SmcResource.Get}
+
+<p>Get the SMC resource handle.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>smc_resource</code></td>
+            <td>
+                <code>handle&lt;resource&gt;</code>
+            </td>
+        </tr></table>
 
 ## Stats {#Stats}
 *Defined in [fuchsia.kernel/kernel-stats.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kernel/kernel-stats.fidl#57)*

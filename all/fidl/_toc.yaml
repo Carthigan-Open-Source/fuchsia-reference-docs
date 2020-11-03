@@ -61,10 +61,18 @@ toc:
     path: /reference/fidl/benchmarkfidlunion
   - title: bindingstest
     path: /reference/fidl/bindingstest
+  - title: bottom
+    path: /reference/fidl/bottom
   - title: componentmanager.test
     path: /reference/fidl/componentmanager.test
   - title: conformance
     path: /reference/fidl/conformance
+  - title: dependent
+    path: /reference/fidl/dependent
+  - title: example
+    path: /reference/fidl/example
+  - title: exampleusing
+    path: /reference/fidl/exampleusing
   - title: fidl.examples.alignment
     path: /reference/fidl/fidl.examples.alignment
   - title: fidl.examples.bindingstest
@@ -123,16 +131,28 @@ toc:
     path: /reference/fidl/fidl.service.test
   - title: fidl.test.after
     path: /reference/fidl/fidl.test.after
+  - title: fidl.test.arrays
+    path: /reference/fidl/fidl.test.arrays
   - title: fidl.test.before
     path: /reference/fidl/fidl.test.before
+  - title: fidl.test.bindingsdenylist
+    path: /reference/fidl/fidl.test.bindingsdenylist
+  - title: fidl.test.bits
+    path: /reference/fidl/fidl.test.bits
+  - title: fidl.test.byteandbytes
+    path: /reference/fidl/fidl.test.byteandbytes
   - title: fidl.test.coding
     path: /reference/fidl/fidl.test.coding
   - title: fidl.test.coding.fuchsia
     path: /reference/fidl/fidl.test.coding.fuchsia
+  - title: fidl.test.collision
+    path: /reference/fidl/fidl.test.collision
   - title: fidl.test.compatibility
     path: /reference/fidl/fidl.test.compatibility
   - title: fidl.test.components
     path: /reference/fidl/fidl.test.components
+  - title: fidl.test.consts
+    path: /reference/fidl/fidl.test.consts
   - title: fidl.test.dangerous.constants.camel
     path: /reference/fidl/fidl.test.dangerous.constants.camel
   - title: fidl.test.dangerous.constants.lower
@@ -213,14 +233,34 @@ toc:
     path: /reference/fidl/fidl.test.dangerous.using.upper
   - title: fidl.test.dart.benchmark
     path: /reference/fidl/fidl.test.dart.benchmark
+  - title: fidl.test.doccomments
+    path: /reference/fidl/fidl.test.doccomments
   - title: fidl.test.during
     path: /reference/fidl/fidl.test.during
+  - title: fidl.test.emptystruct
+    path: /reference/fidl/fidl.test.emptystruct
+  - title: fidl.test.encapsulatedstructs
+    path: /reference/fidl/fidl.test.encapsulatedstructs
+  - title: fidl.test.enum
+    path: /reference/fidl/fidl.test.enum
+  - title: fidl.test.error
+    path: /reference/fidl/fidl.test.error
+  - title: fidl.test.escaping
+    path: /reference/fidl/fidl.test.escaping
   - title: fidl.test.example.codingtables
     path: /reference/fidl/fidl.test.example.codingtables
   - title: fidl.test.example.codingtablesdeps
     path: /reference/fidl/fidl.test.example.codingtablesdeps
   - title: fidl.test.frobinator
     path: /reference/fidl/fidl.test.frobinator
+  - title: fidl.test.handles
+    path: /reference/fidl/fidl.test.handles
+  - title: fidl.test.handlesintypes
+    path: /reference/fidl/fidl.test.handlesintypes
+  - title: fidl.test.inheritance
+    path: /reference/fidl/fidl.test.inheritance
+  - title: fidl.test.inheritancewithrecursivedecl
+    path: /reference/fidl/fidl.test.inheritancewithrecursivedecl
   - title: fidl.test.llcpp.basictypes
     path: /reference/fidl/fidl.test.llcpp.basictypes
   - title: fidl.test.llcpp.controlflow
@@ -229,8 +269,30 @@ toc:
     path: /reference/fidl/fidl.test.llcpp.dirent
   - title: fidl.test.misc
     path: /reference/fidl/fidl.test.misc
+  - title: fidl.test.nullable
+    path: /reference/fidl/fidl.test.nullable
+  - title: fidl.test.padding
+    path: /reference/fidl/fidl.test.padding
+  - title: fidl.test.protocolrequest
+    path: /reference/fidl/fidl.test.protocolrequest
+  - title: fidl.test.protocols
+    path: /reference/fidl/fidl.test.protocols
+  - title: fidl.test.requestflexibleenvelope
+    path: /reference/fidl/fidl.test.requestflexibleenvelope
+  - title: fidl.test.service
+    path: /reference/fidl/fidl.test.service
+  - title: fidl.test.structs
+    path: /reference/fidl/fidl.test.structs
+  - title: fidl.test.table
+    path: /reference/fidl/fidl.test.table
+  - title: fidl.test.union
+    path: /reference/fidl/fidl.test.union
   - title: fidl.test.unionmigration
     path: /reference/fidl/fidl.test.unionmigration
+  - title: fidl.test.unionsandwich
+    path: /reference/fidl/fidl.test.unionsandwich
+  - title: fidl.test.vectors
+    path: /reference/fidl/fidl.test.vectors
   - title: fidl.types.test
     path: /reference/fidl/fidl.types.test
   - title: fuchsia.accessibility
@@ -241,12 +303,16 @@ toc:
     path: /reference/fidl/fuchsia.accessibility.semantics
   - title: fuchsia.accessibility.tts
     path: /reference/fidl/fuchsia.accessibility.tts
+  - title: fuchsia.appmgr
+    path: /reference/fidl/fuchsia.appmgr
   - title: fuchsia.auth
     path: /reference/fidl/fuchsia.auth
   - title: fuchsia.auth.oldtokens
     path: /reference/fidl/fuchsia.auth.oldtokens
   - title: fuchsia.blobfs
     path: /reference/fidl/fuchsia.blobfs
+  - title: fuchsia.blobfs.internal
+    path: /reference/fidl/fuchsia.blobfs.internal
   - title: fuchsia.bluetooth
     path: /reference/fidl/fuchsia.bluetooth
   - title: fuchsia.bluetooth.a2dp
@@ -281,6 +347,8 @@ toc:
     path: /reference/fidl/fuchsia.buttons
   - title: fuchsia.camera
     path: /reference/fidl/fuchsia.camera
+  - title: fuchsia.camera.gym
+    path: /reference/fidl/fuchsia.camera.gym
   - title: fuchsia.camera.test
     path: /reference/fidl/fuchsia.camera.test
   - title: fuchsia.camera2
@@ -353,6 +421,8 @@ toc:
     path: /reference/fidl/fuchsia.devicesettings
   - title: fuchsia.diagnostics
     path: /reference/fidl/fuchsia.diagnostics
+  - title: fuchsia.diagnostics.internal
+    path: /reference/fidl/fuchsia.diagnostics.internal
   - title: fuchsia.diagnostics.stream
     path: /reference/fidl/fuchsia.diagnostics.stream
   - title: fuchsia.diagnostics.test
@@ -361,6 +431,8 @@ toc:
     path: /reference/fidl/fuchsia.driver.framework
   - title: fuchsia.driver.test
     path: /reference/fidl/fuchsia.driver.test
+  - title: fuchsia.driverhost.test
+    path: /reference/fidl/fuchsia.driverhost.test
   - title: fuchsia.example.fostr
     path: /reference/fidl/fuchsia.example.fostr
   - title: fuchsia.examples
@@ -411,6 +483,8 @@ toc:
     path: /reference/fidl/fuchsia.hardware.adc
   - title: fuchsia.hardware.audio
     path: /reference/fidl/fuchsia.hardware.audio
+  - title: fuchsia.hardware.audio.codec
+    path: /reference/fidl/fuchsia.hardware.audio.codec
   - title: fuchsia.hardware.ax88179
     path: /reference/fidl/fuchsia.hardware.ax88179
   - title: fuchsia.hardware.backlight
@@ -467,6 +541,8 @@ toc:
     path: /reference/fidl/fuchsia.hardware.pci
   - title: fuchsia.hardware.power
     path: /reference/fidl/fuchsia.hardware.power
+  - title: fuchsia.hardware.power.sensor
+    path: /reference/fidl/fuchsia.hardware.power.sensor
   - title: fuchsia.hardware.power.statecontrol
     path: /reference/fidl/fuchsia.hardware.power.statecontrol
   - title: fuchsia.hardware.pty
@@ -707,6 +783,8 @@ toc:
     path: /reference/fidl/fuchsia.process.lifecycle
   - title: fuchsia.recovery
     path: /reference/fidl/fuchsia.recovery
+  - title: fuchsia.recovery.policy
+    path: /reference/fidl/fuchsia.recovery.policy
   - title: fuchsia.recovery.ui
     path: /reference/fidl/fuchsia.recovery.ui
   - title: fuchsia.router.config
@@ -803,6 +881,8 @@ toc:
     path: /reference/fidl/fuchsia.testing.sl4f
   - title: fuchsia.thermal
     path: /reference/fidl/fuchsia.thermal
+  - title: fuchsia.thermal.test
+    path: /reference/fidl/fuchsia.thermal.test
   - title: fuchsia.time
     path: /reference/fidl/fuchsia.time
   - title: fuchsia.time.external
@@ -941,6 +1021,10 @@ toc:
     path: /reference/fidl/llcpptest.transitional.test
   - title: measuretape
     path: /reference/fidl/measuretape
+  - title: middle
+    path: /reference/fidl/middle
+  - title: someotherlibrary
+    path: /reference/fidl/someotherlibrary
   - title: test.appmgr.integration
     path: /reference/fidl/test.appmgr.integration
   - title: test.component.mockrunner
@@ -957,6 +1041,8 @@ toc:
     path: /reference/fidl/test.fidlcodec.examples
   - title: test.fidlcodec.sys
     path: /reference/fidl/test.fidlcodec.sys
+  - title: test.fuchsia.flutter
+    path: /reference/fidl/test.fuchsia.flutter
   - title: test.fuchsia.service.foo
     path: /reference/fidl/test.fuchsia.service.foo
   - title: test.inspect.validate
@@ -981,5 +1067,9 @@ toc:
     path: /reference/fidl/test.processbuilder
   - title: test.sysmgr
     path: /reference/fidl/test.sysmgr
+  - title: test.time
+    path: /reference/fidl/test.time
+  - title: top
+    path: /reference/fidl/top
   - title: zx
     path: /reference/fidl/zx

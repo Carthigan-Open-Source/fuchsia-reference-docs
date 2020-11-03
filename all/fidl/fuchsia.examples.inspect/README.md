@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## FizzBuzz {#FizzBuzz}
-*Defined in [fuchsia.examples.inspect/fizzbuzz.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/examples/inspect/fidl/fizzbuzz.test.fidl#9)*
+*Defined in [fuchsia.examples.inspect/fizzbuzz.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/examples/diagnostics/inspect/codelab/fidl/fizzbuzz.test.fidl#9)*
 
 
 ### Execute {#fuchsia.examples.inspect/FizzBuzz.Execute}
@@ -34,7 +34,7 @@
         </tr></table>
 
 ## Reverser {#Reverser}
-*Defined in [fuchsia.examples.inspect/reverser.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/examples/inspect/fidl/reverser.test.fidl#10)*
+*Defined in [fuchsia.examples.inspect/reverser.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/examples/diagnostics/inspect/codelab/fidl/reverser.test.fidl#10)*
 
 
 ### Reverse {#fuchsia.examples.inspect/Reverser.Reverse}

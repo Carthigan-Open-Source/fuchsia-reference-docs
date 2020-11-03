@@ -450,6 +450,22 @@ This field is optional when joining, forming, or provisioning.</p>
             </td>
             <td><p>PANID for 802.14.5-based networks (or the equivalent).</p>
 </td>
+        </tr><tr id="Identity.mesh_local_prefix">
+            <td>6</td>
+            <td><code>mesh_local_prefix</code></td>
+            <td>
+                <code><a class='link' href='#Ipv6Prefix'>Ipv6Prefix</a></code>
+            </td>
+            <td><p>IPv6 Mesh-local prefix.</p>
+<p>This parameter allows you to determine the mesh-local
+IPv6 prefix for the current network, or to specify one
+when provisioning the interface for a network or forming
+a new network.</p>
+<p>The prefix length is always 64 bits, so only the upper
+64 bits of the value are used: the least significant bits
+must be ignored when read and zero when set.</p>
+<p>This field is ignored when supplied to <code>JoinNetwork()</code>.</p>
+</td>
         </tr></table>
 
 
@@ -496,7 +512,7 @@ is a 16-byte value.</p>
             <td></td>
         </tr>
     <tr id="CHANNEL_UNSPECIFIED">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/misc.fidl#9">CHANNEL_UNSPECIFIED</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/misc.fidl#11">CHANNEL_UNSPECIFIED</a></td>
             <td>
                     <code>65535</code>
                 </td>
@@ -504,7 +520,7 @@ is a 16-byte value.</p>
             <td></td>
         </tr>
     <tr id="LQI_UNSPECIFIED">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/misc.fidl#7">LQI_UNSPECIFIED</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/misc.fidl#9">LQI_UNSPECIFIED</a></td>
             <td>
                     <code>0</code>
                 </td>
@@ -512,7 +528,7 @@ is a 16-byte value.</p>
             <td></td>
         </tr>
     <tr id="MAX_CHANNELS">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/misc.fidl#11">MAX_CHANNELS</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/misc.fidl#13">MAX_CHANNELS</a></td>
             <td>
                     <code>100</code>
                 </td>
@@ -520,7 +536,7 @@ is a 16-byte value.</p>
             <td></td>
         </tr>
     <tr id="MAX_NET_TYPE_LEN">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/misc.fidl#12">MAX_NET_TYPE_LEN</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/misc.fidl#14">MAX_NET_TYPE_LEN</a></td>
             <td>
                     <code>64</code>
                 </td>
@@ -528,31 +544,31 @@ is a 16-byte value.</p>
             <td></td>
         </tr>
     <tr id="NET_TYPE_RAW_6LOWPAN">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/misc.fidl#17">NET_TYPE_RAW_6LOWPAN</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/misc.fidl#19">NET_TYPE_RAW_6LOWPAN</a></td>
             <td><code>fuchsia.lowpan.net_type.6lowpan</code></td>
                     <td><code>String</code></td>
             <td></td>
         </tr>
     <tr id="NET_TYPE_THREAD_1_X">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/misc.fidl#14">NET_TYPE_THREAD_1_X</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/misc.fidl#16">NET_TYPE_THREAD_1_X</a></td>
             <td><code>org.threadgroup.std.thread.1</code></td>
                     <td><code>String</code></td>
             <td></td>
         </tr>
     <tr id="NET_TYPE_UNKNOWN_802_15_4_PID">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/misc.fidl#16">NET_TYPE_UNKNOWN_802_15_4_PID</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/misc.fidl#18">NET_TYPE_UNKNOWN_802_15_4_PID</a></td>
             <td><code>fuchsia.lowpan.net_type.802.15.4.pid</code></td>
                     <td><code>String</code></td>
             <td></td>
         </tr>
     <tr id="NET_TYPE_ZIGBEE_IP_1_X">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/misc.fidl#15">NET_TYPE_ZIGBEE_IP_1_X</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/misc.fidl#17">NET_TYPE_ZIGBEE_IP_1_X</a></td>
             <td><code>org.zigbee.std.zigbee-ip.1</code></td>
                     <td><code>String</code></td>
             <td></td>
         </tr>
     <tr id="RSSI_UNSPECIFIED">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/misc.fidl#8">RSSI_UNSPECIFIED</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/misc.fidl#10">RSSI_UNSPECIFIED</a></td>
             <td>
                     <code>-128</code>
                 </td>
@@ -568,12 +584,17 @@ is a 16-byte value.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ChannelIndex">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/misc.fidl#21">ChannelIndex</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/misc.fidl#23">ChannelIndex</a></td>
             <td>
                 <code>uint16</code></td>
             <td></td>
+        </tr><tr id="Ipv6Prefix">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/misc.fidl#25">Ipv6Prefix</a></td>
+            <td>
+                <code>fuchsia.net/Ipv6Address</code></td>
+            <td></td>
         </tr><tr id="NetworkType">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/misc.fidl#19">NetworkType</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/misc.fidl#21">NetworkType</a></td>
             <td>
                 <code>string</code>[<code><a class='link' href='#MAX_NET_TYPE_LEN'>MAX_NET_TYPE_LEN</a></code>]</td>
             <td></td>

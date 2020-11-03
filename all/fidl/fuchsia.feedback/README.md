@@ -211,6 +211,8 @@ e.g., not intended to be used for telemetry.</p>
 ### GetId {#fuchsia.feedback/DeviceIdProvider.GetId}
 
 <p>Returns the device's feedback ID.</p>
+<p>This method follows the hanging-get pattern and won't return a value until the ID since the
+last call has changed.</p>
 
 #### Request
 <table>
@@ -629,6 +631,8 @@ server causing a crash in a high-level UI widget.</p>
 <p>Unlike the event ID, crash reports sharing the same signature correspond to the same crash,
 but happening over multiple events, e.g., a null pointer exception in a server whenever
 asked the same request.</p>
+<p>Must match [a-z-]+, i.e. only lowercase letters and hyphens or this will result in a
+ZX_ERR_INVALID_ARGS epitaph.</p>
 </td>
         </tr></table>
 
@@ -705,7 +709,7 @@ always have a value this field is provided.</p>
 ### NativeCrashReport {#NativeCrashReport}
 
 
-*Defined in [fuchsia.feedback/crash_reporter.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/crash_reporter.fidl#88)*
+*Defined in [fuchsia.feedback/crash_reporter.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/crash_reporter.fidl#91)*
 
 <p>Represents a crash report for a native exception out of which the client has built a minidump.</p>
 
@@ -725,7 +729,7 @@ always have a value this field is provided.</p>
 ### RuntimeCrashReport {#RuntimeCrashReport}
 
 
-*Defined in [fuchsia.feedback/crash_reporter.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/crash_reporter.fidl#97)*
+*Defined in [fuchsia.feedback/crash_reporter.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/crash_reporter.fidl#100)*
 
 <p>Represents a crash report for a runtime exception, applicable to most languages.</p>
 
@@ -871,7 +875,7 @@ attachments for a given type of crashes, e.g., a <code>RuntimeCrashReport</code>
             <td></td>
         </tr>
     <tr id="MAX_EXCEPTION_MESSAGE_LENGTH">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/crash_reporter.fidl#94">MAX_EXCEPTION_MESSAGE_LENGTH</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/crash_reporter.fidl#97">MAX_EXCEPTION_MESSAGE_LENGTH</a></td>
             <td>
                     <code>2048</code>
                 </td>
@@ -879,7 +883,7 @@ attachments for a given type of crashes, e.g., a <code>RuntimeCrashReport</code>
             <td></td>
         </tr>
     <tr id="MAX_EXCEPTION_TYPE_LENGTH">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/crash_reporter.fidl#93">MAX_EXCEPTION_TYPE_LENGTH</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/crash_reporter.fidl#96">MAX_EXCEPTION_TYPE_LENGTH</a></td>
             <td>
                     <code>128</code>
                 </td>

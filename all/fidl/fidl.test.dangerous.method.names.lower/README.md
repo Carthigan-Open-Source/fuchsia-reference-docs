@@ -219,6 +219,16 @@
 
 
 
+### bytes {#fidl.test.dangerous.method.names.lower/DangerousMethods.bytes}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+
 ### case {#fidl.test.dangerous.method.names.lower/DangerousMethods.case}
 
 
@@ -1900,6 +1910,36 @@
 
 
 ### union {#fidl.test.dangerous.method.names.lower/DangerousMethods.union}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+
+### unknown {#fidl.test.dangerous.method.names.lower/DangerousMethods.unknown}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+
+### unknown_bytes {#fidl.test.dangerous.method.names.lower/DangerousMethods.unknown_bytes}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+
+### unknown_data {#fidl.test.dangerous.method.names.lower/DangerousMethods.unknown_data}
 
 
 #### Request

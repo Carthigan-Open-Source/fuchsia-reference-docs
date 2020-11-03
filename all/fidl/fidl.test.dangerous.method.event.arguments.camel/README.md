@@ -1944,6 +1944,66 @@
             </td>
         </tr></table>
 
+### Event214 {#fidl.test.dangerous.method.event.arguments.camel/DangerousResponseArguments.Event214}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Bytes</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Event215 {#fidl.test.dangerous.method.event.arguments.camel/DangerousResponseArguments.Event215}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Unknown</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Event216 {#fidl.test.dangerous.method.event.arguments.camel/DangerousResponseArguments.Event216}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>UnknownBytes</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Event217 {#fidl.test.dangerous.method.event.arguments.camel/DangerousResponseArguments.Event217}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>UnknownData</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
 ### Event22 {#fidl.test.dangerous.method.event.arguments.camel/DangerousResponseArguments.Event22}
 
 

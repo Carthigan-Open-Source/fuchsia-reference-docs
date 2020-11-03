@@ -9,9 +9,8 @@
 *Defined in [fuchsia.hardware.registers/register-util.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.registers/register-util.fidl#9)*
 
 
-### WriteRegister {#fuchsia.hardware.registers/Device.WriteRegister}
+### ReadRegister16 {#fuchsia.hardware.registers/Device.ReadRegister16}
 
-<p>Writes to the register at the specified address</p>
 
 #### Request
 <table>
@@ -20,6 +19,169 @@
             <td><code>address</code></td>
             <td>
                 <code>uint64</code>
+            </td>
+        </tr><tr>
+            <td><code>mask</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Device_ReadRegister16_Result'>Device_ReadRegister16_Result</a></code>
+            </td>
+        </tr></table>
+
+### ReadRegister32 {#fuchsia.hardware.registers/Device.ReadRegister32}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>address</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr><tr>
+            <td><code>mask</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Device_ReadRegister32_Result'>Device_ReadRegister32_Result</a></code>
+            </td>
+        </tr></table>
+
+### ReadRegister64 {#fuchsia.hardware.registers/Device.ReadRegister64}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>address</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr><tr>
+            <td><code>mask</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Device_ReadRegister64_Result'>Device_ReadRegister64_Result</a></code>
+            </td>
+        </tr></table>
+
+### ReadRegister8 {#fuchsia.hardware.registers/Device.ReadRegister8}
+
+<p>Reads from the register at the specified address in register width equal to 8, 16, 32, and
+64 bit variants.
+|address| : Address to read from. Address must be aligned to beginning of register. For
+example, for 32 bits, address must be divisible by 4, and for 64 bits, address
+must be divisible by 8. If this is not satisfied, read will fail.
+|mask| : Mask of bits to read. For example, to read the lower 2 bytes of data in a 32 bit
+register, mask should be 0x0000FFFF.
+@Returns: |value| : Value of register at the specified address.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>address</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr><tr>
+            <td><code>mask</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Device_ReadRegister8_Result'>Device_ReadRegister8_Result</a></code>
+            </td>
+        </tr></table>
+
+### WriteRegister16 {#fuchsia.hardware.registers/Device.WriteRegister16}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>address</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr><tr>
+            <td><code>mask</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+        </tr><tr>
+            <td><code>value</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Device_WriteRegister16_Result'>Device_WriteRegister16_Result</a></code>
+            </td>
+        </tr></table>
+
+### WriteRegister32 {#fuchsia.hardware.registers/Device.WriteRegister32}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>address</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr><tr>
+            <td><code>mask</code></td>
+            <td>
+                <code>uint32</code>
             </td>
         </tr><tr>
             <td><code>value</code></td>
@@ -35,7 +197,83 @@
     <tr>
             <td><code>result</code></td>
             <td>
-                <code><a class='link' href='#Device_WriteRegister_Result'>Device_WriteRegister_Result</a></code>
+                <code><a class='link' href='#Device_WriteRegister32_Result'>Device_WriteRegister32_Result</a></code>
+            </td>
+        </tr></table>
+
+### WriteRegister64 {#fuchsia.hardware.registers/Device.WriteRegister64}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>address</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr><tr>
+            <td><code>mask</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr><tr>
+            <td><code>value</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Device_WriteRegister64_Result'>Device_WriteRegister64_Result</a></code>
+            </td>
+        </tr></table>
+
+### WriteRegister8 {#fuchsia.hardware.registers/Device.WriteRegister8}
+
+<p>Writes to the register at the specified address in register width equal to 8, 16, 32, and
+64 bit variants
+|address| : Address to read from. Address must be aligned to beginning of register. For
+example, for 32 bits, address must be divisible by 4, and for 64 bits, address
+must be divisile by 8. If this is not satisfied, write will fail.
+|mask| : Mask of bits to write. For example, to write to the lower 2 bytes of data in a 32
+bit register, mask should be 0x0000FFFF.
+|value| : Value of register at the specified address.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>address</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr><tr>
+            <td><code>mask</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+        </tr><tr>
+            <td><code>value</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Device_WriteRegister8_Result'>Device_WriteRegister8_Result</a></code>
             </td>
         </tr></table>
 
@@ -43,8 +281,99 @@
 
 ## **STRUCTS**
 
-### Device_WriteRegister_Response {#Device_WriteRegister_Response}
-*Defined in [fuchsia.hardware.registers/register-util.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.registers/register-util.fidl#11)*
+### Device_ReadRegister16_Response {#Device_ReadRegister16_Response}
+*Defined in [fuchsia.hardware.registers/register-util.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.registers/register-util.fidl#19)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Device_ReadRegister16_Response.value">
+            <td><code>value</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Device_ReadRegister32_Response {#Device_ReadRegister32_Response}
+*Defined in [fuchsia.hardware.registers/register-util.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.registers/register-util.fidl#20)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Device_ReadRegister32_Response.value">
+            <td><code>value</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Device_ReadRegister64_Response {#Device_ReadRegister64_Response}
+*Defined in [fuchsia.hardware.registers/register-util.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.registers/register-util.fidl#21)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Device_ReadRegister64_Response.value">
+            <td><code>value</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Device_ReadRegister8_Response {#Device_ReadRegister8_Response}
+*Defined in [fuchsia.hardware.registers/register-util.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.registers/register-util.fidl#18)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Device_ReadRegister8_Response.value">
+            <td><code>value</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Device_WriteRegister16_Response {#Device_WriteRegister16_Response}
+*Defined in [fuchsia.hardware.registers/register-util.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.registers/register-util.fidl#32)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### Device_WriteRegister32_Response {#Device_WriteRegister32_Response}
+*Defined in [fuchsia.hardware.registers/register-util.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.registers/register-util.fidl#33)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### Device_WriteRegister64_Response {#Device_WriteRegister64_Response}
+*Defined in [fuchsia.hardware.registers/register-util.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.registers/register-util.fidl#34)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### Device_WriteRegister8_Response {#Device_WriteRegister8_Response}
+*Defined in [fuchsia.hardware.registers/register-util.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.registers/register-util.fidl#31)*
 
 
 
@@ -56,25 +385,300 @@
 
 
 
+## **TABLES**
+
+### MaskEntry {#MaskEntry}
+
+
+*Defined in [fuchsia.hardware.registers/metadata.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.registers/metadata.fidl#16)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="MaskEntry.mask">
+            <td>1</td>
+            <td><code>mask</code></td>
+            <td>
+                <code><a class='link' href='#Mask'>Mask</a></code>
+            </td>
+            <td></td>
+        </tr><tr id="MaskEntry.count">
+            <td>2</td>
+            <td><code>count</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Number of masks with this mask value.</p>
+</td>
+        </tr></table>
+
+### Metadata {#Metadata}
+
+
+*Defined in [fuchsia.hardware.registers/metadata.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.registers/metadata.fidl#40)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="Metadata.mmio">
+            <td>1</td>
+            <td><code>mmio</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#MmioMetadataEntry'>MmioMetadataEntry</a>&gt;</code>
+            </td>
+            <td><p>Vector of MMIO metadata. One for each MMIO listed.</p>
+</td>
+        </tr><tr id="Metadata.registers">
+            <td>2</td>
+            <td><code>registers</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#RegistersMetadataEntry'>RegistersMetadataEntry</a>&gt;</code>
+            </td>
+            <td><p>Vector of Registers metadata. One for each register to be published.</p>
+</td>
+        </tr></table>
+
+### MmioMetadataEntry {#MmioMetadataEntry}
+
+
+*Defined in [fuchsia.hardware.registers/metadata.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.registers/metadata.fidl#35)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="MmioMetadataEntry.base_address">
+            <td>1</td>
+            <td><code>base_address</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#paddr'>paddr</a></code>
+            </td>
+            <td><p>Base physical address of MMIO range.</p>
+</td>
+        </tr></table>
+
+### RegistersMetadataEntry {#RegistersMetadataEntry}
+
+
+*Defined in [fuchsia.hardware.registers/metadata.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.registers/metadata.fidl#22)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="RegistersMetadataEntry.id">
+            <td>1</td>
+            <td><code>id</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>RegisterID for binding purposes.</p>
+</td>
+        </tr><tr id="RegistersMetadataEntry.base_address">
+            <td>2</td>
+            <td><code>base_address</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#paddr'>paddr</a></code>
+            </td>
+            <td><p>Base physical address of register range.
+Should be aligned to 4 for 32-bit registers, 8 for 64-bit registers, etc.</p>
+</td>
+        </tr><tr id="RegistersMetadataEntry.masks">
+            <td>3</td>
+            <td><code>masks</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#MaskEntry'>MaskEntry</a>&gt;</code>
+            </td>
+            <td><p>A run length encoded list of masks.
+Should be in order starting from base address. Masks should all be of the same type.</p>
+</td>
+        </tr></table>
+
 
 
 ## **UNIONS**
 
-### Device_WriteRegister_Result {#Device_WriteRegister_Result}
-*Defined in [fuchsia.hardware.registers/register-util.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.registers/register-util.fidl#11)*
+### Device_ReadRegister16_Result {#Device_ReadRegister16_Result}
+*Defined in [fuchsia.hardware.registers/register-util.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.registers/register-util.fidl#19)*
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Device_WriteRegister_Result.response">
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Device_ReadRegister16_Result.response">
             <td><code>response</code></td>
             <td>
-                <code><a class='link' href='#Device_WriteRegister_Response'>Device_WriteRegister_Response</a></code>
+                <code><a class='link' href='#Device_ReadRegister16_Response'>Device_ReadRegister16_Response</a></code>
             </td>
             <td></td>
-        </tr><tr id="Device_WriteRegister_Result.err">
+        </tr><tr id="Device_ReadRegister16_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### Device_ReadRegister32_Result {#Device_ReadRegister32_Result}
+*Defined in [fuchsia.hardware.registers/register-util.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.registers/register-util.fidl#20)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Device_ReadRegister32_Result.response">
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Device_ReadRegister32_Response'>Device_ReadRegister32_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr id="Device_ReadRegister32_Result.err">
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### Device_ReadRegister64_Result {#Device_ReadRegister64_Result}
+*Defined in [fuchsia.hardware.registers/register-util.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.registers/register-util.fidl#21)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Device_ReadRegister64_Result.response">
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Device_ReadRegister64_Response'>Device_ReadRegister64_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr id="Device_ReadRegister64_Result.err">
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### Device_ReadRegister8_Result {#Device_ReadRegister8_Result}
+*Defined in [fuchsia.hardware.registers/register-util.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.registers/register-util.fidl#18)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Device_ReadRegister8_Result.response">
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Device_ReadRegister8_Response'>Device_ReadRegister8_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr id="Device_ReadRegister8_Result.err">
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### Device_WriteRegister16_Result {#Device_WriteRegister16_Result}
+*Defined in [fuchsia.hardware.registers/register-util.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.registers/register-util.fidl#32)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Device_WriteRegister16_Result.response">
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Device_WriteRegister16_Response'>Device_WriteRegister16_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr id="Device_WriteRegister16_Result.err">
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### Device_WriteRegister32_Result {#Device_WriteRegister32_Result}
+*Defined in [fuchsia.hardware.registers/register-util.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.registers/register-util.fidl#33)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Device_WriteRegister32_Result.response">
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Device_WriteRegister32_Response'>Device_WriteRegister32_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr id="Device_WriteRegister32_Result.err">
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### Device_WriteRegister64_Result {#Device_WriteRegister64_Result}
+*Defined in [fuchsia.hardware.registers/register-util.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.registers/register-util.fidl#34)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Device_WriteRegister64_Result.response">
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Device_WriteRegister64_Response'>Device_WriteRegister64_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr id="Device_WriteRegister64_Result.err">
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### Device_WriteRegister8_Result {#Device_WriteRegister8_Result}
+*Defined in [fuchsia.hardware.registers/register-util.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.registers/register-util.fidl#31)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Device_WriteRegister8_Result.response">
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Device_WriteRegister8_Response'>Device_WriteRegister8_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr id="Device_WriteRegister8_Result.err">
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### Mask {#Mask}
+*Defined in [fuchsia.hardware.registers/metadata.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.registers/metadata.fidl#9)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Mask.r8">
+            <td><code>r8</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+            <td></td>
+        </tr><tr id="Mask.r16">
+            <td><code>r16</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td></td>
+        </tr><tr id="Mask.r32">
+            <td><code>r32</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+        </tr><tr id="Mask.r64">
+            <td><code>r64</code></td>
+            <td>
+                <code>uint64</code>
             </td>
             <td></td>
         </tr></table>

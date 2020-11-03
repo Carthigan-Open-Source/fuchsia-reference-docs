@@ -1518,6 +1518,34 @@
                 <code>uint32</code>
             </td>
             <td></td>
+        </tr><tr id="DangerousMembers.bytes">
+            <td>215</td>
+            <td><code>bytes</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+        </tr><tr id="DangerousMembers.unknown">
+            <td>216</td>
+            <td><code>unknown</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+        </tr><tr id="DangerousMembers.unknown_bytes">
+            <td>217</td>
+            <td><code>unknown_bytes</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+        </tr><tr id="DangerousMembers.unknown_data">
+            <td>218</td>
+            <td><code>unknown_data</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
         </tr></table>
 
 

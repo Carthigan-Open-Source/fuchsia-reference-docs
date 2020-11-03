@@ -1944,6 +1944,66 @@
 
 
 
+### Method214 {#fidl.test.dangerous.method.request.arguments.upper/DangerousRequestArguments.Method214}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>BYTES</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+
+
+### Method215 {#fidl.test.dangerous.method.request.arguments.upper/DangerousRequestArguments.Method215}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>UNKNOWN</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+
+
+### Method216 {#fidl.test.dangerous.method.request.arguments.upper/DangerousRequestArguments.Method216}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>UNKNOWN_BYTES</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+
+
+### Method217 {#fidl.test.dangerous.method.request.arguments.upper/DangerousRequestArguments.Method217}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>UNKNOWN_DATA</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+
+
 ### Method22 {#fidl.test.dangerous.method.request.arguments.upper/DangerousRequestArguments.Method22}
 
 

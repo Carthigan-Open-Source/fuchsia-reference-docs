@@ -256,7 +256,7 @@ want to skip 30 seconds each step change.</p>
 ### CheckedState {#CheckedState}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.accessibility.semantics/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.accessibility.semantics/node.fidl#108)*
+*Defined in [fuchsia.accessibility.semantics/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.accessibility.semantics/node.fidl#125)*
 
 <p>Represents the state of a UI checkbox.</p>
 
@@ -338,6 +338,22 @@ Type: <code>uint32</code>
             <td><code>9</code></td>
             <td><p>A radio button that selects an option among a group of options.</p>
 </td>
+        </tr><tr id="Role.LIST">
+            <td><code>LIST</code></td>
+            <td><code>10</code></td>
+            <td><p>Role used to represent lists.</p>
+</td>
+        </tr><tr id="Role.LIST_ELEMENT_MARKER">
+            <td><code>LIST_ELEMENT_MARKER</code></td>
+            <td><code>12</code></td>
+            <td><p>Role used to represent a list marker (e.g. a bullet point, number, roman
+numeral, etc.).</p>
+</td>
+        </tr><tr id="Role.STATIC_TEXT">
+            <td><code>STATIC_TEXT</code></td>
+            <td><code>13</code></td>
+            <td><p>Role used to represent immutable text.</p>
+</td>
         </tr></table>
 
 
@@ -347,7 +363,7 @@ Type: <code>uint32</code>
 ### Attributes {#Attributes}
 
 
-*Defined in [fuchsia.accessibility.semantics/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.accessibility.semantics/node.fidl#86)*
+*Defined in [fuchsia.accessibility.semantics/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.accessibility.semantics/node.fidl#96)*
 
 <p>An attribute is an essential property to describe an element. Unlike states, attributes do not
 change over the life of an element.
@@ -401,6 +417,23 @@ control.</p>
             <td><p>Set attributes are filled if the element is part of some type of set.
 For example, radio buttons that are related are part of the same set.</p>
 </td>
+        </tr><tr id="Attributes.list_attributes">
+            <td>6</td>
+            <td><code>list_attributes</code></td>
+            <td>
+                <code><a class='link' href='#SetAttributes'>SetAttributes</a></code>
+            </td>
+            <td><p>The list attributes are filled iff the node is a list.
+Note that only the size and set_element_ids may be filled for a list node.</p>
+</td>
+        </tr><tr id="Attributes.list_element_attributes">
+            <td>7</td>
+            <td><code>list_element_attributes</code></td>
+            <td>
+                <code><a class='link' href='#SetAttributes'>SetAttributes</a></code>
+            </td>
+            <td><p>The list element attributes are filled iff the node is a child of a list node.</p>
+</td>
         </tr></table>
 
 ### Hit {#Hit}
@@ -437,7 +470,7 @@ node_id will not be filled when there is no hit.</p>
 ### Node {#Node}
 
 
-*Defined in [fuchsia.accessibility.semantics/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.accessibility.semantics/node.fidl#148)*
+*Defined in [fuchsia.accessibility.semantics/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.accessibility.semantics/node.fidl#172)*
 
 <p>The Node represents a semantic element on an interface. This may
 be a button, a text field, a checkbox or any element that has a relevant
@@ -526,7 +559,7 @@ the x, y, and z components</p>
 ### RangeAttributes {#RangeAttributes}
 
 
-*Defined in [fuchsia.accessibility.semantics/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.accessibility.semantics/node.fidl#60)*
+*Defined in [fuchsia.accessibility.semantics/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.accessibility.semantics/node.fidl#70)*
 
 <p>Slider / range control attributes.</p>
 
@@ -555,7 +588,7 @@ the x, y, and z components</p>
             <td>
                 <code>float32</code>
             </td>
-            <td><p>The step delta the element applies when the action DECREMENT or 
+            <td><p>The step delta the element applies when the action DECREMENT or
 INCREMENT are invoked.</p>
 </td>
         </tr></table>
@@ -563,7 +596,7 @@ INCREMENT are invoked.</p>
 ### SetAttributes {#SetAttributes}
 
 
-*Defined in [fuchsia.accessibility.semantics/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.accessibility.semantics/node.fidl#73)*
+*Defined in [fuchsia.accessibility.semantics/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.accessibility.semantics/node.fidl#83)*
 
 <p>Set attributes that control how an element is connected to others in the
 same set. For example, a group of radio buttons in html containing the same
@@ -601,7 +634,7 @@ name attribute are part of the same set.</p>
 ### States {#States}
 
 
-*Defined in [fuchsia.accessibility.semantics/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.accessibility.semantics/node.fidl#122)*
+*Defined in [fuchsia.accessibility.semantics/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.accessibility.semantics/node.fidl#139)*
 
 <p>A state is a dynamic property of an element that may change in response to
 user action or automated processes. Thus, they are different from attributes
@@ -661,6 +694,13 @@ client is responsible for truncating.</p>
 current value. Note that this is not the same as the value field above,
 as this is generated by the client and just adjusted by the user.</p>
 </td>
+        </tr><tr id="States.viewport_offset">
+            <td>7</td>
+            <td><code>viewport_offset</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.ui.gfx/'>fuchsia.ui.gfx</a>/<a class='link' href='../fuchsia.ui.gfx/#vec2'>vec2</a></code>
+            </td>
+            <td></td>
         </tr></table>
 
 

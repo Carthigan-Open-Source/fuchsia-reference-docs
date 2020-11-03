@@ -279,58 +279,6 @@ Note: ZX_PROP_VMO_CONTENT_SIZE will be set to the actual file content size</p>
             </td>
         </tr></table>
 
-## RootJob {#RootJob}
-*Defined in [fuchsia.boot/root-job.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.boot/root-job.fidl#13)*
-
-<p>Protocol for providing the root job.</p>
-<p>TODO(fxbug.dev/33856): Do not use this without first consulting the Zircon team.</p>
-
-### Get {#fuchsia.boot/RootJob.Get}
-
-<p>Get the root <code>job</code>.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>job</code></td>
-            <td>
-                <code>handle&lt;job&gt;</code>
-            </td>
-        </tr></table>
-
-## RootJobForInspect {#RootJobForInspect}
-*Defined in [fuchsia.boot/root-job.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.boot/root-job.fidl#21)*
-
-<p>Protocol for providing the root job with restricted rights, specifically:
-INSPECT | ENUMERATE | DUPLICATE | TRANSFER</p>
-
-### Get {#fuchsia.boot/RootJobForInspect.Get}
-
-<p>Get the root <code>job</code>.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>job</code></td>
-            <td>
-                <code>handle&lt;job&gt;</code>
-            </td>
-        </tr></table>
-
 ## RootResource {#RootResource}
 *Defined in [fuchsia.boot/root-resource.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.boot/root-resource.fidl#11)*
 

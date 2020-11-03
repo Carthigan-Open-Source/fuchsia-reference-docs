@@ -6,14 +6,12 @@
 ## **PROTOCOLS**
 
 ## Device {#Device}
-*Defined in [fuchsia.hardware.mediacodec/mediacodec.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.mediacodec/mediacodec.fidl#10)*
+*Defined in [fuchsia.hardware.mediacodec/mediacodec.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.mediacodec/mediacodec.fidl#11)*
 
 
 ### GetCodecFactory {#fuchsia.hardware.mediacodec/Device.GetCodecFactory}
 
-<p>This method connects the caller with a fuchsia.mediacodec.CodecFactory.
-Ideally, we wouldn't have the intermediary, but it is necessary with the current
-DDK APIs.</p>
+<p>This method connects the caller with a fuchsia.mediacodec.CodecFactory.</p>
 
 #### Request
 <table>
@@ -22,6 +20,26 @@ DDK APIs.</p>
             <td><code>request</code></td>
             <td>
                 <code>handle&lt;channel&gt;</code>
+            </td>
+        </tr></table>
+
+
+
+### SetAuxServiceDirectory {#fuchsia.hardware.mediacodec/Device.SetAuxServiceDirectory}
+
+<p>This method hands a service directory to the codec.  Currently the only service available
+via this service directory is fuchsia.cobalt.LoggerFactory.  Any services available via this
+service directory are services we'd prefer to get via the DDK.  A device can simply close
+this channel if the device doesn't need to use any services available via this service
+directory.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>service_directory</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a></code>
             </td>
         </tr></table>
 

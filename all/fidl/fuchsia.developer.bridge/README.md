@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Daemon {#Daemon}
-*Defined in [fuchsia.developer.bridge/daemon.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.bridge/daemon.fidl#16)*
+*Defined in [fuchsia.developer.bridge/daemon.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.bridge/daemon.fidl#19)*
 
 
 ### Crash {#fuchsia.developer.bridge/Daemon.Crash}
@@ -54,6 +54,10 @@
 <p>Gets a fastboot proxy for the given target.
 The target param expects an exact match with a target's
 nodename.</p>
+<p>If the target nodename is not included, this will return the remote
+control instance for the target iff there is only one target in the
+cache, else will return an error. If there are no targets in the cache,
+will wait until the client chooses to time out.</p>
 
 #### Request
 <table>
@@ -61,7 +65,7 @@ nodename.</p>
     <tr>
             <td><code>target</code></td>
             <td>
-                <code>string[255]</code>
+                <code>string[255]?</code>
             </td>
         </tr><tr>
             <td><code>fastboot</code></td>
@@ -86,6 +90,10 @@ nodename.</p>
 <p>Gets a remote control proxy for the given target.
 The target param expects an exact match with a target's
 nodename.</p>
+<p>If the target nodename is not included, this will return the remote
+control instance for the target iff there is only one target in the
+cache, else will return an error. If there are no targets in the cache,
+will wait until the client chooses to time out.</p>
 
 #### Request
 <table>
@@ -93,7 +101,7 @@ nodename.</p>
     <tr>
             <td><code>target</code></td>
             <td>
-                <code>string[255]</code>
+                <code>string[255]?</code>
             </td>
         </tr><tr>
             <td><code>remote</code></td>
@@ -110,6 +118,49 @@ nodename.</p>
             <td><code>result</code></td>
             <td>
                 <code><a class='link' href='#Daemon_GetRemoteControl_Result'>Daemon_GetRemoteControl_Result</a></code>
+            </td>
+        </tr></table>
+
+### GetSshAddress {#fuchsia.developer.bridge/Daemon.GetSshAddress}
+
+<p>Attempts to get the SSH address for a given target.</p>
+<p>Waits for:
+1.) A target of the given nodename to appear (if it hasn't already).
+2.) For the target to have an SSH-friendly address.</p>
+<p>Returns:</p>
+<ul>
+<li>First address found for the target that satisfies step 2.</li>
+</ul>
+<p>Errors:</p>
+<ul>
+<li>Timeout error if steps 1 and 2 don't happen in time.</li>
+<li>Cache error if a target has appeared but suddenly disappears before
+running the function to completion.</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>target</code></td>
+            <td>
+                <code>string[255]?</code>
+            </td>
+        </tr><tr>
+            <td><code>timeout</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Daemon_GetSshAddress_Result'>Daemon_GetSshAddress_Result</a></code>
             </td>
         </tr></table>
 
@@ -160,8 +211,27 @@ TODO(fxbug.dev/52798): Use an iterator instead of a limited vector.</p>
         </tr></table>
 
 ## Fastboot {#Fastboot}
-*Defined in [fuchsia.developer.bridge/fastboot.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.bridge/fastboot.fidl#12)*
+*Defined in [fuchsia.developer.bridge/fastboot.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.bridge/fastboot.fidl#21)*
 
+
+### ContinueBoot {#fuchsia.developer.bridge/Fastboot.ContinueBoot}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Fastboot_ContinueBoot_Result'>Fastboot_ContinueBoot_Result</a></code>
+            </td>
+        </tr></table>
 
 ### Erase {#fuchsia.developer.bridge/Fastboot.Erase}
 
@@ -172,7 +242,7 @@ TODO(fxbug.dev/52798): Use an iterator instead of a limited vector.</p>
     <tr>
             <td><code>partition_name</code></td>
             <td>
-                <code>string[256]</code>
+                <code>string[64]</code>
             </td>
         </tr></table>
 
@@ -196,7 +266,7 @@ TODO(fxbug.dev/52798): Use an iterator instead of a limited vector.</p>
     <tr>
             <td><code>partition_name</code></td>
             <td>
-                <code>string[256]</code>
+                <code>string[64]</code>
             </td>
         </tr><tr>
             <td><code>path</code></td>
@@ -213,6 +283,30 @@ TODO(fxbug.dev/52798): Use an iterator instead of a limited vector.</p>
             <td><code>result</code></td>
             <td>
                 <code><a class='link' href='#Fastboot_Flash_Result'>Fastboot_Flash_Result</a></code>
+            </td>
+        </tr></table>
+
+### Oem {#fuchsia.developer.bridge/Fastboot.Oem}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>command</code></td>
+            <td>
+                <code>string[64]</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Fastboot_Oem_Result'>Fastboot_Oem_Result</a></code>
             </td>
         </tr></table>
 
@@ -235,12 +329,100 @@ TODO(fxbug.dev/52798): Use an iterator instead of a limited vector.</p>
             </td>
         </tr></table>
 
+### RebootBootloader {#fuchsia.developer.bridge/Fastboot.RebootBootloader}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>listener</code></td>
+            <td>
+                <code><a class='link' href='#RebootListener'>RebootListener</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Fastboot_RebootBootloader_Result'>Fastboot_RebootBootloader_Result</a></code>
+            </td>
+        </tr></table>
+
+### SetActive {#fuchsia.developer.bridge/Fastboot.SetActive}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>slot</code></td>
+            <td>
+                <code>string[64]</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Fastboot_SetActive_Result'>Fastboot_SetActive_Result</a></code>
+            </td>
+        </tr></table>
+
+### Stage {#fuchsia.developer.bridge/Fastboot.Stage}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>path</code></td>
+            <td>
+                <code>string[256]</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Fastboot_Stage_Result'>Fastboot_Stage_Result</a></code>
+            </td>
+        </tr></table>
+
+## RebootListener {#RebootListener}
+*Defined in [fuchsia.developer.bridge/fastboot.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.bridge/fastboot.fidl#16)*
+
+<p>Callback event listener for when the device reboots to the
+bootloader.</p>
+
+### OnReboot {#fuchsia.developer.bridge/RebootListener.OnReboot}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+
 
 
 ## **STRUCTS**
 
 ### Daemon_GetFastboot_Response {#Daemon_GetFastboot_Response}
-*Defined in [fuchsia.developer.bridge/daemon.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.bridge/daemon.fidl#42)*
+*Defined in [fuchsia.developer.bridge/daemon.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.bridge/daemon.fidl#55)*
 
 
 
@@ -249,7 +431,32 @@ TODO(fxbug.dev/52798): Use an iterator instead of a limited vector.</p>
 </table>
 
 ### Daemon_GetRemoteControl_Response {#Daemon_GetRemoteControl_Response}
-*Defined in [fuchsia.developer.bridge/daemon.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.bridge/daemon.fidl#35)*
+*Defined in [fuchsia.developer.bridge/daemon.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.bridge/daemon.fidl#43)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### Daemon_GetSshAddress_Response {#Daemon_GetSshAddress_Response}
+*Defined in [fuchsia.developer.bridge/daemon.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.bridge/daemon.fidl#71)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Daemon_GetSshAddress_Response.ip">
+            <td><code>ip</code></td>
+            <td>
+                <code><a class='link' href='#TargetAddrInfo'>TargetAddrInfo</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Fastboot_ContinueBoot_Response {#Fastboot_ContinueBoot_Response}
+*Defined in [fuchsia.developer.bridge/fastboot.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.bridge/fastboot.fidl#26)*
 
 
 
@@ -258,7 +465,7 @@ TODO(fxbug.dev/52798): Use an iterator instead of a limited vector.</p>
 </table>
 
 ### Fastboot_Erase_Response {#Fastboot_Erase_Response}
-*Defined in [fuchsia.developer.bridge/fastboot.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.bridge/fastboot.fidl#14)*
+*Defined in [fuchsia.developer.bridge/fastboot.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.bridge/fastboot.fidl#23)*
 
 
 
@@ -267,7 +474,25 @@ TODO(fxbug.dev/52798): Use an iterator instead of a limited vector.</p>
 </table>
 
 ### Fastboot_Flash_Response {#Fastboot_Flash_Response}
-*Defined in [fuchsia.developer.bridge/fastboot.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.bridge/fastboot.fidl#13)*
+*Defined in [fuchsia.developer.bridge/fastboot.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.bridge/fastboot.fidl#22)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### Fastboot_Oem_Response {#Fastboot_Oem_Response}
+*Defined in [fuchsia.developer.bridge/fastboot.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.bridge/fastboot.fidl#29)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### Fastboot_RebootBootloader_Response {#Fastboot_RebootBootloader_Response}
+*Defined in [fuchsia.developer.bridge/fastboot.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.bridge/fastboot.fidl#25)*
 
 
 
@@ -276,7 +501,25 @@ TODO(fxbug.dev/52798): Use an iterator instead of a limited vector.</p>
 </table>
 
 ### Fastboot_Reboot_Response {#Fastboot_Reboot_Response}
-*Defined in [fuchsia.developer.bridge/fastboot.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.bridge/fastboot.fidl#15)*
+*Defined in [fuchsia.developer.bridge/fastboot.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.bridge/fastboot.fidl#24)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### Fastboot_SetActive_Response {#Fastboot_SetActive_Response}
+*Defined in [fuchsia.developer.bridge/fastboot.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.bridge/fastboot.fidl#28)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### Fastboot_Stage_Response {#Fastboot_Stage_Response}
+*Defined in [fuchsia.developer.bridge/fastboot.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.bridge/fastboot.fidl#27)*
 
 
 
@@ -314,7 +557,7 @@ TODO(fxbug.dev/52798): Use an iterator instead of a limited vector.</p>
 ### DaemonError {#DaemonError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.developer.bridge/daemon.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.bridge/daemon.fidl#9)*
+*Defined in [fuchsia.developer.bridge/daemon.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.bridge/daemon.fidl#10)*
 
 
 
@@ -331,6 +574,11 @@ Type: <code>uint32</code>
             <td><code>RCS_CONNECTION_ERROR</code></td>
             <td><code>3</code></td>
             <td></td>
+        </tr><tr id="DaemonError.TIMEOUT">
+            <td><code>TIMEOUT</code></td>
+            <td><code>4</code></td>
+            <td><p>A generic timeout error.</p>
+</td>
         </tr></table>
 
 ### FastbootError {#FastbootError}
@@ -341,9 +589,21 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="FastbootError.GENERIC">
-            <td><code>GENERIC</code></td>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="FastbootError.PROTOCOL_ERROR">
+            <td><code>PROTOCOL_ERROR</code></td>
             <td><code>1</code></td>
+            <td></td>
+        </tr><tr id="FastbootError.COMMUNICATION_ERROR">
+            <td><code>COMMUNICATION_ERROR</code></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr><tr id="FastbootError.REDISCOVERED_ERROR">
+            <td><code>REDISCOVERED_ERROR</code></td>
+            <td><code>3</code></td>
+            <td></td>
+        </tr><tr id="FastbootError.TARGET_ERROR">
+            <td><code>TARGET_ERROR</code></td>
+            <td><code>4</code></td>
             <td></td>
         </tr></table>
 
@@ -460,7 +720,7 @@ Type: <code>uint32</code>
 ## **UNIONS**
 
 ### Daemon_GetFastboot_Result {#Daemon_GetFastboot_Result}
-*Defined in [fuchsia.developer.bridge/daemon.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.bridge/daemon.fidl#42)*
+*Defined in [fuchsia.developer.bridge/daemon.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.bridge/daemon.fidl#55)*
 
 
 <table>
@@ -479,7 +739,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Daemon_GetRemoteControl_Result {#Daemon_GetRemoteControl_Result}
-*Defined in [fuchsia.developer.bridge/daemon.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.bridge/daemon.fidl#35)*
+*Defined in [fuchsia.developer.bridge/daemon.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.bridge/daemon.fidl#43)*
 
 
 <table>
@@ -497,8 +757,46 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
+### Daemon_GetSshAddress_Result {#Daemon_GetSshAddress_Result}
+*Defined in [fuchsia.developer.bridge/daemon.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.bridge/daemon.fidl#71)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Daemon_GetSshAddress_Result.response">
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Daemon_GetSshAddress_Response'>Daemon_GetSshAddress_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr id="Daemon_GetSshAddress_Result.err">
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#DaemonError'>DaemonError</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### Fastboot_ContinueBoot_Result {#Fastboot_ContinueBoot_Result}
+*Defined in [fuchsia.developer.bridge/fastboot.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.bridge/fastboot.fidl#26)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Fastboot_ContinueBoot_Result.response">
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Fastboot_ContinueBoot_Response'>Fastboot_ContinueBoot_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr id="Fastboot_ContinueBoot_Result.err">
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#FastbootError'>FastbootError</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
 ### Fastboot_Erase_Result {#Fastboot_Erase_Result}
-*Defined in [fuchsia.developer.bridge/fastboot.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.bridge/fastboot.fidl#14)*
+*Defined in [fuchsia.developer.bridge/fastboot.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.bridge/fastboot.fidl#23)*
 
 
 <table>
@@ -517,7 +815,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Fastboot_Flash_Result {#Fastboot_Flash_Result}
-*Defined in [fuchsia.developer.bridge/fastboot.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.bridge/fastboot.fidl#13)*
+*Defined in [fuchsia.developer.bridge/fastboot.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.bridge/fastboot.fidl#22)*
 
 
 <table>
@@ -535,8 +833,46 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
+### Fastboot_Oem_Result {#Fastboot_Oem_Result}
+*Defined in [fuchsia.developer.bridge/fastboot.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.bridge/fastboot.fidl#29)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Fastboot_Oem_Result.response">
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Fastboot_Oem_Response'>Fastboot_Oem_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr id="Fastboot_Oem_Result.err">
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#FastbootError'>FastbootError</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### Fastboot_RebootBootloader_Result {#Fastboot_RebootBootloader_Result}
+*Defined in [fuchsia.developer.bridge/fastboot.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.bridge/fastboot.fidl#25)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Fastboot_RebootBootloader_Result.response">
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Fastboot_RebootBootloader_Response'>Fastboot_RebootBootloader_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr id="Fastboot_RebootBootloader_Result.err">
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#FastbootError'>FastbootError</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
 ### Fastboot_Reboot_Result {#Fastboot_Reboot_Result}
-*Defined in [fuchsia.developer.bridge/fastboot.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.bridge/fastboot.fidl#15)*
+*Defined in [fuchsia.developer.bridge/fastboot.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.bridge/fastboot.fidl#24)*
 
 
 <table>
@@ -547,6 +883,44 @@ Type: <code>uint32</code>
             </td>
             <td></td>
         </tr><tr id="Fastboot_Reboot_Result.err">
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#FastbootError'>FastbootError</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### Fastboot_SetActive_Result {#Fastboot_SetActive_Result}
+*Defined in [fuchsia.developer.bridge/fastboot.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.bridge/fastboot.fidl#28)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Fastboot_SetActive_Result.response">
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Fastboot_SetActive_Response'>Fastboot_SetActive_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr id="Fastboot_SetActive_Result.err">
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#FastbootError'>FastbootError</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### Fastboot_Stage_Result {#Fastboot_Stage_Result}
+*Defined in [fuchsia.developer.bridge/fastboot.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.bridge/fastboot.fidl#27)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Fastboot_Stage_Result.response">
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Fastboot_Stage_Response'>Fastboot_Stage_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr id="Fastboot_Stage_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#FastbootError'>FastbootError</a></code>

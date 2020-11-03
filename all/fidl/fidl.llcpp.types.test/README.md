@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Baz {#Baz}
-*Defined in [fidl.llcpp.types.test/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/llcpp/tests/types.test.fidl#75)*
+*Defined in [fidl.llcpp.types.test/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/llcpp/tests/types.test.fidl#83)*
 
 
 ### Foo {#fidl.llcpp.types.test/Baz.Foo}
@@ -34,7 +34,7 @@
         </tr></table>
 
 ## MsgWrapper {#MsgWrapper}
-*Defined in [fidl.llcpp.types.test/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/llcpp/tests/types.test.fidl#112)*
+*Defined in [fidl.llcpp.types.test/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/llcpp/tests/types.test.fidl#129)*
 
 <p>Certain traits are only implemented for top level (i.e. request/response struct)
 types, since LLCPP only calls encode/decode on those top level types.
@@ -127,7 +127,7 @@ do:</li>
         </tr></table>
 
 ## TestInterface {#TestInterface}
-*Defined in [fidl.llcpp.types.test/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/llcpp/tests/types.test.fidl#62)*
+*Defined in [fidl.llcpp.types.test/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/llcpp/tests/types.test.fidl#70)*
 
 
 ### TestMethod {#fidl.llcpp.types.test/TestInterface.TestMethod}
@@ -175,7 +175,7 @@ do:</li>
 </table>
 
 ### EmptyStruct {#EmptyStruct}
-*Defined in [fidl.llcpp.types.test/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/llcpp/tests/types.test.fidl#89)*
+*Defined in [fidl.llcpp.types.test/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/llcpp/tests/types.test.fidl#106)*
 
 
 
@@ -184,7 +184,7 @@ do:</li>
 </table>
 
 ### FooRequest {#FooRequest}
-*Defined in [fidl.llcpp.types.test/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/llcpp/tests/types.test.fidl#67)*
+*Defined in [fidl.llcpp.types.test/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/llcpp/tests/types.test.fidl#75)*
 
 <p>Verifies that method argument types don't conflict with user-defined types.</p>
 
@@ -201,7 +201,7 @@ do:</li>
 </table>
 
 ### FooResponse {#FooResponse}
-*Defined in [fidl.llcpp.types.test/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/llcpp/tests/types.test.fidl#71)*
+*Defined in [fidl.llcpp.types.test/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/llcpp/tests/types.test.fidl#79)*
 
 
 
@@ -252,17 +252,51 @@ do:</li>
 
 ## **ENUMS**
 
-### Enum {#Enum}
+### FlexibleEnum {#FlexibleEnum}
 Type: <code>uint32</code>
 
-*Defined in [fidl.llcpp.types.test/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/llcpp/tests/types.test.fidl#85)*
+*Defined in [fidl.llcpp.types.test/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/llcpp/tests/types.test.fidl#99)*
 
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Enum.VALUE_0">
-            <td><code>VALUE_0</code></td>
-            <td><code>0</code></td>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="FlexibleEnum.B">
+            <td><code>B</code></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr><tr id="FlexibleEnum.D">
+            <td><code>D</code></td>
+            <td><code>4</code></td>
+            <td></td>
+        </tr><tr id="FlexibleEnum.E">
+            <td><code>E</code></td>
+            <td><code>8</code></td>
+            <td></td>
+        </tr><tr id="FlexibleEnum.CUSTOM">
+            <td><code>CUSTOM</code></td>
+            <td><code>56</code></td>
+            <td></td>
+        </tr></table>
+
+### StrictEnum {#StrictEnum}
+Type: <code>uint32</code>
+
+*Defined in [fidl.llcpp.types.test/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/llcpp/tests/types.test.fidl#93)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="StrictEnum.B">
+            <td><code>B</code></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr><tr id="StrictEnum.D">
+            <td><code>D</code></td>
+            <td><code>4</code></td>
+            <td></td>
+        </tr><tr id="StrictEnum.E">
+            <td><code>E</code></td>
+            <td><code>8</code></td>
             <td></td>
         </tr></table>
 
@@ -273,7 +307,7 @@ Type: <code>uint32</code>
 ### SampleEmptyTable {#SampleEmptyTable}
 
 
-*Defined in [fidl.llcpp.types.test/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/llcpp/tests/types.test.fidl#59)*
+*Defined in [fidl.llcpp.types.test/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/llcpp/tests/types.test.fidl#67)*
 
 <p>Verifies that an empty table compiles.</p>
 
@@ -285,7 +319,7 @@ Type: <code>uint32</code>
 ### SampleTable {#SampleTable}
 
 
-*Defined in [fidl.llcpp.types.test/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/llcpp/tests/types.test.fidl#52)*
+*Defined in [fidl.llcpp.types.test/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/llcpp/tests/types.test.fidl#60)*
 
 <p>Verifies that user code can build and access tables.</p>
 
@@ -318,7 +352,7 @@ Type: <code>uint32</code>
 ### TableWithSubTables {#TableWithSubTables}
 
 
-*Defined in [fidl.llcpp.types.test/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/llcpp/tests/types.test.fidl#79)*
+*Defined in [fidl.llcpp.types.test/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/llcpp/tests/types.test.fidl#87)*
 
 
 
@@ -350,7 +384,7 @@ Type: <code>uint32</code>
 ### TestResourceTable {#TestResourceTable}
 
 
-*Defined in [fidl.llcpp.types.test/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/llcpp/tests/types.test.fidl#96)*
+*Defined in [fidl.llcpp.types.test/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/llcpp/tests/types.test.fidl#113)*
 
 
 
@@ -368,7 +402,7 @@ Type: <code>uint32</code>
 ### TestTable {#TestTable}
 
 
-*Defined in [fidl.llcpp.types.test/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/llcpp/tests/types.test.fidl#92)*
+*Defined in [fidl.llcpp.types.test/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/llcpp/tests/types.test.fidl#109)*
 
 
 
@@ -474,7 +508,31 @@ Type: <code>uint32</code>
 
 ## **BITS**
 
-### SampleBits {#SampleBits}
+### FlexibleBits {#FlexibleBits}
+Type: <code>uint8</code>
+
+*Defined in [fidl.llcpp.types.test/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/llcpp/tests/types.test.fidl#53)*
+
+<p>The members should be kept in sync with those in <a class='link' href='#StrictBits'>StrictBits</a>, as we have
+tests parameterized on both bits types.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="FlexibleBits.B">
+            <td>B</td>
+            <td>2</td>
+            <td></td>
+        </tr><tr id="FlexibleBits.D">
+            <td>D</td>
+            <td>4</td>
+            <td></td>
+        </tr><tr id="FlexibleBits.E">
+            <td>E</td>
+            <td>8</td>
+            <td></td>
+        </tr></table>
+
+### StrictBits {#StrictBits}
 Type: <code>uint8</code>
 
 *Defined in [fidl.llcpp.types.test/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/llcpp/tests/types.test.fidl#45)*
@@ -485,15 +543,15 @@ int, and therefore special casting is required to properly compile.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="SampleBits.B">
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="StrictBits.B">
             <td>B</td>
             <td>2</td>
             <td></td>
-        </tr><tr id="SampleBits.D">
+        </tr><tr id="StrictBits.D">
             <td>D</td>
             <td>4</td>
             <td></td>
-        </tr><tr id="SampleBits.E">
+        </tr><tr id="StrictBits.E">
             <td>E</td>
             <td>8</td>
             <td></td>
