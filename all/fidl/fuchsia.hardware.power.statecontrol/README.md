@@ -293,7 +293,7 @@ the chance to respond.</p>
 ### RebootReason {#RebootReason}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.power.statecontrol/admin.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.power.statecontrol/admin.fidl#99)*
+*Defined in [fuchsia.hardware.power.statecontrol/reboot_reason.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.power.statecontrol/reboot_reason.fidl#9)*
 
 <p>Why the system reboots.</p>
 

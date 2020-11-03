@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## ComponentController {#ComponentController}
-*Defined in [fuchsia.component.runner/component_runner.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component.runner/component_runner.fidl#145)*
+*Defined in [fuchsia.component.runner/component_runner.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component.runner/component_runner.fidl#144)*
 
 <p>A protocol for binding and controlling the lifetime of a component instance
 started using <code>ComponentRunner.Start()</code>. The component manager is the
@@ -230,8 +230,7 @@ invalid.</p>
             <td>
                 <code>request&lt;<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a>&gt;</code>
             </td>
-            <td><p>The directory this component serves.</p>
-</td>
+            <td></td>
         </tr><tr id="ComponentStartInfo.runtime_dir">
             <td>5</td>
             <td><code>runtime_dir</code></td>
