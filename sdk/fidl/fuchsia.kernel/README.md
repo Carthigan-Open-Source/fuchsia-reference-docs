@@ -268,6 +268,31 @@ INSPECT | ENUMERATE | DUPLICATE | TRANSFER</p>
             </td>
         </tr></table>
 
+## SmcResource {#SmcResource}
+*Defined in [fuchsia.kernel/smc-resource.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kernel/smc-resource.fidl#11)*
+
+<p>Protocol for providing an SMC resource with access to all valid ranges.</p>
+
+### Get {#fuchsia.kernel/SmcResource.Get}
+
+<p>Get the SMC resource handle.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>smc_resource</code></td>
+            <td>
+                <code>handle&lt;resource&gt;</code>
+            </td>
+        </tr></table>
+
 ## Stats {#Stats}
 *Defined in [fuchsia.kernel/kernel-stats.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kernel/kernel-stats.fidl#57)*
 
