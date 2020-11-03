@@ -1,6 +1,7 @@
 
 # unbind method
 
+    *<Null safety>*
 
 
 [Channel](../../zircon/Channel-class.md) unbind

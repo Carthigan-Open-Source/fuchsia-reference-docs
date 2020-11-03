@@ -1,6 +1,7 @@
 
 # ChannelReaderReadableHandler typedef
 
+    *<Null safety>*
 
 
 void ChannelReaderReadableHandler

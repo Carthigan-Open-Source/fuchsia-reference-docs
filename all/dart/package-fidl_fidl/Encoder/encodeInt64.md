@@ -1,10 +1,11 @@
 
 # encodeInt64 method
 
+    *<Null safety>*
 
 
 void encodeInt64
-([int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html) value, [int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html) offset)
+(int value, int offset)
 
 
 

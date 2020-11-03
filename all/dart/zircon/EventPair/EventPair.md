@@ -1,6 +1,7 @@
 
 # EventPair constructor
 
+    *<Null safety>*
 
 
 

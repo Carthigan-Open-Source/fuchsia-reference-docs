@@ -1,6 +1,7 @@
 
 # Decoder constructor
 
+    *<Null safety>*
 
 
 

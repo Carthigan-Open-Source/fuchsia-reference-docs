@@ -1,8 +1,9 @@
 
 # VMO_OP_COMMIT constant
 
+    *<Null safety>*
 
-[int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html) const VMO_OP_COMMIT
+int const VMO_OP_COMMIT
   
 
 

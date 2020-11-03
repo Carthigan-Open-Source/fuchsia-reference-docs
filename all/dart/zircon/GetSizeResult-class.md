@@ -1,12 +1,13 @@
 
 # GetSizeResult class
 
+    *<Null safety>*
 
 
 
 ## Constructors
 
-[GetSizeResult](../zircon/GetSizeResult/GetSizeResult.md) ([int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html) status, [[int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html) size])
+[GetSizeResult](../zircon/GetSizeResult/GetSizeResult.md) (int status, [int size])
 
    
 _const_ 
@@ -14,22 +15,22 @@ _const_
 
 ## Properties
 
-##### [hashCode](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Object/hashCode.html) &#8594; [int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html)
+##### [hashCode](../zircon/GetSizeResult/hashCode.md) &#8594; int
 
-The hash code for this object. [...](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Object/hashCode.html)  
+The hash code for this object. [...](../zircon/GetSizeResult/hashCode.md)  
 _read-only, inherited_
 
-##### [runtimeType](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Object/runtimeType.html) &#8594; [Type](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Type-class.html)
+##### [runtimeType](../zircon/GetSizeResult/runtimeType.md) &#8594; Type
 
 A representation of the runtime type of the object.   
 _read-only, inherited_
 
-##### [size](../zircon/GetSizeResult/size.md) &#8594; [int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html)
+##### [size](../zircon/GetSizeResult/size.md) &#8594; int
 
    
 _final_
 
-##### [status](../zircon/GetSizeResult/status.md) &#8594; [int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html)
+##### [status](../zircon/GetSizeResult/status.md) &#8594; int
 
    
 _final, inherited_
@@ -37,12 +38,12 @@ _final, inherited_
 
 ## Methods
 
-##### [noSuchMethod](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Object/noSuchMethod.html)([Invocation](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Invocation-class.html) invocation) dynamic
+##### [noSuchMethod](../zircon/GetSizeResult/noSuchMethod.md)(Invocation invocation) dynamic
 
-Invoked when a non-existent method or property is accessed. [...](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Object/noSuchMethod.html)  
+Invoked when a non-existent method or property is accessed. [...](../zircon/GetSizeResult/noSuchMethod.md)  
 _inherited_
 
-##### [toString](../zircon/GetSizeResult/toString.md)() [String](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/String-class.html)
+##### [toString](../zircon/GetSizeResult/toString.md)() String
 
 Returns a string representation of this object.   
 _override_
@@ -50,9 +51,9 @@ _override_
 
 ## Operators
 
-##### [operator ==](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Object/operator_equals.html)([Object](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Object-class.html) other) [bool](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/bool-class.html)
+##### [operator ==](../zircon/GetSizeResult/operator_equals.md)(Object other) bool
 
-The equality operator. [...](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Object/operator_equals.html)  
+The equality operator. [...](../zircon/GetSizeResult/operator_equals.md)  
 _inherited_
 
 

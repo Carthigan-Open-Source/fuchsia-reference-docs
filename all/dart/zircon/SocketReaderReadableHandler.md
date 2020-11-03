@@ -1,6 +1,7 @@
 
 # SocketReaderReadableHandler typedef
 
+    *<Null safety>*
 
 
 void SocketReaderReadableHandler

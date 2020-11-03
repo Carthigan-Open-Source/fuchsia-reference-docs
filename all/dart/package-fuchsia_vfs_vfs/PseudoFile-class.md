@@ -1,6 +1,7 @@
 
 # PseudoFile class
 
+    *<Null safety>*
 
 <p>A <a href="../package-fuchsia_vfs_vfs/PseudoFile-class.md">PseudoFile</a> is a file-like object whose content is generated and modified
 dynamically on-the-fly by invoking handler functions rather than being
@@ -20,7 +21,7 @@ writing with the <code>openFlagTruncate</code> flag set.</p>
 
 **Inheritance**
 
-- [Object](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Object-class.html)
+- Object
 - [Vnode](../package-fuchsia_vfs_vfs/Vnode-class.md)
 - PseudoFile
 
@@ -46,15 +47,15 @@ See <code>#readOnly()</code>.  Wraps the callback, allowing it to return a Strin
 but otherwise behaves identical to <code>#readOnly()</code>.   
  
 
-[PseudoFile.readWrite](../package-fuchsia_vfs_vfs/PseudoFile/PseudoFile.readWrite.md) ([int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html) _capacity, [ReadFn](../package-fuchsia_vfs_vfs/ReadFn.md) _readFn, [WriteFn](../package-fuchsia_vfs_vfs/WriteFn.md) _writeFn)
+[PseudoFile.readWrite](../package-fuchsia_vfs_vfs/PseudoFile/PseudoFile.readWrite.md) (int _capacity, [ReadFn](../package-fuchsia_vfs_vfs/ReadFn.md) _readFn, [WriteFn](../package-fuchsia_vfs_vfs/WriteFn.md) _writeFn)
 
 Creates new <a href="../package-fuchsia_vfs_vfs/PseudoFile-class.md">PseudoFile</a> backed by the specified read and write handlers. [...](../package-fuchsia_vfs_vfs/PseudoFile/PseudoFile.readWrite.md)  
  
 
-[PseudoFile.readWriteStr](../package-fuchsia_vfs_vfs/PseudoFile/PseudoFile.readWriteStr.md) ([int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html) _capacity, [ReadFnStr](../package-fuchsia_vfs_vfs/ReadFnStr.md) rfn, [WriteFnStr](../package-fuchsia_vfs_vfs/WriteFnStr.md) wfn)
+[PseudoFile.readWriteStr](../package-fuchsia_vfs_vfs/PseudoFile/PseudoFile.readWriteStr.md) (int _capacity, [ReadFnStr](../package-fuchsia_vfs_vfs/ReadFnStr.md) rfn, [WriteFnStr](../package-fuchsia_vfs_vfs/WriteFnStr.md) wfn)
 
-See <code>#readWrite()</code>.  Wraps the read callback, allowing it to return a <a href="https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/String-class.html">String</a> instead of a
-<a href="https://api.dart.dev/dev/2.10.0-79.0.dev/dart-typed_data/Uint8List-class.html">Uint8List</a>.  Wraps the write callback, only allowing valid UTF-8 content to be written into
+See <code>#readWrite()</code>.  Wraps the read callback, allowing it to return a <code>String</code> instead of a
+<code>Uint8List</code>.  Wraps the write callback, only allowing valid UTF-8 content to be written into
 the file.  Written bytes are converted into a string instance, and the passed to the handler.
 In every other aspect behaves just like <code>#readWrite()</code>.   
  
@@ -62,12 +63,12 @@ In every other aspect behaves just like <code>#readWrite()</code>.
 
 ## Properties
 
-##### [hashCode](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Object/hashCode.html) &#8594; [int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html)
+##### [hashCode](../package-fuchsia_vfs_vfs/Vnode/hashCode.md) &#8594; int
 
-The hash code for this object. [...](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Object/hashCode.html)  
+The hash code for this object. [...](../package-fuchsia_vfs_vfs/Vnode/hashCode.md)  
 _read-only, inherited_
 
-##### [runtimeType](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Object/runtimeType.html) &#8594; [Type](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Type-class.html)
+##### [runtimeType](../package-fuchsia_vfs_vfs/Vnode/runtimeType.md) &#8594; Type
 
 A representation of the runtime type of the object.   
 _read-only, inherited_
@@ -80,7 +81,7 @@ _read-only, inherited_
 Close this node and all of its bindings and children.   
 _override_
 
-##### [connect](../package-fuchsia_vfs_vfs/PseudoFile/connect.md)([int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html) flags, [int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html) mode, [InterfaceRequest](../package-fidl_fidl/InterfaceRequest-class.md) request, [[int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html) parentFlags = Flags.fsRights]) [int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html)
+##### [connect](../package-fuchsia_vfs_vfs/PseudoFile/connect.md)(int flags, int mode, [InterfaceRequest](../package-fidl_fidl/InterfaceRequest-class.md) request, [int parentFlags = Flags.fsRights]) int
 
 Connects to this instance of <a href="../package-fuchsia_vfs_vfs/PseudoFile-class.md">PseudoFile</a> and serves <code>fushsia.io.File</code> over fidl.   
 _override_
@@ -91,39 +92,39 @@ Return the description of this file.
 This function may return null if describing the node fails. In that case, the connection should be closed.   
 
 
-##### [filterForNodeReference](../package-fuchsia_vfs_vfs/Vnode/filterForNodeReference.md)([int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html) flags) [int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html)
+##### [filterForNodeReference](../package-fuchsia_vfs_vfs/Vnode/filterForNodeReference.md)(int flags) int
 
 Filter flags when <code>openFlagNodeReference</code> is passed.
 This will maintain compatibility with c++ layer.   
 _inherited_
 
-##### [inodeNumber](../package-fuchsia_vfs_vfs/PseudoFile/inodeNumber.md)() [int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html)
+##### [inodeNumber](../package-fuchsia_vfs_vfs/PseudoFile/inodeNumber.md)() int
 
 Inode number as defined in io.fidl.   
 _override_
 
-##### [noSuchMethod](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Object/noSuchMethod.html)([Invocation](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Invocation-class.html) invocation) dynamic
+##### [noSuchMethod](../package-fuchsia_vfs_vfs/Vnode/noSuchMethod.md)(Invocation invocation) dynamic
 
-Invoked when a non-existent method or property is accessed. [...](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Object/noSuchMethod.html)  
+Invoked when a non-existent method or property is accessed. [...](../package-fuchsia_vfs_vfs/Vnode/noSuchMethod.md)  
 _inherited_
 
-##### [open](../package-fuchsia_vfs_vfs/Vnode/open.md)([int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html) flags, [int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html) mode, [String](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/String-class.html) path, [InterfaceRequest](../package-fidl_fidl/InterfaceRequest-class.md) request, [[int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html) parentFlags = Flags.fsRights]) void
+##### [open](../package-fuchsia_vfs_vfs/Vnode/open.md)(int flags, int mode, String path, [InterfaceRequest](../package-fidl_fidl/InterfaceRequest-class.md) request, [int parentFlags = Flags.fsRights]) void
 
 This function is called from <code>fuchsia.io.Directory#open</code>.
 This function parses path and opens correct node. [...](../package-fuchsia_vfs_vfs/Vnode/open.md)  
 _inherited_
 
-##### [sendErrorEvent](../package-fuchsia_vfs_vfs/Vnode/sendErrorEvent.md)([int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html) flags, [int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html) status, [InterfaceRequest](../package-fidl_fidl/InterfaceRequest-class.md) request) void
+##### [sendErrorEvent](../package-fuchsia_vfs_vfs/Vnode/sendErrorEvent.md)(int flags, int status, [InterfaceRequest](../package-fidl_fidl/InterfaceRequest-class.md) request) void
 
 Create a error node to send onOpen event with failure status.   
 _inherited_
 
-##### [toString](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Object/toString.html)() [String](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/String-class.html)
+##### [toString](../package-fuchsia_vfs_vfs/Vnode/toString.md)() String
 
 Returns a string representation of this object.   
 _inherited_
 
-##### [type](../package-fuchsia_vfs_vfs/PseudoFile/type.md)() [int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html)
+##### [type](../package-fuchsia_vfs_vfs/PseudoFile/type.md)() int
 
 Should be one of [...](../package-fuchsia_vfs_vfs/PseudoFile/type.md)  
 _override_
@@ -131,9 +132,9 @@ _override_
 
 ## Operators
 
-##### [operator ==](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Object/operator_equals.html)([Object](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Object-class.html) other) [bool](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/bool-class.html)
+##### [operator ==](../package-fuchsia_vfs_vfs/Vnode/operator_equals.md)(Object other) bool
 
-The equality operator. [...](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Object/operator_equals.html)  
+The equality operator. [...](../package-fuchsia_vfs_vfs/Vnode/operator_equals.md)  
 _inherited_
 
 

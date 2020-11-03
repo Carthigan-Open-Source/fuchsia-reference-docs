@@ -1,11 +1,12 @@
 
 # setValue method
 
+    *<Null safety>*
 
 - @override
 
 void setValue
-([double](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/double-class.html) value)
+(double value)
 _inherited_
 
 <p>Sets the value of this <code>Property</code>.</p>

@@ -1,9 +1,10 @@
 
 # stateChanges property
 
+    *<Null safety>*
 
 
-[Stream](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-async/Stream-class.html)&lt;[InterfaceState](../../package-fidl_fidl/InterfaceState-class.md)> stateChanges
+Stream&lt;[InterfaceState](../../package-fidl_fidl/InterfaceState-class.md)> stateChanges
   
 _inherited_
 

@@ -1,6 +1,7 @@
 
 # onClose property
 
+    *<Null safety>*
 
 _VoidCallback onClose
   

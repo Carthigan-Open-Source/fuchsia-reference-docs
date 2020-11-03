@@ -1,6 +1,7 @@
 
 # ctrl property
 
+    *<Null safety>*
 
 [ProxyController](../../package-fidl_fidl/ProxyController-class.md)&lt;T> ctrl
   

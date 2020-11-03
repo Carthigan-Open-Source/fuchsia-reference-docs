@@ -1,8 +1,9 @@
 
 # ModuleStateException class
 
+    *<Null safety>*
 
-<p>An <a href="https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Exception-class.html">Exception</a> indicating that the Module is in an
+<p>An <code>Exception</code> indicating that the Module is in an
 invalid state. This exception should only be thrown when
 the module is in a state which is cannot recover from and
 will need to crash.</p>
@@ -10,7 +11,7 @@ will need to crash.</p>
 
 **Implemented types**
 
-- [Exception](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Exception-class.html)
+- Exception
 
 
 
@@ -18,7 +19,7 @@ will need to crash.</p>
 
 ## Constructors
 
-[ModuleStateException](../package-fuchsia_modular_module/ModuleStateException/ModuleStateException.md) ([String](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/String-class.html) message)
+[ModuleStateException](../package-fuchsia_modular_module/ModuleStateException/ModuleStateException.md) (String message)
 
 The default constructor for this module.   
  
@@ -26,17 +27,17 @@ The default constructor for this module.
 
 ## Properties
 
-##### [hashCode](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Object/hashCode.html) &#8594; [int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html)
+##### [hashCode](../package-fuchsia_modular_module/ModuleStateException/hashCode.md) &#8594; int
 
-The hash code for this object. [...](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Object/hashCode.html)  
+The hash code for this object. [...](../package-fuchsia_modular_module/ModuleStateException/hashCode.md)  
 _read-only, inherited_
 
-##### [message](../package-fuchsia_modular_module/ModuleStateException/message.md) &#8594; [String](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/String-class.html)
+##### [message](../package-fuchsia_modular_module/ModuleStateException/message.md) &#8594; String
 
 A string indicating the what led to the exception. [...](../package-fuchsia_modular_module/ModuleStateException/message.md)  
 _final_
 
-##### [runtimeType](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Object/runtimeType.html) &#8594; [Type](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Type-class.html)
+##### [runtimeType](../package-fuchsia_modular_module/ModuleStateException/runtimeType.md) &#8594; Type
 
 A representation of the runtime type of the object.   
 _read-only, inherited_
@@ -44,12 +45,12 @@ _read-only, inherited_
 
 ## Methods
 
-##### [noSuchMethod](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Object/noSuchMethod.html)([Invocation](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Invocation-class.html) invocation) dynamic
+##### [noSuchMethod](../package-fuchsia_modular_module/ModuleStateException/noSuchMethod.md)(Invocation invocation) dynamic
 
-Invoked when a non-existent method or property is accessed. [...](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Object/noSuchMethod.html)  
+Invoked when a non-existent method or property is accessed. [...](../package-fuchsia_modular_module/ModuleStateException/noSuchMethod.md)  
 _inherited_
 
-##### [toString](../package-fuchsia_modular_module/ModuleStateException/toString.md)() [String](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/String-class.html)
+##### [toString](../package-fuchsia_modular_module/ModuleStateException/toString.md)() String
 
 Returns a string representation of this object.   
 _override_
@@ -57,9 +58,9 @@ _override_
 
 ## Operators
 
-##### [operator ==](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Object/operator_equals.html)([Object](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Object-class.html) other) [bool](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/bool-class.html)
+##### [operator ==](../package-fuchsia_modular_module/ModuleStateException/operator_equals.md)(Object other) bool
 
-The equality operator. [...](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Object/operator_equals.html)  
+The equality operator. [...](../package-fuchsia_modular_module/ModuleStateException/operator_equals.md)  
 _inherited_
 
 

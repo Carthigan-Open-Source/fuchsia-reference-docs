@@ -1,6 +1,7 @@
 
 # passRequest method
 
+    *<Null safety>*
 
 
 [InterfaceRequest](../../package-fidl_fidl/InterfaceRequest-class.md)&lt;T> passRequest

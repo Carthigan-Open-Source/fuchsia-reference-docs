@@ -1,6 +1,7 @@
 
 # viewRef property
 
+    *<Null safety>*
 
 [Handle](../../zircon/Handle-class.md) viewRef
   

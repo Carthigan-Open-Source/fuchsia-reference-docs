@@ -1,6 +1,7 @@
 
 # vmo property
 
+    *<Null safety>*
 
 
 [Vmo](../../zircon/Vmo-class.md) vmo

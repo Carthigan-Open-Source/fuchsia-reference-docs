@@ -1,6 +1,7 @@
 
 # exposeServiceProvider&lt;T extends Service> method
 
+    *<Null safety>*
 
 
 void exposeServiceProvider

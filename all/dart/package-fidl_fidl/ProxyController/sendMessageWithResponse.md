@@ -1,10 +1,11 @@
 
 # sendMessageWithResponse method
 
+    *<Null safety>*
 
 
 void sendMessageWithResponse
-([Message](../../package-fidl_fidl/Message-class.md) message, [Function](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Function-class.html) callback)
+([Message](../../package-fidl_fidl/Message-class.md) message, Function callback)
 
 
 <p>Sends the given messages over the bound channel and registers a callback

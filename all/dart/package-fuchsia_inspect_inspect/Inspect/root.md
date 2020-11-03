@@ -1,6 +1,7 @@
 
 # root property
 
+    *<Null safety>*
 
 
 [Node](../../package-fuchsia_inspect_inspect/Node-class.md) root

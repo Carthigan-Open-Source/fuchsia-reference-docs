@@ -1,8 +1,9 @@
 
 # ERR_UNAVAILABLE constant
 
+    *<Null safety>*
 
-[int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html) const ERR_UNAVAILABLE
+int const ERR_UNAVAILABLE
   
 
 

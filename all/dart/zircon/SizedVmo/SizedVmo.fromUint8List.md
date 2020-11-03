@@ -1,10 +1,11 @@
 
 # SizedVmo.fromUint8List constructor
 
+    *<Null safety>*
 
 
 
-SizedVmo.fromUint8List([Uint8List](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-typed_data/Uint8List-class.html) bytes)
+SizedVmo.fromUint8List(Uint8List bytes)
 
 <p>Constructs a VMO using the given <code>bytes</code>. The returned Vmo is read-only.</p>
 

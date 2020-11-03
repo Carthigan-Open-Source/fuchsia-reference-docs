@@ -1,8 +1,9 @@
 
 # VMO_CLONE_NON_RESIZEABLE constant
 
+    *<Null safety>*
 
-[int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html) const VMO_CLONE_NON_RESIZEABLE
+int const VMO_CLONE_NON_RESIZEABLE
   
 
 

@@ -1,6 +1,7 @@
 
 # Float64Type constructor
 
+    *<Null safety>*
 
 
 const

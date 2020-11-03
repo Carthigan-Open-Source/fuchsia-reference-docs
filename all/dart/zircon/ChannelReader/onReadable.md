@@ -1,6 +1,7 @@
 
 # onReadable property
 
+    *<Null safety>*
 
 [ChannelReaderReadableHandler](../../zircon/ChannelReaderReadableHandler.md) onReadable
   

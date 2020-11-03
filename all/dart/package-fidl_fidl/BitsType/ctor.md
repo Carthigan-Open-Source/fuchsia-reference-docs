@@ -1,6 +1,7 @@
 
 # ctor property
 
+    *<Null safety>*
 
 [BitsFactory](../../package-fidl_fidl/BitsFactory.md)&lt;T> ctor
   

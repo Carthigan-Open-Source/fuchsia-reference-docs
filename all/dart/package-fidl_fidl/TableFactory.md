@@ -1,15 +1,17 @@
 
 # TableFactory&lt;T> typedef
 
+    *<Null safety>*
 
 
 T TableFactory
-([Map](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Map-class.html)&lt;[int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html), dynamic> argv)
+(Map&lt;int, dynamic> argv, [Map&lt;int, [UnknownRawData](../package-fidl_fidl/UnknownRawData-class.md)> unknownData])
 
 
 ## Implementation
 
 ```dart
-typedef TableFactory<T> = T Function(Map<int, dynamic> argv);
+typedef TableFactory<T> = T Function(Map<int, dynamic> argv,
+    [Map<int, UnknownRawData> unknownData]);
 ```
 

@@ -1,10 +1,11 @@
 
 # Level constructor
 
+    *<Null safety>*
 
 
 const
-Level([String](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/String-class.html) name, [int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html) value)
+Level(String name, int value)
 
 
 ## Implementation

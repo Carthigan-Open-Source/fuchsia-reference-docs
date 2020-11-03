@@ -1,9 +1,10 @@
 
 # ServiceProvider&lt;T extends Service> typedef
 
+    *<Null safety>*
 
 
-[FutureOr](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-async/FutureOr-class.html)&lt;T> ServiceProvider
+FutureOr&lt;T> ServiceProvider
 ()
 
 <p>The service provider function that is responsible to return a service that

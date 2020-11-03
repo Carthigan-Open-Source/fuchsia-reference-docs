@@ -1,6 +1,7 @@
 
 # $serviceData property
 
+    *<Null safety>*
 
 
 [ServiceData](../../package-fidl_fidl/ServiceData-class.md) $serviceData

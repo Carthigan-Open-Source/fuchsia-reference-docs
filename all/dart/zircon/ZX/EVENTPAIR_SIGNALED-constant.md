@@ -1,8 +1,9 @@
 
 # EVENTPAIR_SIGNALED constant
 
+    *<Null safety>*
 
-[int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html) const EVENTPAIR_SIGNALED
+int const EVENTPAIR_SIGNALED
   
 
 

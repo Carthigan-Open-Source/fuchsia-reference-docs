@@ -1,10 +1,11 @@
 
 # vmoWrite method
 
+    *<Null safety>*
 
 
-[int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html) vmoWrite
-([Handle](../../zircon/Handle-class.md) vmo, [int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html) offset, [ByteData](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-typed_data/ByteData-class.html) bytes)
+int vmoWrite
+([Handle](../../zircon/Handle-class.md) vmo, int offset, ByteData bytes)
 
 
 

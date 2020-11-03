@@ -1,6 +1,7 @@
 
 # unbind method
 
+    *<Null safety>*
 
 
 [InterfaceHandle](../../package-fidl_fidl/InterfaceHandle-class.md)&lt;T> unbind

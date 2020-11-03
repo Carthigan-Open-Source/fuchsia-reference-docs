@@ -1,6 +1,7 @@
 
 # removeSelfFromStory method
 
+    *<Null safety>*
 
 
 void removeSelfFromStory

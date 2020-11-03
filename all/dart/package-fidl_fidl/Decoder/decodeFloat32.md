@@ -1,10 +1,11 @@
 
 # decodeFloat32 method
 
+    *<Null safety>*
 
 
-[double](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/double-class.html) decodeFloat32
-([int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html) offset)
+double decodeFloat32
+(int offset)
 
 
 

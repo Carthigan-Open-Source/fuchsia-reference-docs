@@ -1,10 +1,11 @@
 
 # HandlePairResult constructor
 
+    *<Null safety>*
 
 
 const
-HandlePairResult([int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html) status, [[Handle](../../zircon/Handle-class.md) first, [Handle](../../zircon/Handle-class.md) second])
+HandlePairResult(int status, [[Handle](../../zircon/Handle-class.md) first, [Handle](../../zircon/Handle-class.md) second])
 
 
 ## Implementation

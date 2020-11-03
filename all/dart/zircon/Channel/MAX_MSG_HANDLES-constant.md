@@ -1,8 +1,9 @@
 
 # MAX_MSG_HANDLES constant
 
+    *<Null safety>*
 
-[int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html) const MAX_MSG_HANDLES
+int const MAX_MSG_HANDLES
   
 
 

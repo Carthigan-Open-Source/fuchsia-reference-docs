@@ -1,8 +1,9 @@
 
 # ERR_PROTOCOL_NOT_SUPPORTED constant
 
+    *<Null safety>*
 
-[int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html) const ERR_PROTOCOL_NOT_SUPPORTED
+int const ERR_PROTOCOL_NOT_SUPPORTED
   
 
 

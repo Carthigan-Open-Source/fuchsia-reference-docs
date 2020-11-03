@@ -1,6 +1,7 @@
 
 # Vmo class
 
+    *<Null safety>*
 
 <p>Typed wrapper around a Zircon vmo object.</p>
 
@@ -28,17 +29,17 @@
    
 _read-only, inherited_
 
-##### [hashCode](../zircon/Vmo/hashCode.md) &#8594; [int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html)
+##### [hashCode](../zircon/Vmo/hashCode.md) &#8594; int
 
 The hash code for this object. [...](../zircon/Vmo/hashCode.md)  
 _read-only, inherited_
 
-##### [isValid](../zircon/Vmo/isValid.md) &#8594; [bool](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/bool-class.html)
+##### [isValid](../zircon/Vmo/isValid.md) &#8594; bool
 
    
 _read-only, inherited_
 
-##### [runtimeType](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Object/runtimeType.html) &#8594; [Type](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Type-class.html)
+##### [runtimeType](../zircon/Vmo/runtimeType.md) &#8594; Type
 
 A representation of the runtime type of the object.   
 _read-only, inherited_
@@ -51,7 +52,7 @@ _read-only, inherited_
    
 _inherited_
 
-##### [duplicate](../zircon/Vmo/duplicate.md)([int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html) rights) [Vmo](../zircon/Vmo-class.md)
+##### [duplicate](../zircon/Vmo/duplicate.md)(int rights) [Vmo](../zircon/Vmo-class.md)
 
 Duplicate this <a href="../zircon/Vmo-class.md">Vmo</a> with the given rights.   
 
@@ -61,15 +62,15 @@ Duplicate this <a href="../zircon/Vmo-class.md">Vmo</a> with the given rights.
    
 
 
-##### [map](../zircon/Vmo/map.md)() [Uint8List](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-typed_data/Uint8List-class.html)
+##### [map](../zircon/Vmo/map.md)() Uint8List
 
 Maps the Vmo into the process's root vmar, and returns it as a typed data
 array. [...](../zircon/Vmo/map.md)  
 
 
-##### [noSuchMethod](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Object/noSuchMethod.html)([Invocation](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Invocation-class.html) invocation) dynamic
+##### [noSuchMethod](../zircon/Vmo/noSuchMethod.md)(Invocation invocation) dynamic
 
-Invoked when a non-existent method or property is accessed. [...](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Object/noSuchMethod.html)  
+Invoked when a non-existent method or property is accessed. [...](../zircon/Vmo/noSuchMethod.md)  
 _inherited_
 
 ##### [passHandle](../zircon/Vmo/passHandle.md)() [Handle](../zircon/Handle-class.md)
@@ -77,22 +78,22 @@ _inherited_
    
 _inherited_
 
-##### [read](../zircon/Vmo/read.md)([int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html) numBytes, [[int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html) vmoOffset = 0]) [ReadResult](../zircon/ReadResult-class.md)
+##### [read](../zircon/Vmo/read.md)(int numBytes, [int vmoOffset = 0]) [ReadResult](../zircon/ReadResult-class.md)
 
    
 
 
-##### [setSize](../zircon/Vmo/setSize.md)([int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html) size) [int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html)
+##### [setSize](../zircon/Vmo/setSize.md)(int size) int
 
    
 
 
-##### [toString](../zircon/Vmo/toString.md)() [String](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/String-class.html)
+##### [toString](../zircon/Vmo/toString.md)() String
 
 Returns a string representation of this object.   
 _inherited_
 
-##### [write](../zircon/Vmo/write.md)([ByteData](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-typed_data/ByteData-class.html) data, [[int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html) vmoOffset = 0]) [int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html)
+##### [write](../zircon/Vmo/write.md)(ByteData data, [int vmoOffset = 0]) int
 
    
 
@@ -100,7 +101,7 @@ _inherited_
 
 ## Operators
 
-##### [operator ==](../zircon/Vmo/operator_equals.md)([Object](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Object-class.html) other) [bool](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/bool-class.html)
+##### [operator ==](../zircon/Vmo/operator_equals.md)(Object other) bool
 
 The equality operator. [...](../zircon/Vmo/operator_equals.md)  
 _inherited_

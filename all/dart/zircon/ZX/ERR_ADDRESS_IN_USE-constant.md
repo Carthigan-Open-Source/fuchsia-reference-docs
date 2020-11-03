@@ -1,8 +1,9 @@
 
 # ERR_ADDRESS_IN_USE constant
 
+    *<Null safety>*
 
-[int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html) const ERR_ADDRESS_IN_USE
+int const ERR_ADDRESS_IN_USE
   
 
 

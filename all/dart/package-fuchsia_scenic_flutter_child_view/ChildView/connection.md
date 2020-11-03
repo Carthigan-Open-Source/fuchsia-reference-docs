@@ -1,6 +1,7 @@
 
 # connection property
 
+    *<Null safety>*
 
 [ChildViewConnection](../../package-fuchsia_scenic_flutter_child_view_connection/ChildViewConnection-class.md) connection
   

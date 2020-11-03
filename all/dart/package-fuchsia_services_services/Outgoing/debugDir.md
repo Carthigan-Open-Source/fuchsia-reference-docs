@@ -1,6 +1,7 @@
 
 # debugDir method
 
+    *<Null safety>*
 
 
 [PseudoDir](../../package-fuchsia_vfs_vfs/PseudoDir-class.md) debugDir

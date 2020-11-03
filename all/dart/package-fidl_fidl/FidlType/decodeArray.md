@@ -1,10 +1,11 @@
 
 # decodeArray method
 
+    *<Null safety>*
 
 
-[List](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/List-class.html)&lt;T> decodeArray
-([Decoder](../../package-fidl_fidl/Decoder-class.md) decoder, [int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html) count, [int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html) offset)
+List&lt;T> decodeArray
+([Decoder](../../package-fidl_fidl/Decoder-class.md) decoder, int count, int offset)
 
 
 

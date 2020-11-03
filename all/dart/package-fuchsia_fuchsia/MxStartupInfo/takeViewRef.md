@@ -1,6 +1,7 @@
 
 # takeViewRef method
 
+    *<Null safety>*
 
 
 [Handle](../../zircon/Handle-class.md) takeViewRef

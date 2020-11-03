@@ -1,10 +1,11 @@
 
 # ComposedPseudoDir constructor
 
+    *<Null safety>*
 
 
 
-ComposedPseudoDir({@required dynamic directory, [List](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/List-class.html)&lt;[String](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/String-class.html)> inheritedNodes: const []})
+ComposedPseudoDir({@required dynamic directory, List&lt;String> inheritedNodes: const []})
 
 <p>Constructs the <a href="../../package-fuchsia_vfs_vfs/ComposedPseudoDir-class.md">ComposedPseudoDir</a> and provides a list
 of <code>inheritedServices</code> to proxy to the <code>directory</code>.</p>

@@ -1,8 +1,9 @@
 
 # BTI_PERM_WRITE constant
 
+    *<Null safety>*
 
-[int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html) const BTI_PERM_WRITE
+int const BTI_PERM_WRITE
   
 
 

@@ -1,6 +1,7 @@
 
 # PseudoFile.readOnlyStr constructor
 
+    *<Null safety>*
 
 
 

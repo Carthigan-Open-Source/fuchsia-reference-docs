@@ -1,10 +1,11 @@
 
 # serve method
 
+    *<Null safety>*
 
 
-[int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html) serve
-([InterfaceRequest](../../package-fidl_fidl/InterfaceRequest-class.md) request, {[int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html) rights: openRightReadable | openRightWritable})
+int serve
+([InterfaceRequest](../../package-fidl_fidl/InterfaceRequest-class.md) request, {int rights: openRightReadable | openRightWritable})
 
 
 <p>Serves this <code>request</code> directory over request channel.

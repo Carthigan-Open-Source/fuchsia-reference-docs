@@ -1,8 +1,9 @@
 
 # KOID_KERNEL constant
 
+    *<Null safety>*
 
-[int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html) const KOID_KERNEL
+int const KOID_KERNEL
   
 
 

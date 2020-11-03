@@ -1,6 +1,7 @@
 
 # Int64Type constructor
 
+    *<Null safety>*
 
 
 const

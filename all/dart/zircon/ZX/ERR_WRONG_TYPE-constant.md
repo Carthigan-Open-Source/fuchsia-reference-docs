@@ -1,8 +1,9 @@
 
 # ERR_WRONG_TYPE constant
 
+    *<Null safety>*
 
-[int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html) const ERR_WRONG_TYPE
+int const ERR_WRONG_TYPE
   
 
 

@@ -1,6 +1,7 @@
 
 # Outgoing class
 
+    *<Null safety>*
 
 <p>Helper class to publish outgoing services and other directories for debug
 and control purposes</p>
@@ -17,12 +18,12 @@ directories to root of this class. [...](../package-fuchsia_services_services/Ou
 
 ## Properties
 
-##### [hashCode](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Object/hashCode.html) &#8594; [int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html)
+##### [hashCode](../package-fuchsia_services_services/Outgoing/hashCode.md) &#8594; int
 
-The hash code for this object. [...](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Object/hashCode.html)  
+The hash code for this object. [...](../package-fuchsia_services_services/Outgoing/hashCode.md)  
 _read-only, inherited_
 
-##### [runtimeType](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Object/runtimeType.html) &#8594; [Type](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Type-class.html)
+##### [runtimeType](../package-fuchsia_services_services/Outgoing/runtimeType.md) &#8594; Type
 
 A representation of the runtime type of the object.   
 _read-only, inherited_
@@ -30,7 +31,7 @@ _read-only, inherited_
 
 ## Methods
 
-##### [addPublicService](../package-fuchsia_services_services/Outgoing/addPublicService.md)&lt;T>([Connector](../package-fuchsia_vfs_vfs/Connector.md)&lt;T> connector, [String](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/String-class.html) serviceName) [int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html)
+##### [addPublicService](../package-fuchsia_services_services/Outgoing/addPublicService.md)&lt;T>([Connector](../package-fuchsia_vfs_vfs/Connector.md)&lt;T> connector, String serviceName) int
 
 Add and publish a public service.
 Will return ZX_OK if successful, else will return error status.   
@@ -57,9 +58,9 @@ return debug directory which can be used to publish debug info to /hub
 return diagnostics directory which can be used to publish debug info to /hub   
 
 
-##### [noSuchMethod](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Object/noSuchMethod.html)([Invocation](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Invocation-class.html) invocation) dynamic
+##### [noSuchMethod](../package-fuchsia_services_services/Outgoing/noSuchMethod.md)(Invocation invocation) dynamic
 
-Invoked when a non-existent method or property is accessed. [...](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Object/noSuchMethod.html)  
+Invoked when a non-existent method or property is accessed. [...](../package-fuchsia_services_services/Outgoing/noSuchMethod.md)  
 _inherited_
 
 ##### [publicDir](../package-fuchsia_services_services/Outgoing/publicDir.md)() [PseudoDir](../package-fuchsia_vfs_vfs/PseudoDir-class.md)
@@ -79,7 +80,7 @@ Serves root dir to request channel and serve <code>fuchsia.io.Directory</code>
 over it.   
 
 
-##### [toString](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Object/toString.html)() [String](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/String-class.html)
+##### [toString](../package-fuchsia_services_services/Outgoing/toString.md)() String
 
 Returns a string representation of this object.   
 _inherited_
@@ -87,9 +88,9 @@ _inherited_
 
 ## Operators
 
-##### [operator ==](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Object/operator_equals.html)([Object](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Object-class.html) other) [bool](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/bool-class.html)
+##### [operator ==](../package-fuchsia_services_services/Outgoing/operator_equals.md)(Object other) bool
 
-The equality operator. [...](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Object/operator_equals.html)  
+The equality operator. [...](../package-fuchsia_services_services/Outgoing/operator_equals.md)  
 _inherited_
 
 

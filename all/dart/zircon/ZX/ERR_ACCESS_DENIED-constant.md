@@ -1,8 +1,9 @@
 
 # ERR_ACCESS_DENIED constant
 
+    *<Null safety>*
 
-[int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html) const ERR_ACCESS_DENIED
+int const ERR_ACCESS_DENIED
   
 
 

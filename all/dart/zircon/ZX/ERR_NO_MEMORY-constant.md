@@ -1,8 +1,9 @@
 
 # ERR_NO_MEMORY constant
 
+    *<Null safety>*
 
-[int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html) const ERR_NO_MEMORY
+int const ERR_NO_MEMORY
   
 
 

@@ -1,6 +1,7 @@
 
 # AsyncProxy&lt;T> constructor
 
+    *<Null safety>*
 
 
 

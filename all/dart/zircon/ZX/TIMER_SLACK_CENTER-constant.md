@@ -1,8 +1,9 @@
 
 # TIMER_SLACK_CENTER constant
 
+    *<Null safety>*
 
-[int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html) const TIMER_SLACK_CENTER
+int const TIMER_SLACK_CENTER
   
 
 

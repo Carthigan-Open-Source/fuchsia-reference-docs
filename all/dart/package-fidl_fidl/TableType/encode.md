@@ -1,11 +1,12 @@
 
 # encode method
 
+    *<Null safety>*
 
 - @override
 
 void encode
-([Encoder](../../package-fidl_fidl/Encoder-class.md) encoder, T value, [int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html) offset)
+([Encoder](../../package-fidl_fidl/Encoder-class.md) encoder, T value, int offset)
 _override_
 
 
@@ -33,11 +34,23 @@ void encode(Encoder encoder, T value, int offset) {
   int envelopeOffset = encoder.alloc(maxOrdinal * _kEnvelopeSize);
 
   // Envelopes, and fields.
+  final unknownDataMap = value.$unknownData;
+  final hasUnknownData = unknownDataMap != null;
   for (int i = 0; i <= maxIndex; i++) {
-    final field = value.$field(i);
+    var field = value.$field(i);
+    var fieldType = members[i];
+    if (hasUnknownData && fieldType == null) {
+      final unknownData = unknownDataMap[i];
+      if (unknownData != null) {
+        field = unknownData;
+        fieldType = UnknownRawDataType(
+            unknownData.data.length, unknownData.handles.length);
+      }
+    }
+
     final fieldPresent = field != null;
     if (fieldPresent) {
-      _encodeEnvelopePresent(encoder, envelopeOffset, field, members[i]);
+      _encodeEnvelopePresent(encoder, envelopeOffset, field, fieldType);
     } else {
       _encodeEnvelopeAbsent(encoder, envelopeOffset);
     }

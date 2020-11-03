@@ -1,6 +1,7 @@
 
 # sendMessage method
 
+    *<Null safety>*
 
 
 void sendMessage

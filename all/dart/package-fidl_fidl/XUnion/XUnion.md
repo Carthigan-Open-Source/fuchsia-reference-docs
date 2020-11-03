@@ -1,6 +1,7 @@
 
 # XUnion constructor
 
+    *<Null safety>*
 
 
 const

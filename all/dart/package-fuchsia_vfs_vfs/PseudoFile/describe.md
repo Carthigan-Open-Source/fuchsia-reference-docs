@@ -1,6 +1,7 @@
 
 # describe method
 
+    *<Null safety>*
 
 
 dynamic describe

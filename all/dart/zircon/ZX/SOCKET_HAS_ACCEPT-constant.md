@@ -1,8 +1,9 @@
 
 # SOCKET_HAS_ACCEPT constant
 
+    *<Null safety>*
 
-[int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html) const SOCKET_HAS_ACCEPT
+int const SOCKET_HAS_ACCEPT
   
 
 

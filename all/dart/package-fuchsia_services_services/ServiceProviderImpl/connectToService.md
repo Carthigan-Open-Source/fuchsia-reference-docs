@@ -1,11 +1,12 @@
 
 # connectToService method
 
+    *<Null safety>*
 
 - @override
 
-[Future](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-async/Future-class.html)&lt;void> connectToService
-([String](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/String-class.html) serviceName, [Channel](../../zircon/Channel-class.md) channel)
+Future&lt;void> connectToService
+(String serviceName, [Channel](../../zircon/Channel-class.md) channel)
 
 
 <p>See <code>fidl.ServiceProvider#connectToService</code>.</p>

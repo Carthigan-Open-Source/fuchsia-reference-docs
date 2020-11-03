@@ -1,6 +1,7 @@
 
 # code property
 
+    *<Null safety>*
 
 [FidlErrorCode](../../package-fidl_fidl/FidlErrorCode-class.md) code
   

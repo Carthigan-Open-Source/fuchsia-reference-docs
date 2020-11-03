@@ -1,10 +1,11 @@
 
 # socketRead method
 
+    *<Null safety>*
 
 
 [ReadResult](../../zircon/ReadResult-class.md) socketRead
-([Handle](../../zircon/Handle-class.md) socket, [int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html) size)
+([Handle](../../zircon/Handle-class.md) socket, int size)
 
 
 

@@ -1,9 +1,10 @@
 
 # listNodeNames method
 
+    *<Null safety>*
 
 
-[List](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/List-class.html)&lt;[String](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/String-class.html)> listNodeNames
+List&lt;String> listNodeNames
 ()
 
 

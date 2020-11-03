@@ -1,6 +1,7 @@
 
 # resetErrors method
 
+    *<Null safety>*
 
 - @override
 

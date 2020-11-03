@@ -1,10 +1,11 @@
 
 # subtract method
 
+    *<Null safety>*
 
 
 void subtract
-([double](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/double-class.html) delta)
+(double delta)
 _inherited_
 
 <p>Subtracts <code>delta</code> from the value of this metric.</p>

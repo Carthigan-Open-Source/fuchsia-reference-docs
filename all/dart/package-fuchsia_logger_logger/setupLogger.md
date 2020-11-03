@@ -1,10 +1,11 @@
 
 # setupLogger function
 
+    *<Null safety>*
 
 
 void setupLogger
-({[String](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/String-class.html) name, [Level](../package-logging_logging/Level-class.md) level, [List](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/List-class.html)&lt;[String](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/String-class.html)> globalTags, [bool](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/bool-class.html) forceShowCodeLocation})
+({String name, [Level](../package-logging_logging/Level-class.md) level, List&lt;String> globalTags, bool forceShowCodeLocation})
 
 <p>Sets up the default logger for the current Dart application.</p>
 <p>Every Dart application should call this <a href="../package-fuchsia_logger_logger/setupLogger.md">setupLogger</a> function in their main

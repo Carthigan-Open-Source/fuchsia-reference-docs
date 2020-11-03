@@ -1,8 +1,9 @@
 
 # CACHE_FLUSH_INSN constant
 
+    *<Null safety>*
 
-[int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html) const CACHE_FLUSH_INSN
+int const CACHE_FLUSH_INSN
   
 
 

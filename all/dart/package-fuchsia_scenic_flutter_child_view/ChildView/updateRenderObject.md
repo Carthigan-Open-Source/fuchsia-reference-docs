@@ -1,6 +1,7 @@
 
 # updateRenderObject method
 
+    *<Null safety>*
 
 - @override
 

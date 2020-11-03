@@ -1,8 +1,9 @@
 
 # HANDLE_OP_MOVE constant
 
+    *<Null safety>*
 
-[int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html) const HANDLE_OP_MOVE
+int const HANDLE_OP_MOVE
   
 
 

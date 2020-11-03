@@ -1,6 +1,7 @@
 
 # Int16Type constructor
 
+    *<Null safety>*
 
 
 const

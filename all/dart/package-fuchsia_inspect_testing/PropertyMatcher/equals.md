@@ -1,6 +1,7 @@
 
 # equals method
 
+    *<Null safety>*
 
 
 void equals

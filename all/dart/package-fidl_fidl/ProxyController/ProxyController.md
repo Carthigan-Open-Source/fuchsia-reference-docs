@@ -1,10 +1,11 @@
 
 # ProxyController&lt;T> constructor
 
+    *<Null safety>*
 
 
 
-ProxyController&lt;T>({[String](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/String-class.html) $serviceName, [String](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/String-class.html) $interfaceName})
+ProxyController&lt;T>({String $serviceName, String $interfaceName})
 
 <p>Creates proxy controller.</p>
 <p>Proxy controllers are not typically created directly. Instead, you

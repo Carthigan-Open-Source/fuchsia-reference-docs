@@ -1,6 +1,7 @@
 
 # EventPair class
 
+    *<Null safety>*
 
 <p>Typed wrapper around a Zircon eventpair object.</p>
 
@@ -20,17 +21,17 @@
    
 _read-only, inherited_
 
-##### [hashCode](../zircon/EventPair/hashCode.md) &#8594; [int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html)
+##### [hashCode](../zircon/EventPair/hashCode.md) &#8594; int
 
 The hash code for this object. [...](../zircon/EventPair/hashCode.md)  
 _read-only, inherited_
 
-##### [isValid](../zircon/EventPair/isValid.md) &#8594; [bool](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/bool-class.html)
+##### [isValid](../zircon/EventPair/isValid.md) &#8594; bool
 
    
 _read-only, inherited_
 
-##### [runtimeType](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Object/runtimeType.html) &#8594; [Type](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Type-class.html)
+##### [runtimeType](../zircon/EventPair/runtimeType.md) &#8594; Type
 
 A representation of the runtime type of the object.   
 _read-only, inherited_
@@ -43,14 +44,14 @@ _read-only, inherited_
    
 _inherited_
 
-##### [duplicate](../zircon/EventPair/duplicate.md)([int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html) rights) [EventPair](../zircon/EventPair-class.md)
+##### [duplicate](../zircon/EventPair/duplicate.md)(int rights) [EventPair](../zircon/EventPair-class.md)
 
 Duplicate this <a href="../zircon/EventPair-class.md">EventPair</a> with the given rights.   
 
 
-##### [noSuchMethod](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Object/noSuchMethod.html)([Invocation](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Invocation-class.html) invocation) dynamic
+##### [noSuchMethod](../zircon/EventPair/noSuchMethod.md)(Invocation invocation) dynamic
 
-Invoked when a non-existent method or property is accessed. [...](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Object/noSuchMethod.html)  
+Invoked when a non-existent method or property is accessed. [...](../zircon/EventPair/noSuchMethod.md)  
 _inherited_
 
 ##### [passHandle](../zircon/EventPair/passHandle.md)() [Handle](../zircon/Handle-class.md)
@@ -58,7 +59,7 @@ _inherited_
    
 _inherited_
 
-##### [toString](../zircon/EventPair/toString.md)() [String](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/String-class.html)
+##### [toString](../zircon/EventPair/toString.md)() String
 
 Returns a string representation of this object.   
 _inherited_
@@ -66,7 +67,7 @@ _inherited_
 
 ## Operators
 
-##### [operator ==](../zircon/EventPair/operator_equals.md)([Object](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Object-class.html) other) [bool](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/bool-class.html)
+##### [operator ==](../zircon/EventPair/operator_equals.md)(Object other) bool
 
 The equality operator. [...](../zircon/EventPair/operator_equals.md)  
 _inherited_
@@ -76,12 +77,12 @@ _inherited_
 
 ## Constants
 
-##### [PEER_CLOSED](../zircon/EventPair/PEER_CLOSED-constant.md) const [int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html)
+##### [PEER_CLOSED](../zircon/EventPair/PEER_CLOSED-constant.md) const int
 
    
 
 
-##### [SIGNALED](../zircon/EventPair/SIGNALED-constant.md) const [int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html)
+##### [SIGNALED](../zircon/EventPair/SIGNALED-constant.md) const int
 
    
 

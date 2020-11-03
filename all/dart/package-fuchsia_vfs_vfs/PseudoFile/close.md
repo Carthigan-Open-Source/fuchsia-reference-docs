@@ -1,6 +1,7 @@
 
 # close method
 
+    *<Null safety>*
 
 - @override
 

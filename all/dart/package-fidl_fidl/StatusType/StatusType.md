@@ -1,6 +1,7 @@
 
 # StatusType constructor
 
+    *<Null safety>*
 
 
 const

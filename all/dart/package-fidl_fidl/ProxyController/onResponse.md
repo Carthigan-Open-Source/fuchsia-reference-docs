@@ -1,6 +1,7 @@
 
 # onResponse property
 
+    *<Null safety>*
 
 [MessageSink](../../package-fidl_fidl/MessageSink.md) onResponse
   

@@ -1,6 +1,7 @@
 
 # second property
 
+    *<Null safety>*
 
 [Socket](../../zircon/Socket-class.md) second
   

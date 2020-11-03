@@ -1,8 +1,9 @@
 
 # DEFAULT_PCI_DEVICE_RIGHTS constant
 
+    *<Null safety>*
 
-[int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html) const DEFAULT_PCI_DEVICE_RIGHTS
+int const DEFAULT_PCI_DEVICE_RIGHTS
   
 
 

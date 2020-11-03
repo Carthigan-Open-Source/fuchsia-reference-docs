@@ -1,25 +1,26 @@
 
 # BoolProperty class
 
+    *<Null safety>*
 
-<p>A <code>Property</code> holding a <a href="https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/bool-class.html">bool</a>.</p>
+<p>A <code>Property</code> holding a <code>bool</code>.</p>
 <p>Only <a href="../package-fuchsia_inspect_inspect/Node/boolProperty.md">Node.boolProperty()</a> can create this object.</p>
 
 
 
 ## Properties
 
-##### [hashCode](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Object/hashCode.html) &#8594; [int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html)
+##### [hashCode](../package-fuchsia_inspect_inspect/BoolProperty/hashCode.md) &#8594; int
 
-The hash code for this object. [...](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Object/hashCode.html)  
+The hash code for this object. [...](../package-fuchsia_inspect_inspect/BoolProperty/hashCode.md)  
 _read-only, inherited_
 
-##### [runtimeType](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Object/runtimeType.html) &#8594; [Type](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Type-class.html)
+##### [runtimeType](../package-fuchsia_inspect_inspect/BoolProperty/runtimeType.md) &#8594; Type
 
 A representation of the runtime type of the object.   
 _read-only, inherited_
 
-##### [valid](../package-fuchsia_inspect_inspect/BoolProperty/valid.md) &#8594; [bool](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/bool-class.html)
+##### [valid](../package-fuchsia_inspect_inspect/BoolProperty/valid.md) &#8594; bool
 
 Returns true only if this <code>Property</code> is present in underlying storage.   
 _read-only, inherited_
@@ -34,17 +35,17 @@ Calls on a deleted <code>Property</code> have no effect and do not result in an
 error.   
 _inherited_
 
-##### [noSuchMethod](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Object/noSuchMethod.html)([Invocation](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Invocation-class.html) invocation) dynamic
+##### [noSuchMethod](../package-fuchsia_inspect_inspect/BoolProperty/noSuchMethod.md)(Invocation invocation) dynamic
 
-Invoked when a non-existent method or property is accessed. [...](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Object/noSuchMethod.html)  
+Invoked when a non-existent method or property is accessed. [...](../package-fuchsia_inspect_inspect/BoolProperty/noSuchMethod.md)  
 _inherited_
 
-##### [setValue](../package-fuchsia_inspect_inspect/BoolProperty/setValue.md)([bool](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/bool-class.html) value) void
+##### [setValue](../package-fuchsia_inspect_inspect/BoolProperty/setValue.md)(bool value) void
 
 Sets the value of this <code>Property</code>.   
 
 
-##### [toString](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Object/toString.html)() [String](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/String-class.html)
+##### [toString](../package-fuchsia_inspect_inspect/BoolProperty/toString.md)() String
 
 Returns a string representation of this object.   
 _inherited_
@@ -52,9 +53,9 @@ _inherited_
 
 ## Operators
 
-##### [operator ==](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Object/operator_equals.html)([Object](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Object-class.html) other) [bool](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/bool-class.html)
+##### [operator ==](../package-fuchsia_inspect_inspect/BoolProperty/operator_equals.md)(Object other) bool
 
-The equality operator. [...](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Object/operator_equals.html)  
+The equality operator. [...](../package-fuchsia_inspect_inspect/BoolProperty/operator_equals.md)  
 _inherited_
 
 

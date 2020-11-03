@@ -1,6 +1,7 @@
 
 # child_view library
 
+    *<Null safety>*
 
 
 ## Classes
@@ -28,7 +29,7 @@ widget that will display the view's contents on their own layer.
    
 
 
-##### [ChildViewConnectionStateCallback](../package-fuchsia_scenic_flutter_child_view_connection/ChildViewConnectionStateCallback.md)([ChildViewConnection](../package-fuchsia_scenic_flutter_child_view_connection/ChildViewConnection-class.md) connection, [bool](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/bool-class.html) newState) void
+##### [ChildViewConnectionStateCallback](../package-fuchsia_scenic_flutter_child_view_connection/ChildViewConnectionStateCallback.md)([ChildViewConnection](../package-fuchsia_scenic_flutter_child_view_connection/ChildViewConnection-class.md) connection, bool newState) void
 
    
 

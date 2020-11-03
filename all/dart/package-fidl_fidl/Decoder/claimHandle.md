@@ -1,6 +1,7 @@
 
 # claimHandle method
 
+    *<Null safety>*
 
 
 [Handle](../../zircon/Handle-class.md) claimHandle

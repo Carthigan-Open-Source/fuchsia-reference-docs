@@ -1,10 +1,11 @@
 
 # boolProperty method
 
+    *<Null safety>*
 
 
 [BoolProperty](../../package-fuchsia_inspect_inspect/BoolProperty-class.md) boolProperty
-([String](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/String-class.html) name)
+(String name)
 
 
 <p>Returns an <a href="../../package-fuchsia_inspect_inspect/BoolProperty-class.md">BoolProperty</a> with <code>name</code> on this node.</p>

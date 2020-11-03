@@ -1,10 +1,11 @@
 
 # severe method
 
+    *<Null safety>*
 
 
 void severe
-(dynamic message, [[Object](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Object-class.html) error, [StackTrace](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/StackTrace-class.html) stackTrace])
+(dynamic message, [Object error, StackTrace stackTrace])
 
 
 <p>Log message at level <a href="../../package-logging_logging/Level/SEVERE-constant.md">Level.SEVERE</a>.</p>

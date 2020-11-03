@@ -1,6 +1,7 @@
 
 # validate method
 
+    *<Null safety>*
 
 
 void validate

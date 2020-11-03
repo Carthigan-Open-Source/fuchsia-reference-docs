@@ -1,6 +1,7 @@
 
 # ByteDataProperty.deleted constructor
 
+    *<Null safety>*
 
 
 

@@ -1,10 +1,11 @@
 
 # InspectStateError constructor
 
+    *<Null safety>*
 
 
 
-InspectStateError([String](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/String-class.html) message)
+InspectStateError(String message)
 
 <p>Constructor</p>
 

@@ -1,6 +1,7 @@
 
 # second property
 
+    *<Null safety>*
 
 [Channel](../../zircon/Channel-class.md) second
   

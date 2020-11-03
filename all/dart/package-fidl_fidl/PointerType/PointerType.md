@@ -1,6 +1,7 @@
 
 # PointerType&lt;T> constructor
 
+    *<Null safety>*
 
 
 const

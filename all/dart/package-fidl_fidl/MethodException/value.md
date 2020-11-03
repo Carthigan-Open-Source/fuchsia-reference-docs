@@ -1,6 +1,7 @@
 
 # value property
 
+    *<Null safety>*
 
 T value
   

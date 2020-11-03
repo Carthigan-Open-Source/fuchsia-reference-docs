@@ -1,8 +1,9 @@
 
 # zone property
 
+    *<Null safety>*
 
-[Zone](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-async/Zone-class.html) zone
+Zone zone
   
 _final_
 

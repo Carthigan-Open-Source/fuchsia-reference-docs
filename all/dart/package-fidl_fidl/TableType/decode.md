@@ -1,11 +1,12 @@
 
 # decode method
 
+    *<Null safety>*
 
 - @override
 
 T decode
-([Decoder](../../package-fidl_fidl/Decoder-class.md) decoder, [int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html) offset)
+([Decoder](../../package-fidl_fidl/Decoder-class.md) decoder, int offset)
 _override_
 
 
@@ -36,6 +37,7 @@ T decode(Decoder decoder, int offset) {
 
   // Envelopes, and fields.
   final Map<int, dynamic> argv = {};
+  Map<int, UnknownRawData> unknownData;
   for (int ordinal = 1; ordinal <= maxOrdinal; ordinal++) {
     FidlType fieldType;
     if (ordinal <= members.length) {
@@ -43,12 +45,25 @@ T decode(Decoder decoder, int offset) {
     } else {
       fieldType = null;
     }
-    final field = _decodeEnvelope(decoder, envelopeOffset, fieldType);
-    if (field != null) argv[ordinal] = field;
+
+    final header = _decodeEnvelopeHeader(decoder, envelopeOffset);
+    final field = _decodeEnvelopeContent(
+        decoder,
+        header,
+        fieldType ?? UnknownRawDataType(header.numBytes, header.numHandles),
+        false);
+    if (field != null) {
+      if (fieldType != null) {
+        argv[ordinal] = field;
+      } else {
+        unknownData ??= {};
+        unknownData[ordinal] = field;
+      }
+    }
     envelopeOffset += _kEnvelopeSize;
   }
 
-  return ctor(argv);
+  return ctor(argv, unknownData);
 }
 ```
 

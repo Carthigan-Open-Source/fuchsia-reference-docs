@@ -1,10 +1,11 @@
 
 # vmoCreate method
 
+    *<Null safety>*
 
 
 [HandleResult](../../zircon/HandleResult-class.md) vmoCreate
-([int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html) size, [[int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html) options = 0])
+(int size, [int options = 0])
 
 
 

@@ -1,6 +1,7 @@
 
 # takeEnvironment method
 
+    *<Null safety>*
 
 
 [Handle](../../zircon/Handle-class.md) takeEnvironment

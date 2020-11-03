@@ -1,9 +1,10 @@
 
 # requestFocus method
 
+    *<Null safety>*
 
 
-void requestFocus
+Future&lt;void> requestFocus
 ()
 
 
@@ -13,10 +14,20 @@ this connection.</p>
 ## Implementation
 
 ```dart
-void requestFocus() {
+Future<void> requestFocus() async {
   assert(viewRef != null);
   final args = <String, dynamic>{'viewRef': viewRef.reference.handle.handle};
-  _platformViewChannel.invokeMethod('View.requestFocus', args);
+  final result =
+      await _platformViewChannel.invokeMethod('View.requestFocus', args);
+  // Throw OSError if result is non-zero.
+  if (result != 0) {
+    final koid = viewRef.reference.handle.koid;
+    final error = Error(result);
+    throw OSError(
+      'Failed to request focus for view: $koid with $error',
+      result,
+    );
+  }
 }
 ```
 

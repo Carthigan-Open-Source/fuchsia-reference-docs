@@ -1,6 +1,7 @@
 
 # BoolType constructor
 
+    *<Null safety>*
 
 
 const

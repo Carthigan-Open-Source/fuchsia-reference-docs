@@ -1,6 +1,7 @@
 
 # module library
 
+    *<Null safety>*
 
 
 ## Classes
@@ -19,16 +20,6 @@ to interact with the underlying framework. The main responsibilities
 of the <a href="../package-fuchsia_modular_module/Module-class.md">Module</a> class are to implement the intent handler
 interface and the lifecycle interface. 
 
-##### [NoopViewProvider](../package-fuchsia_modular_module/NoopViewProvider-class.md)
-
-A concrete implementation of the <a href="../package-fuchsia_modular_module/ViewProvider-class.md">ViewProvider</a> class. This class
-is intended to be used to create a module that explicitly does not
-provide a view. This is typically only the case in tests. [...](../package-fuchsia_modular_module/NoopViewProvider-class.md)
-
-##### [ViewProvider](../package-fuchsia_modular_module/ViewProvider-class.md)
-
-TODO(fxbug.dev/56605): remove. 
-
 
 
 
@@ -41,7 +32,7 @@ TODO(fxbug.dev/56605): remove.
 
 ##### [ModuleStateException](../package-fuchsia_modular_module/ModuleStateException-class.md)
 
-An <a href="https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Exception-class.html">Exception</a> indicating that the Module is in an
+An <code>Exception</code> indicating that the Module is in an
 invalid state. This exception should only be thrown when
 the module is in a state which is cannot recover from and
 will need to crash. 

@@ -1,9 +1,10 @@
 
 # bound property
 
+    *<Null safety>*
 
 
-[Future](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-async/Future-class.html)&lt;[Null](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Null-class.html)> bound
+Future&lt;Null> bound
   
 
 

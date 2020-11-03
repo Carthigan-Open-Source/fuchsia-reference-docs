@@ -1,6 +1,7 @@
 
 # onAvailable property
 
+    *<Null safety>*
 
 [ChildViewConnectionCallback](../../package-fuchsia_scenic_flutter_child_view_connection/ChildViewConnectionCallback.md) onAvailable
   

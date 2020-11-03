@@ -1,8 +1,9 @@
 
 # stacktrace property
 
+    *<Null safety>*
 
-[StackTrace](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/StackTrace-class.html) stacktrace
+StackTrace stacktrace
   
 _final_
 

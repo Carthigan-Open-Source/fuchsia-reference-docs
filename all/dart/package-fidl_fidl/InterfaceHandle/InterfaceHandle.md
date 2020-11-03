@@ -1,6 +1,7 @@
 
 # InterfaceHandle&lt;T> constructor
 
+    *<Null safety>*
 
 
 

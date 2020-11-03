@@ -1,10 +1,11 @@
 
 # exposeDiagnosticsTree method
 
+    *<Null safety>*
 
 
 void exposeDiagnosticsTree
-([String](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/String-class.html) name)
+(String name)
 
 
 <p>Mounts an <a href="../../package-fuchsia_inspect_inspect/Inspect-class.md">Inspect</a> file at name.inspect to the hub that exposes the root

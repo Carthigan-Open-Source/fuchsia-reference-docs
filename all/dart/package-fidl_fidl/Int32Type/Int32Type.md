@@ -1,6 +1,7 @@
 
 # Int32Type constructor
 
+    *<Null safety>*
 
 
 const

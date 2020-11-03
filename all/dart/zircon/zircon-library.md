@@ -1,6 +1,7 @@
 
 # zircon library
 
+    *<Null safety>*
 
 <p>The Zircon Dart package contains several libraries required to support
 Fuchsia’s lower layer features, E.g. Zircon channels are used for the
@@ -107,7 +108,7 @@ Typed wrapper around a Zircon vmo object.
 
 ## Functions
 
-##### [getStringForStatus](../zircon/getStringForStatus.md)([int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html) status) [String](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/String-class.html)
+##### [getStringForStatus](../zircon/getStringForStatus.md)(int status) String
 
    
 
@@ -116,7 +117,7 @@ Typed wrapper around a Zircon vmo object.
 
 ## Typedefs
 
-##### [AsyncWaitCallback](../zircon/AsyncWaitCallback.md)([int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html) status, [int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html) pending) void
+##### [AsyncWaitCallback](../zircon/AsyncWaitCallback.md)(int status, int pending) void
 
    
 

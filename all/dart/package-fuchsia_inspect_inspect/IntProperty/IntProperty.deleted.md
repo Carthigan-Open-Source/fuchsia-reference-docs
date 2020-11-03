@@ -1,6 +1,7 @@
 
 # IntProperty.deleted constructor
 
+    *<Null safety>*
 
 
 

@@ -1,10 +1,11 @@
 
 # SocketType constructor
 
+    *<Null safety>*
 
 
 const
-SocketType({[bool](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/bool-class.html) nullable})
+SocketType({bool nullable})
 
 
 ## Implementation

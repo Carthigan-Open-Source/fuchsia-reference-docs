@@ -1,10 +1,11 @@
 
 # missingChild method
 
+    *<Null safety>*
 
 
 void missingChild
-([String](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/String-class.html) name)
+(String name)
 
 
 <p>Asserts that this Node does not have the named child.</p>

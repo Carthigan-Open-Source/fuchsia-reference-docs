@@ -1,6 +1,7 @@
 
 # parent property
 
+    *<Null safety>*
 
 [Logger](../../package-logging_logging/Logger-class.md) parent
   

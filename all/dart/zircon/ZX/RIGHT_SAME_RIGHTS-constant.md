@@ -1,8 +1,9 @@
 
 # RIGHT_SAME_RIGHTS constant
 
+    *<Null safety>*
 
-[int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html) const RIGHT_SAME_RIGHTS
+int const RIGHT_SAME_RIGHTS
   
 
 

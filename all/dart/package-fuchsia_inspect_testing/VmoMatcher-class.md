@@ -1,6 +1,7 @@
 
 # VmoMatcher class
 
+    *<Null safety>*
 
 <p>A matcher for testing the structure of Inspect data written to a VMO.</p>
 <p>This matcher aggregates errors from attempting to access or match
@@ -21,17 +22,17 @@ Create a new matcher that matches against the given VmoHolder.
 
 ## Properties
 
-##### [errors](../package-fuchsia_inspect_testing/VmoMatcher/errors.md) &#8594; [List](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/List-class.html)&lt;[String](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/String-class.html)>
+##### [errors](../package-fuchsia_inspect_testing/VmoMatcher/errors.md) &#8594; List&lt;String>
 
 Gets the list of errors.   
 _read-only_
 
-##### [hashCode](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Object/hashCode.html) &#8594; [int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html)
+##### [hashCode](../package-fuchsia_inspect_testing/VmoMatcher/hashCode.md) &#8594; int
 
-The hash code for this object. [...](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Object/hashCode.html)  
+The hash code for this object. [...](../package-fuchsia_inspect_testing/VmoMatcher/hashCode.md)  
 _read-only, inherited_
 
-##### [runtimeType](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Object/runtimeType.html) &#8594; [Type](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Type-class.html)
+##### [runtimeType](../package-fuchsia_inspect_testing/VmoMatcher/runtimeType.md) &#8594; Type
 
 A representation of the runtime type of the object.   
 _read-only, inherited_
@@ -45,9 +46,9 @@ Retrieve the root node matcher, which can be used to match against
 nested properties and children.   
 
 
-##### [noSuchMethod](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Object/noSuchMethod.html)([Invocation](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Invocation-class.html) invocation) dynamic
+##### [noSuchMethod](../package-fuchsia_inspect_testing/VmoMatcher/noSuchMethod.md)(Invocation invocation) dynamic
 
-Invoked when a non-existent method or property is accessed. [...](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Object/noSuchMethod.html)  
+Invoked when a non-existent method or property is accessed. [...](../package-fuchsia_inspect_testing/VmoMatcher/noSuchMethod.md)  
 _inherited_
 
 ##### [resetErrors](../package-fuchsia_inspect_testing/VmoMatcher/resetErrors.md)() void
@@ -55,7 +56,7 @@ _inherited_
 Resets the recorded errors from this VmoMatcher.   
 
 
-##### [toString](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Object/toString.html)() [String](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/String-class.html)
+##### [toString](../package-fuchsia_inspect_testing/VmoMatcher/toString.md)() String
 
 Returns a string representation of this object.   
 _inherited_
@@ -63,9 +64,9 @@ _inherited_
 
 ## Operators
 
-##### [operator ==](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Object/operator_equals.html)([Object](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Object-class.html) other) [bool](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/bool-class.html)
+##### [operator ==](../package-fuchsia_inspect_testing/VmoMatcher/operator_equals.md)(Object other) bool
 
-The equality operator. [...](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Object/operator_equals.html)  
+The equality operator. [...](../package-fuchsia_inspect_testing/VmoMatcher/operator_equals.md)  
 _inherited_
 
 

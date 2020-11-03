@@ -1,6 +1,7 @@
 
 # health property
 
+    *<Null safety>*
 
 
 HealthNode health

@@ -1,10 +1,11 @@
 
 # FakeVmoHolder.usingData constructor
 
+    *<Null safety>*
 
 
 
-FakeVmoHolder.usingData([ByteData](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-typed_data/ByteData-class.html) bytes)
+FakeVmoHolder.usingData(ByteData bytes)
 
 <p>Wraps a <a href="../../package-fuchsia_inspect_testing/FakeVmoHolder-class.md">FakeVmoHolder</a> around the given data.</p>
 

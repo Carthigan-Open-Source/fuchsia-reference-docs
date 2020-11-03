@@ -1,9 +1,10 @@
 
 # encodingRequestInlineSize method
 
+    *<Null safety>*
 
 
-[int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html) encodingRequestInlineSize
+int encodingRequestInlineSize
 ([Encoder](../../package-fidl_fidl/Encoder-class.md) encoder)
 
 

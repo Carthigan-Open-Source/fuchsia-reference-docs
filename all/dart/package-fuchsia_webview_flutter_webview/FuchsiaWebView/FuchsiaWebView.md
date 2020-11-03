@@ -1,6 +1,7 @@
 
 # FuchsiaWebView constructor
 
+    *<Null safety>*
 
 - @visibleForTesting
 

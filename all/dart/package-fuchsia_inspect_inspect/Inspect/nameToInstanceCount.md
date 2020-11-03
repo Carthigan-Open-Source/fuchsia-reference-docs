@@ -1,8 +1,9 @@
 
 # nameToInstanceCount property
 
+    *<Null safety>*
 
-[Map](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Map-class.html)&lt;[String](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/String-class.html), [int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html)> nameToInstanceCount
+Map&lt;String, int> nameToInstanceCount
   
 _read / write_
 

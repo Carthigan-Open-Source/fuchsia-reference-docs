@@ -1,10 +1,11 @@
 
 # duplicate method
 
+    *<Null safety>*
 
 
 [Vmo](../../zircon/Vmo-class.md) duplicate
-([int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html) rights)
+(int rights)
 
 
 <p>Duplicate this <a href="../../zircon/Vmo-class.md">Vmo</a> with the given rights.</p>

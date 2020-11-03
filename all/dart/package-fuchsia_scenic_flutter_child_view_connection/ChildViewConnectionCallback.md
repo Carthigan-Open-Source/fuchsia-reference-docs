@@ -1,6 +1,7 @@
 
 # ChildViewConnectionCallback typedef
 
+    *<Null safety>*
 
 
 void ChildViewConnectionCallback

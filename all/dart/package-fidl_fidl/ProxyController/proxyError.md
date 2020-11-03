@@ -1,10 +1,11 @@
 
 # proxyError method
 
+    *<Null safety>*
 
 
 void proxyError
-([String](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/String-class.html) message)
+(String message)
 
 
 <p>Complete the <a href="../../package-fidl_fidl/ProxyController/error.md">error</a> future with the given message.</p>

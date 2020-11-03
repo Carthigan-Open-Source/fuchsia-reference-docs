@@ -1,10 +1,11 @@
 
 # decodeInt8 method
 
+    *<Null safety>*
 
 
-[int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html) decodeInt8
-([int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html) offset)
+int decodeInt8
+(int offset)
 
 
 

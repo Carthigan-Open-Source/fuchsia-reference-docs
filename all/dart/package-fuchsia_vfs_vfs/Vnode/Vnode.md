@@ -1,6 +1,7 @@
 
 # Vnode constructor
 
+    *<Null safety>*
 
 
 

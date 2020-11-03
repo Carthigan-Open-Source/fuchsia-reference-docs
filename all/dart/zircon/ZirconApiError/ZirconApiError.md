@@ -1,10 +1,11 @@
 
 # ZirconApiError constructor
 
+    *<Null safety>*
 
 
 
-ZirconApiError([String](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/String-class.html) message)
+ZirconApiError(String message)
 
 
 ## Implementation

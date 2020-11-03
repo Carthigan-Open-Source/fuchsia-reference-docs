@@ -1,6 +1,7 @@
 
 # Uint8Type constructor
 
+    *<Null safety>*
 
 
 const

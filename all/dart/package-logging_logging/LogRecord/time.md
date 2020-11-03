@@ -1,8 +1,9 @@
 
 # time property
 
+    *<Null safety>*
 
-[DateTime](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/DateTime-class.html) time
+DateTime time
   
 _final_
 

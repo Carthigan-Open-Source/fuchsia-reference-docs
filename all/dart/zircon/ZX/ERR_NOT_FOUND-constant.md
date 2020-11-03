@@ -1,8 +1,9 @@
 
 # ERR_NOT_FOUND constant
 
+    *<Null safety>*
 
-[int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html) const ERR_NOT_FOUND
+int const ERR_NOT_FOUND
   
 
 

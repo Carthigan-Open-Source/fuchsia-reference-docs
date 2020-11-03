@@ -1,10 +1,11 @@
 
 # child method
 
+    *<Null safety>*
 
 
 [Node](../../package-fuchsia_inspect_inspect/Node-class.md) child
-([String](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/String-class.html) name)
+(String name)
 
 
 <p>Returns a child <a href="../../package-fuchsia_inspect_inspect/Node-class.md">Node</a> with <code>name</code>.</p>

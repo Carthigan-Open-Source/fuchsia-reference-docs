@@ -1,10 +1,11 @@
 
 # removeNode method
 
+    *<Null safety>*
 
 
-[int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html) removeNode
-([String](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/String-class.html) name)
+int removeNode
+(String name)
 
 
 <p>Removes a directory entry with the given <code>name</code>.</p>

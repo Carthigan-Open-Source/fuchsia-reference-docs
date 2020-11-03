@@ -1,6 +1,7 @@
 
 # SocketReader constructor
 
+    *<Null safety>*
 
 
 

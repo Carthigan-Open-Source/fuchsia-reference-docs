@@ -1,6 +1,7 @@
 
 # outgoing property
 
+    *<Null safety>*
 
 [Outgoing](../../package-fuchsia_services_services/Outgoing-class.md) outgoing
   

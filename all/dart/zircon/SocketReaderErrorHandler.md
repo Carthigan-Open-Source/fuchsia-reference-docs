@@ -1,6 +1,7 @@
 
 # SocketReaderErrorHandler typedef
 
+    *<Null safety>*
 
 
 void SocketReaderErrorHandler

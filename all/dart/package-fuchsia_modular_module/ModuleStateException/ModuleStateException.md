@@ -1,10 +1,11 @@
 
 # ModuleStateException constructor
 
+    *<Null safety>*
 
 
 
-ModuleStateException([String](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/String-class.html) message)
+ModuleStateException(String message)
 
 <p>The default constructor for this module.</p>
 

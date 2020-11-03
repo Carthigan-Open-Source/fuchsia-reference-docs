@@ -1,9 +1,10 @@
 
 # hashCode property
 
+    *<Null safety>*
 
 
-[int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html) hashCode
+int hashCode
   
 _override_
 
@@ -13,7 +14,7 @@ that affects <a href="../../package-logging_logging/Level/operator_equals.md">op
 <p>All objects have hash codes.
 The default hash code represents only the identity of the object,
 the same way as the default <a href="../../package-logging_logging/Level/operator_equals.md">operator ==</a> implementation only considers objects
-equal if they are identical (see <a href="https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/identityHashCode.html">identityHashCode</a>).</p>
+equal if they are identical (see <code>identityHashCode</code>).</p>
 <p>If <a href="../../package-logging_logging/Level/operator_equals.md">operator ==</a> is overridden to use the object state instead,
 the hash code must also be changed to represent that state.</p>
 <p>Hash codes must be the same for objects that are equal to each other
@@ -26,7 +27,7 @@ and there are no distribution guarantees.</p>
 <p>Objects that are not equal are allowed to have the same hash code,
 it is even technically allowed that all instances have the same hash code,
 but if clashes happen too often, it may reduce the efficiency of hash-based
-data structures like <a href="https://api.dart.dev/dev/2.10.0-79.0.dev/dart-collection/HashSet-class.html">HashSet</a> or <a href="https://api.dart.dev/dev/2.10.0-79.0.dev/dart-collection/HashMap-class.html">HashMap</a>.</p>
+data structures like <code>HashSet</code> or <code>HashMap</code>.</p>
 <p>If a subclass overrides <a href="../../package-logging_logging/Level/hashCode.md">hashCode</a>, it should override the
 <a href="../../package-logging_logging/Level/operator_equals.md">operator ==</a> operator as well to maintain consistency.</p>
 

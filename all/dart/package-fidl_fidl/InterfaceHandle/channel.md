@@ -1,6 +1,7 @@
 
 # channel property
 
+    *<Null safety>*
 
 
 [Channel](../../zircon/Channel-class.md) channel

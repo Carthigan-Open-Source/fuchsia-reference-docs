@@ -1,10 +1,11 @@
 
 # decodeUint32 method
 
+    *<Null safety>*
 
 
-[int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html) decodeUint32
-([int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html) offset)
+int decodeUint32
+(int offset)
 
 
 

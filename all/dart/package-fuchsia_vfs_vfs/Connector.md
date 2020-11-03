@@ -1,6 +1,7 @@
 
 # Connector&lt;T> typedef
 
+    *<Null safety>*
 
 
 void Connector

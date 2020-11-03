@@ -1,6 +1,7 @@
 
 # log top-level property
 
+    *<Null safety>*
 
 [Logger](../package-logging_logging/Logger-class.md) log
   

@@ -1,6 +1,7 @@
 
 # Handle class
 
+    *<Null safety>*
 
 
 
@@ -14,27 +15,27 @@
 
 ## Properties
 
-##### [handle](../zircon/Handle/handle.md) &#8594; [int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html)
+##### [handle](../zircon/Handle/handle.md) &#8594; int
 
    
 _read-only_
 
-##### [hashCode](../zircon/Handle/hashCode.md) &#8594; [int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html)
+##### [hashCode](../zircon/Handle/hashCode.md) &#8594; int
 
 The hash code for this object. [...](../zircon/Handle/hashCode.md)  
 _read-only, override_
 
-##### [isValid](../zircon/Handle/isValid.md) &#8594; [bool](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/bool-class.html)
+##### [isValid](../zircon/Handle/isValid.md) &#8594; bool
 
    
 _read-only_
 
-##### [koid](../zircon/Handle/koid.md) &#8594; [int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html)
+##### [koid](../zircon/Handle/koid.md) &#8594; int
 
    
 _read-only_
 
-##### [runtimeType](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Object/runtimeType.html) &#8594; [Type](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Type-class.html)
+##### [runtimeType](../zircon/Handle/runtimeType.md) &#8594; Type
 
 A representation of the runtime type of the object.   
 _read-only, inherited_
@@ -42,27 +43,27 @@ _read-only, inherited_
 
 ## Methods
 
-##### [asyncWait](../zircon/Handle/asyncWait.md)([int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html) signals, [AsyncWaitCallback](../zircon/AsyncWaitCallback.md) callback) [HandleWaiter](../zircon/HandleWaiter-class.md)
+##### [asyncWait](../zircon/Handle/asyncWait.md)(int signals, [AsyncWaitCallback](../zircon/AsyncWaitCallback.md) callback) [HandleWaiter](../zircon/HandleWaiter-class.md)
 
    
 
 
-##### [close](../zircon/Handle/close.md)() [int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html)
+##### [close](../zircon/Handle/close.md)() int
 
    
 
 
-##### [duplicate](../zircon/Handle/duplicate.md)([int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html) options) [Handle](../zircon/Handle-class.md)
+##### [duplicate](../zircon/Handle/duplicate.md)(int options) [Handle](../zircon/Handle-class.md)
 
    
 
 
-##### [noSuchMethod](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Object/noSuchMethod.html)([Invocation](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Invocation-class.html) invocation) dynamic
+##### [noSuchMethod](../zircon/Handle/noSuchMethod.md)(Invocation invocation) dynamic
 
-Invoked when a non-existent method or property is accessed. [...](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Object/noSuchMethod.html)  
+Invoked when a non-existent method or property is accessed. [...](../zircon/Handle/noSuchMethod.md)  
 _inherited_
 
-##### [toString](../zircon/Handle/toString.md)() [String](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/String-class.html)
+##### [toString](../zircon/Handle/toString.md)() String
 
 Returns a string representation of this object.   
 _override_
@@ -70,7 +71,7 @@ _override_
 
 ## Operators
 
-##### [operator ==](../zircon/Handle/operator_equals.md)([Object](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Object-class.html) other) [bool](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/bool-class.html)
+##### [operator ==](../zircon/Handle/operator_equals.md)(Object other) bool
 
 The equality operator. [...](../zircon/Handle/operator_equals.md)  
 _override_

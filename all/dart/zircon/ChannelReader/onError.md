@@ -1,6 +1,7 @@
 
 # onError property
 
+    *<Null safety>*
 
 [ChannelReaderErrorHandler](../../zircon/ChannelReaderErrorHandler.md) onError
   

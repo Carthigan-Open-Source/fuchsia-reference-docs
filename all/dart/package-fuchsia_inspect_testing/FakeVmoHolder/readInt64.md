@@ -1,11 +1,12 @@
 
 # readInt64 method
 
+    *<Null safety>*
 
 - @override
 
-[int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html) readInt64
-([int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html) offset)
+int readInt64
+(int offset)
 
 
 <p>Reads int64 from VMO.</p>

@@ -1,10 +1,11 @@
 
 # StructDecode&lt;T> typedef
 
+    *<Null safety>*
 
 
 T StructDecode
-([Decoder](../package-fidl_fidl/Decoder-class.md) decoder, [int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html) offset)
+([Decoder](../package-fidl_fidl/Decoder-class.md) decoder, int offset)
 
 
 ## Implementation

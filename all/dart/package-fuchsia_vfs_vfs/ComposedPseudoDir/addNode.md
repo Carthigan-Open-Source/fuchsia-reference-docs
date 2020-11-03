@@ -1,11 +1,12 @@
 
 # addNode method
 
+    *<Null safety>*
 
 - @override
 
-[int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html) addNode
-([String](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/String-class.html) name, [Vnode](../../package-fuchsia_vfs_vfs/Vnode-class.md) node)
+int addNode
+(String name, [Vnode](../../package-fuchsia_vfs_vfs/Vnode-class.md) node)
 _override_
 
 <p>Adds a directory entry associating the given <code>name</code> with <code>node</code>.
