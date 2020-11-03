@@ -41,7 +41,7 @@ by <code>appmgr</code>. Test scenarios commonly use this option.</p>
 ### OutDirContents {#OutDirContents}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.component.internal/config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component.internal/config.fidl#106)*
+*Defined in [fuchsia.component.internal/config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component.internal/config.fidl#108)*
 
 <p>Determine what content to expose through component manager's outgoing
 directory.</p>
@@ -68,6 +68,199 @@ directory.</p>
 
 
 ## **TABLES**
+
+### AllowlistedDirectory {#AllowlistedDirectory}
+
+
+*Defined in [fuchsia.component.internal/config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component.internal/config.fidl#130)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="AllowlistedDirectory.source_name">
+            <td>1</td>
+            <td><code>source_name</code></td>
+            <td>
+                <code>string[100]</code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### AllowlistedEvent {#AllowlistedEvent}
+
+
+*Defined in [fuchsia.component.internal/config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component.internal/config.fidl#134)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="AllowlistedEvent.source_name">
+            <td>1</td>
+            <td><code>source_name</code></td>
+            <td>
+                <code>string[100]</code>
+            </td>
+            <td></td>
+        </tr><tr id="AllowlistedEvent.source">
+            <td>2</td>
+            <td><code>source</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.sys2/'>fuchsia.sys2</a>/<a class='link' href='../fuchsia.sys2/#Ref'>Ref</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### AllowlistedProtocol {#AllowlistedProtocol}
+
+
+*Defined in [fuchsia.component.internal/config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component.internal/config.fidl#139)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="AllowlistedProtocol.source_name">
+            <td>1</td>
+            <td><code>source_name</code></td>
+            <td>
+                <code>string[100]</code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### AllowlistedResolver {#AllowlistedResolver}
+
+
+*Defined in [fuchsia.component.internal/config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component.internal/config.fidl#155)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="AllowlistedResolver.source_name">
+            <td>1</td>
+            <td><code>source_name</code></td>
+            <td>
+                <code>string[100]</code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### AllowlistedRunner {#AllowlistedRunner}
+
+
+*Defined in [fuchsia.component.internal/config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component.internal/config.fidl#151)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="AllowlistedRunner.source_name">
+            <td>1</td>
+            <td><code>source_name</code></td>
+            <td>
+                <code>string[100]</code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### AllowlistedService {#AllowlistedService}
+
+
+*Defined in [fuchsia.component.internal/config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component.internal/config.fidl#143)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="AllowlistedService.source_name">
+            <td>1</td>
+            <td><code>source_name</code></td>
+            <td>
+                <code>string[100]</code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### AllowlistedStorage {#AllowlistedStorage}
+
+
+*Defined in [fuchsia.component.internal/config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component.internal/config.fidl#147)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="AllowlistedStorage.source_name">
+            <td>1</td>
+            <td><code>source_name</code></td>
+            <td>
+                <code>string[100]</code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### CapabilityAllowlistEntry {#CapabilityAllowlistEntry}
+
+
+*Defined in [fuchsia.component.internal/config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component.internal/config.fidl#161)*
+
+<p>Defines a single capability policy entry in the set of capability policy
+allowlists.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="CapabilityAllowlistEntry.source_moniker">
+            <td>1</td>
+            <td><code>source_moniker</code></td>
+            <td>
+                <code>string[4096]</code>
+            </td>
+            <td><p>The <code>source_moniker</code> represents the origin of a capability. The
+<code>source_moniker</code> is either an absolute moniker or '&lt;component_manager&gt;'.</p>
+</td>
+        </tr><tr id="CapabilityAllowlistEntry.capability">
+            <td>2</td>
+            <td><code>capability</code></td>
+            <td>
+                <code><a class='link' href='#AllowlistedCapability'>AllowlistedCapability</a></code>
+            </td>
+            <td><p>Represents the type of capability that is being restricted along
+with any other properties required by a particular capability type.</p>
+</td>
+        </tr><tr id="CapabilityAllowlistEntry.target_monikers">
+            <td>3</td>
+            <td><code>target_monikers</code></td>
+            <td>
+                <code>vector&lt;string&gt;[128]</code>
+            </td>
+            <td><p>The set of absolute monikers that are allowed to use this specific
+capability.</p>
+</td>
+        </tr></table>
+
+### CapabilityPolicyAllowlists {#CapabilityPolicyAllowlists}
+
+
+*Defined in [fuchsia.component.internal/config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component.internal/config.fidl#177)*
+
+<p>Defines the total set of capability allowlists. Each
+<code>source_moniker</code> + <code>capability</code> pair must be unique in the vector.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="CapabilityPolicyAllowlists.allowlist">
+            <td>1</td>
+            <td><code>allowlist</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#CapabilityAllowlistEntry'>CapabilityAllowlistEntry</a>&gt;[128]</code>
+            </td>
+            <td></td>
+        </tr></table>
 
 ### Config {#Config}
 
@@ -181,7 +374,7 @@ an error is raised.</p>
 ### JobPolicyAllowlists {#JobPolicyAllowlists}
 
 
-*Defined in [fuchsia.component.internal/config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component.internal/config.fidl#87)*
+*Defined in [fuchsia.component.internal/config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component.internal/config.fidl#89)*
 
 <p>Allowlists for Zircon job policy.</p>
 
@@ -231,9 +424,69 @@ their CML's <code>program</code> section and must be using the ELF runner.</p>
             </td>
             <td><p>Allowlists for Zircon job policy.</p>
 </td>
+        </tr><tr id="SecurityPolicy.capability_policy">
+            <td>2</td>
+            <td><code>capability_policy</code></td>
+            <td>
+                <code><a class='link' href='#CapabilityPolicyAllowlists'>CapabilityPolicyAllowlists</a></code>
+            </td>
+            <td><p>Capability access policy.</p>
+</td>
         </tr></table>
 
 
+
+## **UNIONS**
+
+### AllowlistedCapability {#AllowlistedCapability}
+*Defined in [fuchsia.component.internal/config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component.internal/config.fidl#120)*
+
+<p>Represents the class of capabilities supported to be allowlisted.</p>
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="AllowlistedCapability.directory">
+            <td><code>directory</code></td>
+            <td>
+                <code><a class='link' href='#AllowlistedDirectory'>AllowlistedDirectory</a></code>
+            </td>
+            <td></td>
+        </tr><tr id="AllowlistedCapability.event">
+            <td><code>event</code></td>
+            <td>
+                <code><a class='link' href='#AllowlistedEvent'>AllowlistedEvent</a></code>
+            </td>
+            <td></td>
+        </tr><tr id="AllowlistedCapability.protocol">
+            <td><code>protocol</code></td>
+            <td>
+                <code><a class='link' href='#AllowlistedProtocol'>AllowlistedProtocol</a></code>
+            </td>
+            <td></td>
+        </tr><tr id="AllowlistedCapability.service">
+            <td><code>service</code></td>
+            <td>
+                <code><a class='link' href='#AllowlistedService'>AllowlistedService</a></code>
+            </td>
+            <td></td>
+        </tr><tr id="AllowlistedCapability.storage">
+            <td><code>storage</code></td>
+            <td>
+                <code><a class='link' href='#AllowlistedStorage'>AllowlistedStorage</a></code>
+            </td>
+            <td></td>
+        </tr><tr id="AllowlistedCapability.runner">
+            <td><code>runner</code></td>
+            <td>
+                <code><a class='link' href='#AllowlistedRunner'>AllowlistedRunner</a></code>
+            </td>
+            <td></td>
+        </tr><tr id="AllowlistedCapability.resolver">
+            <td><code>resolver</code></td>
+            <td>
+                <code><a class='link' href='#AllowlistedResolver'>AllowlistedResolver</a></code>
+            </td>
+            <td></td>
+        </tr></table>
 
 
 
