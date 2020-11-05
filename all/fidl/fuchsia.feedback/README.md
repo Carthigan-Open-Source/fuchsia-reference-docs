@@ -433,9 +433,13 @@ unable to  recover from an error.</p>
         </tr><tr id="RebootReason.SYSTEM_FAILURE">
             <td><code>SYSTEM_FAILURE</code></td>
             <td><code>13</code></td>
-            <td><p>The device rebooted because a core component was unable to recover from an error, e.g., the
-system manager crashed.</p>
+            <td><p>The device rebooted because the system manager (sysmgr) was unable to recover from an
+error.</p>
 </td>
+        </tr><tr id="RebootReason.SYSMGR_FAILURE">
+            <td><code>SYSMGR_FAILURE</code></td>
+            <td><code>15</code></td>
+            <td></td>
         </tr><tr id="RebootReason.FACTORY_DATA_RESET">
             <td><code>FACTORY_DATA_RESET</code></td>
             <td><code>14</code></td>
