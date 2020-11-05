@@ -320,10 +320,10 @@ Type: <code>uint32</code>
             <td><code>4</code></td>
             <td><p>Sessionmgr has failed.</p>
 </td>
-        </tr><tr id="RebootReason.SYSTEM_FAILURE">
-            <td><code>SYSTEM_FAILURE</code></td>
+        </tr><tr id="RebootReason.SYSMGR_FAILURE">
+            <td><code>SYSMGR_FAILURE</code></td>
             <td><code>5</code></td>
-            <td><p>Some core system component has failed.</p>
+            <td><p>sysmgr crashed.</p>
 </td>
         </tr><tr id="RebootReason.CRITICAL_COMPONENT_FAILURE">
             <td><code>CRITICAL_COMPONENT_FAILURE</code></td>

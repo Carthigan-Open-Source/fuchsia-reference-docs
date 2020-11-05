@@ -74,12 +74,55 @@ without sleeps or timeouts.</p>
             </td>
         </tr></table>
 
+### WatchLogs2 {#fuchsia.cobalt.test/LoggerQuerier.WatchLogs2}
+
+<p>Returns the <em>first</em> N events that were logged for the logger with the
+given <code>project_id</code> and a <code>more</code> flag indicating whether there were
+more than N events logged. There is no way to retrieve events logged
+after the first N events.</p>
+<p>Will hang until at least one cobalt metric is recorded for the given
+<code>project_id</code> and <code>method</code>.</p>
+<p>Repeated calls to WatchLogs for a given LogMethod will block until new
+events are logged with that method, enabling tests to synchronize
+without sleeps or timeouts.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>project_id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr><tr>
+            <td><code>method</code></td>
+            <td>
+                <code><a class='link' href='#LogMethod'>LogMethod</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>events</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='../fuchsia.cobalt/'>fuchsia.cobalt</a>/<a class='link' href='../fuchsia.cobalt/#CobaltEvent'>CobaltEvent</a>&gt;[64]</code>
+            </td>
+        </tr><tr>
+            <td><code>more</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+        </tr></table>
+
 
 
 ## **STRUCTS**
 
 ### LoggerQuerier_WatchLogs_Response {#LoggerQuerier_WatchLogs_Response}
-*Defined in [fuchsia.cobalt.test/query.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.cobalt.test/query.test.fidl#44)*
+*Defined in [fuchsia.cobalt.test/query.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.cobalt.test/query.test.fidl#59)*
 
 
 
@@ -170,7 +213,7 @@ Type: <code>uint32</code>
 ## **UNIONS**
 
 ### LoggerQuerier_WatchLogs_Result {#LoggerQuerier_WatchLogs_Result}
-*Defined in [fuchsia.cobalt.test/query.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.cobalt.test/query.test.fidl#44)*
+*Defined in [fuchsia.cobalt.test/query.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.cobalt.test/query.test.fidl#59)*
 
 
 <table>
