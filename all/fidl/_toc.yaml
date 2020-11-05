@@ -281,8 +281,8 @@ toc:
     path: /reference/fidl/fidl.test.requestflexibleenvelope
   - title: fidl.test.service
     path: /reference/fidl/fidl.test.service
-  - title: fidl.test.structs
-    path: /reference/fidl/fidl.test.structs
+  - title: fidl.test.struct
+    path: /reference/fidl/fidl.test.struct
   - title: fidl.test.table
     path: /reference/fidl/fidl.test.table
   - title: fidl.test.union

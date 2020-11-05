@@ -567,7 +567,7 @@
     <td></td>
 </tr>
 <tr>
-    <td><a href="fidl.test.structs/index">fidl.test.structs</a></td>
+    <td><a href="fidl.test.struct/index">fidl.test.struct</a></td>
     <td></td>
 </tr>
 <tr>
