@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## TcpProxy {#TcpProxy}
-*Defined in [fuchsia.testing.proxy/tcp_proxy.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/testing/sl4f/fidl/tcp_proxy.fidl#28)*
+*Defined in [fuchsia.testing.proxy/tcp_proxy.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/testing/sl4f/fidl/tcp_proxy.fidl#32)*
 
 <p>An empty protocol which serves as a token for a proxy started with
 |TcpProxyControl.OpenProxy|. The proxy stays open as long as at least one
@@ -29,13 +29,22 @@ debug service.</p>
 for the specified |target_port|, the existing |open_port| is returned.
 The proxy remains open as long as at least a single client keeps their
 |proxy_token| handle for the specified |target_port|. Once all the
-|proxy_token| handles are closed, the proxy is closed.</p>
+|proxy_token| handles are closed, the proxy is closed. |proxy_port| is
+the source port where the proxy is opened. Except when the test running
+on remote host needs to reach a local device, its value is 0. This is
+only useful when the user has tunneled these ports to the local device
+and specified that port number as |proxy_port|.</p>
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
             <td><code>target_port</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+        </tr><tr>
+            <td><code>proxy_port</code></td>
             <td>
                 <code>uint16</code>
             </td>
