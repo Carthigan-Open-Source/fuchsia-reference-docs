@@ -446,6 +446,11 @@ error.</p>
             <td><p>The device rebooted following a data reset to factory defaults.
 See <a class='link' href='#fuchsia.recovery.FactoryReset'>fuchsia.recovery.FactoryReset</a>.</p>
 </td>
+        </tr><tr id="RebootReason.CRITICAL_COMPONENT_FAILURE">
+            <td><code>CRITICAL_COMPONENT_FAILURE</code></td>
+            <td><code>16</code></td>
+            <td><p>The device rebooted because a critical component managed by sysmgr has failed.</p>
+</td>
         </tr></table>
 
 
