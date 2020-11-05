@@ -955,8 +955,8 @@ recommended by RFC
 recommended by RFC 4861 section 10.</p>
 </td>
         </tr>
-    <tr id="DEFAULT_MAX_MULITCAST_PROBES">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/unreachability-config.fidl#138">DEFAULT_MAX_MULITCAST_PROBES</a></td>
+    <tr id="DEFAULT_MAX_MULTICAST_PROBES">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/unreachability-config.fidl#138">DEFAULT_MAX_MULTICAST_PROBES</a></td>
             <td>
                     <code>3</code>
                 </td>
