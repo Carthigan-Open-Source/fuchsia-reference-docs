@@ -874,7 +874,7 @@ callback has been processed. If this happens, the <a class='link' href='#Frame'>
     </table>
 
 ## FrameHost {#FrameHost}
-*Defined in [fuchsia.web/context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/context.fidl#224)*
+*Defined in [fuchsia.web/context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/context.fidl#230)*
 
 <p>Used by <a class='link' href='#Context'>Context</a> clients to delegate <a class='link' href='#Frame'>Frame</a> hosting capabilities to selected peers.</p>
 
@@ -1280,6 +1280,28 @@ specified <a class='link' href='#InputTypes'>InputTypes</a>.</p>
             <td><code>DENY</code></td>
             <td><code>2</code></td>
             <td></td>
+        </tr></table>
+
+### AutoplayPolicy {#AutoplayPolicy}
+Type: <code>int32</code>
+
+*Defined in [fuchsia.web/context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/context.fidl#236)*
+
+<p>Specifies the policy for automatic (non user-initiated) playback of video and audio content.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="AutoplayPolicy.ALLOW">
+            <td><code>ALLOW</code></td>
+            <td><code>1</code></td>
+            <td><p>All media is permitted to autoplay.</p>
+</td>
+        </tr><tr id="AutoplayPolicy.REQUIRE_USER_ACTIVATION">
+            <td><code>REQUIRE_USER_ACTIVATION</code></td>
+            <td><code>2</code></td>
+            <td><p>Allow autoplay when the document has received a user activation. This can be the result of
+user action or <a class='link' href='#LoadUrlParams.was_user_activated'>LoadUrlParams.was_user_activated</a> being set.</p>
+</td>
         </tr></table>
 
 ### ConsoleLogLevel {#ConsoleLogLevel}
@@ -1815,6 +1837,17 @@ some data to meet the specified quota.</p>
 output. For example, the name may be added to messages from web content when they are logged
 to the system logger. The name does not affect user- or web-visible behavior.
 Popup Frames created by the Frame will have a name derived from the parent Frame's name.</p>
+</td>
+        </tr><tr id="CreateFrameParams.autoplay_policy">
+            <td>3</td>
+            <td><code>autoplay_policy</code></td>
+            <td>
+                <code><a class='link' href='#AutoplayPolicy'>AutoplayPolicy</a></code>
+            </td>
+            <td><p>Sets the autoplay policy for the Frame. If omitted, the default policy is
+<code>REQUIRE_USER_ACTIVATION</code>.
+<a class='link' href='#CreateFrame'>CreateFrame</a> will fail with <code>ZX_ERR_NOT_SUPPORTED</code> if the value specified is not
+supported by the <a class='link' href='#Context'>Context</a>.</p>
 </td>
         </tr></table>
 
