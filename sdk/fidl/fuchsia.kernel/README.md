@@ -114,6 +114,31 @@ Look at zx_debug_send_command syscall handling to find valid values.</p>
             </td>
         </tr></table>
 
+## HypervisorResource {#HypervisorResource}
+*Defined in [fuchsia.kernel/hypervisor-resource.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kernel/hypervisor-resource.fidl#11)*
+
+<p>Protocol for providing the hypervisor resource.</p>
+
+### Get {#fuchsia.kernel/HypervisorResource.Get}
+
+<p>Get the hypervisor resource handle.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>hypervisor_resource</code></td>
+            <td>
+                <code>handle&lt;resource&gt;</code>
+            </td>
+        </tr></table>
+
 ## IoportResource {#IoportResource}
 *Defined in [fuchsia.kernel/ioport-resource.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kernel/ioport-resource.fidl#11)*
 
