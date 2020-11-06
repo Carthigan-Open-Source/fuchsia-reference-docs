@@ -408,7 +408,7 @@ successfully cached.</li>
         </tr></table>
 
 ## PackageIndexIterator {#PackageIndexIterator}
-*Defined in [fuchsia.pkg/cache.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/cache.fidl#96)*
+*Defined in [fuchsia.pkg/cache.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/cache.fidl#94)*
 
 <p>A chunk iterator for the package index. This is required because it is possible for the
 package index to be too large to send over in a single request (over 64KiB).</p>
@@ -433,7 +433,7 @@ this returns an empty vector.</p>
     <tr>
             <td><code>entries</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#PackageIndexEntry'>PackageIndexEntry</a>&gt;[32]</code>
+                <code>vector&lt;<a class='link' href='#PackageIndexEntry'>PackageIndexEntry</a>&gt;</code>
             </td>
         </tr></table>
 
@@ -1548,20 +1548,6 @@ value is EPHEMERAL.</p>
 
 
 
-
-## **CONSTANTS**
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="PACKAGE_INDEX_CHUNK_SIZE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/cache.fidl#92">PACKAGE_INDEX_CHUNK_SIZE</a></td>
-            <td>
-                    <code>32</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td></td>
-        </tr>
-    
-</table>
 
 
 
