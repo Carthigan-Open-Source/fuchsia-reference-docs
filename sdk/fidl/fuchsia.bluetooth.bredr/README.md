@@ -528,7 +528,7 @@ dropped if results are received while too many results are unacknowledged.</p>
 ## **STRUCTS**
 
 ### Attribute {#Attribute}
-*Defined in [fuchsia.bluetooth.bredr/service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.bredr/service.fidl#177)*
+*Defined in [fuchsia.bluetooth.bredr/service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.bredr/service.fidl#197)*
 
 <p>A generic attribute, used for protocol information;</p>
 
@@ -561,7 +561,7 @@ dropped if results are received while too many results are unacknowledged.</p>
 </table>
 
 ### ProfileDescriptor {#ProfileDescriptor}
-*Defined in [fuchsia.bluetooth.bredr/service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.bredr/service.fidl#146)*
+*Defined in [fuchsia.bluetooth.bredr/service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.bredr/service.fidl#166)*
 
 <p>A description of a profile that this service conforms to.
 See Bluetooth Specification v5.2 Vol 3, Part B, Section 5.1.11</p>
@@ -893,10 +893,10 @@ Type: <code>uint16</code>
 
 *Defined in [fuchsia.bluetooth.bredr/service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.bredr/service.fidl#92)*
 
-<p>Identifiers that are valid for Bluetooth Classes / Profiles
+<p>Identifiers that are valid for Bluetooth Classes / Profiles.
 We intentionally omit classes and profile IDs that are unsupported, deprecated,
 or reserved for use by Fuchsia Bluetooth.
-From Bluetooth Assigned Numbers for SDP
+These numbers are sourced from the Bluetooth Assigned Numbers for SDP.
 https://www.bluetooth.com/specifications/assigned-numbers/service-discovery</p>
 
 
@@ -904,20 +904,23 @@ https://www.bluetooth.com/specifications/assigned-numbers/service-discovery</p>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ServiceClassProfileIdentifier.SERIAL_PORT">
             <td><code>SERIAL_PORT</code></td>
             <td><code>4353</code></td>
-            <td><p>ServiceDiscoveryService and BrowseGroupDescriptorService claimed by Fuchsia</p>
+            <td><p>Serial Port Profile (SPP)</p>
 </td>
         </tr><tr id="ServiceClassProfileIdentifier.DIALUP_NETWORKING">
             <td><code>DIALUP_NETWORKING</code></td>
             <td><code>4355</code></td>
-            <td></td>
+            <td><p>Dial-up Networking Profile (DUN)</p>
+</td>
         </tr><tr id="ServiceClassProfileIdentifier.OBEX_OBJECT_PUSH">
             <td><code>OBEX_OBJECT_PUSH</code></td>
             <td><code>4357</code></td>
-            <td></td>
+            <td><p>Object Push Profile (OPP)</p>
+</td>
         </tr><tr id="ServiceClassProfileIdentifier.OPEX_FILE_TRANSFER">
             <td><code>OPEX_FILE_TRANSFER</code></td>
             <td><code>4358</code></td>
-            <td></td>
+            <td><p>File Transfer Profile (FTP)</p>
+</td>
         </tr><tr id="ServiceClassProfileIdentifier.HEADSET">
             <td><code>HEADSET</code></td>
             <td><code>4360</code></td>
@@ -973,8 +976,7 @@ https://www.bluetooth.com/specifications/assigned-numbers/service-discovery</p>
         </tr><tr id="ServiceClassProfileIdentifier.HANDSFREE">
             <td><code>HANDSFREE</code></td>
             <td><code>4382</code></td>
-            <td><p>Basic Printing and Basic Imaging Profiles omitted (unsupported)
-Hands-Free Profile (HFP)</p>
+            <td><p>Hands-Free Profile (HFP)</p>
 </td>
         </tr><tr id="ServiceClassProfileIdentifier.HANDSFREE_AUDIO_GATEWAY">
             <td><code>HANDSFREE_AUDIO_GATEWAY</code></td>
@@ -983,7 +985,7 @@ Hands-Free Profile (HFP)</p>
         </tr><tr id="ServiceClassProfileIdentifier.SIM_ACCESS">
             <td><code>SIM_ACCESS</code></td>
             <td><code>4397</code></td>
-            <td><p>Human Interface Device and Hardcopy Cable Replacement Profile omitted (unsupported)</p>
+            <td><p>Sim Access Profile (SAP)</p>
 </td>
         </tr><tr id="ServiceClassProfileIdentifier.PHONEBOOK_PCE">
             <td><code>PHONEBOOK_PCE</code></td>
@@ -1014,19 +1016,36 @@ Hands-Free Profile (HFP)</p>
         </tr><tr id="ServiceClassProfileIdentifier.MPS_PROFILE">
             <td><code>MPS_PROFILE</code></td>
             <td><code>4410</code></td>
-            <td><p>GNSS and 3DSP omitted (unsupported)
-Multi-Profile Specification (MPS)</p>
+            <td><p>Multi-Profile Specification (MPS)</p>
 </td>
         </tr><tr id="ServiceClassProfileIdentifier.MPS_CLASS">
             <td><code>MPS_CLASS</code></td>
             <td><code>4411</code></td>
             <td></td>
+        </tr><tr id="ServiceClassProfileIdentifier.GENERIC_NETWORKING">
+            <td><code>GENERIC_NETWORKING</code></td>
+            <td><code>4609</code></td>
+            <td><p>Generic Networking</p>
+</td>
+        </tr><tr id="ServiceClassProfileIdentifier.GENERIC_FILE_TRANSFER">
+            <td><code>GENERIC_FILE_TRANSFER</code></td>
+            <td><code>4610</code></td>
+            <td><p>Generic File Transfer</p>
+</td>
+        </tr><tr id="ServiceClassProfileIdentifier.GENERIC_AUDIO">
+            <td><code>GENERIC_AUDIO</code></td>
+            <td><code>4611</code></td>
+            <td><p>Generic Audio</p>
+</td>
+        </tr><tr id="ServiceClassProfileIdentifier.GENERIC_TELEPHONY">
+            <td><code>GENERIC_TELEPHONY</code></td>
+            <td><code>4612</code></td>
+            <td><p>Generic Telephony</p>
+</td>
         </tr><tr id="ServiceClassProfileIdentifier.VIDEO_SOURCE">
             <td><code>VIDEO_SOURCE</code></td>
             <td><code>4867</code></td>
-            <td><p>Calendar, Task, and Notes Profile omitted (unsupported)
-Device ID used by Fuchsia
-Video Distribution Profile (VDP)</p>
+            <td><p>Video Distribution Profile (VDP)</p>
 </td>
         </tr><tr id="ServiceClassProfileIdentifier.VIDEO_SINK">
             <td><code>VIDEO_SINK</code></td>
@@ -1147,7 +1166,7 @@ Optional. If not provided, then the only security property guaranteed is encrypt
 ### Information {#Information}
 
 
-*Defined in [fuchsia.bluetooth.bredr/service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.bredr/service.fidl#160)*
+*Defined in [fuchsia.bluetooth.bredr/service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.bredr/service.fidl#180)*
 
 <p>Human-readable information about a service. Strings are encoded in UTF-8.
 See Bluetooth Specification v5.2 Vol 3, Part B, Sections 5.1.15 through 5.1.17</p>
@@ -1392,7 +1411,7 @@ support Secure Connections.  See Bluetooth Spec v5.2, Vol 3, Part C, Sec 5.2.2.8
 ### ServiceDefinition {#ServiceDefinition}
 
 
-*Defined in [fuchsia.bluetooth.bredr/service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.bredr/service.fidl#202)*
+*Defined in [fuchsia.bluetooth.bredr/service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.bredr/service.fidl#222)*
 
 <p>Definition for a service that is to be advertised as available via Bluetooth BR/EDR.</p>
 
@@ -1640,7 +1659,7 @@ expresssed in DataElements.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="ATTR_ADDITIONAL_PROTOCOL_DESCRIPTOR_LIST">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.bredr/service.fidl#189">ATTR_ADDITIONAL_PROTOCOL_DESCRIPTOR_LIST</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.bredr/service.fidl#209">ATTR_ADDITIONAL_PROTOCOL_DESCRIPTOR_LIST</a></td>
             <td>
                     <code>13</code>
                 </td>
@@ -1648,7 +1667,7 @@ expresssed in DataElements.</p>
             <td></td>
         </tr>
     <tr id="ATTR_BLUETOOTH_PROFILE_DESCRIPTOR_LIST">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.bredr/service.fidl#194">ATTR_BLUETOOTH_PROFILE_DESCRIPTOR_LIST</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.bredr/service.fidl#214">ATTR_BLUETOOTH_PROFILE_DESCRIPTOR_LIST</a></td>
             <td>
                     <code>9</code>
                 </td>
@@ -1656,7 +1675,7 @@ expresssed in DataElements.</p>
             <td></td>
         </tr>
     <tr id="ATTR_BROWSE_GROUP_LIST">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.bredr/service.fidl#190">ATTR_BROWSE_GROUP_LIST</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.bredr/service.fidl#210">ATTR_BROWSE_GROUP_LIST</a></td>
             <td>
                     <code>5</code>
                 </td>
@@ -1664,7 +1683,7 @@ expresssed in DataElements.</p>
             <td></td>
         </tr>
     <tr id="ATTR_LANGUAGE_BASE_ATTRIBUTE_ID_LIST">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.bredr/service.fidl#191">ATTR_LANGUAGE_BASE_ATTRIBUTE_ID_LIST</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.bredr/service.fidl#211">ATTR_LANGUAGE_BASE_ATTRIBUTE_ID_LIST</a></td>
             <td>
                     <code>6</code>
                 </td>
@@ -1672,7 +1691,7 @@ expresssed in DataElements.</p>
             <td></td>
         </tr>
     <tr id="ATTR_PROTOCOL_DESCRIPTOR_LIST">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.bredr/service.fidl#188">ATTR_PROTOCOL_DESCRIPTOR_LIST</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.bredr/service.fidl#208">ATTR_PROTOCOL_DESCRIPTOR_LIST</a></td>
             <td>
                     <code>4</code>
                 </td>
@@ -1680,7 +1699,7 @@ expresssed in DataElements.</p>
             <td></td>
         </tr>
     <tr id="ATTR_SERVICE_AVAILABILITY">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.bredr/service.fidl#193">ATTR_SERVICE_AVAILABILITY</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.bredr/service.fidl#213">ATTR_SERVICE_AVAILABILITY</a></td>
             <td>
                     <code>8</code>
                 </td>
@@ -1688,7 +1707,7 @@ expresssed in DataElements.</p>
             <td></td>
         </tr>
     <tr id="ATTR_SERVICE_CLASS_ID_LIST">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.bredr/service.fidl#185">ATTR_SERVICE_CLASS_ID_LIST</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.bredr/service.fidl#205">ATTR_SERVICE_CLASS_ID_LIST</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -1696,7 +1715,7 @@ expresssed in DataElements.</p>
             <td></td>
         </tr>
     <tr id="ATTR_SERVICE_ID">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.bredr/service.fidl#187">ATTR_SERVICE_ID</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.bredr/service.fidl#207">ATTR_SERVICE_ID</a></td>
             <td>
                     <code>3</code>
                 </td>
@@ -1704,7 +1723,7 @@ expresssed in DataElements.</p>
             <td></td>
         </tr>
     <tr id="ATTR_SERVICE_INFO_TIME_TO_LIVE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.bredr/service.fidl#192">ATTR_SERVICE_INFO_TIME_TO_LIVE</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.bredr/service.fidl#212">ATTR_SERVICE_INFO_TIME_TO_LIVE</a></td>
             <td>
                     <code>7</code>
                 </td>
@@ -1712,7 +1731,7 @@ expresssed in DataElements.</p>
             <td></td>
         </tr>
     <tr id="ATTR_SERVICE_RECORD_HANDLE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.bredr/service.fidl#184">ATTR_SERVICE_RECORD_HANDLE</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.bredr/service.fidl#204">ATTR_SERVICE_RECORD_HANDLE</a></td>
             <td>
                     <code>0</code>
                 </td>
@@ -1722,7 +1741,7 @@ From the Bluetooth Specification v5.2, Vol 3, Part B</p>
 </td>
         </tr>
     <tr id="ATTR_SERVICE_RECORD_STATE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.bredr/service.fidl#186">ATTR_SERVICE_RECORD_STATE</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.bredr/service.fidl#206">ATTR_SERVICE_RECORD_STATE</a></td>
             <td>
                     <code>2</code>
                 </td>
@@ -1730,7 +1749,7 @@ From the Bluetooth Specification v5.2, Vol 3, Part B</p>
             <td></td>
         </tr>
     <tr id="MAX_ADDITIONAL_ATTRIBUTES">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.bredr/service.fidl#199">MAX_ADDITIONAL_ATTRIBUTES</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.bredr/service.fidl#219">MAX_ADDITIONAL_ATTRIBUTES</a></td>
             <td>
                     <code>65023</code>
                 </td>
@@ -1750,7 +1769,7 @@ Section 5</p>
 </td>
         </tr>
     <tr id="MAX_INFORMATION_COUNT">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.bredr/service.fidl#156">MAX_INFORMATION_COUNT</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.bredr/service.fidl#176">MAX_INFORMATION_COUNT</a></td>
             <td>
                     <code>85</code>
                 </td>
