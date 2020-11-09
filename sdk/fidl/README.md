@@ -594,6 +594,16 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.metrics/index">fuchsia.metrics</a></td>
+    <td> This file contains interfaces that allow clients to log events that are
+ associated with metrics. These events are collected and later analyzed.
+ Metrics are organized under a Project, which are associated with a Customer.
+ Each of these objects has an integer ID and those IDs are used as parameters
+ in the methods in this file. Metrics can also have one or more dimensions
+ associated with them, which are then passed as a vector of event codes when
+ logging the event.</td>
+</tr>
+<tr>
     <td><a href="fuchsia.migration/index">fuchsia.migration</a></td>
     <td></td>
 </tr>
