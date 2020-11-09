@@ -239,7 +239,7 @@ sent. A return value of false indicates otherwise.</p>
         </tr></table>
 
 ## Logger {#Logger}
-*Defined in [fuchsia.cobalt/cobalt.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.cobalt/cobalt.fidl#632)*
+*Defined in [fuchsia.cobalt/cobalt.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.cobalt/cobalt.fidl#466)*
 
 <p>Logger is an extension of the LoggerBase interface that adds some additional
 methods that do not naturally conform to the Simple layout. We opt for
@@ -828,7 +828,7 @@ method.</p>
         </tr></table>
 
 ## LoggerBase {#LoggerBase}
-*Defined in [fuchsia.cobalt/cobalt.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.cobalt/cobalt.fidl#315)*
+*Defined in [fuchsia.cobalt/cobalt.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.cobalt/cobalt.fidl#149)*
 
 <p>LoggerBase and its extensions are used to log Events to the Cobalt system.
 The Cobalt FIDL service stores the Events locally for some period of time,
@@ -1270,7 +1270,7 @@ method.</p>
         </tr></table>
 
 ## LoggerFactory {#LoggerFactory}
-*Defined in [fuchsia.cobalt/cobalt.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.cobalt/cobalt.fidl#118)*
+*Defined in [fuchsia.cobalt/cobalt.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.cobalt/cobalt.fidl#87)*
 
 <p>LoggerFactory creates Loggers.</p>
 
@@ -1389,7 +1389,7 @@ is bundled with Cobalt.</p>
         </tr></table>
 
 ## LoggerSimple {#LoggerSimple}
-*Defined in [fuchsia.cobalt/cobalt.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.cobalt/cobalt.fidl#702)*
+*Defined in [fuchsia.cobalt/cobalt.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.cobalt/cobalt.fidl#536)*
 
 <p>LoggerSimple is an extension of the LoggerBase interface that adds some
 additional methods intended to be used by lower-levels of the Fuchsia system.</p>
@@ -1874,281 +1874,8 @@ method.</p>
             </td>
         </tr></table>
 
-## MetricEventLogger {#MetricEventLogger}
-*Defined in [fuchsia.cobalt/cobalt.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.cobalt/cobalt.fidl#177)*
-
-<p>Note: This protocol is part of the Cobalt 1.1 interface which is still
-in development. Do not use this yet.</p>
-
-### LogCustomEvent {#fuchsia.cobalt/MetricEventLogger.LogCustomEvent}
-
-<p>Logs a custom Event.</p>
-<p><code>metric_id</code> ID of the metric being logged. It must be one of the metrics
-declared in Cobalt's registry for the project associated with this
-logger, and it must be of type CUSTOM.</p>
-<p><code>event_values</code> The values for the custom Event. There must be one value
-for each dimension of the Metric and the types of the values must
-be consistent with the dimensions declared in the Metric definition.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>metric_id</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-        </tr><tr>
-            <td><code>event_values</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#CustomEventValue'>CustomEventValue</a>&gt;</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='#Status'>Status</a></code>
-            </td>
-        </tr></table>
-
-### LogInteger {#fuchsia.cobalt/MetricEventLogger.LogInteger}
-
-<p>Logs an integer measurement.</p>
-<p><code>metric_id</code> ID of the metric being logged. It must be one of the metrics
-declared in Cobalt's registry for the project associated with this
-logger, and it must be of type INTEGER.</p>
-<p><code>value</code> The integer measurement.</p>
-<p><code>event_codes</code>. Enum parameters, one for each of the metric's
-metric_dimensions. Cobalt aggregates integer values that have
-the same event_codes.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>metric_id</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-        </tr><tr>
-            <td><code>value</code></td>
-            <td>
-                <code>int64</code>
-            </td>
-        </tr><tr>
-            <td><code>event_codes</code></td>
-            <td>
-                <code><a class='link' href='#event_vector'>event_vector</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='#Status'>Status</a></code>
-            </td>
-        </tr></table>
-
-### LogIntegerHistogram {#fuchsia.cobalt/MetricEventLogger.LogIntegerHistogram}
-
-<p>Logs a histogram giving many approximate integer measurements.</p>
-<p><code>metric_id</code> ID of the metric being logged. It must be one of the metrics
-declared in Cobalt's registry for the project associated with this
-logger, and it must be of type INTEGER_HISTOGRAM.</p>
-<p><code>histogram</code> The collection of approximate integer measurements.</p>
-<p><code>event_codes</code>. Enum parameters, one for each of the metric's
-metric_dimensions. Cobalt aggregates histograms that have the same
-event_codes.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>metric_id</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-        </tr><tr>
-            <td><code>histogram</code></td>
-            <td>
-                <code><a class='link' href='#integer_histogram'>integer_histogram</a></code>
-            </td>
-        </tr><tr>
-            <td><code>event_codes</code></td>
-            <td>
-                <code><a class='link' href='#event_vector'>event_vector</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='#Status'>Status</a></code>
-            </td>
-        </tr></table>
-
-### LogMetricEvents {#fuchsia.cobalt/MetricEventLogger.LogMetricEvents}
-
-<p>Bulk logging method, equivalent to making many of the above Log*() calls
-at once.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>events</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#MetricEvent'>MetricEvent</a>&gt;[500]</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='#Status'>Status</a></code>
-            </td>
-        </tr></table>
-
-### LogOccurrence {#fuchsia.cobalt/MetricEventLogger.LogOccurrence}
-
-<p>Logs the fact that an event has occurred a number of times.</p>
-<p><code>metric_id</code> ID of the metric being logged. It must be one of the metrics
-declared in Cobalt's registry for the project associated with this
-logger, and it must be of type OCCURRENCE.</p>
-<p><code>count</code> The number of times the event has occurred. The value should
-be positive as a value of 0 is ignored.</p>
-<p><code>event_codes</code>. Enum parameters, one for each of the metric's
-metric_dimensions. Cobalt aggregates occurrence counts based on this
-parameter.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>metric_id</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-        </tr><tr>
-            <td><code>count</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr><tr>
-            <td><code>event_codes</code></td>
-            <td>
-                <code><a class='link' href='#event_vector'>event_vector</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='#Status'>Status</a></code>
-            </td>
-        </tr></table>
-
-### LogString {#fuchsia.cobalt/MetricEventLogger.LogString}
-
-<p>Logs a string value that was observed.</p>
-<p><code>metric_id</code> ID of the metric being logged. It must be one of the metrics
-declared in Cobalt's registry for the project associated with this
-logger, and it must be of type STRING.</p>
-<p><code>string_value</code> The string to log.</p>
-<p><code>event_codes</code>. Enum parameters, one for each of the metric's
-metric_dimensions. Cobalt aggregates counts of logged strings separately
-for each event_codes.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>metric_id</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-        </tr><tr>
-            <td><code>string_value</code></td>
-            <td>
-                <code>string[256]</code>
-            </td>
-        </tr><tr>
-            <td><code>event_codes</code></td>
-            <td>
-                <code><a class='link' href='#event_vector'>event_vector</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='#Status'>Status</a></code>
-            </td>
-        </tr></table>
-
-## MetricEventLoggerFactory {#MetricEventLoggerFactory}
-*Defined in [fuchsia.cobalt/cobalt.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.cobalt/cobalt.fidl#109)*
-
-<p>Note: This protocol is part of the Cobalt 1.1 interface which is still
-in development. Do not use this yet.</p>
-
-### CreateMetricEventLogger {#fuchsia.cobalt/MetricEventLoggerFactory.CreateMetricEventLogger}
-
-<p>Create a MetricEventLogger for the project specified by <code>project_spec</code>.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>project_spec</code></td>
-            <td>
-                <code><a class='link' href='#ProjectSpec'>ProjectSpec</a></code>
-            </td>
-        </tr><tr>
-            <td><code>logger</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='#MetricEventLogger'>MetricEventLogger</a>&gt;</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='#Status'>Status</a></code>
-            </td>
-        </tr></table>
-
 ## SystemDataUpdater {#SystemDataUpdater}
-*Defined in [fuchsia.cobalt/cobalt.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.cobalt/cobalt.fidl#749)*
+*Defined in [fuchsia.cobalt/cobalt.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.cobalt/cobalt.fidl#583)*
 
 <p>The SystemDataUpdater interface allows callers to update the state of
 the System Data in Cobalt. This includes the SystemProfile and experiment
@@ -2215,7 +1942,7 @@ existing values.</p>
 ## **STRUCTS**
 
 ### CobaltEvent {#CobaltEvent}
-*Defined in [fuchsia.cobalt/cobalt.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.cobalt/cobalt.fidl#608)*
+*Defined in [fuchsia.cobalt/cobalt.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.cobalt/cobalt.fidl#442)*
 
 <p>A specification of an event that occurred to be passed to LogCobaltEvent().
 This is part of an alternative API to cobalt that uses a single method with a
@@ -2266,7 +1993,7 @@ used or use the empty string if there is no natural notion of component.</p>
 </table>
 
 ### CountEvent {#CountEvent}
-*Defined in [fuchsia.cobalt/cobalt.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.cobalt/cobalt.fidl#566)*
+*Defined in [fuchsia.cobalt/cobalt.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.cobalt/cobalt.fidl#400)*
 
 <p>Used to log that an event has occurred a given number of times. Using this
 struct with LogCobaltEvent() is equivalent to invoking LogEventCount().</p>
@@ -2293,7 +2020,7 @@ struct with LogCobaltEvent() is equivalent to invoking LogEventCount().</p>
 </table>
 
 ### CustomEventValue {#CustomEventValue}
-*Defined in [fuchsia.cobalt/cobalt.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.cobalt/cobalt.fidl#536)*
+*Defined in [fuchsia.cobalt/cobalt.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.cobalt/cobalt.fidl#370)*
 
 <p>A value for a custom Event. This is used by the method LogCustomEvent().</p>
 
@@ -2319,7 +2046,7 @@ struct with LogCobaltEvent() is equivalent to invoking LogEventCount().</p>
 </table>
 
 ### Event {#Event}
-*Defined in [fuchsia.cobalt/cobalt.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.cobalt/cobalt.fidl#576)*
+*Defined in [fuchsia.cobalt/cobalt.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.cobalt/cobalt.fidl#410)*
 
 <p>Used to log an event that has no extra fields. Using this struct with
 LogCobaltEvent() is equivalent to invoking LogEvent().</p>
@@ -2330,7 +2057,7 @@ LogCobaltEvent() is equivalent to invoking LogEvent().</p>
 </table>
 
 ### Experiment {#Experiment}
-*Defined in [fuchsia.cobalt/cobalt.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.cobalt/cobalt.fidl#726)*
+*Defined in [fuchsia.cobalt/cobalt.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.cobalt/cobalt.fidl#560)*
 
 <p>The state of a single experiment on a device or binary.</p>
 
@@ -2356,7 +2083,7 @@ LogCobaltEvent() is equivalent to invoking LogEvent().</p>
 </table>
 
 ### HistogramBucket {#HistogramBucket}
-*Defined in [fuchsia.cobalt/cobalt.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.cobalt/cobalt.fidl#554)*
+*Defined in [fuchsia.cobalt/cobalt.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.cobalt/cobalt.fidl#388)*
 
 <p>One bucket of histogram. This is used by the methods LogIntHistogram() from
 Cobalt 1.0 and LogIntegerHistogram from Cobalt 1.1.</p>
@@ -2384,46 +2111,6 @@ of a sequence of N+1 integer-range buckets that are indexed from
         </tr>
 </table>
 
-### MetricEvent {#MetricEvent}
-*Defined in [fuchsia.cobalt/cobalt.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.cobalt/cobalt.fidl#259)*
-
-<p>A specification of an event that occurred to be passed to LogMetricEvents().</p>
-<p>Note: This type is part of the Cobalt 1.1 interface which is still
-in development. Do not use this yet.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MetricEvent.metric_id">
-            <td><code>metric_id</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>ID of the metric being logged. It must be one of the metrics
-declared in Cobalt's registry for the project associated with the
-MetricEventLogger being used and its type must match the type of
-<code>payload</code>.</p>
-</td>
-            <td>No default</td>
-        </tr><tr id="MetricEvent.event_codes">
-            <td><code>event_codes</code></td>
-            <td>
-                <code><a class='link' href='#event_vector'>event_vector</a></code>
-            </td>
-            <td><p><code>event_codes</code>. Enum parameters corresponding to the metric's additional
-dimensions.</p>
-</td>
-            <td>No default</td>
-        </tr><tr id="MetricEvent.payload">
-            <td><code>payload</code></td>
-            <td>
-                <code><a class='link' href='#MetricEventPayload'>MetricEventPayload</a></code>
-            </td>
-            <td><p>The metric-type-specific data for the event being logged.</p>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
-
 
 
 ## **ENUMS**
@@ -2431,7 +2118,7 @@ dimensions.</p>
 ### Status {#Status}
 Type: <code>int32</code>
 
-*Defined in [fuchsia.cobalt/cobalt.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.cobalt/cobalt.fidl#69)*
+*Defined in [fuchsia.cobalt/cobalt.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.cobalt/cobalt.fidl#63)*
 
 <p>Response codes for Logger operations.</p>
 
@@ -2472,38 +2159,6 @@ Events at this time. Try again later. This condition should be rare</p>
 
 
 ## **TABLES**
-
-### ProjectSpec {#ProjectSpec}
-
-
-*Defined in [fuchsia.cobalt/cobalt.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.cobalt/cobalt.fidl#95)*
-
-<p>A specification of a Cobalt project.</p>
-<p>Note: This type is part of the Cobalt 1.1 interface which is still
-in development. Do not use this yet.</p>
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr id="ProjectSpec.customer_id">
-            <td>1</td>
-            <td><code>customer_id</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>The customer ID, as specified in Cobalt's metrics registry.
-If omitted (i.e. set to 0) then it defaults to
-the customer ID for the &quot;fuchsia&quot; customer.</p>
-</td>
-        </tr><tr id="ProjectSpec.project_id">
-            <td>2</td>
-            <td><code>project_id</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>The ID of the project, as specified in Cobalt's metrics registry.</p>
-</td>
-        </tr></table>
 
 ### ReportSpec {#ReportSpec}
 
@@ -2552,7 +2207,7 @@ the customer ID for the &quot;fuchsia&quot; customer.</p>
 ### SoftwareDistributionInfo {#SoftwareDistributionInfo}
 
 
-*Defined in [fuchsia.cobalt/cobalt.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.cobalt/cobalt.fidl#734)*
+*Defined in [fuchsia.cobalt/cobalt.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.cobalt/cobalt.fidl#568)*
 
 <p>A collection of fields describing a system's software distribution.</p>
 
@@ -2586,7 +2241,7 @@ with any realm.</p>
 ## **UNIONS**
 
 ### EventPayload {#EventPayload}
-*Defined in [fuchsia.cobalt/cobalt.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.cobalt/cobalt.fidl#580)*
+*Defined in [fuchsia.cobalt/cobalt.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.cobalt/cobalt.fidl#414)*
 
 <p>The variadic part of a CobaltEvent.</p>
 
@@ -2641,50 +2296,8 @@ with any realm.</p>
 </td>
         </tr></table>
 
-### MetricEventPayload {#MetricEventPayload}
-*Defined in [fuchsia.cobalt/cobalt.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.cobalt/cobalt.fidl#278)*
-
-<p>The variadic part of a MetricEvent.</p>
-<p>Note: This type is part of the Cobalt 1.1 interface which is still
-in development. Do not use this yet.</p>
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="MetricEventPayload.count">
-            <td><code>count</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td><p>This should be used for metrics of type OCCURRENCE. See
-MetricEventLogger::LogOcurrenceCount().</p>
-</td>
-        </tr><tr id="MetricEventPayload.integer_value">
-            <td><code>integer_value</code></td>
-            <td>
-                <code>int64</code>
-            </td>
-            <td><p>This should be used for metrics of type INTEGER. See
-MetricEventLogger::LogInteger().</p>
-</td>
-        </tr><tr id="MetricEventPayload.histogram">
-            <td><code>histogram</code></td>
-            <td>
-                <code><a class='link' href='#integer_histogram'>integer_histogram</a></code>
-            </td>
-            <td><p>This payload type should be used for metrics of type
-INTEGER_HISTOGRAM. See
-MetricEventLogger::LogIntegerHistogram().</p>
-</td>
-        </tr><tr id="MetricEventPayload.string_value">
-            <td><code>string_value</code></td>
-            <td>
-                <code>string[256]</code>
-            </td>
-            <td><p>This payload type should be used for metrics of type STRING.</p>
-</td>
-        </tr></table>
-
 ### Value {#Value}
-*Defined in [fuchsia.cobalt/cobalt.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.cobalt/cobalt.fidl#545)*
+*Defined in [fuchsia.cobalt/cobalt.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.cobalt/cobalt.fidl#379)*
 
 <p>A value that may be a string, int, double, or index.</p>
 
@@ -2742,7 +2355,7 @@ FIDL call.</p>
 </td>
         </tr>
     <tr id="MAX_CHANNEL_NAME_LENGTH">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.cobalt/cobalt.fidl#63">MAX_CHANNEL_NAME_LENGTH</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.cobalt/cobalt.fidl#57">MAX_CHANNEL_NAME_LENGTH</a></td>
             <td>
                     <code>256</code>
                 </td>
@@ -2760,7 +2373,7 @@ FIDL call.</p>
 </td>
         </tr>
     <tr id="MAX_EVENT_CODE_COUNT">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.cobalt/cobalt.fidl#57">MAX_EVENT_CODE_COUNT</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.cobalt/cobalt.fidl#54">MAX_EVENT_CODE_COUNT</a></td>
             <td>
                     <code>5</code>
                 </td>
@@ -2777,31 +2390,13 @@ FIDL call.</p>
             <td><p>This is intended as a reasonable maximum number of histogram buckets per event.</p>
 </td>
         </tr>
-    <tr id="MAX_METRIC_DIMENSIONS">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.cobalt/cobalt.fidl#60">MAX_METRIC_DIMENSIONS</a></td>
-            <td>
-                    <code>10</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td><p>In Cobalt 1.1 we support up to 10 event codes.</p>
-</td>
-        </tr>
     <tr id="MAX_REALM_NAME_LENGTH">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.cobalt/cobalt.fidl#66">MAX_REALM_NAME_LENGTH</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.cobalt/cobalt.fidl#60">MAX_REALM_NAME_LENGTH</a></td>
             <td>
                     <code>256</code>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>Realm names should not be longer than this.</p>
-</td>
-        </tr>
-    <tr id="MAX_STRING_EVENT_SIZE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.cobalt/cobalt.fidl#54">MAX_STRING_EVENT_SIZE</a></td>
-            <td>
-                    <code>256</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td><p>String events should not be longer than this.</p>
 </td>
         </tr>
     <tr id="MAX_TIMER_ID_LENGTH">
@@ -2817,28 +2412,4 @@ FIDL call.</p>
 </table>
 
 
-
-## **TYPE ALIASES**
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="event_vector">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.cobalt/cobalt.fidl#169">event_vector</a></td>
-            <td>
-                <code>vector</code>[<code><a class='link' href='#MAX_METRIC_DIMENSIONS'>MAX_METRIC_DIMENSIONS</a></code>]</td>
-            <td><p>A vector of event codes. When used in one of the Log*() calls below,
-there must be one event code for each dimension of the metric whose
-metric_id is supplied, or else the call will return INVALID_ARGUMENTS.
-Each event code is a key from the <code>event_codes</code> map of the corresponding
-MetricDimension.</p>
-<p>This type is part of the Cobalt 1.1 interface which is still in development.
-Do not use this yet.</p>
-</td>
-        </tr><tr id="integer_histogram">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.cobalt/cobalt.fidl#173">integer_histogram</a></td>
-            <td>
-                <code>vector</code>[<code><a class='link' href='#MAX_HISTOGRAM_BUCKETS'>MAX_HISTOGRAM_BUCKETS</a></code>]</td>
-            <td><p>A histogram that assigns a count to each of several integer ranges.
-The order of the vector is immaterial.</p>
-</td>
-        </tr></table>
 
