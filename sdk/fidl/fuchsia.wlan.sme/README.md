@@ -405,8 +405,8 @@
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr id="BssInfo.rx_dbm">
-            <td><code>rx_dbm</code></td>
+        </tr><tr id="BssInfo.rssi_dbm">
+            <td><code>rssi_dbm</code></td>
             <td>
                 <code>int8</code>
             </td>
