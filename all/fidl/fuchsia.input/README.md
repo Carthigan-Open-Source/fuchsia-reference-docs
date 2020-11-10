@@ -420,16 +420,6 @@ Actual behavior varies by layout.</p>
             <td><code>458834</code></td>
             <td><p>Keyboard Up Arrow</p>
 </td>
-        </tr><tr id="Key.NON_US_BACKSLASH">
-            <td><code>NON_US_BACKSLASH</code></td>
-            <td><code>458852</code></td>
-            <td><p>Keyboard Non-US \ and |</p>
-</td>
-        </tr><tr id="Key.MENU">
-            <td><code>MENU</code></td>
-            <td><code>458870</code></td>
-            <td><p>Keyboard Menu</p>
-</td>
         </tr><tr id="Key.NUM_LOCK">
             <td><code>NUM_LOCK</code></td>
             <td><code>458835</code></td>
@@ -515,10 +505,20 @@ Actual behavior varies by layout.</p>
             <td><code>458851</code></td>
             <td><p>Keypad . and Delete</p>
 </td>
+        </tr><tr id="Key.NON_US_BACKSLASH">
+            <td><code>NON_US_BACKSLASH</code></td>
+            <td><code>458852</code></td>
+            <td><p>Keyboard Non-US \ and |</p>
+</td>
         </tr><tr id="Key.KEYPAD_EQUALS">
             <td><code>KEYPAD_EQUALS</code></td>
             <td><code>458855</code></td>
             <td><p>Keypad =</p>
+</td>
+        </tr><tr id="Key.MENU">
+            <td><code>MENU</code></td>
+            <td><code>458870</code></td>
+            <td><p>Keyboard Menu</p>
 </td>
         </tr><tr id="Key.LEFT_CTRL">
             <td><code>LEFT_CTRL</code></td>

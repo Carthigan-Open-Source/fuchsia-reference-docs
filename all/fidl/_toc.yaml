@@ -413,8 +413,6 @@ toc:
     path: /reference/fidl/fuchsia.device.mock
   - title: fuchsia.device.power.test
     path: /reference/fidl/fuchsia.device.power.test
-  - title: fuchsia.device.schedule.work.test
-    path: /reference/fidl/fuchsia.device.schedule.work.test
   - title: fuchsia.device.test
     path: /reference/fidl/fuchsia.device.test
   - title: fuchsia.devicesettings

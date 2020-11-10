@@ -836,10 +836,6 @@
     <td></td>
 </tr>
 <tr>
-    <td><a href="fuchsia.device.schedule.work.test/index">fuchsia.device.schedule.work.test</a></td>
-    <td></td>
-</tr>
-<tr>
     <td><a href="fuchsia.device.test/index">fuchsia.device.test</a></td>
     <td></td>
 </tr>
