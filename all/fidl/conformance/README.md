@@ -8,7 +8,7 @@
 ## **STRUCTS**
 
 ### ArrayOfHandles {#ArrayOfHandles}
-*Defined in [conformance/handles.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/handles.test.fidl#20)*
+*Defined in [conformance/handles.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/handles.test.fidl#17)*
 
 
 
@@ -24,7 +24,7 @@
 </table>
 
 ### ArrayOfOptionalHandles {#ArrayOfOptionalHandles}
-*Defined in [conformance/handles.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/handles.test.fidl#25)*
+*Defined in [conformance/handles.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/handles.test.fidl#21)*
 
 
 
@@ -902,7 +902,7 @@
 </table>
 
 ### MultipleHandleSubtypes {#MultipleHandleSubtypes}
-*Defined in [conformance/handles.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/handles.test.fidl#55)*
+*Defined in [conformance/handles.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/handles.test.fidl#48)*
 
 
 
@@ -2753,7 +2753,7 @@
 </table>
 
 ### ReservedFieldTableStruct {#ReservedFieldTableStruct}
-*Defined in [conformance/handles.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/handles.test.fidl#65)*
+*Defined in [conformance/handles.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/handles.test.fidl#58)*
 
 
 
@@ -3262,7 +3262,7 @@
 </table>
 
 ### SingleHandle {#SingleHandle}
-*Defined in [conformance/handles.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/handles.test.fidl#10)*
+*Defined in [conformance/handles.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/handles.test.fidl#9)*
 
 
 
@@ -3278,7 +3278,7 @@
 </table>
 
 ### SingleOptionalHandle {#SingleOptionalHandle}
-*Defined in [conformance/handles.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/handles.test.fidl#15)*
+*Defined in [conformance/handles.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/handles.test.fidl#13)*
 
 
 
@@ -4761,7 +4761,7 @@
 </table>
 
 ### VectorOfHandles {#VectorOfHandles}
-*Defined in [conformance/handles.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/handles.test.fidl#30)*
+*Defined in [conformance/handles.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/handles.test.fidl#25)*
 
 
 
@@ -4777,7 +4777,7 @@
 </table>
 
 ### VectorOfOptionalHandles {#VectorOfOptionalHandles}
-*Defined in [conformance/handles.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/handles.test.fidl#35)*
+*Defined in [conformance/handles.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/handles.test.fidl#29)*
 
 
 
@@ -5161,7 +5161,7 @@ Type: <code>uint8</code>
 ### obj_type {#obj_type}
 Type: <code>uint32</code>
 
-*Defined in [conformance/handles.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/handles.test.fidl#42)*
+*Defined in [conformance/handles.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/handles.test.fidl#36)*
 
 
 
@@ -5436,7 +5436,7 @@ Type: <code>uint32</code>
 ### ReservedFieldTable {#ReservedFieldTable}
 
 
-*Defined in [conformance/handles.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/handles.test.fidl#61)*
+*Defined in [conformance/handles.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/handles.test.fidl#54)*
 
 
 
