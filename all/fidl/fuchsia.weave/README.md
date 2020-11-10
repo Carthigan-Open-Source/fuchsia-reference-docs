@@ -5,6 +5,42 @@
 
 ## **PROTOCOLS**
 
+## Bootstrap {#Bootstrap}
+*Defined in [fuchsia.weave/bootstrap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.weave/bootstrap.fidl#14)*
+
+<p>Protocol to allow components to provide initial configuration data derived from
+an existing Weave implementation to ensure continuity of the Weave fabric and
+other Weave settings or configuration data.</p>
+
+### ImportWeaveConfig {#fuchsia.weave/Bootstrap.ImportWeaveConfig}
+
+<p>Import a JSON-formatted Weave config providing data in the format
+expected to satisfy the Weave DeviceLayer
+<a href="https://github.com/openweave/openweave-core/blob/master/src/adaptations/device-layer/include/Weave/DeviceLayer/ConfigurationManager.h">ConfigurationManager</a>.</p>
+<p>Configuration is guaranteed to have been persisted upon successful
+completion of this call.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>config_json</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Bootstrap_ImportWeaveConfig_Result'>Bootstrap_ImportWeaveConfig_Result</a></code>
+            </td>
+        </tr></table>
+
 ## FactoryDataManager {#FactoryDataManager}
 *Defined in [fuchsia.weave/auth.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.weave/auth.fidl#29)*
 
@@ -249,6 +285,15 @@ cause the channel to be closed with <code>ZX_ERR_BAD_STATE</code>.</p>
 
 ## **STRUCTS**
 
+### Bootstrap_ImportWeaveConfig_Response {#Bootstrap_ImportWeaveConfig_Response}
+*Defined in [fuchsia.weave/bootstrap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.weave/bootstrap.fidl#21)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
 ### FactoryDataManager_GetPairingCode_Response {#FactoryDataManager_GetPairingCode_Response}
 *Defined in [fuchsia.weave/auth.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.weave/auth.fidl#31)*
 
@@ -467,6 +512,25 @@ has been completed as expected as specified in the configuration.</p>
 
 
 ## **UNIONS**
+
+### Bootstrap_ImportWeaveConfig_Result {#Bootstrap_ImportWeaveConfig_Result}
+*Defined in [fuchsia.weave/bootstrap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.weave/bootstrap.fidl#21)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Bootstrap_ImportWeaveConfig_Result.response">
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Bootstrap_ImportWeaveConfig_Response'>Bootstrap_ImportWeaveConfig_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr id="Bootstrap_ImportWeaveConfig_Result.err">
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td></td>
+        </tr></table>
 
 ### FactoryDataManager_GetPairingCode_Result {#FactoryDataManager_GetPairingCode_Result}
 *Defined in [fuchsia.weave/auth.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.weave/auth.fidl#31)*

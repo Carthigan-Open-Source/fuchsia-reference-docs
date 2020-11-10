@@ -425,46 +425,6 @@ Actual behavior varies by layout.</p>
             <td><code>458852</code></td>
             <td><p>Keyboard Non-US \ and |</p>
 </td>
-        </tr><tr id="Key.LEFT_CTRL">
-            <td><code>LEFT_CTRL</code></td>
-            <td><code>458976</code></td>
-            <td><p>Keyboard Left Control</p>
-</td>
-        </tr><tr id="Key.LEFT_SHIFT">
-            <td><code>LEFT_SHIFT</code></td>
-            <td><code>458977</code></td>
-            <td><p>Keyboard Left Shift</p>
-</td>
-        </tr><tr id="Key.LEFT_ALT">
-            <td><code>LEFT_ALT</code></td>
-            <td><code>458978</code></td>
-            <td><p>Keyboard Left Alt</p>
-</td>
-        </tr><tr id="Key.LEFT_META">
-            <td><code>LEFT_META</code></td>
-            <td><code>458979</code></td>
-            <td><p>Keyboard Left GUI (Meta, Windows)</p>
-</td>
-        </tr><tr id="Key.RIGHT_CTRL">
-            <td><code>RIGHT_CTRL</code></td>
-            <td><code>458980</code></td>
-            <td><p>Keyboard Right Control</p>
-</td>
-        </tr><tr id="Key.RIGHT_SHIFT">
-            <td><code>RIGHT_SHIFT</code></td>
-            <td><code>458981</code></td>
-            <td><p>Keyboard Right Shift</p>
-</td>
-        </tr><tr id="Key.RIGHT_ALT">
-            <td><code>RIGHT_ALT</code></td>
-            <td><code>458982</code></td>
-            <td><p>Keyboard Right Alt</p>
-</td>
-        </tr><tr id="Key.RIGHT_META">
-            <td><code>RIGHT_META</code></td>
-            <td><code>458983</code></td>
-            <td><p>Keyboard Right GUI (Meta, Windows)</p>
-</td>
         </tr><tr id="Key.MENU">
             <td><code>MENU</code></td>
             <td><code>458870</code></td>
@@ -559,6 +519,46 @@ Actual behavior varies by layout.</p>
             <td><code>KEYPAD_EQUALS</code></td>
             <td><code>458855</code></td>
             <td><p>Keypad =</p>
+</td>
+        </tr><tr id="Key.LEFT_CTRL">
+            <td><code>LEFT_CTRL</code></td>
+            <td><code>458976</code></td>
+            <td><p>Keyboard Left Control</p>
+</td>
+        </tr><tr id="Key.LEFT_SHIFT">
+            <td><code>LEFT_SHIFT</code></td>
+            <td><code>458977</code></td>
+            <td><p>Keyboard Left Shift</p>
+</td>
+        </tr><tr id="Key.LEFT_ALT">
+            <td><code>LEFT_ALT</code></td>
+            <td><code>458978</code></td>
+            <td><p>Keyboard Left Alt</p>
+</td>
+        </tr><tr id="Key.LEFT_META">
+            <td><code>LEFT_META</code></td>
+            <td><code>458979</code></td>
+            <td><p>Keyboard Left GUI (Meta, Windows)</p>
+</td>
+        </tr><tr id="Key.RIGHT_CTRL">
+            <td><code>RIGHT_CTRL</code></td>
+            <td><code>458980</code></td>
+            <td><p>Keyboard Right Control</p>
+</td>
+        </tr><tr id="Key.RIGHT_SHIFT">
+            <td><code>RIGHT_SHIFT</code></td>
+            <td><code>458981</code></td>
+            <td><p>Keyboard Right Shift</p>
+</td>
+        </tr><tr id="Key.RIGHT_ALT">
+            <td><code>RIGHT_ALT</code></td>
+            <td><code>458982</code></td>
+            <td><p>Keyboard Right Alt</p>
+</td>
+        </tr><tr id="Key.RIGHT_META">
+            <td><code>RIGHT_META</code></td>
+            <td><code>458983</code></td>
+            <td><p>Keyboard Right GUI (Meta, Windows)</p>
 </td>
         </tr><tr id="Key.MEDIA_MUTE">
             <td><code>MEDIA_MUTE</code></td>
