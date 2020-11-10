@@ -6,6 +6,64 @@
 
 ## **PROTOCOLS**
 
+## AdvisoryLocking {#AdvisoryLocking}
+*Defined in [fuchsia.io2/locking.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io2/locking.fidl#21)*
+
+<p>Advisory locking protocol.</p>
+<p>This protocol is intended to be composed into the |File| protocol to
+provide support for advisory locking.</p>
+<p>Advisory locks are purely advisory. They do not prevent actual read or
+write operations from occurring on the file, either through this
+connection or through other connections.</p>
+<p>These primitives are designed to support the flock() and fcntl(),
+specifically F_SETLK, F_SETLKW, and F_GETLK, functionality that code
+running on Fuchsia expects from other operating systems.</p>
+
+### AdvisoryLock {#fuchsia.io2/AdvisoryLocking.AdvisoryLock}
+
+<p>Acquires an advisory lock on the underlying file.</p>
+<p>The lock lasts until either this connection is closed or
+this method is called with |AdvisoryLockType.UNLOCK| to release the lock
+explicitly.</p>
+<p>Advisory locks are purely advisory. They do not prevent actual read or
+write operations from occurring on the file, either through this
+connection or through other connections.</p>
+<p>This method requires the following rights:</p>
+<ul>
+<li><a class='link' href='#Rights.READ_BYTES'>Rights.READ_BYTES</a> if <code>request.type</code> is <a class='link' href='#AdvisoryLockType.READ'>AdvisoryLockType.READ</a>.</li>
+<li><a class='link' href='#Rights.WRITE_BYTES'>Rights.WRITE_BYTES</a> if <code>request.type</code> is
+<a class='link' href='#AdvisoryLockType.WRITE'>AdvisoryLockType.WRITE</a>.</li>
+</ul>
+<h1>Errors</h1>
+<ul>
+<li><code>ZX_ERR_BAD_STATE</code> The specified type of lock cannot be acquired. For
+example, another connection might hold a conflicting lock type.</li>
+<li><code>ZX_ERR_NOT_SUPPORTED</code> This file does not support advisory locking.</li>
+<li><code>ZX_ERR_ACCESS_DENIED</code> This connection does not have sufficient rights
+to acquire the given type of lock.</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>request</code></td>
+            <td>
+                <code><a class='link' href='#AdvisoryLockRequest'>AdvisoryLockRequest</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#AdvisoryLocking_AdvisoryLock_Result'>AdvisoryLocking_AdvisoryLock_Result</a></code>
+            </td>
+        </tr></table>
+
 ## Debuglog {#Debuglog}
 *Defined in [fuchsia.io2/debuglog.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io2/debuglog.fidl#12)*
 
@@ -812,6 +870,51 @@ with a <code>ZX_ERR_PEER_CLOSED</code> epitaph.</p>
 
 <p>A <a class='link' href='#Node'>Node</a> which contains a sequence of bytes of definite
 length.</p>
+
+### AdvisoryLock {#fuchsia.io2/File.AdvisoryLock}
+
+<p>Acquires an advisory lock on the underlying file.</p>
+<p>The lock lasts until either this connection is closed or
+this method is called with |AdvisoryLockType.UNLOCK| to release the lock
+explicitly.</p>
+<p>Advisory locks are purely advisory. They do not prevent actual read or
+write operations from occurring on the file, either through this
+connection or through other connections.</p>
+<p>This method requires the following rights:</p>
+<ul>
+<li><a class='link' href='#Rights.READ_BYTES'>Rights.READ_BYTES</a> if <code>request.type</code> is <a class='link' href='#AdvisoryLockType.READ'>AdvisoryLockType.READ</a>.</li>
+<li><a class='link' href='#Rights.WRITE_BYTES'>Rights.WRITE_BYTES</a> if <code>request.type</code> is
+<a class='link' href='#AdvisoryLockType.WRITE'>AdvisoryLockType.WRITE</a>.</li>
+</ul>
+<h1>Errors</h1>
+<ul>
+<li><code>ZX_ERR_BAD_STATE</code> The specified type of lock cannot be acquired. For
+example, another connection might hold a conflicting lock type.</li>
+<li><code>ZX_ERR_NOT_SUPPORTED</code> This file does not support advisory locking.</li>
+<li><code>ZX_ERR_ACCESS_DENIED</code> This connection does not have sufficient rights
+to acquire the given type of lock.</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>request</code></td>
+            <td>
+                <code><a class='link' href='#AdvisoryLockRequest'>AdvisoryLockRequest</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#AdvisoryLocking_AdvisoryLock_Result'>AdvisoryLocking_AdvisoryLock_Result</a></code>
+            </td>
+        </tr></table>
 
 ### Close {#fuchsia.io2/File.Close}
 
@@ -2023,6 +2126,57 @@ the intent to update the corresponding attribute.</li>
 
 ## **STRUCTS**
 
+### AdvisoryLockRange {#AdvisoryLockRange}
+*Defined in [fuchsia.io2/locking.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io2/locking.fidl#69)*
+
+<p>A range within a file associated with an advisory lock.</p>
+<p>The range can extend beyond the end of the file but cannot extend beyond
+the beginning of the file.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AdvisoryLockRange.origin">
+            <td><code>origin</code></td>
+            <td>
+                <code><a class='link' href='#SeekOrigin'>SeekOrigin</a></code>
+            </td>
+            <td><p>The location in the file from which <a class='link' href='#offset'>offset</a> is computed.</p>
+</td>
+            <td>No default</td>
+        </tr><tr id="AdvisoryLockRange.offset">
+            <td><code>offset</code></td>
+            <td>
+                <code>int64</code>
+            </td>
+            <td><p>The start of the byte range, expressed as an offset from <a class='link' href='#origin'>origin</a>.
+Cannot be negative if <a class='link' href='#origin'>origin</a> is <a class='link' href='#SeekOrigin.START'>SeekOrigin.START</a>.</p>
+</td>
+            <td>No default</td>
+        </tr><tr id="AdvisoryLockRange.length">
+            <td><code>length</code></td>
+            <td>
+                <code>int64</code>
+            </td>
+            <td><p>The length of the byte range in bytes.</p>
+<p>If the length is zero, then the byte range exends until the end of the
+file, regardless of how large the file becomes.</p>
+<p>If the length is negative, the byte range includes the bytes <code>offset</code> +
+<code>length</code> up to, and including, <code>offset</code> - 1, provided this range does
+not extend beyond the beginning of the file.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### AdvisoryLocking_AdvisoryLock_Response {#AdvisoryLocking_AdvisoryLock_Response}
+*Defined in [fuchsia.io2/locking.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io2/locking.fidl#46)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
 ### DirectoryIterator_GetNext_Response {#DirectoryIterator_GetNext_Response}
 *Defined in [fuchsia.io2/directory-iterator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io2/directory-iterator.fidl#24)*
 
@@ -2067,7 +2221,7 @@ the intent to update the corresponding attribute.</li>
 </table>
 
 ### File_GetMemRange_Response {#File_GetMemRange_Response}
-*Defined in [fuchsia.io2/file.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io2/file.fidl#138)*
+*Defined in [fuchsia.io2/file.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io2/file.fidl#139)*
 
 
 
@@ -2083,7 +2237,7 @@ the intent to update the corresponding attribute.</li>
 </table>
 
 ### File_ReadAt_Response {#File_ReadAt_Response}
-*Defined in [fuchsia.io2/file.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io2/file.fidl#92)*
+*Defined in [fuchsia.io2/file.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io2/file.fidl#93)*
 
 
 
@@ -2099,7 +2253,7 @@ the intent to update the corresponding attribute.</li>
 </table>
 
 ### File_Read_Response {#File_Read_Response}
-*Defined in [fuchsia.io2/file.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io2/file.fidl#52)*
+*Defined in [fuchsia.io2/file.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io2/file.fidl#53)*
 
 
 
@@ -2115,7 +2269,7 @@ the intent to update the corresponding attribute.</li>
 </table>
 
 ### File_Resize_Response {#File_Resize_Response}
-*Defined in [fuchsia.io2/file.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io2/file.fidl#124)*
+*Defined in [fuchsia.io2/file.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io2/file.fidl#125)*
 
 
 
@@ -2124,7 +2278,7 @@ the intent to update the corresponding attribute.</li>
 </table>
 
 ### File_Seek_Response {#File_Seek_Response}
-*Defined in [fuchsia.io2/file.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io2/file.fidl#34)*
+*Defined in [fuchsia.io2/file.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io2/file.fidl#35)*
 
 
 
@@ -2140,7 +2294,7 @@ the intent to update the corresponding attribute.</li>
 </table>
 
 ### File_WriteAt_Response {#File_WriteAt_Response}
-*Defined in [fuchsia.io2/file.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io2/file.fidl#114)*
+*Defined in [fuchsia.io2/file.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io2/file.fidl#115)*
 
 
 
@@ -2156,7 +2310,7 @@ the intent to update the corresponding attribute.</li>
 </table>
 
 ### File_Write_Response {#File_Write_Response}
-*Defined in [fuchsia.io2/file.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io2/file.fidl#75)*
+*Defined in [fuchsia.io2/file.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io2/file.fidl#76)*
 
 
 
@@ -2315,6 +2469,35 @@ and empty set (<code>{}</code>) notations.</p>
 
 ## **ENUMS**
 
+### AdvisoryLockType {#AdvisoryLockType}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.io2/locking.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io2/locking.fidl#52)*
+
+<p>A type of advisory lock.</p>
+<p>Used with <a class='link' href='#AdvisoryLocking.AdvisoryLock'>AdvisoryLocking.AdvisoryLock</a>.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="AdvisoryLockType.READ">
+            <td><code>READ</code></td>
+            <td><code>1</code></td>
+            <td><p>Zero or more connections can hold read locks on a file simultaneously.</p>
+</td>
+        </tr><tr id="AdvisoryLockType.WRITE">
+            <td><code>WRITE</code></td>
+            <td><code>2</code></td>
+            <td><p>At most one connection can hold a write lock on a file simultaneously.
+When a write lock is held on a file, no other types of locks can be held
+on that file.</p>
+</td>
+        </tr><tr id="AdvisoryLockType.UNLOCK">
+            <td><code>UNLOCK</code></td>
+            <td><code>3</code></td>
+            <td><p>The region specifies a region to be unlocked.</p>
+</td>
+        </tr></table>
+
 ### OpenMode {#OpenMode}
 Type: <code>uint32</code>
 
@@ -2391,7 +2574,7 @@ connections to never exceed that of its containing directory connection.</p>
 ### SeekOrigin {#SeekOrigin}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.io2/file.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io2/file.fidl#144)*
+*Defined in [fuchsia.io2/file.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io2/file.fidl#145)*
 
 <p>The reference point for updating the seek offset. See <a class='link' href='#File.Seek'>File.Seek</a>.</p>
 <p>This enum matches the <code>zx_stream_seek_origin_t</code> enum.</p>
@@ -2422,6 +2605,47 @@ The seek offset will be the file size plus <code>offset</code> bytes.</p>
 
 
 ## **TABLES**
+
+### AdvisoryLockRequest {#AdvisoryLockRequest}
+
+
+*Defined in [fuchsia.io2/locking.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io2/locking.fidl#88)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="AdvisoryLockRequest.type">
+            <td>1</td>
+            <td><code>type</code></td>
+            <td>
+                <code><a class='link' href='#AdvisoryLockType'>AdvisoryLockType</a></code>
+            </td>
+            <td><p>The type of lock to be acquired.</p>
+<p>If this field is absent, the <a class='link' href='#AdvisoryLock'>AdvisoryLock</a> method will fail
+with ZX_ERR_INVALID_ARGS.</p>
+</td>
+        </tr><tr id="AdvisoryLockRequest.range">
+            <td>2</td>
+            <td><code>range</code></td>
+            <td>
+                <code><a class='link' href='#AdvisoryLockRange'>AdvisoryLockRange</a></code>
+            </td>
+            <td><p>The byte range within the file to be locked. See <a class='link' href='#AdvisoryLockRange'>AdvisoryLockRange</a>
+for semantics.</p>
+<p>If this field is absent, the range defaults to the entire file.</p>
+</td>
+        </tr><tr id="AdvisoryLockRequest.wait">
+            <td>3</td>
+            <td><code>wait</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Whether the file should wait reply to the <a class='link' href='#AdvisoryLock'>AdvisoryLock</a>
+method until the requested lock can be acquired.</p>
+<p>If this field is absent, the file will not wait.</p>
+</td>
+        </tr></table>
 
 ### ConnectionInfo {#ConnectionInfo}
 
@@ -2723,7 +2947,7 @@ connection speaks the <a class='link' href='#Directory'>Directory</a> protocol.<
 ### FileInfo {#FileInfo}
 
 
-*Defined in [fuchsia.io2/file.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io2/file.fidl#184)*
+*Defined in [fuchsia.io2/file.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io2/file.fidl#185)*
 
 <p>Auxiliary data for the file representation of a node.
 The selection of this variant in <a class='link' href='#Representation'>Representation</a> implies that the
@@ -2972,6 +3196,25 @@ node connection.</p>
 
 ## **UNIONS**
 
+### AdvisoryLocking_AdvisoryLock_Result {#AdvisoryLocking_AdvisoryLock_Result}
+*Defined in [fuchsia.io2/locking.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io2/locking.fidl#46)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="AdvisoryLocking_AdvisoryLock_Result.response">
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#AdvisoryLocking_AdvisoryLock_Response'>AdvisoryLocking_AdvisoryLock_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr id="AdvisoryLocking_AdvisoryLock_Result.err">
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
 ### DirectoryIterator_GetNext_Result {#DirectoryIterator_GetNext_Result}
 *Defined in [fuchsia.io2/directory-iterator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io2/directory-iterator.fidl#24)*
 
@@ -3087,7 +3330,7 @@ directory.</p>
         </tr></table>
 
 ### File_GetMemRange_Result {#File_GetMemRange_Result}
-*Defined in [fuchsia.io2/file.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io2/file.fidl#138)*
+*Defined in [fuchsia.io2/file.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io2/file.fidl#139)*
 
 
 <table>
@@ -3106,7 +3349,7 @@ directory.</p>
         </tr></table>
 
 ### File_ReadAt_Result {#File_ReadAt_Result}
-*Defined in [fuchsia.io2/file.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io2/file.fidl#92)*
+*Defined in [fuchsia.io2/file.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io2/file.fidl#93)*
 
 
 <table>
@@ -3125,7 +3368,7 @@ directory.</p>
         </tr></table>
 
 ### File_Read_Result {#File_Read_Result}
-*Defined in [fuchsia.io2/file.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io2/file.fidl#52)*
+*Defined in [fuchsia.io2/file.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io2/file.fidl#53)*
 
 
 <table>
@@ -3144,7 +3387,7 @@ directory.</p>
         </tr></table>
 
 ### File_Resize_Result {#File_Resize_Result}
-*Defined in [fuchsia.io2/file.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io2/file.fidl#124)*
+*Defined in [fuchsia.io2/file.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io2/file.fidl#125)*
 
 
 <table>
@@ -3163,7 +3406,7 @@ directory.</p>
         </tr></table>
 
 ### File_Seek_Result {#File_Seek_Result}
-*Defined in [fuchsia.io2/file.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io2/file.fidl#34)*
+*Defined in [fuchsia.io2/file.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io2/file.fidl#35)*
 
 
 <table>
@@ -3182,7 +3425,7 @@ directory.</p>
         </tr></table>
 
 ### File_WriteAt_Result {#File_WriteAt_Result}
-*Defined in [fuchsia.io2/file.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io2/file.fidl#114)*
+*Defined in [fuchsia.io2/file.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io2/file.fidl#115)*
 
 
 <table>
@@ -3201,7 +3444,7 @@ directory.</p>
         </tr></table>
 
 ### File_Write_Result {#File_Write_Result}
-*Defined in [fuchsia.io2/file.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io2/file.fidl#75)*
+*Defined in [fuchsia.io2/file.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io2/file.fidl#76)*
 
 
 <table>
@@ -3525,7 +3768,7 @@ interested by a watcher.</p>
 ### FileSignal {#FileSignal}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.io2/file.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io2/file.fidl#213)*
+*Defined in [fuchsia.io2/file.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io2/file.fidl#214)*
 
 
 
@@ -3745,7 +3988,7 @@ contents by triggering name conflicts during node creation.</p>
 ### VmoFlags {#VmoFlags}
 Type: <code>uint64</code>
 
-*Defined in [fuchsia.io2/file.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io2/file.fidl#159)*
+*Defined in [fuchsia.io2/file.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io2/file.fidl#160)*
 
 
 
