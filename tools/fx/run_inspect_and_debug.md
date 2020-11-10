@@ -4,6 +4,7 @@ Command | Description
 ------- | -----------
 [emu](cmd/emu.md) | start fuchsia in an emulator
 [fdt](cmd/fdt.md) | run fuchsia devtools
+[host-tool](cmd/host-tool.md) | run a host tool produced by the build
 [klog](cmd/klog.md) | listen for kernel logs
 [log](cmd/log.md) | listen for logs from the on-device log\_listener
 [qemu](cmd/qemu.md) | start fuchsia in qemu with a FVM disk

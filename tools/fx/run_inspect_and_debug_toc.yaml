@@ -3,6 +3,8 @@ toc:
   path: /reference/tools/fx/cmd/emu.md
 - title: "fdt"
   path: /reference/tools/fx/cmd/fdt.md
+- title: "host-tool"
+  path: /reference/tools/fx/cmd/host-tool.md
 - title: "klog"
   path: /reference/tools/fx/cmd/klog.md
 - title: "log"

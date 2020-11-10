@@ -1,9 +1,9 @@
-# fx update
+# DEPRECATED! fx update
 
-alias for fx ota
+DEPRECATED! [deprecated] alias for fx ota
 
 ```none
-usage: fx update
+Deprecated: just runs 'fx ota' after a few seconds of intentional pause
 ```
 
 [update source code](https://fuchsia.googlesource.com/fuchsia/+/HEAD/tools/devshell/update)

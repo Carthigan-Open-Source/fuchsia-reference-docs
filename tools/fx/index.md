@@ -41,6 +41,7 @@ Command | Category | Description
 [goma_auth](cmd/goma_auth.md) | [Build](build) | set up authentication for the Goma distributed compilation client
 [goma_ctl](cmd/goma_ctl.md) | [Build](build) | control the local Goma distributed compilation client
 [helpdoc](cmd/helpdoc.md) | [Documentation](documentation) | create markdown docs for fx subcommands
+[host-tool](cmd/host-tool.md) | [Run, inspect and debug](run_inspect_and_debug) | run a host tool produced by the build
 [is-package-server-running](cmd/is-package-server-running.md) | [Software delivery](software_delivery) | check if the package server is running
 [jiri](cmd/jiri.md) | [Source tree](source_tree) | multi-purpose tool for multi-repo development.
 [jq](cmd/jq.md) | [Other](other) | jq is a utility for manipulating JSON on the command-line.
@@ -93,7 +94,7 @@ Command | Category | Description
 [syslog](cmd/syslog.md) | [Run, inspect and debug](run_inspect_and_debug) | DEPRECATED! [deprecated] alias for fx log
 [test](cmd/test.md) | [Run, inspect and debug](run_inspect_and_debug) | Entry point for all Fuchsia tests (host, target and end-to-end)
 [unset-device](cmd/unset-device.md) | [Device discovery](device_discovery) | unset the default device to interact with
-[update](cmd/update.md) | [Software delivery](software_delivery) | alias for fx ota
+[update](cmd/update.md) | [Software delivery](software_delivery) | DEPRECATED! [deprecated] alias for fx ota
 [update-if-in-base](cmd/update-if-in-base.md) | [Software delivery](software_delivery) | check if packages are in base and update the device if needed
 [use](cmd/use.md) | [Build](build) | re-use a previous build directory set up by `fx set`
 [vdl](cmd/vdl.md) | [Other](other) | 
@@ -111,6 +112,7 @@ Command | Category | Description
 ------- | -------- | -----------
 [bindc](cmd/bindc.md) | [Run, inspect and debug](run_inspect_and_debug) | run the bind program compiler and debugger
 [binutils](cmd/binutils.md) | [Run, inspect and debug](run_inspect_and_debug) | Provides a shortcut to the prebuilt LLVM binutils tools
+[bisect-rustc](cmd/bisect-rustc.md) | [Other](other) | 
 [blobstats](cmd/blobstats.md) | [Run, inspect and debug](run_inspect_and_debug) | compute some blobfs statistics from the build
 [bt-snoop-from-snapshot](cmd/bt-snoop-from-snapshot.md) | [Other](other) | extract a snoop log from a snapshot as pcap formatted data
 [check-deps](cmd/check-deps.md) | [Build](build) | checks dependency graph in areas

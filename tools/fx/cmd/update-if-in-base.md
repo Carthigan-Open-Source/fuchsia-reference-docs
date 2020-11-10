@@ -7,7 +7,7 @@ usage: fx update-if-in-base PACKAGE_NAME [PACKAGE_NAME]*
 
 This command is to be used primarily by other commands, such as `fx test`.
 
-NOTE: once the incremental workflow lands, `fx update` should always
+NOTE: once the incremental workflow lands, `fx ota` should always
 execute, and this command won't be needed anymore.
 ```
 

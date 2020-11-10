@@ -33,6 +33,8 @@ toc:
   path: /reference/tools/fx/cmd/vdl.md
 - title: "vendor"
   path: /reference/tools/fx/cmd/vendor.md
+- title: "bisect-rustc"
+  path: /reference/tools/fx/cmd/bisect-rustc.md
 - title: "bt-snoop-from-snapshot"
   path: /reference/tools/fx/cmd/bt-snoop-from-snapshot.md
 - title: "component-surveyor"

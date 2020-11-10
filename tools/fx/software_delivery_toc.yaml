@@ -23,7 +23,7 @@ toc:
   path: /reference/tools/fx/cmd/serve.md
 - title: "serve-updates"
   path: /reference/tools/fx/cmd/serve-updates.md
-- title: "update"
+- title: "DEPRECATED! update"
   path: /reference/tools/fx/cmd/update.md
 - title: "update-if-in-base"
   path: /reference/tools/fx/cmd/update-if-in-base.md

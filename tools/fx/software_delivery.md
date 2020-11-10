@@ -14,7 +14,7 @@ Command | Description
 [run](cmd/run.md) | build Fuchsia and push to device
 [serve](cmd/serve.md) | start `pave` and `serve-updates` in a single command
 [serve-updates](cmd/serve-updates.md) | start the update server and attach to a running fuchsia device
-[update](cmd/update.md) | alias for fx ota
+[update](cmd/update.md) | DEPRECATED! [deprecated] alias for fx ota
 [update-if-in-base](cmd/update-if-in-base.md) | check if packages are in base and update the device if needed
 [delta](cmd/delta.md) | compare all built Fuchsia packages with a prior package snapshot
 [gc](cmd/gc.md) | garbage collect packages on the target (reboots!)
