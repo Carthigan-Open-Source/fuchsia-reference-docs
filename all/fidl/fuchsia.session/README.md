@@ -221,18 +221,22 @@ with an epitaph, <code>ViewControllerEpitaph</code>. See <a class='link' href='#
 
 <p>A protocol used to launch sessions.</p>
 
-### LaunchSession {#fuchsia.session/Launcher.LaunchSession}
+### Launch {#fuchsia.session/Launcher.Launch}
 
 <p>Launches the session detailed in <code>configuration</code>.</p>
 <p>If a session is currently running, the component associated with the running
 session will be destroyed.</p>
 <ul>
-<li><code>configuration</code> describes the session to launch</li>
+<li><code>configuration</code> describes the session to launch.</li>
 </ul>
 <ul>
-<li>error <code>LaunchSessionError.NOT_FOUND</code> if <code>configuration.session_url</code> is
-missing or could not be resolved</li>
-<li>error <code>LaunchSessionError.FAILED</code> if the session failed to launch</li>
+<li>error <code>LaunchError.INVALID_ARGS</code> if <code>configuration.session_url</code> is not set.</li>
+<li>error <code>LaunchError.NOT_FOUND</code> if <code>configuration.session_url</code>
+could not be resolved.</li>
+<li>error <code>LaunchError.DESTROY_COMPONENT_FAILED</code> if an existing session component
+could not be destroyed. The existing session remains running at this point.</li>
+<li>error <code>LaunchError.CREATE_COMPONENT_FAILED</code> if the session component
+could not be started. No session will be running at this point.</li>
 </ul>
 
 #### Request
@@ -241,7 +245,7 @@ missing or could not be resolved</li>
     <tr>
             <td><code>configuration</code></td>
             <td>
-                <code><a class='link' href='#SessionConfiguration'>SessionConfiguration</a></code>
+                <code><a class='link' href='#LaunchConfiguration'>LaunchConfiguration</a></code>
             </td>
         </tr></table>
 
@@ -252,16 +256,25 @@ missing or could not be resolved</li>
     <tr>
             <td><code>result</code></td>
             <td>
-                <code><a class='link' href='#Launcher_LaunchSession_Result'>Launcher_LaunchSession_Result</a></code>
+                <code><a class='link' href='#Launcher_Launch_Result'>Launcher_Launch_Result</a></code>
             </td>
         </tr></table>
 
-### RestartSession {#fuchsia.session/Launcher.RestartSession}
+## Restarter {#Restarter}
+*Defined in [fuchsia.session/launcher.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/launcher.fidl#45)*
 
-<p>Restarts the current session.</p>
+<p>A protocol used to restart the currently running session.</p>
+
+### Restart {#fuchsia.session/Restarter.Restart}
+
+<p>Restarts the session.</p>
 <ul>
-<li>error <code>LaunchSessionError.NOT_FOUND</code> if no session is currently running,
-or <code>LaunchSessionError.FAILED</code> if it failed to restart</li>
+<li>error <code>RestartError.NOT_RUNNING</code> if there is no
+currently running session to restart.</li>
+<li>error <code>RestartError.DESTROY_COMPONENT_FAILED</code> if an existing session component
+could not be destroyed. The existing session remains running at this point.</li>
+<li>error <code>RestartError.CREATE_COMPONENT_FAILED</code> if the session component
+could not be started. No session will be running at this point.</li>
 </ul>
 
 #### Request
@@ -276,7 +289,7 @@ or <code>LaunchSessionError.FAILED</code> if it failed to restart</li>
     <tr>
             <td><code>result</code></td>
             <td>
-                <code><a class='link' href='#Launcher_RestartSession_Result'>Launcher_RestartSession_Result</a></code>
+                <code><a class='link' href='#Restarter_Restart_Result'>Restarter_Restart_Result</a></code>
             </td>
         </tr></table>
 
@@ -427,8 +440,8 @@ and validate annotation entries based on their own conventions.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### Launcher_LaunchSession_Response {#Launcher_LaunchSession_Response}
-*Defined in [fuchsia.session/launcher.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/launcher.fidl#21)*
+### Launcher_Launch_Response {#Launcher_Launch_Response}
+*Defined in [fuchsia.session/launcher.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/launcher.fidl#25)*
 
 
 
@@ -436,8 +449,8 @@ and validate annotation entries based on their own conventions.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### Launcher_RestartSession_Response {#Launcher_RestartSession_Response}
-*Defined in [fuchsia.session/launcher.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/launcher.fidl#27)*
+### Restarter_Restart_Response {#Restarter_Restart_Response}
+*Defined in [fuchsia.session/launcher.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/launcher.fidl#54)*
 
 
 
@@ -477,24 +490,34 @@ type constraints, such as:</p>
 </td>
         </tr></table>
 
-### LaunchSessionError {#LaunchSessionError}
+### LaunchError {#LaunchError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.session/launcher.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/launcher.fidl#31)*
+*Defined in [fuchsia.session/launcher.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/launcher.fidl#29)*
 
-<p>Errors returned when a session fails to launch or restart.</p>
+<p>An error that occurs when launching a session.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="LaunchSessionError.NOT_FOUND">
-            <td><code>NOT_FOUND</code></td>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="LaunchError.INVALID_ARGS">
+            <td><code>INVALID_ARGS</code></td>
             <td><code>1</code></td>
+            <td><p>The session's <code>LaunchConfiguration</code> is malformed.</p>
+</td>
+        </tr><tr id="LaunchError.NOT_FOUND">
+            <td><code>NOT_FOUND</code></td>
+            <td><code>2</code></td>
             <td><p>There was an error resolving the session's component URL.</p>
 </td>
-        </tr><tr id="LaunchSessionError.FAILED">
-            <td><code>FAILED</code></td>
-            <td><code>2</code></td>
-            <td><p>The session failed to launch.</p>
+        </tr><tr id="LaunchError.DESTROY_COMPONENT_FAILED">
+            <td><code>DESTROY_COMPONENT_FAILED</code></td>
+            <td><code>3</code></td>
+            <td><p>The session component could not be destroyed.</p>
+</td>
+        </tr><tr id="LaunchError.CREATE_COMPONENT_FAILED">
+            <td><code>CREATE_COMPONENT_FAILED</code></td>
+            <td><code>4</code></td>
+            <td><p>The session component could not be created.</p>
 </td>
         </tr></table>
 
@@ -517,6 +540,37 @@ Type: <code>uint32</code>
             <td><code>2</code></td>
             <td><p>The session rejected the proposal to add the element.</p>
 <p>This may be because of a malformed <code>ElementSpec</code>.</p>
+</td>
+        </tr></table>
+
+### RestartError {#RestartError}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.session/launcher.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/launcher.fidl#58)*
+
+<p>An error that occurs when restarting a session.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="RestartError.NOT_RUNNING">
+            <td><code>NOT_RUNNING</code></td>
+            <td><code>1</code></td>
+            <td><p>There is no currently running session to restart.</p>
+</td>
+        </tr><tr id="RestartError.NOT_FOUND">
+            <td><code>NOT_FOUND</code></td>
+            <td><code>2</code></td>
+            <td><p>There was an error resolving the session's component URL.</p>
+</td>
+        </tr><tr id="RestartError.DESTROY_COMPONENT_FAILED">
+            <td><code>DESTROY_COMPONENT_FAILED</code></td>
+            <td><code>3</code></td>
+            <td><p>The session component could not be destroyed.</p>
+</td>
+        </tr><tr id="RestartError.CREATE_COMPONENT_FAILED">
+            <td><code>CREATE_COMPONENT_FAILED</code></td>
+            <td><code>4</code></td>
+            <td><p>The session component could not be created.</p>
 </td>
         </tr></table>
 
@@ -601,17 +655,17 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
-### SessionConfiguration {#SessionConfiguration}
+### LaunchConfiguration {#LaunchConfiguration}
 
 
-*Defined in [fuchsia.session/launcher.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/launcher.fidl#40)*
+*Defined in [fuchsia.session/launcher.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/launcher.fidl#73)*
 
 <p>Describes a session to launch.</p>
 
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr id="SessionConfiguration.session_url">
+    <tr id="LaunchConfiguration.session_url">
             <td>1</td>
             <td><code>session_url</code></td>
             <td>
@@ -726,40 +780,40 @@ an annotation, the presenter can expect that annotation to be passed back in
             <td></td>
         </tr></table>
 
-### Launcher_LaunchSession_Result {#Launcher_LaunchSession_Result}
-*Defined in [fuchsia.session/launcher.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/launcher.fidl#21)*
+### Launcher_Launch_Result {#Launcher_Launch_Result}
+*Defined in [fuchsia.session/launcher.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/launcher.fidl#25)*
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Launcher_LaunchSession_Result.response">
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Launcher_Launch_Result.response">
             <td><code>response</code></td>
             <td>
-                <code><a class='link' href='#Launcher_LaunchSession_Response'>Launcher_LaunchSession_Response</a></code>
+                <code><a class='link' href='#Launcher_Launch_Response'>Launcher_Launch_Response</a></code>
             </td>
             <td></td>
-        </tr><tr id="Launcher_LaunchSession_Result.err">
+        </tr><tr id="Launcher_Launch_Result.err">
             <td><code>err</code></td>
             <td>
-                <code><a class='link' href='#LaunchSessionError'>LaunchSessionError</a></code>
+                <code><a class='link' href='#LaunchError'>LaunchError</a></code>
             </td>
             <td></td>
         </tr></table>
 
-### Launcher_RestartSession_Result {#Launcher_RestartSession_Result}
-*Defined in [fuchsia.session/launcher.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/launcher.fidl#27)*
+### Restarter_Restart_Result {#Restarter_Restart_Result}
+*Defined in [fuchsia.session/launcher.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/launcher.fidl#54)*
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Launcher_RestartSession_Result.response">
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Restarter_Restart_Result.response">
             <td><code>response</code></td>
             <td>
-                <code><a class='link' href='#Launcher_RestartSession_Response'>Launcher_RestartSession_Response</a></code>
+                <code><a class='link' href='#Restarter_Restart_Response'>Restarter_Restart_Response</a></code>
             </td>
             <td></td>
-        </tr><tr id="Launcher_RestartSession_Result.err">
+        </tr><tr id="Restarter_Restart_Result.err">
             <td><code>err</code></td>
             <td>
-                <code><a class='link' href='#LaunchSessionError'>LaunchSessionError</a></code>
+                <code><a class='link' href='#RestartError'>RestartError</a></code>
             </td>
             <td></td>
         </tr></table>

@@ -471,6 +471,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fidl.test.dartbindingstest/index">fidl.test.dartbindingstest</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fidl.test.doccomments/index">fidl.test.doccomments</a></td>
     <td> library comment #1</td>
 </tr>

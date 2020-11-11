@@ -233,6 +233,8 @@ toc:
     path: /reference/fidl/fidl.test.dangerous.using.upper
   - title: fidl.test.dart.benchmark
     path: /reference/fidl/fidl.test.dart.benchmark
+  - title: fidl.test.dartbindingstest
+    path: /reference/fidl/fidl.test.dartbindingstest
   - title: fidl.test.doccomments
     path: /reference/fidl/fidl.test.doccomments
   - title: fidl.test.during
