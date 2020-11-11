@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Volume {#Volume}
-*Defined in [fuchsia.hardware.block.volume/volume.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.block.volume/volume.fidl#106)*
+*Defined in [fuchsia.hardware.block.volume/volume.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.block.volume/volume.fidl#125)*
 
 <p>Volume is a partition which may access virtually-mapped blocks within a device.</p>
 
@@ -91,6 +91,9 @@ freeing all underlying storage. The connection to the volume is also closed.</p>
 ### Extend {#fuchsia.hardware.block.volume/Volume.Extend}
 
 <p>Extends the mapping of this partition.</p>
+<p>The ability to extend the partition is dependent on having sufficient free space on the
+underlying device, having sufficient free slots for tracking the bytes in the volume
+manager header, and the partition limit (see VolumeManager.SetPartitionLimit).</p>
 
 #### Request
 <table>
@@ -511,6 +514,40 @@ offset zero. The number of slices allocated to a new partition must be at least 
             </td>
         </tr></table>
 
+### GetPartitionLimit {#fuchsia.hardware.block.volume/VolumeManager.GetPartitionLimit}
+
+<p>Retrieves the allocation limit for the partition. A return value of 0 indicates that there
+is no limit and the partition can be extended as long as there is available space on the
+device.</p>
+<p>Currently the partition limit is not persisted across reboots but this may change in the
+future.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>guid</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.hardware.block.partition/'>fuchsia.hardware.block.partition</a>/<a class='link' href='../fuchsia.hardware.block.partition/#GUID'>GUID</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr><tr>
+            <td><code>byte_count</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr></table>
+
 ### Query {#fuchsia.hardware.block.volume/VolumeManager.Query}
 
 <p>Gets slice size information about all volumes.</p>
@@ -533,6 +570,42 @@ offset zero. The number of slices allocated to a new partition must be at least 
             <td><code>info</code></td>
             <td>
                 <code><a class='link' href='#VolumeInfo'>VolumeInfo</a>?</code>
+            </td>
+        </tr></table>
+
+### SetPartitionLimit {#fuchsia.hardware.block.volume/VolumeManager.SetPartitionLimit}
+
+<p>Sets the allocation limit for the partition. Partitions can not be extended beyond their
+allocation limit.</p>
+<p>The allocation limits are on the VolumeManager API rather than on the partition because
+they represent a higher capability level. These limits are designed to put guards on
+users of the block device (and hence the Volume API).</p>
+<p>Currently the partition limit is not persisted across reboots but this may change in the
+future.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>guid</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.hardware.block.partition/'>fuchsia.hardware.block.partition</a>/<a class='link' href='../fuchsia.hardware.block.partition/#GUID'>GUID</a></code>
+            </td>
+        </tr><tr>
+            <td><code>byte_count</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
         </tr></table>
 
@@ -625,7 +698,7 @@ and adjusts the result of <code>current_slice_count</code> to reflect the curren
 </table>
 
 ### VsliceRange {#VsliceRange}
-*Defined in [fuchsia.hardware.block.volume/volume.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.block.volume/volume.fidl#96)*
+*Defined in [fuchsia.hardware.block.volume/volume.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.block.volume/volume.fidl#115)*
 
 <p>VsliceRange describes a range of virtual slices: start, length, and allocated status.</p>
 <p>These ranges are returned in an ordered container, which implicitly describes the
@@ -676,7 +749,7 @@ will be destroyed on reboot (unless activated by a call to &quot;Activate&quot;)
 </td>
         </tr>
     <tr id="MAX_SLICE_REQUESTS">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.block.volume/volume.fidl#89">MAX_SLICE_REQUESTS</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.block.volume/volume.fidl#108">MAX_SLICE_REQUESTS</a></td>
             <td>
                     <code>16</code>
                 </td>
