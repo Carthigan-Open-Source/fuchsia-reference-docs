@@ -88,7 +88,7 @@ rest.</p>
         </tr></table>
 
 ## PairingStateWatcher {#PairingStateWatcher}
-*Defined in [fuchsia.weave/weavestack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.weave/weavestack.fidl#89)*
+*Defined in [fuchsia.weave/weavestack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.weave/weavestack.fidl#90)*
 
 <p>Watches for changes in pairing state in Weave. Retrieved from
 <a class='link' href='#Stack.GetPairingStateWatcher'>Stack.GetPairingStateWatcher</a>.</p>
@@ -158,7 +158,7 @@ encoded ECDSA P521 signature.</p>
         </tr></table>
 
 ## Stack {#Stack}
-*Defined in [fuchsia.weave/weavestack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.weave/weavestack.fidl#106)*
+*Defined in [fuchsia.weave/weavestack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.weave/weavestack.fidl#118)*
 
 <p>Calls and services available from WeaveStack. These calls are designed to
 wrap the Weave adaptation and provide information or capabilities to Weave
@@ -248,8 +248,35 @@ directory for a particular endpoint.</p>
             </td>
         </tr></table>
 
+## StackProvider {#StackProvider}
+*Defined in [fuchsia.weave/weavestack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.weave/weavestack.fidl#133)*
+
+<p>Services Provided to WeaveStack by other components.</p>
+
+### SetWlanNetworkConfigProvider {#fuchsia.weave/StackProvider.SetWlanNetworkConfigProvider}
+
+<p>Registers a WLAN network configuration provider with WeaveStack.
+Only one provider can be set at a time.</p>
+<p>Attempts to set a new provider while there is an active provider
+will close the channel to active provider and will be replaced
+by the new provider.</p>
+<p>TODO(fxbug.dev/62322): This interface may be deprecated when current
+WLAN network configuration  can be shared amongst multiple components.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>provider</code></td>
+            <td>
+                <code><a class='link' href='#WlanNetworkConfigProvider'>WlanNetworkConfigProvider</a></code>
+            </td>
+        </tr></table>
+
+
+
 ## SvcDirectoryWatcher {#SvcDirectoryWatcher}
-*Defined in [fuchsia.weave/weavestack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.weave/weavestack.fidl#74)*
+*Defined in [fuchsia.weave/weavestack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.weave/weavestack.fidl#75)*
 
 <p>Watches for changes in Weave Service Directory entries for a particular endpoint
 ID. The endpoint ID is specified in, and this protocol retrieved from
@@ -278,6 +305,35 @@ cause the channel to be closed with <code>ZX_ERR_BAD_STATE</code>.</p>
             <td><code>host_port_list</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#HostPort'>HostPort</a>&gt;[256]</code>
+            </td>
+        </tr></table>
+
+## WlanNetworkConfigProvider {#WlanNetworkConfigProvider}
+*Defined in [fuchsia.weave/weavestack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.weave/weavestack.fidl#104)*
+
+<p>Component acting as WLAN network configuration provider for WeaveStack need to
+implement this.</p>
+
+### WatchConnectedNetwork {#fuchsia.weave/WlanNetworkConfigProvider.WatchConnectedNetwork}
+
+<p>Returns current network configuration when new information is available.</p>
+<p>First call returns the current network configuration if available,
+otherwise return empty config. WeaveStack consumes network config
+and sends another request.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>network_config</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.wlan.policy/'>fuchsia.wlan.policy</a>/<a class='link' href='../fuchsia.wlan.policy/#NetworkConfig'>NetworkConfig</a></code>
             </td>
         </tr></table>
 
@@ -327,7 +383,7 @@ cause the channel to be closed with <code>ZX_ERR_BAD_STATE</code>.</p>
 </table>
 
 ### HostPort {#HostPort}
-*Defined in [fuchsia.weave/weavestack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.weave/weavestack.fidl#66)*
+*Defined in [fuchsia.weave/weavestack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.weave/weavestack.fidl#67)*
 
 <p>A tuple of host and port to represent a connectable endpoint.</p>
 
@@ -351,7 +407,7 @@ cause the channel to be closed with <code>ZX_ERR_BAD_STATE</code>.</p>
 </table>
 
 ### QrCode {#QrCode}
-*Defined in [fuchsia.weave/weavestack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.weave/weavestack.fidl#53)*
+*Defined in [fuchsia.weave/weavestack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.weave/weavestack.fidl#54)*
 
 <p>QR Code data for pairing.</p>
 
@@ -386,7 +442,7 @@ code should be sufficient for pairing.</p>
 </table>
 
 ### Stack_GetQrCode_Response {#Stack_GetQrCode_Response}
-*Defined in [fuchsia.weave/weavestack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.weave/weavestack.fidl#114)*
+*Defined in [fuchsia.weave/weavestack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.weave/weavestack.fidl#126)*
 
 
 
@@ -402,7 +458,7 @@ code should be sufficient for pairing.</p>
 </table>
 
 ### Stack_ResetConfig_Response {#Stack_ResetConfig_Response}
-*Defined in [fuchsia.weave/weavestack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.weave/weavestack.fidl#116)*
+*Defined in [fuchsia.weave/weavestack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.weave/weavestack.fidl#128)*
 
 
 
@@ -456,7 +512,7 @@ Type: <code>uint32</code>
 ### PairingState {#PairingState}
 
 
-*Defined in [fuchsia.weave/weavestack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.weave/weavestack.fidl#23)*
+*Defined in [fuchsia.weave/weavestack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.weave/weavestack.fidl#24)*
 
 <p>Current state of pairing/provisioning. At the point of a completely unprovisioned
 or factory reset device, all states will be <code>false</code>. Outside of an explicit
@@ -571,7 +627,7 @@ has been completed as expected as specified in the configuration.</p>
         </tr></table>
 
 ### Host {#Host}
-*Defined in [fuchsia.weave/weavestack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.weave/weavestack.fidl#60)*
+*Defined in [fuchsia.weave/weavestack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.weave/weavestack.fidl#61)*
 
 <p>Representation of a host either in the form of a hostname or IP address.</p>
 
@@ -610,7 +666,7 @@ has been completed as expected as specified in the configuration.</p>
         </tr></table>
 
 ### Stack_GetQrCode_Result {#Stack_GetQrCode_Result}
-*Defined in [fuchsia.weave/weavestack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.weave/weavestack.fidl#114)*
+*Defined in [fuchsia.weave/weavestack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.weave/weavestack.fidl#126)*
 
 
 <table>
@@ -629,7 +685,7 @@ has been completed as expected as specified in the configuration.</p>
         </tr></table>
 
 ### Stack_ResetConfig_Result {#Stack_ResetConfig_Result}
-*Defined in [fuchsia.weave/weavestack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.weave/weavestack.fidl#116)*
+*Defined in [fuchsia.weave/weavestack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.weave/weavestack.fidl#128)*
 
 
 <table>
@@ -654,7 +710,7 @@ has been completed as expected as specified in the configuration.</p>
 ### ResetConfigFlags {#ResetConfigFlags}
 Type: <code>uint16</code>
 
-*Defined in [fuchsia.weave/weavestack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.weave/weavestack.fidl#38)*
+*Defined in [fuchsia.weave/weavestack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.weave/weavestack.fidl#39)*
 
 <p>ResetConfig flags.</p>
 
@@ -688,7 +744,7 @@ Type: <code>uint16</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_HOST_PORTS">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.weave/weavestack.fidl#11">MAX_HOST_PORTS</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.weave/weavestack.fidl#12">MAX_HOST_PORTS</a></td>
             <td>
                     <code>256</code>
                 </td>
@@ -698,7 +754,7 @@ weave indexes HostPortLists by a uint8.</p>
 </td>
         </tr>
     <tr id="MAX_QR_CODE_SIZE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.weave/weavestack.fidl#13">MAX_QR_CODE_SIZE</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.weave/weavestack.fidl#14">MAX_QR_CODE_SIZE</a></td>
             <td>
                     <code>256</code>
                 </td>
@@ -707,7 +763,7 @@ weave indexes HostPortLists by a uint8.</p>
 </td>
         </tr>
     <tr id="RESET_CONFIG_ALL">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.weave/weavestack.fidl#50">RESET_CONFIG_ALL</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.weave/weavestack.fidl#51">RESET_CONFIG_ALL</a></td>
             <td>
                     <code>255</code>
                 </td>
@@ -724,7 +780,7 @@ weave indexes HostPortLists by a uint8.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ServiceEndpointId">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.weave/weavestack.fidl#17">ServiceEndpointId</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.weave/weavestack.fidl#18">ServiceEndpointId</a></td>
             <td>
                 <code>uint64</code></td>
             <td><p>An endpoint ID used for identifying which service endpoints are of interest when
