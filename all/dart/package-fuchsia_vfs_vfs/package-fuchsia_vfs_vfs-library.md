@@ -26,7 +26,7 @@ directly persisted as a sequence of bytes. [...](../package-fuchsia_vfs_vfs/Pseu
 ##### [PseudoVmoFile](../package-fuchsia_vfs_vfs/PseudoVmoFile-class.md)
 
 A <a href="../package-fuchsia_vfs_vfs/PseudoVmoFile-class.md">PseudoVmoFile</a> is a <a href="../package-fuchsia_vfs_vfs/VmoFile-class.md">VmoFile</a> typed <a href="../package-fuchsia_vfs_vfs/PseudoFile-class.md">PseudoFile</a> whose content is read
-from a <a href="../zircon/Vmo-class.md">Vmo</a> dynamically produced by a supplied callback. [...](../package-fuchsia_vfs_vfs/PseudoVmoFile-class.md)
+from a <code>Vmo</code> dynamically produced by a supplied callback. [...](../package-fuchsia_vfs_vfs/PseudoVmoFile-class.md)
 
 ##### [Service](../package-fuchsia_vfs_vfs/Service-class.md)&lt;T>
 
@@ -56,7 +56,7 @@ Specifies how a VMO wrapped by <a href="../package-fuchsia_vfs_vfs/VmoFile-class
 
 ## Typedefs
 
-##### [Connector](../package-fuchsia_vfs_vfs/Connector.md)&lt;T>([InterfaceRequest](../package-fidl_fidl/InterfaceRequest-class.md)&lt;T> request) void
+##### [Connector](../package-fuchsia_vfs_vfs/Connector.md)&lt;T>(dynamic request) void
 
 Function passed by service implementation which can be
 used to serve connection over <code>request</code>.   
@@ -72,7 +72,7 @@ used to serve connection over <code>request</code>.
    
 
 
-##### [VmoFn](../package-fuchsia_vfs_vfs/VmoFn.md)() [Vmo](../zircon/Vmo-class.md)
+##### [VmoFn](../package-fuchsia_vfs_vfs/VmoFn.md)() dynamic
 
    
 

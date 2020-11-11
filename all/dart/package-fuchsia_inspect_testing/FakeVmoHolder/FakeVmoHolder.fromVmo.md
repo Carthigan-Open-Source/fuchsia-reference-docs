@@ -5,7 +5,7 @@
 
 
 
-FakeVmoHolder.fromVmo([Vmo](../../zircon/Vmo-class.md) vmo, {int retries: 1024})
+FakeVmoHolder.fromVmo(dynamic vmo, {int retries: 1024})
 
 <p>Snapshots and loads a real VMO in this holder.</p>
 

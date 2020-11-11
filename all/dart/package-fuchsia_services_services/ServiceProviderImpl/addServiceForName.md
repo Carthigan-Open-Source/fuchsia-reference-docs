@@ -5,7 +5,7 @@
 
 
 void addServiceForName
-&lt;T>(void connector([InterfaceRequest](../../package-fidl_fidl/InterfaceRequest-class.md)&lt;T>), String serviceName)
+&lt;T>(void connector(dynamic), String serviceName)
 
 
 <p>Registers the <code>connector</code> function with the given <code>serviceName</code>. The

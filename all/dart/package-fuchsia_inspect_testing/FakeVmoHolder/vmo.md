@@ -4,7 +4,7 @@
     *<Null safety>*
 
 
-[Vmo](../../zircon/Vmo-class.md) vmo
+dynamic vmo
   
 
 

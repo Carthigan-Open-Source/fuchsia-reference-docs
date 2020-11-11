@@ -13,7 +13,7 @@
 Creates a new <a href="../package-fuchsia_inspect_testing/FakeVmoHolder-class.md">FakeVmoHolder</a> of the given size.   
  
 
-[FakeVmoHolder.fromVmo](../package-fuchsia_inspect_testing/FakeVmoHolder/FakeVmoHolder.fromVmo.md) ([Vmo](../zircon/Vmo-class.md) vmo, {int retries: 1024})
+[FakeVmoHolder.fromVmo](../package-fuchsia_inspect_testing/FakeVmoHolder/FakeVmoHolder.fromVmo.md) (dynamic vmo, {int retries: 1024})
 
 Snapshots and loads a real VMO in this holder.   
  _factory_
@@ -46,7 +46,7 @@ _read-only, inherited_
 Size of the "VMO".   
 _final_
 
-##### [vmo](../package-fuchsia_inspect_testing/FakeVmoHolder/vmo.md) &#8594; [Vmo](../zircon/Vmo-class.md)
+##### [vmo](../package-fuchsia_inspect_testing/FakeVmoHolder/vmo.md) &#8594; dynamic
 
 The raw VMO   
 _read-only_

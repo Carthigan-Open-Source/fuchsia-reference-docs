@@ -5,7 +5,7 @@
 
 
 void serve
-([InterfaceRequest](../../package-fidl_fidl/InterfaceRequest-class.md) request)
+(dynamic request)
 
 
 <p>Serves root dir to request channel and serve <code>fuchsia.io.Directory</code>

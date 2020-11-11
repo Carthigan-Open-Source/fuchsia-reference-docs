@@ -31,13 +31,13 @@ Context information that this component received at startup. [...](../package-fu
 
 ## Functions
 
-##### [connectToAgentService](../package-fuchsia_modular_service_connection/connectToAgentService.md)&lt;T>(String agentUrl, [AsyncProxy](../package-fidl_fidl/AsyncProxy-class.md)&lt;T> serviceProxy, {dynamic componentContextProxy}) void
+##### [connectToAgentService](../package-fuchsia_modular_service_connection/connectToAgentService.md)&lt;T>(String agentUrl, dynamic serviceProxy, {dynamic componentContextProxy}) void
 
 TODO(fxbug.dev/49976): Remove this once clients have been migrated
 to use deprecatedConnectToAgentService().   
 
 
-##### [deprecatedConnectToAgentService](../package-fuchsia_modular_service_connection/deprecatedConnectToAgentService.md)&lt;T>(String agentUrl, [AsyncProxy](../package-fidl_fidl/AsyncProxy-class.md)&lt;T> serviceProxy, {dynamic componentContextProxy}) void
+##### [deprecatedConnectToAgentService](../package-fuchsia_modular_service_connection/deprecatedConnectToAgentService.md)&lt;T>(String agentUrl, dynamic serviceProxy, {dynamic componentContextProxy}) void
 
 Connect to the service specified by <code>serviceProxy</code> and implemented by the
 agent with <code>agentUrl</code>. Optionally, provide a <code>componentContextProxy</code> which

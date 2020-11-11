@@ -5,7 +5,7 @@
 
 
 int serve
-([InterfaceRequest](../../package-fidl_fidl/InterfaceRequest-class.md) request, {int rights: openRightReadable | openRightWritable})
+(dynamic request, {int rights: openRightReadable | openRightWritable})
 
 
 <p>Serves this <code>request</code> directory over request channel.

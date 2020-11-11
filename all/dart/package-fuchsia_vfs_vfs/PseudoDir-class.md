@@ -59,7 +59,7 @@ It is ok to add the same Vnode multiple times with different names. [...](../pac
 Close this node and all of its bindings and children.   
 _override_
 
-##### [connect](../package-fuchsia_vfs_vfs/PseudoDir/connect.md)(int flags, int mode, [InterfaceRequest](../package-fidl_fidl/InterfaceRequest-class.md) request, [int parentFlags = Flags.fsRights]) int
+##### [connect](../package-fuchsia_vfs_vfs/PseudoDir/connect.md)(int flags, int mode, dynamic request, [int parentFlags = Flags.fsRights]) int
 
 Connects to this instance of <a href="../package-fuchsia_vfs_vfs/PseudoDir-class.md">PseudoDir</a> and serves
 <code>fushsia.io.Directory</code> over fidl.   
@@ -96,7 +96,7 @@ Looks up a node for given <code>name</code>. [...](../package-fuchsia_vfs_vfs/Ps
 Invoked when a non-existent method or property is accessed. [...](../package-fuchsia_vfs_vfs/Vnode/noSuchMethod.md)  
 _inherited_
 
-##### [open](../package-fuchsia_vfs_vfs/PseudoDir/open.md)(int flags, int mode, String path, [InterfaceRequest](../package-fidl_fidl/InterfaceRequest-class.md) request, [int parentFlags = Flags.fsRights]) void
+##### [open](../package-fuchsia_vfs_vfs/PseudoDir/open.md)(int flags, int mode, String path, dynamic request, [int parentFlags = Flags.fsRights]) void
 
 This function is called from <code>fuchsia.io.Directory#open</code>.
 This function parses path and opens correct node. [...](../package-fuchsia_vfs_vfs/PseudoDir/open.md)  
@@ -112,12 +112,12 @@ Removes all directory entries.
 Removes a directory entry with the given <code>name</code>. [...](../package-fuchsia_vfs_vfs/PseudoDir/removeNode.md)  
 
 
-##### [sendErrorEvent](../package-fuchsia_vfs_vfs/Vnode/sendErrorEvent.md)(int flags, int status, [InterfaceRequest](../package-fidl_fidl/InterfaceRequest-class.md) request) void
+##### [sendErrorEvent](../package-fuchsia_vfs_vfs/Vnode/sendErrorEvent.md)(int flags, int status, dynamic request) void
 
 Create a error node to send onOpen event with failure status.   
 _inherited_
 
-##### [serve](../package-fuchsia_vfs_vfs/PseudoDir/serve.md)([InterfaceRequest](../package-fidl_fidl/InterfaceRequest-class.md) request, {int rights: openRightReadable | openRightWritable}) int
+##### [serve](../package-fuchsia_vfs_vfs/PseudoDir/serve.md)(dynamic request, {int rights: openRightReadable | openRightWritable}) int
 
 Serves this <code>request</code> directory over request channel.
 Caller may specify the rights granted to the <code>request</code> connection.

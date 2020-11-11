@@ -21,7 +21,7 @@ agent developers will face. At a high level, it is a wrapper around the
 
 ## Typedefs
 
-##### [ServiceProvider](../package-fuchsia_modular_agent/ServiceProvider.md)&lt;T extends [Service](../package-fidl_fidl/Service-class.md)>() FutureOr&lt;T>
+##### [ServiceProvider](../package-fuchsia_modular_agent/ServiceProvider.md)&lt;T extends dynamic>() FutureOr&lt;T>
 
 The service provider function that is responsible to return a service that
 will be exposed upon receiving a service request. Where <code>T</code> represents the

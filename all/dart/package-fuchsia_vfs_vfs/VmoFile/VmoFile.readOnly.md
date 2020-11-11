@@ -5,9 +5,9 @@
 
 
 
-VmoFile.readOnly([Vmo](../../zircon/Vmo-class.md) _vmo, [VmoSharingMode](../../package-fuchsia_vfs_vfs/VmoSharingMode-class.md) _sharingMode)
+VmoFile.readOnly(dynamic _vmo, [VmoSharingMode](../../package-fuchsia_vfs_vfs/VmoSharingMode-class.md) _sharingMode)
 
-<p>Constructor for read-only <a href="../../zircon/Vmo-class.md">Vmo</a></p>
+<p>Constructor for read-only <code>Vmo</code></p>
 
 ## Implementation
 

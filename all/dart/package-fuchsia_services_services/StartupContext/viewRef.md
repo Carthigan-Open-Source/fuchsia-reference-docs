@@ -3,7 +3,7 @@
 
     *<Null safety>*
 
-[Handle](../../zircon/Handle-class.md) viewRef
+dynamic viewRef
   
 _final_
 

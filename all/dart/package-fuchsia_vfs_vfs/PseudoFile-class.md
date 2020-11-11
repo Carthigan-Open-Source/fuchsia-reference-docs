@@ -81,7 +81,7 @@ _read-only, inherited_
 Close this node and all of its bindings and children.   
 _override_
 
-##### [connect](../package-fuchsia_vfs_vfs/PseudoFile/connect.md)(int flags, int mode, [InterfaceRequest](../package-fidl_fidl/InterfaceRequest-class.md) request, [int parentFlags = Flags.fsRights]) int
+##### [connect](../package-fuchsia_vfs_vfs/PseudoFile/connect.md)(int flags, int mode, dynamic request, [int parentFlags = Flags.fsRights]) int
 
 Connects to this instance of <a href="../package-fuchsia_vfs_vfs/PseudoFile-class.md">PseudoFile</a> and serves <code>fushsia.io.File</code> over fidl.   
 _override_
@@ -108,13 +108,13 @@ _override_
 Invoked when a non-existent method or property is accessed. [...](../package-fuchsia_vfs_vfs/Vnode/noSuchMethod.md)  
 _inherited_
 
-##### [open](../package-fuchsia_vfs_vfs/Vnode/open.md)(int flags, int mode, String path, [InterfaceRequest](../package-fidl_fidl/InterfaceRequest-class.md) request, [int parentFlags = Flags.fsRights]) void
+##### [open](../package-fuchsia_vfs_vfs/Vnode/open.md)(int flags, int mode, String path, dynamic request, [int parentFlags = Flags.fsRights]) void
 
 This function is called from <code>fuchsia.io.Directory#open</code>.
 This function parses path and opens correct node. [...](../package-fuchsia_vfs_vfs/Vnode/open.md)  
 _inherited_
 
-##### [sendErrorEvent](../package-fuchsia_vfs_vfs/Vnode/sendErrorEvent.md)(int flags, int status, [InterfaceRequest](../package-fidl_fidl/InterfaceRequest-class.md) request) void
+##### [sendErrorEvent](../package-fuchsia_vfs_vfs/Vnode/sendErrorEvent.md)(int flags, int status, dynamic request) void
 
 Create a error node to send onOpen event with failure status.   
 _inherited_

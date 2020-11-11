@@ -6,7 +6,7 @@
 - @override
 
 void open
-(int flags, int mode, String path, [InterfaceRequest](../../package-fidl_fidl/InterfaceRequest-class.md) request, [int parentFlags = Flags.fsRights])
+(int flags, int mode, String path, dynamic request, [int parentFlags = Flags.fsRights])
 _override_
 
 <p>This function is called from <code>fuchsia.io.Directory#open</code>.

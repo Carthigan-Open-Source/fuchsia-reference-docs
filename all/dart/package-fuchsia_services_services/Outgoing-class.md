@@ -74,7 +74,7 @@ return root directory which can be used to host other directories
 and extend this class.   
 
 
-##### [serve](../package-fuchsia_services_services/Outgoing/serve.md)([InterfaceRequest](../package-fidl_fidl/InterfaceRequest-class.md) request) void
+##### [serve](../package-fuchsia_services_services/Outgoing/serve.md)(dynamic request) void
 
 Serves root dir to request channel and serve <code>fuchsia.io.Directory</code>
 over it.   

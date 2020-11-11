@@ -5,7 +5,7 @@
 
 
 int connect
-(int flags, int mode, [InterfaceRequest](../../package-fidl_fidl/InterfaceRequest-class.md) request, [int parentFlags = Flags.fsRights])
+(int flags, int mode, dynamic request, [int parentFlags = Flags.fsRights])
 
 
 <p>Connect to this vnode.

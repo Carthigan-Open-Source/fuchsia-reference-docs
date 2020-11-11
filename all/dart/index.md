@@ -8,12 +8,6 @@
  
 
 
-## fuchsia
-
-##### [fuchsia](package-fuchsia_fuchsia/package-fuchsia_fuchsia-library.md)
- 
-
-
 ## fuchsia_inspect
 
 ##### [inspect](package-fuchsia_inspect_inspect/package-fuchsia_inspect_inspect-library.md)
@@ -89,25 +83,10 @@ Common codecs used within the modular system.
  
 
 
-## fidl
-
-##### [fidl](package-fidl_fidl/package-fidl_fidl-library.md)
- 
-
-
 ## logging
 
 ##### [logging](package-logging_logging/package-logging_logging-library.md)
  
-
-
-## zircon
-
-##### [zircon](zircon/zircon-library.md)
-The Zircon Dart package contains several libraries required to support
-Fuchsia’s lower layer features, E.g. Zircon channels are used for the
-transport of the FIDL IPC system. Requiring this package directly should be
-rare for most mod or agent authors. 
 
 
 

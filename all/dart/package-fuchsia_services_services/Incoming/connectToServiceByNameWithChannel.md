@@ -5,7 +5,7 @@
 
 
 void connectToServiceByNameWithChannel
-(String serviceName, [Channel](../../zircon/Channel-class.md) channel)
+(String serviceName, dynamic channel)
 
 
 <p>Connects to the incoming service specified by <code>serviceName</code> through the

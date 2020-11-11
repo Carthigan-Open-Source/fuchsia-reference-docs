@@ -40,7 +40,7 @@ _final_
 A representation of the runtime type of the object.   
 _read-only, inherited_
 
-##### [viewRef](../package-fuchsia_services_services/StartupContext/viewRef.md) &#8594; [Handle](../zircon/Handle-class.md)
+##### [viewRef](../package-fuchsia_services_services/StartupContext/viewRef.md) &#8594; dynamic
 
 Handle of the <code>ViewRef</code> of this component. [...](../package-fuchsia_services_services/StartupContext/viewRef.md)  
 _final_

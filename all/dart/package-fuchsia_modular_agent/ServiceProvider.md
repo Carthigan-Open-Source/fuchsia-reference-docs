@@ -1,5 +1,5 @@
 
-# ServiceProvider&lt;T extends Service> typedef
+# ServiceProvider&lt;T extends dynamic> typedef
 
     *<Null safety>*
 
