@@ -152,10 +152,6 @@
     <td></td>
 </tr>
 <tr>
-    <td><a href="fidl.examples.bindingstest/index">fidl.examples.bindingstest</a></td>
-    <td></td>
-</tr>
-<tr>
     <td><a href="fidl.examples.echo/index">fidl.examples.echo</a></td>
     <td></td>
 </tr>
@@ -464,10 +460,6 @@
 </tr>
 <tr>
     <td><a href="fidl.test.dangerous.using.upper/index">fidl.test.dangerous.using.upper</a></td>
-    <td></td>
-</tr>
-<tr>
-    <td><a href="fidl.test.dart.benchmark/index">fidl.test.dart.benchmark</a></td>
     <td></td>
 </tr>
 <tr>

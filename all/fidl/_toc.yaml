@@ -75,8 +75,6 @@ toc:
     path: /reference/fidl/exampleusing
   - title: fidl.examples.alignment
     path: /reference/fidl/fidl.examples.alignment
-  - title: fidl.examples.bindingstest
-    path: /reference/fidl/fidl.examples.bindingstest
   - title: fidl.examples.echo
     path: /reference/fidl/fidl.examples.echo
   - title: fidl.examples.enums
@@ -231,8 +229,6 @@ toc:
     path: /reference/fidl/fidl.test.dangerous.using.lower
   - title: fidl.test.dangerous.using.upper
     path: /reference/fidl/fidl.test.dangerous.using.upper
-  - title: fidl.test.dart.benchmark
-    path: /reference/fidl/fidl.test.dart.benchmark
   - title: fidl.test.dartbindingstest
     path: /reference/fidl/fidl.test.dartbindingstest
   - title: fidl.test.doccomments
