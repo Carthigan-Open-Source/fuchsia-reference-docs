@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Context {#Context}
-*Defined in [fuchsia.web/context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/context.fidl#186)*
+*Defined in [fuchsia.web/context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/context.fidl#187)*
 
 <p>Manages browsing state (e.g. LocalStorage, cookies, etc) associated with a set of <a class='link' href='#Frame'>Frame</a>.</p>
 
@@ -95,7 +95,7 @@ number. Multiple calls may be queued to received the port number.</p>
         </tr></table>
 
 ## ContextProvider {#ContextProvider}
-*Defined in [fuchsia.web/context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/context.fidl#17)*
+*Defined in [fuchsia.web/context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/context.fidl#18)*
 
 <p>The top-level service interface which allows for the creation of Context resources.</p>
 
@@ -896,7 +896,7 @@ callback has been processed. If this happens, the <a class='link' href='#Frame'>
     </table>
 
 ## FrameHost {#FrameHost}
-*Defined in [fuchsia.web/context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/context.fidl#230)*
+*Defined in [fuchsia.web/context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/context.fidl#239)*
 
 <p>Used by <a class='link' href='#Context'>Context</a> clients to delegate <a class='link' href='#Frame'>Frame</a> hosting capabilities to selected peers.</p>
 
@@ -1194,7 +1194,7 @@ the acknowledgement callback is invoked.</p>
 ## **STRUCTS**
 
 ### Context_GetRemoteDebuggingPort_Response {#Context_GetRemoteDebuggingPort_Response}
-*Defined in [fuchsia.web/context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/context.fidl#206)*
+*Defined in [fuchsia.web/context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/context.fidl#207)*
 
 
 
@@ -1307,7 +1307,7 @@ specified <a class='link' href='#InputTypes'>InputTypes</a>.</p>
 ### AutoplayPolicy {#AutoplayPolicy}
 Type: <code>int32</code>
 
-*Defined in [fuchsia.web/context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/context.fidl#236)*
+*Defined in [fuchsia.web/context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/context.fidl#245)*
 
 <p>Specifies the policy for automatic (non user-initiated) playback of video and audio content.</p>
 
@@ -1364,7 +1364,7 @@ Type: <code>int32</code>
 ### ContextError {#ContextError}
 Type: <code>int32</code>
 
-*Defined in [fuchsia.web/context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/context.fidl#9)*
+*Defined in [fuchsia.web/context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/context.fidl#10)*
 
 
 
@@ -1570,7 +1570,7 @@ Type: <code>int32</code>
 ### ContentDirectoryProvider {#ContentDirectoryProvider}
 
 
-*Defined in [fuchsia.web/context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/context.fidl#46)*
+*Defined in [fuchsia.web/context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/context.fidl#47)*
 
 <p>Defines a provider which hosts resources from a <a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a>. Content can <code>GET</code>
 resource files via the provider, but not enumerate directories. Resources can be accessed by
@@ -1680,7 +1680,7 @@ e.g. &quot;/&quot; allows access from all paths.</p>
 ### CreateContextParams {#CreateContextParams}
 
 
-*Defined in [fuchsia.web/context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/context.fidl#98)*
+*Defined in [fuchsia.web/context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/context.fidl#99)*
 
 
 
@@ -1833,7 +1833,7 @@ some data to meet the specified quota.</p>
 ### CreateFrameParams {#CreateFrameParams}
 
 
-*Defined in [fuchsia.web/context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/context.fidl#209)*
+*Defined in [fuchsia.web/context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/context.fidl#210)*
 
 
 
@@ -1870,6 +1870,19 @@ Popup Frames created by the Frame will have a name derived from the parent Frame
 <code>REQUIRE_USER_ACTIVATION</code>.
 <a class='link' href='#CreateFrame'>CreateFrame</a> will fail with <code>ZX_ERR_NOT_SUPPORTED</code> if the value specified is not
 supported by the <a class='link' href='#Context'>Context</a>.</p>
+</td>
+        </tr><tr id="CreateFrameParams.explicit_sites_filter_error_page">
+            <td>4</td>
+            <td><code>explicit_sites_filter_error_page</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Data'>Data</a></code>
+            </td>
+            <td><p>Enables automatic blocking of navigations to explicit sites, and specifies the error page
+content, in HTML, to be loaded in the Frame when a navigation is canceled by the filter.
+Applies to navigations in all frames within the Frame.
+If set to an empty buffer, a default error message will be displayed.
+If set and such filtering is not supported, the <a class='link' href='#Frame'>Frame</a> will disconnect with
+<code>ZX_ERR_NOT_SUPPORTED</code>.</p>
 </td>
         </tr></table>
 
@@ -2363,7 +2376,7 @@ Requests are allowed by default.</p>
 ## **UNIONS**
 
 ### Context_GetRemoteDebuggingPort_Result {#Context_GetRemoteDebuggingPort_Result}
-*Defined in [fuchsia.web/context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/context.fidl#206)*
+*Defined in [fuchsia.web/context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/context.fidl#207)*
 
 
 <table>
@@ -2593,7 +2606,7 @@ Requests are allowed by default.</p>
 ### ContextFeatureFlags {#ContextFeatureFlags}
 Type: <code>uint64</code>
 
-*Defined in [fuchsia.web/context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/context.fidl#58)*
+*Defined in [fuchsia.web/context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/context.fidl#59)*
 
 <p>Feature flags that allow augmenting Context behavior. Some features require additional services
 in the service directory provided during context initialization. See
