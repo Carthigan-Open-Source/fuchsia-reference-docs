@@ -5,7 +5,7 @@
 
 
 void connectToServiceWithChannel
-&lt;T>([AsyncProxy](../../package-fidl_fidl/AsyncProxy-class.md)&lt;T> serviceProxy, [Channel](../../zircon/Channel-class.md) channel)
+&lt;T>(dynamic serviceProxy, dynamic channel)
 
 
 <p>Connects to the incoming service specified by <code>serviceProxy</code> through the

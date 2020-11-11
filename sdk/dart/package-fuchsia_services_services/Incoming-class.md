@@ -60,18 +60,18 @@ _read-only, inherited_
 Terminates connection and return Zircon status.   
 
 
-##### [connectToService](../package-fuchsia_services_services/Incoming/connectToService.md)&lt;T>([AsyncProxy](../package-fidl_fidl/AsyncProxy-class.md)&lt;T> serviceProxy) void
+##### [connectToService](../package-fuchsia_services_services/Incoming/connectToService.md)&lt;T>(dynamic serviceProxy) void
 
 Connects to the incoming service specified by <code>serviceProxy</code>. [...](../package-fuchsia_services_services/Incoming/connectToService.md)  
 
 
-##### [connectToServiceByNameWithChannel](../package-fuchsia_services_services/Incoming/connectToServiceByNameWithChannel.md)(String serviceName, [Channel](../zircon/Channel-class.md) channel) void
+##### [connectToServiceByNameWithChannel](../package-fuchsia_services_services/Incoming/connectToServiceByNameWithChannel.md)(String serviceName, dynamic channel) void
 
 Connects to the incoming service specified by <code>serviceName</code> through the
 <code>channel</code> endpoint supplied by the caller. [...](../package-fuchsia_services_services/Incoming/connectToServiceByNameWithChannel.md)  
 
 
-##### [connectToServiceWithChannel](../package-fuchsia_services_services/Incoming/connectToServiceWithChannel.md)&lt;T>([AsyncProxy](../package-fidl_fidl/AsyncProxy-class.md)&lt;T> serviceProxy, [Channel](../zircon/Channel-class.md) channel) void
+##### [connectToServiceWithChannel](../package-fuchsia_services_services/Incoming/connectToServiceWithChannel.md)&lt;T>(dynamic serviceProxy, dynamic channel) void
 
 Connects to the incoming service specified by <code>serviceProxy</code> through the
 <code>channel</code> endpoint supplied by the caller. [...](../package-fuchsia_services_services/Incoming/connectToServiceWithChannel.md)  
@@ -82,7 +82,7 @@ Connects to the incoming service specified by <code>serviceProxy</code> through 
 Invoked when a non-existent method or property is accessed. [...](../package-fuchsia_services_services/Incoming/noSuchMethod.md)  
 _inherited_
 
-##### [request](../package-fuchsia_services_services/Incoming/request.md)() [InterfaceRequest](../package-fidl_fidl/InterfaceRequest-class.md)
+##### [request](../package-fuchsia_services_services/Incoming/request.md)() dynamic
 
 Takes ownership of the Directory's request object for binding
 to another processes outgoing services. [...](../package-fuchsia_services_services/Incoming/request.md)  

@@ -5,7 +5,7 @@
 
 
 void Connector
-([InterfaceRequest](../package-fidl_fidl/InterfaceRequest-class.md)&lt;T> request)
+(dynamic request)
 
 <p>Function passed by service implementation which can be
 used to serve connection over <code>request</code>.</p>

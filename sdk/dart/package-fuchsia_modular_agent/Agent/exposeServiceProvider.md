@@ -1,11 +1,11 @@
 
-# exposeServiceProvider&lt;T extends Service> method
+# exposeServiceProvider&lt;T extends dynamic> method
 
     *<Null safety>*
 
 
 void exposeServiceProvider
-&lt;T extends Service>([ServiceProvider](../../package-fuchsia_modular_agent/ServiceProvider.md)&lt;T> serviceProvider, [ServiceData](../../package-fidl_fidl/ServiceData-class.md)&lt;T> serviceData)
+&lt;T extends dynamic>([ServiceProvider](../../package-fuchsia_modular_agent/ServiceProvider.md)&lt;T> serviceProvider, dynamic serviceData)
 
 
 <p>Similar to <code>#exposeService</code> but instead of passing the service

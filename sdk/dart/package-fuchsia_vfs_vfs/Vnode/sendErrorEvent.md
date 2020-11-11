@@ -5,7 +5,7 @@
 
 
 void sendErrorEvent
-(int flags, int status, [InterfaceRequest](../../package-fidl_fidl/InterfaceRequest-class.md) request)
+(int flags, int status, dynamic request)
 
 
 <p>Create a error node to send onOpen event with failure status.</p>

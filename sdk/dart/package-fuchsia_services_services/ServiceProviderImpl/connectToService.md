@@ -6,7 +6,7 @@
 - @override
 
 Future&lt;void> connectToService
-(String serviceName, [Channel](../../zircon/Channel-class.md) channel)
+(String serviceName, dynamic channel)
 
 
 <p>See <code>fidl.ServiceProvider#connectToService</code>.</p>

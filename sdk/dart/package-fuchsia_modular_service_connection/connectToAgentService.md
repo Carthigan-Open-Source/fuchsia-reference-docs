@@ -5,7 +5,7 @@
 
 
 void connectToAgentService
-&lt;T>(String agentUrl, [AsyncProxy](../package-fidl_fidl/AsyncProxy-class.md)&lt;T> serviceProxy, {dynamic componentContextProxy})
+&lt;T>(String agentUrl, dynamic serviceProxy, {dynamic componentContextProxy})
 
 <p>TODO(fxbug.dev/49976): Remove this once clients have been migrated
 to use deprecatedConnectToAgentService().</p>

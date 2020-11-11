@@ -1,11 +1,11 @@
 
-# exposeService&lt;T extends Service> method
+# exposeService&lt;T extends dynamic> method
 
     *<Null safety>*
 
 
 void exposeService
-&lt;T extends Service>(FutureOr&lt;T> serviceImpl)
+&lt;T extends dynamic>(FutureOr&lt;T> serviceImpl)
 
 
 <p>Associate <code>serviceImpl</code> to this <a href="../../package-fuchsia_modular_agent/Agent-class.md">Agent</a> and exposes it to the rest of the

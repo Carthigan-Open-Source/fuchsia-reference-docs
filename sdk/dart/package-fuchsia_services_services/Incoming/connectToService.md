@@ -5,7 +5,7 @@
 
 
 void connectToService
-&lt;T>([AsyncProxy](../../package-fidl_fidl/AsyncProxy-class.md)&lt;T> serviceProxy)
+&lt;T>(dynamic serviceProxy)
 
 
 <p>Connects to the incoming service specified by <code>serviceProxy</code>.</p>

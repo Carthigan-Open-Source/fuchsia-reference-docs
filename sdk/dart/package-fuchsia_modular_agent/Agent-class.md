@@ -31,7 +31,7 @@ _read-only, inherited_
 
 ## Methods
 
-##### [exposeService](../package-fuchsia_modular_agent/Agent/exposeService.md)&lt;T extends [Service](../package-fidl_fidl/Service-class.md)>(FutureOr&lt;T> serviceImpl) void
+##### [exposeService](../package-fuchsia_modular_agent/Agent/exposeService.md)&lt;T extends dynamic>(FutureOr&lt;T> serviceImpl) void
 
 Associate <code>serviceImpl</code> to this <a href="../package-fuchsia_modular_agent/Agent-class.md">Agent</a> and exposes it to the rest of the
 system so that it can be discovered and connected to. Notice that
@@ -40,7 +40,7 @@ type, to enable the ability to wait for any asynchronous operations to
 finish before initializing and exposing the service. [...](../package-fuchsia_modular_agent/Agent/exposeService.md)  
 
 
-##### [exposeServiceProvider](../package-fuchsia_modular_agent/Agent/exposeServiceProvider.md)&lt;T extends [Service](../package-fidl_fidl/Service-class.md)>([ServiceProvider](../package-fuchsia_modular_agent/ServiceProvider.md)&lt;T> serviceProvider, [ServiceData](../package-fidl_fidl/ServiceData-class.md)&lt;T> serviceData) void
+##### [exposeServiceProvider](../package-fuchsia_modular_agent/Agent/exposeServiceProvider.md)&lt;T extends dynamic>([ServiceProvider](../package-fuchsia_modular_agent/ServiceProvider.md)&lt;T> serviceProvider, dynamic serviceData) void
 
 Similar to <code>#exposeService</code> but instead of passing the service
 implementation directly, pass a provider function that can be invoked

@@ -30,14 +30,14 @@ _read-only, inherited_
 
 ## Methods
 
-##### [addServiceForName](../package-fuchsia_services_services/ServiceProviderImpl/addServiceForName.md)&lt;T>(void connector([InterfaceRequest](../package-fidl_fidl/InterfaceRequest-class.md)&lt;T>), String serviceName) void
+##### [addServiceForName](../package-fuchsia_services_services/ServiceProviderImpl/addServiceForName.md)&lt;T>(void connector(dynamic), String serviceName) void
 
 Registers the <code>connector</code> function with the given <code>serviceName</code>. The
 <code>connector</code> function is invoked when the service provider is asked by
 the framework to connect to the service in the <a href="../package-fuchsia_services_services/ServiceProviderImpl/connectToService.md">connectToService</a> method.   
 
 
-##### [bind](../package-fuchsia_services_services/ServiceProviderImpl/bind.md)([InterfaceRequest](../package-fidl_fidl/InterfaceRequest-class.md) interfaceRequest) void
+##### [bind](../package-fuchsia_services_services/ServiceProviderImpl/bind.md)(dynamic interfaceRequest) void
 
 Binds this object to the <code>interfaceRequest</code>.   
 
@@ -47,7 +47,7 @@ Binds this object to the <code>interfaceRequest</code>.
 Closes the connection to the underlying binding.   
 
 
-##### [connectToService](../package-fuchsia_services_services/ServiceProviderImpl/connectToService.md)(String serviceName, [Channel](../zircon/Channel-class.md) channel) Future&lt;void>
+##### [connectToService](../package-fuchsia_services_services/ServiceProviderImpl/connectToService.md)(String serviceName, dynamic channel) Future&lt;void>
 
 See <code>fidl.ServiceProvider#connectToService</code>.   
 
