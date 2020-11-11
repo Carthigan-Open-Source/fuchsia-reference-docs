@@ -59,26 +59,6 @@ store.</li>
             </td>
         </tr></table>
 
-### CreateContentDecryptionModule {#fuchsia.media.drm/ClearKey.CreateContentDecryptionModule}
-
-<p>Creates a new <a class='link' href='#ContentDecryptionModule'>ContentDecryptionModule</a>.</p>
-<p>DEPRECATED: See <a class='link' href='#KeySystem.CreateContentDecryptionModule2'>KeySystem.CreateContentDecryptionModule2</a> instead.</p>
-<ul>
-<li>request <code>cdm</code> the server endpoint of the <code>ContentDecryptionModule</code>.</li>
-</ul>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>cdm</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='#ContentDecryptionModule'>ContentDecryptionModule</a>&gt;</code>
-            </td>
-        </tr></table>
-
-
-
 ### CreateContentDecryptionModule2 {#fuchsia.media.drm/ClearKey.CreateContentDecryptionModule2}
 
 <p>Creates a new <a class='link' href='#ContentDecryptionModule'>ContentDecryptionModule</a>.</p>
@@ -744,7 +724,7 @@ state of the <code>LicenseSession</code>.</li>
         </tr></table>
 
 ## PlayReady {#PlayReady}
-*Defined in [fuchsia.media.drm/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.drm/services.fidl#150)*
+*Defined in [fuchsia.media.drm/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.drm/services.fidl#121)*
 
 <p>A service hub providing access to the PlayReady key system.</p>
 <p>If the client closes the <code>PlayReady</code> channel, derived
@@ -792,28 +772,6 @@ store.</li>
                 <code><a class='link' href='#KeySystem_AddDataStore_Result'>KeySystem_AddDataStore_Result</a></code>
             </td>
         </tr></table>
-
-### CreateContentDecryptionModule {#fuchsia.media.drm/PlayReady.CreateContentDecryptionModule}
-
-<p>Creates a new <a class='link' href='#ContentDecryptionModule'>ContentDecryptionModule</a>.</p>
-<p>The <code>ContentDecryptionModule</code>s created will share their persistent
-state, but will not share active sessions.</p>
-<p>DEPRECATED: See <a class='link' href='#KeySystem.CreateContentDecryptionModule2'>KeySystem.CreateContentDecryptionModule2</a> instead.</p>
-<ul>
-<li>request <code>cdm</code> the server endpoint of the <code>ContentDecryptionModule</code>.</li>
-</ul>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>cdm</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='#ContentDecryptionModule'>ContentDecryptionModule</a>&gt;</code>
-            </td>
-        </tr></table>
-
-
 
 ### CreateContentDecryptionModule2 {#fuchsia.media.drm/PlayReady.CreateContentDecryptionModule2}
 
@@ -908,149 +866,8 @@ implementation.</li>
             </td>
         </tr></table>
 
-## Provisioner {#Provisioner}
-*Defined in [fuchsia.media.drm/provisioning.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.drm/provisioning.fidl#66)*
-
-<p>A protocol for exchanging messages pertaining to the establishment of a
-provisioning certificate.</p>
-<p>DEPRECATED: See <a class='link' href='#KeySystem.AddDataStore'>KeySystem.AddDataStore</a> instead.</p>
-
-### GenerateProvisioningRequest {#fuchsia.media.drm/Provisioner.GenerateProvisioningRequest}
-
-<p>Generates a provisioning request for this service instance.</p>
-<p>If the underlying DRM system requires provisioning for individual
-providers (the owner of the service instance), then this method can be
-used to generate <a class='link' href='#ProvisioningRequest'>ProvisioningRequest</a>s. This message must be routed
-to the provisioning server by the client and the server's response must
-be routed back to <code>ProcessProvisioningResponse</code>.</p>
-<ul>
-<li>response <code>request</code> a <code>ProvisioningRequest</code> message to be provided to a
-provisioning server in order to receiving a provisioning certificate.</li>
-</ul>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>request</code></td>
-            <td>
-                <code><a class='link' href='#ProvisioningRequest'>ProvisioningRequest</a></code>
-            </td>
-        </tr></table>
-
-### GetStatus {#fuchsia.media.drm/Provisioner.GetStatus}
-
-<p>Gets the current status of provisioning for this service instance.</p>
-<ul>
-<li>response <code>status</code> indicates whether the service instance is
-sufficiently provisioned.</li>
-</ul>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='#ProvisioningStatus'>ProvisioningStatus</a></code>
-            </td>
-        </tr></table>
-
-### ProcessProvisioningResponse {#fuchsia.media.drm/Provisioner.ProcessProvisioningResponse}
-
-<p>Updates the <a class='link' href='#Provisioner'>Provisioner</a> with a message from the provisioning server.</p>
-<p>Not all underlying DRM systems will require provisioning for individual
-providers. If they do, this method will carry the provisioning message
-to the service instance so that it may persistently store the provider
-certificate.</p>
-<ul>
-<li>request <code>response</code> a <a class='link' href='#ProvisioningResponse'>ProvisioningResponse</a> from the provisioning
-server. It should contain the provisioning certificate.</li>
-</ul>
-<ul>
-<li>error an <a class='link' href='#Error'>Error</a> indicating the reason for failure.</li>
-</ul>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#ProvisioningResponse'>ProvisioningResponse</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Provisioner_ProcessProvisioningResponse_Result'>Provisioner_ProcessProvisioningResponse_Result</a></code>
-            </td>
-        </tr></table>
-
-### RemoveProvisioning {#fuchsia.media.drm/Provisioner.RemoveProvisioning}
-
-<p>Removes all provider based provisioning for this service instance.</p>
-<p>Any active <a class='link' href='#ContentDecryptionModule'>ContentDecryptionModule</a>s on this service instance that
-relied on this provisioning will be closed, as they will no longer be
-usable without it. This does not impact any factory provisioning.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-
-### SetServerCertificate {#fuchsia.media.drm/Provisioner.SetServerCertificate}
-
-<p>Sets the certificate to be used for encrypting outgoing messages.</p>
-<ul>
-<li>request <code>certificate</code> a buffer containing the certificate to be used.</li>
-</ul>
-<ul>
-<li>error an <a class='link' href='#Error'>Error</a> indicating the reason for failure.</li>
-</ul>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>certificate</code></td>
-            <td>
-                <code>vector&lt;uint8&gt;</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Provisioner_SetServerCertificate_Result'>Provisioner_SetServerCertificate_Result</a></code>
-            </td>
-        </tr></table>
-
 ## ProvisioningFetcher {#ProvisioningFetcher}
-*Defined in [fuchsia.media.drm/provisioning.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.drm/provisioning.fidl#49)*
+*Defined in [fuchsia.media.drm/provisioning.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.drm/provisioning.fidl#44)*
 
 <p>Fetches provisioning from a server.</p>
 <p>Some DRM systems require additional runtime provisioning (also known as
@@ -1095,7 +912,7 @@ provisioning server.</li>
         </tr></table>
 
 ## Widevine {#Widevine}
-*Defined in [fuchsia.media.drm/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.drm/services.fidl#120)*
+*Defined in [fuchsia.media.drm/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.drm/services.fidl#112)*
 
 <p>A service hub providing access to the Widevine key system.</p>
 <p>If the client closes the <code>Widevine</code> channel, derived
@@ -1144,28 +961,6 @@ store.</li>
             </td>
         </tr></table>
 
-### CreateContentDecryptionModule {#fuchsia.media.drm/Widevine.CreateContentDecryptionModule}
-
-<p>Creates a new <a class='link' href='#ContentDecryptionModule'>ContentDecryptionModule</a>.</p>
-<p>The <code>ContentDecryptionModule</code>s created will share their persistent
-state, but will not share active sessions.</p>
-<p>DEPRECATED: See <a class='link' href='#KeySystem.CreateContentDecryptionModule2'>KeySystem.CreateContentDecryptionModule2</a> instead.</p>
-<ul>
-<li>request <code>cdm</code> the server endpoint of the <code>ContentDecryptionModule</code>.</li>
-</ul>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>cdm</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='#ContentDecryptionModule'>ContentDecryptionModule</a>&gt;</code>
-            </td>
-        </tr></table>
-
-
-
 ### CreateContentDecryptionModule2 {#fuchsia.media.drm/Widevine.CreateContentDecryptionModule2}
 
 <p>Creates a new <a class='link' href='#ContentDecryptionModule'>ContentDecryptionModule</a>.</p>
@@ -1198,27 +993,6 @@ the server should close the <code>cdm</code>.</p>
             <td><code>cdm</code></td>
             <td>
                 <code>request&lt;<a class='link' href='#ContentDecryptionModule'>ContentDecryptionModule</a>&gt;</code>
-            </td>
-        </tr></table>
-
-
-
-### CreateProvisioner {#fuchsia.media.drm/Widevine.CreateProvisioner}
-
-<p>Creates a new <a class='link' href='#Provisioner'>Provisioner</a>.</p>
-<p>There can only be one active <code>Provisioner</code> for each service instance.</p>
-<p>DEPRECATED: See <a class='link' href='#KeySystem.AddDataStore'>KeySystem.AddDataStore</a> instead.</p>
-<ul>
-<li>request <code>provisioner</code> the server endpoint of the <code>Provisioner</code>.</li>
-</ul>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>provisioner</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='#Provisioner'>Provisioner</a>&gt;</code>
             </td>
         </tr></table>
 
@@ -1398,26 +1172,8 @@ to the <a class='link' href='#LicenseSession'>LicenseSession</a> via <code>Proce
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### Provisioner_ProcessProvisioningResponse_Response {#Provisioner_ProcessProvisioningResponse_Response}
-*Defined in [fuchsia.media.drm/provisioning.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.drm/provisioning.fidl#102)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### Provisioner_SetServerCertificate_Response {#Provisioner_SetServerCertificate_Response}
-*Defined in [fuchsia.media.drm/provisioning.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.drm/provisioning.fidl#77)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
 ### ProvisioningRequest {#ProvisioningRequest}
-*Defined in [fuchsia.media.drm/provisioning.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.drm/provisioning.fidl#17)*
+*Defined in [fuchsia.media.drm/provisioning.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.drm/provisioning.fidl#12)*
 
 <p>Message passed to a <a class='link' href='#ProvisioningFetcher'>ProvisioningFetcher</a> by a DRM system, to pass on to
 the provisioning server.</p>
@@ -1448,7 +1204,7 @@ ZX_RIGHT_TRANSFER</p>
 </table>
 
 ### ProvisioningResponse {#ProvisioningResponse}
-*Defined in [fuchsia.media.drm/provisioning.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.drm/provisioning.fidl#31)*
+*Defined in [fuchsia.media.drm/provisioning.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.drm/provisioning.fidl#26)*
 
 <p>Message originating from the provisioning server that the
 <a class='link' href='#ProvisioningFetcher'>ProvisioningFetcher</a> must pass back to the DRM system.</p>
@@ -1624,24 +1380,6 @@ LoadSession().</p>
             <td><p>A session for which the the record of the session will be persisted, but
 the keys and license will not be.</p>
 </td>
-        </tr></table>
-
-### ProvisioningStatus {#ProvisioningStatus}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.media.drm/provisioning.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.drm/provisioning.fidl#10)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ProvisioningStatus.NOT_PROVISIONED">
-            <td><code>NOT_PROVISIONED</code></td>
-            <td><code>1</code></td>
-            <td></td>
-        </tr><tr id="ProvisioningStatus.PROVISIONED">
-            <td><code>PROVISIONED</code></td>
-            <td><code>2</code></td>
-            <td></td>
         </tr></table>
 
 ### Requirement {#Requirement}
@@ -1912,44 +1650,6 @@ the list must not be empty.</p>
             </td>
             <td></td>
         </tr><tr id="LicenseSession_ProcessLicenseResponse_Result.err">
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='#Error'>Error</a></code>
-            </td>
-            <td></td>
-        </tr></table>
-
-### Provisioner_ProcessProvisioningResponse_Result {#Provisioner_ProcessProvisioningResponse_Result}
-*Defined in [fuchsia.media.drm/provisioning.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.drm/provisioning.fidl#102)*
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Provisioner_ProcessProvisioningResponse_Result.response">
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#Provisioner_ProcessProvisioningResponse_Response'>Provisioner_ProcessProvisioningResponse_Response</a></code>
-            </td>
-            <td></td>
-        </tr><tr id="Provisioner_ProcessProvisioningResponse_Result.err">
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='#Error'>Error</a></code>
-            </td>
-            <td></td>
-        </tr></table>
-
-### Provisioner_SetServerCertificate_Result {#Provisioner_SetServerCertificate_Result}
-*Defined in [fuchsia.media.drm/provisioning.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.drm/provisioning.fidl#77)*
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Provisioner_SetServerCertificate_Result.response">
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#Provisioner_SetServerCertificate_Response'>Provisioner_SetServerCertificate_Response</a></code>
-            </td>
-            <td></td>
-        </tr><tr id="Provisioner_SetServerCertificate_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
