@@ -430,16 +430,12 @@ human or a program that interacts with the device on behalf of a human, such as 
             <td><p>The device rebooted because of an issue with a session or because the session manager was
 unable to  recover from an error.</p>
 </td>
-        </tr><tr id="RebootReason.SYSTEM_FAILURE">
-            <td><code>SYSTEM_FAILURE</code></td>
-            <td><code>13</code></td>
-            <td><p>The device rebooted because the system manager (sysmgr) was unable to recover from an
-error.</p>
-</td>
         </tr><tr id="RebootReason.SYSMGR_FAILURE">
             <td><code>SYSMGR_FAILURE</code></td>
             <td><code>15</code></td>
-            <td></td>
+            <td><p>The device rebooted because the system manager (sysmgr) was unable to recover from an
+error.</p>
+</td>
         </tr><tr id="RebootReason.FACTORY_DATA_RESET">
             <td><code>FACTORY_DATA_RESET</code></td>
             <td><code>14</code></td>
