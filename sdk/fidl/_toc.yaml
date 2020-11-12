@@ -517,5 +517,7 @@ toc:
     path: /reference/fidl/fuchsia.wlan.stats
   - title: fuchsia.wlan.tap
     path: /reference/fidl/fuchsia.wlan.tap
+  - title: test.placeholders
+    path: /reference/fidl/test.placeholders
   - title: zx
     path: /reference/fidl/zx

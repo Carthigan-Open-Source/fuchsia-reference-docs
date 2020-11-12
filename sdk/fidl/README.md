@@ -1058,6 +1058,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="test.placeholders/index">test.placeholders</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="zx/index">zx</a></td>
     <td></td>
 </tr>
