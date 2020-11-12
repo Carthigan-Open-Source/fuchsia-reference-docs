@@ -1061,6 +1061,8 @@ toc:
     path: /reference/fidl/test.peridot.lib.fidl.jsonxdr
   - title: test.pkg.eventqueue
     path: /reference/fidl/test.pkg.eventqueue
+  - title: test.placeholders
+    path: /reference/fidl/test.placeholders
   - title: test.policy
     path: /reference/fidl/test.policy
   - title: test.processbuilder

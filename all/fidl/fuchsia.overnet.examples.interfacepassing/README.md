@@ -18,7 +18,7 @@
     <tr>
             <td><code>iface</code></td>
             <td>
-                <code>request&lt;<a class='link' href='../fidl.examples.echo/'>fidl.examples.echo</a>/<a class='link' href='../fidl.examples.echo/#Echo'>Echo</a>&gt;</code>
+                <code>request&lt;<a class='link' href='../test.placeholders/'>test.placeholders</a>/<a class='link' href='../test.placeholders/#Echo'>Echo</a>&gt;</code>
             </td>
         </tr></table>
 

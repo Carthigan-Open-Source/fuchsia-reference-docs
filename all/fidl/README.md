@@ -2161,6 +2161,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="test.placeholders/index">test.placeholders</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="test.policy/index">test.policy</a></td>
     <td></td>
 </tr>
