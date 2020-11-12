@@ -122,7 +122,7 @@
 
 
 ## State {#State}
-*Defined in [fuchsia.migration/migration.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.migration/migration.fidl#58)*
+*Defined in [fuchsia.migration/migration.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.migration/migration.fidl#48)*
 
 <p>Protocol to watch for changes when a migration of system data is started.</p>
 
@@ -147,37 +147,8 @@ and then on change after that.</p>
             </td>
         </tr></table>
 
-## ThreadProvider {#ThreadProvider}
-*Defined in [fuchsia.migration/migration.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.migration/migration.fidl#42)*
-
-
-### Get {#fuchsia.migration/ThreadProvider.Get}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>dir</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a>&gt;</code>
-            </td>
-        </tr></table>
-
-
-
-### Processed {#fuchsia.migration/ThreadProvider.Processed}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-
 ## UltrasoundProvider {#UltrasoundProvider}
-*Defined in [fuchsia.migration/migration.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.migration/migration.fidl#47)*
+*Defined in [fuchsia.migration/migration.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.migration/migration.fidl#42)*
 
 
 ### Get {#fuchsia.migration/UltrasoundProvider.Get}
@@ -196,35 +167,6 @@ and then on change after that.</p>
 
 
 ### Processed {#fuchsia.migration/UltrasoundProvider.Processed}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-
-## WeaveProvider {#WeaveProvider}
-*Defined in [fuchsia.migration/migration.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.migration/migration.fidl#52)*
-
-
-### Get {#fuchsia.migration/WeaveProvider.Get}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>dir</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a>&gt;</code>
-            </td>
-        </tr></table>
-
-
-
-### Processed {#fuchsia.migration/WeaveProvider.Processed}
 
 
 #### Request
