@@ -7,6 +7,8 @@ toc:
   path: /reference/tools/fx/cmd/clean.md
 - title: "clean-build"
   path: /reference/tools/fx/cmd/clean-build.md
+- title: "cmc"
+  path: /reference/tools/fx/cmd/cmc.md
 - title: "fargo"
   path: /reference/tools/fx/cmd/fargo.md
 - title: "fetch-build-artifacts"

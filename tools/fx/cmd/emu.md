@@ -3,7 +3,7 @@
 start fuchsia in an emulator
 
 ```none
-usage: fx emu [-a <mode>] [-c <text>] [-N [-I <ifname>]] [-u <path>] [-g <port> [-r <fps>] [-t <cmd>]] [-x <port> [-X <directory>]] [-e <directory>] [-w <size>] [-s <cpus>] [-m <mb>] [-k <authorized_keys_file>] [-K <kernel_image>] [-z <zbi_image>] [-f <fvm_image>] [-H|--headless] [--audio] [--software-gpu] [--debugger]
+usage: fx emu [-a <mode>] [-c <text>] [-N [-I <ifname>]] [-u <path>] [-g <port> [-r <fps>] [-t <cmd>]] [-x <port> [-X <directory>]] [-e <directory>] [-w <size>] [-s <cpus>] [-m <mb>] [-k <authorized_keys_file>] [-K <kernel_image>] [-z <zbi_image>] [-f <fvm_image>] [-H|--headless] [--audio] [--hidpi-scaling] [--software-gpu] [--debugger]
   -a <mode> acceleration mode (auto, off, kvm, hvf, hax), default is auto
   -c <text> append item to kernel command line
   -ds <size> extends the fvm image size to <size> bytes. Default is twice the original size
@@ -28,6 +28,7 @@ usage: fx emu [-a <mode>] [-c <text>] [-N [-I <ifname>]] [-u <path>] [-g <port> 
   -A <arch> architecture of images (x64, arm64), default is the current build.
   -H|--headless run in headless mode
   --audio run with audio hardware added to the virtual machine
+  --hidpi-scaling enable pixel scaling on HiDPI devices
   --host-gpu run with host GPU acceleration
   --software-gpu run without host GPU acceleration
   --debugger pause on launch and wait for a debugger process to attach before resuming

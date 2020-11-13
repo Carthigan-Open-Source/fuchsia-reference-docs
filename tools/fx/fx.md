@@ -16,7 +16,7 @@ fx help flags: fx help [OPTION]
 Global fx options: fx [OPTION]  ...
   --dir=BUILD_DIR       Path to the build directory to use when running COMMAND.
   --disable=FEATURE     Disable a feature (non-persistent).
-                        Valid values for FEATURE: [incremental]
+                        Valid values for FEATURE: []
   -d=DEVICE[:SSH_PORT]  Target a specific device.
                         DEVICE may be a Fuchsia device name to be resolved using
                         device-finder or an IP address.

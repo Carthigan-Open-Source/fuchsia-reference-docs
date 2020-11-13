@@ -23,6 +23,7 @@ Command | Category | Description
 [cipd](cmd/cipd.md) | [Source tree](source_tree) | run the cipd command line tool
 [clean](cmd/clean.md) | [Build](build) | clean the current Fuchsia and Zircon build artifacts
 [clean-build](cmd/clean-build.md) | [Build](build) | clean the build directory and then perform a full build
+[cmc](cmd/cmc.md) | [Build](build) | Component manifest compiler
 [cp](cmd/cp.md) | [Device management](device_management) | copy a file to/from a target device
 [emu](cmd/emu.md) | [Run, inspect and debug](run_inspect_and_debug) | start fuchsia in an emulator
 [emu-remote](cmd/emu-remote.md) | [Other](other) | Remotely run emulator
@@ -55,6 +56,7 @@ Command | Category | Description
 [log](cmd/log.md) | [Run, inspect and debug](run_inspect_and_debug) | listen for logs from the on-device log\_listener
 [metrics](cmd/metrics.md) | [Other](other) | manage collection of metrics in fx tools
 [mkzedboot](cmd/mkzedboot.md) | [Software delivery](software_delivery) | make a zedboot USB key
+[mkzedboot-remote](cmd/mkzedboot-remote.md) | [Software delivery](software_delivery) | make a zedboot USB key
 [multi](cmd/multi.md) | [Other](other) | Run an `fx` command across multiple build directories.
 [netaddr](cmd/netaddr.md) | [Device discovery](device_discovery) | get the address of a running fuchsia system
 [netboot](cmd/netboot.md) | [Software delivery](software_delivery) | run bootserver for netbooting

@@ -6,6 +6,7 @@ Command | Description
 [build](cmd/build.md) | Run Ninja to build Fuchsia
 [clean](cmd/clean.md) | clean the current Fuchsia and Zircon build artifacts
 [clean-build](cmd/clean-build.md) | clean the build directory and then perform a full build
+[cmc](cmd/cmc.md) | Component manifest compiler
 [fargo](cmd/fargo.md) | Fargo is a prototype Fuchsia-specific wrapper around Cargo
 [fetch-build-artifacts](cmd/fetch-build-artifacts.md) | TODO(fxbug.dev/60881): under construction.
 [gen](cmd/gen.md) | run `gn gen` against the Zircon and Fuchsia build directories.

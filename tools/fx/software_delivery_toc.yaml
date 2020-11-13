@@ -7,6 +7,8 @@ toc:
   path: /reference/tools/fx/cmd/is-package-server-running.md
 - title: "mkzedboot"
   path: /reference/tools/fx/cmd/mkzedboot.md
+- title: "mkzedboot-remote"
+  path: /reference/tools/fx/cmd/mkzedboot-remote.md
 - title: "netboot"
   path: /reference/tools/fx/cmd/netboot.md
 - title: "ota"
