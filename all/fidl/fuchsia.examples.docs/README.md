@@ -3080,12 +3080,12 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Mode.Read">
-            <td>Read</td>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Mode.READ">
+            <td>READ</td>
             <td>1</td>
             <td></td>
-        </tr><tr id="Mode.Write">
-            <td>Write</td>
+        </tr><tr id="Mode.WRITE">
+            <td>WRITE</td>
             <td>2</td>
             <td></td>
         </tr></table>

@@ -16,7 +16,7 @@
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>address</code></td>
+            <td><code>offset</code></td>
             <td>
                 <code>uint64</code>
             </td>
@@ -45,7 +45,7 @@
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>address</code></td>
+            <td><code>offset</code></td>
             <td>
                 <code>uint64</code>
             </td>
@@ -74,7 +74,7 @@
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>address</code></td>
+            <td><code>offset</code></td>
             <td>
                 <code>uint64</code>
             </td>
@@ -98,10 +98,10 @@
 
 ### ReadRegister8 {#fuchsia.hardware.registers/Device.ReadRegister8}
 
-<p>Reads from the register at the specified address in register width equal to 8, 16, 32, and
+<p>Reads from the register from the specified MMIO offset in register width equal to 8, 16, 32, and
 64 bit variants.
-|address| : Address to read from. Address must be aligned to beginning of register. For
-example, for 32 bits, address must be divisible by 4, and for 64 bits, address
+|offset| : Offset from base of MMIO to read from. Offset must be aligned to beginning of register. For
+example, for 32 bits, offset must be divisible by 4, and for 64 bits, offset
 must be divisible by 8. If this is not satisfied, read will fail.
 |mask| : Mask of bits to read. For example, to read the lower 2 bytes of data in a 32 bit
 register, mask should be 0x0000FFFF.
@@ -111,7 +111,7 @@ register, mask should be 0x0000FFFF.
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>address</code></td>
+            <td><code>offset</code></td>
             <td>
                 <code>uint64</code>
             </td>
@@ -140,7 +140,7 @@ register, mask should be 0x0000FFFF.
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>address</code></td>
+            <td><code>offset</code></td>
             <td>
                 <code>uint64</code>
             </td>
@@ -174,7 +174,7 @@ register, mask should be 0x0000FFFF.
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>address</code></td>
+            <td><code>offset</code></td>
             <td>
                 <code>uint64</code>
             </td>
@@ -208,7 +208,7 @@ register, mask should be 0x0000FFFF.
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>address</code></td>
+            <td><code>offset</code></td>
             <td>
                 <code>uint64</code>
             </td>
@@ -237,11 +237,11 @@ register, mask should be 0x0000FFFF.
 
 ### WriteRegister8 {#fuchsia.hardware.registers/Device.WriteRegister8}
 
-<p>Writes to the register at the specified address in register width equal to 8, 16, 32, and
+<p>Writes to the register at the specified MMIO offset in register width equal to 8, 16, 32, and
 64 bit variants
-|address| : Address to read from. Address must be aligned to beginning of register. For
-example, for 32 bits, address must be divisible by 4, and for 64 bits, address
-must be divisile by 8. If this is not satisfied, write will fail.
+|offset| : Offset from base of MMIO to write to. Offset must be aligned to beginning of register. For
+example, for 32 bits, offset must be divisible by 4, and for 64 bits, offset
+must be divisible by 8. If this is not satisfied, write will fail.
 |mask| : Mask of bits to write. For example, to write to the lower 2 bytes of data in a 32
 bit register, mask should be 0x0000FFFF.
 |value| : Value of register at the specified address.</p>
@@ -250,7 +250,7 @@ bit register, mask should be 0x0000FFFF.
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>address</code></td>
+            <td><code>offset</code></td>
             <td>
                 <code>uint64</code>
             </td>
@@ -403,20 +403,40 @@ bit register, mask should be 0x0000FFFF.
                 <code><a class='link' href='#Mask'>Mask</a></code>
             </td>
             <td></td>
-        </tr><tr id="MaskEntry.count">
+        </tr><tr id="MaskEntry.mmio_offset">
             <td>2</td>
+            <td><code>mmio_offset</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#paddr'>paddr</a></code>
+            </td>
+            <td><p>MMIO offset of mask range.
+Should be aligned to 4 for 32-bit registers, 8 for 64-bit registers, etc.</p>
+</td>
+        </tr><tr id="MaskEntry.count">
+            <td>3</td>
             <td><code>count</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td><p>Number of masks with this mask value.</p>
 </td>
+        </tr><tr id="MaskEntry.overlap_check_on">
+            <td>4</td>
+            <td><code>overlap_check_on</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Overlap check.
+If true, checks this mask for overlapping bits defined for all registers.
+If false, doesn't check.
+If in doubt, default to true. If not set, defaults to true.</p>
+</td>
         </tr></table>
 
 ### Metadata {#Metadata}
 
 
-*Defined in [fuchsia.hardware.registers/metadata.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.registers/metadata.fidl#40)*
+*Defined in [fuchsia.hardware.registers/metadata.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.registers/metadata.fidl#50)*
 
 
 
@@ -443,47 +463,46 @@ bit register, mask should be 0x0000FFFF.
 ### MmioMetadataEntry {#MmioMetadataEntry}
 
 
-*Defined in [fuchsia.hardware.registers/metadata.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.registers/metadata.fidl#35)*
+*Defined in [fuchsia.hardware.registers/metadata.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.registers/metadata.fidl#45)*
 
 
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr id="MmioMetadataEntry.base_address">
+    <tr id="MmioMetadataEntry.id">
             <td>1</td>
-            <td><code>base_address</code></td>
+            <td><code>id</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#paddr'>paddr</a></code>
+                <code>uint32</code>
             </td>
-            <td><p>Base physical address of MMIO range.</p>
+            <td><p>MMIO ID.</p>
 </td>
         </tr></table>
 
 ### RegistersMetadataEntry {#RegistersMetadataEntry}
 
 
-*Defined in [fuchsia.hardware.registers/metadata.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.registers/metadata.fidl#22)*
+*Defined in [fuchsia.hardware.registers/metadata.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.registers/metadata.fidl#33)*
 
 
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr id="RegistersMetadataEntry.id">
+    <tr id="RegistersMetadataEntry.bind_id">
             <td>1</td>
-            <td><code>id</code></td>
+            <td><code>bind_id</code></td>
             <td>
-                <code>uint64</code>
+                <code>uint32</code>
             </td>
-            <td><p>RegisterID for binding purposes.</p>
+            <td><p>ID for binding purposes (BIND_REGISTER_ID device property).</p>
 </td>
-        </tr><tr id="RegistersMetadataEntry.base_address">
+        </tr><tr id="RegistersMetadataEntry.mmio_id">
             <td>2</td>
-            <td><code>base_address</code></td>
+            <td><code>mmio_id</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#paddr'>paddr</a></code>
+                <code>uint32</code>
             </td>
-            <td><p>Base physical address of register range.
-Should be aligned to 4 for 32-bit registers, 8 for 64-bit registers, etc.</p>
+            <td><p>MMIO ID for MMIO corresponding to register.</p>
 </td>
         </tr><tr id="RegistersMetadataEntry.masks">
             <td>3</td>
