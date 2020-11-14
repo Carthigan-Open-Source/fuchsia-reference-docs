@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Device {#Device}
-*Defined in [fuchsia.gpu.magma/magma.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.gpu.magma/magma.fidl#30)*
+*Defined in [fuchsia.gpu.magma/magma.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.gpu.magma/magma.fidl#40)*
 
 
 ### Connect {#fuchsia.gpu.magma/Device.Connect}
@@ -162,7 +162,7 @@
 
 
 ## PerformanceCounterAccess {#PerformanceCounterAccess}
-*Defined in [fuchsia.gpu.magma/magma.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.gpu.magma/magma.fidl#211)*
+*Defined in [fuchsia.gpu.magma/magma.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.gpu.magma/magma.fidl#226)*
 
 <p>This protocol is implemented by ZX_PROTOCOL_GPU_PERFORMANCE_COUNTERS devices.</p>
 
@@ -188,7 +188,7 @@ Primary.EnablePerformanceCounterAccess.</p>
         </tr></table>
 
 ## PerformanceCounterEvents {#PerformanceCounterEvents}
-*Defined in [fuchsia.gpu.magma/magma.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.gpu.magma/magma.fidl#217)*
+*Defined in [fuchsia.gpu.magma/magma.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.gpu.magma/magma.fidl#232)*
 
 
 ### OnPerformanceCounterReadCompleted {#fuchsia.gpu.magma/PerformanceCounterEvents.OnPerformanceCounterReadCompleted}
@@ -229,7 +229,7 @@ when the reads are completed.</p>
         </tr></table>
 
 ## Primary {#Primary}
-*Defined in [fuchsia.gpu.magma/magma.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.gpu.magma/magma.fidl#87)*
+*Defined in [fuchsia.gpu.magma/magma.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.gpu.magma/magma.fidl#97)*
 
 
 ### AccessPerformanceCounters {#fuchsia.gpu.magma/Primary.AccessPerformanceCounters}
@@ -278,6 +278,38 @@ before calling this method.</p>
 
 
 
+### BufferRangeOp {#fuchsia.gpu.magma/Primary.BufferRangeOp}
+
+<p>Perform an operation on a range of the buffer, starting at <code>start_bytes</code> and <code>length</code> bytes
+long.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>buffer_id</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#koid'>koid</a></code>
+            </td>
+        </tr><tr>
+            <td><code>op</code></td>
+            <td>
+                <code><a class='link' href='#BufferOp'>BufferOp</a></code>
+            </td>
+        </tr><tr>
+            <td><code>start_bytes</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr><tr>
+            <td><code>length</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr></table>
+
+
+
 ### ClearPerformanceCounters {#fuchsia.gpu.magma/Primary.ClearPerformanceCounters}
 
 <p>Sets the values of all listed performance counters to 0. May not be supported by some
@@ -298,8 +330,8 @@ before calling this method.</p>
 
 ### CommitBuffer {#fuchsia.gpu.magma/Primary.CommitBuffer}
 
-<p>Ensures that <code>page_count</code> pages starting at <code>page_offset</code> from the beginning of the
-buffer are backed by physical memory.</p>
+<p>DEPRECATED and replaced by BufferOp.POPULATE_TABLES. Ensures that <code>page_count</code> pages
+starting at <code>page_offset</code> from the beginning of the buffer are backed by physical memory.</p>
 
 #### Request
 <table>
@@ -758,7 +790,7 @@ Buffers will also be implicitly unmapped when released.</p>
 ## **STRUCTS**
 
 ### BufferOffset {#BufferOffset}
-*Defined in [fuchsia.gpu.magma/magma.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.gpu.magma/magma.fidl#81)*
+*Defined in [fuchsia.gpu.magma/magma.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.gpu.magma/magma.fidl#91)*
 
 
 
@@ -788,7 +820,7 @@ Buffers will also be implicitly unmapped when released.</p>
 </table>
 
 ### CommandBuffer {#CommandBuffer}
-*Defined in [fuchsia.gpu.magma/magma.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.gpu.magma/magma.fidl#62)*
+*Defined in [fuchsia.gpu.magma/magma.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.gpu.magma/magma.fidl#72)*
 
 
 
@@ -813,7 +845,7 @@ Buffers will also be implicitly unmapped when released.</p>
 </table>
 
 ### Device_Query2_Response {#Device_Query2_Response}
-*Defined in [fuchsia.gpu.magma/magma.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.gpu.magma/magma.fidl#35)*
+*Defined in [fuchsia.gpu.magma/magma.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.gpu.magma/magma.fidl#45)*
 
 
 
@@ -829,7 +861,7 @@ Buffers will also be implicitly unmapped when released.</p>
 </table>
 
 ### Device_QueryReturnsBuffer_Response {#Device_QueryReturnsBuffer_Response}
-*Defined in [fuchsia.gpu.magma/magma.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.gpu.magma/magma.fidl#38)*
+*Defined in [fuchsia.gpu.magma/magma.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.gpu.magma/magma.fidl#48)*
 
 
 
@@ -845,7 +877,7 @@ Buffers will also be implicitly unmapped when released.</p>
 </table>
 
 ### Resource {#Resource}
-*Defined in [fuchsia.gpu.magma/magma.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.gpu.magma/magma.fidl#56)*
+*Defined in [fuchsia.gpu.magma/magma.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.gpu.magma/magma.fidl#66)*
 
 
 
@@ -877,6 +909,29 @@ Buffers will also be implicitly unmapped when released.</p>
 
 
 ## **ENUMS**
+
+### BufferOp {#BufferOp}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.gpu.magma/magma.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.gpu.magma/magma.fidl#30)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="BufferOp.POPULATE_TABLES">
+            <td><code>POPULATE_TABLES</code></td>
+            <td><code>1</code></td>
+            <td><p>Eagerly populate GPU page tables with the pages mapping in this range, committing pages as
+needed. This is not needed for MAGMA_GPU_MAP_FLAG_GROWABLE allocations, since the page
+tables will be populated on demand.</p>
+</td>
+        </tr><tr id="BufferOp.DEPOPULATE_TABLES">
+            <td><code>DEPOPULATE_TABLES</code></td>
+            <td><code>2</code></td>
+            <td><p>Depopulate GPU page table mappings for this range. This prevents the GPU from accessing
+pages in that range, but the pages retain their contents.</p>
+</td>
+        </tr></table>
 
 ### QueryId {#QueryId}
 Type: <code>uint32</code>
@@ -962,7 +1017,7 @@ Type: <code>uint32</code>
 ## **UNIONS**
 
 ### Device_Query2_Result {#Device_Query2_Result}
-*Defined in [fuchsia.gpu.magma/magma.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.gpu.magma/magma.fidl#35)*
+*Defined in [fuchsia.gpu.magma/magma.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.gpu.magma/magma.fidl#45)*
 
 
 <table>
@@ -981,7 +1036,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Device_QueryReturnsBuffer_Result {#Device_QueryReturnsBuffer_Result}
-*Defined in [fuchsia.gpu.magma/magma.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.gpu.magma/magma.fidl#38)*
+*Defined in [fuchsia.gpu.magma/magma.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.gpu.magma/magma.fidl#48)*
 
 
 <table>
@@ -1006,7 +1061,7 @@ Type: <code>uint32</code>
 ### ResultFlags {#ResultFlags}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.gpu.magma/magma.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.gpu.magma/magma.fidl#75)*
+*Defined in [fuchsia.gpu.magma/magma.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.gpu.magma/magma.fidl#85)*
 
 
 
@@ -1025,7 +1080,7 @@ the GPU being in protected mode for part of the time.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="kReceiveBufferSize">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.gpu.magma/magma.fidl#54">kReceiveBufferSize</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.gpu.magma/magma.fidl#64">kReceiveBufferSize</a></td>
             <td>
                     <code>2048</code>
                 </td>
@@ -1042,7 +1097,7 @@ the GPU being in protected mode for part of the time.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="PerfCountPoolId">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.gpu.magma/magma.fidl#73">PerfCountPoolId</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.gpu.magma/magma.fidl#83">PerfCountPoolId</a></td>
             <td>
                 <code>uint64</code></td>
             <td><p>Performance counter pools contain byte ranges of buffers. Whenever a performance counter dump is
