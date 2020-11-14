@@ -5,6 +5,56 @@
 
 ## **PROTOCOLS**
 
+## CommitStatusProvider {#CommitStatusProvider}
+*Defined in [fuchsia.update/commit.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.update/commit.fidl#20)*
+
+<p>A reporter for whether the currently booted system is committed. When an
+update is committed, this means:</p>
+<ul>
+<li>The currently booted slot is marked as healthy (e.g. successfully booted).</li>
+<li>The alternate slot (if present) is marked as unbootable.</li>
+<li>The system will not roll back to the previous version of the OS on reboot.</li>
+<li>The previous version of the OS may be garbage collected.</li>
+</ul>
+<p>Until the update is committed, the system retains the prior version of the OS.
+That way, if we discover the newly written version is bad (e.g. it cannot itself
+update), then the system can fall back to the previous committed version.</p>
+
+### IsCurrentSystemCommitted {#fuchsia.update/CommitStatusProvider.IsCurrentSystemCommitted}
+
+<p>Determines whether the currently booted system is committed, and immediately
+returns an EventPair.</p>
+<ul>
+<li>If the currently booted system is committed, the <code>ZX_USER_SIGNAL_0</code> signal
+is asserted on the EventPair, e.g. the signal is asserted before the
+EventPair is returned.</li>
+<li>If the commit is pending, no signals are asserted on the EventPair. When the
+system is committed, <code>ZX_USER_SIGNAL_0</code> is asserted on the EventPair.</li>
+<li>If the system fails to commit the currently booted version, the system
+will reboot and terminate the component serving <a class='link' href='#CommitStatusProvider'>CommitStatusProvider</a>,
+which will assert <code>ZX_EVENTPAIR_PEER_CLOSED</code>. At this point, any remaining
+EventPairs will observe the <code>ZX_EVENTPAIR_PEER_CLOSED</code> signal.</li>
+</ul>
+<ul>
+<li>response <code>event</code> an EventPair with rights <code>ZX_RIGHT_WAIT</code> and <code>ZX_RIGHT_DUPLICATE</code>.</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>event</code></td>
+            <td>
+                <code>handle&lt;eventpair&gt;</code>
+            </td>
+        </tr></table>
+
 ## Manager {#Manager}
 *Defined in [fuchsia.update/update.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.update/update.fidl#13)*
 
@@ -166,7 +216,7 @@ the <code>OnState()</code> requests in a timely manner.</p>
 ### CheckNotStartedReason {#CheckNotStartedReason}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.update/update.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.update/update.fidl#255)*
+*Defined in [fuchsia.update/update.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.update/update.fidl#256)*
 
 <p>This is the set of values that are returned by an request to immediately
 check for an update.</p>
@@ -228,6 +278,26 @@ interacted with which has initiated this update check.</p>
             <td><code>2</code></td>
             <td><p>The update check was initiated by a service, not a user-facing aspect
 of the system.</p>
+</td>
+        </tr></table>
+
+### InstallationDeferralReason {#InstallationDeferralReason}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.update/update.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.update/update.fidl#286)*
+
+<p>This is the set of values that are provided when an update installation
+is deferred.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="InstallationDeferralReason.CURRENT_SYSTEM_NOT_COMMITTED">
+            <td><code>CURRENT_SYSTEM_NOT_COMMITTED</code></td>
+            <td><code>1</code></td>
+            <td><p>The update was not installed because the currently booted system is not
+committed. Consumers are encouraged to use the <a class='link' href='#CommitStatusProvider'>CommitStatusProvider</a>
+to determine when to retry the update check such that the update will
+be installed.</p>
 </td>
         </tr></table>
 
@@ -314,12 +384,19 @@ state.
                 <code><a class='link' href='#UpdateInfo'>UpdateInfo</a></code>
             </td>
             <td></td>
+        </tr><tr id="InstallationDeferredData.deferral_reason">
+            <td>2</td>
+            <td><code>deferral_reason</code></td>
+            <td>
+                <code><a class='link' href='#InstallationDeferralReason'>InstallationDeferralReason</a></code>
+            </td>
+            <td></td>
         </tr></table>
 
 ### InstallationErrorData {#InstallationErrorData}
 
 
-*Defined in [fuchsia.update/update.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.update/update.fidl#227)*
+*Defined in [fuchsia.update/update.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.update/update.fidl#228)*
 
 <p>This is the set of data associated with the <code>installation_error</code> state.
 (currently none)</p>
@@ -346,7 +423,7 @@ state.
 ### InstallationProgress {#InstallationProgress}
 
 
-*Defined in [fuchsia.update/update.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.update/update.fidl#248)*
+*Defined in [fuchsia.update/update.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.update/update.fidl#249)*
 
 <p>This describes the progress installing the update that has been made so far.</p>
 
@@ -366,7 +443,7 @@ state.
 ### InstallingData {#InstallingData}
 
 
-*Defined in [fuchsia.update/update.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.update/update.fidl#220)*
+*Defined in [fuchsia.update/update.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.update/update.fidl#221)*
 
 <p>This is the set of data associated with the states involved with installing
 an update:</p>
@@ -410,7 +487,7 @@ an update:</p>
 ### UpdateInfo {#UpdateInfo}
 
 
-*Defined in [fuchsia.update/update.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.update/update.fidl#233)*
+*Defined in [fuchsia.update/update.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.update/update.fidl#234)*
 
 <p>This describes the update that is available to be installed.</p>
 
@@ -571,7 +648,7 @@ this time due to policy restrictions.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_VERSION_STRING_SIZE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.update/update.fidl#245">MAX_VERSION_STRING_SIZE</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.update/update.fidl#246">MAX_VERSION_STRING_SIZE</a></td>
             <td>
                     <code>128</code>
                 </td>
