@@ -241,6 +241,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.element/index">fuchsia.element</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.examples/index">fuchsia.examples</a></td>
     <td></td>
 </tr>

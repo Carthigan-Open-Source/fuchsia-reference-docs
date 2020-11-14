@@ -5,6 +5,66 @@
 
 ## **PROTOCOLS**
 
+## BlobIdIterator {#BlobIdIterator}
+*Defined in [fuchsia.pkg/cache.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/cache.fidl#201)*
+
+<p>A chunked iterator of blob IDs, allowing transfer of more blob IDs that can
+fit in a single FIDL message.</p>
+
+### Next {#fuchsia.pkg/BlobIdIterator.Next}
+
+<p>Responds with the next chunk of blob IDs. When the iterator is
+exhausted, responds with an empty vector and closes the connection.</p>
+<ul>
+<li>response <code>blobs</code> the next chunk of blob IDs.</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>blobs</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#BlobId'>BlobId</a>&gt;</code>
+            </td>
+        </tr></table>
+
+## BlobInfoIterator {#BlobInfoIterator}
+*Defined in [fuchsia.pkg/cache.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/cache.fidl#161)*
+
+<p>A chunked iterator of <a class='link' href='#BlobInfo'>BlobInfo</a>, allowing transfer of more <a class='link' href='#BlobInfo'>BlobInfo</a>s
+that can fit in a single FIDL message.</p>
+
+### Next {#fuchsia.pkg/BlobInfoIterator.Next}
+
+<p>Responds with the next chunk of <a class='link' href='#BlobInfo'>BlobInfo</a>s. When the iterator is
+exhausted, responds with an empty vector and closes the connection.</p>
+<ul>
+<li>response <code>blobs</code> the next chunk of <a class='link' href='#BlobInfo'>BlobInfo</a>s.</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>blobs</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#BlobInfo'>BlobInfo</a>&gt;</code>
+            </td>
+        </tr></table>
+
 ## FontResolver {#FontResolver}
 *Defined in [fuchsia.pkg/font_resolver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/font_resolver.fidl#19)*
 
@@ -167,20 +227,28 @@ will receive an OnOpen with <code>Status::NOT_FOUND</code>.</li>
         </tr></table>
 
 ## NeededBlobs {#NeededBlobs}
-*Defined in [fuchsia.pkg/cache.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/cache.fidl#71)*
+*Defined in [fuchsia.pkg/cache.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/cache.fidl#96)*
 
-<p>This is used to fetch blobs that are not present on the local system for a
-given package. This is provided by a <a class='link' href='#PackageCache'>PackageCache</a> to the <a class='link' href='#PackageResolver'>PackageResolver</a>.</p>
+<p>Represents the transaction for caching a particular package.</p>
+<p>Clients should start by requesting to <code>OpenMetaBlob()</code>, and fetch and write
+the metadata blob if needed. Once written, <code>GetMissingBlobs()</code> should be
+used to determine which content blobs need fetched and written using
+<code>OpenBlob()</code>. Violating the expected protocol state will result in the
+channel being closed by the package cache with a <code>ZX_ERR_BAD_STATE</code> epitaph
+and aborting the package cache operation.</p>
+<p>Once all needed blobs are written by the client, the package cache will
+complete the pending <a class='link' href='#PackageCache.Get'>PackageCache.Get</a> request and close this channel
+with a <code>ZX_OK</code> epitaph.</p>
 
-### GetMissingBlobs {#fuchsia.pkg/NeededBlobs.GetMissingBlobs}
+### Abort {#fuchsia.pkg/NeededBlobs.Abort}
 
-<p>Returns a vector of blobs that are not present on the system that must be downloaded and
-written to blobfs with the <code>Open</code> method before a package can be resolved. This method
-should continue to be called until it returns an empty vector. This signifies all the
-missing blobs have been successfully downloaded.</p>
-<ul>
-<li>response <code>blobs</code> the vector of missing blobs.</li>
-</ul>
+<p>Aborts this caching operation for the package.</p>
+<p>Any open blobs and any missing blobs iterator will be closed. Any <code>dir</code>
+provided to the associated <a class='link' href='#PackageCache.Get'>PackageCache.Get</a> request will also be
+closed. Once this request is acknowledged, this channel will be closed.</p>
+<p>Note, dropping this NeededBlobs channel without writing all needed blobs
+will also abort the package cache operation. However, this API provides
+the ability to wait for the operation to be torn down.</p>
 
 #### Request
 <table>
@@ -191,29 +259,54 @@ missing blobs have been successfully downloaded.</p>
 #### Response
 <table>
     <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+### GetMissingBlobs {#fuchsia.pkg/NeededBlobs.GetMissingBlobs}
+
+<p>Returns an iterator of blobs that are not present on the system that
+must be written using the <code>OpenBlob</code> request before the package will be
+fully cached.</p>
+<p>A client should make this request no more than once per <code>NeededBlobs</code>
+connection. Once all blobs yielded by this iterator are written, the
+package open request will complete.</p>
+<ul>
+<li>request <code>iterator</code> a request for an iterator of <a class='link' href='#BlobInfo'>BlobInfo</a> of blobs
+that the client should try to write.</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>blobs</code></td>
+            <td><code>iterator</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#BlobInfo'>BlobInfo</a>&gt;</code>
+                <code>request&lt;<a class='link' href='#BlobInfoIterator'>BlobInfoIterator</a>&gt;</code>
             </td>
         </tr></table>
 
-### Open {#fuchsia.pkg/NeededBlobs.Open}
 
-<p>Opens a blob for writing.</p>
+
+### OpenBlob {#fuchsia.pkg/NeededBlobs.OpenBlob}
+
+<p>Opens a content blob for writing.</p>
 <ul>
 <li>request <code>blob_id</code> the blob id describing this blob.</li>
-<li>request <code>file</code> resolves to an opened writable file must be truncated to the correct size
-by the caller.</li>
+<li>request <code>file</code> resolves to an opened writable file which must be
+truncated to the correct size by the caller and then written from
+start to finish (seeks are not supported). A corrupt blob is indicated
+by a <code>Write()</code> (usually the final write) failing with
+<code>ZX_ERR_IO_DATA_INTEGRITY</code>. On error or a response of <code>false</code>, <code>file</code>
+will be closed by the server.</li>
 </ul>
 <ul>
-<li>error a zx_status value indicating failure. One of the following:
-<ul>
-<li><code>ZX_ERR_ACCESS_DENIED</code> if the package does not contain this blob.</li>
-<li><code>ZX_ERR_IO</code> if there is some other unspecified error during I/O.</li>
-<li><code>ZX_ERR_NO_SPACE</code> if there is no space available to store the package.</li>
+<li>response <code>needed</code> <code>true</code> if the blob is still needed and should be
+written by the client. On <code>false</code>, the blob now exists, does not
+need to be written by the client, and <code>file</code> will be closed.</li>
 </ul>
-</li>
+<ul>
+<li>error an OpenBlobError indicating failure. Clients may retry this
+request, though the server end may abort this cache operation on
+errors it considers to be fatal.</li>
 </ul>
 
 #### Request
@@ -238,7 +331,52 @@ by the caller.</li>
     <tr>
             <td><code>result</code></td>
             <td>
-                <code><a class='link' href='#NeededBlobs_Open_Result'>NeededBlobs_Open_Result</a></code>
+                <code><a class='link' href='#NeededBlobs_OpenBlob_Result'>NeededBlobs_OpenBlob_Result</a></code>
+            </td>
+        </tr></table>
+
+### OpenMetaBlob {#fuchsia.pkg/NeededBlobs.OpenMetaBlob}
+
+<p>Opens the package's metadata blob for writing. <code>GetMissingBlobs()</code>
+should not be called until writing the meta blob or this request
+responds with <code>false</code>.</p>
+<ul>
+<li>request <code>file</code> resolves to an opened writable file which must be
+truncated to the correct size by the caller and then written from
+start to finish (seeks are not supported). A corrupt blob is indicated
+by a <code>Write()</code> (usually the final write) failing with
+<code>ZX_ERR_IO_DATA_INTEGRITY</code>. On error or a response of <code>false</code>, <code>file</code>
+will be closed by the server.</li>
+</ul>
+<ul>
+<li>response <code>needed</code> <code>true</code> if the blob is still needed and should be
+written by the client. On <code>false</code>, the blob now exists, does not
+need to be written by the client, and <code>file</code> will be closed.</li>
+</ul>
+<ul>
+<li>error an OpenBlobError indicating failure. Clients may retry this
+request, though the server end may abort this cache operation on
+errors it considers to be fatal.</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>file</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#File'>File</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#NeededBlobs_OpenMetaBlob_Result'>NeededBlobs_OpenMetaBlob_Result</a></code>
             </td>
         </tr></table>
 
@@ -408,7 +546,7 @@ successfully cached.</li>
         </tr></table>
 
 ## PackageIndexIterator {#PackageIndexIterator}
-*Defined in [fuchsia.pkg/cache.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/cache.fidl#94)*
+*Defined in [fuchsia.pkg/cache.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/cache.fidl#171)*
 
 <p>A chunk iterator for the package index. This is required because it is possible for the
 package index to be too large to send over in a single request (over 64KiB).</p>
@@ -804,6 +942,56 @@ in-flight downloads may not be interrupted.</p>
             </td>
         </tr></table>
 
+## RetainedPackages {#RetainedPackages}
+*Defined in [fuchsia.pkg/cache.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/cache.fidl#186)*
+
+<p>Manages the set of retained packages.</p>
+<p>Retained packages will not be removed from the package cache, even if they
+aren't fully present. There is only a single set active at once, and the
+provided APIs for configuring the set atomically replace that set. On boot,
+the retained package set is always initialized to the empty set.</p>
+
+### Clear {#fuchsia.pkg/RetainedPackages.Clear}
+
+<p>Atomically clear the retained package set, releasing any previously
+retained packages.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+### Replace {#fuchsia.pkg/RetainedPackages.Replace}
+
+<p>Atomically replace the retained package set with the package blob IDs
+provided by the given iterator.</p>
+<ul>
+<li>request <code>iterator</code> an iterator of package blob IDs that should be
+retained.</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>iterator</code></td>
+            <td>
+                <code><a class='link' href='#BlobIdIterator'>BlobIdIterator</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
 
 
 ## **STRUCTS**
@@ -878,13 +1066,36 @@ artifact's length in bytes.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### NeededBlobs_Open_Response {#NeededBlobs_Open_Response}
-*Defined in [fuchsia.pkg/cache.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/cache.fidl#89)*
+### NeededBlobs_OpenBlob_Response {#NeededBlobs_OpenBlob_Response}
+*Defined in [fuchsia.pkg/cache.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/cache.fidl#145)*
 
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="NeededBlobs_OpenBlob_Response.needed">
+            <td><code>needed</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### NeededBlobs_OpenMetaBlob_Response {#NeededBlobs_OpenMetaBlob_Response}
+*Defined in [fuchsia.pkg/cache.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/cache.fidl#113)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="NeededBlobs_OpenMetaBlob_Response.needed">
+            <td><code>needed</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
 </table>
 
 ### PackageCache_Get_Response {#PackageCache_Get_Response}
@@ -1115,6 +1326,37 @@ does not necessarily) indicate the metadata directory does not exist.</p>
 </td>
         </tr></table>
 
+### OpenBlobError {#OpenBlobError}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.pkg/cache.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/cache.fidl#70)*
+
+<p>Error type for <a class='link' href='#NeededBlobs.OpenMetaBlob'>NeededBlobs.OpenMetaBlob</a> and <a class='link' href='#NeededBlobs.OpenBlob'>NeededBlobs.OpenBlob</a>.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="OpenBlobError.OUT_OF_SPACE">
+            <td><code>OUT_OF_SPACE</code></td>
+            <td><code>1</code></td>
+            <td><p>There is insufficient storage space available to persist this blob.</p>
+</td>
+        </tr><tr id="OpenBlobError.CONCURRENT_WRITE">
+            <td><code>CONCURRENT_WRITE</code></td>
+            <td><code>2</code></td>
+            <td><p>This blob is already open for write by another cache operation.</p>
+</td>
+        </tr><tr id="OpenBlobError.UNSPECIFIED_IO">
+            <td><code>UNSPECIFIED_IO</code></td>
+            <td><code>3</code></td>
+            <td><p>An unspecified error occured during underlying I/O.</p>
+</td>
+        </tr><tr id="OpenBlobError.INTERNAL">
+            <td><code>INTERNAL</code></td>
+            <td><code>4</code></td>
+            <td><p>An unspecified error occured.</p>
+</td>
+        </tr></table>
+
 ### RepositoryStorageType {#RepositoryStorageType}
 Type: <code>uint32</code>
 
@@ -1339,21 +1581,40 @@ value is EPHEMERAL.</p>
             <td></td>
         </tr></table>
 
-### NeededBlobs_Open_Result {#NeededBlobs_Open_Result}
-*Defined in [fuchsia.pkg/cache.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/cache.fidl#89)*
+### NeededBlobs_OpenBlob_Result {#NeededBlobs_OpenBlob_Result}
+*Defined in [fuchsia.pkg/cache.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/cache.fidl#145)*
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="NeededBlobs_Open_Result.response">
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="NeededBlobs_OpenBlob_Result.response">
             <td><code>response</code></td>
             <td>
-                <code><a class='link' href='#NeededBlobs_Open_Response'>NeededBlobs_Open_Response</a></code>
+                <code><a class='link' href='#NeededBlobs_OpenBlob_Response'>NeededBlobs_OpenBlob_Response</a></code>
             </td>
             <td></td>
-        </tr><tr id="NeededBlobs_Open_Result.err">
+        </tr><tr id="NeededBlobs_OpenBlob_Result.err">
             <td><code>err</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code><a class='link' href='#OpenBlobError'>OpenBlobError</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### NeededBlobs_OpenMetaBlob_Result {#NeededBlobs_OpenMetaBlob_Result}
+*Defined in [fuchsia.pkg/cache.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/cache.fidl#113)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="NeededBlobs_OpenMetaBlob_Result.response">
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#NeededBlobs_OpenMetaBlob_Response'>NeededBlobs_OpenMetaBlob_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr id="NeededBlobs_OpenMetaBlob_Result.err">
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#OpenBlobError'>OpenBlobError</a></code>
             </td>
             <td></td>
         </tr></table>
