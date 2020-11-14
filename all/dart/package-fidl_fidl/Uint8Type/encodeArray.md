@@ -1,0 +1,22 @@
+
+# encodeArray method
+
+    *<Null safety>*
+
+- @override
+
+void encodeArray
+([Encoder](../../package-fidl_fidl/Encoder-class.md) encoder, Iterable&lt;int> value, int offset)
+_override_
+
+
+## Implementation
+
+```dart
+@override
+void encodeArray(Encoder encoder, Iterable<int> value, int offset) {
+  _copyUint8(encoder.data, value, offset);
+}
+```
+
+

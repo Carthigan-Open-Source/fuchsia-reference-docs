@@ -1,0 +1,22 @@
+
+# decode method
+
+    *<Null safety>*
+
+- @override
+
+T decode
+([Decoder](../../package-fidl_fidl/Decoder-class.md) decoder, int offset)
+_override_
+
+
+## Implementation
+
+```dart
+@override
+T decode(Decoder decoder, int offset) {
+  return ctor(type.decode(decoder, offset));
+}
+```
+
+

@@ -1,0 +1,28 @@
+
+# DEFAULT_JOB_RIGHTS constant
+
+    *<Null safety>*
+
+int const DEFAULT_JOB_RIGHTS
+  
+
+
+
+## Implementation
+
+```dart
+static const int DEFAULT_JOB_RIGHTS = RIGHTS_BASIC |
+    RIGHTS_IO |
+    RIGHTS_PROPERTY |
+    RIGHTS_POLICY |
+    RIGHT_ENUMERATE |
+    RIGHT_DESTROY |
+    RIGHT_SIGNAL |
+    RIGHT_MANAGE_JOB |
+    RIGHT_MANAGE_PROCESS |
+    RIGHT_MANAGE_THREAD
+
+
+```
+
+
