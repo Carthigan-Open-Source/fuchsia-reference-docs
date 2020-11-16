@@ -1043,8 +1043,6 @@ toc:
     path: /reference/fidl/test.fidlcodec.examples
   - title: test.fidlcodec.sys
     path: /reference/fidl/test.fidlcodec.sys
-  - title: test.fuchsia.flutter
-    path: /reference/fidl/test.fuchsia.flutter
   - title: test.fuchsia.service.foo
     path: /reference/fidl/test.fuchsia.service.foo
   - title: test.inspect.validate

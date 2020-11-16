@@ -2120,10 +2120,6 @@
     <td></td>
 </tr>
 <tr>
-    <td><a href="test.fuchsia.flutter/index">test.fuchsia.flutter</a></td>
-    <td></td>
-</tr>
-<tr>
     <td><a href="test.fuchsia.service.foo/index">test.fuchsia.service.foo</a></td>
     <td></td>
 </tr>
