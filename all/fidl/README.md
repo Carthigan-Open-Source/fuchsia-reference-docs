@@ -808,6 +808,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.device.firmware.test/index">fuchsia.device.firmware.test</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.device.inspect.test/index">fuchsia.device.inspect.test</a></td>
     <td></td>
 </tr>
