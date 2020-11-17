@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## TestOutcomeReport {#TestOutcomeReport}
-*Defined in [componentmanager.test/componentmanager.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/utc-time/componentmanager.test.fidl#21)*
+*Defined in [componentmanager.test/componentmanager.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/utc-time/componentmanager.test.fidl#24)*
 
 
 ### Report {#componentmanager.test/TestOutcomeReport.Report}
@@ -33,7 +33,7 @@
 ## **STRUCTS**
 
 ### FailedOutcome {#FailedOutcome}
-*Defined in [componentmanager.test/componentmanager.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/utc-time/componentmanager.test.fidl#16)*
+*Defined in [componentmanager.test/componentmanager.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/utc-time/componentmanager.test.fidl#19)*
 
 
 
@@ -49,15 +49,22 @@
 </table>
 
 ### SuccessOutcome {#SuccessOutcome}
-*Defined in [componentmanager.test/componentmanager.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/utc-time/componentmanager.test.fidl#12)*
+*Defined in [componentmanager.test/componentmanager.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/utc-time/componentmanager.test.fidl#14)*
 
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SuccessOutcome.backstop_nanos">
-            <td><code>backstop_nanos</code></td>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SuccessOutcome.backstop">
+            <td><code>backstop</code></td>
             <td>
-                <code>int64</code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="SuccessOutcome.current_time">
+            <td><code>current_time</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
             </td>
             <td></td>
             <td>No default</td>
@@ -73,7 +80,7 @@
 ## **UNIONS**
 
 ### TestOutcome {#TestOutcome}
-*Defined in [componentmanager.test/componentmanager.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/utc-time/componentmanager.test.fidl#7)*
+*Defined in [componentmanager.test/componentmanager.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/utc-time/componentmanager.test.fidl#9)*
 
 
 <table>
