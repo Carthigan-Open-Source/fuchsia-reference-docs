@@ -177,7 +177,7 @@ There are also a lot of clients that are not interested in the screenshot.</p>
 ### GetSnapshot {#fuchsia.feedback/DataProvider.GetSnapshot}
 
 <p>Returns a snapshot of the device's state.</p>
-<p><code>snpashot</code> may be empty if there was an issue generating the snpashot.</p>
+<p><code>snapshot</code> may be empty if there was an issue generating the snapshot.</p>
 
 #### Request
 <table>
