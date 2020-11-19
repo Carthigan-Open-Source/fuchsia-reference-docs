@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## InterceptedComponent {#InterceptedComponent}
-*Defined in [fuchsia.modular.testing/test_harness.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.testing/test_harness.fidl#85)*
+*Defined in [fuchsia.modular.testing/test_harness.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.testing/test_harness.fidl#87)*
 
 <p>InterceptedComponent represents an intercepted component's lifecycle.
 Closing this connection causes the component to be killed, and is
@@ -49,7 +49,7 @@ is sent, and this InterceptedComponent handle is closed.</p>
     </table>
 
 ## TestHarness {#TestHarness}
-*Defined in [fuchsia.modular.testing/test_harness.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.testing/test_harness.fidl#30)*
+*Defined in [fuchsia.modular.testing/test_harness.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.testing/test_harness.fidl#31)*
 
 <p>The <code>TestHarness</code> service is used to run the modular runtime under a
 hermetic environment and drive integration tests under it. Tests may use
@@ -203,7 +203,7 @@ twice in <code>spec.env_services</code></li>
 ## **STRUCTS**
 
 ### ComponentService {#ComponentService}
-*Defined in [fuchsia.modular.testing/test_harness.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.testing/test_harness.fidl#183)*
+*Defined in [fuchsia.modular.testing/test_harness.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.testing/test_harness.fidl#185)*
 
 <p>Describes a service to be provided by a component instance.</p>
 
@@ -238,7 +238,7 @@ The service is retrieved from this component's /out/svc namespace.</p>
 ### EnvironmentServicesSpec {#EnvironmentServicesSpec}
 
 
-*Defined in [fuchsia.modular.testing/test_harness.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.testing/test_harness.fidl#165)*
+*Defined in [fuchsia.modular.testing/test_harness.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.testing/test_harness.fidl#167)*
 
 <p>Options for configuring the test harness environment with services.</p>
 <p>If the same service is provided in more than one place, <code>TestHarness</code>
@@ -275,7 +275,7 @@ environment's life.</p>
 ### InterceptSpec {#InterceptSpec}
 
 
-*Defined in [fuchsia.modular.testing/test_harness.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.testing/test_harness.fidl#194)*
+*Defined in [fuchsia.modular.testing/test_harness.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.testing/test_harness.fidl#196)*
 
 <p>Describes a component to intercept. Malformed parameters result in closing
 <code>TestHarness</code> with a <code>ZX_ERR_INVALID_ARGS</code> epitaph.</p>
@@ -316,7 +316,7 @@ override the default constructed manifest, which only has the required
 ### TestHarnessSpec {#TestHarnessSpec}
 
 
-*Defined in [fuchsia.modular.testing/test_harness.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.testing/test_harness.fidl#110)*
+*Defined in [fuchsia.modular.testing/test_harness.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.testing/test_harness.fidl#112)*
 
 <p>Defines the setup of an environment running an instance of the modular
 framework used for testing purposes. This table is supplied to
@@ -424,7 +424,7 @@ parent environment.</p>
 ## **UNIONS**
 
 ### ModularService {#ModularService}
-*Defined in [fuchsia.modular.testing/test_harness.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.testing/test_harness.fidl#76)*
+*Defined in [fuchsia.modular.testing/test_harness.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.testing/test_harness.fidl#77)*
 
 <p>Describes which service to connect to using <code>ConnectToModularService()</code>.</p>
 
@@ -445,6 +445,12 @@ parent environment.</p>
             <td><code></code></td>
             <td>
                 <code></code>
+            </td>
+            <td></td>
+        </tr><tr id="ModularService.element_manager">
+            <td><code>element_manager</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='../fuchsia.element/'>fuchsia.element</a>/<a class='link' href='../fuchsia.element/#Manager'>Manager</a>&gt;</code>
             </td>
             <td></td>
         </tr></table>
