@@ -1960,7 +1960,7 @@ Type: <code>uint32</code>
 ### ModuleSource {#ModuleSource}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.modular/module_data.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/module_data.fidl#54)*
+*Defined in [fuchsia.modular/module_data.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/module_data.fidl#61)*
 
 
 
@@ -2296,7 +2296,7 @@ will be kept open until the agent providing <code>service_name</code> is termina
 ### ModuleData {#ModuleData}
 
 
-*Defined in [fuchsia.modular/module_data.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/module_data.fidl#8)*
+*Defined in [fuchsia.modular/module_data.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/module_data.fidl#10)*
 
 <p>Information about a Module instance in a story.</p>
 
@@ -2389,6 +2389,15 @@ StoryShell.</p>
             </td>
             <td><p>Collection of user-defined key-value attributes that describe this surface (module).</p>
 <p>The <code>Annotation.value</code> field of each <code>Annotation</code> is always set.</p>
+</td>
+        </tr><tr id="ModuleData.additional_services">
+            <td>10</td>
+            <td><code>additional_services</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.sys/'>fuchsia.sys</a>/<a class='link' href='../fuchsia.sys/#ServiceList'>ServiceList</a></code>
+            </td>
+            <td><p>Services passed to the module.</p>
+<p>This is only set for modules that represent elements.</p>
 </td>
         </tr></table>
 
