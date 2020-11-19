@@ -965,7 +965,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr></table>
 
 ## Provider {#Provider}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#183)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#211)*
 
 <p>Provider implements the POSIX sockets API.</p>
 
@@ -1043,6 +1043,32 @@ specified index doesn't exist.</p>
             <td><code>result</code></td>
             <td>
                 <code><a class='link' href='#Provider_InterfaceIndexToName_Result'>Provider_InterfaceIndexToName_Result</a></code>
+            </td>
+        </tr></table>
+
+### InterfaceNameToFlags {#fuchsia.posix.socket/Provider.InterfaceNameToFlags}
+
+<p>Looks up an interface by its name and returns its flags. Returns <code>ZX_ERR_NOT_FOUND</code> if the
+specified name doesn't exist.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>name</code></td>
+            <td>
+                <code><a class='link' href='#interface_name'>interface_name</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Provider_InterfaceNameToFlags_Result'>Provider_InterfaceNameToFlags_Result</a></code>
             </td>
         </tr></table>
 
@@ -1740,7 +1766,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 </table>
 
 ### Provider_DatagramSocket_Response {#Provider_DatagramSocket_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#187)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#215)*
 
 
 
@@ -1756,7 +1782,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 </table>
 
 ### Provider_InterfaceIndexToName_Response {#Provider_InterfaceIndexToName_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#191)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#219)*
 
 
 
@@ -1771,8 +1797,24 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr>
 </table>
 
+### Provider_InterfaceNameToFlags_Response {#Provider_InterfaceNameToFlags_Response}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#225)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Provider_InterfaceNameToFlags_Response.flags">
+            <td><code>flags</code></td>
+            <td>
+                <code><a class='link' href='#InterfaceFlags'>InterfaceFlags</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### Provider_InterfaceNameToIndex_Response {#Provider_InterfaceNameToIndex_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#194)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#222)*
 
 
 
@@ -1788,7 +1830,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 </table>
 
 ### Provider_StreamSocket_Response {#Provider_StreamSocket_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#185)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#213)*
 
 
 
@@ -1842,7 +1884,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 ### DatagramSocketProtocol {#DatagramSocketProtocol}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#154)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#160)*
 
 <p>Protocols supported by <a class='link' href='#DatagramSocket'>DatagramSocket</a>.</p>
 <p><code>DatagramSocketProtocol</code> enumerates the protocols supported by the network stack over datagram
@@ -1870,7 +1912,7 @@ sockets.</p>
 ### Domain {#Domain}
 Type: <code>int16</code>
 
-*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#140)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#146)*
 
 <p>A socket's domain.</p>
 <p>Determines the addressing domain for a socket.</p>
@@ -1892,7 +1934,7 @@ Type: <code>int16</code>
 ### StreamSocketProtocol {#StreamSocketProtocol}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#173)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#179)*
 
 <p>Protocols supported by <a class='link' href='#StreamSocket'>StreamSocket</a>.</p>
 <p><code>StreamSocketProtocol</code> enumerates the protocols supported by the network stack over stream
@@ -1947,6 +1989,8 @@ sockets.</p>
             </td>
             <td><p>Contains the interface flags, as returned by the SIOCGIFFLAGS ioctl
 operation.</p>
+<p>TODO(fxbug.dev/64758): remove this once all clients are transitioned to
+use more strongly-typed <code>interface_flags</code>.</p>
 </td>
         </tr><tr id="InterfaceAddresses.addresses">
             <td>4</td>
@@ -1955,6 +1999,15 @@ operation.</p>
                 <code>vector&lt;<a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#Subnet'>Subnet</a>&gt;</code>
             </td>
             <td><p>All addresses currently assigned to the interface.</p>
+</td>
+        </tr><tr id="InterfaceAddresses.interface_flags">
+            <td>5</td>
+            <td><code>interface_flags</code></td>
+            <td>
+                <code><a class='link' href='#InterfaceFlags'>InterfaceFlags</a></code>
+            </td>
+            <td><p>Contains the interface flags, as returned by the SIOCGIFFLAGS ioctl
+operation.</p>
 </td>
         </tr></table>
 
@@ -2177,7 +2230,7 @@ operation.</p>
         </tr></table>
 
 ### Provider_DatagramSocket_Result {#Provider_DatagramSocket_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#187)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#215)*
 
 
 <table>
@@ -2196,7 +2249,7 @@ operation.</p>
         </tr></table>
 
 ### Provider_InterfaceIndexToName_Result {#Provider_InterfaceIndexToName_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#191)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#219)*
 
 
 <table>
@@ -2214,8 +2267,27 @@ operation.</p>
             <td></td>
         </tr></table>
 
+### Provider_InterfaceNameToFlags_Result {#Provider_InterfaceNameToFlags_Result}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#225)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Provider_InterfaceNameToFlags_Result.response">
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Provider_InterfaceNameToFlags_Response'>Provider_InterfaceNameToFlags_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr id="Provider_InterfaceNameToFlags_Result.err">
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
 ### Provider_InterfaceNameToIndex_Result {#Provider_InterfaceNameToIndex_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#194)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#222)*
 
 
 <table>
@@ -2234,7 +2306,7 @@ operation.</p>
         </tr></table>
 
 ### Provider_StreamSocket_Result {#Provider_StreamSocket_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#185)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#213)*
 
 
 <table>
@@ -2293,6 +2365,83 @@ operation.</p>
 
 
 ## **BITS**
+
+### InterfaceFlags {#InterfaceFlags}
+Type: <code>uint16</code>
+
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#190)*
+
+<p>Bits representing the interface flags as returned by the SIOCGIFFLAGS ioctl
+operation. These bitmasks are intended to track the C API definition. For
+example, <code>InterfaceFlags.UP</code> corresponds to <code>IFF_UP</code>, etc.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="InterfaceFlags.UP">
+            <td>UP</td>
+            <td>1</td>
+            <td></td>
+        </tr><tr id="InterfaceFlags.BROADCAST">
+            <td>BROADCAST</td>
+            <td>2</td>
+            <td></td>
+        </tr><tr id="InterfaceFlags.DEBUG">
+            <td>DEBUG</td>
+            <td>4</td>
+            <td></td>
+        </tr><tr id="InterfaceFlags.LOOPBACK">
+            <td>LOOPBACK</td>
+            <td>8</td>
+            <td></td>
+        </tr><tr id="InterfaceFlags.POINTTOPOINT">
+            <td>POINTTOPOINT</td>
+            <td>16</td>
+            <td></td>
+        </tr><tr id="InterfaceFlags.NOTRAILERS">
+            <td>NOTRAILERS</td>
+            <td>32</td>
+            <td></td>
+        </tr><tr id="InterfaceFlags.RUNNING">
+            <td>RUNNING</td>
+            <td>64</td>
+            <td></td>
+        </tr><tr id="InterfaceFlags.NOARP">
+            <td>NOARP</td>
+            <td>128</td>
+            <td></td>
+        </tr><tr id="InterfaceFlags.PROMISC">
+            <td>PROMISC</td>
+            <td>256</td>
+            <td></td>
+        </tr><tr id="InterfaceFlags.ALLMULTI">
+            <td>ALLMULTI</td>
+            <td>512</td>
+            <td></td>
+        </tr><tr id="InterfaceFlags.LEADER">
+            <td>LEADER</td>
+            <td>1024</td>
+            <td></td>
+        </tr><tr id="InterfaceFlags.FOLLOWER">
+            <td>FOLLOWER</td>
+            <td>2048</td>
+            <td></td>
+        </tr><tr id="InterfaceFlags.MULTICAST">
+            <td>MULTICAST</td>
+            <td>4096</td>
+            <td></td>
+        </tr><tr id="InterfaceFlags.PORTSEL">
+            <td>PORTSEL</td>
+            <td>8192</td>
+            <td></td>
+        </tr><tr id="InterfaceFlags.AUTOMEDIA">
+            <td>AUTOMEDIA</td>
+            <td>16384</td>
+            <td></td>
+        </tr><tr id="InterfaceFlags.DYNAMIC">
+            <td>DYNAMIC</td>
+            <td>32768</td>
+            <td></td>
+        </tr></table>
 
 ### RecvMsgFlags {#RecvMsgFlags}
 Type: <code>uint16</code>
