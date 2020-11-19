@@ -32,6 +32,11 @@
    
 
 
+##### fidlNonResourceHandle const [FidlErrorCode](../package-fidl_fidl/FidlErrorCode-class.md)
+
+   
+
+
 ##### fidlStrictXUnionUnknownField const [FidlErrorCode](../package-fidl_fidl/FidlErrorCode-class.md)
 
    
