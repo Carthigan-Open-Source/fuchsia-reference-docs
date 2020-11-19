@@ -164,6 +164,25 @@ running the function to completion.</li>
             </td>
         </tr></table>
 
+### GetVersionInfo {#fuchsia.developer.bridge/Daemon.GetVersionInfo}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>info</code></td>
+            <td>
+                <code><a class='link' href='#VersionInfo'>VersionInfo</a></code>
+            </td>
+        </tr></table>
+
 ### ListTargets {#fuchsia.developer.bridge/Daemon.ListTargets}
 
 <p>Lists targets by nodename.
@@ -715,6 +734,38 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
+### VersionInfo {#VersionInfo}
+
+
+*Defined in [fuchsia.developer.bridge/version.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.bridge/version.fidl#10)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="VersionInfo.commit_hash">
+            <td>1</td>
+            <td><code>commit_hash</code></td>
+            <td>
+                <code>string[40]</code>
+            </td>
+            <td></td>
+        </tr><tr id="VersionInfo.commit_timestamp">
+            <td>2</td>
+            <td><code>commit_timestamp</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+        </tr><tr id="VersionInfo.build_version">
+            <td>3</td>
+            <td><code>build_version</code></td>
+            <td>
+                <code>string[100]</code>
+            </td>
+            <td></td>
+        </tr></table>
+
 
 
 ## **UNIONS**
@@ -944,6 +995,28 @@ Type: <code>uint32</code>
 
 
 
+
+## **CONSTANTS**
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_BUILD_VERSION_LENGTH">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.bridge/version.fidl#8">MAX_BUILD_VERSION_LENGTH</a></td>
+            <td>
+                    <code>100</code>
+                </td>
+                <td><code>uint16</code></td>
+            <td></td>
+        </tr>
+    <tr id="MAX_GIT_COMMIT_LENGTH">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.bridge/version.fidl#7">MAX_GIT_COMMIT_LENGTH</a></td>
+            <td>
+                    <code>40</code>
+                </td>
+                <td><code>uint16</code></td>
+            <td></td>
+        </tr>
+    
+</table>
 
 
 
