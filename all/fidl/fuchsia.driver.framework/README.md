@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Driver {#Driver}
-*Defined in [fuchsia.driver.framework/driver_host.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.driver.framework/driver_host.fidl#43)*
+*Defined in [fuchsia.driver.framework/driver_host.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.driver.framework/driver_host.fidl#51)*
 
 <p>Protocol through which a driver's lifecycle can be managed.</p>
 <p>Closing the protocol's channel is used to signal:</p>
@@ -16,7 +16,7 @@
 </ol>
 
 ## DriverHost {#DriverHost}
-*Defined in [fuchsia.driver.framework/driver_host.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.driver.framework/driver_host.fidl#48)*
+*Defined in [fuchsia.driver.framework/driver_host.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.driver.framework/driver_host.fidl#56)*
 
 <p>Protocol through which a driver host can be managed.</p>
 
@@ -72,7 +72,7 @@
         </tr></table>
 
 ## Node {#Node}
-*Defined in [fuchsia.driver.framework/topology.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.driver.framework/topology.fidl#44)*
+*Defined in [fuchsia.driver.framework/topology.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.driver.framework/topology.fidl#60)*
 
 <p>Protocol through which a driver manages a node that it is bound to.</p>
 
@@ -106,7 +106,7 @@ appropriate driver to bind the child to.</p>
 
 
 ## NodeController {#NodeController}
-*Defined in [fuchsia.driver.framework/topology.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.driver.framework/topology.fidl#38)*
+*Defined in [fuchsia.driver.framework/topology.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.driver.framework/topology.fidl#54)*
 
 <p>Protocol through which a parent node controls one of its children.</p>
 
@@ -157,7 +157,7 @@ appropriate driver to bind the child to.</p>
 ### DriverStartArgs {#DriverStartArgs}
 
 
-*Defined in [fuchsia.driver.framework/driver_host.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.driver.framework/driver_host.fidl#12)*
+*Defined in [fuchsia.driver.framework/driver_host.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.driver.framework/driver_host.fidl#13)*
 
 <p>Arguments for starting a driver.</p>
 
@@ -170,20 +170,29 @@ appropriate driver to bind the child to.</p>
             <td>
                 <code><a class='link' href='#Node'>Node</a></code>
             </td>
-            <td><p>The node that the driver is being bound to.</p>
+            <td><p>Node that the driver is bound to.</p>
+</td>
+        </tr><tr id="DriverStartArgs.offers">
+            <td>2</td>
+            <td><code>offers</code></td>
+            <td>
+                <code>vector&lt;string&gt;[64]</code>
+            </td>
+            <td><p>Offers provided to the driver, for |node|. These are names of FIDL
+protocols that can be accessed through |exposed_dir|.</p>
 </td>
         </tr><tr id="DriverStartArgs.symbols">
-            <td>2</td>
+            <td>3</td>
             <td><code>symbols</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#DriverSymbol'>DriverSymbol</a>&gt;[64]</code>
+                <code>vector&lt;<a class='link' href='#NodeSymbol'>NodeSymbol</a>&gt;[64]</code>
             </td>
-            <td><p>The symbols provided to the driver, for |node|. These come from the
-driver that added the node, and are filtered to the symbols requested
-in the bind program.</p>
+            <td><p>Symbols provided to the driver, for |node|. These come from the driver
+that added |node|, and are filtered to the symbols requested in the bind
+program.</p>
 </td>
         </tr><tr id="DriverStartArgs.program">
-            <td>3</td>
+            <td>4</td>
             <td><code>program</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.data/'>fuchsia.data</a>/<a class='link' href='../fuchsia.data/#Dictionary'>Dictionary</a></code>
@@ -200,55 +209,35 @@ driver will be launched in a new driver host.</li>
 </ol>
 </td>
         </tr><tr id="DriverStartArgs.ns">
-            <td>4</td>
+            <td>5</td>
             <td><code>ns</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='../fuchsia.component.runner/'>fuchsia.component.runner</a>/<a class='link' href='../fuchsia.component.runner/#ComponentNamespaceEntry'>ComponentNamespaceEntry</a>&gt;[32]</code>
             </td>
-            <td><p>The incoming namespace provided to the driver.</p>
+            <td><p>Incoming namespace provided to the driver.</p>
 </td>
         </tr><tr id="DriverStartArgs.outgoing_dir">
-            <td>5</td>
+            <td>6</td>
             <td><code>outgoing_dir</code></td>
             <td>
                 <code>request&lt;<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a>&gt;</code>
             </td>
-            <td><p>The outgoing directory served by the driver.</p>
+            <td><p>Outgoing directory served by the driver.</p>
 </td>
-        </tr></table>
-
-### DriverSymbol {#DriverSymbol}
-
-
-*Defined in [fuchsia.driver.framework/topology.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.driver.framework/topology.fidl#17)*
-
-<p>Definition of a symbol provided by a driver, local to a driver host.</p>
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr id="DriverSymbol.name">
-            <td>1</td>
-            <td><code>name</code></td>
+        </tr><tr id="DriverStartArgs.exposed_dir">
+            <td>7</td>
+            <td><code>exposed_dir</code></td>
             <td>
-                <code>string[128]</code>
+                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a></code>
             </td>
-            <td><p>Name of the symbol.</p>
-</td>
-        </tr><tr id="DriverSymbol.address">
-            <td>2</td>
-            <td><code>address</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#vaddr'>vaddr</a></code>
-            </td>
-            <td><p>Virtual address of the symbol, within a driver host's process.</p>
+            <td><p>Exposed directory provided to the driver, for |node|.</p>
 </td>
         </tr></table>
 
 ### NodeAddArgs {#NodeAddArgs}
 
 
-*Defined in [fuchsia.driver.framework/topology.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.driver.framework/topology.fidl#26)*
+*Defined in [fuchsia.driver.framework/topology.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.driver.framework/topology.fidl#39)*
 
 <p>Arguments for adding a node.</p>
 
@@ -261,13 +250,13 @@ driver will be launched in a new driver host.</li>
             <td>
                 <code>string[128]</code>
             </td>
-            <td><p>The name of the node.</p>
+            <td><p>Name of the node.</p>
 </td>
         </tr><tr id="NodeAddArgs.offers">
             <td>2</td>
             <td><code>offers</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='../fuchsia.sys2/'>fuchsia.sys2</a>/<a class='link' href='../fuchsia.sys2/#OfferDecl'>OfferDecl</a>&gt;[64]</code>
+                <code>vector&lt;string&gt;[64]</code>
             </td>
             <td><p>FIDL services to offer to the driver that is bound to this node.</p>
 </td>
@@ -275,9 +264,75 @@ driver will be launched in a new driver host.</li>
             <td>3</td>
             <td><code>symbols</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#DriverSymbol'>DriverSymbol</a>&gt;[64]</code>
+                <code>vector&lt;<a class='link' href='#NodeSymbol'>NodeSymbol</a>&gt;[64]</code>
             </td>
             <td><p>Functions to provide to the driver that is bound to this node.</p>
+</td>
+        </tr><tr id="NodeAddArgs.properties">
+            <td>4</td>
+            <td><code>properties</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#NodeProperty'>NodeProperty</a>&gt;[64]</code>
+            </td>
+            <td><p>Properties of the node.</p>
+</td>
+        </tr></table>
+
+### NodeProperty {#NodeProperty}
+
+
+*Defined in [fuchsia.driver.framework/topology.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.driver.framework/topology.fidl#30)*
+
+<p>Definition of a property for a node. A property is commonly used to match a
+node to a driver for driver binding.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="NodeProperty.key">
+            <td>1</td>
+            <td><code>key</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Key for the property.</p>
+</td>
+        </tr><tr id="NodeProperty.value">
+            <td>2</td>
+            <td><code>value</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Value for the property.</p>
+</td>
+        </tr></table>
+
+### NodeSymbol {#NodeSymbol}
+
+
+*Defined in [fuchsia.driver.framework/topology.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.driver.framework/topology.fidl#20)*
+
+<p>Definition of a symbol provided by a driver for a node. A symbol is local to
+a driver host.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="NodeSymbol.name">
+            <td>1</td>
+            <td><code>name</code></td>
+            <td>
+                <code>string[128]</code>
+            </td>
+            <td><p>Name of the symbol.</p>
+</td>
+        </tr><tr id="NodeSymbol.address">
+            <td>2</td>
+            <td><code>address</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#vaddr'>vaddr</a></code>
+            </td>
+            <td><p>Virtual address of the symbol, within a driver host's process.</p>
 </td>
         </tr></table>
 
@@ -311,8 +366,8 @@ driver will be launched in a new driver host.</li>
 ## **CONSTANTS**
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_DEVICE_NAME_LENGTH">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.driver.framework/topology.fidl#14">MAX_DEVICE_NAME_LENGTH</a></td>
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_NODE_NAME_LENGTH">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.driver.framework/topology.fidl#15">MAX_NODE_NAME_LENGTH</a></td>
             <td>
                     <code>128</code>
                 </td>
@@ -321,6 +376,14 @@ driver will be launched in a new driver host.</li>
         </tr>
     <tr id="MAX_OFFER_COUNT">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.driver.framework/topology.fidl#11">MAX_OFFER_COUNT</a></td>
+            <td>
+                    <code>64</code>
+                </td>
+                <td><code>uint8</code></td>
+            <td></td>
+        </tr>
+    <tr id="MAX_PROPERTY_COUNT">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.driver.framework/topology.fidl#13">MAX_PROPERTY_COUNT</a></td>
             <td>
                     <code>64</code>
                 </td>
@@ -336,7 +399,7 @@ driver will be launched in a new driver host.</li>
             <td></td>
         </tr>
     <tr id="MAX_SYMBOL_NAME_LENGTH">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.driver.framework/topology.fidl#13">MAX_SYMBOL_NAME_LENGTH</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.driver.framework/topology.fidl#16">MAX_SYMBOL_NAME_LENGTH</a></td>
             <td>
                     <code>128</code>
                 </td>

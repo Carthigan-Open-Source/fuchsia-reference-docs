@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## BusTest {#BusTest}
-*Defined in [fuchsia.hardware.usb.virtualbustest/usb-virtualbustest.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.usb.virtualbustest/usb-virtualbustest.fidl#7)*
+*Defined in [fuchsia.hardware.usb.virtualbustest/usb-virtualbustest.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/usb/drivers/usb-virtual-bus/usb-virtualbustest.test.fidl#7)*
 
 
 ### RunShortPacketTest {#fuchsia.hardware.usb.virtualbustest/BusTest.RunShortPacketTest}
