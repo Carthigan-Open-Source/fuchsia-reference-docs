@@ -439,8 +439,6 @@ toc:
     path: /reference/fidl/fuchsia.examples
   - title: fuchsia.examples.docs
     path: /reference/fidl/fuchsia.examples.docs
-  - title: fuchsia.examples.hello
-    path: /reference/fidl/fuchsia.examples.hello
   - title: fuchsia.examples.inspect
     path: /reference/fidl/fuchsia.examples.inspect
   - title: fuchsia.examples.intl.manager

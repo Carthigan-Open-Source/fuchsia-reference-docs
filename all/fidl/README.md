@@ -889,10 +889,6 @@
 </td>
 </tr>
 <tr>
-    <td><a href="fuchsia.examples.hello/index">fuchsia.examples.hello</a></td>
-    <td></td>
-</tr>
-<tr>
     <td><a href="fuchsia.examples.inspect/index">fuchsia.examples.inspect</a></td>
     <td></td>
 </tr>
