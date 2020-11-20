@@ -189,33 +189,6 @@ Look at zx_debug_send_command syscall handling to find valid values.</p>
             </td>
         </tr></table>
 
-## MexecBroker {#MexecBroker}
-*Defined in [fuchsia.kernel/kernel-mexec.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kernel/kernel-mexec.fidl#11)*
-
-<p>Acts on behalf of the caller to interact with privileged mexec system call.</p>
-
-### PerformMexec {#fuchsia.kernel/MexecBroker.PerformMexec}
-
-<p>Perform an mexec with the given kernel and bootdata.
-See fxbug.dev/31931 for the thoughts on deprecating mexec.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>kernel</code></td>
-            <td>
-                <code>handle&lt;vmo&gt;</code>
-            </td>
-        </tr><tr>
-            <td><code>bootdata</code></td>
-            <td>
-                <code>handle&lt;vmo&gt;</code>
-            </td>
-        </tr></table>
-
-
-
 ## MmioResource {#MmioResource}
 *Defined in [fuchsia.kernel/mmio-resource.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kernel/mmio-resource.fidl#11)*
 
