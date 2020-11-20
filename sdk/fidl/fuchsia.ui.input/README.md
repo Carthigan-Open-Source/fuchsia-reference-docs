@@ -1155,12 +1155,9 @@ this command requests Scenic to deliver hard keyboard events to the client.</p>
 </table>
 
 ### SetParallelDispatchCmd {#SetParallelDispatchCmd}
-*Defined in [fuchsia.ui.input/commands.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.input/commands.fidl#46)*
+*Defined in [fuchsia.ui.input/commands.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.input/commands.fidl#41)*
 
-<p>Typically, clients that participate in the hit test should receive input
-events in parallel. This behavior is required for gesture disambiguation.</p>
-<p>This command, typically set by the root presenter, allows disabling parallel
-dispatch; it is part of the input v2 transition work.</p>
+<p>Obsolete. This command is a no-op.</p>
 
 
 <table>
@@ -1846,7 +1843,7 @@ Structs defined in input_events.fidl.</p>
             <td>
                 <code><a class='link' href='#SetParallelDispatchCmd'>SetParallelDispatchCmd</a></code>
             </td>
-            <td><p>Command to enable/disable parallel delivery of input events.</p>
+            <td><p>Obsolete. This command is a no-op.</p>
 </td>
         </tr></table>
 
