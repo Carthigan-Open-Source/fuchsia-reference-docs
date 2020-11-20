@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## State {#State}
-*Defined in [fuchsia.net.routes/routes.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.routes/routes.fidl#36)*
+*Defined in [fuchsia.net.routes/routes.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.routes/routes.fidl#38)*
 
 <p>Provides access to the system's routing state.</p>
 
@@ -52,7 +52,7 @@ resolved route.</li>
 ## **STRUCTS**
 
 ### State_Resolve_Response {#State_Resolve_Response}
-*Defined in [fuchsia.net.routes/routes.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.routes/routes.fidl#48)*
+*Defined in [fuchsia.net.routes/routes.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.routes/routes.fidl#50)*
 
 
 
@@ -109,6 +109,14 @@ MAC address.</p>
             </td>
             <td><p>The interface identifier over which the destination can be reached.</p>
 </td>
+        </tr><tr id="Destination.source_address">
+            <td>4</td>
+            <td><code>source_address</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#IpAddress'>IpAddress</a></code>
+            </td>
+            <td><p>The preferred local IP address used to communicate with the destination.</p>
+</td>
         </tr></table>
 
 
@@ -116,7 +124,7 @@ MAC address.</p>
 ## **UNIONS**
 
 ### Resolved {#Resolved}
-*Defined in [fuchsia.net.routes/routes.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.routes/routes.fidl#27)*
+*Defined in [fuchsia.net.routes/routes.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.routes/routes.fidl#29)*
 
 <p>A resolved route.</p>
 <p>Contains the information for the &quot;next-hop&quot; or immediate-destination that is the result of a
@@ -140,7 +148,7 @@ route resolution. A resolved route is only meaningful in the context of a reques
         </tr></table>
 
 ### State_Resolve_Result {#State_Resolve_Result}
-*Defined in [fuchsia.net.routes/routes.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.routes/routes.fidl#48)*
+*Defined in [fuchsia.net.routes/routes.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.routes/routes.fidl#50)*
 
 
 <table>
