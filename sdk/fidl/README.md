@@ -861,6 +861,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.thread/index">fuchsia.thread</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.time/index">fuchsia.time</a></td>
     <td></td>
 </tr>
