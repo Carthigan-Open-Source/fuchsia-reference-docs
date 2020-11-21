@@ -256,6 +256,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fidl.test.addmethod/index">fidl.test.addmethod</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fidl.test.after/index">fidl.test.after</a></td>
     <td></td>
 </tr>

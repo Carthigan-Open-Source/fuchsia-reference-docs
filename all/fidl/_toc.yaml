@@ -127,6 +127,8 @@ toc:
     path: /reference/fidl/fidl.rust.test.compilation.compose
   - title: fidl.service.test
     path: /reference/fidl/fidl.service.test
+  - title: fidl.test.addmethod
+    path: /reference/fidl/fidl.test.addmethod
   - title: fidl.test.after
     path: /reference/fidl/fidl.test.after
   - title: fidl.test.arrays

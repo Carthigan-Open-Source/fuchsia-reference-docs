@@ -545,7 +545,7 @@ have only one parent.</p>
             <td>
                 <code><a class='link' href='../fuchsia.ui.gfx/'>fuchsia.ui.gfx</a>/<a class='link' href='../fuchsia.ui.gfx/#mat4'>mat4</a></code>
             </td>
-            <td><p>Transform from this node's coordinate space to its parent's space. 4x4 for compatibility
+            <td><p>Transform from this node's coordinate space to its container's space. 4x4 for compatibility
 with scenic.  This matrix is required to have the form</p>
 <p>[ Sx   0    0    Tx ]
 [ 0    Sy   0    Ty ]
@@ -553,6 +553,15 @@ with scenic.  This matrix is required to have the form</p>
 [ 0    0    0    1  ]</p>
 <p>where Sx, Sy, and Sz are scale factors and Tx, Ty, Tz are the translation factors for
 the x, y, and z components</p>
+</td>
+        </tr><tr id="Node.container_id">
+            <td>9</td>
+            <td><code>container_id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Node ID of the ancestor of this node that is used as the target of |transform|.
+If not present, this defaults to this node's parent.</p>
 </td>
         </tr></table>
 
