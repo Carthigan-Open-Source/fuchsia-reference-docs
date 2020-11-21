@@ -687,6 +687,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.buildinfo/index">fuchsia.buildinfo</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.buttons/index">fuchsia.buttons</a></td>
     <td></td>
 </tr>
@@ -1800,6 +1804,10 @@
 </tr>
 <tr>
     <td><a href="fuchsia.thermal.test/index">fuchsia.thermal.test</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.thread/index">fuchsia.thread</a></td>
     <td></td>
 </tr>
 <tr>
