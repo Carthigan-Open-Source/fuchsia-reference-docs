@@ -338,6 +338,33 @@ retrieve stats, which will be an un-recoverable error, it will close the channel
             </td>
         </tr></table>
 
+## VmexResource {#VmexResource}
+*Defined in [fuchsia.kernel/vmex-resource.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kernel/vmex-resource.fidl#13)*
+
+<p>Protocol for providing a <code>ZX_RSRC_KIND_SYSTEM</code> with base
+<code>ZX_SYS_RSRC_BASE_VMEX</code> to programs that should be able to mark VMOs as
+executable.</p>
+
+### Get {#fuchsia.kernel/VmexResource.Get}
+
+<p>Get a VMEX resource handle as <code>resource</code>.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>vmex_resource</code></td>
+            <td>
+                <code>handle&lt;resource&gt;</code>
+            </td>
+        </tr></table>
+
 
 
 ## **STRUCTS**
