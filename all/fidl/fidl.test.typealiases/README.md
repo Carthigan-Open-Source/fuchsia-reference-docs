@@ -1,27 +1,6 @@
 [TOC]
 
-# example
-
-
-## **PROTOCOLS**
-
-## ExampleProtocol {#ExampleProtocol}
-*Defined in [example/example.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/testdata/placement_of_attributes/example.test.fidl#22)*
-
-
-### Method {#example/ExampleProtocol.Method}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>arg</code></td>
-            <td>
-                <code><a class='link' href='../exampleusing/'>exampleusing</a>/<a class='link' href='../exampleusing/#Empty'>Empty</a></code>
-            </td>
-        </tr></table>
-
+# fidl.test.typealiases
 
 
 
@@ -29,7 +8,7 @@
 ## **STRUCTS**
 
 ### ExampleOfUseOfAliases {#ExampleOfUseOfAliases}
-*Defined in [example/example.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/testdata/type_aliases/example.test.fidl#27)*
+*Defined in [fidl.test.typealiases/example.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/testdata/type_aliases/example.test.fidl#27)*
 
 
 
@@ -107,60 +86,14 @@
         </tr>
 </table>
 
-### ExampleStruct {#ExampleStruct}
-*Defined in [example/example.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/testdata/placement_of_attributes/example.test.fidl#28)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ExampleStruct.member">
-            <td><code>member</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### Foo {#Foo}
-*Defined in [example/example.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/testdata/struct_default_value_enum_library_reference/example.test.fidl#5)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Foo.field">
-            <td><code>field</code></td>
-            <td>
-                <code><a class='link' href='../dependent/'>dependent</a>/<a class='link' href='../dependent/#MyEnum'>MyEnum</a></code>
-            </td>
-            <td></td>
-            <td><a class='link' href='../dependent/'>dependent</a>/<a class='link' href='../dependent/#MyEnum.A'>MyEnum.A</a></td>
-        </tr>
-</table>
-
 
 
 ## **ENUMS**
 
-### ExampleEnum {#ExampleEnum}
-Type: <code>uint32</code>
-
-*Defined in [example/example.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/testdata/placement_of_attributes/example.test.fidl#16)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ExampleEnum.MEMBER">
-            <td><code>MEMBER</code></td>
-            <td><code>1</code></td>
-            <td></td>
-        </tr></table>
-
 ### obj_type {#obj_type}
 Type: <code>uint32</code>
 
-*Defined in [example/example.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/testdata/type_aliases/example.test.fidl#8)*
+*Defined in [fidl.test.typealiases/example.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/testdata/type_aliases/example.test.fidl#8)*
 
 
 
@@ -177,101 +110,18 @@ Type: <code>uint32</code>
 
 
 
-## **TABLES**
-
-### ExampleTable {#ExampleTable}
-
-
-*Defined in [example/example.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/testdata/placement_of_attributes/example.test.fidl#34)*
 
 
 
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr id="ExampleTable.member">
-            <td>1</td>
-            <td><code>member</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td></td>
-        </tr></table>
 
 
-
-## **UNIONS**
-
-### ExampleUnion {#ExampleUnion}
-*Defined in [example/example.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/testdata/placement_of_attributes/example.test.fidl#43)*
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="ExampleUnion.variant">
-            <td><code>variant</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td></td>
-        </tr></table>
-
-### ExampleXUnion {#ExampleXUnion}
-*Defined in [example/example.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/testdata/placement_of_attributes/example.test.fidl#49)*
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="ExampleXUnion.variant">
-            <td><code>variant</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td></td>
-        </tr></table>
-
-
-
-## **BITS**
-
-### ExampleBits {#ExampleBits}
-Type: <code>uint32</code>
-
-*Defined in [example/example.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/testdata/placement_of_attributes/example.test.fidl#7)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ExampleBits.MEMBER">
-            <td>MEMBER</td>
-            <td>1</td>
-            <td></td>
-        </tr></table>
-
-
-
-## **CONSTANTS**
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="EXAMPLE_CONST">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/testdata/placement_of_attributes/example.test.fidl#13">EXAMPLE_CONST</a></td>
-            <td>
-                    <code>0</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td></td>
-        </tr>
-    
-</table>
 
 
 
 ## **TYPE ALIASES**
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="TypeAlias">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/testdata/placement_of_attributes/example.test.fidl#40">TypeAlias</a></td>
-            <td>
-                <code>uint32</code></td>
-            <td></td>
-        </tr><tr id="channel">
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="channel">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/testdata/type_aliases/example.test.fidl#24">channel</a></td>
             <td>
                 <code>handle</code></td>
@@ -289,12 +139,12 @@ Type: <code>uint32</code>
         </tr><tr id="vec_at_most_5">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/testdata/type_aliases/example.test.fidl#23">vec_at_most_5</a></td>
             <td>
-                <code>example/vector</code>[<code>5</code>]</td>
+                <code>fidl.test.typealiases/vector</code>[<code>5</code>]</td>
             <td></td>
         </tr><tr id="vec_at_most_five">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/testdata/type_aliases/example.test.fidl#20">vec_at_most_five</a></td>
             <td>
-                <code>example/vector</code>[<code>5</code>]</td>
+                <code>fidl.test.typealiases/vector</code>[<code>5</code>]</td>
             <td></td>
         </tr><tr id="vec_of_strings">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/testdata/type_aliases/example.test.fidl#21">vec_of_strings</a></td>

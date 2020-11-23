@@ -140,10 +140,6 @@
     <td></td>
 </tr>
 <tr>
-    <td><a href="example/index">example</a></td>
-    <td></td>
-</tr>
-<tr>
     <td><a href="exampleusing/index">exampleusing</a></td>
     <td></td>
 </tr>
@@ -304,6 +300,10 @@
 </tr>
 <tr>
     <td><a href="fidl.test.components/index">fidl.test.components</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.constants/index">fidl.test.constants</a></td>
     <td></td>
 </tr>
 <tr>
@@ -507,6 +507,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fidl.test.foreigntypeinresponseusedthroughcompose/index">fidl.test.foreigntypeinresponseusedthroughcompose</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fidl.test.frobinator/index">fidl.test.frobinator</a></td>
     <td></td>
 </tr>
@@ -551,6 +555,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fidl.test.placementofattributes/index">fidl.test.placementofattributes</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fidl.test.protocolrequest/index">fidl.test.protocolrequest</a></td>
     <td></td>
 </tr>
@@ -571,7 +579,23 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fidl.test.structdefaultvalueenumlibraryreference/index">fidl.test.structdefaultvalueenumlibraryreference</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fidl.test.table/index">fidl.test.table</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.transitivedependencies/index">fidl.test.transitivedependencies</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.transitivedependenciescompose/index">fidl.test.transitivedependenciescompose</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.typealiases/index">fidl.test.typealiases</a></td>
     <td></td>
 </tr>
 <tr>
@@ -2190,10 +2214,6 @@
 </tr>
 <tr>
     <td><a href="test.time/index">test.time</a></td>
-    <td></td>
-</tr>
-<tr>
-    <td><a href="top/index">top</a></td>
     <td></td>
 </tr>
 <tr>

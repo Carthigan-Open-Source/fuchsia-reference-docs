@@ -69,8 +69,6 @@ toc:
     path: /reference/fidl/conformance
   - title: dependent
     path: /reference/fidl/dependent
-  - title: example
-    path: /reference/fidl/example
   - title: exampleusing
     path: /reference/fidl/exampleusing
   - title: fidl.examples.alignment
@@ -151,6 +149,8 @@ toc:
     path: /reference/fidl/fidl.test.compatibility
   - title: fidl.test.components
     path: /reference/fidl/fidl.test.components
+  - title: fidl.test.constants
+    path: /reference/fidl/fidl.test.constants
   - title: fidl.test.consts
     path: /reference/fidl/fidl.test.consts
   - title: fidl.test.dangerous.constants.camel
@@ -251,6 +251,8 @@ toc:
     path: /reference/fidl/fidl.test.example.codingtables
   - title: fidl.test.example.codingtablesdeps
     path: /reference/fidl/fidl.test.example.codingtablesdeps
+  - title: fidl.test.foreigntypeinresponseusedthroughcompose
+    path: /reference/fidl/fidl.test.foreigntypeinresponseusedthroughcompose
   - title: fidl.test.frobinator
     path: /reference/fidl/fidl.test.frobinator
   - title: fidl.test.handles
@@ -273,6 +275,8 @@ toc:
     path: /reference/fidl/fidl.test.nullable
   - title: fidl.test.padding
     path: /reference/fidl/fidl.test.padding
+  - title: fidl.test.placementofattributes
+    path: /reference/fidl/fidl.test.placementofattributes
   - title: fidl.test.protocolrequest
     path: /reference/fidl/fidl.test.protocolrequest
   - title: fidl.test.protocols
@@ -283,8 +287,16 @@ toc:
     path: /reference/fidl/fidl.test.service
   - title: fidl.test.struct
     path: /reference/fidl/fidl.test.struct
+  - title: fidl.test.structdefaultvalueenumlibraryreference
+    path: /reference/fidl/fidl.test.structdefaultvalueenumlibraryreference
   - title: fidl.test.table
     path: /reference/fidl/fidl.test.table
+  - title: fidl.test.transitivedependencies
+    path: /reference/fidl/fidl.test.transitivedependencies
+  - title: fidl.test.transitivedependenciescompose
+    path: /reference/fidl/fidl.test.transitivedependenciescompose
+  - title: fidl.test.typealiases
+    path: /reference/fidl/fidl.test.typealiases
   - title: fidl.test.union
     path: /reference/fidl/fidl.test.union
   - title: fidl.test.unionmigration
@@ -1077,7 +1089,5 @@ toc:
     path: /reference/fidl/test.sysmgr
   - title: test.time
     path: /reference/fidl/test.time
-  - title: top
-    path: /reference/fidl/top
   - title: zx
     path: /reference/fidl/zx
