@@ -270,11 +270,12 @@ collection.</p>
 
 ### GetNextFrame {#fuchsia.camera3/Stream.GetNextFrame}
 
-<p>Request the next available frame for this stream. Returns when the stream has completed
-populating the buffer and may be read by the client, provided the number of unreleased
-buffers held by the client is less than the count provided via the most recently negotiated
-buffer collection token. If a buffer renegotiation is in progress, this call will return
-only after the negotiation is complete and a new collection is available.</p>
+<p>Request the next available frame for this stream that has not yet been acquired by the
+current client. Multiple participating clients may concurrently hold the same frame. Returns
+when the stream has completed populating the buffer and may be read by the client, provided
+the number of unreleased buffers is less than the count provided via the most recently
+negotiated buffer collection token. If a buffer renegotiation is in progress, this call will
+return only after the negotiation is complete and a new collection is available.</p>
 
 #### Request
 <table>
@@ -337,7 +338,8 @@ corresponding to this stream as returned by |Device.GetConfigurations|.</p>
 ### Rebind {#fuchsia.camera3/Stream.Rebind}
 
 <p>Request another connection to this Stream. This allows a client to delegate different
-operations to different coordinated clients.</p>
+operations to different coordinated clients, or have multiple clients concurrently observe
+frames produced by the stream.</p>
 
 #### Request
 <table>
@@ -524,7 +526,7 @@ the new resolution.</p>
 </table>
 
 ### FrameInfo {#FrameInfo}
-*Defined in [fuchsia.camera3/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera3/stream.fidl#82)*
+*Defined in [fuchsia.camera3/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera3/stream.fidl#84)*
 
 <p>Metadata concerning a given frame.</p>
 
@@ -570,7 +572,7 @@ populating the buffer.</p>
 </table>
 
 ### FrameRate {#FrameRate}
-*Defined in [fuchsia.camera3/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera3/stream.fidl#102)*
+*Defined in [fuchsia.camera3/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera3/stream.fidl#104)*
 
 <p>The frequency at which a Stream produces frames. The value is <code>numerator</code> / <code>denominator</code>, with
 units of frames-per-second (Hz). The representation is not necessarily an irreducible fraction.</p>
@@ -597,7 +599,7 @@ units of frames-per-second (Hz). The representation is not necessarily an irredu
 </table>
 
 ### StreamProperties {#StreamProperties}
-*Defined in [fuchsia.camera3/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera3/stream.fidl#111)*
+*Defined in [fuchsia.camera3/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera3/stream.fidl#113)*
 
 <p>Describes the properties of a given stream.</p>
 
@@ -637,7 +639,7 @@ units of frames-per-second (Hz). The representation is not necessarily an irredu
 ### Orientation {#Orientation}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.camera3/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera3/stream.fidl#143)*
+*Defined in [fuchsia.camera3/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera3/stream.fidl#145)*
 
 <p>Describes the intended orientation of a given stream relative to its encoded data. For clarity,
 the documentation for each enum value is accompanied by an orientation of the chiral '⮬' symbol
@@ -714,7 +716,7 @@ illustrating the orientation of the stream's encoded data.</p>
 ### StreamProperties2 {#StreamProperties2}
 
 
-*Defined in [fuchsia.camera3/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera3/stream.fidl#123)*
+*Defined in [fuchsia.camera3/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera3/stream.fidl#125)*
 
 <p>Describes the properties of a given stream.</p>
 
