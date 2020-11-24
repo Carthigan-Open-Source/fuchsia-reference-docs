@@ -553,7 +553,7 @@ server is stopped.</p>
 ### MessageType {#MessageType}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.net.dhcp/options.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/options.fidl#52)*
+*Defined in [fuchsia.net.dhcp/options.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/options.fidl#53)*
 
 <p>The type of DHCP message. The DHCP protocol requires that all messages identify
 their type by including the MessageType option. These values are specified
@@ -606,7 +606,7 @@ in https://tools.ietf.org/html/rfc2132#section-9.6.</p>
 ### OptionCode {#OptionCode}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.net.dhcp/options.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/options.fidl#334)*
+*Defined in [fuchsia.net.dhcp/options.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/options.fidl#335)*
 
 <p>The code of a DHCP option to be retrieved by Server.GetOption(). The code
 values are from https://tools.ietf.org/html/rfc2132 and the enum variants
@@ -883,7 +883,7 @@ have been listed in the order they are presented in the RFC.</p>
 ### OptionOverloadValue {#OptionOverloadValue}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.net.dhcp/options.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/options.fidl#27)*
+*Defined in [fuchsia.net.dhcp/options.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/options.fidl#28)*
 
 <p>A indication of which DHCP message field should be used to store additional options.</p>
 
@@ -1106,7 +1106,7 @@ equivalent to the default lease length.</p>
         </tr></table>
 
 ### Option {#Option}
-*Defined in [fuchsia.net.dhcp/options.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/options.fidl#87)*
+*Defined in [fuchsia.net.dhcp/options.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/options.fidl#88)*
 
 <p>A generic representation of client configuration parameters and DHCP settings. Options are the
 mechanism by which the DHCP protocol communicates configuration parameters from a repository on
@@ -1908,7 +1908,7 @@ selected as generous upper limits.</p>
 ### NodeTypes {#NodeTypes}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.net.dhcp/options.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/options.fidl#38)*
+*Defined in [fuchsia.net.dhcp/options.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/options.fidl#39)*
 
 <p>A NetBIOS over TCP/IP node type as defined in RFC 1001/1002. This bitflag is for use with the
 NetBiosOverTcpipNodeType option.</p>
@@ -1945,7 +1945,7 @@ NetBiosOverTcpipNodeType option.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Addresses">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/options.fidl#16">Addresses</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/options.fidl#17">Addresses</a></td>
             <td>
                 <code>vector</code>[<code>63</code>]</td>
             <td><p>A list of IP addresses. The vector bounds of this list are MAX_OPTION_LEN /
@@ -1954,7 +1954,7 @@ for a DHCP option as defined in https://tools.ietf.org/html/rfc2132#section-2:
 &quot;All other options are variable-length with a length octet following the tag octet.&quot;</p>
 </td>
         </tr><tr id="AsciiString">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/options.fidl#24">AsciiString</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/options.fidl#25">AsciiString</a></td>
             <td>
                 <code>string</code>[<code>255</code>]</td>
             <td><p>An ASCII string with a length limit of 255. All DHCP Option values must have

@@ -4143,7 +4143,7 @@ Note that if both the access denied and the not supported error conditions
 apply, the access denied case takes precedence.</p>
 </td>
         </tr><tr id="Id">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io2/io2.fidl#71">Id</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io2/io2.fidl#72">Id</a></td>
             <td>
                 <code>uint64</code></td>
             <td><p>The type to identify a node, if the implementation supports some notion of
@@ -4207,7 +4207,7 @@ are allowed on a connection.</p>
 <code>ZX_ERR_ACCESS_DENIED</code> error.</p>
 </td>
         </tr><tr id="Token">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io2/io2.fidl#52">Token</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io2/io2.fidl#53">Token</a></td>
             <td>
                 <code>handle</code></td>
             <td><p>The type to identify a connection to a node.
