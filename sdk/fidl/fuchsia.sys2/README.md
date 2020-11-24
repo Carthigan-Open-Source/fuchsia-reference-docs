@@ -504,6 +504,68 @@ this method can be used to mock/inject that capability.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
+## StorageAdmin {#StorageAdmin}
+*Defined in [fuchsia.sys2/storage_admin.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/storage_admin.fidl#11)*
+
+
+### DeleteComponentStorage {#fuchsia.sys2/StorageAdmin.DeleteComponentStorage}
+
+<p>Deletes the contents of the storage for this component. Does not delete the component's
+subdirectory itself from the backing directory.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>relative_moniker</code></td>
+            <td>
+                <code>string[4096]</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#StorageAdmin_DeleteComponentStorage_Result'>StorageAdmin_DeleteComponentStorage_Result</a></code>
+            </td>
+        </tr></table>
+
+### OpenComponentStorage {#fuchsia.sys2/StorageAdmin.OpenComponentStorage}
+
+<p>Opens the isolated directory for the given component. The open request will fail if
+the given component's storage has not been provisioned yet.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>relative_moniker</code></td>
+            <td>
+                <code>string[4096]</code>
+            </td>
+        </tr><tr>
+            <td><code>flags</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr><tr>
+            <td><code>mode</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr><tr>
+            <td><code>object</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Node'>Node</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
+
 ## SystemController {#SystemController}
 *Defined in [fuchsia.sys2/system_controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/system_controller.fidl#10)*
 
@@ -692,8 +754,25 @@ provider (i.e., the framework) and no one else.</p>
 
 ## **STRUCTS**
 
+### CapabilityRef {#CapabilityRef}
+*Defined in [fuchsia.sys2/relative_refs.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/relative_refs.fidl#50)*
+
+<p>A reference to a capability declared in this component.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CapabilityRef.name">
+            <td><code>name</code></td>
+            <td>
+                <code>string[100]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### ChildRef {#ChildRef}
-*Defined in [fuchsia.sys2/relative_refs.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/relative_refs.fidl#28)*
+*Defined in [fuchsia.sys2/relative_refs.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/relative_refs.fidl#29)*
 
 <p>A reference to one of the component's child instances.</p>
 
@@ -723,7 +802,7 @@ a component declaration. Optional.</p>
 </table>
 
 ### CollectionRef {#CollectionRef}
-*Defined in [fuchsia.sys2/relative_refs.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/relative_refs.fidl#40)*
+*Defined in [fuchsia.sys2/relative_refs.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/relative_refs.fidl#41)*
 
 <p>A reference to one of the component's collections.</p>
 
@@ -773,7 +852,7 @@ a component declaration. Optional.</p>
 </table>
 
 ### FrameworkRef {#FrameworkRef}
-*Defined in [fuchsia.sys2/relative_refs.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/relative_refs.fidl#45)*
+*Defined in [fuchsia.sys2/relative_refs.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/relative_refs.fidl#46)*
 
 <p>A reference to the component framework itself.</p>
 
@@ -801,7 +880,7 @@ Keys must be unique and sorted in lexicographically increasing order.</p>
 </table>
 
 ### ParentRef {#ParentRef}
-*Defined in [fuchsia.sys2/relative_refs.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/relative_refs.fidl#20)*
+*Defined in [fuchsia.sys2/relative_refs.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/relative_refs.fidl#21)*
 
 <p>A reference to a component’s parent instance.</p>
 
@@ -847,9 +926,18 @@ Keys must be unique and sorted in lexicographically increasing order.</p>
 </table>
 
 ### SelfRef {#SelfRef}
-*Defined in [fuchsia.sys2/relative_refs.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/relative_refs.fidl#24)*
+*Defined in [fuchsia.sys2/relative_refs.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/relative_refs.fidl#25)*
 
 <p>A reference to the component itself.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### StorageAdmin_DeleteComponentStorage_Response {#StorageAdmin_DeleteComponentStorage_Response}
+*Defined in [fuchsia.sys2/storage_admin.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/storage_admin.fidl#18)*
+
 
 
 <table>
@@ -3040,7 +3128,7 @@ protocol.</p>
                 <code><a class='link' href='#Ref'>Ref</a></code>
             </td>
             <td><p>The provider of the protocol relative to the component itself.
-Must be <code>parent</code> or <code>framework</code>.</p>
+Must be <code>parent</code>, <code>framework</code>, or <code>capability</code>.</p>
 </td>
         </tr><tr id="UseProtocolDecl.source_name">
             <td>2</td>
@@ -3671,6 +3759,12 @@ component.</p>
                 <code><a class='link' href='#FrameworkRef'>FrameworkRef</a></code>
             </td>
             <td></td>
+        </tr><tr id="Ref.capability">
+            <td><code>capability</code></td>
+            <td>
+                <code><a class='link' href='#CapabilityRef'>CapabilityRef</a></code>
+            </td>
+            <td></td>
         </tr></table>
 
 ### Start {#Start}
@@ -3694,6 +3788,25 @@ component.</p>
             <td><p>A fixed point in time to start scheduling work, interpreted like <code>ZX_CLOCK_MONOTONIC</code>:
 number of nanoseconds since the system was powered on.</p>
 </td>
+        </tr></table>
+
+### StorageAdmin_DeleteComponentStorage_Result {#StorageAdmin_DeleteComponentStorage_Result}
+*Defined in [fuchsia.sys2/storage_admin.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/storage_admin.fidl#18)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="StorageAdmin_DeleteComponentStorage_Result.response">
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#StorageAdmin_DeleteComponentStorage_Response'>StorageAdmin_DeleteComponentStorage_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr id="StorageAdmin_DeleteComponentStorage_Result.err">
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#Error'>Error</a></code>
+            </td>
+            <td></td>
         </tr></table>
 
 ### UseDecl {#UseDecl}
