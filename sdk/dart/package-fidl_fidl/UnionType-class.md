@@ -18,12 +18,7 @@
 
 ## Constructors
 
-[UnionType](../package-fidl_fidl/UnionType/UnionType.md) ({required Map&lt;int, [FidlType](../package-fidl_fidl/FidlType-class.md)&lt;dynamic, Iterable>> members, required [XUnionFactory](../package-fidl_fidl/XUnionFactory.md)&lt;T> ctor})
-
-   
-_const_ 
-
-[UnionType.flexible](../package-fidl_fidl/UnionType/UnionType.flexible.md) ({required Map&lt;int, [FidlType](../package-fidl_fidl/FidlType-class.md)&lt;dynamic, Iterable>> members, required [XUnionFactory](../package-fidl_fidl/XUnionFactory.md)&lt;T> ctor})
+[UnionType](../package-fidl_fidl/UnionType/UnionType.md) ({required Map&lt;int, [FidlType](../package-fidl_fidl/FidlType-class.md)&lt;dynamic, Iterable>> members, required [XUnionFactory](../package-fidl_fidl/XUnionFactory.md)&lt;T> ctor, required bool flexible, required bool resource})
 
    
 _const_ 
@@ -52,6 +47,11 @@ _read-only, inherited_
 _final, inherited_
 
 ##### [members](../package-fidl_fidl/UnionType/members.md) &#8594; Map&lt;int, [FidlType](../package-fidl_fidl/FidlType-class.md)&lt;dynamic, Iterable>>
+
+   
+_final_
+
+##### [resource](../package-fidl_fidl/UnionType/resource.md) &#8594; bool
 
    
 _final_

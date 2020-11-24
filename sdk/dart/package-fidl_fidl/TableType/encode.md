@@ -43,6 +43,7 @@ void encode(Encoder encoder, T value, int offset) {
     } else if (unknownDataMap != null) {
       final unknownData = unknownDataMap[i];
       if (unknownData != null) {
+        _maybeThrowOnUnknownHandles(resource, unknownData);
         field = unknownData;
         fieldType = UnknownRawDataType(
             numBytes: unknownData.data.length,

@@ -58,6 +58,7 @@ T decode(Decoder decoder, int offset) {
       if (fieldType != null) {
         argv[ordinal] = field;
       } else {
+        _maybeThrowOnUnknownHandles(resource, field);
         unknownData[ordinal] = field;
       }
     }

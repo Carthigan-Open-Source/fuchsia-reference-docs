@@ -15,7 +15,7 @@ _override_
 ```dart
 @override
 T? decode(Decoder decoder, int offset) =>
-    _decodeUnion(decoder, offset, members, ctor, flexible);
+    _decodeUnion(decoder, offset, members, ctor, flexible, resource);
 ```
 
 
