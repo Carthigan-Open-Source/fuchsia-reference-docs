@@ -815,8 +815,6 @@ toc:
     path: /reference/fidl/fuchsia.scheduler
   - title: fuchsia.security.codelabsmartdoor
     path: /reference/fidl/fuchsia.security.codelabsmartdoor
-  - title: fuchsia.security.resource
-    path: /reference/fidl/fuchsia.security.resource
   - title: fuchsia.services.examples
     path: /reference/fidl/fuchsia.services.examples
   - title: fuchsia.session

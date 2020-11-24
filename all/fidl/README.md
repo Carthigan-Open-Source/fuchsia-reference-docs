@@ -1663,10 +1663,6 @@
     <td></td>
 </tr>
 <tr>
-    <td><a href="fuchsia.security.resource/index">fuchsia.security.resource</a></td>
-    <td></td>
-</tr>
-<tr>
     <td><a href="fuchsia.services.examples/index">fuchsia.services.examples</a></td>
     <td></td>
 </tr>
