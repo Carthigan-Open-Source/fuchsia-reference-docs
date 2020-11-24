@@ -18,12 +18,7 @@
 
 ## Constructors
 
-[NullableUnionType](../package-fidl_fidl/NullableUnionType/NullableUnionType.md) ({required Map&lt;int, [FidlType](../package-fidl_fidl/FidlType-class.md)&lt;dynamic, Iterable>> members, required [XUnionFactory](../package-fidl_fidl/XUnionFactory.md)&lt;T> ctor})
-
-   
-_const_ 
-
-[NullableUnionType.flexible](../package-fidl_fidl/NullableUnionType/NullableUnionType.flexible.md) ({required Map&lt;int, [FidlType](../package-fidl_fidl/FidlType-class.md)&lt;dynamic, Iterable>> members, required [XUnionFactory](../package-fidl_fidl/XUnionFactory.md)&lt;T> ctor})
+[NullableUnionType](../package-fidl_fidl/NullableUnionType/NullableUnionType.md) ({required Map&lt;int, [FidlType](../package-fidl_fidl/FidlType-class.md)&lt;dynamic, Iterable>> members, required [XUnionFactory](../package-fidl_fidl/XUnionFactory.md)&lt;T> ctor, required bool flexible, required bool resource})
 
    
 _const_ 
@@ -52,6 +47,11 @@ _read-only, inherited_
 _final, inherited_
 
 ##### [members](../package-fidl_fidl/NullableUnionType/members.md) &#8594; Map&lt;int, [FidlType](../package-fidl_fidl/FidlType-class.md)&lt;dynamic, Iterable>>
+
+   
+_final_
+
+##### [resource](../package-fidl_fidl/NullableUnionType/resource.md) &#8594; bool
 
    
 _final_

@@ -18,7 +18,7 @@
 
 ## Constructors
 
-[TableType](../package-fidl_fidl/TableType/TableType.md) ({required int inlineSize, required List&lt;[FidlType](../package-fidl_fidl/FidlType-class.md)&lt;dynamic, Iterable>?> members, required [TableFactory](../package-fidl_fidl/TableFactory.md)&lt;T> ctor})
+[TableType](../package-fidl_fidl/TableType/TableType.md) ({required int inlineSize, required List&lt;[FidlType](../package-fidl_fidl/FidlType-class.md)&lt;dynamic, Iterable>?> members, required [TableFactory](../package-fidl_fidl/TableFactory.md)&lt;T> ctor, required bool resource})
 
    
 _const_ 
@@ -42,6 +42,11 @@ _read-only, inherited_
 _final, inherited_
 
 ##### [members](../package-fidl_fidl/TableType/members.md) &#8594; List&lt;[FidlType](../package-fidl_fidl/FidlType-class.md)&lt;dynamic, Iterable>?>
+
+   
+_final_
+
+##### [resource](../package-fidl_fidl/TableType/resource.md) &#8594; bool
 
    
 _final_

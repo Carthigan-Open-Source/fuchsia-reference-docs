@@ -15,7 +15,7 @@ _override_
 ```dart
 @override
 void encode(Encoder encoder, T value, int offset) =>
-    _encodeUnion(encoder, value, offset, members, flexible);
+    _encodeUnion(encoder, value, offset, members, flexible, resource);
 ```
 
 

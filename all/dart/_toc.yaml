@@ -935,8 +935,6 @@ toc:
     - heading: Constructors
     - title: NullableUnionType
       path: /reference/dart/package-fidl_fidl/NullableUnionType/NullableUnionType.md
-    - title: NullableUnionType.flexible
-      path: /reference/dart/package-fidl_fidl/NullableUnionType/NullableUnionType.flexible.md
     - heading: Methods
     - title: decode
       path: /reference/dart/package-fidl_fidl/NullableUnionType/decode.md
@@ -949,6 +947,8 @@ toc:
       path: /reference/dart/package-fidl_fidl/NullableUnionType/flexible.md
     - title: members
       path: /reference/dart/package-fidl_fidl/NullableUnionType/members.md
+    - title: resource
+      path: /reference/dart/package-fidl_fidl/NullableUnionType/resource.md
   - title: NullableVectorType
     path: /reference/dart/package-fidl_fidl/NullableVectorType-class.md
     section:
@@ -1248,6 +1248,8 @@ toc:
       path: /reference/dart/package-fidl_fidl/TableType/ctor.md
     - title: members
       path: /reference/dart/package-fidl_fidl/TableType/members.md
+    - title: resource
+      path: /reference/dart/package-fidl_fidl/TableType/resource.md
   - title: Uint16Type
     path: /reference/dart/package-fidl_fidl/Uint16Type-class.md
     section:
@@ -1314,8 +1316,6 @@ toc:
     - heading: Constructors
     - title: UnionType
       path: /reference/dart/package-fidl_fidl/UnionType/UnionType.md
-    - title: UnionType.flexible
-      path: /reference/dart/package-fidl_fidl/UnionType/UnionType.flexible.md
     - heading: Methods
     - title: decode
       path: /reference/dart/package-fidl_fidl/UnionType/decode.md
@@ -1328,6 +1328,8 @@ toc:
       path: /reference/dart/package-fidl_fidl/UnionType/flexible.md
     - title: members
       path: /reference/dart/package-fidl_fidl/UnionType/members.md
+    - title: resource
+      path: /reference/dart/package-fidl_fidl/UnionType/resource.md
   - title: UnknownRawData
     path: /reference/dart/package-fidl_fidl/UnknownRawData-class.md
     section:
