@@ -36,7 +36,7 @@ which will assert <code>ZX_EVENTPAIR_PEER_CLOSED</code>. At this point, any rema
 EventPairs will observe the <code>ZX_EVENTPAIR_PEER_CLOSED</code> signal.</li>
 </ul>
 <ul>
-<li>response <code>event</code> an EventPair with rights <code>ZX_RIGHT_WAIT</code> and <code>ZX_RIGHT_DUPLICATE</code>.</li>
+<li>response <code>event</code> an EventPair with rights <code>ZX_RIGHTS_BASIC</code>.</li>
 </ul>
 
 #### Request
