@@ -377,8 +377,6 @@ toc:
     path: /reference/fidl/fuchsia.scenic.snapshot
   - title: fuchsia.scheduler
     path: /reference/fidl/fuchsia.scheduler
-  - title: fuchsia.security.resource
-    path: /reference/fidl/fuchsia.security.resource
   - title: fuchsia.settings
     path: /reference/fidl/fuchsia.settings
   - title: fuchsia.settings.policy

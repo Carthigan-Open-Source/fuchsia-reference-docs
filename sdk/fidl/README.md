@@ -777,10 +777,6 @@
     <td></td>
 </tr>
 <tr>
-    <td><a href="fuchsia.security.resource/index">fuchsia.security.resource</a></td>
-    <td></td>
-</tr>
-<tr>
     <td><a href="fuchsia.settings/index">fuchsia.settings</a></td>
     <td></td>
 </tr>
