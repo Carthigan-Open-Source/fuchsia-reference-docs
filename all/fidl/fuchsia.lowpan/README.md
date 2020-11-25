@@ -589,7 +589,7 @@ is a 16-byte value.</p>
                 <code>uint16</code></td>
             <td></td>
         </tr><tr id="Ipv6Prefix">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/misc.fidl#25">Ipv6Prefix</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/misc.fidl#26">Ipv6Prefix</a></td>
             <td>
                 <code>fuchsia.net/Ipv6Address</code></td>
             <td></td>

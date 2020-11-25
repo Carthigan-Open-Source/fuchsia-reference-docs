@@ -2035,7 +2035,7 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
         </tr><tr id="Message.chapters">
             <td><code>chapters</code></td>
             <td>
-                <code><a class='link' href='#up_to_five'>up_to_five</a></code>
+                <code><a class='link' href='#Chapters'>Chapters</a></code>
             </td>
             <td></td>
             <td>No default</td>
@@ -3208,15 +3208,15 @@ Type: <code>uint32</code>
 ## **TYPE ALIASES**
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="StoryID">
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Chapters">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/examples/fidl/fuchsia.examples.docs/language_reference.test.fidl#263">Chapters</a></td>
+            <td>
+                <code>vector</code>[<code>5</code>]</td>
+            <td></td>
+        </tr><tr id="StoryID">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/examples/fidl/fuchsia.examples.docs/language_reference.test.fidl#262">StoryID</a></td>
             <td>
                 <code>string</code>[<code><a class='link' href='#MAX'>MAX</a></code>]</td>
-            <td></td>
-        </tr><tr id="up_to_five">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/examples/fidl/fuchsia.examples.docs/language_reference.test.fidl#263">up_to_five</a></td>
-            <td>
-                <code>fuchsia.examples.docs/vector</code>[<code>5</code>]</td>
             <td></td>
         </tr><tr id="vaddr">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/examples/fidl/fuchsia.examples.docs/style.test.fidl#14">vaddr</a></td>

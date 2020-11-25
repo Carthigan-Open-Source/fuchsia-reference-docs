@@ -1126,7 +1126,7 @@ time by a scan stream.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ChannelIndex">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan.device/misc.fidl#23">ChannelIndex</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan.device/misc.fidl#24">ChannelIndex</a></td>
             <td>
                 <code>uint16</code></td>
             <td><p>Type for describing a channel index.</p>
@@ -1141,7 +1141,7 @@ time by a scan stream.</p>
 </code></pre>
 </td>
         </tr><tr id="JoinerSecret">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan.device/misc.fidl#26">JoinerSecret</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan.device/misc.fidl#27">JoinerSecret</a></td>
             <td>
                 <code>vector</code>[<code>32</code>]</td>
             <td><p>Used with <code>DeviceExtra.CommissionNetwork()</code>.</p>
