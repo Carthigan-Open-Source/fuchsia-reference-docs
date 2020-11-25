@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## NameLookup {#NameLookup}
-*Defined in [fuchsia.net/namelookup.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net/namelookup.fidl#79)*
+*Defined in [fuchsia.net/namelookup.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net/namelookup.fidl#52)*
 
 
 ### LookupHostname {#fuchsia.net/NameLookup.LookupHostname}
@@ -65,43 +65,12 @@
             </td>
         </tr></table>
 
-### LookupIp2 {#fuchsia.net/NameLookup.LookupIp2}
-
-<p>Lookup a list of IP addresses by hostname.</p>
-<p>If <code>hostname</code> is an Internationalized Domain Name, it must be encoded as per RFC 3490.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>hostname</code></td>
-            <td>
-                <code><a class='link' href='#Hostname'>Hostname</a></code>
-            </td>
-        </tr><tr>
-            <td><code>options</code></td>
-            <td>
-                <code><a class='link' href='#LookupIpOptions2'>LookupIpOptions2</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#NameLookup_LookupIp2_Result'>NameLookup_LookupIp2_Result</a></code>
-            </td>
-        </tr></table>
-
 
 
 ## **STRUCTS**
 
 ### IpAddressInfo {#IpAddressInfo}
-*Defined in [fuchsia.net/namelookup.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net/namelookup.fidl#10)*
+*Defined in [fuchsia.net/namelookup.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net/namelookup.fidl#7)*
 
 
 
@@ -254,7 +223,7 @@ interface identifier.</p>
 </table>
 
 ### NameLookup_LookupHostname_Response {#NameLookup_LookupHostname_Response}
-*Defined in [fuchsia.net/namelookup.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net/namelookup.fidl#90)*
+*Defined in [fuchsia.net/namelookup.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net/namelookup.fidl#58)*
 
 
 
@@ -269,24 +238,8 @@ interface identifier.</p>
         </tr>
 </table>
 
-### NameLookup_LookupIp2_Response {#NameLookup_LookupIp2_Response}
-*Defined in [fuchsia.net/namelookup.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net/namelookup.fidl#88)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="NameLookup_LookupIp2_Response.result">
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#LookupResult'>LookupResult</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### NameLookup_LookupIp_Response {#NameLookup_LookupIp_Response}
-*Defined in [fuchsia.net/namelookup.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net/namelookup.fidl#84)*
+*Defined in [fuchsia.net/namelookup.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net/namelookup.fidl#56)*
 
 
 
@@ -337,7 +290,7 @@ For Ipv6, prefix_len must be in the range [0, 128].</p>
 ### LookupError {#LookupError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.net/namelookup.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net/namelookup.fidl#19)*
+*Defined in [fuchsia.net/namelookup.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net/namelookup.fidl#16)*
 
 
 
@@ -368,69 +321,6 @@ correctly, or was too long).</p>
 
 
 
-## **TABLES**
-
-### LookupIpOptions2 {#LookupIpOptions2}
-
-
-*Defined in [fuchsia.net/namelookup.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net/namelookup.fidl#42)*
-
-<p>Lookup operation options.</p>
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr id="LookupIpOptions2.ipv4_lookup">
-            <td>1</td>
-            <td><code>ipv4_lookup</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td><p>Include IPv4 results. Defaults to false.</p>
-</td>
-        </tr><tr id="LookupIpOptions2.ipv6_lookup">
-            <td>2</td>
-            <td><code>ipv6_lookup</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td><p>Include IPv6 results. Defaults to false.</p>
-</td>
-        </tr><tr id="LookupIpOptions2.sort_addresses">
-            <td>3</td>
-            <td><code>sort_addresses</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td><p>Sort addresses in order of preference.</p>
-<p>It true, Addresses are sorted according to destination address selection described in <a href="https://tools.ietf.org/html/rfc6724#section-6">RFC
-6724 Section 6</a>.</p>
-<p>Defaults to false.</p>
-</td>
-        </tr></table>
-
-### LookupResult {#LookupResult}
-
-
-*Defined in [fuchsia.net/namelookup.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net/namelookup.fidl#57)*
-
-<p>The result of a lookup operation.</p>
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr id="LookupResult.addresses">
-            <td>1</td>
-            <td><code>addresses</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#IpAddress'>IpAddress</a>&gt;[256]</code>
-            </td>
-            <td><p>The IP addresses resulting from a lookup.</p>
-<p>If sorting was requested, <code>addresses</code> is sorted in order of preference, most preferred
-destination address first.</p>
-</td>
-        </tr></table>
-
 
 
 ## **UNIONS**
@@ -456,7 +346,7 @@ destination address first.</p>
         </tr></table>
 
 ### NameLookup_LookupHostname_Result {#NameLookup_LookupHostname_Result}
-*Defined in [fuchsia.net/namelookup.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net/namelookup.fidl#90)*
+*Defined in [fuchsia.net/namelookup.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net/namelookup.fidl#58)*
 
 
 <table>
@@ -474,27 +364,8 @@ destination address first.</p>
             <td></td>
         </tr></table>
 
-### NameLookup_LookupIp2_Result {#NameLookup_LookupIp2_Result}
-*Defined in [fuchsia.net/namelookup.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net/namelookup.fidl#88)*
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="NameLookup_LookupIp2_Result.response">
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#NameLookup_LookupIp2_Response'>NameLookup_LookupIp2_Response</a></code>
-            </td>
-            <td></td>
-        </tr><tr id="NameLookup_LookupIp2_Result.err">
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='#LookupError'>LookupError</a></code>
-            </td>
-            <td></td>
-        </tr></table>
-
 ### NameLookup_LookupIp_Result {#NameLookup_LookupIp_Result}
-*Defined in [fuchsia.net/namelookup.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net/namelookup.fidl#84)*
+*Defined in [fuchsia.net/namelookup.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net/namelookup.fidl#56)*
 
 
 <table>
@@ -539,7 +410,7 @@ destination address first.</p>
 ### LookupIpOptions {#LookupIpOptions}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.net/namelookup.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net/namelookup.fidl#32)*
+*Defined in [fuchsia.net/namelookup.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net/namelookup.fidl#29)*
 
 
 
@@ -567,21 +438,12 @@ Type: <code>uint8</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_HOSTNAME_SIZE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net/namelookup.fidl#66">MAX_HOSTNAME_SIZE</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net/namelookup.fidl#39">MAX_HOSTNAME_SIZE</a></td>
             <td>
                     <code>255</code>
                 </td>
                 <td><code>uint64</code></td>
             <td><p>The maximum length of a hostname, as per <a href="https://tools.ietf.org/html/rfc1035#section-2.3.4">RFC 1035 section 2.3.4</a>.</p>
-</td>
-        </tr>
-    <tr id="MAX_LOOKUP_IPS">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net/namelookup.fidl#8">MAX_LOOKUP_IPS</a></td>
-            <td>
-                    <code>256</code>
-                </td>
-                <td><code>uint64</code></td>
-            <td><p>The maximum number of IPs returned by a lookup.</p>
 </td>
         </tr>
     
@@ -593,7 +455,7 @@ Type: <code>uint8</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Hostname">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net/namelookup.fidl#75">Hostname</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net/namelookup.fidl#48">Hostname</a></td>
             <td>
                 <code>string</code>[<code><a class='link' href='#MAX_HOSTNAME_SIZE'>MAX_HOSTNAME_SIZE</a></code>]</td>
             <td><p>A hostname.</p>
