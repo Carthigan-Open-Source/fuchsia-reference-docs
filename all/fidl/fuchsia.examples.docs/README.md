@@ -1158,6 +1158,20 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 *Defined in [fuchsia.examples.docs/style.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/examples/fidl/fuchsia.examples.docs/style.test.fidl#31)*
 
 
+## Org {#Org}
+*Defined in [fuchsia.examples.docs/attributes.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/examples/fidl/fuchsia.examples.docs/attributes.test.fidl#44)*
+
+
+### Productionize {#fuchsia.examples.docs/Org.Productionize}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+
 ## Qux {#Qux}
 *Defined in [fuchsia.examples.docs/api_rubric.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/examples/fidl/fuchsia.examples.docs/api_rubric.test.fidl#291)*
 

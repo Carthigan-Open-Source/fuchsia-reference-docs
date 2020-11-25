@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Echo {#Echo}
-*Defined in [fidl.test.misc/fidl_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/lib/fidl/cpp/test/fidl_test.test.fidl#140)*
+*Defined in [fidl.test.misc/fidl_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/lib/fidl/cpp/test/fidl_test.test.fidl#148)*
 
 
 ### EchoString {#fidl.test.misc/Echo.EchoString}
@@ -208,7 +208,7 @@
 </table>
 
 ### VariousDefaults {#VariousDefaults}
-*Defined in [fidl.test.misc/fidl_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/lib/fidl/cpp/test/fidl_test.test.fidl#133)*
+*Defined in [fidl.test.misc/fidl_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/lib/fidl/cpp/test/fidl_test.test.fidl#140)*
 
 
 
@@ -227,13 +227,20 @@
             </td>
             <td></td>
             <td>stuff</td>
-        </tr><tr id="VariousDefaults.enum_with_default">
-            <td><code>enum_with_default</code></td>
+        </tr><tr id="VariousDefaults.strict_enum_with_default">
+            <td><code>strict_enum_with_default</code></td>
             <td>
-                <code><a class='link' href='#SampleEnum'>SampleEnum</a></code>
+                <code><a class='link' href='#StrictEnum'>StrictEnum</a></code>
             </td>
             <td></td>
-            <td><a class='link' href='#SampleEnum.MEMBER_B'>SampleEnum.MEMBER_B</a></td>
+            <td><a class='link' href='#StrictEnum.MEMBER_B'>StrictEnum.MEMBER_B</a></td>
+        </tr><tr id="VariousDefaults.flexible_enum_with_default">
+            <td><code>flexible_enum_with_default</code></td>
+            <td>
+                <code><a class='link' href='#FlexibleEnum'>FlexibleEnum</a></code>
+            </td>
+            <td></td>
+            <td><a class='link' href='#FlexibleEnum.MEMBER_B'>FlexibleEnum.MEMBER_B</a></td>
         </tr><tr id="VariousDefaults.bool_with_default">
             <td><code>bool_with_default</code></td>
             <td>
@@ -248,7 +255,33 @@
 
 ## **ENUMS**
 
-### SampleEnum {#SampleEnum}
+### FlexibleEnum {#FlexibleEnum}
+Type: <code>uint32</code>
+
+*Defined in [fidl.test.misc/fidl_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/lib/fidl/cpp/test/fidl_test.test.fidl#133)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="FlexibleEnum.MEMBER_A">
+            <td><code>MEMBER_A</code></td>
+            <td><code>23</code></td>
+            <td></td>
+        </tr><tr id="FlexibleEnum.MEMBER_B">
+            <td><code>MEMBER_B</code></td>
+            <td><code>34</code></td>
+            <td></td>
+        </tr><tr id="FlexibleEnum.MEMBER_C">
+            <td><code>MEMBER_C</code></td>
+            <td><code>45</code></td>
+            <td></td>
+        </tr><tr id="FlexibleEnum.MEMBER_CUSTOM_UNKNOWN">
+            <td><code>MEMBER_CUSTOM_UNKNOWN</code></td>
+            <td><code>89</code></td>
+            <td></td>
+        </tr></table>
+
+### StrictEnum {#StrictEnum}
 Type: <code>uint32</code>
 
 *Defined in [fidl.test.misc/fidl_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/lib/fidl/cpp/test/fidl_test.test.fidl#127)*
@@ -256,15 +289,15 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="SampleEnum.MEMBER_A">
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="StrictEnum.MEMBER_A">
             <td><code>MEMBER_A</code></td>
             <td><code>23</code></td>
             <td></td>
-        </tr><tr id="SampleEnum.MEMBER_B">
+        </tr><tr id="StrictEnum.MEMBER_B">
             <td><code>MEMBER_B</code></td>
             <td><code>34</code></td>
             <td></td>
-        </tr><tr id="SampleEnum.MEMBER_C">
+        </tr><tr id="StrictEnum.MEMBER_C">
             <td><code>MEMBER_C</code></td>
             <td><code>45</code></td>
             <td></td>
