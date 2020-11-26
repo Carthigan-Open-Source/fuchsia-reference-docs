@@ -5,6 +5,274 @@
 
 ## **PROTOCOLS**
 
+## Codec {#Codec}
+*Defined in [fuchsia.hardware.audio/codec.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/codec.fidl#55)*
+
+<p>For an overview see
+<a href="//docs/concepts/drivers/driver_interfaces/audio_codec.md">Audio Codec Interface</a></p>
+
+### GetDaiFormats {#fuchsia.hardware.audio/Codec.GetDaiFormats}
+
+<p>Retrieves the DAI formats supported by the codec, if not available at the time the codec
+may reply with an error status and the controller may retry at a later time.
+Retrieving multiple DaiSupportedFormats allows for cases where exclusive
+combinations of the parameters in DaiSupportedFormats may be supported.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Codec_GetDaiFormats_Result'>Codec_GetDaiFormats_Result</a></code>
+            </td>
+        </tr></table>
+
+### GetGainFormat {#fuchsia.hardware.audio/Codec.GetGainFormat}
+
+<p>Retrieves gain format.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>gain_format</code></td>
+            <td>
+                <code><a class='link' href='#GainFormat'>GainFormat</a></code>
+            </td>
+        </tr></table>
+
+### GetInfo {#fuchsia.hardware.audio/Codec.GetInfo}
+
+<p>Retrieves textual information about the codec.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>info</code></td>
+            <td>
+                <code><a class='link' href='#CodecInfo'>CodecInfo</a></code>
+            </td>
+        </tr></table>
+
+### GetPlugDetectCapabilities {#fuchsia.hardware.audio/Codec.GetPlugDetectCapabilities}
+
+<p>Retrieves Plug Detect Capabilities.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>plug_detect_capabilities</code></td>
+            <td>
+                <code><a class='link' href='#PlugDetectCapabilities'>PlugDetectCapabilities</a></code>
+            </td>
+        </tr></table>
+
+### IsBridgeable {#fuchsia.hardware.audio/Codec.IsBridgeable}
+
+<p>Retrieves bridgeable mode from a codec.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>supports_bridged_mode</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+        </tr></table>
+
+### Reset {#fuchsia.hardware.audio/Codec.Reset}
+
+<p>Resets the codec.
+<code>Reset</code> returns when the reset is completed. If the driver can't successfully reset the
+codec it will close the codec protocol channel, in this case the client may obtain a new
+codec protocol channel and retry.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+### SetBridgedMode {#fuchsia.hardware.audio/Codec.SetBridgedMode}
+
+<p>Sets a codec's bridged mode.  Only required if the codec supports bridged mode as specified
+by IsBridgeable's reply.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>enable_bridged_mode</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+        </tr></table>
+
+
+
+### SetDaiFormat {#fuchsia.hardware.audio/Codec.SetDaiFormat}
+
+<p>Sets the DAI format to be used in the interface between the controller and codec, if
+the codec is not able to support the DAI format anymore, e.g. for a removable component
+then the function may return an error status.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>format</code></td>
+            <td>
+                <code><a class='link' href='#DaiFormat'>DaiFormat</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr></table>
+
+### SetGainState {#fuchsia.hardware.audio/Codec.SetGainState}
+
+<p>Client update of the gain state.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>target_state</code></td>
+            <td>
+                <code><a class='link' href='#GainState'>GainState</a></code>
+            </td>
+        </tr></table>
+
+
+
+### Start {#fuchsia.hardware.audio/Codec.Start}
+
+<p>Start/Re-start the codec operation.
+<code>Start</code> returns when starting the codec is completed. If the driver can't successfully start
+the codec it will close the codec protocol channel, in this case the client may obtain a new
+codec protocol channel and retry.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+### Stop {#fuchsia.hardware.audio/Codec.Stop}
+
+<p>Stops the codec operation.
+<code>Stop</code> returns when stopping the codec is completed. If the driver can't successfully stop
+the codec it will close the codec protocol channel, in this case the client may obtain a new
+codec protocol channel and retry.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+### WatchGainState {#fuchsia.hardware.audio/Codec.WatchGainState}
+
+<p>Get the gain state via a hanging get. The driver will reply to the first <code>WatchGainState</code>
+sent by the client and this reply must include a <code>gain_db</code> set to 0dB or lower. The driver
+will not respond to subsequent client <code>WatchGainState</code> calls until the gain state changes
+from what was most recently reported.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>gain_state</code></td>
+            <td>
+                <code><a class='link' href='#GainState'>GainState</a></code>
+            </td>
+        </tr></table>
+
+### WatchPlugState {#fuchsia.hardware.audio/Codec.WatchPlugState}
+
+<p>Get the plug detect state via a hanging get. The driver will reply to the first
+<code>WatchPlugState</code> sent by the client. The driver will not respond to subsequent client
+<code>WatchPlugState</code> calls until the plug state changes from what was most recently reported.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>plug_state</code></td>
+            <td>
+                <code><a class='link' href='#PlugState'>PlugState</a></code>
+            </td>
+        </tr></table>
+
 ## Dai {#Dai}
 *Defined in [fuchsia.hardware.audio/dai.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/dai.fidl#21)*
 
@@ -112,7 +380,7 @@ the parameters in <code>SupportedFormats</code> may be supported.</p>
 
 <p>Resets the DAI HW. The <code>ring_buffer</code> channel obtained via <code>CreateRingBuffer</code> may be closed
 by the driver, in this case the client needs to obtain a new <code>ring_buffer</code>.
-<code>Reset</code> returns when the reset is completed. If the driver can't successfuly reset the HW,
+<code>Reset</code> returns when the reset is completed. If the driver can't successfully reset the HW,
 it will close the DAI protocol channel, in this case the client may obtain a new DAI
 protocol channel and retry.</p>
 
@@ -426,6 +694,56 @@ from what was most recently reported.</p>
 
 
 ## **STRUCTS**
+
+### CodecInfo {#CodecInfo}
+*Defined in [fuchsia.hardware.audio/codec.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/codec.fidl#10)*
+
+<p>Textual information about the codec.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="CodecInfo.unique_id">
+            <td><code>unique_id</code></td>
+            <td>
+                <code>string[16]</code>
+            </td>
+            <td><p>Unique identifier for the codec.</p>
+</td>
+            <td>No default</td>
+        </tr><tr id="CodecInfo.manufacturer">
+            <td><code>manufacturer</code></td>
+            <td>
+                <code>string[256]</code>
+            </td>
+            <td><p>Name of the codec manufacturer.</p>
+</td>
+            <td>No default</td>
+        </tr><tr id="CodecInfo.product_name">
+            <td><code>product_name</code></td>
+            <td>
+                <code>string[256]</code>
+            </td>
+            <td><p>Product name of the codec.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Codec_GetDaiFormats_Response {#Codec_GetDaiFormats_Response}
+*Defined in [fuchsia.hardware.audio/codec.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/codec.fidl#88)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Codec_GetDaiFormats_Response.formats">
+            <td><code>formats</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#DaiSupportedFormats'>DaiSupportedFormats</a>&gt;[64]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
 
 ### DaiFormat {#DaiFormat}
 *Defined in [fuchsia.hardware.audio/dai_format.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/dai_format.fidl#75)*
@@ -911,6 +1229,27 @@ Type: <code>uint8</code>
 </td>
         </tr></table>
 
+### GainType {#GainType}
+Type: <code>uint8</code>
+
+*Defined in [fuchsia.hardware.audio/codec.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/codec.fidl#22)*
+
+<p>Gain type of representation.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="GainType.DECIBELS">
+            <td><code>DECIBELS</code></td>
+            <td><code>1</code></td>
+            <td><p>Gain specified in dB, for example -103.0dB or +3.2dB.</p>
+</td>
+        </tr><tr id="GainType.PERCENT">
+            <td><code>PERCENT</code></td>
+            <td><code>2</code></td>
+            <td><p>Gain specified as a percentage, for example 10.0% or 80.5%.</p>
+</td>
+        </tr></table>
+
 ### GetVmoError {#GetVmoError}
 Type: <code>uint32</code>
 
@@ -996,6 +1335,68 @@ Type: <code>uint8</code>
                 <code><a class='link' href='#PcmFormat'>PcmFormat</a></code>
             </td>
             <td><p>Format supporting non-compressed PCM samples.</p>
+</td>
+        </tr></table>
+
+### GainFormat {#GainFormat}
+
+
+*Defined in [fuchsia.hardware.audio/codec.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/codec.fidl#31)*
+
+<p>Gain format/parameters.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="GainFormat.type">
+            <td>1</td>
+            <td><code>type</code></td>
+            <td>
+                <code><a class='link' href='#GainType'>GainType</a></code>
+            </td>
+            <td><p>Specifies what the numbers for gain represent, e.g. a percentage.</p>
+</td>
+        </tr><tr id="GainFormat.min_gain">
+            <td>2</td>
+            <td><code>min_gain</code></td>
+            <td>
+                <code>float32</code>
+            </td>
+            <td><p>Minimum gain. Must be included.</p>
+</td>
+        </tr><tr id="GainFormat.max_gain">
+            <td>3</td>
+            <td><code>max_gain</code></td>
+            <td>
+                <code>float32</code>
+            </td>
+            <td><p>Maximum gain. Must be included.</p>
+</td>
+        </tr><tr id="GainFormat.gain_step">
+            <td>4</td>
+            <td><code>gain_step</code></td>
+            <td>
+                <code>float32</code>
+            </td>
+            <td><p>Gain step in decibels, this value must not be negative, but may be zero to convey an
+effectively continuous range of values. Must not exceed <code>max_gain_db</code> - <code>min_gain_db</code>.
+Must be included.</p>
+</td>
+        </tr><tr id="GainFormat.can_mute">
+            <td>5</td>
+            <td><code>can_mute</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Gain mute capability. If not included, mute is not supported.</p>
+</td>
+        </tr><tr id="GainFormat.can_agc">
+            <td>6</td>
+            <td><code>can_agc</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Automatic Gain Control (AGC) capability. If not included, AGC is not supported.</p>
 </td>
         </tr></table>
 
@@ -1261,6 +1662,25 @@ system wide entity. Must be included.</p>
 
 
 ## **UNIONS**
+
+### Codec_GetDaiFormats_Result {#Codec_GetDaiFormats_Result}
+*Defined in [fuchsia.hardware.audio/codec.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/codec.fidl#88)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Codec_GetDaiFormats_Result.response">
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Codec_GetDaiFormats_Response'>Codec_GetDaiFormats_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr id="Codec_GetDaiFormats_Result.err">
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td></td>
+        </tr></table>
 
 ### DaiFrameFormat {#DaiFrameFormat}
 *Defined in [fuchsia.hardware.audio/dai_format.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/dai_format.fidl#29)*
