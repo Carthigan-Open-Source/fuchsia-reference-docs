@@ -1634,34 +1634,6 @@ runtime.</p>
 </td>
         </tr></table>
 
-### ComponentDescriptor {#ComponentDescriptor}
-
-
-*Defined in [fuchsia.sys2/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/events.fidl#301)*
-
-<p>A descriptor providing metadata about a target component instance.</p>
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr id="ComponentDescriptor.moniker">
-            <td>1</td>
-            <td><code>moniker</code></td>
-            <td>
-                <code>string[4096]</code>
-            </td>
-            <td><p>Relative moniker identifying the component instance. Relative to the scope of the event.</p>
-</td>
-        </tr><tr id="ComponentDescriptor.component_url">
-            <td>2</td>
-            <td><code>component_url</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.url/'>fuchsia.url</a>/<a class='link' href='../fuchsia.url/#Url'>Url</a></code>
-            </td>
-            <td><p>URL used to resolve the component.</p>
-</td>
-        </tr></table>
-
 ### DestroyedError {#DestroyedError}
 
 
@@ -1809,28 +1781,28 @@ it is killed.</p>
 ### Event {#Event}
 
 
-*Defined in [fuchsia.sys2/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/events.fidl#310)*
+*Defined in [fuchsia.sys2/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/events.fidl#316)*
 
 <p>Contains all information about a single event</p>
 
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr id="Event.event_type">
+    <tr id="Event.header">
             <td>1</td>
-            <td><code>event_type</code></td>
+            <td><code>header</code></td>
             <td>
-                <code><a class='link' href='#EventType'>EventType</a></code>
-            </td>
-            <td><p>Event type corresponding to the event</p>
-</td>
-        </tr><tr id="Event.descriptor">
-            <td>2</td>
-            <td><code>descriptor</code></td>
-            <td>
-                <code><a class='link' href='#ComponentDescriptor'>ComponentDescriptor</a></code>
+                <code><a class='link' href='#EventHeader'>EventHeader</a></code>
             </td>
             <td><p>Information about the component for which this event was generated.</p>
+</td>
+        </tr><tr id="Event.event_result">
+            <td>2</td>
+            <td><code>event_result</code></td>
+            <td>
+                <code><a class='link' href='#EventResult'>EventResult</a></code>
+            </td>
+            <td><p>Optional payload for some event types</p>
 </td>
         </tr><tr id="Event.handler">
             <td>3</td>
@@ -1840,22 +1812,6 @@ it is killed.</p>
             </td>
             <td><p>Handler for resuming from event
 This will be absent if this is an async event.</p>
-</td>
-        </tr><tr id="Event.event_result">
-            <td>4</td>
-            <td><code>event_result</code></td>
-            <td>
-                <code><a class='link' href='#EventResult'>EventResult</a></code>
-            </td>
-            <td><p>Optional payload for some event types</p>
-</td>
-        </tr><tr id="Event.timestamp">
-            <td>5</td>
-            <td><code>timestamp</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
-            </td>
-            <td><p>Time when the event occurred.</p>
 </td>
         </tr></table>
 
@@ -1886,6 +1842,50 @@ This is a placeholder pending further internal component manager refactors.</p>
                 <code><a class='link' href='#EventErrorPayload'>EventErrorPayload</a></code>
             </td>
             <td><p>The error payload of the event if any.</p>
+</td>
+        </tr></table>
+
+### EventHeader {#EventHeader}
+
+
+*Defined in [fuchsia.sys2/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/events.fidl#301)*
+
+<p>A head providing metadata about a target component instance.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="EventHeader.event_type">
+            <td>1</td>
+            <td><code>event_type</code></td>
+            <td>
+                <code><a class='link' href='#EventType'>EventType</a></code>
+            </td>
+            <td><p>Event type corresponding to the event</p>
+</td>
+        </tr><tr id="EventHeader.moniker">
+            <td>2</td>
+            <td><code>moniker</code></td>
+            <td>
+                <code>string[4096]</code>
+            </td>
+            <td><p>Relative moniker identifying the component instance. Relative to the scope of the event.</p>
+</td>
+        </tr><tr id="EventHeader.component_url">
+            <td>3</td>
+            <td><code>component_url</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.url/'>fuchsia.url</a>/<a class='link' href='../fuchsia.url/#Url'>Url</a></code>
+            </td>
+            <td><p>URL used to resolve the component.</p>
+</td>
+        </tr><tr id="EventHeader.timestamp">
+            <td>4</td>
+            <td><code>timestamp</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
+            </td>
+            <td><p>Time when the event occurred.</p>
 </td>
         </tr></table>
 

@@ -239,8 +239,7 @@ when position began moving, starting at the beginning of the ring buffer.</p>
 ### Stop {#fuchsia.hardware.audio/RingBuffer.Stop}
 
 <p>Stop the ring buffer. Once this call's response is received, no further position
-notifications will be sent until Start() is called again. TODO(fxbug.dev/39494): Add timestamp
-parameter.</p>
+notifications will be sent until <code>Start</code> is called again.</p>
 
 #### Request
 <table>
@@ -255,12 +254,16 @@ parameter.</p>
 
 ### WatchClockRecoveryPositionInfo {#fuchsia.hardware.audio/RingBuffer.WatchClockRecoveryPositionInfo}
 
-<p>Gets the ring buffer current position via a hanging get. The driver must immediately
-respond to a client's first <code>WatchClockRecoveryPositionInfo</code> call, but will not respond to
-subsequent client calls until the position information has changed from what was most
-recently provided to that client. If <code>clock_recovery_notifications_per_ring</code> is not zero,
-the driver will reply with its estimated position to be used for clock recovery at most at
+<p>Gets the ring buffer current position via a hanging get. The driver must respond to a
+client's first <code>WatchClockRecoveryPositionInfo</code> call, but will not respond to subsequent
+client calls until the position information has changed from what was most recently
+provided to that client. The driver must not respond to a
+<code>WatchClockRecoveryPositionInfo</code> until after it has replied to the <code>Start</code> command. If
+<code>clock_recovery_notifications_per_ring</code> is not zero, the driver will reply with its
+estimated position to be used for clock recovery at most at
 <code>clock_recovery_notifications_per_ring</code> frequency.
+<code>WatchClockRecoveryPositionInfo</code> may only be called after <code>GetVmo</code> was called, hence a
+<code>clock_recovery_notifications_per_ring</code> was specified.
 Must be delivered with timestamps that are monotonically increasing.</p>
 
 #### Request
@@ -809,7 +812,7 @@ position indicated by <code>position</code>.</p>
 </table>
 
 ### RingBuffer_GetVmo_Response {#RingBuffer_GetVmo_Response}
-*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl#95)*
+*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl#99)*
 
 
 
@@ -1320,7 +1323,7 @@ system wide entity. Must be included.</p>
         </tr></table>
 
 ### RingBuffer_GetVmo_Result {#RingBuffer_GetVmo_Result}
-*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl#95)*
+*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl#99)*
 
 
 <table>
