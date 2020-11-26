@@ -1005,10 +1005,6 @@
     <td></td>
 </tr>
 <tr>
-    <td><a href="fuchsia.hardware.audio.codec/index">fuchsia.hardware.audio.codec</a></td>
-    <td></td>
-</tr>
-<tr>
     <td><a href="fuchsia.hardware.ax88179/index">fuchsia.hardware.ax88179</a></td>
     <td></td>
 </tr>
