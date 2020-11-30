@@ -363,7 +363,7 @@ conveyed, clients should emit messages based on their default
         </tr><tr id="LogFilterOptions.tags">
             <td><code>tags</code></td>
             <td>
-                <code>vector&lt;string&gt;[5]</code>
+                <code>vector&lt;string&gt;[8]</code>
             </td>
             <td><p>If non-empty, return all messages which contain at least one specified
 tag.  If empty, messages will not be filtered by tag.
@@ -619,7 +619,7 @@ implementations should replace this value with <code>UNKNOWN</code>.</p>
     <tr id="MAX_TAGS">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.logger/logger.fidl#49">MAX_TAGS</a></td>
             <td>
-                    <code>5</code>
+                    <code>8</code>
                 </td>
                 <td><code>uint8</code></td>
             <td><p>Max number of tags that can be passed to filter by listener.</p>
