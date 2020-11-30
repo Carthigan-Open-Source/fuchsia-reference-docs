@@ -444,7 +444,8 @@ Otherwise the status code from <code>device_add</code> is passed on.</p>
 
 <p>Reads <code>count</code> bytes at the seek offset.
 The seek offset is moved forward by the number of bytes read.</p>
-<p>This method requires following rights: <code>OPEN_RIGHT_READABLE</code>.</p>
+<p>This method requires following rights: <code>OPEN_RIGHT_READABLE</code>, otherwise returns
+<code>ZX_ERR_BAD_HANDLE</code>.</p>
 
 #### Request
 <table>
@@ -476,7 +477,8 @@ The seek offset is moved forward by the number of bytes read.</p>
 
 <p>Reads <code>count</code> bytes at the provided offset.
 Does not affect the seek offset.</p>
-<p>This method requires following rights: <code>OPEN_RIGHT_READABLE</code>.</p>
+<p>This method requires following rights: <code>OPEN_RIGHT_READABLE</code>, otherwise returns
+<code>ZX_ERR_BAD_HANDLE</code>.</p>
 
 #### Request
 <table>
@@ -683,7 +685,8 @@ Supported flags which can be turned on / off:</p>
 ### Truncate {#fuchsia.hardware.pty/Device.Truncate}
 
 <p>Shrinks the file size to 'length' bytes.</p>
-<p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>.</p>
+<p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>, otherwise returns
+<code>ZX_ERR_BAD_HANDLE</code>.</p>
 
 #### Request
 <table>
@@ -710,7 +713,8 @@ Supported flags which can be turned on / off:</p>
 
 <p>Writes data at the seek offset.
 The seek offset is moved forward by the number of bytes written.</p>
-<p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>.</p>
+<p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>, otherwise returns
+<code>ZX_ERR_BAD_HANDLE</code>.</p>
 
 #### Request
 <table>
@@ -742,7 +746,8 @@ The seek offset is moved forward by the number of bytes written.</p>
 
 <p>Writes data to the provided offset.
 Does not affect the seek offset.</p>
-<p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>.</p>
+<p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>, otherwise returns
+<code>ZX_ERR_BAD_HANDLE</code>.</p>
 
 #### Request
 <table>
