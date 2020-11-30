@@ -278,6 +278,27 @@ timing of the reboot, behaving as if the update attempt was not given a
 
 ## **ENUMS**
 
+### FetchFailureReason {#FetchFailureReason}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.update.installer/progress.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/pkg/fidl/fuchsia.update.installer/progress.fidl#231)*
+
+<p>The set of values provided when an installation attempt fails on <a class='link' href='#State.fetch'>State.fetch</a>.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="FetchFailureReason.INTERNAL">
+            <td><code>INTERNAL</code></td>
+            <td><code>0</code></td>
+            <td><p>The fetch failed because of some other reason.</p>
+</td>
+        </tr><tr id="FetchFailureReason.OUT_OF_SPACE">
+            <td><code>OUT_OF_SPACE</code></td>
+            <td><code>1</code></td>
+            <td><p>The fetch failed because the system does not have enough space to fetch a package.</p>
+</td>
+        </tr></table>
+
 ### Initiator {#Initiator}
 Type: <code>uint32</code>
 
@@ -297,6 +318,28 @@ otherwise blocked and waiting for the result of this update.</p>
             <td><code>SERVICE</code></td>
             <td><code>1</code></td>
             <td><p>The install was initiated by a service, in the background.</p>
+</td>
+        </tr></table>
+
+### PrepareFailureReason {#PrepareFailureReason}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.update.installer/progress.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/pkg/fidl/fuchsia.update.installer/progress.fidl#221)*
+
+<p>The set of values provided when an installation attempt fails on <a class='link' href='#State.prepare'>State.prepare</a>.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="PrepareFailureReason.INTERNAL">
+            <td><code>INTERNAL</code></td>
+            <td><code>0</code></td>
+            <td><p>The prepare failed because of some other reason.</p>
+</td>
+        </tr><tr id="PrepareFailureReason.OUT_OF_SPACE">
+            <td><code>OUT_OF_SPACE</code></td>
+            <td><code>1</code></td>
+            <td><p>The prepare failed because the system does not have enough space to fetch
+the update package.</p>
 </td>
         </tr></table>
 
@@ -376,7 +419,7 @@ made.  A new update attempt will not be started.</p>
 ### FailFetchData {#FailFetchData}
 
 
-*Defined in [fuchsia.update.installer/progress.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/pkg/fidl/fuchsia.update.installer/progress.fidl#188)*
+*Defined in [fuchsia.update.installer/progress.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/pkg/fidl/fuchsia.update.installer/progress.fidl#189)*
 
 <p>Data associated with <a class='link' href='#State.fail_fetch'>State.fail_fetch</a>.</p>
 
@@ -397,6 +440,13 @@ made.  A new update attempt will not be started.</p>
                 <code><a class='link' href='#InstallationProgress'>InstallationProgress</a></code>
             </td>
             <td></td>
+        </tr><tr id="FailFetchData.reason">
+            <td>3</td>
+            <td><code>reason</code></td>
+            <td>
+                <code><a class='link' href='#FetchFailureReason'>FetchFailureReason</a></code>
+            </td>
+            <td></td>
         </tr></table>
 
 ### FailPrepareData {#FailPrepareData}
@@ -409,12 +459,19 @@ made.  A new update attempt will not be started.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    </table>
+    <tr id="FailPrepareData.reason">
+            <td>1</td>
+            <td><code>reason</code></td>
+            <td>
+                <code><a class='link' href='#PrepareFailureReason'>PrepareFailureReason</a></code>
+            </td>
+            <td></td>
+        </tr></table>
 
 ### FailStageData {#FailStageData}
 
 
-*Defined in [fuchsia.update.installer/progress.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/pkg/fidl/fuchsia.update.installer/progress.fidl#194)*
+*Defined in [fuchsia.update.installer/progress.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/pkg/fidl/fuchsia.update.installer/progress.fidl#196)*
 
 <p>Data associated with <a class='link' href='#State.fail_stage'>State.fail_stage</a>.</p>
 
@@ -466,7 +523,7 @@ made.  A new update attempt will not be started.</p>
 ### InstallationProgress {#InstallationProgress}
 
 
-*Defined in [fuchsia.update.installer/progress.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/pkg/fidl/fuchsia.update.installer/progress.fidl#208)*
+*Defined in [fuchsia.update.installer/progress.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/pkg/fidl/fuchsia.update.installer/progress.fidl#210)*
 
 <p>Current progress for an installation attempt.</p>
 
@@ -602,7 +659,7 @@ update is available.  Defaults to true.</p>
 ### UpdateInfo {#UpdateInfo}
 
 
-*Defined in [fuchsia.update.installer/progress.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/pkg/fidl/fuchsia.update.installer/progress.fidl#201)*
+*Defined in [fuchsia.update.installer/progress.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/pkg/fidl/fuchsia.update.installer/progress.fidl#203)*
 
 <p>Metadata for an update.  Once a field is populated during an installation
 attempt, the value will not change.</p>
