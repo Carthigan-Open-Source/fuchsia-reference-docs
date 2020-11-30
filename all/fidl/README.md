@@ -2004,10 +2004,6 @@
     <td></td>
 </tr>
 <tr>
-    <td><a href="fuchsia.virtualization.vmm/index">fuchsia.virtualization.vmm</a></td>
-    <td></td>
-</tr>
-<tr>
     <td><a href="fuchsia.vsock/index">fuchsia.vsock</a></td>
     <td></td>
 </tr>
@@ -2182,6 +2178,10 @@
 </tr>
 <tr>
     <td><a href="test.peridot.lib.fidl.jsonxdr/index">test.peridot.lib.fidl.jsonxdr</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="test.ping/index">test.ping</a></td>
     <td></td>
 </tr>
 <tr>

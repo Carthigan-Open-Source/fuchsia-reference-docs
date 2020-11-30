@@ -985,8 +985,6 @@ toc:
     path: /reference/fidl/fuchsia.virtualization
   - title: fuchsia.virtualization.hardware
     path: /reference/fidl/fuchsia.virtualization.hardware
-  - title: fuchsia.virtualization.vmm
-    path: /reference/fidl/fuchsia.virtualization.vmm
   - title: fuchsia.vsock
     path: /reference/fidl/fuchsia.vsock
   - title: fuchsia.vulkan.loader
@@ -1073,6 +1071,8 @@ toc:
     path: /reference/fidl/test.peridot.lib.fidl.appclient
   - title: test.peridot.lib.fidl.jsonxdr
     path: /reference/fidl/test.peridot.lib.fidl.jsonxdr
+  - title: test.ping
+    path: /reference/fidl/test.ping
   - title: test.pkg.eventqueue
     path: /reference/fidl/test.pkg.eventqueue
   - title: test.placeholders

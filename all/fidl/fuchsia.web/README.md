@@ -1680,7 +1680,7 @@ e.g. &quot;/&quot; allows access from all paths.</p>
 ### CreateContextParams {#CreateContextParams}
 
 
-*Defined in [fuchsia.web/context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/context.fidl#100)*
+*Defined in [fuchsia.web/context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/context.fidl#99)*
 
 
 
@@ -1701,6 +1701,7 @@ directory:</p>
 <li><a class='link' href='../fuchsia.logger/'>fuchsia.logger</a>/<a class='link' href='../fuchsia.logger/#LogSink'>LogSink</a></li>
 <li><a class='link' href='../fuchsia.memorypressure/'>fuchsia.memorypressure</a>/<a class='link' href='../fuchsia.memorypressure/#Provider'>Provider</a></li>
 <li><a class='link' href='../fuchsia.process/'>fuchsia.process</a>/<a class='link' href='../fuchsia.process/#Launcher'>Launcher</a></li>
+<li><a class='link' href='../fuchsia.sysmem/'>fuchsia.sysmem</a>/<a class='link' href='../fuchsia.sysmem/#Allocator'>Allocator</a></li>
 </ul>
 <p>The following services must be present in order to present web content in a Scenic view
 using <a class='link' href='#Frame.CreateView'>Frame.CreateView</a>:</p>
@@ -2649,7 +2650,6 @@ in the service directory provided during context initialization. See
             <td>4</td>
             <td><p>Enables GPU-accelerated rendering of the web content. Requires the following services:</p>
 <ul>
-<li><a class='link' href='../fuchsia.sysmem/'>fuchsia.sysmem</a>/<a class='link' href='../fuchsia.sysmem/#Allocator'>Allocator</a></li>
 <li><a class='link' href='../fuchsia.vulkan.loader/'>fuchsia.vulkan.loader</a>/<a class='link' href='../fuchsia.vulkan.loader/#Loader'>Loader</a></li>
 </ul>
 </td>

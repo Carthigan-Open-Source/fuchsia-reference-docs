@@ -385,6 +385,29 @@ port and to manage dynamic port allocation for outbound connections.</p>
             </td>
         </tr></table>
 
+## LaunchInfoProvider {#LaunchInfoProvider}
+*Defined in [fuchsia.virtualization/launch_info.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization/launch_info.fidl#72)*
+
+
+### GetLaunchInfo {#fuchsia.virtualization/LaunchInfoProvider.GetLaunchInfo}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>launch_info</code></td>
+            <td>
+                <code><a class='link' href='#LaunchInfo'>LaunchInfo</a></code>
+            </td>
+        </tr></table>
+
 ## Manager {#Manager}
 *Defined in [fuchsia.virtualization/manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization/manager.fidl#29)*
 
@@ -457,7 +480,7 @@ naming resources and dumping debug info.</p>
         </tr></table>
 
 ## Realm {#Realm}
-*Defined in [fuchsia.virtualization/realm.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization/realm.fidl#76)*
+*Defined in [fuchsia.virtualization/realm.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization/realm.fidl#7)*
 
 
 ### ConnectToBalloon {#fuchsia.virtualization/Realm.ConnectToBalloon}
@@ -573,7 +596,7 @@ instance is returned so that it can be uniquely identified.</p>
         </tr></table>
 
 ## WaylandDispatcher {#WaylandDispatcher}
-*Defined in [fuchsia.virtualization/realm.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization/realm.fidl#12)*
+*Defined in [fuchsia.virtualization/launch_info.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization/launch_info.fidl#11)*
 
 <p>An interface that will receive channels for Wayland connections.</p>
 
@@ -736,7 +759,7 @@ or, if it was the null, the <code>url</code></p>
 </table>
 
 ### LaunchInfo {#LaunchInfo}
-*Defined in [fuchsia.virtualization/realm.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization/realm.fidl#45)*
+*Defined in [fuchsia.virtualization/launch_info.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization/launch_info.fidl#44)*
 
 
 
@@ -749,15 +772,6 @@ or, if it was the null, the <code>url</code></p>
             <td><p>The URL of the package to launch.</p>
 </td>
             <td>No default</td>
-        </tr><tr id="LaunchInfo.guest_config">
-            <td><code>guest_config</code></td>
-            <td>
-                <code><a class='link' href='#GuestConfig'>GuestConfig</a></code>
-            </td>
-            <td><p>Configuration that will be passed to the VMM binary when launching this guest.</p>
-<p>See //src/virtualization/bin/vmm/guest_config.cc for valid options.</p>
-</td>
-            <td>No default</td>
         </tr><tr id="LaunchInfo.label">
             <td><code>label</code></td>
             <td>
@@ -766,13 +780,13 @@ or, if it was the null, the <code>url</code></p>
             <td><p>A diagnostic string to associate with this instance.</p>
 </td>
             <td>No default</td>
-        </tr><tr id="LaunchInfo.flat_namespace">
-            <td><code>flat_namespace</code></td>
+        </tr><tr id="LaunchInfo.guest_config">
+            <td><code>guest_config</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.sys/'>fuchsia.sys</a>/<a class='link' href='../fuchsia.sys/#FlatNamespace'>FlatNamespace</a>?</code>
+                <code><a class='link' href='#GuestConfig'>GuestConfig</a></code>
             </td>
-            <td><p>A flat namespace to be appended to the default namespace for the VMM
-process.</p>
+            <td><p>Configuration that will be passed to the VMM binary when launching this guest.</p>
+<p>See //src/virtualization/bin/vmm/guest_config.cc for valid options.</p>
 </td>
             <td>No default</td>
         </tr><tr id="LaunchInfo.block_devices">
@@ -805,7 +819,7 @@ process.</p>
 </table>
 
 ### MagmaDevice {#MagmaDevice}
-*Defined in [fuchsia.virtualization/realm.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization/realm.fidl#37)*
+*Defined in [fuchsia.virtualization/launch_info.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization/launch_info.fidl#36)*
 
 <p>Properties describing a virtio_magma device.</p>
 
@@ -895,7 +909,7 @@ buffers.</p>
 </table>
 
 ### WaylandDevice {#WaylandDevice}
-*Defined in [fuchsia.virtualization/realm.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization/realm.fidl#25)*
+*Defined in [fuchsia.virtualization/launch_info.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization/launch_info.fidl#24)*
 
 <p>Properties describing a virtio_wl device.</p>
 
