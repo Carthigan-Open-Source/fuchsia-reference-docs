@@ -71,50 +71,10 @@ toc:
     path: /reference/fidl/dependent
   - title: exampleusing
     path: /reference/fidl/exampleusing
-  - title: fidl.examples.alignment
-    path: /reference/fidl/fidl.examples.alignment
   - title: fidl.examples.echo
     path: /reference/fidl/fidl.examples.echo
-  - title: fidl.examples.enums
-    path: /reference/fidl/fidl.examples.enums
-  - title: fidl.examples.events
-    path: /reference/fidl/fidl.examples.events
-  - title: fidl.examples.example0
-    path: /reference/fidl/fidl.examples.example0
-  - title: fidl.examples.example1
-    path: /reference/fidl/fidl.examples.example1
-  - title: fidl.examples.example2
-    path: /reference/fidl/fidl.examples.example2
-  - title: fidl.examples.example3
-    path: /reference/fidl/fidl.examples.example3
-  - title: fidl.examples.example4
-    path: /reference/fidl/fidl.examples.example4
-  - title: fidl.examples.example5
-    path: /reference/fidl/fidl.examples.example5
-  - title: fidl.examples.example6
-    path: /reference/fidl/fidl.examples.example6
-  - title: fidl.examples.example7
-    path: /reference/fidl/fidl.examples.example7
-  - title: fidl.examples.example8
-    path: /reference/fidl/fidl.examples.example8
-  - title: fidl.examples.example9
-    path: /reference/fidl/fidl.examples.example9
-  - title: fidl.examples.librarya
-    path: /reference/fidl/fidl.examples.librarya
-  - title: fidl.examples.libraryb
-    path: /reference/fidl/fidl.examples.libraryb
-  - title: fidl.examples.ordinals
-    path: /reference/fidl/fidl.examples.ordinals
   - title: fidl.examples.routing.echo
     path: /reference/fidl/fidl.examples.routing.echo
-  - title: fidl.examples.tables
-    path: /reference/fidl/fidl.examples.tables
-  - title: fidl.examples.test
-    path: /reference/fidl/fidl.examples.test
-  - title: fidl.examples.types
-    path: /reference/fidl/fidl.examples.types
-  - title: fidl.examples.xunion
-    path: /reference/fidl/fidl.examples.xunion
   - title: fidl.llcpp.linearized.test
     path: /reference/fidl/fidl.llcpp.linearized.test
   - title: fidl.llcpp.types.test
@@ -1027,6 +987,8 @@ toc:
     path: /reference/fidl/fuchsia.zircon.benchmarks
   - title: llcpptest.flexible.test
     path: /reference/fidl/llcpptest.flexible.test
+  - title: llcpptest.handlerights.test
+    path: /reference/fidl/llcpptest.handlerights.test
   - title: llcpptest.handles.test
     path: /reference/fidl/llcpptest.handles.test
   - title: llcpptest.protocol.test

@@ -144,91 +144,11 @@
     <td></td>
 </tr>
 <tr>
-    <td><a href="fidl.examples.alignment/index">fidl.examples.alignment</a></td>
-    <td></td>
-</tr>
-<tr>
     <td><a href="fidl.examples.echo/index">fidl.examples.echo</a></td>
     <td></td>
 </tr>
 <tr>
-    <td><a href="fidl.examples.enums/index">fidl.examples.enums</a></td>
-    <td></td>
-</tr>
-<tr>
-    <td><a href="fidl.examples.events/index">fidl.examples.events</a></td>
-    <td></td>
-</tr>
-<tr>
-    <td><a href="fidl.examples.example0/index">fidl.examples.example0</a></td>
-    <td></td>
-</tr>
-<tr>
-    <td><a href="fidl.examples.example1/index">fidl.examples.example1</a></td>
-    <td></td>
-</tr>
-<tr>
-    <td><a href="fidl.examples.example2/index">fidl.examples.example2</a></td>
-    <td></td>
-</tr>
-<tr>
-    <td><a href="fidl.examples.example3/index">fidl.examples.example3</a></td>
-    <td></td>
-</tr>
-<tr>
-    <td><a href="fidl.examples.example4/index">fidl.examples.example4</a></td>
-    <td></td>
-</tr>
-<tr>
-    <td><a href="fidl.examples.example5/index">fidl.examples.example5</a></td>
-    <td></td>
-</tr>
-<tr>
-    <td><a href="fidl.examples.example6/index">fidl.examples.example6</a></td>
-    <td></td>
-</tr>
-<tr>
-    <td><a href="fidl.examples.example7/index">fidl.examples.example7</a></td>
-    <td></td>
-</tr>
-<tr>
-    <td><a href="fidl.examples.example8/index">fidl.examples.example8</a></td>
-    <td></td>
-</tr>
-<tr>
-    <td><a href="fidl.examples.example9/index">fidl.examples.example9</a></td>
-    <td></td>
-</tr>
-<tr>
-    <td><a href="fidl.examples.librarya/index">fidl.examples.librarya</a></td>
-    <td></td>
-</tr>
-<tr>
-    <td><a href="fidl.examples.libraryb/index">fidl.examples.libraryb</a></td>
-    <td></td>
-</tr>
-<tr>
-    <td><a href="fidl.examples.ordinals/index">fidl.examples.ordinals</a></td>
-    <td></td>
-</tr>
-<tr>
     <td><a href="fidl.examples.routing.echo/index">fidl.examples.routing.echo</a></td>
-    <td></td>
-</tr>
-<tr>
-    <td><a href="fidl.examples.tables/index">fidl.examples.tables</a></td>
-    <td></td>
-</tr>
-<tr>
-    <td><a href="fidl.examples.test/index">fidl.examples.test</a></td>
-    <td></td>
-</tr>
-<tr>
-    <td><a href="fidl.examples.types/index">fidl.examples.types</a></td>
-    <td></td>
-</tr>
-<tr>
-    <td><a href="fidl.examples.xunion/index">fidl.examples.xunion</a></td>
     <td></td>
 </tr>
 <tr>
@@ -2085,6 +2005,10 @@
 </tr>
 <tr>
     <td><a href="llcpptest.flexible.test/index">llcpptest.flexible.test</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="llcpptest.handlerights.test/index">llcpptest.handlerights.test</a></td>
     <td></td>
 </tr>
 <tr>
