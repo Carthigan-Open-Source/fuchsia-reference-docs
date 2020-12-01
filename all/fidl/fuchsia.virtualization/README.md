@@ -386,10 +386,10 @@ port and to manage dynamic port allocation for outbound connections.</p>
         </tr></table>
 
 ## LaunchInfoProvider {#LaunchInfoProvider}
-*Defined in [fuchsia.virtualization/launch_info.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization/launch_info.fidl#72)*
+*Defined in [fuchsia.virtualization/launch_info.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization/launch_info.fidl#66)*
 
 
-### GetLaunchInfo {#fuchsia.virtualization/LaunchInfoProvider.GetLaunchInfo}
+### Get {#fuchsia.virtualization/LaunchInfoProvider.Get}
 
 
 #### Request
@@ -626,14 +626,14 @@ contain 1 or more complete Wayland messages.</p>
 
 ## **STRUCTS**
 
-### BlockDevice {#BlockDevice}
+### BlockSpec {#BlockSpec}
 *Defined in [fuchsia.virtualization/guest_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization/guest_config.fidl#38)*
 
-<p>Properties describing a single block device in the system.</p>
+<p>Properties describing a block device.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BlockDevice.id">
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BlockSpec.id">
             <td><code>id</code></td>
             <td>
                 <code>string[20]</code>
@@ -641,7 +641,7 @@ contain 1 or more complete Wayland messages.</p>
             <td><p>A label used to identify the block device.</p>
 </td>
             <td>No default</td>
-        </tr><tr id="BlockDevice.mode">
+        </tr><tr id="BlockSpec.mode">
             <td><code>mode</code></td>
             <td>
                 <code><a class='link' href='#BlockMode'>BlockMode</a></code>
@@ -649,7 +649,7 @@ contain 1 or more complete Wayland messages.</p>
             <td><p>The access mode for the block backing file.</p>
 </td>
             <td>No default</td>
-        </tr><tr id="BlockDevice.format">
+        </tr><tr id="BlockSpec.format">
             <td><code>format</code></td>
             <td>
                 <code><a class='link' href='#BlockFormat'>BlockFormat</a></code>
@@ -657,43 +657,13 @@ contain 1 or more complete Wayland messages.</p>
             <td><p>The data format of the backing file.</p>
 </td>
             <td>No default</td>
-        </tr><tr id="BlockDevice.file">
+        </tr><tr id="BlockSpec.file">
             <td><code>file</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#File'>File</a></code>
             </td>
             <td><p>The underlying file that stores the drive contents.</p>
 </td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### BlockSpec {#BlockSpec}
-*Defined in [fuchsia.virtualization/guest_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization/guest_config.fidl#49)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BlockSpec.path">
-            <td><code>path</code></td>
-            <td>
-                <code>string[4096]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr id="BlockSpec.format">
-            <td><code>format</code></td>
-            <td>
-                <code><a class='link' href='#BlockFormat'>BlockFormat</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr id="BlockSpec.mode">
-            <td><code>mode</code></td>
-            <td>
-                <code><a class='link' href='#BlockMode'>BlockMode</a></code>
-            </td>
-            <td></td>
             <td>No default</td>
         </tr>
 </table>
@@ -785,16 +755,7 @@ or, if it was the null, the <code>url</code></p>
             <td>
                 <code><a class='link' href='#GuestConfig'>GuestConfig</a></code>
             </td>
-            <td><p>Configuration that will be passed to the VMM binary when launching this guest.</p>
-<p>See //src/virtualization/bin/vmm/guest_config.cc for valid options.</p>
-</td>
-            <td>No default</td>
-        </tr><tr id="LaunchInfo.block_devices">
-            <td><code>block_devices</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#BlockDevice'>BlockDevice</a>&gt;?</code>
-            </td>
-            <td><p>A set of block devices to add to the virtual machine.</p>
+            <td><p>Configuration that will be passed to the VMM when launching the guest.</p>
 </td>
             <td>No default</td>
         </tr><tr id="LaunchInfo.wayland_device">
@@ -863,7 +824,7 @@ buffers.</p>
 </table>
 
 ### MemorySpec {#MemorySpec}
-*Defined in [fuchsia.virtualization/guest_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization/guest_config.fidl#71)*
+*Defined in [fuchsia.virtualization/guest_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization/guest_config.fidl#65)*
 
 
 
@@ -893,7 +854,7 @@ buffers.</p>
 </table>
 
 ### NetSpec {#NetSpec}
-*Defined in [fuchsia.virtualization/guest_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization/guest_config.fidl#77)*
+*Defined in [fuchsia.virtualization/guest_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization/guest_config.fidl#71)*
 
 
 
@@ -987,19 +948,19 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
-### Kernel {#Kernel}
+### KernelType {#KernelType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.virtualization/guest_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization/guest_config.fidl#55)*
+*Defined in [fuchsia.virtualization/guest_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization/guest_config.fidl#49)*
 
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Kernel.ZIRCON">
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="KernelType.ZIRCON">
             <td><code>ZIRCON</code></td>
             <td><code>0</code></td>
             <td></td>
-        </tr><tr id="Kernel.LINUX">
+        </tr><tr id="KernelType.LINUX">
             <td><code>LINUX</code></td>
             <td><code>1</code></td>
             <td></td>
@@ -1008,7 +969,7 @@ Type: <code>uint32</code>
 ### MemoryPolicy {#MemoryPolicy}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.virtualization/guest_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization/guest_config.fidl#60)*
+*Defined in [fuchsia.virtualization/guest_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization/guest_config.fidl#54)*
 
 
 
@@ -1039,44 +1000,44 @@ the guest physical address space.</p>
 ### GuestConfig {#GuestConfig}
 
 
-*Defined in [fuchsia.virtualization/guest_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization/guest_config.fidl#82)*
+*Defined in [fuchsia.virtualization/guest_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization/guest_config.fidl#76)*
 
 <p>The configuration required to start up a guest.</p>
 
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr id="GuestConfig.kernel">
+    <tr id="GuestConfig.kernel_type">
             <td>1</td>
+            <td><code>kernel_type</code></td>
+            <td>
+                <code><a class='link' href='#KernelType'>KernelType</a></code>
+            </td>
+            <td><p>Type of kernel to load. Cannot be changed from the command-line.</p>
+</td>
+        </tr><tr id="GuestConfig.kernel">
+            <td>2</td>
             <td><code>kernel</code></td>
             <td>
-                <code><a class='link' href='#Kernel'>Kernel</a></code>
+                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#File'>File</a></code>
             </td>
-            <td><p>Which kernel to use. Cannot be changed from the command-line.</p>
+            <td><p>File to load the kernel from. Cannot be changed from the command-line.</p>
 </td>
-        </tr><tr id="GuestConfig.kernel_path">
-            <td>2</td>
-            <td><code>kernel_path</code></td>
-            <td>
-                <code>string[4096]</code>
-            </td>
-            <td><p>The path to load the kernel from. Cannot be changed from the command-line.</p>
-</td>
-        </tr><tr id="GuestConfig.ramdisk_path">
+        </tr><tr id="GuestConfig.ramdisk">
             <td>3</td>
-            <td><code>ramdisk_path</code></td>
+            <td><code>ramdisk</code></td>
             <td>
-                <code>string[4096]</code>
+                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#File'>File</a></code>
             </td>
-            <td><p>Load the ramdisk_path as an initial RAM disk. Cannot be changed from the command-line.</p>
+            <td><p>File to load the initial RAM disk from. Cannot be changed from the command-line.</p>
 </td>
-        </tr><tr id="GuestConfig.dtb_overlay_path">
+        </tr><tr id="GuestConfig.dtb_overlay">
             <td>4</td>
-            <td><code>dtb_overlay_path</code></td>
+            <td><code>dtb_overlay</code></td>
             <td>
-                <code>string[4096]</code>
+                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#File'>File</a></code>
             </td>
-            <td><p>The file path to the dtb overlay for a linux kernel. Cannot be changed from the
+            <td><p>File to load the dtb overlay for a Linux kernel from. Cannot be changed from the
 command-line.</p>
 </td>
         </tr><tr id="GuestConfig.cmdline">
