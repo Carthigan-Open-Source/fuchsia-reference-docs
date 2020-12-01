@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## ApSme {#ApSme}
-*Defined in [fuchsia.wlan.sme/sme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.sme/sme.fidl#165)*
+*Defined in [fuchsia.wlan.sme/sme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.sme/sme.fidl#166)*
 
 
 ### Start {#fuchsia.wlan.sme/ApSme.Start}
@@ -72,7 +72,7 @@
         </tr></table>
 
 ## ClientSme {#ClientSme}
-*Defined in [fuchsia.wlan.sme/sme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.sme/sme.fidl#124)*
+*Defined in [fuchsia.wlan.sme/sme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.sme/sme.fidl#125)*
 
 
 ### Connect {#fuchsia.wlan.sme/ClientSme.Connect}
@@ -149,7 +149,7 @@
         </tr></table>
 
 ## ConnectTransaction {#ConnectTransaction}
-*Defined in [fuchsia.wlan.sme/sme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.sme/sme.fidl#77)*
+*Defined in [fuchsia.wlan.sme/sme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.sme/sme.fidl#78)*
 
 
 ### OnFinished {#fuchsia.wlan.sme/ConnectTransaction.OnFinished}
@@ -168,7 +168,7 @@
         </tr></table>
 
 ## MeshSme {#MeshSme}
-*Defined in [fuchsia.wlan.sme/sme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.sme/sme.fidl#194)*
+*Defined in [fuchsia.wlan.sme/sme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.sme/sme.fidl#195)*
 
 
 ### GetMeshPathTable {#fuchsia.wlan.sme/MeshSme.GetMeshPathTable}
@@ -239,7 +239,7 @@
         </tr></table>
 
 ## ScanTransaction {#ScanTransaction}
-*Defined in [fuchsia.wlan.sme/sme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.sme/sme.fidl#44)*
+*Defined in [fuchsia.wlan.sme/sme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.sme/sme.fidl#45)*
 
 
 ### OnError {#fuchsia.wlan.sme/ScanTransaction.OnError}
@@ -287,7 +287,7 @@
 ## **STRUCTS**
 
 ### ActiveScanRequest {#ActiveScanRequest}
-*Defined in [fuchsia.wlan.sme/sme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.sme/sme.fidl#59)*
+*Defined in [fuchsia.wlan.sme/sme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.sme/sme.fidl#60)*
 
 
 
@@ -310,7 +310,7 @@
 </table>
 
 ### Ap {#Ap}
-*Defined in [fuchsia.wlan.sme/sme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.sme/sme.fidl#155)*
+*Defined in [fuchsia.wlan.sme/sme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.sme/sme.fidl#156)*
 
 
 
@@ -340,7 +340,7 @@
 </table>
 
 ### ApConfig {#ApConfig}
-*Defined in [fuchsia.wlan.sme/sme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.sme/sme.fidl#131)*
+*Defined in [fuchsia.wlan.sme/sme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.sme/sme.fidl#132)*
 
 
 
@@ -370,7 +370,7 @@
 </table>
 
 ### ApStatusResponse {#ApStatusResponse}
-*Defined in [fuchsia.wlan.sme/sme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.sme/sme.fidl#161)*
+*Defined in [fuchsia.wlan.sme/sme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.sme/sme.fidl#162)*
 
 
 
@@ -386,7 +386,7 @@
 </table>
 
 ### BssInfo {#BssInfo}
-*Defined in [fuchsia.wlan.sme/sme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.sme/sme.fidl#24)*
+*Defined in [fuchsia.wlan.sme/sme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.sme/sme.fidl#25)*
 
 
 
@@ -444,7 +444,7 @@
 </table>
 
 ### ClientStatusResponse {#ClientStatusResponse}
-*Defined in [fuchsia.wlan.sme/sme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.sme/sme.fidl#118)*
+*Defined in [fuchsia.wlan.sme/sme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.sme/sme.fidl#119)*
 
 
 
@@ -467,7 +467,7 @@
 </table>
 
 ### ConnectRequest {#ConnectRequest}
-*Defined in [fuchsia.wlan.sme/sme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.sme/sme.fidl#107)*
+*Defined in [fuchsia.wlan.sme/sme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.sme/sme.fidl#108)*
 
 
 
@@ -507,7 +507,7 @@ currently SoftMAC still honor this argument.</p>
 </table>
 
 ### Empty {#Empty}
-*Defined in [fuchsia.wlan.sme/sme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.sme/sme.fidl#92)*
+*Defined in [fuchsia.wlan.sme/sme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.sme/sme.fidl#93)*
 
 <p>Empty struct used as credential value for open networks.</p>
 
@@ -517,7 +517,7 @@ currently SoftMAC still honor this argument.</p>
 </table>
 
 ### MeshConfig {#MeshConfig}
-*Defined in [fuchsia.wlan.sme/sme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.sme/sme.fidl#171)*
+*Defined in [fuchsia.wlan.sme/sme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.sme/sme.fidl#172)*
 
 
 
@@ -540,7 +540,7 @@ currently SoftMAC still honor this argument.</p>
 </table>
 
 ### PassiveScanRequest {#PassiveScanRequest}
-*Defined in [fuchsia.wlan.sme/sme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.sme/sme.fidl#56)*
+*Defined in [fuchsia.wlan.sme/sme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.sme/sme.fidl#57)*
 
 
 
@@ -549,7 +549,7 @@ currently SoftMAC still honor this argument.</p>
 </table>
 
 ### RadioConfig {#RadioConfig}
-*Defined in [fuchsia.wlan.sme/sme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.sme/sme.fidl#82)*
+*Defined in [fuchsia.wlan.sme/sme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.sme/sme.fidl#83)*
 
 
 
@@ -600,7 +600,7 @@ currently SoftMAC still honor this argument.</p>
 </table>
 
 ### ScanError {#ScanError}
-*Defined in [fuchsia.wlan.sme/sme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.sme/sme.fidl#39)*
+*Defined in [fuchsia.wlan.sme/sme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.sme/sme.fidl#40)*
 
 
 
@@ -629,7 +629,7 @@ currently SoftMAC still honor this argument.</p>
 ### ConnectResultCode {#ConnectResultCode}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.wlan.sme/sme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.sme/sme.fidl#66)*
+*Defined in [fuchsia.wlan.sme/sme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.sme/sme.fidl#67)*
 
 
 
@@ -655,7 +655,7 @@ Type: <code>uint32</code>
 ### GetMeshPathTableResultCode {#GetMeshPathTableResultCode}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.wlan.sme/sme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.sme/sme.fidl#189)*
+*Defined in [fuchsia.wlan.sme/sme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.sme/sme.fidl#190)*
 
 
 
@@ -673,7 +673,7 @@ Type: <code>uint32</code>
 ### JoinMeshResultCode {#JoinMeshResultCode}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.wlan.sme/sme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.sme/sme.fidl#176)*
+*Defined in [fuchsia.wlan.sme/sme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.sme/sme.fidl#177)*
 
 
 
@@ -703,7 +703,7 @@ Type: <code>uint32</code>
 ### LeaveMeshResultCode {#LeaveMeshResultCode}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.wlan.sme/sme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.sme/sme.fidl#184)*
+*Defined in [fuchsia.wlan.sme/sme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.sme/sme.fidl#185)*
 
 
 
@@ -743,36 +743,40 @@ Type: <code>uint32</code>
             <td><code>WPA1</code></td>
             <td><code>3</code></td>
             <td></td>
+        </tr><tr id="Protection.WPA2_LEGACY">
+            <td><code>WPA2_LEGACY</code></td>
+            <td><code>4</code></td>
+            <td></td>
         </tr><tr id="Protection.WPA1_WPA2_PERSONAL">
             <td><code>WPA1_WPA2_PERSONAL</code></td>
-            <td><code>4</code></td>
+            <td><code>5</code></td>
             <td></td>
         </tr><tr id="Protection.WPA2_PERSONAL">
             <td><code>WPA2_PERSONAL</code></td>
-            <td><code>5</code></td>
+            <td><code>6</code></td>
             <td></td>
         </tr><tr id="Protection.WPA2_WPA3_PERSONAL">
             <td><code>WPA2_WPA3_PERSONAL</code></td>
-            <td><code>6</code></td>
+            <td><code>7</code></td>
             <td></td>
         </tr><tr id="Protection.WPA3_PERSONAL">
             <td><code>WPA3_PERSONAL</code></td>
-            <td><code>7</code></td>
+            <td><code>8</code></td>
             <td></td>
         </tr><tr id="Protection.WPA2_ENTERPRISE">
             <td><code>WPA2_ENTERPRISE</code></td>
-            <td><code>8</code></td>
+            <td><code>9</code></td>
             <td></td>
         </tr><tr id="Protection.WPA3_ENTERPRISE">
             <td><code>WPA3_ENTERPRISE</code></td>
-            <td><code>9</code></td>
+            <td><code>10</code></td>
             <td></td>
         </tr></table>
 
 ### ScanErrorCode {#ScanErrorCode}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.wlan.sme/sme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.sme/sme.fidl#34)*
+*Defined in [fuchsia.wlan.sme/sme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.sme/sme.fidl#35)*
 
 
 
@@ -790,7 +794,7 @@ Type: <code>uint32</code>
 ### StartApResultCode {#StartApResultCode}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.wlan.sme/sme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.sme/sme.fidl#137)*
+*Defined in [fuchsia.wlan.sme/sme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.sme/sme.fidl#138)*
 
 
 
@@ -832,7 +836,7 @@ Type: <code>uint32</code>
 ### StopApResultCode {#StopApResultCode}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.wlan.sme/sme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.sme/sme.fidl#149)*
+*Defined in [fuchsia.wlan.sme/sme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.sme/sme.fidl#150)*
 
 
 
@@ -858,7 +862,7 @@ Type: <code>uint32</code>
 ## **UNIONS**
 
 ### Credential {#Credential}
-*Defined in [fuchsia.wlan.sme/sme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.sme/sme.fidl#96)*
+*Defined in [fuchsia.wlan.sme/sme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.sme/sme.fidl#97)*
 
 <p>Information required to connect to a protected network.</p>
 
@@ -887,7 +891,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### ScanRequest {#ScanRequest}
-*Defined in [fuchsia.wlan.sme/sme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.sme/sme.fidl#51)*
+*Defined in [fuchsia.wlan.sme/sme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.sme/sme.fidl#52)*
 
 
 <table>
