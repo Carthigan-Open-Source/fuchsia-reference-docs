@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Minfs {#Minfs}
-*Defined in [fuchsia.minfs/minfs.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.minfs/minfs.fidl#57)*
+*Defined in [fuchsia.minfs/minfs.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.minfs/minfs.fidl#64)*
 
 
 ### GetAllocatedRegions {#fuchsia.minfs/Minfs.GetAllocatedRegions}
@@ -119,7 +119,7 @@
 ## **STRUCTS**
 
 ### BlockRegion {#BlockRegion}
-*Defined in [fuchsia.minfs/minfs.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.minfs/minfs.fidl#51)*
+*Defined in [fuchsia.minfs/minfs.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.minfs/minfs.fidl#58)*
 
 <p>Describes a contiguous run of allocated blocks.</p>
 
@@ -211,11 +211,20 @@ The following fields track this information.</p>
 The following fields track this information.</p>
 </td>
             <td>No default</td>
+        </tr><tr id="Metrics.dirty_bytes">
+            <td><code>dirty_bytes</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>The number of bytes in dirty cache for which we have not issued writes yet.
+The number is filesystem block aligned.</p>
+</td>
+            <td>No default</td>
         </tr>
 </table>
 
 ### MountState {#MountState}
-*Defined in [fuchsia.minfs/minfs.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.minfs/minfs.fidl#31)*
+*Defined in [fuchsia.minfs/minfs.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.minfs/minfs.fidl#35)*
 
 
 
@@ -259,6 +268,14 @@ writes during mount or during replaying journal.</p>
                 <code>bool</code>
             </td>
             <td><p>True if the journaling is enabled.</p>
+</td>
+            <td>No default</td>
+        </tr><tr id="MountState.dirty_cache_enabled">
+            <td><code>dirty_cache_enabled</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>True is dirty cache is enabled for minfs.</p>
 </td>
             <td>No default</td>
         </tr>
