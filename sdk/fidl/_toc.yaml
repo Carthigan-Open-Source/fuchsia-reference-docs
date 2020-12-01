@@ -503,6 +503,8 @@ toc:
     path: /reference/fidl/fuchsia.wlan.device.service
   - title: fuchsia.wlan.devmgr
     path: /reference/fidl/fuchsia.wlan.devmgr
+  - title: fuchsia.wlan.internal
+    path: /reference/fidl/fuchsia.wlan.internal
   - title: fuchsia.wlan.mesh
     path: /reference/fidl/fuchsia.wlan.mesh
   - title: fuchsia.wlan.minstrel
