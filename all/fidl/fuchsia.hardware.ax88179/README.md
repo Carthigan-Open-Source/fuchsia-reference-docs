@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Hooks {#Hooks}
-*Defined in [fuchsia.hardware.ax88179/hooks.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/ethernet/drivers/asix-88179/hooks.test.fidl#7)*
+*Defined in [fuchsia.hardware.ax88179/hooks.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/ethernet/drivers/asix-88179/hooks.test.fidl#11)*
 
 <p>Test helper for asix-88179-function to explicitly control online.</p>
 

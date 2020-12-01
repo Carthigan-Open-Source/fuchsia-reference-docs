@@ -112,7 +112,7 @@
 
 
 ## TicTacToe {#TicTacToe}
-*Defined in [fuchsia.examples/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/examples/fidl/fuchsia.examples/types.test.fidl#66)*
+*Defined in [fuchsia.examples/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/examples/fidl/fuchsia.examples/types.test.fidl#94)*
 
 
 ### MakeMove {#fuchsia.examples/TicTacToe.MakeMove}
@@ -184,7 +184,7 @@
 ## **STRUCTS**
 
 ### Color {#Color}
-*Defined in [fuchsia.examples/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/examples/fidl/fuchsia.examples/types.test.fidl#36)*
+*Defined in [fuchsia.examples/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/examples/fidl/fuchsia.examples/types.test.fidl#56)*
 
 
 
@@ -207,7 +207,7 @@
 </table>
 
 ### GameState {#GameState}
-*Defined in [fuchsia.examples/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/examples/fidl/fuchsia.examples/types.test.fidl#59)*
+*Defined in [fuchsia.examples/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/examples/fidl/fuchsia.examples/types.test.fidl#87)*
 
 
 
@@ -219,10 +219,32 @@
 
 ## **ENUMS**
 
+### FlexibleLocationType {#FlexibleLocationType}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.examples/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/examples/fidl/fuchsia.examples/types.test.fidl#48)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="FlexibleLocationType.MUSEUM">
+            <td><code>MUSEUM</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr><tr id="FlexibleLocationType.AIRPORT">
+            <td><code>AIRPORT</code></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr><tr id="FlexibleLocationType.RESTAURANT">
+            <td><code>RESTAURANT</code></td>
+            <td><code>3</code></td>
+            <td></td>
+        </tr></table>
+
 ### LocationType {#LocationType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.examples/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/examples/fidl/fuchsia.examples/types.test.fidl#28)*
+*Defined in [fuchsia.examples/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/examples/fidl/fuchsia.examples/types.test.fidl#38)*
 
 
 
@@ -248,7 +270,7 @@ Type: <code>uint32</code>
 ### User {#User}
 
 
-*Defined in [fuchsia.examples/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/examples/fidl/fuchsia.examples/types.test.fidl#51)*
+*Defined in [fuchsia.examples/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/examples/fidl/fuchsia.examples/types.test.fidl#79)*
 
 
 
@@ -281,8 +303,33 @@ Type: <code>uint32</code>
 
 ## **UNIONS**
 
+### FlexibleJsonValue {#FlexibleJsonValue}
+*Defined in [fuchsia.examples/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/examples/fidl/fuchsia.examples/types.test.fidl#71)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="FlexibleJsonValue.">
+            <td><code></code></td>
+            <td>
+                <code></code>
+            </td>
+            <td></td>
+        </tr><tr id="FlexibleJsonValue.int_value">
+            <td><code>int_value</code></td>
+            <td>
+                <code>int32</code>
+            </td>
+            <td></td>
+        </tr><tr id="FlexibleJsonValue.string_value">
+            <td><code>string_value</code></td>
+            <td>
+                <code>string[32]</code>
+            </td>
+            <td></td>
+        </tr></table>
+
 ### JsonValue {#JsonValue}
-*Defined in [fuchsia.examples/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/examples/fidl/fuchsia.examples/types.test.fidl#43)*
+*Defined in [fuchsia.examples/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/examples/fidl/fuchsia.examples/types.test.fidl#63)*
 
 
 <table>
@@ -327,6 +374,28 @@ Type: <code>uint16</code>
             <td>2</td>
             <td></td>
         </tr><tr id="FileMode.EXECUTE">
+            <td>EXECUTE</td>
+            <td>4</td>
+            <td></td>
+        </tr></table>
+
+### FlexibleFileMode {#FlexibleFileMode}
+Type: <code>uint16</code>
+
+*Defined in [fuchsia.examples/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/examples/fidl/fuchsia.examples/types.test.fidl#30)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="FlexibleFileMode.READ">
+            <td>READ</td>
+            <td>1</td>
+            <td></td>
+        </tr><tr id="FlexibleFileMode.WRITE">
+            <td>WRITE</td>
+            <td>2</td>
+            <td></td>
+        </tr><tr id="FlexibleFileMode.EXECUTE">
             <td>EXECUTE</td>
             <td>4</td>
             <td></td>
