@@ -178,14 +178,14 @@
         </tr><tr id="BandInfo.ht_caps">
             <td><code>ht_caps</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.wlan.mlme/'>fuchsia.wlan.mlme</a>/<a class='link' href='../fuchsia.wlan.mlme/#HtCapabilities'>HtCapabilities</a>?</code>
+                <code><a class='link' href='../fuchsia.wlan.internal/'>fuchsia.wlan.internal</a>/<a class='link' href='../fuchsia.wlan.internal/#HtCapabilities'>HtCapabilities</a>?</code>
             </td>
             <td></td>
             <td>No default</td>
         </tr><tr id="BandInfo.vht_caps">
             <td><code>vht_caps</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.wlan.mlme/'>fuchsia.wlan.mlme</a>/<a class='link' href='../fuchsia.wlan.mlme/#VhtCapabilities'>VhtCapabilities</a>?</code>
+                <code><a class='link' href='../fuchsia.wlan.internal/'>fuchsia.wlan.internal</a>/<a class='link' href='../fuchsia.wlan.internal/#VhtCapabilities'>VhtCapabilities</a>?</code>
             </td>
             <td></td>
             <td>No default</td>

@@ -1964,6 +1964,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.wlan.internal/index">fuchsia.wlan.internal</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.wlan.mesh/index">fuchsia.wlan.mesh</a></td>
     <td></td>
 </tr>
