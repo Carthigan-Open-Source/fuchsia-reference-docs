@@ -174,7 +174,7 @@
 </tr>
 <tr>
     <td><a href="fuchsia.component.internal/index">fuchsia.component.internal</a></td>
-    <td></td>
+    <td> The FIDL representation of the component ID Index.</td>
 </tr>
 <tr>
     <td><a href="fuchsia.component.runner/index">fuchsia.component.runner</a></td>
