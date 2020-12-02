@@ -2,6 +2,9 @@
 
 # fuchsia.component.internal
 
+<p>The FIDL representation of the component ID Index.</p>
+<p>See (component ID index)[//docs/development/components/component_id_index.md]
+for documentation on the schema.</p>
 
 
 
@@ -196,6 +199,47 @@ directory.</p>
             <td></td>
         </tr></table>
 
+### AppmgrMoniker {#AppmgrMoniker}
+
+
+*Defined in [fuchsia.component.internal/component_id_index.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component.internal/component_id_index.fidl#42)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="AppmgrMoniker.url">
+            <td>1</td>
+            <td><code>url</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.sys/'>fuchsia.sys</a>/<a class='link' href='../fuchsia.sys/#component_url'>component_url</a></code>
+            </td>
+            <td><p>The component's URL.</p>
+</td>
+        </tr><tr id="AppmgrMoniker.realm_path">
+            <td>2</td>
+            <td><code>realm_path</code></td>
+            <td>
+                <code><a class='link' href='#AppmgrRealmPath'>AppmgrRealmPath</a></code>
+            </td>
+            <td><p>The path to the appmgr realm where the component runs.</p>
+</td>
+        </tr><tr id="AppmgrMoniker.transitional_realm_paths">
+            <td>3</td>
+            <td><code>transitional_realm_paths</code></td>
+            <td>
+                <code>vector&lt;vector&lt;string&gt;&gt;[64]</code>
+            </td>
+            <td><p>The component instance's previous realm paths. <code>appmgr</code> will consider
+these realms in addition to <code>realm_path</code>. This feature is useful when
+moving a component to a new <code>realm_path</code>, but still needing to retain the
+previous realm paths. For example, this feature can be used when a
+component ID index change and the realm path code change cannot be
+submitted atomically.</p>
+<p>Optional.</p>
+</td>
+        </tr></table>
+
 ### CapabilityAllowlistEntry {#CapabilityAllowlistEntry}
 
 
@@ -254,6 +298,38 @@ capability.</p>
                 <code>vector&lt;<a class='link' href='#CapabilityAllowlistEntry'>CapabilityAllowlistEntry</a>&gt;[128]</code>
             </td>
             <td></td>
+        </tr></table>
+
+### ComponentIdIndex {#ComponentIdIndex}
+
+
+*Defined in [fuchsia.component.internal/component_id_index.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component.internal/component_id_index.fidl#20)*
+
+<p>Top-level type describing the component ID index.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="ComponentIdIndex.appmgr_restrict_isolated_persistent_storage">
+            <td>1</td>
+            <td><code>appmgr_restrict_isolated_persistent_storage</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>If <code>true</code>, <code>appmgr</code> requires components which use
+<code>isolated-persistent-storage</code> to list their instance in the index.
+Otherwise, they fail to run.  Note that this flag is only used by appmgr,
+and is ignored by component_manager.</p>
+</td>
+        </tr><tr id="ComponentIdIndex.instances">
+            <td>2</td>
+            <td><code>instances</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#InstanceIdEntry'>InstanceIdEntry</a>&gt;[1024]</code>
+            </td>
+            <td><p>A list of component ID instance entries.</p>
+<p>Required, but may be empty.</p>
+</td>
         </tr></table>
 
 ### Config {#Config}
@@ -362,6 +438,34 @@ outgoing directory. If no value is set, this defaults to NONE.</p>
             <td><p>URL of the root component to launch. This field is used if the no URL
 is passed to component manager. If value is passed in both places, then
 an error is raised.</p>
+</td>
+        </tr></table>
+
+### InstanceIdEntry {#InstanceIdEntry}
+
+
+*Defined in [fuchsia.component.internal/component_id_index.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component.internal/component_id_index.fidl#33)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="InstanceIdEntry.instance_id">
+            <td>1</td>
+            <td><code>instance_id</code></td>
+            <td>
+                <code><a class='link' href='#InstanceId'>InstanceId</a></code>
+            </td>
+            <td><p>A 256-bit identifier encoded in base64 which is unique across all other
+instance IDs in the index.</p>
+</td>
+        </tr><tr id="InstanceIdEntry.appmgr_moniker">
+            <td>2</td>
+            <td><code>appmgr_moniker</code></td>
+            <td>
+                <code><a class='link' href='#AppmgrMoniker'>AppmgrMoniker</a></code>
+            </td>
+            <td><p>A moniker identifying a component instance which is associated with <code>instance_id</code>.</p>
 </td>
         </tr></table>
 
@@ -503,4 +607,21 @@ This value is currently set arbitrarily.</p>
 </table>
 
 
+
+## **TYPE ALIASES**
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="AppmgrRealmPath">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component.internal/component_id_index.fidl#17">AppmgrRealmPath</a></td>
+            <td>
+                <code>vector</code>[<code>256</code>]</td>
+            <td><p>The path to the appmgr realm where the component runs.</p>
+</td>
+        </tr><tr id="InstanceId">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component.internal/component_id_index.fidl#15">InstanceId</a></td>
+            <td>
+                <code>string</code>[<code>64</code>]</td>
+            <td><p>256 bits encoded in lower-cased base64 (64 chars).</p>
+</td>
+        </tr></table>
 
