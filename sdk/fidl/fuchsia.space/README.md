@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Manager {#Manager}
-*Defined in [fuchsia.space/space.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.space/space.fidl#12)*
+*Defined in [fuchsia.space/space.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.space/space.fidl#17)*
 
 
 ### Gc {#fuchsia.space/Manager.Gc}
@@ -34,7 +34,7 @@
 ## **STRUCTS**
 
 ### Manager_Gc_Response {#Manager_Gc_Response}
-*Defined in [fuchsia.space/space.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.space/space.fidl#14)*
+*Defined in [fuchsia.space/space.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.space/space.fidl#19)*
 
 
 
@@ -58,6 +58,14 @@ Type: <code>uint32</code>
             <td><code>INTERNAL</code></td>
             <td><code>1</code></td>
             <td></td>
+        </tr><tr id="ErrorCode.PENDING_COMMIT">
+            <td><code>PENDING_COMMIT</code></td>
+            <td><code>2</code></td>
+            <td><p>The system is in the process of being updated, and the current system version has not yet
+been committed. GC is blocked to protect the blobs required by the previous system version.
+Consumers may use <a class='link' href='../fuchsia.update/'>fuchsia.update</a>/<a class='link' href='../fuchsia.update/#CommitStatusProvider.IsCurrentSystemCommitted'>CommitStatusProvider.IsCurrentSystemCommitted</a> to track
+when the commit completes.</p>
+</td>
         </tr></table>
 
 
@@ -67,7 +75,7 @@ Type: <code>uint32</code>
 ## **UNIONS**
 
 ### Manager_Gc_Result {#Manager_Gc_Result}
-*Defined in [fuchsia.space/space.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.space/space.fidl#14)*
+*Defined in [fuchsia.space/space.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.space/space.fidl#19)*
 
 
 <table>
