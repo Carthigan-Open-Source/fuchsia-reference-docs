@@ -1984,6 +1984,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.wlan.product.deprecatedclient/index">fuchsia.wlan.product.deprecatedclient</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.wlan.product.deprecatedconfiguration/index">fuchsia.wlan.product.deprecatedconfiguration</a></td>
     <td></td>
 </tr>

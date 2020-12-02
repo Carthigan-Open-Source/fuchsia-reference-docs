@@ -975,6 +975,8 @@ toc:
     path: /reference/fidl/fuchsia.wlan.mlme
   - title: fuchsia.wlan.policy
     path: /reference/fidl/fuchsia.wlan.policy
+  - title: fuchsia.wlan.product.deprecatedclient
+    path: /reference/fidl/fuchsia.wlan.product.deprecatedclient
   - title: fuchsia.wlan.product.deprecatedconfiguration
     path: /reference/fidl/fuchsia.wlan.product.deprecatedconfiguration
   - title: fuchsia.wlan.service
