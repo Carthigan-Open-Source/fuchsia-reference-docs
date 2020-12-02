@@ -445,7 +445,7 @@ security requirements of Secure Connections Only mode will be disconnected.</p>
     <tr>
             <td><code>local_name</code></td>
             <td>
-                <code>string</code>
+                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#DeviceName'>DeviceName</a></code>
             </td>
         </tr></table>
 

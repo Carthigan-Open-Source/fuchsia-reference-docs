@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Io1Harness {#Io1Harness}
-*Defined in [fuchsia.io.test/io.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io.test/io.test.fidl#92)*
+*Defined in [fuchsia.io.test/io.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io.test/io.test.fidl#95)*
 
 
 ### GetConfig {#fuchsia.io.test/Io1Harness.GetConfig}
@@ -136,7 +136,7 @@ then delete this method.</p>
 
 
 ## Io2Harness {#Io2Harness}
-*Defined in [fuchsia.io.test/io.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io.test/io.test.fidl#142)*
+*Defined in [fuchsia.io.test/io.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io.test/io.test.fidl#145)*
 
 <p>Stub harness api for the io2.fidl protocol.
 TODO(fxbug.dev/46082): Add separate io2 test harness api once we come up with a
@@ -185,7 +185,7 @@ and directory entires should be read-only.</p>
 ### Directory {#Directory}
 
 
-*Defined in [fuchsia.io.test/io.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io.test/io.test.fidl#56)*
+*Defined in [fuchsia.io.test/io.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io.test/io.test.fidl#59)*
 
 
 
@@ -220,7 +220,7 @@ and directory entires should be read-only.</p>
 ### File {#File}
 
 
-*Defined in [fuchsia.io.test/io.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io.test/io.test.fidl#67)*
+*Defined in [fuchsia.io.test/io.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io.test/io.test.fidl#70)*
 
 
 
@@ -300,7 +300,7 @@ support mutation.</p>
             <td>
                 <code>bool</code>
             </td>
-            <td><p>The exec rights is not supported.</p>
+            <td><p>The exec right is not supported.</p>
 </td>
         </tr><tr id="Io1Config.no_vmofile">
             <td>4</td>
@@ -318,12 +318,20 @@ support mutation.</p>
             </td>
             <td><p>Remote directories are not supported.</p>
 </td>
+        </tr><tr id="Io1Config.no_admin">
+            <td>6</td>
+            <td><code>no_admin</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>The admin right is not supported.</p>
+</td>
         </tr></table>
 
 ### VmoFile {#VmoFile}
 
 
-*Defined in [fuchsia.io.test/io.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io.test/io.test.fidl#76)*
+*Defined in [fuchsia.io.test/io.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io.test/io.test.fidl#79)*
 
 
 
@@ -358,7 +366,7 @@ support mutation.</p>
 ## **UNIONS**
 
 ### DirectoryEntry {#DirectoryEntry}
-*Defined in [fuchsia.io.test/io.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io.test/io.test.fidl#85)*
+*Defined in [fuchsia.io.test/io.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io.test/io.test.fidl#88)*
 
 
 <table>

@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## AbsoluteVolumeHandler {#AbsoluteVolumeHandler}
-*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#31)*
+*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#32)*
 
 <p>Handler for absolute volume requests from a remote peer. See AVRCP v 1.6.2 section 6.13.2.
 Absolute volume is represented as a percentage using one byte with the most significant bit
@@ -85,7 +85,7 @@ Returns the actual volume set locally by the handler.</p>
         </tr></table>
 
 ## Controller {#Controller}
-*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#53)*
+*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#54)*
 
 <p>Client wrapper for local controller (CT) -&gt; remote target (TG) AVCTP connections between devices.
 A client is high level construct and does not represent a connection with a device.
@@ -361,7 +361,7 @@ that were successfully set on the remote target.</p>
         </tr></table>
 
 ## PeerManager {#PeerManager}
-*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#10)*
+*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#11)*
 
 
 ### GetControllerForTarget {#fuchsia.bluetooth.avrcp/PeerManager.GetControllerForTarget}
@@ -377,7 +377,7 @@ switches.</p>
     <tr>
             <td><code>peer_id</code></td>
             <td>
-                <code>string</code>
+                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#PeerIdString'>PeerIdString</a></code>
             </td>
         </tr><tr>
             <td><code>client</code></td>
@@ -763,7 +763,7 @@ identification created, assigned, or used by MediaSession or any other API surfa
 </table>
 
 ### Controller_GetMediaAttributes_Response {#Controller_GetMediaAttributes_Response}
-*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#72)*
+*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#73)*
 
 
 
@@ -779,7 +779,7 @@ identification created, assigned, or used by MediaSession or any other API surfa
 </table>
 
 ### Controller_GetPlayStatus_Response {#Controller_GetPlayStatus_Response}
-*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#75)*
+*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#76)*
 
 
 
@@ -795,7 +795,7 @@ identification created, assigned, or used by MediaSession or any other API surfa
 </table>
 
 ### Controller_GetPlayerApplicationSettings_Response {#Controller_GetPlayerApplicationSettings_Response}
-*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#58)*
+*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#59)*
 
 
 
@@ -811,7 +811,7 @@ identification created, assigned, or used by MediaSession or any other API surfa
 </table>
 
 ### Controller_InformBatteryStatus_Response {#Controller_InformBatteryStatus_Response}
-*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#83)*
+*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#84)*
 
 
 
@@ -820,7 +820,7 @@ identification created, assigned, or used by MediaSession or any other API surfa
 </table>
 
 ### Controller_SendCommand_Response {#Controller_SendCommand_Response}
-*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#113)*
+*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#114)*
 
 
 
@@ -829,7 +829,7 @@ identification created, assigned, or used by MediaSession or any other API surfa
 </table>
 
 ### Controller_SetAbsoluteVolume_Response {#Controller_SetAbsoluteVolume_Response}
-*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#80)*
+*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#81)*
 
 
 
@@ -845,7 +845,7 @@ identification created, assigned, or used by MediaSession or any other API surfa
 </table>
 
 ### Controller_SetAddressedPlayer_Response {#Controller_SetAddressedPlayer_Response}
-*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#110)*
+*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#111)*
 
 
 
@@ -854,7 +854,7 @@ identification created, assigned, or used by MediaSession or any other API surfa
 </table>
 
 ### Controller_SetPlayerApplicationSettings_Response {#Controller_SetPlayerApplicationSettings_Response}
-*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#67)*
+*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#68)*
 
 
 
@@ -894,7 +894,7 @@ identification created, assigned, or used by MediaSession or any other API surfa
 </table>
 
 ### PeerManager_GetControllerForTarget_Response {#PeerManager_GetControllerForTarget_Response}
-*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#15)*
+*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#16)*
 
 
 
@@ -903,7 +903,7 @@ identification created, assigned, or used by MediaSession or any other API surfa
 </table>
 
 ### PeerManager_RegisterTargetHandler_Response {#PeerManager_RegisterTargetHandler_Response}
-*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#24)*
+*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#25)*
 
 
 
@@ -912,7 +912,7 @@ identification created, assigned, or used by MediaSession or any other API surfa
 </table>
 
 ### PeerManager_SetAbsoluteVolumeHandler_Response {#PeerManager_SetAbsoluteVolumeHandler_Response}
-*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#20)*
+*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#21)*
 
 
 
@@ -2081,7 +2081,7 @@ Mandatory, the TG must respond with a PlaybackStatus.</p>
 ## **UNIONS**
 
 ### Controller_GetMediaAttributes_Result {#Controller_GetMediaAttributes_Result}
-*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#72)*
+*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#73)*
 
 
 <table>
@@ -2100,7 +2100,7 @@ Mandatory, the TG must respond with a PlaybackStatus.</p>
         </tr></table>
 
 ### Controller_GetPlayStatus_Result {#Controller_GetPlayStatus_Result}
-*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#75)*
+*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#76)*
 
 
 <table>
@@ -2119,7 +2119,7 @@ Mandatory, the TG must respond with a PlaybackStatus.</p>
         </tr></table>
 
 ### Controller_GetPlayerApplicationSettings_Result {#Controller_GetPlayerApplicationSettings_Result}
-*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#58)*
+*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#59)*
 
 
 <table>
@@ -2138,7 +2138,7 @@ Mandatory, the TG must respond with a PlaybackStatus.</p>
         </tr></table>
 
 ### Controller_InformBatteryStatus_Result {#Controller_InformBatteryStatus_Result}
-*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#83)*
+*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#84)*
 
 
 <table>
@@ -2157,7 +2157,7 @@ Mandatory, the TG must respond with a PlaybackStatus.</p>
         </tr></table>
 
 ### Controller_SendCommand_Result {#Controller_SendCommand_Result}
-*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#113)*
+*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#114)*
 
 
 <table>
@@ -2176,7 +2176,7 @@ Mandatory, the TG must respond with a PlaybackStatus.</p>
         </tr></table>
 
 ### Controller_SetAbsoluteVolume_Result {#Controller_SetAbsoluteVolume_Result}
-*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#80)*
+*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#81)*
 
 
 <table>
@@ -2195,7 +2195,7 @@ Mandatory, the TG must respond with a PlaybackStatus.</p>
         </tr></table>
 
 ### Controller_SetAddressedPlayer_Result {#Controller_SetAddressedPlayer_Result}
-*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#110)*
+*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#111)*
 
 
 <table>
@@ -2214,7 +2214,7 @@ Mandatory, the TG must respond with a PlaybackStatus.</p>
         </tr></table>
 
 ### Controller_SetPlayerApplicationSettings_Result {#Controller_SetPlayerApplicationSettings_Result}
-*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#67)*
+*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#68)*
 
 
 <table>
@@ -2233,7 +2233,7 @@ Mandatory, the TG must respond with a PlaybackStatus.</p>
         </tr></table>
 
 ### PeerManager_GetControllerForTarget_Result {#PeerManager_GetControllerForTarget_Result}
-*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#15)*
+*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#16)*
 
 
 <table>
@@ -2252,7 +2252,7 @@ Mandatory, the TG must respond with a PlaybackStatus.</p>
         </tr></table>
 
 ### PeerManager_RegisterTargetHandler_Result {#PeerManager_RegisterTargetHandler_Result}
-*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#24)*
+*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#25)*
 
 
 <table>
@@ -2271,7 +2271,7 @@ Mandatory, the TG must respond with a PlaybackStatus.</p>
         </tr></table>
 
 ### PeerManager_SetAbsoluteVolumeHandler_Result {#PeerManager_SetAbsoluteVolumeHandler_Result}
-*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#20)*
+*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#21)*
 
 
 <table>

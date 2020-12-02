@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Snoop {#Snoop}
-*Defined in [fuchsia.bluetooth.snoop/snooper.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.snoop/snooper.fidl#48)*
+*Defined in [fuchsia.bluetooth.snoop/snooper.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.snoop/snooper.fidl#49)*
 
 <p>Interface to receive packets recorded as received or transmitted for a Bluetooth host.
 Packets are received by the client as datagrams through the fidl channel as <code>OnPacket</code>
@@ -25,7 +25,7 @@ events.</p>
     <tr>
             <td><code>host_device</code></td>
             <td>
-                <code>string</code>
+                <code>string[255]</code>
             </td>
         </tr><tr>
             <td><code>packet</code></td>
@@ -59,7 +59,7 @@ always return an error.
         </tr><tr>
             <td><code>host_device</code></td>
             <td>
-                <code>string?</code>
+                <code>string[255]?</code>
             </td>
         </tr></table>
 
@@ -79,7 +79,7 @@ always return an error.
 ## **STRUCTS**
 
 ### SnoopPacket {#SnoopPacket}
-*Defined in [fuchsia.bluetooth.snoop/snooper.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.snoop/snooper.fidl#31)*
+*Defined in [fuchsia.bluetooth.snoop/snooper.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.snoop/snooper.fidl#32)*
 
 
 
@@ -128,7 +128,7 @@ by the host system.</p>
 </table>
 
 ### Timestamp {#Timestamp}
-*Defined in [fuchsia.bluetooth.snoop/snooper.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.snoop/snooper.fidl#10)*
+*Defined in [fuchsia.bluetooth.snoop/snooper.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.snoop/snooper.fidl#11)*
 
 <p>Timestamp represents the number of seconds and nanoseconds since the Unix epoch.</p>
 
@@ -163,7 +163,7 @@ A client or server should reject such data as malformed.</p>
 ### PacketType {#PacketType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.bluetooth.snoop/snooper.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.snoop/snooper.fidl#22)*
+*Defined in [fuchsia.bluetooth.snoop/snooper.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.snoop/snooper.fidl#23)*
 
 <p>Messages coming through the Host Controller Interface can be one of three types.</p>
 

@@ -2117,6 +2117,14 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="test.pkg.reflector/index">test.pkg.reflector</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="test.pkg.thinger/index">test.pkg.thinger</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="test.placeholders/index">test.placeholders</a></td>
     <td></td>
 </tr>

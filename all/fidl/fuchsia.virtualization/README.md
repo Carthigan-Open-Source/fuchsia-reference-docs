@@ -102,6 +102,31 @@ determined by each guest.</p>
             </td>
         </tr></table>
 
+## GuestConfigProvider {#GuestConfigProvider}
+*Defined in [fuchsia.virtualization/guest_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization/guest_config.fidl#163)*
+
+<p>Protocol to provide a guest's configuration.</p>
+
+### Get {#fuchsia.virtualization/GuestConfigProvider.Get}
+
+<p>Get the |guest_config|.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>guest_config</code></td>
+            <td>
+                <code><a class='link' href='#GuestConfig'>GuestConfig</a></code>
+            </td>
+        </tr></table>
+
 ## GuestVsockAcceptor {#GuestVsockAcceptor}
 *Defined in [fuchsia.virtualization/vsock.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization/vsock.fidl#20)*
 
@@ -385,29 +410,6 @@ port and to manage dynamic port allocation for outbound connections.</p>
             </td>
         </tr></table>
 
-## LaunchInfoProvider {#LaunchInfoProvider}
-*Defined in [fuchsia.virtualization/launch_info.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization/launch_info.fidl#66)*
-
-
-### Get {#fuchsia.virtualization/LaunchInfoProvider.Get}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>launch_info</code></td>
-            <td>
-                <code><a class='link' href='#LaunchInfo'>LaunchInfo</a></code>
-            </td>
-        </tr></table>
-
 ## Manager {#Manager}
 *Defined in [fuchsia.virtualization/manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization/manager.fidl#29)*
 
@@ -480,7 +482,7 @@ naming resources and dumping debug info.</p>
         </tr></table>
 
 ## Realm {#Realm}
-*Defined in [fuchsia.virtualization/realm.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization/realm.fidl#7)*
+*Defined in [fuchsia.virtualization/realm.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization/realm.fidl#9)*
 
 
 ### ConnectToBalloon {#fuchsia.virtualization/Realm.ConnectToBalloon}
@@ -553,9 +555,19 @@ instance is returned so that it can be uniquely identified.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>launch_info</code></td>
+            <td><code>url</code></td>
             <td>
-                <code><a class='link' href='#LaunchInfo'>LaunchInfo</a></code>
+                <code><a class='link' href='../fuchsia.sys/'>fuchsia.sys</a>/<a class='link' href='../fuchsia.sys/#component_url'>component_url</a></code>
+            </td>
+        </tr><tr>
+            <td><code>label</code></td>
+            <td>
+                <code>string?</code>
+            </td>
+        </tr><tr>
+            <td><code>guest_config</code></td>
+            <td>
+                <code><a class='link' href='#GuestConfig'>GuestConfig</a></code>
             </td>
         </tr><tr>
             <td><code>controller</code></td>
@@ -596,9 +608,9 @@ instance is returned so that it can be uniquely identified.</p>
         </tr></table>
 
 ## WaylandDispatcher {#WaylandDispatcher}
-*Defined in [fuchsia.virtualization/launch_info.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization/launch_info.fidl#11)*
+*Defined in [fuchsia.virtualization/guest_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization/guest_config.fidl#81)*
 
-<p>An interface that will receive channels for Wayland connections.</p>
+<p>Protocol to receive channels for Wayland connections.</p>
 
 ### OnNewConnection {#fuchsia.virtualization/WaylandDispatcher.OnNewConnection}
 
@@ -627,7 +639,7 @@ contain 1 or more complete Wayland messages.</p>
 ## **STRUCTS**
 
 ### BlockSpec {#BlockSpec}
-*Defined in [fuchsia.virtualization/guest_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization/guest_config.fidl#38)*
+*Defined in [fuchsia.virtualization/guest_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization/guest_config.fidl#64)*
 
 <p>Properties describing a block device.</p>
 
@@ -728,59 +740,8 @@ or, if it was the null, the <code>url</code></p>
         </tr>
 </table>
 
-### LaunchInfo {#LaunchInfo}
-*Defined in [fuchsia.virtualization/launch_info.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization/launch_info.fidl#44)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="LaunchInfo.url">
-            <td><code>url</code></td>
-            <td>
-                <code>string</code>
-            </td>
-            <td><p>The URL of the package to launch.</p>
-</td>
-            <td>No default</td>
-        </tr><tr id="LaunchInfo.label">
-            <td><code>label</code></td>
-            <td>
-                <code>string?</code>
-            </td>
-            <td><p>A diagnostic string to associate with this instance.</p>
-</td>
-            <td>No default</td>
-        </tr><tr id="LaunchInfo.guest_config">
-            <td><code>guest_config</code></td>
-            <td>
-                <code><a class='link' href='#GuestConfig'>GuestConfig</a></code>
-            </td>
-            <td><p>Configuration that will be passed to the VMM when launching the guest.</p>
-</td>
-            <td>No default</td>
-        </tr><tr id="LaunchInfo.wayland_device">
-            <td><code>wayland_device</code></td>
-            <td>
-                <code><a class='link' href='#WaylandDevice'>WaylandDevice</a>?</code>
-            </td>
-            <td><p>An optional virtio_wl device.</p>
-<p>If not provided, no virtio_wl device will be created by the VMM.</p>
-</td>
-            <td>No default</td>
-        </tr><tr id="LaunchInfo.magma_device">
-            <td><code>magma_device</code></td>
-            <td>
-                <code><a class='link' href='#MagmaDevice'>MagmaDevice</a>?</code>
-            </td>
-            <td><p>An optional virtio_magma device.</p>
-<p>If not provided, no virtio_magma device will be created by the VMM.</p>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### MagmaDevice {#MagmaDevice}
-*Defined in [fuchsia.virtualization/launch_info.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization/launch_info.fidl#36)*
+*Defined in [fuchsia.virtualization/guest_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization/guest_config.fidl#106)*
 
 <p>Properties describing a virtio_magma device.</p>
 
@@ -824,37 +785,41 @@ buffers.</p>
 </table>
 
 ### MemorySpec {#MemorySpec}
-*Defined in [fuchsia.virtualization/guest_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization/guest_config.fidl#65)*
+*Defined in [fuchsia.virtualization/guest_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization/guest_config.fidl#36)*
 
+<p>Properties describing a region of guest physical address space.</p>
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MemorySpec.base">
             <td><code>base</code></td>
             <td>
-                <code>uint64</code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#gpaddr'>gpaddr</a></code>
             </td>
-            <td></td>
+            <td><p>Base address of a region of guest physical address space.</p>
+</td>
             <td>No default</td>
         </tr><tr id="MemorySpec.size">
             <td><code>size</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td><p>Size of a region of guest physical address space.</p>
+</td>
             <td>No default</td>
         </tr><tr id="MemorySpec.policy">
             <td><code>policy</code></td>
             <td>
                 <code><a class='link' href='#MemoryPolicy'>MemoryPolicy</a></code>
             </td>
-            <td></td>
+            <td><p>Memory policy of a region of guest physical address space.</p>
+</td>
             <td>No default</td>
         </tr>
 </table>
 
 ### NetSpec {#NetSpec}
-*Defined in [fuchsia.virtualization/guest_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization/guest_config.fidl#71)*
+*Defined in [fuchsia.virtualization/guest_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization/guest_config.fidl#75)*
 
 
 
@@ -870,7 +835,7 @@ buffers.</p>
 </table>
 
 ### WaylandDevice {#WaylandDevice}
-*Defined in [fuchsia.virtualization/launch_info.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization/launch_info.fidl#24)*
+*Defined in [fuchsia.virtualization/guest_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization/guest_config.fidl#94)*
 
 <p>Properties describing a virtio_wl device.</p>
 
@@ -904,7 +869,7 @@ buffers.</p>
 ### BlockFormat {#BlockFormat}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.virtualization/guest_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization/guest_config.fidl#30)*
+*Defined in [fuchsia.virtualization/guest_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization/guest_config.fidl#56)*
 
 <p>Data format of the file backing a block device.</p>
 
@@ -925,7 +890,7 @@ Type: <code>uint32</code>
 ### BlockMode {#BlockMode}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.virtualization/guest_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization/guest_config.fidl#20)*
+*Defined in [fuchsia.virtualization/guest_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization/guest_config.fidl#46)*
 
 <p>Mode of the file backing a block device.</p>
 
@@ -951,8 +916,9 @@ Type: <code>uint32</code>
 ### KernelType {#KernelType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.virtualization/guest_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization/guest_config.fidl#49)*
+*Defined in [fuchsia.virtualization/guest_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization/guest_config.fidl#18)*
 
+<p>Type of kernel used by a guest.</p>
 
 
 <table>
@@ -969,27 +935,28 @@ Type: <code>uint32</code>
 ### MemoryPolicy {#MemoryPolicy}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.virtualization/guest_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization/guest_config.fidl#54)*
+*Defined in [fuchsia.virtualization/guest_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization/guest_config.fidl#24)*
 
+<p>Memory policy for a MemorySpec.</p>
 
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="MemoryPolicy.GUEST_CACHED">
             <td><code>GUEST_CACHED</code></td>
             <td><code>0</code></td>
-            <td><p>Map a VMO as cached memory into the guest physical address space.</p>
+            <td><p>Map a VMO as cached memory into a guest physical address space.</p>
 </td>
         </tr><tr id="MemoryPolicy.HOST_CACHED">
             <td><code>HOST_CACHED</code></td>
             <td><code>1</code></td>
             <td><p>Map a VMO with 1:1 correspondence with host memory as cached memory into
-the guest physical address space.</p>
+a guest physical address space.</p>
 </td>
         </tr><tr id="MemoryPolicy.HOST_DEVICE">
             <td><code>HOST_DEVICE</code></td>
             <td><code>2</code></td>
             <td><p>Map a VMO with 1:1 correspondence with host memory as device memory into
-the guest physical address space.</p>
+a guest physical address space.</p>
 </td>
         </tr></table>
 
@@ -1000,7 +967,7 @@ the guest physical address space.</p>
 ### GuestConfig {#GuestConfig}
 
 
-*Defined in [fuchsia.virtualization/guest_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization/guest_config.fidl#76)*
+*Defined in [fuchsia.virtualization/guest_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization/guest_config.fidl#115)*
 
 <p>The configuration required to start up a guest.</p>
 
@@ -1029,7 +996,8 @@ the guest physical address space.</p>
             <td>
                 <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#File'>File</a></code>
             </td>
-            <td><p>File to load the initial RAM disk from. Cannot be changed from the command-line.</p>
+            <td><p>File to load the initial RAM disk from. Cannot be changed from the
+command-line.</p>
 </td>
         </tr><tr id="GuestConfig.dtb_overlay">
             <td>4</td>
@@ -1037,24 +1005,24 @@ the guest physical address space.</p>
             <td>
                 <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#File'>File</a></code>
             </td>
-            <td><p>File to load the dtb overlay for a Linux kernel from. Cannot be changed from the
-command-line.</p>
+            <td><p>File to load the dtb overlay for a Linux kernel from. Cannot be changed
+from the command-line.</p>
 </td>
         </tr><tr id="GuestConfig.cmdline">
             <td>5</td>
             <td><code>cmdline</code></td>
             <td>
-                <code>string[1024]</code>
+                <code>string</code>
             </td>
-            <td><p>The command to start the client with.</p>
+            <td><p>Kernel command-line to use. Cannot be changed from the command-line.</p>
 </td>
         </tr><tr id="GuestConfig.cmdline_add">
             <td>6</td>
             <td><code>cmdline_add</code></td>
             <td>
-                <code>vector&lt;string&gt;[64]</code>
+                <code>vector&lt;string&gt;</code>
             </td>
-            <td><p>Any additional arguments to add to the cmdline.</p>
+            <td><p>Additional kernel command-lines to append to the main command-line.</p>
 </td>
         </tr><tr id="GuestConfig.cpus">
             <td>7</td>
@@ -1062,7 +1030,7 @@ command-line.</p>
             <td>
                 <code>uint8</code>
             </td>
-            <td><p>The number of CPUs to provide to the guest.</p>
+            <td><p>The number of CPUs to provide to a guest.</p>
 </td>
         </tr><tr id="GuestConfig.memory">
             <td>8</td>
@@ -1070,34 +1038,51 @@ command-line.</p>
             <td>
                 <code>vector&lt;<a class='link' href='#MemorySpec'>MemorySpec</a>&gt;[32]</code>
             </td>
-            <td><p>The layout of memory to be mapped into the guest.</p>
-</td>
-        </tr><tr id="GuestConfig.block_devices">
-            <td>9</td>
-            <td><code>block_devices</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#BlockSpec'>BlockSpec</a>&gt;[32]</code>
-            </td>
-            <td><p>A list of block devices to give the guest. Cannot be changed from the command-line.</p>
-</td>
-        </tr><tr id="GuestConfig.net_devices">
-            <td>10</td>
-            <td><code>net_devices</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#NetSpec'>NetSpec</a>&gt;[32]</code>
-            </td>
-            <td><p>A list of specifications for network devices.</p>
+            <td><p>The layout of memory to be mapped into a guest.</p>
 </td>
         </tr><tr id="GuestConfig.interrupts">
-            <td>11</td>
+            <td>9</td>
             <td><code>interrupts</code></td>
             <td>
                 <code>vector&lt;uint32&gt;[128]</code>
             </td>
             <td><p>A list of physical interrupts to bind to.</p>
 </td>
-        </tr><tr id="GuestConfig.default_net">
+        </tr><tr id="GuestConfig.block_devices">
+            <td>10</td>
+            <td><code>block_devices</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#BlockSpec'>BlockSpec</a>&gt;[32]</code>
+            </td>
+            <td><p>A list of block devices to give a guest. Cannot be changed from the
+command-line.</p>
+</td>
+        </tr><tr id="GuestConfig.net_devices">
+            <td>11</td>
+            <td><code>net_devices</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#NetSpec'>NetSpec</a>&gt;[32]</code>
+            </td>
+            <td><p>A list of specifications for network devices.</p>
+</td>
+        </tr><tr id="GuestConfig.wayland_device">
             <td>12</td>
+            <td><code>wayland_device</code></td>
+            <td>
+                <code><a class='link' href='#WaylandDevice'>WaylandDevice</a></code>
+            </td>
+            <td><p>Optional virtio-wl device.</p>
+</td>
+        </tr><tr id="GuestConfig.magma_device">
+            <td>13</td>
+            <td><code>magma_device</code></td>
+            <td>
+                <code><a class='link' href='#MagmaDevice'>MagmaDevice</a></code>
+            </td>
+            <td><p>Optional virtio-magma device.</p>
+</td>
+        </tr><tr id="GuestConfig.default_net">
+            <td>14</td>
             <td><code>default_net</code></td>
             <td>
                 <code>bool</code>
@@ -1105,7 +1090,7 @@ command-line.</p>
             <td><p>Whether to add a default network device (default).</p>
 </td>
         </tr><tr id="GuestConfig.virtio_balloon">
-            <td>13</td>
+            <td>15</td>
             <td><code>virtio_balloon</code></td>
             <td>
                 <code>bool</code>
@@ -1113,7 +1098,7 @@ command-line.</p>
             <td><p>Enable virtio-balloon (default).</p>
 </td>
         </tr><tr id="GuestConfig.virtio_console">
-            <td>14</td>
+            <td>16</td>
             <td><code>virtio_console</code></td>
             <td>
                 <code>bool</code>
@@ -1121,23 +1106,15 @@ command-line.</p>
             <td><p>Enable virtio-console (default).</p>
 </td>
         </tr><tr id="GuestConfig.virtio_gpu">
-            <td>15</td>
+            <td>17</td>
             <td><code>virtio_gpu</code></td>
             <td>
                 <code>bool</code>
             </td>
             <td><p>Enable virtio-gpu (default).</p>
 </td>
-        </tr><tr id="GuestConfig.virtio_magma">
-            <td>16</td>
-            <td><code>virtio_magma</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td><p>Enable virtio-magma (default).</p>
-</td>
         </tr><tr id="GuestConfig.virtio_rng">
-            <td>17</td>
+            <td>18</td>
             <td><code>virtio_rng</code></td>
             <td>
                 <code>bool</code>
@@ -1145,7 +1122,7 @@ command-line.</p>
             <td><p>Enable virtio-rng (default).</p>
 </td>
         </tr><tr id="GuestConfig.virtio_vsock">
-            <td>18</td>
+            <td>19</td>
             <td><code>virtio_vsock</code></td>
             <td>
                 <code>bool</code>
@@ -1175,7 +1152,7 @@ corresponding <code>InstanceInfo</code> structure.</p>
 </td>
         </tr>
     <tr id="MAX_BLOCK_DEVICES">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization/guest_config.fidl#15">MAX_BLOCK_DEVICES</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization/guest_config.fidl#13">MAX_BLOCK_DEVICES</a></td>
             <td>
                     <code>32</code>
                 </td>
@@ -1183,31 +1160,15 @@ corresponding <code>InstanceInfo</code> structure.</p>
             <td></td>
         </tr>
     <tr id="MAX_BLOCK_DEVICE_ID">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization/guest_config.fidl#10">MAX_BLOCK_DEVICE_ID</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization/guest_config.fidl#11">MAX_BLOCK_DEVICE_ID</a></td>
             <td>
                     <code>20</code>
                 </td>
                 <td><code>uint8</code></td>
             <td></td>
         </tr>
-    <tr id="MAX_CMDLINE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization/guest_config.fidl#11">MAX_CMDLINE</a></td>
-            <td>
-                    <code>1024</code>
-                </td>
-                <td><code>uint16</code></td>
-            <td></td>
-        </tr>
-    <tr id="MAX_CMDLINE_ADD">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization/guest_config.fidl#13">MAX_CMDLINE_ADD</a></td>
-            <td>
-                    <code>64</code>
-                </td>
-                <td><code>uint8</code></td>
-            <td></td>
-        </tr>
     <tr id="MAX_INTERRUPTS">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization/guest_config.fidl#17">MAX_INTERRUPTS</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization/guest_config.fidl#15">MAX_INTERRUPTS</a></td>
             <td>
                     <code>128</code>
                 </td>
@@ -1215,7 +1176,7 @@ corresponding <code>InstanceInfo</code> structure.</p>
             <td></td>
         </tr>
     <tr id="MAX_MEMORY">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization/guest_config.fidl#14">MAX_MEMORY</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization/guest_config.fidl#12">MAX_MEMORY</a></td>
             <td>
                     <code>32</code>
                 </td>
@@ -1223,7 +1184,7 @@ corresponding <code>InstanceInfo</code> structure.</p>
             <td></td>
         </tr>
     <tr id="MAX_NET_DEVICES">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization/guest_config.fidl#16">MAX_NET_DEVICES</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization/guest_config.fidl#14">MAX_NET_DEVICES</a></td>
             <td>
                     <code>32</code>
                 </td>
