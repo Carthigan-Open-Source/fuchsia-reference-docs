@@ -34,7 +34,7 @@
 </table>
 
 ### Bool {#Bool}
-*Defined in [fuchsia.bluetooth/nullables.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth/nullables.fidl#10)*
+*Defined in [fuchsia.bluetooth/deprecated.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth/deprecated.fidl#12)*
 
 
 
@@ -72,7 +72,7 @@ https://www.bluetooth.com/specifications/assigned-numbers/baseband.</p>
 </table>
 
 ### Error {#Error}
-*Defined in [fuchsia.bluetooth/status.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth/status.fidl#26)*
+*Defined in [fuchsia.bluetooth/deprecated.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth/deprecated.fidl#44)*
 
 
 
@@ -119,7 +119,7 @@ https://www.bluetooth.com/specifications/assigned-numbers/baseband.</p>
 </table>
 
 ### Int8 {#Int8}
-*Defined in [fuchsia.bluetooth/nullables.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth/nullables.fidl#14)*
+*Defined in [fuchsia.bluetooth/deprecated.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth/deprecated.fidl#17)*
 
 
 
@@ -152,7 +152,7 @@ https://www.bluetooth.com/specifications/assigned-numbers/baseband.</p>
 </table>
 
 ### Status {#Status}
-*Defined in [fuchsia.bluetooth/status.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth/status.fidl#43)*
+*Defined in [fuchsia.bluetooth/deprecated.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth/deprecated.fidl#62)*
 
 
 
@@ -168,7 +168,7 @@ https://www.bluetooth.com/specifications/assigned-numbers/baseband.</p>
 </table>
 
 ### UInt16 {#UInt16}
-*Defined in [fuchsia.bluetooth/nullables.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth/nullables.fidl#18)*
+*Defined in [fuchsia.bluetooth/deprecated.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth/deprecated.fidl#22)*
 
 
 
@@ -481,10 +481,8 @@ information.</p>
 ### ErrorCode {#ErrorCode}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.bluetooth/status.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth/status.fidl#10)*
+*Defined in [fuchsia.bluetooth/deprecated.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth/deprecated.fidl#27)*
 
-<p>DEPRECATED. Do not use these types in new code. Prefer the &quot;error&quot; syntax, protocol-specific
-enums and zx.status instead.</p>
 
 
 <table>
@@ -646,8 +644,49 @@ enums and zx.status instead.</p>
                 <td><code>uint32</code></td>
             <td></td>
         </tr>
+    <tr id="MAX_DEVICE_NAME_LENGTH">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth/device_name.fidl#9">MAX_DEVICE_NAME_LENGTH</a></td>
+            <td>
+                    <code>248</code>
+                </td>
+                <td><code>uint8</code></td>
+            <td><p>The maximum length of a device name. This value was selected based on the HCI and GAP
+specifications (v5.2, Vol 4, Part E, 7.3.11 and Vol 3, Part C, 12.1).</p>
+</td>
+        </tr>
+    <tr id="UUID_STRING_REPRESENTATION_LENGTH">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth/deprecated.fidl#69">UUID_STRING_REPRESENTATION_LENGTH</a></td>
+            <td>
+                    <code>36</code>
+                </td>
+                <td><code>uint8</code></td>
+            <td><p>The size of the standard string representation for a UUID. This value is based on the canonical
+36-character 8-4-4-4-12 format defined in IETF RFC4122 Section 3.</p>
+</td>
+        </tr>
     
 </table>
 
 
+
+## **TYPE ALIASES**
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="DeviceName">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth/device_name.fidl#12">DeviceName</a></td>
+            <td>
+                <code>string</code>[<code><a class='link' href='#MAX_DEVICE_NAME_LENGTH'>MAX_DEVICE_NAME_LENGTH</a></code>]</td>
+            <td><p>Alias for a Bluetooth device name.</p>
+</td>
+        </tr><tr id="PeerIdString">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth/deprecated.fidl#75">PeerIdString</a></td>
+            <td>
+                <code>string</code>[<code>16</code>]</td>
+            <td></td>
+        </tr><tr id="UuidString">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth/deprecated.fidl#72">UuidString</a></td>
+            <td>
+                <code>string</code>[<code><a class='link' href='#UUID_STRING_REPRESENTATION_LENGTH'>UUID_STRING_REPRESENTATION_LENGTH</a></code>]</td>
+            <td></td>
+        </tr></table>
 

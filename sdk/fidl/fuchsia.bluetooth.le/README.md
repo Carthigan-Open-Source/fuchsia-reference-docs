@@ -30,7 +30,7 @@ indicate an error.</p>
     <tr>
             <td><code>identifier</code></td>
             <td>
-                <code>string</code>
+                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#PeerIdString'>PeerIdString</a></code>
             </td>
         </tr><tr>
             <td><code>options</code></td>
@@ -65,7 +65,7 @@ indicate an error.</p>
     <tr>
             <td><code>identifier</code></td>
             <td>
-                <code>string</code>
+                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#PeerIdString'>PeerIdString</a></code>
             </td>
         </tr></table>
 
@@ -92,7 +92,7 @@ connection, and/or bonding procedures based on its unique identifier. Returns nu
     <tr>
             <td><code>identifier</code></td>
             <td>
-                <code>string</code>
+                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#PeerIdString'>PeerIdString</a></code>
             </td>
         </tr></table>
 
@@ -165,7 +165,7 @@ available.</p>
     <tr>
             <td><code>identifier</code></td>
             <td>
-                <code>string</code>
+                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#PeerIdString'>PeerIdString</a></code>
             </td>
         </tr></table>
 
@@ -325,15 +325,14 @@ initiated. In this case the <code>handle</code> will be closed.</li>
 ### AdvertisingDataDeprecated {#AdvertisingDataDeprecated}
 *Defined in [fuchsia.bluetooth.le/types_deprecated.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.le/types_deprecated.fidl#23)*
 
-<p>Represents advertising and scan response data advertised by a broadcaster or peripheral.
-[[DEPRECATED]]</p>
+<p>Represents advertising and scan response data advertised by a broadcaster or peripheral.</p>
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AdvertisingDataDeprecated.name">
             <td><code>name</code></td>
             <td>
-                <code>string?</code>
+                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#DeviceName'>DeviceName</a></code>
             </td>
             <td><p>Name of the device.</p>
 </td>
@@ -426,7 +425,6 @@ These are full URIs (they are encoded/decoded automatically)</p>
 ### ManufacturerSpecificDataEntry {#ManufacturerSpecificDataEntry}
 *Defined in [fuchsia.bluetooth.le/types_deprecated.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.le/types_deprecated.fidl#16)*
 
-<p>[[DEPRECATED]]</p>
 
 
 <table>
@@ -460,15 +458,14 @@ These are full URIs (they are encoded/decoded automatically)</p>
 *Defined in [fuchsia.bluetooth.le/types_deprecated.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.le/types_deprecated.fidl#54)*
 
 <p>Represents a remote Bluetooth Low Energy device. A RemoteDevice can represent a central,
-broadcaster, or peripheral based on the API from which it was received.
-[[DEPRECATED]]</p>
+broadcaster, or peripheral based on the API from which it was received.</p>
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RemoteDevice.identifier">
             <td><code>identifier</code></td>
             <td>
-                <code>string</code>
+                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#PeerIdString'>PeerIdString</a></code>
             </td>
             <td><p>Identifier that uniquely identifies this device on the current system.</p>
 </td>
@@ -506,8 +503,7 @@ LE broadcaster role.</p>
 
 <p>Filter parameters for use during a scan. A discovered peripheral or broadcaster will be reported
 to applications only if it satisfies all of the provided filter parameters. Null fields will be
-ignored.
-[[DEPRECATED]]</p>
+ignored.</p>
 
 
 <table>
@@ -551,7 +547,7 @@ scan only for braodcasters by setting this to false.</p>
         </tr><tr id="ScanFilter.name_substring">
             <td><code>name_substring</code></td>
             <td>
-                <code>string?</code>
+                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#DeviceName'>DeviceName</a></code>
             </td>
             <td><p>Filter results based on a portion of the advertised device name.</p>
 </td>
@@ -600,14 +596,13 @@ loss calculation;</li>
 ### ServiceDataEntry {#ServiceDataEntry}
 *Defined in [fuchsia.bluetooth.le/types_deprecated.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.le/types_deprecated.fidl#10)*
 
-<p>[[DEPRECATED]]</p>
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ServiceDataEntry.uuid">
             <td><code>uuid</code></td>
             <td>
-                <code>string</code>
+                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#UuidString'>UuidString</a></code>
             </td>
             <td></td>
             <td>No default</td>
@@ -720,7 +715,7 @@ broadcaster.</p>
             <td>1</td>
             <td><code>name</code></td>
             <td>
-                <code>string</code>
+                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#DeviceName'>DeviceName</a></code>
             </td>
             <td><p>Long or short name of the device.</p>
 </td>

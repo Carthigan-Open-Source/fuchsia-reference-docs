@@ -230,7 +230,7 @@ when the system is in discoverable mode and during name discovery procedures.</p
     <tr>
             <td><code>name</code></td>
             <td>
-                <code>string</code>
+                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#DeviceName'>DeviceName</a></code>
             </td>
         </tr></table>
 
@@ -627,7 +627,7 @@ the activity of the procedure that it is attached to. To elaborate:</p>
 ## **STRUCTS**
 
 ### Access_Connect_Response {#Access_Connect_Response}
-*Defined in [fuchsia.bluetooth.sys/access.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/access.fidl#108)*
+*Defined in [fuchsia.bluetooth.sys/access.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/access.fidl#112)*
 
 
 
@@ -636,7 +636,7 @@ the activity of the procedure that it is attached to. To elaborate:</p>
 </table>
 
 ### Access_Disconnect_Response {#Access_Disconnect_Response}
-*Defined in [fuchsia.bluetooth.sys/access.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/access.fidl#116)*
+*Defined in [fuchsia.bluetooth.sys/access.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/access.fidl#120)*
 
 
 
@@ -645,7 +645,7 @@ the activity of the procedure that it is attached to. To elaborate:</p>
 </table>
 
 ### Access_Forget_Response {#Access_Forget_Response}
-*Defined in [fuchsia.bluetooth.sys/access.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/access.fidl#143)*
+*Defined in [fuchsia.bluetooth.sys/access.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/access.fidl#147)*
 
 
 
@@ -663,7 +663,7 @@ the activity of the procedure that it is attached to. To elaborate:</p>
 </table>
 
 ### Access_Pair_Response {#Access_Pair_Response}
-*Defined in [fuchsia.bluetooth.sys/access.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/access.fidl#136)*
+*Defined in [fuchsia.bluetooth.sys/access.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/access.fidl#140)*
 
 
 
@@ -1139,7 +1139,7 @@ Type: <code>uint32</code>
             <td>3</td>
             <td><code>name</code></td>
             <td>
-                <code>string</code>
+                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#DeviceName'>DeviceName</a></code>
             </td>
             <td><p>The name of the peer, if known.</p>
 </td>
@@ -1260,7 +1260,7 @@ expressed a preference.</p>
             <td>3</td>
             <td><code>services</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Uuid'>Uuid</a>&gt;</code>
+                <code>vector&lt;<a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Uuid'>Uuid</a>&gt;[65535]</code>
             </td>
             <td><p>Known service UUIDs obtained from EIR data or SDP.</p>
 </td>
@@ -1350,7 +1350,7 @@ handles all Bluetooth procedures.</p>
             <td>5</td>
             <td><code>local_name</code></td>
             <td>
-                <code>string</code>
+                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#DeviceName'>DeviceName</a></code>
             </td>
             <td><p>The local name of this host. This is the name that is visible to other devices when this
 host is in the discoverable mode.</p>
@@ -1501,7 +1501,7 @@ LTK and <code>local_ltk</code> is the same as <code>peer_ltk</code>.</p>
             <td>3</td>
             <td><code>services</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Uuid'>Uuid</a>&gt;</code>
+                <code>vector&lt;<a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Uuid'>Uuid</a>&gt;[65535]</code>
             </td>
             <td><p>Known GATT service UUIDs.</p>
 </td>
@@ -1671,7 +1671,7 @@ address.</p>
             <td>6</td>
             <td><code>name</code></td>
             <td>
-                <code>string</code>
+                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#DeviceName'>DeviceName</a></code>
             </td>
             <td><p>The name of the peer, if known.</p>
 </td>
@@ -1803,7 +1803,7 @@ requirements of Secure Connections Only mode are disconnected.</p>
 ## **UNIONS**
 
 ### Access_Connect_Result {#Access_Connect_Result}
-*Defined in [fuchsia.bluetooth.sys/access.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/access.fidl#108)*
+*Defined in [fuchsia.bluetooth.sys/access.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/access.fidl#112)*
 
 
 <table>
@@ -1822,7 +1822,7 @@ requirements of Secure Connections Only mode are disconnected.</p>
         </tr></table>
 
 ### Access_Disconnect_Result {#Access_Disconnect_Result}
-*Defined in [fuchsia.bluetooth.sys/access.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/access.fidl#116)*
+*Defined in [fuchsia.bluetooth.sys/access.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/access.fidl#120)*
 
 
 <table>
@@ -1841,7 +1841,7 @@ requirements of Secure Connections Only mode are disconnected.</p>
         </tr></table>
 
 ### Access_Forget_Result {#Access_Forget_Result}
-*Defined in [fuchsia.bluetooth.sys/access.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/access.fidl#143)*
+*Defined in [fuchsia.bluetooth.sys/access.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/access.fidl#147)*
 
 
 <table>
@@ -1879,7 +1879,7 @@ requirements of Secure Connections Only mode are disconnected.</p>
         </tr></table>
 
 ### Access_Pair_Result {#Access_Pair_Result}
-*Defined in [fuchsia.bluetooth.sys/access.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/access.fidl#136)*
+*Defined in [fuchsia.bluetooth.sys/access.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/access.fidl#140)*
 
 
 <table>
