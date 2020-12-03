@@ -1383,7 +1383,7 @@ Type: <code>uint32</code>
 ### LowLightMode {#LowLightMode}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.settings/display.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/display.fidl#89)*
+*Defined in [fuchsia.settings/display.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/display.fidl#92)*
 
 
 
@@ -1436,7 +1436,7 @@ Type: <code>uint32</code>
 ### ThemeType {#ThemeType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.settings/display.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/display.fidl#99)*
+*Defined in [fuchsia.settings/display.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/display.fidl#105)*
 
 
 
@@ -2263,6 +2263,13 @@ over during setup.</p>
                 <code><a class='link' href='#ThemeType'>ThemeType</a></code>
             </td>
             <td></td>
+        </tr><tr id="Theme.theme_mode">
+            <td>2</td>
+            <td><code>theme_mode</code></td>
+            <td>
+                <code><a class='link' href='#ThemeMode'>ThemeMode</a></code>
+            </td>
+            <td></td>
         </tr></table>
 
 ### Volume {#Volume}
@@ -2599,6 +2606,21 @@ Type: <code>uint32</code>
             <td>WIFI</td>
             <td>2</td>
             <td></td>
+        </tr></table>
+
+### ThemeMode {#ThemeMode}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.settings/display.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/display.fidl#122)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ThemeMode.AUTO">
+            <td>AUTO</td>
+            <td>1</td>
+            <td><p>Product can choose a theme based on ambient cues.</p>
+</td>
         </tr></table>
 
 ### ToggleStateFlags {#ToggleStateFlags}
