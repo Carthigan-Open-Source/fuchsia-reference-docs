@@ -419,6 +419,11 @@ human or a program that interacts with the device on behalf of a human, such as 
             <td><code>10</code></td>
             <td><p>The device rebooted because of an OTA.</p>
 </td>
+        </tr><tr id="RebootReason.RETRY_SYSTEM_UPDATE">
+            <td><code>RETRY_SYSTEM_UPDATE</code></td>
+            <td><code>17</code></td>
+            <td><p>The device rebooted because applying the OTA failed and we want to retry.</p>
+</td>
         </tr><tr id="RebootReason.HIGH_TEMPERATURE">
             <td><code>HIGH_TEMPERATURE</code></td>
             <td><code>11</code></td>
