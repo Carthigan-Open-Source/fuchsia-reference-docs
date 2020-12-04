@@ -202,7 +202,7 @@ directory.</p>
 ### AppmgrMoniker {#AppmgrMoniker}
 
 
-*Defined in [fuchsia.component.internal/component_id_index.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component.internal/component_id_index.fidl#42)*
+*Defined in [fuchsia.component.internal/component_id_index.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component.internal/component_id_index.fidl#48)*
 
 
 
@@ -465,7 +465,18 @@ instance IDs in the index.</p>
             <td>
                 <code><a class='link' href='#AppmgrMoniker'>AppmgrMoniker</a></code>
             </td>
-            <td><p>A moniker identifying a component instance which is associated with <code>instance_id</code>.</p>
+            <td><p>An appmgr-based moniker identifying an appmgr component instance
+associated with <code>instance_id</code>. Note that component manager ignores
+this field; it is only consumed by appmgr.</p>
+</td>
+        </tr><tr id="InstanceIdEntry.moniker">
+            <td>3</td>
+            <td><code>moniker</code></td>
+            <td>
+                <code>string[4096]</code>
+            </td>
+            <td><p>The absolute moniker identifying the component instance. Note that
+appmgr ignores thie field; it is only consumed by component manager.</p>
 </td>
         </tr></table>
 
