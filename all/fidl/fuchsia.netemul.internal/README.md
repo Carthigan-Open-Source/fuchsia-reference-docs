@@ -18,7 +18,9 @@ and <code>fuchsia.device/Controller</code> are served on the same channel.</p>
 
 ### Bind {#fuchsia.netemul.internal/NetworkDeviceInstance.Bind}
 
-<p>Attempt to bind the requested driver to this device</p>
+<p>Attempt to bind the requested driver to this device. This should just be the name of the
+shared object for the driver e.g. &quot;fvm.so&quot;. A full path can be specified but this is
+deprecated.</p>
 
 #### Request
 <table>
@@ -316,7 +318,8 @@ wide power manager to manage power for this device.</p>
 
 <p>This api will unbind all the children of this device and bind the
 requested driver. If the driver is empty, it will autobind.
-The Rebind will not return until the bind completes.</p>
+The Rebind will not return until the bind completes. The name is the same as for the Bind
+call.</p>
 
 #### Request
 <table>

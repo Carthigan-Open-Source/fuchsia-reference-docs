@@ -306,7 +306,13 @@ Type: <code>uint32</code>
         </tr><tr id="RebootReason.SYSTEM_UPDATE">
             <td><code>SYSTEM_UPDATE</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td><p>A new system update has been downloaded.</p>
+</td>
+        </tr><tr id="RebootReason.RETRY_SYSTEM_UPDATE">
+            <td><code>RETRY_SYSTEM_UPDATE</code></td>
+            <td><code>8</code></td>
+            <td><p>Applying the system update has failed.</p>
+</td>
         </tr><tr id="RebootReason.HIGH_TEMPERATURE">
             <td><code>HIGH_TEMPERATURE</code></td>
             <td><code>3</code></td>

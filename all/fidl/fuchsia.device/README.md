@@ -12,7 +12,9 @@
 
 ### Bind {#fuchsia.device/Controller.Bind}
 
-<p>Attempt to bind the requested driver to this device</p>
+<p>Attempt to bind the requested driver to this device. This should just be the name of the
+shared object for the driver e.g. &quot;fvm.so&quot;. A full path can be specified but this is
+deprecated.</p>
 
 #### Request
 <table>
@@ -275,7 +277,8 @@ wide power manager to manage power for this device.</p>
 
 <p>This api will unbind all the children of this device and bind the
 requested driver. If the driver is empty, it will autobind.
-The Rebind will not return until the bind completes.</p>
+The Rebind will not return until the bind completes. The name is the same as for the Bind
+call.</p>
 
 #### Request
 <table>
@@ -571,7 +574,7 @@ wide power manager to manage power for this device</p>
 ## **STRUCTS**
 
 ### Controller_Bind_Response {#Controller_Bind_Response}
-*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/controller.fidl#134)*
+*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/controller.fidl#136)*
 
 
 
@@ -580,7 +583,7 @@ wide power manager to manage power for this device</p>
 </table>
 
 ### Controller_GetDevicePowerCaps_Response {#Controller_GetDevicePowerCaps_Response}
-*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/controller.fidl#175)*
+*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/controller.fidl#178)*
 
 
 
@@ -596,7 +599,7 @@ wide power manager to manage power for this device</p>
 </table>
 
 ### Controller_GetPowerStateMapping_Response {#Controller_GetPowerStateMapping_Response}
-*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/controller.fidl#193)*
+*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/controller.fidl#196)*
 
 
 
@@ -612,7 +615,7 @@ wide power manager to manage power for this device</p>
 </table>
 
 ### Controller_GetTopologicalPath_Response {#Controller_GetTopologicalPath_Response}
-*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/controller.fidl#155)*
+*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/controller.fidl#158)*
 
 
 
@@ -628,7 +631,7 @@ wide power manager to manage power for this device</p>
 </table>
 
 ### Controller_Rebind_Response {#Controller_Rebind_Response}
-*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/controller.fidl#139)*
+*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/controller.fidl#142)*
 
 
 
@@ -637,7 +640,7 @@ wide power manager to manage power for this device</p>
 </table>
 
 ### Controller_ScheduleUnbind_Response {#Controller_ScheduleUnbind_Response}
-*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/controller.fidl#147)*
+*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/controller.fidl#150)*
 
 
 
@@ -646,7 +649,7 @@ wide power manager to manage power for this device</p>
 </table>
 
 ### Controller_UnbindChildren_Response {#Controller_UnbindChildren_Response}
-*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/controller.fidl#143)*
+*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/controller.fidl#146)*
 
 
 
@@ -655,7 +658,7 @@ wide power manager to manage power for this device</p>
 </table>
 
 ### Controller_UpdatePowerStateMapping_Response {#Controller_UpdatePowerStateMapping_Response}
-*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/controller.fidl#189)*
+*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/controller.fidl#192)*
 
 
 
@@ -879,7 +882,7 @@ Device may be powered by other auxiliary supplies to support wake capability.</p
 ## **UNIONS**
 
 ### Controller_Bind_Result {#Controller_Bind_Result}
-*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/controller.fidl#134)*
+*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/controller.fidl#136)*
 
 
 <table>
@@ -898,7 +901,7 @@ Device may be powered by other auxiliary supplies to support wake capability.</p
         </tr></table>
 
 ### Controller_GetDevicePowerCaps_Result {#Controller_GetDevicePowerCaps_Result}
-*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/controller.fidl#175)*
+*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/controller.fidl#178)*
 
 
 <table>
@@ -917,7 +920,7 @@ Device may be powered by other auxiliary supplies to support wake capability.</p
         </tr></table>
 
 ### Controller_GetPowerStateMapping_Result {#Controller_GetPowerStateMapping_Result}
-*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/controller.fidl#193)*
+*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/controller.fidl#196)*
 
 
 <table>
@@ -936,7 +939,7 @@ Device may be powered by other auxiliary supplies to support wake capability.</p
         </tr></table>
 
 ### Controller_GetTopologicalPath_Result {#Controller_GetTopologicalPath_Result}
-*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/controller.fidl#155)*
+*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/controller.fidl#158)*
 
 
 <table>
@@ -955,7 +958,7 @@ Device may be powered by other auxiliary supplies to support wake capability.</p
         </tr></table>
 
 ### Controller_Rebind_Result {#Controller_Rebind_Result}
-*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/controller.fidl#139)*
+*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/controller.fidl#142)*
 
 
 <table>
@@ -974,7 +977,7 @@ Device may be powered by other auxiliary supplies to support wake capability.</p
         </tr></table>
 
 ### Controller_ScheduleUnbind_Result {#Controller_ScheduleUnbind_Result}
-*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/controller.fidl#147)*
+*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/controller.fidl#150)*
 
 
 <table>
@@ -993,7 +996,7 @@ Device may be powered by other auxiliary supplies to support wake capability.</p
         </tr></table>
 
 ### Controller_UnbindChildren_Result {#Controller_UnbindChildren_Result}
-*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/controller.fidl#143)*
+*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/controller.fidl#146)*
 
 
 <table>
@@ -1012,7 +1015,7 @@ Device may be powered by other auxiliary supplies to support wake capability.</p
         </tr></table>
 
 ### Controller_UpdatePowerStateMapping_Result {#Controller_UpdatePowerStateMapping_Result}
-*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/controller.fidl#189)*
+*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/controller.fidl#192)*
 
 
 <table>
