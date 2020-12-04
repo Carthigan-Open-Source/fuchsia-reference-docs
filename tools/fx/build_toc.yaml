@@ -33,6 +33,8 @@ toc:
   path: /reference/tools/fx/cmd/ninja.md
 - title: "ninjatrace2json"
   path: /reference/tools/fx/cmd/ninjatrace2json.md
+- title: "self-build"
+  path: /reference/tools/fx/cmd/self-build.md
 - title: "set"
   path: /reference/tools/fx/cmd/set.md
 - title: "set-build-dir"

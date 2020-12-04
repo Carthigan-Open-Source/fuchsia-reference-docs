@@ -33,6 +33,7 @@ the GN graph relative to the build directory.
                `tools` -- returns the list of host tools
                `zbi-tests`-- returns the list of ZBI tests
                `generated-sources`-- returns the list of generated sources
+                (e.g., FIDL and Banjo bindings).
 
 ```
 

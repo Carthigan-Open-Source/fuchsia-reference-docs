@@ -78,6 +78,7 @@ Command | Category | Description
 [run-test](cmd/run-test.md) | [Run, inspect and debug](run_inspect_and_debug) | DEPRECATED! build a test package and run on target.
 [run-test-component](cmd/run-test-component.md) | [Run, inspect and debug](run_inspect_and_debug) | DEPRECATED! build a test package and run on target.
 [scp](cmd/scp.md) | [Device management](device_management) | invoke scp with the build ssh config
+[self-build](cmd/self-build.md) | [Build](build) | build the minimal host dependencies to run fx main workflows
 [self-test](cmd/self-test.md) | [Other](other) | run tests of fx and subcommands
 [serial](cmd/serial.md) | [Device management](device_management) | attach to a serial console
 [serve](cmd/serve.md) | [Software delivery](software_delivery) | start `pave` and `serve-updates` in a single command
@@ -145,6 +146,7 @@ Command | Category | Description
 [gen-cargo](cmd/gen-cargo.md) | [Source tree](source_tree) | generate symlinks to Rust Cargo.toml output files
 [gerrit-submit](cmd/gerrit-submit.md) | [Code submission and review](code_submission_and_review) | Submits chains of CLs to Gerrit
 [goma](cmd/goma.md) | [Build](build) | manage Goma distributed compilation client
+[grep](cmd/grep.md) | [Source tree](source_tree) | print lines in the Fuchsia and Zircon sources matching the given pattern
 [init-partition-tables](cmd/init-partition-tables.md) | [Other](other) | run bootserver for initializing partition tables
 [iquery](cmd/iquery.md) | [Other](other) | 
 [lint](cmd/lint.md) | [Source tree](source_tree) | runs source linters on modified files
@@ -154,6 +156,7 @@ Command | Category | Description
 [overnet](cmd/overnet.md) | [Run, inspect and debug](run_inspect_and_debug) | start an overnet host-pipe to target device
 [pending-commits](cmd/pending-commits.md) | [Source tree](source_tree) | view commits not yet published to global integration
 [qemu-cipd-ensure](cmd/qemu-cipd-ensure.md) | [Other](other) | Generate CIPD files to download the current QEMU package.
+[regen-goldens](cmd/regen-goldens.md) | [Source tree](source_tree) | regenerates golden files in the source tree
 [roll-compiler](cmd/roll-compiler.md) | [Other](other) | 
 [run-dart-action](cmd/run-dart-action.md) | [Run, inspect and debug](run_inspect_and_debug) | Run Dart actions (analysis, test, target-test)
 [run-e2e-tests](cmd/run-e2e-tests.md) | [Run, inspect and debug](run_inspect_and_debug) | run e2e tests

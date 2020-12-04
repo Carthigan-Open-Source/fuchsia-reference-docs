@@ -4,7 +4,7 @@ Run an `fx` command across multiple build directories.
 
 ```none
 Usage: fx multi [add | list | remove | rm | save FILE | use FILE]
-       fx multi [-f | --fail] COMMAND ...
+       fx multi [[-p | --parallel] | [-f | --fail]] COMMAND ...
        fx multi set {PRODUCT.BOARD | SPEC}... [SWITCHES...]
 
 fx multi maintains lists of build directories and runs fx commands
@@ -34,6 +34,8 @@ For each build in the multi list, it runs `fx --dir <build-dir> COMMAND ...`
 With `--fail` (or `-f`), `fx multi` exits as soon as one COMMAND fails.
 By default, it runs each one in sequence even if the previous one failed.
 At the end it reports which ones failed.
+With `--parallel` (or `-p`), `fx multi` executes COMMAND on all directories
+in parallel. Fail and parallel are mutually exclusive.
 
 The third form resets the multi list to empty and then runs several `fx set`
 commands, adding each new build dir to the multi list (if it succeeded).
