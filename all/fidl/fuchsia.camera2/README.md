@@ -204,7 +204,7 @@ will not produce frames until the camera is unmuted.
         </tr></table>
 
 ## Stream {#Stream}
-*Defined in [fuchsia.camera2/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera2/stream.fidl#74)*
+*Defined in [fuchsia.camera2/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera2/stream.fidl#77)*
 
 
 ### AcknowledgeFrameError {#fuchsia.camera2/Stream.AcknowledgeFrameError}
@@ -375,7 +375,7 @@ Starts the streaming of frames.</p>
 ## **STRUCTS**
 
 ### FrameAvailableInfo {#FrameAvailableInfo}
-*Defined in [fuchsia.camera2/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera2/stream.fidl#34)*
+*Defined in [fuchsia.camera2/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera2/stream.fidl#37)*
 
 <p>Sent by the driver to the client when a frame is available for processing,
 or an error occurred.</p>
@@ -409,7 +409,7 @@ or an error occurred.</p>
 </table>
 
 ### FrameRate {#FrameRate}
-*Defined in [fuchsia.camera2/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera2/stream.fidl#44)*
+*Defined in [fuchsia.camera2/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera2/stream.fidl#47)*
 
 
 
@@ -559,6 +559,15 @@ notification.</p>
             <td><p>|image_format_index| references the index into the vector of available
 formats supported by the stream.</p>
 </td>
+        </tr><tr id="FrameMetadata.capture_timestamp">
+            <td>3</td>
+            <td><code>capture_timestamp</code></td>
+            <td>
+                <code>int64</code>
+            </td>
+            <td><p>The value of the system monotonic clock at the moment the buffer used to construct this
+frame was received from the ISP.</p>
+</td>
         </tr></table>
 
 ### StreamConstraints {#StreamConstraints}
@@ -595,7 +604,7 @@ If unspecified, the first stream format will be used.</p>
 ### StreamProperties {#StreamProperties}
 
 
-*Defined in [fuchsia.camera2/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera2/stream.fidl#69)*
+*Defined in [fuchsia.camera2/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera2/stream.fidl#72)*
 
 
 
@@ -620,7 +629,7 @@ If unspecified, the first stream format will be used.</p>
 ### CameraStreamType {#CameraStreamType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.camera2/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera2/stream.fidl#51)*
+*Defined in [fuchsia.camera2/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera2/stream.fidl#54)*
 
 <p>Different Stream types provided by the camera stack.</p>
 

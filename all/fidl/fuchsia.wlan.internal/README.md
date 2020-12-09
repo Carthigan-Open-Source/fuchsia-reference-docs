@@ -20,13 +20,6 @@
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr id="BssDescription.ssid">
-            <td><code>ssid</code></td>
-            <td>
-                <code>vector&lt;uint8&gt;[32]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
         </tr><tr id="BssDescription.bss_type">
             <td><code>bss_type</code></td>
             <td>
@@ -38,13 +31,6 @@
             <td><code>beacon_period</code></td>
             <td>
                 <code>uint16</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr id="BssDescription.dtim_period">
-            <td><code>dtim_period</code></td>
-            <td>
-                <code>uint8</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -69,63 +55,13 @@
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr id="BssDescription.rates">
-            <td><code>rates</code></td>
+        </tr><tr id="BssDescription.ies">
+            <td><code>ies</code></td>
             <td>
-                <code>vector&lt;uint8&gt;[22]</code>
+                <code>vector&lt;uint8&gt;</code>
             </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr id="BssDescription.country">
-            <td><code>country</code></td>
-            <td>
-                <code>vector&lt;uint8&gt;?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr id="BssDescription.rsne">
-            <td><code>rsne</code></td>
-            <td>
-                <code>vector&lt;uint8&gt;?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr id="BssDescription.vendor_ies">
-            <td><code>vendor_ies</code></td>
-            <td>
-                <code>vector&lt;uint8&gt;?</code>
-            </td>
-            <td><p>All vendor info elements present in the beacon frame. E.g. this may include a WPA1 IE.
-This slice should be a valid chain of IEs including IE headers for each element.</p>
+            <td><p>All info elements present in the beacon or probe response frame.</p>
 </td>
-            <td>No default</td>
-        </tr><tr id="BssDescription.ht_cap">
-            <td><code>ht_cap</code></td>
-            <td>
-                <code><a class='link' href='#HtCapabilities'>HtCapabilities</a>?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr id="BssDescription.ht_op">
-            <td><code>ht_op</code></td>
-            <td>
-                <code><a class='link' href='#HtOperation'>HtOperation</a>?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr id="BssDescription.vht_cap">
-            <td><code>vht_cap</code></td>
-            <td>
-                <code><a class='link' href='#VhtCapabilities'>VhtCapabilities</a>?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr id="BssDescription.vht_op">
-            <td><code>vht_op</code></td>
-            <td>
-                <code><a class='link' href='#VhtOperation'>VhtOperation</a>?</code>
-            </td>
-            <td></td>
             <td>No default</td>
         </tr><tr id="BssDescription.chan">
             <td><code>chan</code></td>

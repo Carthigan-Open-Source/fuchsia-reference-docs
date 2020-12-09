@@ -114,6 +114,32 @@ Look at zx_debug_send_command syscall handling to find valid values.</p>
             </td>
         </tr></table>
 
+## DebugResource {#DebugResource}
+*Defined in [fuchsia.kernel/debug-resource.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kernel/debug-resource.fidl#12)*
+
+<p>Protocol for providing a <code>ZX_RSRC_KIND_SYSTEM</code> with base
+<code>ZX_RSRC_SYSTEM_DEBUG_BASE</code>.</p>
+
+### Get {#fuchsia.kernel/DebugResource.Get}
+
+<p>Get a debug resource handle as <code>debug_resource</code>.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>debug_resource</code></td>
+            <td>
+                <code>handle&lt;resource&gt;</code>
+            </td>
+        </tr></table>
+
 ## HypervisorResource {#HypervisorResource}
 *Defined in [fuchsia.kernel/hypervisor-resource.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kernel/hypervisor-resource.fidl#11)*
 
