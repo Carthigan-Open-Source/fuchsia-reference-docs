@@ -270,6 +270,26 @@ collection.</p>
 
 ### GetNextFrame {#fuchsia.camera3/Stream.GetNextFrame}
 
+<p>See GetNextFrame2.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>info</code></td>
+            <td>
+                <code><a class='link' href='#FrameInfo'>FrameInfo</a></code>
+            </td>
+        </tr></table>
+
+### GetNextFrame2 {#fuchsia.camera3/Stream.GetNextFrame2}
+
 <p>Request the next available frame for this stream that has not yet been acquired by the
 current client. Multiple participating clients may concurrently hold the same frame. Returns
 when the stream has completed populating the buffer and may be read by the client, provided
@@ -289,7 +309,7 @@ return only after the negotiation is complete and a new collection is available.
     <tr>
             <td><code>info</code></td>
             <td>
-                <code><a class='link' href='#FrameInfo'>FrameInfo</a></code>
+                <code><a class='link' href='#FrameInfo2'>FrameInfo2</a></code>
             </td>
         </tr></table>
 
@@ -526,7 +546,7 @@ the new resolution.</p>
 </table>
 
 ### FrameInfo {#FrameInfo}
-*Defined in [fuchsia.camera3/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera3/stream.fidl#84)*
+*Defined in [fuchsia.camera3/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera3/stream.fidl#89)*
 
 <p>Metadata concerning a given frame.</p>
 
@@ -572,7 +592,7 @@ populating the buffer.</p>
 </table>
 
 ### FrameRate {#FrameRate}
-*Defined in [fuchsia.camera3/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera3/stream.fidl#104)*
+*Defined in [fuchsia.camera3/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera3/stream.fidl#132)*
 
 <p>The frequency at which a Stream produces frames. The value is <code>numerator</code> / <code>denominator</code>, with
 units of frames-per-second (Hz). The representation is not necessarily an irreducible fraction.</p>
@@ -599,7 +619,7 @@ units of frames-per-second (Hz). The representation is not necessarily an irredu
 </table>
 
 ### StreamProperties {#StreamProperties}
-*Defined in [fuchsia.camera3/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera3/stream.fidl#113)*
+*Defined in [fuchsia.camera3/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera3/stream.fidl#141)*
 
 <p>Describes the properties of a given stream.</p>
 
@@ -639,7 +659,7 @@ units of frames-per-second (Hz). The representation is not necessarily an irredu
 ### Orientation {#Orientation}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.camera3/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera3/stream.fidl#145)*
+*Defined in [fuchsia.camera3/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera3/stream.fidl#173)*
 
 <p>Describes the intended orientation of a given stream relative to its encoded data. For clarity,
 the documentation for each enum value is accompanied by an orientation of the chiral '⮬' symbol
@@ -713,10 +733,67 @@ illustrating the orientation of the stream's encoded data.</p>
 </td>
         </tr></table>
 
+### FrameInfo2 {#FrameInfo2}
+
+
+*Defined in [fuchsia.camera3/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera3/stream.fidl#108)*
+
+<p>Metadata concerning a given frame.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="FrameInfo2.buffer_index">
+            <td>1</td>
+            <td><code>buffer_index</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Identifies the buffer used for this frame as an index into the most recently negotiated
+buffer collection.</p>
+</td>
+        </tr><tr id="FrameInfo2.frame_counter">
+            <td>2</td>
+            <td><code>frame_counter</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>A monotonically increasing counter indicating the number of frames written to this stream's
+most recently negotiated buffer collection. Clients can use this to detect dropped frames
+or generate nominal timestamps using the associated stream's framerate.</p>
+</td>
+        </tr><tr id="FrameInfo2.timestamp">
+            <td>3</td>
+            <td><code>timestamp</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
+            </td>
+            <td><p>The value of the system monotonic clock, measured at the time the hardware completed
+populating the buffer.</p>
+</td>
+        </tr><tr id="FrameInfo2.capture_timestamp">
+            <td>4</td>
+            <td><code>capture_timestamp</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
+            </td>
+            <td><p>The value of the system monotonic clock, measured at the time the hardware completed
+populating the original buffer used to derive the contents of this buffer.</p>
+</td>
+        </tr><tr id="FrameInfo2.release_fence">
+            <td>5</td>
+            <td><code>release_fence</code></td>
+            <td>
+                <code>handle&lt;eventpair&gt;</code>
+            </td>
+            <td><p>The client must close this when it has completed reading from the buffer.</p>
+</td>
+        </tr></table>
+
 ### StreamProperties2 {#StreamProperties2}
 
 
-*Defined in [fuchsia.camera3/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera3/stream.fidl#125)*
+*Defined in [fuchsia.camera3/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera3/stream.fidl#153)*
 
 <p>Describes the properties of a given stream.</p>
 
