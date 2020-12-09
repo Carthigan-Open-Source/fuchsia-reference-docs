@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Context {#Context}
-*Defined in [fuchsia.web/context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/context.fidl#193)*
+*Defined in [fuchsia.web/context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/context.fidl#195)*
 
 <p>Manages browsing state (e.g. LocalStorage, cookies, etc) associated with a set of <a class='link' href='#Frame'>Frame</a>.</p>
 
@@ -34,6 +34,11 @@ component but cannot be shared across multiple components.</p>
 ### CreateFrameWithParams {#fuchsia.web/Context.CreateFrameWithParams}
 
 <p>Similar to <a class='link' href='#Context.CreateFrame'>Context.CreateFrame</a>, with extra parameters.</p>
+<ul>
+<li><code>params</code>: The configuration used to create the <a class='link' href='#Frame'>Frame</a>.
+This method will fail with <code>ZX_ERR_INVALID_ARGS</code> if the table is not clonable.</li>
+<li><code>frame</code>: An interface request that will be bound to the created <a class='link' href='#Frame'>Frame</a>.</li>
+</ul>
 
 #### Request
 <table>
@@ -104,6 +109,7 @@ number. Multiple calls may be queued to received the port number.</p>
 <p>Creates a new browser <a class='link' href='#Context'>Context</a> whose state is wholly independent and isolated from other
 <a class='link' href='#Context'>Context</a>(<code>Contexts</code>).</p>
 <ul>
+<li><code>params</code>: The configuration used to create the <a class='link' href='#Context'>Context</a>.</li>
 <li><code>context</code>: An interface request which will receive a bound <a class='link' href='#Context'>Context</a>
 service.</li>
 </ul>
@@ -897,7 +903,7 @@ callback has been processed. If this happens, the <a class='link' href='#Frame'>
     </table>
 
 ## FrameHost {#FrameHost}
-*Defined in [fuchsia.web/context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/context.fidl#245)*
+*Defined in [fuchsia.web/context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/context.fidl#254)*
 
 <p>Used by <a class='link' href='#Context'>Context</a> clients to delegate <a class='link' href='#Frame'>Frame</a> hosting capabilities to selected peers.</p>
 
@@ -1195,7 +1201,7 @@ the acknowledgement callback is invoked.</p>
 ## **STRUCTS**
 
 ### Context_GetRemoteDebuggingPort_Response {#Context_GetRemoteDebuggingPort_Response}
-*Defined in [fuchsia.web/context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/context.fidl#213)*
+*Defined in [fuchsia.web/context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/context.fidl#221)*
 
 
 
@@ -1308,7 +1314,7 @@ specified <a class='link' href='#InputTypes'>InputTypes</a>.</p>
 ### AutoplayPolicy {#AutoplayPolicy}
 Type: <code>int32</code>
 
-*Defined in [fuchsia.web/context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/context.fidl#251)*
+*Defined in [fuchsia.web/context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/context.fidl#260)*
 
 <p>Specifies the policy for automatic (non user-initiated) playback of video and audio content.</p>
 
@@ -1571,7 +1577,7 @@ Type: <code>int32</code>
 ### ContentDirectoryProvider {#ContentDirectoryProvider}
 
 
-*Defined in [fuchsia.web/context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/context.fidl#47)*
+*Defined in [fuchsia.web/context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/context.fidl#48)*
 
 <p>Defines a provider which hosts resources from a <a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a>. Content can <code>GET</code>
 resource files via the provider, but not enumerate directories. Resources can be accessed by
@@ -1681,8 +1687,9 @@ e.g. &quot;/&quot; allows access from all paths.</p>
 ### CreateContextParams {#CreateContextParams}
 
 
-*Defined in [fuchsia.web/context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/context.fidl#99)*
+*Defined in [fuchsia.web/context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/context.fidl#101)*
 
+<p>Parameters specifying the configuration for a new <a class='link' href='#Context'>Context</a>.</p>
 
 
 <table>
@@ -1845,8 +1852,9 @@ not exceed the specified size.</p>
 ### CreateFrameParams {#CreateFrameParams}
 
 
-*Defined in [fuchsia.web/context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/context.fidl#216)*
+*Defined in [fuchsia.web/context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/context.fidl#225)*
 
+<p>Parameters specifying the configuration for a new <a class='link' href='#Frame'>Frame</a>.</p>
 
 
 <table>
@@ -2388,7 +2396,7 @@ Requests are allowed by default.</p>
 ## **UNIONS**
 
 ### Context_GetRemoteDebuggingPort_Result {#Context_GetRemoteDebuggingPort_Result}
-*Defined in [fuchsia.web/context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/context.fidl#213)*
+*Defined in [fuchsia.web/context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/context.fidl#221)*
 
 
 <table>
@@ -2618,7 +2626,7 @@ Requests are allowed by default.</p>
 ### ContextFeatureFlags {#ContextFeatureFlags}
 Type: <code>uint64</code>
 
-*Defined in [fuchsia.web/context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/context.fidl#59)*
+*Defined in [fuchsia.web/context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/context.fidl#60)*
 
 <p>Feature flags that allow augmenting Context behavior. Some features require additional services
 in the service directory provided during context initialization. See
