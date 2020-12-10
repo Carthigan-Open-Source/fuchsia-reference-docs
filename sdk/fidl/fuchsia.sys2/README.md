@@ -106,7 +106,7 @@ FIDL call that caused this capability routing to occur.</p>
     </table>
 
 ## ChildIterator {#ChildIterator}
-*Defined in [fuchsia.sys2/realm.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/realm.fidl#88)*
+*Defined in [fuchsia.sys2/realm.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/realm.fidl#92)*
 
 <p>A protocol to iterate over the list of children in a realm.</p>
 
@@ -274,7 +274,7 @@ to handle the request before sending more events.</p>
 <p>A protocol used by a component instance to manage its own realm, such as for
 binding to its children.</p>
 <p>The component manager provides this service to components that use
-<code>/svc/fuchsia.sys2.Realm</code>.</p>
+<code>fuchsia.sys2.Realm</code>.</p>
 
 ### BindChild {#fuchsia.sys2/Realm.BindChild}
 
@@ -299,6 +299,7 @@ returns, it may return <code>INSTANCE_NOT_FOUND</code>.</p>
 <li><code>INSTANCE_CANNOT_START</code>: <code>child</code> was not running and there was an error
 starting it.</li>
 <li><code>INSTANCE_CANNOT_RESOLVE</code>: <code>child</code>'s component declaration failed to resolve.</li>
+<li><code>INSTANCE_DIED</code>: This realm no longer exists.</li>
 </ul>
 
 #### Request
@@ -340,6 +341,7 @@ is not a valid declaration.</li>
 <li><code>COLLECTION_NOT_FOUND</code>: <code>collection</code> does not exist.</li>
 <li><code>INSTANCE_ALREADY_EXISTS</code>: <code>decl.name</code> already exists in <code>collection</code>.</li>
 <li><code>NO_SPACE</code>: Could not allocate storage for the new instance.</li>
+<li><code>INSTANCE_DIED</code>: This realm no longer exists.</li>
 </ul>
 
 #### Request
@@ -381,6 +383,7 @@ function returns.</p>
 to a dynamic instance.</li>
 <li><code>INSTANCE_NOT_FOUND</code>: <code>child</code> does not exist.</li>
 <li><code>COLLECTION_NOT_FOUND</code>: <code>collection</code> does not exist.</li>
+<li><code>INSTANCE_DIED</code>: This realm no longer exists.</li>
 </ul>
 
 #### Request
@@ -415,6 +418,7 @@ won't be observed by the iterator after this method returns.</p>
 <li><code>INVALID_ARGUMENTS</code>: <code>collection</code> is not a valid reference or <code>iter</code>
 does not have <code>ZX_RIGHT_WAIT</code>.</li>
 <li><code>COLLECTION_NOT_FOUND</code>: <code>collection</code> does not exist.</li>
+<li><code>INSTANCE_DIED</code>: This realm no longer exists.</li>
 <li>If <code>iter</code> does not have standard channel rights, this function may
 return <code>ACCESS_DENIED</code> or component manager may close <code>iter</code>.</li>
 </ul>
@@ -890,7 +894,7 @@ Keys must be unique and sorted in lexicographically increasing order.</p>
 </table>
 
 ### Realm_BindChild_Response {#Realm_BindChild_Response}
-*Defined in [fuchsia.sys2/realm.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/realm.fidl#42)*
+*Defined in [fuchsia.sys2/realm.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/realm.fidl#43)*
 
 
 
@@ -899,7 +903,7 @@ Keys must be unique and sorted in lexicographically increasing order.</p>
 </table>
 
 ### Realm_CreateChild_Response {#Realm_CreateChild_Response}
-*Defined in [fuchsia.sys2/realm.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/realm.fidl#56)*
+*Defined in [fuchsia.sys2/realm.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/realm.fidl#58)*
 
 
 
@@ -908,7 +912,7 @@ Keys must be unique and sorted in lexicographically increasing order.</p>
 </table>
 
 ### Realm_DestroyChild_Response {#Realm_DestroyChild_Response}
-*Defined in [fuchsia.sys2/realm.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/realm.fidl#69)*
+*Defined in [fuchsia.sys2/realm.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/realm.fidl#72)*
 
 
 
@@ -917,7 +921,7 @@ Keys must be unique and sorted in lexicographically increasing order.</p>
 </table>
 
 ### Realm_ListChildren_Response {#Realm_ListChildren_Response}
-*Defined in [fuchsia.sys2/realm.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/realm.fidl#83)*
+*Defined in [fuchsia.sys2/realm.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/realm.fidl#87)*
 
 
 
@@ -3647,7 +3651,7 @@ itself, or one of its other children.</p>
         </tr></table>
 
 ### Realm_BindChild_Result {#Realm_BindChild_Result}
-*Defined in [fuchsia.sys2/realm.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/realm.fidl#42)*
+*Defined in [fuchsia.sys2/realm.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/realm.fidl#43)*
 
 
 <table>
@@ -3666,7 +3670,7 @@ itself, or one of its other children.</p>
         </tr></table>
 
 ### Realm_CreateChild_Result {#Realm_CreateChild_Result}
-*Defined in [fuchsia.sys2/realm.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/realm.fidl#56)*
+*Defined in [fuchsia.sys2/realm.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/realm.fidl#58)*
 
 
 <table>
@@ -3685,7 +3689,7 @@ itself, or one of its other children.</p>
         </tr></table>
 
 ### Realm_DestroyChild_Result {#Realm_DestroyChild_Result}
-*Defined in [fuchsia.sys2/realm.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/realm.fidl#69)*
+*Defined in [fuchsia.sys2/realm.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/realm.fidl#72)*
 
 
 <table>
@@ -3704,7 +3708,7 @@ itself, or one of its other children.</p>
         </tr></table>
 
 ### Realm_ListChildren_Result {#Realm_ListChildren_Result}
-*Defined in [fuchsia.sys2/realm.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/realm.fidl#83)*
+*Defined in [fuchsia.sys2/realm.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/realm.fidl#87)*
 
 
 <table>
