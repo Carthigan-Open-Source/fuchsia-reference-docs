@@ -172,9 +172,9 @@ first-day-of-week, time zone) are denormalized into the locale IDs in <code>loca
             <td>
                 <code>vector&lt;<a class='link' href='#LocaleId'>LocaleId</a>&gt;</code>
             </td>
-            <td><p>Ranked list of locales (in descending order of preference).  The vector will always
-contain at least one element.  For example, locales = [ LocaleId(&quot;en-US&quot;) ] is valid, but
-locales = [], or locales = <unset> is not.</p>
+            <td><p>Ranked list of locales (in descending order of preference).  The vector will always 
+be set, and always contain at least one element. For example,
+locales = [ LocaleId(&quot;en-US&quot;) ] is valid, but locales = [], or locales = <unset> is not.</p>
 </td>
         </tr><tr id="Profile.calendars">
             <td>2</td>
@@ -185,7 +185,7 @@ locales = [], or locales = <unset> is not.</p>
             <td><p>Ranked list of calendars (in descending order of preference).
 The first entry is the primary calendar, and will be equal to the calendar indicated
 in <code>locales</code>.
-The vector will always contain at least one element.
+The vector will always be set, and always contain at least one element.
 The list allows multiple ranked preferences, and is intended for use
 by applications that can display multiple calendar systems.</p>
 </td>
@@ -200,7 +200,7 @@ which should be used by default for formatting dates and times; it will be equal
 calendar indicated in <code>locales</code>.
 The list is intended for use by applications that can display multiple time zones, e.g.
 a world clock.
-The vector will always contain at least one element.
+The vector will always be set, and always contain at least one element.
 On Fuchsia, the default time zone is always <code>DEFAULT_TIME_ZONE_ID</code> when
 no more specific time zones have been defined or selected.</p>
 </td>
