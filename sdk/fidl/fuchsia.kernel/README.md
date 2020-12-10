@@ -165,6 +165,32 @@ Look at zx_debug_send_command syscall handling to find valid values.</p>
             </td>
         </tr></table>
 
+## InfoResource {#InfoResource}
+*Defined in [fuchsia.kernel/info-resource.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kernel/info-resource.fidl#12)*
+
+<p>Protocol for providing a <code>ZX_RSRC_KIND_SYSTEM</code> with base
+<code>ZX_RSRC_SYSTEM_INFO_BASE</code>.</p>
+
+### Get {#fuchsia.kernel/InfoResource.Get}
+
+<p>Get a info resource handle as <code>info_resource</code>.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>info_resource</code></td>
+            <td>
+                <code>handle&lt;resource&gt;</code>
+            </td>
+        </tr></table>
+
 ## IoportResource {#IoportResource}
 *Defined in [fuchsia.kernel/ioport-resource.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kernel/ioport-resource.fidl#11)*
 
