@@ -122,7 +122,7 @@ Command | Category | Description
 [check-licenses](cmd/check-licenses.md) | [Documentation](documentation) | analyze the license state of a given package or directory
 [clang-tidy](cmd/clang-tidy.md) | [Source tree](source_tree) | runs clang-tidy on specified files
 [codesize](cmd/codesize.md) | [Run, inspect and debug](run_inspect_and_debug) | Code size attribution on binaries from the system image
-[compdb](cmd/compdb.md) | [Build](build) | generate a compilation database for the current build configuration
+[compdb](cmd/compdb.md) | [Build](build) | Generates a compile\_commands.json file in FUCHSIA\_DIR using the current build configuration
 [component-graph](cmd/component-graph.md) | [Run, inspect and debug](run_inspect_and_debug) | start component graph server to map component topology
 [component-surveyor](cmd/component-surveyor.md) | [Other](other) | produce a dump of v1 components in CSV form.
 [core-tests](cmd/core-tests.md) | [Run, inspect and debug](run_inspect_and_debug) | run zircon core-tests
@@ -172,7 +172,6 @@ Command | Category | Description
 [save-package-stats](cmd/save-package-stats.md) | [Software delivery](software_delivery) | take a snapshot of all built Fuchsia packages
 [screenshot](cmd/screenshot.md) | [Device management](device_management) | takes a screenshot and copies it to the host
 [scrutiny](cmd/scrutiny.md) | [Run, inspect and debug](run_inspect_and_debug) | An extensible security auditing framework and toolkit for Fuchsia.
-[set-clock](cmd/set-clock.md) | [Device management](device_management) | set the clock on target using host clock
 [set-petal](cmd/set-petal.md) | [Source tree](source_tree) | configure jiri to manage a specific petal
 [set-relay](cmd/set-relay.md) | [Other](other) | Actuates the state of an external relay by writing a single byte to \|tty\|.
 [setup-usb-ethernet](cmd/setup-usb-ethernet.md) | [Other](other) | Setup udev rules for USB CDC ethernet

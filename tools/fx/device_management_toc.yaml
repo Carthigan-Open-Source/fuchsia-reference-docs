@@ -19,5 +19,3 @@ toc:
   path: /reference/tools/fx/cmd/wait.md
 - title: "screenshot"
   path: /reference/tools/fx/cmd/screenshot.md
-- title: "set-clock"
-  path: /reference/tools/fx/cmd/set-clock.md

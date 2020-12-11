@@ -24,7 +24,7 @@ Command | Description
 [set-build-dir](cmd/set-build-dir.md) | set the default build directory used by other fx commands
 [use](cmd/use.md) | re-use a previous build directory set up by `fx set`
 [check-deps](cmd/check-deps.md) | checks dependency graph in areas
-[compdb](cmd/compdb.md) | generate a compilation database for the current build configuration
+[compdb](cmd/compdb.md) | Generates a compile\_commands.json file in FUCHSIA\_DIR using the current build configuration
 [goma](cmd/goma.md) | manage Goma distributed compilation client
 [smoke-test](cmd/smoke-test.md) | Finds and runs tests affected by the current change.
 [symbol-index](cmd/symbol-index.md) | manipulate the symbol-index file

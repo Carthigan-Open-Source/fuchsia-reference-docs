@@ -1,9 +1,0 @@
-# fx set-clock
-
-set the clock on target using host clock
-
-```none
-No help found. Try `fx set-clock -h`
-```
-
-[set-clock source code](https://fuchsia.googlesource.com/fuchsia/+/HEAD/tools/devshell/contrib/set-clock)
