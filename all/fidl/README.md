@@ -495,6 +495,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fidl.test.simple/index">fidl.test.simple</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fidl.test.struct/index">fidl.test.struct</a></td>
     <td></td>
 </tr>

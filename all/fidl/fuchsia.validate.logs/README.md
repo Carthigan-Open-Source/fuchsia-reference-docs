@@ -36,7 +36,7 @@ Returns an error if record contains unsupported type</p>
         </tr></table>
 
 ## LogSinkPuppet {#LogSinkPuppet}
-*Defined in [fuchsia.validate.logs/sink-puppet.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/validator/logs/sink/fidl/sink-puppet.test.fidl#15)*
+*Defined in [fuchsia.validate.logs/sink-puppet.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/validator/logs/sink/fidl/sink-puppet.test.fidl#26)*
 
 
 ### EmitLog {#fuchsia.validate.logs/LogSinkPuppet.EmitLog}
@@ -46,7 +46,12 @@ Returns an error if record contains unsupported type</p>
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    </table>
+    <tr>
+            <td><code>spec</code></td>
+            <td>
+                <code><a class='link' href='#RecordSpec'>RecordSpec</a></code>
+            </td>
+        </tr></table>
 
 
 #### Response
@@ -95,7 +100,7 @@ Returns an error if record contains unsupported type</p>
 </table>
 
 ### PuppetInfo {#PuppetInfo}
-*Defined in [fuchsia.validate.logs/sink-puppet.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/validator/logs/sink/fidl/sink-puppet.test.fidl#9)*
+*Defined in [fuchsia.validate.logs/sink-puppet.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/validator/logs/sink/fidl/sink-puppet.test.fidl#14)*
 
 
 
@@ -111,6 +116,36 @@ Returns an error if record contains unsupported type</p>
             <td><code>tid</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#koid'>koid</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### RecordSpec {#RecordSpec}
+*Defined in [fuchsia.validate.logs/sink-puppet.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/validator/logs/sink/fidl/sink-puppet.test.fidl#19)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RecordSpec.file">
+            <td><code>file</code></td>
+            <td>
+                <code>string[256]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="RecordSpec.line">
+            <td><code>line</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="RecordSpec.record">
+            <td><code>record</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.diagnostics.stream/'>fuchsia.diagnostics.stream</a>/<a class='link' href='../fuchsia.diagnostics.stream/#Record'>Record</a></code>
             </td>
             <td></td>
             <td>No default</td>
@@ -163,6 +198,22 @@ Type: <code>uint32</code>
 
 
 
+
+## **CONSTANTS**
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_ARG_NAME_LENGTH">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/validator/logs/sink/fidl/sink-puppet.test.fidl#12">MAX_ARG_NAME_LENGTH</a></td>
+            <td>
+                    <code>256</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><p>A small(ish) limit on the length of argument names is used because argument names are expected
+to be used repeatedly, many times.</p>
+</td>
+        </tr>
+    
+</table>
 
 
 

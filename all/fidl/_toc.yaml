@@ -245,6 +245,8 @@ toc:
     path: /reference/fidl/fidl.test.requestflexibleenvelope
   - title: fidl.test.service
     path: /reference/fidl/fidl.test.service
+  - title: fidl.test.simple
+    path: /reference/fidl/fidl.test.simple
   - title: fidl.test.struct
     path: /reference/fidl/fidl.test.struct
   - title: fidl.test.structdefaultvalueenumlibraryreference
