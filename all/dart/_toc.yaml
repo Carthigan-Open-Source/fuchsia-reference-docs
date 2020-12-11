@@ -1524,6 +1524,170 @@ toc:
   - heading: Functions
   - title: exit
     path: /reference/dart/package-fuchsia_fuchsia/exit.md
+- heading: fuchsia_vfs
+- title: vfs
+  path: /reference/dart/package-fuchsia_vfs_vfs/package-fuchsia_vfs_vfs-library.md
+  section:
+  - heading: Classes
+  - title: ComposedPseudoDir
+    path: /reference/dart/package-fuchsia_vfs_vfs/ComposedPseudoDir-class.md
+    section:
+    - heading: Constructors
+    - title: ComposedPseudoDir
+      path: /reference/dart/package-fuchsia_vfs_vfs/ComposedPseudoDir/ComposedPseudoDir.md
+    - heading: Methods
+    - title: addNode
+      path: /reference/dart/package-fuchsia_vfs_vfs/ComposedPseudoDir/addNode.md
+    - title: open
+      path: /reference/dart/package-fuchsia_vfs_vfs/ComposedPseudoDir/open.md
+  - title: PseudoDir
+    path: /reference/dart/package-fuchsia_vfs_vfs/PseudoDir-class.md
+    section:
+    - heading: Constructors
+    - title: PseudoDir
+      path: /reference/dart/package-fuchsia_vfs_vfs/PseudoDir/PseudoDir.md
+    - heading: Methods
+    - title: addNode
+      path: /reference/dart/package-fuchsia_vfs_vfs/PseudoDir/addNode.md
+    - title: close
+      path: /reference/dart/package-fuchsia_vfs_vfs/PseudoDir/close.md
+    - title: connect
+      path: /reference/dart/package-fuchsia_vfs_vfs/PseudoDir/connect.md
+    - title: inodeNumber
+      path: /reference/dart/package-fuchsia_vfs_vfs/PseudoDir/inodeNumber.md
+    - title: isEmpty
+      path: /reference/dart/package-fuchsia_vfs_vfs/PseudoDir/isEmpty.md
+    - title: listNodeNames
+      path: /reference/dart/package-fuchsia_vfs_vfs/PseudoDir/listNodeNames.md
+    - title: lookup
+      path: /reference/dart/package-fuchsia_vfs_vfs/PseudoDir/lookup.md
+    - title: open
+      path: /reference/dart/package-fuchsia_vfs_vfs/PseudoDir/open.md
+    - title: removeAllNodes
+      path: /reference/dart/package-fuchsia_vfs_vfs/PseudoDir/removeAllNodes.md
+    - title: removeNode
+      path: /reference/dart/package-fuchsia_vfs_vfs/PseudoDir/removeNode.md
+    - title: serve
+      path: /reference/dart/package-fuchsia_vfs_vfs/PseudoDir/serve.md
+    - title: type
+      path: /reference/dart/package-fuchsia_vfs_vfs/PseudoDir/type.md
+  - title: PseudoFile
+    path: /reference/dart/package-fuchsia_vfs_vfs/PseudoFile-class.md
+    section:
+    - heading: Constructors
+    - title: PseudoFile.readOnly
+      path: /reference/dart/package-fuchsia_vfs_vfs/PseudoFile/PseudoFile.readOnly.md
+    - title: PseudoFile.readOnlyStr
+      path: /reference/dart/package-fuchsia_vfs_vfs/PseudoFile/PseudoFile.readOnlyStr.md
+    - title: PseudoFile.readWrite
+      path: /reference/dart/package-fuchsia_vfs_vfs/PseudoFile/PseudoFile.readWrite.md
+    - title: PseudoFile.readWriteStr
+      path: /reference/dart/package-fuchsia_vfs_vfs/PseudoFile/PseudoFile.readWriteStr.md
+    - heading: Methods
+    - title: close
+      path: /reference/dart/package-fuchsia_vfs_vfs/PseudoFile/close.md
+    - title: connect
+      path: /reference/dart/package-fuchsia_vfs_vfs/PseudoFile/connect.md
+    - title: describe
+      path: /reference/dart/package-fuchsia_vfs_vfs/PseudoFile/describe.md
+    - title: inodeNumber
+      path: /reference/dart/package-fuchsia_vfs_vfs/PseudoFile/inodeNumber.md
+    - title: type
+      path: /reference/dart/package-fuchsia_vfs_vfs/PseudoFile/type.md
+  - title: PseudoVmoFile
+    path: /reference/dart/package-fuchsia_vfs_vfs/PseudoVmoFile-class.md
+    section:
+    - heading: Constructors
+    - title: PseudoVmoFile.readOnly
+      path: /reference/dart/package-fuchsia_vfs_vfs/PseudoVmoFile/PseudoVmoFile.readOnly.md
+    - heading: Methods
+    - title: describe
+      path: /reference/dart/package-fuchsia_vfs_vfs/PseudoVmoFile/describe.md
+  - title: Service
+    path: /reference/dart/package-fuchsia_vfs_vfs/Service-class.md
+    section:
+    - heading: Constructors
+    - title: Service.withConnector
+      path: /reference/dart/package-fuchsia_vfs_vfs/Service/Service.withConnector.md
+    - heading: Methods
+    - title: close
+      path: /reference/dart/package-fuchsia_vfs_vfs/Service/close.md
+    - title: connect
+      path: /reference/dart/package-fuchsia_vfs_vfs/Service/connect.md
+    - title: inodeNumber
+      path: /reference/dart/package-fuchsia_vfs_vfs/Service/inodeNumber.md
+    - title: type
+      path: /reference/dart/package-fuchsia_vfs_vfs/Service/type.md
+  - title: VmoFile
+    path: /reference/dart/package-fuchsia_vfs_vfs/VmoFile-class.md
+    section:
+    - heading: Constructors
+    - title: VmoFile.readOnly
+      path: /reference/dart/package-fuchsia_vfs_vfs/VmoFile/VmoFile.readOnly.md
+    - heading: Methods
+    - title: describe
+      path: /reference/dart/package-fuchsia_vfs_vfs/VmoFile/describe.md
+  - title: Vnode
+    path: /reference/dart/package-fuchsia_vfs_vfs/Vnode-class.md
+    section:
+    - heading: Constructors
+    - title: Vnode
+      path: /reference/dart/package-fuchsia_vfs_vfs/Vnode/Vnode.md
+    - heading: Methods
+    - title: close
+      path: /reference/dart/package-fuchsia_vfs_vfs/Vnode/close.md
+    - title: connect
+      path: /reference/dart/package-fuchsia_vfs_vfs/Vnode/connect.md
+    - title: filterForNodeReference
+      path: /reference/dart/package-fuchsia_vfs_vfs/Vnode/filterForNodeReference.md
+    - title: inodeNumber
+      path: /reference/dart/package-fuchsia_vfs_vfs/Vnode/inodeNumber.md
+    - title: noSuchMethod
+      path: /reference/dart/package-fuchsia_vfs_vfs/Vnode/noSuchMethod.md
+    - title: open
+      path: /reference/dart/package-fuchsia_vfs_vfs/Vnode/open.md
+    - title: operator ==
+      path: /reference/dart/package-fuchsia_vfs_vfs/Vnode/operator_equals.md
+    - title: sendErrorEvent
+      path: /reference/dart/package-fuchsia_vfs_vfs/Vnode/sendErrorEvent.md
+    - title: toString
+      path: /reference/dart/package-fuchsia_vfs_vfs/Vnode/toString.md
+    - title: type
+      path: /reference/dart/package-fuchsia_vfs_vfs/Vnode/type.md
+    - heading: Properties
+    - title: hashCode
+      path: /reference/dart/package-fuchsia_vfs_vfs/Vnode/hashCode.md
+    - title: runtimeType
+      path: /reference/dart/package-fuchsia_vfs_vfs/Vnode/runtimeType.md
+  - heading: Enums
+  - title: VmoSharingMode
+    path: /reference/dart/package-fuchsia_vfs_vfs/VmoSharingMode-class.md
+    section:
+    - heading: Methods
+    - title: noSuchMethod
+      path: /reference/dart/package-fuchsia_vfs_vfs/VmoSharingMode/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/package-fuchsia_vfs_vfs/VmoSharingMode/operator_equals.md
+    - title: toString
+      path: /reference/dart/package-fuchsia_vfs_vfs/VmoSharingMode/toString.md
+    - heading: Properties
+    - title: hashCode
+      path: /reference/dart/package-fuchsia_vfs_vfs/VmoSharingMode/hashCode.md
+    - title: runtimeType
+      path: /reference/dart/package-fuchsia_vfs_vfs/VmoSharingMode/runtimeType.md
+  - heading: Typedefs
+  - title: Connector
+    path: /reference/dart/package-fuchsia_vfs_vfs/Connector.md
+  - title: ReadFn
+    path: /reference/dart/package-fuchsia_vfs_vfs/ReadFn.md
+  - title: ReadFnStr
+    path: /reference/dart/package-fuchsia_vfs_vfs/ReadFnStr.md
+  - title: VmoFn
+    path: /reference/dart/package-fuchsia_vfs_vfs/VmoFn.md
+  - title: WriteFn
+    path: /reference/dart/package-fuchsia_vfs_vfs/WriteFn.md
+  - title: WriteFnStr
+    path: /reference/dart/package-fuchsia_vfs_vfs/WriteFnStr.md
 - heading: zircon
 - title: zircon
   path: /reference/dart/zircon/zircon-library.md
