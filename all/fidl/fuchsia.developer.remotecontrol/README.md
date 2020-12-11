@@ -346,7 +346,7 @@ Type: <code>uint32</code>
 ### IdentifyHostError {#IdentifyHostError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.developer.remotecontrol/host-identification.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.remotecontrol/host-identification.fidl#15)*
+*Defined in [fuchsia.developer.remotecontrol/host-identification.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.remotecontrol/host-identification.fidl#17)*
 
 
 
@@ -498,6 +498,13 @@ Type: <code>uint32</code>
             <td><code>nodename</code></td>
             <td>
                 <code>string[255]</code>
+            </td>
+            <td></td>
+        </tr><tr id="IdentifyHostResponse.boot_timestamp_nanos">
+            <td>3</td>
+            <td><code>boot_timestamp_nanos</code></td>
+            <td>
+                <code>uint64</code>
             </td>
             <td></td>
         </tr></table>
