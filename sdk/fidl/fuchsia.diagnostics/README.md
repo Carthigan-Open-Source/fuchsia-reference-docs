@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## ArchiveAccessor {#ArchiveAccessor}
-*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#123)*
+*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#148)*
 
 <p>Outer protocol for interacting with the different diagnostics data sources.</p>
 
@@ -59,7 +59,7 @@ specifies how to configure the stream.</p>
 
 
 ## BatchIterator {#BatchIterator}
-*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#146)*
+*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#171)*
 
 <p>Conceptually, a directory iterator, where each element in the iterator is a single
 complete file that can be concatenated with other results.</p>
@@ -111,7 +111,7 @@ FormattedDataHierarchies.</li>
 ## **STRUCTS**
 
 ### BatchIterator_GetNext_Response {#BatchIterator_GetNext_Response}
-*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#171)*
+*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#196)*
 
 
 
@@ -392,6 +392,45 @@ above this severity.</p>
 </td>
         </tr></table>
 
+### PerformanceConfiguration {#PerformanceConfiguration}
+
+
+*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#89)*
+
+<p>Parameters which configure a diagnostics stream's performance properties.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="PerformanceConfiguration.max_aggregate_content_size_bytes">
+            <td>1</td>
+            <td><code>max_aggregate_content_size_bytes</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>Maximum aggregate size of all formatted contents returned by
+the batch iterator for a diagnostics stream. If this value is set for a stream
+configured in subscribe mode, the stream will terminate when the max size has
+been reached.
+NOTE: OPTIONAL</p>
+</td>
+        </tr><tr id="PerformanceConfiguration.batch_retrieval_timeout_seconds">
+            <td>2</td>
+            <td><code>batch_retrieval_timeout_seconds</code></td>
+            <td>
+                <code>int64</code>
+            </td>
+            <td><p>Configuration specifying max number of seconds to wait for a single
+component to have its diagnostics data &quot;pumped&quot;. This value can used
+for testing or if you know the component you are interested is in under
+heavy load.
+If not provided, then PER_COMPONENT_ASYNC_TIMEOUT_SECONDS as defined in
+https://fuchsia.googlesource.com/fuchsia/+/refs/heads/master/src/diagnostics/archivist/src/constants.rs
+will be used.
+NOTE: OPTIONAL</p>
+</td>
+        </tr></table>
+
 ### Selector {#Selector}
 
 
@@ -437,7 +476,7 @@ within the data hierarchies owned by components matched by
 ### StreamParameters {#StreamParameters}
 
 
-*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#89)*
+*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#109)*
 
 <p>Parameters needed to configure a stream of diagnostics information.</p>
 
@@ -495,8 +534,18 @@ NOTE: REQUIRED</p>
 component to have its diagnostics data &quot;pumped&quot;. This value can used
 for testing or if you know the component you are interested is in under
 heavy load.
-If not provided, then PER_COMPONENT_ASYNC_TIMEOUT_SECONDS as defined
-in //src/diagnostics/archivist/src/constants.rs will be used.
+If not provided, then PER_COMPONENT_ASYNC_TIMEOUT_SECONDS as defined in
+https://fuchsia.googlesource.com/fuchsia/+/refs/heads/master/src/diagnostics/archivist/src/constants.rs
+will be used.
+NOTE: OPTIONAL</p>
+</td>
+        </tr><tr id="StreamParameters.performance_configuration">
+            <td>6</td>
+            <td><code>performance_configuration</code></td>
+            <td>
+                <code><a class='link' href='#PerformanceConfiguration'>PerformanceConfiguration</a></code>
+            </td>
+            <td><p>Parameters which configure a diagnostics stream's performance properties.
 NOTE: OPTIONAL</p>
 </td>
         </tr></table>
@@ -506,7 +555,7 @@ NOTE: OPTIONAL</p>
 ## **UNIONS**
 
 ### BatchIterator_GetNext_Result {#BatchIterator_GetNext_Result}
-*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#171)*
+*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#196)*
 
 
 <table>
