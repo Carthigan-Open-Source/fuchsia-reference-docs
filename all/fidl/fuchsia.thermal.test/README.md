@@ -5,65 +5,6 @@
 
 ## **PROTOCOLS**
 
-## Control {#Control}
-*Defined in [fuchsia.thermal.test/thermal_test_control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.thermal.test/thermal_test_control.fidl#20)*
-
-<p>fuchsia.thermal.test.Control</p>
-<p>This protocol enables tests to manipulate thermal states via a test service.
-A service would implement this protocol and fuchsia::thermal::Controller,
-and would be injected into the environment of the component under test. Once
-thermal actors have subscribed, a test suite would retrieve the number of
-subscribed thermal actors and their supported thermal states, and would
-directly trigger state-change commands sent to subscribed actors.</p>
-
-### GetSupportedThermalStates {#fuchsia.thermal.test/Control.GetSupportedThermalStates}
-
-<p>Retrieve the number of thermal states (including 0) supported by each
-subscriber, sorted by time of subscription (from earliest to latest).</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>thermal_states_for_subscribers</code></td>
-            <td>
-                <code>vector&lt;uint32&gt;[256]</code>
-            </td>
-        </tr></table>
-
-### SetThermalState {#fuchsia.thermal.test/Control.SetThermalState}
-
-<p>Send a thermal state change to the subscriber at the specified index.
-This method's completion occurs only after its internal
-fuchsia.thermal.Agent.SetThermalState call has completed.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>subscriber</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-        </tr><tr>
-            <td><code>state</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
 ## TemperatureLogger {#TemperatureLogger}
 *Defined in [fuchsia.thermal.test/temperaturelogger.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/power/temperature-logger/fuchsia.thermal.test/temperaturelogger.test.fidl#17)*
 
@@ -251,22 +192,6 @@ Type: <code>uint32</code>
 
 
 
-
-## **CONSTANTS**
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_SUBSCRIBER_COUNT">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.thermal.test/thermal_test_control.fidl#9">MAX_SUBSCRIBER_COUNT</a></td>
-            <td>
-                    <code>256</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td><p>This arbitrarily-chosen value is the maximum number of entries in the vector
-<code>thermal_states_for_subscribers</code> returned by <code>GetSupportedThermalStates</code>.</p>
-</td>
-        </tr>
-    
-</table>
 
 
 

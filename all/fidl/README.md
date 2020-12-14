@@ -2149,6 +2149,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="test.thermal/index">test.thermal</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="test.time/index">test.time</a></td>
     <td></td>
 </tr>

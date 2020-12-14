@@ -1055,6 +1055,8 @@ toc:
     path: /reference/fidl/test.processbuilder
   - title: test.sysmgr
     path: /reference/fidl/test.sysmgr
+  - title: test.thermal
+    path: /reference/fidl/test.thermal
   - title: test.time
     path: /reference/fidl/test.time
   - title: zx
