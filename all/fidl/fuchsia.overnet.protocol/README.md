@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Diagnostic {#Diagnostic}
-*Defined in [fuchsia.overnet.protocol/diagnostic.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet.protocol/diagnostic.fidl#167)*
+*Defined in [fuchsia.overnet.protocol/diagnostic.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet.protocol/diagnostic.fidl#168)*
 
 <p>Diagnostic information exported by Overnet peers.
 This interface is additionally exported to the Overnet mesh.</p>
@@ -454,7 +454,7 @@ be processed <em>prior</em> to processing any messages from the new endpoint.</p
 ### Implementation {#Implementation}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.overnet.protocol/diagnostic.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet.protocol/diagnostic.fidl#116)*
+*Defined in [fuchsia.overnet.protocol/diagnostic.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet.protocol/diagnostic.fidl#117)*
 
 <p>The implementation of a node that's running.</p>
 
@@ -485,7 +485,7 @@ Type: <code>uint32</code>
 ### OperatingSystem {#OperatingSystem}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.overnet.protocol/diagnostic.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet.protocol/diagnostic.fidl#106)*
+*Defined in [fuchsia.overnet.protocol/diagnostic.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet.protocol/diagnostic.fidl#107)*
 
 <p>The operating system running a node.</p>
 
@@ -536,7 +536,7 @@ Type: <code>uint32</code>
 ### AscenddLinkConfig {#AscenddLinkConfig}
 
 
-*Defined in [fuchsia.overnet.protocol/diagnostic.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet.protocol/diagnostic.fidl#98)*
+*Defined in [fuchsia.overnet.protocol/diagnostic.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet.protocol/diagnostic.fidl#99)*
 
 <p>An ascendd link configuration.</p>
 
@@ -734,7 +734,7 @@ Note that a link is a uni-directional connection between two nodes.</p>
 ### NodeDescription {#NodeDescription}
 
 
-*Defined in [fuchsia.overnet.protocol/diagnostic.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet.protocol/diagnostic.fidl#128)*
+*Defined in [fuchsia.overnet.protocol/diagnostic.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet.protocol/diagnostic.fidl#129)*
 
 <p>Diagnostic data on a single node.</p>
 
@@ -963,7 +963,7 @@ Currently used: 'fuchsia', 'linux', 'mac'</p>
 ### ProbeResult {#ProbeResult}
 
 
-*Defined in [fuchsia.overnet.protocol/diagnostic.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet.protocol/diagnostic.fidl#141)*
+*Defined in [fuchsia.overnet.protocol/diagnostic.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet.protocol/diagnostic.fidl#142)*
 
 <p>Composition of results from Diagnostic/Probe.</p>
 
@@ -1032,37 +1032,6 @@ Currently used: 'fuchsia', 'linux', 'mac'</p>
 </td>
         </tr></table>
 
-### SocketLinkOptions {#SocketLinkOptions}
-
-
-*Defined in [fuchsia.overnet.protocol/stream_socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet.protocol/stream_socket.fidl#8)*
-
-<p>Extra arguments for attaching a socket link to an Overnet mesh.</p>
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr id="SocketLinkOptions.connection_label">
-            <td>1</td>
-            <td><code>connection_label</code></td>
-            <td>
-                <code>string[32]</code>
-            </td>
-            <td><p>A label that might be used for debugging purposes.</p>
-</td>
-        </tr><tr id="SocketLinkOptions.bytes_per_second">
-            <td>2</td>
-            <td><code>bytes_per_second</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>How many bytes per second are transferable on this link (used to tune error recovery).
-If unset, error recovery will be disabled.
-If set, must not be 0, or else the receiving MeshController service will close the channel
-(as discussed in that protocol's documentation).</p>
-</td>
-        </tr></table>
-
 
 
 ## **UNIONS**
@@ -1076,11 +1045,17 @@ If set, must not be 0, or else the receiving MeshController service will close t
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="LinkConfig.socket">
             <td><code>socket</code></td>
             <td>
-                <code><a class='link' href='#SocketLinkOptions'>SocketLinkOptions</a></code>
+                <code><a class='link' href='#Empty'>Empty</a></code>
             </td>
             <td><p>A link configured via fuchsia.overnet.MeshController/AttachSocket - these are links
 that are implemented externally to Overnet.</p>
 </td>
+        </tr><tr id="LinkConfig.">
+            <td><code></code></td>
+            <td>
+                <code></code>
+            </td>
+            <td></td>
         </tr><tr id="LinkConfig.udp">
             <td><code>udp</code></td>
             <td>
@@ -1357,7 +1332,7 @@ over its wire format. Transfer rights are always assumed present.</p>
 ### ProbeSelector {#ProbeSelector}
 Type: <code>uint64</code>
 
-*Defined in [fuchsia.overnet.protocol/diagnostic.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet.protocol/diagnostic.fidl#153)*
+*Defined in [fuchsia.overnet.protocol/diagnostic.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet.protocol/diagnostic.fidl#154)*
 
 <p>Selector bits for what to probe during Diagnostic/Probe.</p>
 
