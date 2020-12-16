@@ -220,40 +220,6 @@ with a particular type of child driver, discussed next.</p>
 <p>Interface for the Goldfish control driver providing color buffers and
 data buffers.</p>
 
-### CreateBuffer {#fuchsia.hardware.goldfish/ControlDevice.CreateBuffer}
-
-<p>Create shared data buffer. Buffer is automatically freed when
-all references to <code>vmo</code> have been closed. Fails if VMO is not
-associated with goldfish heap memory.</p>
-<p>Returns ZX_ERR_ALREADY_EXISTS if a buffer or color buffer has
-already been created for this VMO.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>vmo</code></td>
-            <td>
-                <code>handle&lt;vmo&gt;</code>
-            </td>
-        </tr><tr>
-            <td><code>size</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>res</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr></table>
-
 ### CreateBuffer2 {#fuchsia.hardware.goldfish/ControlDevice.CreateBuffer2}
 
 <p>Create shared data buffer. Buffer is automatically freed when
@@ -691,7 +657,7 @@ drivers.</p>
 </table>
 
 ### ControlDevice_CreateBuffer2_Response {#ControlDevice_CreateBuffer2_Response}
-*Defined in [fuchsia.hardware.goldfish/goldfish_control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.goldfish/goldfish_control.fidl#167)*
+*Defined in [fuchsia.hardware.goldfish/goldfish_control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.goldfish/goldfish_control.fidl#166)*
 
 
 
@@ -912,7 +878,7 @@ bit, this argument is ignored.</p>
 ## **UNIONS**
 
 ### ControlDevice_CreateBuffer2_Result {#ControlDevice_CreateBuffer2_Result}
-*Defined in [fuchsia.hardware.goldfish/goldfish_control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.goldfish/goldfish_control.fidl#167)*
+*Defined in [fuchsia.hardware.goldfish/goldfish_control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.goldfish/goldfish_control.fidl#166)*
 
 
 <table>
