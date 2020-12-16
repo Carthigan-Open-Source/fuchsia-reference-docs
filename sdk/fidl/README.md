@@ -472,6 +472,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.input.injection/index">fuchsia.input.injection</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.input.report/index">fuchsia.input.report</a></td>
     <td></td>
 </tr>
