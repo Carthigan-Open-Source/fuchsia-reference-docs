@@ -62,7 +62,7 @@
 
 ### AttachSocketLink {#fuchsia.overnet/MeshController.AttachSocketLink}
 
-<p>Attach a socket as a new link. Bad socket options will result in the channel being closed.</p>
+<p>Attach a socket as a new link.</p>
 
 #### Request
 <table>
@@ -71,11 +71,6 @@
             <td><code>socket</code></td>
             <td>
                 <code>handle&lt;socket&gt;</code>
-            </td>
-        </tr><tr>
-            <td><code>options</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.overnet.protocol/'>fuchsia.overnet.protocol</a>/<a class='link' href='../fuchsia.overnet.protocol/#SocketLinkOptions'>SocketLinkOptions</a></code>
             </td>
         </tr></table>
 
