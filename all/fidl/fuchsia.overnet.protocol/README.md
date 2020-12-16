@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Diagnostic {#Diagnostic}
-*Defined in [fuchsia.overnet.protocol/diagnostic.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet.protocol/diagnostic.fidl#163)*
+*Defined in [fuchsia.overnet.protocol/diagnostic.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet.protocol/diagnostic.fidl#167)*
 
 <p>Diagnostic information exported by Overnet peers.
 This interface is additionally exported to the Overnet mesh.</p>
@@ -252,7 +252,7 @@ labelled <code>transfer_key</code>.</p>
 </table>
 
 ### Route {#Route}
-*Defined in [fuchsia.overnet.protocol/link_protocol.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet.protocol/link_protocol.fidl#37)*
+*Defined in [fuchsia.overnet.protocol/link_protocol.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet.protocol/link_protocol.fidl#39)*
 
 <p>Update route visibility via a node.</p>
 
@@ -278,7 +278,7 @@ labelled <code>transfer_key</code>.</p>
 </table>
 
 ### SetRoute {#SetRoute}
-*Defined in [fuchsia.overnet.protocol/link_protocol.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet.protocol/link_protocol.fidl#29)*
+*Defined in [fuchsia.overnet.protocol/link_protocol.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet.protocol/link_protocol.fidl#31)*
 
 <p>Partial send of new routes.</p>
 
@@ -698,6 +698,18 @@ message on the connection stream.</p>
 </td>
         </tr></table>
 
+### LinkIntroduction {#LinkIntroduction}
+
+
+*Defined in [fuchsia.overnet.protocol/link_protocol.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet.protocol/link_protocol.fidl#55)*
+
+<p>Introduction data for a link - basic configuration stuff will go here.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    </table>
+
 ### LinkMetrics {#LinkMetrics}
 
 
@@ -982,12 +994,20 @@ Currently used: 'fuchsia', 'linux', 'mac'</p>
             </td>
             <td><p>Link list, obtained by probing ProbeSelector.LINKS</p>
 </td>
+        </tr><tr id="ProbeResult.connecting_link_count">
+            <td>4</td>
+            <td><code>connecting_link_count</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>Count of how many links are still negotiating, obtained by probing ProbeSelector.CONNECTING_LINK_COUNT</p>
+</td>
         </tr></table>
 
 ### RouteMetrics {#RouteMetrics}
 
 
-*Defined in [fuchsia.overnet.protocol/link_protocol.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet.protocol/link_protocol.fidl#45)*
+*Defined in [fuchsia.overnet.protocol/link_protocol.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet.protocol/link_protocol.fidl#47)*
 
 <p>Metrics that may be used to determine the optimimum route for a packet.</p>
 
@@ -1015,7 +1035,7 @@ Currently used: 'fuchsia', 'linux', 'mac'</p>
 ### SocketLinkOptions {#SocketLinkOptions}
 
 
-*Defined in [fuchsia.overnet.protocol/stream_socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet.protocol/stream_socket.fidl#20)*
+*Defined in [fuchsia.overnet.protocol/stream_socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet.protocol/stream_socket.fidl#8)*
 
 <p>Extra arguments for attaching a socket link to an Overnet mesh.</p>
 
@@ -1040,50 +1060,6 @@ Currently used: 'fuchsia', 'linux', 'mac'</p>
 If unset, error recovery will be disabled.
 If set, must not be 0, or else the receiving MeshController service will close the channel
 (as discussed in that protocol's documentation).</p>
-</td>
-        </tr></table>
-
-### StreamSocketGreeting {#StreamSocketGreeting}
-
-
-*Defined in [fuchsia.overnet.protocol/stream_socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet.protocol/stream_socket.fidl#8)*
-
-<p>Introduction packet sent on stream oriented links between Overnet nodes</p>
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr id="StreamSocketGreeting.magic_string">
-            <td>1</td>
-            <td><code>magic_string</code></td>
-            <td>
-                <code>string[32]</code>
-            </td>
-            <td><p>Protocol identification string; different kinds of streams might choose a different value here</p>
-</td>
-        </tr><tr id="StreamSocketGreeting.node_id">
-            <td>2</td>
-            <td><code>node_id</code></td>
-            <td>
-                <code><a class='link' href='#NodeId'>NodeId</a></code>
-            </td>
-            <td><p>Overnet NodeId of the sender</p>
-</td>
-        </tr><tr id="StreamSocketGreeting.connection_label">
-            <td>3</td>
-            <td><code>connection_label</code></td>
-            <td>
-                <code>string[32]</code>
-            </td>
-            <td><p>Optional label for debugging</p>
-</td>
-        </tr><tr id="StreamSocketGreeting.key">
-            <td>4</td>
-            <td><code>key</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td><p>Optional key (used on lossy connections to uniquely identify a handshake pair)</p>
 </td>
         </tr></table>
 
@@ -1171,7 +1147,14 @@ The text is the canonicalized unparsed serial descriptor for this serial port.</
 <p>Control message payload.</p>
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="LinkControlPayload.set_route">
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="LinkControlPayload.introduction">
+            <td><code>introduction</code></td>
+            <td>
+                <code><a class='link' href='#LinkIntroduction'>LinkIntroduction</a></code>
+            </td>
+            <td><p>Initial message.</p>
+</td>
+        </tr><tr id="LinkControlPayload.set_route">
             <td><code>set_route</code></td>
             <td>
                 <code><a class='link' href='#SetRoute'>SetRoute</a></code>
@@ -1374,7 +1357,7 @@ over its wire format. Transfer rights are always assumed present.</p>
 ### ProbeSelector {#ProbeSelector}
 Type: <code>uint64</code>
 
-*Defined in [fuchsia.overnet.protocol/diagnostic.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet.protocol/diagnostic.fidl#151)*
+*Defined in [fuchsia.overnet.protocol/diagnostic.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet.protocol/diagnostic.fidl#153)*
 
 <p>Selector bits for what to probe during Diagnostic/Probe.</p>
 
@@ -1394,6 +1377,11 @@ Type: <code>uint64</code>
             <td>LINKS</td>
             <td>4</td>
             <td><p>Request ProbeResult.links is present in the result</p>
+</td>
+        </tr><tr id="ProbeSelector.CONNECTING_LINK_COUNT">
+            <td>CONNECTING_LINK_COUNT</td>
+            <td>8</td>
+            <td><p>Request ProbeResult.connecting_link_count is present in the result</p>
 </td>
         </tr></table>
 
