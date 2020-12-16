@@ -844,7 +844,7 @@ partitions within this block device.</p>
     <tr>
             <td><code>block_device</code></td>
             <td>
-                <code>request&lt;<a class='link' href='../fuchsia.hardware.block/'>fuchsia.hardware.block</a>/<a class='link' href='../fuchsia.hardware.block/#Block'>Block</a>&gt;</code>
+                <code><a class='link' href='../fuchsia.hardware.block/'>fuchsia.hardware.block</a>/<a class='link' href='../fuchsia.hardware.block/#Block'>Block</a></code>
             </td>
         </tr><tr>
             <td><code>data_sink</code></td>
