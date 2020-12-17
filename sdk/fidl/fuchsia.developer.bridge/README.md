@@ -9,6 +9,31 @@
 *Defined in [fuchsia.developer.bridge/daemon.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.bridge/daemon.fidl#19)*
 
 
+### AddTarget {#fuchsia.developer.bridge/Daemon.AddTarget}
+
+<p>Manually add a target that cannot be discovered via MDNS.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>ip</code></td>
+            <td>
+                <code><a class='link' href='#TargetAddrInfo'>TargetAddrInfo</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Daemon_AddTarget_Result'>Daemon_AddTarget_Result</a></code>
+            </td>
+        </tr></table>
+
 ### Crash {#fuchsia.developer.bridge/Daemon.Crash}
 
 <p>Crashes the daemon. Primarily used for testing.</p>
@@ -440,6 +465,15 @@ bootloader.</p>
 
 ## **STRUCTS**
 
+### Daemon_AddTarget_Response {#Daemon_AddTarget_Response}
+*Defined in [fuchsia.developer.bridge/daemon.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.bridge/daemon.fidl#77)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
 ### Daemon_GetFastboot_Response {#Daemon_GetFastboot_Response}
 *Defined in [fuchsia.developer.bridge/daemon.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.bridge/daemon.fidl#55)*
 
@@ -769,6 +803,25 @@ Type: <code>uint32</code>
 
 
 ## **UNIONS**
+
+### Daemon_AddTarget_Result {#Daemon_AddTarget_Result}
+*Defined in [fuchsia.developer.bridge/daemon.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.bridge/daemon.fidl#77)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Daemon_AddTarget_Result.response">
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Daemon_AddTarget_Response'>Daemon_AddTarget_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr id="Daemon_AddTarget_Result.err">
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#DaemonError'>DaemonError</a></code>
+            </td>
+            <td></td>
+        </tr></table>
 
 ### Daemon_GetFastboot_Result {#Daemon_GetFastboot_Result}
 *Defined in [fuchsia.developer.bridge/daemon.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.bridge/daemon.fidl#55)*
