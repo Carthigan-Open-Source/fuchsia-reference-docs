@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Thinger {#Thinger}
-*Defined in [test.pkg.thinger/thinger.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/pkg/testing/pkgfs-reflector/integration-tests/thinger.test.fidl#8)*
+*Defined in [test.pkg.thinger/thinger.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/pkg/testing/dir-reflector/integration-tests/thinger.test.fidl#8)*
 
 
 ### DoThing {#test.pkg.thinger/Thinger.DoThing}

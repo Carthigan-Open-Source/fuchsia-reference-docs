@@ -344,13 +344,14 @@ INSPECT | ENUMERATE | DUPLICATE | TRANSFER</p>
         </tr></table>
 
 ## Stats {#Stats}
-*Defined in [fuchsia.kernel/kernel-stats.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kernel/kernel-stats.fidl#57)*
+*Defined in [fuchsia.kernel/kernel-stats.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kernel/kernel-stats.fidl#77)*
 
 <p>Protocol for providing kernel stats. This is roughly a wrapper around zx_object_get_info for
-the ZX_INFO_KMEM_STATS and ZX_INFO_CPU_STATS topics, which today require the very powerful
-'Root Resource' capability to obtain. Instead of vending out that capability, programs that
-just want stats should use this service instead. If for some reason the protocol fails to
-retrieve stats, which will be an un-recoverable error, it will close the channel.</p>
+the ZX_INFO_KMEM_STATS, ZX_INFO_KMEM_STATS_EXTENDED and ZX_INFO_CPU_STATS topics, which today
+require the very powerful 'Root Resource' capability to obtain. Instead of vending out that
+capability, programs that just want stats should use this service instead. If for some reason
+the protocol fails to retrieve stats, which will be an un-recoverable error, it will close the
+channel.</p>
 
 ### GetCpuStats {#fuchsia.kernel/Stats.GetCpuStats}
 
@@ -390,6 +391,25 @@ retrieve stats, which will be an un-recoverable error, it will close the channel
             </td>
         </tr></table>
 
+### GetMemoryStatsExtended {#fuchsia.kernel/Stats.GetMemoryStatsExtended}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>stats</code></td>
+            <td>
+                <code><a class='link' href='#MemoryStatsExtended'>MemoryStatsExtended</a></code>
+            </td>
+        </tr></table>
+
 ## VmexResource {#VmexResource}
 *Defined in [fuchsia.kernel/vmex-resource.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kernel/vmex-resource.fidl#13)*
 
@@ -422,7 +442,7 @@ executable.</p>
 ## **STRUCTS**
 
 ### CpuStats {#CpuStats}
-*Defined in [fuchsia.kernel/kernel-stats.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kernel/kernel-stats.fidl#43)*
+*Defined in [fuchsia.kernel/kernel-stats.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kernel/kernel-stats.fidl#62)*
 
 
 
@@ -527,10 +547,119 @@ for all CPUs.</p>
             <td></td>
         </tr></table>
 
-### PerCpuStats {#PerCpuStats}
+### MemoryStatsExtended {#MemoryStatsExtended}
 
 
 *Defined in [fuchsia.kernel/kernel-stats.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kernel/kernel-stats.fidl#25)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="MemoryStatsExtended.total_bytes">
+            <td>1</td>
+            <td><code>total_bytes</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+        </tr><tr id="MemoryStatsExtended.free_bytes">
+            <td>2</td>
+            <td><code>free_bytes</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+        </tr><tr id="MemoryStatsExtended.wired_bytes">
+            <td>3</td>
+            <td><code>wired_bytes</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+        </tr><tr id="MemoryStatsExtended.total_heap_bytes">
+            <td>4</td>
+            <td><code>total_heap_bytes</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+        </tr><tr id="MemoryStatsExtended.free_heap_bytes">
+            <td>5</td>
+            <td><code>free_heap_bytes</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+        </tr><tr id="MemoryStatsExtended.vmo_bytes">
+            <td>6</td>
+            <td><code>vmo_bytes</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+        </tr><tr id="MemoryStatsExtended.vmo_pager_total_bytes">
+            <td>7</td>
+            <td><code>vmo_pager_total_bytes</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+        </tr><tr id="MemoryStatsExtended.vmo_pager_newest_bytes">
+            <td>8</td>
+            <td><code>vmo_pager_newest_bytes</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+        </tr><tr id="MemoryStatsExtended.vmo_pager_oldest_bytes">
+            <td>9</td>
+            <td><code>vmo_pager_oldest_bytes</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+        </tr><tr id="MemoryStatsExtended.vmo_discardable_locked_bytes">
+            <td>10</td>
+            <td><code>vmo_discardable_locked_bytes</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+        </tr><tr id="MemoryStatsExtended.vmo_discardable_unlocked_bytes">
+            <td>11</td>
+            <td><code>vmo_discardable_unlocked_bytes</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+        </tr><tr id="MemoryStatsExtended.mmu_overhead_bytes">
+            <td>12</td>
+            <td><code>mmu_overhead_bytes</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+        </tr><tr id="MemoryStatsExtended.ipc_bytes">
+            <td>13</td>
+            <td><code>ipc_bytes</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+        </tr><tr id="MemoryStatsExtended.other_bytes">
+            <td>14</td>
+            <td><code>other_bytes</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### PerCpuStats {#PerCpuStats}
+
+
+*Defined in [fuchsia.kernel/kernel-stats.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kernel/kernel-stats.fidl#44)*
 
 
 
