@@ -1524,6 +1524,172 @@ toc:
   - heading: Functions
   - title: exit
     path: /reference/dart/package-fuchsia_fuchsia/exit.md
+- heading: fuchsia_scenic
+- title: views
+  path: /reference/dart/package-fuchsia_scenic_views/package-fuchsia_scenic_views-library.md
+  section:
+  - heading: Classes
+  - title: ViewTokenPair
+    path: /reference/dart/package-fuchsia_scenic_views/ViewTokenPair-class.md
+    section:
+    - heading: Constructors
+    - title: ViewTokenPair
+      path: /reference/dart/package-fuchsia_scenic_views/ViewTokenPair/ViewTokenPair.md
+    - heading: Methods
+    - title: noSuchMethod
+      path: /reference/dart/package-fuchsia_scenic_views/ViewTokenPair/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/package-fuchsia_scenic_views/ViewTokenPair/operator_equals.md
+    - title: toString
+      path: /reference/dart/package-fuchsia_scenic_views/ViewTokenPair/toString.md
+    - heading: Properties
+    - title: hashCode
+      path: /reference/dart/package-fuchsia_scenic_views/ViewTokenPair/hashCode.md
+    - title: runtimeType
+      path: /reference/dart/package-fuchsia_scenic_views/ViewTokenPair/runtimeType.md
+    - title: viewHolderToken
+      path: /reference/dart/package-fuchsia_scenic_views/ViewTokenPair/viewHolderToken.md
+    - title: viewToken
+      path: /reference/dart/package-fuchsia_scenic_views/ViewTokenPair/viewToken.md
+- heading: fuchsia_services
+- title: services
+  path: /reference/dart/package-fuchsia_services_services/package-fuchsia_services_services-library.md
+  section:
+  - heading: Classes
+  - title: Incoming
+    path: /reference/dart/package-fuchsia_services_services/Incoming-class.md
+    section:
+    - heading: Constructors
+    - title: Incoming
+      path: /reference/dart/package-fuchsia_services_services/Incoming/Incoming.md
+    - title: Incoming.withDirectory
+      path: /reference/dart/package-fuchsia_services_services/Incoming/Incoming.withDirectory.md
+    - heading: Methods
+    - title: close
+      path: /reference/dart/package-fuchsia_services_services/Incoming/close.md
+    - title: connectToService
+      path: /reference/dart/package-fuchsia_services_services/Incoming/connectToService.md
+    - title: connectToServiceByNameWithChannel
+      path: /reference/dart/package-fuchsia_services_services/Incoming/connectToServiceByNameWithChannel.md
+    - title: connectToServiceWithChannel
+      path: /reference/dart/package-fuchsia_services_services/Incoming/connectToServiceWithChannel.md
+    - title: noSuchMethod
+      path: /reference/dart/package-fuchsia_services_services/Incoming/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/package-fuchsia_services_services/Incoming/operator_equals.md
+    - title: request
+      path: /reference/dart/package-fuchsia_services_services/Incoming/request.md
+    - title: toString
+      path: /reference/dart/package-fuchsia_services_services/Incoming/toString.md
+    - heading: Properties
+    - title: hashCode
+      path: /reference/dart/package-fuchsia_services_services/Incoming/hashCode.md
+    - title: runtimeType
+      path: /reference/dart/package-fuchsia_services_services/Incoming/runtimeType.md
+  - title: IncomingStateException
+    path: /reference/dart/package-fuchsia_services_services/IncomingStateException-class.md
+    section:
+    - heading: Constructors
+    - title: IncomingStateException
+      path: /reference/dart/package-fuchsia_services_services/IncomingStateException/IncomingStateException.md
+    - heading: Methods
+    - title: noSuchMethod
+      path: /reference/dart/package-fuchsia_services_services/IncomingStateException/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/package-fuchsia_services_services/IncomingStateException/operator_equals.md
+    - title: toString
+      path: /reference/dart/package-fuchsia_services_services/IncomingStateException/toString.md
+    - heading: Properties
+    - title: hashCode
+      path: /reference/dart/package-fuchsia_services_services/IncomingStateException/hashCode.md
+    - title: message
+      path: /reference/dart/package-fuchsia_services_services/IncomingStateException/message.md
+    - title: runtimeType
+      path: /reference/dart/package-fuchsia_services_services/IncomingStateException/runtimeType.md
+  - title: Outgoing
+    path: /reference/dart/package-fuchsia_services_services/Outgoing-class.md
+    section:
+    - heading: Constructors
+    - title: Outgoing
+      path: /reference/dart/package-fuchsia_services_services/Outgoing/Outgoing.md
+    - heading: Methods
+    - title: addPublicService
+      path: /reference/dart/package-fuchsia_services_services/Outgoing/addPublicService.md
+    - title: close
+      path: /reference/dart/package-fuchsia_services_services/Outgoing/close.md
+    - title: ctrlDir
+      path: /reference/dart/package-fuchsia_services_services/Outgoing/ctrlDir.md
+    - title: debugDir
+      path: /reference/dart/package-fuchsia_services_services/Outgoing/debugDir.md
+    - title: diagnosticsDir
+      path: /reference/dart/package-fuchsia_services_services/Outgoing/diagnosticsDir.md
+    - title: noSuchMethod
+      path: /reference/dart/package-fuchsia_services_services/Outgoing/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/package-fuchsia_services_services/Outgoing/operator_equals.md
+    - title: publicDir
+      path: /reference/dart/package-fuchsia_services_services/Outgoing/publicDir.md
+    - title: rootDir
+      path: /reference/dart/package-fuchsia_services_services/Outgoing/rootDir.md
+    - title: serve
+      path: /reference/dart/package-fuchsia_services_services/Outgoing/serve.md
+    - title: toString
+      path: /reference/dart/package-fuchsia_services_services/Outgoing/toString.md
+    - heading: Properties
+    - title: hashCode
+      path: /reference/dart/package-fuchsia_services_services/Outgoing/hashCode.md
+    - title: runtimeType
+      path: /reference/dart/package-fuchsia_services_services/Outgoing/runtimeType.md
+  - title: ServiceProviderImpl
+    path: /reference/dart/package-fuchsia_services_services/ServiceProviderImpl-class.md
+    section:
+    - heading: Constructors
+    - title: ServiceProviderImpl
+      path: /reference/dart/package-fuchsia_services_services/ServiceProviderImpl/ServiceProviderImpl.md
+    - heading: Methods
+    - title: addServiceForName
+      path: /reference/dart/package-fuchsia_services_services/ServiceProviderImpl/addServiceForName.md
+    - title: bind
+      path: /reference/dart/package-fuchsia_services_services/ServiceProviderImpl/bind.md
+    - title: close
+      path: /reference/dart/package-fuchsia_services_services/ServiceProviderImpl/close.md
+    - title: connectToService
+      path: /reference/dart/package-fuchsia_services_services/ServiceProviderImpl/connectToService.md
+    - title: noSuchMethod
+      path: /reference/dart/package-fuchsia_services_services/ServiceProviderImpl/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/package-fuchsia_services_services/ServiceProviderImpl/operator_equals.md
+    - title: toString
+      path: /reference/dart/package-fuchsia_services_services/ServiceProviderImpl/toString.md
+    - heading: Properties
+    - title: hashCode
+      path: /reference/dart/package-fuchsia_services_services/ServiceProviderImpl/hashCode.md
+    - title: runtimeType
+      path: /reference/dart/package-fuchsia_services_services/ServiceProviderImpl/runtimeType.md
+  - title: StartupContext
+    path: /reference/dart/package-fuchsia_services_services/StartupContext-class.md
+    section:
+    - heading: Constructors
+    - title: StartupContext.fromStartupInfo
+      path: /reference/dart/package-fuchsia_services_services/StartupContext/StartupContext.fromStartupInfo.md
+    - heading: Methods
+    - title: noSuchMethod
+      path: /reference/dart/package-fuchsia_services_services/StartupContext/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/package-fuchsia_services_services/StartupContext/operator_equals.md
+    - title: toString
+      path: /reference/dart/package-fuchsia_services_services/StartupContext/toString.md
+    - heading: Properties
+    - title: hashCode
+      path: /reference/dart/package-fuchsia_services_services/StartupContext/hashCode.md
+    - title: incoming
+      path: /reference/dart/package-fuchsia_services_services/StartupContext/incoming.md
+    - title: outgoing
+      path: /reference/dart/package-fuchsia_services_services/StartupContext/outgoing.md
+    - title: runtimeType
+      path: /reference/dart/package-fuchsia_services_services/StartupContext/runtimeType.md
+    - title: viewRef
+      path: /reference/dart/package-fuchsia_services_services/StartupContext/viewRef.md
 - heading: fuchsia_vfs
 - title: vfs
   path: /reference/dart/package-fuchsia_vfs_vfs/package-fuchsia_vfs_vfs-library.md

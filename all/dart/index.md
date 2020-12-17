@@ -14,6 +14,18 @@
  
 
 
+## fuchsia_scenic
+
+##### [views](package-fuchsia_scenic_views/package-fuchsia_scenic_views-library.md)
+ 
+
+
+## fuchsia_services
+
+##### [services](package-fuchsia_services_services/package-fuchsia_services_services-library.md)
+ 
+
+
 ## fuchsia_vfs
 
 ##### [vfs](package-fuchsia_vfs_vfs/package-fuchsia_vfs_vfs-library.md)
