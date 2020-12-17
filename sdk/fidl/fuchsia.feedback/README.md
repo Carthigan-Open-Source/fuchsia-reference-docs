@@ -512,7 +512,7 @@ grouped together (here related to &quot;build&quot;) when sorted lexicographical
 ### CrashReport {#CrashReport}
 
 
-*Defined in [fuchsia.feedback/crash_reporter.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/crash_reporter.fidl#26)*
+*Defined in [fuchsia.feedback/crash_reporter.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/crash_reporter.fidl#27)*
 
 <p>Represents a crash report.</p>
 
@@ -542,6 +542,8 @@ grouped together (here related to &quot;build&quot;) when sorted lexicographical
                 <code><a class='link' href='#SpecificCrashReport'>SpecificCrashReport</a></code>
             </td>
             <td><p>The specific report that depends on the type of crashes.</p>
+<p>This field should be set if additional information about the crashing program needs to be
+sent, e.g., a minidump.</p>
 </td>
         </tr><tr id="CrashReport.annotations">
             <td>3</td>
@@ -576,6 +578,21 @@ same event.</p>
 <p>Unlike the crash signature, crash reports sharing the same ID correspond to different
 crashes, but can be considered as belonging to the same event, e.g., a crash in a low-level
 server causing a crash in a high-level UI widget.</p>
+</td>
+        </tr><tr id="CrashReport.crash_signature">
+            <td>7</td>
+            <td><code>crash_signature</code></td>
+            <td>
+                <code>string[128]</code>
+            </td>
+            <td><p>A text signature that the crash server can use to track the same crash over time, e.g.,
+&quot;kernel-panic&quot; or &quot;oom&quot;. This signature will take precedence over any automated signature
+derived from the rest of the data.</p>
+<p>Unlike the event ID, crash reports sharing the same signature correspond to the same crash,
+but happening over multiple events, e.g., a null pointer exception in a server whenever
+asked the same request.</p>
+<p>Must match [a-z][a-z-]* i.e. only lowercase letters and hyphens or this will result in a
+ZX_ERR_INVALID_ARGS epitaph.</p>
 </td>
         </tr></table>
 
@@ -623,7 +640,7 @@ server causing a crash in a high-level UI widget.</p>
 ### GenericCrashReport {#GenericCrashReport}
 
 
-*Defined in [fuchsia.feedback/crash_reporter.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/crash_reporter.fidl#77)*
+*Defined in [fuchsia.feedback/crash_reporter.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/crash_reporter.fidl#91)*
 
 <p>Represents a generic crash report.</p>
 
@@ -719,7 +736,7 @@ always have a value this field is provided.</p>
 ### NativeCrashReport {#NativeCrashReport}
 
 
-*Defined in [fuchsia.feedback/crash_reporter.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/crash_reporter.fidl#91)*
+*Defined in [fuchsia.feedback/crash_reporter.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/crash_reporter.fidl#106)*
 
 <p>Represents a crash report for a native exception out of which the client has built a minidump.</p>
 
@@ -739,7 +756,7 @@ always have a value this field is provided.</p>
 ### RuntimeCrashReport {#RuntimeCrashReport}
 
 
-*Defined in [fuchsia.feedback/crash_reporter.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/crash_reporter.fidl#100)*
+*Defined in [fuchsia.feedback/crash_reporter.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/crash_reporter.fidl#115)*
 
 <p>Represents a crash report for a runtime exception, applicable to most languages.</p>
 
@@ -831,7 +848,7 @@ separately to index or augment them so we provide them separately as well.</p>
         </tr></table>
 
 ### SpecificCrashReport {#SpecificCrashReport}
-*Defined in [fuchsia.feedback/crash_reporter.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/crash_reporter.fidl#63)*
+*Defined in [fuchsia.feedback/crash_reporter.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/crash_reporter.fidl#79)*
 
 <p>Represents a specific crash report.</p>
 <p>Add a new member when the server needs to special case how it handles certain annotations and
@@ -869,7 +886,7 @@ attachments for a given type of crashes, e.g., a <code>RuntimeCrashReport</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_CRASH_SIGNATURE_LENGTH">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/crash_reporter.fidl#74">MAX_CRASH_SIGNATURE_LENGTH</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/crash_reporter.fidl#24">MAX_CRASH_SIGNATURE_LENGTH</a></td>
             <td>
                     <code>128</code>
                 </td>
@@ -885,7 +902,7 @@ attachments for a given type of crashes, e.g., a <code>RuntimeCrashReport</code>
             <td></td>
         </tr>
     <tr id="MAX_EXCEPTION_MESSAGE_LENGTH">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/crash_reporter.fidl#97">MAX_EXCEPTION_MESSAGE_LENGTH</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/crash_reporter.fidl#112">MAX_EXCEPTION_MESSAGE_LENGTH</a></td>
             <td>
                     <code>2048</code>
                 </td>
@@ -893,7 +910,7 @@ attachments for a given type of crashes, e.g., a <code>RuntimeCrashReport</code>
             <td></td>
         </tr>
     <tr id="MAX_EXCEPTION_TYPE_LENGTH">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/crash_reporter.fidl#96">MAX_EXCEPTION_TYPE_LENGTH</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/crash_reporter.fidl#111">MAX_EXCEPTION_TYPE_LENGTH</a></td>
             <td>
                     <code>128</code>
                 </td>
