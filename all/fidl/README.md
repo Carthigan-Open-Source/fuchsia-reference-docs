@@ -172,19 +172,7 @@
     <td></td>
 </tr>
 <tr>
-    <td><a href="fidl.test.addmethod/index">fidl.test.addmethod</a></td>
-    <td></td>
-</tr>
-<tr>
-    <td><a href="fidl.test.after/index">fidl.test.after</a></td>
-    <td></td>
-</tr>
-<tr>
     <td><a href="fidl.test.arrays/index">fidl.test.arrays</a></td>
-    <td></td>
-</tr>
-<tr>
-    <td><a href="fidl.test.before/index">fidl.test.before</a></td>
     <td></td>
 </tr>
 <tr>
@@ -395,10 +383,6 @@
     <td> library comment #1</td>
 </tr>
 <tr>
-    <td><a href="fidl.test.during/index">fidl.test.during</a></td>
-    <td></td>
-</tr>
-<tr>
     <td><a href="fidl.test.emptystruct/index">fidl.test.emptystruct</a></td>
     <td></td>
 </tr>
@@ -476,6 +460,22 @@
 </tr>
 <tr>
     <td><a href="fidl.test.placementofattributes/index">fidl.test.placementofattributes</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.protocoleventadd/index">fidl.test.protocoleventadd</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.protocoleventremove/index">fidl.test.protocoleventremove</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.protocolmethodadd/index">fidl.test.protocolmethodadd</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.protocolmethodremove/index">fidl.test.protocolmethodremove</a></td>
     <td></td>
 </tr>
 <tr>

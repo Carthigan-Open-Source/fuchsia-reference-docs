@@ -85,14 +85,8 @@ toc:
     path: /reference/fidl/fidl.rust.test.compilation.compose
   - title: fidl.service.test
     path: /reference/fidl/fidl.service.test
-  - title: fidl.test.addmethod
-    path: /reference/fidl/fidl.test.addmethod
-  - title: fidl.test.after
-    path: /reference/fidl/fidl.test.after
   - title: fidl.test.arrays
     path: /reference/fidl/fidl.test.arrays
-  - title: fidl.test.before
-    path: /reference/fidl/fidl.test.before
   - title: fidl.test.bindingsdenylist
     path: /reference/fidl/fidl.test.bindingsdenylist
   - title: fidl.test.bits
@@ -195,8 +189,6 @@ toc:
     path: /reference/fidl/fidl.test.dartbindingstest
   - title: fidl.test.doccomments
     path: /reference/fidl/fidl.test.doccomments
-  - title: fidl.test.during
-    path: /reference/fidl/fidl.test.during
   - title: fidl.test.emptystruct
     path: /reference/fidl/fidl.test.emptystruct
   - title: fidl.test.encapsulatedstructs
@@ -237,6 +229,14 @@ toc:
     path: /reference/fidl/fidl.test.padding
   - title: fidl.test.placementofattributes
     path: /reference/fidl/fidl.test.placementofattributes
+  - title: fidl.test.protocoleventadd
+    path: /reference/fidl/fidl.test.protocoleventadd
+  - title: fidl.test.protocoleventremove
+    path: /reference/fidl/fidl.test.protocoleventremove
+  - title: fidl.test.protocolmethodadd
+    path: /reference/fidl/fidl.test.protocolmethodadd
+  - title: fidl.test.protocolmethodremove
+    path: /reference/fidl/fidl.test.protocolmethodremove
   - title: fidl.test.protocolrequest
     path: /reference/fidl/fidl.test.protocolrequest
   - title: fidl.test.protocols
