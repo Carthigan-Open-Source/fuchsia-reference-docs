@@ -15,6 +15,8 @@ _override_
 ```dart
 @override
 void encode(Encoder encoder, T value, int offset) {
+  final unknownDataMap = value.$unknownData;
+
   // Determining max index
   int maxIndex = -1;
   for (int i = 0; i < members.length; i++) {
@@ -22,6 +24,11 @@ void encode(Encoder encoder, T value, int offset) {
     if (field != null) {
       maxIndex = i;
     }
+  }
+  if (unknownDataMap != null) {
+    // Update the max index based on the table's unknown fields. The unknown
+    // data map is keyed by ordinal, not index, so subtract by one.
+    maxIndex = max(maxIndex, unknownDataMap.keys.fold(0, max) - 1);
   }
   int maxOrdinal = maxIndex + 1;
 
@@ -34,14 +41,16 @@ void encode(Encoder encoder, T value, int offset) {
   int envelopeOffset = encoder.alloc(maxOrdinal * _kEnvelopeSize);
 
   // Envelopes, and fields.
-  final unknownDataMap = value.$unknownData;
   for (int i = 0; i <= maxIndex; i++) {
     var field = value.$field(i);
     FidlType? fieldType;
     if (i < members.length) {
       fieldType = members[i];
-    } else if (unknownDataMap != null) {
-      final unknownData = unknownDataMap[i];
+    }
+    if (fieldType == null && unknownDataMap != null) {
+      // .$field is accessed by index, whereas the unknown data map is
+      // accessed by ordinal
+      final unknownData = unknownDataMap[i + 1];
       if (unknownData != null) {
         _maybeThrowOnUnknownHandles(resource, unknownData);
         field = unknownData;
