@@ -3,10 +3,15 @@
 start the update server and attach to a running fuchsia device
 
 ```none
-usage: fx serve-updates [-v] [-l host[:port]]
-  -l host:port for "pm serve" to listen on
-  --no-auto-config do not configure this host as a package server on the device
-  -v verbose (do not suppress `pm serve` output)
+usage: fx serve-updates [-v] [-l host[:port]] [--no-auto-config]
+  -l host:port       host and port that "pm serve" will listen on
+  --no-auto-config   do not configure this host as a package server on the device
+  -v                 verbose mode, shows info and debug messages from "pm"
+
+This command supports incremental package publishing. If enabled, it will
+auto-publish packages as they are created or modified.
+
+To enable incremental package serving, run "fx --enable=incremental serve-updates ..."
 ```
 
 [serve-updates source code](https://fuchsia.googlesource.com/fuchsia/+/HEAD/tools/devshell/serve-updates)

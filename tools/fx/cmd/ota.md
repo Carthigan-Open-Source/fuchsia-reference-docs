@@ -3,15 +3,20 @@
 perform a system OTA on a connected device
 
 ```none
-usage: fx ota [-h|--help]
+usage: fx ota [--help] [--build|--no-build]
 
-Ask the target to do an OTA. The target will use any update server available
-to it to do the update. This requires the target have a update server
-available to it. The 'serve' fx command is typically used to make your
-development host available to the target as an update server.
+  --build | --no-build   Build (or not) the 'updates' target before initiating OTA.
+  --help                 Print out this message.
 
-Arguments:
-  -h|--help    Print out this message.
+Ask the connected Fuchsia device to do an OTA.
+Depending on the flags, this command will attempt to build the necessary
+dependencies ('fx build updates') before requesting the OTA.
+
+The default for --build is defined by the "incremental" feature:
+   'fx --enable=incremental ota'  defaults to '--build'
+   'fx --disable=incremental ota'  defaults to '--no-build'
+
+A package server needs to be running and this command will fail if it is not.
 ```
 
 [ota source code](https://fuchsia.googlesource.com/fuchsia/+/HEAD/tools/devshell/ota)
