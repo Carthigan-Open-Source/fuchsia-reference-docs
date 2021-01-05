@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Controller {#Controller}
-*Defined in [fuchsia.camera.gym/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/camera/bin/camera-gym/fidl/controller.fidl#52)*
+*Defined in [fuchsia.camera.gym/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/camera/bin/camera-gym/fidl/controller.fidl#51)*
 
 
 ### SendCommand {#fuchsia.camera.gym/Controller.SendCommand}
@@ -38,7 +38,7 @@
 ## **STRUCTS**
 
 ### AddStreamCommand {#AddStreamCommand}
-*Defined in [fuchsia.camera.gym/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/camera/bin/camera-gym/fidl/controller.fidl#21)*
+*Defined in [fuchsia.camera.gym/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/camera/bin/camera-gym/fidl/controller.fidl#20)*
 
 <p>&quot;add-stream&quot; command shall add the specified stream to the collage.</p>
 
@@ -62,7 +62,7 @@
 </table>
 
 ### Controller_SendCommand_Response {#Controller_SendCommand_Response}
-*Defined in [fuchsia.camera.gym/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/camera/bin/camera-gym/fidl/controller.fidl#56)*
+*Defined in [fuchsia.camera.gym/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/camera/bin/camera-gym/fidl/controller.fidl#55)*
 
 
 
@@ -71,7 +71,7 @@
 </table>
 
 ### SetConfigCommand {#SetConfigCommand}
-*Defined in [fuchsia.camera.gym/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/camera/bin/camera-gym/fidl/controller.fidl#15)*
+*Defined in [fuchsia.camera.gym/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/camera/bin/camera-gym/fidl/controller.fidl#14)*
 
 <p>&quot;set-config&quot; command shall call SetCurrentConfiguration for current camera.</p>
 
@@ -95,7 +95,7 @@
 </table>
 
 ### SetCropCommand {#SetCropCommand}
-*Defined in [fuchsia.camera.gym/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/camera/bin/camera-gym/fidl/controller.fidl#27)*
+*Defined in [fuchsia.camera.gym/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/camera/bin/camera-gym/fidl/controller.fidl#26)*
 
 <p>&quot;set-crop&quot; command shall set the crop region for the specified stream.</p>
 
@@ -147,7 +147,7 @@
 </table>
 
 ### SetResolutionCommand {#SetResolutionCommand}
-*Defined in [fuchsia.camera.gym/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/camera/bin/camera-gym/fidl/controller.fidl#37)*
+*Defined in [fuchsia.camera.gym/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/camera/bin/camera-gym/fidl/controller.fidl#36)*
 
 <p>&quot;set-resolution&quot; command shall set the output resolution for the specified stream.</p>
 
@@ -198,13 +198,9 @@ the instance of camera-gym running.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="CommandError.NO_EXECUTE">
-            <td><code>NO_EXECUTE</code></td>
-            <td><code>1</code></td>
-            <td></td>
-        </tr><tr id="CommandError.OUT_OF_RANGE">
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="CommandError.OUT_OF_RANGE">
             <td><code>OUT_OF_RANGE</code></td>
-            <td><code>2</code></td>
+            <td><code>1</code></td>
             <td></td>
         </tr></table>
 
@@ -215,7 +211,7 @@ the instance of camera-gym running.</p>
 ## **UNIONS**
 
 ### Command {#Command}
-*Defined in [fuchsia.camera.gym/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/camera/bin/camera-gym/fidl/controller.fidl#44)*
+*Defined in [fuchsia.camera.gym/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/camera/bin/camera-gym/fidl/controller.fidl#43)*
 
 
 <table>
@@ -246,7 +242,7 @@ the instance of camera-gym running.</p>
         </tr></table>
 
 ### Controller_SendCommand_Result {#Controller_SendCommand_Result}
-*Defined in [fuchsia.camera.gym/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/camera/bin/camera-gym/fidl/controller.fidl#56)*
+*Defined in [fuchsia.camera.gym/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/camera/bin/camera-gym/fidl/controller.fidl#55)*
 
 
 <table>

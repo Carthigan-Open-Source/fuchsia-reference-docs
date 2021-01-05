@@ -16,6 +16,9 @@ physical key events.</p>
 <p>Add a key event listener for the specified View.
 If multiple listeners are added, each will receive key events independently and
 should respond with a <code>Status</code>.</p>
+<p>The client calling <code>AddListener</code> should keep the connection to <code>Keyboard</code> alive
+for as long as the events from <code>KeyboardListener</code> need to be received.  Dropping the
+connection to the <code>Keyboard</code> protocol will terminate <code>KeyboardListener</code> as well.</p>
 
 #### Request
 <table>
@@ -39,7 +42,7 @@ should respond with a <code>Status</code>.</p>
     </table>
 
 ## KeyboardListener {#KeyboardListener}
-*Defined in [fuchsia.ui.input3/keyboard.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.input3/keyboard.fidl#20)*
+*Defined in [fuchsia.ui.input3/keyboard.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.input3/keyboard.fidl#24)*
 
 <p>Client should implement this protocol to get notified of key events.</p>
 
@@ -87,7 +90,7 @@ Returning <code>HANDLED</code> will stop event propagation to other clients and 
 ### KeyEventStatus {#KeyEventStatus}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.input3/keyboard.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.input3/keyboard.fidl#34)*
+*Defined in [fuchsia.ui.input3/keyboard.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.input3/keyboard.fidl#38)*
 
 <p>Return type for clients key events listener.</p>
 
