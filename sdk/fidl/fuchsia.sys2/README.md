@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## BlockingEventSource {#BlockingEventSource}
-*Defined in [fuchsia.sys2/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/events.fidl#346)*
+*Defined in [fuchsia.sys2/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/events.fidl#364)*
 
 <p>Subscribe to events in component manager.</p>
 
@@ -43,7 +43,7 @@ to some event in the requested <code>events</code>.</li>
     <tr>
             <td><code>events</code></td>
             <td>
-                <code>vector&lt;string&gt;[100]</code>
+                <code>vector&lt;<a class='link' href='#EventSubscription'>EventSubscription</a>&gt;[2]</code>
             </td>
         </tr><tr>
             <td><code>stream</code></td>
@@ -64,7 +64,7 @@ to some event in the requested <code>events</code>.</li>
         </tr></table>
 
 ## CapabilityProvider {#CapabilityProvider}
-*Defined in [fuchsia.sys2/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/events.fidl#389)*
+*Defined in [fuchsia.sys2/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/events.fidl#407)*
 
 <p>A FIDL-based version of a CapabilityProvider</p>
 
@@ -186,7 +186,7 @@ the component's resources.</li>
         </tr></table>
 
 ## EventSource {#EventSource}
-*Defined in [fuchsia.sys2/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/events.fidl#330)*
+*Defined in [fuchsia.sys2/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/events.fidl#348)*
 
 <p>Subscribe to events in component manager.</p>
 
@@ -207,7 +207,7 @@ to some event in the requested <code>events</code>.</li>
     <tr>
             <td><code>events</code></td>
             <td>
-                <code>vector&lt;string&gt;[100]</code>
+                <code>vector&lt;<a class='link' href='#EventSubscription'>EventSubscription</a>&gt;[2]</code>
             </td>
         </tr><tr>
             <td><code>stream</code></td>
@@ -228,7 +228,7 @@ to some event in the requested <code>events</code>.</li>
         </tr></table>
 
 ## EventStream {#EventStream}
-*Defined in [fuchsia.sys2/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/events.fidl#357)*
+*Defined in [fuchsia.sys2/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/events.fidl#375)*
 
 <p>Listener for events on the component hierarchy. The server won't wait for the client
 to handle the request before sending more events.</p>
@@ -249,7 +249,7 @@ to handle the request before sending more events.</p>
 
 
 ## Handler {#Handler}
-*Defined in [fuchsia.sys2/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/events.fidl#362)*
+*Defined in [fuchsia.sys2/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/events.fidl#380)*
 
 <p>Every Event supports this basic handler to allow resumption.</p>
 
@@ -450,7 +450,7 @@ return <code>ACCESS_DENIED</code> or component manager may close <code>iter</cod
         </tr></table>
 
 ## RoutingProtocol {#RoutingProtocol}
-*Defined in [fuchsia.sys2/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/events.fidl#369)*
+*Defined in [fuchsia.sys2/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/events.fidl#387)*
 
 <p>Allows injecting capabilities over FIDL.
 Used by RouteFrameworkCapability and RouteBuiltinCapability</p>
@@ -847,7 +847,7 @@ a component declaration. Optional.</p>
 </table>
 
 ### EventSource_Subscribe_Response {#EventSource_Subscribe_Response}
-*Defined in [fuchsia.sys2/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/events.fidl#341)*
+*Defined in [fuchsia.sys2/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/events.fidl#359)*
 
 
 
@@ -1088,10 +1088,32 @@ Inherited properties include any fields defined in <code>EnvironmentDecl</code>.
 </td>
         </tr></table>
 
+### EventMode {#EventMode}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.sys2/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/events.fidl#20)*
+
+<p>Describes the consumption mode of an event.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="EventMode.ASYNC">
+            <td><code>ASYNC</code></td>
+            <td><code>0</code></td>
+            <td><p>The event source dispatches the event and doesn't wait for the listener
+to handle it.</p>
+</td>
+        </tr><tr id="EventMode.SYNC">
+            <td><code>SYNC</code></td>
+            <td><code>1</code></td>
+            <td><p>The event source awaits the listener to notify it that it's done handling the event.</p>
+</td>
+        </tr></table>
+
 ### EventType {#EventType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.sys2/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/events.fidl#22)*
+*Defined in [fuchsia.sys2/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/events.fidl#32)*
 
 <p>These EventTypes are used for the EventStream protocol.
 They are FIDL versions of the EventType enum in hooks.rs and have
@@ -1193,7 +1215,7 @@ started by binding to it.</p>
 ### AboveRootCapability {#AboveRootCapability}
 
 
-*Defined in [fuchsia.sys2/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/events.fidl#93)*
+*Defined in [fuchsia.sys2/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/events.fidl#103)*
 
 <p>Describes a capability provided by component manager at the realm above the
 root.</p>
@@ -1206,7 +1228,7 @@ root.</p>
 ### CapabilityReadyError {#CapabilityReadyError}
 
 
-*Defined in [fuchsia.sys2/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/events.fidl#152)*
+*Defined in [fuchsia.sys2/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/events.fidl#162)*
 
 <p>Error payload for CapabilityReady events</p>
 
@@ -1226,7 +1248,7 @@ root.</p>
 ### CapabilityReadyPayload {#CapabilityReadyPayload}
 
 
-*Defined in [fuchsia.sys2/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/events.fidl#233)*
+*Defined in [fuchsia.sys2/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/events.fidl#243)*
 
 <p>Payload for CapabilityReady events</p>
 
@@ -1254,7 +1276,7 @@ root.</p>
 ### CapabilityRequestedError {#CapabilityRequestedError}
 
 
-*Defined in [fuchsia.sys2/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/events.fidl#158)*
+*Defined in [fuchsia.sys2/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/events.fidl#168)*
 
 <p>Error payload for CapabilityRequested events</p>
 
@@ -1274,7 +1296,7 @@ root.</p>
 ### CapabilityRequestedPayload {#CapabilityRequestedPayload}
 
 
-*Defined in [fuchsia.sys2/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/events.fidl#242)*
+*Defined in [fuchsia.sys2/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/events.fidl#252)*
 
 <p>Payload for CapabilityRequested events</p>
 
@@ -1303,7 +1325,7 @@ capability.</p>
 ### CapabilityRoutedError {#CapabilityRoutedError}
 
 
-*Defined in [fuchsia.sys2/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/events.fidl#164)*
+*Defined in [fuchsia.sys2/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/events.fidl#174)*
 
 <p>Error payload for CapabilityRouted events</p>
 
@@ -1323,7 +1345,7 @@ capability.</p>
 ### CapabilityRoutedPayload {#CapabilityRoutedPayload}
 
 
-*Defined in [fuchsia.sys2/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/events.fidl#252)*
+*Defined in [fuchsia.sys2/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/events.fidl#262)*
 
 <p>Payload for CapabilityRouted events</p>
 
@@ -1502,7 +1524,7 @@ rights in order to run the resolved component.</p>
 ### ComponentCapability {#ComponentCapability}
 
 
-*Defined in [fuchsia.sys2/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/events.fidl#86)*
+*Defined in [fuchsia.sys2/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/events.fidl#96)*
 
 <p>Describes a capability provided by a component</p>
 
@@ -1682,7 +1704,7 @@ https://fuchsia.dev/fuchsia-src/glossary#protocol</p>
 ### DestroyedError {#DestroyedError}
 
 
-*Defined in [fuchsia.sys2/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/events.fidl#174)*
+*Defined in [fuchsia.sys2/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/events.fidl#184)*
 
 <p>Error payload for Destroyed events.</p>
 
@@ -1694,7 +1716,7 @@ https://fuchsia.dev/fuchsia-src/glossary#protocol</p>
 ### DestroyedPayload {#DestroyedPayload}
 
 
-*Defined in [fuchsia.sys2/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/events.fidl#266)*
+*Defined in [fuchsia.sys2/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/events.fidl#276)*
 
 <p>Payload for Destroyed events.</p>
 
@@ -1744,7 +1766,7 @@ https://fuchsia.dev/fuchsia-src/glossary#directory</p>
 ### DiscoveredError {#DiscoveredError}
 
 
-*Defined in [fuchsia.sys2/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/events.fidl#170)*
+*Defined in [fuchsia.sys2/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/events.fidl#180)*
 
 <p>Error payload for Discovered events.</p>
 
@@ -1756,7 +1778,7 @@ https://fuchsia.dev/fuchsia-src/glossary#directory</p>
 ### DiscoveredPayload {#DiscoveredPayload}
 
 
-*Defined in [fuchsia.sys2/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/events.fidl#270)*
+*Defined in [fuchsia.sys2/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/events.fidl#280)*
 
 <p>Payload for Discovered events.</p>
 
@@ -1837,7 +1859,7 @@ it is killed.</p>
 ### Event {#Event}
 
 
-*Defined in [fuchsia.sys2/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/events.fidl#316)*
+*Defined in [fuchsia.sys2/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/events.fidl#326)*
 
 <p>Contains all information about a single event</p>
 
@@ -1874,7 +1896,7 @@ This will be absent if this is an async event.</p>
 ### EventError {#EventError}
 
 
-*Defined in [fuchsia.sys2/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/events.fidl#108)*
+*Defined in [fuchsia.sys2/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/events.fidl#118)*
 
 <p>Corresponds to an error that occurred during a state transition.</p>
 
@@ -1904,7 +1926,7 @@ This is a placeholder pending further internal component manager refactors.</p>
 ### EventHeader {#EventHeader}
 
 
-*Defined in [fuchsia.sys2/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/events.fidl#301)*
+*Defined in [fuchsia.sys2/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/events.fidl#311)*
 
 <p>A head providing metadata about a target component instance.</p>
 
@@ -1942,6 +1964,33 @@ This is a placeholder pending further internal component manager refactors.</p>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
             </td>
             <td><p>Time when the event occurred.</p>
+</td>
+        </tr></table>
+
+### EventSubscription {#EventSubscription}
+
+
+*Defined in [fuchsia.sys2/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/events.fidl#339)*
+
+<p>Indicates the event name to subscribe to with a given event mode.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="EventSubscription.event_name">
+            <td>1</td>
+            <td><code>event_name</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
+            </td>
+            <td></td>
+        </tr><tr id="EventSubscription.mode">
+            <td>2</td>
+            <td><code>mode</code></td>
+            <td>
+                <code><a class='link' href='#EventMode'>EventMode</a></code>
+            </td>
+            <td><p>The event mode with which to subscribe to the event names above.</p>
 </td>
         </tr></table>
 
@@ -2207,7 +2256,7 @@ framework.</p>
 ### FrameworkCapability {#FrameworkCapability}
 
 
-*Defined in [fuchsia.sys2/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/events.fidl#80)*
+*Defined in [fuchsia.sys2/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/events.fidl#90)*
 
 <p>Describes a capability provided by the framework, scoped to a realm.</p>
 
@@ -2227,7 +2276,7 @@ framework.</p>
 ### MarkedForDestructionError {#MarkedForDestructionError}
 
 
-*Defined in [fuchsia.sys2/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/events.fidl#188)*
+*Defined in [fuchsia.sys2/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/events.fidl#198)*
 
 <p>Error payload for MarkedForDestruction events.</p>
 
@@ -2239,7 +2288,7 @@ framework.</p>
 ### MarkedForDestructionPayload {#MarkedForDestructionPayload}
 
 
-*Defined in [fuchsia.sys2/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/events.fidl#274)*
+*Defined in [fuchsia.sys2/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/events.fidl#284)*
 
 <p>Payload for MarkedForDestruction events.</p>
 
@@ -2365,8 +2414,16 @@ point.</p>
             </td>
             <td><p>Name under which the event is being offered.</p>
 </td>
-        </tr><tr id="OfferEventDecl.filter">
+        </tr><tr id="OfferEventDecl.mode">
             <td>5</td>
+            <td><code>mode</code></td>
+            <td>
+                <code><a class='link' href='#EventMode'>EventMode</a></code>
+            </td>
+            <td><p>The mode offered for the event.</p>
+</td>
+        </tr><tr id="OfferEventDecl.filter">
+            <td>6</td>
             <td><code>filter</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.data/'>fuchsia.data</a>/<a class='link' href='../fuchsia.data/#Dictionary'>Dictionary</a></code>
@@ -2689,7 +2746,7 @@ https://fuchsia.dev/fuchsia-src/glossary#protocol</p>
 ### ResolvedError {#ResolvedError}
 
 
-*Defined in [fuchsia.sys2/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/events.fidl#178)*
+*Defined in [fuchsia.sys2/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/events.fidl#188)*
 
 <p>Error payload for Resolved events.</p>
 
@@ -2701,7 +2758,7 @@ https://fuchsia.dev/fuchsia-src/glossary#protocol</p>
 ### ResolvedPayload {#ResolvedPayload}
 
 
-*Defined in [fuchsia.sys2/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/events.fidl#278)*
+*Defined in [fuchsia.sys2/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/events.fidl#288)*
 
 <p>Payload for Resolved events.</p>
 
@@ -2859,7 +2916,7 @@ defined by this component.</p>
 ### RunningError {#RunningError}
 
 
-*Defined in [fuchsia.sys2/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/events.fidl#182)*
+*Defined in [fuchsia.sys2/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/events.fidl#192)*
 
 <p>Error payload for Running events.</p>
 
@@ -2879,7 +2936,7 @@ defined by this component.</p>
 ### RunningPayload {#RunningPayload}
 
 
-*Defined in [fuchsia.sys2/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/events.fidl#282)*
+*Defined in [fuchsia.sys2/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/events.fidl#292)*
 
 <p>Payload for Running events.</p>
 
@@ -2929,7 +2986,7 @@ https://fuchsia.dev/fuchsia-src/glossary#service</p>
 ### StartedError {#StartedError}
 
 
-*Defined in [fuchsia.sys2/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/events.fidl#192)*
+*Defined in [fuchsia.sys2/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/events.fidl#202)*
 
 <p>Error payload for Started events.</p>
 
@@ -2941,7 +2998,7 @@ https://fuchsia.dev/fuchsia-src/glossary#service</p>
 ### StartedPayload {#StartedPayload}
 
 
-*Defined in [fuchsia.sys2/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/events.fidl#288)*
+*Defined in [fuchsia.sys2/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/events.fidl#298)*
 
 <p>Payload for Started events.</p>
 
@@ -2953,7 +3010,7 @@ https://fuchsia.dev/fuchsia-src/glossary#service</p>
 ### StoppedError {#StoppedError}
 
 
-*Defined in [fuchsia.sys2/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/events.fidl#196)*
+*Defined in [fuchsia.sys2/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/events.fidl#206)*
 
 <p>Error payload for Stopped events.</p>
 
@@ -2965,7 +3022,7 @@ https://fuchsia.dev/fuchsia-src/glossary#service</p>
 ### StoppedPayload {#StoppedPayload}
 
 
-*Defined in [fuchsia.sys2/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/events.fidl#292)*
+*Defined in [fuchsia.sys2/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/events.fidl#302)*
 
 <p>Payload for Stopped events.</p>
 
@@ -3132,12 +3189,20 @@ namespace.</p>
             <td><p>Filter for the event. The structure of the filter depends on the event type. May be absent
 for some events.</p>
 </td>
+        </tr><tr id="UseEventDecl.mode">
+            <td>5</td>
+            <td><code>mode</code></td>
+            <td>
+                <code><a class='link' href='#EventMode'>EventMode</a></code>
+            </td>
+            <td><p>The mode that the event can use.</p>
+</td>
         </tr></table>
 
 ### UseEventStreamDecl {#UseEventStreamDecl}
 
 
-*Defined in [fuchsia.sys2/use_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/use_decl.fidl#128)*
+*Defined in [fuchsia.sys2/use_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/use_decl.fidl#131)*
 
 <p>Declares a static EventStream used by a component.</p>
 
@@ -3383,7 +3448,7 @@ until it is canceled.</p>
         </tr></table>
 
 ### CapabilitySource {#CapabilitySource}
-*Defined in [fuchsia.sys2/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/events.fidl#67)*
+*Defined in [fuchsia.sys2/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/events.fidl#77)*
 
 <p>Describes the source of a routed capability.</p>
 
@@ -3427,7 +3492,7 @@ realm.</p>
         </tr></table>
 
 ### EventErrorPayload {#EventErrorPayload}
-*Defined in [fuchsia.sys2/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/events.fidl#119)*
+*Defined in [fuchsia.sys2/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/events.fidl#129)*
 
 <p>Encapsulates additional data for some event errors.</p>
 
@@ -3505,7 +3570,7 @@ realm.</p>
         </tr></table>
 
 ### EventPayload {#EventPayload}
-*Defined in [fuchsia.sys2/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/events.fidl#200)*
+*Defined in [fuchsia.sys2/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/events.fidl#210)*
 
 <p>Encapsulates additional data/protocols for some event types.</p>
 
@@ -3583,7 +3648,7 @@ realm.</p>
         </tr></table>
 
 ### EventResult {#EventResult}
-*Defined in [fuchsia.sys2/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/events.fidl#97)*
+*Defined in [fuchsia.sys2/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/events.fidl#107)*
 
 <p>Describes the result of a state transition.</p>
 
@@ -3607,7 +3672,7 @@ fail.</p>
         </tr></table>
 
 ### EventSource_Subscribe_Result {#EventSource_Subscribe_Result}
-*Defined in [fuchsia.sys2/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/events.fidl#341)*
+*Defined in [fuchsia.sys2/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/events.fidl#359)*
 
 
 <table>
