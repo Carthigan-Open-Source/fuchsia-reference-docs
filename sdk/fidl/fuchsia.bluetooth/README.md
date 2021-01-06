@@ -230,12 +230,14 @@ Type: <code>uint8</code>
 ### Appearance {#Appearance}
 Type: <code>uint16</code>
 
-*Defined in [fuchsia.bluetooth/appearance.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth/appearance.fidl#11)*
+*Defined in [fuchsia.bluetooth/appearance.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth/appearance.fidl#13)*
 
 <p>Possible values for the LE Appearance property which describes the external
 appearance of a peer at a high level.
 (See the Bluetooth assigned-numbers document:
-https://www.bluetooth.com/specifications/gatt/viewer?attributeXmlFile=org.bluetooth.characteristic.gap.appearance.xml)</p>
+https://www.bluetooth.com/specifications/gatt/viewer?attributeXmlFile=org.bluetooth.characteristic.gap.appearance.xml)
+This enum is flexible as newer devices may use new appearance values and in the future the
+assigned numbers document may have additional entries.</p>
 
 
 <table>

@@ -1069,7 +1069,7 @@ or it is explicitly destroyed.</p>
 ### EnvironmentExtends {#EnvironmentExtends}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.sys2/environment_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/environment_decl.fidl#35)*
+*Defined in [fuchsia.sys2/environment_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/environment_decl.fidl#42)*
 
 <p>Specifies how a declared environment's initial set of properties are assigned.</p>
 
@@ -1638,6 +1638,47 @@ runtime.</p>
 </td>
         </tr></table>
 
+### DebugProtocolRegistration {#DebugProtocolRegistration}
+
+
+*Defined in [fuchsia.sys2/environment_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/environment_decl.fidl#91)*
+
+<p>Registers a protocol in the environment as a debug capability. This makes
+it available to any component in the environment that uses it with
+<code>source == debug</code>.</p>
+<p>To learn more about protocols, see:
+https://fuchsia.dev/fuchsia-src/glossary#protocol</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="DebugProtocolRegistration.source">
+            <td>1</td>
+            <td><code>source</code></td>
+            <td>
+                <code><a class='link' href='#Ref'>Ref</a></code>
+            </td>
+            <td><p>The provider of the capability relative to the component itself. Must be
+<code>parent</code>, <code>self</code>, or <code>child</code>.</p>
+</td>
+        </tr><tr id="DebugProtocolRegistration.source_name">
+            <td>2</td>
+            <td><code>source_name</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
+            </td>
+            <td><p>Name identifying the protocol being offered.</p>
+</td>
+        </tr><tr id="DebugProtocolRegistration.target_name">
+            <td>3</td>
+            <td><code>target_name</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
+            </td>
+            <td><p>The name by which the capability is being offered.</p>
+</td>
+        </tr></table>
+
 ### DestroyedError {#DestroyedError}
 
 
@@ -1771,8 +1812,19 @@ These registrations determine how components are resolved in the realm.
 If the component URL scheme does not match any of these resolvers, URL resolution
 is delegated to the parent environment, if this environment <code>extends</code> from <code>REALM</code>.</p>
 </td>
-        </tr><tr id="EnvironmentDecl.stop_timeout_ms">
+        </tr><tr id="EnvironmentDecl.debug_capabilities">
             <td>5</td>
+            <td><code>debug_capabilities</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#DebugRegistration'>DebugRegistration</a>&gt;</code>
+            </td>
+            <td><p>Expose capabilties to debug section when component manager allows it.</p>
+<p>These capabilities are accessible to any component in the environment with a <code>use</code> declaration with <code>source == debug</code>.
+Only capabilities intended to support development should be declared here, and they are only allowed if explicitly
+included in the component manager allowlist.</p>
+</td>
+        </tr><tr id="EnvironmentDecl.stop_timeout_ms">
+            <td>6</td>
             <td><code>stop_timeout_ms</code></td>
             <td>
                 <code>uint32</code>
@@ -2692,7 +2744,7 @@ contain only the following characters: [a-z0-9-_.].</p>
 ### ResolverRegistration {#ResolverRegistration}
 
 
-*Defined in [fuchsia.sys2/environment_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/environment_decl.fidl#58)*
+*Defined in [fuchsia.sys2/environment_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/environment_decl.fidl#65)*
 
 <p>A mapping of URL scheme to resolver name.</p>
 
@@ -2769,7 +2821,7 @@ Must be <code>parent</code>, <code>self</code>, or <code>child</code>.</p>
 ### RunnerRegistration {#RunnerRegistration}
 
 
-*Defined in [fuchsia.sys2/environment_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/environment_decl.fidl#44)*
+*Defined in [fuchsia.sys2/environment_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/environment_decl.fidl#51)*
 
 <p>A repository of the runners available in an environment.</p>
 
@@ -3358,6 +3410,20 @@ realm.</p>
             </td>
             <td><p>The capability is provided by realm above the root, which is component manager itself.</p>
 </td>
+        </tr></table>
+
+### DebugRegistration {#DebugRegistration}
+*Defined in [fuchsia.sys2/environment_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/environment_decl.fidl#81)*
+
+<p>Declares a capability registered in the debug section of an environment.</p>
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="DebugRegistration.protocol">
+            <td><code>protocol</code></td>
+            <td>
+                <code><a class='link' href='#DebugProtocolRegistration'>DebugProtocolRegistration</a></code>
+            </td>
+            <td></td>
         </tr></table>
 
 ### EventErrorPayload {#EventErrorPayload}
