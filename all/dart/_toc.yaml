@@ -1670,6 +1670,8 @@ toc:
     path: /reference/dart/package-fuchsia_services_services/StartupContext-class.md
     section:
     - heading: Constructors
+    - title: StartupContext
+      path: /reference/dart/package-fuchsia_services_services/StartupContext/StartupContext.md
     - title: StartupContext.fromStartupInfo
       path: /reference/dart/package-fuchsia_services_services/StartupContext/StartupContext.fromStartupInfo.md
     - heading: Methods

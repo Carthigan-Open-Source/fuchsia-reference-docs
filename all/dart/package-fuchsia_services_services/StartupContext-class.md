@@ -12,6 +12,11 @@ with the framework.</p>
 
 ## Constructors
 
+[StartupContext](../package-fuchsia_services_services/StartupContext/StartupContext.md) ({required [Incoming](../package-fuchsia_services_services/Incoming-class.md) incoming, required [Outgoing](../package-fuchsia_services_services/Outgoing-class.md) outgoing, [Handle](../zircon/Handle-class.md)? viewRef})
+
+   
+ 
+
 [StartupContext.fromStartupInfo](../package-fuchsia_services_services/StartupContext/StartupContext.fromStartupInfo.md) ()
 
 Creates a startup context from the process startup info. [...](../package-fuchsia_services_services/StartupContext/StartupContext.fromStartupInfo.md)  

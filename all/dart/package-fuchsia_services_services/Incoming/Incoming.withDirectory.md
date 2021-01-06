@@ -15,7 +15,7 @@ to get an unbound directory.</p>
 ## Implementation
 
 ```dart
-Incoming.withDirectory(this._dirProxy) : assert(_dirProxy != null);
+Incoming.withDirectory(this._dirProxy);
 ```
 
 
