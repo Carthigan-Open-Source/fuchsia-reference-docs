@@ -1096,7 +1096,7 @@ read/write sysconfig-data channel.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DataSink_WipeVolume_Response.volume">
             <td><code>volume</code></td>
             <td>
-                <code>request&lt;<a class='link' href='../fuchsia.hardware.block.volume/'>fuchsia.hardware.block.volume</a>/<a class='link' href='../fuchsia.hardware.block.volume/#VolumeManager'>VolumeManager</a>&gt;</code>
+                <code><a class='link' href='../fuchsia.hardware.block.volume/'>fuchsia.hardware.block.volume</a>/<a class='link' href='../fuchsia.hardware.block.volume/#VolumeManager'>VolumeManager</a></code>
             </td>
             <td></td>
             <td>No default</td>
