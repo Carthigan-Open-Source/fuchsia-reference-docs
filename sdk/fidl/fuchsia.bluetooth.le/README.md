@@ -399,7 +399,7 @@ These are full URIs (they are encoded/decoded automatically)</p>
 </table>
 
 ### ManufacturerData {#ManufacturerData}
-*Defined in [fuchsia.bluetooth.le/advertising_data.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.le/advertising_data.fidl#16)*
+*Defined in [fuchsia.bluetooth.le/advertising_data.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.le/advertising_data.fidl#28)*
 
 <p>Entry in the <code>manufacturer_data</code> field of a <a class='link' href='#AdvertisingData'>AdvertisingData</a>.</p>
 
@@ -415,7 +415,7 @@ These are full URIs (they are encoded/decoded automatically)</p>
         </tr><tr id="ManufacturerData.data">
             <td><code>data</code></td>
             <td>
-                <code>vector&lt;uint8&gt;</code>
+                <code>vector&lt;uint8&gt;[252]</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -570,7 +570,7 @@ loss calculation;</li>
 </table>
 
 ### ServiceData {#ServiceData}
-*Defined in [fuchsia.bluetooth.le/advertising_data.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.le/advertising_data.fidl#10)*
+*Defined in [fuchsia.bluetooth.le/advertising_data.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.le/advertising_data.fidl#22)*
 
 <p>Entry in the <code>service_data</code> field of a <a class='link' href='#AdvertisingData'>AdvertisingData</a>.</p>
 
@@ -586,7 +586,7 @@ loss calculation;</li>
         </tr><tr id="ServiceData.data">
             <td><code>data</code></td>
             <td>
-                <code>vector&lt;uint8&gt;</code>
+                <code>vector&lt;uint8&gt;[252]</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -703,7 +703,7 @@ parameters.</p>
 ### AdvertisingData {#AdvertisingData}
 
 
-*Defined in [fuchsia.bluetooth.le/advertising_data.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.le/advertising_data.fidl#23)*
+*Defined in [fuchsia.bluetooth.le/advertising_data.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.le/advertising_data.fidl#35)*
 
 <p>Represents advertising and scan response data that are transmitted by a LE peripheral or
 broadcaster.</p>
@@ -946,6 +946,36 @@ peripherals.</p>
 
 
 
+
+## **CONSTANTS**
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_MANUFACTURER_DATA_LENGTH">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.le/advertising_data.fidl#15">MAX_MANUFACTURER_DATA_LENGTH</a></td>
+            <td>
+                    <code>252</code>
+                </td>
+                <td><code>uint8</code></td>
+            <td></td>
+        </tr>
+    <tr id="MAX_SERVICE_DATA_LENGTH">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.le/advertising_data.fidl#11">MAX_SERVICE_DATA_LENGTH</a></td>
+            <td>
+                    <code>252</code>
+                </td>
+                <td><code>uint8</code></td>
+            <td></td>
+        </tr>
+    <tr id="MAX_URI_LENGTH">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.le/advertising_data.fidl#19">MAX_URI_LENGTH</a></td>
+            <td>
+                    <code>254</code>
+                </td>
+                <td><code>uint8</code></td>
+            <td></td>
+        </tr>
+    
+</table>
 
 
 
