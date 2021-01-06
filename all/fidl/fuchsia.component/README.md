@@ -105,7 +105,7 @@ or one of the handles provided to the call had insufficient rights.</p>
             <td></td>
         </tr>
     <tr id="MAX_NUM_EVENTS_RECEIVED">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component/constants.fidl#13">MAX_NUM_EVENTS_RECEIVED</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component/constants.fidl#16">MAX_NUM_EVENTS_RECEIVED</a></td>
             <td>
                     <code>100</code>
                 </td>
@@ -120,6 +120,15 @@ or one of the handles provided to the call had insufficient rights.</p>
                 </td>
                 <td><code>uint32</code></td>
             <td></td>
+        </tr>
+    <tr id="MAX_SUBSCRIPTION_REQUESTS">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component/constants.fidl#13">MAX_SUBSCRIPTION_REQUESTS</a></td>
+            <td>
+                    <code>2</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><p>The maximum number of requests per event subscription.</p>
+</td>
         </tr>
     <tr id="MAX_URL_SCHEME_LENGTH">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component/constants.fidl#10">MAX_URL_SCHEME_LENGTH</a></td>
@@ -138,12 +147,12 @@ or one of the handles provided to the call had insufficient rights.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="name">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component/types.fidl#7">name</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component/types.fidl#6">name</a></td>
             <td>
                 <code>string</code>[<code><a class='link' href='#MAX_NAME_LENGTH'>MAX_NAME_LENGTH</a></code>]</td>
             <td></td>
         </tr><tr id="url_scheme">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component/types.fidl#8">url_scheme</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component/types.fidl#7">url_scheme</a></td>
             <td>
                 <code>string</code>[<code><a class='link' href='#MAX_URL_SCHEME_LENGTH'>MAX_URL_SCHEME_LENGTH</a></code>]</td>
             <td></td>
