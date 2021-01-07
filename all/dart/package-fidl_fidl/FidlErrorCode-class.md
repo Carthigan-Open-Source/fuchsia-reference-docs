@@ -22,6 +22,16 @@
    
 
 
+##### fidlInvaliNumBytesInEnvelope const [FidlErrorCode](../package-fidl_fidl/FidlErrorCode-class.md)
+
+   
+
+
+##### fidlInvaliNumHandlesInEnvelope const [FidlErrorCode](../package-fidl_fidl/FidlErrorCode-class.md)
+
+   
+
+
 ##### fidlNonEmptyStringWithNullBody const [FidlErrorCode](../package-fidl_fidl/FidlErrorCode-class.md)
 
    
