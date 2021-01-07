@@ -5,14 +5,14 @@
 
 
 int decodeResponseInlineSize
-([Decoder](../../package-fidl_fidl/Decoder-class.md) decoder)
+()
 
 
 
 ## Implementation
 
 ```dart
-int decodeResponseInlineSize(Decoder decoder) {
+int decodeResponseInlineSize() {
   return responseInlineSize;
 }
 ```

@@ -5,14 +5,14 @@
 
 
 int encodingResponseInlineSize
-([Encoder](../../package-fidl_fidl/Encoder-class.md) encoder)
+()
 
 
 
 ## Implementation
 
 ```dart
-int encodingResponseInlineSize(Encoder encoder) {
+int encodingResponseInlineSize() {
   return responseInlineSize;
 }
 ```

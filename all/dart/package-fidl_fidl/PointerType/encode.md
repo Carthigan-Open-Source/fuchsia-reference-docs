@@ -19,7 +19,7 @@ void encode(Encoder encoder, T? value, int offset) {
     encoder.encodeUint64(kAllocAbsent, offset);
   } else {
     encoder.encodeUint64(kAllocPresent, offset);
-    int childOffset = encoder.alloc(element.encodingInlineSize(encoder));
+    int childOffset = encoder.alloc(element.encodingInlineSize());
     element.encode(encoder, value, childOffset);
   }
 }

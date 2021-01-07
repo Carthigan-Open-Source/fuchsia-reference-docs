@@ -58,6 +58,11 @@ _read-only, inherited_
    
 
 
+##### [countUnclaimedHandles](../package-fidl_fidl/Decoder/countUnclaimedHandles.md)() int
+
+   
+
+
 ##### [decodeBool](../package-fidl_fidl/Decoder/decodeBool.md)(int offset) bool
 
    

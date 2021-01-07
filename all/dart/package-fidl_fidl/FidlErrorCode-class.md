@@ -52,6 +52,11 @@
    
 
 
+##### fidlTooManyHandles const [FidlErrorCode](../package-fidl_fidl/FidlErrorCode-class.md)
+
+   
+
+
 ##### fidlUnknownMagic const [FidlErrorCode](../package-fidl_fidl/FidlErrorCode-class.md)
 
    

@@ -64,7 +64,7 @@ _override_
    
 _inherited_
 
-##### [decodingInlineSize](../package-fidl_fidl/FidlType/decodingInlineSize.md)([Decoder](../package-fidl_fidl/Decoder-class.md) decoder) int
+##### [decodingInlineSize](../package-fidl_fidl/FidlType/decodingInlineSize.md)() int
 
    
 _inherited_
@@ -79,7 +79,7 @@ _override_
    
 _inherited_
 
-##### [encodingInlineSize](../package-fidl_fidl/FidlType/encodingInlineSize.md)([Encoder](../package-fidl_fidl/Encoder-class.md) encoder) int
+##### [encodingInlineSize](../package-fidl_fidl/FidlType/encodingInlineSize.md)() int
 
    
 _inherited_

@@ -15,8 +15,8 @@ _override_
 ```dart
 @override
 List<T> decodeArray(Decoder decoder, int count, int offset) =>
-    List<T>.generate(count,
-        (int i) => decode(decoder, offset + i * decodingInlineSize(decoder)));
+    List<T>.generate(
+        count, (int i) => decode(decoder, offset + i * decodingInlineSize()));
 ```
 
 

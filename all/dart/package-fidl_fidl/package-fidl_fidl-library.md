@@ -332,6 +332,23 @@ payload bytes followed directly by handles.
 
 
 
+## Functions
+
+##### [decodeMessage](../package-fidl_fidl/decodeMessage.md)&lt;T>([Message](../package-fidl_fidl/Message-class.md) message, int inlineSize, [MemberType](../package-fidl_fidl/MemberType-class.md) typ) T
+
+Decodes a single FIDL message.  Most messages can be decoded using this
+entry point.  Such a messages generally take the form of header bytes
+followed immediately by the encoded message bytes.   
+
+
+##### [decodeMessageWithCallback](../package-fidl_fidl/decodeMessageWithCallback.md)&lt;A>([Message](../package-fidl_fidl/Message-class.md) message, int inlineSize, A f([Decoder](../package-fidl_fidl/Decoder-class.md) decoder)) A
+
+Decodes a FIDL message with multiple parameters.  Such messages generally
+take the form of header bytes followed by the encoded bytes of each
+parameter in turn.  The generated bindings should then wrap the resulting
+parameter types into a single "Async___Class" inside the callback function.   
+
+
 
 ## Enums
 
