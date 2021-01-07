@@ -50,7 +50,7 @@ used for testing purpose.
 Implements a subset of <code>wlanmac_ifc_t</code> and <code>wlanmac_protocol_ops_t</code> in
 //garnet/lib/wlan/protocol/include/wlan/protocol/mac.h
 Implements a subset of <code>WlanphyImpl</code> protocol in
-//zircon/system/banjo/ddk.protocol.wlanphyimpl/wlanphy-impl.banjo</p>
+//zircon/system/banjo/fuchsia.hardware.wlanphyimpl/wlanphy-impl.banjo</p>
 
 ### ConfigureBss {#fuchsia.wlan.tap/WlantapPhy.ConfigureBss}
 
