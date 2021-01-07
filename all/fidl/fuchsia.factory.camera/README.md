@@ -274,7 +274,7 @@ MANUAL_GAIN.</li>
 </ul>
 <ul>
 <li>See <a class='link' href='#camera-sensor.banjo'>camera-sensor.banjo</a> for more information on these params:
-//sdk/banjo/ddk.protocol.camera.sensor/camera-sensor.banjo</li>
+//sdk/banjo/fuchsia.hardware.camera.sensor/camera-sensor.banjo</li>
 </ul>
 
 #### Request
@@ -312,7 +312,7 @@ etc).</li>
 </ul>
 <ul>
 <li>See <a class='link' href='#camera-sensor.banjo'>camera-sensor.banjo</a> for more information on this param:
-//sdk/banjo/ddk.protocol.camera.sensor/camera-sensor.banjo</li>
+//sdk/banjo/fuchsia.hardware.camera.sensor/camera-sensor.banjo</li>
 </ul>
 
 #### Request
@@ -339,7 +339,7 @@ etc).</li>
 </ul>
 <ul>
 <li>See <a class='link' href='#camera-sensor.banjo'>camera-sensor.banjo</a> for more information on this param:
-//sdk/banjo/ddk.protocol.camera.sensor/camera-sensor.banjo</li>
+//sdk/banjo/fuchsia.hardware.camera.sensor/camera-sensor.banjo</li>
 </ul>
 
 #### Request
