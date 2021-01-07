@@ -53,22 +53,22 @@ _read-only, inherited_
 
 ## Methods
 
-##### [decodeRequestInlineSize](../package-fidl_fidl/MethodType/decodeRequestInlineSize.md)([Decoder](../package-fidl_fidl/Decoder-class.md) decoder) int
+##### [decodeRequestInlineSize](../package-fidl_fidl/MethodType/decodeRequestInlineSize.md)() int
 
    
 
 
-##### [decodeResponseInlineSize](../package-fidl_fidl/MethodType/decodeResponseInlineSize.md)([Decoder](../package-fidl_fidl/Decoder-class.md) decoder) int
+##### [decodeResponseInlineSize](../package-fidl_fidl/MethodType/decodeResponseInlineSize.md)() int
 
    
 
 
-##### [encodingRequestInlineSize](../package-fidl_fidl/MethodType/encodingRequestInlineSize.md)([Encoder](../package-fidl_fidl/Encoder-class.md) encoder) int
+##### [encodingRequestInlineSize](../package-fidl_fidl/MethodType/encodingRequestInlineSize.md)() int
 
    
 
 
-##### [encodingResponseInlineSize](../package-fidl_fidl/MethodType/encodingResponseInlineSize.md)([Encoder](../package-fidl_fidl/Encoder-class.md) encoder) int
+##### [encodingResponseInlineSize](../package-fidl_fidl/MethodType/encodingResponseInlineSize.md)() int
 
    
 

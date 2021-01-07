@@ -276,6 +276,8 @@ toc:
       path: /reference/dart/package-fidl_fidl/Decoder/claimMemory.md
     - title: countClaimedHandles
       path: /reference/dart/package-fidl_fidl/Decoder/countClaimedHandles.md
+    - title: countUnclaimedHandles
+      path: /reference/dart/package-fidl_fidl/Decoder/countUnclaimedHandles.md
     - title: decodeBool
       path: /reference/dart/package-fidl_fidl/Decoder/decodeBool.md
     - title: decodeFloat32
@@ -1454,6 +1456,11 @@ toc:
       path: /reference/dart/package-fidl_fidl/InterfaceState/hashCode.md
     - title: runtimeType
       path: /reference/dart/package-fidl_fidl/InterfaceState/runtimeType.md
+  - heading: Functions
+  - title: decodeMessage
+    path: /reference/dart/package-fidl_fidl/decodeMessage.md
+  - title: decodeMessageWithCallback
+    path: /reference/dart/package-fidl_fidl/decodeMessageWithCallback.md
   - heading: Top-level Constants
   - title: epitaphOrdinal
     path: /reference/dart/package-fidl_fidl/epitaphOrdinal-constant.md

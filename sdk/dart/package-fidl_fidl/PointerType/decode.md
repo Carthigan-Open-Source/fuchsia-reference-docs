@@ -21,7 +21,7 @@ T? decode(Decoder decoder, int offset) {
     return null;
   }
   return element.decode(
-      decoder, decoder.claimMemory(element.decodingInlineSize(decoder)));
+      decoder, decoder.claimMemory(element.decodingInlineSize()));
 }
 ```
 
