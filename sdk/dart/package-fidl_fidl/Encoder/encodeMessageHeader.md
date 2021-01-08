@@ -20,6 +20,7 @@ void encodeMessageHeader(int ordinal, int txid) {
   encodeUint8(0, kMessageFlagOffset + 2);
   encodeUint8(kMagicNumberInitial, kMessageMagicOffset);
   encodeUint64(ordinal, kMessageOrdinalOffset);
+  allocComplete();
 }
 ```
 

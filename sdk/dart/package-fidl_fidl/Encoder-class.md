@@ -30,6 +30,11 @@ _read-only, inherited_
    
 _read-only_
 
+##### [nextOutOfLineDepth](../package-fidl_fidl/Encoder/nextOutOfLineDepth.md) &#8594; int
+
+   
+_read-only_
+
 ##### [runtimeType](../package-fidl_fidl/Encoder/runtimeType.md) &#8594; Type
 
 A representation of the runtime type of the object.   
@@ -46,6 +51,12 @@ _read-only, inherited_
 ##### [alloc](../package-fidl_fidl/Encoder/alloc.md)(int size) int
 
    
+
+
+##### [allocComplete](../package-fidl_fidl/Encoder/allocComplete.md)() void
+
+This method should be invoked as soon as the out-of-line object created by
+a call to the alloc() method has been fully written.   
 
 
 ##### [countHandles](../package-fidl_fidl/Encoder/countHandles.md)() int

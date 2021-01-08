@@ -21,6 +21,7 @@ void encode(Encoder encoder, T? value, int offset) {
     encoder.encodeUint64(kAllocPresent, offset);
     int childOffset = encoder.alloc(element.encodingInlineSize());
     element.encode(encoder, value, childOffset);
+    encoder.allocComplete();
   }
 }
 ```
