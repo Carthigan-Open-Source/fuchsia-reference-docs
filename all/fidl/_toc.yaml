@@ -1029,6 +1029,8 @@ toc:
     path: /reference/fidl/test.inspect.validate
   - title: test.log.stdio
     path: /reference/fidl/test.log.stdio
+  - title: test.logs.budget
+    path: /reference/fidl/test.logs.budget
   - title: test.mixer
     path: /reference/fidl/test.mixer
   - title: test.modular.agent

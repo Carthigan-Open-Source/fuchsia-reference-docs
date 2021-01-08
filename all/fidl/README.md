@@ -2097,6 +2097,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="test.logs.budget/index">test.logs.budget</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="test.mixer/index">test.mixer</a></td>
     <td></td>
 </tr>
