@@ -20,8 +20,10 @@ T? decode(Decoder decoder, int offset) {
   if (data == kAllocAbsent) {
     return null;
   }
-  return element.decode(
+  T? decoded = element.decode(
       decoder, decoder.claimMemory(element.decodingInlineSize()));
+  decoder.claimMemoryComplete();
+  return decoded;
 }
 ```
 

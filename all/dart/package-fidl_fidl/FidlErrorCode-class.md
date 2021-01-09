@@ -7,6 +7,11 @@
 
 ## Constants
 
+##### fidlExceededMaxOutOfLineDepth const [FidlErrorCode](../package-fidl_fidl/FidlErrorCode-class.md)
+
+   
+
+
 ##### fidlIntOutOfRange const [FidlErrorCode](../package-fidl_fidl/FidlErrorCode-class.md)
 
    

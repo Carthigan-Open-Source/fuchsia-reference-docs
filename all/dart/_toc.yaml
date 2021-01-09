@@ -274,6 +274,8 @@ toc:
       path: /reference/dart/package-fidl_fidl/Decoder/claimHandle.md
     - title: claimMemory
       path: /reference/dart/package-fidl_fidl/Decoder/claimMemory.md
+    - title: claimMemoryComplete
+      path: /reference/dart/package-fidl_fidl/Decoder/claimMemoryComplete.md
     - title: countClaimedHandles
       path: /reference/dart/package-fidl_fidl/Decoder/countClaimedHandles.md
     - title: countUnclaimedHandles
@@ -315,6 +317,8 @@ toc:
       path: /reference/dart/package-fidl_fidl/Decoder/handles.md
     - title: hashCode
       path: /reference/dart/package-fidl_fidl/Decoder/hashCode.md
+    - title: nextOutOfLineDepth
+      path: /reference/dart/package-fidl_fidl/Decoder/nextOutOfLineDepth.md
     - title: runtimeType
       path: /reference/dart/package-fidl_fidl/Decoder/runtimeType.md
   - title: Encoder
@@ -328,6 +332,8 @@ toc:
       path: /reference/dart/package-fidl_fidl/Encoder/addHandle.md
     - title: alloc
       path: /reference/dart/package-fidl_fidl/Encoder/alloc.md
+    - title: allocComplete
+      path: /reference/dart/package-fidl_fidl/Encoder/allocComplete.md
     - title: countHandles
       path: /reference/dart/package-fidl_fidl/Encoder/countHandles.md
     - title: encodeBool
@@ -369,6 +375,8 @@ toc:
       path: /reference/dart/package-fidl_fidl/Encoder/hashCode.md
     - title: message
       path: /reference/dart/package-fidl_fidl/Encoder/message.md
+    - title: nextOutOfLineDepth
+      path: /reference/dart/package-fidl_fidl/Encoder/nextOutOfLineDepth.md
     - title: runtimeType
       path: /reference/dart/package-fidl_fidl/Encoder/runtimeType.md
   - title: Enum
@@ -1461,6 +1469,10 @@ toc:
     path: /reference/dart/package-fidl_fidl/decodeMessage.md
   - title: decodeMessageWithCallback
     path: /reference/dart/package-fidl_fidl/decodeMessageWithCallback.md
+  - title: encodeMessage
+    path: /reference/dart/package-fidl_fidl/encodeMessage.md
+  - title: encodeMessageWithCallback
+    path: /reference/dart/package-fidl_fidl/encodeMessageWithCallback.md
   - heading: Top-level Constants
   - title: epitaphOrdinal
     path: /reference/dart/package-fidl_fidl/epitaphOrdinal-constant.md

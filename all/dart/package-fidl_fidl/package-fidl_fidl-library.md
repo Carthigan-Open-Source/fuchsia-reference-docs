@@ -349,6 +349,16 @@ parameter in turn.  The generated bindings should then wrap the resulting
 parameter types into a single "Async___Class" inside the callback function.   
 
 
+##### [encodeMessage](../package-fidl_fidl/encodeMessage.md)&lt;T>([Encoder](../package-fidl_fidl/Encoder-class.md) encoder, int inlineSize, [MemberType](../package-fidl_fidl/MemberType-class.md) typ, T value) void
+
+   
+
+
+##### [encodeMessageWithCallback](../package-fidl_fidl/encodeMessageWithCallback.md)([Encoder](../package-fidl_fidl/Encoder-class.md) encoder, int inlineSize, dynamic f()) void
+
+   
+
+
 
 ## Enums
 

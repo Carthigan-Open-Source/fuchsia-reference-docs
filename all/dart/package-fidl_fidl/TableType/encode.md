@@ -67,6 +67,7 @@ void encode(Encoder encoder, T value, int offset) {
     }
     envelopeOffset += _kEnvelopeSize;
   }
+  encoder.allocComplete();
 }
 ```
 

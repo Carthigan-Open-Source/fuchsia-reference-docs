@@ -20,6 +20,7 @@ A decodeMessageWithCallback<A>(
   final Decoder decoder = Decoder(message)
     ..claimMemory(kMessageHeaderSize + inlineSize);
   A out = f(decoder);
+  decoder.claimMemoryComplete();
   _validateDecoding(decoder);
   return out;
 }

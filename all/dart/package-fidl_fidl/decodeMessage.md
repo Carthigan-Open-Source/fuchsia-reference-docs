@@ -18,6 +18,7 @@ T decodeMessage<T>(Message message, int inlineSize, MemberType typ) {
   final Decoder decoder = Decoder(message)
     ..claimMemory(kMessageHeaderSize + inlineSize);
   T decoded = typ.decode(decoder, kMessageHeaderSize);
+  decoder.claimMemoryComplete();
   _validateDecoding(decoder);
   return decoded;
 }

@@ -64,6 +64,7 @@ T decode(Decoder decoder, int offset) {
     }
     envelopeOffset += _kEnvelopeSize;
   }
+  decoder.claimMemoryComplete();
 
   return ctor(argv, unknownData);
 }
