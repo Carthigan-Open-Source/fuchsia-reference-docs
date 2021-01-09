@@ -2196,7 +2196,7 @@
 </table>
 
 ### RecursiveOptionalAndTableStruct {#RecursiveOptionalAndTableStruct}
-*Defined in [conformance/recursive_depth.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/recursive_depth.test.fidl#35)*
+*Defined in [conformance/recursive_depth.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/recursive_depth.test.fidl#29)*
 
 
 
@@ -2212,7 +2212,7 @@
 </table>
 
 ### RecursiveOptionalAndUnionStruct {#RecursiveOptionalAndUnionStruct}
-*Defined in [conformance/recursive_depth.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/recursive_depth.test.fidl#25)*
+*Defined in [conformance/recursive_depth.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/recursive_depth.test.fidl#21)*
 
 
 
@@ -2228,7 +2228,7 @@
 </table>
 
 ### RecursiveOptionalAndVectorStruct {#RecursiveOptionalAndVectorStruct}
-*Defined in [conformance/recursive_depth.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/recursive_depth.test.fidl#40)*
+*Defined in [conformance/recursive_depth.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/recursive_depth.test.fidl#33)*
 
 
 
@@ -2244,7 +2244,7 @@
 </table>
 
 ### RecursiveOptionalStruct {#RecursiveOptionalStruct}
-*Defined in [conformance/recursive_depth.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/recursive_depth.test.fidl#8)*
+*Defined in [conformance/recursive_depth.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/recursive_depth.test.fidl#7)*
 
 
 
@@ -2260,7 +2260,7 @@
 </table>
 
 ### RecursiveOptionalStructArrayWrapper {#RecursiveOptionalStructArrayWrapper}
-*Defined in [conformance/recursive_depth.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/recursive_depth.test.fidl#15)*
+*Defined in [conformance/recursive_depth.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/recursive_depth.test.fidl#13)*
 
 
 
@@ -2276,7 +2276,7 @@
 </table>
 
 ### RecursiveOptionalStructWithString {#RecursiveOptionalStructWithString}
-*Defined in [conformance/recursive_depth.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/recursive_depth.test.fidl#45)*
+*Defined in [conformance/recursive_depth.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/recursive_depth.test.fidl#37)*
 
 
 
@@ -5294,7 +5294,7 @@ Type: <code>uint32</code>
 ### RecursiveOptionalAndTable {#RecursiveOptionalAndTable}
 
 
-*Defined in [conformance/recursive_depth.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/recursive_depth.test.fidl#30)*
+*Defined in [conformance/recursive_depth.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/recursive_depth.test.fidl#25)*
 
 
 
@@ -6155,7 +6155,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### RecursiveOptionalAndUnion {#RecursiveOptionalAndUnion}
-*Defined in [conformance/recursive_depth.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/recursive_depth.test.fidl#20)*
+*Defined in [conformance/recursive_depth.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/recursive_depth.test.fidl#17)*
 
 
 <table>
