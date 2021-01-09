@@ -759,7 +759,7 @@ provider (i.e., the framework) and no one else.</p>
 ## **STRUCTS**
 
 ### CapabilityRef {#CapabilityRef}
-*Defined in [fuchsia.sys2/relative_refs.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/relative_refs.fidl#50)*
+*Defined in [fuchsia.sys2/relative_refs.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/relative_refs.fidl#55)*
 
 <p>A reference to a capability declared in this component.</p>
 
@@ -776,7 +776,7 @@ provider (i.e., the framework) and no one else.</p>
 </table>
 
 ### ChildRef {#ChildRef}
-*Defined in [fuchsia.sys2/relative_refs.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/relative_refs.fidl#29)*
+*Defined in [fuchsia.sys2/relative_refs.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/relative_refs.fidl#34)*
 
 <p>A reference to one of the component's child instances.</p>
 
@@ -806,7 +806,7 @@ a component declaration. Optional.</p>
 </table>
 
 ### CollectionRef {#CollectionRef}
-*Defined in [fuchsia.sys2/relative_refs.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/relative_refs.fidl#41)*
+*Defined in [fuchsia.sys2/relative_refs.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/relative_refs.fidl#46)*
 
 <p>A reference to one of the component's collections.</p>
 
@@ -820,6 +820,16 @@ a component declaration. Optional.</p>
             <td></td>
             <td>No default</td>
         </tr>
+</table>
+
+### DebugRef {#DebugRef}
+*Defined in [fuchsia.sys2/relative_refs.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/relative_refs.fidl#30)*
+
+<p>A reference to the environment's debug capabilities.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
 ### Entry {#Entry}
@@ -856,7 +866,7 @@ a component declaration. Optional.</p>
 </table>
 
 ### FrameworkRef {#FrameworkRef}
-*Defined in [fuchsia.sys2/relative_refs.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/relative_refs.fidl#46)*
+*Defined in [fuchsia.sys2/relative_refs.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/relative_refs.fidl#51)*
 
 <p>A reference to the component framework itself.</p>
 
@@ -884,7 +894,7 @@ Keys must be unique and sorted in lexicographically increasing order.</p>
 </table>
 
 ### ParentRef {#ParentRef}
-*Defined in [fuchsia.sys2/relative_refs.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/relative_refs.fidl#21)*
+*Defined in [fuchsia.sys2/relative_refs.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/relative_refs.fidl#22)*
 
 <p>A reference to a component’s parent instance.</p>
 
@@ -930,7 +940,7 @@ Keys must be unique and sorted in lexicographically increasing order.</p>
 </table>
 
 ### SelfRef {#SelfRef}
-*Defined in [fuchsia.sys2/relative_refs.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/relative_refs.fidl#25)*
+*Defined in [fuchsia.sys2/relative_refs.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/relative_refs.fidl#26)*
 
 <p>A reference to the component itself.</p>
 
@@ -3249,7 +3259,7 @@ protocol.</p>
                 <code><a class='link' href='#Ref'>Ref</a></code>
             </td>
             <td><p>The provider of the protocol relative to the component itself.
-Must be <code>parent</code>, <code>framework</code>, or <code>capability</code>.</p>
+Must be <code>parent</code>, <code>framework</code>, <code>debug</code> or <code>capability</code>.</p>
 </td>
         </tr><tr id="UseProtocolDecl.source_name">
             <td>2</td>
@@ -3898,6 +3908,12 @@ component.</p>
             <td><code>capability</code></td>
             <td>
                 <code><a class='link' href='#CapabilityRef'>CapabilityRef</a></code>
+            </td>
+            <td></td>
+        </tr><tr id="Ref.debug">
+            <td><code>debug</code></td>
+            <td>
+                <code><a class='link' href='#DebugRef'>DebugRef</a></code>
             </td>
             <td></td>
         </tr></table>
