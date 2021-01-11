@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Inspect {#Inspect}
-*Defined in [fuchsia.inspect.deprecated/inspect.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.inspect.deprecated/inspect.fidl#49)*
+*Defined in [fuchsia.inspect.deprecated/inspect.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.inspect.deprecated/inspect.fidl#44)*
 
 
 ### ListChildren {#fuchsia.inspect.deprecated/Inspect.ListChildren}
@@ -24,7 +24,7 @@
     <tr>
             <td><code>children_names</code></td>
             <td>
-                <code>vector&lt;string&gt;[256]</code>
+                <code>vector&lt;string&gt;</code>
             </td>
         </tr></table>
 
@@ -37,7 +37,7 @@
     <tr>
             <td><code>child_name</code></td>
             <td>
-                <code>string[1024]</code>
+                <code>string</code>
             </td>
         </tr><tr>
             <td><code>child_channel</code></td>
@@ -81,7 +81,7 @@
 ## **STRUCTS**
 
 ### Metric {#Metric}
-*Defined in [fuchsia.inspect.deprecated/inspect.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.inspect.deprecated/inspect.fidl#34)*
+*Defined in [fuchsia.inspect.deprecated/inspect.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.inspect.deprecated/inspect.fidl#29)*
 
 
 
@@ -89,7 +89,7 @@
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Metric.key">
             <td><code>key</code></td>
             <td>
-                <code>string[1024]</code>
+                <code>string</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -104,7 +104,7 @@
 </table>
 
 ### Object {#Object}
-*Defined in [fuchsia.inspect.deprecated/inspect.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.inspect.deprecated/inspect.fidl#40)*
+*Defined in [fuchsia.inspect.deprecated/inspect.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.inspect.deprecated/inspect.fidl#35)*
 
 
 
@@ -112,21 +112,21 @@
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Object.name">
             <td><code>name</code></td>
             <td>
-                <code>string[1024]</code>
+                <code>string</code>
             </td>
             <td></td>
             <td>No default</td>
         </tr><tr id="Object.properties">
             <td><code>properties</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#Property'>Property</a>&gt;[256]</code>
+                <code>vector&lt;<a class='link' href='#Property'>Property</a>&gt;</code>
             </td>
             <td></td>
             <td>No default</td>
         </tr><tr id="Object.metrics">
             <td><code>metrics</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#Metric'>Metric</a>&gt;[256]</code>
+                <code>vector&lt;<a class='link' href='#Metric'>Metric</a>&gt;</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -134,7 +134,7 @@
 </table>
 
 ### Property {#Property}
-*Defined in [fuchsia.inspect.deprecated/inspect.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.inspect.deprecated/inspect.fidl#21)*
+*Defined in [fuchsia.inspect.deprecated/inspect.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.inspect.deprecated/inspect.fidl#16)*
 
 
 
@@ -142,7 +142,7 @@
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Property.key">
             <td><code>key</code></td>
             <td>
-                <code>string[1024]</code>
+                <code>string</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -165,7 +165,7 @@
 ## **UNIONS**
 
 ### MetricValue {#MetricValue}
-*Defined in [fuchsia.inspect.deprecated/inspect.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.inspect.deprecated/inspect.fidl#27)*
+*Defined in [fuchsia.inspect.deprecated/inspect.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.inspect.deprecated/inspect.fidl#22)*
 
 
 <table>
@@ -190,20 +190,20 @@
         </tr></table>
 
 ### PropertyValue {#PropertyValue}
-*Defined in [fuchsia.inspect.deprecated/inspect.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.inspect.deprecated/inspect.fidl#15)*
+*Defined in [fuchsia.inspect.deprecated/inspect.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.inspect.deprecated/inspect.fidl#10)*
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="PropertyValue.str">
             <td><code>str</code></td>
             <td>
-                <code>string[16384]</code>
+                <code>string</code>
             </td>
             <td></td>
         </tr><tr id="PropertyValue.bytes">
             <td><code>bytes</code></td>
             <td>
-                <code>vector&lt;uint8&gt;[16384]</code>
+                <code>vector&lt;uint8&gt;</code>
             </td>
             <td></td>
         </tr></table>
@@ -211,44 +211,6 @@
 
 
 
-
-## **CONSTANTS**
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_CHILDREN_COUNT">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.inspect.deprecated/inspect.fidl#13">MAX_CHILDREN_COUNT</a></td>
-            <td>
-                    <code>256</code>
-                </td>
-                <td><code>uint16</code></td>
-            <td></td>
-        </tr>
-    <tr id="MAX_KEY_LENGTH">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.inspect.deprecated/inspect.fidl#10">MAX_KEY_LENGTH</a></td>
-            <td>
-                    <code>1024</code>
-                </td>
-                <td><code>uint16</code></td>
-            <td></td>
-        </tr>
-    <tr id="MAX_VALUE_COUNT">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.inspect.deprecated/inspect.fidl#12">MAX_VALUE_COUNT</a></td>
-            <td>
-                    <code>256</code>
-                </td>
-                <td><code>uint16</code></td>
-            <td></td>
-        </tr>
-    <tr id="MAX_VALUE_LENGTH">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.inspect.deprecated/inspect.fidl#11">MAX_VALUE_LENGTH</a></td>
-            <td>
-                    <code>16384</code>
-                </td>
-                <td><code>uint16</code></td>
-            <td></td>
-        </tr>
-    
-</table>
 
 
 
