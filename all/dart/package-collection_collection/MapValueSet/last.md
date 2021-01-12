@@ -1,0 +1,26 @@
+
+# last property
+
+    *<Null safety>*
+
+
+V last
+  
+_inherited_
+
+<p>Returns the last element.</p>
+<p>Throws a <code>StateError</code> if <code>this</code> is empty.
+Otherwise may iterate through the elements and returns the last one
+seen.
+Some iterables may have more efficient ways to find the last element
+(for example a list can directly access the last element,
+without iterating through the previous ones).</p>
+
+## Implementation
+
+```dart
+@override
+E get last => _base.last;
+```
+
+
