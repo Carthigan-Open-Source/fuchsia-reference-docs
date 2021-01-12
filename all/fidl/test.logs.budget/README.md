@@ -42,20 +42,6 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### Stop {#test.logs.budget/SocketPuppet.Stop}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
 ## SocketPuppetController {#SocketPuppetController}
 *Defined in [test.logs.budget/socket_puppet.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/archivist/tests/logs-budget/fidl/socket_puppet.test.fidl#8)*
 
