@@ -14,6 +14,15 @@
  
 
 
+## fuchsia_inspect
+
+##### [inspect](package-fuchsia_inspect_inspect/package-fuchsia_inspect_inspect-library.md)
+ 
+
+##### [testing](package-fuchsia_inspect_testing/package-fuchsia_inspect_testing-library.md)
+ 
+
+
 ## fuchsia_scenic
 
 ##### [views](package-fuchsia_scenic_views/package-fuchsia_scenic_views-library.md)
