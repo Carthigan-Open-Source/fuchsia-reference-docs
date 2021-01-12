@@ -68,6 +68,11 @@ _inherited_
    
 
 
+##### [clockGetMonotonic](../zircon/System/clockGetMonotonic.md)() int
+
+   
+
+
 ##### [connectToService](../zircon/System/connectToService.md)(String path, [Handle](../zircon/Handle-class.md) channel) int
 
    
