@@ -5577,6 +5577,8 @@ toc:
       path: /reference/dart/zircon/System/channelWrite.md
     - title: clockGet
       path: /reference/dart/zircon/System/clockGet.md
+    - title: clockGetMonotonic
+      path: /reference/dart/zircon/System/clockGetMonotonic.md
     - title: connectToService
       path: /reference/dart/zircon/System/connectToService.md
     - title: eventpairCreate
