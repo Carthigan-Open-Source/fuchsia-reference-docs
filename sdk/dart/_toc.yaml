@@ -4382,6 +4382,193 @@ toc:
       path: /reference/dart/package-fuchsia_scenic_views/ViewTokenPair/viewHolderToken.md
     - title: viewToken
       path: /reference/dart/package-fuchsia_scenic_views/ViewTokenPair/viewToken.md
+- heading: fuchsia_scenic_flutter
+- title: child_view
+  path: /reference/dart/package-fuchsia_scenic_flutter_child_view/package-fuchsia_scenic_flutter_child_view-library.md
+  section:
+  - heading: Classes
+  - title: ChildView
+    path: /reference/dart/package-fuchsia_scenic_flutter_child_view/ChildView-class.md
+    section:
+    - heading: Constructors
+    - title: ChildView
+      path: /reference/dart/package-fuchsia_scenic_flutter_child_view/ChildView/ChildView.md
+    - heading: Methods
+    - title: createRenderObject
+      path: /reference/dart/package-fuchsia_scenic_flutter_child_view/ChildView/createRenderObject.md
+    - title: noSuchMethod
+      path: /reference/dart/package-fuchsia_scenic_flutter_child_view/ChildView/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/package-fuchsia_scenic_flutter_child_view/ChildView/operator_equals.md
+    - title: toString
+      path: /reference/dart/package-fuchsia_scenic_flutter_child_view/ChildView/toString.md
+    - title: updateRenderObject
+      path: /reference/dart/package-fuchsia_scenic_flutter_child_view/ChildView/updateRenderObject.md
+    - heading: Properties
+    - title: connection
+      path: /reference/dart/package-fuchsia_scenic_flutter_child_view/ChildView/connection.md
+    - title: focusable
+      path: /reference/dart/package-fuchsia_scenic_flutter_child_view/ChildView/focusable.md
+    - title: hashCode
+      path: /reference/dart/package-fuchsia_scenic_flutter_child_view/ChildView/hashCode.md
+    - title: hitTestable
+      path: /reference/dart/package-fuchsia_scenic_flutter_child_view/ChildView/hitTestable.md
+    - title: runtimeType
+      path: /reference/dart/package-fuchsia_scenic_flutter_child_view/ChildView/runtimeType.md
+- title: child_view_connection
+  path: /reference/dart/package-fuchsia_scenic_flutter_child_view_connection/package-fuchsia_scenic_flutter_child_view_connection-library.md
+  section:
+  - heading: Classes
+  - title: ChildViewConnection
+    path: /reference/dart/package-fuchsia_scenic_flutter_child_view_connection/ChildViewConnection-class.md
+    section:
+    - heading: Constructors
+    - title: ChildViewConnection
+      path: /reference/dart/package-fuchsia_scenic_flutter_child_view_connection/ChildViewConnection/ChildViewConnection.md
+    - heading: Methods
+    - title: connect
+      path: /reference/dart/package-fuchsia_scenic_flutter_child_view_connection/ChildViewConnection/connect.md
+    - title: dispose
+      path: /reference/dart/package-fuchsia_scenic_flutter_child_view_connection/ChildViewConnection/dispose.md
+    - title: noSuchMethod
+      path: /reference/dart/package-fuchsia_scenic_flutter_child_view_connection/ChildViewConnection/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/package-fuchsia_scenic_flutter_child_view_connection/ChildViewConnection/operator_equals.md
+    - title: requestFocus
+      path: /reference/dart/package-fuchsia_scenic_flutter_child_view_connection/ChildViewConnection/requestFocus.md
+    - title: setChildProperties
+      path: /reference/dart/package-fuchsia_scenic_flutter_child_view_connection/ChildViewConnection/setChildProperties.md
+    - title: setViewProperties
+      path: /reference/dart/package-fuchsia_scenic_flutter_child_view_connection/ChildViewConnection/setViewProperties.md
+    - title: toString
+      path: /reference/dart/package-fuchsia_scenic_flutter_child_view_connection/ChildViewConnection/toString.md
+    - heading: Properties
+    - title: hashCode
+      path: /reference/dart/package-fuchsia_scenic_flutter_child_view_connection/ChildViewConnection/hashCode.md
+    - title: onAvailable
+      path: /reference/dart/package-fuchsia_scenic_flutter_child_view_connection/ChildViewConnection/onAvailable.md
+    - title: onStateChanged
+      path: /reference/dart/package-fuchsia_scenic_flutter_child_view_connection/ChildViewConnection/onStateChanged.md
+    - title: onUnavailable
+      path: /reference/dart/package-fuchsia_scenic_flutter_child_view_connection/ChildViewConnection/onUnavailable.md
+    - title: runtimeType
+      path: /reference/dart/package-fuchsia_scenic_flutter_child_view_connection/ChildViewConnection/runtimeType.md
+    - title: sceneHost
+      path: /reference/dart/package-fuchsia_scenic_flutter_child_view_connection/ChildViewConnection/sceneHost.md
+    - title: usePlatformView
+      path: /reference/dart/package-fuchsia_scenic_flutter_child_view_connection/ChildViewConnection/usePlatformView.md
+    - title: viewHolderToken
+      path: /reference/dart/package-fuchsia_scenic_flutter_child_view_connection/ChildViewConnection/viewHolderToken.md
+    - title: viewId
+      path: /reference/dart/package-fuchsia_scenic_flutter_child_view_connection/ChildViewConnection/viewId.md
+    - title: viewRef
+      path: /reference/dart/package-fuchsia_scenic_flutter_child_view_connection/ChildViewConnection/viewRef.md
+  - heading: Typedefs
+  - title: ChildViewConnectionCallback
+    path: /reference/dart/package-fuchsia_scenic_flutter_child_view_connection/ChildViewConnectionCallback.md
+  - title: ChildViewConnectionStateCallback
+    path: /reference/dart/package-fuchsia_scenic_flutter_child_view_connection/ChildViewConnectionStateCallback.md
+- title: fuchsia_view
+  path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/package-fuchsia_scenic_flutter_fuchsia_view-library.md
+  section:
+  - heading: Classes
+  - title: FuchsiaView
+    path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaView-class.md
+    section:
+    - heading: Constructors
+    - title: FuchsiaView
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaView/FuchsiaView.md
+    - heading: Methods
+    - title: build
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaView/build.md
+    - title: noSuchMethod
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaView/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaView/operator_equals.md
+    - title: toString
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaView/toString.md
+    - heading: Properties
+    - title: controller
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaView/controller.md
+    - title: focusable
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaView/focusable.md
+    - title: hashCode
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaView/hashCode.md
+    - title: hitTestable
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaView/hitTestable.md
+    - title: runtimeType
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaView/runtimeType.md
+  - title: FuchsiaViewConnection
+    path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewConnection-class.md
+    section:
+    - heading: Constructors
+    - title: FuchsiaViewConnection
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewConnection/FuchsiaViewConnection.md
+    - heading: Methods
+    - title: requestFocus
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewConnection/requestFocus.md
+    - heading: Properties
+    - title: pointerInjector
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewConnection/pointerInjector.md
+    - title: startupContext
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewConnection/startupContext.md
+    - title: usePointerInjection
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewConnection/usePointerInjection.md
+    - title: viewHolderToken
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewConnection/viewHolderToken.md
+    - title: viewRef
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewConnection/viewRef.md
+  - title: FuchsiaViewController
+    path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController-class.md
+    section:
+    - heading: Constructors
+    - title: FuchsiaViewController
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/FuchsiaViewController.md
+    - heading: Methods
+    - title: clearFocus
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/clearFocus.md
+    - title: connect
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/connect.md
+    - title: disconnect
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/disconnect.md
+    - title: dispatchPointerEvent
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/dispatchPointerEvent.md
+    - title: dispose
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/dispose.md
+    - title: noSuchMethod
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/operator_equals.md
+    - title: requestFocus
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/requestFocus.md
+    - title: toString
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/toString.md
+    - heading: Properties
+    - title: hashCode
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/hashCode.md
+    - title: onPointerEvent
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/onPointerEvent.md
+    - title: onViewConnected
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/onViewConnected.md
+    - title: onViewDisconnected
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/onViewDisconnected.md
+    - title: onViewStateChanged
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/onViewStateChanged.md
+    - title: platformViewChannel
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/platformViewChannel.md
+    - title: runtimeType
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/runtimeType.md
+    - title: viewId
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/viewId.md
+    - title: viewport
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/viewport.md
+  - heading: Typedefs
+  - title: FuchsiaPointerEventsCallback
+    path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaPointerEventsCallback.md
+  - title: FuchsiaViewConnectionCallback
+    path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewConnectionCallback.md
+  - title: FuchsiaViewConnectionStateCallback
+    path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewConnectionStateCallback.md
 - heading: fuchsia_services
 - title: services
   path: /reference/dart/package-fuchsia_services_services/package-fuchsia_services_services-library.md
