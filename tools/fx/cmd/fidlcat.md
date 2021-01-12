@@ -27,7 +27,7 @@ Usage: fx fidlcat [(--port|-p) <PORT>] [--with-symbol-server] [--debug-mode]
                   [--syscalls=<regexp>] [--exclude-syscalls=<regexp>]
                   [--messages=<regexp>] [--exclude-messages=<regexp>] [--trigger=<regexp>]
                   [--dump-messages]
-                  [--verbose=<value> | --quiet=<value>] [--log-file <path>]
+                  [--verbose=<value> | --quiet=<value>] [--log-file <path>] [--stay-alive]
                   [--remote-pid=<pid>] [--remote-name=<name>] [--extra-name=<name>]
                   [run <component specification>]
 
@@ -127,6 +127,10 @@ Logging options:
    --quiet=<value>   The log verbosity.  Legal values are "info", "warning", "error", "fatal",
                      or a number, starting from 0. Extra verbosity comes with lower levels.
    --log-file=<path> The log file destination.
+   --stay-alive      Don't quit fidlcat when all the monitored processes have ended. This allows
+                     to keep monitoring upcoming process. At the end you have to use control-c
+                     to quit fidlcat. This is useful when you monitor a process and restart this
+                     process.
 
 Monitoring options:
    --remote-pid=<pid>    The koid of the remote process to trace.
