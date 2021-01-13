@@ -151,6 +151,22 @@
         </tr>
 </table>
 
+### OptionalBoolStruct {#OptionalBoolStruct}
+*Defined in [fidl.test.coding/extra_messages.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/c/walker_tests/extra_messages.test.fidl#210)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="OptionalBoolStruct.inner">
+            <td><code>inner</code></td>
+            <td>
+                <code><a class='link' href='#BoolStruct'>BoolStruct</a>?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### RecursiveOptional {#RecursiveOptional}
 *Defined in [fidl.test.coding/extra_messages.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/c/walker_tests/extra_messages.test.fidl#198)*
 
