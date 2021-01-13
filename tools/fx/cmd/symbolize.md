@@ -28,7 +28,7 @@ usage: fx symbolize [--experimental] [--legacy] [-i IDS_TXT_FILE]
   this command.
 
   --experimental / --legacy controls which implementation to use. The default
-  is to use the legacy Go symbolizer.
+  is to use the experimental symbolizer.
 
 Authentication
 

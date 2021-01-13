@@ -33,6 +33,7 @@ usage: fx emu [-a <mode>] [-c <text>] [-N [-I <ifname>]] [-u <path>] [-g <port> 
   --host-gpu run with host GPU acceleration
   --software-gpu run without host GPU acceleration
   --debugger pause on launch and wait for a debugger process to attach before resuming
+  --no-build do not attempt to build the fvm and zbi tools and the zbi image
 ```
 
 [emu source code](https://fuchsia.googlesource.com/fuchsia/+/HEAD/tools/devshell/emu)
