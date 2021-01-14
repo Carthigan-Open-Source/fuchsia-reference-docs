@@ -38,9 +38,9 @@ versions of the protocol.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>ch</code></td>
+            <td><code>server_end</code></td>
             <td>
-                <code>handle&lt;channel&gt;</code>
+                <code>request&lt;<a class='link' href='../fuchsia.camera2.hal/'>fuchsia.camera2.hal</a>/<a class='link' href='../fuchsia.camera2.hal/#Controller'>Controller</a>&gt;</code>
             </td>
         </tr></table>
 
