@@ -59,27 +59,6 @@
  
 
 
-## collection
-
-##### [collection](package-collection_collection/package-collection_collection-library.md)
- 
-
-##### [~~dart.pkg.collection.algorithms~~](dart.pkg.collection.algorithms/dart.pkg.collection.algorithms-library.md)
-Import <code>collection.dart</code> instead. 
-
-##### [~~dart.pkg.collection.equality~~](dart.pkg.collection.equality/dart.pkg.collection.equality-library.md)
-Import <code>collection.dart</code> instead. 
-
-##### [~~dart.pkg.collection.iterable_zip~~](dart.pkg.collection.iterable_zip/dart.pkg.collection.iterable_zip-library.md)
-Import <code>collection.dart</code> instead. 
-
-##### [~~dart.pkg.collection.priority_queue~~](dart.pkg.collection.priority_queue/dart.pkg.collection.priority_queue-library.md)
-Import <code>collection.dart</code> instead. 
-
-##### [~~dart.pkg.collection.wrappers~~](dart.pkg.collection.wrappers/dart.pkg.collection.wrappers-library.md)
-Import <code>collection.dart</code> instead. 
-
-
 ## fidl
 
 ##### [fidl](package-fidl_fidl/package-fidl_fidl-library.md)
