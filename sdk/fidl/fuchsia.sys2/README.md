@@ -3232,9 +3232,9 @@ for some events.</p>
             <td>2</td>
             <td><code>events</code></td>
             <td>
-                <code>vector&lt;string&gt;[100]</code>
+                <code>vector&lt;<a class='link' href='#EventSubscription'>EventSubscription</a>&gt;[100]</code>
             </td>
-            <td><p>The set of event names to which this EventStream is subscribed.
+            <td><p>The set of events to which this EventStream is subscribed.
 Note: This vector must be non-empty.</p>
 </td>
         </tr></table>

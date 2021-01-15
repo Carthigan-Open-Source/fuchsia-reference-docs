@@ -200,6 +200,32 @@ There are also a lot of clients that are not interested in the screenshot.</p>
             </td>
         </tr></table>
 
+## DataProviderController {#DataProviderController}
+*Defined in [fuchsia.feedback/data_provider_controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/data_provider_controller.fidl#10)*
+
+<p>Used to externally control the data provider, say when disk space is becoming scarce or user
+privacy settings change.</p>
+
+### DisableAndDropPersistentLogs {#fuchsia.feedback/DataProviderController.DisableAndDropPersistentLogs}
+
+<p>Disables persistent logging for the remainder of the boot and drops any logs that have been
+persisted. Returns when both have completed. Persistent logging cannot
+be re-enabled at the moment due to the fact that a device is expected to reboot soon after
+persistent logging has been disabled.</p>
+<p>Be aware that any snapshots created during the next boot will not have logs from the
+current boot and can make debugging difficult.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
 ## DeviceIdProvider {#DeviceIdProvider}
 *Defined in [fuchsia.feedback/device_id_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/device_id_provider.fidl#13)*
 
