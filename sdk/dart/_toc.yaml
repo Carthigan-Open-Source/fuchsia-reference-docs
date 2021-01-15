@@ -1893,12 +1893,170 @@ toc:
 - title: logger
   path: /reference/dart/package-fuchsia_logger_logger/package-fuchsia_logger_logger-library.md
   section:
+  - heading: Classes
+  - title: Level
+    path: /reference/dart/package-fuchsia_logger_logger/Level-class.md
+    section:
+    - heading: Constants
+    - title: ALL
+      path: /reference/dart/package-fuchsia_logger_logger/Level/ALL-constant.md
+    - title: CONFIG
+      path: /reference/dart/package-fuchsia_logger_logger/Level/CONFIG-constant.md
+    - title: FINE
+      path: /reference/dart/package-fuchsia_logger_logger/Level/FINE-constant.md
+    - title: FINER
+      path: /reference/dart/package-fuchsia_logger_logger/Level/FINER-constant.md
+    - title: FINEST
+      path: /reference/dart/package-fuchsia_logger_logger/Level/FINEST-constant.md
+    - title: INFO
+      path: /reference/dart/package-fuchsia_logger_logger/Level/INFO-constant.md
+    - title: LEVELS
+      path: /reference/dart/package-fuchsia_logger_logger/Level/LEVELS-constant.md
+    - title: 'OFF'
+      path: /reference/dart/package-fuchsia_logger_logger/Level/OFF-constant.md
+    - title: SEVERE
+      path: /reference/dart/package-fuchsia_logger_logger/Level/SEVERE-constant.md
+    - title: SHOUT
+      path: /reference/dart/package-fuchsia_logger_logger/Level/SHOUT-constant.md
+    - title: WARNING
+      path: /reference/dart/package-fuchsia_logger_logger/Level/WARNING-constant.md
+    - heading: Constructors
+    - title: Level
+      path: /reference/dart/package-fuchsia_logger_logger/Level/Level.md
+    - heading: Methods
+    - title: compareTo
+      path: /reference/dart/package-fuchsia_logger_logger/Level/compareTo.md
+    - title: noSuchMethod
+      path: /reference/dart/package-fuchsia_logger_logger/Level/noSuchMethod.md
+    - title: operator <
+      path: /reference/dart/package-fuchsia_logger_logger/Level/operator_less.md
+    - title: operator <=
+      path: /reference/dart/package-fuchsia_logger_logger/Level/operator_less_equal.md
+    - title: operator ==
+      path: /reference/dart/package-fuchsia_logger_logger/Level/operator_equals.md
+    - title: operator >
+      path: /reference/dart/package-fuchsia_logger_logger/Level/operator_greater.md
+    - title: operator >=
+      path: /reference/dart/package-fuchsia_logger_logger/Level/operator_greater_equal.md
+    - title: toString
+      path: /reference/dart/package-fuchsia_logger_logger/Level/toString.md
+    - heading: Properties
+    - title: hashCode
+      path: /reference/dart/package-fuchsia_logger_logger/Level/hashCode.md
+    - title: name
+      path: /reference/dart/package-fuchsia_logger_logger/Level/name.md
+    - title: runtimeType
+      path: /reference/dart/package-fuchsia_logger_logger/Level/runtimeType.md
+    - title: value
+      path: /reference/dart/package-fuchsia_logger_logger/Level/value.md
+  - title: LogRecord
+    path: /reference/dart/package-fuchsia_logger_logger/LogRecord-class.md
+    section:
+    - heading: Constructors
+    - title: LogRecord
+      path: /reference/dart/package-fuchsia_logger_logger/LogRecord/LogRecord.md
+    - heading: Methods
+    - title: noSuchMethod
+      path: /reference/dart/package-fuchsia_logger_logger/LogRecord/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/package-fuchsia_logger_logger/LogRecord/operator_equals.md
+    - title: toString
+      path: /reference/dart/package-fuchsia_logger_logger/LogRecord/toString.md
+    - heading: Properties
+    - title: error
+      path: /reference/dart/package-fuchsia_logger_logger/LogRecord/error.md
+    - title: hashCode
+      path: /reference/dart/package-fuchsia_logger_logger/LogRecord/hashCode.md
+    - title: level
+      path: /reference/dart/package-fuchsia_logger_logger/LogRecord/level.md
+    - title: loggerName
+      path: /reference/dart/package-fuchsia_logger_logger/LogRecord/loggerName.md
+    - title: message
+      path: /reference/dart/package-fuchsia_logger_logger/LogRecord/message.md
+    - title: object
+      path: /reference/dart/package-fuchsia_logger_logger/LogRecord/object.md
+    - title: runtimeType
+      path: /reference/dart/package-fuchsia_logger_logger/LogRecord/runtimeType.md
+    - title: sequenceNumber
+      path: /reference/dart/package-fuchsia_logger_logger/LogRecord/sequenceNumber.md
+    - title: stackTrace
+      path: /reference/dart/package-fuchsia_logger_logger/LogRecord/stackTrace.md
+    - title: time
+      path: /reference/dart/package-fuchsia_logger_logger/LogRecord/time.md
+    - title: zone
+      path: /reference/dart/package-fuchsia_logger_logger/LogRecord/zone.md
+  - title: Logger
+    path: /reference/dart/package-fuchsia_logger_logger/Logger-class.md
+    section:
+    - heading: Constructors
+    - title: Logger
+      path: /reference/dart/package-fuchsia_logger_logger/Logger/Logger.md
+    - title: Logger.detached
+      path: /reference/dart/package-fuchsia_logger_logger/Logger/Logger.detached.md
+    - heading: Methods
+    - title: clearListeners
+      path: /reference/dart/package-fuchsia_logger_logger/Logger/clearListeners.md
+    - title: config
+      path: /reference/dart/package-fuchsia_logger_logger/Logger/config.md
+    - title: fine
+      path: /reference/dart/package-fuchsia_logger_logger/Logger/fine.md
+    - title: finer
+      path: /reference/dart/package-fuchsia_logger_logger/Logger/finer.md
+    - title: finest
+      path: /reference/dart/package-fuchsia_logger_logger/Logger/finest.md
+    - title: info
+      path: /reference/dart/package-fuchsia_logger_logger/Logger/info.md
+    - title: isLoggable
+      path: /reference/dart/package-fuchsia_logger_logger/Logger/isLoggable.md
+    - title: log
+      path: /reference/dart/package-fuchsia_logger_logger/Logger/log.md
+    - title: noSuchMethod
+      path: /reference/dart/package-fuchsia_logger_logger/Logger/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/package-fuchsia_logger_logger/Logger/operator_equals.md
+    - title: severe
+      path: /reference/dart/package-fuchsia_logger_logger/Logger/severe.md
+    - title: shout
+      path: /reference/dart/package-fuchsia_logger_logger/Logger/shout.md
+    - title: toString
+      path: /reference/dart/package-fuchsia_logger_logger/Logger/toString.md
+    - title: warning
+      path: /reference/dart/package-fuchsia_logger_logger/Logger/warning.md
+    - heading: Properties
+    - title: children
+      path: /reference/dart/package-fuchsia_logger_logger/Logger/children.md
+    - title: fullName
+      path: /reference/dart/package-fuchsia_logger_logger/Logger/fullName.md
+    - title: hashCode
+      path: /reference/dart/package-fuchsia_logger_logger/Logger/hashCode.md
+    - title: level
+      path: /reference/dart/package-fuchsia_logger_logger/Logger/level.md
+    - title: name
+      path: /reference/dart/package-fuchsia_logger_logger/Logger/name.md
+    - title: onRecord
+      path: /reference/dart/package-fuchsia_logger_logger/Logger/onRecord.md
+    - title: parent
+      path: /reference/dart/package-fuchsia_logger_logger/Logger/parent.md
+    - title: root
+      path: /reference/dart/package-fuchsia_logger_logger/Logger/root.md
+    - title: runtimeType
+      path: /reference/dart/package-fuchsia_logger_logger/Logger/runtimeType.md
   - heading: Functions
   - title: setupLogger
     path: /reference/dart/package-fuchsia_logger_logger/setupLogger.md
+  - heading: Top-level Constants
+  - title: defaultLevel
+    path: /reference/dart/package-fuchsia_logger_logger/defaultLevel-constant.md
   - heading: Top-level Properties
+  - title: hierarchicalLoggingEnabled
+    path: /reference/dart/package-fuchsia_logger_logger/hierarchicalLoggingEnabled.md
   - title: log
     path: /reference/dart/package-fuchsia_logger_logger/log.md
+  - title: recordStackTraceAtLevel
+    path: /reference/dart/package-fuchsia_logger_logger/recordStackTraceAtLevel.md
+  - heading: Typedefs
+  - title: LoggerHandler
+    path: /reference/dart/package-fuchsia_logger_logger/LoggerHandler.md
 - heading: fuchsia_scenic
 - title: views
   path: /reference/dart/package-fuchsia_scenic_views/package-fuchsia_scenic_views-library.md
@@ -2418,169 +2576,6 @@ toc:
     path: /reference/dart/package-fuchsia_vfs_vfs/WriteFn.md
   - title: WriteFnStr
     path: /reference/dart/package-fuchsia_vfs_vfs/WriteFnStr.md
-- heading: logging
-- title: logging
-  path: /reference/dart/package-logging_logging/package-logging_logging-library.md
-  section:
-  - heading: Classes
-  - title: Level
-    path: /reference/dart/package-logging_logging/Level-class.md
-    section:
-    - heading: Constants
-    - title: ALL
-      path: /reference/dart/package-logging_logging/Level/ALL-constant.md
-    - title: CONFIG
-      path: /reference/dart/package-logging_logging/Level/CONFIG-constant.md
-    - title: FINE
-      path: /reference/dart/package-logging_logging/Level/FINE-constant.md
-    - title: FINER
-      path: /reference/dart/package-logging_logging/Level/FINER-constant.md
-    - title: FINEST
-      path: /reference/dart/package-logging_logging/Level/FINEST-constant.md
-    - title: INFO
-      path: /reference/dart/package-logging_logging/Level/INFO-constant.md
-    - title: LEVELS
-      path: /reference/dart/package-logging_logging/Level/LEVELS-constant.md
-    - title: 'OFF'
-      path: /reference/dart/package-logging_logging/Level/OFF-constant.md
-    - title: SEVERE
-      path: /reference/dart/package-logging_logging/Level/SEVERE-constant.md
-    - title: SHOUT
-      path: /reference/dart/package-logging_logging/Level/SHOUT-constant.md
-    - title: WARNING
-      path: /reference/dart/package-logging_logging/Level/WARNING-constant.md
-    - heading: Constructors
-    - title: Level
-      path: /reference/dart/package-logging_logging/Level/Level.md
-    - heading: Methods
-    - title: compareTo
-      path: /reference/dart/package-logging_logging/Level/compareTo.md
-    - title: noSuchMethod
-      path: /reference/dart/package-logging_logging/Level/noSuchMethod.md
-    - title: operator <
-      path: /reference/dart/package-logging_logging/Level/operator_less.md
-    - title: operator <=
-      path: /reference/dart/package-logging_logging/Level/operator_less_equal.md
-    - title: operator ==
-      path: /reference/dart/package-logging_logging/Level/operator_equals.md
-    - title: operator >
-      path: /reference/dart/package-logging_logging/Level/operator_greater.md
-    - title: operator >=
-      path: /reference/dart/package-logging_logging/Level/operator_greater_equal.md
-    - title: toString
-      path: /reference/dart/package-logging_logging/Level/toString.md
-    - heading: Properties
-    - title: hashCode
-      path: /reference/dart/package-logging_logging/Level/hashCode.md
-    - title: name
-      path: /reference/dart/package-logging_logging/Level/name.md
-    - title: runtimeType
-      path: /reference/dart/package-logging_logging/Level/runtimeType.md
-    - title: value
-      path: /reference/dart/package-logging_logging/Level/value.md
-  - title: LogRecord
-    path: /reference/dart/package-logging_logging/LogRecord-class.md
-    section:
-    - heading: Constructors
-    - title: LogRecord
-      path: /reference/dart/package-logging_logging/LogRecord/LogRecord.md
-    - heading: Methods
-    - title: noSuchMethod
-      path: /reference/dart/package-logging_logging/LogRecord/noSuchMethod.md
-    - title: operator ==
-      path: /reference/dart/package-logging_logging/LogRecord/operator_equals.md
-    - title: toString
-      path: /reference/dart/package-logging_logging/LogRecord/toString.md
-    - heading: Properties
-    - title: error
-      path: /reference/dart/package-logging_logging/LogRecord/error.md
-    - title: hashCode
-      path: /reference/dart/package-logging_logging/LogRecord/hashCode.md
-    - title: level
-      path: /reference/dart/package-logging_logging/LogRecord/level.md
-    - title: loggerName
-      path: /reference/dart/package-logging_logging/LogRecord/loggerName.md
-    - title: message
-      path: /reference/dart/package-logging_logging/LogRecord/message.md
-    - title: object
-      path: /reference/dart/package-logging_logging/LogRecord/object.md
-    - title: runtimeType
-      path: /reference/dart/package-logging_logging/LogRecord/runtimeType.md
-    - title: sequenceNumber
-      path: /reference/dart/package-logging_logging/LogRecord/sequenceNumber.md
-    - title: stackTrace
-      path: /reference/dart/package-logging_logging/LogRecord/stackTrace.md
-    - title: time
-      path: /reference/dart/package-logging_logging/LogRecord/time.md
-    - title: zone
-      path: /reference/dart/package-logging_logging/LogRecord/zone.md
-  - title: Logger
-    path: /reference/dart/package-logging_logging/Logger-class.md
-    section:
-    - heading: Constructors
-    - title: Logger
-      path: /reference/dart/package-logging_logging/Logger/Logger.md
-    - title: Logger.detached
-      path: /reference/dart/package-logging_logging/Logger/Logger.detached.md
-    - heading: Methods
-    - title: clearListeners
-      path: /reference/dart/package-logging_logging/Logger/clearListeners.md
-    - title: config
-      path: /reference/dart/package-logging_logging/Logger/config.md
-    - title: fine
-      path: /reference/dart/package-logging_logging/Logger/fine.md
-    - title: finer
-      path: /reference/dart/package-logging_logging/Logger/finer.md
-    - title: finest
-      path: /reference/dart/package-logging_logging/Logger/finest.md
-    - title: info
-      path: /reference/dart/package-logging_logging/Logger/info.md
-    - title: isLoggable
-      path: /reference/dart/package-logging_logging/Logger/isLoggable.md
-    - title: log
-      path: /reference/dart/package-logging_logging/Logger/log.md
-    - title: noSuchMethod
-      path: /reference/dart/package-logging_logging/Logger/noSuchMethod.md
-    - title: operator ==
-      path: /reference/dart/package-logging_logging/Logger/operator_equals.md
-    - title: severe
-      path: /reference/dart/package-logging_logging/Logger/severe.md
-    - title: shout
-      path: /reference/dart/package-logging_logging/Logger/shout.md
-    - title: toString
-      path: /reference/dart/package-logging_logging/Logger/toString.md
-    - title: warning
-      path: /reference/dart/package-logging_logging/Logger/warning.md
-    - heading: Properties
-    - title: children
-      path: /reference/dart/package-logging_logging/Logger/children.md
-    - title: fullName
-      path: /reference/dart/package-logging_logging/Logger/fullName.md
-    - title: hashCode
-      path: /reference/dart/package-logging_logging/Logger/hashCode.md
-    - title: level
-      path: /reference/dart/package-logging_logging/Logger/level.md
-    - title: name
-      path: /reference/dart/package-logging_logging/Logger/name.md
-    - title: onRecord
-      path: /reference/dart/package-logging_logging/Logger/onRecord.md
-    - title: parent
-      path: /reference/dart/package-logging_logging/Logger/parent.md
-    - title: root
-      path: /reference/dart/package-logging_logging/Logger/root.md
-    - title: runtimeType
-      path: /reference/dart/package-logging_logging/Logger/runtimeType.md
-  - heading: Top-level Constants
-  - title: defaultLevel
-    path: /reference/dart/package-logging_logging/defaultLevel-constant.md
-  - heading: Top-level Properties
-  - title: hierarchicalLoggingEnabled
-    path: /reference/dart/package-logging_logging/hierarchicalLoggingEnabled.md
-  - title: recordStackTraceAtLevel
-    path: /reference/dart/package-logging_logging/recordStackTraceAtLevel.md
-  - heading: Typedefs
-  - title: LoggerHandler
-    path: /reference/dart/package-logging_logging/LoggerHandler.md
 - heading: zircon
 - title: zircon
   path: /reference/dart/zircon/zircon-library.md
