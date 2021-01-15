@@ -2000,6 +2000,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.wlan.service/index">fuchsia.wlan.service</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.wlan.sme/index">fuchsia.wlan.sme</a></td>
     <td></td>
 </tr>

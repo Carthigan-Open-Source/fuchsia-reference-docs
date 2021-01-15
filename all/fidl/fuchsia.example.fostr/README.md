@@ -34,6 +34,20 @@
             </td>
             <td></td>
             <td>No default</td>
+        </tr><tr id="MyStruct.my_uint8">
+            <td><code>my_uint8</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="MyStruct.my_int8">
+            <td><code>my_int8</code></td>
+            <td>
+                <code>int8</code>
+            </td>
+            <td></td>
+            <td>No default</td>
         </tr>
 </table>
 
@@ -66,7 +80,7 @@ Type: <code>uint32</code>
 ### SimpleTable {#SimpleTable}
 
 
-*Defined in [fuchsia.example.fostr/fostr.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/public/lib/fostr/test/fuchsia.example.fostr/fostr.test.fidl#32)*
+*Defined in [fuchsia.example.fostr/fostr.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/public/lib/fostr/test/fuchsia.example.fostr/fostr.test.fidl#38)*
 
 
 
@@ -100,6 +114,20 @@ Type: <code>uint32</code>
                 <code>int32</code>
             </td>
             <td></td>
+        </tr><tr id="SimpleTable.my_uint8">
+            <td>5</td>
+            <td><code>my_uint8</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+            <td></td>
+        </tr><tr id="SimpleTable.my_int8">
+            <td>6</td>
+            <td><code>my_int8</code></td>
+            <td>
+                <code>int8</code>
+            </td>
+            <td></td>
         </tr></table>
 
 
@@ -107,7 +135,7 @@ Type: <code>uint32</code>
 ## **UNIONS**
 
 ### MyUnion {#MyUnion}
-*Defined in [fuchsia.example.fostr/fostr.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/public/lib/fostr/test/fuchsia.example.fostr/fostr.test.fidl#26)*
+*Defined in [fuchsia.example.fostr/fostr.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/public/lib/fostr/test/fuchsia.example.fostr/fostr.test.fidl#30)*
 
 
 <table>
@@ -129,10 +157,22 @@ Type: <code>uint32</code>
                 <code></code>
             </td>
             <td></td>
+        </tr><tr id="MyUnion.my_uint8">
+            <td><code>my_uint8</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+            <td></td>
+        </tr><tr id="MyUnion.my_int8">
+            <td><code>my_int8</code></td>
+            <td>
+                <code>int8</code>
+            </td>
+            <td></td>
         </tr></table>
 
 ### MyXunion {#MyXunion}
-*Defined in [fuchsia.example.fostr/fostr.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/public/lib/fostr/test/fuchsia.example.fostr/fostr.test.fidl#20)*
+*Defined in [fuchsia.example.fostr/fostr.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/public/lib/fostr/test/fuchsia.example.fostr/fostr.test.fidl#22)*
 
 
 <table>
@@ -152,6 +192,18 @@ Type: <code>uint32</code>
             <td><code></code></td>
             <td>
                 <code></code>
+            </td>
+            <td></td>
+        </tr><tr id="MyXunion.my_uint8">
+            <td><code>my_uint8</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+            <td></td>
+        </tr><tr id="MyXunion.my_int8">
+            <td><code>my_int8</code></td>
+            <td>
+                <code>int8</code>
             </td>
             <td></td>
         </tr></table>
