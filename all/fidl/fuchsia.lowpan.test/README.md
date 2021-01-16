@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## DeviceTest {#DeviceTest}
-*Defined in [fuchsia.lowpan.test/device_test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan.test/device_test.fidl#9)*
+*Defined in [fuchsia.lowpan.test/device_test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan.test/device_test.fidl#12)*
 
 
 ### GetCurrentChannel {#fuchsia.lowpan.test/DeviceTest.GetCurrentChannel}
@@ -131,6 +131,26 @@ version that is in use.</p>
             </td>
         </tr></table>
 
+### GetNeighborTable {#fuchsia.lowpan.test/DeviceTest.GetNeighborTable}
+
+<p>Returns a snapshot of the current neighbor table.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>neighbor_table</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#NeighborInfo'>NeighborInfo</a>&gt;[1024]</code>
+            </td>
+        </tr></table>
+
 ### GetPartitionId {#fuchsia.lowpan.test/DeviceTest.GetPartitionId}
 
 <p>Returns the partition ID of the currently associated
@@ -245,7 +265,7 @@ previous network.</p>
 ### MacAddressFilterMode {#MacAddressFilterMode}
 Type: <code>int32</code>
 
-*Defined in [fuchsia.lowpan.test/device_test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan.test/device_test.fidl#90)*
+*Defined in [fuchsia.lowpan.test/device_test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan.test/device_test.fidl#96)*
 
 <p>Describes the address filtering mode of the interface.</p>
 
@@ -283,7 +303,7 @@ dropped.</p>
 ### MacAddressFilterItem {#MacAddressFilterItem}
 
 
-*Defined in [fuchsia.lowpan.test/device_test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan.test/device_test.fidl#59)*
+*Defined in [fuchsia.lowpan.test/device_test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan.test/device_test.fidl#65)*
 
 <p>An item in the MAC filter list.</p>
 
@@ -314,7 +334,7 @@ what the mesh topology ultimately looks like.</p>
 ### MacAddressFilterSettings {#MacAddressFilterSettings}
 
 
-*Defined in [fuchsia.lowpan.test/device_test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan.test/device_test.fidl#75)*
+*Defined in [fuchsia.lowpan.test/device_test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan.test/device_test.fidl#81)*
 
 
 
@@ -342,6 +362,114 @@ the epitaph <code>ZX_ERR_INVALID_ARGUMENT</code>.</p>
 </td>
         </tr></table>
 
+### NeighborInfo {#NeighborInfo}
+
+
+*Defined in [fuchsia.lowpan.test/device_test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan.test/device_test.fidl#119)*
+
+<p>Neighbor Table Entry</p>
+<p>See also: https://github.com/openthread/wpantund/blob/8db2a71c9597e08949dfc38d8c10f830e3de565c/third_party/openthread/src/ncp/spinel.h#L2356-L2373</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="NeighborInfo.mac_address">
+            <td>1</td>
+            <td><code>mac_address</code></td>
+            <td>
+                <code><a class='link' href='#MacAddress'>MacAddress</a></code>
+            </td>
+            <td><p>The MAC address of the neighbor.</p>
+<p>Note that this is the only field guaranteed to be present.</p>
+</td>
+        </tr><tr id="NeighborInfo.short_address">
+            <td>2</td>
+            <td><code>short_address</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td><p>802.15.4 short address of neighbor.</p>
+<p>On Thread networks, this is also the RLOC16.</p>
+</td>
+        </tr><tr id="NeighborInfo.age">
+            <td>3</td>
+            <td><code>age</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
+            </td>
+            <td><p>The age of this entry in the neighbor table.</p>
+<p>Roughly (+/- 1sec) describes how long this device has been a neighbor.</p>
+</td>
+        </tr><tr id="NeighborInfo.is_child">
+            <td>4</td>
+            <td><code>is_child</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>True if this neighbor is considered a child and is thus
+entirely dependent on this device for routing.</p>
+<p>If absent, assumed to be false.</p>
+</td>
+        </tr><tr id="NeighborInfo.link_frame_count">
+            <td>5</td>
+            <td><code>link_frame_count</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The number of link (non-management) frames received from this neighbor.</p>
+</td>
+        </tr><tr id="NeighborInfo.mgmt_frame_count">
+            <td>6</td>
+            <td><code>mgmt_frame_count</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The number of management (MLE, etc) frames received from this neighbor.</p>
+</td>
+        </tr><tr id="NeighborInfo.last_rssi_in">
+            <td>7</td>
+            <td><code>last_rssi_in</code></td>
+            <td>
+                <code>int32</code>
+            </td>
+            <td><p>RSSI of the most recent packet received from the neighbor.</p>
+</td>
+        </tr><tr id="NeighborInfo.avg_rssi_in">
+            <td>8</td>
+            <td><code>avg_rssi_in</code></td>
+            <td>
+                <code>int8</code>
+            </td>
+            <td><p>Average/typical RSSI of packets received from the neighbor.</p>
+</td>
+        </tr><tr id="NeighborInfo.lqi_in">
+            <td>9</td>
+            <td><code>lqi_in</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+            <td><p>LQI of the most recent packet received from the neighbor.</p>
+<p>Value is between 1 and 255, with 1 being the worst possible
+link quality (any worse and it would not have been decoded)
+and 255 being perfect reception. All values in between
+are a roughly linear (but not well defined) extrapolation
+between these two extremes.</p>
+<p>Zero values must not be encoded, but if encountered should be
+interpreted as if the LQI field were absent.</p>
+<p>In 802.15.4 networks, LQI is typically determined by the number of
+&quot;chip errors&quot; when decoding the packets.</p>
+</td>
+        </tr><tr id="NeighborInfo.thread_mode">
+            <td>10</td>
+            <td><code>thread_mode</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+            <td><p>Thread Mode TLV. Only present on Thread networks.</p>
+<p>Defined by section 4.5.2 of the Thread 1.1.1 specification (&quot;Mode TLV&quot;).</p>
+</td>
+        </tr></table>
+
 
 
 
@@ -352,13 +480,21 @@ the epitaph <code>ZX_ERR_INVALID_ARGUMENT</code>.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_FILTERED">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan.test/device_test.fidl#73">MAX_FILTERED</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan.test/device_test.fidl#79">MAX_FILTERED</a></td>
             <td>
                     <code>100</code>
                 </td>
                 <td><code>uint16</code></td>
             <td><p>Maximum number of addresses that can be in the address filter list.</p>
 </td>
+        </tr>
+    <tr id="MAX_NEIGHBORS">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan.test/device_test.fidl#10">MAX_NEIGHBORS</a></td>
+            <td>
+                    <code>1024</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
         </tr>
     
 </table>
@@ -369,7 +505,7 @@ the epitaph <code>ZX_ERR_INVALID_ARGUMENT</code>.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="MacAddress">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan.test/device_test.fidl#56">MacAddress</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan.test/device_test.fidl#62">MacAddress</a></td>
             <td>
                 <code>vector</code>[<code>8</code>]</td>
             <td><p>LoWPAN MAC address</p>

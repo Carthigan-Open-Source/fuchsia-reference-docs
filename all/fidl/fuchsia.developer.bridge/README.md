@@ -254,6 +254,32 @@ TODO(fxbug.dev/52798): Use an iterator instead of a limited vector.</p>
             </td>
         </tr></table>
 
+### RemoveTarget {#fuchsia.developer.bridge/Daemon.RemoveTarget}
+
+<p>Manually remove a target from the target list.</p>
+<p>If target_id doesn't match a device name, the daemon will try to interpret it as an IP.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>target_id</code></td>
+            <td>
+                <code>string[255]</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Daemon_RemoveTarget_Result'>Daemon_RemoveTarget_Result</a></code>
+            </td>
+        </tr></table>
+
 ## Fastboot {#Fastboot}
 *Defined in [fuchsia.developer.bridge/fastboot.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.bridge/fastboot.fidl#21)*
 
@@ -502,6 +528,22 @@ bootloader.</p>
             <td><code>ip</code></td>
             <td>
                 <code><a class='link' href='#TargetAddrInfo'>TargetAddrInfo</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Daemon_RemoveTarget_Response {#Daemon_RemoveTarget_Response}
+*Defined in [fuchsia.developer.bridge/daemon.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.bridge/daemon.fidl#91)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Daemon_RemoveTarget_Response.removed">
+            <td><code>removed</code></td>
+            <td>
+                <code>bool</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -890,6 +932,25 @@ Type: <code>uint32</code>
             </td>
             <td></td>
         </tr><tr id="Daemon_GetSshAddress_Result.err">
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#DaemonError'>DaemonError</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### Daemon_RemoveTarget_Result {#Daemon_RemoveTarget_Result}
+*Defined in [fuchsia.developer.bridge/daemon.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.bridge/daemon.fidl#91)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Daemon_RemoveTarget_Result.response">
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Daemon_RemoveTarget_Response'>Daemon_RemoveTarget_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr id="Daemon_RemoveTarget_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#DaemonError'>DaemonError</a></code>
