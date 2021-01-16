@@ -576,6 +576,76 @@ TODO(fxbug.dev/6547): Unify <code>device</code> and <code>pipe</code>.</p>
 
 
 
+## SyncDevice {#SyncDevice}
+*Defined in [fuchsia.hardware.goldfish/goldfish_sync.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.goldfish/goldfish_sync.fidl#17)*
+
+<p>Goldfish sync device provides a simple and lightweight path to let
+device (or &quot;host&quot;) run specific commands (mostly graphics-related, such as
+waiting on GPU command completion) triggered by Fuchsia (or &quot;guest&quot;) and
+notify Fuchsia once the command finishes.</p>
+<p>A sync device could maintain multiple &quot;Timelines&quot;, each of which can wait on
+multiple commands (i.e. &quot;guest-&gt;host&quot; commands) and signal specific Fuchsia
+events once a command finishes executing on device.</p>
+
+### CreateTimeline {#fuchsia.hardware.goldfish/SyncDevice.CreateTimeline}
+
+<p>Create a new sync timeline.</p>
+<p>A protocol request <code>timeline_req</code> provides an interface to the
+<code>SyncTimeline</code>. Each device can have multiple timelines at the same
+time.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>timeline_req</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#SyncTimeline'>SyncTimeline</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+## SyncTimeline {#SyncTimeline}
+*Defined in [fuchsia.hardware.goldfish/goldfish_sync.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.goldfish/goldfish_sync.fidl#31)*
+
+<p>Timelines can run &quot;guest-&gt;host&quot; commands and notifies Fuchsia once a
+command finishes executing.</p>
+<p>The SyncTimeline should be kept alive until both the timeline connection
+and all events returned from SyncTimeline are closed by clients.</p>
+
+### TriggerHostWait {#fuchsia.hardware.goldfish/SyncTimeline.TriggerHostWait}
+
+<p>Runs <code>CMD_TRIGGER_HOST_WAIT</code> command: Starts a wait on the sync device
+(&quot;host&quot;) with the given GlSync object and sync thread handles.
+Once the command ends, <code>event</code> will signal its peer.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>host_glsync_handle</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr><tr>
+            <td><code>host_syncthread_handle</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr><tr>
+            <td><code>event</code></td>
+            <td>
+                <code>handle&lt;eventpair&gt;</code>
+            </td>
+        </tr></table>
+
+
+
 
 
 ## **STRUCTS**
