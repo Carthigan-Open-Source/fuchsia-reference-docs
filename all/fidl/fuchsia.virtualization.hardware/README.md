@@ -947,6 +947,11 @@ driver and device have agreed upon.</p>
             <td>
                 <code><a class='link' href='../fuchsia.hardware.ethernet/'>fuchsia.hardware.ethernet</a>/<a class='link' href='../fuchsia.hardware.ethernet/#MacAddress'>MacAddress</a></code>
             </td>
+        </tr><tr>
+            <td><code>enable_bridge</code></td>
+            <td>
+                <code>bool</code>
+            </td>
         </tr></table>
 
 
@@ -956,7 +961,7 @@ driver and device have agreed upon.</p>
     </table>
 
 ## VirtioRng {#VirtioRng}
-*Defined in [fuchsia.virtualization.hardware/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization.hardware/device.fidl#155)*
+*Defined in [fuchsia.virtualization.hardware/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization.hardware/device.fidl#156)*
 
 
 ### ConfigureQueue {#fuchsia.virtualization.hardware/VirtioRng.ConfigureQueue}
@@ -1058,7 +1063,7 @@ driver and device have agreed upon.</p>
     </table>
 
 ## VirtioWayland {#VirtioWayland}
-*Defined in [fuchsia.virtualization.hardware/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization.hardware/device.fidl#171)*
+*Defined in [fuchsia.virtualization.hardware/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization.hardware/device.fidl#172)*
 
 
 ### ConfigureQueue {#fuchsia.virtualization.hardware/VirtioWayland.ConfigureQueue}
@@ -1185,7 +1190,7 @@ driver and device have agreed upon.</p>
     </table>
 
 ## VirtioWaylandImporter {#VirtioWaylandImporter}
-*Defined in [fuchsia.virtualization.hardware/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization.hardware/device.fidl#165)*
+*Defined in [fuchsia.virtualization.hardware/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization.hardware/device.fidl#166)*
 
 
 ### Import {#fuchsia.virtualization.hardware/VirtioWaylandImporter.Import}
@@ -1330,7 +1335,7 @@ documented by the EVENT_* constants above.</p>
 </td>
         </tr>
     <tr id="kVirtioWaylandInvalidVfdId">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization.hardware/device.fidl#162">kVirtioWaylandInvalidVfdId</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization.hardware/device.fidl#163">kVirtioWaylandInvalidVfdId</a></td>
             <td>
                     <code>0</code>
                 </td>

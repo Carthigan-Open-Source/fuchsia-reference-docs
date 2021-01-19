@@ -103,7 +103,7 @@ determined by each guest.</p>
         </tr></table>
 
 ## GuestConfigProvider {#GuestConfigProvider}
-*Defined in [fuchsia.virtualization/guest_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization/guest_config.fidl#163)*
+*Defined in [fuchsia.virtualization/guest_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization/guest_config.fidl#167)*
 
 <p>Protocol to provide a guest's configuration.</p>
 
@@ -608,7 +608,7 @@ instance is returned so that it can be uniquely identified.</p>
         </tr></table>
 
 ## WaylandDispatcher {#WaylandDispatcher}
-*Defined in [fuchsia.virtualization/guest_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization/guest_config.fidl#81)*
+*Defined in [fuchsia.virtualization/guest_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization/guest_config.fidl#85)*
 
 <p>Protocol to receive channels for Wayland connections.</p>
 
@@ -741,7 +741,7 @@ or, if it was the null, the <code>url</code></p>
 </table>
 
 ### MagmaDevice {#MagmaDevice}
-*Defined in [fuchsia.virtualization/guest_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization/guest_config.fidl#106)*
+*Defined in [fuchsia.virtualization/guest_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization/guest_config.fidl#110)*
 
 <p>Properties describing a virtio_magma device.</p>
 
@@ -819,8 +819,9 @@ buffers.</p>
 </table>
 
 ### NetSpec {#NetSpec}
-*Defined in [fuchsia.virtualization/guest_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization/guest_config.fidl#75)*
+*Defined in [fuchsia.virtualization/guest_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization/guest_config.fidl#76)*
 
+<p>Properites describing a network device.</p>
 
 
 <table>
@@ -829,13 +830,22 @@ buffers.</p>
             <td>
                 <code><a class='link' href='../fuchsia.hardware.ethernet/'>fuchsia.hardware.ethernet</a>/<a class='link' href='../fuchsia.hardware.ethernet/#MacAddress'>MacAddress</a></code>
             </td>
-            <td></td>
+            <td><p>MAC address for the network device.</p>
+</td>
+            <td>No default</td>
+        </tr><tr id="NetSpec.enable_bridge">
+            <td><code>enable_bridge</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Whether to bridge the network device with the host network device.</p>
+</td>
             <td>No default</td>
         </tr>
 </table>
 
 ### WaylandDevice {#WaylandDevice}
-*Defined in [fuchsia.virtualization/guest_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization/guest_config.fidl#94)*
+*Defined in [fuchsia.virtualization/guest_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization/guest_config.fidl#98)*
 
 <p>Properties describing a virtio_wl device.</p>
 
@@ -967,7 +977,7 @@ a guest physical address space.</p>
 ### GuestConfig {#GuestConfig}
 
 
-*Defined in [fuchsia.virtualization/guest_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization/guest_config.fidl#115)*
+*Defined in [fuchsia.virtualization/guest_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization/guest_config.fidl#119)*
 
 <p>The configuration required to start up a guest.</p>
 
