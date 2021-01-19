@@ -73,6 +73,32 @@ flags associated with this beacon, like
         </tr>
 </table>
 
+### Ipv6Subnet {#Ipv6Subnet}
+*Defined in [fuchsia.lowpan/misc.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/misc.fidl#28)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Ipv6Subnet.addr">
+            <td><code>addr</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#Ipv6Address'>Ipv6Address</a></code>
+            </td>
+            <td><p>The IPv6 address of the subnet.</p>
+</td>
+            <td>No default</td>
+        </tr><tr id="Ipv6Subnet.prefix_len">
+            <td><code>prefix_len</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+            <td><p>The length of the IPv6 prefix for the subnet.
+Must be between 0 and 128, inclusive.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### ProvisioningParams {#ProvisioningParams}
 *Defined in [fuchsia.lowpan/provisioning_params.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/provisioning_params.fidl#7)*
 
