@@ -405,6 +405,8 @@ toc:
     path: /reference/fidl/fuchsia.diagnostics.test
   - title: fuchsia.driver.framework
     path: /reference/fidl/fuchsia.driver.framework
+  - title: fuchsia.driver.registrar
+    path: /reference/fidl/fuchsia.driver.registrar
   - title: fuchsia.driver.test
     path: /reference/fidl/fuchsia.driver.test
   - title: fuchsia.driverhost.test
