@@ -399,7 +399,7 @@ These are full URIs (they are encoded/decoded automatically)</p>
 </table>
 
 ### ManufacturerData {#ManufacturerData}
-*Defined in [fuchsia.bluetooth.le/advertising_data.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.le/advertising_data.fidl#28)*
+*Defined in [fuchsia.bluetooth.le/advertising_data.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.le/advertising_data.fidl#31)*
 
 <p>Entry in the <code>manufacturer_data</code> field of a <a class='link' href='#AdvertisingData'>AdvertisingData</a>.</p>
 
@@ -570,7 +570,7 @@ loss calculation;</li>
 </table>
 
 ### ServiceData {#ServiceData}
-*Defined in [fuchsia.bluetooth.le/advertising_data.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.le/advertising_data.fidl#22)*
+*Defined in [fuchsia.bluetooth.le/advertising_data.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.le/advertising_data.fidl#25)*
 
 <p>Entry in the <code>service_data</code> field of a <a class='link' href='#AdvertisingData'>AdvertisingData</a>.</p>
 
@@ -703,7 +703,7 @@ parameters.</p>
 ### AdvertisingData {#AdvertisingData}
 
 
-*Defined in [fuchsia.bluetooth.le/advertising_data.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.le/advertising_data.fidl#35)*
+*Defined in [fuchsia.bluetooth.le/advertising_data.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.le/advertising_data.fidl#38)*
 
 <p>Represents advertising and scan response data that are transmitted by a LE peripheral or
 broadcaster.</p>
@@ -967,11 +967,11 @@ peripherals.</p>
             <td></td>
         </tr>
     <tr id="MAX_URI_LENGTH">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.le/advertising_data.fidl#19">MAX_URI_LENGTH</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.le/advertising_data.fidl#22">MAX_URI_LENGTH</a></td>
             <td>
-                    <code>254</code>
+                    <code>278</code>
                 </td>
-                <td><code>uint8</code></td>
+                <td><code>uint16</code></td>
             <td></td>
         </tr>
     

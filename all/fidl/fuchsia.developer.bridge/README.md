@@ -110,6 +110,25 @@ will wait until the client chooses to time out.</p>
             </td>
         </tr></table>
 
+### GetHash {#fuchsia.developer.bridge/Daemon.GetHash}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>response</code></td>
+            <td>
+                <code>string[64]</code>
+            </td>
+        </tr></table>
+
 ### GetRemoteControl {#fuchsia.developer.bridge/Daemon.GetRemoteControl}
 
 <p>Gets a remote control proxy for the given target.
