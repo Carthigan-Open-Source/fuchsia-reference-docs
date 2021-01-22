@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Application {#Application}
-*Defined in [fuchsia.tee/tee.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.tee/tee.fidl#134)*
+*Defined in [fuchsia.tee/tee.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.tee/tee.fidl#116)*
 
 <p>Represents a connection to an application running in the TEE.</p>
 
@@ -29,25 +29,6 @@
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
-
-### GetOsInfo {#fuchsia.tee/Application.GetOsInfo}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>info</code></td>
-            <td>
-                <code><a class='link' href='#OsInfo'>OsInfo</a></code>
-            </td>
-        </tr></table>
 
 ### InvokeCommand {#fuchsia.tee/Application.InvokeCommand}
 
@@ -85,40 +66,6 @@ trusted application.</p>
             </td>
         </tr></table>
 
-### OpenSession {#fuchsia.tee/Application.OpenSession}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>trusted_app</code></td>
-            <td>
-                <code><a class='link' href='#Uuid'>Uuid</a></code>
-            </td>
-        </tr><tr>
-            <td><code>parameter_set</code></td>
-            <td>
-                <code><a class='link' href='#ParameterSet'>ParameterSet</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>session_id</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-        </tr><tr>
-            <td><code>op_result</code></td>
-            <td>
-                <code><a class='link' href='#OpResult'>OpResult</a></code>
-            </td>
-        </tr></table>
-
 ### OpenSession2 {#fuchsia.tee/Application.OpenSession2}
 
 <p>Initiates a communication session with the trusted application.</p>
@@ -149,123 +96,8 @@ trusted application.</p>
             </td>
         </tr></table>
 
-## Device {#Device}
-*Defined in [fuchsia.tee/tee.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.tee/tee.fidl#109)*
-
-
-### CloseSession {#fuchsia.tee/Device.CloseSession}
-
-<p>Closes an established session.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>session_id</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-### GetOsInfo {#fuchsia.tee/Device.GetOsInfo}
-
-<p>Obtains information about the TEE OS</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>info</code></td>
-            <td>
-                <code><a class='link' href='#OsInfo'>OsInfo</a></code>
-            </td>
-        </tr></table>
-
-### InvokeCommand {#fuchsia.tee/Device.InvokeCommand}
-
-<p>Requests the trusted application perform the provided command. The command is unique to the
-trusted application.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>session_id</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-        </tr><tr>
-            <td><code>command_id</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-        </tr><tr>
-            <td><code>parameter_set</code></td>
-            <td>
-                <code><a class='link' href='#ParameterSet'>ParameterSet</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>op_result</code></td>
-            <td>
-                <code><a class='link' href='#OpResult'>OpResult</a></code>
-            </td>
-        </tr></table>
-
-### OpenSession {#fuchsia.tee/Device.OpenSession}
-
-<p>Initiates a communication session with the specified trusted application.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>trusted_app</code></td>
-            <td>
-                <code><a class='link' href='#Uuid'>Uuid</a></code>
-            </td>
-        </tr><tr>
-            <td><code>parameter_set</code></td>
-            <td>
-                <code><a class='link' href='#ParameterSet'>ParameterSet</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>session_id</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-        </tr><tr>
-            <td><code>op_result</code></td>
-            <td>
-                <code><a class='link' href='#OpResult'>OpResult</a></code>
-            </td>
-        </tr></table>
-
 ## DeviceInfo {#DeviceInfo}
-*Defined in [fuchsia.tee/tee.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.tee/tee.fidl#128)*
+*Defined in [fuchsia.tee/tee.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.tee/tee.fidl#109)*
 
 <p>Provides information about the TEE device.</p>
 

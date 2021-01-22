@@ -151,6 +151,104 @@
         </tr>
 </table>
 
+### WmmAcParams {#WmmAcParams}
+*Defined in [fuchsia.wlan.internal/wlan_internal.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.internal/wlan_internal.fidl#90)*
+
+<p>WFA WMM v1.2, 2.2.2</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WmmAcParams.ecw_min">
+            <td><code>ecw_min</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+            <td><p>Lower bound of contention window in exponential form
+<code>cw_min = 2^(ecw_min) - 1</code>. The unit for contention window is &quot;slot time&quot;, which
+is different for each standard (e.g. 9 microseconds, 13 microseconds, etc.)</p>
+</td>
+            <td>No default</td>
+        </tr><tr id="WmmAcParams.ecw_max">
+            <td><code>ecw_max</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+            <td><p>Upper bound of contention window in exponential form
+<code>cw_max = 2^(ecw_max) - 1</code>. The unit for contention window is &quot;slot time&quot;, which
+is different for each standard (e.g. 9 microseconds, 13 microseconds, etc.)</p>
+</td>
+            <td>No default</td>
+        </tr><tr id="WmmAcParams.aifsn">
+            <td><code>aifsn</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+            <td><p>Arbitration Interframe Spacing Number (control wait time between sending each frame)</p>
+</td>
+            <td>No default</td>
+        </tr><tr id="WmmAcParams.txop_limit">
+            <td><code>txop_limit</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td><p>TXOP limit in unit of 32 microseconds</p>
+</td>
+            <td>No default</td>
+        </tr><tr id="WmmAcParams.acm">
+            <td><code>acm</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Whether admission control is mandatory</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### WmmStatusResponse {#WmmStatusResponse}
+*Defined in [fuchsia.wlan.internal/wlan_internal.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.internal/wlan_internal.fidl#81)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="WmmStatusResponse.apsd">
+            <td><code>apsd</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="WmmStatusResponse.ac_be_params">
+            <td><code>ac_be_params</code></td>
+            <td>
+                <code><a class='link' href='#WmmAcParams'>WmmAcParams</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="WmmStatusResponse.ac_bk_params">
+            <td><code>ac_bk_params</code></td>
+            <td>
+                <code><a class='link' href='#WmmAcParams'>WmmAcParams</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="WmmStatusResponse.ac_vi_params">
+            <td><code>ac_vi_params</code></td>
+            <td>
+                <code><a class='link' href='#WmmAcParams'>WmmAcParams</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="WmmStatusResponse.ac_vo_params">
+            <td><code>ac_vo_params</code></td>
+            <td>
+                <code><a class='link' href='#WmmAcParams'>WmmAcParams</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 
 
 ## **ENUMS**

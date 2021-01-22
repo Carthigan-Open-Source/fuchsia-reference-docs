@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Connector {#Connector}
-*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#699)*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#702)*
 
 <p>This protocol is used to connect to the interface's underlying MLME.</p>
 
@@ -546,6 +546,26 @@
             </td>
         </tr></table>
 
+### OnWmmStatusResp {#fuchsia.wlan.mlme/MLME.OnWmmStatusResp}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code>int32</code>
+            </td>
+        </tr><tr>
+            <td><code>resp</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.wlan.internal/'>fuchsia.wlan.internal</a>/<a class='link' href='../fuchsia.wlan.internal/#WmmStatusResponse'>WmmStatusResponse</a></code>
+            </td>
+        </tr></table>
+
 ### QueryDeviceInfo {#fuchsia.wlan.mlme/MLME.QueryDeviceInfo}
 
 
@@ -831,6 +851,16 @@
                 <code><a class='link' href='#StopRequest'>StopRequest</a></code>
             </td>
         </tr></table>
+
+
+
+### WmmStatusReq {#fuchsia.wlan.mlme/MLME.WmmStatusReq}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
 
 
 

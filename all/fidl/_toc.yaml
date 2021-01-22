@@ -59,6 +59,124 @@ toc:
     path: /reference/fidl/benchmarkfidltablereserved
   - title: benchmarkfidlunion
     path: /reference/fidl/benchmarkfidlunion
+  - title: bind.amlogic.platform
+    path: /reference/fidl/bind.amlogic.platform
+  - title: bind.fuchsia.acpi
+    path: /reference/fidl/bind.fuchsia.acpi
+  - title: bind.fuchsia.ams.platform
+    path: /reference/fidl/bind.fuchsia.ams.platform
+  - title: bind.fuchsia.arm.platform
+    path: /reference/fidl/bind.fuchsia.arm.platform
+  - title: bind.fuchsia.bluetooth
+    path: /reference/fidl/bind.fuchsia.bluetooth
+  - title: bind.fuchsia.composite
+    path: /reference/fidl/bind.fuchsia.composite
+  - title: bind.fuchsia.designware.platform
+    path: /reference/fidl/bind.fuchsia.designware.platform
+  - title: bind.fuchsia.ethernet
+    path: /reference/fidl/bind.fuchsia.ethernet
+  - title: bind.fuchsia.focaltech.platform
+    path: /reference/fidl/bind.fuchsia.focaltech.platform
+  - title: bind.fuchsia.google.platform
+    path: /reference/fidl/bind.fuchsia.google.platform
+  - title: bind.fuchsia.hardware.block
+    path: /reference/fidl/bind.fuchsia.hardware.block
+  - title: bind.fuchsia.hardware.display
+    path: /reference/fidl/bind.fuchsia.hardware.display
+  - title: bind.fuchsia.hid
+    path: /reference/fidl/bind.fuchsia.hid
+  - title: bind.fuchsia.i2c
+    path: /reference/fidl/bind.fuchsia.i2c
+  - title: bind.fuchsia.intel.e1000
+    path: /reference/fidl/bind.fuchsia.intel.e1000
+  - title: bind.fuchsia.intel.pci
+    path: /reference/fidl/bind.fuchsia.intel.pci
+  - title: bind.fuchsia.intel.platform
+    path: /reference/fidl/bind.fuchsia.intel.platform
+  - title: bind.fuchsia.intelhda
+    path: /reference/fidl/bind.fuchsia.intelhda
+  - title: bind.fuchsia.khadas.platform
+    path: /reference/fidl/bind.fuchsia.khadas.platform
+  - title: bind.fuchsia.maxim.platform
+    path: /reference/fidl/bind.fuchsia.maxim.platform
+  - title: bind.fuchsia.mediatek.platform
+    path: /reference/fidl/bind.fuchsia.mediatek.platform
+  - title: bind.fuchsia.mentorgraphics.platform
+    path: /reference/fidl/bind.fuchsia.mentorgraphics.platform
+  - title: bind.fuchsia.misc
+    path: /reference/fidl/bind.fuchsia.misc
+  - title: bind.fuchsia.nand
+    path: /reference/fidl/bind.fuchsia.nand
+  - title: bind.fuchsia.network
+    path: /reference/fidl/bind.fuchsia.network
+  - title: bind.fuchsia.nxp.platform
+    path: /reference/fidl/bind.fuchsia.nxp.platform
+  - title: bind.fuchsia.pci
+    path: /reference/fidl/bind.fuchsia.pci
+  - title: bind.fuchsia.pci.massstorage
+    path: /reference/fidl/bind.fuchsia.pci.massstorage
+  - title: bind.fuchsia.platform
+    path: /reference/fidl/bind.fuchsia.platform
+  - title: bind.fuchsia.pwm
+    path: /reference/fidl/bind.fuchsia.pwm
+  - title: bind.fuchsia.qualcomm.platform
+    path: /reference/fidl/bind.fuchsia.qualcomm.platform
+  - title: bind.fuchsia.rawnand
+    path: /reference/fidl/bind.fuchsia.rawnand
+  - title: bind.fuchsia.realtek.platform
+    path: /reference/fidl/bind.fuchsia.realtek.platform
+  - title: bind.fuchsia.root
+    path: /reference/fidl/bind.fuchsia.root
+  - title: bind.fuchsia.sdmmc
+    path: /reference/fidl/bind.fuchsia.sdmmc
+  - title: bind.fuchsia.sensirion.platform
+    path: /reference/fidl/bind.fuchsia.sensirion.platform
+  - title: bind.fuchsia.serial
+    path: /reference/fidl/bind.fuchsia.serial
+  - title: bind.fuchsia.sierra.usb
+    path: /reference/fidl/bind.fuchsia.sierra.usb
+  - title: bind.fuchsia.silergy.platform
+    path: /reference/fidl/bind.fuchsia.silergy.platform
+  - title: bind.fuchsia.sony.platform
+    path: /reference/fidl/bind.fuchsia.sony.platform
+  - title: bind.fuchsia.spi
+    path: /reference/fidl/bind.fuchsia.spi
+  - title: bind.fuchsia.synaptics.platform
+    path: /reference/fidl/bind.fuchsia.synaptics.platform
+  - title: bind.fuchsia.test
+    path: /reference/fidl/bind.fuchsia.test
+  - title: bind.fuchsia.ti.platform
+    path: /reference/fidl/bind.fuchsia.ti.platform
+  - title: bind.fuchsia.usb
+    path: /reference/fidl/bind.fuchsia.usb
+  - title: bind.fuchsia.usb.applicationspecific
+    path: /reference/fidl/bind.fuchsia.usb.applicationspecific
+  - title: bind.fuchsia.usb.audio
+    path: /reference/fidl/bind.fuchsia.usb.audio
+  - title: bind.fuchsia.usb.comm
+    path: /reference/fidl/bind.fuchsia.usb.comm
+  - title: bind.fuchsia.usb.hid.test
+    path: /reference/fidl/bind.fuchsia.usb.hid.test
+  - title: bind.fuchsia.usb.massstorage
+    path: /reference/fidl/bind.fuchsia.usb.massstorage
+  - title: bind.fuchsia.usb.misc
+    path: /reference/fidl/bind.fuchsia.usb.misc
+  - title: bind.fuchsia.usb.test
+    path: /reference/fidl/bind.fuchsia.usb.test
+  - title: bind.fuchsia.usb.vendorspecific
+    path: /reference/fidl/bind.fuchsia.usb.vendorspecific
+  - title: bind.fuchsia.usb.video
+    path: /reference/fidl/bind.fuchsia.usb.video
+  - title: bind.fuchsia.usb.wireless
+    path: /reference/fidl/bind.fuchsia.usb.wireless
+  - title: bind.fuchsia.wlan
+    path: /reference/fidl/bind.fuchsia.wlan
+  - title: bind.goodix.platform
+    path: /reference/fidl/bind.goodix.platform
+  - title: bind.khadas.platform
+    path: /reference/fidl/bind.khadas.platform
+  - title: bind.test.platform
+    path: /reference/fidl/bind.test.platform
   - title: bindingstest
     path: /reference/fidl/bindingstest
   - title: bottom
