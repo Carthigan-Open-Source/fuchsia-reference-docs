@@ -45,6 +45,8 @@ toc:
     path: /reference/fidl/bind.fuchsia.pci
   - title: bind.fuchsia.pci.massstorage
     path: /reference/fidl/bind.fuchsia.pci.massstorage
+  - title: bind.fuchsia.pciroot
+    path: /reference/fidl/bind.fuchsia.pciroot
   - title: bind.fuchsia.platform
     path: /reference/fidl/bind.fuchsia.platform
   - title: bind.fuchsia.pwm
