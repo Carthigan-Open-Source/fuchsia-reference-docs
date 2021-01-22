@@ -8,6 +8,166 @@
 <thead><tr><th>Name</th><th>Description</th></tr></thead>
 <tbody class="list">
 <tr>
+    <td><a href="bind.amlogic.platform/index">bind.amlogic.platform</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="bind.fuchsia.acpi/index">bind.fuchsia.acpi</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="bind.fuchsia.arm.platform/index">bind.fuchsia.arm.platform</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="bind.fuchsia.bluetooth/index">bind.fuchsia.bluetooth</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="bind.fuchsia.composite/index">bind.fuchsia.composite</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="bind.fuchsia.ethernet/index">bind.fuchsia.ethernet</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="bind.fuchsia.google.platform/index">bind.fuchsia.google.platform</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="bind.fuchsia.hardware.block/index">bind.fuchsia.hardware.block</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="bind.fuchsia.hardware.display/index">bind.fuchsia.hardware.display</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="bind.fuchsia.hid/index">bind.fuchsia.hid</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="bind.fuchsia.i2c/index">bind.fuchsia.i2c</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="bind.fuchsia.intel.e1000/index">bind.fuchsia.intel.e1000</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="bind.fuchsia.intel.pci/index">bind.fuchsia.intel.pci</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="bind.fuchsia.intel.platform/index">bind.fuchsia.intel.platform</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="bind.fuchsia.intelhda/index">bind.fuchsia.intelhda</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="bind.fuchsia.maxim.platform/index">bind.fuchsia.maxim.platform</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="bind.fuchsia.misc/index">bind.fuchsia.misc</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="bind.fuchsia.nand/index">bind.fuchsia.nand</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="bind.fuchsia.network/index">bind.fuchsia.network</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="bind.fuchsia.pci/index">bind.fuchsia.pci</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="bind.fuchsia.pci.massstorage/index">bind.fuchsia.pci.massstorage</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="bind.fuchsia.platform/index">bind.fuchsia.platform</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="bind.fuchsia.pwm/index">bind.fuchsia.pwm</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="bind.fuchsia.realtek.platform/index">bind.fuchsia.realtek.platform</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="bind.fuchsia.root/index">bind.fuchsia.root</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="bind.fuchsia.sdmmc/index">bind.fuchsia.sdmmc</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="bind.fuchsia.serial/index">bind.fuchsia.serial</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="bind.fuchsia.sierra.usb/index">bind.fuchsia.sierra.usb</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="bind.fuchsia.sony.platform/index">bind.fuchsia.sony.platform</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="bind.fuchsia.spi/index">bind.fuchsia.spi</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="bind.fuchsia.test/index">bind.fuchsia.test</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="bind.fuchsia.usb/index">bind.fuchsia.usb</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="bind.fuchsia.usb.applicationspecific/index">bind.fuchsia.usb.applicationspecific</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="bind.fuchsia.usb.audio/index">bind.fuchsia.usb.audio</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="bind.fuchsia.usb.comm/index">bind.fuchsia.usb.comm</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="bind.fuchsia.usb.massstorage/index">bind.fuchsia.usb.massstorage</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="bind.fuchsia.usb.misc/index">bind.fuchsia.usb.misc</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="bind.fuchsia.usb.video/index">bind.fuchsia.usb.video</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="bind.fuchsia.wlan/index">bind.fuchsia.wlan</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="bind.test.platform/index">bind.test.platform</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fidl.examples.echo/index">fidl.examples.echo</a></td>
     <td></td>
 </tr>
@@ -238,6 +398,10 @@
 </tr>
 <tr>
     <td><a href="fuchsia.diagnostics.test/index">fuchsia.diagnostics.test</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.driver.framework/index">fuchsia.driver.framework</a></td>
     <td></td>
 </tr>
 <tr>
