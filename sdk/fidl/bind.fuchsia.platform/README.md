@@ -82,8 +82,16 @@
                 <td><code>uint32</code></td>
             <td></td>
         </tr>
+    <tr id="BIND_PLATFORM_DEV_DID_OT_RADIO">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/devices/bind/fuchsia.platform/bind.fuchsia.platform.fidl#21">BIND_PLATFORM_DEV_DID_OT_RADIO</a></td>
+            <td>
+                    <code>35</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
     <tr id="BIND_PLATFORM_DEV_DID_POWER_DOMAIN_COMPOSITE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/devices/bind/fuchsia.platform/bind.fuchsia.platform.fidl#21">BIND_PLATFORM_DEV_DID_POWER_DOMAIN_COMPOSITE</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/devices/bind/fuchsia.platform/bind.fuchsia.platform.fidl#22">BIND_PLATFORM_DEV_DID_POWER_DOMAIN_COMPOSITE</a></td>
             <td>
                     <code>39</code>
                 </td>
@@ -107,7 +115,7 @@
             <td></td>
         </tr>
     <tr id="BIND_PLATFORM_DEV_PID_GENERIC">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/devices/bind/fuchsia.platform/bind.fuchsia.platform.fidl#23">BIND_PLATFORM_DEV_PID_GENERIC</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/devices/bind/fuchsia.platform/bind.fuchsia.platform.fidl#24">BIND_PLATFORM_DEV_PID_GENERIC</a></td>
             <td>
                     <code>0</code>
                 </td>
@@ -115,7 +123,7 @@
             <td></td>
         </tr>
     <tr id="BIND_PLATFORM_DEV_PID_QEMU">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/devices/bind/fuchsia.platform/bind.fuchsia.platform.fidl#24">BIND_PLATFORM_DEV_PID_QEMU</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/devices/bind/fuchsia.platform/bind.fuchsia.platform.fidl#25">BIND_PLATFORM_DEV_PID_QEMU</a></td>
             <td>
                     <code>1</code>
                 </td>
