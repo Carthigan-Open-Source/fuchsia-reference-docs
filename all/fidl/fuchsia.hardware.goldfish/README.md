@@ -316,6 +316,37 @@ failed allocation, this value is negative.</p>
             </td>
         </tr></table>
 
+### CreateSyncFence {#fuchsia.hardware.goldfish/ControlDevice.CreateSyncFence}
+
+<p>Create a sync fence on goldfish control device. Client pass half of an
+eventpair to this method, and <code>event</code> will signal its peer when all the
+graphics work already queued on the EGL display context associated with
+the control device when it is created has finished.</p>
+<p>Errors:
+- ZX_ERR_INTERNAL if device fail to create the fence or fail to
+trigger the wait.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>event</code></td>
+            <td>
+                <code>handle&lt;eventpair&gt;</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#ControlDevice_CreateSyncFence_Result'>ControlDevice_CreateSyncFence_Result</a></code>
+            </td>
+        </tr></table>
+
 ### GetBufferHandle {#fuchsia.hardware.goldfish/ControlDevice.GetBufferHandle}
 
 <p>Get a buffer handle for VMO and the type of the handle.
@@ -742,6 +773,15 @@ drivers.</p>
         </tr>
 </table>
 
+### ControlDevice_CreateSyncFence_Response {#ControlDevice_CreateSyncFence_Response}
+*Defined in [fuchsia.hardware.goldfish/goldfish_control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.goldfish/goldfish_control.fidl#181)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
 
 
 ## **ENUMS**
@@ -959,6 +999,25 @@ bit, this argument is ignored.</p>
             </td>
             <td></td>
         </tr><tr id="ControlDevice_CreateBuffer2_Result.err">
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### ControlDevice_CreateSyncFence_Result {#ControlDevice_CreateSyncFence_Result}
+*Defined in [fuchsia.hardware.goldfish/goldfish_control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.goldfish/goldfish_control.fidl#181)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="ControlDevice_CreateSyncFence_Result.response">
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#ControlDevice_CreateSyncFence_Response'>ControlDevice_CreateSyncFence_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr id="ControlDevice_CreateSyncFence_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
