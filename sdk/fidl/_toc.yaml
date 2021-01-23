@@ -81,6 +81,8 @@ toc:
     path: /reference/fidl/bind.fuchsia.usb.misc
   - title: bind.fuchsia.usb.video
     path: /reference/fidl/bind.fuchsia.usb.video
+  - title: bind.fuchsia.usb.wireless
+    path: /reference/fidl/bind.fuchsia.usb.wireless
   - title: bind.fuchsia.wlan
     path: /reference/fidl/bind.fuchsia.wlan
   - title: bind.test.platform

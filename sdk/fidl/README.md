@@ -164,6 +164,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="bind.fuchsia.usb.wireless/index">bind.fuchsia.usb.wireless</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="bind.fuchsia.wlan/index">bind.fuchsia.wlan</a></td>
     <td></td>
 </tr>
