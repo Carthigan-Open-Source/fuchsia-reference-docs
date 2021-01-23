@@ -169,6 +169,8 @@ toc:
     path: /reference/fidl/fuchsia.component.internal
   - title: fuchsia.component.runner
     path: /reference/fidl/fuchsia.component.runner
+  - title: fuchsia.component.types
+    path: /reference/fidl/fuchsia.component.types
   - title: fuchsia.data
     path: /reference/fidl/fuchsia.data
   - title: fuchsia.debugdata
@@ -511,6 +513,8 @@ toc:
     path: /reference/fidl/fuchsia.time
   - title: fuchsia.time.external
     path: /reference/fidl/fuchsia.time.external
+  - title: fuchsia.topology.builder
+    path: /reference/fidl/fuchsia.topology.builder
   - title: fuchsia.tracing.controller
     path: /reference/fidl/fuchsia.tracing.controller
   - title: fuchsia.tracing.kernel

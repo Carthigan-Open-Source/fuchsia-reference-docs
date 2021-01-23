@@ -345,6 +345,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.component.types/index">fuchsia.component.types</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.data/index">fuchsia.data</a></td>
     <td></td>
 </tr>
@@ -1044,6 +1048,10 @@
     <td><a href="fuchsia.time.external/index">fuchsia.time.external</a></td>
     <td> Defines the protocols used to sample UTC time using time synchronization
  protocols such as NTP.</td>
+</tr>
+<tr>
+    <td><a href="fuchsia.topology.builder/index">fuchsia.topology.builder</a></td>
+    <td></td>
 </tr>
 <tr>
     <td><a href="fuchsia.tracing.controller/index">fuchsia.tracing.controller</a></td>
