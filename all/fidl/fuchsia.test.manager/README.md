@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Harness {#Harness}
-*Defined in [fuchsia.test.manager/test_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test.manager/test_manager.fidl#45)*
+*Defined in [fuchsia.test.manager/test_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test.manager/test_manager.fidl#49)*
 
 <p>Launches a test that implements the <code>fuchsia.test.Suite</code> protocol
 (either directly or via a runner adapter). The test must be a
@@ -55,7 +55,7 @@ call will suceed but call on suite protocol will fail with <code>PEER_CLOSED</co
         </tr></table>
 
 ## SuiteController {#SuiteController}
-*Defined in [fuchsia.test.manager/test_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test.manager/test_manager.fidl#31)*
+*Defined in [fuchsia.test.manager/test_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test.manager/test_manager.fidl#35)*
 
 <p>Controller for running suite. Suite would be destroyed when client end of this protocol is closed.</p>
 
@@ -75,7 +75,7 @@ call will suceed but call on suite protocol will fail with <code>PEER_CLOSED</co
 ## **STRUCTS**
 
 ### Harness_LaunchSuite_Response {#Harness_LaunchSuite_Response}
-*Defined in [fuchsia.test.manager/test_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test.manager/test_manager.fidl#47)*
+*Defined in [fuchsia.test.manager/test_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test.manager/test_manager.fidl#51)*
 
 
 
@@ -111,9 +111,15 @@ Type: <code>uint32</code>
             <td><code>3</code></td>
             <td><p>Invalid argument(s) passed.</p>
 </td>
+        </tr><tr id="LaunchError.FAILED_TO_CONNECT_TO_TEST_SUITE">
+            <td><code>FAILED_TO_CONNECT_TO_TEST_SUITE</code></td>
+            <td><code>4</code></td>
+            <td><p>Failed to connect to the <code>fuchsia.test.TestSuite</code> that the test should
+expose.</p>
+</td>
         </tr><tr id="LaunchError.INTERNAL_ERROR">
             <td><code>INTERNAL_ERROR</code></td>
-            <td><code>4</code></td>
+            <td><code>5</code></td>
             <td><p>Some internal error occured. Something wrong with test manager setup. Check logs and report bug.</p>
 </td>
         </tr></table>
@@ -140,7 +146,7 @@ Reserved for future</p>
 ## **UNIONS**
 
 ### Harness_LaunchSuite_Result {#Harness_LaunchSuite_Result}
-*Defined in [fuchsia.test.manager/test_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test.manager/test_manager.fidl#47)*
+*Defined in [fuchsia.test.manager/test_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test.manager/test_manager.fidl#51)*
 
 
 <table>
