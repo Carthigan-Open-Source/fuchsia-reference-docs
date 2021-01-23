@@ -232,6 +232,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="bind.fuchsia.pciroot/index">bind.fuchsia.pciroot</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="bind.fuchsia.platform/index">bind.fuchsia.platform</a></td>
     <td></td>
 </tr>
