@@ -217,9 +217,33 @@ and register themselves with the <code>InputDeviceRegistry</code>.</p>
 
 
 ## InputMethodEditor {#InputMethodEditor}
-*Defined in [fuchsia.ui.input/text_input.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.input/text_input.fidl#41)*
+*Defined in [fuchsia.ui.input/text_input.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.input/text_input.fidl#42)*
 
 <p>A interface for interacting with a text input control.</p>
+
+### DispatchKey3 {#fuchsia.ui.input/InputMethodEditor.DispatchKey3}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>event</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.ui.input3/'>fuchsia.ui.input3</a>/<a class='link' href='../fuchsia.ui.input3/#KeyEvent'>KeyEvent</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>handled</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+        </tr></table>
 
 ### Hide {#fuchsia.ui.input/InputMethodEditor.Hide}
 
@@ -287,7 +311,7 @@ and register themselves with the <code>InputDeviceRegistry</code>.</p>
 
 
 ## InputMethodEditorClient {#InputMethodEditorClient}
-*Defined in [fuchsia.ui.input/text_input.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.input/text_input.fidl#53)*
+*Defined in [fuchsia.ui.input/text_input.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.input/text_input.fidl#62)*
 
 <p>An interface to receive information from <code>TextInputService</code>.</p>
 
@@ -1274,7 +1298,7 @@ this command requests Scenic to deliver hard keyboard events to the client.</p>
 </table>
 
 ### TextInputState {#TextInputState}
-*Defined in [fuchsia.ui.input/text_input.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.input/text_input.fidl#26)*
+*Defined in [fuchsia.ui.input/text_input.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.input/text_input.fidl#27)*
 
 <p>The current text, selection, and composing state for editing a run of text.</p>
 
@@ -1507,7 +1531,7 @@ Type: <code>uint32</code>
 ### InputMethodAction {#InputMethodAction}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.input/text_input.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.input/text_input.fidl#14)*
+*Defined in [fuchsia.ui.input/text_input.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.input/text_input.fidl#15)*
 
 
 
@@ -1579,7 +1603,7 @@ Type: <code>uint32</code>
 ### KeyboardType {#KeyboardType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.input/text_input.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.input/text_input.fidl#7)*
+*Defined in [fuchsia.ui.input/text_input.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.input/text_input.fidl#8)*
 
 
 
