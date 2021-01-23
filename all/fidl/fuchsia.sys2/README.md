@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## BlockingEventSource {#BlockingEventSource}
-*Defined in [fuchsia.sys2/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/events.fidl#364)*
+*Defined in [fuchsia.sys2/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/events.fidl#373)*
 
 <p>Subscribe to events in component manager.</p>
 
@@ -63,8 +63,40 @@ to some event in the requested <code>events</code>.</li>
             </td>
         </tr></table>
 
+### TakeStaticEventStream {#fuchsia.sys2/BlockingEventSource.TakeStaticEventStream}
+
+<p>Returns the server end of a static EventStream of the provided path if it exists.
+If this stream is discarded afterward then all <code>sync</code> events on the channel will be
+immediately canceled.
+Errors:</p>
+<ul>
+<li><code>RESOURCE_UNAVAILABLE</code> when an event stream at the requested path is unavailable
+or has already been taken.</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>path</code></td>
+            <td>
+                <code>string[4096]</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#EventSource_TakeStaticEventStream_Result'>EventSource_TakeStaticEventStream_Result</a></code>
+            </td>
+        </tr></table>
+
 ## CapabilityProvider {#CapabilityProvider}
-*Defined in [fuchsia.sys2/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/events.fidl#407)*
+*Defined in [fuchsia.sys2/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/events.fidl#416)*
 
 <p>A FIDL-based version of a CapabilityProvider</p>
 
@@ -227,8 +259,40 @@ to some event in the requested <code>events</code>.</li>
             </td>
         </tr></table>
 
+### TakeStaticEventStream {#fuchsia.sys2/EventSource.TakeStaticEventStream}
+
+<p>Returns the server end of a static EventStream of the provided path if it exists.
+If this stream is discarded afterward then all <code>sync</code> events on the channel will be
+immediately canceled.
+Errors:</p>
+<ul>
+<li><code>RESOURCE_UNAVAILABLE</code> when an event stream at the requested path is unavailable
+or has already been taken.</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>path</code></td>
+            <td>
+                <code>string[4096]</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#EventSource_TakeStaticEventStream_Result'>EventSource_TakeStaticEventStream_Result</a></code>
+            </td>
+        </tr></table>
+
 ## EventStream {#EventStream}
-*Defined in [fuchsia.sys2/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/events.fidl#375)*
+*Defined in [fuchsia.sys2/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/events.fidl#384)*
 
 <p>Listener for events on the component hierarchy. The server won't wait for the client
 to handle the request before sending more events.</p>
@@ -249,7 +313,7 @@ to handle the request before sending more events.</p>
 
 
 ## Handler {#Handler}
-*Defined in [fuchsia.sys2/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/events.fidl#380)*
+*Defined in [fuchsia.sys2/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/events.fidl#389)*
 
 <p>Every Event supports this basic handler to allow resumption.</p>
 
@@ -450,7 +514,7 @@ return <code>ACCESS_DENIED</code> or component manager may close <code>iter</cod
         </tr></table>
 
 ## RoutingProtocol {#RoutingProtocol}
-*Defined in [fuchsia.sys2/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/events.fidl#387)*
+*Defined in [fuchsia.sys2/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/events.fidl#396)*
 
 <p>Allows injecting capabilities over FIDL.
 Used by RouteFrameworkCapability and RouteBuiltinCapability</p>
@@ -863,6 +927,22 @@ a component declaration. Optional.</p>
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### EventSource_TakeStaticEventStream_Response {#EventSource_TakeStaticEventStream_Response}
+*Defined in [fuchsia.sys2/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/events.fidl#368)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="EventSource_TakeStaticEventStream_Response.server_end">
+            <td><code>server_end</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#EventStream'>EventStream</a>&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
 </table>
 
 ### FrameworkRef {#FrameworkRef}
@@ -3693,6 +3773,25 @@ fail.</p>
             </td>
             <td></td>
         </tr><tr id="EventSource_Subscribe_Result.err">
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#Error'>Error</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### EventSource_TakeStaticEventStream_Result {#EventSource_TakeStaticEventStream_Result}
+*Defined in [fuchsia.sys2/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/events.fidl#368)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="EventSource_TakeStaticEventStream_Result.response">
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#EventSource_TakeStaticEventStream_Response'>EventSource_TakeStaticEventStream_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr id="EventSource_TakeStaticEventStream_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#Error'>Error</a></code>
