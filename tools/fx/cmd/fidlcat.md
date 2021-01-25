@@ -20,7 +20,7 @@ TROUBLESHOOTING TIPS:
 - This scripts uses the tool "nc" for testing TCP connections. Check that it
   is in $PATH and that it works.
 
-Usage: fx fidlcat [(--port|-p) <PORT>] [--with-symbol-server] [--debug-mode]
+Usage: fx fidlcat [--port=<port>] [--with-symbol-server] [--debug-mode]
                   [--symbol-path=<path>] [--fidl-ir-path=<path>] [--gdb]
                   [--from=<source>] [--to=<path>] [--format=<output>]
                   [--with-process-info] [--stack=<value>]
@@ -85,6 +85,9 @@ Extra generation:
                          events, so groups with more associated events are listed earlier.
    --with=top=<path>     Like --with=top but the result is stored into the file specified by
                          <path>.
+   --with=group-by-thread        For each thread display a short version of all the events.
+   --with=group-by-thread=<path> Like --with=group-by-thread but the result is stored into the
+                                 file specified by <path>.
 
 Display options:
    --with-process-info         Display the process name, process id and thread id on
@@ -118,6 +121,9 @@ Display options:
                                which the method name satisfies the filter is found.
                                This option can be specified multiple times.
                                Message filtering works on the method's fully qualified name.
+   --thread=<thread koid>      Only display the events for the specified thread.
+                               This option can be specified multiple times to display several
+                               threads. By default all the events are displayed.
    --dump-messages             Always does a hexadecimal dump of the messages even if we can
                                decode them.
 

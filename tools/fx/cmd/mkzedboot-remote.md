@@ -9,7 +9,7 @@ usage: fx mkzedboot-remote HOST [DIR] [--no-build] [--no-check-ssh-keys] --usb U
                       same before paving.
 
  HOST                 the hostname to connect to
- DIR                  defaults to ~/fuchsia, the path to the FUCHSIA_DIR on HOST
+ DIR                  defaults to ${HOME}/fuchsia, the path to the FUCHSIA_DIR on HOST
 
  --force              force writing to a non-usb target
 
