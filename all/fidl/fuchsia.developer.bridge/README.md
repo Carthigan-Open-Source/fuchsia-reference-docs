@@ -299,6 +299,50 @@ TODO(fxbug.dev/52798): Use an iterator instead of a limited vector.</p>
             </td>
         </tr></table>
 
+### StreamDiagnostics {#fuchsia.developer.bridge/Daemon.StreamDiagnostics}
+
+<p>Creates an iterator over diagnostics data. At present, this means cached log data.</p>
+<p>Note that there is some duplication in this API and the StreamDiagnostics API in RCS.
+This is because the surface for the daemon API needs to be slightly different:</p>
+<ol>
+<li>It needs to accomodate specifying a target.</li>
+<li>The error surface is accordingly slightly different.</li>
+<li>The parameters surface is currently different (SNAPSHOT_RECENT_THEN_SUBSCRIBE has no meaning
+in the diagnostics bridge) and have different evolution paths - for example, the daemon may
+eventually support multi-target log streaming.</li>
+</ol>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>target</code></td>
+            <td>
+                <code>string[255]?</code>
+            </td>
+        </tr><tr>
+            <td><code>parameters</code></td>
+            <td>
+                <code><a class='link' href='#DaemonDiagnosticsStreamParameters'>DaemonDiagnosticsStreamParameters</a></code>
+            </td>
+        </tr><tr>
+            <td><code>iterator</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='../fuchsia.developer.remotecontrol/'>fuchsia.developer.remotecontrol</a>/<a class='link' href='../fuchsia.developer.remotecontrol/#ArchiveIterator'>ArchiveIterator</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Daemon_StreamDiagnostics_Result'>Daemon_StreamDiagnostics_Result</a></code>
+            </td>
+        </tr></table>
+
 ## Fastboot {#Fastboot}
 *Defined in [fuchsia.developer.bridge/fastboot.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.bridge/fastboot.fidl#21)*
 
@@ -569,6 +613,15 @@ bootloader.</p>
         </tr>
 </table>
 
+### Daemon_StreamDiagnostics_Response {#Daemon_StreamDiagnostics_Response}
+*Defined in [fuchsia.developer.bridge/daemon.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.bridge/daemon.fidl#109)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
 ### Fastboot_ContinueBoot_Response {#Fastboot_ContinueBoot_Response}
 *Defined in [fuchsia.developer.bridge/fastboot.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.bridge/fastboot.fidl#26)*
 
@@ -712,6 +765,28 @@ of the query.</p>
 </td>
         </tr></table>
 
+### DiagnosticsStreamError {#DiagnosticsStreamError}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.developer.bridge/diagnostics.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.bridge/diagnostics.fidl#14)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="DiagnosticsStreamError.GENERIC_ERROR">
+            <td><code>GENERIC_ERROR</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr><tr id="DiagnosticsStreamError.MISSING_PARAMETER">
+            <td><code>MISSING_PARAMETER</code></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr><tr id="DiagnosticsStreamError.TARGET_MATCH_FAILED">
+            <td><code>TARGET_MATCH_FAILED</code></td>
+            <td><code>3</code></td>
+            <td></td>
+        </tr></table>
+
 ### FastbootError {#FastbootError}
 Type: <code>uint32</code>
 
@@ -761,6 +836,32 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
+### StreamMode {#StreamMode}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.developer.bridge/diagnostics.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.bridge/diagnostics.fidl#7)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="StreamMode.SNAPSHOT_ALL">
+            <td><code>SNAPSHOT_ALL</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr><tr id="StreamMode.SNAPSHOT_RECENT_THEN_SUBSCRIBE">
+            <td><code>SNAPSHOT_RECENT_THEN_SUBSCRIBE</code></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr><tr id="StreamMode.SNAPSHOT_ALL_THEN_SUBSCRIBE">
+            <td><code>SNAPSHOT_ALL_THEN_SUBSCRIBE</code></td>
+            <td><code>3</code></td>
+            <td></td>
+        </tr><tr id="StreamMode.SUBSCRIBE">
+            <td><code>SUBSCRIBE</code></td>
+            <td><code>4</code></td>
+            <td></td>
+        </tr></table>
+
 ### TargetState {#TargetState}
 Type: <code>uint32</code>
 
@@ -792,6 +893,24 @@ Type: <code>uint32</code>
 
 
 ## **TABLES**
+
+### DaemonDiagnosticsStreamParameters {#DaemonDiagnosticsStreamParameters}
+
+
+*Defined in [fuchsia.developer.bridge/diagnostics.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.bridge/diagnostics.fidl#24)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="DaemonDiagnosticsStreamParameters.stream_mode">
+            <td>1</td>
+            <td><code>stream_mode</code></td>
+            <td>
+                <code><a class='link' href='#StreamMode'>StreamMode</a></code>
+            </td>
+            <td></td>
+        </tr></table>
 
 ### Target {#Target}
 
@@ -973,6 +1092,25 @@ Type: <code>uint32</code>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#DaemonError'>DaemonError</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### Daemon_StreamDiagnostics_Result {#Daemon_StreamDiagnostics_Result}
+*Defined in [fuchsia.developer.bridge/daemon.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.bridge/daemon.fidl#109)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Daemon_StreamDiagnostics_Result.response">
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Daemon_StreamDiagnostics_Response'>Daemon_StreamDiagnostics_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr id="Daemon_StreamDiagnostics_Result.err">
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#DiagnosticsStreamError'>DiagnosticsStreamError</a></code>
             </td>
             <td></td>
         </tr></table>
