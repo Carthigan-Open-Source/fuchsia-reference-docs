@@ -1174,6 +1174,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.update.verify/index">fuchsia.update.verify</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.url/index">fuchsia.url</a></td>
     <td></td>
 </tr>

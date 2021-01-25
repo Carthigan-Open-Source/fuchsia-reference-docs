@@ -575,6 +575,8 @@ toc:
     path: /reference/fidl/fuchsia.update.channelcontrol
   - title: fuchsia.update.installer
     path: /reference/fidl/fuchsia.update.installer
+  - title: fuchsia.update.verify
+    path: /reference/fidl/fuchsia.update.verify
   - title: fuchsia.url
     path: /reference/fidl/fuchsia.url
   - title: fuchsia.virtualaudio
