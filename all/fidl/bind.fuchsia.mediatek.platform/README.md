@@ -106,6 +106,14 @@
                 <td><code>uint32</code></td>
             <td></td>
         </tr>
+    <tr id="BIND_PLATFORM_DEV_DID_MUSB_PERIPHERAL">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/devices/bind/fuchsia.mediatek.platform/bind.fuchsia.mediatek.platform.fidl#23">BIND_PLATFORM_DEV_DID_MUSB_PERIPHERAL</a></td>
+            <td>
+                    <code>20</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
     <tr id="BIND_PLATFORM_DEV_DID_POWER">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/devices/bind/fuchsia.mediatek.platform/bind.fuchsia.mediatek.platform.fidl#21">BIND_PLATFORM_DEV_DID_POWER</a></td>
             <td>
