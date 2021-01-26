@@ -11,6 +11,8 @@ toc:
     path: /reference/fidl/bind.fuchsia.arm.platform
   - title: bind.fuchsia.bluetooth
     path: /reference/fidl/bind.fuchsia.bluetooth
+  - title: bind.fuchsia.clockimpl
+    path: /reference/fidl/bind.fuchsia.clockimpl
   - title: bind.fuchsia.composite
     path: /reference/fidl/bind.fuchsia.composite
   - title: bind.fuchsia.ethernet

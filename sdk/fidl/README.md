@@ -24,6 +24,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="bind.fuchsia.clockimpl/index">bind.fuchsia.clockimpl</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="bind.fuchsia.composite/index">bind.fuchsia.composite</a></td>
     <td></td>
 </tr>
