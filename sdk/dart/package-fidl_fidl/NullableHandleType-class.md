@@ -1,5 +1,5 @@
 
-# NullableHandleType class
+# NullableHandleType&lt;W> class
 
     *<Null safety>*
 
@@ -7,8 +7,8 @@
 **Inheritance**
 
 - Object
-- [FidlType](../package-fidl_fidl/FidlType-class.md)&lt;[Handle](../zircon/Handle-class.md)?, List&lt;[Handle](../zircon/Handle-class.md)?>>
-- [SimpleFidlType](../package-fidl_fidl/SimpleFidlType-class.md)&lt;[Handle](../zircon/Handle-class.md)?>
+- [FidlType](../package-fidl_fidl/FidlType-class.md)&lt;W?, List&lt;W?>>
+- [SimpleFidlType](../package-fidl_fidl/SimpleFidlType-class.md)&lt;W?>
 - NullableHandleType
 
 
@@ -18,7 +18,7 @@
 
 ## Constructors
 
-[NullableHandleType](../package-fidl_fidl/NullableHandleType/NullableHandleType.md) ()
+[NullableHandleType](../package-fidl_fidl/NullableHandleType/NullableHandleType.md) (_BaseHandleType&lt;W> _base)
 
    
 _const_ 
@@ -44,12 +44,12 @@ _read-only, inherited_
 
 ## Methods
 
-##### [decode](../package-fidl_fidl/NullableHandleType/decode.md)([Decoder](../package-fidl_fidl/Decoder-class.md) decoder, int offset) [Handle](../zircon/Handle-class.md)?
+##### [decode](../package-fidl_fidl/NullableHandleType/decode.md)([Decoder](../package-fidl_fidl/Decoder-class.md) decoder, int offset) W?
 
    
-_inherited_
+_override_
 
-##### [decodeArray](../package-fidl_fidl/SimpleFidlType/decodeArray.md)([Decoder](../package-fidl_fidl/Decoder-class.md) decoder, int count, int offset) List&lt;[Handle](../zircon/Handle-class.md)?>
+##### [decodeArray](../package-fidl_fidl/SimpleFidlType/decodeArray.md)([Decoder](../package-fidl_fidl/Decoder-class.md) decoder, int count, int offset) List&lt;W?>
 
    
 _inherited_
@@ -59,12 +59,12 @@ _inherited_
    
 _inherited_
 
-##### [encode](../package-fidl_fidl/NullableHandleType/encode.md)([Encoder](../package-fidl_fidl/Encoder-class.md) encoder, [Handle](../zircon/Handle-class.md)? value, int offset) void
+##### [encode](../package-fidl_fidl/NullableHandleType/encode.md)([Encoder](../package-fidl_fidl/Encoder-class.md) encoder, W? value, int offset) void
 
    
-_inherited_
+_override_
 
-##### [encodeArray](../package-fidl_fidl/FidlType/encodeArray.md)([Encoder](../package-fidl_fidl/Encoder-class.md) encoder, Iterable&lt;[Handle](../zircon/Handle-class.md)?> value, int offset) void
+##### [encodeArray](../package-fidl_fidl/FidlType/encodeArray.md)([Encoder](../package-fidl_fidl/Encoder-class.md) encoder, Iterable&lt;W?> value, int offset) void
 
    
 _inherited_

@@ -261,6 +261,11 @@ toc:
       path: /reference/dart/package-fidl_fidl/ChannelType/unwrap.md
     - title: wrap
       path: /reference/dart/package-fidl_fidl/ChannelType/wrap.md
+    - heading: Properties
+    - title: objectType
+      path: /reference/dart/package-fidl_fidl/ChannelType/objectType.md
+    - title: rights
+      path: /reference/dart/package-fidl_fidl/ChannelType/rights.md
   - title: Decoder
     path: /reference/dart/package-fidl_fidl/Decoder-class.md
     section:
@@ -460,6 +465,11 @@ toc:
       path: /reference/dart/package-fidl_fidl/EventPairType/unwrap.md
     - title: wrap
       path: /reference/dart/package-fidl_fidl/EventPairType/wrap.md
+    - heading: Properties
+    - title: objectType
+      path: /reference/dart/package-fidl_fidl/EventPairType/objectType.md
+    - title: rights
+      path: /reference/dart/package-fidl_fidl/EventPairType/rights.md
   - title: FidlError
     path: /reference/dart/package-fidl_fidl/FidlError-class.md
     section:
@@ -585,6 +595,11 @@ toc:
       path: /reference/dart/package-fidl_fidl/HandleType/unwrap.md
     - title: wrap
       path: /reference/dart/package-fidl_fidl/HandleType/wrap.md
+    - heading: Properties
+    - title: objectType
+      path: /reference/dart/package-fidl_fidl/HandleType/objectType.md
+    - title: rights
+      path: /reference/dart/package-fidl_fidl/HandleType/rights.md
   - title: Int16Type
     path: /reference/dart/package-fidl_fidl/Int16Type-class.md
     section:
@@ -859,28 +874,6 @@ toc:
       path: /reference/dart/package-fidl_fidl/MethodType/responseInlineSize.md
     - title: runtimeType
       path: /reference/dart/package-fidl_fidl/MethodType/runtimeType.md
-  - title: NullableChannelType
-    path: /reference/dart/package-fidl_fidl/NullableChannelType-class.md
-    section:
-    - heading: Constructors
-    - title: NullableChannelType
-      path: /reference/dart/package-fidl_fidl/NullableChannelType/NullableChannelType.md
-    - heading: Methods
-    - title: decode
-      path: /reference/dart/package-fidl_fidl/NullableChannelType/decode.md
-    - title: encode
-      path: /reference/dart/package-fidl_fidl/NullableChannelType/encode.md
-  - title: NullableEventPairType
-    path: /reference/dart/package-fidl_fidl/NullableEventPairType-class.md
-    section:
-    - heading: Constructors
-    - title: NullableEventPairType
-      path: /reference/dart/package-fidl_fidl/NullableEventPairType/NullableEventPairType.md
-    - heading: Methods
-    - title: decode
-      path: /reference/dart/package-fidl_fidl/NullableEventPairType/decode.md
-    - title: encode
-      path: /reference/dart/package-fidl_fidl/NullableEventPairType/encode.md
   - title: NullableHandleType
     path: /reference/dart/package-fidl_fidl/NullableHandleType-class.md
     section:
@@ -914,17 +907,6 @@ toc:
       path: /reference/dart/package-fidl_fidl/NullableInterfaceRequestType/decode.md
     - title: encode
       path: /reference/dart/package-fidl_fidl/NullableInterfaceRequestType/encode.md
-  - title: NullableSocketType
-    path: /reference/dart/package-fidl_fidl/NullableSocketType-class.md
-    section:
-    - heading: Constructors
-    - title: NullableSocketType
-      path: /reference/dart/package-fidl_fidl/NullableSocketType/NullableSocketType.md
-    - heading: Methods
-    - title: decode
-      path: /reference/dart/package-fidl_fidl/NullableSocketType/decode.md
-    - title: encode
-      path: /reference/dart/package-fidl_fidl/NullableSocketType/encode.md
   - title: NullableStringType
     path: /reference/dart/package-fidl_fidl/NullableStringType-class.md
     section:
@@ -975,17 +957,6 @@ toc:
       path: /reference/dart/package-fidl_fidl/NullableVectorType/element.md
     - title: maybeElementCount
       path: /reference/dart/package-fidl_fidl/NullableVectorType/maybeElementCount.md
-  - title: NullableVmoType
-    path: /reference/dart/package-fidl_fidl/NullableVmoType-class.md
-    section:
-    - heading: Constructors
-    - title: NullableVmoType
-      path: /reference/dart/package-fidl_fidl/NullableVmoType/NullableVmoType.md
-    - heading: Methods
-    - title: decode
-      path: /reference/dart/package-fidl_fidl/NullableVmoType/decode.md
-    - title: encode
-      path: /reference/dart/package-fidl_fidl/NullableVmoType/encode.md
   - title: PointerType
     path: /reference/dart/package-fidl_fidl/PointerType-class.md
     section:
@@ -1162,6 +1133,11 @@ toc:
       path: /reference/dart/package-fidl_fidl/SocketType/unwrap.md
     - title: wrap
       path: /reference/dart/package-fidl_fidl/SocketType/wrap.md
+    - heading: Properties
+    - title: objectType
+      path: /reference/dart/package-fidl_fidl/SocketType/objectType.md
+    - title: rights
+      path: /reference/dart/package-fidl_fidl/SocketType/rights.md
   - title: StatusType
     path: /reference/dart/package-fidl_fidl/StatusType-class.md
     section:
@@ -1411,6 +1387,11 @@ toc:
       path: /reference/dart/package-fidl_fidl/VmoType/unwrap.md
     - title: wrap
       path: /reference/dart/package-fidl_fidl/VmoType/wrap.md
+    - heading: Properties
+    - title: objectType
+      path: /reference/dart/package-fidl_fidl/VmoType/objectType.md
+    - title: rights
+      path: /reference/dart/package-fidl_fidl/VmoType/rights.md
   - title: XUnion
     path: /reference/dart/package-fidl_fidl/XUnion-class.md
     section:
