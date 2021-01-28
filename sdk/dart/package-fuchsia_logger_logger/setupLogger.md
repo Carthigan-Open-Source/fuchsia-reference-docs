@@ -5,7 +5,7 @@
 
 
 void setupLogger
-({String? name, [Level](../package-fuchsia_logger_logger/Level-class.md)? level, List&lt;String>? globalTags, bool? forceShowCodeLocation})
+({String? name, Level? level, List&lt;String>? globalTags, bool? forceShowCodeLocation})
 
 <p>Sets up the default logger for the current Dart application.</p>
 <p>Every Dart application should call this <a href="../package-fuchsia_logger_logger/setupLogger.md">setupLogger</a> function in their main
@@ -14,7 +14,7 @@ before calling the actual log statements.</p>
 will default to the last segment (i.e. basename) of the application url.</p>
 <p>If <code>level</code> is provided, only the log messages of which level is greater than
 equal to the provided <code>level</code> will be shown. If not provided, it defaults to
-<a href="../package-fuchsia_logger_logger/Level/ALL-constant.md">Level.ALL</a>.</p>
+<code>Level.ALL</code>.</p>
 <p>If <code>globalTags</code> is provided, these tags will be added to each message logged
 via this logger. The system logger can only accept 5 tags with each log
 record. Each record will include the name provided in the <a href="../package-fuchsia_logger_logger/setupLogger.md">setupLogger</a>
@@ -45,14 +45,14 @@ void setupLogger({
   _connectToLogWriterIfNeeded();
 
   final loggerBaseName =
-      name ?? Platform.script?.pathSegments?.lastWhereOrNull((_) => true);
+      name ?? Platform.script.pathSegments.lastWhereOrNull((_) => true);
 
   // Tags get appended to each log statement. We put the name, if present
   // as the first tag so it makes it easier to identify.
   // We remove any null values before sending them to the logger
   final List<String> tags = []
     ..addAll(globalTags ?? const [])
-    ..removeWhere((t) => t == null || t.isEmpty);
+    ..removeWhere((t) => t.isEmpty);
 
   bool inCheckedMode = false;
   assert(() {
@@ -61,7 +61,7 @@ void setupLogger({
   }());
 
   _logWriter
-    ..loggerBaseName = loggerBaseName
+    ?..loggerBaseName = loggerBaseName
     ..globalTags = tags
     ..forceShowCodeLocation = forceShowCodeLocation ?? inCheckedMode;
 }

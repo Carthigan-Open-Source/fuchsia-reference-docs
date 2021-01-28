@@ -3,7 +3,7 @@
 
     *<Null safety>*
 
-[Logger](../package-fuchsia_logger_logger/Logger-class.md) log
+Logger log
   
 _read / write_
 
