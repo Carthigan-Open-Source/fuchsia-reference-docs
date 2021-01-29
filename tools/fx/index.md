@@ -49,7 +49,7 @@ Command | Category | Description
 [klog](cmd/klog.md) | [Run, inspect and debug](run_inspect_and_debug) | listen for kernel logs
 [list-boards](cmd/list-boards.md) | [Build](build) | list boards available for building
 [list-build-artifacts](cmd/list-build-artifacts.md) | [Internal api](internal_api) | Builds and returns a list of a desired set of build artifacts
-[list-devices](cmd/list-devices.md) | [Device discovery](device_discovery) | list all nearby devices
+[list-devices](cmd/list-devices.md) | [Device discovery](device_discovery) | list all nearby devices (excluding those on zedboot)
 [list-packages](cmd/list-packages.md) | [Build](build) | list packages are built
 [list-products](cmd/list-products.md) | [Build](build) | list products available for building
 [list-usb-disks](cmd/list-usb-disks.md) | [Other](other) | list attached usb disks
@@ -122,7 +122,7 @@ Command | Category | Description
 [check-licenses](cmd/check-licenses.md) | [Documentation](documentation) | analyze the license state of a given package or directory
 [clang-tidy](cmd/clang-tidy.md) | [Source tree](source_tree) | runs clang-tidy on specified files
 [codesize](cmd/codesize.md) | [Run, inspect and debug](run_inspect_and_debug) | Code size attribution on binaries from the system image
-[compdb](cmd/compdb.md) | [Build](build) | Generates a compile\_commands.json file in FUCHSIA\_DIR using the current build configuration
+[compdb](cmd/compdb.md) | [Build](build) | DEPRECATED
 [component-graph](cmd/component-graph.md) | [Run, inspect and debug](run_inspect_and_debug) | start component graph server to map component topology
 [component-surveyor](cmd/component-surveyor.md) | [Other](other) | produce a dump of v1 components in CSV form.
 [core-tests](cmd/core-tests.md) | [Run, inspect and debug](run_inspect_and_debug) | run zircon core-tests
