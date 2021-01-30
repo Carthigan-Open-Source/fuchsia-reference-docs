@@ -1,0 +1,59 @@
+[TOC]
+
+# fidl.test.unionstrictflexible
+
+
+
+
+
+
+
+
+
+
+## **UNIONS**
+
+### JsonValue {#JsonValue}
+*Defined in [fidl.test.unionstrictflexible/step_00_before.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/source_compatibility/union-strict-flexible/fidl/step_00_before.test.fidl#7)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="JsonValue.int_value">
+            <td><code>int_value</code></td>
+            <td>
+                <code>int32</code>
+            </td>
+            <td></td>
+        </tr><tr id="JsonValue.string_value">
+            <td><code>string_value</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### JsonValue {#JsonValue}
+*Defined in [fidl.test.unionstrictflexible/step_02_after.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/source_compatibility/union-strict-flexible/fidl/step_02_after.test.fidl#7)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="JsonValue.int_value">
+            <td><code>int_value</code></td>
+            <td>
+                <code>int32</code>
+            </td>
+            <td></td>
+        </tr><tr id="JsonValue.string_value">
+            <td><code>string_value</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td></td>
+        </tr></table>
+
+
+
+
+
+
+

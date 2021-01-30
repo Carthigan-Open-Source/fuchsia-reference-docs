@@ -95,6 +95,10 @@ toc:
     path: /reference/fidl/fidl.test.bindingsdenylist
   - title: fidl.test.bits
     path: /reference/fidl/fidl.test.bits
+  - title: fidl.test.bitsflexiblestrict
+    path: /reference/fidl/fidl.test.bitsflexiblestrict
+  - title: fidl.test.bitsstrictflexible
+    path: /reference/fidl/fidl.test.bitsstrictflexible
   - title: fidl.test.byteandbytes
     path: /reference/fidl/fidl.test.byteandbytes
   - title: fidl.test.coding
@@ -199,6 +203,10 @@ toc:
     path: /reference/fidl/fidl.test.encapsulatedstructs
   - title: fidl.test.enum
     path: /reference/fidl/fidl.test.enum
+  - title: fidl.test.enumflexiblestrict
+    path: /reference/fidl/fidl.test.enumflexiblestrict
+  - title: fidl.test.enumstrictflexible
+    path: /reference/fidl/fidl.test.enumstrictflexible
   - title: fidl.test.error
     path: /reference/fidl/fidl.test.error
   - title: fidl.test.escaping
@@ -265,10 +273,14 @@ toc:
     path: /reference/fidl/fidl.test.typealiases
   - title: fidl.test.union
     path: /reference/fidl/fidl.test.union
+  - title: fidl.test.unionflexiblestrict
+    path: /reference/fidl/fidl.test.unionflexiblestrict
   - title: fidl.test.unionmigration
     path: /reference/fidl/fidl.test.unionmigration
   - title: fidl.test.unionsandwich
     path: /reference/fidl/fidl.test.unionsandwich
+  - title: fidl.test.unionstrictflexible
+    path: /reference/fidl/fidl.test.unionstrictflexible
   - title: fidl.test.vectors
     path: /reference/fidl/fidl.test.vectors
   - title: fidl.types.test

@@ -1,0 +1,57 @@
+[TOC]
+
+# fidl.test.enumflexiblestrict
+
+
+
+
+
+
+## **ENUMS**
+
+### Color {#Color}
+Type: <code>int32</code>
+
+*Defined in [fidl.test.enumflexiblestrict/step_00_before.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/source_compatibility/enum-flexible-strict/fidl/step_00_before.test.fidl#7)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Color.RED">
+            <td><code>RED</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr><tr id="Color.BLUE">
+            <td><code>BLUE</code></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr></table>
+
+### Color {#Color}
+Type: <code>int32</code>
+
+*Defined in [fidl.test.enumflexiblestrict/step_02_after.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/source_compatibility/enum-flexible-strict/fidl/step_02_after.test.fidl#7)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Color.RED">
+            <td><code>RED</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr><tr id="Color.BLUE">
+            <td><code>BLUE</code></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr></table>
+
+
+
+
+
+
+
+
+
+
+

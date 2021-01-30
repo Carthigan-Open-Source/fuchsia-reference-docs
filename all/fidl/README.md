@@ -192,6 +192,14 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fidl.test.bitsflexiblestrict/index">fidl.test.bitsflexiblestrict</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.bitsstrictflexible/index">fidl.test.bitsstrictflexible</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fidl.test.byteandbytes/index">fidl.test.byteandbytes</a></td>
     <td></td>
 </tr>
@@ -403,6 +411,14 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fidl.test.enumflexiblestrict/index">fidl.test.enumflexiblestrict</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.enumstrictflexible/index">fidl.test.enumstrictflexible</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fidl.test.error/index">fidl.test.error</a></td>
     <td></td>
 </tr>
@@ -535,11 +551,19 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fidl.test.unionflexiblestrict/index">fidl.test.unionflexiblestrict</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fidl.test.unionmigration/index">fidl.test.unionmigration</a></td>
     <td></td>
 </tr>
 <tr>
     <td><a href="fidl.test.unionsandwich/index">fidl.test.unionsandwich</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.unionstrictflexible/index">fidl.test.unionstrictflexible</a></td>
     <td></td>
 </tr>
 <tr>
