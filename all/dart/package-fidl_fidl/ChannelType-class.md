@@ -18,7 +18,7 @@
 
 ## Constructors
 
-[ChannelType](../package-fidl_fidl/ChannelType/ChannelType.md) ()
+[ChannelType](../package-fidl_fidl/ChannelType/ChannelType.md) ({required dynamic objectType, required dynamic rights})
 
    
 _const_ 
@@ -32,6 +32,16 @@ The hash code for this object. [...](../package-fidl_fidl/FidlType/hashCode.md)
 _read-only, inherited_
 
 ##### [inlineSize](../package-fidl_fidl/FidlType/inlineSize.md) &#8594; int
+
+   
+_final, inherited_
+
+##### [objectType](../package-fidl_fidl/ChannelType/objectType.md) &#8594; int
+
+   
+_final, inherited_
+
+##### [rights](../package-fidl_fidl/ChannelType/rights.md) &#8594; int
 
    
 _final, inherited_

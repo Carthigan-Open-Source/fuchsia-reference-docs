@@ -5,13 +5,14 @@
 
 
 const
-HandleType()
+HandleType({required dynamic objectType, required dynamic rights})
 
 
 ## Implementation
 
 ```dart
-const HandleType() : super();
+const HandleType({required objectType, required rights})
+    : super(objectType: objectType, rights: rights);
 ```
 
 

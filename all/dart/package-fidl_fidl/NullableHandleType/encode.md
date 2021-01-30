@@ -6,8 +6,8 @@
 - @override
 
 void encode
-([Encoder](../../package-fidl_fidl/Encoder-class.md) encoder, [Handle](../../zircon/Handle-class.md)? value, int offset)
-_inherited_
+([Encoder](../../package-fidl_fidl/Encoder-class.md) encoder, W? value, int offset)
+_override_
 
 
 ## Implementation

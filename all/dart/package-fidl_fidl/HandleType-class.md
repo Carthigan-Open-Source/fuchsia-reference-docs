@@ -18,7 +18,7 @@
 
 ## Constructors
 
-[HandleType](../package-fidl_fidl/HandleType/HandleType.md) ()
+[HandleType](../package-fidl_fidl/HandleType/HandleType.md) ({required dynamic objectType, required dynamic rights})
 
    
 _const_ 
@@ -32,6 +32,16 @@ The hash code for this object. [...](../package-fidl_fidl/FidlType/hashCode.md)
 _read-only, inherited_
 
 ##### [inlineSize](../package-fidl_fidl/FidlType/inlineSize.md) &#8594; int
+
+   
+_final, inherited_
+
+##### [objectType](../package-fidl_fidl/HandleType/objectType.md) &#8594; int
+
+   
+_final, inherited_
+
+##### [rights](../package-fidl_fidl/HandleType/rights.md) &#8594; int
 
    
 _final, inherited_

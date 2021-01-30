@@ -5,9 +5,9 @@
 
 - @override
 
-[Handle](../../zircon/Handle-class.md)? decode
+W? decode
 ([Decoder](../../package-fidl_fidl/Decoder-class.md) decoder, int offset)
-_inherited_
+_override_
 
 
 ## Implementation

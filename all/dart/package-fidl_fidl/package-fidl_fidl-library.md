@@ -130,15 +130,7 @@ A channel over which messages from interface T can be received. [...](../package
 
  
 
-##### [NullableChannelType](../package-fidl_fidl/NullableChannelType-class.md)
-
- 
-
-##### [NullableEventPairType](../package-fidl_fidl/NullableEventPairType-class.md)
-
- 
-
-##### [NullableHandleType](../package-fidl_fidl/NullableHandleType-class.md)
+##### [NullableHandleType](../package-fidl_fidl/NullableHandleType-class.md)&lt;W>
 
  
 
@@ -147,10 +139,6 @@ A channel over which messages from interface T can be received. [...](../package
  
 
 ##### [NullableInterfaceRequestType](../package-fidl_fidl/NullableInterfaceRequestType-class.md)&lt;T>
-
- 
-
-##### [NullableSocketType](../package-fidl_fidl/NullableSocketType-class.md)
 
  
 
@@ -163,10 +151,6 @@ A channel over which messages from interface T can be received. [...](../package
  
 
 ##### [NullableVectorType](../package-fidl_fidl/NullableVectorType-class.md)&lt;T, I extends Iterable&lt;T>>
-
- 
-
-##### [NullableVmoType](../package-fidl_fidl/NullableVmoType-class.md)
 
  
 

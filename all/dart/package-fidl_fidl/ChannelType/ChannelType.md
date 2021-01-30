@@ -5,13 +5,14 @@
 
 
 const
-ChannelType()
+ChannelType({required dynamic objectType, required dynamic rights})
 
 
 ## Implementation
 
 ```dart
-const ChannelType() : super();
+const ChannelType({required objectType, required rights})
+    : super(objectType: objectType, rights: rights);
 ```
 
 

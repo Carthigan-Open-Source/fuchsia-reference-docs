@@ -18,7 +18,7 @@
 
 ## Constructors
 
-[VmoType](../package-fidl_fidl/VmoType/VmoType.md) ()
+[VmoType](../package-fidl_fidl/VmoType/VmoType.md) ({required dynamic objectType, required dynamic rights})
 
    
 _const_ 
@@ -32,6 +32,16 @@ The hash code for this object. [...](../package-fidl_fidl/FidlType/hashCode.md)
 _read-only, inherited_
 
 ##### [inlineSize](../package-fidl_fidl/FidlType/inlineSize.md) &#8594; int
+
+   
+_final, inherited_
+
+##### [objectType](../package-fidl_fidl/VmoType/objectType.md) &#8594; int
+
+   
+_final, inherited_
+
+##### [rights](../package-fidl_fidl/VmoType/rights.md) &#8594; int
 
    
 _final, inherited_
