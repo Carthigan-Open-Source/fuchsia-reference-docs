@@ -336,6 +336,11 @@ Type: <code>uint32</code>
             <td><code>7</code></td>
             <td><p>A critical component managed by sysmgr has failed.</p>
 </td>
+        </tr><tr id="RebootReason.ZBI_SWAP">
+            <td><code>ZBI_SWAP</code></td>
+            <td><code>9</code></td>
+            <td><p>A boot partition change was effected.</p>
+</td>
         </tr></table>
 
 ### SystemPowerState {#SystemPowerState}

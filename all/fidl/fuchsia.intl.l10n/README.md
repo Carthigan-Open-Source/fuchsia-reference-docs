@@ -65,6 +65,14 @@ Type: <code>uint64</code>
             <td><code>ELEMENT_PARTIALLY_CHECKED</code></td>
             <td><code>4517769212030260780</code></td>
             <td></td>
+        </tr><tr id="MessageIds.ELEMENT_TOGGLED_OFF">
+            <td><code>ELEMENT_TOGGLED_OFF</code></td>
+            <td><code>17623077592369131932</code></td>
+            <td></td>
+        </tr><tr id="MessageIds.ELEMENT_TOGGLED_ON">
+            <td><code>ELEMENT_TOGGLED_ON</code></td>
+            <td><code>14635214911936501555</code></td>
+            <td></td>
         </tr><tr id="MessageIds.FIRST_ELEMENT">
             <td><code>FIRST_ELEMENT</code></td>
             <td><code>15744285294974769601</code></td>
@@ -188,6 +196,10 @@ Type: <code>uint64</code>
         </tr><tr id="MessageIds.ROLE_TABLE">
             <td><code>ROLE_TABLE</code></td>
             <td><code>14229885271868736074</code></td>
+            <td></td>
+        </tr><tr id="MessageIds.ROLE_TOGGLESWITCH">
+            <td><code>ROLE_TOGGLESWITCH</code></td>
+            <td><code>9126186242554161423</code></td>
             <td></td>
         </tr><tr id="MessageIds.SCREEN_READER_OFF_HINT">
             <td><code>SCREEN_READER_OFF_HINT</code></td>

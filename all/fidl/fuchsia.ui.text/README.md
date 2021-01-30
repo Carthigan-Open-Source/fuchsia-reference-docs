@@ -306,7 +306,7 @@ see TextState's comments.</p>
 
 
 ## TextInputContext {#TextInputContext}
-*Defined in [fuchsia.ui.text/text_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.text/text_manager.fidl#14)*
+*Defined in [fuchsia.ui.text/text_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.text/text_manager.fidl#15)*
 
 <p>A service provided to keyboard apps that allows them to access a TextField
 interface for the currently focused text field. Requests to this TextField
@@ -348,7 +348,8 @@ field. If focus is lost, the TextField handle will be closed.</p>
 <p>This event fires any time a physical keyboard event is sent to the
 TextManager. The keyboard may translate it into an edit on the focused
 text field if it so desires. It's expected that this interface will change
-as the routing for keyboard events and keymaps evolves.</p>
+as the routing for keyboard events and keymaps evolves.
+Deprecated: <code>OnKey3Event</code> should be used instead.</p>
 
 
 
@@ -359,6 +360,25 @@ as the routing for keyboard events and keymaps evolves.</p>
             <td><code>event</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.ui.input/'>fuchsia.ui.input</a>/<a class='link' href='../fuchsia.ui.input/#InputEvent'>InputEvent</a></code>
+            </td>
+        </tr></table>
+
+### OnKey3Event {#fuchsia.ui.text/TextInputContext.OnKey3Event}
+
+<p>This event fires any time a physical keyboard event is sent to the
+TextManager. The keyboard may translate it into an edit on the focused
+text field if it so desires. It's expected that this interface will change
+as the routing for keyboard events and keymaps evolves.</p>
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>event</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.ui.input3/'>fuchsia.ui.input3</a>/<a class='link' href='../fuchsia.ui.input3/#KeyEvent'>KeyEvent</a></code>
             </td>
         </tr></table>
 

@@ -6,11 +6,77 @@
 ## **PROTOCOLS**
 
 ## CodecFactory {#CodecFactory}
-*Defined in [fuchsia.mediacodec/codec_factory.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.mediacodec/codec_factory.fidl#278)*
+*Defined in [fuchsia.mediacodec/codec_factory.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.mediacodec/codec_factory.fidl#285)*
+
+<p>CodecFactory</p>
+<p>The purpose of the media::CodecFactory interface is to create
+media::StreamProcessor instances for decoders and encoders.</p>
+<p>The interface methods don't attempt to homogenize all codec types,
+preferring to have a separate dedicated message for decoders.</p>
+
+### AttachLifetimeTracking {#fuchsia.mediacodec/CodecFactory.AttachLifetimeTracking}
+
+<p>AttachLifetimeTracking:</p>
+<p>Attach an eventpair endpoint to the next Create{X}(), so that the
+codec_end will signal ZX_EVENTPAIR_PEER_CLOSED on the peer of codec_end
+shortly after the created codec is gone.  Multiple eventpair endpoints
+can be attached per create, with an enforced limit of
+CODEC_FACTORY_LIFETIME_TRACKING_EVENTPAIR_PER_CREATE_MAX.</p>
+<p>The lifetime signalled by this event is intended to track all resources
+used by the codec, including sysmem-allocated buffers.</p>
+<p>In the case of server process crashes, or failure of a codec to plumb
+codec_end to sysmem, ZX_EVENTPAIR_PEER_CLOSED signalled on the peer of
+codec_end may occur shortly before all resources are freed.</p>
+<p>A maximum of CODEC_FACTORY_LIFETIME_TRACKING_EVENTPAIR_PER_CREATE_MAX
+calls to AttachLifetimeTracking() are allowed
+before any Create{X}().  There is no way to cancel an attach short of
+closing the CodecFactory channel.  Closing the client end of the
+eventpair doesn't subtract from the number of pending attach(es).  For
+this reason, it can be good to only send attach message(s) immediately
+before the relevant Create{X}(), when it's known by the client that both
+the attach message(s) and the Create{X}() messages will be sent.</p>
+<p>Closing the client's end doesn't result in any action by the server.
+If the server listens to events from the client end at all, it is for
+debug logging only.</p>
+<p>The server intentionally doesn't &quot;trust&quot; any bits signalled by the
+client.  This mechanism intentionally uses only ZX_EVENTPAIR_PEER_CLOSED
+which can't be triggered early, and is only triggered when all handles
+to codec_end are closed.  No meaning is associated with any of the other
+signal bits, and clients should functionally ignore any other signal
+bits on either end of the eventpair or its peer.</p>
+<p>The codec_end may lack ZX_RIGHT_SIGNAL or ZX_RIGHT_SIGNAL_PEER, but must
+have ZX_RIGHT_DUPLICATE (and must have ZX_RIGHT_TRANSFER to transfer
+without causing CodecFactory channel failure).</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>codec_end</code></td>
+            <td>
+                <code>handle&lt;eventpair&gt;</code>
+            </td>
+        </tr></table>
+
 
 
 ### CreateDecoder {#fuchsia.mediacodec/CodecFactory.CreateDecoder}
 
+<p>CreateDecoder:</p>
+<p>decoder_params - See CreateDecoder_Params comments for required
+and optional parameters for creating a decoder.</p>
+<p>decoder - a Codec.NewRequest() which will hopefully be connected to
+a Codec server, or the Codec channel will get closed if no suitable
+codec can be found.  We don't return any additional Codec-specific
+status here because finding the Codec is allowed to be fully async, so
+we don't necessarily yet know on return from this method which Codec
+will be selected, if any.</p>
+<p>Rough sequence to create a decoder:</p>
+<p>factory = ConnectToEnvironmentService(CodecFactory);
+CreateDecoder_Params params;
+[fill out params]
+CreateDecoder(params, decoder_request);</p>
+<p>See use_media_decoder code for more detail.</p>
 
 #### Request
 <table>
@@ -31,6 +97,15 @@
 
 ### CreateEncoder {#fuchsia.mediacodec/CodecFactory.CreateEncoder}
 
+<p>CreateEncoder:</p>
+<p>encoder_params - See CreateEncoder_Params comments for required
+and optional parameters for creating a decoder.</p>
+<p>encoder - a Codec.NewRequest() which will hopefully be connected to
+a Codec server, or the Codec channel will get closed if no suitable
+codec can be found.  We don't return any additional Codec-specific
+status here because finding the Codec is allowed to be fully async, so
+we don't necessarily yet know on return from this method which Codec
+will be selected, if any.</p>
 
 #### Request
 <table>
@@ -51,6 +126,11 @@
 
 ### OnCodecList {#fuchsia.mediacodec/CodecFactory.OnCodecList}
 
+<p>Driver-based local CodecFactory(s) will send this once shortly after the
+main CodecFactory connects to the driver-local CodecFactory.</p>
+<p>For now, the main CodecFactory will not send this.</p>
+<p>A SW-based local CodecFactory(s) will not send this event.</p>
+<p>Each codec in the list must be separately-described, for clean aggregation.</p>
 
 
 
@@ -60,7 +140,7 @@
     <tr>
             <td><code>codecs</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#CodecDescription'>CodecDescription</a>&gt;</code>
+                <code>vector&lt;<a class='link' href='#CodecDescription'>CodecDescription</a>&gt;[256]</code>
             </td>
         </tr></table>
 
@@ -69,7 +149,7 @@
 ## **STRUCTS**
 
 ### CodecDescription {#CodecDescription}
-*Defined in [fuchsia.mediacodec/codec_factory.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.mediacodec/codec_factory.fidl#243)*
+*Defined in [fuchsia.mediacodec/codec_factory.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.mediacodec/codec_factory.fidl#247)*
 
 
 
@@ -79,21 +159,27 @@
             <td>
                 <code><a class='link' href='#CodecType'>CodecType</a></code>
             </td>
-            <td></td>
+            <td><p>Decoder or encoder.</p>
+</td>
             <td>No default</td>
         </tr><tr id="CodecDescription.mime_type">
             <td><code>mime_type</code></td>
             <td>
-                <code>string</code>
+                <code>string[256]</code>
             </td>
-            <td></td>
+            <td><p>The mime type of the compressed format.  For decoders this is the mime
+type of the input.  For encoders, this is the mime type of the output.</p>
+</td>
             <td>No default</td>
         </tr><tr id="CodecDescription.can_stream_bytes_input">
             <td><code>can_stream_bytes_input</code></td>
             <td>
                 <code>bool</code>
             </td>
-            <td></td>
+            <td><p>For each of these fields, the default is the most-capable setting, but
+if a codec doesn't support the most-capable behavior, then the codec
+must override the default.</p>
+</td>
             <td>true</td>
         </tr><tr id="CodecDescription.can_find_start">
             <td><code>can_find_start</code></td>
@@ -140,7 +226,7 @@
 ### CodecType {#CodecType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.mediacodec/codec_factory.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.mediacodec/codec_factory.fidl#238)*
+*Defined in [fuchsia.mediacodec/codec_factory.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.mediacodec/codec_factory.fidl#239)*
 
 
 
@@ -158,7 +244,7 @@ Type: <code>uint32</code>
 ### SecureMemoryMode {#SecureMemoryMode}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.mediacodec/codec_factory.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.mediacodec/codec_factory.fidl#22)*
+*Defined in [fuchsia.mediacodec/codec_factory.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.mediacodec/codec_factory.fidl#23)*
 
 <p>Whether buffers need to be secure.  If not specified, the default is OFF.</p>
 <p>This enum may have additional values added later; code handling this type
@@ -185,7 +271,7 @@ warnings/errors when a new value is added.</p>
 ### CreateDecoder_Params {#CreateDecoder_Params}
 
 
-*Defined in [fuchsia.mediacodec/codec_factory.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.mediacodec/codec_factory.fidl#29)*
+*Defined in [fuchsia.mediacodec/codec_factory.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.mediacodec/codec_factory.fidl#30)*
 
 
 
@@ -398,7 +484,7 @@ builds may lack a SW-based decoder for some formats.  See also
 ### CreateEncoder_Params {#CreateEncoder_Params}
 
 
-*Defined in [fuchsia.mediacodec/codec_factory.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.mediacodec/codec_factory.fidl#223)*
+*Defined in [fuchsia.mediacodec/codec_factory.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.mediacodec/codec_factory.fidl#224)*
 
 <p>Parameters used to request an encoder.</p>
 
@@ -432,6 +518,41 @@ format details for the encoder to use when reading buffers.</p>
 
 
 
+
+## **CONSTANTS**
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="CODEC_FACTORY_CODEC_LIST_SIZE_MAX">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.mediacodec/codec_factory.fidl#275">CODEC_FACTORY_CODEC_LIST_SIZE_MAX</a></td>
+            <td>
+                    <code>256</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><p>Constrain the length of the codec list.</p>
+</td>
+        </tr>
+    <tr id="CODEC_FACTORY_LIFETIME_TRACKING_EVENTPAIR_PER_CREATE_MAX">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.mediacodec/codec_factory.fidl#272">CODEC_FACTORY_LIFETIME_TRACKING_EVENTPAIR_PER_CREATE_MAX</a></td>
+            <td>
+                    <code>16</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><p>More than this many calls to AttachLifetimeTracking()
+without a Create{X}() call will result in CodecFactory channel closing from
+the server end.</p>
+</td>
+        </tr>
+    <tr id="CODEC_FACTORY_MAX_MIME_TYPE_LENGTH">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.mediacodec/codec_factory.fidl#245">CODEC_FACTORY_MAX_MIME_TYPE_LENGTH</a></td>
+            <td>
+                    <code>256</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><p>Constrain the mime_type to a size that won't cause problems.</p>
+</td>
+        </tr>
+    
+</table>
 
 
 

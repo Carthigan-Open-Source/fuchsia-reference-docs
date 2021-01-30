@@ -1199,7 +1199,7 @@ light.</p>
 ### DeviceStateSource {#DeviceStateSource}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.settings/input.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/input.fidl#56)*
+*Defined in [fuchsia.settings/input.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/input.fidl#61)*
 
 
 
@@ -1217,7 +1217,7 @@ Type: <code>uint32</code>
 ### DeviceType {#DeviceType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.settings/input.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/input.fidl#51)*
+*Defined in [fuchsia.settings/input.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/input.fidl#56)*
 
 
 
@@ -1729,7 +1729,7 @@ is currently running. Read-only field, cannot be set by client.</p>
 ### DeviceState {#DeviceState}
 
 
-*Defined in [fuchsia.settings/input.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/input.fidl#80)*
+*Defined in [fuchsia.settings/input.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/input.fidl#85)*
 
 <p>Holds the state for an |InputDevice|.</p>
 
@@ -1877,7 +1877,7 @@ When false, that functionality is disabled.</p>
 ### InputDevice {#InputDevice}
 
 
-*Defined in [fuchsia.settings/input.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/input.fidl#66)*
+*Defined in [fuchsia.settings/input.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/input.fidl#71)*
 
 
 
@@ -1928,7 +1928,7 @@ When false, that functionality is disabled.</p>
 ### InputDeviceSettings {#InputDeviceSettings}
 
 
-*Defined in [fuchsia.settings/input.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/input.fidl#104)*
+*Defined in [fuchsia.settings/input.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/input.fidl#109)*
 
 <p>Settings related to audio input. Replacement for fuchsia.settings.AudioSettings.input.</p>
 
@@ -1947,7 +1947,7 @@ When false, that functionality is disabled.</p>
 ### InputSettings {#InputSettings}
 
 
-*Defined in [fuchsia.settings/input.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/input.fidl#62)*
+*Defined in [fuchsia.settings/input.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/input.fidl#67)*
 
 <p>Settings related to device input. New format for InputDeviceSettings.</p>
 
@@ -1966,7 +1966,7 @@ When false, that functionality is disabled.</p>
 ### InputState {#InputState}
 
 
-*Defined in [fuchsia.settings/input.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/input.fidl#93)*
+*Defined in [fuchsia.settings/input.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/input.fidl#98)*
 
 <p>A subset of |DeviceState|’s properties that clients may pass to change the
 software state of an InputDevice.</p>
@@ -2139,7 +2139,7 @@ visible until the light group is back on.</p>
 ### Microphone {#Microphone}
 
 
-*Defined in [fuchsia.settings/input.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/input.fidl#109)*
+*Defined in [fuchsia.settings/input.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/input.fidl#114)*
 
 <p>Settings related to the microphone.</p>
 
@@ -2224,7 +2224,7 @@ over during setup.</p>
 ### SourceState {#SourceState}
 
 
-*Defined in [fuchsia.settings/input.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/input.fidl#86)*
+*Defined in [fuchsia.settings/input.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/input.fidl#91)*
 
 <p>Describes what the |source|’s |state| is.</p>
 
@@ -2635,23 +2635,28 @@ Type: <code>uint64</code>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ToggleStateFlags.AVAILABLE">
             <td>AVAILABLE</td>
             <td>1</td>
-            <td></td>
+            <td><p>The input device exists and is neither muted nor disabled.</p>
+</td>
         </tr><tr id="ToggleStateFlags.ACTIVE">
             <td>ACTIVE</td>
             <td>2</td>
-            <td></td>
+            <td><p>The input device is being used.</p>
+</td>
         </tr><tr id="ToggleStateFlags.MUTED">
             <td>MUTED</td>
             <td>4</td>
-            <td></td>
+            <td><p>The input device could be available if it was enabled, but it is muted.</p>
+</td>
         </tr><tr id="ToggleStateFlags.DISABLED">
             <td>DISABLED</td>
             <td>8</td>
-            <td></td>
+            <td><p>The input device is permanently disabled, e.g. by policy.</p>
+</td>
         </tr><tr id="ToggleStateFlags.ERROR">
             <td>ERROR</td>
             <td>16</td>
-            <td></td>
+            <td><p>The state cannot be determined.</p>
+</td>
         </tr></table>
 
 

@@ -300,6 +300,78 @@ the intent to update the corresponding attribute.</li>
 
 <p>A <a class='link' href='#Node'>Node</a> that is capable of containing other nodes.</p>
 
+### AddInotifyFilter {#fuchsia.io2/Directory.AddInotifyFilter}
+
+<p>Adds a new inotify filter for an object relative to this directory object.</p>
+<ul>
+<li>
+<p>'filters` is a mask of different inotify events that need to be watched by the server
+for a specific file/directory.</p>
+</li>
+<li>
+<p><code>path</code> may contain multiple segments, separated by &quot;/&quot; characters,
+and should never be empty; i.e., &quot;&quot; is an invalid path. Paths should not contain
+a leading &quot;/&quot;.</p>
+</li>
+</ul>
+<p>+<code>watch_descriptor</code> is client assigned value to identify a filter.
+Server shouldn't trust the client-assigned watch_descriptor. They should just send it
+back to the client in the socket.
+This value is not used by server, but it is returned back as part of InotifyEvent,
+to help the client correlate filters with events on these filters.</p>
+<ul>
+<li>
+<p><code>socket</code> is shared between different filter objects i.e every new filter will
+have a different server end of the socket and there will be a single client end per
+inotify instance on inotify init.</p>
+</li>
+<li>
+<p><code>controller</code> is the server end of a channel and is per entry in the vnode so that
+we can remove the specific inotify filter when the controller is closed by the server
+or the client.
+controller helps to implement the &quot;removeWatch&quot; functionality of inotify.
+Additionally we send error back through |controller| as an event.</p>
+<p>Errors are presented as an epitaph on the <code>controller</code> channel.</p>
+</li>
+</ul>
+<ul>
+<li>error <code>ZX_ERR_ACCESS_DENIED</code> if the requested rights exceeds
+what is allowed.</li>
+<li>error <code>ZX_ERR_BAD_PATH</code> if <code>path</code> is invalid.</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>filters</code></td>
+            <td>
+                <code><a class='link' href='#InotifyWatchMask'>InotifyWatchMask</a></code>
+            </td>
+        </tr><tr>
+            <td><code>path</code></td>
+            <td>
+                <code><a class='link' href='#Path'>Path</a></code>
+            </td>
+        </tr><tr>
+            <td><code>watch_descriptor</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr><tr>
+            <td><code>socket</code></td>
+            <td>
+                <code>handle&lt;socket&gt;</code>
+            </td>
+        </tr><tr>
+            <td><code>controller</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#Inotifier'>Inotifier</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
+
 ### Close {#fuchsia.io2/Directory.Close}
 
 <p>Terminates the connection to the node.</p>
@@ -1428,6 +1500,16 @@ ensuring write access without mutating the file.</li>
             </td>
         </tr></table>
 
+## Inotifier {#Inotifier}
+*Defined in [fuchsia.io2/inotify.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io2/inotify.fidl#13)*
+
+<p>Inotifier implements the linux Inotify functionality.
+It provides a mechanism for monitoring filesystem
+events.  Inotify can be used to monitor individual files, or to
+monitor directories.  When a directory is monitored, inotify will
+return events for the directory itself, and for files inside the
+directory.</p>
+
 ## Memory {#Memory}
 *Defined in [fuchsia.io2/memory.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io2/memory.fidl#13)*
 
@@ -2194,7 +2276,7 @@ not extend beyond the beginning of the file.</p>
 </table>
 
 ### Directory_Link_Response {#Directory_Link_Response}
-*Defined in [fuchsia.io2/directory.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io2/directory.fidl#117)*
+*Defined in [fuchsia.io2/directory.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io2/directory.fidl#149)*
 
 
 
@@ -2203,7 +2285,7 @@ not extend beyond the beginning of the file.</p>
 </table>
 
 ### Directory_Rename_Response {#Directory_Rename_Response}
-*Defined in [fuchsia.io2/directory.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io2/directory.fidl#97)*
+*Defined in [fuchsia.io2/directory.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io2/directory.fidl#129)*
 
 
 
@@ -2212,7 +2294,7 @@ not extend beyond the beginning of the file.</p>
 </table>
 
 ### Directory_Unlink_Response {#Directory_Unlink_Response}
-*Defined in [fuchsia.io2/directory.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io2/directory.fidl#72)*
+*Defined in [fuchsia.io2/directory.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io2/directory.fidl#104)*
 
 
 
@@ -2332,6 +2414,50 @@ not extend beyond the beginning of the file.</p>
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### InotifyEvent {#InotifyEvent}
+*Defined in [fuchsia.io2/inotify.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io2/inotify.fidl#52)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="InotifyEvent.watch_descriptor">
+            <td><code>watch_descriptor</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="InotifyEvent.mask">
+            <td><code>mask</code></td>
+            <td>
+                <code><a class='link' href='#InotifyWatchMask'>InotifyWatchMask</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="InotifyEvent.cookie">
+            <td><code>cookie</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="InotifyEvent.len">
+            <td><code>len</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="InotifyEvent.filename">
+            <td><code>filename</code></td>
+            <td>
+                <code><a class='link' href='#Path'>Path</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
 </table>
 
 ### Node_GetAttributes_Response {#Node_GetAttributes_Response}
@@ -2498,10 +2624,119 @@ on that file.</p>
 </td>
         </tr></table>
 
+### InotifyWatchMask {#InotifyWatchMask}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.io2/inotify.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io2/inotify.fidl#19)*
+
+<p>Used by InotifyAddWatch to indicate the server the events to be watched on.
+Also used by <a class='link' href='#Node.Inotify'>Node.Inotify</a> to indicate the types of events
+that occured on server side, to be notified to clients. See InotifyEvent.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="InotifyWatchMask.ACCESS">
+            <td><code>ACCESS</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr><tr id="InotifyWatchMask.MODIFY">
+            <td><code>MODIFY</code></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr><tr id="InotifyWatchMask.ATTRIB">
+            <td><code>ATTRIB</code></td>
+            <td><code>4</code></td>
+            <td></td>
+        </tr><tr id="InotifyWatchMask.CLOSE_WRITE">
+            <td><code>CLOSE_WRITE</code></td>
+            <td><code>8</code></td>
+            <td></td>
+        </tr><tr id="InotifyWatchMask.CLOSE_NOWRITE">
+            <td><code>CLOSE_NOWRITE</code></td>
+            <td><code>16</code></td>
+            <td></td>
+        </tr><tr id="InotifyWatchMask.OPEN">
+            <td><code>OPEN</code></td>
+            <td><code>32</code></td>
+            <td></td>
+        </tr><tr id="InotifyWatchMask.MOVED_FROM">
+            <td><code>MOVED_FROM</code></td>
+            <td><code>64</code></td>
+            <td></td>
+        </tr><tr id="InotifyWatchMask.MOVED_TO">
+            <td><code>MOVED_TO</code></td>
+            <td><code>128</code></td>
+            <td></td>
+        </tr><tr id="InotifyWatchMask.CREATE">
+            <td><code>CREATE</code></td>
+            <td><code>256</code></td>
+            <td></td>
+        </tr><tr id="InotifyWatchMask.DELETE">
+            <td><code>DELETE</code></td>
+            <td><code>512</code></td>
+            <td></td>
+        </tr><tr id="InotifyWatchMask.DELETE_SELF">
+            <td><code>DELETE_SELF</code></td>
+            <td><code>1024</code></td>
+            <td></td>
+        </tr><tr id="InotifyWatchMask.MOVE_SELF">
+            <td><code>MOVE_SELF</code></td>
+            <td><code>2048</code></td>
+            <td></td>
+        </tr><tr id="InotifyWatchMask.UNMOUNT">
+            <td><code>UNMOUNT</code></td>
+            <td><code>8192</code></td>
+            <td></td>
+        </tr><tr id="InotifyWatchMask.Q_OVERFLOW">
+            <td><code>Q_OVERFLOW</code></td>
+            <td><code>16384</code></td>
+            <td></td>
+        </tr><tr id="InotifyWatchMask.IGNORED">
+            <td><code>IGNORED</code></td>
+            <td><code>32768</code></td>
+            <td></td>
+        </tr><tr id="InotifyWatchMask.CLOSE">
+            <td><code>CLOSE</code></td>
+            <td><code>24</code></td>
+            <td></td>
+        </tr><tr id="InotifyWatchMask.MOVE">
+            <td><code>MOVE</code></td>
+            <td><code>192</code></td>
+            <td></td>
+        </tr><tr id="InotifyWatchMask.ONLYDIR">
+            <td><code>ONLYDIR</code></td>
+            <td><code>16777216</code></td>
+            <td></td>
+        </tr><tr id="InotifyWatchMask.DONT_FOLLOW">
+            <td><code>DONT_FOLLOW</code></td>
+            <td><code>33554432</code></td>
+            <td></td>
+        </tr><tr id="InotifyWatchMask.EXCL_UNLINK">
+            <td><code>EXCL_UNLINK</code></td>
+            <td><code>67108864</code></td>
+            <td></td>
+        </tr><tr id="InotifyWatchMask.MASK_CREATE">
+            <td><code>MASK_CREATE</code></td>
+            <td><code>268435456</code></td>
+            <td></td>
+        </tr><tr id="InotifyWatchMask.MASK_ADD">
+            <td><code>MASK_ADD</code></td>
+            <td><code>536870912</code></td>
+            <td></td>
+        </tr><tr id="InotifyWatchMask.ISDIRECTORY">
+            <td><code>ISDIRECTORY</code></td>
+            <td><code>1073741824</code></td>
+            <td></td>
+        </tr><tr id="InotifyWatchMask.ONESHOT">
+            <td><code>ONESHOT</code></td>
+            <td><code>2147483648</code></td>
+            <td></td>
+        </tr></table>
+
 ### OpenMode {#OpenMode}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.io2/directory.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io2/directory.fidl#132)*
+*Defined in [fuchsia.io2/directory.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io2/directory.fidl#164)*
 
 <p>Options related to node creation during <a class='link' href='#Directory.Open'>Directory.Open</a>.</p>
 
@@ -2922,7 +3157,7 @@ This <code>id</code> should be unique among all entries of a directory.</p>
 ### DirectoryInfo {#DirectoryInfo}
 
 
-*Defined in [fuchsia.io2/directory.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io2/directory.fidl#155)*
+*Defined in [fuchsia.io2/directory.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io2/directory.fidl#187)*
 
 <p>Auxiliary data for the directory representation of a node.
 The selection of this variant in <a class='link' href='#Representation'>Representation</a> implies that the
@@ -3273,7 +3508,7 @@ directory.</p>
         </tr></table>
 
 ### Directory_Link_Result {#Directory_Link_Result}
-*Defined in [fuchsia.io2/directory.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io2/directory.fidl#117)*
+*Defined in [fuchsia.io2/directory.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io2/directory.fidl#149)*
 
 
 <table>
@@ -3292,7 +3527,7 @@ directory.</p>
         </tr></table>
 
 ### Directory_Rename_Result {#Directory_Rename_Result}
-*Defined in [fuchsia.io2/directory.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io2/directory.fidl#97)*
+*Defined in [fuchsia.io2/directory.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io2/directory.fidl#129)*
 
 
 <table>
@@ -3311,7 +3546,7 @@ directory.</p>
         </tr></table>
 
 ### Directory_Unlink_Result {#Directory_Unlink_Result}
-*Defined in [fuchsia.io2/directory.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io2/directory.fidl#72)*
+*Defined in [fuchsia.io2/directory.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io2/directory.fidl#104)*
 
 
 <table>

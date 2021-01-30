@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Connector {#Connector}
-*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#702)*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#629)*
 
 <p>This protocol is used to connect to the interface's underlying MLME.</p>
 
@@ -26,7 +26,7 @@
 
 
 ## MLME {#MLME}
-*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#579)*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#506)*
 
 
 ### AssociateConf {#fuchsia.wlan.mlme/MLME.AssociateConf}
@@ -869,7 +869,7 @@
 ## **STRUCTS**
 
 ### AssociateConfirm {#AssociateConfirm}
-*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#298)*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#227)*
 
 
 
@@ -877,7 +877,7 @@
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="AssociateConfirm.result_code">
             <td><code>result_code</code></td>
             <td>
-                <code><a class='link' href='#AssociateResultCodes'>AssociateResultCodes</a></code>
+                <code><a class='link' href='#AssociateResultCode'>AssociateResultCode</a></code>
             </td>
             <td></td>
             <td>No default</td>
@@ -927,7 +927,7 @@
 </table>
 
 ### AssociateIndication {#AssociateIndication}
-*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#316)*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#245)*
 
 
 
@@ -978,7 +978,7 @@
 </table>
 
 ### AssociateRequest {#AssociateRequest}
-*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#269)*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#198)*
 
 
 
@@ -1050,7 +1050,7 @@
 </table>
 
 ### AssociateResponse {#AssociateResponse}
-*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#330)*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#259)*
 
 
 
@@ -1065,7 +1065,7 @@
         </tr><tr id="AssociateResponse.result_code">
             <td><code>result_code</code></td>
             <td>
-                <code><a class='link' href='#AssociateResultCodes'>AssociateResultCodes</a></code>
+                <code><a class='link' href='#AssociateResultCode'>AssociateResultCode</a></code>
             </td>
             <td></td>
             <td>No default</td>
@@ -1116,7 +1116,7 @@
         </tr><tr id="AuthenticateConfirm.result_code">
             <td><code>result_code</code></td>
             <td>
-                <code><a class='link' href='#AuthenticateResultCodes'>AuthenticateResultCodes</a></code>
+                <code><a class='link' href='#AuthenticateResultCode'>AuthenticateResultCode</a></code>
             </td>
             <td></td>
             <td>No default</td>
@@ -1147,7 +1147,7 @@
 </table>
 
 ### AuthenticateRequest {#AuthenticateRequest}
-*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#122)*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#123)*
 
 
 
@@ -1199,7 +1199,7 @@
         </tr><tr id="AuthenticateResponse.result_code">
             <td><code>result_code</code></td>
             <td>
-                <code><a class='link' href='#AuthenticateResultCodes'>AuthenticateResultCodes</a></code>
+                <code><a class='link' href='#AuthenticateResultCode'>AuthenticateResultCode</a></code>
             </td>
             <td></td>
             <td>No default</td>
@@ -1297,7 +1297,7 @@
 </table>
 
 ### Country {#Country}
-*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#390)*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#317)*
 
 
 
@@ -1320,7 +1320,7 @@
 </table>
 
 ### DeauthenticateConfirm {#DeauthenticateConfirm}
-*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#251)*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#181)*
 
 
 
@@ -1336,7 +1336,7 @@
 </table>
 
 ### DeauthenticateIndication {#DeauthenticateIndication}
-*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#257)*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#187)*
 
 
 
@@ -1351,7 +1351,7 @@
         </tr><tr id="DeauthenticateIndication.reason_code">
             <td><code>reason_code</code></td>
             <td>
-                <code><a class='link' href='#ReasonCode'>ReasonCode</a></code>
+                <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#ReasonCode'>ReasonCode</a></code>
             </td>
             <td></td>
             <td>No default</td>
@@ -1368,7 +1368,7 @@ and is false if it's initiated remotely (e.g. due to deauth frame)</p>
 </table>
 
 ### DeauthenticateRequest {#DeauthenticateRequest}
-*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#242)*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#173)*
 
 
 
@@ -1383,7 +1383,7 @@ and is false if it's initiated remotely (e.g. due to deauth frame)</p>
         </tr><tr id="DeauthenticateRequest.reason_code">
             <td><code>reason_code</code></td>
             <td>
-                <code><a class='link' href='#ReasonCode'>ReasonCode</a></code>
+                <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#ReasonCode'>ReasonCode</a></code>
             </td>
             <td></td>
             <td>No default</td>
@@ -1391,7 +1391,7 @@ and is false if it's initiated remotely (e.g. due to deauth frame)</p>
 </table>
 
 ### DeleteKeyDescriptor {#DeleteKeyDescriptor}
-*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#499)*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#426)*
 
 
 
@@ -1421,7 +1421,7 @@ and is false if it's initiated remotely (e.g. due to deauth frame)</p>
 </table>
 
 ### DeleteKeysRequest {#DeleteKeysRequest}
-*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#505)*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#432)*
 
 
 
@@ -1481,7 +1481,7 @@ and is false if it's initiated remotely (e.g. due to deauth frame)</p>
 </table>
 
 ### DisassociateConfirm {#DisassociateConfirm}
-*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#358)*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#286)*
 
 
 
@@ -1497,7 +1497,7 @@ and is false if it's initiated remotely (e.g. due to deauth frame)</p>
 </table>
 
 ### DisassociateIndication {#DisassociateIndication}
-*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#364)*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#292)*
 
 
 
@@ -1512,7 +1512,7 @@ and is false if it's initiated remotely (e.g. due to deauth frame)</p>
         </tr><tr id="DisassociateIndication.reason_code">
             <td><code>reason_code</code></td>
             <td>
-                <code>uint16</code>
+                <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#ReasonCode'>ReasonCode</a></code>
             </td>
             <td></td>
             <td>No default</td>
@@ -1529,7 +1529,7 @@ and is false if it's initiated remotely (e.g. due to disassoc frame)</p>
 </table>
 
 ### DisassociateRequest {#DisassociateRequest}
-*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#349)*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#278)*
 
 
 
@@ -1544,7 +1544,7 @@ and is false if it's initiated remotely (e.g. due to disassoc frame)</p>
         </tr><tr id="DisassociateRequest.reason_code">
             <td><code>reason_code</code></td>
             <td>
-                <code>uint16</code>
+                <code><a class='link' href='../fuchsia.wlan.ieee80211/'>fuchsia.wlan.ieee80211</a>/<a class='link' href='../fuchsia.wlan.ieee80211/#ReasonCode'>ReasonCode</a></code>
             </td>
             <td></td>
             <td>No default</td>
@@ -1552,7 +1552,7 @@ and is false if it's initiated remotely (e.g. due to disassoc frame)</p>
 </table>
 
 ### EapolConfirm {#EapolConfirm}
-*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#525)*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#452)*
 
 
 
@@ -1560,7 +1560,7 @@ and is false if it's initiated remotely (e.g. due to disassoc frame)</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="EapolConfirm.result_code">
             <td><code>result_code</code></td>
             <td>
-                <code><a class='link' href='#EapolResultCodes'>EapolResultCodes</a></code>
+                <code><a class='link' href='#EapolResultCode'>EapolResultCode</a></code>
             </td>
             <td></td>
             <td>No default</td>
@@ -1598,7 +1598,7 @@ and is false if it's initiated remotely (e.g. due to disassoc frame)</p>
 </table>
 
 ### EapolRequest {#EapolRequest}
-*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#511)*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#438)*
 
 
 
@@ -1628,7 +1628,7 @@ and is false if it's initiated remotely (e.g. due to disassoc frame)</p>
 </table>
 
 ### GetMeshPathTableRequest {#GetMeshPathTableRequest}
-*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#573)*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#500)*
 
 
 
@@ -1644,7 +1644,7 @@ and is false if it's initiated remotely (e.g. due to disassoc frame)</p>
 </table>
 
 ### JoinConfirm {#JoinConfirm}
-*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#108)*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#109)*
 
 
 
@@ -1652,7 +1652,7 @@ and is false if it's initiated remotely (e.g. due to disassoc frame)</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="JoinConfirm.result_code">
             <td><code>result_code</code></td>
             <td>
-                <code><a class='link' href='#JoinResultCodes'>JoinResultCodes</a></code>
+                <code><a class='link' href='#JoinResultCode'>JoinResultCode</a></code>
             </td>
             <td></td>
             <td>No default</td>
@@ -1660,7 +1660,7 @@ and is false if it's initiated remotely (e.g. due to disassoc frame)</p>
 </table>
 
 ### JoinRequest {#JoinRequest}
-*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#82)*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#83)*
 
 
 
@@ -1711,7 +1711,7 @@ and is false if it's initiated remotely (e.g. due to disassoc frame)</p>
 </table>
 
 ### MeshConfiguration {#MeshConfiguration}
-*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#530)*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#457)*
 
 
 
@@ -1769,7 +1769,7 @@ and is false if it's initiated remotely (e.g. due to disassoc frame)</p>
 </table>
 
 ### MeshPeeringCommon {#MeshPeeringCommon}
-*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#541)*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#468)*
 
 
 
@@ -1848,7 +1848,7 @@ and is false if it's initiated remotely (e.g. due to disassoc frame)</p>
 </table>
 
 ### MeshPeeringConfirmAction {#MeshPeeringConfirmAction}
-*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#560)*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#487)*
 
 
 
@@ -1878,7 +1878,7 @@ and is false if it's initiated remotely (e.g. due to disassoc frame)</p>
 </table>
 
 ### MeshPeeringOpenAction {#MeshPeeringOpenAction}
-*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#555)*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#482)*
 
 
 
@@ -1894,7 +1894,7 @@ and is false if it's initiated remotely (e.g. due to disassoc frame)</p>
 </table>
 
 ### MeshPeeringParams {#MeshPeeringParams}
-*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#566)*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#493)*
 
 
 
@@ -2047,7 +2047,7 @@ and is false if it's initiated remotely (e.g. due to disassoc frame)</p>
 </table>
 
 ### ResetRequest {#ResetRequest}
-*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#376)*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#303)*
 
 
 
@@ -2146,7 +2146,7 @@ and is false if it's initiated remotely (e.g. due to disassoc frame)</p>
 </table>
 
 ### ScanEnd {#ScanEnd}
-*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#75)*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#76)*
 
 
 
@@ -2161,7 +2161,7 @@ and is false if it's initiated remotely (e.g. due to disassoc frame)</p>
         </tr><tr id="ScanEnd.code">
             <td><code>code</code></td>
             <td>
-                <code><a class='link' href='#ScanResultCodes'>ScanResultCodes</a></code>
+                <code><a class='link' href='#ScanResultCode'>ScanResultCode</a></code>
             </td>
             <td></td>
             <td>No default</td>
@@ -2169,7 +2169,7 @@ and is false if it's initiated remotely (e.g. due to disassoc frame)</p>
 </table>
 
 ### ScanRequest {#ScanRequest}
-*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#24)*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#25)*
 
 
 
@@ -2248,7 +2248,7 @@ and is false if it's initiated remotely (e.g. due to disassoc frame)</p>
 </table>
 
 ### ScanResult {#ScanResult}
-*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#70)*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#71)*
 
 
 
@@ -2294,7 +2294,7 @@ and is false if it's initiated remotely (e.g. due to disassoc frame)</p>
 </table>
 
 ### SetKeyDescriptor {#SetKeyDescriptor}
-*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#482)*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#409)*
 
 
 
@@ -2352,7 +2352,7 @@ and is false if it's initiated remotely (e.g. due to disassoc frame)</p>
 </table>
 
 ### SetKeysRequest {#SetKeysRequest}
-*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#493)*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#420)*
 
 
 
@@ -2430,7 +2430,7 @@ and is false if it's initiated remotely (e.g. due to disassoc frame)</p>
 </table>
 
 ### StartConfirm {#StartConfirm}
-*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#453)*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#380)*
 
 
 
@@ -2438,7 +2438,7 @@ and is false if it's initiated remotely (e.g. due to disassoc frame)</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StartConfirm.result_code">
             <td><code>result_code</code></td>
             <td>
-                <code><a class='link' href='#StartResultCodes'>StartResultCodes</a></code>
+                <code><a class='link' href='#StartResultCode'>StartResultCode</a></code>
             </td>
             <td></td>
             <td>No default</td>
@@ -2446,7 +2446,7 @@ and is false if it's initiated remotely (e.g. due to disassoc frame)</p>
 </table>
 
 ### StartRequest {#StartRequest}
-*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#398)*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#325)*
 
 
 
@@ -2555,7 +2555,7 @@ and is false if it's initiated remotely (e.g. due to disassoc frame)</p>
 </table>
 
 ### StopConfirm {#StopConfirm}
-*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#469)*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#396)*
 
 
 
@@ -2563,7 +2563,7 @@ and is false if it's initiated remotely (e.g. due to disassoc frame)</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StopConfirm.result_code">
             <td><code>result_code</code></td>
             <td>
-                <code><a class='link' href='#StopResultCodes'>StopResultCodes</a></code>
+                <code><a class='link' href='#StopResultCode'>StopResultCode</a></code>
             </td>
             <td></td>
             <td>No default</td>
@@ -2571,7 +2571,7 @@ and is false if it's initiated remotely (e.g. due to disassoc frame)</p>
 </table>
 
 ### StopRequest {#StopRequest}
-*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#459)*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#386)*
 
 
 
@@ -2587,7 +2587,7 @@ and is false if it's initiated remotely (e.g. due to disassoc frame)</p>
 </table>
 
 ### WmmParameter {#WmmParameter}
-*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#58)*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#59)*
 
 
 
@@ -2606,81 +2606,81 @@ and is false if it's initiated remotely (e.g. due to disassoc frame)</p>
 
 ## **ENUMS**
 
-### AssociateResultCodes {#AssociateResultCodes}
+### AssociateResultCode {#AssociateResultCode}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#286)*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#215)*
 
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="AssociateResultCodes.SUCCESS">
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="AssociateResultCode.SUCCESS">
             <td><code>SUCCESS</code></td>
             <td><code>0</code></td>
             <td></td>
-        </tr><tr id="AssociateResultCodes.REFUSED_REASON_UNSPECIFIED">
+        </tr><tr id="AssociateResultCode.REFUSED_REASON_UNSPECIFIED">
             <td><code>REFUSED_REASON_UNSPECIFIED</code></td>
             <td><code>1</code></td>
             <td></td>
-        </tr><tr id="AssociateResultCodes.REFUSED_NOT_AUTHENTICATED">
+        </tr><tr id="AssociateResultCode.REFUSED_NOT_AUTHENTICATED">
             <td><code>REFUSED_NOT_AUTHENTICATED</code></td>
             <td><code>2</code></td>
             <td></td>
-        </tr><tr id="AssociateResultCodes.REFUSED_CAPABILITIES_MISMATCH">
+        </tr><tr id="AssociateResultCode.REFUSED_CAPABILITIES_MISMATCH">
             <td><code>REFUSED_CAPABILITIES_MISMATCH</code></td>
             <td><code>3</code></td>
             <td></td>
-        </tr><tr id="AssociateResultCodes.REFUSED_EXTERNAL_REASON">
+        </tr><tr id="AssociateResultCode.REFUSED_EXTERNAL_REASON">
             <td><code>REFUSED_EXTERNAL_REASON</code></td>
             <td><code>4</code></td>
             <td></td>
-        </tr><tr id="AssociateResultCodes.REFUSED_AP_OUT_OF_MEMORY">
+        </tr><tr id="AssociateResultCode.REFUSED_AP_OUT_OF_MEMORY">
             <td><code>REFUSED_AP_OUT_OF_MEMORY</code></td>
             <td><code>5</code></td>
             <td></td>
-        </tr><tr id="AssociateResultCodes.REFUSED_BASIC_RATES_MISMATCH">
+        </tr><tr id="AssociateResultCode.REFUSED_BASIC_RATES_MISMATCH">
             <td><code>REFUSED_BASIC_RATES_MISMATCH</code></td>
             <td><code>6</code></td>
             <td></td>
-        </tr><tr id="AssociateResultCodes.REJECTED_EMERGENCY_SERVICES_NOT_SUPPORTED">
+        </tr><tr id="AssociateResultCode.REJECTED_EMERGENCY_SERVICES_NOT_SUPPORTED">
             <td><code>REJECTED_EMERGENCY_SERVICES_NOT_SUPPORTED</code></td>
             <td><code>7</code></td>
             <td></td>
-        </tr><tr id="AssociateResultCodes.REFUSED_TEMPORARILY">
+        </tr><tr id="AssociateResultCode.REFUSED_TEMPORARILY">
             <td><code>REFUSED_TEMPORARILY</code></td>
             <td><code>8</code></td>
             <td></td>
         </tr></table>
 
-### AuthenticateResultCodes {#AuthenticateResultCodes}
+### AuthenticateResultCode {#AuthenticateResultCode}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#135)*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#136)*
 
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="AuthenticateResultCodes.SUCCESS">
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="AuthenticateResultCode.SUCCESS">
             <td><code>SUCCESS</code></td>
             <td><code>0</code></td>
             <td></td>
-        </tr><tr id="AuthenticateResultCodes.REFUSED">
+        </tr><tr id="AuthenticateResultCode.REFUSED">
             <td><code>REFUSED</code></td>
             <td><code>1</code></td>
             <td></td>
-        </tr><tr id="AuthenticateResultCodes.ANTI_CLOGGING_TOKEN_REQUIRED">
+        </tr><tr id="AuthenticateResultCode.ANTI_CLOGGING_TOKEN_REQUIRED">
             <td><code>ANTI_CLOGGING_TOKEN_REQUIRED</code></td>
             <td><code>2</code></td>
             <td></td>
-        </tr><tr id="AuthenticateResultCodes.FINITE_CYCLIC_GROUP_NOT_SUPPORTED">
+        </tr><tr id="AuthenticateResultCode.FINITE_CYCLIC_GROUP_NOT_SUPPORTED">
             <td><code>FINITE_CYCLIC_GROUP_NOT_SUPPORTED</code></td>
             <td><code>3</code></td>
             <td></td>
-        </tr><tr id="AuthenticateResultCodes.AUTHENTICATION_REJECTED">
+        </tr><tr id="AuthenticateResultCode.AUTHENTICATION_REJECTED">
             <td><code>AUTHENTICATION_REJECTED</code></td>
             <td><code>4</code></td>
             <td></td>
-        </tr><tr id="AuthenticateResultCodes.AUTH_FAILURE_TIMEOUT">
+        </tr><tr id="AuthenticateResultCode.AUTH_FAILURE_TIMEOUT">
             <td><code>AUTH_FAILURE_TIMEOUT</code></td>
             <td><code>5</code></td>
             <td></td>
@@ -2689,7 +2689,7 @@ Type: <code>uint32</code>
 ### AuthenticationTypes {#AuthenticationTypes}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#114)*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#115)*
 
 
 
@@ -2730,37 +2730,37 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### EapolResultCodes {#EapolResultCodes}
+### EapolResultCode {#EapolResultCode}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#519)*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#446)*
 
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="EapolResultCodes.SUCCESS">
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="EapolResultCode.SUCCESS">
             <td><code>SUCCESS</code></td>
             <td><code>0</code></td>
             <td></td>
-        </tr><tr id="EapolResultCodes.TRANSMISSION_FAILURE">
+        </tr><tr id="EapolResultCode.TRANSMISSION_FAILURE">
             <td><code>TRANSMISSION_FAILURE</code></td>
             <td><code>1</code></td>
             <td></td>
         </tr></table>
 
-### JoinResultCodes {#JoinResultCodes}
+### JoinResultCode {#JoinResultCode}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#102)*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#103)*
 
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="JoinResultCodes.SUCCESS">
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="JoinResultCode.SUCCESS">
             <td><code>SUCCESS</code></td>
             <td><code>0</code></td>
             <td></td>
-        </tr><tr id="JoinResultCodes.JOIN_FAILURE_TIMEOUT">
+        </tr><tr id="JoinResultCode.JOIN_FAILURE_TIMEOUT">
             <td><code>JOIN_FAILURE_TIMEOUT</code></td>
             <td><code>1</code></td>
             <td></td>
@@ -2769,7 +2769,7 @@ Type: <code>uint32</code>
 ### KeyType {#KeyType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#475)*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#402)*
 
 
 
@@ -2814,285 +2814,31 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### ReasonCode {#ReasonCode}
-Type: <code>uint16</code>
-
-*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#174)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ReasonCode.UNSPECIFIED_REASON">
-            <td><code>UNSPECIFIED_REASON</code></td>
-            <td><code>1</code></td>
-            <td></td>
-        </tr><tr id="ReasonCode.INVALID_AUTHENTICATION">
-            <td><code>INVALID_AUTHENTICATION</code></td>
-            <td><code>2</code></td>
-            <td></td>
-        </tr><tr id="ReasonCode.LEAVING_NETWORK_DEAUTH">
-            <td><code>LEAVING_NETWORK_DEAUTH</code></td>
-            <td><code>3</code></td>
-            <td></td>
-        </tr><tr id="ReasonCode.REASON_INACTIVITY">
-            <td><code>REASON_INACTIVITY</code></td>
-            <td><code>4</code></td>
-            <td></td>
-        </tr><tr id="ReasonCode.NO_MORE_STAS">
-            <td><code>NO_MORE_STAS</code></td>
-            <td><code>5</code></td>
-            <td></td>
-        </tr><tr id="ReasonCode.INVALID_CLASS2_FRAME">
-            <td><code>INVALID_CLASS2_FRAME</code></td>
-            <td><code>6</code></td>
-            <td></td>
-        </tr><tr id="ReasonCode.INVALID_CLASS3_FRAME">
-            <td><code>INVALID_CLASS3_FRAME</code></td>
-            <td><code>7</code></td>
-            <td></td>
-        </tr><tr id="ReasonCode.LEAVING_NETWORK_DISASSOC">
-            <td><code>LEAVING_NETWORK_DISASSOC</code></td>
-            <td><code>8</code></td>
-            <td></td>
-        </tr><tr id="ReasonCode.NOT_AUTHENTICATED">
-            <td><code>NOT_AUTHENTICATED</code></td>
-            <td><code>9</code></td>
-            <td></td>
-        </tr><tr id="ReasonCode.UNACCEPTABLE_POWER_CA">
-            <td><code>UNACCEPTABLE_POWER_CA</code></td>
-            <td><code>10</code></td>
-            <td></td>
-        </tr><tr id="ReasonCode.UNACCEPTABLE_SUPPORTED_CHANNELS">
-            <td><code>UNACCEPTABLE_SUPPORTED_CHANNELS</code></td>
-            <td><code>11</code></td>
-            <td></td>
-        </tr><tr id="ReasonCode.BSS_TRANSITION_DISASSOC">
-            <td><code>BSS_TRANSITION_DISASSOC</code></td>
-            <td><code>12</code></td>
-            <td></td>
-        </tr><tr id="ReasonCode.REASON_INVALID_ELEMENT">
-            <td><code>REASON_INVALID_ELEMENT</code></td>
-            <td><code>13</code></td>
-            <td></td>
-        </tr><tr id="ReasonCode.MIC_FAILURE">
-            <td><code>MIC_FAILURE</code></td>
-            <td><code>14</code></td>
-            <td></td>
-        </tr><tr id="ReasonCode.FOURWAY_HANDSHAKE_TIMEOUT">
-            <td><code>FOURWAY_HANDSHAKE_TIMEOUT</code></td>
-            <td><code>15</code></td>
-            <td></td>
-        </tr><tr id="ReasonCode.GK_HANDSHAKE_TIMEOUT">
-            <td><code>GK_HANDSHAKE_TIMEOUT</code></td>
-            <td><code>16</code></td>
-            <td></td>
-        </tr><tr id="ReasonCode.HANDSHAKE_ELEMENT_MISMATCH">
-            <td><code>HANDSHAKE_ELEMENT_MISMATCH</code></td>
-            <td><code>17</code></td>
-            <td></td>
-        </tr><tr id="ReasonCode.REASON_INVALID_GROUP_CIPHER">
-            <td><code>REASON_INVALID_GROUP_CIPHER</code></td>
-            <td><code>18</code></td>
-            <td></td>
-        </tr><tr id="ReasonCode.REASON_INVALID_PAIRWISE_CIPHER">
-            <td><code>REASON_INVALID_PAIRWISE_CIPHER</code></td>
-            <td><code>19</code></td>
-            <td></td>
-        </tr><tr id="ReasonCode.REASON_INVALID_AKMP">
-            <td><code>REASON_INVALID_AKMP</code></td>
-            <td><code>20</code></td>
-            <td></td>
-        </tr><tr id="ReasonCode.UNSUPPORTED_RSNE_VERSION">
-            <td><code>UNSUPPORTED_RSNE_VERSION</code></td>
-            <td><code>21</code></td>
-            <td></td>
-        </tr><tr id="ReasonCode.INVALID_RSNE_CAPABILITIES">
-            <td><code>INVALID_RSNE_CAPABILITIES</code></td>
-            <td><code>22</code></td>
-            <td></td>
-        </tr><tr id="ReasonCode.IEEE802_1_X_AUTH_FAILED">
-            <td><code>IEEE802_1_X_AUTH_FAILED</code></td>
-            <td><code>23</code></td>
-            <td></td>
-        </tr><tr id="ReasonCode.REASON_CIPHER_OUT_OF_POLICY">
-            <td><code>REASON_CIPHER_OUT_OF_POLICY</code></td>
-            <td><code>24</code></td>
-            <td></td>
-        </tr><tr id="ReasonCode.TDLS_PEER_UNREACHABLE">
-            <td><code>TDLS_PEER_UNREACHABLE</code></td>
-            <td><code>25</code></td>
-            <td></td>
-        </tr><tr id="ReasonCode.TDLS_UNSPECIFIED_REASON">
-            <td><code>TDLS_UNSPECIFIED_REASON</code></td>
-            <td><code>26</code></td>
-            <td></td>
-        </tr><tr id="ReasonCode.SSP_REQUESTED_DISASSOC">
-            <td><code>SSP_REQUESTED_DISASSOC</code></td>
-            <td><code>27</code></td>
-            <td></td>
-        </tr><tr id="ReasonCode.NO_SSP_ROAMING_AGREEMENT">
-            <td><code>NO_SSP_ROAMING_AGREEMENT</code></td>
-            <td><code>28</code></td>
-            <td></td>
-        </tr><tr id="ReasonCode.BAD_CIPHER_OR_AKM">
-            <td><code>BAD_CIPHER_OR_AKM</code></td>
-            <td><code>29</code></td>
-            <td></td>
-        </tr><tr id="ReasonCode.NOT_AUTHORIZED_THIS_LOCATION">
-            <td><code>NOT_AUTHORIZED_THIS_LOCATION</code></td>
-            <td><code>30</code></td>
-            <td></td>
-        </tr><tr id="ReasonCode.SERVICE_CHANGE_PRECLUDES_TS">
-            <td><code>SERVICE_CHANGE_PRECLUDES_TS</code></td>
-            <td><code>31</code></td>
-            <td></td>
-        </tr><tr id="ReasonCode.UNSPECIFIED_QOS_REASON">
-            <td><code>UNSPECIFIED_QOS_REASON</code></td>
-            <td><code>32</code></td>
-            <td></td>
-        </tr><tr id="ReasonCode.NOT_ENOUGH_BANDWIDTH">
-            <td><code>NOT_ENOUGH_BANDWIDTH</code></td>
-            <td><code>33</code></td>
-            <td></td>
-        </tr><tr id="ReasonCode.MISSING_ACKS">
-            <td><code>MISSING_ACKS</code></td>
-            <td><code>34</code></td>
-            <td></td>
-        </tr><tr id="ReasonCode.EXCEEDED_TXOP">
-            <td><code>EXCEEDED_TXOP</code></td>
-            <td><code>35</code></td>
-            <td></td>
-        </tr><tr id="ReasonCode.STA_LEAVING">
-            <td><code>STA_LEAVING</code></td>
-            <td><code>36</code></td>
-            <td></td>
-        </tr><tr id="ReasonCode.END_TS_BA_DLS">
-            <td><code>END_TS_BA_DLS</code></td>
-            <td><code>37</code></td>
-            <td></td>
-        </tr><tr id="ReasonCode.UNKNOWN_TS_BA">
-            <td><code>UNKNOWN_TS_BA</code></td>
-            <td><code>38</code></td>
-            <td></td>
-        </tr><tr id="ReasonCode.TIMEOUT">
-            <td><code>TIMEOUT</code></td>
-            <td><code>39</code></td>
-            <td></td>
-        </tr><tr id="ReasonCode.PEERKEY_MISMATCH">
-            <td><code>PEERKEY_MISMATCH</code></td>
-            <td><code>45</code></td>
-            <td></td>
-        </tr><tr id="ReasonCode.PEER_INITIATED">
-            <td><code>PEER_INITIATED</code></td>
-            <td><code>46</code></td>
-            <td></td>
-        </tr><tr id="ReasonCode.AP_INITIATED">
-            <td><code>AP_INITIATED</code></td>
-            <td><code>47</code></td>
-            <td></td>
-        </tr><tr id="ReasonCode.REASON_INVALID_FT_ACTION_FRAME_COUNT">
-            <td><code>REASON_INVALID_FT_ACTION_FRAME_COUNT</code></td>
-            <td><code>48</code></td>
-            <td></td>
-        </tr><tr id="ReasonCode.REASON_INVALID_PMKID">
-            <td><code>REASON_INVALID_PMKID</code></td>
-            <td><code>49</code></td>
-            <td></td>
-        </tr><tr id="ReasonCode.REASON_INVALID_MDE">
-            <td><code>REASON_INVALID_MDE</code></td>
-            <td><code>50</code></td>
-            <td></td>
-        </tr><tr id="ReasonCode.REASON_INVALID_FTE">
-            <td><code>REASON_INVALID_FTE</code></td>
-            <td><code>51</code></td>
-            <td></td>
-        </tr><tr id="ReasonCode.MESH_PEERING_CANCELED">
-            <td><code>MESH_PEERING_CANCELED</code></td>
-            <td><code>52</code></td>
-            <td></td>
-        </tr><tr id="ReasonCode.MESH_MAX_PEERS">
-            <td><code>MESH_MAX_PEERS</code></td>
-            <td><code>53</code></td>
-            <td></td>
-        </tr><tr id="ReasonCode.MESH_CONFIGURATION_POLICY_VIOLATION">
-            <td><code>MESH_CONFIGURATION_POLICY_VIOLATION</code></td>
-            <td><code>54</code></td>
-            <td></td>
-        </tr><tr id="ReasonCode.MESH_CLOSE_RCVD">
-            <td><code>MESH_CLOSE_RCVD</code></td>
-            <td><code>55</code></td>
-            <td></td>
-        </tr><tr id="ReasonCode.MESH_MAX_RETRIES">
-            <td><code>MESH_MAX_RETRIES</code></td>
-            <td><code>56</code></td>
-            <td></td>
-        </tr><tr id="ReasonCode.MESH_CONFIRM_TIMEOUT">
-            <td><code>MESH_CONFIRM_TIMEOUT</code></td>
-            <td><code>57</code></td>
-            <td></td>
-        </tr><tr id="ReasonCode.MESH_INVALID_GTK">
-            <td><code>MESH_INVALID_GTK</code></td>
-            <td><code>58</code></td>
-            <td></td>
-        </tr><tr id="ReasonCode.MESH_INCONSISTENT_PARAMETERS">
-            <td><code>MESH_INCONSISTENT_PARAMETERS</code></td>
-            <td><code>59</code></td>
-            <td></td>
-        </tr><tr id="ReasonCode.MESH_INVALID_SECURITY_CAPABILITY">
-            <td><code>MESH_INVALID_SECURITY_CAPABILITY</code></td>
-            <td><code>60</code></td>
-            <td></td>
-        </tr><tr id="ReasonCode.MESH_PATH_ERROR_NO_PROXY_INFORMATION">
-            <td><code>MESH_PATH_ERROR_NO_PROXY_INFORMATION</code></td>
-            <td><code>61</code></td>
-            <td></td>
-        </tr><tr id="ReasonCode.MESH_PATH_ERROR_NO_FORWARDING_INFORMATION">
-            <td><code>MESH_PATH_ERROR_NO_FORWARDING_INFORMATION</code></td>
-            <td><code>62</code></td>
-            <td></td>
-        </tr><tr id="ReasonCode.MESH_PATH_ERROR_DESTINATION_UNREACHABLE">
-            <td><code>MESH_PATH_ERROR_DESTINATION_UNREACHABLE</code></td>
-            <td><code>63</code></td>
-            <td></td>
-        </tr><tr id="ReasonCode.MAC_ADDRESS_ALREADY_EXISTS_IN_MBSS">
-            <td><code>MAC_ADDRESS_ALREADY_EXISTS_IN_MBSS</code></td>
-            <td><code>64</code></td>
-            <td></td>
-        </tr><tr id="ReasonCode.MESH_CHANNEL_SWITCH_REGULATORY_REQUIREMENTS">
-            <td><code>MESH_CHANNEL_SWITCH_REGULATORY_REQUIREMENTS</code></td>
-            <td><code>65</code></td>
-            <td></td>
-        </tr><tr id="ReasonCode.MESH_CHANNEL_SWITCH_UNSPECIFIED">
-            <td><code>MESH_CHANNEL_SWITCH_UNSPECIFIED</code></td>
-            <td><code>66</code></td>
-            <td></td>
-        </tr></table>
-
-### ScanResultCodes {#ScanResultCodes}
+### ScanResultCode {#ScanResultCode}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#62)*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#63)*
 
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ScanResultCodes.SUCCESS">
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ScanResultCode.SUCCESS">
             <td><code>SUCCESS</code></td>
             <td><code>0</code></td>
             <td></td>
-        </tr><tr id="ScanResultCodes.NOT_SUPPORTED">
+        </tr><tr id="ScanResultCode.NOT_SUPPORTED">
             <td><code>NOT_SUPPORTED</code></td>
             <td><code>1</code></td>
             <td></td>
-        </tr><tr id="ScanResultCodes.INVALID_ARGS">
+        </tr><tr id="ScanResultCode.INVALID_ARGS">
             <td><code>INVALID_ARGS</code></td>
             <td><code>2</code></td>
             <td></td>
-        </tr><tr id="ScanResultCodes.INTERNAL_ERROR">
+        </tr><tr id="ScanResultCode.INTERNAL_ERROR">
             <td><code>INTERNAL_ERROR</code></td>
             <td><code>3</code></td>
             <td></td>
-        </tr><tr id="ScanResultCodes.SHOULD_WAIT">
+        </tr><tr id="ScanResultCode.SHOULD_WAIT">
             <td><code>SHOULD_WAIT</code></td>
             <td><code>4</code></td>
             <td></td>
@@ -3101,7 +2847,7 @@ Type: <code>uint32</code>
 ### ScanTypes {#ScanTypes}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#18)*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#19)*
 
 
 
@@ -3116,53 +2862,53 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### StartResultCodes {#StartResultCodes}
+### StartResultCode {#StartResultCode}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#445)*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#372)*
 
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="StartResultCodes.SUCCESS">
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="StartResultCode.SUCCESS">
             <td><code>SUCCESS</code></td>
             <td><code>0</code></td>
             <td></td>
-        </tr><tr id="StartResultCodes.BSS_ALREADY_STARTED_OR_JOINED">
+        </tr><tr id="StartResultCode.BSS_ALREADY_STARTED_OR_JOINED">
             <td><code>BSS_ALREADY_STARTED_OR_JOINED</code></td>
             <td><code>1</code></td>
             <td></td>
-        </tr><tr id="StartResultCodes.RESET_REQUIRED_BEFORE_START">
+        </tr><tr id="StartResultCode.RESET_REQUIRED_BEFORE_START">
             <td><code>RESET_REQUIRED_BEFORE_START</code></td>
             <td><code>2</code></td>
             <td></td>
-        </tr><tr id="StartResultCodes.NOT_SUPPORTED">
+        </tr><tr id="StartResultCode.NOT_SUPPORTED">
             <td><code>NOT_SUPPORTED</code></td>
             <td><code>3</code></td>
             <td></td>
-        </tr><tr id="StartResultCodes.INTERNAL_ERROR">
+        </tr><tr id="StartResultCode.INTERNAL_ERROR">
             <td><code>INTERNAL_ERROR</code></td>
             <td><code>4</code></td>
             <td></td>
         </tr></table>
 
-### StopResultCodes {#StopResultCodes}
+### StopResultCode {#StopResultCode}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#463)*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#390)*
 
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="StopResultCodes.SUCCESS">
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="StopResultCode.SUCCESS">
             <td><code>SUCCESS</code></td>
             <td><code>0</code></td>
             <td></td>
-        </tr><tr id="StopResultCodes.BSS_ALREADY_STOPPED">
+        </tr><tr id="StopResultCode.BSS_ALREADY_STOPPED">
             <td><code>BSS_ALREADY_STOPPED</code></td>
             <td><code>1</code></td>
             <td></td>
-        </tr><tr id="StopResultCodes.INTERNAL_ERROR">
+        </tr><tr id="StopResultCode.INTERNAL_ERROR">
             <td><code>INTERNAL_ERROR</code></td>
             <td><code>2</code></td>
             <td></td>
@@ -3252,7 +2998,7 @@ See IEEE Std 802.11-2016, 9.2.4.1.3, for value of each management frame subtype<
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="WMM_PARAM_LEN">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#51">WMM_PARAM_LEN</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#52">WMM_PARAM_LEN</a></td>
             <td>
                     <code>18</code>
                 </td>
@@ -3263,7 +3009,7 @@ and only includes the QoS Info, reserved, and AC parameters fields.</p>
 </td>
         </tr>
     <tr id="countryEnvironAll">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#384">countryEnvironAll</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#311">countryEnvironAll</a></td>
             <td>
                     <code>32</code>
                 </td>
@@ -3271,7 +3017,7 @@ and only includes the QoS Info, reserved, and AC parameters fields.</p>
             <td></td>
         </tr>
     <tr id="countryEnvironIndoor">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#386">countryEnvironIndoor</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#313">countryEnvironIndoor</a></td>
             <td>
                     <code>73</code>
                 </td>
@@ -3279,7 +3025,7 @@ and only includes the QoS Info, reserved, and AC parameters fields.</p>
             <td></td>
         </tr>
     <tr id="countryEnvironNonCountry">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#387">countryEnvironNonCountry</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#314">countryEnvironNonCountry</a></td>
             <td>
                     <code>88</code>
                 </td>
@@ -3287,7 +3033,7 @@ and only includes the QoS Info, reserved, and AC parameters fields.</p>
             <td></td>
         </tr>
     <tr id="countryEnvironOutdoor">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#385">countryEnvironOutdoor</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#312">countryEnvironOutdoor</a></td>
             <td>
                     <code>79</code>
                 </td>
@@ -3303,7 +3049,7 @@ and only includes the QoS Info, reserved, and AC parameters fields.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="QosInfo">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#56">QosInfo</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#57">QosInfo</a></td>
             <td>
                 <code>uint8</code></td>
             <td><p>WFA WMM v1.2, 2.2.1</p>
