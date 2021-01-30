@@ -131,6 +131,7 @@ Command | Category | Description
 [dart-tunnel](cmd/dart-tunnel.md) | [Run, inspect and debug](run_inspect_and_debug) | forward local ports to Dart VMs on the device.
 [debug](cmd/debug.md) | [Run, inspect and debug](run_inspect_and_debug) | run the debug agent on target and connect to it with zxdb
 [delta](cmd/delta.md) | [Software delivery](software_delivery) | compare all built Fuchsia packages with a prior package snapshot
+[disk-extract-serial-log](cmd/disk-extract-serial-log.md) | [Run, inspect and debug](run_inspect_and_debug) | Extract disk image from serial logs.
 [exec-host-tests](cmd/exec-host-tests.md) | [Other](other) | 
 [extract_pprof](cmd/extract_pprof.md) | [Run, inspect and debug](run_inspect_and_debug) | Extract pprof data from inspect.json
 [extract-zbi](cmd/extract-zbi.md) | [Other](other) | 

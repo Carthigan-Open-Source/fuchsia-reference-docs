@@ -47,6 +47,8 @@ toc:
   path: /reference/tools/fx/cmd/dart-tunnel.md
 - title: "debug"
   path: /reference/tools/fx/cmd/debug.md
+- title: "disk-extract-serial-log"
+  path: /reference/tools/fx/cmd/disk-extract-serial-log.md
 - title: "extract_pprof"
   path: /reference/tools/fx/cmd/extract_pprof.md
 - title: "fidlcat"
