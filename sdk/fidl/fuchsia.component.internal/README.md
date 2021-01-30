@@ -38,7 +38,7 @@ by <code>appmgr</code>. Test scenarios commonly use this option.</p>
 ### OutDirContents {#OutDirContents}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.component.internal/config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component.internal/config.fidl#108)*
+*Defined in [fuchsia.component.internal/config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component.internal/config.fidl#110)*
 
 <p>Determine what content to expose through component manager's outgoing
 directory.</p>
@@ -69,7 +69,7 @@ directory.</p>
 ### AllowlistedDirectory {#AllowlistedDirectory}
 
 
-*Defined in [fuchsia.component.internal/config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component.internal/config.fidl#130)*
+*Defined in [fuchsia.component.internal/config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component.internal/config.fidl#132)*
 
 
 
@@ -80,7 +80,7 @@ directory.</p>
 ### AllowlistedEvent {#AllowlistedEvent}
 
 
-*Defined in [fuchsia.component.internal/config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component.internal/config.fidl#133)*
+*Defined in [fuchsia.component.internal/config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component.internal/config.fidl#135)*
 
 
 
@@ -91,7 +91,7 @@ directory.</p>
 ### AllowlistedProtocol {#AllowlistedProtocol}
 
 
-*Defined in [fuchsia.component.internal/config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component.internal/config.fidl#136)*
+*Defined in [fuchsia.component.internal/config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component.internal/config.fidl#138)*
 
 
 
@@ -102,7 +102,7 @@ directory.</p>
 ### AllowlistedResolver {#AllowlistedResolver}
 
 
-*Defined in [fuchsia.component.internal/config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component.internal/config.fidl#148)*
+*Defined in [fuchsia.component.internal/config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component.internal/config.fidl#150)*
 
 
 
@@ -113,7 +113,7 @@ directory.</p>
 ### AllowlistedRunner {#AllowlistedRunner}
 
 
-*Defined in [fuchsia.component.internal/config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component.internal/config.fidl#145)*
+*Defined in [fuchsia.component.internal/config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component.internal/config.fidl#147)*
 
 
 
@@ -124,7 +124,7 @@ directory.</p>
 ### AllowlistedService {#AllowlistedService}
 
 
-*Defined in [fuchsia.component.internal/config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component.internal/config.fidl#139)*
+*Defined in [fuchsia.component.internal/config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component.internal/config.fidl#141)*
 
 
 
@@ -135,7 +135,7 @@ directory.</p>
 ### AllowlistedStorage {#AllowlistedStorage}
 
 
-*Defined in [fuchsia.component.internal/config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component.internal/config.fidl#142)*
+*Defined in [fuchsia.component.internal/config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component.internal/config.fidl#144)*
 
 
 
@@ -187,7 +187,7 @@ submitted atomically.</p>
 ### CapabilityAllowlistEntry {#CapabilityAllowlistEntry}
 
 
-*Defined in [fuchsia.component.internal/config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component.internal/config.fidl#153)*
+*Defined in [fuchsia.component.internal/config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component.internal/config.fidl#155)*
 
 <p>Defines a single capability policy entry in the set of capability policy
 allowlists.</p>
@@ -236,14 +236,14 @@ capability.</p>
             <td>
                 <code><a class='link' href='../fuchsia.sys2/'>fuchsia.sys2</a>/<a class='link' href='../fuchsia.sys2/#Ref'>Ref</a></code>
             </td>
-            <td><p>The original source type of this component, self or framework.</p>
+            <td><p>The original source type of this capability, self or framework.</p>
 </td>
         </tr></table>
 
 ### CapabilityPolicyAllowlists {#CapabilityPolicyAllowlists}
 
 
-*Defined in [fuchsia.component.internal/config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component.internal/config.fidl#175)*
+*Defined in [fuchsia.component.internal/config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component.internal/config.fidl#177)*
 
 <p>Defines the total set of capability allowlists. Each
 <code>source_moniker</code> + <code>capability</code> pair must be unique in the vector.</p>
@@ -410,6 +410,81 @@ An invalid index causes component_manager to abort.</p>
 </td>
         </tr></table>
 
+### DebugRegistrationAllowlistEntry {#DebugRegistrationAllowlistEntry}
+
+
+*Defined in [fuchsia.component.internal/config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component.internal/config.fidl#188)*
+
+<p>Defines a capability policy entry in the set of debug capability policy
+allowlists.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="DebugRegistrationAllowlistEntry.source_moniker">
+            <td>1</td>
+            <td><code>source_moniker</code></td>
+            <td>
+                <code>string[4096]</code>
+            </td>
+            <td><p>The <code>source_moniker</code> represents the origin of a capability. The
+<code>source_moniker</code> is absolute moniker.</p>
+</td>
+        </tr><tr id="DebugRegistrationAllowlistEntry.source_name">
+            <td>2</td>
+            <td><code>source_name</code></td>
+            <td>
+                <code>string[100]</code>
+            </td>
+            <td><p>The source name of this particular capability.</p>
+</td>
+        </tr><tr id="DebugRegistrationAllowlistEntry.debug">
+            <td>3</td>
+            <td><code>debug</code></td>
+            <td>
+                <code><a class='link' href='#AllowlistedDebugRegistration'>AllowlistedDebugRegistration</a></code>
+            </td>
+            <td><p>Represents the type of capability that is being restricted along
+with any other properties required by a particular capability type.</p>
+</td>
+        </tr><tr id="DebugRegistrationAllowlistEntry.target_moniker">
+            <td>4</td>
+            <td><code>target_moniker</code></td>
+            <td>
+                <code>string[4096]</code>
+            </td>
+            <td><p>The <code>target_moniker</code> represents the component which is allowed to register
+this capability in its environment's debug sction.</p>
+</td>
+        </tr><tr id="DebugRegistrationAllowlistEntry.environment_name">
+            <td>5</td>
+            <td><code>environment_name</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
+            </td>
+            <td><p>Name of the environment where this capability can be registered.</p>
+</td>
+        </tr></table>
+
+### DebugRegistrationPolicyAllowlists {#DebugRegistrationPolicyAllowlists}
+
+
+*Defined in [fuchsia.component.internal/config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component.internal/config.fidl#209)*
+
+<p>Defines the total set of debug capability allowlists.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="DebugRegistrationPolicyAllowlists.allowlist">
+            <td>1</td>
+            <td><code>allowlist</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#DebugRegistrationAllowlistEntry'>DebugRegistrationAllowlistEntry</a>&gt;[128]</code>
+            </td>
+            <td></td>
+        </tr></table>
+
 ### InstanceIdEntry {#InstanceIdEntry}
 
 
@@ -452,7 +527,7 @@ appmgr ignores thie field; it is only consumed by component manager.</p>
 ### JobPolicyAllowlists {#JobPolicyAllowlists}
 
 
-*Defined in [fuchsia.component.internal/config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component.internal/config.fidl#89)*
+*Defined in [fuchsia.component.internal/config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component.internal/config.fidl#91)*
 
 <p>Allowlists for Zircon job policy.</p>
 
@@ -510,6 +585,14 @@ their CML's <code>program</code> section and must be using the ELF runner.</p>
             </td>
             <td><p>Capability access policy.</p>
 </td>
+        </tr><tr id="SecurityPolicy.debug_registration_policy">
+            <td>3</td>
+            <td><code>debug_registration_policy</code></td>
+            <td>
+                <code><a class='link' href='#DebugRegistrationPolicyAllowlists'>DebugRegistrationPolicyAllowlists</a></code>
+            </td>
+            <td><p>Debug capability registration policy.</p>
+</td>
         </tr></table>
 
 
@@ -517,7 +600,7 @@ their CML's <code>program</code> section and must be using the ELF runner.</p>
 ## **UNIONS**
 
 ### AllowlistedCapability {#AllowlistedCapability}
-*Defined in [fuchsia.component.internal/config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component.internal/config.fidl#120)*
+*Defined in [fuchsia.component.internal/config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component.internal/config.fidl#122)*
 
 <p>Represents the class of capabilities supported to be allowlisted.</p>
 
@@ -562,6 +645,20 @@ their CML's <code>program</code> section and must be using the ELF runner.</p>
             <td><code>resolver</code></td>
             <td>
                 <code><a class='link' href='#AllowlistedResolver'>AllowlistedResolver</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### AllowlistedDebugRegistration {#AllowlistedDebugRegistration}
+*Defined in [fuchsia.component.internal/config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component.internal/config.fidl#182)*
+
+<p>Represents the class of capabilities supported to be allowlisted.</p>
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="AllowlistedDebugRegistration.protocol">
+            <td><code>protocol</code></td>
+            <td>
+                <code><a class='link' href='#AllowlistedProtocol'>AllowlistedProtocol</a></code>
             </td>
             <td></td>
         </tr></table>

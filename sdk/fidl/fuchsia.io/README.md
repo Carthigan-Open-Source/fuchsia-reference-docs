@@ -10,6 +10,47 @@
 
 <p>Directory defines a node which is capable of containing other Objects.</p>
 
+### AddInotifyFilter {#fuchsia.io/Directory.AddInotifyFilter}
+
+<p>Adds a new inotify filter for an object relative to this directory object.</p>
+<p>'filters<code>is a mask of different inotify events that need to be watched by the server for a specific file/directory.</code>path<code>may contain multiple segments, separated by &quot;/&quot; characters, and should never be empty; i.e., &quot;&quot; is an invalid path. Paths should not contain a leading &quot;/&quot;.</code>watch_descriptor<code>is client assigned value to identify a filter. Server shouldn't trust the client-assigned watch_descriptor. They should just send it back to the client in the socket. This value is not used by server, but it is returned back as part of InotifyEvent, to help the client correlate filters with events on these filters.</code>socket` is shared between different filter objects i.e every new filter will
+have a different server end of the socket and there will be a single client end per inotify
+instance on inotify init.
+The controller is per entry in the vnode so that we can remove the specific inotify filter
+when the controller is closed. We send error back through |controller| as an event.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>filters</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#InotifyWatchMask'>InotifyWatchMask</a></code>
+            </td>
+        </tr><tr>
+            <td><code>path</code></td>
+            <td>
+                <code>string[4096]</code>
+            </td>
+        </tr><tr>
+            <td><code>watch_descriptor</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr><tr>
+            <td><code>socket</code></td>
+            <td>
+                <code>handle&lt;socket&gt;</code>
+            </td>
+        </tr><tr>
+            <td><code>controller</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#Inotifier'>Inotifier</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
+
 ### Clone {#fuchsia.io/Directory.Clone}
 
 <p>Create another connection to the same remote object.</p>
@@ -570,10 +611,51 @@ Options must be zero; it is reserved.</p>
         </tr></table>
 
 ## DirectoryAdmin {#DirectoryAdmin}
-*Defined in [fuchsia.io/io.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io/io.fidl#642)*
+*Defined in [fuchsia.io/io.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io/io.fidl#663)*
 
 <p>DirectoryAdmin defines a directory which is capable of handling
 administrator tasks within the filesystem.</p>
+
+### AddInotifyFilter {#fuchsia.io/DirectoryAdmin.AddInotifyFilter}
+
+<p>Adds a new inotify filter for an object relative to this directory object.</p>
+<p>'filters<code>is a mask of different inotify events that need to be watched by the server for a specific file/directory.</code>path<code>may contain multiple segments, separated by &quot;/&quot; characters, and should never be empty; i.e., &quot;&quot; is an invalid path. Paths should not contain a leading &quot;/&quot;.</code>watch_descriptor<code>is client assigned value to identify a filter. Server shouldn't trust the client-assigned watch_descriptor. They should just send it back to the client in the socket. This value is not used by server, but it is returned back as part of InotifyEvent, to help the client correlate filters with events on these filters.</code>socket` is shared between different filter objects i.e every new filter will
+have a different server end of the socket and there will be a single client end per inotify
+instance on inotify init.
+The controller is per entry in the vnode so that we can remove the specific inotify filter
+when the controller is closed. We send error back through |controller| as an event.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>filters</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#InotifyWatchMask'>InotifyWatchMask</a></code>
+            </td>
+        </tr><tr>
+            <td><code>path</code></td>
+            <td>
+                <code>string[4096]</code>
+            </td>
+        </tr><tr>
+            <td><code>watch_descriptor</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr><tr>
+            <td><code>socket</code></td>
+            <td>
+                <code>handle&lt;socket&gt;</code>
+            </td>
+        </tr><tr>
+            <td><code>controller</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#Inotifier'>Inotifier</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
 
 ### Clone {#fuchsia.io/DirectoryAdmin.Clone}
 
@@ -2239,7 +2321,7 @@ connection that does not have the capability to read.</p>
 </table>
 
 ### FilesystemInfo {#FilesystemInfo}
-*Defined in [fuchsia.io/io.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io/io.fidl#611)*
+*Defined in [fuchsia.io/io.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io/io.fidl#632)*
 
 
 
@@ -2802,7 +2884,7 @@ This capacity is currently set somewhat arbitrarily.</p>
 </td>
         </tr>
     <tr id="MAX_FS_NAME_BUFFER">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io/io.fidl#608">MAX_FS_NAME_BUFFER</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io/io.fidl#629">MAX_FS_NAME_BUFFER</a></td>
             <td>
                     <code>32</code>
                 </td>
@@ -2882,7 +2964,7 @@ for a node type is to take 'mode', bitwise AND it with the
             <td></td>
         </tr>
     <tr id="MOUNT_CREATE_FLAG_REPLACE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io/io.fidl#606">MOUNT_CREATE_FLAG_REPLACE</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io/io.fidl#627">MOUNT_CREATE_FLAG_REPLACE</a></td>
             <td>
                     <code>1</code>
                 </td>

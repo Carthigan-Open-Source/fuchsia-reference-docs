@@ -10,6 +10,29 @@
 
 <p>Service for exposing state and events of devices, such as media buttons.</p>
 
+### RegisterListener {#fuchsia.ui.policy/DeviceListenerRegistry.RegisterListener}
+
+<p>Registers a listener to receive media button related events, such as
+changes from volume buttons and mute switches.
+On registration, the <code>listener</code> receives the last media button event that
+occured, if one exists, and all media button events going forward.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>listener</code></td>
+            <td>
+                <code><a class='link' href='#MediaButtonsListener'>MediaButtonsListener</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
 ### RegisterMediaButtonsListener {#fuchsia.ui.policy/DeviceListenerRegistry.RegisterMediaButtonsListener}
 
 <p>Registers a listener to receive media button related events, such as
@@ -67,11 +90,30 @@ acknowledgment returns. Non-compliance results in channel closure.</p>
     </table>
 
 ## MediaButtonsListener {#MediaButtonsListener}
-*Defined in [fuchsia.ui.policy/device_listener.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.policy/device_listener.fidl#20)*
+*Defined in [fuchsia.ui.policy/device_listener.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.policy/device_listener.fidl#29)*
 
 <p>A listener for media buttons events. <code>DeviceListenerRegistry.RegisterMediaButtonsListener</code>
 will consume this listener interface and call <code>OnMediaButtonsEvent</code> when the
 registered media buttons event occurs.</p>
+
+### OnEvent {#fuchsia.ui.policy/MediaButtonsListener.OnEvent}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>event</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.ui.input/'>fuchsia.ui.input</a>/<a class='link' href='../fuchsia.ui.input/#MediaButtonsEvent'>MediaButtonsEvent</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
 
 ### OnMediaButtonsEvent {#fuchsia.ui.policy/MediaButtonsListener.OnMediaButtonsEvent}
 
