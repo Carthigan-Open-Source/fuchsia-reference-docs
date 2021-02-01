@@ -1572,6 +1572,8 @@ toc:
     - heading: Constructors
     - title: Incoming
       path: /reference/dart/package-fuchsia_services_services/Incoming/Incoming.md
+    - title: Incoming.fromSvcPath
+      path: /reference/dart/package-fuchsia_services_services/Incoming/Incoming.fromSvcPath.md
     - title: Incoming.withDirectory
       path: /reference/dart/package-fuchsia_services_services/Incoming/Incoming.withDirectory.md
     - heading: Methods
