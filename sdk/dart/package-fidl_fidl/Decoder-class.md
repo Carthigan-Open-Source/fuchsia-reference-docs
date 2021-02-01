@@ -7,7 +7,7 @@
 
 ## Constructors
 
-[Decoder](../package-fidl_fidl/Decoder/Decoder.md) ([Message](../package-fidl_fidl/Message-class.md) message)
+[Decoder](../package-fidl_fidl/Decoder/Decoder.md) ([IncomingMessage](../package-fidl_fidl/IncomingMessage-class.md) message)
 
    
  

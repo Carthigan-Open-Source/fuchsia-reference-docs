@@ -6,7 +6,7 @@
 
 int ordinal
   
-
+_inherited_
 
 
 ## Implementation

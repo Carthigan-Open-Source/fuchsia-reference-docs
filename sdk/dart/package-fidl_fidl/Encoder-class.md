@@ -25,7 +25,7 @@ _read / write_
 The hash code for this object. [...](../package-fidl_fidl/Encoder/hashCode.md)  
 _read-only, inherited_
 
-##### [message](../package-fidl_fidl/Encoder/message.md) &#8594; [Message](../package-fidl_fidl/Message-class.md)
+##### [message](../package-fidl_fidl/Encoder/message.md) &#8594; [OutgoingMessage](../package-fidl_fidl/OutgoingMessage-class.md)
 
    
 _read-only_

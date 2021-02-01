@@ -6,7 +6,7 @@
 
 int txid
   
-
+_inherited_
 
 
 ## Implementation

@@ -3,7 +3,7 @@
 
     *<Null safety>*
 
-[MessageSink](../../package-fidl_fidl/MessageSink.md)? onResponse
+[IncomingMessageSink](../../package-fidl_fidl/IncomingMessageSink.md)? onResponse
   
 _read / write_
 
@@ -13,7 +13,7 @@ _read / write_
 ## Implementation
 
 ```dart
-MessageSink? onResponse
+IncomingMessageSink? onResponse
 
 
 ```

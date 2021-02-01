@@ -82,6 +82,10 @@ Listens for messages and dispatches them to an implementation of T.
 
  
 
+##### [IncomingMessage](../package-fidl_fidl/IncomingMessage-class.md)
+
+ 
+
 ##### [Int8Type](../package-fidl_fidl/Int8Type-class.md)
 
  
@@ -122,10 +126,6 @@ A channel over which messages from interface T can be received. [...](../package
 
  
 
-##### [Message](../package-fidl_fidl/Message-class.md)
-
- 
-
 ##### [MethodType](../package-fidl_fidl/MethodType-class.md)
 
  
@@ -151,6 +151,10 @@ A channel over which messages from interface T can be received. [...](../package
  
 
 ##### [NullableVectorType](../package-fidl_fidl/NullableVectorType-class.md)&lt;T, I extends Iterable&lt;T>>
+
+ 
+
+##### [OutgoingMessage](../package-fidl_fidl/OutgoingMessage-class.md)
 
  
 
@@ -318,12 +322,12 @@ payload bytes followed directly by handles.
 
 ## Functions
 
-##### [decodeMessage](../package-fidl_fidl/decodeMessage.md)&lt;T>([Message](../package-fidl_fidl/Message-class.md) message, int inlineSize, [MemberType](../package-fidl_fidl/MemberType-class.md) typ) T
+##### [decodeMessage](../package-fidl_fidl/decodeMessage.md)&lt;T>([IncomingMessage](../package-fidl_fidl/IncomingMessage-class.md) message, int inlineSize, [MemberType](../package-fidl_fidl/MemberType-class.md) typ) T
 
 Decodes a FIDL message that contains a single parameter.   
 
 
-##### [decodeMessageWithCallback](../package-fidl_fidl/decodeMessageWithCallback.md)&lt;A>([Message](../package-fidl_fidl/Message-class.md) message, int inlineSize, A f([Decoder](../package-fidl_fidl/Decoder-class.md) decoder)) A
+##### [decodeMessageWithCallback](../package-fidl_fidl/decodeMessageWithCallback.md)&lt;A>([IncomingMessage](../package-fidl_fidl/IncomingMessage-class.md) message, int inlineSize, A f([Decoder](../package-fidl_fidl/Decoder-class.md) decoder)) A
 
 Decodes a FIDL message with multiple parameters.  The callback parameter
 provides a decoder that is initialized on the provided Message, which
@@ -381,7 +385,12 @@ The different states that an <a href="../package-fidl_fidl/AsyncBinding-class.md
    
 
 
-##### [MessageSink](../package-fidl_fidl/MessageSink.md)([Message](../package-fidl_fidl/Message-class.md) message) void
+##### [IncomingMessageSink](../package-fidl_fidl/IncomingMessageSink.md)([IncomingMessage](../package-fidl_fidl/IncomingMessage-class.md) message) void
+
+   
+
+
+##### [OutgoingMessageSink](../package-fidl_fidl/OutgoingMessageSink.md)([OutgoingMessage](../package-fidl_fidl/OutgoingMessage-class.md) message) void
 
    
 

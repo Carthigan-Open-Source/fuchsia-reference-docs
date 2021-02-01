@@ -6,7 +6,7 @@
 
 void closeHandles
 ()
-
+_inherited_
 
 
 ## Implementation

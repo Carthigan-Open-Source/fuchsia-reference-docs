@@ -11,15 +11,15 @@ _inherited_
 
 <p>The hash code for this object.</p>
 <p>A hash code is a single integer which represents the state of the object
-that affects <a href="../../package-fidl_fidl/Message/operator_equals.md">operator ==</a> comparisons.</p>
+that affects <a href="../../package-fidl_fidl/IncomingMessage/operator_equals.md">operator ==</a> comparisons.</p>
 <p>All objects have hash codes.
 The default hash code represents only the identity of the object,
-the same way as the default <a href="../../package-fidl_fidl/Message/operator_equals.md">operator ==</a> implementation only considers objects
+the same way as the default <a href="../../package-fidl_fidl/IncomingMessage/operator_equals.md">operator ==</a> implementation only considers objects
 equal if they are identical (see <code>identityHashCode</code>).</p>
-<p>If <a href="../../package-fidl_fidl/Message/operator_equals.md">operator ==</a> is overridden to use the object state instead,
+<p>If <a href="../../package-fidl_fidl/IncomingMessage/operator_equals.md">operator ==</a> is overridden to use the object state instead,
 the hash code must also be changed to represent that state.</p>
 <p>Hash codes must be the same for objects that are equal to each other
-according to <a href="../../package-fidl_fidl/Message/operator_equals.md">operator ==</a>.
+according to <a href="../../package-fidl_fidl/IncomingMessage/operator_equals.md">operator ==</a>.
 The hash code of an object should only change if the object changes
 in a way that affects equality.
 There are no further requirements for the hash codes.
@@ -29,8 +29,8 @@ and there are no distribution guarantees.</p>
 it is even technically allowed that all instances have the same hash code,
 but if clashes happen too often, it may reduce the efficiency of hash-based
 data structures like <code>HashSet</code> or <code>HashMap</code>.</p>
-<p>If a subclass overrides <a href="../../package-fidl_fidl/Message/hashCode.md">hashCode</a>, it should override the
-<a href="../../package-fidl_fidl/Message/operator_equals.md">operator ==</a> operator as well to maintain consistency.</p>
+<p>If a subclass overrides <a href="../../package-fidl_fidl/IncomingMessage/hashCode.md">hashCode</a>, it should override the
+<a href="../../package-fidl_fidl/IncomingMessage/operator_equals.md">operator ==</a> operator as well to maintain consistency.</p>
 
 ## Implementation
 

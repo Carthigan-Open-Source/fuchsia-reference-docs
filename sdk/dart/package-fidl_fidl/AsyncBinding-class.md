@@ -84,7 +84,7 @@ Binds the given implementation to the given interface request. [...](../package-
 Close the bound channel. [...](../package-fidl_fidl/AsyncBinding/close.md)  
 
 
-##### [handleMessage](../package-fidl_fidl/AsyncBinding/handleMessage.md)([Message](../package-fidl_fidl/Message-class.md) message, [MessageSink](../package-fidl_fidl/MessageSink.md) respond) void
+##### [handleMessage](../package-fidl_fidl/AsyncBinding/handleMessage.md)([IncomingMessage](../package-fidl_fidl/IncomingMessage-class.md) message, [OutgoingMessageSink](../package-fidl_fidl/OutgoingMessageSink.md) respond) void
 
 Decodes the given message and dispatches the decoded message to <a href="../package-fidl_fidl/AsyncBinding/impl.md">impl</a>. [...](../package-fidl_fidl/AsyncBinding/handleMessage.md)  
 _@protected_
@@ -94,7 +94,7 @@ _@protected_
 Invoked when a non-existent method or property is accessed. [...](../package-fidl_fidl/AsyncBinding/noSuchMethod.md)  
 _inherited_
 
-##### [sendMessage](../package-fidl_fidl/AsyncBinding/sendMessage.md)([Message](../package-fidl_fidl/Message-class.md) response) void
+##### [sendMessage](../package-fidl_fidl/AsyncBinding/sendMessage.md)([OutgoingMessage](../package-fidl_fidl/OutgoingMessage-class.md) response) void
 
 Sends the given message over the bound channel. [...](../package-fidl_fidl/AsyncBinding/sendMessage.md)  
 

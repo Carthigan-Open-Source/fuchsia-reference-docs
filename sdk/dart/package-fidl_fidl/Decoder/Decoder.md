@@ -5,13 +5,13 @@
 
 
 
-Decoder([Message](../../package-fidl_fidl/Message-class.md) message)
+Decoder([IncomingMessage](../../package-fidl_fidl/IncomingMessage-class.md) message)
 
 
 ## Implementation
 
 ```dart
-Decoder(Message message)
+Decoder(IncomingMessage message)
     : data = message.data,
       handles = message.handles;
 ```

@@ -6,7 +6,7 @@
 
 int magic
   
-
+_inherited_
 
 
 ## Implementation

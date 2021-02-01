@@ -1,0 +1,102 @@
+
+# IncomingMessage class
+
+    *<Null safety>*
+
+
+
+## Constructors
+
+[IncomingMessage](../package-fidl_fidl/IncomingMessage/IncomingMessage.md) (dynamic data, dynamic handles)
+
+   
+ 
+
+[IncomingMessage.fromOutgoingMessage](../package-fidl_fidl/IncomingMessage/IncomingMessage.fromOutgoingMessage.md) ([OutgoingMessage](../package-fidl_fidl/OutgoingMessage-class.md) outgoingMessage)
+
+   
+ 
+
+[IncomingMessage.fromReadResult](../package-fidl_fidl/IncomingMessage/IncomingMessage.fromReadResult.md) ([ReadResult](../zircon/ReadResult-class.md) result)
+
+   
+ 
+
+
+## Properties
+
+##### [data](../package-fidl_fidl/IncomingMessage/data.md) &#8594; ByteData
+
+   
+_final, inherited_
+
+##### [handles](../package-fidl_fidl/IncomingMessage/handles.md) &#8594; List&lt;[Handle](../zircon/Handle-class.md)>
+
+   
+_final, inherited_
+
+##### [hashCode](../package-fidl_fidl/IncomingMessage/hashCode.md) &#8594; int
+
+The hash code for this object. [...](../package-fidl_fidl/IncomingMessage/hashCode.md)  
+_read-only, inherited_
+
+##### [magic](../package-fidl_fidl/IncomingMessage/magic.md) &#8594; int
+
+   
+_read-only, inherited_
+
+##### [ordinal](../package-fidl_fidl/IncomingMessage/ordinal.md) &#8594; int
+
+   
+_read-only, inherited_
+
+##### [runtimeType](../package-fidl_fidl/IncomingMessage/runtimeType.md) &#8594; Type
+
+A representation of the runtime type of the object.   
+_read-only, inherited_
+
+##### [txid](../package-fidl_fidl/IncomingMessage/txid.md) &#8594; int
+
+   
+_read-only, inherited_
+
+
+## Methods
+
+##### [closeHandles](../package-fidl_fidl/IncomingMessage/closeHandles.md)() void
+
+   
+_inherited_
+
+##### [hexDump](../package-fidl_fidl/IncomingMessage/hexDump.md)() void
+
+   
+_inherited_
+
+##### [isCompatible](../package-fidl_fidl/IncomingMessage/isCompatible.md)() bool
+
+   
+_inherited_
+
+##### [noSuchMethod](../package-fidl_fidl/IncomingMessage/noSuchMethod.md)(Invocation invocation) dynamic
+
+Invoked when a non-existent method or property is accessed. [...](../package-fidl_fidl/IncomingMessage/noSuchMethod.md)  
+_inherited_
+
+##### [toString](../package-fidl_fidl/IncomingMessage/toString.md)() String
+
+Returns a string representation of this object.   
+_inherited_
+
+
+## Operators
+
+##### [operator ==](../package-fidl_fidl/IncomingMessage/operator_equals.md)(Object other) bool
+
+The equality operator. [...](../package-fidl_fidl/IncomingMessage/operator_equals.md)  
+_inherited_
+
+
+
+
+

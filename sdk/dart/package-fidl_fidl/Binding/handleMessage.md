@@ -6,7 +6,7 @@
 - @protected
 
 void handleMessage
-([Message](../../package-fidl_fidl/Message-class.md) message, [MessageSink](../../package-fidl_fidl/MessageSink.md) respond)
+([IncomingMessage](../../package-fidl_fidl/IncomingMessage-class.md) message, [OutgoingMessageSink](../../package-fidl_fidl/OutgoingMessageSink.md) respond)
 _@protected_
 
 <p>Decodes the given message and dispatches the decoded message to <a href="../../package-fidl_fidl/Binding/impl.md">impl</a>.</p>
@@ -17,7 +17,7 @@ bound channel.</p>
 
 ```dart
 @protected
-void handleMessage(Message message, MessageSink respond);
+void handleMessage(IncomingMessage message, OutgoingMessageSink respond);
 ```
 
 

@@ -5,7 +5,7 @@
 
 
 void sendMessage
-([Message](../../package-fidl_fidl/Message-class.md) message)
+([OutgoingMessage](../../package-fidl_fidl/OutgoingMessage-class.md) message)
 
 
 <p>Sends the given messages over the bound channel.</p>
@@ -14,7 +14,7 @@ void sendMessage
 ## Implementation
 
 ```dart
-void sendMessage(Message message) {
+void sendMessage(OutgoingMessage message) {
   if (!_reader.isBound) {
     proxyError(FidlStateException(
         'AsyncProxyController<${$interfaceName}> is closed.'));

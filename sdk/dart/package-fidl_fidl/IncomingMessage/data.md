@@ -5,7 +5,7 @@
 
 ByteData data
   
-_final_
+_final, inherited_
 
 
 ## Implementation
