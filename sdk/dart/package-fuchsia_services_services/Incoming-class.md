@@ -33,6 +33,12 @@ Initializes <a href="../package-fuchsia_services_services/Incoming-class.md">Inc
 to bind to a launched component's services.   
  
 
+[Incoming.fromSvcPath](../package-fuchsia_services_services/Incoming/Incoming.fromSvcPath.md) ()
+
+Initializes <a href="../package-fuchsia_services_services/Incoming-class.md">Incoming</a> with a <code>Directory</code> that is bound to <code>/svc</code> of this
+component. [...](../package-fuchsia_services_services/Incoming/Incoming.fromSvcPath.md)  
+ _factory_
+
 [Incoming.withDirectory](../package-fuchsia_services_services/Incoming/Incoming.withDirectory.md) (dynamic _dirProxy)
 
 Initializes <a href="../package-fuchsia_services_services/Incoming-class.md">Incoming</a> with a <code>Directory</code> that should be bound to <code>/svc</code>
