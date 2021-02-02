@@ -5,7 +5,7 @@
 
 
 void sendMessageWithResponse
-([Message](../../package-fidl_fidl/Message-class.md) message, Completer completer)
+([OutgoingMessage](../../package-fidl_fidl/OutgoingMessage-class.md) message, Completer completer)
 
 
 <p>Sends the given messages over the bound channel and registers a Completer
@@ -15,7 +15,8 @@ to handle the response.</p>
 ## Implementation
 
 ```dart
-void sendMessageWithResponse(Message message, Completer<dynamic> completer) {
+void sendMessageWithResponse(
+    OutgoingMessage message, Completer<dynamic> completer) {
   if (!_reader.isBound) {
     proxyError(FidlStateException(
         'AsyncProxyController<${$interfaceName}> is closed.'));

@@ -6,7 +6,7 @@
 
 bool isCompatible
 ()
-
+_inherited_
 
 
 ## Implementation

@@ -7,7 +7,7 @@
 
 String toString
 ()
-_override_
+_inherited_
 
 <p>Returns a string representation of this object.</p>
 

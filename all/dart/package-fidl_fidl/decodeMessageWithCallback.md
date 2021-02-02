@@ -5,7 +5,7 @@
 
 
 A decodeMessageWithCallback
-&lt;A>([Message](../package-fidl_fidl/Message-class.md) message, int inlineSize, A f([Decoder](../package-fidl_fidl/Decoder-class.md) decoder))
+&lt;A>([IncomingMessage](../package-fidl_fidl/IncomingMessage-class.md) message, int inlineSize, A f([Decoder](../package-fidl_fidl/Decoder-class.md) decoder))
 
 <p>Decodes a FIDL message with multiple parameters.  The callback parameter
 provides a decoder that is initialized on the provided Message, which
@@ -22,7 +22,7 @@ these multiple values into a bespoke, properly typed class.</fidltype></p>
 
 ```dart
 A decodeMessageWithCallback<A>(
-    Message message, int inlineSize, A Function(Decoder decoder) f) {
+    IncomingMessage message, int inlineSize, A Function(Decoder decoder) f) {
   final Decoder decoder = Decoder(message)
     ..claimMemory(kMessageHeaderSize + inlineSize);
   A out = f(decoder);

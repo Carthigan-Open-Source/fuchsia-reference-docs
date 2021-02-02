@@ -5,14 +5,14 @@
 
 
 T decodeMessage
-&lt;T>([Message](../package-fidl_fidl/Message-class.md) message, int inlineSize, [MemberType](../package-fidl_fidl/MemberType-class.md) typ)
+&lt;T>([IncomingMessage](../package-fidl_fidl/IncomingMessage-class.md) message, int inlineSize, [MemberType](../package-fidl_fidl/MemberType-class.md) typ)
 
 <p>Decodes a FIDL message that contains a single parameter.</p>
 
 ## Implementation
 
 ```dart
-T decodeMessage<T>(Message message, int inlineSize, MemberType typ) {
+T decodeMessage<T>(IncomingMessage message, int inlineSize, MemberType typ) {
   final Decoder decoder = Decoder(message)
     ..claimMemory(kMessageHeaderSize + inlineSize);
   T decoded = typ.decode(decoder, kMessageHeaderSize);

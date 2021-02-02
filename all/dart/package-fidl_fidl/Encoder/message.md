@@ -4,7 +4,7 @@
     *<Null safety>*
 
 
-[Message](../../package-fidl_fidl/Message-class.md) message
+[OutgoingMessage](../../package-fidl_fidl/OutgoingMessage-class.md) message
   
 
 
@@ -12,9 +12,9 @@
 ## Implementation
 
 ```dart
-Message get message {
+OutgoingMessage get message {
   final ByteData trimmed = ByteData.view(data.buffer, 0, _extent);
-  return Message(trimmed, _handles);
+  return OutgoingMessage(trimmed, _handles);
 }
 ```
 

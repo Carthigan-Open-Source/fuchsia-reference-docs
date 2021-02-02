@@ -6,7 +6,7 @@
 
 void hexDump
 ()
-
+_inherited_
 
 
 ## Implementation

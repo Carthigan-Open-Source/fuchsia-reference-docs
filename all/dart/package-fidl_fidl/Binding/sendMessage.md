@@ -5,7 +5,7 @@
 
 
 void sendMessage
-([Message](../../package-fidl_fidl/Message-class.md) response)
+([OutgoingMessage](../../package-fidl_fidl/OutgoingMessage-class.md) response)
 
 
 <p>Sends the given message over the bound channel.</p>
@@ -15,7 +15,7 @@ the message itself is discarded.</p>
 ## Implementation
 
 ```dart
-void sendMessage(Message response) {
+void sendMessage(OutgoingMessage response) {
   if (!_reader.isBound) {
     response.closeHandles();
     return;

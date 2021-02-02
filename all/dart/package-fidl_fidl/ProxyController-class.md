@@ -70,7 +70,7 @@ _read / write_
 Called when the channel underneath closes.   
 _read / write_
 
-##### [onResponse](../package-fidl_fidl/ProxyController/onResponse.md) &#8596; [MessageSink](../package-fidl_fidl/MessageSink.md)?
+##### [onResponse](../package-fidl_fidl/ProxyController/onResponse.md) &#8596; [IncomingMessageSink](../package-fidl_fidl/IncomingMessageSink.md)?
 
 Called whenever this object receives a response on a bound channel. [...](../package-fidl_fidl/ProxyController/onResponse.md)  
 _read / write_
@@ -118,12 +118,12 @@ Complete the <a href="../package-fidl_fidl/ProxyController/error.md">error</a> f
 Creates an interface request whose peer is bound to this interface proxy. [...](../package-fidl_fidl/ProxyController/request.md)  
 
 
-##### [sendMessage](../package-fidl_fidl/ProxyController/sendMessage.md)([Message](../package-fidl_fidl/Message-class.md) message) void
+##### [sendMessage](../package-fidl_fidl/ProxyController/sendMessage.md)([OutgoingMessage](../package-fidl_fidl/OutgoingMessage-class.md) message) void
 
 Sends the given messages over the bound channel. [...](../package-fidl_fidl/ProxyController/sendMessage.md)  
 
 
-##### [sendMessageWithResponse](../package-fidl_fidl/ProxyController/sendMessageWithResponse.md)([Message](../package-fidl_fidl/Message-class.md) message, Function callback) void
+##### [sendMessageWithResponse](../package-fidl_fidl/ProxyController/sendMessageWithResponse.md)([OutgoingMessage](../package-fidl_fidl/OutgoingMessage-class.md) message, Function callback) void
 
 Sends the given messages over the bound channel and registers a callback
 to handle the response. [...](../package-fidl_fidl/ProxyController/sendMessageWithResponse.md)  

@@ -600,6 +600,44 @@ toc:
       path: /reference/dart/package-fidl_fidl/HandleType/objectType.md
     - title: rights
       path: /reference/dart/package-fidl_fidl/HandleType/rights.md
+  - title: IncomingMessage
+    path: /reference/dart/package-fidl_fidl/IncomingMessage-class.md
+    section:
+    - heading: Constructors
+    - title: IncomingMessage
+      path: /reference/dart/package-fidl_fidl/IncomingMessage/IncomingMessage.md
+    - title: IncomingMessage.fromOutgoingMessage
+      path: /reference/dart/package-fidl_fidl/IncomingMessage/IncomingMessage.fromOutgoingMessage.md
+    - title: IncomingMessage.fromReadResult
+      path: /reference/dart/package-fidl_fidl/IncomingMessage/IncomingMessage.fromReadResult.md
+    - heading: Methods
+    - title: closeHandles
+      path: /reference/dart/package-fidl_fidl/IncomingMessage/closeHandles.md
+    - title: hexDump
+      path: /reference/dart/package-fidl_fidl/IncomingMessage/hexDump.md
+    - title: isCompatible
+      path: /reference/dart/package-fidl_fidl/IncomingMessage/isCompatible.md
+    - title: noSuchMethod
+      path: /reference/dart/package-fidl_fidl/IncomingMessage/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/package-fidl_fidl/IncomingMessage/operator_equals.md
+    - title: toString
+      path: /reference/dart/package-fidl_fidl/IncomingMessage/toString.md
+    - heading: Properties
+    - title: data
+      path: /reference/dart/package-fidl_fidl/IncomingMessage/data.md
+    - title: handles
+      path: /reference/dart/package-fidl_fidl/IncomingMessage/handles.md
+    - title: hashCode
+      path: /reference/dart/package-fidl_fidl/IncomingMessage/hashCode.md
+    - title: magic
+      path: /reference/dart/package-fidl_fidl/IncomingMessage/magic.md
+    - title: ordinal
+      path: /reference/dart/package-fidl_fidl/IncomingMessage/ordinal.md
+    - title: runtimeType
+      path: /reference/dart/package-fidl_fidl/IncomingMessage/runtimeType.md
+    - title: txid
+      path: /reference/dart/package-fidl_fidl/IncomingMessage/txid.md
   - title: Int16Type
     path: /reference/dart/package-fidl_fidl/Int16Type-class.md
     section:
@@ -782,42 +820,6 @@ toc:
       path: /reference/dart/package-fidl_fidl/MemberType/runtimeType.md
     - title: type
       path: /reference/dart/package-fidl_fidl/MemberType/type.md
-  - title: Message
-    path: /reference/dart/package-fidl_fidl/Message-class.md
-    section:
-    - heading: Constructors
-    - title: Message
-      path: /reference/dart/package-fidl_fidl/Message/Message.md
-    - title: Message.fromReadResult
-      path: /reference/dart/package-fidl_fidl/Message/Message.fromReadResult.md
-    - heading: Methods
-    - title: closeHandles
-      path: /reference/dart/package-fidl_fidl/Message/closeHandles.md
-    - title: hexDump
-      path: /reference/dart/package-fidl_fidl/Message/hexDump.md
-    - title: isCompatible
-      path: /reference/dart/package-fidl_fidl/Message/isCompatible.md
-    - title: noSuchMethod
-      path: /reference/dart/package-fidl_fidl/Message/noSuchMethod.md
-    - title: operator ==
-      path: /reference/dart/package-fidl_fidl/Message/operator_equals.md
-    - title: toString
-      path: /reference/dart/package-fidl_fidl/Message/toString.md
-    - heading: Properties
-    - title: data
-      path: /reference/dart/package-fidl_fidl/Message/data.md
-    - title: handles
-      path: /reference/dart/package-fidl_fidl/Message/handles.md
-    - title: hashCode
-      path: /reference/dart/package-fidl_fidl/Message/hashCode.md
-    - title: magic
-      path: /reference/dart/package-fidl_fidl/Message/magic.md
-    - title: ordinal
-      path: /reference/dart/package-fidl_fidl/Message/ordinal.md
-    - title: runtimeType
-      path: /reference/dart/package-fidl_fidl/Message/runtimeType.md
-    - title: txid
-      path: /reference/dart/package-fidl_fidl/Message/txid.md
   - title: MethodException
     path: /reference/dart/package-fidl_fidl/MethodException-class.md
     section:
@@ -957,6 +959,40 @@ toc:
       path: /reference/dart/package-fidl_fidl/NullableVectorType/element.md
     - title: maybeElementCount
       path: /reference/dart/package-fidl_fidl/NullableVectorType/maybeElementCount.md
+  - title: OutgoingMessage
+    path: /reference/dart/package-fidl_fidl/OutgoingMessage-class.md
+    section:
+    - heading: Constructors
+    - title: OutgoingMessage
+      path: /reference/dart/package-fidl_fidl/OutgoingMessage/OutgoingMessage.md
+    - heading: Methods
+    - title: closeHandles
+      path: /reference/dart/package-fidl_fidl/OutgoingMessage/closeHandles.md
+    - title: hexDump
+      path: /reference/dart/package-fidl_fidl/OutgoingMessage/hexDump.md
+    - title: isCompatible
+      path: /reference/dart/package-fidl_fidl/OutgoingMessage/isCompatible.md
+    - title: noSuchMethod
+      path: /reference/dart/package-fidl_fidl/OutgoingMessage/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/package-fidl_fidl/OutgoingMessage/operator_equals.md
+    - title: toString
+      path: /reference/dart/package-fidl_fidl/OutgoingMessage/toString.md
+    - heading: Properties
+    - title: data
+      path: /reference/dart/package-fidl_fidl/OutgoingMessage/data.md
+    - title: handles
+      path: /reference/dart/package-fidl_fidl/OutgoingMessage/handles.md
+    - title: hashCode
+      path: /reference/dart/package-fidl_fidl/OutgoingMessage/hashCode.md
+    - title: magic
+      path: /reference/dart/package-fidl_fidl/OutgoingMessage/magic.md
+    - title: ordinal
+      path: /reference/dart/package-fidl_fidl/OutgoingMessage/ordinal.md
+    - title: runtimeType
+      path: /reference/dart/package-fidl_fidl/OutgoingMessage/runtimeType.md
+    - title: txid
+      path: /reference/dart/package-fidl_fidl/OutgoingMessage/txid.md
   - title: PointerType
     path: /reference/dart/package-fidl_fidl/PointerType-class.md
     section:
@@ -1484,8 +1520,10 @@ toc:
     path: /reference/dart/package-fidl_fidl/EnumFactory.md
   - title: EpitaphHandler
     path: /reference/dart/package-fidl_fidl/EpitaphHandler.md
-  - title: MessageSink
-    path: /reference/dart/package-fidl_fidl/MessageSink.md
+  - title: IncomingMessageSink
+    path: /reference/dart/package-fidl_fidl/IncomingMessageSink.md
+  - title: OutgoingMessageSink
+    path: /reference/dart/package-fidl_fidl/OutgoingMessageSink.md
   - title: StructDecode
     path: /reference/dart/package-fidl_fidl/StructDecode.md
   - title: TableFactory

@@ -10,7 +10,7 @@ dynamic noSuchMethod
 _inherited_
 
 <p>Invoked when a non-existent method or property is accessed.</p>
-<p>Classes can override <a href="../../package-fidl_fidl/Message/noSuchMethod.md">noSuchMethod</a> to provide custom behavior.</p>
+<p>Classes can override <a href="../../package-fidl_fidl/OutgoingMessage/noSuchMethod.md">noSuchMethod</a> to provide custom behavior.</p>
 <p>If a value is returned, it becomes the result of the original invocation.</p>
 <p>The default behavior is to throw a <code>NoSuchMethodError</code>.</p>
 

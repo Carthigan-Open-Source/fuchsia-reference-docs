@@ -5,7 +5,7 @@
 
 
 void sendMessageWithResponse
-([Message](../../package-fidl_fidl/Message-class.md) message, Function callback)
+([OutgoingMessage](../../package-fidl_fidl/OutgoingMessage-class.md) message, Function callback)
 
 
 <p>Sends the given messages over the bound channel and registers a callback
@@ -15,7 +15,7 @@ to handle the response.</p>
 ## Implementation
 
 ```dart
-void sendMessageWithResponse(Message message, Function callback) {
+void sendMessageWithResponse(OutgoingMessage message, Function callback) {
   if (!_reader.isBound) {
     proxyError('The sender is closed.');
     return;
