@@ -1159,7 +1159,7 @@ or it is explicitly destroyed.</p>
 ### EnvironmentExtends {#EnvironmentExtends}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.sys2/environment_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/environment_decl.fidl#42)*
+*Defined in [fuchsia.sys2/environment_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/environment_decl.fidl#43)*
 
 <p>Specifies how a declared environment's initial set of properties are assigned.</p>
 
@@ -1634,7 +1634,7 @@ rights in order to run the resolved component.</p>
 ### ComponentDecl {#ComponentDecl}
 
 
-*Defined in [fuchsia.sys2/component_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/component_decl.fidl#14)*
+*Defined in [fuchsia.sys2/component_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/component_decl.fidl#12)*
 
 <p>A component declaration.</p>
 <p>This information is typically encoded in the component manifest (.cm file)
@@ -1648,29 +1648,10 @@ those that don't.</p>
             <td>1</td>
             <td><code>program</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.data/'>fuchsia.data</a>/<a class='link' href='../fuchsia.data/#Dictionary'>Dictionary</a></code>
+                <code><a class='link' href='#ProgramDecl'>ProgramDecl</a></code>
             </td>
-            <td><p>Information about the program to run when the component is executed.</p>
-<p>The component manager provides the contents of this dictionary to the
-component runner when executing the program. Each component runner can
-freely define the contents of this dictionary as needed.</p>
-<p>The system's default runner understands the following entries:</p>
-<ul>
-<li>
-<p>&quot;binary&quot;: string
-The path of the executable relative to the root of the package.
-Typically an ELF binary.</p>
-</li>
-<li>
-<p>&quot;args&quot;: vector of strings
-The command-line arguments to provide to the executable at runtime.</p>
-</li>
-<li>
-<p>&quot;env&quot;: dictionary of strings
-The environment variables to provide to the executable at runtime.</p>
-</li>
-</ul>
-<p>Other runners may define different entries.</p>
+            <td><p>Information about the program to run when the component is executed.
+Omitted for non-executable components.</p>
 </td>
         </tr><tr id="ComponentDecl.uses">
             <td>2</td>
@@ -1753,7 +1734,7 @@ runtime.</p>
 ### DebugProtocolRegistration {#DebugProtocolRegistration}
 
 
-*Defined in [fuchsia.sys2/environment_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/environment_decl.fidl#91)*
+*Defined in [fuchsia.sys2/environment_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/environment_decl.fidl#92)*
 
 <p>Registers a protocol in the environment as a debug capability. This makes
 it available to any component in the environment that uses it with
@@ -1931,9 +1912,10 @@ is delegated to the parent environment, if this environment <code>extends</code>
                 <code>vector&lt;<a class='link' href='#DebugRegistration'>DebugRegistration</a>&gt;</code>
             </td>
             <td><p>Expose capabilties to debug section when component manager allows it.</p>
-<p>These capabilities are accessible to any component in the environment with a <code>use</code> declaration with <code>source == debug</code>.
-Only capabilities intended to support development should be declared here, and they are only allowed if explicitly
-included in the component manager allowlist.</p>
+<p>These capabilities are accessible to any component in the environment
+with a <code>use</code> declaration with <code>source == debug</code>.  Only capabilities
+intended to support development should be declared here, and they are
+only allowed if explicitly included in the component manager allowlist.</p>
 </td>
         </tr><tr id="EnvironmentDecl.stop_timeout_ms">
             <td>6</td>
@@ -2803,6 +2785,44 @@ storage offered by the component itself.</p>
 </td>
         </tr></table>
 
+### ProgramDecl {#ProgramDecl}
+
+
+*Defined in [fuchsia.sys2/program_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/program_decl.fidl#17)*
+
+<p>A program declaration.</p>
+<p>This declaration is set by executable components to designate the runner to
+use and pass runner-specific program information to it.</p>
+<p>To learn more about runners, see:
+https://fuchsia.dev/fuchsia-src/glossary#runner</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="ProgramDecl.runner">
+            <td>1</td>
+            <td><code>runner</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
+            </td>
+            <td><p>The name of the runner to use to run the component. Must match a
+<code>RunnerRegistration</code> in the component's environment.</p>
+<p>This may be absent if a <code>UseRunnerDecl</code> is set instead.</p>
+</td>
+        </tr><tr id="ProgramDecl.info">
+            <td>2</td>
+            <td><code>info</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.data/'>fuchsia.data</a>/<a class='link' href='../fuchsia.data/#Dictionary'>Dictionary</a></code>
+            </td>
+            <td><p>Information about the program to run when the component is executed. The
+component manager provides the contents of this dictionary to the runner
+when executing this program.</p>
+<p>For instance, this might contain a path to the program's executable
+image, or program arguments.</p>
+</td>
+        </tr></table>
+
 ### ProtocolDecl {#ProtocolDecl}
 
 
@@ -2891,7 +2911,7 @@ contain only the following characters: [a-z0-9-_.].</p>
 ### ResolverRegistration {#ResolverRegistration}
 
 
-*Defined in [fuchsia.sys2/environment_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/environment_decl.fidl#65)*
+*Defined in [fuchsia.sys2/environment_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/environment_decl.fidl#66)*
 
 <p>A mapping of URL scheme to resolver name.</p>
 
@@ -2968,7 +2988,7 @@ Must be <code>parent</code>, <code>self</code>, or <code>child</code>.</p>
 ### RunnerRegistration {#RunnerRegistration}
 
 
-*Defined in [fuchsia.sys2/environment_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/environment_decl.fidl#51)*
+*Defined in [fuchsia.sys2/environment_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/environment_decl.fidl#52)*
 
 <p>A repository of the runners available in an environment.</p>
 
@@ -3182,10 +3202,9 @@ storage.</p>
 ### UseDirectoryDecl {#UseDirectoryDecl}
 
 
-*Defined in [fuchsia.sys2/use_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/use_decl.fidl#67)*
+*Defined in [fuchsia.sys2/use_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/use_decl.fidl#63)*
 
-<p>Declares a directory used by a component, which was offered to the
-component's environment.</p>
+<p>Declares a directory used by a component, which was offered to it.</p>
 
 
 <table>
@@ -3239,9 +3258,9 @@ namespace.</p>
 ### UseEventDecl {#UseEventDecl}
 
 
-*Defined in [fuchsia.sys2/use_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/use_decl.fidl#112)*
+*Defined in [fuchsia.sys2/use_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/use_decl.fidl#107)*
 
-<p>Declares an event used by a component.</p>
+<p>Declares an event used by a component, which was offered to it.</p>
 
 
 <table>
@@ -3292,7 +3311,7 @@ for some events.</p>
 ### UseEventStreamDecl {#UseEventStreamDecl}
 
 
-*Defined in [fuchsia.sys2/use_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/use_decl.fidl#131)*
+*Defined in [fuchsia.sys2/use_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/use_decl.fidl#126)*
 
 <p>Declares a static EventStream used by a component.</p>
 
@@ -3322,10 +3341,9 @@ Note: This vector must be non-empty.</p>
 ### UseProtocolDecl {#UseProtocolDecl}
 
 
-*Defined in [fuchsia.sys2/use_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/use_decl.fidl#49)*
+*Defined in [fuchsia.sys2/use_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/use_decl.fidl#46)*
 
-<p>Declares a protocol used by a component, which was offered to the
-component's environment.</p>
+<p>Declares a protocol used by a component, which was offered to it.</p>
 <p>A protocol is a service with a single instance, provided by a single FIDL
 protocol.</p>
 
@@ -3365,10 +3383,9 @@ namespace.</p>
 ### UseRunnerDecl {#UseRunnerDecl}
 
 
-*Defined in [fuchsia.sys2/use_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/use_decl.fidl#105)*
+*Defined in [fuchsia.sys2/use_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/use_decl.fidl#100)*
 
-<p>Declares a runner used by a component, which was offered to the component's
-environment.</p>
+<p>Declares a runner used by a component, which was present in its environment.</p>
 
 
 <table>
@@ -3387,10 +3404,9 @@ realm.</p>
 ### UseServiceDecl {#UseServiceDecl}
 
 
-*Defined in [fuchsia.sys2/use_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/use_decl.fidl#28)*
+*Defined in [fuchsia.sys2/use_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/use_decl.fidl#26)*
 
-<p>Declares a service used by a component, which was offered to the component's
-environment.</p>
+<p>Declares a service used by a component, which was offered to it.</p>
 <p>To learn more about services, see:
 https://fuchsia.dev/fuchsia-src/glossary#service</p>
 
@@ -3430,10 +3446,9 @@ namespace.</p>
 ### UseStorageDecl {#UseStorageDecl}
 
 
-*Defined in [fuchsia.sys2/use_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/use_decl.fidl#91)*
+*Defined in [fuchsia.sys2/use_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/use_decl.fidl#86)*
 
-<p>Declares storage used by a component, which was offered to the component's
-environment.</p>
+<p>Declares storage used by a component, which was offered to it.</p>
 
 
 <table>
@@ -3568,7 +3583,7 @@ realm.</p>
         </tr></table>
 
 ### DebugRegistration {#DebugRegistration}
-*Defined in [fuchsia.sys2/environment_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/environment_decl.fidl#81)*
+*Defined in [fuchsia.sys2/environment_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/environment_decl.fidl#82)*
 
 <p>Declares a capability registered in the debug section of an environment.</p>
 
@@ -4060,10 +4075,9 @@ number of nanoseconds since the system was powered on.</p>
         </tr></table>
 
 ### UseDecl {#UseDecl}
-*Defined in [fuchsia.sys2/use_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/use_decl.fidl#13)*
+*Defined in [fuchsia.sys2/use_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/use_decl.fidl#12)*
 
-<p>Declares a capability used by a component, which was offered to the
-component's environment.</p>
+<p>Declares a capability used by a component, which was offered to it.</p>
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="UseDecl.service">
