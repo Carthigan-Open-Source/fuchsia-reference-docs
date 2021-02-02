@@ -16,6 +16,22 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="banjo.examples.example0/index">banjo.examples.example0</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="banjo.examples.example1/index">banjo.examples.example1</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="banjo.examples.example2/index">banjo.examples.example2</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="banjo.examples.example3/index">banjo.examples.example3</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="benchmarkfidl/index">benchmarkfidl</a></td>
     <td></td>
 </tr>

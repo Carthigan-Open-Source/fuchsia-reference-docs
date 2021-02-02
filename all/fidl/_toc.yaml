@@ -7,6 +7,14 @@ toc:
     path: /reference/fidl/banjo.examples.constants
   - title: banjo.examples.enums
     path: /reference/fidl/banjo.examples.enums
+  - title: banjo.examples.example0
+    path: /reference/fidl/banjo.examples.example0
+  - title: banjo.examples.example1
+    path: /reference/fidl/banjo.examples.example1
+  - title: banjo.examples.example2
+    path: /reference/fidl/banjo.examples.example2
+  - title: banjo.examples.example3
+    path: /reference/fidl/banjo.examples.example3
   - title: benchmarkfidl
     path: /reference/fidl/benchmarkfidl
   - title: benchmarkfidlboolarray
