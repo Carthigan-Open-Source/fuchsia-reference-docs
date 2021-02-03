@@ -811,6 +811,8 @@ toc:
     path: /reference/fidl/fuchsia.session
   - title: fuchsia.session.examples
     path: /reference/fidl/fuchsia.session.examples
+  - title: fuchsia.sessionmanager
+    path: /reference/fidl/fuchsia.sessionmanager
   - title: fuchsia.settings
     path: /reference/fidl/fuchsia.settings
   - title: fuchsia.settings.policy
