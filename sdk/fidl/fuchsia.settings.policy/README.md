@@ -183,62 +183,16 @@ be active for a single property.</p>
             <td><code>2</code></td>
             <td><p>Limits the minimum value of an audio stream to a certain level.</p>
 </td>
-        </tr><tr id="Transform.MUTE">
-            <td><code>MUTE</code></td>
-            <td><code>3</code></td>
-            <td><p>Locks the mute state of an audio stream. Any changes to the mute state
-in Set calls to fuchsia.settings.Audio will be ignored, but the call
-itself will not rejected.</p>
-</td>
-        </tr><tr id="Transform.DISABLE">
-            <td><code>DISABLE</code></td>
-            <td><code>4</code></td>
-            <td><p>Disables modifying a given audio stream entirely, rejecting all Set
-calls to fuchsia.settings.Audio by closing the connection.</p>
-</td>
         </tr></table>
 
 
 
 ## **TABLES**
 
-### Disable {#Disable}
-
-
-*Defined in [fuchsia.settings.policy/volume_policy.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings.policy/volume_policy.fidl#131)*
-
-<p>Argument to be included for a DISABLE transform. Currently empty but may be
-allow arguments in the future.</p>
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    </table>
-
-### Mute {#Mute}
-
-
-*Defined in [fuchsia.settings.policy/volume_policy.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings.policy/volume_policy.fidl#123)*
-
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr id="Mute.mute">
-            <td>1</td>
-            <td><code>mute</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td><p>Locks the mute state of the stream to always muted if true, or never
-muted if false.</p>
-</td>
-        </tr></table>
-
 ### Policy {#Policy}
 
 
-*Defined in [fuchsia.settings.policy/volume_policy.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings.policy/volume_policy.fidl#85)*
+*Defined in [fuchsia.settings.policy/volume_policy.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings.policy/volume_policy.fidl#76)*
 
 <p>Definition for a policy that is applied to the fuchsia.settings.Audio API.</p>
 
@@ -305,7 +259,7 @@ transforms applied to it.</p>
 ### Volume {#Volume}
 
 
-*Defined in [fuchsia.settings.policy/volume_policy.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings.policy/volume_policy.fidl#118)*
+*Defined in [fuchsia.settings.policy/volume_policy.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings.policy/volume_policy.fidl#100)*
 
 
 
@@ -326,7 +280,7 @@ transforms applied to it.</p>
 ## **UNIONS**
 
 ### PolicyParameters {#PolicyParameters}
-*Defined in [fuchsia.settings.policy/volume_policy.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings.policy/volume_policy.fidl#99)*
+*Defined in [fuchsia.settings.policy/volume_policy.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings.policy/volume_policy.fidl#90)*
 
 <p>Specifies the type of policy transform and its arguments.</p>
 <p>The chosen union field implies the type of transform that the arguments
@@ -348,23 +302,6 @@ the volume level to clamp the audio stream to.</p>
             </td>
             <td><p>This parameter should be included for the MAX transform and specifies
 the volume level to clamp the audio stream to.</p>
-</td>
-        </tr><tr id="PolicyParameters.mute">
-            <td><code>mute</code></td>
-            <td>
-                <code><a class='link' href='#Mute'>Mute</a></code>
-            </td>
-            <td><p>This parameter should be included for the MUTE transform and specifies
-the state to lock the mute status of an audio stream to.</p>
-</td>
-        </tr><tr id="PolicyParameters.disable">
-            <td><code>disable</code></td>
-            <td>
-                <code><a class='link' href='#Disable'>Disable</a></code>
-            </td>
-            <td><p>This parameter should be included for the DISABLE transform and causes
-all Set calls to fuchsia.settings.Audio to be rejected by closing the
-connection.</p>
 </td>
         </tr></table>
 
