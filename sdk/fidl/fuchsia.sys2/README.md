@@ -5,98 +5,8 @@
 
 ## **PROTOCOLS**
 
-## BlockingEventSource {#BlockingEventSource}
-*Defined in [fuchsia.sys2/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/events.fidl#373)*
-
-<p>Subscribe to events in component manager.</p>
-
-### StartComponentTree {#fuchsia.sys2/BlockingEventSource.StartComponentTree}
-
-<p>Resume the execution of components within the realm using a scoped
-BlockingEventSource.  This method is idempotent.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-### Subscribe {#fuchsia.sys2/BlockingEventSource.Subscribe}
-
-<p>Subscribes to the events of the provided EventTypes.</p>
-<p>Returns a EventStreamSync which can be used
-to expect the registered types.</p>
-<p>Errors:</p>
-<ul>
-<li><code>RESOURCE_UNAVAILABLE</code> when the component hasn't been granted the capability to subscribe
-to some event in the requested <code>events</code>.</li>
-</ul>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>events</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#EventSubscription'>EventSubscription</a>&gt;[2]</code>
-            </td>
-        </tr><tr>
-            <td><code>stream</code></td>
-            <td>
-                <code><a class='link' href='#EventStream'>EventStream</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#EventSource_Subscribe_Result'>EventSource_Subscribe_Result</a></code>
-            </td>
-        </tr></table>
-
-### TakeStaticEventStream {#fuchsia.sys2/BlockingEventSource.TakeStaticEventStream}
-
-<p>Returns the server end of a static EventStream of the provided path if it exists.
-If this stream is discarded afterward then all <code>sync</code> events on the channel will be
-immediately canceled.
-Errors:</p>
-<ul>
-<li><code>RESOURCE_UNAVAILABLE</code> when an event stream at the requested path is unavailable
-or has already been taken.</li>
-</ul>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>path</code></td>
-            <td>
-                <code>string[4096]</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#EventSource_TakeStaticEventStream_Result'>EventSource_TakeStaticEventStream_Result</a></code>
-            </td>
-        </tr></table>
-
 ## CapabilityProvider {#CapabilityProvider}
-*Defined in [fuchsia.sys2/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/events.fidl#416)*
+*Defined in [fuchsia.sys2/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/events.fidl#406)*
 
 <p>A FIDL-based version of a CapabilityProvider</p>
 
@@ -292,7 +202,7 @@ or has already been taken.</li>
         </tr></table>
 
 ## EventStream {#EventStream}
-*Defined in [fuchsia.sys2/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/events.fidl#384)*
+*Defined in [fuchsia.sys2/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/events.fidl#374)*
 
 <p>Listener for events on the component hierarchy. The server won't wait for the client
 to handle the request before sending more events.</p>
@@ -313,7 +223,7 @@ to handle the request before sending more events.</p>
 
 
 ## Handler {#Handler}
-*Defined in [fuchsia.sys2/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/events.fidl#389)*
+*Defined in [fuchsia.sys2/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/events.fidl#379)*
 
 <p>Every Event supports this basic handler to allow resumption.</p>
 
@@ -514,7 +424,7 @@ return <code>ACCESS_DENIED</code> or component manager may close <code>iter</cod
         </tr></table>
 
 ## RoutingProtocol {#RoutingProtocol}
-*Defined in [fuchsia.sys2/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/events.fidl#396)*
+*Defined in [fuchsia.sys2/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/events.fidl#386)*
 
 <p>Allows injecting capabilities over FIDL.
 Used by RouteFrameworkCapability and RouteBuiltinCapability</p>
