@@ -56,12 +56,12 @@ _read-only, inherited_
 
 ## Methods
 
-##### [decode](../package-fidl_fidl/UnknownRawDataType/decode.md)([Decoder](../package-fidl_fidl/Decoder-class.md) decoder, int offset) [UnknownRawData](../package-fidl_fidl/UnknownRawData-class.md)
+##### [decode](../package-fidl_fidl/UnknownRawDataType/decode.md)([Decoder](../package-fidl_fidl/Decoder-class.md) decoder, int offset, int depth) [UnknownRawData](../package-fidl_fidl/UnknownRawData-class.md)
 
    
 _override_
 
-##### [decodeArray](../package-fidl_fidl/SimpleFidlType/decodeArray.md)([Decoder](../package-fidl_fidl/Decoder-class.md) decoder, int count, int offset) List&lt;[UnknownRawData](../package-fidl_fidl/UnknownRawData-class.md)>
+##### [decodeArray](../package-fidl_fidl/SimpleFidlType/decodeArray.md)([Decoder](../package-fidl_fidl/Decoder-class.md) decoder, int count, int offset, int depth) List&lt;[UnknownRawData](../package-fidl_fidl/UnknownRawData-class.md)>
 
    
 _inherited_
@@ -71,12 +71,12 @@ _inherited_
    
 _inherited_
 
-##### [encode](../package-fidl_fidl/UnknownRawDataType/encode.md)([Encoder](../package-fidl_fidl/Encoder-class.md) encoder, [UnknownRawData](../package-fidl_fidl/UnknownRawData-class.md) value, int offset) void
+##### [encode](../package-fidl_fidl/UnknownRawDataType/encode.md)([Encoder](../package-fidl_fidl/Encoder-class.md) encoder, [UnknownRawData](../package-fidl_fidl/UnknownRawData-class.md) value, int offset, int depth) void
 
    
 _override_
 
-##### [encodeArray](../package-fidl_fidl/FidlType/encodeArray.md)([Encoder](../package-fidl_fidl/Encoder-class.md) encoder, Iterable&lt;[UnknownRawData](../package-fidl_fidl/UnknownRawData-class.md)> value, int offset) void
+##### [encodeArray](../package-fidl_fidl/FidlType/encodeArray.md)([Encoder](../package-fidl_fidl/Encoder-class.md) encoder, Iterable&lt;[UnknownRawData](../package-fidl_fidl/UnknownRawData-class.md)> value, int offset, int depth) void
 
    
 _inherited_

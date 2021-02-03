@@ -6,7 +6,7 @@
 - @override
 
 T? decode
-([Decoder](../../package-fidl_fidl/Decoder-class.md) decoder, int offset)
+([Decoder](../../package-fidl_fidl/Decoder-class.md) decoder, int offset, int depth)
 _override_
 
 
@@ -14,15 +14,14 @@ _override_
 
 ```dart
 @override
-T? decode(Decoder decoder, int offset) {
+T? decode(Decoder decoder, int offset, int depth) {
   final int data = decoder.decodeUint64(offset);
   validateEncoded(data);
   if (data == kAllocAbsent) {
     return null;
   }
-  T? decoded = element.decode(
-      decoder, decoder.claimMemory(element.decodingInlineSize()));
-  decoder.claimMemoryComplete();
+  T? decoded = element.decode(decoder,
+      decoder.claimMemory(element.decodingInlineSize(), depth), depth + 1);
   return decoded;
 }
 ```

@@ -44,12 +44,12 @@ _read-only, inherited_
 
 ## Methods
 
-##### [decode](../package-fidl_fidl/NullableHandleType/decode.md)([Decoder](../package-fidl_fidl/Decoder-class.md) decoder, int offset) W?
+##### [decode](../package-fidl_fidl/NullableHandleType/decode.md)([Decoder](../package-fidl_fidl/Decoder-class.md) decoder, int offset, int depth) W?
 
    
 _override_
 
-##### [decodeArray](../package-fidl_fidl/SimpleFidlType/decodeArray.md)([Decoder](../package-fidl_fidl/Decoder-class.md) decoder, int count, int offset) List&lt;W?>
+##### [decodeArray](../package-fidl_fidl/SimpleFidlType/decodeArray.md)([Decoder](../package-fidl_fidl/Decoder-class.md) decoder, int count, int offset, int depth) List&lt;W?>
 
    
 _inherited_
@@ -59,12 +59,12 @@ _inherited_
    
 _inherited_
 
-##### [encode](../package-fidl_fidl/NullableHandleType/encode.md)([Encoder](../package-fidl_fidl/Encoder-class.md) encoder, W? value, int offset) void
+##### [encode](../package-fidl_fidl/NullableHandleType/encode.md)([Encoder](../package-fidl_fidl/Encoder-class.md) encoder, W? value, int offset, int depth) void
 
    
 _override_
 
-##### [encodeArray](../package-fidl_fidl/FidlType/encodeArray.md)([Encoder](../package-fidl_fidl/Encoder-class.md) encoder, Iterable&lt;W?> value, int offset) void
+##### [encodeArray](../package-fidl_fidl/FidlType/encodeArray.md)([Encoder](../package-fidl_fidl/Encoder-class.md) encoder, Iterable&lt;W?> value, int offset, int depth) void
 
    
 _inherited_

@@ -18,10 +18,8 @@ popped from a List<fidltype>.</fidltype></p>
 
 ```dart
 void encodeMessageWithCallback(Encoder encoder, int inlineSize, Function() f) {
-  encoder.alloc(inlineSize);
+  encoder.alloc(inlineSize, 0);
   f();
-  encoder.allocComplete();
-  _validateEncoding(encoder);
 }
 ```
 

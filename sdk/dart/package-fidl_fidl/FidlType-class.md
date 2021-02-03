@@ -51,12 +51,12 @@ _read-only, inherited_
 
 ## Methods
 
-##### [decode](../package-fidl_fidl/FidlType/decode.md)([Decoder](../package-fidl_fidl/Decoder-class.md) decoder, int offset) T
+##### [decode](../package-fidl_fidl/FidlType/decode.md)([Decoder](../package-fidl_fidl/Decoder-class.md) decoder, int offset, int depth) T
 
    
 
 
-##### [decodeArray](../package-fidl_fidl/FidlType/decodeArray.md)([Decoder](../package-fidl_fidl/Decoder-class.md) decoder, int count, int offset) I
+##### [decodeArray](../package-fidl_fidl/FidlType/decodeArray.md)([Decoder](../package-fidl_fidl/Decoder-class.md) decoder, int count, int offset, int depth) I
 
    
 
@@ -66,12 +66,12 @@ _read-only, inherited_
    
 
 
-##### [encode](../package-fidl_fidl/FidlType/encode.md)([Encoder](../package-fidl_fidl/Encoder-class.md) encoder, T value, int offset) void
+##### [encode](../package-fidl_fidl/FidlType/encode.md)([Encoder](../package-fidl_fidl/Encoder-class.md) encoder, T value, int offset, int depth) void
 
    
 
 
-##### [encodeArray](../package-fidl_fidl/FidlType/encodeArray.md)([Encoder](../package-fidl_fidl/Encoder-class.md) encoder, Iterable&lt;T> value, int offset) void
+##### [encodeArray](../package-fidl_fidl/FidlType/encodeArray.md)([Encoder](../package-fidl_fidl/Encoder-class.md) encoder, Iterable&lt;T> value, int offset, int depth) void
 
    
 

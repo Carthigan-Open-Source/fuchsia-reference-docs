@@ -6,7 +6,7 @@
 - @override
 
 void encode
-([Encoder](../../package-fidl_fidl/Encoder-class.md) encoder, Iterable&lt;T>? value, int offset)
+([Encoder](../../package-fidl_fidl/Encoder-class.md) encoder, Iterable&lt;T>? value, int offset, int depth)
 _override_
 
 
@@ -14,11 +14,11 @@ _override_
 
 ```dart
 @override
-void encode(Encoder encoder, Iterable<T>? value, int offset) {
+void encode(Encoder encoder, Iterable<T>? value, int offset, int depth) {
   if (value == null) {
     _encodeNullVector(encoder, offset);
   } else {
-    _encodeVector(encoder, element, value, offset, maybeElementCount);
+    _encodeVector(encoder, element, value, offset, depth, maybeElementCount);
   }
 }
 ```

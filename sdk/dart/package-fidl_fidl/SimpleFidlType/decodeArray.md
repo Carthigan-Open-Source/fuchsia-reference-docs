@@ -6,7 +6,7 @@
 - @override
 
 List&lt;T> decodeArray
-([Decoder](../../package-fidl_fidl/Decoder-class.md) decoder, int count, int offset)
+([Decoder](../../package-fidl_fidl/Decoder-class.md) decoder, int count, int offset, int depth)
 _override_
 
 
@@ -14,9 +14,9 @@ _override_
 
 ```dart
 @override
-List<T> decodeArray(Decoder decoder, int count, int offset) =>
-    List<T>.generate(
-        count, (int i) => decode(decoder, offset + i * decodingInlineSize()));
+List<T> decodeArray(Decoder decoder, int count, int offset, int depth) =>
+    List<T>.generate(count,
+        (int i) => decode(decoder, offset + i * decodingInlineSize(), depth));
 ```
 
 

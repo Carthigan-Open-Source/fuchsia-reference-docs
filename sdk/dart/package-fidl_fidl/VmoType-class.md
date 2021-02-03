@@ -54,12 +54,12 @@ _read-only, inherited_
 
 ## Methods
 
-##### [decode](../package-fidl_fidl/VmoType/decode.md)([Decoder](../package-fidl_fidl/Decoder-class.md) decoder, int offset) [Vmo](../zircon/Vmo-class.md)
+##### [decode](../package-fidl_fidl/VmoType/decode.md)([Decoder](../package-fidl_fidl/Decoder-class.md) decoder, int offset, int depth) [Vmo](../zircon/Vmo-class.md)
 
    
 _inherited_
 
-##### [decodeArray](../package-fidl_fidl/SimpleFidlType/decodeArray.md)([Decoder](../package-fidl_fidl/Decoder-class.md) decoder, int count, int offset) List&lt;[Vmo](../zircon/Vmo-class.md)>
+##### [decodeArray](../package-fidl_fidl/SimpleFidlType/decodeArray.md)([Decoder](../package-fidl_fidl/Decoder-class.md) decoder, int count, int offset, int depth) List&lt;[Vmo](../zircon/Vmo-class.md)>
 
    
 _inherited_
@@ -69,12 +69,12 @@ _inherited_
    
 _inherited_
 
-##### [encode](../package-fidl_fidl/VmoType/encode.md)([Encoder](../package-fidl_fidl/Encoder-class.md) encoder, [Vmo](../zircon/Vmo-class.md) value, int offset) void
+##### [encode](../package-fidl_fidl/VmoType/encode.md)([Encoder](../package-fidl_fidl/Encoder-class.md) encoder, [Vmo](../zircon/Vmo-class.md) value, int offset, int depth) void
 
    
 _inherited_
 
-##### [encodeArray](../package-fidl_fidl/FidlType/encodeArray.md)([Encoder](../package-fidl_fidl/Encoder-class.md) encoder, Iterable&lt;[Vmo](../zircon/Vmo-class.md)> value, int offset) void
+##### [encodeArray](../package-fidl_fidl/FidlType/encodeArray.md)([Encoder](../package-fidl_fidl/Encoder-class.md) encoder, Iterable&lt;[Vmo](../zircon/Vmo-class.md)> value, int offset, int depth) void
 
    
 _inherited_

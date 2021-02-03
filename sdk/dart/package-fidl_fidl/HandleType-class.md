@@ -54,12 +54,12 @@ _read-only, inherited_
 
 ## Methods
 
-##### [decode](../package-fidl_fidl/HandleType/decode.md)([Decoder](../package-fidl_fidl/Decoder-class.md) decoder, int offset) [Handle](../zircon/Handle-class.md)
+##### [decode](../package-fidl_fidl/HandleType/decode.md)([Decoder](../package-fidl_fidl/Decoder-class.md) decoder, int offset, int depth) [Handle](../zircon/Handle-class.md)
 
    
 _inherited_
 
-##### [decodeArray](../package-fidl_fidl/SimpleFidlType/decodeArray.md)([Decoder](../package-fidl_fidl/Decoder-class.md) decoder, int count, int offset) List&lt;[Handle](../zircon/Handle-class.md)>
+##### [decodeArray](../package-fidl_fidl/SimpleFidlType/decodeArray.md)([Decoder](../package-fidl_fidl/Decoder-class.md) decoder, int count, int offset, int depth) List&lt;[Handle](../zircon/Handle-class.md)>
 
    
 _inherited_
@@ -69,12 +69,12 @@ _inherited_
    
 _inherited_
 
-##### [encode](../package-fidl_fidl/HandleType/encode.md)([Encoder](../package-fidl_fidl/Encoder-class.md) encoder, [Handle](../zircon/Handle-class.md) value, int offset) void
+##### [encode](../package-fidl_fidl/HandleType/encode.md)([Encoder](../package-fidl_fidl/Encoder-class.md) encoder, [Handle](../zircon/Handle-class.md) value, int offset, int depth) void
 
    
 _inherited_
 
-##### [encodeArray](../package-fidl_fidl/FidlType/encodeArray.md)([Encoder](../package-fidl_fidl/Encoder-class.md) encoder, Iterable&lt;[Handle](../zircon/Handle-class.md)> value, int offset) void
+##### [encodeArray](../package-fidl_fidl/FidlType/encodeArray.md)([Encoder](../package-fidl_fidl/Encoder-class.md) encoder, Iterable&lt;[Handle](../zircon/Handle-class.md)> value, int offset, int depth) void
 
    
 _inherited_

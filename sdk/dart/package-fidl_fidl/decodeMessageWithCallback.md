@@ -24,9 +24,8 @@ these multiple values into a bespoke, properly typed class.</fidltype></p>
 A decodeMessageWithCallback<A>(
     IncomingMessage message, int inlineSize, A Function(Decoder decoder) f) {
   final Decoder decoder = Decoder(message)
-    ..claimMemory(kMessageHeaderSize + inlineSize);
+    ..claimMemory(kMessageHeaderSize + inlineSize, 0);
   A out = f(decoder);
-  decoder.claimMemoryComplete();
   _validateDecoding(decoder);
   return out;
 }

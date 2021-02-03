@@ -35,11 +35,6 @@ _read / write_
 The hash code for this object. [...](../package-fidl_fidl/Decoder/hashCode.md)  
 _read-only, inherited_
 
-##### [nextOutOfLineDepth](../package-fidl_fidl/Decoder/nextOutOfLineDepth.md) &#8594; int
-
-   
-_read-only_
-
 ##### [runtimeType](../package-fidl_fidl/Decoder/runtimeType.md) &#8594; Type
 
 A representation of the runtime type of the object.   
@@ -53,15 +48,9 @@ _read-only, inherited_
    
 
 
-##### [claimMemory](../package-fidl_fidl/Decoder/claimMemory.md)(int size) int
+##### [claimMemory](../package-fidl_fidl/Decoder/claimMemory.md)(int size, int nextOutOfLineDepth) int
 
    
-
-
-##### [claimMemoryComplete](../package-fidl_fidl/Decoder/claimMemoryComplete.md)() void
-
-This method should be invoked as soon as the out-of-line object defined by
-a call to the claimMemory() method has been fully read.   
 
 
 ##### [countClaimedHandles](../package-fidl_fidl/Decoder/countClaimedHandles.md)() int

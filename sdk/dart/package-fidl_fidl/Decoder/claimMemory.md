@@ -5,19 +5,18 @@
 
 
 int claimMemory
-(int size)
+(int size, int nextOutOfLineDepth)
 
 
 
 ## Implementation
 
 ```dart
-int claimMemory(int size) {
-  if (_nextOutOfLineDepth > _maxOutOfLineDepth) {
+int claimMemory(int size, int nextOutOfLineDepth) {
+  if (nextOutOfLineDepth > _maxOutOfLineDepth) {
     throw FidlError('Exceeded maxOutOfLineDepth',
         FidlErrorCode.fidlExceededMaxOutOfLineDepth);
   }
-  _nextOutOfLineDepth++;
   final int result = _nextOffset;
   _nextOffset += _align(size);
   if (_nextOffset > data.lengthInBytes) {

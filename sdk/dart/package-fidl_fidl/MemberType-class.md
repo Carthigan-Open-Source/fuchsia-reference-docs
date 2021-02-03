@@ -38,12 +38,12 @@ _final_
 
 ## Methods
 
-##### [decode](../package-fidl_fidl/MemberType/decode.md)([Decoder](../package-fidl_fidl/Decoder-class.md) decoder, int base) T
+##### [decode](../package-fidl_fidl/MemberType/decode.md)([Decoder](../package-fidl_fidl/Decoder-class.md) decoder, int base, int depth) T
 
    
 
 
-##### [encode](../package-fidl_fidl/MemberType/encode.md)([Encoder](../package-fidl_fidl/Encoder-class.md) encoder, T value, int base) void
+##### [encode](../package-fidl_fidl/MemberType/encode.md)([Encoder](../package-fidl_fidl/Encoder-class.md) encoder, T value, int base, int depth) void
 
    
 

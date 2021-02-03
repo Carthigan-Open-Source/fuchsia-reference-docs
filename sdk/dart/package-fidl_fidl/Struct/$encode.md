@@ -5,14 +5,14 @@
 
 
 void $encode
-([Encoder](../../package-fidl_fidl/Encoder-class.md) encoder, int offset)
+([Encoder](../../package-fidl_fidl/Encoder-class.md) encoder, int offset, int depth)
 
 
 
 ## Implementation
 
 ```dart
-void $encode(Encoder encoder, int offset);
+void $encode(Encoder encoder, int offset, int depth);
 ```
 
 

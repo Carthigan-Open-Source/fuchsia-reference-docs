@@ -6,7 +6,7 @@
 - @override
 
 String decode
-([Decoder](../../package-fidl_fidl/Decoder-class.md) decoder, int offset)
+([Decoder](../../package-fidl_fidl/Decoder-class.md) decoder, int offset, int depth)
 _override_
 
 
@@ -14,8 +14,8 @@ _override_
 
 ```dart
 @override
-String decode(Decoder decoder, int offset) {
-  String? value = _decodeString(decoder, offset);
+String decode(Decoder decoder, int offset, int depth) {
+  String? value = _decodeString(decoder, offset, depth);
   if (value == null) {
     throw _notNullable;
   }

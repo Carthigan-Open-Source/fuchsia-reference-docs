@@ -6,7 +6,7 @@
 - @override
 
 T decode
-([Decoder](../../package-fidl_fidl/Decoder-class.md) decoder, int offset)
+([Decoder](../../package-fidl_fidl/Decoder-class.md) decoder, int offset, int depth)
 _override_
 
 
@@ -14,7 +14,7 @@ _override_
 
 ```dart
 @override
-T decode(Decoder decoder, int offset) {
+T decode(Decoder decoder, int offset, int depth) {
   // Header.
   final int maxOrdinal = decoder.decodeUint64(offset);
   final int data = decoder.decodeUint64(offset + 8);
@@ -33,7 +33,8 @@ T decode(Decoder decoder, int offset) {
   }
 
   // Offsets.
-  int envelopeOffset = decoder.claimMemory(maxOrdinal * _kEnvelopeSize);
+  int envelopeOffset =
+      decoder.claimMemory(maxOrdinal * _kEnvelopeSize, depth);
 
   // Envelopes, and fields.
   final Map<int, dynamic> argv = {};
@@ -53,6 +54,7 @@ T decode(Decoder decoder, int offset) {
         fieldType ??
             UnknownRawDataType(
                 numBytes: header.numBytes, numHandles: header.numHandles),
+        depth + 1,
         false);
     if (field != null) {
       if (fieldType != null) {
@@ -64,7 +66,6 @@ T decode(Decoder decoder, int offset) {
     }
     envelopeOffset += _kEnvelopeSize;
   }
-  decoder.claimMemoryComplete();
 
   return ctor(argv, unknownData);
 }
