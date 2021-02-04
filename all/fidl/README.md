@@ -32,6 +32,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="banjo.examples.order/index">banjo.examples.order</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="benchmarkfidl/index">benchmarkfidl</a></td>
     <td></td>
 </tr>
