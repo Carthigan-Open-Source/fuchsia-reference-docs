@@ -422,7 +422,7 @@ protocol channel and retry.</p>
         </tr></table>
 
 ## RingBuffer {#RingBuffer}
-*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl#72)*
+*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl#73)*
 
 <p>For an overview see
 <a href="//docs/concepts/drivers/driver_interfaces/audio_streaming.md">Audio Driver Streaming Interface</a></p>
@@ -486,7 +486,8 @@ for clock recovery.</p>
 ### Start {#fuchsia.hardware.audio/RingBuffer.Start}
 
 <p>Start the ring buffer. The <code>start_time</code> value (in the CLOCK_MONOTONIC timeline) indicates
-when position began moving, starting at the beginning of the ring buffer.</p>
+when position began moving, starting at the beginning of the ring buffer.
+external_delay impact should not be incorporated into 'start_time'.</p>
 
 #### Request
 <table>
@@ -1114,7 +1115,8 @@ additional bits will be ignored.</p>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
             </td>
             <td><p>The driver's best estimate of the time at which the playback/capture pointer reached the
-position indicated by <code>position</code>.</p>
+position indicated by <code>position</code>.
+external_delay impact should not be incorporated into 'timestamp'.</p>
 </td>
             <td>No default</td>
         </tr><tr id="RingBufferPositionInfo.position">
@@ -1130,7 +1132,7 @@ position indicated by <code>position</code>.</p>
 </table>
 
 ### RingBuffer_GetVmo_Response {#RingBuffer_GetVmo_Response}
-*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl#99)*
+*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl#100)*
 
 
 
@@ -1253,7 +1255,7 @@ Type: <code>uint8</code>
 ### GetVmoError {#GetVmoError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl#62)*
+*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl#63)*
 
 
 
@@ -1743,7 +1745,7 @@ system wide entity. Must be included.</p>
         </tr></table>
 
 ### RingBuffer_GetVmo_Result {#RingBuffer_GetVmo_Result}
-*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl#99)*
+*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl#100)*
 
 
 <table>

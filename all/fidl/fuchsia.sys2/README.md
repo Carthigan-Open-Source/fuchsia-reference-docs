@@ -2790,7 +2790,7 @@ https://fuchsia.dev/fuchsia-src/glossary#protocol</p>
 ### ResolverDecl {#ResolverDecl}
 
 
-*Defined in [fuchsia.sys2/capability_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/capability_decl.fidl#92)*
+*Defined in [fuchsia.sys2/capability_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/capability_decl.fidl#89)*
 
 <p>Declares a resolver which is responsible for resolving component URLs to actual components.
 See <code>fuchsia.sys2.ComponentResolver</code> for the protocol resolvers are expected to implement.</p>
@@ -2805,8 +2805,7 @@ See <code>fuchsia.sys2.ComponentResolver</code> for the protocol resolvers are e
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
             </td>
             <td><p>The name of this resolver.
-Must be non-empty, unique among resolvers declared in the same <code>ComponentDecl</code>, and
-contain only the following characters: [a-z0-9-_.].</p>
+Must be non-empty, unique among resolvers declared in the same <code>ComponentDecl</code>.</p>
 </td>
         </tr><tr id="ResolverDecl.source_path">
             <td>2</td>
@@ -2814,7 +2813,7 @@ contain only the following characters: [a-z0-9-_.].</p>
             <td>
                 <code>string[1024]</code>
             </td>
-            <td><p>The path of the capability in the declaring component's namespace.</p>
+            <td><p>The path to the resolver protocol in the component's outgoing directory</p>
 </td>
         </tr></table>
 
@@ -2874,24 +2873,16 @@ lowercase ASCII letters, digits, <code>+</code>, <code>-</code>, and <code>.</co
             <td>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
             </td>
-            <td><p>The name of this runner.</p>
-</td>
-        </tr><tr id="RunnerDecl.source">
-            <td>2</td>
-            <td><code>source</code></td>
-            <td>
-                <code><a class='link' href='#Ref'>Ref</a></code>
-            </td>
-            <td><p>The provider of the underlying service relative to the component itself.
-Must be <code>parent</code>, <code>self</code>, or <code>child</code>.</p>
+            <td><p>The name of this runner.
+Must be non-empty, unique among runners declared in the same <code>ComponentDecl</code>.</p>
 </td>
         </tr><tr id="RunnerDecl.source_path">
-            <td>3</td>
+            <td>2</td>
             <td><code>source_path</code></td>
             <td>
                 <code>string[1024]</code>
             </td>
-            <td><p>The path of the capability within the specified source.</p>
+            <td><p>The path to the runner protocol in the component's outgoing directory.</p>
 </td>
         </tr></table>
 
