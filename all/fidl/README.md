@@ -1719,6 +1719,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.systemmetrics.test/index">fuchsia.systemmetrics.test</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.tee/index">fuchsia.tee</a></td>
     <td></td>
 </tr>
