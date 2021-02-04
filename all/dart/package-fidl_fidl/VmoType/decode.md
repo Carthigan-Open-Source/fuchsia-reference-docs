@@ -6,7 +6,7 @@
 - @override
 
 [Vmo](../../zircon/Vmo-class.md) decode
-([Decoder](../../package-fidl_fidl/Decoder-class.md) decoder, int offset)
+([Decoder](../../package-fidl_fidl/Decoder-class.md) decoder, int offset, int depth)
 _inherited_
 
 
@@ -14,7 +14,8 @@ _inherited_
 
 ```dart
 @override
-W decode(Decoder decoder, int offset) => wrap(_decodeHandle(decoder, offset));
+W decode(Decoder decoder, int offset, int depth) =>
+    wrap(_decodeHandle(decoder, offset));
 ```
 
 

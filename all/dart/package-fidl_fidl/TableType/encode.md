@@ -6,7 +6,7 @@
 - @override
 
 void encode
-([Encoder](../../package-fidl_fidl/Encoder-class.md) encoder, T value, int offset)
+([Encoder](../../package-fidl_fidl/Encoder-class.md) encoder, T value, int offset, int depth)
 _override_
 
 
@@ -14,7 +14,7 @@ _override_
 
 ```dart
 @override
-void encode(Encoder encoder, T value, int offset) {
+void encode(Encoder encoder, T value, int offset, int depth) {
   final unknownDataMap = value.$unknownData;
 
   // Determining max index
@@ -38,7 +38,7 @@ void encode(Encoder encoder, T value, int offset) {
     ..encodeUint64(kAllocPresent, offset + 8);
 
   // Sizing
-  int envelopeOffset = encoder.alloc(maxOrdinal * _kEnvelopeSize);
+  int envelopeOffset = encoder.alloc(maxOrdinal * _kEnvelopeSize, depth);
 
   // Envelopes, and fields.
   for (int i = 0; i <= maxIndex; i++) {
@@ -61,13 +61,13 @@ void encode(Encoder encoder, T value, int offset) {
     }
 
     if (field != null && fieldType != null) {
-      _encodeEnvelopePresent(encoder, envelopeOffset, field, fieldType);
+      _encodeEnvelopePresent(
+          encoder, envelopeOffset, depth + 1, field, fieldType);
     } else {
       _encodeEnvelopeAbsent(encoder, envelopeOffset);
     }
     envelopeOffset += _kEnvelopeSize;
   }
-  encoder.allocComplete();
 }
 ```
 

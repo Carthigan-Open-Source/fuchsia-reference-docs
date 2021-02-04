@@ -43,12 +43,12 @@ _read-only, inherited_
 
 ## Methods
 
-##### [decode](../package-fidl_fidl/Float32Type/decode.md)([Decoder](../package-fidl_fidl/Decoder-class.md) decoder, int offset) double
+##### [decode](../package-fidl_fidl/Float32Type/decode.md)([Decoder](../package-fidl_fidl/Decoder-class.md) decoder, int offset, int depth) double
 
    
 _override_
 
-##### [decodeArray](../package-fidl_fidl/Float32Type/decodeArray.md)([Decoder](../package-fidl_fidl/Decoder-class.md) decoder, int count, int offset) Float32List
+##### [decodeArray](../package-fidl_fidl/Float32Type/decodeArray.md)([Decoder](../package-fidl_fidl/Decoder-class.md) decoder, int count, int offset, int depth) Float32List
 
    
 _override_
@@ -58,12 +58,12 @@ _override_
    
 _inherited_
 
-##### [encode](../package-fidl_fidl/Float32Type/encode.md)([Encoder](../package-fidl_fidl/Encoder-class.md) encoder, double value, int offset) void
+##### [encode](../package-fidl_fidl/Float32Type/encode.md)([Encoder](../package-fidl_fidl/Encoder-class.md) encoder, double value, int offset, int depth) void
 
    
 _override_
 
-##### [encodeArray](../package-fidl_fidl/Float32Type/encodeArray.md)([Encoder](../package-fidl_fidl/Encoder-class.md) encoder, Iterable&lt;double> value, int offset) void
+##### [encodeArray](../package-fidl_fidl/Float32Type/encodeArray.md)([Encoder](../package-fidl_fidl/Encoder-class.md) encoder, Iterable&lt;double> value, int offset, int depth) void
 
    
 _override_

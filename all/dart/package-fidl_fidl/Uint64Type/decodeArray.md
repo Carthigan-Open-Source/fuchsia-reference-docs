@@ -6,7 +6,7 @@
 - @override
 
 Uint64List decodeArray
-([Decoder](../../package-fidl_fidl/Decoder-class.md) decoder, int count, int offset)
+([Decoder](../../package-fidl_fidl/Decoder-class.md) decoder, int count, int offset, int depth)
 _override_
 
 
@@ -14,7 +14,7 @@ _override_
 
 ```dart
 @override
-Uint64List decodeArray(Decoder decoder, int count, int offset) {
+Uint64List decodeArray(Decoder decoder, int count, int offset, int depth) {
   return decoder.data.buffer.asUint64List(offset, count);
 }
 ```

@@ -33,7 +33,7 @@ _read-only, inherited_
 
 ## Methods
 
-##### [$encode](../package-fidl_fidl/Struct/$encode.md)([Encoder](../package-fidl_fidl/Encoder-class.md) encoder, int offset) void
+##### [$encode](../package-fidl_fidl/Struct/$encode.md)([Encoder](../package-fidl_fidl/Encoder-class.md) encoder, int offset, int depth) void
 
    
 

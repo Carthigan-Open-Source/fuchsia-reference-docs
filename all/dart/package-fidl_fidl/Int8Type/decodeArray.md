@@ -6,7 +6,7 @@
 - @override
 
 Int8List decodeArray
-([Decoder](../../package-fidl_fidl/Decoder-class.md) decoder, int count, int offset)
+([Decoder](../../package-fidl_fidl/Decoder-class.md) decoder, int count, int offset, int depth)
 _override_
 
 
@@ -14,7 +14,7 @@ _override_
 
 ```dart
 @override
-Int8List decodeArray(Decoder decoder, int count, int offset) {
+Int8List decodeArray(Decoder decoder, int count, int offset, int depth) {
   return decoder.data.buffer.asInt8List(offset, count);
 }
 ```

@@ -6,7 +6,7 @@
 - @override
 
 [UnknownRawData](../../package-fidl_fidl/UnknownRawData-class.md) decode
-([Decoder](../../package-fidl_fidl/Decoder-class.md) decoder, int offset)
+([Decoder](../../package-fidl_fidl/Decoder-class.md) decoder, int offset, int depth)
 _override_
 
 
@@ -14,7 +14,7 @@ _override_
 
 ```dart
 @override
-UnknownRawData decode(Decoder decoder, int offset) {
+UnknownRawData decode(Decoder decoder, int offset, int depth) {
   final Uint8List data = Uint8List(numBytes);
   for (var i = 0; i < numBytes; i++) {
     data[i] = decoder.decodeUint8(offset + i);

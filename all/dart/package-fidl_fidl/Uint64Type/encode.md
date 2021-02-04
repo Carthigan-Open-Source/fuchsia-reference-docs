@@ -6,7 +6,7 @@
 - @override
 
 void encode
-([Encoder](../../package-fidl_fidl/Encoder-class.md) encoder, int value, int offset)
+([Encoder](../../package-fidl_fidl/Encoder-class.md) encoder, int value, int offset, int depth)
 _override_
 
 
@@ -14,7 +14,7 @@ _override_
 
 ```dart
 @override
-void encode(Encoder encoder, int value, int offset) {
+void encode(Encoder encoder, int value, int offset, int depth) {
   encoder.encodeUint64(value, offset);
 }
 ```

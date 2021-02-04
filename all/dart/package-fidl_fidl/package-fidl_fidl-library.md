@@ -395,7 +395,7 @@ The different states that an <a href="../package-fidl_fidl/AsyncBinding-class.md
    
 
 
-##### [StructDecode](../package-fidl_fidl/StructDecode.md)&lt;T>([Decoder](../package-fidl_fidl/Decoder-class.md) decoder, int offset) T
+##### [StructDecode](../package-fidl_fidl/StructDecode.md)&lt;T>([Decoder](../package-fidl_fidl/Decoder-class.md) decoder, int offset, int depth) T
 
    
 

@@ -6,7 +6,7 @@
 - @override
 
 void encode
-([Encoder](../../package-fidl_fidl/Encoder-class.md) encoder, T value, int offset)
+([Encoder](../../package-fidl_fidl/Encoder-class.md) encoder, T value, int offset, int depth)
 _override_
 
 
@@ -14,8 +14,8 @@ _override_
 
 ```dart
 @override
-void encode(Encoder encoder, T value, int offset) =>
-    _encodeUnion(encoder, value, offset, members, flexible, resource);
+void encode(Encoder encoder, T value, int offset, int depth) =>
+    _encodeUnion(encoder, value, offset, depth, members, flexible, resource);
 ```
 
 

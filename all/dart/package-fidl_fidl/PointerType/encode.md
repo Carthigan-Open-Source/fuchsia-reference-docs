@@ -6,7 +6,7 @@
 - @override
 
 void encode
-([Encoder](../../package-fidl_fidl/Encoder-class.md) encoder, T? value, int offset)
+([Encoder](../../package-fidl_fidl/Encoder-class.md) encoder, T? value, int offset, int depth)
 _override_
 
 
@@ -14,14 +14,13 @@ _override_
 
 ```dart
 @override
-void encode(Encoder encoder, T? value, int offset) {
+void encode(Encoder encoder, T? value, int offset, int depth) {
   if (value == null) {
     encoder.encodeUint64(kAllocAbsent, offset);
   } else {
     encoder.encodeUint64(kAllocPresent, offset);
-    int childOffset = encoder.alloc(element.encodingInlineSize());
-    element.encode(encoder, value, childOffset);
-    encoder.allocComplete();
+    int childOffset = encoder.alloc(element.encodingInlineSize(), depth);
+    element.encode(encoder, value, childOffset, depth + 1);
   }
 }
 ```

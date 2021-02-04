@@ -6,7 +6,7 @@
 - @override
 
 bool decode
-([Decoder](../../package-fidl_fidl/Decoder-class.md) decoder, int offset)
+([Decoder](../../package-fidl_fidl/Decoder-class.md) decoder, int offset, int depth)
 _override_
 
 
@@ -14,7 +14,8 @@ _override_
 
 ```dart
 @override
-bool decode(Decoder decoder, int offset) => decoder.decodeBool(offset);
+bool decode(Decoder decoder, int offset, int depth) =>
+    decoder.decodeBool(offset);
 ```
 
 

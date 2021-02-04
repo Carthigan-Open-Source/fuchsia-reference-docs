@@ -6,7 +6,7 @@
 - @override
 
 T decode
-([Decoder](../../package-fidl_fidl/Decoder-class.md) decoder, int offset)
+([Decoder](../../package-fidl_fidl/Decoder-class.md) decoder, int offset, int depth)
 _override_
 
 
@@ -14,8 +14,8 @@ _override_
 
 ```dart
 @override
-T decode(Decoder decoder, int offset) {
-  return ctor(type.decode(decoder, offset));
+T decode(Decoder decoder, int offset, int depth) {
+  return ctor(type.decode(decoder, offset, depth));
 }
 ```
 

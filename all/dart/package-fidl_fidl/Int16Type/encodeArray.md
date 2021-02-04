@@ -6,7 +6,7 @@
 - @override
 
 void encodeArray
-([Encoder](../../package-fidl_fidl/Encoder-class.md) encoder, Iterable&lt;int> value, int offset)
+([Encoder](../../package-fidl_fidl/Encoder-class.md) encoder, Iterable&lt;int> value, int offset, int depth)
 _override_
 
 
@@ -14,7 +14,8 @@ _override_
 
 ```dart
 @override
-void encodeArray(Encoder encoder, Iterable<int> value, int offset) {
+void encodeArray(
+    Encoder encoder, Iterable<int> value, int offset, int depth) {
   _copyInt16(encoder.data, value, offset);
 }
 ```

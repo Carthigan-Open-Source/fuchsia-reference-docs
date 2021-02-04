@@ -14,10 +14,8 @@ void encodeMessage
 ```dart
 void encodeMessage<T>(
     Encoder encoder, int inlineSize, MemberType typ, T value) {
-  encoder.alloc(inlineSize);
-  typ.encode(encoder, value, kMessageHeaderSize);
-  encoder.allocComplete();
-  _validateEncoding(encoder);
+  encoder.alloc(inlineSize, 0);
+  typ.encode(encoder, value, kMessageHeaderSize, 1);
 }
 ```
 
