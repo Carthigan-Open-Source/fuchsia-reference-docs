@@ -865,30 +865,6 @@ deleted if new value is null.</p>
             </td>
         </tr></table>
 
-### SetStoryInfoExtra {#fuchsia.modular/StoryPuppetMaster.SetStoryInfoExtra}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>story_info_extra</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#StoryInfoExtraEntry'>StoryInfoExtraEntry</a>&gt;</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#StoryPuppetMaster_SetStoryInfoExtra_Result'>StoryPuppetMaster_SetStoryInfoExtra_Result</a></code>
-            </td>
-        </tr></table>
-
 ### WatchAnnotations {#fuchsia.modular/StoryPuppetMaster.WatchAnnotations}
 
 <p>Returns the annotations attached to this story.</p>
@@ -1683,16 +1659,7 @@ StoryProvider#GetStories.</p>
 </table>
 
 ### StoryPuppetMaster_Annotate_Response {#StoryPuppetMaster_Annotate_Response}
-*Defined in [fuchsia.modular/puppet_master.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/puppet_master.fidl#107)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### StoryPuppetMaster_SetStoryInfoExtra_Response {#StoryPuppetMaster_SetStoryInfoExtra_Response}
-*Defined in [fuchsia.modular/puppet_master.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/puppet_master.fidl#99)*
+*Defined in [fuchsia.modular/puppet_master.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/puppet_master.fidl#96)*
 
 
 
@@ -1701,7 +1668,7 @@ StoryProvider#GetStories.</p>
 </table>
 
 ### StoryPuppetMaster_WatchAnnotations_Response {#StoryPuppetMaster_WatchAnnotations_Response}
-*Defined in [fuchsia.modular/puppet_master.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/puppet_master.fidl#116)*
+*Defined in [fuchsia.modular/puppet_master.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/puppet_master.fidl#105)*
 
 
 
@@ -2684,7 +2651,7 @@ to control a story.</p>
         </tr></table>
 
 ### StoryPuppetMaster_Annotate_Result {#StoryPuppetMaster_Annotate_Result}
-*Defined in [fuchsia.modular/puppet_master.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/puppet_master.fidl#107)*
+*Defined in [fuchsia.modular/puppet_master.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/puppet_master.fidl#96)*
 
 
 <table>
@@ -2702,27 +2669,8 @@ to control a story.</p>
             <td></td>
         </tr></table>
 
-### StoryPuppetMaster_SetStoryInfoExtra_Result {#StoryPuppetMaster_SetStoryInfoExtra_Result}
-*Defined in [fuchsia.modular/puppet_master.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/puppet_master.fidl#99)*
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="StoryPuppetMaster_SetStoryInfoExtra_Result.response">
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#StoryPuppetMaster_SetStoryInfoExtra_Response'>StoryPuppetMaster_SetStoryInfoExtra_Response</a></code>
-            </td>
-            <td></td>
-        </tr><tr id="StoryPuppetMaster_SetStoryInfoExtra_Result.err">
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='#ConfigureStoryError'>ConfigureStoryError</a></code>
-            </td>
-            <td></td>
-        </tr></table>
-
 ### StoryPuppetMaster_WatchAnnotations_Result {#StoryPuppetMaster_WatchAnnotations_Result}
-*Defined in [fuchsia.modular/puppet_master.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/puppet_master.fidl#116)*
+*Defined in [fuchsia.modular/puppet_master.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/puppet_master.fidl#105)*
 
 
 <table>
