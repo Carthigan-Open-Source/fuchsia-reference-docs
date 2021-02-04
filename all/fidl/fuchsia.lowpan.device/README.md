@@ -34,6 +34,51 @@ beacons have been returned, this channel will close.</p>
             </td>
         </tr></table>
 
+## Counters {#Counters}
+*Defined in [fuchsia.lowpan.device/device_counters.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan.device/device_counters.fidl#7)*
+
+
+### Get {#fuchsia.lowpan.device/Counters.Get}
+
+<p>Returns a snapshot of the counters without resetting the counters.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>counters</code></td>
+            <td>
+                <code><a class='link' href='#AllCounters'>AllCounters</a></code>
+            </td>
+        </tr></table>
+
+### Reset {#fuchsia.lowpan.device/Counters.Reset}
+
+<p>Resets all of the counters to zero returning the counter values
+immediately prior.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>counters</code></td>
+            <td>
+                <code><a class='link' href='#AllCounters'>AllCounters</a></code>
+            </td>
+        </tr></table>
+
 ## Device {#Device}
 *Defined in [fuchsia.lowpan.device/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan.device/device.fidl#38)*
 
@@ -618,7 +663,7 @@ expose PII.</p>
         </tr></table>
 
 ## Driver {#Driver}
-*Defined in [fuchsia.lowpan.device/service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan.device/service.fidl#60)*
+*Defined in [fuchsia.lowpan.device/service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan.device/service.fidl#61)*
 
 <p>Protocol representing a LoWPAN driver instance.</p>
 
@@ -667,7 +712,7 @@ Unsupported protocols are closed.</p>
         </tr></table>
 
 ## Lookup {#Lookup}
-*Defined in [fuchsia.lowpan.device/service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan.device/service.fidl#69)*
+*Defined in [fuchsia.lowpan.device/service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan.device/service.fidl#70)*
 
 <p>Protocol for discovering and resolving LoWPAN interfaces and their
 associated control protocol instances.</p>
@@ -795,7 +840,7 @@ the ProvisioningMonitor will close with <code>ZX_OK</code>.</p>
         </tr></table>
 
 ## Register {#Register}
-*Defined in [fuchsia.lowpan.device/service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan.device/service.fidl#106)*
+*Defined in [fuchsia.lowpan.device/service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan.device/service.fidl#107)*
 
 <p>Protocol for registering LoWPAN interfaces and their
 associated control protocols with the LoWPAN service.</p>
@@ -836,7 +881,7 @@ using the given interface name.</p>
 ## **STRUCTS**
 
 ### DeviceChanges {#DeviceChanges}
-*Defined in [fuchsia.lowpan.device/service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan.device/service.fidl#53)*
+*Defined in [fuchsia.lowpan.device/service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan.device/service.fidl#54)*
 
 <p>Struct describing changes to the devices being managed
 by the LoWPAN service.</p>
@@ -861,7 +906,7 @@ by the LoWPAN service.</p>
 </table>
 
 ### Lookup_LookupDevice_Response {#Lookup_LookupDevice_Response}
-*Defined in [fuchsia.lowpan.device/service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan.device/service.fidl#73)*
+*Defined in [fuchsia.lowpan.device/service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan.device/service.fidl#74)*
 
 
 
@@ -886,7 +931,7 @@ by the LoWPAN service.</p>
 </table>
 
 ### Register_RegisterDevice_Response {#Register_RegisterDevice_Response}
-*Defined in [fuchsia.lowpan.device/service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan.device/service.fidl#109)*
+*Defined in [fuchsia.lowpan.device/service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan.device/service.fidl#110)*
 
 
 
@@ -1002,6 +1047,35 @@ error codes would be a better description.</p>
 
 
 ## **TABLES**
+
+### AllCounters {#AllCounters}
+
+
+*Defined in [fuchsia.lowpan.device/device_counters.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan.device/device_counters.fidl#19)*
+
+<p>Table describing all counters.</p>
+<p>May be empty if no counters are supported.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="AllCounters.mac_tx">
+            <td>1</td>
+            <td><code>mac_tx</code></td>
+            <td>
+                <code><a class='link' href='#MacCounters'>MacCounters</a></code>
+            </td>
+            <td><p>MAC Counters for TX</p>
+</td>
+        </tr><tr id="AllCounters.mac_rx">
+            <td>2</td>
+            <td><code>mac_rx</code></td>
+            <td>
+                <code><a class='link' href='#MacCounters'>MacCounters</a></code>
+            </td>
+            <td><p>MAC Counters for RX</p>
+</td>
+        </tr></table>
 
 ### DeviceState {#DeviceState}
 
@@ -1163,6 +1237,241 @@ Specification.</p>
 </td>
         </tr></table>
 
+### MacCounters {#MacCounters}
+
+
+*Defined in [fuchsia.lowpan.device/device_counters.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan.device/device_counters.fidl#30)*
+
+<p>Counters associated with the MAC layer.</p>
+<p>Some counters are only valid for RX or TX.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="MacCounters.total">
+            <td>1</td>
+            <td><code>total</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The total number of frames</p>
+</td>
+        </tr><tr id="MacCounters.unicast">
+            <td>2</td>
+            <td><code>unicast</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The total number of unicast frames</p>
+</td>
+        </tr><tr id="MacCounters.broadcast">
+            <td>3</td>
+            <td><code>broadcast</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The total number of broadcast frames</p>
+</td>
+        </tr><tr id="MacCounters.ack_requested">
+            <td>4</td>
+            <td><code>ack_requested</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The number of frames with ack request</p>
+</td>
+        </tr><tr id="MacCounters.acked">
+            <td>5</td>
+            <td><code>acked</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The number of frames that were acked</p>
+</td>
+        </tr><tr id="MacCounters.no_ack_requested">
+            <td>6</td>
+            <td><code>no_ack_requested</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The number of frames without ack request</p>
+</td>
+        </tr><tr id="MacCounters.data">
+            <td>7</td>
+            <td><code>data</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The number of data frames</p>
+</td>
+        </tr><tr id="MacCounters.data_poll">
+            <td>8</td>
+            <td><code>data_poll</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The number of data poll frames</p>
+</td>
+        </tr><tr id="MacCounters.beacon">
+            <td>9</td>
+            <td><code>beacon</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The number of beacon frames</p>
+</td>
+        </tr><tr id="MacCounters.beacon_request">
+            <td>10</td>
+            <td><code>beacon_request</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The number of beacon request frames</p>
+</td>
+        </tr><tr id="MacCounters.other">
+            <td>11</td>
+            <td><code>other</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The number of other types of frames</p>
+</td>
+        </tr><tr id="MacCounters.address_filtered">
+            <td>12</td>
+            <td><code>address_filtered</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The number of frames filtered by address filter (allowlist
+or denylist).</p>
+</td>
+        </tr><tr id="MacCounters.retries">
+            <td>13</td>
+            <td><code>retries</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The number of retransmission attempts.
+TX only.</p>
+</td>
+        </tr><tr id="MacCounters.direct_max_retry_expiry">
+            <td>14</td>
+            <td><code>direct_max_retry_expiry</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The number of expired retransmission retries for direct message.
+TX only.</p>
+</td>
+        </tr><tr id="MacCounters.indirect_max_retry_expiry">
+            <td>15</td>
+            <td><code>indirect_max_retry_expiry</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The number of expired retransmission retries for indirect message
+TX only.</p>
+</td>
+        </tr><tr id="MacCounters.dest_addr_filtered">
+            <td>16</td>
+            <td><code>dest_addr_filtered</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The number of received frames filtered by destination check.
+RX only.</p>
+</td>
+        </tr><tr id="MacCounters.duplicated">
+            <td>17</td>
+            <td><code>duplicated</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The number of received duplicated frames.
+RX only.</p>
+</td>
+        </tr><tr id="MacCounters.err_no_frame">
+            <td>18</td>
+            <td><code>err_no_frame</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The number of received frames with no or malformed content.
+RX only.</p>
+</td>
+        </tr><tr id="MacCounters.err_unknown_neighbor">
+            <td>19</td>
+            <td><code>err_unknown_neighbor</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The number of received frames from unknown neighbor.
+RX only.</p>
+</td>
+        </tr><tr id="MacCounters.err_invalid_src_addr">
+            <td>20</td>
+            <td><code>err_invalid_src_addr</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The number of received frames whose source address is invalid.
+RX only.</p>
+</td>
+        </tr><tr id="MacCounters.err_sec">
+            <td>21</td>
+            <td><code>err_sec</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The number of received frames with security error.
+RX only.</p>
+</td>
+        </tr><tr id="MacCounters.err_fcs">
+            <td>22</td>
+            <td><code>err_fcs</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The number of received frames with FCS error.
+RX only.</p>
+</td>
+        </tr><tr id="MacCounters.err_cca">
+            <td>23</td>
+            <td><code>err_cca</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The number of CCA failures.
+TX only.</p>
+</td>
+        </tr><tr id="MacCounters.err_abort">
+            <td>24</td>
+            <td><code>err_abort</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The number of frame transmission failures due to abort error.
+TX only.</p>
+</td>
+        </tr><tr id="MacCounters.err_busy_channel">
+            <td>25</td>
+            <td><code>err_busy_channel</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The number of frames that were dropped due to a busy channel.
+TX only.</p>
+</td>
+        </tr><tr id="MacCounters.err_other">
+            <td>26</td>
+            <td><code>err_other</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The number of frames that encountered some other error.</p>
+</td>
+        </tr></table>
+
 ### NetworkScanParameters {#NetworkScanParameters}
 
 
@@ -1319,6 +1628,13 @@ and <code>Driver.GetProtocols()</code>.</p>
                 <code>request&lt;<a class='link' href='#DeviceRouteExtra'>DeviceRouteExtra</a>&gt;</code>
             </td>
             <td></td>
+        </tr><tr id="Protocols.counters">
+            <td>6</td>
+            <td><code>counters</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#Counters'>Counters</a>&gt;</code>
+            </td>
+            <td></td>
         </tr></table>
 
 
@@ -1326,7 +1642,7 @@ and <code>Driver.GetProtocols()</code>.</p>
 ## **UNIONS**
 
 ### Lookup_LookupDevice_Result {#Lookup_LookupDevice_Result}
-*Defined in [fuchsia.lowpan.device/service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan.device/service.fidl#73)*
+*Defined in [fuchsia.lowpan.device/service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan.device/service.fidl#74)*
 
 
 <table>
@@ -1387,7 +1703,7 @@ and <code>Driver.GetProtocols()</code>.</p>
         </tr></table>
 
 ### Register_RegisterDevice_Result {#Register_RegisterDevice_Result}
-*Defined in [fuchsia.lowpan.device/service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan.device/service.fidl#109)*
+*Defined in [fuchsia.lowpan.device/service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan.device/service.fidl#110)*
 
 
 <table>
