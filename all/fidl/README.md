@@ -36,6 +36,18 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="banjo.examples.example6/index">banjo.examples.example6</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="banjo.examples.example7/index">banjo.examples.example7</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="banjo.examples.example8/index">banjo.examples.example8</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="banjo.examples.order/index">banjo.examples.order</a></td>
     <td></td>
 </tr>

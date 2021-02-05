@@ -1383,7 +1383,7 @@ Type: <code>uint32</code>
 ### LowLightMode {#LowLightMode}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.settings/display.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/display.fidl#92)*
+*Defined in [fuchsia.settings/display.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/display.fidl#89)*
 
 
 
@@ -1436,7 +1436,7 @@ Type: <code>uint32</code>
 ### ThemeType {#ThemeType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.settings/display.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/display.fidl#105)*
+*Defined in [fuchsia.settings/display.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/display.fidl#102)*
 
 
 
@@ -1749,15 +1749,13 @@ is currently running. Read-only field, cannot be set by client.</p>
 ### DisplaySettings {#DisplaySettings}
 
 
-*Defined in [fuchsia.settings/display.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/display.fidl#61)*
+*Defined in [fuchsia.settings/display.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/display.fidl#59)*
 
 <p>DisplaySettings are used to determine the output state of the display.
 The display can be toggled between two modes, auto-brightness on and
-auto-brightness off. When auto-brightness is on a manual offset to the
-total output brightness can be applied by setting <code>user_brightness_offset</code>.
-When auto-brightness is off the display brightness is set manually by
-setting brightness_value. All values can be set at any time to persist
-settings for either mode.</p>
+auto-brightness off. When auto-brightness is off the display brightness is set
+manually by setting brightness_value. The value can be set at any time to
+persist settings for the off auto-brightness mode.</p>
 
 
 <table>
@@ -1778,14 +1776,13 @@ settings for either mode.</p>
             </td>
             <td><p>Manually set brightness value [0.0 - 1.0]</p>
 </td>
-        </tr><tr id="DisplaySettings.user_brightness_offset">
+        </tr><tr id="DisplaySettings.">
             <td>3</td>
-            <td><code>user_brightness_offset</code></td>
+            <td><code></code></td>
             <td>
-                <code>float32</code>
+                <code></code>
             </td>
-            <td><p>User defined offset to the total auto brightness output [-1.0 - 1.0]</p>
-</td>
+            <td></td>
         </tr><tr id="DisplaySettings.low_light_mode">
             <td>4</td>
             <td><code>low_light_mode</code></td>
@@ -2093,7 +2090,7 @@ visible until the light group is back on.</p>
 ### LightSensorData {#LightSensorData}
 
 
-*Defined in [fuchsia.settings/display.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/display.fidl#76)*
+*Defined in [fuchsia.settings/display.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/display.fidl#73)*
 
 
 
@@ -2250,7 +2247,7 @@ over during setup.</p>
 ### Theme {#Theme}
 
 
-*Defined in [fuchsia.settings/display.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/display.fidl#84)*
+*Defined in [fuchsia.settings/display.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/display.fidl#81)*
 
 
 
@@ -2611,7 +2608,7 @@ Type: <code>uint32</code>
 ### ThemeMode {#ThemeMode}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.settings/display.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/display.fidl#122)*
+*Defined in [fuchsia.settings/display.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/display.fidl#119)*
 
 
 

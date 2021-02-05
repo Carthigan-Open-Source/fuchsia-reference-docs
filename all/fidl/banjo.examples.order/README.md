@@ -3,12 +3,32 @@
 # banjo.examples.order
 
 
+## **PROTOCOLS**
+
+## IiInterface {#IiInterface}
+*Defined in [banjo.examples.order/order.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tools/fidlgen_banjo/tests/fidl/order.test.fidl#25)*
+
+
+### DoSomething {#banjo.examples.order/IiInterface.DoSomething}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
 
 
 ## **STRUCTS**
 
 ### XxStruct {#XxStruct}
-*Defined in [banjo.examples.order/order.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tools/fidlgen_banjo/tests/fidl/order.test.fidl#19)*
+*Defined in [banjo.examples.order/order.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tools/fidlgen_banjo/tests/fidl/order.test.fidl#20)*
 
 
 
@@ -31,7 +51,7 @@
 </table>
 
 ### ZzStruct {#ZzStruct}
-*Defined in [banjo.examples.order/order.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tools/fidlgen_banjo/tests/fidl/order.test.fidl#9)*
+*Defined in [banjo.examples.order/order.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tools/fidlgen_banjo/tests/fidl/order.test.fidl#10)*
 
 
 
@@ -53,7 +73,7 @@
 ### MmEnum {#MmEnum}
 Type: <code>uint32</code>
 
-*Defined in [banjo.examples.order/order.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tools/fidlgen_banjo/tests/fidl/order.test.fidl#13)*
+*Defined in [banjo.examples.order/order.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tools/fidlgen_banjo/tests/fidl/order.test.fidl#14)*
 
 
 
@@ -89,6 +109,14 @@ Type: <code>uint32</code>
                     <code>12345</code>
                 </td>
                 <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="yy_constant">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tools/fidlgen_banjo/tests/fidl/order.test.fidl#8">yy_constant</a></td>
+            <td>
+                    <code>17</code>
+                </td>
+                <td><code>int8</code></td>
             <td></td>
         </tr>
     
