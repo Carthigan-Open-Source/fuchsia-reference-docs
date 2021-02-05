@@ -1888,7 +1888,8 @@ unit of 1 nanosec) will result in a default continuity threshold of zero.</p>
 ### SetPtsUnits {#fuchsia.media/AudioRenderer.SetPtsUnits}
 
 <p>Sets the units used by the presentation (media) timeline. By default, PTS units are
-nanoseconds (as if this were called with numerator of 1e9 and denominator of 1).</p>
+nanoseconds (as if this were called with numerator of 1e9 and denominator of 1).
+This ratio must lie between 1/60 (1 tick per minute) and 1e9/1 (1ns per tick).</p>
 
 #### Request
 <table>
