@@ -245,6 +245,11 @@ consistent with respect to the physical devices they represent for the duration 
 client's connection. Events will be sorted first by event type - <code>existing</code>, <code>added</code>,
 <code>removed</code>. Within each event type range, IDs will be provided in ascending order. Events
 are coalesced by the server, so a given ID will only appear once in each list of events.</p>
+<p>Please note that it is entirely possible for the list returned to be temporarily empty even
+if the local camera hardware is hardwired (vs plug-in like USB). The empty list condition
+is temporary on such a platform.</p>
+<p>Camera applications should tolerate an empty list returned, and attempt to retry the
+<code>WatchDevices()</code> call.</p>
 
 #### Request
 <table>
@@ -842,7 +847,7 @@ reflecting the native resolution specified by |image_format|.</p>
 ## **UNIONS**
 
 ### WatchDevicesEvent {#WatchDevicesEvent}
-*Defined in [fuchsia.camera3/device_watcher.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera3/device_watcher.fidl#32)*
+*Defined in [fuchsia.camera3/device_watcher.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera3/device_watcher.fidl#39)*
 
 
 <table>
