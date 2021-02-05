@@ -86,7 +86,7 @@ ZX_ERR_INVALID_ARGS if not present.</p>
 ### AgentServiceIndexEntry {#AgentServiceIndexEntry}
 
 
-*Defined in [fuchsia.modular.session/modular_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.session/modular_config.fidl#144)*
+*Defined in [fuchsia.modular.session/modular_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.session/modular_config.fidl#148)*
 
 <p>A service and the URL of the agent known to provide that service.</p>
 
@@ -114,7 +114,7 @@ ZX_ERR_INVALID_ARGS if not present.</p>
 ### AppConfig {#AppConfig}
 
 
-*Defined in [fuchsia.modular.session/modular_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.session/modular_config.fidl#135)*
+*Defined in [fuchsia.modular.session/modular_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.session/modular_config.fidl#139)*
 
 <p>Used to pass around configuration references to apps such as base shell,
 session shell, story shell, and agents.</p>
@@ -256,7 +256,7 @@ to launch sessionmgr with a particular configuration.</p>
 ### ModularConfig {#ModularConfig}
 
 
-*Defined in [fuchsia.modular.session/modular_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.session/modular_config.fidl#153)*
+*Defined in [fuchsia.modular.session/modular_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.session/modular_config.fidl#157)*
 
 <p>Contains the configurations for the modular framework components.</p>
 
@@ -454,6 +454,15 @@ modules, shells, and agents.</p>
 when they terminate. If an agent is not in this list, sessionmgr will
 restart it individually, preserving the session.</p>
 <p>The session shell is automatically added to this list.</p>
+</td>
+        </tr><tr id="SessionmgrConfig.disable_agent_restart_on_crash">
+            <td>12</td>
+            <td><code>disable_agent_restart_on_crash</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>If set to true, disables any automatic agent restarts when an agent is
+observed to have crashed.</p>
 </td>
         </tr></table>
 
