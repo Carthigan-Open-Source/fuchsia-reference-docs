@@ -15,6 +15,8 @@ toc:
     path: /reference/fidl/banjo.examples.example2
   - title: banjo.examples.example3
     path: /reference/fidl/banjo.examples.example3
+  - title: banjo.examples.example4
+    path: /reference/fidl/banjo.examples.example4
   - title: banjo.examples.order
     path: /reference/fidl/banjo.examples.order
   - title: benchmarkfidl

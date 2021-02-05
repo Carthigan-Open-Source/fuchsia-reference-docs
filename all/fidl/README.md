@@ -32,6 +32,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="banjo.examples.example4/index">banjo.examples.example4</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="banjo.examples.order/index">banjo.examples.order</a></td>
     <td></td>
 </tr>
