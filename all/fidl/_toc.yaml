@@ -733,6 +733,8 @@ toc:
     path: /reference/fidl/fuchsia.migration
   - title: fuchsia.minfs
     path: /reference/fidl/fuchsia.minfs
+  - title: fuchsia.mockrebootcontroller
+    path: /reference/fidl/fuchsia.mockrebootcontroller
   - title: fuchsia.modular
     path: /reference/fidl/fuchsia.modular
   - title: fuchsia.modular.internal

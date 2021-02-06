@@ -1498,6 +1498,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.mockrebootcontroller/index">fuchsia.mockrebootcontroller</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.modular/index">fuchsia.modular</a></td>
     <td></td>
 </tr>
