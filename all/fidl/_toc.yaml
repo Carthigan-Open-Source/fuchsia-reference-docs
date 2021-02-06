@@ -3,8 +3,16 @@ toc:
   path: /reference/fidl/README.md
 - title: API
   section:
+  - title: banjo.examples.alias
+    path: /reference/fidl/banjo.examples.alias
+  - title: banjo.examples.alignment
+    path: /reference/fidl/banjo.examples.alignment
+  - title: banjo.examples.binary
+    path: /reference/fidl/banjo.examples.binary
   - title: banjo.examples.constants
     path: /reference/fidl/banjo.examples.constants
+  - title: banjo.examples.empty
+    path: /reference/fidl/banjo.examples.empty
   - title: banjo.examples.enums
     path: /reference/fidl/banjo.examples.enums
   - title: banjo.examples.example0
@@ -23,8 +31,26 @@ toc:
     path: /reference/fidl/banjo.examples.example7
   - title: banjo.examples.example8
     path: /reference/fidl/banjo.examples.example8
+  - title: banjo.examples.fidlhandle
+    path: /reference/fidl/banjo.examples.fidlhandle
   - title: banjo.examples.order
     path: /reference/fidl/banjo.examples.order
+  - title: banjo.examples.point
+    path: /reference/fidl/banjo.examples.point
+  - title: banjo.examples.preservenames
+    path: /reference/fidl/banjo.examples.preservenames
+  - title: banjo.examples.protocolarray
+    path: /reference/fidl/banjo.examples.protocolarray
+  - title: banjo.examples.protocolprimitive
+    path: /reference/fidl/banjo.examples.protocolprimitive
+  - title: banjo.examples.protocolvector
+    path: /reference/fidl/banjo.examples.protocolvector
+  - title: banjo.examples.references
+    path: /reference/fidl/banjo.examples.references
+  - title: banjo.examples.tables
+    path: /reference/fidl/banjo.examples.tables
+  - title: banjo.examples.view
+    path: /reference/fidl/banjo.examples.view
   - title: benchmarkfidl
     path: /reference/fidl/benchmarkfidl
   - title: benchmarkfidlboolarray

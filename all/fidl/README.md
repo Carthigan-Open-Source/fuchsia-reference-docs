@@ -8,7 +8,23 @@
 <thead><tr><th>Name</th><th>Description</th></tr></thead>
 <tbody class="list">
 <tr>
+    <td><a href="banjo.examples.alias/index">banjo.examples.alias</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="banjo.examples.alignment/index">banjo.examples.alignment</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="banjo.examples.binary/index">banjo.examples.binary</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="banjo.examples.constants/index">banjo.examples.constants</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="banjo.examples.empty/index">banjo.examples.empty</a></td>
     <td></td>
 </tr>
 <tr>
@@ -48,7 +64,43 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="banjo.examples.fidlhandle/index">banjo.examples.fidlhandle</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="banjo.examples.order/index">banjo.examples.order</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="banjo.examples.point/index">banjo.examples.point</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="banjo.examples.preservenames/index">banjo.examples.preservenames</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="banjo.examples.protocolarray/index">banjo.examples.protocolarray</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="banjo.examples.protocolprimitive/index">banjo.examples.protocolprimitive</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="banjo.examples.protocolvector/index">banjo.examples.protocolvector</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="banjo.examples.references/index">banjo.examples.references</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="banjo.examples.tables/index">banjo.examples.tables</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="banjo.examples.view/index">banjo.examples.view</a></td>
     <td></td>
 </tr>
 <tr>
