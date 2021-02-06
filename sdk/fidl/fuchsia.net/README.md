@@ -134,7 +134,7 @@
 </table>
 
 ### Ipv4Address {#Ipv4Address}
-*Defined in [fuchsia.net/net.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net/net.fidl#12)*
+*Defined in [fuchsia.net/net.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net/net.fidl#18)*
 
 <p>Ipv4Address is expressed in network byte order, so the most significant byte
 (&quot;127&quot; in the address &quot;127.0.0.1&quot;) will be at index 0.</p>
@@ -179,7 +179,7 @@
 </table>
 
 ### Ipv6Address {#Ipv6Address}
-*Defined in [fuchsia.net/net.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net/net.fidl#18)*
+*Defined in [fuchsia.net/net.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net/net.fidl#24)*
 
 <p>Ipv6Address is expressed in network byte order, so the most significant byte
 (&quot;ff&quot; in the address &quot;ff02::1&quot;) will be at index 0.</p>
@@ -237,7 +237,7 @@ interface identifier.</p>
 </table>
 
 ### MacAddress {#MacAddress}
-*Defined in [fuchsia.net/net.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net/net.fidl#43)*
+*Defined in [fuchsia.net/net.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net/net.fidl#49)*
 
 <p>A MAC address used to identify a network interface on the data link layer within the network.</p>
 
@@ -302,7 +302,7 @@ interface identifier.</p>
 </table>
 
 ### Subnet {#Subnet}
-*Defined in [fuchsia.net/net.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net/net.fidl#31)*
+*Defined in [fuchsia.net/net.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net/net.fidl#37)*
 
 <p>An IP address with its subnet prefix length.</p>
 
@@ -333,6 +333,25 @@ For Ipv6, prefix_len must be in the range [0, 128].</p>
 
 
 ## **ENUMS**
+
+### IpVersion {#IpVersion}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.net/net.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net/net.fidl#11)*
+
+<p>IpVersion is an IP version.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="IpVersion.V4">
+            <td><code>V4</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr><tr id="IpVersion.V6">
+            <td><code>V6</code></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr></table>
 
 ### LookupError {#LookupError}
 Type: <code>uint32</code>
@@ -436,7 +455,7 @@ destination address first.</p>
 ## **UNIONS**
 
 ### IpAddress {#IpAddress}
-*Defined in [fuchsia.net/net.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net/net.fidl#23)*
+*Defined in [fuchsia.net/net.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net/net.fidl#29)*
 
 <p>Represents an IP address that may be either v4 or v6.</p>
 
