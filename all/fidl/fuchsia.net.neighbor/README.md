@@ -40,7 +40,7 @@ processed by the networking stack where the DoS would first manifest.</p>
 ## **PROTOCOLS**
 
 ## Controller {#Controller}
-*Defined in [fuchsia.net.neighbor/neighbor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/neighbor.fidl#77)*
+*Defined in [fuchsia.net.neighbor/neighbor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/neighbor.fidl#78)*
 
 <p>Modify the neighbor table and related interface configuration.</p>
 
@@ -98,6 +98,7 @@ table (e.g. point-to-point links).</li>
 <ul>
 <li>request <code>interface</code> identifier for the interface associated with the
 entries to be deleted.</li>
+<li>request <code>ip_version</code> the IP version to clear entries from.</li>
 </ul>
 <ul>
 <li>error <code>ZX_ERR_NOT_FOUND</code> if <code>interface</code> does not exist.</li>
@@ -112,6 +113,11 @@ table (e.g. point-to-point links).</li>
             <td><code>interface</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#interface_id'>interface_id</a></code>
+            </td>
+        </tr><tr>
+            <td><code>ip_version</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#IpVersion'>IpVersion</a></code>
             </td>
         </tr></table>
 
@@ -173,6 +179,7 @@ table (e.g. point-to-point links).</li>
 interface.</p>
 <ul>
 <li>request <code>interface</code> the interface to be configured.</li>
+<li>request <code>ip_version</code> the IP version to be configured.</li>
 <li>request <code>config</code> used for updating the configuration for an interface.
 Only the specified fields will be changed. All other fields will
 remain the same as the original configuration.</li>
@@ -194,6 +201,11 @@ constraints.</li>
             <td><code>interface</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#interface_id'>interface_id</a></code>
+            </td>
+        </tr><tr>
+            <td><code>ip_version</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#IpVersion'>IpVersion</a></code>
             </td>
         </tr><tr>
             <td><code>config</code></td>
@@ -268,6 +280,7 @@ invocation of this method.</li>
 <p>View the current configurations of an interface.</p>
 <ul>
 <li>request <code>interface</code> interface to read configurations from.</li>
+<li>request <code>ip_version</code> the IP version to read configurations from.</li>
 </ul>
 <ul>
 <li>response <code>config</code> a snapshot of the interface's configuration.</li>
@@ -283,6 +296,11 @@ invocation of this method.</li>
             <td><code>interface</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#interface_id'>interface_id</a></code>
+            </td>
+        </tr><tr>
+            <td><code>ip_version</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#IpVersion'>IpVersion</a></code>
             </td>
         </tr></table>
 
@@ -329,7 +347,7 @@ and optionally watching for state changes.</p>
 ## **STRUCTS**
 
 ### Controller_AddEntry_Response {#Controller_AddEntry_Response}
-*Defined in [fuchsia.net.neighbor/neighbor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/neighbor.fidl#90)*
+*Defined in [fuchsia.net.neighbor/neighbor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/neighbor.fidl#91)*
 
 
 
@@ -338,7 +356,7 @@ and optionally watching for state changes.</p>
 </table>
 
 ### Controller_ClearEntries_Response {#Controller_ClearEntries_Response}
-*Defined in [fuchsia.net.neighbor/neighbor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/neighbor.fidl#111)*
+*Defined in [fuchsia.net.neighbor/neighbor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/neighbor.fidl#114)*
 
 
 
@@ -347,7 +365,7 @@ and optionally watching for state changes.</p>
 </table>
 
 ### Controller_RemoveEntry_Response {#Controller_RemoveEntry_Response}
-*Defined in [fuchsia.net.neighbor/neighbor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/neighbor.fidl#102)*
+*Defined in [fuchsia.net.neighbor/neighbor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/neighbor.fidl#103)*
 
 
 
@@ -356,7 +374,7 @@ and optionally watching for state changes.</p>
 </table>
 
 ### Controller_UpdateUnreachabilityConfig_Response {#Controller_UpdateUnreachabilityConfig_Response}
-*Defined in [fuchsia.net.neighbor/neighbor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/neighbor.fidl#130)*
+*Defined in [fuchsia.net.neighbor/neighbor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/neighbor.fidl#134)*
 
 
 
@@ -376,7 +394,7 @@ items to yield.</p>
 </table>
 
 ### View_GetUnreachabilityConfig_Response {#View_GetUnreachabilityConfig_Response}
-*Defined in [fuchsia.net.neighbor/neighbor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/neighbor.fidl#72)*
+*Defined in [fuchsia.net.neighbor/neighbor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/neighbor.fidl#73)*
 
 
 
@@ -705,7 +723,7 @@ determines its link-layer address has changed.</p>
 ## **UNIONS**
 
 ### Controller_AddEntry_Result {#Controller_AddEntry_Result}
-*Defined in [fuchsia.net.neighbor/neighbor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/neighbor.fidl#90)*
+*Defined in [fuchsia.net.neighbor/neighbor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/neighbor.fidl#91)*
 
 
 <table>
@@ -724,7 +742,7 @@ determines its link-layer address has changed.</p>
         </tr></table>
 
 ### Controller_ClearEntries_Result {#Controller_ClearEntries_Result}
-*Defined in [fuchsia.net.neighbor/neighbor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/neighbor.fidl#111)*
+*Defined in [fuchsia.net.neighbor/neighbor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/neighbor.fidl#114)*
 
 
 <table>
@@ -743,7 +761,7 @@ determines its link-layer address has changed.</p>
         </tr></table>
 
 ### Controller_RemoveEntry_Result {#Controller_RemoveEntry_Result}
-*Defined in [fuchsia.net.neighbor/neighbor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/neighbor.fidl#102)*
+*Defined in [fuchsia.net.neighbor/neighbor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/neighbor.fidl#103)*
 
 
 <table>
@@ -762,7 +780,7 @@ determines its link-layer address has changed.</p>
         </tr></table>
 
 ### Controller_UpdateUnreachabilityConfig_Result {#Controller_UpdateUnreachabilityConfig_Result}
-*Defined in [fuchsia.net.neighbor/neighbor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/neighbor.fidl#130)*
+*Defined in [fuchsia.net.neighbor/neighbor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/neighbor.fidl#134)*
 
 
 <table>
@@ -899,7 +917,7 @@ do not expire and are not deleted until explicitly removed with
         </tr></table>
 
 ### View_GetUnreachabilityConfig_Result {#View_GetUnreachabilityConfig_Result}
-*Defined in [fuchsia.net.neighbor/neighbor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/neighbor.fidl#72)*
+*Defined in [fuchsia.net.neighbor/neighbor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/neighbor.fidl#73)*
 
 
 <table>
