@@ -7,6 +7,8 @@ toc:
     path: /reference/fidl/banjo.examples.alias
   - title: banjo.examples.alignment
     path: /reference/fidl/banjo.examples.alignment
+  - title: banjo.examples.attributes
+    path: /reference/fidl/banjo.examples.attributes
   - title: banjo.examples.binary
     path: /reference/fidl/banjo.examples.binary
   - title: banjo.examples.constants
@@ -47,8 +49,12 @@ toc:
     path: /reference/fidl/banjo.examples.protocolvector
   - title: banjo.examples.references
     path: /reference/fidl/banjo.examples.references
+  - title: banjo.examples.rustderive
+    path: /reference/fidl/banjo.examples.rustderive
   - title: banjo.examples.tables
     path: /reference/fidl/banjo.examples.tables
+  - title: banjo.examples.union
+    path: /reference/fidl/banjo.examples.union
   - title: banjo.examples.view
     path: /reference/fidl/banjo.examples.view
   - title: benchmarkfidl

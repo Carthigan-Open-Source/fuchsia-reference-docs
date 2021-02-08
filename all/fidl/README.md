@@ -16,6 +16,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="banjo.examples.attributes/index">banjo.examples.attributes</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="banjo.examples.binary/index">banjo.examples.binary</a></td>
     <td></td>
 </tr>
@@ -96,7 +100,15 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="banjo.examples.rustderive/index">banjo.examples.rustderive</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="banjo.examples.tables/index">banjo.examples.tables</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="banjo.examples.union/index">banjo.examples.union</a></td>
     <td></td>
 </tr>
 <tr>
