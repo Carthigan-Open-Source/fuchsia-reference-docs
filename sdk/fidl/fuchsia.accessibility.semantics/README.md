@@ -279,7 +279,7 @@ want to skip 30 seconds each step change.</p>
 ### CheckedState {#CheckedState}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.accessibility.semantics/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.accessibility.semantics/node.fidl#128)*
+*Defined in [fuchsia.accessibility.semantics/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.accessibility.semantics/node.fidl#202)*
 
 <p>Represents the state of a UI checkbox.</p>
 
@@ -304,6 +304,73 @@ Type: <code>uint32</code>
             <td><code>MIXED</code></td>
             <td><code>4</code></td>
             <td><p>Indeterminate state</p>
+</td>
+        </tr></table>
+
+### LabelOrigin {#LabelOrigin}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.accessibility.semantics/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.accessibility.semantics/node.fidl#96)*
+
+<p>The possible origins of a label.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="LabelOrigin.UNITIALIZED">
+            <td><code>UNITIALIZED</code></td>
+            <td><code>1</code></td>
+            <td><p>The node does not have a label yet.</p>
+</td>
+        </tr><tr id="LabelOrigin.ATTRIBUTE">
+            <td><code>ATTRIBUTE</code></td>
+            <td><code>2</code></td>
+            <td><p>An attribute of this element in the runtime UI explicitly sets its
+label. For example, an element with aria-label.</p>
+</td>
+        </tr><tr id="LabelOrigin.ATTRIBUTE_EMPTY">
+            <td><code>ATTRIBUTE_EMPTY</code></td>
+            <td><code>3</code></td>
+            <td><p>An attribute of this element in the runtime UI explicitly sets its
+label to be empty.</p>
+</td>
+        </tr><tr id="LabelOrigin.CAPTION">
+            <td><code>CAPTION</code></td>
+            <td><code>4</code></td>
+            <td><p>This label serves as the caption for a table-like element. Because some
+assistive technology have special modes to deal with tables, a runtime
+should mark its label with this type of origin so that users know what
+the table is about when they navigate in the table mode. For example,
+a <caption> html tag sets the label.</p>
+</td>
+        </tr><tr id="LabelOrigin.CONTENTS">
+            <td><code>CONTENTS</code></td>
+            <td><code>5</code></td>
+            <td><p>This node receives its label from the contents present in the
+application. For example, text from a web page becomes the label of
+this node.</p>
+</td>
+        </tr><tr id="LabelOrigin.PLACEHOLDER">
+            <td><code>PLACEHOLDER</code></td>
+            <td><code>6</code></td>
+            <td><p>An element that can receive user entered value and has a suggested
+input. For example, the placeholder attribute on an html input field.</p>
+</td>
+        </tr><tr id="LabelOrigin.RELATED_ELEMENT">
+            <td><code>RELATED_ELEMENT</code></td>
+            <td><code>7</code></td>
+            <td><p>Another element provides the label for this element. For example, via
+aria-labeledby.</p>
+</td>
+        </tr><tr id="LabelOrigin.TITLE">
+            <td><code>TITLE</code></td>
+            <td><code>8</code></td>
+            <td><p>This element's label is represented by a visual tooltip. For example,
+as if from a <title> html tag.</p>
+</td>
+        </tr><tr id="LabelOrigin.VALUE">
+            <td><code>VALUE</code></td>
+            <td><code>9</code></td>
+            <td><p>The label comes from an user-entered value.</p>
 </td>
         </tr></table>
 
@@ -382,12 +449,49 @@ numeral, etc.).</p>
             <td><code>14</code></td>
             <td><p>Role used to represent toggle switch.</p>
 </td>
+        </tr><tr id="Role.TABLE">
+            <td><code>TABLE</code></td>
+            <td><code>15</code></td>
+            <td><p>Role used to represent a table of elements.</p>
+</td>
+        </tr><tr id="Role.GRID">
+            <td><code>GRID</code></td>
+            <td><code>16</code></td>
+            <td><p>Role used to represent a grid. For example, an element with the
+aria-grid role.</p>
+</td>
+        </tr><tr id="Role.TABLE_ROW">
+            <td><code>TABLE_ROW</code></td>
+            <td><code>17</code></td>
+            <td><p>Role used to represent the row of a table.</p>
+</td>
+        </tr><tr id="Role.CELL">
+            <td><code>CELL</code></td>
+            <td><code>18</code></td>
+            <td><p>Role used to represent the cell of a table or grid.</p>
+</td>
+        </tr><tr id="Role.COLUMN_HEADER">
+            <td><code>COLUMN_HEADER</code></td>
+            <td><code>19</code></td>
+            <td><p>Role used to represent a column header. For example, an element with
+the html tag <th>.</p>
+</td>
+        </tr><tr id="Role.ROW_GROUP">
+            <td><code>ROW_GROUP</code></td>
+            <td><code>20</code></td>
+            <td><p>Role used to represent an aria-rowgroup-like element.</p>
+</td>
+        </tr><tr id="Role.PARAGRAPH">
+            <td><code>PARAGRAPH</code></td>
+            <td><code>21</code></td>
+            <td><p>Role used to represent a paragraph of text.</p>
+</td>
         </tr></table>
 
 ### ToggledState {#ToggledState}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.accessibility.semantics/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.accessibility.semantics/node.fidl#140)*
+*Defined in [fuchsia.accessibility.semantics/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.accessibility.semantics/node.fidl#214)*
 
 <p>Represents the state of a UI toggle switch.</p>
 
@@ -440,7 +544,7 @@ sparingly.</p>
 ### Attributes {#Attributes}
 
 
-*Defined in [fuchsia.accessibility.semantics/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.accessibility.semantics/node.fidl#99)*
+*Defined in [fuchsia.accessibility.semantics/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.accessibility.semantics/node.fidl#163)*
 
 <p>An attribute is an essential property to describe an element. Unlike states, attributes do not
 change over the life of an element.
@@ -511,6 +615,31 @@ Note that only the size and set_element_ids may be filled for a list node.</p>
             </td>
             <td><p>The list element attributes are filled iff the node is a child of a list node.</p>
 </td>
+        </tr><tr id="Attributes.hierarchical_level">
+            <td>8</td>
+            <td><code>hierarchical_level</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The hierarchical level of an element. For example, a header can be of
+level 1 to 6 in html or markdown.</p>
+</td>
+        </tr><tr id="Attributes.table_attributes">
+            <td>9</td>
+            <td><code>table_attributes</code></td>
+            <td>
+                <code><a class='link' href='#TableAttributes'>TableAttributes</a></code>
+            </td>
+            <td><p>The table attributes are filled when the element is a cell.</p>
+</td>
+        </tr><tr id="Attributes.label_origin">
+            <td>10</td>
+            <td><code>label_origin</code></td>
+            <td>
+                <code><a class='link' href='#LabelOrigin'>LabelOrigin</a></code>
+            </td>
+            <td><p>The origin of the label of this element.</p>
+</td>
         </tr></table>
 
 ### Hit {#Hit}
@@ -547,7 +676,7 @@ node_id will not be filled when there is no hit.</p>
 ### Node {#Node}
 
 
-*Defined in [fuchsia.accessibility.semantics/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.accessibility.semantics/node.fidl#191)*
+*Defined in [fuchsia.accessibility.semantics/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.accessibility.semantics/node.fidl#269)*
 
 <p>The Node represents a semantic element on an interface. This may
 be a button, a text field, a checkbox or any element that has a relevant
@@ -645,7 +774,7 @@ If not present, this defaults to this node's parent.</p>
 ### RangeAttributes {#RangeAttributes}
 
 
-*Defined in [fuchsia.accessibility.semantics/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.accessibility.semantics/node.fidl#73)*
+*Defined in [fuchsia.accessibility.semantics/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.accessibility.semantics/node.fidl#129)*
 
 <p>Slider / range control attributes.</p>
 
@@ -682,7 +811,7 @@ INCREMENT are invoked.</p>
 ### SetAttributes {#SetAttributes}
 
 
-*Defined in [fuchsia.accessibility.semantics/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.accessibility.semantics/node.fidl#86)*
+*Defined in [fuchsia.accessibility.semantics/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.accessibility.semantics/node.fidl#142)*
 
 <p>Set attributes that control how an element is connected to others in the
 same set. For example, a group of radio buttons in html containing the same
@@ -720,7 +849,7 @@ name attribute are part of the same set.</p>
 ### States {#States}
 
 
-*Defined in [fuchsia.accessibility.semantics/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.accessibility.semantics/node.fidl#152)*
+*Defined in [fuchsia.accessibility.semantics/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.accessibility.semantics/node.fidl#226)*
 
 <p>A state is a dynamic property of an element that may change in response to
 user action or automated processes. Thus, they are different from attributes
@@ -797,6 +926,43 @@ as this is generated by the client and just adjusted by the user.</p>
             <td><p>State of a toggle switch.
 This field must only be set if the element is a toggle switch element
 and is mutually exclusive with CheckedState.</p>
+</td>
+        </tr><tr id="States.focusable">
+            <td>9</td>
+            <td><code>focusable</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Whether this element is focusable in the UI. Note that this is not the
+a11y focus, but the application focus.</p>
+</td>
+        </tr></table>
+
+### TableAttributes {#TableAttributes}
+
+
+*Defined in [fuchsia.accessibility.semantics/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.accessibility.semantics/node.fidl#152)*
+
+<p>Attributes that control how a cell inside of a table behaves.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="TableAttributes.column_span">
+            <td>1</td>
+            <td><code>column_span</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The number of columns this table cell spans.</p>
+</td>
+        </tr><tr id="TableAttributes.row_span">
+            <td>2</td>
+            <td><code>row_span</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The number of rows this table cell spans.</p>
 </td>
         </tr></table>
 
