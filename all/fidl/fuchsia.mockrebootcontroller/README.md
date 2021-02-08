@@ -9,6 +9,25 @@
 *Defined in [fuchsia.mockrebootcontroller/mock_reboot_controller.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/sampler/tests/fidl-for-test/mock_reboot_controller.test.fidl#13)*
 
 
+### CrashRebootChannel {#fuchsia.mockrebootcontroller/MockRebootController.CrashRebootChannel}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#MockRebootController_CrashRebootChannel_Result'>MockRebootController_CrashRebootChannel_Result</a></code>
+            </td>
+        </tr></table>
+
 ### TriggerReboot {#fuchsia.mockrebootcontroller/MockRebootController.TriggerReboot}
 
 
@@ -31,6 +50,15 @@
 
 
 ## **STRUCTS**
+
+### MockRebootController_CrashRebootChannel_Response {#MockRebootController_CrashRebootChannel_Response}
+*Defined in [fuchsia.mockrebootcontroller/mock_reboot_controller.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/sampler/tests/fidl-for-test/mock_reboot_controller.test.fidl#15)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
 
 ### MockRebootController_TriggerReboot_Response {#MockRebootController_TriggerReboot_Response}
 *Defined in [fuchsia.mockrebootcontroller/mock_reboot_controller.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/sampler/tests/fidl-for-test/mock_reboot_controller.test.fidl#14)*
@@ -68,6 +96,25 @@ Type: <code>int32</code>
 
 
 ## **UNIONS**
+
+### MockRebootController_CrashRebootChannel_Result {#MockRebootController_CrashRebootChannel_Result}
+*Defined in [fuchsia.mockrebootcontroller/mock_reboot_controller.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/sampler/tests/fidl-for-test/mock_reboot_controller.test.fidl#15)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="MockRebootController_CrashRebootChannel_Result.response">
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#MockRebootController_CrashRebootChannel_Response'>MockRebootController_CrashRebootChannel_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr id="MockRebootController_CrashRebootChannel_Result.err">
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#RebootError'>RebootError</a></code>
+            </td>
+            <td></td>
+        </tr></table>
 
 ### MockRebootController_TriggerReboot_Result {#MockRebootController_TriggerReboot_Result}
 *Defined in [fuchsia.mockrebootcontroller/mock_reboot_controller.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/sampler/tests/fidl-for-test/mock_reboot_controller.test.fidl#14)*
