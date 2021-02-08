@@ -3219,18 +3219,17 @@ for some events.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr id="UseEventStreamDecl.target_path">
+    <tr id="UseEventStreamDecl.name">
             <td>1</td>
-            <td><code>target_path</code></td>
+            <td><code>name</code></td>
             <td>
-                <code>string[1024]</code>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
             </td>
-            <td><p>The path where the EventStream protocol will be served.</p>
-<p>Must be an absolute path starting with /.</p>
+            <td><p>The name of the event stream.</p>
 </td>
-        </tr><tr id="UseEventStreamDecl.events">
+        </tr><tr id="UseEventStreamDecl.subscriptions">
             <td>2</td>
-            <td><code>events</code></td>
+            <td><code>subscriptions</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#EventSubscription'>EventSubscription</a>&gt;[100]</code>
             </td>
