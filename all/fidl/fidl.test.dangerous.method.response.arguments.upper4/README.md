@@ -1,0 +1,1063 @@
+[TOC]
+
+# fidl.test.dangerous.method.response.arguments.upper4
+
+
+## **PROTOCOLS**
+
+## DangerousResponseArguments {#DangerousResponseArguments}
+*Defined in [fidl.test.dangerous.method.response.arguments.upper4/fidl.test.dangerous.method.response.arguments.upper4.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.method.response.arguments.upper4.test.fidl#7)*
+
+
+### Method0 {#fidl.test.dangerous.method.response.arguments.upper4/DangerousResponseArguments.Method0}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>AND</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Method1 {#fidl.test.dangerous.method.response.arguments.upper4/DangerousResponseArguments.Method1}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>ASSERT</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Method10 {#fidl.test.dangerous.method.response.arguments.upper4/DangerousResponseArguments.Method10}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>DECODER</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Method11 {#fidl.test.dangerous.method.response.arguments.upper4/DangerousResponseArguments.Method11}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>DELETE</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Method12 {#fidl.test.dangerous.method.response.arguments.upper4/DangerousResponseArguments.Method12}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>DYNAMIC_CAST</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Method13 {#fidl.test.dangerous.method.response.arguments.upper4/DangerousResponseArguments.Method13}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>ENUM</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Method14 {#fidl.test.dangerous.method.response.arguments.upper4/DangerousResponseArguments.Method14}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>EXPORT</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Method15 {#fidl.test.dangerous.method.response.arguments.upper4/DangerousResponseArguments.Method15}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>FACTORY</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Method16 {#fidl.test.dangerous.method.response.arguments.upper4/DangerousResponseArguments.Method16}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>FIDL_TYPE</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Method17 {#fidl.test.dangerous.method.response.arguments.upper4/DangerousResponseArguments.Method17}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>FN</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Method18 {#fidl.test.dangerous.method.response.arguments.upper4/DangerousResponseArguments.Method18}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>FUTURE</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Method19 {#fidl.test.dangerous.method.response.arguments.upper4/DangerousResponseArguments.Method19}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>GOTO</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Method2 {#fidl.test.dangerous.method.response.arguments.upper4/DangerousResponseArguments.Method2}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>ATOMIC_NOEXCEPT</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Method20 {#fidl.test.dangerous.method.response.arguments.upper4/DangerousResponseArguments.Method20}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>IMPL</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Method21 {#fidl.test.dangerous.method.response.arguments.upper4/DangerousResponseArguments.Method21}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>INDEX</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Method22 {#fidl.test.dangerous.method.response.arguments.upper4/DangerousResponseArguments.Method22}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>INT32</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Method23 {#fidl.test.dangerous.method.response.arguments.upper4/DangerousResponseArguments.Method23}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>INTERNAL_TAG</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Method24 {#fidl.test.dangerous.method.response.arguments.upper4/DangerousResponseArguments.Method24}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>LIBRARY</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Method25 {#fidl.test.dangerous.method.response.arguments.upper4/DangerousResponseArguments.Method25}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>MACRO</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Method26 {#fidl.test.dangerous.method.response.arguments.upper4/DangerousResponseArguments.Method26}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>MOD</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Method27 {#fidl.test.dangerous.method.response.arguments.upper4/DangerousResponseArguments.Method27}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>MUTABLE</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Method28 {#fidl.test.dangerous.method.response.arguments.upper4/DangerousResponseArguments.Method28}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>NO_SUCH_METHOD</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Method29 {#fidl.test.dangerous.method.response.arguments.upper4/DangerousResponseArguments.Method29}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>NOT_EQ</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Method3 {#fidl.test.dangerous.method.response.arguments.upper4/DangerousResponseArguments.Method3}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>BITAND</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Method30 {#fidl.test.dangerous.method.response.arguments.upper4/DangerousResponseArguments.Method30}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>OBJECT</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Method31 {#fidl.test.dangerous.method.response.arguments.upper4/DangerousResponseArguments.Method31}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>ON_OPEN</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Method32 {#fidl.test.dangerous.method.response.arguments.upper4/DangerousResponseArguments.Method32}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>OR_EQ</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Method33 {#fidl.test.dangerous.method.response.arguments.upper4/DangerousResponseArguments.Method33}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>PRIV</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Method34 {#fidl.test.dangerous.method.response.arguments.upper4/DangerousResponseArguments.Method34}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>PROXY</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Method35 {#fidl.test.dangerous.method.response.arguments.upper4/DangerousResponseArguments.Method35}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>RANGE</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Method36 {#fidl.test.dangerous.method.response.arguments.upper4/DangerousResponseArguments.Method36}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>REQUIRES</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Method37 {#fidl.test.dangerous.method.response.arguments.upper4/DangerousResponseArguments.Method37}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>RHS</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Method38 {#fidl.test.dangerous.method.response.arguments.upper4/DangerousResponseArguments.Method38}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>SELF</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Method39 {#fidl.test.dangerous.method.response.arguments.upper4/DangerousResponseArguments.Method39}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>SHORT</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Method4 {#fidl.test.dangerous.method.response.arguments.upper4/DangerousResponseArguments.Method4}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>BREAK</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Method40 {#fidl.test.dangerous.method.response.arguments.upper4/DangerousResponseArguments.Method40}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>STATIC</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Method41 {#fidl.test.dangerous.method.response.arguments.upper4/DangerousResponseArguments.Method41}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>STRING</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Method42 {#fidl.test.dangerous.method.response.arguments.upper4/DangerousResponseArguments.Method42}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>SWITCH</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Method43 {#fidl.test.dangerous.method.response.arguments.upper4/DangerousResponseArguments.Method43}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>THREAD_LOCAL</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Method44 {#fidl.test.dangerous.method.response.arguments.upper4/DangerousResponseArguments.Method44}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>TRUE</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Method45 {#fidl.test.dangerous.method.response.arguments.upper4/DangerousResponseArguments.Method45}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>TYPEID</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Method46 {#fidl.test.dangerous.method.response.arguments.upper4/DangerousResponseArguments.Method46}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>UINT32</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Method47 {#fidl.test.dangerous.method.response.arguments.upper4/DangerousResponseArguments.Method47}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>UNKNOWN</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Method48 {#fidl.test.dangerous.method.response.arguments.upper4/DangerousResponseArguments.Method48}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>UNSIGNED</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Method49 {#fidl.test.dangerous.method.response.arguments.upper4/DangerousResponseArguments.Method49}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>VALUE</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Method5 {#fidl.test.dangerous.method.response.arguments.upper4/DangerousResponseArguments.Method5}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>CATCH</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Method50 {#fidl.test.dangerous.method.response.arguments.upper4/DangerousResponseArguments.Method50}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>VAR</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Method51 {#fidl.test.dangerous.method.response.arguments.upper4/DangerousResponseArguments.Method51}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>VOLATILE</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Method52 {#fidl.test.dangerous.method.response.arguments.upper4/DangerousResponseArguments.Method52}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>WHILE</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Method53 {#fidl.test.dangerous.method.response.arguments.upper4/DangerousResponseArguments.Method53}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>XUNION</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Method6 {#fidl.test.dangerous.method.response.arguments.upper4/DangerousResponseArguments.Method6}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>CHAR32_T</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Method7 {#fidl.test.dangerous.method.response.arguments.upper4/DangerousResponseArguments.Method7}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>CO_YIELD</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Method8 {#fidl.test.dangerous.method.response.arguments.upper4/DangerousResponseArguments.Method8}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>CONST</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Method9 {#fidl.test.dangerous.method.response.arguments.upper4/DangerousResponseArguments.Method9}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>CONTROLLER</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+
+
+## **STRUCTS**
+
+
+
+
+
+
+
+
+
+
+
+
+
+## **TYPE ALIASES**
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="argtype">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.method.response.arguments.upper4.test.fidl#6">argtype</a></td>
+            <td>
+                <code>uint32</code></td>
+            <td></td>
+        </tr></table>
+

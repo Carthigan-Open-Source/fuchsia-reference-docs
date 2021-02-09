@@ -165,84 +165,318 @@ toc:
     path: /reference/fidl/fidl.test.constants
   - title: fidl.test.consts
     path: /reference/fidl/fidl.test.consts
-  - title: fidl.test.dangerous.constants.camel
-    path: /reference/fidl/fidl.test.dangerous.constants.camel
-  - title: fidl.test.dangerous.constants.lower
-    path: /reference/fidl/fidl.test.dangerous.constants.lower
-  - title: fidl.test.dangerous.constants.upper
-    path: /reference/fidl/fidl.test.dangerous.constants.upper
-  - title: fidl.test.dangerous.enums.camel
-    path: /reference/fidl/fidl.test.dangerous.enums.camel
-  - title: fidl.test.dangerous.enums.lower
-    path: /reference/fidl/fidl.test.dangerous.enums.lower
-  - title: fidl.test.dangerous.enums.upper
-    path: /reference/fidl/fidl.test.dangerous.enums.upper
-  - title: fidl.test.dangerous.event.names.camel
-    path: /reference/fidl/fidl.test.dangerous.event.names.camel
-  - title: fidl.test.dangerous.event.names.lower
-    path: /reference/fidl/fidl.test.dangerous.event.names.lower
-  - title: fidl.test.dangerous.event.names.upper
-    path: /reference/fidl/fidl.test.dangerous.event.names.upper
-  - title: fidl.test.dangerous.method.event.arguments.camel
-    path: /reference/fidl/fidl.test.dangerous.method.event.arguments.camel
-  - title: fidl.test.dangerous.method.event.arguments.lower
-    path: /reference/fidl/fidl.test.dangerous.method.event.arguments.lower
-  - title: fidl.test.dangerous.method.event.arguments.upper
-    path: /reference/fidl/fidl.test.dangerous.method.event.arguments.upper
-  - title: fidl.test.dangerous.method.names.camel
-    path: /reference/fidl/fidl.test.dangerous.method.names.camel
-  - title: fidl.test.dangerous.method.names.lower
-    path: /reference/fidl/fidl.test.dangerous.method.names.lower
-  - title: fidl.test.dangerous.method.names.upper
-    path: /reference/fidl/fidl.test.dangerous.method.names.upper
-  - title: fidl.test.dangerous.method.request.arguments.camel
-    path: /reference/fidl/fidl.test.dangerous.method.request.arguments.camel
-  - title: fidl.test.dangerous.method.request.arguments.lower
-    path: /reference/fidl/fidl.test.dangerous.method.request.arguments.lower
-  - title: fidl.test.dangerous.method.request.arguments.upper
-    path: /reference/fidl/fidl.test.dangerous.method.request.arguments.upper
-  - title: fidl.test.dangerous.method.response.arguments.camel
-    path: /reference/fidl/fidl.test.dangerous.method.response.arguments.camel
-  - title: fidl.test.dangerous.method.response.arguments.lower
-    path: /reference/fidl/fidl.test.dangerous.method.response.arguments.lower
-  - title: fidl.test.dangerous.method.response.arguments.upper
-    path: /reference/fidl/fidl.test.dangerous.method.response.arguments.upper
-  - title: fidl.test.dangerous.protocol.names.camel
-    path: /reference/fidl/fidl.test.dangerous.protocol.names.camel
-  - title: fidl.test.dangerous.protocol.names.lower
-    path: /reference/fidl/fidl.test.dangerous.protocol.names.lower
-  - title: fidl.test.dangerous.protocol.names.upper
-    path: /reference/fidl/fidl.test.dangerous.protocol.names.upper
-  - title: fidl.test.dangerous.struct.names.camel
-    path: /reference/fidl/fidl.test.dangerous.struct.names.camel
-  - title: fidl.test.dangerous.struct.names.lower
-    path: /reference/fidl/fidl.test.dangerous.struct.names.lower
-  - title: fidl.test.dangerous.struct.names.upper
-    path: /reference/fidl/fidl.test.dangerous.struct.names.upper
-  - title: fidl.test.dangerous.struct.types.camel
-    path: /reference/fidl/fidl.test.dangerous.struct.types.camel
-  - title: fidl.test.dangerous.struct.types.lower
-    path: /reference/fidl/fidl.test.dangerous.struct.types.lower
-  - title: fidl.test.dangerous.struct.types.upper
-    path: /reference/fidl/fidl.test.dangerous.struct.types.upper
-  - title: fidl.test.dangerous.table.fields.camel
-    path: /reference/fidl/fidl.test.dangerous.table.fields.camel
-  - title: fidl.test.dangerous.table.fields.lower
-    path: /reference/fidl/fidl.test.dangerous.table.fields.lower
-  - title: fidl.test.dangerous.table.fields.upper
-    path: /reference/fidl/fidl.test.dangerous.table.fields.upper
-  - title: fidl.test.dangerous.table.names.camel
-    path: /reference/fidl/fidl.test.dangerous.table.names.camel
-  - title: fidl.test.dangerous.table.names.lower
-    path: /reference/fidl/fidl.test.dangerous.table.names.lower
-  - title: fidl.test.dangerous.table.names.upper
-    path: /reference/fidl/fidl.test.dangerous.table.names.upper
-  - title: fidl.test.dangerous.using.camel
-    path: /reference/fidl/fidl.test.dangerous.using.camel
-  - title: fidl.test.dangerous.using.lower
-    path: /reference/fidl/fidl.test.dangerous.using.lower
-  - title: fidl.test.dangerous.using.upper
-    path: /reference/fidl/fidl.test.dangerous.using.upper
+  - title: fidl.test.dangerous.constants.camel1
+    path: /reference/fidl/fidl.test.dangerous.constants.camel1
+  - title: fidl.test.dangerous.constants.camel2
+    path: /reference/fidl/fidl.test.dangerous.constants.camel2
+  - title: fidl.test.dangerous.constants.camel3
+    path: /reference/fidl/fidl.test.dangerous.constants.camel3
+  - title: fidl.test.dangerous.constants.camel4
+    path: /reference/fidl/fidl.test.dangerous.constants.camel4
+  - title: fidl.test.dangerous.constants.lower1
+    path: /reference/fidl/fidl.test.dangerous.constants.lower1
+  - title: fidl.test.dangerous.constants.lower2
+    path: /reference/fidl/fidl.test.dangerous.constants.lower2
+  - title: fidl.test.dangerous.constants.lower3
+    path: /reference/fidl/fidl.test.dangerous.constants.lower3
+  - title: fidl.test.dangerous.constants.lower4
+    path: /reference/fidl/fidl.test.dangerous.constants.lower4
+  - title: fidl.test.dangerous.constants.upper1
+    path: /reference/fidl/fidl.test.dangerous.constants.upper1
+  - title: fidl.test.dangerous.constants.upper2
+    path: /reference/fidl/fidl.test.dangerous.constants.upper2
+  - title: fidl.test.dangerous.constants.upper3
+    path: /reference/fidl/fidl.test.dangerous.constants.upper3
+  - title: fidl.test.dangerous.constants.upper4
+    path: /reference/fidl/fidl.test.dangerous.constants.upper4
+  - title: fidl.test.dangerous.enums.camel1
+    path: /reference/fidl/fidl.test.dangerous.enums.camel1
+  - title: fidl.test.dangerous.enums.camel2
+    path: /reference/fidl/fidl.test.dangerous.enums.camel2
+  - title: fidl.test.dangerous.enums.camel3
+    path: /reference/fidl/fidl.test.dangerous.enums.camel3
+  - title: fidl.test.dangerous.enums.camel4
+    path: /reference/fidl/fidl.test.dangerous.enums.camel4
+  - title: fidl.test.dangerous.enums.lower1
+    path: /reference/fidl/fidl.test.dangerous.enums.lower1
+  - title: fidl.test.dangerous.enums.lower2
+    path: /reference/fidl/fidl.test.dangerous.enums.lower2
+  - title: fidl.test.dangerous.enums.lower3
+    path: /reference/fidl/fidl.test.dangerous.enums.lower3
+  - title: fidl.test.dangerous.enums.lower4
+    path: /reference/fidl/fidl.test.dangerous.enums.lower4
+  - title: fidl.test.dangerous.enums.upper1
+    path: /reference/fidl/fidl.test.dangerous.enums.upper1
+  - title: fidl.test.dangerous.enums.upper2
+    path: /reference/fidl/fidl.test.dangerous.enums.upper2
+  - title: fidl.test.dangerous.enums.upper3
+    path: /reference/fidl/fidl.test.dangerous.enums.upper3
+  - title: fidl.test.dangerous.enums.upper4
+    path: /reference/fidl/fidl.test.dangerous.enums.upper4
+  - title: fidl.test.dangerous.event.names.camel1
+    path: /reference/fidl/fidl.test.dangerous.event.names.camel1
+  - title: fidl.test.dangerous.event.names.camel2
+    path: /reference/fidl/fidl.test.dangerous.event.names.camel2
+  - title: fidl.test.dangerous.event.names.camel3
+    path: /reference/fidl/fidl.test.dangerous.event.names.camel3
+  - title: fidl.test.dangerous.event.names.camel4
+    path: /reference/fidl/fidl.test.dangerous.event.names.camel4
+  - title: fidl.test.dangerous.event.names.lower1
+    path: /reference/fidl/fidl.test.dangerous.event.names.lower1
+  - title: fidl.test.dangerous.event.names.lower2
+    path: /reference/fidl/fidl.test.dangerous.event.names.lower2
+  - title: fidl.test.dangerous.event.names.lower3
+    path: /reference/fidl/fidl.test.dangerous.event.names.lower3
+  - title: fidl.test.dangerous.event.names.lower4
+    path: /reference/fidl/fidl.test.dangerous.event.names.lower4
+  - title: fidl.test.dangerous.event.names.upper1
+    path: /reference/fidl/fidl.test.dangerous.event.names.upper1
+  - title: fidl.test.dangerous.event.names.upper2
+    path: /reference/fidl/fidl.test.dangerous.event.names.upper2
+  - title: fidl.test.dangerous.event.names.upper3
+    path: /reference/fidl/fidl.test.dangerous.event.names.upper3
+  - title: fidl.test.dangerous.event.names.upper4
+    path: /reference/fidl/fidl.test.dangerous.event.names.upper4
+  - title: fidl.test.dangerous.method.event.arguments.camel1
+    path: /reference/fidl/fidl.test.dangerous.method.event.arguments.camel1
+  - title: fidl.test.dangerous.method.event.arguments.camel2
+    path: /reference/fidl/fidl.test.dangerous.method.event.arguments.camel2
+  - title: fidl.test.dangerous.method.event.arguments.camel3
+    path: /reference/fidl/fidl.test.dangerous.method.event.arguments.camel3
+  - title: fidl.test.dangerous.method.event.arguments.camel4
+    path: /reference/fidl/fidl.test.dangerous.method.event.arguments.camel4
+  - title: fidl.test.dangerous.method.event.arguments.lower1
+    path: /reference/fidl/fidl.test.dangerous.method.event.arguments.lower1
+  - title: fidl.test.dangerous.method.event.arguments.lower2
+    path: /reference/fidl/fidl.test.dangerous.method.event.arguments.lower2
+  - title: fidl.test.dangerous.method.event.arguments.lower3
+    path: /reference/fidl/fidl.test.dangerous.method.event.arguments.lower3
+  - title: fidl.test.dangerous.method.event.arguments.lower4
+    path: /reference/fidl/fidl.test.dangerous.method.event.arguments.lower4
+  - title: fidl.test.dangerous.method.event.arguments.upper1
+    path: /reference/fidl/fidl.test.dangerous.method.event.arguments.upper1
+  - title: fidl.test.dangerous.method.event.arguments.upper2
+    path: /reference/fidl/fidl.test.dangerous.method.event.arguments.upper2
+  - title: fidl.test.dangerous.method.event.arguments.upper3
+    path: /reference/fidl/fidl.test.dangerous.method.event.arguments.upper3
+  - title: fidl.test.dangerous.method.event.arguments.upper4
+    path: /reference/fidl/fidl.test.dangerous.method.event.arguments.upper4
+  - title: fidl.test.dangerous.method.names.camel1
+    path: /reference/fidl/fidl.test.dangerous.method.names.camel1
+  - title: fidl.test.dangerous.method.names.camel2
+    path: /reference/fidl/fidl.test.dangerous.method.names.camel2
+  - title: fidl.test.dangerous.method.names.camel3
+    path: /reference/fidl/fidl.test.dangerous.method.names.camel3
+  - title: fidl.test.dangerous.method.names.camel4
+    path: /reference/fidl/fidl.test.dangerous.method.names.camel4
+  - title: fidl.test.dangerous.method.names.lower1
+    path: /reference/fidl/fidl.test.dangerous.method.names.lower1
+  - title: fidl.test.dangerous.method.names.lower2
+    path: /reference/fidl/fidl.test.dangerous.method.names.lower2
+  - title: fidl.test.dangerous.method.names.lower3
+    path: /reference/fidl/fidl.test.dangerous.method.names.lower3
+  - title: fidl.test.dangerous.method.names.lower4
+    path: /reference/fidl/fidl.test.dangerous.method.names.lower4
+  - title: fidl.test.dangerous.method.names.upper1
+    path: /reference/fidl/fidl.test.dangerous.method.names.upper1
+  - title: fidl.test.dangerous.method.names.upper2
+    path: /reference/fidl/fidl.test.dangerous.method.names.upper2
+  - title: fidl.test.dangerous.method.names.upper3
+    path: /reference/fidl/fidl.test.dangerous.method.names.upper3
+  - title: fidl.test.dangerous.method.names.upper4
+    path: /reference/fidl/fidl.test.dangerous.method.names.upper4
+  - title: fidl.test.dangerous.method.request.arguments.camel1
+    path: /reference/fidl/fidl.test.dangerous.method.request.arguments.camel1
+  - title: fidl.test.dangerous.method.request.arguments.camel2
+    path: /reference/fidl/fidl.test.dangerous.method.request.arguments.camel2
+  - title: fidl.test.dangerous.method.request.arguments.camel3
+    path: /reference/fidl/fidl.test.dangerous.method.request.arguments.camel3
+  - title: fidl.test.dangerous.method.request.arguments.camel4
+    path: /reference/fidl/fidl.test.dangerous.method.request.arguments.camel4
+  - title: fidl.test.dangerous.method.request.arguments.lower1
+    path: /reference/fidl/fidl.test.dangerous.method.request.arguments.lower1
+  - title: fidl.test.dangerous.method.request.arguments.lower2
+    path: /reference/fidl/fidl.test.dangerous.method.request.arguments.lower2
+  - title: fidl.test.dangerous.method.request.arguments.lower3
+    path: /reference/fidl/fidl.test.dangerous.method.request.arguments.lower3
+  - title: fidl.test.dangerous.method.request.arguments.lower4
+    path: /reference/fidl/fidl.test.dangerous.method.request.arguments.lower4
+  - title: fidl.test.dangerous.method.request.arguments.upper1
+    path: /reference/fidl/fidl.test.dangerous.method.request.arguments.upper1
+  - title: fidl.test.dangerous.method.request.arguments.upper2
+    path: /reference/fidl/fidl.test.dangerous.method.request.arguments.upper2
+  - title: fidl.test.dangerous.method.request.arguments.upper3
+    path: /reference/fidl/fidl.test.dangerous.method.request.arguments.upper3
+  - title: fidl.test.dangerous.method.request.arguments.upper4
+    path: /reference/fidl/fidl.test.dangerous.method.request.arguments.upper4
+  - title: fidl.test.dangerous.method.response.arguments.camel1
+    path: /reference/fidl/fidl.test.dangerous.method.response.arguments.camel1
+  - title: fidl.test.dangerous.method.response.arguments.camel2
+    path: /reference/fidl/fidl.test.dangerous.method.response.arguments.camel2
+  - title: fidl.test.dangerous.method.response.arguments.camel3
+    path: /reference/fidl/fidl.test.dangerous.method.response.arguments.camel3
+  - title: fidl.test.dangerous.method.response.arguments.camel4
+    path: /reference/fidl/fidl.test.dangerous.method.response.arguments.camel4
+  - title: fidl.test.dangerous.method.response.arguments.lower1
+    path: /reference/fidl/fidl.test.dangerous.method.response.arguments.lower1
+  - title: fidl.test.dangerous.method.response.arguments.lower2
+    path: /reference/fidl/fidl.test.dangerous.method.response.arguments.lower2
+  - title: fidl.test.dangerous.method.response.arguments.lower3
+    path: /reference/fidl/fidl.test.dangerous.method.response.arguments.lower3
+  - title: fidl.test.dangerous.method.response.arguments.lower4
+    path: /reference/fidl/fidl.test.dangerous.method.response.arguments.lower4
+  - title: fidl.test.dangerous.method.response.arguments.upper1
+    path: /reference/fidl/fidl.test.dangerous.method.response.arguments.upper1
+  - title: fidl.test.dangerous.method.response.arguments.upper2
+    path: /reference/fidl/fidl.test.dangerous.method.response.arguments.upper2
+  - title: fidl.test.dangerous.method.response.arguments.upper3
+    path: /reference/fidl/fidl.test.dangerous.method.response.arguments.upper3
+  - title: fidl.test.dangerous.method.response.arguments.upper4
+    path: /reference/fidl/fidl.test.dangerous.method.response.arguments.upper4
+  - title: fidl.test.dangerous.protocol.names.camel1
+    path: /reference/fidl/fidl.test.dangerous.protocol.names.camel1
+  - title: fidl.test.dangerous.protocol.names.camel2
+    path: /reference/fidl/fidl.test.dangerous.protocol.names.camel2
+  - title: fidl.test.dangerous.protocol.names.camel3
+    path: /reference/fidl/fidl.test.dangerous.protocol.names.camel3
+  - title: fidl.test.dangerous.protocol.names.camel4
+    path: /reference/fidl/fidl.test.dangerous.protocol.names.camel4
+  - title: fidl.test.dangerous.protocol.names.lower1
+    path: /reference/fidl/fidl.test.dangerous.protocol.names.lower1
+  - title: fidl.test.dangerous.protocol.names.lower2
+    path: /reference/fidl/fidl.test.dangerous.protocol.names.lower2
+  - title: fidl.test.dangerous.protocol.names.lower3
+    path: /reference/fidl/fidl.test.dangerous.protocol.names.lower3
+  - title: fidl.test.dangerous.protocol.names.lower4
+    path: /reference/fidl/fidl.test.dangerous.protocol.names.lower4
+  - title: fidl.test.dangerous.protocol.names.upper1
+    path: /reference/fidl/fidl.test.dangerous.protocol.names.upper1
+  - title: fidl.test.dangerous.protocol.names.upper2
+    path: /reference/fidl/fidl.test.dangerous.protocol.names.upper2
+  - title: fidl.test.dangerous.protocol.names.upper3
+    path: /reference/fidl/fidl.test.dangerous.protocol.names.upper3
+  - title: fidl.test.dangerous.protocol.names.upper4
+    path: /reference/fidl/fidl.test.dangerous.protocol.names.upper4
+  - title: fidl.test.dangerous.struct.names.camel1
+    path: /reference/fidl/fidl.test.dangerous.struct.names.camel1
+  - title: fidl.test.dangerous.struct.names.camel2
+    path: /reference/fidl/fidl.test.dangerous.struct.names.camel2
+  - title: fidl.test.dangerous.struct.names.camel3
+    path: /reference/fidl/fidl.test.dangerous.struct.names.camel3
+  - title: fidl.test.dangerous.struct.names.camel4
+    path: /reference/fidl/fidl.test.dangerous.struct.names.camel4
+  - title: fidl.test.dangerous.struct.names.lower1
+    path: /reference/fidl/fidl.test.dangerous.struct.names.lower1
+  - title: fidl.test.dangerous.struct.names.lower2
+    path: /reference/fidl/fidl.test.dangerous.struct.names.lower2
+  - title: fidl.test.dangerous.struct.names.lower3
+    path: /reference/fidl/fidl.test.dangerous.struct.names.lower3
+  - title: fidl.test.dangerous.struct.names.lower4
+    path: /reference/fidl/fidl.test.dangerous.struct.names.lower4
+  - title: fidl.test.dangerous.struct.names.upper1
+    path: /reference/fidl/fidl.test.dangerous.struct.names.upper1
+  - title: fidl.test.dangerous.struct.names.upper2
+    path: /reference/fidl/fidl.test.dangerous.struct.names.upper2
+  - title: fidl.test.dangerous.struct.names.upper3
+    path: /reference/fidl/fidl.test.dangerous.struct.names.upper3
+  - title: fidl.test.dangerous.struct.names.upper4
+    path: /reference/fidl/fidl.test.dangerous.struct.names.upper4
+  - title: fidl.test.dangerous.struct.types.camel1
+    path: /reference/fidl/fidl.test.dangerous.struct.types.camel1
+  - title: fidl.test.dangerous.struct.types.camel2
+    path: /reference/fidl/fidl.test.dangerous.struct.types.camel2
+  - title: fidl.test.dangerous.struct.types.camel3
+    path: /reference/fidl/fidl.test.dangerous.struct.types.camel3
+  - title: fidl.test.dangerous.struct.types.camel4
+    path: /reference/fidl/fidl.test.dangerous.struct.types.camel4
+  - title: fidl.test.dangerous.struct.types.lower1
+    path: /reference/fidl/fidl.test.dangerous.struct.types.lower1
+  - title: fidl.test.dangerous.struct.types.lower2
+    path: /reference/fidl/fidl.test.dangerous.struct.types.lower2
+  - title: fidl.test.dangerous.struct.types.lower3
+    path: /reference/fidl/fidl.test.dangerous.struct.types.lower3
+  - title: fidl.test.dangerous.struct.types.lower4
+    path: /reference/fidl/fidl.test.dangerous.struct.types.lower4
+  - title: fidl.test.dangerous.struct.types.upper1
+    path: /reference/fidl/fidl.test.dangerous.struct.types.upper1
+  - title: fidl.test.dangerous.struct.types.upper2
+    path: /reference/fidl/fidl.test.dangerous.struct.types.upper2
+  - title: fidl.test.dangerous.struct.types.upper3
+    path: /reference/fidl/fidl.test.dangerous.struct.types.upper3
+  - title: fidl.test.dangerous.struct.types.upper4
+    path: /reference/fidl/fidl.test.dangerous.struct.types.upper4
+  - title: fidl.test.dangerous.table.fields.camel1
+    path: /reference/fidl/fidl.test.dangerous.table.fields.camel1
+  - title: fidl.test.dangerous.table.fields.camel2
+    path: /reference/fidl/fidl.test.dangerous.table.fields.camel2
+  - title: fidl.test.dangerous.table.fields.camel3
+    path: /reference/fidl/fidl.test.dangerous.table.fields.camel3
+  - title: fidl.test.dangerous.table.fields.camel4
+    path: /reference/fidl/fidl.test.dangerous.table.fields.camel4
+  - title: fidl.test.dangerous.table.fields.lower1
+    path: /reference/fidl/fidl.test.dangerous.table.fields.lower1
+  - title: fidl.test.dangerous.table.fields.lower2
+    path: /reference/fidl/fidl.test.dangerous.table.fields.lower2
+  - title: fidl.test.dangerous.table.fields.lower3
+    path: /reference/fidl/fidl.test.dangerous.table.fields.lower3
+  - title: fidl.test.dangerous.table.fields.lower4
+    path: /reference/fidl/fidl.test.dangerous.table.fields.lower4
+  - title: fidl.test.dangerous.table.fields.upper1
+    path: /reference/fidl/fidl.test.dangerous.table.fields.upper1
+  - title: fidl.test.dangerous.table.fields.upper2
+    path: /reference/fidl/fidl.test.dangerous.table.fields.upper2
+  - title: fidl.test.dangerous.table.fields.upper3
+    path: /reference/fidl/fidl.test.dangerous.table.fields.upper3
+  - title: fidl.test.dangerous.table.fields.upper4
+    path: /reference/fidl/fidl.test.dangerous.table.fields.upper4
+  - title: fidl.test.dangerous.table.names.camel1
+    path: /reference/fidl/fidl.test.dangerous.table.names.camel1
+  - title: fidl.test.dangerous.table.names.camel2
+    path: /reference/fidl/fidl.test.dangerous.table.names.camel2
+  - title: fidl.test.dangerous.table.names.camel3
+    path: /reference/fidl/fidl.test.dangerous.table.names.camel3
+  - title: fidl.test.dangerous.table.names.camel4
+    path: /reference/fidl/fidl.test.dangerous.table.names.camel4
+  - title: fidl.test.dangerous.table.names.lower1
+    path: /reference/fidl/fidl.test.dangerous.table.names.lower1
+  - title: fidl.test.dangerous.table.names.lower2
+    path: /reference/fidl/fidl.test.dangerous.table.names.lower2
+  - title: fidl.test.dangerous.table.names.lower3
+    path: /reference/fidl/fidl.test.dangerous.table.names.lower3
+  - title: fidl.test.dangerous.table.names.lower4
+    path: /reference/fidl/fidl.test.dangerous.table.names.lower4
+  - title: fidl.test.dangerous.table.names.upper1
+    path: /reference/fidl/fidl.test.dangerous.table.names.upper1
+  - title: fidl.test.dangerous.table.names.upper2
+    path: /reference/fidl/fidl.test.dangerous.table.names.upper2
+  - title: fidl.test.dangerous.table.names.upper3
+    path: /reference/fidl/fidl.test.dangerous.table.names.upper3
+  - title: fidl.test.dangerous.table.names.upper4
+    path: /reference/fidl/fidl.test.dangerous.table.names.upper4
+  - title: fidl.test.dangerous.using.camel1
+    path: /reference/fidl/fidl.test.dangerous.using.camel1
+  - title: fidl.test.dangerous.using.camel2
+    path: /reference/fidl/fidl.test.dangerous.using.camel2
+  - title: fidl.test.dangerous.using.camel3
+    path: /reference/fidl/fidl.test.dangerous.using.camel3
+  - title: fidl.test.dangerous.using.camel4
+    path: /reference/fidl/fidl.test.dangerous.using.camel4
+  - title: fidl.test.dangerous.using.lower1
+    path: /reference/fidl/fidl.test.dangerous.using.lower1
+  - title: fidl.test.dangerous.using.lower2
+    path: /reference/fidl/fidl.test.dangerous.using.lower2
+  - title: fidl.test.dangerous.using.lower3
+    path: /reference/fidl/fidl.test.dangerous.using.lower3
+  - title: fidl.test.dangerous.using.lower4
+    path: /reference/fidl/fidl.test.dangerous.using.lower4
+  - title: fidl.test.dangerous.using.upper1
+    path: /reference/fidl/fidl.test.dangerous.using.upper1
+  - title: fidl.test.dangerous.using.upper2
+    path: /reference/fidl/fidl.test.dangerous.using.upper2
+  - title: fidl.test.dangerous.using.upper3
+    path: /reference/fidl/fidl.test.dangerous.using.upper3
+  - title: fidl.test.dangerous.using.upper4
+    path: /reference/fidl/fidl.test.dangerous.using.upper4
   - title: fidl.test.dartbindingstest
     path: /reference/fidl/fidl.test.dartbindingstest
   - title: fidl.test.doccomments

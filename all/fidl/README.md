@@ -335,159 +335,627 @@
     <td></td>
 </tr>
 <tr>
-    <td><a href="fidl.test.dangerous.constants.camel/index">fidl.test.dangerous.constants.camel</a></td>
+    <td><a href="fidl.test.dangerous.constants.camel1/index">fidl.test.dangerous.constants.camel1</a></td>
     <td></td>
 </tr>
 <tr>
-    <td><a href="fidl.test.dangerous.constants.lower/index">fidl.test.dangerous.constants.lower</a></td>
+    <td><a href="fidl.test.dangerous.constants.camel2/index">fidl.test.dangerous.constants.camel2</a></td>
     <td></td>
 </tr>
 <tr>
-    <td><a href="fidl.test.dangerous.constants.upper/index">fidl.test.dangerous.constants.upper</a></td>
+    <td><a href="fidl.test.dangerous.constants.camel3/index">fidl.test.dangerous.constants.camel3</a></td>
     <td></td>
 </tr>
 <tr>
-    <td><a href="fidl.test.dangerous.enums.camel/index">fidl.test.dangerous.enums.camel</a></td>
+    <td><a href="fidl.test.dangerous.constants.camel4/index">fidl.test.dangerous.constants.camel4</a></td>
     <td></td>
 </tr>
 <tr>
-    <td><a href="fidl.test.dangerous.enums.lower/index">fidl.test.dangerous.enums.lower</a></td>
+    <td><a href="fidl.test.dangerous.constants.lower1/index">fidl.test.dangerous.constants.lower1</a></td>
     <td></td>
 </tr>
 <tr>
-    <td><a href="fidl.test.dangerous.enums.upper/index">fidl.test.dangerous.enums.upper</a></td>
+    <td><a href="fidl.test.dangerous.constants.lower2/index">fidl.test.dangerous.constants.lower2</a></td>
     <td></td>
 </tr>
 <tr>
-    <td><a href="fidl.test.dangerous.event.names.camel/index">fidl.test.dangerous.event.names.camel</a></td>
+    <td><a href="fidl.test.dangerous.constants.lower3/index">fidl.test.dangerous.constants.lower3</a></td>
     <td></td>
 </tr>
 <tr>
-    <td><a href="fidl.test.dangerous.event.names.lower/index">fidl.test.dangerous.event.names.lower</a></td>
+    <td><a href="fidl.test.dangerous.constants.lower4/index">fidl.test.dangerous.constants.lower4</a></td>
     <td></td>
 </tr>
 <tr>
-    <td><a href="fidl.test.dangerous.event.names.upper/index">fidl.test.dangerous.event.names.upper</a></td>
+    <td><a href="fidl.test.dangerous.constants.upper1/index">fidl.test.dangerous.constants.upper1</a></td>
     <td></td>
 </tr>
 <tr>
-    <td><a href="fidl.test.dangerous.method.event.arguments.camel/index">fidl.test.dangerous.method.event.arguments.camel</a></td>
+    <td><a href="fidl.test.dangerous.constants.upper2/index">fidl.test.dangerous.constants.upper2</a></td>
     <td></td>
 </tr>
 <tr>
-    <td><a href="fidl.test.dangerous.method.event.arguments.lower/index">fidl.test.dangerous.method.event.arguments.lower</a></td>
+    <td><a href="fidl.test.dangerous.constants.upper3/index">fidl.test.dangerous.constants.upper3</a></td>
     <td></td>
 </tr>
 <tr>
-    <td><a href="fidl.test.dangerous.method.event.arguments.upper/index">fidl.test.dangerous.method.event.arguments.upper</a></td>
+    <td><a href="fidl.test.dangerous.constants.upper4/index">fidl.test.dangerous.constants.upper4</a></td>
     <td></td>
 </tr>
 <tr>
-    <td><a href="fidl.test.dangerous.method.names.camel/index">fidl.test.dangerous.method.names.camel</a></td>
+    <td><a href="fidl.test.dangerous.enums.camel1/index">fidl.test.dangerous.enums.camel1</a></td>
     <td></td>
 </tr>
 <tr>
-    <td><a href="fidl.test.dangerous.method.names.lower/index">fidl.test.dangerous.method.names.lower</a></td>
+    <td><a href="fidl.test.dangerous.enums.camel2/index">fidl.test.dangerous.enums.camel2</a></td>
     <td></td>
 </tr>
 <tr>
-    <td><a href="fidl.test.dangerous.method.names.upper/index">fidl.test.dangerous.method.names.upper</a></td>
+    <td><a href="fidl.test.dangerous.enums.camel3/index">fidl.test.dangerous.enums.camel3</a></td>
     <td></td>
 </tr>
 <tr>
-    <td><a href="fidl.test.dangerous.method.request.arguments.camel/index">fidl.test.dangerous.method.request.arguments.camel</a></td>
+    <td><a href="fidl.test.dangerous.enums.camel4/index">fidl.test.dangerous.enums.camel4</a></td>
     <td></td>
 </tr>
 <tr>
-    <td><a href="fidl.test.dangerous.method.request.arguments.lower/index">fidl.test.dangerous.method.request.arguments.lower</a></td>
+    <td><a href="fidl.test.dangerous.enums.lower1/index">fidl.test.dangerous.enums.lower1</a></td>
     <td></td>
 </tr>
 <tr>
-    <td><a href="fidl.test.dangerous.method.request.arguments.upper/index">fidl.test.dangerous.method.request.arguments.upper</a></td>
+    <td><a href="fidl.test.dangerous.enums.lower2/index">fidl.test.dangerous.enums.lower2</a></td>
     <td></td>
 </tr>
 <tr>
-    <td><a href="fidl.test.dangerous.method.response.arguments.camel/index">fidl.test.dangerous.method.response.arguments.camel</a></td>
+    <td><a href="fidl.test.dangerous.enums.lower3/index">fidl.test.dangerous.enums.lower3</a></td>
     <td></td>
 </tr>
 <tr>
-    <td><a href="fidl.test.dangerous.method.response.arguments.lower/index">fidl.test.dangerous.method.response.arguments.lower</a></td>
+    <td><a href="fidl.test.dangerous.enums.lower4/index">fidl.test.dangerous.enums.lower4</a></td>
     <td></td>
 </tr>
 <tr>
-    <td><a href="fidl.test.dangerous.method.response.arguments.upper/index">fidl.test.dangerous.method.response.arguments.upper</a></td>
+    <td><a href="fidl.test.dangerous.enums.upper1/index">fidl.test.dangerous.enums.upper1</a></td>
     <td></td>
 </tr>
 <tr>
-    <td><a href="fidl.test.dangerous.protocol.names.camel/index">fidl.test.dangerous.protocol.names.camel</a></td>
+    <td><a href="fidl.test.dangerous.enums.upper2/index">fidl.test.dangerous.enums.upper2</a></td>
     <td></td>
 </tr>
 <tr>
-    <td><a href="fidl.test.dangerous.protocol.names.lower/index">fidl.test.dangerous.protocol.names.lower</a></td>
+    <td><a href="fidl.test.dangerous.enums.upper3/index">fidl.test.dangerous.enums.upper3</a></td>
     <td></td>
 </tr>
 <tr>
-    <td><a href="fidl.test.dangerous.protocol.names.upper/index">fidl.test.dangerous.protocol.names.upper</a></td>
+    <td><a href="fidl.test.dangerous.enums.upper4/index">fidl.test.dangerous.enums.upper4</a></td>
     <td></td>
 </tr>
 <tr>
-    <td><a href="fidl.test.dangerous.struct.names.camel/index">fidl.test.dangerous.struct.names.camel</a></td>
+    <td><a href="fidl.test.dangerous.event.names.camel1/index">fidl.test.dangerous.event.names.camel1</a></td>
     <td></td>
 </tr>
 <tr>
-    <td><a href="fidl.test.dangerous.struct.names.lower/index">fidl.test.dangerous.struct.names.lower</a></td>
+    <td><a href="fidl.test.dangerous.event.names.camel2/index">fidl.test.dangerous.event.names.camel2</a></td>
     <td></td>
 </tr>
 <tr>
-    <td><a href="fidl.test.dangerous.struct.names.upper/index">fidl.test.dangerous.struct.names.upper</a></td>
+    <td><a href="fidl.test.dangerous.event.names.camel3/index">fidl.test.dangerous.event.names.camel3</a></td>
     <td></td>
 </tr>
 <tr>
-    <td><a href="fidl.test.dangerous.struct.types.camel/index">fidl.test.dangerous.struct.types.camel</a></td>
+    <td><a href="fidl.test.dangerous.event.names.camel4/index">fidl.test.dangerous.event.names.camel4</a></td>
     <td></td>
 </tr>
 <tr>
-    <td><a href="fidl.test.dangerous.struct.types.lower/index">fidl.test.dangerous.struct.types.lower</a></td>
+    <td><a href="fidl.test.dangerous.event.names.lower1/index">fidl.test.dangerous.event.names.lower1</a></td>
     <td></td>
 </tr>
 <tr>
-    <td><a href="fidl.test.dangerous.struct.types.upper/index">fidl.test.dangerous.struct.types.upper</a></td>
+    <td><a href="fidl.test.dangerous.event.names.lower2/index">fidl.test.dangerous.event.names.lower2</a></td>
     <td></td>
 </tr>
 <tr>
-    <td><a href="fidl.test.dangerous.table.fields.camel/index">fidl.test.dangerous.table.fields.camel</a></td>
+    <td><a href="fidl.test.dangerous.event.names.lower3/index">fidl.test.dangerous.event.names.lower3</a></td>
     <td></td>
 </tr>
 <tr>
-    <td><a href="fidl.test.dangerous.table.fields.lower/index">fidl.test.dangerous.table.fields.lower</a></td>
+    <td><a href="fidl.test.dangerous.event.names.lower4/index">fidl.test.dangerous.event.names.lower4</a></td>
     <td></td>
 </tr>
 <tr>
-    <td><a href="fidl.test.dangerous.table.fields.upper/index">fidl.test.dangerous.table.fields.upper</a></td>
+    <td><a href="fidl.test.dangerous.event.names.upper1/index">fidl.test.dangerous.event.names.upper1</a></td>
     <td></td>
 </tr>
 <tr>
-    <td><a href="fidl.test.dangerous.table.names.camel/index">fidl.test.dangerous.table.names.camel</a></td>
+    <td><a href="fidl.test.dangerous.event.names.upper2/index">fidl.test.dangerous.event.names.upper2</a></td>
     <td></td>
 </tr>
 <tr>
-    <td><a href="fidl.test.dangerous.table.names.lower/index">fidl.test.dangerous.table.names.lower</a></td>
+    <td><a href="fidl.test.dangerous.event.names.upper3/index">fidl.test.dangerous.event.names.upper3</a></td>
     <td></td>
 </tr>
 <tr>
-    <td><a href="fidl.test.dangerous.table.names.upper/index">fidl.test.dangerous.table.names.upper</a></td>
+    <td><a href="fidl.test.dangerous.event.names.upper4/index">fidl.test.dangerous.event.names.upper4</a></td>
     <td></td>
 </tr>
 <tr>
-    <td><a href="fidl.test.dangerous.using.camel/index">fidl.test.dangerous.using.camel</a></td>
+    <td><a href="fidl.test.dangerous.method.event.arguments.camel1/index">fidl.test.dangerous.method.event.arguments.camel1</a></td>
     <td></td>
 </tr>
 <tr>
-    <td><a href="fidl.test.dangerous.using.lower/index">fidl.test.dangerous.using.lower</a></td>
+    <td><a href="fidl.test.dangerous.method.event.arguments.camel2/index">fidl.test.dangerous.method.event.arguments.camel2</a></td>
     <td></td>
 </tr>
 <tr>
-    <td><a href="fidl.test.dangerous.using.upper/index">fidl.test.dangerous.using.upper</a></td>
+    <td><a href="fidl.test.dangerous.method.event.arguments.camel3/index">fidl.test.dangerous.method.event.arguments.camel3</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.method.event.arguments.camel4/index">fidl.test.dangerous.method.event.arguments.camel4</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.method.event.arguments.lower1/index">fidl.test.dangerous.method.event.arguments.lower1</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.method.event.arguments.lower2/index">fidl.test.dangerous.method.event.arguments.lower2</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.method.event.arguments.lower3/index">fidl.test.dangerous.method.event.arguments.lower3</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.method.event.arguments.lower4/index">fidl.test.dangerous.method.event.arguments.lower4</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.method.event.arguments.upper1/index">fidl.test.dangerous.method.event.arguments.upper1</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.method.event.arguments.upper2/index">fidl.test.dangerous.method.event.arguments.upper2</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.method.event.arguments.upper3/index">fidl.test.dangerous.method.event.arguments.upper3</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.method.event.arguments.upper4/index">fidl.test.dangerous.method.event.arguments.upper4</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.method.names.camel1/index">fidl.test.dangerous.method.names.camel1</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.method.names.camel2/index">fidl.test.dangerous.method.names.camel2</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.method.names.camel3/index">fidl.test.dangerous.method.names.camel3</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.method.names.camel4/index">fidl.test.dangerous.method.names.camel4</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.method.names.lower1/index">fidl.test.dangerous.method.names.lower1</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.method.names.lower2/index">fidl.test.dangerous.method.names.lower2</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.method.names.lower3/index">fidl.test.dangerous.method.names.lower3</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.method.names.lower4/index">fidl.test.dangerous.method.names.lower4</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.method.names.upper1/index">fidl.test.dangerous.method.names.upper1</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.method.names.upper2/index">fidl.test.dangerous.method.names.upper2</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.method.names.upper3/index">fidl.test.dangerous.method.names.upper3</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.method.names.upper4/index">fidl.test.dangerous.method.names.upper4</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.method.request.arguments.camel1/index">fidl.test.dangerous.method.request.arguments.camel1</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.method.request.arguments.camel2/index">fidl.test.dangerous.method.request.arguments.camel2</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.method.request.arguments.camel3/index">fidl.test.dangerous.method.request.arguments.camel3</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.method.request.arguments.camel4/index">fidl.test.dangerous.method.request.arguments.camel4</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.method.request.arguments.lower1/index">fidl.test.dangerous.method.request.arguments.lower1</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.method.request.arguments.lower2/index">fidl.test.dangerous.method.request.arguments.lower2</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.method.request.arguments.lower3/index">fidl.test.dangerous.method.request.arguments.lower3</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.method.request.arguments.lower4/index">fidl.test.dangerous.method.request.arguments.lower4</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.method.request.arguments.upper1/index">fidl.test.dangerous.method.request.arguments.upper1</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.method.request.arguments.upper2/index">fidl.test.dangerous.method.request.arguments.upper2</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.method.request.arguments.upper3/index">fidl.test.dangerous.method.request.arguments.upper3</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.method.request.arguments.upper4/index">fidl.test.dangerous.method.request.arguments.upper4</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.method.response.arguments.camel1/index">fidl.test.dangerous.method.response.arguments.camel1</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.method.response.arguments.camel2/index">fidl.test.dangerous.method.response.arguments.camel2</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.method.response.arguments.camel3/index">fidl.test.dangerous.method.response.arguments.camel3</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.method.response.arguments.camel4/index">fidl.test.dangerous.method.response.arguments.camel4</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.method.response.arguments.lower1/index">fidl.test.dangerous.method.response.arguments.lower1</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.method.response.arguments.lower2/index">fidl.test.dangerous.method.response.arguments.lower2</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.method.response.arguments.lower3/index">fidl.test.dangerous.method.response.arguments.lower3</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.method.response.arguments.lower4/index">fidl.test.dangerous.method.response.arguments.lower4</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.method.response.arguments.upper1/index">fidl.test.dangerous.method.response.arguments.upper1</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.method.response.arguments.upper2/index">fidl.test.dangerous.method.response.arguments.upper2</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.method.response.arguments.upper3/index">fidl.test.dangerous.method.response.arguments.upper3</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.method.response.arguments.upper4/index">fidl.test.dangerous.method.response.arguments.upper4</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.protocol.names.camel1/index">fidl.test.dangerous.protocol.names.camel1</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.protocol.names.camel2/index">fidl.test.dangerous.protocol.names.camel2</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.protocol.names.camel3/index">fidl.test.dangerous.protocol.names.camel3</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.protocol.names.camel4/index">fidl.test.dangerous.protocol.names.camel4</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.protocol.names.lower1/index">fidl.test.dangerous.protocol.names.lower1</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.protocol.names.lower2/index">fidl.test.dangerous.protocol.names.lower2</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.protocol.names.lower3/index">fidl.test.dangerous.protocol.names.lower3</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.protocol.names.lower4/index">fidl.test.dangerous.protocol.names.lower4</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.protocol.names.upper1/index">fidl.test.dangerous.protocol.names.upper1</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.protocol.names.upper2/index">fidl.test.dangerous.protocol.names.upper2</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.protocol.names.upper3/index">fidl.test.dangerous.protocol.names.upper3</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.protocol.names.upper4/index">fidl.test.dangerous.protocol.names.upper4</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.struct.names.camel1/index">fidl.test.dangerous.struct.names.camel1</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.struct.names.camel2/index">fidl.test.dangerous.struct.names.camel2</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.struct.names.camel3/index">fidl.test.dangerous.struct.names.camel3</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.struct.names.camel4/index">fidl.test.dangerous.struct.names.camel4</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.struct.names.lower1/index">fidl.test.dangerous.struct.names.lower1</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.struct.names.lower2/index">fidl.test.dangerous.struct.names.lower2</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.struct.names.lower3/index">fidl.test.dangerous.struct.names.lower3</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.struct.names.lower4/index">fidl.test.dangerous.struct.names.lower4</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.struct.names.upper1/index">fidl.test.dangerous.struct.names.upper1</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.struct.names.upper2/index">fidl.test.dangerous.struct.names.upper2</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.struct.names.upper3/index">fidl.test.dangerous.struct.names.upper3</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.struct.names.upper4/index">fidl.test.dangerous.struct.names.upper4</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.struct.types.camel1/index">fidl.test.dangerous.struct.types.camel1</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.struct.types.camel2/index">fidl.test.dangerous.struct.types.camel2</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.struct.types.camel3/index">fidl.test.dangerous.struct.types.camel3</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.struct.types.camel4/index">fidl.test.dangerous.struct.types.camel4</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.struct.types.lower1/index">fidl.test.dangerous.struct.types.lower1</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.struct.types.lower2/index">fidl.test.dangerous.struct.types.lower2</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.struct.types.lower3/index">fidl.test.dangerous.struct.types.lower3</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.struct.types.lower4/index">fidl.test.dangerous.struct.types.lower4</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.struct.types.upper1/index">fidl.test.dangerous.struct.types.upper1</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.struct.types.upper2/index">fidl.test.dangerous.struct.types.upper2</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.struct.types.upper3/index">fidl.test.dangerous.struct.types.upper3</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.struct.types.upper4/index">fidl.test.dangerous.struct.types.upper4</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.table.fields.camel1/index">fidl.test.dangerous.table.fields.camel1</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.table.fields.camel2/index">fidl.test.dangerous.table.fields.camel2</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.table.fields.camel3/index">fidl.test.dangerous.table.fields.camel3</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.table.fields.camel4/index">fidl.test.dangerous.table.fields.camel4</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.table.fields.lower1/index">fidl.test.dangerous.table.fields.lower1</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.table.fields.lower2/index">fidl.test.dangerous.table.fields.lower2</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.table.fields.lower3/index">fidl.test.dangerous.table.fields.lower3</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.table.fields.lower4/index">fidl.test.dangerous.table.fields.lower4</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.table.fields.upper1/index">fidl.test.dangerous.table.fields.upper1</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.table.fields.upper2/index">fidl.test.dangerous.table.fields.upper2</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.table.fields.upper3/index">fidl.test.dangerous.table.fields.upper3</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.table.fields.upper4/index">fidl.test.dangerous.table.fields.upper4</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.table.names.camel1/index">fidl.test.dangerous.table.names.camel1</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.table.names.camel2/index">fidl.test.dangerous.table.names.camel2</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.table.names.camel3/index">fidl.test.dangerous.table.names.camel3</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.table.names.camel4/index">fidl.test.dangerous.table.names.camel4</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.table.names.lower1/index">fidl.test.dangerous.table.names.lower1</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.table.names.lower2/index">fidl.test.dangerous.table.names.lower2</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.table.names.lower3/index">fidl.test.dangerous.table.names.lower3</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.table.names.lower4/index">fidl.test.dangerous.table.names.lower4</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.table.names.upper1/index">fidl.test.dangerous.table.names.upper1</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.table.names.upper2/index">fidl.test.dangerous.table.names.upper2</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.table.names.upper3/index">fidl.test.dangerous.table.names.upper3</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.table.names.upper4/index">fidl.test.dangerous.table.names.upper4</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.using.camel1/index">fidl.test.dangerous.using.camel1</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.using.camel2/index">fidl.test.dangerous.using.camel2</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.using.camel3/index">fidl.test.dangerous.using.camel3</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.using.camel4/index">fidl.test.dangerous.using.camel4</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.using.lower1/index">fidl.test.dangerous.using.lower1</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.using.lower2/index">fidl.test.dangerous.using.lower2</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.using.lower3/index">fidl.test.dangerous.using.lower3</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.using.lower4/index">fidl.test.dangerous.using.lower4</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.using.upper1/index">fidl.test.dangerous.using.upper1</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.using.upper2/index">fidl.test.dangerous.using.upper2</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.using.upper3/index">fidl.test.dangerous.using.upper3</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.using.upper4/index">fidl.test.dangerous.using.upper4</a></td>
     <td></td>
 </tr>
 <tr>

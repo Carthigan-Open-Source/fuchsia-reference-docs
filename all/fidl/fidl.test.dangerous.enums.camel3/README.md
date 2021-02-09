@@ -1,0 +1,1003 @@
+[TOC]
+
+# fidl.test.dangerous.enums.camel3
+
+
+
+
+
+
+## **ENUMS**
+
+### Alignof {#Alignof}
+Type: <code>uint32</code>
+
+*Defined in [fidl.test.dangerous.enums.camel3/fidl.test.dangerous.enums.camel3.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.camel3.test.fidl#6)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Alignof.MEMBER">
+            <td><code>MEMBER</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr></table>
+
+### Asm {#Asm}
+Type: <code>uint32</code>
+
+*Defined in [fidl.test.dangerous.enums.camel3/fidl.test.dangerous.enums.camel3.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.camel3.test.fidl#7)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Asm.MEMBER">
+            <td><code>MEMBER</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr></table>
+
+### AtomicCommit {#AtomicCommit}
+Type: <code>uint32</code>
+
+*Defined in [fidl.test.dangerous.enums.camel3/fidl.test.dangerous.enums.camel3.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.camel3.test.fidl#8)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="AtomicCommit.MEMBER">
+            <td><code>MEMBER</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr></table>
+
+### Become {#Become}
+Type: <code>uint32</code>
+
+*Defined in [fidl.test.dangerous.enums.camel3/fidl.test.dangerous.enums.camel3.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.camel3.test.fidl#9)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Become.MEMBER">
+            <td><code>MEMBER</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr></table>
+
+### Box {#Box}
+Type: <code>uint32</code>
+
+*Defined in [fidl.test.dangerous.enums.camel3/fidl.test.dangerous.enums.camel3.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.camel3.test.fidl#10)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Box.MEMBER">
+            <td><code>MEMBER</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr></table>
+
+### Case {#Case}
+Type: <code>uint32</code>
+
+*Defined in [fidl.test.dangerous.enums.camel3/fidl.test.dangerous.enums.camel3.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.camel3.test.fidl#11)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Case.MEMBER">
+            <td><code>MEMBER</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr></table>
+
+### Char16T {#Char16T}
+Type: <code>uint32</code>
+
+*Defined in [fidl.test.dangerous.enums.camel3/fidl.test.dangerous.enums.camel3.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.camel3.test.fidl#12)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Char16T.MEMBER">
+            <td><code>MEMBER</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr></table>
+
+### CoReturn {#CoReturn}
+Type: <code>uint32</code>
+
+*Defined in [fidl.test.dangerous.enums.camel3/fidl.test.dangerous.enums.camel3.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.camel3.test.fidl#13)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="CoReturn.MEMBER">
+            <td><code>MEMBER</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr></table>
+
+### Concept {#Concept}
+Type: <code>uint32</code>
+
+*Defined in [fidl.test.dangerous.enums.camel3/fidl.test.dangerous.enums.camel3.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.camel3.test.fidl#14)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Concept.MEMBER">
+            <td><code>MEMBER</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr></table>
+
+### Continue {#Continue}
+Type: <code>uint32</code>
+
+*Defined in [fidl.test.dangerous.enums.camel3/fidl.test.dangerous.enums.camel3.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.camel3.test.fidl#15)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Continue.MEMBER">
+            <td><code>MEMBER</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr></table>
+
+### DangerousMembers {#DangerousMembers}
+Type: <code>uint32</code>
+
+*Defined in [fidl.test.dangerous.enums.camel3/fidl.test.dangerous.enums.camel3.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.camel3.test.fidl#60)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="DangerousMembers.Alignof">
+            <td><code>Alignof</code></td>
+            <td><code>0</code></td>
+            <td></td>
+        </tr><tr id="DangerousMembers.Asm">
+            <td><code>Asm</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr><tr id="DangerousMembers.AtomicCommit">
+            <td><code>AtomicCommit</code></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr><tr id="DangerousMembers.Become">
+            <td><code>Become</code></td>
+            <td><code>3</code></td>
+            <td></td>
+        </tr><tr id="DangerousMembers.Box">
+            <td><code>Box</code></td>
+            <td><code>4</code></td>
+            <td></td>
+        </tr><tr id="DangerousMembers.Case">
+            <td><code>Case</code></td>
+            <td><code>5</code></td>
+            <td></td>
+        </tr><tr id="DangerousMembers.Char16T">
+            <td><code>Char16T</code></td>
+            <td><code>6</code></td>
+            <td></td>
+        </tr><tr id="DangerousMembers.CoReturn">
+            <td><code>CoReturn</code></td>
+            <td><code>7</code></td>
+            <td></td>
+        </tr><tr id="DangerousMembers.Concept">
+            <td><code>Concept</code></td>
+            <td><code>8</code></td>
+            <td></td>
+        </tr><tr id="DangerousMembers.Continue">
+            <td><code>Continue</code></td>
+            <td><code>9</code></td>
+            <td></td>
+        </tr><tr id="DangerousMembers.Decltype">
+            <td><code>Decltype</code></td>
+            <td><code>10</code></td>
+            <td></td>
+        </tr><tr id="DangerousMembers.Deferred">
+            <td><code>Deferred</code></td>
+            <td><code>11</code></td>
+            <td></td>
+        </tr><tr id="DangerousMembers.Dynamic">
+            <td><code>Dynamic</code></td>
+            <td><code>12</code></td>
+            <td></td>
+        </tr><tr id="DangerousMembers.EnsureValuesInstantiated">
+            <td><code>EnsureValuesInstantiated</code></td>
+            <td><code>13</code></td>
+            <td></td>
+        </tr><tr id="DangerousMembers.Explicit">
+            <td><code>Explicit</code></td>
+            <td><code>14</code></td>
+            <td></td>
+        </tr><tr id="DangerousMembers.External">
+            <td><code>External</code></td>
+            <td><code>15</code></td>
+            <td></td>
+        </tr><tr id="DangerousMembers.Fidl">
+            <td><code>Fidl</code></td>
+            <td><code>16</code></td>
+            <td></td>
+        </tr><tr id="DangerousMembers.Float">
+            <td><code>Float</code></td>
+            <td><code>17</code></td>
+            <td></td>
+        </tr><tr id="DangerousMembers.Func">
+            <td><code>Func</code></td>
+            <td><code>18</code></td>
+            <td></td>
+        </tr><tr id="DangerousMembers.Go">
+            <td><code>Go</code></td>
+            <td><code>19</code></td>
+            <td></td>
+        </tr><tr id="DangerousMembers.If">
+            <td><code>If</code></td>
+            <td><code>20</code></td>
+            <td></td>
+        </tr><tr id="DangerousMembers.In">
+            <td><code>In</code></td>
+            <td><code>21</code></td>
+            <td></td>
+        </tr><tr id="DangerousMembers.Int16">
+            <td><code>Int16</code></td>
+            <td><code>22</code></td>
+            <td></td>
+        </tr><tr id="DangerousMembers.Interface">
+            <td><code>Interface</code></td>
+            <td><code>23</code></td>
+            <td></td>
+        </tr><tr id="DangerousMembers.Lhs">
+            <td><code>Lhs</code></td>
+            <td><code>24</code></td>
+            <td></td>
+        </tr><tr id="DangerousMembers.Loop">
+            <td><code>Loop</code></td>
+            <td><code>25</code></td>
+            <td></td>
+        </tr><tr id="DangerousMembers.Mixin">
+            <td><code>Mixin</code></td>
+            <td><code>26</code></td>
+            <td></td>
+        </tr><tr id="DangerousMembers.Mut">
+            <td><code>Mut</code></td>
+            <td><code>27</code></td>
+            <td></td>
+        </tr><tr id="DangerousMembers.New">
+            <td><code>New</code></td>
+            <td><code>28</code></td>
+            <td></td>
+        </tr><tr id="DangerousMembers.Not">
+            <td><code>Not</code></td>
+            <td><code>29</code></td>
+            <td></td>
+        </tr><tr id="DangerousMembers.Num">
+            <td><code>Num</code></td>
+            <td><code>30</code></td>
+            <td></td>
+        </tr><tr id="DangerousMembers.Ok">
+            <td><code>Ok</code></td>
+            <td><code>31</code></td>
+            <td></td>
+        </tr><tr id="DangerousMembers.Or">
+            <td><code>Or</code></td>
+            <td><code>32</code></td>
+            <td></td>
+        </tr><tr id="DangerousMembers.Part">
+            <td><code>Part</code></td>
+            <td><code>33</code></td>
+            <td></td>
+        </tr><tr id="DangerousMembers.Protected">
+            <td><code>Protected</code></td>
+            <td><code>34</code></td>
+            <td></td>
+        </tr><tr id="DangerousMembers.Pure">
+            <td><code>Pure</code></td>
+            <td><code>35</code></td>
+            <td></td>
+        </tr><tr id="DangerousMembers.ReinterpretCast">
+            <td><code>ReinterpretCast</code></td>
+            <td><code>36</code></td>
+            <td></td>
+        </tr><tr id="DangerousMembers.Return">
+            <td><code>Return</code></td>
+            <td><code>37</code></td>
+            <td></td>
+        </tr><tr id="DangerousMembers.Select">
+            <td><code>Select</code></td>
+            <td><code>38</code></td>
+            <td></td>
+        </tr><tr id="DangerousMembers.SetController">
+            <td><code>SetController</code></td>
+            <td><code>39</code></td>
+            <td></td>
+        </tr><tr id="DangerousMembers.Some">
+            <td><code>Some</code></td>
+            <td><code>40</code></td>
+            <td></td>
+        </tr><tr id="DangerousMembers.Stream">
+            <td><code>Stream</code></td>
+            <td><code>41</code></td>
+            <td></td>
+        </tr><tr id="DangerousMembers.Super">
+            <td><code>Super</code></td>
+            <td><code>42</code></td>
+            <td></td>
+        </tr><tr id="DangerousMembers.This">
+            <td><code>This</code></td>
+            <td><code>43</code></td>
+            <td></td>
+        </tr><tr id="DangerousMembers.Trait">
+            <td><code>Trait</code></td>
+            <td><code>44</code></td>
+            <td></td>
+        </tr><tr id="DangerousMembers.Typedef">
+            <td><code>Typedef</code></td>
+            <td><code>45</code></td>
+            <td></td>
+        </tr><tr id="DangerousMembers.Uint16">
+            <td><code>Uint16</code></td>
+            <td><code>46</code></td>
+            <td></td>
+        </tr><tr id="DangerousMembers.Union">
+            <td><code>Union</code></td>
+            <td><code>47</code></td>
+            <td></td>
+        </tr><tr id="DangerousMembers.Unsafe">
+            <td><code>Unsafe</code></td>
+            <td><code>48</code></td>
+            <td></td>
+        </tr><tr id="DangerousMembers.Using">
+            <td><code>Using</code></td>
+            <td><code>49</code></td>
+            <td></td>
+        </tr><tr id="DangerousMembers.ValuesMap">
+            <td><code>ValuesMap</code></td>
+            <td><code>50</code></td>
+            <td></td>
+        </tr><tr id="DangerousMembers.Void">
+            <td><code>Void</code></td>
+            <td><code>51</code></td>
+            <td></td>
+        </tr><tr id="DangerousMembers.Which">
+            <td><code>Which</code></td>
+            <td><code>52</code></td>
+            <td></td>
+        </tr><tr id="DangerousMembers.XorEq">
+            <td><code>XorEq</code></td>
+            <td><code>53</code></td>
+            <td></td>
+        </tr></table>
+
+### Decltype {#Decltype}
+Type: <code>uint32</code>
+
+*Defined in [fidl.test.dangerous.enums.camel3/fidl.test.dangerous.enums.camel3.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.camel3.test.fidl#16)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Decltype.MEMBER">
+            <td><code>MEMBER</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr></table>
+
+### Deferred {#Deferred}
+Type: <code>uint32</code>
+
+*Defined in [fidl.test.dangerous.enums.camel3/fidl.test.dangerous.enums.camel3.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.camel3.test.fidl#17)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Deferred.MEMBER">
+            <td><code>MEMBER</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr></table>
+
+### Dynamic {#Dynamic}
+Type: <code>uint32</code>
+
+*Defined in [fidl.test.dangerous.enums.camel3/fidl.test.dangerous.enums.camel3.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.camel3.test.fidl#18)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Dynamic.MEMBER">
+            <td><code>MEMBER</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr></table>
+
+### EnsureValuesInstantiated {#EnsureValuesInstantiated}
+Type: <code>uint32</code>
+
+*Defined in [fidl.test.dangerous.enums.camel3/fidl.test.dangerous.enums.camel3.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.camel3.test.fidl#19)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="EnsureValuesInstantiated.MEMBER">
+            <td><code>MEMBER</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr></table>
+
+### Explicit {#Explicit}
+Type: <code>uint32</code>
+
+*Defined in [fidl.test.dangerous.enums.camel3/fidl.test.dangerous.enums.camel3.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.camel3.test.fidl#20)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Explicit.MEMBER">
+            <td><code>MEMBER</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr></table>
+
+### External {#External}
+Type: <code>uint32</code>
+
+*Defined in [fidl.test.dangerous.enums.camel3/fidl.test.dangerous.enums.camel3.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.camel3.test.fidl#21)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="External.MEMBER">
+            <td><code>MEMBER</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr></table>
+
+### Fidl {#Fidl}
+Type: <code>uint32</code>
+
+*Defined in [fidl.test.dangerous.enums.camel3/fidl.test.dangerous.enums.camel3.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.camel3.test.fidl#22)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Fidl.MEMBER">
+            <td><code>MEMBER</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr></table>
+
+### Float {#Float}
+Type: <code>uint32</code>
+
+*Defined in [fidl.test.dangerous.enums.camel3/fidl.test.dangerous.enums.camel3.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.camel3.test.fidl#23)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Float.MEMBER">
+            <td><code>MEMBER</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr></table>
+
+### Func {#Func}
+Type: <code>uint32</code>
+
+*Defined in [fidl.test.dangerous.enums.camel3/fidl.test.dangerous.enums.camel3.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.camel3.test.fidl#24)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Func.MEMBER">
+            <td><code>MEMBER</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr></table>
+
+### Go {#Go}
+Type: <code>uint32</code>
+
+*Defined in [fidl.test.dangerous.enums.camel3/fidl.test.dangerous.enums.camel3.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.camel3.test.fidl#25)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Go.MEMBER">
+            <td><code>MEMBER</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr></table>
+
+### If {#If}
+Type: <code>uint32</code>
+
+*Defined in [fidl.test.dangerous.enums.camel3/fidl.test.dangerous.enums.camel3.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.camel3.test.fidl#26)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="If.MEMBER">
+            <td><code>MEMBER</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr></table>
+
+### In {#In}
+Type: <code>uint32</code>
+
+*Defined in [fidl.test.dangerous.enums.camel3/fidl.test.dangerous.enums.camel3.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.camel3.test.fidl#27)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="In.MEMBER">
+            <td><code>MEMBER</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr></table>
+
+### Int16 {#Int16}
+Type: <code>uint32</code>
+
+*Defined in [fidl.test.dangerous.enums.camel3/fidl.test.dangerous.enums.camel3.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.camel3.test.fidl#28)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Int16.MEMBER">
+            <td><code>MEMBER</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr></table>
+
+### Interface {#Interface}
+Type: <code>uint32</code>
+
+*Defined in [fidl.test.dangerous.enums.camel3/fidl.test.dangerous.enums.camel3.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.camel3.test.fidl#29)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Interface.MEMBER">
+            <td><code>MEMBER</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr></table>
+
+### Lhs {#Lhs}
+Type: <code>uint32</code>
+
+*Defined in [fidl.test.dangerous.enums.camel3/fidl.test.dangerous.enums.camel3.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.camel3.test.fidl#30)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Lhs.MEMBER">
+            <td><code>MEMBER</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr></table>
+
+### Loop {#Loop}
+Type: <code>uint32</code>
+
+*Defined in [fidl.test.dangerous.enums.camel3/fidl.test.dangerous.enums.camel3.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.camel3.test.fidl#31)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Loop.MEMBER">
+            <td><code>MEMBER</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr></table>
+
+### Mixin {#Mixin}
+Type: <code>uint32</code>
+
+*Defined in [fidl.test.dangerous.enums.camel3/fidl.test.dangerous.enums.camel3.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.camel3.test.fidl#32)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Mixin.MEMBER">
+            <td><code>MEMBER</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr></table>
+
+### Mut {#Mut}
+Type: <code>uint32</code>
+
+*Defined in [fidl.test.dangerous.enums.camel3/fidl.test.dangerous.enums.camel3.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.camel3.test.fidl#33)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Mut.MEMBER">
+            <td><code>MEMBER</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr></table>
+
+### New {#New}
+Type: <code>uint32</code>
+
+*Defined in [fidl.test.dangerous.enums.camel3/fidl.test.dangerous.enums.camel3.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.camel3.test.fidl#34)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="New.MEMBER">
+            <td><code>MEMBER</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr></table>
+
+### Not {#Not}
+Type: <code>uint32</code>
+
+*Defined in [fidl.test.dangerous.enums.camel3/fidl.test.dangerous.enums.camel3.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.camel3.test.fidl#35)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Not.MEMBER">
+            <td><code>MEMBER</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr></table>
+
+### Num {#Num}
+Type: <code>uint32</code>
+
+*Defined in [fidl.test.dangerous.enums.camel3/fidl.test.dangerous.enums.camel3.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.camel3.test.fidl#36)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Num.MEMBER">
+            <td><code>MEMBER</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr></table>
+
+### Ok {#Ok}
+Type: <code>uint32</code>
+
+*Defined in [fidl.test.dangerous.enums.camel3/fidl.test.dangerous.enums.camel3.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.camel3.test.fidl#37)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Ok.MEMBER">
+            <td><code>MEMBER</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr></table>
+
+### Or {#Or}
+Type: <code>uint32</code>
+
+*Defined in [fidl.test.dangerous.enums.camel3/fidl.test.dangerous.enums.camel3.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.camel3.test.fidl#38)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Or.MEMBER">
+            <td><code>MEMBER</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr></table>
+
+### Part {#Part}
+Type: <code>uint32</code>
+
+*Defined in [fidl.test.dangerous.enums.camel3/fidl.test.dangerous.enums.camel3.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.camel3.test.fidl#39)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Part.MEMBER">
+            <td><code>MEMBER</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr></table>
+
+### Protected {#Protected}
+Type: <code>uint32</code>
+
+*Defined in [fidl.test.dangerous.enums.camel3/fidl.test.dangerous.enums.camel3.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.camel3.test.fidl#40)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Protected.MEMBER">
+            <td><code>MEMBER</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr></table>
+
+### Pure {#Pure}
+Type: <code>uint32</code>
+
+*Defined in [fidl.test.dangerous.enums.camel3/fidl.test.dangerous.enums.camel3.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.camel3.test.fidl#41)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Pure.MEMBER">
+            <td><code>MEMBER</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr></table>
+
+### ReinterpretCast {#ReinterpretCast}
+Type: <code>uint32</code>
+
+*Defined in [fidl.test.dangerous.enums.camel3/fidl.test.dangerous.enums.camel3.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.camel3.test.fidl#42)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ReinterpretCast.MEMBER">
+            <td><code>MEMBER</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr></table>
+
+### Return {#Return}
+Type: <code>uint32</code>
+
+*Defined in [fidl.test.dangerous.enums.camel3/fidl.test.dangerous.enums.camel3.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.camel3.test.fidl#43)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Return.MEMBER">
+            <td><code>MEMBER</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr></table>
+
+### Select {#Select}
+Type: <code>uint32</code>
+
+*Defined in [fidl.test.dangerous.enums.camel3/fidl.test.dangerous.enums.camel3.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.camel3.test.fidl#44)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Select.MEMBER">
+            <td><code>MEMBER</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr></table>
+
+### SetController {#SetController}
+Type: <code>uint32</code>
+
+*Defined in [fidl.test.dangerous.enums.camel3/fidl.test.dangerous.enums.camel3.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.camel3.test.fidl#45)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="SetController.MEMBER">
+            <td><code>MEMBER</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr></table>
+
+### Some {#Some}
+Type: <code>uint32</code>
+
+*Defined in [fidl.test.dangerous.enums.camel3/fidl.test.dangerous.enums.camel3.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.camel3.test.fidl#46)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Some.MEMBER">
+            <td><code>MEMBER</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr></table>
+
+### Stream {#Stream}
+Type: <code>uint32</code>
+
+*Defined in [fidl.test.dangerous.enums.camel3/fidl.test.dangerous.enums.camel3.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.camel3.test.fidl#47)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Stream.MEMBER">
+            <td><code>MEMBER</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr></table>
+
+### Super {#Super}
+Type: <code>uint32</code>
+
+*Defined in [fidl.test.dangerous.enums.camel3/fidl.test.dangerous.enums.camel3.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.camel3.test.fidl#48)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Super.MEMBER">
+            <td><code>MEMBER</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr></table>
+
+### This {#This}
+Type: <code>uint32</code>
+
+*Defined in [fidl.test.dangerous.enums.camel3/fidl.test.dangerous.enums.camel3.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.camel3.test.fidl#49)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="This.MEMBER">
+            <td><code>MEMBER</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr></table>
+
+### Trait {#Trait}
+Type: <code>uint32</code>
+
+*Defined in [fidl.test.dangerous.enums.camel3/fidl.test.dangerous.enums.camel3.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.camel3.test.fidl#50)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Trait.MEMBER">
+            <td><code>MEMBER</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr></table>
+
+### Typedef {#Typedef}
+Type: <code>uint32</code>
+
+*Defined in [fidl.test.dangerous.enums.camel3/fidl.test.dangerous.enums.camel3.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.camel3.test.fidl#51)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Typedef.MEMBER">
+            <td><code>MEMBER</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr></table>
+
+### Uint16 {#Uint16}
+Type: <code>uint32</code>
+
+*Defined in [fidl.test.dangerous.enums.camel3/fidl.test.dangerous.enums.camel3.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.camel3.test.fidl#52)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Uint16.MEMBER">
+            <td><code>MEMBER</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr></table>
+
+### Union {#Union}
+Type: <code>uint32</code>
+
+*Defined in [fidl.test.dangerous.enums.camel3/fidl.test.dangerous.enums.camel3.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.camel3.test.fidl#53)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Union.MEMBER">
+            <td><code>MEMBER</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr></table>
+
+### Unsafe {#Unsafe}
+Type: <code>uint32</code>
+
+*Defined in [fidl.test.dangerous.enums.camel3/fidl.test.dangerous.enums.camel3.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.camel3.test.fidl#54)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Unsafe.MEMBER">
+            <td><code>MEMBER</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr></table>
+
+### Using {#Using}
+Type: <code>uint32</code>
+
+*Defined in [fidl.test.dangerous.enums.camel3/fidl.test.dangerous.enums.camel3.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.camel3.test.fidl#55)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Using.MEMBER">
+            <td><code>MEMBER</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr></table>
+
+### ValuesMap {#ValuesMap}
+Type: <code>uint32</code>
+
+*Defined in [fidl.test.dangerous.enums.camel3/fidl.test.dangerous.enums.camel3.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.camel3.test.fidl#56)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ValuesMap.MEMBER">
+            <td><code>MEMBER</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr></table>
+
+### Void {#Void}
+Type: <code>uint32</code>
+
+*Defined in [fidl.test.dangerous.enums.camel3/fidl.test.dangerous.enums.camel3.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.camel3.test.fidl#57)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Void.MEMBER">
+            <td><code>MEMBER</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr></table>
+
+### Which {#Which}
+Type: <code>uint32</code>
+
+*Defined in [fidl.test.dangerous.enums.camel3/fidl.test.dangerous.enums.camel3.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.camel3.test.fidl#58)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Which.MEMBER">
+            <td><code>MEMBER</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr></table>
+
+### XorEq {#XorEq}
+Type: <code>uint32</code>
+
+*Defined in [fidl.test.dangerous.enums.camel3/fidl.test.dangerous.enums.camel3.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.camel3.test.fidl#59)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="XorEq.MEMBER">
+            <td><code>MEMBER</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr></table>
+
+
+
+
+
+
+
+
+
+
+
