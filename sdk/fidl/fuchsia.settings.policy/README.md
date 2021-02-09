@@ -6,16 +6,18 @@
 ## **PROTOCOLS**
 
 ## VolumePolicyController {#VolumePolicyController}
-*Defined in [fuchsia.settings.policy/volume_policy.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings.policy/volume_policy.fidl#14)*
+*Defined in [fuchsia.settings.policy/volume_policy.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings.policy/volume_policy.fidl#17)*
 
 <p>Provides access to enumerating and modifying policies for the
 fuchsia.settings.Audio API.</p>
+<p>Policies are automatically persisted across reboots and take effect again on
+boot.</p>
 
 ### AddPolicy {#fuchsia.settings.policy/VolumePolicyController.AddPolicy}
 
 <p>Adds a policy for the given target.</p>
-<p>Returns a policy_id for the added policy, which can be used to remove the
-policy with RemovePolicy.</p>
+<p>Returns a policy_id for the added policy, which can be used to remove
+the policy with RemovePolicy.</p>
 <p>If the policy being added contradicts an existing policy, the add
 call will return an error. An example would be specifying a max volume
 for a stream that is lower than an existing min volume.</p>
@@ -76,6 +78,7 @@ and active policies for the property.</p>
 ### RemovePolicy {#fuchsia.settings.policy/VolumePolicyController.RemovePolicy}
 
 <p>Removes a policy with the given policy id.</p>
+<p>Any client of this API can remove policies set by any other client.</p>
 
 #### Request
 <table>
@@ -103,7 +106,7 @@ and active policies for the property.</p>
 ## **STRUCTS**
 
 ### VolumePolicyController_AddPolicy_Response {#VolumePolicyController_AddPolicy_Response}
-*Defined in [fuchsia.settings.policy/volume_policy.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings.policy/volume_policy.fidl#35)*
+*Defined in [fuchsia.settings.policy/volume_policy.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings.policy/volume_policy.fidl#38)*
 
 
 
@@ -119,7 +122,7 @@ and active policies for the property.</p>
 </table>
 
 ### VolumePolicyController_RemovePolicy_Response {#VolumePolicyController_RemovePolicy_Response}
-*Defined in [fuchsia.settings.policy/volume_policy.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings.policy/volume_policy.fidl#38)*
+*Defined in [fuchsia.settings.policy/volume_policy.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings.policy/volume_policy.fidl#43)*
 
 
 
@@ -164,7 +167,7 @@ and an AddPolicy call.</p>
 ### Transform {#Transform}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.settings.policy/volume_policy.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings.policy/volume_policy.fidl#67)*
+*Defined in [fuchsia.settings.policy/volume_policy.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings.policy/volume_policy.fidl#72)*
 
 <p>Possible transforms for a policy target.</p>
 <p>A transform is an operation that is applied to a policy property when the
@@ -177,11 +180,34 @@ be active for a single property.</p>
             <td><code>MAX</code></td>
             <td><code>1</code></td>
             <td><p>Limits the maximum value of an audio stream to a certain level.</p>
+<p>Max volume limits are transparent to clients of fuchsia.settings.Audio.
+Clients will always be able to set the volume to 1.0 (max) to prevent
+user confusion about not being able to set the volume to max. The
+internal volume, which is communicated to AudioCore to set the true
+volume level, will always be clamped to the specified maximum.</p>
+<p>Externally, the volume percentage will always be a percentage of the max
+allowed by policy. For example, if the max limit is set to 0.8, a client
+setting the volume to 1.0 translates to 0.8 internally. An external
+volume of 0.5 would be scaled to 0.4 internally.</p>
+<p>If a min volume limit is present, the minimum external volume will be
+the min volume limit divided by the max volume limit. For example, if
+the max volume limit is 0.8 and the min volume limit is 0.2, the lowest
+possible external volume is 0.25, since 0.2 is 25% of 0.8. The min range
+is not transparent to clients to prevent the confusion of volume being
+at 0% but still being able to hear audio.</p>
 </td>
         </tr><tr id="Transform.MIN">
             <td><code>MIN</code></td>
             <td><code>2</code></td>
             <td><p>Limits the minimum value of an audio stream to a certain level.</p>
+<p>If the volume is below the specified minimum level when the policy is
+added, it will automatically be raised to the specified minimum. Calls
+to set the volume below the minimum level will not fail, but the actual
+volume will stay above the specified minimum level.</p>
+<p>Note that the minimum volume limit is a limit on the internal &quot;true&quot;
+volume level. If a maximum volume policy is set, the minimum that
+clients of fuchsia.settings.Audio will see is higher. See the
+documentation of the MAX volume transform for more information.</p>
 </td>
         </tr></table>
 
@@ -192,7 +218,7 @@ be active for a single property.</p>
 ### Policy {#Policy}
 
 
-*Defined in [fuchsia.settings.policy/volume_policy.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings.policy/volume_policy.fidl#76)*
+*Defined in [fuchsia.settings.policy/volume_policy.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings.policy/volume_policy.fidl#109)*
 
 <p>Definition for a policy that is applied to the fuchsia.settings.Audio API.</p>
 
@@ -221,7 +247,7 @@ be active for a single property.</p>
 ### Property {#Property}
 
 
-*Defined in [fuchsia.settings.policy/volume_policy.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings.policy/volume_policy.fidl#43)*
+*Defined in [fuchsia.settings.policy/volume_policy.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings.policy/volume_policy.fidl#48)*
 
 <p>A controllable property of the fuchsia.settings.Audio API that can have
 transforms applied to it.</p>
@@ -259,7 +285,7 @@ transforms applied to it.</p>
 ### Volume {#Volume}
 
 
-*Defined in [fuchsia.settings.policy/volume_policy.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings.policy/volume_policy.fidl#100)*
+*Defined in [fuchsia.settings.policy/volume_policy.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings.policy/volume_policy.fidl#133)*
 
 
 
@@ -280,7 +306,7 @@ transforms applied to it.</p>
 ## **UNIONS**
 
 ### PolicyParameters {#PolicyParameters}
-*Defined in [fuchsia.settings.policy/volume_policy.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings.policy/volume_policy.fidl#90)*
+*Defined in [fuchsia.settings.policy/volume_policy.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings.policy/volume_policy.fidl#123)*
 
 <p>Specifies the type of policy transform and its arguments.</p>
 <p>The chosen union field implies the type of transform that the arguments
@@ -306,7 +332,7 @@ the volume level to clamp the audio stream to.</p>
         </tr></table>
 
 ### Target {#Target}
-*Defined in [fuchsia.settings.policy/volume_policy.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings.policy/volume_policy.fidl#57)*
+*Defined in [fuchsia.settings.policy/volume_policy.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings.policy/volume_policy.fidl#62)*
 
 <p>Specifies what aspect of the settings a property controls.</p>
 
@@ -321,7 +347,7 @@ the volume level to clamp the audio stream to.</p>
         </tr></table>
 
 ### VolumePolicyController_AddPolicy_Result {#VolumePolicyController_AddPolicy_Result}
-*Defined in [fuchsia.settings.policy/volume_policy.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings.policy/volume_policy.fidl#35)*
+*Defined in [fuchsia.settings.policy/volume_policy.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings.policy/volume_policy.fidl#38)*
 
 
 <table>
@@ -340,7 +366,7 @@ the volume level to clamp the audio stream to.</p>
         </tr></table>
 
 ### VolumePolicyController_RemovePolicy_Result {#VolumePolicyController_RemovePolicy_Result}
-*Defined in [fuchsia.settings.policy/volume_policy.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings.policy/volume_policy.fidl#38)*
+*Defined in [fuchsia.settings.policy/volume_policy.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings.policy/volume_policy.fidl#43)*
 
 
 <table>
