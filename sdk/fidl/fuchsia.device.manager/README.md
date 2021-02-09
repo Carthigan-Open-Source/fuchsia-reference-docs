@@ -1479,7 +1479,7 @@ Each time the api is called the termination state is updated and cached.</p>
 </table>
 
 ### DriverHostDevelopment_RestartDriverHosts_Response {#DriverHostDevelopment_RestartDriverHosts_Response}
-*Defined in [fuchsia.device.manager/driver-host-development.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device.manager/driver-host-development.fidl#16)*
+*Defined in [fuchsia.device.manager/driver-host-development.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device.manager/driver-host-development.fidl#15)*
 
 
 
@@ -1873,7 +1873,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### DriverHostDevelopment_RestartDriverHosts_Result {#DriverHostDevelopment_RestartDriverHosts_Result}
-*Defined in [fuchsia.device.manager/driver-host-development.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device.manager/driver-host-development.fidl#16)*
+*Defined in [fuchsia.device.manager/driver-host-development.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device.manager/driver-host-development.fidl#15)*
 
 
 <table>
