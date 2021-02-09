@@ -1629,6 +1629,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.hardware.gpu.amlogic/index">fuchsia.hardware.gpu.amlogic</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.hardware.i2c/index">fuchsia.hardware.i2c</a></td>
     <td></td>
 </tr>

@@ -1,0 +1,54 @@
+[TOC]
+
+# fuchsia.hardware.gpu.amlogic
+
+
+
+
+
+
+
+
+## **TABLES**
+
+### Metadata {#Metadata}
+
+
+*Defined in [fuchsia.hardware.gpu.amlogic/metadata.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.gpu.amlogic/metadata.fidl#10)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="Metadata.supports_protected_mode">
+            <td>1</td>
+            <td><code>supports_protected_mode</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td></td>
+        </tr></table>
+
+
+
+
+
+
+
+## **CONSTANTS**
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MALI_METADATA">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.gpu.amlogic/metadata.fidl#8">MALI_METADATA</a></td>
+            <td>
+                    <code>1095585124</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><p>&quot;AMM&quot;</p>
+</td>
+        </tr>
+    
+</table>
+
+
+

@@ -809,6 +809,8 @@ toc:
     path: /reference/fidl/fuchsia.hardware.goldfish
   - title: fuchsia.hardware.gpio
     path: /reference/fidl/fuchsia.hardware.gpio
+  - title: fuchsia.hardware.gpu.amlogic
+    path: /reference/fidl/fuchsia.hardware.gpu.amlogic
   - title: fuchsia.hardware.i2c
     path: /reference/fidl/fuchsia.hardware.i2c
   - title: fuchsia.hardware.input
