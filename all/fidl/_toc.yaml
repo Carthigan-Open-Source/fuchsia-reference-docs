@@ -11,6 +11,8 @@ toc:
     path: /reference/fidl/banjo.examples.attributes
   - title: banjo.examples.binary
     path: /reference/fidl/banjo.examples.binary
+  - title: banjo.examples.callback
+    path: /reference/fidl/banjo.examples.callback
   - title: banjo.examples.constants
     path: /reference/fidl/banjo.examples.constants
   - title: banjo.examples.empty
@@ -43,6 +45,8 @@ toc:
     path: /reference/fidl/banjo.examples.preservenames
   - title: banjo.examples.protocolarray
     path: /reference/fidl/banjo.examples.protocolarray
+  - title: banjo.examples.protocolhandle
+    path: /reference/fidl/banjo.examples.protocolhandle
   - title: banjo.examples.protocolprimitive
     path: /reference/fidl/banjo.examples.protocolprimitive
   - title: banjo.examples.protocolvector
@@ -51,6 +55,8 @@ toc:
     path: /reference/fidl/banjo.examples.references
   - title: banjo.examples.rustderive
     path: /reference/fidl/banjo.examples.rustderive
+  - title: banjo.examples.simple
+    path: /reference/fidl/banjo.examples.simple
   - title: banjo.examples.tables
     path: /reference/fidl/banjo.examples.tables
   - title: banjo.examples.union

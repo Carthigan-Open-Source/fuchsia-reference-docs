@@ -24,6 +24,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="banjo.examples.callback/index">banjo.examples.callback</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="banjo.examples.constants/index">banjo.examples.constants</a></td>
     <td></td>
 </tr>
@@ -88,6 +92,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="banjo.examples.protocolhandle/index">banjo.examples.protocolhandle</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="banjo.examples.protocolprimitive/index">banjo.examples.protocolprimitive</a></td>
     <td></td>
 </tr>
@@ -101,6 +109,10 @@
 </tr>
 <tr>
     <td><a href="banjo.examples.rustderive/index">banjo.examples.rustderive</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="banjo.examples.simple/index">banjo.examples.simple</a></td>
     <td></td>
 </tr>
 <tr>
