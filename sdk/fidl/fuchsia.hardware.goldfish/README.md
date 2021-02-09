@@ -215,7 +215,7 @@ with a particular type of child driver, discussed next.</p>
 
 
 ## ControlDevice {#ControlDevice}
-*Defined in [fuchsia.hardware.goldfish/goldfish_control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.goldfish/goldfish_control.fidl#123)*
+*Defined in [fuchsia.hardware.goldfish/goldfish_control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.goldfish/goldfish_control.fidl#136)*
 
 <p>Interface for the Goldfish control driver providing color buffers and
 data buffers.</p>
@@ -351,6 +351,7 @@ trigger the wait.</p>
 
 <p>Get a buffer handle for VMO and the type of the handle.
 Fails if VMO is not associated with neither a color buffer nor a buffer.</p>
+<p>Deprecated. Use <code>GetBufferHandleInfo()</code> instead.</p>
 
 #### Request
 <table>
@@ -380,6 +381,39 @@ Fails if VMO is not associated with neither a color buffer nor a buffer.</p>
             <td><code>type</code></td>
             <td>
                 <code><a class='link' href='#BufferHandleType'>BufferHandleType</a></code>
+            </td>
+        </tr></table>
+
+### GetBufferHandleInfo {#fuchsia.hardware.goldfish/ControlDevice.GetBufferHandleInfo}
+
+<p>Get the info of buffer handle from a given VMO.</p>
+<p>Return value
+Error:
+- <code>ZX_ERR_INVALID_ARGS</code> if given <code>vmo</code> is invalid.
+- <code>ZX_ERR_NOT_FOUND</code> if <code>vmo</code> is not associated with any created
+goldfish Buffer or ColorBuffer.</p>
+<pre><code> `info`: a BufferHandleInfo object containing the buffer id, type
+         and memory information.
+</code></pre>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>vmo</code></td>
+            <td>
+                <code>handle&lt;vmo&gt;</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#ControlDevice_GetBufferHandleInfo_Result'>ControlDevice_GetBufferHandleInfo_Result</a></code>
             </td>
         </tr></table>
 
@@ -758,7 +792,7 @@ drivers.</p>
 </table>
 
 ### ControlDevice_CreateBuffer2_Response {#ControlDevice_CreateBuffer2_Response}
-*Defined in [fuchsia.hardware.goldfish/goldfish_control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.goldfish/goldfish_control.fidl#166)*
+*Defined in [fuchsia.hardware.goldfish/goldfish_control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.goldfish/goldfish_control.fidl#179)*
 
 
 
@@ -774,12 +808,28 @@ drivers.</p>
 </table>
 
 ### ControlDevice_CreateSyncFence_Response {#ControlDevice_CreateSyncFence_Response}
-*Defined in [fuchsia.hardware.goldfish/goldfish_control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.goldfish/goldfish_control.fidl#181)*
+*Defined in [fuchsia.hardware.goldfish/goldfish_control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.goldfish/goldfish_control.fidl#209)*
 
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### ControlDevice_GetBufferHandleInfo_Response {#ControlDevice_GetBufferHandleInfo_Response}
+*Defined in [fuchsia.hardware.goldfish/goldfish_control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.goldfish/goldfish_control.fidl#199)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ControlDevice_GetBufferHandleInfo_Response.info">
+            <td><code>info</code></td>
+            <td>
+                <code><a class='link' href='#BufferHandleInfo'>BufferHandleInfo</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
 </table>
 
 
@@ -857,6 +907,39 @@ defined using their format definitions in GL headers.</p>
 
 
 ## **TABLES**
+
+### BufferHandleInfo {#BufferHandleInfo}
+
+
+*Defined in [fuchsia.hardware.goldfish/goldfish_control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.goldfish/goldfish_control.fidl#122)*
+
+<p>Basic info of a control device buffer handle.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="BufferHandleInfo.id">
+            <td>1</td>
+            <td><code>id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+        </tr><tr id="BufferHandleInfo.type">
+            <td>2</td>
+            <td><code>type</code></td>
+            <td>
+                <code><a class='link' href='#BufferHandleType'>BufferHandleType</a></code>
+            </td>
+            <td></td>
+        </tr><tr id="BufferHandleInfo.memory_property">
+            <td>3</td>
+            <td><code>memory_property</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+        </tr></table>
 
 ### CreateBuffer2Params {#CreateBuffer2Params}
 
@@ -988,7 +1071,7 @@ bit, this argument is ignored.</p>
 ## **UNIONS**
 
 ### ControlDevice_CreateBuffer2_Result {#ControlDevice_CreateBuffer2_Result}
-*Defined in [fuchsia.hardware.goldfish/goldfish_control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.goldfish/goldfish_control.fidl#166)*
+*Defined in [fuchsia.hardware.goldfish/goldfish_control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.goldfish/goldfish_control.fidl#179)*
 
 
 <table>
@@ -1007,7 +1090,7 @@ bit, this argument is ignored.</p>
         </tr></table>
 
 ### ControlDevice_CreateSyncFence_Result {#ControlDevice_CreateSyncFence_Result}
-*Defined in [fuchsia.hardware.goldfish/goldfish_control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.goldfish/goldfish_control.fidl#181)*
+*Defined in [fuchsia.hardware.goldfish/goldfish_control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.goldfish/goldfish_control.fidl#209)*
 
 
 <table>
@@ -1018,6 +1101,25 @@ bit, this argument is ignored.</p>
             </td>
             <td></td>
         </tr><tr id="ControlDevice_CreateSyncFence_Result.err">
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### ControlDevice_GetBufferHandleInfo_Result {#ControlDevice_GetBufferHandleInfo_Result}
+*Defined in [fuchsia.hardware.goldfish/goldfish_control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.goldfish/goldfish_control.fidl#199)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="ControlDevice_GetBufferHandleInfo_Result.response">
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#ControlDevice_GetBufferHandleInfo_Response'>ControlDevice_GetBufferHandleInfo_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr id="ControlDevice_GetBufferHandleInfo_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
