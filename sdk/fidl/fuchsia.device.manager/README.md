@@ -36,6 +36,36 @@ combination of <code>DEVICE_SUSPEND_FLAG_*</code> from the DDK.</p>
             </td>
         </tr></table>
 
+### UnregisterSystemStorageForShutdown {#fuchsia.device.manager/Administrator.UnregisterSystemStorageForShutdown}
+
+<p>This is a temporary API until DriverManager can ensure that base drivers
+will be shut down automatically before fshost exits. This will happen
+once drivers-as-components is implemented.
+In the meantime, this API should only be called by fshost, and it must
+be called before fshost exits. This function iterates over the devices
+and suspends any device whose driver lives in storage. This API must be
+called by fshost before it shuts down. Otherwise the devices that live
+in storage may page fault as it access memory that should be provided by
+the exited fshost. This function will not return until the devices are
+suspended. If there are no devices that live in storage, this function
+will immediatetly return.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr></table>
+
 ## BindDebugger {#BindDebugger}
 *Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device.manager/coordinator.fidl#297)*
 
