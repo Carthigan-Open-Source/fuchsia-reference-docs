@@ -5,21 +5,21 @@
 
 ## **PROTOCOLS**
 
-## TextField {#TextField}
-*Defined in [fuchsia.ui.text/text_field.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.text/text_field.fidl#77)*
+## TextFieldLegacy {#TextFieldLegacy}
+*Defined in [fuchsia.ui.text/text_field_legacy.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.text/text_field_legacy.fidl#80)*
 
 <p>Represents a text field or other kind of editing interface that wants to receive text input
 from the operating system. This interface is also what is passed to a keyboard to allow it
 to read state and make changes to text fields.</p>
 <p>All editing methods must happen within an edit transaction. The edits aren't
-applied until CommitEdit is called. <strong>This isn't a lock!</strong> The TextField
+applied until CommitEdit is called. <strong>This isn't a lock!</strong> The TextFieldLegacy
 can still apply edits on its side, which would increase the current revision
 number. When CommitEdit is called, the edits are only run if the revision
-number passed to BeginEdit is still valid. TextField implementations can
+number passed to BeginEdit is still valid. TextFieldLegacy implementations can
 assume that there will only be one client at a time; they don't need to
 keep track of a separate transaction list for each client.</p>
 
-### AbortEdit {#fuchsia.ui.text/TextField.AbortEdit}
+### AbortEdit {#fuchsia.ui.text/TextFieldLegacy.AbortEdit}
 
 <p>Discards the current transaction.</p>
 
@@ -30,7 +30,7 @@ keep track of a separate transaction list for each client.</p>
 
 
 
-### BeginEdit {#fuchsia.ui.text/TextField.BeginEdit}
+### BeginEdit {#fuchsia.ui.text/TextFieldLegacy.BeginEdit}
 
 <p>Starts a transaction. If it's called a second time with no CommitEdit()
 call, the changes from the first uncommitted transaction are discarded as
@@ -48,7 +48,7 @@ though AbortEdit() was called.</p>
 
 
 
-### ClearComposition {#fuchsia.ui.text/TextField.ClearComposition}
+### ClearComposition {#fuchsia.ui.text/TextFieldLegacy.ClearComposition}
 
 <p>Clears both the composition range, and the composition highlight range.</p>
 
@@ -59,7 +59,7 @@ though AbortEdit() was called.</p>
 
 
 
-### ClearDeadKeyHighlight {#fuchsia.ui.text/TextField.ClearDeadKeyHighlight}
+### ClearDeadKeyHighlight {#fuchsia.ui.text/TextFieldLegacy.ClearDeadKeyHighlight}
 
 <p>Clears the dead key highlight range.</p>
 
@@ -70,7 +70,7 @@ though AbortEdit() was called.</p>
 
 
 
-### CommitEdit {#fuchsia.ui.text/TextField.CommitEdit}
+### CommitEdit {#fuchsia.ui.text/TextFieldLegacy.CommitEdit}
 
 <p>If the transaction's revision number (from BeginEdit) is still current,
 runs all edit commands queued in this transaction. If not, returns
@@ -88,11 +88,11 @@ runs all edit commands queued in this transaction. If not, returns
     <tr>
             <td><code>error</code></td>
             <td>
-                <code><a class='link' href='#Error'>Error</a></code>
+                <code><a class='link' href='#ErrorLegacy'>ErrorLegacy</a></code>
             </td>
         </tr></table>
 
-### Contents {#fuchsia.ui.text/TextField.Contents}
+### Contents {#fuchsia.ui.text/TextFieldLegacy.Contents}
 
 <p>Returns string of unicode code points between two positions</p>
 
@@ -128,11 +128,11 @@ runs all edit commands queued in this transaction. If not, returns
         </tr><tr>
             <td><code>error</code></td>
             <td>
-                <code><a class='link' href='#Error'>Error</a></code>
+                <code><a class='link' href='#ErrorLegacy'>ErrorLegacy</a></code>
             </td>
         </tr></table>
 
-### Distance {#fuchsia.ui.text/TextField.Distance}
+### Distance {#fuchsia.ui.text/TextFieldLegacy.Distance}
 
 <p>Returns number of unicode code points between two positions. If the position range.start is after
 range.end, then the range is considered <code>inverted</code> and distance will be negative.
@@ -165,11 +165,11 @@ For all positions A and B, PositionOffset(A, Distance(A, B)) == B</p>
         </tr><tr>
             <td><code>error</code></td>
             <td>
-                <code><a class='link' href='#Error'>Error</a></code>
+                <code><a class='link' href='#ErrorLegacy'>ErrorLegacy</a></code>
             </td>
         </tr></table>
 
-### OnUpdate {#fuchsia.ui.text/TextField.OnUpdate}
+### OnUpdate {#fuchsia.ui.text/TextFieldLegacy.OnUpdate}
 
 <p>Any time the revision number increments, this event fires, with the latest version of
 the state. It also fires when a new client connects to the service, so it can get an
@@ -183,11 +183,11 @@ initial state without waiting for an edit.</p>
     <tr>
             <td><code>state</code></td>
             <td>
-                <code><a class='link' href='#TextFieldState'>TextFieldState</a></code>
+                <code><a class='link' href='#TextFieldStateLegacy'>TextFieldStateLegacy</a></code>
             </td>
         </tr></table>
 
-### PositionOffset {#fuchsia.ui.text/TextField.PositionOffset}
+### PositionOffset {#fuchsia.ui.text/TextFieldLegacy.PositionOffset}
 
 <p>Returns a new position that is <code>offset</code> unicode code points away from <code>old_position</code></p>
 
@@ -223,11 +223,11 @@ initial state without waiting for an edit.</p>
         </tr><tr>
             <td><code>error</code></td>
             <td>
-                <code><a class='link' href='#Error'>Error</a></code>
+                <code><a class='link' href='#ErrorLegacy'>ErrorLegacy</a></code>
             </td>
         </tr></table>
 
-### Replace {#fuchsia.ui.text/TextField.Replace}
+### Replace {#fuchsia.ui.text/TextFieldLegacy.Replace}
 
 <p>Replaces text in the range with new_text. It's the client's
 responsibility to make sure new_text isn't too long for a FIDL message;
@@ -251,7 +251,7 @@ calls.</p>
 
 
 
-### SetComposition {#fuchsia.ui.text/TextField.SetComposition}
+### SetComposition {#fuchsia.ui.text/TextFieldLegacy.SetComposition}
 
 <p>Sets the composition range and the composition highlight range. For more info,
 see TextState's comments.</p>
@@ -273,7 +273,7 @@ see TextState's comments.</p>
 
 
 
-### SetDeadKeyHighlight {#fuchsia.ui.text/TextField.SetDeadKeyHighlight}
+### SetDeadKeyHighlight {#fuchsia.ui.text/TextFieldLegacy.SetDeadKeyHighlight}
 
 <p>Sets the dead key highlight range. For more info, see TextState's comments.</p>
 
@@ -289,7 +289,7 @@ see TextState's comments.</p>
 
 
 
-### SetSelection {#fuchsia.ui.text/TextField.SetSelection}
+### SetSelection {#fuchsia.ui.text/TextFieldLegacy.SetSelection}
 
 <p>Sets the selection range.</p>
 
@@ -305,15 +305,15 @@ see TextState's comments.</p>
 
 
 
-## TextInputContext {#TextInputContext}
-*Defined in [fuchsia.ui.text/text_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.text/text_manager.fidl#15)*
+## TextInputContextLegacy {#TextInputContextLegacy}
+*Defined in [fuchsia.ui.text/text_manager_legacy.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.text/text_manager_legacy.fidl#15)*
 
 <p>A service provided to keyboard apps that allows them to access a TextField
 interface for the currently focused text field. Requests to this TextField
 interface are proxied through the TextManager to batch edits together,
 and to ensure requests aren't sent to unfocused TextFields.</p>
 
-### HideKeyboard {#fuchsia.ui.text/TextInputContext.HideKeyboard}
+### HideKeyboard {#fuchsia.ui.text/TextInputContextLegacy.HideKeyboard}
 
 <p>Tells anyone listening to ImeVisibilityService (usually a shell) to hide
 the onscreen keyboard.</p>
@@ -325,7 +325,7 @@ the onscreen keyboard.</p>
 
 
 
-### OnFocus {#fuchsia.ui.text/TextInputContext.OnFocus}
+### OnFocus {#fuchsia.ui.text/TextInputContextLegacy.OnFocus}
 
 <p>This event fires any time a new text field is focused. It also is sent to
 newly connected keyboards when they connect, if there is a focused text
@@ -339,11 +339,11 @@ field. If focus is lost, the TextField handle will be closed.</p>
     <tr>
             <td><code>text_field</code></td>
             <td>
-                <code><a class='link' href='#TextField'>TextField</a></code>
+                <code><a class='link' href='#TextFieldLegacy'>TextFieldLegacy</a></code>
             </td>
         </tr></table>
 
-### OnInputEvent {#fuchsia.ui.text/TextInputContext.OnInputEvent}
+### OnInputEvent {#fuchsia.ui.text/TextInputContextLegacy.OnInputEvent}
 
 <p>This event fires any time a physical keyboard event is sent to the
 TextManager. The keyboard may translate it into an edit on the focused
@@ -363,7 +363,7 @@ Deprecated: <code>OnKey3Event</code> should be used instead.</p>
             </td>
         </tr></table>
 
-### OnKey3Event {#fuchsia.ui.text/TextInputContext.OnKey3Event}
+### OnKey3Event {#fuchsia.ui.text/TextInputContextLegacy.OnKey3Event}
 
 <p>This event fires any time a physical keyboard event is sent to the
 TextManager. The keyboard may translate it into an edit on the focused
@@ -502,39 +502,39 @@ cases. (Something similar happens with between runs of bidirectional text.)</p>
             <td></td>
         </tr></table>
 
-### Error {#Error}
+### ErrorLegacy {#ErrorLegacy}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.text/text_field.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.text/text_field.fidl#44)*
+*Defined in [fuchsia.ui.text/text_field_legacy.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.text/text_field_legacy.fidl#46)*
 
-<p>Indicates errors that can occur with various TextField methods. Until FIDL supports
+<p>Indicates errors that can occur with various TextFieldLegacy methods. Until FIDL supports
 result return types, if Error has any value except OK, the client must ignore
 all other return data from that method.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Error.OK">
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ErrorLegacy.OK">
             <td><code>OK</code></td>
             <td><code>0</code></td>
             <td></td>
-        </tr><tr id="Error.BAD_REVISION">
+        </tr><tr id="ErrorLegacy.BAD_REVISION">
             <td><code>BAD_REVISION</code></td>
             <td><code>1</code></td>
             <td><p>Indicates the revision number passed to the method is no longer valid.</p>
 </td>
-        </tr><tr id="Error.INVALID_EDIT">
+        </tr><tr id="ErrorLegacy.INVALID_EDIT">
             <td><code>INVALID_EDIT</code></td>
             <td><code>2</code></td>
             <td><p>Indicates an edit would be valid, but custom text field code does not allow that change
 to be made, like inserting number into a text field.</p>
 </td>
-        </tr><tr id="Error.BAD_REQUEST">
+        </tr><tr id="ErrorLegacy.BAD_REQUEST">
             <td><code>BAD_REQUEST</code></td>
             <td><code>3</code></td>
             <td><p>Bad request entirely, like an unknown position that doesn't match the edits revision.
 Indicates a bug with client code.</p>
 </td>
-        </tr><tr id="Error.UNKNOWABLE">
+        </tr><tr id="ErrorLegacy.UNKNOWABLE">
             <td><code>UNKNOWABLE</code></td>
             <td><code>4</code></td>
             <td><p>For a contents() request, indicates there is no text between the two position that is known.
@@ -570,19 +570,19 @@ place, and the focus is the edge that moves around.</p>
 
 ## **TABLES**
 
-### TextFieldState {#TextFieldState}
+### TextFieldStateLegacy {#TextFieldStateLegacy}
 
 
-*Defined in [fuchsia.ui.text/text_field.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.text/text_field.fidl#10)*
+*Defined in [fuchsia.ui.text/text_field_legacy.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.text/text_field_legacy.fidl#11)*
 
 <p>Lists the Positions for selection and other related ranges, at a particular
 revision number. Any time the revision number is incremented, all these Positions
-become invalid, and a new TextFieldState is sent through OnUpdate.</p>
+become invalid, and a new TextFieldStateLegacy is sent through OnUpdate.</p>
 
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr id="TextFieldState.document">
+    <tr id="TextFieldStateLegacy.document">
             <td>1</td>
             <td><code>document</code></td>
             <td>
@@ -590,7 +590,7 @@ become invalid, and a new TextFieldState is sent through OnUpdate.</p>
             </td>
             <td><p>(required) The start and end of the entire text field.</p>
 </td>
-        </tr><tr id="TextFieldState.selection">
+        </tr><tr id="TextFieldStateLegacy.selection">
             <td>2</td>
             <td><code>selection</code></td>
             <td>
@@ -598,7 +598,7 @@ become invalid, and a new TextFieldState is sent through OnUpdate.</p>
             </td>
             <td><p>(required) The currently selected range of text.</p>
 </td>
-        </tr><tr id="TextFieldState.composition">
+        </tr><tr id="TextFieldStateLegacy.composition">
             <td>3</td>
             <td><code>composition</code></td>
             <td>
@@ -608,7 +608,7 @@ become invalid, and a new TextFieldState is sent through OnUpdate.</p>
 receiving suggestions from the keyboard. It should be displayed in some
 distinct way, such as underlined.</p>
 </td>
-        </tr><tr id="TextFieldState.composition_highlight">
+        </tr><tr id="TextFieldStateLegacy.composition_highlight">
             <td>4</td>
             <td><code>composition_highlight</code></td>
             <td>
@@ -616,10 +616,10 @@ distinct way, such as underlined.</p>
             </td>
             <td><p>Some keyboards, notably Japanese, give the user buttons to highlight just a
 subset of the composition string for suggestions. It must be equal to or a subset
-of the composition range. If the composition range changes, the TextField may
+of the composition range. If the composition range changes, the TextFieldLegacy may
 discard this and require the keyboard to create a new one.</p>
 </td>
-        </tr><tr id="TextFieldState.dead_key_highlight">
+        </tr><tr id="TextFieldStateLegacy.dead_key_highlight">
             <td>5</td>
             <td><code>dead_key_highlight</code></td>
             <td>
@@ -629,10 +629,10 @@ discard this and require the keyboard to create a new one.</p>
 marks, accents, or other changes to the second key. After the first key, a
 highlighted character indicates that the next character will be different. This
 range is that highlighted character. If the selection moves away from this
-highlight range, or if the contents of the highlight range change, the TextField
+highlight range, or if the contents of the highlight range change, the TextFieldLegacy
 may discard this and require the keyboard to create a new one.</p>
 </td>
-        </tr><tr id="TextFieldState.revision">
+        </tr><tr id="TextFieldStateLegacy.revision">
             <td>6</td>
             <td><code>revision</code></td>
             <td>

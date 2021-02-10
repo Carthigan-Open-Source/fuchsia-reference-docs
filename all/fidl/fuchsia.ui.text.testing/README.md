@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## TextFieldTestSuite {#TextFieldTestSuite}
-*Defined in [fuchsia.ui.text.testing/testing.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.text.testing/testing.fidl#13)*
+*Defined in [fuchsia.ui.text.testing/testing_legacy.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.text.testing/testing_legacy.fidl#13)*
 
 <p>This interface runs the standard suite of tests on an implementation of TextField.
 If you maintain a TextField implementation, you should ensure to spin up the
@@ -41,7 +41,7 @@ RunTest should contain a fresh TextField handle that points to an empty text fie
     <tr>
             <td><code>field</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.ui.text/'>fuchsia.ui.text</a>/<a class='link' href='../fuchsia.ui.text/#TextField'>TextField</a></code>
+                <code><a class='link' href='../fuchsia.ui.text/'>fuchsia.ui.text</a>/<a class='link' href='../fuchsia.ui.text/#TextFieldLegacy'>TextFieldLegacy</a></code>
             </td>
         </tr><tr>
             <td><code>test_id</code></td>
@@ -71,7 +71,7 @@ RunTest should contain a fresh TextField handle that points to an empty text fie
 ## **STRUCTS**
 
 ### TestInfo {#TestInfo}
-*Defined in [fuchsia.ui.text.testing/testing.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.text.testing/testing.fidl#20)*
+*Defined in [fuchsia.ui.text.testing/testing_legacy.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.text.testing/testing_legacy.fidl#20)*
 
 <p>Indicates if the tests passed, and a human-readable message indicating test failures
 if not.</p>
