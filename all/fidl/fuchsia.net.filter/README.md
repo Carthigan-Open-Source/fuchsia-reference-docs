@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Filter {#Filter}
-*Defined in [fuchsia.net.filter/commands.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.filter/commands.fidl#19)*
+*Defined in [fuchsia.net.filter/commands.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.filter/commands.fidl#20)*
 
 
 ### Enable {#fuchsia.net.filter/Filter.Enable}
@@ -257,7 +257,7 @@ generation number won't match and err_generation_mismatch will be returned.</p>
 ## **STRUCTS**
 
 ### Nat {#Nat}
-*Defined in [fuchsia.net.filter/ruleset.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.filter/ruleset.fidl#57)*
+*Defined in [fuchsia.net.filter/ruleset.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.filter/ruleset.fidl#55)*
 
 <p>NAT is a special rule for Network Address Translation, which rewrites
 the address of an outgoing packet.</p>
@@ -320,7 +320,7 @@ the address of an outgoing packet.</p>
 </table>
 
 ### Rdr {#Rdr}
-*Defined in [fuchsia.net.filter/ruleset.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.filter/ruleset.fidl#66)*
+*Defined in [fuchsia.net.filter/ruleset.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.filter/ruleset.fidl#64)*
 
 <p>RDR is a special rule for Redirector, which forwards an incoming packet
 to a machine inside the firewall.</p>
@@ -392,14 +392,6 @@ to a machine inside the firewall.</p>
                 <code><a class='link' href='#Direction'>Direction</a></code>
             </td>
             <td></td>
-            <td>No default</td>
-        </tr><tr id="Rule.quick">
-            <td><code>quick</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td><p>If true, no more rules will be tested.</p>
-</td>
             <td>No default</td>
         </tr><tr id="Rule.proto">
             <td><code>proto</code></td>
@@ -576,6 +568,10 @@ Type: <code>uint32</code>
             <td><code>ERR_BAD_RULE</code></td>
             <td><code>3</code></td>
             <td></td>
+        </tr><tr id="Status.ERR_NOT_SUPPORTED">
+            <td><code>ERR_NOT_SUPPORTED</code></td>
+            <td><code>4</code></td>
+            <td></td>
         </tr></table>
 
 
@@ -590,7 +586,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_RULES">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.filter/commands.fidl#16">MAX_RULES</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.filter/commands.fidl#17">MAX_RULES</a></td>
             <td>
                     <code>128</code>
                 </td>

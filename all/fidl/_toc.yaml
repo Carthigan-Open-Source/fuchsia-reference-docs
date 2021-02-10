@@ -7,10 +7,14 @@ toc:
     path: /reference/fidl/banjo.examples.alias
   - title: banjo.examples.alignment
     path: /reference/fidl/banjo.examples.alignment
+  - title: banjo.examples.api
+    path: /reference/fidl/banjo.examples.api
   - title: banjo.examples.attributes
     path: /reference/fidl/banjo.examples.attributes
   - title: banjo.examples.binary
     path: /reference/fidl/banjo.examples.binary
+  - title: banjo.examples.buffer
+    path: /reference/fidl/banjo.examples.buffer
   - title: banjo.examples.callback
     path: /reference/fidl/banjo.examples.callback
   - title: banjo.examples.constants

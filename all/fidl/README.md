@@ -16,11 +16,19 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="banjo.examples.api/index">banjo.examples.api</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="banjo.examples.attributes/index">banjo.examples.attributes</a></td>
     <td></td>
 </tr>
 <tr>
     <td><a href="banjo.examples.binary/index">banjo.examples.binary</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="banjo.examples.buffer/index">banjo.examples.buffer</a></td>
     <td></td>
 </tr>
 <tr>
