@@ -35,18 +35,38 @@ toc:
     path: /reference/fidl/banjo.examples.example7
   - title: banjo.examples.example8
     path: /reference/fidl/banjo.examples.example8
+  - title: banjo.examples.example9
+    path: /reference/fidl/banjo.examples.example9
   - title: banjo.examples.fidlhandle
     path: /reference/fidl/banjo.examples.fidlhandle
+  - title: banjo.examples.handles
+    path: /reference/fidl/banjo.examples.handles
+  - title: banjo.examples.interface
+    path: /reference/fidl/banjo.examples.interface
   - title: banjo.examples.order
     path: /reference/fidl/banjo.examples.order
+  - title: banjo.examples.order1
+    path: /reference/fidl/banjo.examples.order1
+  - title: banjo.examples.order2
+    path: /reference/fidl/banjo.examples.order2
+  - title: banjo.examples.order3
+    path: /reference/fidl/banjo.examples.order3
+  - title: banjo.examples.order4
+    path: /reference/fidl/banjo.examples.order4
+  - title: banjo.examples.passcallback
+    path: /reference/fidl/banjo.examples.passcallback
   - title: banjo.examples.point
     path: /reference/fidl/banjo.examples.point
   - title: banjo.examples.preservenames
     path: /reference/fidl/banjo.examples.preservenames
   - title: banjo.examples.protocolarray
     path: /reference/fidl/banjo.examples.protocolarray
+  - title: banjo.examples.protocolbase
+    path: /reference/fidl/banjo.examples.protocolbase
   - title: banjo.examples.protocolhandle
     path: /reference/fidl/banjo.examples.protocolhandle
+  - title: banjo.examples.protocolothertypes
+    path: /reference/fidl/banjo.examples.protocolothertypes
   - title: banjo.examples.protocolprimitive
     path: /reference/fidl/banjo.examples.protocolprimitive
   - title: banjo.examples.protocolvector
@@ -59,6 +79,8 @@ toc:
     path: /reference/fidl/banjo.examples.simple
   - title: banjo.examples.tables
     path: /reference/fidl/banjo.examples.tables
+  - title: banjo.examples.types
+    path: /reference/fidl/banjo.examples.types
   - title: banjo.examples.union
     path: /reference/fidl/banjo.examples.union
   - title: banjo.examples.view

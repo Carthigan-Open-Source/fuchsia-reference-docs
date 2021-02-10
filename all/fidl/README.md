@@ -72,11 +72,43 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="banjo.examples.example9/index">banjo.examples.example9</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="banjo.examples.fidlhandle/index">banjo.examples.fidlhandle</a></td>
     <td></td>
 </tr>
 <tr>
+    <td><a href="banjo.examples.handles/index">banjo.examples.handles</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="banjo.examples.interface/index">banjo.examples.interface</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="banjo.examples.order/index">banjo.examples.order</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="banjo.examples.order1/index">banjo.examples.order1</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="banjo.examples.order2/index">banjo.examples.order2</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="banjo.examples.order3/index">banjo.examples.order3</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="banjo.examples.order4/index">banjo.examples.order4</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="banjo.examples.passcallback/index">banjo.examples.passcallback</a></td>
     <td></td>
 </tr>
 <tr>
@@ -92,7 +124,15 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="banjo.examples.protocolbase/index">banjo.examples.protocolbase</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="banjo.examples.protocolhandle/index">banjo.examples.protocolhandle</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="banjo.examples.protocolothertypes/index">banjo.examples.protocolothertypes</a></td>
     <td></td>
 </tr>
 <tr>
@@ -117,6 +157,10 @@
 </tr>
 <tr>
     <td><a href="banjo.examples.tables/index">banjo.examples.tables</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="banjo.examples.types/index">banjo.examples.types</a></td>
     <td></td>
 </tr>
 <tr>
