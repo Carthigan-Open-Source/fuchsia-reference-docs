@@ -651,6 +651,20 @@ asked the same request.</p>
 <p>Must match [a-z][a-z-]* i.e. only lowercase letters and hyphens or this will result in a
 ZX_ERR_INVALID_ARGS epitaph.</p>
 </td>
+        </tr><tr id="CrashReport.is_fatal">
+            <td>8</td>
+            <td><code>is_fatal</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Indicates whether the crash report corresponds to the atypical termination of a running
+program or the system itself.</p>
+<p>An example of a non-fatal crash is an uncaught exception in a Dart program with many
+exection contexts. The runtime may choose to file a crash report for that execution context,
+but not terminate the whole program which the excution context was a part of.</p>
+<p>This field is primarily used for grouping crashes by fatal, not fatal, and unknown,
+each corresponding to the field being set to true, set to false, or not set respectively.</p>
+</td>
         </tr></table>
 
 ### CrashReportingProduct {#CrashReportingProduct}
@@ -697,7 +711,7 @@ ZX_ERR_INVALID_ARGS epitaph.</p>
 ### GenericCrashReport {#GenericCrashReport}
 
 
-*Defined in [fuchsia.feedback/crash_reporter.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/crash_reporter.fidl#91)*
+*Defined in [fuchsia.feedback/crash_reporter.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/crash_reporter.fidl#102)*
 
 <p>Represents a generic crash report.</p>
 
@@ -793,7 +807,7 @@ always have a value this field is provided.</p>
 ### NativeCrashReport {#NativeCrashReport}
 
 
-*Defined in [fuchsia.feedback/crash_reporter.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/crash_reporter.fidl#106)*
+*Defined in [fuchsia.feedback/crash_reporter.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/crash_reporter.fidl#117)*
 
 <p>Represents a crash report for a native exception out of which the client has built a minidump.</p>
 
@@ -813,7 +827,7 @@ always have a value this field is provided.</p>
 ### RuntimeCrashReport {#RuntimeCrashReport}
 
 
-*Defined in [fuchsia.feedback/crash_reporter.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/crash_reporter.fidl#115)*
+*Defined in [fuchsia.feedback/crash_reporter.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/crash_reporter.fidl#126)*
 
 <p>Represents a crash report for a runtime exception, applicable to most languages.</p>
 
@@ -905,7 +919,7 @@ separately to index or augment them so we provide them separately as well.</p>
         </tr></table>
 
 ### SpecificCrashReport {#SpecificCrashReport}
-*Defined in [fuchsia.feedback/crash_reporter.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/crash_reporter.fidl#79)*
+*Defined in [fuchsia.feedback/crash_reporter.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/crash_reporter.fidl#90)*
 
 <p>Represents a specific crash report.</p>
 <p>Add a new member when the server needs to special case how it handles certain annotations and
@@ -959,7 +973,7 @@ attachments for a given type of crashes, e.g., a <code>RuntimeCrashReport</code>
             <td></td>
         </tr>
     <tr id="MAX_EXCEPTION_MESSAGE_LENGTH">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/crash_reporter.fidl#112">MAX_EXCEPTION_MESSAGE_LENGTH</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/crash_reporter.fidl#123">MAX_EXCEPTION_MESSAGE_LENGTH</a></td>
             <td>
                     <code>2048</code>
                 </td>
@@ -967,7 +981,7 @@ attachments for a given type of crashes, e.g., a <code>RuntimeCrashReport</code>
             <td></td>
         </tr>
     <tr id="MAX_EXCEPTION_TYPE_LENGTH">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/crash_reporter.fidl#111">MAX_EXCEPTION_TYPE_LENGTH</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/crash_reporter.fidl#122">MAX_EXCEPTION_TYPE_LENGTH</a></td>
             <td>
                     <code>128</code>
                 </td>
