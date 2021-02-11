@@ -1315,10 +1315,6 @@
     <td></td>
 </tr>
 <tr>
-    <td><a href="fuchsia.camera/index">fuchsia.camera</a></td>
-    <td></td>
-</tr>
-<tr>
     <td><a href="fuchsia.camera.gym/index">fuchsia.camera.gym</a></td>
     <td></td>
 </tr>

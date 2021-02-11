@@ -655,8 +655,6 @@ toc:
     path: /reference/fidl/fuchsia.buildinfo
   - title: fuchsia.buttons
     path: /reference/fidl/fuchsia.buttons
-  - title: fuchsia.camera
-    path: /reference/fidl/fuchsia.camera
   - title: fuchsia.camera.gym
     path: /reference/fidl/fuchsia.camera.gym
   - title: fuchsia.camera.test
