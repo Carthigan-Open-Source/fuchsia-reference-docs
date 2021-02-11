@@ -59,8 +59,6 @@ toc:
     path: /reference/fidl/fuchsia.buildinfo
   - title: fuchsia.buttons
     path: /reference/fidl/fuchsia.buttons
-  - title: fuchsia.camera
-    path: /reference/fidl/fuchsia.camera
   - title: fuchsia.camera2
     path: /reference/fidl/fuchsia.camera2
   - title: fuchsia.camera2.hal
