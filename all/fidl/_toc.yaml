@@ -521,6 +521,10 @@ toc:
     path: /reference/fidl/fidl.test.enum
   - title: fidl.test.enumflexiblestrict
     path: /reference/fidl/fidl.test.enumflexiblestrict
+  - title: fidl.test.enummemberadd
+    path: /reference/fidl/fidl.test.enummemberadd
+  - title: fidl.test.enummemberremove
+    path: /reference/fidl/fidl.test.enummemberremove
   - title: fidl.test.enumstrictflexible
     path: /reference/fidl/fidl.test.enumstrictflexible
   - title: fidl.test.error
@@ -591,6 +595,10 @@ toc:
     path: /reference/fidl/fidl.test.union
   - title: fidl.test.unionflexiblestrict
     path: /reference/fidl/fidl.test.unionflexiblestrict
+  - title: fidl.test.unionmemberadd
+    path: /reference/fidl/fidl.test.unionmemberadd
+  - title: fidl.test.unionmemberremove
+    path: /reference/fidl/fidl.test.unionmemberremove
   - title: fidl.test.unionmigration
     path: /reference/fidl/fidl.test.unionmigration
   - title: fidl.test.unionsandwich

@@ -1047,6 +1047,14 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fidl.test.enummemberadd/index">fidl.test.enummemberadd</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.enummemberremove/index">fidl.test.enummemberremove</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fidl.test.enumstrictflexible/index">fidl.test.enumstrictflexible</a></td>
     <td></td>
 </tr>
@@ -1184,6 +1192,14 @@
 </tr>
 <tr>
     <td><a href="fidl.test.unionflexiblestrict/index">fidl.test.unionflexiblestrict</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.unionmemberadd/index">fidl.test.unionmemberadd</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.unionmemberremove/index">fidl.test.unionmemberremove</a></td>
     <td></td>
 </tr>
 <tr>
