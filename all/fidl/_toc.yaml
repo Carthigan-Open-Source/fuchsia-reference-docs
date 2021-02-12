@@ -981,6 +981,8 @@ toc:
     path: /reference/fidl/fuchsia.lowpan.spinel
   - title: fuchsia.lowpan.test
     path: /reference/fidl/fuchsia.lowpan.test
+  - title: fuchsia.lowpan.thread
+    path: /reference/fidl/fuchsia.lowpan.thread
   - title: fuchsia.math
     path: /reference/fidl/fuchsia.math
   - title: fuchsia.media
