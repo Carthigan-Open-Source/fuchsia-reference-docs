@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Driver {#Driver}
-*Defined in [fuchsia.driver.framework/driver_host.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.driver.framework/driver_host.fidl#51)*
+*Defined in [fuchsia.driver.framework/driver_host.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.driver.framework/driver_host.fidl#56)*
 
 <p>Protocol through which a driver's lifecycle can be managed.</p>
 <p>Closing the protocol's channel is used to signal:</p>
@@ -16,7 +16,7 @@
 </ol>
 
 ## DriverHost {#DriverHost}
-*Defined in [fuchsia.driver.framework/driver_host.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.driver.framework/driver_host.fidl#56)*
+*Defined in [fuchsia.driver.framework/driver_host.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.driver.framework/driver_host.fidl#61)*
 
 <p>Protocol through which a driver host can be managed.</p>
 
@@ -157,7 +157,7 @@ appropriate driver to bind the child to.</p>
 ### DriverStartArgs {#DriverStartArgs}
 
 
-*Defined in [fuchsia.driver.framework/driver_host.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.driver.framework/driver_host.fidl#13)*
+*Defined in [fuchsia.driver.framework/driver_host.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.driver.framework/driver_host.fidl#14)*
 
 <p>Arguments for starting a driver.</p>
 
@@ -191,8 +191,17 @@ protocols that can be accessed through |exposed_dir|.</p>
 that added |node|, and are filtered to the symbols requested in the bind
 program.</p>
 </td>
-        </tr><tr id="DriverStartArgs.program">
+        </tr><tr id="DriverStartArgs.url">
             <td>4</td>
+            <td><code>url</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.url/'>fuchsia.url</a>/<a class='link' href='../fuchsia.url/#Url'>Url</a></code>
+            </td>
+            <td><p>URL of the package containing the driver. This is purely informational,
+used only to provide data for inspect.</p>
+</td>
+        </tr><tr id="DriverStartArgs.program">
+            <td>5</td>
             <td><code>program</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.data/'>fuchsia.data</a>/<a class='link' href='../fuchsia.data/#Dictionary'>Dictionary</a></code>
@@ -209,7 +218,7 @@ driver will be launched in a new driver host.</li>
 </ol>
 </td>
         </tr><tr id="DriverStartArgs.ns">
-            <td>5</td>
+            <td>6</td>
             <td><code>ns</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='../fuchsia.component.runner/'>fuchsia.component.runner</a>/<a class='link' href='../fuchsia.component.runner/#ComponentNamespaceEntry'>ComponentNamespaceEntry</a>&gt;[32]</code>
@@ -217,7 +226,7 @@ driver will be launched in a new driver host.</li>
             <td><p>Incoming namespace provided to the driver.</p>
 </td>
         </tr><tr id="DriverStartArgs.outgoing_dir">
-            <td>6</td>
+            <td>7</td>
             <td><code>outgoing_dir</code></td>
             <td>
                 <code>request&lt;<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a>&gt;</code>
@@ -225,7 +234,7 @@ driver will be launched in a new driver host.</li>
             <td><p>Outgoing directory served by the driver.</p>
 </td>
         </tr><tr id="DriverStartArgs.exposed_dir">
-            <td>7</td>
+            <td>8</td>
             <td><code>exposed_dir</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a></code>
