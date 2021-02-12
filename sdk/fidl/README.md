@@ -566,6 +566,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.lowpan.thread/index">fuchsia.lowpan.thread</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.math/index">fuchsia.math</a></td>
     <td></td>
 </tr>

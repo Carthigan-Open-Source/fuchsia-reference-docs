@@ -663,7 +663,7 @@ expose PII.</p>
         </tr></table>
 
 ## Driver {#Driver}
-*Defined in [fuchsia.lowpan.device/service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan.device/service.fidl#61)*
+*Defined in [fuchsia.lowpan.device/service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan.device/service.fidl#63)*
 
 <p>Protocol representing a LoWPAN driver instance.</p>
 
@@ -712,7 +712,7 @@ Unsupported protocols are closed.</p>
         </tr></table>
 
 ## Lookup {#Lookup}
-*Defined in [fuchsia.lowpan.device/service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan.device/service.fidl#70)*
+*Defined in [fuchsia.lowpan.device/service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan.device/service.fidl#72)*
 
 <p>Protocol for discovering and resolving LoWPAN interfaces and their
 associated control protocol instances.</p>
@@ -840,7 +840,7 @@ the ProvisioningMonitor will close with <code>ZX_OK</code>.</p>
         </tr></table>
 
 ## Register {#Register}
-*Defined in [fuchsia.lowpan.device/service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan.device/service.fidl#107)*
+*Defined in [fuchsia.lowpan.device/service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan.device/service.fidl#109)*
 
 <p>Protocol for registering LoWPAN interfaces and their
 associated control protocols with the LoWPAN service.</p>
@@ -881,7 +881,7 @@ using the given interface name.</p>
 ## **STRUCTS**
 
 ### DeviceChanges {#DeviceChanges}
-*Defined in [fuchsia.lowpan.device/service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan.device/service.fidl#54)*
+*Defined in [fuchsia.lowpan.device/service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan.device/service.fidl#56)*
 
 <p>Struct describing changes to the devices being managed
 by the LoWPAN service.</p>
@@ -906,7 +906,7 @@ by the LoWPAN service.</p>
 </table>
 
 ### Lookup_LookupDevice_Response {#Lookup_LookupDevice_Response}
-*Defined in [fuchsia.lowpan.device/service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan.device/service.fidl#74)*
+*Defined in [fuchsia.lowpan.device/service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan.device/service.fidl#76)*
 
 
 
@@ -931,7 +931,7 @@ by the LoWPAN service.</p>
 </table>
 
 ### Register_RegisterDevice_Response {#Register_RegisterDevice_Response}
-*Defined in [fuchsia.lowpan.device/service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan.device/service.fidl#110)*
+*Defined in [fuchsia.lowpan.device/service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan.device/service.fidl#112)*
 
 
 
@@ -1009,7 +1009,7 @@ Type: <code>int8</code>
 ### ServiceError {#ServiceError}
 Type: <code>int32</code>
 
-*Defined in [fuchsia.lowpan.device/service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan.device/service.fidl#19)*
+*Defined in [fuchsia.lowpan.device/service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan.device/service.fidl#20)*
 
 
 
@@ -1585,7 +1585,7 @@ Thread 1.1.1 Specification.</p>
 ### Protocols {#Protocols}
 
 
-*Defined in [fuchsia.lowpan.device/service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan.device/service.fidl#43)*
+*Defined in [fuchsia.lowpan.device/service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan.device/service.fidl#44)*
 
 <p>Table of protocol requests that is passed into <code>Lookup.Lookup()</code>
 and <code>Driver.GetProtocols()</code>.</p>
@@ -1635,6 +1635,13 @@ and <code>Driver.GetProtocols()</code>.</p>
                 <code>request&lt;<a class='link' href='#Counters'>Counters</a>&gt;</code>
             </td>
             <td></td>
+        </tr><tr id="Protocols.thread_legacy_joining">
+            <td>7</td>
+            <td><code>thread_legacy_joining</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='../fuchsia.lowpan.thread/'>fuchsia.lowpan.thread</a>/<a class='link' href='../fuchsia.lowpan.thread/#LegacyJoining'>LegacyJoining</a>&gt;</code>
+            </td>
+            <td></td>
         </tr></table>
 
 
@@ -1642,7 +1649,7 @@ and <code>Driver.GetProtocols()</code>.</p>
 ## **UNIONS**
 
 ### Lookup_LookupDevice_Result {#Lookup_LookupDevice_Result}
-*Defined in [fuchsia.lowpan.device/service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan.device/service.fidl#74)*
+*Defined in [fuchsia.lowpan.device/service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan.device/service.fidl#76)*
 
 
 <table>
@@ -1703,7 +1710,7 @@ and <code>Driver.GetProtocols()</code>.</p>
         </tr></table>
 
 ### Register_RegisterDevice_Result {#Register_RegisterDevice_Result}
-*Defined in [fuchsia.lowpan.device/service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan.device/service.fidl#110)*
+*Defined in [fuchsia.lowpan.device/service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan.device/service.fidl#112)*
 
 
 <table>
@@ -1737,7 +1744,7 @@ and <code>Driver.GetProtocols()</code>.</p>
             <td></td>
         </tr>
     <tr id="MAX_LOWPAN_DEVICES">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan.device/service.fidl#9">MAX_LOWPAN_DEVICES</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan.device/service.fidl#10">MAX_LOWPAN_DEVICES</a></td>
             <td>
                     <code>8</code>
                 </td>
@@ -1791,7 +1798,7 @@ time by a scan stream.</p>
             <td><p>Type for describing a channel index.</p>
 </td>
         </tr><tr id="InterfaceName">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan.device/service.fidl#17">InterfaceName</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan.device/service.fidl#18">InterfaceName</a></td>
             <td>
                 <code>string</code>[<code>32</code>]</td>
             <td><p>Type describing the name of the network interface.</p>
