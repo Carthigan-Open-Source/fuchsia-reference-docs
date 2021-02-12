@@ -12,6 +12,7 @@ Command | Description
 [pave](cmd/pave.md) | run bootserver for paving
 [pave-zedboot](cmd/pave-zedboot.md) | run bootserver for paving zedboot
 [push-package](cmd/push-package.md) | DEPRECATED! push packages to a device
+[report-bug](cmd/report-bug.md) | report a bug for an fx command
 [run](cmd/run.md) | build Fuchsia and push to device
 [serve](cmd/serve.md) | start `pave` and `serve-updates` in a single command
 [serve-updates](cmd/serve-updates.md) | start the update server and attach to a running fuchsia device

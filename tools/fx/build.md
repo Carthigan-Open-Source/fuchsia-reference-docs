@@ -14,6 +14,7 @@ Command | Description
 [gn](cmd/gn.md) | meta-build system that generates build files for Ninja
 [goma_auth](cmd/goma_auth.md) | set up authentication for the Goma distributed compilation client
 [goma_ctl](cmd/goma_ctl.md) | control the local Goma distributed compilation client
+[jq5](cmd/jq5.md) | JQ for JSON5
 [list-boards](cmd/list-boards.md) | list boards available for building
 [list-packages](cmd/list-packages.md) | list packages are built
 [list-products](cmd/list-products.md) | list products available for building

@@ -25,6 +25,7 @@ Command | Category | Description
 [clean-build](cmd/clean-build.md) | [Build](build) | clean the build directory and then perform a full build
 [cmc](cmd/cmc.md) | [Build](build) | Component manifest compiler
 [cp](cmd/cp.md) | [Device management](device_management) | copy a file to/from a target device
+[create](cmd/create.md) | [Source tree](source_tree) | Scaffold new projects
 [emu](cmd/emu.md) | [Run, inspect and debug](run_inspect_and_debug) | start fuchsia in an emulator
 [emu-remote](cmd/emu-remote.md) | [Other](other) | Remotely run emulator
 [exec](cmd/exec.md) | [Other](other) | read the current build config, then exec
@@ -45,6 +46,7 @@ Command | Category | Description
 [host-tool](cmd/host-tool.md) | [Run, inspect and debug](run_inspect_and_debug) | run a host tool produced by the build
 [is-package-server-running](cmd/is-package-server-running.md) | [Software delivery](software_delivery) | check if the package server is running
 [jiri](cmd/jiri.md) | [Source tree](source_tree) | multi-purpose tool for multi-repo development.
+[jq5](cmd/jq5.md) | [Build](build) | JQ for JSON5
 [jq](cmd/jq.md) | [Other](other) | jq is a utility for manipulating JSON on the command-line.
 [klog](cmd/klog.md) | [Run, inspect and debug](run_inspect_and_debug) | listen for kernel logs
 [list-boards](cmd/list-boards.md) | [Build](build) | list boards available for building
@@ -72,6 +74,7 @@ Command | Category | Description
 [push-package](cmd/push-package.md) | [Software delivery](software_delivery) | DEPRECATED! push packages to a device
 [qemu](cmd/qemu.md) | [Run, inspect and debug](run_inspect_and_debug) | start fuchsia in qemu with a FVM disk
 [reboot](cmd/reboot.md) | [Device management](device_management) | reboot a target fuchsia system
+[report-bug](cmd/report-bug.md) | [Software delivery](software_delivery) | report a bug for an fx command
 [run](cmd/run.md) | [Software delivery](software_delivery) | build Fuchsia and push to device
 [run-host-tests](cmd/run-host-tests.md) | [Run, inspect and debug](run_inspect_and_debug) | DEPRECATED! build and run tests on host
 [run-netboot](cmd/run-netboot.md) | [Run, inspect and debug](run_inspect_and_debug) | start fuchsia in qemu via netboot

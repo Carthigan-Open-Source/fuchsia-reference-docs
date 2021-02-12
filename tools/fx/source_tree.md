@@ -3,6 +3,7 @@
 Command | Description
 ------- | -----------
 [cipd](cmd/cipd.md) | run the cipd command line tool
+[create](cmd/create.md) | Scaffold new projects
 [jiri](cmd/jiri.md) | multi-purpose tool for multi-repo development.
 [clang-tidy](cmd/clang-tidy.md) | runs clang-tidy on specified files
 [format-code](cmd/format-code.md) | runs source formatters on modified files

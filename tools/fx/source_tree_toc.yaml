@@ -1,6 +1,8 @@
 toc:
 - title: "cipd"
   path: /reference/tools/fx/cmd/cipd.md
+- title: "create"
+  path: /reference/tools/fx/cmd/create.md
 - title: "jiri"
   path: /reference/tools/fx/cmd/jiri.md
 - title: "clang-tidy"

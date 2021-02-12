@@ -23,6 +23,8 @@ toc:
   path: /reference/tools/fx/cmd/goma_auth.md
 - title: "goma_ctl"
   path: /reference/tools/fx/cmd/goma_ctl.md
+- title: "jq5"
+  path: /reference/tools/fx/cmd/jq5.md
 - title: "list-boards"
   path: /reference/tools/fx/cmd/list-boards.md
 - title: "list-packages"
