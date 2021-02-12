@@ -179,6 +179,10 @@ toc:
     path: /reference/fidl/fidl.test.bits
   - title: fidl.test.bitsflexiblestrict
     path: /reference/fidl/fidl.test.bitsflexiblestrict
+  - title: fidl.test.bitsmemberadd
+    path: /reference/fidl/fidl.test.bitsmemberadd
+  - title: fidl.test.bitsmemberremove
+    path: /reference/fidl/fidl.test.bitsmemberremove
   - title: fidl.test.bitsstrictflexible
     path: /reference/fidl/fidl.test.bitsstrictflexible
   - title: fidl.test.byteandbytes

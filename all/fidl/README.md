@@ -360,6 +360,14 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fidl.test.bitsmemberadd/index">fidl.test.bitsmemberadd</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.bitsmemberremove/index">fidl.test.bitsmemberremove</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fidl.test.bitsstrictflexible/index">fidl.test.bitsstrictflexible</a></td>
     <td></td>
 </tr>
