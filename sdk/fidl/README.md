@@ -793,6 +793,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.session/index">fuchsia.session</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.sessionmanager/index">fuchsia.sessionmanager</a></td>
     <td></td>
 </tr>
