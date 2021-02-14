@@ -341,12 +341,12 @@ instance_id: 19226</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="component_url">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys.internal/types.fidl#16">component_url</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys.internal/types.fidl#15">component_url</a></td>
             <td>
                 <code>string</code></td>
             <td></td>
         </tr><tr id="realm_segments">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys.internal/types.fidl#17">realm_segments</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys.internal/types.fidl#16">realm_segments</a></td>
             <td>
                 <code>vector</code>[<code><a class='link' href='#MAXIMUM_REALM_PATH_SEGMENTS'>MAXIMUM_REALM_PATH_SEGMENTS</a></code>]</td>
             <td></td>

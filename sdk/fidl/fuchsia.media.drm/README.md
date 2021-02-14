@@ -1755,7 +1755,7 @@ to create a <a class='link' href='#ContentDecryptionModule'>ContentDecryptionMod
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="EncryptionScheme">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.drm/types.fidl#17">EncryptionScheme</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.drm/types.fidl#16">EncryptionScheme</a></td>
             <td>
                 <code>string</code></td>
             <td></td>

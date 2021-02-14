@@ -74,7 +74,7 @@ flags associated with this beacon, like
 </table>
 
 ### Ipv6Subnet {#Ipv6Subnet}
-*Defined in [fuchsia.lowpan/misc.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/misc.fidl#28)*
+*Defined in [fuchsia.lowpan/misc.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/misc.fidl#27)*
 
 
 
@@ -615,7 +615,7 @@ is a 16-byte value.</p>
                 <code>uint16</code></td>
             <td></td>
         </tr><tr id="Ipv6Prefix">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/misc.fidl#26">Ipv6Prefix</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/misc.fidl#25">Ipv6Prefix</a></td>
             <td>
                 <code>fuchsia.net/Ipv6Address</code></td>
             <td></td>
