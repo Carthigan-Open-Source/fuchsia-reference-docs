@@ -1437,7 +1437,7 @@ be reported.</p>
 </table>
 
 ### AuthMechanismEnrollmentMetadata {#AuthMechanismEnrollmentMetadata}
-*Defined in [fuchsia.identity.account/common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/common.fidl#138)*
+*Defined in [fuchsia.identity.account/common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/common.fidl#137)*
 
 <p>Metadata about an enrollment, such as a human readable name.</p>
 
@@ -1464,7 +1464,7 @@ fingerprint authenticator.</p>
 </table>
 
 ### AuthMechanismProperties {#AuthMechanismProperties}
-*Defined in [fuchsia.identity.account/common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/common.fidl#123)*
+*Defined in [fuchsia.identity.account/common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/common.fidl#122)*
 
 <p>Properties describing the authentication mechanism.</p>
 
@@ -2340,14 +2340,14 @@ Fuchsia account. This number may be increased in the future.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="AuthMechanismEnrollmentId">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/common.fidl#135">AuthMechanismEnrollmentId</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/common.fidl#134">AuthMechanismEnrollmentId</a></td>
             <td>
                 <code>uint64</code></td>
             <td><p>An identifier for an enrollment of an authentication mechanism. It is
 unique within an account and an authentication mechanism.</p>
 </td>
         </tr><tr id="AuthMechanismId">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/common.fidl#120">AuthMechanismId</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/common.fidl#119">AuthMechanismId</a></td>
             <td>
                 <code>string</code></td>
             <td><p>A fuchsia component URI pointing to a component containing an authentication
