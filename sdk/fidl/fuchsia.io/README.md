@@ -160,7 +160,8 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
 
 <p>Acquires a token to a Directory which can be used to identify
 access to it at a later point in time.</p>
-<p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>.</p>
+<p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>, otherwise returns
+<code>ZX_ERR_BAD_HANDLE</code>.</p>
 
 #### Request
 <table>
@@ -191,7 +192,8 @@ token.</p>
 return <code>ZX_ERR_INVALID_ARGS</code>.</p>
 <p><code>dst</code> must be a resolved object name. Including &quot;/&quot; in the string will
 return <code>ZX_ERR_INVALID_ARGS</code>.</p>
-<p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>.</p>
+<p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>, otherwise returns
+<code>ZX_ERR_BAD_HANDLE</code>.</p>
 
 #### Request
 <table>
@@ -410,7 +412,8 @@ directory contents by triggering name conflicts during file creation.</p>
 other than the end of the string will return <code>ZX_ERR_INVALID_ARGS</code>.
 Returning &quot;/&quot; at the end of either string implies that it must be a
 directory, or else <code>ZX_ERR_NOT_DIR</code> should be returned.</p>
-<p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>.</p>
+<p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>, otherwise returns
+<code>ZX_ERR_BAD_HANDLE</code>.</p>
 
 #### Request
 <table>
@@ -539,7 +542,8 @@ allow writable access.
 <code>ZX_ERR_UNAVAILABLE</code> if <code>path</code> refers to a mount point, containing a remote channel.
 <code>ZX_ERR_UNAVAILABLE</code> if <code>path</code> is &quot;.&quot;.</p>
 <p>Other errors may be returned for filesystem-specific reasons.</p>
-<p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>.</p>
+<p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>, otherwise returns
+<code>ZX_ERR_BAD_HANDLE</code>.</p>
 
 #### Request
 <table>
@@ -611,7 +615,7 @@ Options must be zero; it is reserved.</p>
         </tr></table>
 
 ## DirectoryAdmin {#DirectoryAdmin}
-*Defined in [fuchsia.io/io.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io/io.fidl#663)*
+*Defined in [fuchsia.io/io.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io/io.fidl#667)*
 
 <p>DirectoryAdmin defines a directory which is capable of handling
 administrator tasks within the filesystem.</p>
@@ -791,7 +795,8 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
 
 <p>Acquires a token to a Directory which can be used to identify
 access to it at a later point in time.</p>
-<p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>.</p>
+<p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>, otherwise returns
+<code>ZX_ERR_BAD_HANDLE</code>.</p>
 
 #### Request
 <table>
@@ -822,7 +827,8 @@ token.</p>
 return <code>ZX_ERR_INVALID_ARGS</code>.</p>
 <p><code>dst</code> must be a resolved object name. Including &quot;/&quot; in the string will
 return <code>ZX_ERR_INVALID_ARGS</code>.</p>
-<p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>.</p>
+<p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>, otherwise returns
+<code>ZX_ERR_BAD_HANDLE</code>.</p>
 
 #### Request
 <table>
@@ -1130,7 +1136,8 @@ directory contents by triggering name conflicts during file creation.</p>
 other than the end of the string will return <code>ZX_ERR_INVALID_ARGS</code>.
 Returning &quot;/&quot; at the end of either string implies that it must be a
 directory, or else <code>ZX_ERR_NOT_DIR</code> should be returned.</p>
-<p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>.</p>
+<p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>, otherwise returns
+<code>ZX_ERR_BAD_HANDLE</code>.</p>
 
 #### Request
 <table>
@@ -1259,7 +1266,8 @@ allow writable access.
 <code>ZX_ERR_UNAVAILABLE</code> if <code>path</code> refers to a mount point, containing a remote channel.
 <code>ZX_ERR_UNAVAILABLE</code> if <code>path</code> is &quot;.&quot;.</p>
 <p>Other errors may be returned for filesystem-specific reasons.</p>
-<p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>.</p>
+<p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>, otherwise returns
+<code>ZX_ERR_BAD_HANDLE</code>.</p>
 
 #### Request
 <table>
@@ -2321,7 +2329,7 @@ connection that does not have the capability to read.</p>
 </table>
 
 ### FilesystemInfo {#FilesystemInfo}
-*Defined in [fuchsia.io/io.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io/io.fidl#632)*
+*Defined in [fuchsia.io/io.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io/io.fidl#636)*
 
 
 
@@ -2884,7 +2892,7 @@ This capacity is currently set somewhat arbitrarily.</p>
 </td>
         </tr>
     <tr id="MAX_FS_NAME_BUFFER">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io/io.fidl#629">MAX_FS_NAME_BUFFER</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io/io.fidl#633">MAX_FS_NAME_BUFFER</a></td>
             <td>
                     <code>32</code>
                 </td>
@@ -2964,7 +2972,7 @@ for a node type is to take 'mode', bitwise AND it with the
             <td></td>
         </tr>
     <tr id="MOUNT_CREATE_FLAG_REPLACE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io/io.fidl#627">MOUNT_CREATE_FLAG_REPLACE</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io/io.fidl#631">MOUNT_CREATE_FLAG_REPLACE</a></td>
             <td>
                     <code>1</code>
                 </td>
