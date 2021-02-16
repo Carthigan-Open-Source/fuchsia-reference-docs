@@ -346,7 +346,7 @@ Type: <code>uint32</code>
 ### IdentifyHostError {#IdentifyHostError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.developer.remotecontrol/host-identification.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.remotecontrol/host-identification.fidl#17)*
+*Defined in [fuchsia.developer.remotecontrol/host-identification.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.remotecontrol/host-identification.fidl#19)*
 
 
 
@@ -480,7 +480,7 @@ Type: <code>uint32</code>
 ### IdentifyHostResponse {#IdentifyHostResponse}
 
 
-*Defined in [fuchsia.developer.remotecontrol/host-identification.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.remotecontrol/host-identification.fidl#10)*
+*Defined in [fuchsia.developer.remotecontrol/host-identification.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.remotecontrol/host-identification.fidl#11)*
 
 
 
@@ -505,6 +505,13 @@ Type: <code>uint32</code>
             <td><code>boot_timestamp_nanos</code></td>
             <td>
                 <code>uint64</code>
+            </td>
+            <td></td>
+        </tr><tr id="IdentifyHostResponse.serial_number">
+            <td>4</td>
+            <td><code>serial_number</code></td>
+            <td>
+                <code>string[255]</code>
             </td>
             <td></td>
         </tr></table>
