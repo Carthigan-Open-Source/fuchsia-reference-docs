@@ -164,7 +164,8 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
 
 <p>Acquires a token to a Directory which can be used to identify
 access to it at a later point in time.</p>
-<p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>.</p>
+<p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>, otherwise returns
+<code>ZX_ERR_BAD_HANDLE</code>.</p>
 
 #### Request
 <table>
@@ -195,7 +196,8 @@ token.</p>
 return <code>ZX_ERR_INVALID_ARGS</code>.</p>
 <p><code>dst</code> must be a resolved object name. Including &quot;/&quot; in the string will
 return <code>ZX_ERR_INVALID_ARGS</code>.</p>
-<p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>.</p>
+<p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>, otherwise returns
+<code>ZX_ERR_BAD_HANDLE</code>.</p>
 
 #### Request
 <table>
@@ -414,7 +416,8 @@ directory contents by triggering name conflicts during file creation.</p>
 other than the end of the string will return <code>ZX_ERR_INVALID_ARGS</code>.
 Returning &quot;/&quot; at the end of either string implies that it must be a
 directory, or else <code>ZX_ERR_NOT_DIR</code> should be returned.</p>
-<p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>.</p>
+<p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>, otherwise returns
+<code>ZX_ERR_BAD_HANDLE</code>.</p>
 
 #### Request
 <table>
@@ -543,7 +546,8 @@ allow writable access.
 <code>ZX_ERR_UNAVAILABLE</code> if <code>path</code> refers to a mount point, containing a remote channel.
 <code>ZX_ERR_UNAVAILABLE</code> if <code>path</code> is &quot;.&quot;.</p>
 <p>Other errors may be returned for filesystem-specific reasons.</p>
-<p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>.</p>
+<p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>, otherwise returns
+<code>ZX_ERR_BAD_HANDLE</code>.</p>
 
 #### Request
 <table>
