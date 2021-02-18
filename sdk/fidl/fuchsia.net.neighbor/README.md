@@ -418,7 +418,7 @@ items to yield.</p>
 ### DelayState {#DelayState}
 
 
-*Defined in [fuchsia.net.neighbor/entry-state.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/entry-state.fidl#73)*
+*Defined in [fuchsia.net.neighbor/entry-state.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/entry-state.fidl#78)*
 
 
 
@@ -505,7 +505,7 @@ Absent for dynamic entries in <a class='link' href='#EntryState.incomplete'>Entr
 ### IncompleteState {#IncompleteState}
 
 
-*Defined in [fuchsia.net.neighbor/entry-state.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/entry-state.fidl#56)*
+*Defined in [fuchsia.net.neighbor/entry-state.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/entry-state.fidl#61)*
 
 
 
@@ -516,7 +516,7 @@ Absent for dynamic entries in <a class='link' href='#EntryState.incomplete'>Entr
 ### ProbeState {#ProbeState}
 
 
-*Defined in [fuchsia.net.neighbor/entry-state.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/entry-state.fidl#76)*
+*Defined in [fuchsia.net.neighbor/entry-state.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/entry-state.fidl#81)*
 
 
 
@@ -527,7 +527,7 @@ Absent for dynamic entries in <a class='link' href='#EntryState.incomplete'>Entr
 ### ReachableState {#ReachableState}
 
 
-*Defined in [fuchsia.net.neighbor/entry-state.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/entry-state.fidl#59)*
+*Defined in [fuchsia.net.neighbor/entry-state.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/entry-state.fidl#64)*
 
 
 
@@ -551,7 +551,7 @@ the one cached.</p>
 ### StaleState {#StaleState}
 
 
-*Defined in [fuchsia.net.neighbor/entry-state.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/entry-state.fidl#70)*
+*Defined in [fuchsia.net.neighbor/entry-state.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/entry-state.fidl#75)*
 
 
 
@@ -562,7 +562,7 @@ the one cached.</p>
 ### StaticState {#StaticState}
 
 
-*Defined in [fuchsia.net.neighbor/entry-state.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/entry-state.fidl#79)*
+*Defined in [fuchsia.net.neighbor/entry-state.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/entry-state.fidl#84)*
 
 
 
@@ -717,6 +717,17 @@ determines its link-layer address has changed.</p>
 <p>Referred to as &quot;MAX_NEIGHBOR_ADVERTISEMENT&quot; by RFC 4861.</p>
 </td>
         </tr></table>
+
+### UnreachableState {#UnreachableState}
+
+
+*Defined in [fuchsia.net.neighbor/entry-state.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/entry-state.fidl#87)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    </table>
 
 
 
@@ -903,7 +914,7 @@ reachability has expired due to lack of recent traffic.</p>
             </td>
             <td><p>A reachability confirmation is actively sought by periodically
 retransmitting reachability probes until a reachability confirmation is
-received, or until the max amount of probes has been sent.</p>
+received, or until the maximum number of probes has been sent.</p>
 </td>
         </tr><tr id="EntryState.static">
             <td><code>static</code></td>
@@ -913,6 +924,15 @@ received, or until the max amount of probes has been sent.</p>
             <td><p>Static entries are explicitly added with <a class='link' href='#Controller.AddEntry'>Controller.AddEntry</a>. They
 do not expire and are not deleted until explicitly removed with
 <a class='link' href='#Controller.RemoveEntry'>Controller.RemoveEntry</a>.</p>
+</td>
+        </tr><tr id="EntryState.unreachable">
+            <td><code>unreachable</code></td>
+            <td>
+                <code><a class='link' href='#UnreachableState'>UnreachableState</a></code>
+            </td>
+            <td><p>Negative reachability has been confirmed; the path to the neighbor may
+not be functioning properly. A reachability confirmation was not received
+after transmitting the maximum number of reachability probes.</p>
 </td>
         </tr></table>
 
