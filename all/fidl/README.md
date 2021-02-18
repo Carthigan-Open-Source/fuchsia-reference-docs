@@ -1183,6 +1183,14 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fidl.test.tablememberadd/index">fidl.test.tablememberadd</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.tablememberremove/index">fidl.test.tablememberremove</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fidl.test.transitivedependencies/index">fidl.test.transitivedependencies</a></td>
     <td></td>
 </tr>

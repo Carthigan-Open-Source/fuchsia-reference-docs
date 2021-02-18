@@ -589,6 +589,10 @@ toc:
     path: /reference/fidl/fidl.test.structdefaultvalueenumlibraryreference
   - title: fidl.test.table
     path: /reference/fidl/fidl.test.table
+  - title: fidl.test.tablememberadd
+    path: /reference/fidl/fidl.test.tablememberadd
+  - title: fidl.test.tablememberremove
+    path: /reference/fidl/fidl.test.tablememberremove
   - title: fidl.test.transitivedependencies
     path: /reference/fidl/fidl.test.transitivedependencies
   - title: fidl.test.transitivedependenciescompose
