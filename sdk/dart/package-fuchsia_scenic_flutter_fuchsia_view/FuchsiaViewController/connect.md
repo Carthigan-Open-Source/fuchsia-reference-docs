@@ -30,7 +30,7 @@ Future<void> connect({bool hitTestable = true, bool focusable = true}) async {
         onViewDisconnected?.call(this);
         break;
       case 'View.viewStateChanged':
-        onViewStateChanged?.call(this, call.arguments.state);
+        onViewStateChanged?.call(this, call.arguments['state'] ?? false);
         break;
       default:
         print('Unknown method call from platform view channel: $call');
