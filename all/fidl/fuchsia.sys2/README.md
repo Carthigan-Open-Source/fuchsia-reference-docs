@@ -1581,7 +1581,7 @@ namespace.</p>
                 <code>vector&lt;<a class='link' href='#ExposeDecl'>ExposeDecl</a>&gt;</code>
             </td>
             <td><p>List of capabilities exposed by the component. These consist of
-capabilities that are made visible to the containing realm. The parent
+capabilities that are made visible to the parent. The parent
 may <code>offer</code> these capabilities to its children, but not <code>use</code> them.</p>
 <p>The exposed capabilities must be unique and non-overlapping.</p>
 </td>
@@ -1593,7 +1593,7 @@ may <code>offer</code> these capabilities to its children, but not <code>use</co
             </td>
             <td><p>List of capabilities offered to the component’s children. These consist
 of capabilities that the given children may <code>use</code>, which may come from a
-child, the containing realm, or the component's own outgoing namespace.</p>
+child, the parent, or the component's own outgoing namespace.</p>
 <p>The offered capabilities must be unique and non-overlapping.</p>
 </td>
         </tr><tr id="ComponentDecl.capabilities">
@@ -3103,7 +3103,7 @@ storage.</p>
 ### UseDirectoryDecl {#UseDirectoryDecl}
 
 
-*Defined in [fuchsia.sys2/use_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/use_decl.fidl#63)*
+*Defined in [fuchsia.sys2/use_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/use_decl.fidl#62)*
 
 <p>Declares a directory used by a component, which was offered to it.</p>
 
@@ -3159,7 +3159,7 @@ namespace.</p>
 ### UseEventDecl {#UseEventDecl}
 
 
-*Defined in [fuchsia.sys2/use_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/use_decl.fidl#107)*
+*Defined in [fuchsia.sys2/use_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/use_decl.fidl#98)*
 
 <p>Declares an event used by a component, which was offered to it.</p>
 
@@ -3212,7 +3212,7 @@ for some events.</p>
 ### UseEventStreamDecl {#UseEventStreamDecl}
 
 
-*Defined in [fuchsia.sys2/use_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/use_decl.fidl#126)*
+*Defined in [fuchsia.sys2/use_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/use_decl.fidl#117)*
 
 <p>Declares a static EventStream used by a component.</p>
 
@@ -3241,7 +3241,7 @@ Note: This vector must be non-empty.</p>
 ### UseProtocolDecl {#UseProtocolDecl}
 
 
-*Defined in [fuchsia.sys2/use_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/use_decl.fidl#46)*
+*Defined in [fuchsia.sys2/use_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/use_decl.fidl#45)*
 
 <p>Declares a protocol used by a component, which was offered to it.</p>
 <p>A protocol is a service with a single instance, provided by a single FIDL
@@ -3280,31 +3280,10 @@ namespace.</p>
 </td>
         </tr></table>
 
-### UseRunnerDecl {#UseRunnerDecl}
-
-
-*Defined in [fuchsia.sys2/use_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/use_decl.fidl#100)*
-
-<p>Declares a runner used by a component, which was present in its environment.</p>
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr id="UseRunnerDecl.source_name">
-            <td>1</td>
-            <td><code>source_name</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
-            </td>
-            <td><p>The name of the runner, as it was presented to this component by the
-realm.</p>
-</td>
-        </tr></table>
-
 ### UseServiceDecl {#UseServiceDecl}
 
 
-*Defined in [fuchsia.sys2/use_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/use_decl.fidl#26)*
+*Defined in [fuchsia.sys2/use_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/use_decl.fidl#25)*
 
 <p>Declares a service used by a component, which was offered to it.</p>
 <p>To learn more about services, see:
@@ -3346,7 +3325,7 @@ namespace.</p>
 ### UseStorageDecl {#UseStorageDecl}
 
 
-*Defined in [fuchsia.sys2/use_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/use_decl.fidl#86)*
+*Defined in [fuchsia.sys2/use_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/use_decl.fidl#85)*
 
 <p>Declares storage used by a component, which was offered to it.</p>
 
@@ -4002,12 +3981,6 @@ number of nanoseconds since the system was powered on.</p>
             <td><code>storage</code></td>
             <td>
                 <code><a class='link' href='#UseStorageDecl'>UseStorageDecl</a></code>
-            </td>
-            <td></td>
-        </tr><tr id="UseDecl.runner">
-            <td><code>runner</code></td>
-            <td>
-                <code><a class='link' href='#UseRunnerDecl'>UseRunnerDecl</a></code>
             </td>
             <td></td>
         </tr><tr id="UseDecl.event">
