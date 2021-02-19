@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Harness {#Harness}
-*Defined in [fuchsia.test.manager/test_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test.manager/test_manager.fidl#49)*
+*Defined in [fuchsia.test.manager/test_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test.manager/test_manager.fidl#60)*
 
 <p>Launches a test that implements the <code>fuchsia.test.Suite</code> protocol
 (either directly or via a runner adapter). The test must be a
@@ -55,7 +55,7 @@ call will suceed but call on suite protocol will fail with <code>PEER_CLOSED</co
         </tr></table>
 
 ## SuiteController {#SuiteController}
-*Defined in [fuchsia.test.manager/test_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test.manager/test_manager.fidl#35)*
+*Defined in [fuchsia.test.manager/test_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test.manager/test_manager.fidl#46)*
 
 <p>Controller for running suite. Suite would be destroyed when client end of this protocol is closed.</p>
 
@@ -75,7 +75,7 @@ call will suceed but call on suite protocol will fail with <code>PEER_CLOSED</co
 ## **STRUCTS**
 
 ### Harness_LaunchSuite_Response {#Harness_LaunchSuite_Response}
-*Defined in [fuchsia.test.manager/test_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test.manager/test_manager.fidl#51)*
+*Defined in [fuchsia.test.manager/test_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test.manager/test_manager.fidl#62)*
 
 
 
@@ -90,7 +90,7 @@ call will suceed but call on suite protocol will fail with <code>PEER_CLOSED</co
 ### LaunchError {#LaunchError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.test.manager/test_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test.manager/test_manager.fidl#16)*
+*Defined in [fuchsia.test.manager/test_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test.manager/test_manager.fidl#27)*
 
 <p>Error for <code>LaunchSuite</code> call.</p>
 
@@ -131,22 +131,29 @@ expose.</p>
 ### LaunchOptions {#LaunchOptions}
 
 
-*Defined in [fuchsia.test.manager/test_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test.manager/test_manager.fidl#12)*
+*Defined in [fuchsia.test.manager/test_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test.manager/test_manager.fidl#21)*
 
-<p>Options to run particular test suite.
-Reserved for future</p>
+<p>Options to run particular test suite.</p>
 
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    </table>
+    <tr id="LaunchOptions.logs_iterator">
+            <td>1</td>
+            <td><code>logs_iterator</code></td>
+            <td>
+                <code><a class='link' href='#LogsIterator'>LogsIterator</a></code>
+            </td>
+            <td><p>Isolated logs from the test component will be streamed through this iterator.</p>
+</td>
+        </tr></table>
 
 
 
 ## **UNIONS**
 
 ### Harness_LaunchSuite_Result {#Harness_LaunchSuite_Result}
-*Defined in [fuchsia.test.manager/test_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test.manager/test_manager.fidl#51)*
+*Defined in [fuchsia.test.manager/test_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test.manager/test_manager.fidl#62)*
 
 
 <table>
@@ -162,6 +169,28 @@ Reserved for future</p>
                 <code><a class='link' href='#LaunchError'>LaunchError</a></code>
             </td>
             <td></td>
+        </tr></table>
+
+### LogsIterator {#LogsIterator}
+*Defined in [fuchsia.test.manager/test_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test.manager/test_manager.fidl#13)*
+
+<p>Holds the server end of an iterator over the isolated logs of a test.</p>
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="LogsIterator.archive">
+            <td><code>archive</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='../fuchsia.developer.remotecontrol/'>fuchsia.developer.remotecontrol</a>/<a class='link' href='../fuchsia.developer.remotecontrol/#ArchiveIterator'>ArchiveIterator</a>&gt;</code>
+            </td>
+            <td><p>Server end of the iterator, when this protocol is used by host-side clients.</p>
+</td>
+        </tr><tr id="LogsIterator.batch">
+            <td><code>batch</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='../fuchsia.diagnostics/'>fuchsia.diagnostics</a>/<a class='link' href='../fuchsia.diagnostics/#BatchIterator'>BatchIterator</a>&gt;</code>
+            </td>
+            <td><p>Server end of the iterator, when this protocol is used by Fuchsia clients.</p>
+</td>
         </tr></table>
 
 
