@@ -1554,6 +1554,354 @@ toc:
   - heading: Functions
   - title: exit
     path: /reference/dart/package-fuchsia_fuchsia/exit.md
+- heading: fuchsia_inspect
+- title: inspect
+  path: /reference/dart/package-fuchsia_inspect_inspect/package-fuchsia_inspect_inspect-library.md
+  section:
+  - heading: Classes
+  - title: BoolProperty
+    path: /reference/dart/package-fuchsia_inspect_inspect/BoolProperty-class.md
+    section:
+    - heading: Methods
+    - title: delete
+      path: /reference/dart/package-fuchsia_inspect_inspect/BoolProperty/delete.md
+    - title: noSuchMethod
+      path: /reference/dart/package-fuchsia_inspect_inspect/BoolProperty/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/package-fuchsia_inspect_inspect/BoolProperty/operator_equals.md
+    - title: setValue
+      path: /reference/dart/package-fuchsia_inspect_inspect/BoolProperty/setValue.md
+    - title: toString
+      path: /reference/dart/package-fuchsia_inspect_inspect/BoolProperty/toString.md
+    - heading: Properties
+    - title: hashCode
+      path: /reference/dart/package-fuchsia_inspect_inspect/BoolProperty/hashCode.md
+    - title: runtimeType
+      path: /reference/dart/package-fuchsia_inspect_inspect/BoolProperty/runtimeType.md
+    - title: valid
+      path: /reference/dart/package-fuchsia_inspect_inspect/BoolProperty/valid.md
+  - title: ByteDataProperty
+    path: /reference/dart/package-fuchsia_inspect_inspect/ByteDataProperty-class.md
+    section:
+    - heading: Constructors
+    - title: ByteDataProperty.deleted
+      path: /reference/dart/package-fuchsia_inspect_inspect/ByteDataProperty/ByteDataProperty.deleted.md
+    - heading: Methods
+    - title: delete
+      path: /reference/dart/package-fuchsia_inspect_inspect/ByteDataProperty/delete.md
+    - title: noSuchMethod
+      path: /reference/dart/package-fuchsia_inspect_inspect/ByteDataProperty/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/package-fuchsia_inspect_inspect/ByteDataProperty/operator_equals.md
+    - title: setValue
+      path: /reference/dart/package-fuchsia_inspect_inspect/ByteDataProperty/setValue.md
+    - title: toString
+      path: /reference/dart/package-fuchsia_inspect_inspect/ByteDataProperty/toString.md
+    - heading: Properties
+    - title: hashCode
+      path: /reference/dart/package-fuchsia_inspect_inspect/ByteDataProperty/hashCode.md
+    - title: runtimeType
+      path: /reference/dart/package-fuchsia_inspect_inspect/ByteDataProperty/runtimeType.md
+    - title: valid
+      path: /reference/dart/package-fuchsia_inspect_inspect/ByteDataProperty/valid.md
+  - title: DoubleProperty
+    path: /reference/dart/package-fuchsia_inspect_inspect/DoubleProperty-class.md
+    section:
+    - heading: Constructors
+    - title: DoubleProperty.deleted
+      path: /reference/dart/package-fuchsia_inspect_inspect/DoubleProperty/DoubleProperty.deleted.md
+    - heading: Methods
+    - title: add
+      path: /reference/dart/package-fuchsia_inspect_inspect/DoubleProperty/add.md
+    - title: delete
+      path: /reference/dart/package-fuchsia_inspect_inspect/DoubleProperty/delete.md
+    - title: noSuchMethod
+      path: /reference/dart/package-fuchsia_inspect_inspect/DoubleProperty/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/package-fuchsia_inspect_inspect/DoubleProperty/operator_equals.md
+    - title: setValue
+      path: /reference/dart/package-fuchsia_inspect_inspect/DoubleProperty/setValue.md
+    - title: subtract
+      path: /reference/dart/package-fuchsia_inspect_inspect/DoubleProperty/subtract.md
+    - title: toString
+      path: /reference/dart/package-fuchsia_inspect_inspect/DoubleProperty/toString.md
+    - heading: Properties
+    - title: hashCode
+      path: /reference/dart/package-fuchsia_inspect_inspect/DoubleProperty/hashCode.md
+    - title: runtimeType
+      path: /reference/dart/package-fuchsia_inspect_inspect/DoubleProperty/runtimeType.md
+    - title: valid
+      path: /reference/dart/package-fuchsia_inspect_inspect/DoubleProperty/valid.md
+  - title: Inspect
+    path: /reference/dart/package-fuchsia_inspect_inspect/Inspect-class.md
+    section:
+    - heading: Constructors
+    - title: Inspect
+      path: /reference/dart/package-fuchsia_inspect_inspect/Inspect/Inspect.md
+    - title: Inspect.forTesting
+      path: /reference/dart/package-fuchsia_inspect_inspect/Inspect/Inspect.forTesting.md
+    - heading: Methods
+    - title: configure
+      path: /reference/dart/package-fuchsia_inspect_inspect/Inspect/configure.md
+    - title: nextInstanceWithName
+      path: /reference/dart/package-fuchsia_inspect_inspect/Inspect/nextInstanceWithName.md
+    - title: noSuchMethod
+      path: /reference/dart/package-fuchsia_inspect_inspect/Inspect/noSuchMethod.md
+    - title: onDemand
+      path: /reference/dart/package-fuchsia_inspect_inspect/Inspect/onDemand.md
+    - title: operator ==
+      path: /reference/dart/package-fuchsia_inspect_inspect/Inspect/operator_equals.md
+    - title: serve
+      path: /reference/dart/package-fuchsia_inspect_inspect/Inspect/serve.md
+    - title: toString
+      path: /reference/dart/package-fuchsia_inspect_inspect/Inspect/toString.md
+    - heading: Properties
+    - title: hashCode
+      path: /reference/dart/package-fuchsia_inspect_inspect/Inspect/hashCode.md
+    - title: health
+      path: /reference/dart/package-fuchsia_inspect_inspect/Inspect/health.md
+    - title: nameToInstanceCount
+      path: /reference/dart/package-fuchsia_inspect_inspect/Inspect/nameToInstanceCount.md
+    - title: root
+      path: /reference/dart/package-fuchsia_inspect_inspect/Inspect/root.md
+    - title: runtimeType
+      path: /reference/dart/package-fuchsia_inspect_inspect/Inspect/runtimeType.md
+  - title: InspectStateError
+    path: /reference/dart/package-fuchsia_inspect_inspect/InspectStateError-class.md
+    section:
+    - heading: Constructors
+    - title: InspectStateError
+      path: /reference/dart/package-fuchsia_inspect_inspect/InspectStateError/InspectStateError.md
+    - heading: Methods
+    - title: noSuchMethod
+      path: /reference/dart/package-fuchsia_inspect_inspect/InspectStateError/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/package-fuchsia_inspect_inspect/InspectStateError/operator_equals.md
+    - title: toString
+      path: /reference/dart/package-fuchsia_inspect_inspect/InspectStateError/toString.md
+    - heading: Properties
+    - title: hashCode
+      path: /reference/dart/package-fuchsia_inspect_inspect/InspectStateError/hashCode.md
+    - title: message
+      path: /reference/dart/package-fuchsia_inspect_inspect/InspectStateError/message.md
+    - title: runtimeType
+      path: /reference/dart/package-fuchsia_inspect_inspect/InspectStateError/runtimeType.md
+    - title: stackTrace
+      path: /reference/dart/package-fuchsia_inspect_inspect/InspectStateError/stackTrace.md
+  - title: IntProperty
+    path: /reference/dart/package-fuchsia_inspect_inspect/IntProperty-class.md
+    section:
+    - heading: Constructors
+    - title: IntProperty.deleted
+      path: /reference/dart/package-fuchsia_inspect_inspect/IntProperty/IntProperty.deleted.md
+    - heading: Methods
+    - title: add
+      path: /reference/dart/package-fuchsia_inspect_inspect/IntProperty/add.md
+    - title: delete
+      path: /reference/dart/package-fuchsia_inspect_inspect/IntProperty/delete.md
+    - title: noSuchMethod
+      path: /reference/dart/package-fuchsia_inspect_inspect/IntProperty/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/package-fuchsia_inspect_inspect/IntProperty/operator_equals.md
+    - title: setValue
+      path: /reference/dart/package-fuchsia_inspect_inspect/IntProperty/setValue.md
+    - title: subtract
+      path: /reference/dart/package-fuchsia_inspect_inspect/IntProperty/subtract.md
+    - title: toString
+      path: /reference/dart/package-fuchsia_inspect_inspect/IntProperty/toString.md
+    - heading: Properties
+    - title: hashCode
+      path: /reference/dart/package-fuchsia_inspect_inspect/IntProperty/hashCode.md
+    - title: runtimeType
+      path: /reference/dart/package-fuchsia_inspect_inspect/IntProperty/runtimeType.md
+    - title: valid
+      path: /reference/dart/package-fuchsia_inspect_inspect/IntProperty/valid.md
+  - title: Node
+    path: /reference/dart/package-fuchsia_inspect_inspect/Node-class.md
+    section:
+    - heading: Constructors
+    - title: Node.deleted
+      path: /reference/dart/package-fuchsia_inspect_inspect/Node/Node.deleted.md
+    - heading: Methods
+    - title: boolProperty
+      path: /reference/dart/package-fuchsia_inspect_inspect/Node/boolProperty.md
+    - title: byteDataProperty
+      path: /reference/dart/package-fuchsia_inspect_inspect/Node/byteDataProperty.md
+    - title: child
+      path: /reference/dart/package-fuchsia_inspect_inspect/Node/child.md
+    - title: delete
+      path: /reference/dart/package-fuchsia_inspect_inspect/Node/delete.md
+    - title: doubleProperty
+      path: /reference/dart/package-fuchsia_inspect_inspect/Node/doubleProperty.md
+    - title: intProperty
+      path: /reference/dart/package-fuchsia_inspect_inspect/Node/intProperty.md
+    - title: noSuchMethod
+      path: /reference/dart/package-fuchsia_inspect_inspect/Node/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/package-fuchsia_inspect_inspect/Node/operator_equals.md
+    - title: stringProperty
+      path: /reference/dart/package-fuchsia_inspect_inspect/Node/stringProperty.md
+    - title: toString
+      path: /reference/dart/package-fuchsia_inspect_inspect/Node/toString.md
+    - heading: Properties
+    - title: hashCode
+      path: /reference/dart/package-fuchsia_inspect_inspect/Node/hashCode.md
+    - title: runtimeType
+      path: /reference/dart/package-fuchsia_inspect_inspect/Node/runtimeType.md
+    - title: valid
+      path: /reference/dart/package-fuchsia_inspect_inspect/Node/valid.md
+  - title: StringProperty
+    path: /reference/dart/package-fuchsia_inspect_inspect/StringProperty-class.md
+    section:
+    - heading: Constructors
+    - title: StringProperty.deleted
+      path: /reference/dart/package-fuchsia_inspect_inspect/StringProperty/StringProperty.deleted.md
+    - heading: Methods
+    - title: delete
+      path: /reference/dart/package-fuchsia_inspect_inspect/StringProperty/delete.md
+    - title: noSuchMethod
+      path: /reference/dart/package-fuchsia_inspect_inspect/StringProperty/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/package-fuchsia_inspect_inspect/StringProperty/operator_equals.md
+    - title: setValue
+      path: /reference/dart/package-fuchsia_inspect_inspect/StringProperty/setValue.md
+    - title: toString
+      path: /reference/dart/package-fuchsia_inspect_inspect/StringProperty/toString.md
+    - heading: Properties
+    - title: hashCode
+      path: /reference/dart/package-fuchsia_inspect_inspect/StringProperty/hashCode.md
+    - title: runtimeType
+      path: /reference/dart/package-fuchsia_inspect_inspect/StringProperty/runtimeType.md
+    - title: valid
+      path: /reference/dart/package-fuchsia_inspect_inspect/StringProperty/valid.md
+  - heading: Functions
+  - title: uniqueName
+    path: /reference/dart/package-fuchsia_inspect_inspect/uniqueName.md
+- title: testing
+  path: /reference/dart/package-fuchsia_inspect_testing/package-fuchsia_inspect_testing-library.md
+  section:
+  - heading: Classes
+  - title: FakeVmoHolder
+    path: /reference/dart/package-fuchsia_inspect_testing/FakeVmoHolder-class.md
+    section:
+    - heading: Constructors
+    - title: FakeVmoHolder
+      path: /reference/dart/package-fuchsia_inspect_testing/FakeVmoHolder/FakeVmoHolder.md
+    - title: FakeVmoHolder.fromVmo
+      path: /reference/dart/package-fuchsia_inspect_testing/FakeVmoHolder/FakeVmoHolder.fromVmo.md
+    - title: FakeVmoHolder.usingData
+      path: /reference/dart/package-fuchsia_inspect_testing/FakeVmoHolder/FakeVmoHolder.usingData.md
+    - heading: Methods
+    - title: beginWork
+      path: /reference/dart/package-fuchsia_inspect_testing/FakeVmoHolder/beginWork.md
+    - title: commit
+      path: /reference/dart/package-fuchsia_inspect_testing/FakeVmoHolder/commit.md
+    - title: noSuchMethod
+      path: /reference/dart/package-fuchsia_inspect_testing/FakeVmoHolder/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/package-fuchsia_inspect_testing/FakeVmoHolder/operator_equals.md
+    - title: read
+      path: /reference/dart/package-fuchsia_inspect_testing/FakeVmoHolder/read.md
+    - title: readInt64
+      path: /reference/dart/package-fuchsia_inspect_testing/FakeVmoHolder/readInt64.md
+    - title: toString
+      path: /reference/dart/package-fuchsia_inspect_testing/FakeVmoHolder/toString.md
+    - title: write
+      path: /reference/dart/package-fuchsia_inspect_testing/FakeVmoHolder/write.md
+    - title: writeInt64
+      path: /reference/dart/package-fuchsia_inspect_testing/FakeVmoHolder/writeInt64.md
+    - title: writeInt64Direct
+      path: /reference/dart/package-fuchsia_inspect_testing/FakeVmoHolder/writeInt64Direct.md
+    - heading: Properties
+    - title: bytes
+      path: /reference/dart/package-fuchsia_inspect_testing/FakeVmoHolder/bytes.md
+    - title: hashCode
+      path: /reference/dart/package-fuchsia_inspect_testing/FakeVmoHolder/hashCode.md
+    - title: runtimeType
+      path: /reference/dart/package-fuchsia_inspect_testing/FakeVmoHolder/runtimeType.md
+    - title: size
+      path: /reference/dart/package-fuchsia_inspect_testing/FakeVmoHolder/size.md
+    - title: vmo
+      path: /reference/dart/package-fuchsia_inspect_testing/FakeVmoHolder/vmo.md
+  - title: NodeMatcher
+    path: /reference/dart/package-fuchsia_inspect_testing/NodeMatcher-class.md
+    section:
+    - heading: Methods
+    - title: at
+      path: /reference/dart/package-fuchsia_inspect_testing/NodeMatcher/at.md
+    - title: missingChild
+      path: /reference/dart/package-fuchsia_inspect_testing/NodeMatcher/missingChild.md
+    - title: noSuchMethod
+      path: /reference/dart/package-fuchsia_inspect_testing/NodeMatcher/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/package-fuchsia_inspect_testing/NodeMatcher/operator_equals.md
+    - title: property
+      path: /reference/dart/package-fuchsia_inspect_testing/NodeMatcher/property.md
+    - title: propertyEquals
+      path: /reference/dart/package-fuchsia_inspect_testing/NodeMatcher/propertyEquals.md
+    - title: propertyNotEquals
+      path: /reference/dart/package-fuchsia_inspect_testing/NodeMatcher/propertyNotEquals.md
+    - title: resetErrors
+      path: /reference/dart/package-fuchsia_inspect_testing/NodeMatcher/resetErrors.md
+    - title: toString
+      path: /reference/dart/package-fuchsia_inspect_testing/NodeMatcher/toString.md
+    - heading: Properties
+    - title: errors
+      path: /reference/dart/package-fuchsia_inspect_testing/NodeMatcher/errors.md
+    - title: hashCode
+      path: /reference/dart/package-fuchsia_inspect_testing/NodeMatcher/hashCode.md
+    - title: runtimeType
+      path: /reference/dart/package-fuchsia_inspect_testing/NodeMatcher/runtimeType.md
+  - title: PropertyMatcher
+    path: /reference/dart/package-fuchsia_inspect_testing/PropertyMatcher-class.md
+    section:
+    - heading: Methods
+    - title: equals
+      path: /reference/dart/package-fuchsia_inspect_testing/PropertyMatcher/equals.md
+    - title: noSuchMethod
+      path: /reference/dart/package-fuchsia_inspect_testing/PropertyMatcher/noSuchMethod.md
+    - title: notEquals
+      path: /reference/dart/package-fuchsia_inspect_testing/PropertyMatcher/notEquals.md
+    - title: operator ==
+      path: /reference/dart/package-fuchsia_inspect_testing/PropertyMatcher/operator_equals.md
+    - title: resetErrors
+      path: /reference/dart/package-fuchsia_inspect_testing/PropertyMatcher/resetErrors.md
+    - title: toString
+      path: /reference/dart/package-fuchsia_inspect_testing/PropertyMatcher/toString.md
+    - heading: Properties
+    - title: errors
+      path: /reference/dart/package-fuchsia_inspect_testing/PropertyMatcher/errors.md
+    - title: hashCode
+      path: /reference/dart/package-fuchsia_inspect_testing/PropertyMatcher/hashCode.md
+    - title: runtimeType
+      path: /reference/dart/package-fuchsia_inspect_testing/PropertyMatcher/runtimeType.md
+  - title: VmoMatcher
+    path: /reference/dart/package-fuchsia_inspect_testing/VmoMatcher-class.md
+    section:
+    - heading: Constructors
+    - title: VmoMatcher
+      path: /reference/dart/package-fuchsia_inspect_testing/VmoMatcher/VmoMatcher.md
+    - heading: Methods
+    - title: noSuchMethod
+      path: /reference/dart/package-fuchsia_inspect_testing/VmoMatcher/noSuchMethod.md
+    - title: node
+      path: /reference/dart/package-fuchsia_inspect_testing/VmoMatcher/node.md
+    - title: operator ==
+      path: /reference/dart/package-fuchsia_inspect_testing/VmoMatcher/operator_equals.md
+    - title: resetErrors
+      path: /reference/dart/package-fuchsia_inspect_testing/VmoMatcher/resetErrors.md
+    - title: toString
+      path: /reference/dart/package-fuchsia_inspect_testing/VmoMatcher/toString.md
+    - heading: Properties
+    - title: errors
+      path: /reference/dart/package-fuchsia_inspect_testing/VmoMatcher/errors.md
+    - title: hashCode
+      path: /reference/dart/package-fuchsia_inspect_testing/VmoMatcher/hashCode.md
+    - title: runtimeType
+      path: /reference/dart/package-fuchsia_inspect_testing/VmoMatcher/runtimeType.md
+  - heading: Top-level Constants
+  - title: hasNoErrors
+    path: /reference/dart/package-fuchsia_inspect_testing/hasNoErrors-constant.md
 - heading: fuchsia_logger
 - title: logger
   path: /reference/dart/package-fuchsia_logger_logger/package-fuchsia_logger_logger-library.md
