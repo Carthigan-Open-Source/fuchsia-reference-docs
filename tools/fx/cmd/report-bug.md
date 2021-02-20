@@ -4,13 +4,18 @@ report a bug for an fx command
 
 ```none
 usage:
-       fx report-bug <command> [<args>]
+       fx report-bug [<flags>] <command> [<args>]
          Report an issue on an fx <command>.
-         Optionally, <args> are the arguments passed to the fx <command> that
-         caused the issue being reported.
 
-       fx report-bug [-h | --help]
-         Provide this help.
+         <flags>: [optional] include:
+             -v, --verbose: verbose output
+             -h, --help : provide this help.
+
+         <command>: any fx command.
+
+         <args>: [optional] the arguments passed to the fx <command> that
+                 caused the issue being reported, for inclusion in the bug
+                 report.
 
 This tool will help file a bug on bugs.fuchsia.dev for the given command. It
 parses the COMPONENT and OWNERS lines of the command's metadata or, if those
