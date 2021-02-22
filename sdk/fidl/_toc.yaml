@@ -215,6 +215,8 @@ toc:
     path: /reference/fidl/fuchsia.hardware.sdio
   - title: fuchsia.hardware.serial
     path: /reference/fidl/fuchsia.hardware.serial
+  - title: fuchsia.hardware.sharedmemory
+    path: /reference/fidl/fuchsia.hardware.sharedmemory
   - title: fuchsia.hardware.skipblock
     path: /reference/fidl/fuchsia.hardware.skipblock
   - title: fuchsia.hardware.spi
