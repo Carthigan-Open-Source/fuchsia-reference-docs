@@ -237,9 +237,9 @@ the frame to be dropped and <code>-&gt;OnError()</code> to emit <code>Error::CLO
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>channel</code></td>
+            <td><code>req</code></td>
             <td>
-                <code>handle&lt;channel&gt;</code>
+                <code>request&lt;<a class='link' href='#Device'>Device</a>&gt;</code>
             </td>
         </tr></table>
 
