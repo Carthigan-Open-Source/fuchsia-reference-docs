@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## EchoFactory {#EchoFactory}
-*Defined in [fuchsia.test.echofactory/echo_factory.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/fidl/echo_factory.fidl#12)*
+*Defined in [fuchsia.test.echofactoryecho_factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/sys/component_manager/tests/fidl/echo_factory.fidl;l=12)*
 
 <p>Test-only protocol used to demo attaching interposers to channels sent over
 a &quot;factory&quot; channel.</p>

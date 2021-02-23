@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Server {#Server}
-*Defined in [test.modular.dart/testing.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/topaz/public/dart/fuchsia_modular_testing/test_support/fidl/testing.fidl#8)*
+*Defined in [test.modular.darttesting.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:topaz/public/dart/fuchsia_modular_testing/test_support/fidl/testing.fidl;l=8)*
 
 
 ### echo {#test.modular.dart/Server.echo}

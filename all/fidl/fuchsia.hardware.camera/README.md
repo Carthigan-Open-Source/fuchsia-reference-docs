@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Device {#Device}
-*Defined in [fuchsia.hardware.camera/camera.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.camera/camera.fidl#10)*
+*Defined in [fuchsia.hardware.cameracamera.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.camera/camera.fidl;l=10)*
 
 
 ### GetChannel {#fuchsia.hardware.camera/Device.GetChannel}

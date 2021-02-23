@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Bootstrap {#Bootstrap}
-*Defined in [fuchsia.thread/bootstrap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.thread/bootstrap.fidl#13)*
+*Defined in [fuchsia.threadbootstrap.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.thread/bootstrap.fidl;l=13)*
 
 <p>Protocol to allow components to provide initial configuration data derived from
 an existing Thread implementation to ensure continuity of the Thread network and

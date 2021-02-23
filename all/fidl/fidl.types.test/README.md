@@ -8,7 +8,7 @@
 ## **STRUCTS**
 
 ### CopyableStruct {#CopyableStruct}
-*Defined in [fidl.types.test/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/ulib/fidl-async-2/test/types.test.fidl#8)*
+*Defined in [fidl.types.testtypes.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:zircon/system/ulib/fidl-async-2/test/types.test.fidl;l=8)*
 
 
 
@@ -24,7 +24,7 @@
 </table>
 
 ### EmptyStruct {#EmptyStruct}
-*Defined in [fidl.types.test/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/ulib/fidl-async-2/test/types.test.fidl#28)*
+*Defined in [fidl.types.testtypes.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:zircon/system/ulib/fidl-async-2/test/types.test.fidl;l=28)*
 
 
 
@@ -33,7 +33,7 @@
 </table>
 
 ### MoveOnlyStruct {#MoveOnlyStruct}
-*Defined in [fidl.types.test/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/ulib/fidl-async-2/test/types.test.fidl#13)*
+*Defined in [fidl.types.testtypes.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:zircon/system/ulib/fidl-async-2/test/types.test.fidl;l=13)*
 
 
 
@@ -49,7 +49,7 @@
 </table>
 
 ### StructWithArrays {#StructWithArrays}
-*Defined in [fidl.types.test/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/ulib/fidl-async-2/test/types.test.fidl#21)*
+*Defined in [fidl.types.testtypes.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:zircon/system/ulib/fidl-async-2/test/types.test.fidl;l=21)*
 
 
 
@@ -79,7 +79,7 @@
 </table>
 
 ### StructWithSubStruct {#StructWithSubStruct}
-*Defined in [fidl.types.test/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/ulib/fidl-async-2/test/types.test.fidl#32)*
+*Defined in [fidl.types.testtypes.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:zircon/system/ulib/fidl-async-2/test/types.test.fidl;l=32)*
 
 
 
@@ -108,7 +108,7 @@
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="ARRAY_OF_INT_COUNT">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/ulib/fidl-async-2/test/types.test.fidl#18">ARRAY_OF_INT_COUNT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:zircon/system/ulib/fidl-async-2/test/types.test.fidl;l=18">ARRAY_OF_INT_COUNT</a></td>
             <td>
                     <code>64</code>
                 </td>
@@ -116,7 +116,7 @@
             <td></td>
         </tr>
     <tr id="ARRAY_OF_STRUCT_COUNT">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/ulib/fidl-async-2/test/types.test.fidl#17">ARRAY_OF_STRUCT_COUNT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:zircon/system/ulib/fidl-async-2/test/types.test.fidl;l=17">ARRAY_OF_STRUCT_COUNT</a></td>
             <td>
                     <code>32</code>
                 </td>

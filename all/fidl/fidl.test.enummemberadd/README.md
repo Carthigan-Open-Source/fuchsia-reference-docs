@@ -12,7 +12,7 @@
 ### Color {#Color}
 Type: <code>uint32</code>
 
-*Defined in [fidl.test.enummemberadd/step_00_before.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/source_compatibility/enum-member-add/fidl/step_00_before.test.fidl#7)*
+*Defined in [fidl.test.enummemberaddstep_00_before.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/source_compatibility/enum-member-add/fidl/step_00_before.test.fidl;l=7)*
 
 
 
@@ -30,7 +30,7 @@ Type: <code>uint32</code>
 ### Color {#Color}
 Type: <code>uint32</code>
 
-*Defined in [fidl.test.enummemberadd/step_02_after.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/source_compatibility/enum-member-add/fidl/step_02_after.test.fidl#7)*
+*Defined in [fidl.test.enummemberaddstep_02_after.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/source_compatibility/enum-member-add/fidl/step_02_after.test.fidl;l=7)*
 
 
 

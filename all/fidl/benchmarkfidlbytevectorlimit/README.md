@@ -8,7 +8,7 @@
 ## **STRUCTS**
 
 ### ByteVectorLimit1 {#ByteVectorLimit1}
-*Defined in [benchmarkfidlbytevectorlimit/benchmarkfidlbytevectorlimit_byte_vector_limit.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlbytevectorlimit_byte_vector_limit.gen.test.fidl#9)*
+*Defined in [benchmarkfidlbytevectorlimitbenchmarkfidlbytevectorlimit_byte_vector_limit.gen.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlbytevectorlimit_byte_vector_limit.gen.test.fidl;l=9)*
 
 
 

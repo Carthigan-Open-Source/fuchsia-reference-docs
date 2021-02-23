@@ -8,7 +8,7 @@
 ## **STRUCTS**
 
 ### StringStruct {#StringStruct}
-*Defined in [benchmarkfidlstring/benchmarkfidlstring_string.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlstring_string.test.fidl#7)*
+*Defined in [benchmarkfidlstringbenchmarkfidlstring_string.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlstring_string.test.fidl;l=7)*
 
 
 

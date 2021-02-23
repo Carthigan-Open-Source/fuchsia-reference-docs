@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## LegacyJoining {#LegacyJoining}
-*Defined in [fuchsia.lowpan.thread/legacy.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan.thread/legacy.fidl#13)*
+*Defined in [fuchsia.lowpan.threadlegacy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.lowpan.thread/legacy.fidl;l=13)*
 
 <p>Protocol for supporting non-standard in-band commissioning protocols.
 Only one instance of this protocol may be valid at a time: after the

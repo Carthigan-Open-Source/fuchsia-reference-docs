@@ -8,7 +8,7 @@
 ## **STRUCTS**
 
 ### Int32Vector {#Int32Vector}
-*Defined in [benchmarkfidlint32vector/benchmarkfidlint32vector_int32_vector.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlint32vector_int32_vector.test.fidl#7)*
+*Defined in [benchmarkfidlint32vectorbenchmarkfidlint32vector_int32_vector.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlint32vector_int32_vector.test.fidl;l=7)*
 
 
 

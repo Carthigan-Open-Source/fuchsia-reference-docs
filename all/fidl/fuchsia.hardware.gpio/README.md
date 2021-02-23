@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Gpio {#Gpio}
-*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.gpio/gpio.fidl#17)*
+*Defined in [fuchsia.hardware.gpiogpio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.gpio/gpio.fidl;l=17)*
 
 
 ### ConfigIn {#fuchsia.hardware.gpio/Gpio.ConfigIn}
@@ -136,7 +136,7 @@ Return error if unable to set drive strength. actual_ds_ua is not set in this ca
 ## **STRUCTS**
 
 ### Gpio_ConfigIn_Response {#Gpio_ConfigIn_Response}
-*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.gpio/gpio.fidl#19)*
+*Defined in [fuchsia.hardware.gpiogpio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.gpio/gpio.fidl;l=19)*
 
 
 
@@ -145,7 +145,7 @@ Return error if unable to set drive strength. actual_ds_ua is not set in this ca
 </table>
 
 ### Gpio_ConfigOut_Response {#Gpio_ConfigOut_Response}
-*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.gpio/gpio.fidl#22)*
+*Defined in [fuchsia.hardware.gpiogpio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.gpio/gpio.fidl;l=22)*
 
 
 
@@ -154,7 +154,7 @@ Return error if unable to set drive strength. actual_ds_ua is not set in this ca
 </table>
 
 ### Gpio_Read_Response {#Gpio_Read_Response}
-*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.gpio/gpio.fidl#25)*
+*Defined in [fuchsia.hardware.gpiogpio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.gpio/gpio.fidl;l=25)*
 
 
 
@@ -170,7 +170,7 @@ Return error if unable to set drive strength. actual_ds_ua is not set in this ca
 </table>
 
 ### Gpio_SetDriveStrength_Response {#Gpio_SetDriveStrength_Response}
-*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.gpio/gpio.fidl#33)*
+*Defined in [fuchsia.hardware.gpiogpio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.gpio/gpio.fidl;l=33)*
 
 
 
@@ -186,7 +186,7 @@ Return error if unable to set drive strength. actual_ds_ua is not set in this ca
 </table>
 
 ### Gpio_Write_Response {#Gpio_Write_Response}
-*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.gpio/gpio.fidl#28)*
+*Defined in [fuchsia.hardware.gpiogpio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.gpio/gpio.fidl;l=28)*
 
 
 
@@ -201,7 +201,7 @@ Return error if unable to set drive strength. actual_ds_ua is not set in this ca
 ### GpioFlags {#GpioFlags}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.gpio/gpio.fidl#10)*
+*Defined in [fuchsia.hardware.gpiogpio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.gpio/gpio.fidl;l=10)*
 
 <p>Flags for <code>ConfigIn</code>.</p>
 
@@ -232,7 +232,7 @@ Type: <code>uint32</code>
 ## **UNIONS**
 
 ### Gpio_ConfigIn_Result {#Gpio_ConfigIn_Result}
-*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.gpio/gpio.fidl#19)*
+*Defined in [fuchsia.hardware.gpiogpio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.gpio/gpio.fidl;l=19)*
 
 
 <table>
@@ -251,7 +251,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Gpio_ConfigOut_Result {#Gpio_ConfigOut_Result}
-*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.gpio/gpio.fidl#22)*
+*Defined in [fuchsia.hardware.gpiogpio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.gpio/gpio.fidl;l=22)*
 
 
 <table>
@@ -270,7 +270,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Gpio_Read_Result {#Gpio_Read_Result}
-*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.gpio/gpio.fidl#25)*
+*Defined in [fuchsia.hardware.gpiogpio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.gpio/gpio.fidl;l=25)*
 
 
 <table>
@@ -289,7 +289,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Gpio_SetDriveStrength_Result {#Gpio_SetDriveStrength_Result}
-*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.gpio/gpio.fidl#33)*
+*Defined in [fuchsia.hardware.gpiogpio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.gpio/gpio.fidl;l=33)*
 
 
 <table>
@@ -308,7 +308,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Gpio_Write_Result {#Gpio_Write_Result}
-*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.gpio/gpio.fidl#28)*
+*Defined in [fuchsia.hardware.gpiogpio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.gpio/gpio.fidl;l=28)*
 
 
 <table>

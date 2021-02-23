@@ -12,7 +12,7 @@
 ### int16_enum {#int16_enum}
 Type: <code>int16</code>
 
-*Defined in [banjo.examples.enums/enums.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tools/fidlgen_banjo/tests/fidl/enums.test.fidl#12)*
+*Defined in [banjo.examples.enumsenums.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/enums.test.fidl;l=12)*
 
 
 
@@ -34,7 +34,7 @@ Type: <code>int16</code>
 ### int32_enum {#int32_enum}
 Type: <code>int32</code>
 
-*Defined in [banjo.examples.enums/enums.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tools/fidlgen_banjo/tests/fidl/enums.test.fidl#18)*
+*Defined in [banjo.examples.enumsenums.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/enums.test.fidl;l=18)*
 
 
 
@@ -60,7 +60,7 @@ Type: <code>int32</code>
 ### int64_enum {#int64_enum}
 Type: <code>int64</code>
 
-*Defined in [banjo.examples.enums/enums.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tools/fidlgen_banjo/tests/fidl/enums.test.fidl#25)*
+*Defined in [banjo.examples.enumsenums.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/enums.test.fidl;l=25)*
 
 
 
@@ -90,7 +90,7 @@ Type: <code>int64</code>
 ### int8_enum {#int8_enum}
 Type: <code>int8</code>
 
-*Defined in [banjo.examples.enums/enums.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tools/fidlgen_banjo/tests/fidl/enums.test.fidl#7)*
+*Defined in [banjo.examples.enumsenums.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/enums.test.fidl;l=7)*
 
 
 
@@ -108,7 +108,7 @@ Type: <code>int8</code>
 ### uint16_enum {#uint16_enum}
 Type: <code>uint16</code>
 
-*Defined in [banjo.examples.enums/enums.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tools/fidlgen_banjo/tests/fidl/enums.test.fidl#41)*
+*Defined in [banjo.examples.enumsenums.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/enums.test.fidl;l=41)*
 
 
 
@@ -142,7 +142,7 @@ Type: <code>uint16</code>
 ### uint32_enum {#uint32_enum}
 Type: <code>uint32</code>
 
-*Defined in [banjo.examples.enums/enums.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tools/fidlgen_banjo/tests/fidl/enums.test.fidl#50)*
+*Defined in [banjo.examples.enumsenums.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/enums.test.fidl;l=50)*
 
 
 
@@ -180,7 +180,7 @@ Type: <code>uint32</code>
 ### uint64_enum {#uint64_enum}
 Type: <code>uint64</code>
 
-*Defined in [banjo.examples.enums/enums.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tools/fidlgen_banjo/tests/fidl/enums.test.fidl#60)*
+*Defined in [banjo.examples.enumsenums.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/enums.test.fidl;l=60)*
 
 
 
@@ -222,7 +222,7 @@ Type: <code>uint64</code>
 ### uint8_enum {#uint8_enum}
 Type: <code>uint8</code>
 
-*Defined in [banjo.examples.enums/enums.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tools/fidlgen_banjo/tests/fidl/enums.test.fidl#33)*
+*Defined in [banjo.examples.enumsenums.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/enums.test.fidl;l=33)*
 
 
 

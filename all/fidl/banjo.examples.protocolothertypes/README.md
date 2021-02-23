@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Interface {#Interface}
-*Defined in [banjo.examples.protocolothertypes/protocolothertypes.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tools/fidlgen_banjo/tests/fidl/protocolothertypes.test.fidl#71)*
+*Defined in [banjo.examples.protocolothertypesprotocolothertypes.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/protocolothertypes.test.fidl;l=71)*
 
 
 ### Async {#banjo.examples.protocolothertypes/Interface.Async}
@@ -106,7 +106,7 @@
         </tr></table>
 
 ## OtherTypes {#OtherTypes}
-*Defined in [banjo.examples.protocolothertypes/protocolothertypes.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tools/fidlgen_banjo/tests/fidl/protocolothertypes.test.fidl#22)*
+*Defined in [banjo.examples.protocolothertypesprotocolothertypes.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/protocolothertypes.test.fidl;l=22)*
 
 
 ### Enum {#banjo.examples.protocolothertypes/OtherTypes.Enum}
@@ -254,7 +254,7 @@
         </tr></table>
 
 ## OtherTypesAsync {#OtherTypesAsync}
-*Defined in [banjo.examples.protocolothertypes/protocolothertypes.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tools/fidlgen_banjo/tests/fidl/protocolothertypes.test.fidl#32)*
+*Defined in [banjo.examples.protocolothertypesprotocolothertypes.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/protocolothertypes.test.fidl;l=32)*
 
 
 ### Enum {#banjo.examples.protocolothertypes/OtherTypesAsync.Enum}
@@ -402,7 +402,7 @@
         </tr></table>
 
 ## OtherTypesAsyncReference {#OtherTypesAsyncReference}
-*Defined in [banjo.examples.protocolothertypes/protocolothertypes.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tools/fidlgen_banjo/tests/fidl/protocolothertypes.test.fidl#57)*
+*Defined in [banjo.examples.protocolothertypesprotocolothertypes.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/protocolothertypes.test.fidl;l=57)*
 
 
 ### String {#banjo.examples.protocolothertypes/OtherTypesAsyncReference.String}
@@ -526,7 +526,7 @@
         </tr></table>
 
 ## OtherTypesReference {#OtherTypesReference}
-*Defined in [banjo.examples.protocolothertypes/protocolothertypes.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tools/fidlgen_banjo/tests/fidl/protocolothertypes.test.fidl#48)*
+*Defined in [banjo.examples.protocolothertypesprotocolothertypes.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/protocolothertypes.test.fidl;l=48)*
 
 
 ### String {#banjo.examples.protocolothertypes/OtherTypesReference.String}
@@ -654,7 +654,7 @@
 ## **STRUCTS**
 
 ### ThisIsAStruct {#ThisIsAStruct}
-*Defined in [banjo.examples.protocolothertypes/protocolothertypes.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tools/fidlgen_banjo/tests/fidl/protocolothertypes.test.fidl#7)*
+*Defined in [banjo.examples.protocolothertypesprotocolothertypes.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/protocolothertypes.test.fidl;l=7)*
 
 
 
@@ -676,7 +676,7 @@
 ### ThisIsAnEnum {#ThisIsAnEnum}
 Type: <code>uint32</code>
 
-*Defined in [banjo.examples.protocolothertypes/protocolothertypes.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tools/fidlgen_banjo/tests/fidl/protocolothertypes.test.fidl#15)*
+*Defined in [banjo.examples.protocolothertypesprotocolothertypes.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/protocolothertypes.test.fidl;l=15)*
 
 
 
@@ -694,7 +694,7 @@ Type: <code>uint32</code>
 ## **UNIONS**
 
 ### ThisIsAUnion {#ThisIsAUnion}
-*Defined in [banjo.examples.protocolothertypes/protocolothertypes.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tools/fidlgen_banjo/tests/fidl/protocolothertypes.test.fidl#11)*
+*Defined in [banjo.examples.protocolothertypesprotocolothertypes.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/protocolothertypes.test.fidl;l=11)*
 
 
 <table>
@@ -714,7 +714,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="strings_size">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tools/fidlgen_banjo/tests/fidl/protocolothertypes.test.fidl#19">strings_size</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/protocolothertypes.test.fidl;l=19">strings_size</a></td>
             <td>
                     <code>32</code>
                 </td>

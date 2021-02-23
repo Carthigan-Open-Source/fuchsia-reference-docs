@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Control {#Control}
-*Defined in [test.thermal/thermal_test_control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/power/fidl/testing/thermal_test_control.fidl#30)*
+*Defined in [test.thermalthermal_test_control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/power/fidl/testing/thermal_test_control.fidl;l=30)*
 
 <p>test.thermal.Control</p>
 <p>This protocol enables tests to manipulate thermal states via a test service.
@@ -69,7 +69,7 @@ fuchsia.thermal.Agent.SetThermalState call has completed.</p>
 ## **STRUCTS**
 
 ### SubscriberInfo {#SubscriberInfo}
-*Defined in [test.thermal/thermal_test_control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/power/fidl/testing/thermal_test_control.fidl#9)*
+*Defined in [test.thermalthermal_test_control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/power/fidl/testing/thermal_test_control.fidl;l=9)*
 
 
 
@@ -107,7 +107,7 @@ fuchsia.thermal.Agent.SetThermalState call has completed.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_SUBSCRIBER_COUNT">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/src/power/fidl/testing/thermal_test_control.fidl#19">MAX_SUBSCRIBER_COUNT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:src/power/fidl/testing/thermal_test_control.fidl;l=19">MAX_SUBSCRIBER_COUNT</a></td>
             <td>
                     <code>256</code>
                 </td>

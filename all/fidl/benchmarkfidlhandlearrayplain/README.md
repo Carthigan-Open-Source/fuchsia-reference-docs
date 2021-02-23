@@ -8,7 +8,7 @@
 ## **STRUCTS**
 
 ### HandleArrayPlain1 {#HandleArrayPlain1}
-*Defined in [benchmarkfidlhandlearrayplain/benchmarkfidlhandlearrayplain_handle_array_plain.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlhandlearrayplain_handle_array_plain.gen.test.fidl#9)*
+*Defined in [benchmarkfidlhandlearrayplainbenchmarkfidlhandlearrayplain_handle_array_plain.gen.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlhandlearrayplain_handle_array_plain.gen.test.fidl;l=9)*
 
 
 
@@ -24,7 +24,7 @@
 </table>
 
 ### HandleArrayPlain16 {#HandleArrayPlain16}
-*Defined in [benchmarkfidlhandlearrayplain/benchmarkfidlhandlearrayplain_handle_array_plain.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlhandlearrayplain_handle_array_plain.gen.test.fidl#13)*
+*Defined in [benchmarkfidlhandlearrayplainbenchmarkfidlhandlearrayplain_handle_array_plain.gen.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlhandlearrayplain_handle_array_plain.gen.test.fidl;l=13)*
 
 
 
@@ -40,7 +40,7 @@
 </table>
 
 ### HandleArrayPlain64 {#HandleArrayPlain64}
-*Defined in [benchmarkfidlhandlearrayplain/benchmarkfidlhandlearrayplain_handle_array_plain.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlhandlearrayplain_handle_array_plain.gen.test.fidl#17)*
+*Defined in [benchmarkfidlhandlearrayplainbenchmarkfidlhandlearrayplain_handle_array_plain.gen.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlhandlearrayplain_handle_array_plain.gen.test.fidl;l=17)*
 
 
 

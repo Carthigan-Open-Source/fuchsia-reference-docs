@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Draw {#Draw}
-*Defined in [banjo.examples.callback/callback.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tools/fidlgen_banjo/tests/fidl/callback.test.fidl#22)*
+*Defined in [banjo.examples.callbackcallback.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/callback.test.fidl;l=22)*
 
 
 ### Callback {#banjo.examples.callback/Draw.Callback}
@@ -34,7 +34,7 @@
     </table>
 
 ## Drawing {#Drawing}
-*Defined in [banjo.examples.callback/callback.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tools/fidlgen_banjo/tests/fidl/callback.test.fidl#27)*
+*Defined in [banjo.examples.callbackcallback.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/callback.test.fidl;l=27)*
 
 
 ### DeregisterCallback {#banjo.examples.callback/Drawing.DeregisterCallback}
@@ -147,7 +147,7 @@
 ## **STRUCTS**
 
 ### Point {#Point}
-*Defined in [banjo.examples.callback/callback.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tools/fidlgen_banjo/tests/fidl/callback.test.fidl#9)*
+*Defined in [banjo.examples.callbackcallback.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/callback.test.fidl;l=9)*
 
 
 
@@ -176,7 +176,7 @@
 ### Direction {#Direction}
 Type: <code>uint32</code>
 
-*Defined in [banjo.examples.callback/callback.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tools/fidlgen_banjo/tests/fidl/callback.test.fidl#14)*
+*Defined in [banjo.examples.callbackcallback.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/callback.test.fidl;l=14)*
 
 
 

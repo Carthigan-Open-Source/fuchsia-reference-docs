@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Access {#Access}
-*Defined in [test.policy/policy.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/security_policy/capability_allowlist/policy.test.fidl#20)*
+*Defined in [test.policypolicy.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/sys/component_manager/tests/security_policy/capability_allowlist/policy.test.fidl;l=20)*
 
 
 ### AccessRestrictedDirectory {#test.policy/Access.AccessRestrictedDirectory}
@@ -86,7 +86,7 @@
         </tr></table>
 
 ## ExitController {#ExitController}
-*Defined in [test.policy/policy.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/security_policy/main_process_critical/policy.test.fidl#8)*
+*Defined in [test.policypolicy.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/sys/component_manager/tests/security_policy/main_process_critical/policy.test.fidl;l=8)*
 
 
 ### Exit {#test.policy/ExitController.Exit}
@@ -105,7 +105,7 @@
 
 
 ## ProtectedOperations {#ProtectedOperations}
-*Defined in [test.policy/policy.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/security_policy/ambient_mark_vmo_exec/policy.test.fidl#10)*
+*Defined in [test.policypolicy.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/sys/component_manager/tests/security_policy/ambient_mark_vmo_exec/policy.test.fidl;l=10)*
 
 
 ### AmbientReplaceAsExecutable {#test.policy/ProtectedOperations.AmbientReplaceAsExecutable}
@@ -133,7 +133,7 @@
         </tr></table>
 
 ## Restricted {#Restricted}
-*Defined in [test.policy/policy.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/security_policy/capability_allowlist/policy.test.fidl#8)*
+*Defined in [test.policypolicy.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/sys/component_manager/tests/security_policy/capability_allowlist/policy.test.fidl;l=8)*
 
 
 ### GetRestricted {#test.policy/Restricted.GetRestricted}
@@ -156,7 +156,7 @@
         </tr></table>
 
 ## Unrestricted {#Unrestricted}
-*Defined in [test.policy/policy.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/security_policy/capability_allowlist/policy.test.fidl#14)*
+*Defined in [test.policypolicy.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/sys/component_manager/tests/security_policy/capability_allowlist/policy.test.fidl;l=14)*
 
 
 ### GetUnrestricted {#test.policy/Unrestricted.GetUnrestricted}
@@ -183,7 +183,7 @@
 ## **STRUCTS**
 
 ### ProtectedOperations_AmbientReplaceAsExecutable_Response {#ProtectedOperations_AmbientReplaceAsExecutable_Response}
-*Defined in [test.policy/policy.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/security_policy/ambient_mark_vmo_exec/policy.test.fidl#13)*
+*Defined in [test.policypolicy.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/sys/component_manager/tests/security_policy/ambient_mark_vmo_exec/policy.test.fidl;l=13)*
 
 
 
@@ -207,7 +207,7 @@
 ## **UNIONS**
 
 ### ProtectedOperations_AmbientReplaceAsExecutable_Result {#ProtectedOperations_AmbientReplaceAsExecutable_Result}
-*Defined in [test.policy/policy.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/security_policy/ambient_mark_vmo_exec/policy.test.fidl#13)*
+*Defined in [test.policypolicy.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/sys/component_manager/tests/security_policy/ambient_mark_vmo_exec/policy.test.fidl;l=13)*
 
 
 <table>

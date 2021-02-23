@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## IsolatedDevmgr {#IsolatedDevmgr}
-*Defined in [fuchsia.wlan.devmgr/devmgr.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/wlan/testing/wlan-devmgr/fidl/devmgr.fidl#15)*
+*Defined in [fuchsia.wlan.devmgrdevmgr.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/connectivity/wlan/testing/wlan-devmgr/fidl/devmgr.fidl;l=15)*
 
 <p>Provides an isolated devfs.</p>
 <p>IsolatedDevmgr is a wrapper around a fuchsia.io.Directory node that is provided by

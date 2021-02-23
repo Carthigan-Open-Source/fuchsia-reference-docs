@@ -8,7 +8,7 @@
 ## **STRUCTS**
 
 ### Point {#Point}
-*Defined in [banjo.examples.point/point.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tools/fidlgen_banjo/tests/fidl/point.test.fidl#7)*
+*Defined in [banjo.examples.pointpoint.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/point.test.fidl;l=7)*
 
 
 

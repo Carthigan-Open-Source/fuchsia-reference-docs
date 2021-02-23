@@ -14,7 +14,7 @@
 ### Metadata {#Metadata}
 
 
-*Defined in [fuchsia.hardware.gpu.amlogic/metadata.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.gpu.amlogic/metadata.fidl#10)*
+*Defined in [fuchsia.hardware.gpu.amlogicmetadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.gpu.amlogic/metadata.fidl;l=10)*
 
 
 
@@ -39,7 +39,7 @@
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MALI_METADATA">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.gpu.amlogic/metadata.fidl#8">MALI_METADATA</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.gpu.amlogic/metadata.fidl;l=8">MALI_METADATA</a></td>
             <td>
                     <code>1095585124</code>
                 </td>

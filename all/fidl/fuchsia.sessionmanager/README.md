@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Startup {#Startup}
-*Defined in [fuchsia.sessionmanager/startup.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/session/fidl/fuchsia.sessionmanager/startup.fidl#16)*
+*Defined in [fuchsia.sessionmanagerstartup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/session/fidl/fuchsia.sessionmanager/startup.fidl;l=16)*
 
 <p>A protocol that instructs session manager to launch.</p>
 <p>This protocol is used to allow session manager to exist as a child

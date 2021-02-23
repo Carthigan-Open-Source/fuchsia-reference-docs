@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Log {#Log}
-*Defined in [fuchsia.logger/logger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.logger/logger.fidl#114)*
+*Defined in [fuchsia.loggerlogger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.logger/logger.fidl;l=114)*
 
 <p>Interface for LogListenerSafe to register to listen to logs.</p>
 
@@ -123,7 +123,7 @@ A null <code>options</code> indicates no filtering is requested.</p>
 
 
 ## LogListener {#LogListener}
-*Defined in [fuchsia.logger/logger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.logger/logger.fidl#171)*
+*Defined in [fuchsia.loggerlogger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.logger/logger.fidl;l=171)*
 
 <p>Included temporarily for backwards compatiblity. Use <code>LogListenerSafe</code>.</p>
 
@@ -168,7 +168,7 @@ A null <code>options</code> indicates no filtering is requested.</p>
 
 
 ## LogListenerSafe {#LogListenerSafe}
-*Defined in [fuchsia.logger/logger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.logger/logger.fidl#178)*
+*Defined in [fuchsia.loggerlogger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.logger/logger.fidl;l=178)*
 
 <p>A listener who will notify the <code>Log</code> of the receipt of each message.</p>
 
@@ -229,7 +229,7 @@ each batch in order to continue receiving future messages.</p>
     </table>
 
 ## LogSink {#LogSink}
-*Defined in [fuchsia.logger/logger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.logger/logger.fidl#140)*
+*Defined in [fuchsia.loggerlogger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.logger/logger.fidl;l=140)*
 
 <p>Drains a program's logs.</p>
 
@@ -310,7 +310,7 @@ conveyed, clients should emit messages based on their default
 ## **STRUCTS**
 
 ### LogFilterOptions {#LogFilterOptions}
-*Defined in [fuchsia.logger/logger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.logger/logger.fidl#59)*
+*Defined in [fuchsia.loggerlogger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.logger/logger.fidl;l=59)*
 
 
 
@@ -376,7 +376,7 @@ Listener would be discarded if the limit is not followed.</p>
 </table>
 
 ### LogInterestSelector {#LogInterestSelector}
-*Defined in [fuchsia.logger/logger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.logger/logger.fidl#86)*
+*Defined in [fuchsia.loggerlogger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.logger/logger.fidl;l=86)*
 
 <p>Conveyance to couple a specified Interest with it's designated target,
 specified via a ComponentSelector.</p>
@@ -401,7 +401,7 @@ specified via a ComponentSelector.</p>
 </table>
 
 ### LogMessage {#LogMessage}
-*Defined in [fuchsia.logger/logger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.logger/logger.fidl#97)*
+*Defined in [fuchsia.loggerlogger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.logger/logger.fidl;l=97)*
 
 
 
@@ -469,7 +469,7 @@ count.</p>
 ### LogLevelFilter {#LogLevelFilter}
 Type: <code>int8</code>
 
-*Defined in [fuchsia.logger/logger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.logger/logger.fidl#15)*
+*Defined in [fuchsia.loggerlogger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.logger/logger.fidl;l=15)*
 
 <p>Log levels used with log related filtering.
 Filtering uses a heuristic based on a threshold of
@@ -545,7 +545,7 @@ printable logs.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="COMPONENT_NAME_PLACEHOLDER_TAG">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.logger/logger.fidl#57">COMPONENT_NAME_PLACEHOLDER_TAG</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.logger/logger.fidl;l=57">COMPONENT_NAME_PLACEHOLDER_TAG</a></td>
             <td><code>COMPONENT_NAME</code></td>
                     <td><code>String</code></td>
             <td><p>A placeholder tag which indicates to a <code>LogSink</code> that the tag should be replaced with
@@ -554,7 +554,7 @@ implementations should replace this value with <code>UNKNOWN</code>.</p>
 </td>
         </tr>
     <tr id="LOG_LEVEL_DEFAULT">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.logger/logger.fidl#46">LOG_LEVEL_DEFAULT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.logger/logger.fidl;l=46">LOG_LEVEL_DEFAULT</a></td>
             <td>
                     <code>48</code>
                 </td>
@@ -563,7 +563,7 @@ implementations should replace this value with <code>UNKNOWN</code>.</p>
 </td>
         </tr>
     <tr id="LOG_SEVERITY_MAX_STEP">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.logger/logger.fidl#40">LOG_SEVERITY_MAX_STEP</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.logger/logger.fidl;l=40">LOG_SEVERITY_MAX_STEP</a></td>
             <td>
                     <code>6</code>
                 </td>
@@ -572,7 +572,7 @@ implementations should replace this value with <code>UNKNOWN</code>.</p>
 </td>
         </tr>
     <tr id="LOG_SEVERITY_STEP_SIZE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.logger/logger.fidl#37">LOG_SEVERITY_STEP_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.logger/logger.fidl;l=37">LOG_SEVERITY_STEP_SIZE</a></td>
             <td>
                     <code>16</code>
                 </td>
@@ -581,7 +581,7 @@ implementations should replace this value with <code>UNKNOWN</code>.</p>
 </td>
         </tr>
     <tr id="LOG_VERBOSITY_STEP_SIZE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.logger/logger.fidl#43">LOG_VERBOSITY_STEP_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.logger/logger.fidl;l=43">LOG_VERBOSITY_STEP_SIZE</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -590,7 +590,7 @@ implementations should replace this value with <code>UNKNOWN</code>.</p>
 </td>
         </tr>
     <tr id="MAX_DATAGRAM_LEN_BYTES">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.logger/logger.fidl#95">MAX_DATAGRAM_LEN_BYTES</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.logger/logger.fidl;l=95">MAX_DATAGRAM_LEN_BYTES</a></td>
             <td>
                     <code>32768</code>
                 </td>
@@ -599,7 +599,7 @@ implementations should replace this value with <code>UNKNOWN</code>.</p>
 </td>
         </tr>
     <tr id="MAX_LOG_MANY_SIZE_BYTES">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.logger/logger.fidl#167">MAX_LOG_MANY_SIZE_BYTES</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.logger/logger.fidl;l=167">MAX_LOG_MANY_SIZE_BYTES</a></td>
             <td>
                     <code>16384</code>
                 </td>
@@ -608,7 +608,7 @@ implementations should replace this value with <code>UNKNOWN</code>.</p>
 </td>
         </tr>
     <tr id="MAX_LOG_SELECTORS">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.logger/logger.fidl#82">MAX_LOG_SELECTORS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.logger/logger.fidl;l=82">MAX_LOG_SELECTORS</a></td>
             <td>
                     <code>5</code>
                 </td>
@@ -617,7 +617,7 @@ implementations should replace this value with <code>UNKNOWN</code>.</p>
 </td>
         </tr>
     <tr id="MAX_TAGS">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.logger/logger.fidl#49">MAX_TAGS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.logger/logger.fidl;l=49">MAX_TAGS</a></td>
             <td>
                     <code>8</code>
                 </td>
@@ -626,7 +626,7 @@ implementations should replace this value with <code>UNKNOWN</code>.</p>
 </td>
         </tr>
     <tr id="MAX_TAGS_PER_LOG_MESSAGE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.logger/logger.fidl#92">MAX_TAGS_PER_LOG_MESSAGE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.logger/logger.fidl;l=92">MAX_TAGS_PER_LOG_MESSAGE</a></td>
             <td>
                     <code>5</code>
                 </td>
@@ -635,7 +635,7 @@ implementations should replace this value with <code>UNKNOWN</code>.</p>
 </td>
         </tr>
     <tr id="MAX_TAG_LEN_BYTES">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.logger/logger.fidl#52">MAX_TAG_LEN_BYTES</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.logger/logger.fidl;l=52">MAX_TAG_LEN_BYTES</a></td>
             <td>
                     <code>63</code>
                 </td>

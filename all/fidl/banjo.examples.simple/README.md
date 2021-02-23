@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Drawing {#Drawing}
-*Defined in [banjo.examples.simple/simple.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tools/fidlgen_banjo/tests/fidl/simple.test.fidl#26)*
+*Defined in [banjo.examples.simplesimple.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/simple.test.fidl;l=26)*
 
 
 ### Describe {#banjo.examples.simple/Drawing.Describe}
@@ -115,7 +115,7 @@
 ## **STRUCTS**
 
 ### Point {#Point}
-*Defined in [banjo.examples.simple/simple.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tools/fidlgen_banjo/tests/fidl/simple.test.fidl#9)*
+*Defined in [banjo.examples.simplesimple.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/simple.test.fidl;l=9)*
 
 
 
@@ -138,7 +138,7 @@
 </table>
 
 ### StructWithZxField {#StructWithZxField}
-*Defined in [banjo.examples.simple/simple.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tools/fidlgen_banjo/tests/fidl/simple.test.fidl#14)*
+*Defined in [banjo.examples.simplesimple.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/simple.test.fidl;l=14)*
 
 
 
@@ -160,7 +160,7 @@
 ### Direction {#Direction}
 Type: <code>uint32</code>
 
-*Defined in [banjo.examples.simple/simple.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tools/fidlgen_banjo/tests/fidl/simple.test.fidl#18)*
+*Defined in [banjo.examples.simplesimple.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/simple.test.fidl;l=18)*
 
 
 

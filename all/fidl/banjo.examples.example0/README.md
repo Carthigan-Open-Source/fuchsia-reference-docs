@@ -8,7 +8,7 @@
 ## **STRUCTS**
 
 ### Bar {#Bar}
-*Defined in [banjo.examples.example0/example0.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tools/fidlgen_banjo/tests/fidl/example0.test.fidl#11)*
+*Defined in [banjo.examples.example0example0.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/example0.test.fidl;l=11)*
 
 
 
@@ -24,7 +24,7 @@
 </table>
 
 ### Foo {#Foo}
-*Defined in [banjo.examples.example0/example0.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tools/fidlgen_banjo/tests/fidl/example0.test.fidl#7)*
+*Defined in [banjo.examples.example0example0.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/example0.test.fidl;l=7)*
 
 
 

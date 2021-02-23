@@ -8,7 +8,7 @@
 ## **STRUCTS**
 
 ### EmptyStruct {#EmptyStruct}
-*Defined in [benchmarkfidlinline/benchmarkfidlinline_inline.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlinline_inline.test.fidl#7)*
+*Defined in [benchmarkfidlinlinebenchmarkfidlinline_inline.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlinline_inline.test.fidl;l=7)*
 
 
 
@@ -17,7 +17,7 @@
 </table>
 
 ### MessageHeader {#MessageHeader}
-*Defined in [benchmarkfidlinline/benchmarkfidlinline_inline.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlinline_inline.test.fidl#12)*
+*Defined in [benchmarkfidlinlinebenchmarkfidlinline_inline.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlinline_inline.test.fidl;l=12)*
 
 
 

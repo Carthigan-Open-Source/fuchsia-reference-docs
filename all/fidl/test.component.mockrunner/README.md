@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## MockComponent {#MockComponent}
-*Defined in [test.component.mockrunner/runner.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/appmgr/integration_tests/fidl/runner.fidl#16)*
+*Defined in [test.component.mockrunnerrunner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/sys/appmgr/integration_tests/fidl/runner.fidl;l=16)*
 
 
 ### ConnectToService {#test.component.mockrunner/MockComponent.ConnectToService}
@@ -98,7 +98,7 @@
 
 
 ## MockRunner {#MockRunner}
-*Defined in [test.component.mockrunner/runner.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/appmgr/integration_tests/fidl/runner.fidl#32)*
+*Defined in [test.component.mockrunnerrunner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/sys/appmgr/integration_tests/fidl/runner.fidl;l=32)*
 
 
 ### ConnectToComponent {#test.component.mockrunner/MockRunner.ConnectToComponent}
@@ -162,7 +162,7 @@
         </tr></table>
 
 ## MockRunnerRegistry {#MockRunnerRegistry}
-*Defined in [test.component.mockrunner/runner.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/appmgr/integration_tests/fidl/runner.fidl#45)*
+*Defined in [test.component.mockrunnerrunner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/sys/appmgr/integration_tests/fidl/runner.fidl;l=45)*
 
 
 ### Register {#test.component.mockrunner/MockRunnerRegistry.Register}
@@ -185,7 +185,7 @@
 ## **STRUCTS**
 
 ### ComponentInfo {#ComponentInfo}
-*Defined in [test.component.mockrunner/runner.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/appmgr/integration_tests/fidl/runner.fidl#10)*
+*Defined in [test.component.mockrunnerrunner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/sys/appmgr/integration_tests/fidl/runner.fidl;l=10)*
 
 
 

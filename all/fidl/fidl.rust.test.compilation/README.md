@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## TestInterface {#TestInterface}
-*Defined in [fidl.rust.test.compilation/compilation.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/rust/compilation_tests/compilation.test.fidl#20)*
+*Defined in [fidl.rust.test.compilationcompilation.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/rust/compilation_tests/compilation.test.fidl;l=20)*
 
 
 ### TestErrorMethod {#fidl.rust.test.compilation/TestInterface.TestErrorMethod}
@@ -180,7 +180,7 @@
 ## **STRUCTS**
 
 ### HasBigArray {#HasBigArray}
-*Defined in [fidl.rust.test.compilation/compilation.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/rust/compilation_tests/compilation.test.fidl#31)*
+*Defined in [fidl.rust.test.compilationcompilation.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/rust/compilation_tests/compilation.test.fidl;l=31)*
 
 
 
@@ -196,7 +196,7 @@
 </table>
 
 ### HasHostFidlHandleStubbing {#HasHostFidlHandleStubbing}
-*Defined in [fidl.rust.test.compilation/compilation.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/rust/compilation_tests/compilation.test.fidl#44)*
+*Defined in [fidl.rust.test.compilationcompilation.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/rust/compilation_tests/compilation.test.fidl;l=44)*
 
 
 
@@ -212,7 +212,7 @@
 </table>
 
 ### Result {#Result}
-*Defined in [fidl.rust.test.compilation/compilation.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/rust/compilation_tests/compilation.test.fidl#40)*
+*Defined in [fidl.rust.test.compilationcompilation.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/rust/compilation_tests/compilation.test.fidl;l=40)*
 
 
 
@@ -228,7 +228,7 @@
 </table>
 
 ### TestInterface_TestErrorMethod_Response {#TestInterface_TestErrorMethod_Response}
-*Defined in [fidl.rust.test.compilation/compilation.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/rust/compilation_tests/compilation.test.fidl#23)*
+*Defined in [fidl.rust.test.compilationcompilation.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/rust/compilation_tests/compilation.test.fidl;l=23)*
 
 
 
@@ -243,7 +243,7 @@
 ### ErrorReturn {#ErrorReturn}
 Type: <code>uint32</code>
 
-*Defined in [fidl.rust.test.compilation/compilation.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/rust/compilation_tests/compilation.test.fidl#13)*
+*Defined in [fidl.rust.test.compilationcompilation.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/rust/compilation_tests/compilation.test.fidl;l=13)*
 
 
 
@@ -265,7 +265,7 @@ Type: <code>uint32</code>
 ## **UNIONS**
 
 ### HasStructWithBigArray {#HasStructWithBigArray}
-*Defined in [fidl.rust.test.compilation/compilation.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/rust/compilation_tests/compilation.test.fidl#35)*
+*Defined in [fidl.rust.test.compilationcompilation.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/rust/compilation_tests/compilation.test.fidl;l=35)*
 
 
 <table>
@@ -284,7 +284,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### TestInterface_TestErrorMethod_Result {#TestInterface_TestErrorMethod_Result}
-*Defined in [fidl.rust.test.compilation/compilation.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/rust/compilation_tests/compilation.test.fidl#23)*
+*Defined in [fidl.rust.test.compilationcompilation.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/rust/compilation_tests/compilation.test.fidl;l=23)*
 
 
 <table>
@@ -303,7 +303,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### TestXUnion {#TestXUnion}
-*Defined in [fidl.rust.test.compilation/compilation.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/rust/compilation_tests/compilation.test.fidl#9)*
+*Defined in [fidl.rust.test.compilationcompilation.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/rust/compilation_tests/compilation.test.fidl;l=9)*
 
 
 <table>
@@ -323,7 +323,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="ERROR_RETURN_CONST">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/rust/compilation_tests/compilation.test.fidl#18">ERROR_RETURN_CONST</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/rust/compilation_tests/compilation.test.fidl;l=18">ERROR_RETURN_CONST</a></td>
             
             <td></td>
         </tr>

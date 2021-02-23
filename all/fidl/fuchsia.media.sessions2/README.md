@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## ActiveSession {#ActiveSession}
-*Defined in [fuchsia.media.sessions2/discovery.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/discovery.fidl#160)*
+*Defined in [fuchsia.media.sessions2discovery.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.media.sessions2/discovery.fidl;l=160)*
 
 <p>A protocol for watching the current active media session on the device.</p>
 <p>The currently active media session is the most recent existing media session
@@ -35,7 +35,7 @@ a reply when the active session changes.</p>
         </tr></table>
 
 ## Discovery {#Discovery}
-*Defined in [fuchsia.media.sessions2/discovery.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/discovery.fidl#129)*
+*Defined in [fuchsia.media.sessions2discovery.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.media.sessions2/discovery.fidl;l=129)*
 
 <p><code>Discovery</code> observes the collection of published media sessions
 and connects clients to them.</p>
@@ -84,7 +84,7 @@ given channel otherwise.</p>
 
 
 ## ObserverDiscovery {#ObserverDiscovery}
-*Defined in [fuchsia.media.sessions2/discovery.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/discovery.fidl#144)*
+*Defined in [fuchsia.media.sessions2discovery.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.media.sessions2/discovery.fidl;l=144)*
 
 <p><code>ObserverDiscovery</code> observes the collection of published media sessions
 and connects clients to them for observation without playback controls.</p>
@@ -133,7 +133,7 @@ given channel otherwise.</p>
 
 
 ## Player {#Player}
-*Defined in [fuchsia.media.sessions2/player.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/player.fidl#299)*
+*Defined in [fuchsia.media.sessions2player.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.media.sessions2/player.fidl;l=299)*
 
 <p><code>Player</code> is a handle for a media player. Unsupported commands are
 no-ops.  Consult <code>PlaybackCapabilities</code>, sent by to learn which
@@ -342,7 +342,7 @@ this method does nothing.</p>
         </tr></table>
 
 ## PlayerControl {#PlayerControl}
-*Defined in [fuchsia.media.sessions2/player.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/player.fidl#25)*
+*Defined in [fuchsia.media.sessions2player.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.media.sessions2/player.fidl;l=25)*
 
 <p>Controls for a media player. <code>PlayerCapabilities</code> expresses which of the methods in this
 protocol are supported by the player. Because capabilties are dynamic, and a client cannot
@@ -533,7 +533,7 @@ this method does nothing.</p>
 
 
 ## Publisher {#Publisher}
-*Defined in [fuchsia.media.sessions2/publisher.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/publisher.fidl#24)*
+*Defined in [fuchsia.media.sessions2publisher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.media.sessions2/publisher.fidl;l=24)*
 
 <p><code>Publisher</code> publishes media players so they may be discovered and
 controlled by clients who have permission to do so.</p>
@@ -568,7 +568,7 @@ controlled by clients who have permission to do so.</p>
         </tr></table>
 
 ## SessionControl {#SessionControl}
-*Defined in [fuchsia.media.sessions2/discovery.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/discovery.fidl#53)*
+*Defined in [fuchsia.media.sessions2discovery.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.media.sessions2/discovery.fidl;l=53)*
 
 <p>Controls a media session and views its status.</p>
 <p>The channel will close if the media session is stopped.</p>
@@ -756,7 +756,7 @@ the current state.</p>
         </tr></table>
 
 ## SessionObserver {#SessionObserver}
-*Defined in [fuchsia.media.sessions2/discovery.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/discovery.fidl#91)*
+*Defined in [fuchsia.media.sessions2discovery.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.media.sessions2/discovery.fidl;l=91)*
 
 <p>Views a media session's status.</p>
 <p>The channel will close if the media session is stopped.</p>
@@ -784,7 +784,7 @@ the current state.</p>
         </tr></table>
 
 ## SessionsWatcher {#SessionsWatcher}
-*Defined in [fuchsia.media.sessions2/discovery.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/discovery.fidl#109)*
+*Defined in [fuchsia.media.sessions2discovery.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.media.sessions2/discovery.fidl;l=109)*
 
 <p><code>SessionsWatcher</code> watches the collection of published sessions.</p>
 
@@ -845,7 +845,7 @@ Delinquent watchers who do not reply will eventually be disconnected.</p>
 ## **STRUCTS**
 
 ### ImageSizeVariant {#ImageSizeVariant}
-*Defined in [fuchsia.media.sessions2/images.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/images.fidl#18)*
+*Defined in [fuchsia.media.sessions2images.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.media.sessions2/images.fidl;l=18)*
 
 <p>A variant of an image at a specific size.</p>
 
@@ -882,7 +882,7 @@ Delinquent watchers who do not reply will eventually be disconnected.</p>
 ### ContentType {#ContentType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.media.sessions2/player.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/player.fidl#89)*
+*Defined in [fuchsia.media.sessions2player.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.media.sessions2/player.fidl;l=89)*
 
 <p>The type of content playing back, which should be set to the largest
 applicable value.</p>
@@ -924,7 +924,7 @@ applicable value.</p>
 ### Error {#Error}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.media.sessions2/player.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/player.fidl#176)*
+*Defined in [fuchsia.media.sessions2player.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.media.sessions2/player.fidl;l=176)*
 
 
 
@@ -938,7 +938,7 @@ Type: <code>uint32</code>
 ### InterruptionBehavior {#InterruptionBehavior}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.media.sessions2/player.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/player.fidl#243)*
+*Defined in [fuchsia.media.sessions2player.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.media.sessions2/player.fidl;l=243)*
 
 <p>The behavior enforced on the player when it is
 interrupted, such as by an alarm.</p>
@@ -965,7 +965,7 @@ does not miss any content.</p>
 ### MediaImageType {#MediaImageType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.media.sessions2/images.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/images.fidl#9)*
+*Defined in [fuchsia.media.sessions2images.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.media.sessions2/images.fidl;l=9)*
 
 
 
@@ -986,7 +986,7 @@ streaming service).</p>
 ### PlayerState {#PlayerState}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.media.sessions2/player.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/player.fidl#158)*
+*Defined in [fuchsia.media.sessions2player.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.media.sessions2/player.fidl;l=158)*
 
 <p>State of a media player.</p>
 
@@ -1022,7 +1022,7 @@ Type: <code>uint32</code>
 ### RepeatMode {#RepeatMode}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.media.sessions2/player.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/player.fidl#181)*
+*Defined in [fuchsia.media.sessions2player.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.media.sessions2/player.fidl;l=181)*
 
 <p>Modes of repeating playback of the current media.</p>
 
@@ -1052,7 +1052,7 @@ Type: <code>uint32</code>
 ### MediaImage {#MediaImage}
 
 
-*Defined in [fuchsia.media.sessions2/images.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/images.fidl#25)*
+*Defined in [fuchsia.media.sessions2images.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.media.sessions2/images.fidl;l=25)*
 
 <p>An image for playing media.</p>
 
@@ -1079,7 +1079,7 @@ Type: <code>uint32</code>
 ### PlayerCapabilities {#PlayerCapabilities}
 
 
-*Defined in [fuchsia.media.sessions2/player.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/player.fidl#231)*
+*Defined in [fuchsia.media.sessions2player.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.media.sessions2/player.fidl;l=231)*
 
 <p>Describes the capabilities of a player.</p>
 
@@ -1100,7 +1100,7 @@ details.</p>
 ### PlayerInfoDelta {#PlayerInfoDelta}
 
 
-*Defined in [fuchsia.media.sessions2/player.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/player.fidl#256)*
+*Defined in [fuchsia.media.sessions2player.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.media.sessions2/player.fidl;l=256)*
 
 <p>When emitted, fields that have changed should be set.
 The first emission to a new client should be a snapshot.</p>
@@ -1175,7 +1175,7 @@ by something, such as an alarm.</p>
 ### PlayerRegistration {#PlayerRegistration}
 
 
-*Defined in [fuchsia.media.sessions2/publisher.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/publisher.fidl#12)*
+*Defined in [fuchsia.media.sessions2publisher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.media.sessions2/publisher.fidl;l=12)*
 
 <p>All information required by the media session registry service to
 register a player so that clients may observe its status and control
@@ -1207,7 +1207,7 @@ to be MEDIA.</p>
 ### PlayerStatus {#PlayerStatus}
 
 
-*Defined in [fuchsia.media.sessions2/player.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/player.fidl#111)*
+*Defined in [fuchsia.media.sessions2player.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.media.sessions2/player.fidl;l=111)*
 
 <p>Status of a media player.</p>
 
@@ -1295,7 +1295,7 @@ be rescinded.</p>
 ### SessionInfoDelta {#SessionInfoDelta}
 
 
-*Defined in [fuchsia.media.sessions2/discovery.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/discovery.fidl#14)*
+*Defined in [fuchsia.media.sessions2discovery.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.media.sessions2/discovery.fidl;l=14)*
 
 <p>SessionInfoDelta holds a description of a media session.</p>
 
@@ -1375,7 +1375,7 @@ session is not active.</p>
 ### WatchOptions {#WatchOptions}
 
 
-*Defined in [fuchsia.media.sessions2/discovery.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/discovery.fidl#101)*
+*Defined in [fuchsia.media.sessions2discovery.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.media.sessions2/discovery.fidl;l=101)*
 
 <p>Options that specify which sessions are watched when watching the collection.</p>
 <p>The watched set is the set of sessions which satisfies all options.</p>
@@ -1410,7 +1410,7 @@ session is not active.</p>
 ### PlayerCapabilityFlags {#PlayerCapabilityFlags}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.media.sessions2/player.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/player.fidl#192)*
+*Defined in [fuchsia.media.sessions2player.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.media.sessions2/player.fidl;l=192)*
 
 
 
@@ -1483,7 +1483,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Domain">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/player.fidl#18">Domain</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.media.sessions2/player.fidl;l=18">Domain</a></td>
             <td>
                 <code>string</code>[<code>1000</code>]</td>
             <td><p>A domain identifies the ecosystem in which the session takes place.</p>
@@ -1493,7 +1493,7 @@ Type: <code>uint32</code>
 <p>The <code>|</code> symbol is reserved and should not be used in a domain string.</p>
 </td>
         </tr><tr id="SessionId">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/discovery.fidl#11">SessionId</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.media.sessions2/discovery.fidl;l=11">SessionId</a></td>
             <td>
                 <code>uint64</code></td>
             <td></td>

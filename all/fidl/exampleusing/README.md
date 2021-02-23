@@ -8,7 +8,7 @@
 ## **STRUCTS**
 
 ### Empty {#Empty}
-*Defined in [exampleusing/exampleusing.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/tools/fidl/fidlc/testdata/placement_of_attributes/exampleusing.test.fidl#3)*
+*Defined in [exampleusingexampleusing.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/fidl/fidlc/testdata/placement_of_attributes/exampleusing.test.fidl;l=3)*
 
 
 

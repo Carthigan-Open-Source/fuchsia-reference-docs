@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Keyboard {#Keyboard}
-*Defined in [fuchsia.ui.input3/keyboard.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.input3/keyboard.fidl#12)*
+*Defined in [fuchsia.ui.input3keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.input3/keyboard.fidl;l=12)*
 
 <p>Components may request this service from their namespace to be notified of
 physical key events.</p>
@@ -42,7 +42,7 @@ connection to the <code>Keyboard</code> protocol will terminate <code>KeyboardLi
     </table>
 
 ## KeyboardListener {#KeyboardListener}
-*Defined in [fuchsia.ui.input3/keyboard.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.input3/keyboard.fidl#24)*
+*Defined in [fuchsia.ui.input3keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.input3/keyboard.fidl;l=24)*
 
 <p>Client should implement this protocol to get notified of key events.</p>
 
@@ -90,7 +90,7 @@ Returning <code>HANDLED</code> will stop event propagation to other clients and 
 ### KeyEventStatus {#KeyEventStatus}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.input3/keyboard.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.input3/keyboard.fidl#38)*
+*Defined in [fuchsia.ui.input3keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.input3/keyboard.fidl;l=38)*
 
 <p>Return type for clients key events listener.</p>
 
@@ -111,7 +111,7 @@ Type: <code>uint32</code>
 ### KeyEventType {#KeyEventType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.input3/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.input3/events.fidl#11)*
+*Defined in [fuchsia.ui.input3events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.input3/events.fidl;l=11)*
 
 <p>Type of the keyboard key input event.</p>
 
@@ -150,7 +150,7 @@ Client should not handle this as a key release.</p>
 ### KeyEvent {#KeyEvent}
 
 
-*Defined in [fuchsia.ui.input3/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.input3/events.fidl#30)*
+*Defined in [fuchsia.ui.input3events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.input3/events.fidl;l=30)*
 
 <p>Keyboard event is generated to reflect key input.</p>
 
@@ -216,7 +216,7 @@ Event sequence is as follows:</p>
 ### Modifiers {#Modifiers}
 Type: <code>uint64</code>
 
-*Defined in [fuchsia.ui.input3/modifiers.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.input3/modifiers.fidl#9)*
+*Defined in [fuchsia.ui.input3modifiers.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.input3/modifiers.fidl;l=9)*
 
 <p>Modifiers are special keys that modify the purpose or the function
 of other keys when used in combination with them.</p>

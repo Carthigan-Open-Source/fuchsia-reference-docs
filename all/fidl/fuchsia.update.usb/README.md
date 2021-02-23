@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Checker {#Checker}
-*Defined in [fuchsia.update.usb/usb.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.update.usb/usb.fidl#12)*
+*Defined in [fuchsia.update.usbusb.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.update.usb/usb.fidl;l=12)*
 
 <p>The front door of an OTA via USB.</p>
 
@@ -62,7 +62,7 @@ system update.</li>
         </tr></table>
 
 ## Monitor {#Monitor}
-*Defined in [fuchsia.update.usb/usb.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.update.usb/usb.fidl#46)*
+*Defined in [fuchsia.update.usbusb.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.update.usb/usb.fidl;l=46)*
 
 <p>Monitors a single update check.</p>
 
@@ -83,7 +83,7 @@ system update.</li>
 ## **STRUCTS**
 
 ### Checker_Check_Response {#Checker_Check_Response}
-*Defined in [fuchsia.update.usb/usb.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.update.usb/usb.fidl#32)*
+*Defined in [fuchsia.update.usbusb.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.update.usb/usb.fidl;l=32)*
 
 
 
@@ -105,7 +105,7 @@ system update.</li>
 ### CheckError {#CheckError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.update.usb/usb.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.update.usb/usb.fidl#54)*
+*Defined in [fuchsia.update.usbusb.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.update.usb/usb.fidl;l=54)*
 
 <p>Error type for <a class='link' href='#Checker.Check'>Checker.Check</a></p>
 
@@ -126,7 +126,7 @@ Type: <code>uint32</code>
 ### CheckSuccess {#CheckSuccess}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.update.usb/usb.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.update.usb/usb.fidl#36)*
+*Defined in [fuchsia.update.usbusb.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.update.usb/usb.fidl;l=36)*
 
 <p>Success type for <a class='link' href='#Checker.Check'>Checker.Check</a></p>
 
@@ -153,7 +153,7 @@ installed system version, so no update needs to be installed.</p>
 ## **UNIONS**
 
 ### Checker_Check_Result {#Checker_Check_Result}
-*Defined in [fuchsia.update.usb/usb.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.update.usb/usb.fidl#32)*
+*Defined in [fuchsia.update.usbusb.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.update.usb/usb.fidl;l=32)*
 
 
 <table>

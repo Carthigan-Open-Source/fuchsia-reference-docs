@@ -8,7 +8,7 @@
 ## **STRUCTS**
 
 ### SomeData {#SomeData}
-*Defined in [banjo.examples.preservenames/preservenames.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tools/fidlgen_banjo/tests/fidl/preservenames.test.fidl#8)*
+*Defined in [banjo.examples.preservenamespreservenames.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/preservenames.test.fidl;l=8)*
 
 
 

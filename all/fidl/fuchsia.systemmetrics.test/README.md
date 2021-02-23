@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## SystemMetricsLogger {#SystemMetricsLogger}
-*Defined in [fuchsia.systemmetrics.test/systemmetrics.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/testing/system-metrics-logger/fuchsia.systemmetrics.test/systemmetrics.test.fidl#17)*
+*Defined in [fuchsia.systemmetrics.testsystemmetrics.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/testing/system-metrics-logger/fuchsia.systemmetrics.test/systemmetrics.test.fidl;l=17)*
 
 <p>A protocol for managing on-demand system metrics logging.</p>
 
@@ -99,7 +99,7 @@ request failed.</li>
 ## **STRUCTS**
 
 ### SystemMetricsLogger_StartLoggingForever_Response {#SystemMetricsLogger_StartLoggingForever_Response}
-*Defined in [fuchsia.systemmetrics.test/systemmetrics.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/testing/system-metrics-logger/fuchsia.systemmetrics.test/systemmetrics.test.fidl#40)*
+*Defined in [fuchsia.systemmetrics.testsystemmetrics.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/testing/system-metrics-logger/fuchsia.systemmetrics.test/systemmetrics.test.fidl;l=40)*
 
 
 
@@ -108,7 +108,7 @@ request failed.</li>
 </table>
 
 ### SystemMetricsLogger_StartLogging_Response {#SystemMetricsLogger_StartLogging_Response}
-*Defined in [fuchsia.systemmetrics.test/systemmetrics.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/testing/system-metrics-logger/fuchsia.systemmetrics.test/systemmetrics.test.fidl#30)*
+*Defined in [fuchsia.systemmetrics.testsystemmetrics.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/testing/system-metrics-logger/fuchsia.systemmetrics.test/systemmetrics.test.fidl;l=30)*
 
 
 
@@ -123,7 +123,7 @@ request failed.</li>
 ### SystemMetricsLoggerError {#SystemMetricsLoggerError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.systemmetrics.test/systemmetrics.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/testing/system-metrics-logger/fuchsia.systemmetrics.test/systemmetrics.test.fidl#8)*
+*Defined in [fuchsia.systemmetrics.testsystemmetrics.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/testing/system-metrics-logger/fuchsia.systemmetrics.test/systemmetrics.test.fidl;l=8)*
 
 <p>Errors associated with SystemMetricsLogger methods.</p>
 
@@ -148,7 +148,7 @@ Type: <code>uint32</code>
 ## **UNIONS**
 
 ### SystemMetricsLogger_StartLoggingForever_Result {#SystemMetricsLogger_StartLoggingForever_Result}
-*Defined in [fuchsia.systemmetrics.test/systemmetrics.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/testing/system-metrics-logger/fuchsia.systemmetrics.test/systemmetrics.test.fidl#40)*
+*Defined in [fuchsia.systemmetrics.testsystemmetrics.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/testing/system-metrics-logger/fuchsia.systemmetrics.test/systemmetrics.test.fidl;l=40)*
 
 
 <table>
@@ -167,7 +167,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### SystemMetricsLogger_StartLogging_Result {#SystemMetricsLogger_StartLogging_Result}
-*Defined in [fuchsia.systemmetrics.test/systemmetrics.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/testing/system-metrics-logger/fuchsia.systemmetrics.test/systemmetrics.test.fidl#30)*
+*Defined in [fuchsia.systemmetrics.testsystemmetrics.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/testing/system-metrics-logger/fuchsia.systemmetrics.test/systemmetrics.test.fidl;l=30)*
 
 
 <table>

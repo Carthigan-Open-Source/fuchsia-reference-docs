@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Admin {#Admin}
-*Defined in [fuchsia.fshost/fshost.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.fshost/fshost.fidl#44)*
+*Defined in [fuchsia.fshostfshost.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.fshost/fshost.fidl;l=44)*
 
 <p>Manages fshost lifecycle</p>
 
@@ -28,7 +28,7 @@ exits immediately after writing the response to this function.</p>
     </table>
 
 ## BlockWatcher {#BlockWatcher}
-*Defined in [fuchsia.fshost/fshost.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.fshost/fshost.fidl#30)*
+*Defined in [fuchsia.fshostfshost.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.fshost/fshost.fidl;l=30)*
 
 <p>Manages the block watcher.</p>
 
@@ -77,7 +77,7 @@ Returns ZX_ERR_BAD_STATE if the watcher isn't paused.</p>
         </tr></table>
 
 ## Filesystems {#Filesystems}
-*Defined in [fuchsia.fshost/fshost.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.fshost/fshost.fidl#24)*
+*Defined in [fuchsia.fshostfshost.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.fshost/fshost.fidl;l=24)*
 
 <p>A collection of all registered filesystems.</p>
 
@@ -686,7 +686,7 @@ Options must be zero; it is reserved.</p>
         </tr></table>
 
 ## Registry {#Registry}
-*Defined in [fuchsia.fshost/fshost.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.fshost/fshost.fidl#12)*
+*Defined in [fuchsia.fshostfshost.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.fshost/fshost.fidl;l=12)*
 
 <p>Manages filesystems which wish to be globally exposed under the filesystem host.</p>
 

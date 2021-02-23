@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## TestDevice {#TestDevice}
-*Defined in [fuchsia.device.environment.test/environment.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tests/ddk-environment-test/environment.test.fidl#7)*
+*Defined in [fuchsia.device.environment.testenvironment.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tests/ddk-environment-test/environment.test.fidl;l=7)*
 
 
 ### GetServiceList {#fuchsia.device.environment.test/TestDevice.GetServiceList}

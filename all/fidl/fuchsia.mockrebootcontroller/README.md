@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## MockRebootController {#MockRebootController}
-*Defined in [fuchsia.mockrebootcontroller/mock_reboot_controller.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/sampler/tests/fidl-for-test/mock_reboot_controller.test.fidl#13)*
+*Defined in [fuchsia.mockrebootcontrollermock_reboot_controller.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/diagnostics/sampler/tests/fidl-for-test/mock_reboot_controller.test.fidl;l=13)*
 
 
 ### CrashRebootChannel {#fuchsia.mockrebootcontroller/MockRebootController.CrashRebootChannel}
@@ -52,7 +52,7 @@
 ## **STRUCTS**
 
 ### MockRebootController_CrashRebootChannel_Response {#MockRebootController_CrashRebootChannel_Response}
-*Defined in [fuchsia.mockrebootcontroller/mock_reboot_controller.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/sampler/tests/fidl-for-test/mock_reboot_controller.test.fidl#15)*
+*Defined in [fuchsia.mockrebootcontrollermock_reboot_controller.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/diagnostics/sampler/tests/fidl-for-test/mock_reboot_controller.test.fidl;l=15)*
 
 
 
@@ -61,7 +61,7 @@
 </table>
 
 ### MockRebootController_TriggerReboot_Response {#MockRebootController_TriggerReboot_Response}
-*Defined in [fuchsia.mockrebootcontroller/mock_reboot_controller.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/sampler/tests/fidl-for-test/mock_reboot_controller.test.fidl#14)*
+*Defined in [fuchsia.mockrebootcontrollermock_reboot_controller.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/diagnostics/sampler/tests/fidl-for-test/mock_reboot_controller.test.fidl;l=14)*
 
 
 
@@ -76,7 +76,7 @@
 ### RebootError {#RebootError}
 Type: <code>int32</code>
 
-*Defined in [fuchsia.mockrebootcontroller/mock_reboot_controller.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/sampler/tests/fidl-for-test/mock_reboot_controller.test.fidl#7)*
+*Defined in [fuchsia.mockrebootcontrollermock_reboot_controller.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/diagnostics/sampler/tests/fidl-for-test/mock_reboot_controller.test.fidl;l=7)*
 
 
 
@@ -98,7 +98,7 @@ Type: <code>int32</code>
 ## **UNIONS**
 
 ### MockRebootController_CrashRebootChannel_Result {#MockRebootController_CrashRebootChannel_Result}
-*Defined in [fuchsia.mockrebootcontroller/mock_reboot_controller.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/sampler/tests/fidl-for-test/mock_reboot_controller.test.fidl#15)*
+*Defined in [fuchsia.mockrebootcontrollermock_reboot_controller.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/diagnostics/sampler/tests/fidl-for-test/mock_reboot_controller.test.fidl;l=15)*
 
 
 <table>
@@ -117,7 +117,7 @@ Type: <code>int32</code>
         </tr></table>
 
 ### MockRebootController_TriggerReboot_Result {#MockRebootController_TriggerReboot_Result}
-*Defined in [fuchsia.mockrebootcontroller/mock_reboot_controller.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/sampler/tests/fidl-for-test/mock_reboot_controller.test.fidl#14)*
+*Defined in [fuchsia.mockrebootcontrollermock_reboot_controller.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/diagnostics/sampler/tests/fidl-for-test/mock_reboot_controller.test.fidl;l=14)*
 
 
 <table>

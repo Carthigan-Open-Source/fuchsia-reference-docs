@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## HandleProvider {#HandleProvider}
-*Defined in [llcpptest.handles.test/handles.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/llcpp/tests/handles.test.fidl#57)*
+*Defined in [llcpptest.handles.testhandles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/handles.test.fidl;l=57)*
 
 
 ### GetArrayOfArrayOfArrayOfHandle {#llcpptest.handles.test/HandleProvider.GetArrayOfArrayOfArrayOfHandle}
@@ -753,7 +753,7 @@
 ## **STRUCTS**
 
 ### ArrayStruct {#ArrayStruct}
-*Defined in [llcpptest.handles.test/handles.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/llcpp/tests/handles.test.fidl#31)*
+*Defined in [llcpptest.handles.testhandles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/handles.test.fidl;l=31)*
 
 
 
@@ -769,7 +769,7 @@
 </table>
 
 ### HandleStruct {#HandleStruct}
-*Defined in [llcpptest.handles.test/handles.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/llcpp/tests/handles.test.fidl#9)*
+*Defined in [llcpptest.handles.testhandles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/handles.test.fidl;l=9)*
 
 
 
@@ -785,7 +785,7 @@
 </table>
 
 ### HandleStructOptionalStruct {#HandleStructOptionalStruct}
-*Defined in [llcpptest.handles.test/handles.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/llcpp/tests/handles.test.fidl#23)*
+*Defined in [llcpptest.handles.testhandles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/handles.test.fidl;l=23)*
 
 
 
@@ -801,7 +801,7 @@
 </table>
 
 ### HandleStructStruct {#HandleStructStruct}
-*Defined in [llcpptest.handles.test/handles.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/llcpp/tests/handles.test.fidl#13)*
+*Defined in [llcpptest.handles.testhandles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/handles.test.fidl;l=13)*
 
 
 
@@ -817,7 +817,7 @@
 </table>
 
 ### HandleTableStruct {#HandleTableStruct}
-*Defined in [llcpptest.handles.test/handles.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/llcpp/tests/handles.test.fidl#53)*
+*Defined in [llcpptest.handles.testhandles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/handles.test.fidl;l=53)*
 
 
 
@@ -833,7 +833,7 @@
 </table>
 
 ### HandleUnionOptionalStruct {#HandleUnionOptionalStruct}
-*Defined in [llcpptest.handles.test/handles.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/llcpp/tests/handles.test.fidl#44)*
+*Defined in [llcpptest.handles.testhandles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/handles.test.fidl;l=44)*
 
 
 
@@ -849,7 +849,7 @@
 </table>
 
 ### HandleUnionStruct {#HandleUnionStruct}
-*Defined in [llcpptest.handles.test/handles.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/llcpp/tests/handles.test.fidl#40)*
+*Defined in [llcpptest.handles.testhandles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/handles.test.fidl;l=40)*
 
 
 
@@ -865,7 +865,7 @@
 </table>
 
 ### MultiFieldStruct {#MultiFieldStruct}
-*Defined in [llcpptest.handles.test/handles.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/llcpp/tests/handles.test.fidl#17)*
+*Defined in [llcpptest.handles.testhandles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/handles.test.fidl;l=17)*
 
 
 
@@ -895,7 +895,7 @@
 </table>
 
 ### VectorStruct {#VectorStruct}
-*Defined in [llcpptest.handles.test/handles.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/llcpp/tests/handles.test.fidl#27)*
+*Defined in [llcpptest.handles.testhandles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/handles.test.fidl;l=27)*
 
 
 
@@ -919,7 +919,7 @@
 ### HandleTable {#HandleTable}
 
 
-*Defined in [llcpptest.handles.test/handles.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/llcpp/tests/handles.test.fidl#48)*
+*Defined in [llcpptest.handles.testhandles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/handles.test.fidl;l=48)*
 
 
 
@@ -946,7 +946,7 @@
 ## **UNIONS**
 
 ### HandleUnion {#HandleUnion}
-*Defined in [llcpptest.handles.test/handles.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/llcpp/tests/handles.test.fidl#35)*
+*Defined in [llcpptest.handles.testhandles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/handles.test.fidl;l=35)*
 
 
 <table>

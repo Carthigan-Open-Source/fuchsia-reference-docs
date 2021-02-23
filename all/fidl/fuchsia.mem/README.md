@@ -8,7 +8,7 @@
 ## **STRUCTS**
 
 ### Buffer {#Buffer}
-*Defined in [fuchsia.mem/buffer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.mem/buffer.fidl#17)*
+*Defined in [fuchsia.membuffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.mem/buffer.fidl;l=17)*
 
 <p>A buffer for data whose size is not necessarily a multiple of the page
 size.</p>
@@ -43,7 +43,7 @@ the beginning of the VMO, use <code>Range</code> rather than buffer.</p>
 </table>
 
 ### Range {#Range}
-*Defined in [fuchsia.mem/range.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.mem/range.fidl#10)*
+*Defined in [fuchsia.memrange.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.mem/range.fidl;l=10)*
 
 <p>A range of bytes within a VMO.</p>
 
@@ -92,7 +92,7 @@ physical size of the VMO.</p>
 ## **UNIONS**
 
 ### Data {#Data}
-*Defined in [fuchsia.mem/buffer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.mem/buffer.fidl#37)*
+*Defined in [fuchsia.membuffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.mem/buffer.fidl;l=37)*
 
 <p>Binary data that might be stored inline or in a VMO.</p>
 <p>Useful for performance-sensitive protocols that sometimes receive small

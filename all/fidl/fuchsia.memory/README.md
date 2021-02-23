@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Monitor {#Monitor}
-*Defined in [fuchsia.memory/monitor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.memory/monitor.fidl#8)*
+*Defined in [fuchsia.memorymonitor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.memory/monitor.fidl;l=8)*
 
 <p>Interface used to register for memory notifications.</p>
 
@@ -26,7 +26,7 @@
 
 
 ## Watcher {#Watcher}
-*Defined in [fuchsia.memory/monitor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.memory/monitor.fidl#47)*
+*Defined in [fuchsia.memorymonitor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.memory/monitor.fidl;l=47)*
 
 <p>A watcher for memory changes</p>
 
@@ -50,7 +50,7 @@
 ## **STRUCTS**
 
 ### Stats {#Stats}
-*Defined in [fuchsia.memory/monitor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.memory/monitor.fidl#12)*
+*Defined in [fuchsia.memorymonitor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.memory/monitor.fidl;l=12)*
 
 
 

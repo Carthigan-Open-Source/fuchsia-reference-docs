@@ -8,7 +8,7 @@
 ## **STRUCTS**
 
 ### EnumArray256 {#EnumArray256}
-*Defined in [benchmarkfidlenumarray/benchmarkfidlenumarray_enum_array.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlenumarray_enum_array.gen.test.fidl#14)*
+*Defined in [benchmarkfidlenumarraybenchmarkfidlenumarray_enum_array.gen.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlenumarray_enum_array.gen.test.fidl;l=14)*
 
 
 
@@ -30,7 +30,7 @@
 ### EnumArrayElement {#EnumArrayElement}
 Type: <code>uint32</code>
 
-*Defined in [benchmarkfidlenumarray/benchmarkfidlenumarray_enum_array.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlenumarray_enum_array.gen.test.fidl#9)*
+*Defined in [benchmarkfidlenumarraybenchmarkfidlenumarray_enum_array.gen.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlenumarray_enum_array.gen.test.fidl;l=9)*
 
 
 

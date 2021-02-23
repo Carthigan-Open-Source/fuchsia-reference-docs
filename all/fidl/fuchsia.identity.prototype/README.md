@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## PrototypeAccountTransferControl {#PrototypeAccountTransferControl}
-*Defined in [fuchsia.identity.prototype/account_transfer_prototype.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_transfer_prototype.fidl#17)*
+*Defined in [fuchsia.identity.prototypeaccount_transfer_prototype.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/identity/fidl/account_transfer_prototype.fidl;l=17)*
 
 <p>A temporary control interface exposed by Account Manager for prototyping.
 Once the functionality is ready to be brought out of prototype stage this
@@ -63,7 +63,7 @@ is already present on the remote device.</p>
 ## **STRUCTS**
 
 ### PrototypeAccountTransferControl_TransferAccount_Response {#PrototypeAccountTransferControl_TransferAccount_Response}
-*Defined in [fuchsia.identity.prototype/account_transfer_prototype.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_transfer_prototype.fidl#35)*
+*Defined in [fuchsia.identity.prototypeaccount_transfer_prototype.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/identity/fidl/account_transfer_prototype.fidl;l=35)*
 
 
 
@@ -80,7 +80,7 @@ is already present on the remote device.</p>
 ## **UNIONS**
 
 ### PrototypeAccountTransferControl_TransferAccount_Result {#PrototypeAccountTransferControl_TransferAccount_Result}
-*Defined in [fuchsia.identity.prototype/account_transfer_prototype.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_transfer_prototype.fidl#35)*
+*Defined in [fuchsia.identity.prototypeaccount_transfer_prototype.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/identity/fidl/account_transfer_prototype.fidl;l=35)*
 
 
 <table>

@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## SocketPuppet {#SocketPuppet}
-*Defined in [test.logs.budget/socket_puppet.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/archivist/tests/logs-budget/fidl/socket_puppet.test.fidl#13)*
+*Defined in [test.logs.budgetsocket_puppet.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/diagnostics/archivist/tests/logs-budget/fidl/socket_puppet.test.fidl;l=13)*
 
 
 ### ConnectToLogSink {#test.logs.budget/SocketPuppet.ConnectToLogSink}
@@ -43,7 +43,7 @@
     </table>
 
 ## SocketPuppetController {#SocketPuppetController}
-*Defined in [test.logs.budget/socket_puppet.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/archivist/tests/logs-budget/fidl/socket_puppet.test.fidl#8)*
+*Defined in [test.logs.budgetsocket_puppet.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/diagnostics/archivist/tests/logs-budget/fidl/socket_puppet.test.fidl;l=8)*
 
 
 ### ControlPuppet {#test.logs.budget/SocketPuppetController.ControlPuppet}

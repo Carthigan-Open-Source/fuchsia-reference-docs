@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## SessionManager {#SessionManager}
-*Defined in [fuchsia.virtualconsole/session-manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualconsole/session-manager.fidl#12)*
+*Defined in [fuchsia.virtualconsolesession-manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.virtualconsole/session-manager.fidl;l=12)*
 
 <p>Manages virtual console sessions.</p>
 

@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Bar {#Bar}
-*Defined in [banjo.examples.order3/order3.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tools/fidlgen_banjo/tests/fidl/order3.test.fidl#11)*
+*Defined in [banjo.examples.order3order3.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/order3.test.fidl;l=11)*
 
 
 ### World {#banjo.examples.order3/Bar.World}
@@ -39,7 +39,7 @@
 ### Foo {#Foo}
 Type: <code>uint32</code>
 
-*Defined in [banjo.examples.order3/order3.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tools/fidlgen_banjo/tests/fidl/order3.test.fidl#7)*
+*Defined in [banjo.examples.order3order3.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/order3.test.fidl;l=7)*
 
 
 

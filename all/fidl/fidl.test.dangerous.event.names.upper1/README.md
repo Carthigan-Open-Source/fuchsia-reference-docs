@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## DangerousEvents {#DangerousEvents}
-*Defined in [fidl.test.dangerous.event.names.upper1/fidl.test.dangerous.event.names.upper1.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.event.names.upper1.test.fidl#6)*
+*Defined in [fidl.test.dangerous.event.names.upper1fidl.test.dangerous.event.names.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.event.names.upper1.test.fidl;l=6)*
 
 
 ### ABSTRACT {#fidl.test.dangerous.event.names.upper1/DangerousEvents.ABSTRACT}

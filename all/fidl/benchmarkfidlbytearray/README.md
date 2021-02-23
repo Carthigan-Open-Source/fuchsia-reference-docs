@@ -8,7 +8,7 @@
 ## **STRUCTS**
 
 ### ByteArray16 {#ByteArray16}
-*Defined in [benchmarkfidlbytearray/benchmarkfidlbytearray_byte_array.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlbytearray_byte_array.gen.test.fidl#9)*
+*Defined in [benchmarkfidlbytearraybenchmarkfidlbytearray_byte_array.gen.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlbytearray_byte_array.gen.test.fidl;l=9)*
 
 
 
@@ -24,7 +24,7 @@
 </table>
 
 ### ByteArray256 {#ByteArray256}
-*Defined in [benchmarkfidlbytearray/benchmarkfidlbytearray_byte_array.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlbytearray_byte_array.gen.test.fidl#13)*
+*Defined in [benchmarkfidlbytearraybenchmarkfidlbytearray_byte_array.gen.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlbytearray_byte_array.gen.test.fidl;l=13)*
 
 
 
@@ -40,7 +40,7 @@
 </table>
 
 ### ByteArray4096 {#ByteArray4096}
-*Defined in [benchmarkfidlbytearray/benchmarkfidlbytearray_byte_array.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlbytearray_byte_array.gen.test.fidl#18)*
+*Defined in [benchmarkfidlbytearraybenchmarkfidlbytearray_byte_array.gen.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlbytearray_byte_array.gen.test.fidl;l=18)*
 
 
 

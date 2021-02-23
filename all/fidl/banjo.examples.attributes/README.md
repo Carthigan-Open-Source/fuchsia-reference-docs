@@ -8,7 +8,7 @@
 ## **STRUCTS**
 
 ### none_struct {#none_struct}
-*Defined in [banjo.examples.attributes/attributes.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tools/fidlgen_banjo/tests/fidl/attributes.test.fidl#7)*
+*Defined in [banjo.examples.attributesattributes.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/attributes.test.fidl;l=7)*
 
 
 
@@ -38,7 +38,7 @@
 </table>
 
 ### packed_struct {#packed_struct}
-*Defined in [banjo.examples.attributes/attributes.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tools/fidlgen_banjo/tests/fidl/attributes.test.fidl#14)*
+*Defined in [banjo.examples.attributesattributes.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/attributes.test.fidl;l=14)*
 
 
 
@@ -76,7 +76,7 @@
 ## **UNIONS**
 
 ### none_union {#none_union}
-*Defined in [banjo.examples.attributes/attributes.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tools/fidlgen_banjo/tests/fidl/attributes.test.fidl#20)*
+*Defined in [banjo.examples.attributesattributes.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/attributes.test.fidl;l=20)*
 
 
 <table>
@@ -101,7 +101,7 @@
         </tr></table>
 
 ### packed_union {#packed_union}
-*Defined in [banjo.examples.attributes/attributes.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tools/fidlgen_banjo/tests/fidl/attributes.test.fidl#27)*
+*Defined in [banjo.examples.attributesattributes.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/attributes.test.fidl;l=27)*
 
 
 <table>

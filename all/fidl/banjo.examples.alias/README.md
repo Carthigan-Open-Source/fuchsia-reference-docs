@@ -8,7 +8,7 @@
 ## **STRUCTS**
 
 ### SomeStruct {#SomeStruct}
-*Defined in [banjo.examples.alias/alias.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tools/fidlgen_banjo/tests/fidl/alias.test.fidl#9)*
+*Defined in [banjo.examples.aliasalias.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/alias.test.fidl;l=9)*
 
 
 
@@ -46,12 +46,12 @@
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="FirstPrimitive">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tools/fidlgen_banjo/tests/fidl/alias.test.fidl#7">FirstPrimitive</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/alias.test.fidl;l=7">FirstPrimitive</a></td>
             <td>
                 <code>uint32</code></td>
             <td></td>
         </tr><tr id="SecondStruct">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tools/fidlgen_banjo/tests/fidl/alias.test.fidl#14">SecondStruct</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/alias.test.fidl;l=14">SecondStruct</a></td>
             <td>
                 <code>banjo.examples.alias/SomeStruct</code></td>
             <td></td>

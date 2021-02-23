@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## BasemgrDebug {#BasemgrDebug}
-*Defined in [fuchsia.modular.internal/basemgr_debug.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.internal/basemgr_debug.fidl#10)*
+*Defined in [fuchsia.modular.internalbasemgr_debug.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.modular.internal/basemgr_debug.fidl;l=10)*
 
 <p>A debug interface exposed by <code>basemgr</code> to allow developer tools to control
 state within the <code>basemgr</code> process.</p>
@@ -57,7 +57,7 @@ current session.</p>
 
 
 ## SessionContext {#SessionContext}
-*Defined in [fuchsia.modular.internal/sessionmgr.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.internal/sessionmgr.fidl#31)*
+*Defined in [fuchsia.modular.internalsessionmgr.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.modular.internal/sessionmgr.fidl;l=31)*
 
 <p>This interface is provided by basemgr to <code>Sessionmgr</code>.</p>
 
@@ -100,7 +100,7 @@ device.</p>
 
 
 ## Sessionmgr {#Sessionmgr}
-*Defined in [fuchsia.modular.internal/sessionmgr.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.internal/sessionmgr.fidl#14)*
+*Defined in [fuchsia.modular.internalsessionmgr.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.modular.internal/sessionmgr.fidl;l=14)*
 
 <p>The basemgr application (there is no <code>Basemgr</code> service) requests
 an instance of this service in order to launch and display a <code>Sessionmgr</code>.</p>
@@ -154,7 +154,7 @@ tries to access won't be available.</p>
 ### StoryData {#StoryData}
 
 
-*Defined in [fuchsia.modular.internal/story_data.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.internal/story_data.fidl#11)*
+*Defined in [fuchsia.modular.internalstory_data.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.modular.internal/story_data.fidl;l=11)*
 
 <p>Metadata and summary information about a single story.  Does not contain the
 data necessary to run a story: see story_model.fidl for that.</p>

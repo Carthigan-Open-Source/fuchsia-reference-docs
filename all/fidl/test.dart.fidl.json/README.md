@@ -8,7 +8,7 @@
 ## **STRUCTS**
 
 ### ExampleStruct {#ExampleStruct}
-*Defined in [test.dart.fidl.json/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/topaz/bin/dart_fidl_json/test/fidl/dart.fidl.json.test/types.test.fidl#3)*
+*Defined in [test.dart.fidl.jsontypes.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:topaz/bin/dart_fidl_json/test/fidl/dart.fidl.json.test/types.test.fidl;l=3)*
 
 
 
@@ -52,7 +52,7 @@
 </table>
 
 ### ExampleStruct2 {#ExampleStruct2}
-*Defined in [test.dart.fidl.json/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/topaz/bin/dart_fidl_json/test/fidl/dart.fidl.json.test/types.test.fidl#11)*
+*Defined in [test.dart.fidl.jsontypes.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:topaz/bin/dart_fidl_json/test/fidl/dart.fidl.json.test/types.test.fidl;l=11)*
 
 
 
@@ -74,7 +74,7 @@
 ### ExampleEnum {#ExampleEnum}
 Type: <code>uint32</code>
 
-*Defined in [test.dart.fidl.json/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/topaz/bin/dart_fidl_json/test/fidl/dart.fidl.json.test/types.test.fidl#26)*
+*Defined in [test.dart.fidl.jsontypes.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:topaz/bin/dart_fidl_json/test/fidl/dart.fidl.json.test/types.test.fidl;l=26)*
 
 
 
@@ -100,7 +100,7 @@ Type: <code>uint32</code>
 ### ExampleTable {#ExampleTable}
 
 
-*Defined in [test.dart.fidl.json/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/topaz/bin/dart_fidl_json/test/fidl/dart.fidl.json.test/types.test.fidl#32)*
+*Defined in [test.dart.fidl.jsontypes.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:topaz/bin/dart_fidl_json/test/fidl/dart.fidl.json.test/types.test.fidl;l=32)*
 
 
 
@@ -134,7 +134,7 @@ Type: <code>uint32</code>
 ## **UNIONS**
 
 ### ExampleUnion {#ExampleUnion}
-*Defined in [test.dart.fidl.json/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/topaz/bin/dart_fidl_json/test/fidl/dart.fidl.json.test/types.test.fidl#15)*
+*Defined in [test.dart.fidl.jsontypes.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:topaz/bin/dart_fidl_json/test/fidl/dart.fidl.json.test/types.test.fidl;l=15)*
 
 
 <table>
@@ -153,7 +153,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### ExampleXUnion {#ExampleXUnion}
-*Defined in [test.dart.fidl.json/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/topaz/bin/dart_fidl_json/test/fidl/dart.fidl.json.test/types.test.fidl#20)*
+*Defined in [test.dart.fidl.jsontypes.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:topaz/bin/dart_fidl_json/test/fidl/dart.fidl.json.test/types.test.fidl;l=20)*
 
 
 <table>

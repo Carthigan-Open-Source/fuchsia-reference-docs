@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Middle {#Middle}
-*Defined in [middle/middle.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/tools/fidl/fidlc/testdata/foreign_type_in_response_used_through_compose/middle.test.fidl#5)*
+*Defined in [middlemiddle.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/fidl/fidlc/testdata/foreign_type_in_response_used_through_compose/middle.test.fidl;l=5)*
 
 
 ### GetFoo {#middle/Middle.GetFoo}
@@ -29,7 +29,7 @@
         </tr></table>
 
 ## Middle {#Middle}
-*Defined in [middle/middle.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/tools/fidl/fidlc/testdata/transitive_dependencies_compose/middle.test.fidl#5)*
+*Defined in [middlemiddle.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/fidl/fidlc/testdata/transitive_dependencies_compose/middle.test.fidl;l=5)*
 
 
 ### GetFoo {#middle/Middle.GetFoo}
@@ -56,7 +56,7 @@
 ## **STRUCTS**
 
 ### Bar {#Bar}
-*Defined in [middle/middle.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/tools/fidl/fidlc/testdata/transitive_dependencies/middle.test.fidl#5)*
+*Defined in [middlemiddle.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/fidl/fidlc/testdata/transitive_dependencies/middle.test.fidl;l=5)*
 
 
 

@@ -8,7 +8,7 @@
 ## **STRUCTS**
 
 ### Table16Struct {#Table16Struct}
-*Defined in [benchmarkfidltable/benchmarkfidltable_table.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidltable_table.gen.test.fidl#17)*
+*Defined in [benchmarkfidltablebenchmarkfidltable_table.gen.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidltable_table.gen.test.fidl;l=17)*
 
 
 
@@ -24,7 +24,7 @@
 </table>
 
 ### Table1Struct {#Table1Struct}
-*Defined in [benchmarkfidltable/benchmarkfidltable_table.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidltable_table.gen.test.fidl#9)*
+*Defined in [benchmarkfidltablebenchmarkfidltable_table.gen.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidltable_table.gen.test.fidl;l=9)*
 
 
 
@@ -40,7 +40,7 @@
 </table>
 
 ### Table256Struct {#Table256Struct}
-*Defined in [benchmarkfidltable/benchmarkfidltable_table.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidltable_table.gen.test.fidl#41)*
+*Defined in [benchmarkfidltablebenchmarkfidltable_table.gen.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidltable_table.gen.test.fidl;l=41)*
 
 
 
@@ -64,7 +64,7 @@
 ### Table1 {#Table1}
 
 
-*Defined in [benchmarkfidltable/benchmarkfidltable_table.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidltable_table.gen.test.fidl#13)*
+*Defined in [benchmarkfidltablebenchmarkfidltable_table.gen.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidltable_table.gen.test.fidl;l=13)*
 
 
 
@@ -82,7 +82,7 @@
 ### Table16 {#Table16}
 
 
-*Defined in [benchmarkfidltable/benchmarkfidltable_table.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidltable_table.gen.test.fidl#21)*
+*Defined in [benchmarkfidltablebenchmarkfidltable_table.gen.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidltable_table.gen.test.fidl;l=21)*
 
 
 
@@ -205,7 +205,7 @@
 ### Table256 {#Table256}
 
 
-*Defined in [benchmarkfidltable/benchmarkfidltable_table.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidltable_table.gen.test.fidl#45)*
+*Defined in [benchmarkfidltablebenchmarkfidltable_table.gen.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidltable_table.gen.test.fidl;l=45)*
 
 
 

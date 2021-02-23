@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Source {#Source}
-*Defined in [fuchsia.hardware.power/power.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.power/power.fidl#61)*
+*Defined in [fuchsia.hardware.powerpower.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.power/power.fidl;l=61)*
 
 
 ### GetBatteryInfo {#fuchsia.hardware.power/Source.GetBatteryInfo}
@@ -91,7 +91,7 @@ state is read via <code>GetPowerInfo</code>.</p>
 ## **STRUCTS**
 
 ### BatteryInfo {#BatteryInfo}
-*Defined in [fuchsia.hardware.power/power.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.power/power.fidl#32)*
+*Defined in [fuchsia.hardware.powerpower.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.power/power.fidl;l=32)*
 
 
 
@@ -190,7 +190,7 @@ negative is discharging</p>
 </table>
 
 ### SourceInfo {#SourceInfo}
-*Defined in [fuchsia.hardware.power/power.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.power/power.fidl#19)*
+*Defined in [fuchsia.hardware.powerpower.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.power/power.fidl;l=19)*
 
 
 
@@ -219,7 +219,7 @@ negative is discharging</p>
 ### BatteryUnit {#BatteryUnit}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.power/power.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.power/power.fidl#24)*
+*Defined in [fuchsia.hardware.powerpower.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.power/power.fidl;l=24)*
 
 
 
@@ -239,7 +239,7 @@ Type: <code>uint32</code>
 ### PowerType {#PowerType}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.power/power.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.power/power.fidl#8)*
+*Defined in [fuchsia.hardware.powerpower.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.power/power.fidl;l=8)*
 
 
 
@@ -266,7 +266,7 @@ Type: <code>uint8</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="POWER_STATE_CHARGING">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.power/power.fidl#15">POWER_STATE_CHARGING</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.power/power.fidl;l=15">POWER_STATE_CHARGING</a></td>
             <td>
                     <code>4</code>
                 </td>
@@ -274,7 +274,7 @@ Type: <code>uint8</code>
             <td></td>
         </tr>
     <tr id="POWER_STATE_CRITICAL">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.power/power.fidl#16">POWER_STATE_CRITICAL</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.power/power.fidl;l=16">POWER_STATE_CRITICAL</a></td>
             <td>
                     <code>8</code>
                 </td>
@@ -282,7 +282,7 @@ Type: <code>uint8</code>
             <td></td>
         </tr>
     <tr id="POWER_STATE_DISCHARGING">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.power/power.fidl#14">POWER_STATE_DISCHARGING</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.power/power.fidl;l=14">POWER_STATE_DISCHARGING</a></td>
             <td>
                     <code>2</code>
                 </td>
@@ -290,7 +290,7 @@ Type: <code>uint8</code>
             <td></td>
         </tr>
     <tr id="POWER_STATE_ONLINE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.power/power.fidl#13">POWER_STATE_ONLINE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.power/power.fidl;l=13">POWER_STATE_ONLINE</a></td>
             <td>
                     <code>1</code>
                 </td>

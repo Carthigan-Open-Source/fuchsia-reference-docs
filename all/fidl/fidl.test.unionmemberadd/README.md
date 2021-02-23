@@ -14,7 +14,7 @@
 ## **UNIONS**
 
 ### JsonValue {#JsonValue}
-*Defined in [fidl.test.unionmemberadd/step_00_before.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/source_compatibility/union-member-add/fidl/step_00_before.test.fidl#7)*
+*Defined in [fidl.test.unionmemberaddstep_00_before.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/source_compatibility/union-member-add/fidl/step_00_before.test.fidl;l=7)*
 
 
 <table>
@@ -33,7 +33,7 @@
         </tr></table>
 
 ### JsonValue {#JsonValue}
-*Defined in [fidl.test.unionmemberadd/step_02_after.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/source_compatibility/union-member-add/fidl/step_02_after.test.fidl#7)*
+*Defined in [fidl.test.unionmemberaddstep_02_after.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/source_compatibility/union-member-add/fidl/step_02_after.test.fidl;l=7)*
 
 
 <table>

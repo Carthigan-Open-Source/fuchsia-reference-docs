@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## DangerousEvents {#DangerousEvents}
-*Defined in [fidl.test.dangerous.event.names.camel2/fidl.test.dangerous.event.names.camel2.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.event.names.camel2.test.fidl#6)*
+*Defined in [fidl.test.dangerous.event.names.camel2fidl.test.dangerous.event.names.camel2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.event.names.camel2.test.fidl;l=6)*
 
 
 ### Alignas {#fidl.test.dangerous.event.names.camel2/DangerousEvents.Alignas}

@@ -19,7 +19,7 @@
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="alignof">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.constants.lower3.test.fidl#6">alignof</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.constants.lower3.test.fidl;l=6">alignof</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -27,7 +27,7 @@
             <td></td>
         </tr>
     <tr id="asm">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.constants.lower3.test.fidl#7">asm</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.constants.lower3.test.fidl;l=7">asm</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -35,7 +35,7 @@
             <td></td>
         </tr>
     <tr id="atomic_commit">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.constants.lower3.test.fidl#8">atomic_commit</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.constants.lower3.test.fidl;l=8">atomic_commit</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -43,7 +43,7 @@
             <td></td>
         </tr>
     <tr id="become">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.constants.lower3.test.fidl#9">become</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.constants.lower3.test.fidl;l=9">become</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -51,7 +51,7 @@
             <td></td>
         </tr>
     <tr id="box">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.constants.lower3.test.fidl#10">box</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.constants.lower3.test.fidl;l=10">box</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -59,7 +59,7 @@
             <td></td>
         </tr>
     <tr id="case">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.constants.lower3.test.fidl#11">case</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.constants.lower3.test.fidl;l=11">case</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -67,7 +67,7 @@
             <td></td>
         </tr>
     <tr id="char16_t">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.constants.lower3.test.fidl#12">char16_t</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.constants.lower3.test.fidl;l=12">char16_t</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -75,7 +75,7 @@
             <td></td>
         </tr>
     <tr id="co_return">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.constants.lower3.test.fidl#13">co_return</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.constants.lower3.test.fidl;l=13">co_return</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -83,7 +83,7 @@
             <td></td>
         </tr>
     <tr id="concept">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.constants.lower3.test.fidl#14">concept</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.constants.lower3.test.fidl;l=14">concept</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -91,7 +91,7 @@
             <td></td>
         </tr>
     <tr id="continue">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.constants.lower3.test.fidl#15">continue</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.constants.lower3.test.fidl;l=15">continue</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -99,7 +99,7 @@
             <td></td>
         </tr>
     <tr id="decltype">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.constants.lower3.test.fidl#16">decltype</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.constants.lower3.test.fidl;l=16">decltype</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -107,7 +107,7 @@
             <td></td>
         </tr>
     <tr id="deferred">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.constants.lower3.test.fidl#17">deferred</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.constants.lower3.test.fidl;l=17">deferred</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -115,7 +115,7 @@
             <td></td>
         </tr>
     <tr id="dynamic">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.constants.lower3.test.fidl#18">dynamic</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.constants.lower3.test.fidl;l=18">dynamic</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -123,7 +123,7 @@
             <td></td>
         </tr>
     <tr id="ensure_values_instantiated">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.constants.lower3.test.fidl#19">ensure_values_instantiated</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.constants.lower3.test.fidl;l=19">ensure_values_instantiated</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -131,7 +131,7 @@
             <td></td>
         </tr>
     <tr id="explicit">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.constants.lower3.test.fidl#20">explicit</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.constants.lower3.test.fidl;l=20">explicit</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -139,7 +139,7 @@
             <td></td>
         </tr>
     <tr id="external">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.constants.lower3.test.fidl#21">external</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.constants.lower3.test.fidl;l=21">external</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -147,7 +147,7 @@
             <td></td>
         </tr>
     <tr id="fidl">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.constants.lower3.test.fidl#22">fidl</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.constants.lower3.test.fidl;l=22">fidl</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -155,7 +155,7 @@
             <td></td>
         </tr>
     <tr id="float">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.constants.lower3.test.fidl#23">float</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.constants.lower3.test.fidl;l=23">float</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -163,7 +163,7 @@
             <td></td>
         </tr>
     <tr id="func">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.constants.lower3.test.fidl#24">func</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.constants.lower3.test.fidl;l=24">func</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -171,7 +171,7 @@
             <td></td>
         </tr>
     <tr id="go">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.constants.lower3.test.fidl#25">go</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.constants.lower3.test.fidl;l=25">go</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -179,7 +179,7 @@
             <td></td>
         </tr>
     <tr id="if">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.constants.lower3.test.fidl#26">if</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.constants.lower3.test.fidl;l=26">if</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -187,7 +187,7 @@
             <td></td>
         </tr>
     <tr id="in">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.constants.lower3.test.fidl#27">in</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.constants.lower3.test.fidl;l=27">in</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -195,7 +195,7 @@
             <td></td>
         </tr>
     <tr id="int16">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.constants.lower3.test.fidl#28">int16</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.constants.lower3.test.fidl;l=28">int16</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -203,7 +203,7 @@
             <td></td>
         </tr>
     <tr id="interface">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.constants.lower3.test.fidl#29">interface</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.constants.lower3.test.fidl;l=29">interface</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -211,7 +211,7 @@
             <td></td>
         </tr>
     <tr id="lhs">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.constants.lower3.test.fidl#30">lhs</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.constants.lower3.test.fidl;l=30">lhs</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -219,7 +219,7 @@
             <td></td>
         </tr>
     <tr id="loop">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.constants.lower3.test.fidl#31">loop</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.constants.lower3.test.fidl;l=31">loop</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -227,7 +227,7 @@
             <td></td>
         </tr>
     <tr id="mixin">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.constants.lower3.test.fidl#32">mixin</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.constants.lower3.test.fidl;l=32">mixin</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -235,7 +235,7 @@
             <td></td>
         </tr>
     <tr id="mut">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.constants.lower3.test.fidl#33">mut</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.constants.lower3.test.fidl;l=33">mut</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -243,7 +243,7 @@
             <td></td>
         </tr>
     <tr id="new">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.constants.lower3.test.fidl#34">new</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.constants.lower3.test.fidl;l=34">new</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -251,7 +251,7 @@
             <td></td>
         </tr>
     <tr id="not">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.constants.lower3.test.fidl#35">not</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.constants.lower3.test.fidl;l=35">not</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -259,7 +259,7 @@
             <td></td>
         </tr>
     <tr id="num">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.constants.lower3.test.fidl#36">num</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.constants.lower3.test.fidl;l=36">num</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -267,7 +267,7 @@
             <td></td>
         </tr>
     <tr id="ok">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.constants.lower3.test.fidl#37">ok</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.constants.lower3.test.fidl;l=37">ok</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -275,7 +275,7 @@
             <td></td>
         </tr>
     <tr id="or">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.constants.lower3.test.fidl#38">or</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.constants.lower3.test.fidl;l=38">or</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -283,7 +283,7 @@
             <td></td>
         </tr>
     <tr id="part">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.constants.lower3.test.fidl#39">part</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.constants.lower3.test.fidl;l=39">part</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -291,7 +291,7 @@
             <td></td>
         </tr>
     <tr id="protected">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.constants.lower3.test.fidl#40">protected</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.constants.lower3.test.fidl;l=40">protected</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -299,7 +299,7 @@
             <td></td>
         </tr>
     <tr id="pure">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.constants.lower3.test.fidl#41">pure</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.constants.lower3.test.fidl;l=41">pure</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -307,7 +307,7 @@
             <td></td>
         </tr>
     <tr id="reinterpret_cast">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.constants.lower3.test.fidl#42">reinterpret_cast</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.constants.lower3.test.fidl;l=42">reinterpret_cast</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -315,7 +315,7 @@
             <td></td>
         </tr>
     <tr id="return">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.constants.lower3.test.fidl#43">return</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.constants.lower3.test.fidl;l=43">return</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -323,7 +323,7 @@
             <td></td>
         </tr>
     <tr id="select">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.constants.lower3.test.fidl#44">select</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.constants.lower3.test.fidl;l=44">select</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -331,7 +331,7 @@
             <td></td>
         </tr>
     <tr id="set_controller">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.constants.lower3.test.fidl#45">set_controller</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.constants.lower3.test.fidl;l=45">set_controller</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -339,7 +339,7 @@
             <td></td>
         </tr>
     <tr id="some">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.constants.lower3.test.fidl#46">some</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.constants.lower3.test.fidl;l=46">some</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -347,7 +347,7 @@
             <td></td>
         </tr>
     <tr id="stream">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.constants.lower3.test.fidl#47">stream</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.constants.lower3.test.fidl;l=47">stream</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -355,7 +355,7 @@
             <td></td>
         </tr>
     <tr id="super">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.constants.lower3.test.fidl#48">super</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.constants.lower3.test.fidl;l=48">super</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -363,7 +363,7 @@
             <td></td>
         </tr>
     <tr id="this">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.constants.lower3.test.fidl#49">this</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.constants.lower3.test.fidl;l=49">this</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -371,7 +371,7 @@
             <td></td>
         </tr>
     <tr id="trait">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.constants.lower3.test.fidl#50">trait</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.constants.lower3.test.fidl;l=50">trait</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -379,7 +379,7 @@
             <td></td>
         </tr>
     <tr id="typedef">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.constants.lower3.test.fidl#51">typedef</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.constants.lower3.test.fidl;l=51">typedef</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -387,7 +387,7 @@
             <td></td>
         </tr>
     <tr id="uint16">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.constants.lower3.test.fidl#52">uint16</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.constants.lower3.test.fidl;l=52">uint16</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -395,7 +395,7 @@
             <td></td>
         </tr>
     <tr id="union">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.constants.lower3.test.fidl#53">union</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.constants.lower3.test.fidl;l=53">union</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -403,7 +403,7 @@
             <td></td>
         </tr>
     <tr id="unsafe">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.constants.lower3.test.fidl#54">unsafe</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.constants.lower3.test.fidl;l=54">unsafe</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -411,7 +411,7 @@
             <td></td>
         </tr>
     <tr id="using">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.constants.lower3.test.fidl#55">using</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.constants.lower3.test.fidl;l=55">using</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -419,7 +419,7 @@
             <td></td>
         </tr>
     <tr id="values_map">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.constants.lower3.test.fidl#56">values_map</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.constants.lower3.test.fidl;l=56">values_map</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -427,7 +427,7 @@
             <td></td>
         </tr>
     <tr id="void">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.constants.lower3.test.fidl#57">void</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.constants.lower3.test.fidl;l=57">void</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -435,7 +435,7 @@
             <td></td>
         </tr>
     <tr id="which">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.constants.lower3.test.fidl#58">which</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.constants.lower3.test.fidl;l=58">which</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -443,7 +443,7 @@
             <td></td>
         </tr>
     <tr id="xor_eq">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.constants.lower3.test.fidl#59">xor_eq</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.constants.lower3.test.fidl;l=59">xor_eq</a></td>
             <td>
                     <code>1</code>
                 </td>

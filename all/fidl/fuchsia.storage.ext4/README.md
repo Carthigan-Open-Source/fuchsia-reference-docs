@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Server {#Server}
-*Defined in [fuchsia.storage.ext4/ext4_readonly.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/storage/ext4/server/fidl/ext4_readonly.fidl#196)*
+*Defined in [fuchsia.storage.ext4ext4_readonly.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/storage/ext4/server/fidl/ext4_readonly.fidl;l=196)*
 
 
 ### MountVmo {#fuchsia.storage.ext4/Server.MountVmo}
@@ -70,7 +70,7 @@ and the <code>root</code> connection will be closed.</li>
 ## **STRUCTS**
 
 ### BadDirectory {#BadDirectory}
-*Defined in [fuchsia.storage.ext4/ext4_readonly.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/storage/ext4/server/fidl/ext4_readonly.fidl#119)*
+*Defined in [fuchsia.storage.ext4ext4_readonly.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/storage/ext4/server/fidl/ext4_readonly.fidl;l=119)*
 
 
 
@@ -87,7 +87,7 @@ and the <code>root</code> connection will be closed.</li>
 </table>
 
 ### BadEntryType {#BadEntryType}
-*Defined in [fuchsia.storage.ext4/ext4_readonly.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/storage/ext4/server/fidl/ext4_readonly.fidl#92)*
+*Defined in [fuchsia.storage.ext4ext4_readonly.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/storage/ext4/server/fidl/ext4_readonly.fidl;l=92)*
 
 <p>Directory entry has bad type value.</p>
 
@@ -105,7 +105,7 @@ and the <code>root</code> connection will be closed.</li>
 </table>
 
 ### BadFile {#BadFile}
-*Defined in [fuchsia.storage.ext4/ext4_readonly.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/storage/ext4/server/fidl/ext4_readonly.fidl#114)*
+*Defined in [fuchsia.storage.ext4ext4_readonly.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/storage/ext4/server/fidl/ext4_readonly.fidl;l=114)*
 
 
 
@@ -122,7 +122,7 @@ and the <code>root</code> connection will be closed.</li>
 </table>
 
 ### BannedFeatureIncompat {#BannedFeatureIncompat}
-*Defined in [fuchsia.storage.ext4/ext4_readonly.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/storage/ext4/server/fidl/ext4_readonly.fidl#98)*
+*Defined in [fuchsia.storage.ext4ext4_readonly.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/storage/ext4/server/fidl/ext4_readonly.fidl;l=98)*
 
 <p>Feature Incompatible flag has banned flags.</p>
 
@@ -140,7 +140,7 @@ and the <code>root</code> connection will be closed.</li>
 </table>
 
 ### BlockNumberOutOfBounds {#BlockNumberOutOfBounds}
-*Defined in [fuchsia.storage.ext4/ext4_readonly.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/storage/ext4/server/fidl/ext4_readonly.fidl#29)*
+*Defined in [fuchsia.storage.ext4ext4_readonly.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/storage/ext4/server/fidl/ext4_readonly.fidl;l=29)*
 
 
 
@@ -157,7 +157,7 @@ and the <code>root</code> connection will be closed.</li>
 </table>
 
 ### BlockSizeInvalid {#BlockSizeInvalid}
-*Defined in [fuchsia.storage.ext4/ext4_readonly.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/storage/ext4/server/fidl/ext4_readonly.fidl#34)*
+*Defined in [fuchsia.storage.ext4ext4_readonly.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/storage/ext4/server/fidl/ext4_readonly.fidl;l=34)*
 
 
 
@@ -174,7 +174,7 @@ and the <code>root</code> connection will be closed.</li>
 </table>
 
 ### DirEntry2NonUtf8 {#DirEntry2NonUtf8}
-*Defined in [fuchsia.storage.ext4/ext4_readonly.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/storage/ext4/server/fidl/ext4_readonly.fidl#75)*
+*Defined in [fuchsia.storage.ext4ext4_readonly.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/storage/ext4/server/fidl/ext4_readonly.fidl;l=75)*
 
 
 
@@ -192,7 +192,7 @@ Limiting to 255 to match with the max filename length.</p>
 </table>
 
 ### ExtentUnexpectedLength {#ExtentUnexpectedLength}
-*Defined in [fuchsia.storage.ext4/ext4_readonly.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/storage/ext4/server/fidl/ext4_readonly.fidl#63)*
+*Defined in [fuchsia.storage.ext4ext4_readonly.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/storage/ext4/server/fidl/ext4_readonly.fidl;l=63)*
 
 
 
@@ -217,7 +217,7 @@ Limiting to 255 to match with the max filename length.</p>
 </table>
 
 ### Incompatible {#Incompatible}
-*Defined in [fuchsia.storage.ext4/ext4_readonly.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/storage/ext4/server/fidl/ext4_readonly.fidl#109)*
+*Defined in [fuchsia.storage.ext4ext4_readonly.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/storage/ext4/server/fidl/ext4_readonly.fidl;l=109)*
 
 
 
@@ -234,7 +234,7 @@ Limiting to 255 to match with the max filename length.</p>
 </table>
 
 ### InvalidAddress {#InvalidAddress}
-*Defined in [fuchsia.storage.ext4/ext4_readonly.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/storage/ext4/server/fidl/ext4_readonly.fidl#138)*
+*Defined in [fuchsia.storage.ext4ext4_readonly.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/storage/ext4/server/fidl/ext4_readonly.fidl;l=138)*
 
 
 
@@ -267,7 +267,7 @@ Limiting to 255 to match with the max filename length.</p>
 </table>
 
 ### InvalidBlockGroupDesc {#InvalidBlockGroupDesc}
-*Defined in [fuchsia.storage.ext4/ext4_readonly.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/storage/ext4/server/fidl/ext4_readonly.fidl#39)*
+*Defined in [fuchsia.storage.ext4ext4_readonly.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/storage/ext4/server/fidl/ext4_readonly.fidl;l=39)*
 
 
 
@@ -284,7 +284,7 @@ Limiting to 255 to match with the max filename length.</p>
 </table>
 
 ### InvalidDirEntry2 {#InvalidDirEntry2}
-*Defined in [fuchsia.storage.ext4/ext4_readonly.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/storage/ext4/server/fidl/ext4_readonly.fidl#70)*
+*Defined in [fuchsia.storage.ext4ext4_readonly.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/storage/ext4/server/fidl/ext4_readonly.fidl;l=70)*
 
 
 
@@ -301,7 +301,7 @@ Limiting to 255 to match with the max filename length.</p>
 </table>
 
 ### InvalidExtent {#InvalidExtent}
-*Defined in [fuchsia.storage.ext4/ext4_readonly.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/storage/ext4/server/fidl/ext4_readonly.fidl#58)*
+*Defined in [fuchsia.storage.ext4ext4_readonly.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/storage/ext4/server/fidl/ext4_readonly.fidl;l=58)*
 
 
 
@@ -318,7 +318,7 @@ Limiting to 255 to match with the max filename length.</p>
 </table>
 
 ### InvalidExtentHeader {#InvalidExtentHeader}
-*Defined in [fuchsia.storage.ext4/ext4_readonly.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/storage/ext4/server/fidl/ext4_readonly.fidl#49)*
+*Defined in [fuchsia.storage.ext4ext4_readonly.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/storage/ext4/server/fidl/ext4_readonly.fidl;l=49)*
 
 
 
@@ -327,7 +327,7 @@ Limiting to 255 to match with the max filename length.</p>
 </table>
 
 ### InvalidExtentHeaderMagic {#InvalidExtentHeaderMagic}
-*Defined in [fuchsia.storage.ext4/ext4_readonly.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/storage/ext4/server/fidl/ext4_readonly.fidl#53)*
+*Defined in [fuchsia.storage.ext4ext4_readonly.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/storage/ext4/server/fidl/ext4_readonly.fidl;l=53)*
 
 
 
@@ -344,7 +344,7 @@ Limiting to 255 to match with the max filename length.</p>
 </table>
 
 ### InvalidINode {#InvalidINode}
-*Defined in [fuchsia.storage.ext4/ext4_readonly.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/storage/ext4/server/fidl/ext4_readonly.fidl#44)*
+*Defined in [fuchsia.storage.ext4ext4_readonly.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/storage/ext4/server/fidl/ext4_readonly.fidl;l=44)*
 
 
 
@@ -361,7 +361,7 @@ Limiting to 255 to match with the max filename length.</p>
 </table>
 
 ### InvalidInputPath {#InvalidInputPath}
-*Defined in [fuchsia.storage.ext4/ext4_readonly.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/storage/ext4/server/fidl/ext4_readonly.fidl#81)*
+*Defined in [fuchsia.storage.ext4ext4_readonly.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/storage/ext4/server/fidl/ext4_readonly.fidl;l=81)*
 
 
 
@@ -378,7 +378,7 @@ Limiting to 255 to match with the max filename length.</p>
 </table>
 
 ### InvalidSuperBlock {#InvalidSuperBlock}
-*Defined in [fuchsia.storage.ext4/ext4_readonly.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/storage/ext4/server/fidl/ext4_readonly.fidl#19)*
+*Defined in [fuchsia.storage.ext4ext4_readonly.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/storage/ext4/server/fidl/ext4_readonly.fidl;l=19)*
 
 
 
@@ -395,7 +395,7 @@ Limiting to 255 to match with the max filename length.</p>
 </table>
 
 ### InvalidSuperBlockMagic {#InvalidSuperBlockMagic}
-*Defined in [fuchsia.storage.ext4/ext4_readonly.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/storage/ext4/server/fidl/ext4_readonly.fidl#24)*
+*Defined in [fuchsia.storage.ext4ext4_readonly.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/storage/ext4/server/fidl/ext4_readonly.fidl;l=24)*
 
 
 
@@ -412,7 +412,7 @@ Limiting to 255 to match with the max filename length.</p>
 </table>
 
 ### PathNotFound {#PathNotFound}
-*Defined in [fuchsia.storage.ext4/ext4_readonly.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/storage/ext4/server/fidl/ext4_readonly.fidl#86)*
+*Defined in [fuchsia.storage.ext4ext4_readonly.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/storage/ext4/server/fidl/ext4_readonly.fidl;l=86)*
 
 
 
@@ -429,7 +429,7 @@ Limiting to 255 to match with the max filename length.</p>
 </table>
 
 ### ReaderOutOfBounds {#ReaderOutOfBounds}
-*Defined in [fuchsia.storage.ext4/ext4_readonly.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/storage/ext4/server/fidl/ext4_readonly.fidl#131)*
+*Defined in [fuchsia.storage.ext4ext4_readonly.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/storage/ext4/server/fidl/ext4_readonly.fidl;l=131)*
 
 <p>Use <code>InvalidAddress</code> instead.</p>
 
@@ -455,7 +455,7 @@ Limiting to 255 to match with the max filename length.</p>
 </table>
 
 ### ReaderReadError {#ReaderReadError}
-*Defined in [fuchsia.storage.ext4/ext4_readonly.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/storage/ext4/server/fidl/ext4_readonly.fidl#124)*
+*Defined in [fuchsia.storage.ext4ext4_readonly.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/storage/ext4/server/fidl/ext4_readonly.fidl;l=124)*
 
 
 
@@ -472,7 +472,7 @@ Limiting to 255 to match with the max filename length.</p>
 </table>
 
 ### RequiredFeatureIncompat {#RequiredFeatureIncompat}
-*Defined in [fuchsia.storage.ext4/ext4_readonly.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/storage/ext4/server/fidl/ext4_readonly.fidl#104)*
+*Defined in [fuchsia.storage.ext4ext4_readonly.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/storage/ext4/server/fidl/ext4_readonly.fidl;l=104)*
 
 <p>Feature Incompatible flag has missing flags.</p>
 
@@ -490,7 +490,7 @@ Limiting to 255 to match with the max filename length.</p>
 </table>
 
 ### Success {#Success}
-*Defined in [fuchsia.storage.ext4/ext4_readonly.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/storage/ext4/server/fidl/ext4_readonly.fidl#16)*
+*Defined in [fuchsia.storage.ext4ext4_readonly.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/storage/ext4/server/fidl/ext4_readonly.fidl;l=16)*
 
 
 
@@ -505,7 +505,7 @@ Limiting to 255 to match with the max filename length.</p>
 ### OutOfBoundsDirection {#OutOfBoundsDirection}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.storage.ext4/ext4_readonly.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/storage/ext4/server/fidl/ext4_readonly.fidl#11)*
+*Defined in [fuchsia.storage.ext4ext4_readonly.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/storage/ext4/server/fidl/ext4_readonly.fidl;l=11)*
 
 
 
@@ -527,7 +527,7 @@ Type: <code>uint32</code>
 ## **UNIONS**
 
 ### MountVmoResult {#MountVmoResult}
-*Defined in [fuchsia.storage.ext4/ext4_readonly.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/storage/ext4/server/fidl/ext4_readonly.fidl#179)*
+*Defined in [fuchsia.storage.ext4ext4_readonly.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/storage/ext4/server/fidl/ext4_readonly.fidl;l=179)*
 
 <p>Result of an <a class='link' href='#Ext4Server.MountVmo'>Ext4Server.MountVmo</a> call.</p>
 
@@ -556,7 +556,7 @@ root directory and none of the early validation checks have failed.</p>
         </tr></table>
 
 ### ParseError {#ParseError}
-*Defined in [fuchsia.storage.ext4/ext4_readonly.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/storage/ext4/server/fidl/ext4_readonly.fidl#149)*
+*Defined in [fuchsia.storage.ext4ext4_readonly.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/storage/ext4/server/fidl/ext4_readonly.fidl;l=149)*
 
 <p>Sub-result of an <a class='link' href='#Ext4Server.MountVmo'>Ext4Server.MountVmo</a> call denoting the actual error
 that occurred in the reader.</p>

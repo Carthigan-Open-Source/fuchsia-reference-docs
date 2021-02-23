@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## TestRunner {#TestRunner}
-*Defined in [fuchsia.testing.runner/test_runner.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.testing.runner/test_runner.fidl#20)*
+*Defined in [fuchsia.testing.runnertest_runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.testing.runner/test_runner.fidl;l=20)*
 
 <p>This service is included in the Environment of multi-process tests
 that are launched by the test runner harness. Test processes can connect to
@@ -154,7 +154,7 @@ should not call <code>Done()</code> or <code>Teardown()</code>.</p>
 
 
 ## TestRunnerStore {#TestRunnerStore}
-*Defined in [fuchsia.testing.runner/test_runner.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.testing.runner/test_runner.fidl#79)*
+*Defined in [fuchsia.testing.runnertest_runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.testing.runner/test_runner.fidl;l=79)*
 
 <p>This service is included in the Environment of the test runner
 harness, along with TestRunner. This service represents a producer-consumer
@@ -229,7 +229,7 @@ Put()s to <code>key</code> are queued up until they are read by a <code>Get()</c
 ## **STRUCTS**
 
 ### TestResult {#TestResult}
-*Defined in [fuchsia.testing.runner/test_runner.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.testing.runner/test_runner.fidl#7)*
+*Defined in [fuchsia.testing.runnertest_runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.testing.runner/test_runner.fidl;l=7)*
 
 
 

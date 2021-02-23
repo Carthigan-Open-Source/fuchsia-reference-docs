@@ -12,7 +12,7 @@
 ### MyEnum {#MyEnum}
 Type: <code>int32</code>
 
-*Defined in [dependent/dependent.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/tools/fidl/fidlc/testdata/struct_default_value_enum_library_reference/dependent.test.fidl#3)*
+*Defined in [dependentdependent.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/fidl/fidlc/testdata/struct_default_value_enum_library_reference/dependent.test.fidl;l=3)*
 
 
 

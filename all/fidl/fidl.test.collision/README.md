@@ -6,11 +6,11 @@
 ## **PROTOCOLS**
 
 ## NameCollision {#NameCollision}
-*Defined in [fidl.test.collision/collision.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/lib/fidl/cpp/test/collision.test.fidl#7)*
+*Defined in [fidl.test.collisioncollision.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/lib/fidl/cpp/test/collision.test.fidl;l=7)*
 
 
 ## ReturnsCollision {#ReturnsCollision}
-*Defined in [fidl.test.collision/collision.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/lib/fidl/cpp/test/collision.test.fidl#18)*
+*Defined in [fidl.test.collisioncollision.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/lib/fidl/cpp/test/collision.test.fidl;l=18)*
 
 
 ### NameCollision {#fidl.test.collision/ReturnsCollision.NameCollision}
@@ -83,7 +83,7 @@
 ## **UNIONS**
 
 ### NullableUnionCollision {#NullableUnionCollision}
-*Defined in [fidl.test.collision/collision.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/lib/fidl/cpp/test/collision.test.fidl#14)*
+*Defined in [fidl.test.collisioncollision.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/lib/fidl/cpp/test/collision.test.fidl;l=14)*
 
 
 <table>
@@ -96,7 +96,7 @@
         </tr></table>
 
 ### UnionCollision {#UnionCollision}
-*Defined in [fidl.test.collision/collision.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/lib/fidl/cpp/test/collision.test.fidl#10)*
+*Defined in [fidl.test.collisioncollision.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/lib/fidl/cpp/test/collision.test.fidl;l=10)*
 
 
 <table>

@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Application {#Application}
-*Defined in [fuchsia.tee/tee.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.tee/tee.fidl#116)*
+*Defined in [fuchsia.teetee.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.tee/tee.fidl;l=116)*
 
 <p>Represents a connection to an application running in the TEE.</p>
 
@@ -97,7 +97,7 @@ trusted application.</p>
         </tr></table>
 
 ## DeviceInfo {#DeviceInfo}
-*Defined in [fuchsia.tee/tee.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.tee/tee.fidl#109)*
+*Defined in [fuchsia.teetee.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.tee/tee.fidl;l=109)*
 
 <p>Provides information about the TEE device.</p>
 
@@ -126,7 +126,7 @@ trusted application.</p>
 ## **STRUCTS**
 
 ### None {#None}
-*Defined in [fuchsia.tee/tee.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.tee/tee.fidl#43)*
+*Defined in [fuchsia.teetee.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.tee/tee.fidl;l=43)*
 
 <p>An empty parameter type is used as a placeholder for elements in the parameter set that are not
 used.</p>
@@ -137,7 +137,7 @@ used.</p>
 </table>
 
 ### Uuid {#Uuid}
-*Defined in [fuchsia.tee/tee.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.tee/tee.fidl#13)*
+*Defined in [fuchsia.teetee.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.tee/tee.fidl;l=13)*
 
 <p>UUID identifiers are used to identify the TEE Operating System and individual Trusted
 Applications. This structure matches the UUID type as defined by RFC4122.</p>
@@ -182,7 +182,7 @@ Applications. This structure matches the UUID type as defined by RFC4122.</p>
 ### Direction {#Direction}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.tee/tee.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.tee/tee.fidl#34)*
+*Defined in [fuchsia.teetee.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.tee/tee.fidl;l=34)*
 
 <p>Communication with the TEE OS and Trusted Applications is performed using opaque parameters.
 These parameters can be a mix of small values (Value type) or a buffer reference (Buffer type).
@@ -207,7 +207,7 @@ A parameter will be tagged as either an input, output or both (inout).</p>
 ### ReturnOrigin {#ReturnOrigin}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.tee/tee.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.tee/tee.fidl#91)*
+*Defined in [fuchsia.teetee.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.tee/tee.fidl;l=91)*
 
 <p>Each operation must flow through the device driver and the trusted operating system before
 reaching the trusted application (and back). The ReturnOrigin indicates which layer provided the
@@ -236,7 +236,7 @@ return code.</p>
 ### Buffer {#Buffer}
 
 
-*Defined in [fuchsia.tee/tee.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.tee/tee.fidl#47)*
+*Defined in [fuchsia.teetee.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.tee/tee.fidl;l=47)*
 
 <p>Represents a buffer parameter.</p>
 
@@ -282,7 +282,7 @@ be performed again with an appropriately sized buffer.</p>
 ### OpResult {#OpResult}
 
 
-*Defined in [fuchsia.tee/tee.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.tee/tee.fidl#101)*
+*Defined in [fuchsia.teetee.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.tee/tee.fidl;l=101)*
 
 <p>The result of an operation will include a return code, the origin of the result, and the return
 of the parameter set. The returned parameter set will be a copy of the input parameter set, but
@@ -318,7 +318,7 @@ Buffer.size to the number of bytes written.</p>
 ### OsInfo {#OsInfo}
 
 
-*Defined in [fuchsia.tee/tee.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.tee/tee.fidl#25)*
+*Defined in [fuchsia.teetee.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.tee/tee.fidl;l=25)*
 
 
 
@@ -350,7 +350,7 @@ Buffer.size to the number of bytes written.</p>
 ### OsRevision {#OsRevision}
 
 
-*Defined in [fuchsia.tee/tee.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.tee/tee.fidl#20)*
+*Defined in [fuchsia.teetee.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.tee/tee.fidl;l=20)*
 
 
 
@@ -375,7 +375,7 @@ Buffer.size to the number of bytes written.</p>
 ### Value {#Value}
 
 
-*Defined in [fuchsia.tee/tee.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.tee/tee.fidl#63)*
+*Defined in [fuchsia.teetee.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.tee/tee.fidl;l=63)*
 
 <p>Represents a direct value parameter.</p>
 
@@ -423,7 +423,7 @@ the calling convention.</p>
 ## **UNIONS**
 
 ### Parameter {#Parameter}
-*Defined in [fuchsia.tee/tee.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.tee/tee.fidl#79)*
+*Defined in [fuchsia.teetee.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.tee/tee.fidl;l=79)*
 
 
 <table>
@@ -455,7 +455,7 @@ the calling convention.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_PARAMETERSET_COUNT">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.tee/tee.fidl#85">MAX_PARAMETERSET_COUNT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.tee/tee.fidl;l=85">MAX_PARAMETERSET_COUNT</a></td>
             <td>
                     <code>4</code>
                 </td>
@@ -471,7 +471,7 @@ the calling convention.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ParameterSet">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.tee/tee.fidl#86">ParameterSet</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.tee/tee.fidl;l=86">ParameterSet</a></td>
             <td>
                 <code>vector</code>[<code><a class='link' href='#MAX_PARAMETERSET_COUNT'>MAX_PARAMETERSET_COUNT</a></code>]</td>
             <td></td>

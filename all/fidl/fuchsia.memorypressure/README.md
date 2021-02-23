@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Provider {#Provider}
-*Defined in [fuchsia.memorypressure/memorypressure.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.memorypressure/memorypressure.fidl#46)*
+*Defined in [fuchsia.memorypressurememorypressure.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.memorypressure/memorypressure.fidl;l=46)*
 
 <p>Registration protocol</p>
 
@@ -37,7 +37,7 @@ memory pressure by controlling the behavior of children jobs in its tree.</p>
 
 
 ## Watcher {#Watcher}
-*Defined in [fuchsia.memorypressure/memorypressure.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.memorypressure/memorypressure.fidl#65)*
+*Defined in [fuchsia.memorypressurememorypressure.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.memorypressure/memorypressure.fidl;l=65)*
 
 <p>Watcher protocol
 To be implemented by clients who wish to be notified on memory pressure level changes.</p>
@@ -107,7 +107,7 @@ needs to be taken.</p>
 ### Level {#Level}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.memorypressure/memorypressure.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.memorypressure/memorypressure.fidl#7)*
+*Defined in [fuchsia.memorypressurememorypressure.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.memorypressure/memorypressure.fidl;l=7)*
 
 <p>Indicates the memory pressure level.</p>
 

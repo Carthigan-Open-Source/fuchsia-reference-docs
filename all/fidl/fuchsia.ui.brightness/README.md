@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## ColorAdjustmentHandler {#ColorAdjustmentHandler}
-*Defined in [fuchsia.ui.brightness/color_adjustment.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.brightness/color_adjustment.fidl#11)*
+*Defined in [fuchsia.ui.brightnesscolor_adjustment.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.brightness/color_adjustment.fidl;l=11)*
 
 <p>Handler implemented by the owner of the presentation.
 The UI component that controls brightness and screen tint uses this protocol to request changes
@@ -29,7 +29,7 @@ to the screen's color adjustment matrix.</p>
 
 
 ## Control {#Control}
-*Defined in [fuchsia.ui.brightness/brightness.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.brightness/brightness.fidl#15)*
+*Defined in [fuchsia.ui.brightnessbrightness.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.brightness/brightness.fidl;l=15)*
 
 <p>Control provides an interface to manage the brightness component.</p>
 
@@ -213,7 +213,7 @@ This call implements the Hanging Get protocol.</p>
 ## **STRUCTS**
 
 ### BrightnessPoint {#BrightnessPoint}
-*Defined in [fuchsia.ui.brightness/brightness.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.brightness/brightness.fidl#61)*
+*Defined in [fuchsia.ui.brightnessbrightness.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.brightness/brightness.fidl;l=61)*
 
 <p>A tuple representing a point on the auto-brightness curve
 Ambient_lux and nits must be positive values.</p>
@@ -238,7 +238,7 @@ Ambient_lux and nits must be positive values.</p>
 </table>
 
 ### BrightnessTable {#BrightnessTable}
-*Defined in [fuchsia.ui.brightness/brightness.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.brightness/brightness.fidl#68)*
+*Defined in [fuchsia.ui.brightnessbrightness.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.brightness/brightness.fidl;l=68)*
 
 <p>A set of points defining the auto-brightness curve.
 The ambient_lux values must be monotonically increasing.</p>
@@ -256,7 +256,7 @@ The ambient_lux values must be monotonically increasing.</p>
 </table>
 
 ### Control_GetMaxAbsoluteBrightness_Response {#Control_GetMaxAbsoluteBrightness_Response}
-*Defined in [fuchsia.ui.brightness/brightness.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.brightness/brightness.fidl#56)*
+*Defined in [fuchsia.ui.brightnessbrightness.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.brightness/brightness.fidl;l=56)*
 
 
 
@@ -280,7 +280,7 @@ The ambient_lux values must be monotonically increasing.</p>
 ### ColorAdjustmentTable {#ColorAdjustmentTable}
 
 
-*Defined in [fuchsia.ui.brightness/color_adjustment.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.brightness/color_adjustment.fidl#17)*
+*Defined in [fuchsia.ui.brightnesscolor_adjustment.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.brightness/color_adjustment.fidl;l=17)*
 
 <p>The table for screen color tint adjustments.</p>
 
@@ -304,7 +304,7 @@ This field may be omitted to disable color adjustment.</p>
 ## **UNIONS**
 
 ### Control_GetMaxAbsoluteBrightness_Result {#Control_GetMaxAbsoluteBrightness_Result}
-*Defined in [fuchsia.ui.brightness/brightness.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.brightness/brightness.fidl#56)*
+*Defined in [fuchsia.ui.brightnessbrightness.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.brightness/brightness.fidl;l=56)*
 
 
 <table>
@@ -332,7 +332,7 @@ This field may be omitted to disable color adjustment.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="brightness">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.brightness/brightness.fidl#11">brightness</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.brightness/brightness.fidl;l=11">brightness</a></td>
             <td>
                 <code>float32</code></td>
             <td><p>A normalized relative brightness adjustment in the range

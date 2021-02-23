@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## EchoSocket {#EchoSocket}
-*Defined in [fuchsia.net.icmp/echo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.icmp/echo.fidl#49)*
+*Defined in [fuchsia.net.icmpecho.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.icmp/echo.fidl;l=49)*
 
 <p>EchoSocket is a socket that allows sending ICMP echo requests and receiving
 ICMP echo replies.</p>
@@ -82,7 +82,7 @@ ignored local address from <code>EchoSocketConfig</code>.</p>
         </tr></table>
 
 ## Provider {#Provider}
-*Defined in [fuchsia.net.icmp/echo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.icmp/echo.fidl#35)*
+*Defined in [fuchsia.net.icmpecho.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.icmp/echo.fidl;l=35)*
 
 <p>Provides clients access to ICMP echo sockets through EchoSockets.</p>
 
@@ -114,7 +114,7 @@ the EchoSocket for the new ICMP echo socket.</p>
 ## **STRUCTS**
 
 ### EchoPacket {#EchoPacket}
-*Defined in [fuchsia.net.icmp/echo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.icmp/echo.fidl#79)*
+*Defined in [fuchsia.net.icmpecho.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.icmp/echo.fidl;l=79)*
 
 <p>EchoPacket specifies ICMP fields for an echo request or reply. IP fields
 are set and verified upon <code>OpenEchoSocket</code>.</p>
@@ -143,7 +143,7 @@ of the network to avoid being fragmented.</p>
 </table>
 
 ### EchoSocket_Watch_Response {#EchoSocket_Watch_Response}
-*Defined in [fuchsia.net.icmp/echo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.icmp/echo.fidl#67)*
+*Defined in [fuchsia.net.icmpecho.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.icmp/echo.fidl;l=67)*
 
 
 
@@ -167,7 +167,7 @@ of the network to avoid being fragmented.</p>
 ### EchoSocketConfig {#EchoSocketConfig}
 
 
-*Defined in [fuchsia.net.icmp/echo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.icmp/echo.fidl#11)*
+*Defined in [fuchsia.net.icmpecho.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.icmp/echo.fidl;l=11)*
 
 <p>Configuration for an ICMP echo socket.</p>
 
@@ -208,7 +208,7 @@ in error.</p>
 ## **UNIONS**
 
 ### EchoSocket_Watch_Result {#EchoSocket_Watch_Result}
-*Defined in [fuchsia.net.icmp/echo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.icmp/echo.fidl#67)*
+*Defined in [fuchsia.net.icmpecho.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.icmp/echo.fidl;l=67)*
 
 
 <table>

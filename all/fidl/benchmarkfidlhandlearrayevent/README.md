@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## HandleArrayEvent64EchoCall {#HandleArrayEvent64EchoCall}
-*Defined in [benchmarkfidlhandlearrayevent/benchmarkfidlhandlearrayevent_handle_array_event_protocol.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlhandlearrayevent_handle_array_event_protocol.test.fidl#11)*
+*Defined in [benchmarkfidlhandlearrayeventbenchmarkfidlhandlearrayevent_handle_array_event_protocol.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlhandlearrayevent_handle_array_event_protocol.test.fidl;l=11)*
 
 
 ### Echo {#benchmarkfidlhandlearrayevent/HandleArrayEvent64EchoCall.Echo}
@@ -34,7 +34,7 @@
         </tr></table>
 
 ## HandleArrayEvent64EventProtocol {#HandleArrayEvent64EventProtocol}
-*Defined in [benchmarkfidlhandlearrayevent/benchmarkfidlhandlearrayevent_handle_array_event_protocol.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlhandlearrayevent_handle_array_event_protocol.test.fidl#7)*
+*Defined in [benchmarkfidlhandlearrayeventbenchmarkfidlhandlearrayevent_handle_array_event_protocol.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlhandlearrayevent_handle_array_event_protocol.test.fidl;l=7)*
 
 
 ### Send {#benchmarkfidlhandlearrayevent/HandleArrayEvent64EventProtocol.Send}
@@ -57,7 +57,7 @@
 ## **STRUCTS**
 
 ### HandleArrayEvent1 {#HandleArrayEvent1}
-*Defined in [benchmarkfidlhandlearrayevent/benchmarkfidlhandlearrayevent_handle_array_event.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlhandlearrayevent_handle_array_event.gen.test.fidl#11)*
+*Defined in [benchmarkfidlhandlearrayeventbenchmarkfidlhandlearrayevent_handle_array_event.gen.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlhandlearrayevent_handle_array_event.gen.test.fidl;l=11)*
 
 
 
@@ -73,7 +73,7 @@
 </table>
 
 ### HandleArrayEvent16 {#HandleArrayEvent16}
-*Defined in [benchmarkfidlhandlearrayevent/benchmarkfidlhandlearrayevent_handle_array_event.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlhandlearrayevent_handle_array_event.gen.test.fidl#15)*
+*Defined in [benchmarkfidlhandlearrayeventbenchmarkfidlhandlearrayevent_handle_array_event.gen.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlhandlearrayevent_handle_array_event.gen.test.fidl;l=15)*
 
 
 
@@ -89,7 +89,7 @@
 </table>
 
 ### HandleArrayEvent64 {#HandleArrayEvent64}
-*Defined in [benchmarkfidlhandlearrayevent/benchmarkfidlhandlearrayevent_handle_array_event.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlhandlearrayevent_handle_array_event.gen.test.fidl#19)*
+*Defined in [benchmarkfidlhandlearrayeventbenchmarkfidlhandlearrayevent_handle_array_event.gen.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlhandlearrayevent_handle_array_event.gen.test.fidl;l=19)*
 
 
 

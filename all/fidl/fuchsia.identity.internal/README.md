@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## AccountHandlerContext {#AccountHandlerContext}
-*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#271)*
+*Defined in [fuchsia.identity.internalaccount_handler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/identity/fidl/account_handler.fidl;l=271)*
 
 <p>An interface that supplies the account and authentication services that
 an AccountHandler needs to perform its role in the system.</p>
@@ -152,7 +152,7 @@ configured by the account system.
         </tr></table>
 
 ## AccountHandlerControl {#AccountHandlerControl}
-*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#83)*
+*Defined in [fuchsia.identity.internalaccount_handler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/identity/fidl/account_handler.fidl;l=83)*
 
 <p>The control channel for an AccountHandler component.</p>
 <p>This interface is intended only for use by the AccountManager component that
@@ -611,7 +611,7 @@ necessary.</p>
 ## **STRUCTS**
 
 ### AccountHandlerContext_GetOauthOpenIdConnect_Response {#AccountHandlerContext_GetOauthOpenIdConnect_Response}
-*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#303)*
+*Defined in [fuchsia.identity.internalaccount_handler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/identity/fidl/account_handler.fidl;l=303)*
 
 
 
@@ -620,7 +620,7 @@ necessary.</p>
 </table>
 
 ### AccountHandlerContext_GetOauth_Response {#AccountHandlerContext_GetOauth_Response}
-*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#280)*
+*Defined in [fuchsia.identity.internalaccount_handler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/identity/fidl/account_handler.fidl;l=280)*
 
 
 
@@ -629,7 +629,7 @@ necessary.</p>
 </table>
 
 ### AccountHandlerContext_GetOpenIdConnect_Response {#AccountHandlerContext_GetOpenIdConnect_Response}
-*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#291)*
+*Defined in [fuchsia.identity.internalaccount_handler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/identity/fidl/account_handler.fidl;l=291)*
 
 
 
@@ -638,7 +638,7 @@ necessary.</p>
 </table>
 
 ### AccountHandlerContext_GetStorageUnlockAuthMechanism_Response {#AccountHandlerContext_GetStorageUnlockAuthMechanism_Response}
-*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#314)*
+*Defined in [fuchsia.identity.internalaccount_handler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/identity/fidl/account_handler.fidl;l=314)*
 
 
 
@@ -647,7 +647,7 @@ necessary.</p>
 </table>
 
 ### AccountHandlerControl_CreateAccount_Response {#AccountHandlerControl_CreateAccount_Response}
-*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#97)*
+*Defined in [fuchsia.identity.internalaccount_handler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/identity/fidl/account_handler.fidl;l=97)*
 
 
 
@@ -656,7 +656,7 @@ necessary.</p>
 </table>
 
 ### AccountHandlerControl_EncryptAccountData_Response {#AccountHandlerControl_EncryptAccountData_Response}
-*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#195)*
+*Defined in [fuchsia.identity.internalaccount_handler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/identity/fidl/account_handler.fidl;l=195)*
 
 
 
@@ -672,7 +672,7 @@ necessary.</p>
 </table>
 
 ### AccountHandlerControl_FinalizeAccountTransfer_Response {#AccountHandlerControl_FinalizeAccountTransfer_Response}
-*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#178)*
+*Defined in [fuchsia.identity.internalaccount_handler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/identity/fidl/account_handler.fidl;l=178)*
 
 
 
@@ -681,7 +681,7 @@ necessary.</p>
 </table>
 
 ### AccountHandlerControl_GetAccount_Response {#AccountHandlerControl_GetAccount_Response}
-*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#227)*
+*Defined in [fuchsia.identity.internalaccount_handler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/identity/fidl/account_handler.fidl;l=227)*
 
 
 
@@ -690,7 +690,7 @@ necessary.</p>
 </table>
 
 ### AccountHandlerControl_GetGlobalIdHash_Response {#AccountHandlerControl_GetGlobalIdHash_Response}
-*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#257)*
+*Defined in [fuchsia.identity.internalaccount_handler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/identity/fidl/account_handler.fidl;l=257)*
 
 
 
@@ -706,7 +706,7 @@ necessary.</p>
 </table>
 
 ### AccountHandlerControl_GetPublicKey_Response {#AccountHandlerControl_GetPublicKey_Response}
-*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#240)*
+*Defined in [fuchsia.identity.internalaccount_handler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/identity/fidl/account_handler.fidl;l=240)*
 
 
 
@@ -722,7 +722,7 @@ necessary.</p>
 </table>
 
 ### AccountHandlerControl_LockAccount_Response {#AccountHandlerControl_LockAccount_Response}
-*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#120)*
+*Defined in [fuchsia.identity.internalaccount_handler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/identity/fidl/account_handler.fidl;l=120)*
 
 
 
@@ -731,7 +731,7 @@ necessary.</p>
 </table>
 
 ### AccountHandlerControl_PerformAccountTransfer_Response {#AccountHandlerControl_PerformAccountTransfer_Response}
-*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#165)*
+*Defined in [fuchsia.identity.internalaccount_handler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/identity/fidl/account_handler.fidl;l=165)*
 
 
 
@@ -740,7 +740,7 @@ necessary.</p>
 </table>
 
 ### AccountHandlerControl_Preload_Response {#AccountHandlerControl_Preload_Response}
-*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#105)*
+*Defined in [fuchsia.identity.internalaccount_handler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/identity/fidl/account_handler.fidl;l=105)*
 
 
 
@@ -749,7 +749,7 @@ necessary.</p>
 </table>
 
 ### AccountHandlerControl_PrepareForAccountTransfer_Response {#AccountHandlerControl_PrepareForAccountTransfer_Response}
-*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#145)*
+*Defined in [fuchsia.identity.internalaccount_handler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/identity/fidl/account_handler.fidl;l=145)*
 
 
 
@@ -758,7 +758,7 @@ necessary.</p>
 </table>
 
 ### AccountHandlerControl_RemoveAccount_Response {#AccountHandlerControl_RemoveAccount_Response}
-*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#208)*
+*Defined in [fuchsia.identity.internalaccount_handler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/identity/fidl/account_handler.fidl;l=208)*
 
 
 
@@ -767,7 +767,7 @@ necessary.</p>
 </table>
 
 ### AccountHandlerControl_UnlockAccount_Response {#AccountHandlerControl_UnlockAccount_Response}
-*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#114)*
+*Defined in [fuchsia.identity.internalaccount_handler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/identity/fidl/account_handler.fidl;l=114)*
 
 
 
@@ -784,7 +784,7 @@ necessary.</p>
 ### AccountData {#AccountData}
 
 
-*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#318)*
+*Defined in [fuchsia.identity.internalaccount_handler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/identity/fidl/account_handler.fidl;l=318)*
 
 <p>Contents of an account, used for serialization during account transfer.</p>
 
@@ -806,7 +806,7 @@ necessary.</p>
 ## **UNIONS**
 
 ### AccountHandlerContext_GetOauthOpenIdConnect_Result {#AccountHandlerContext_GetOauthOpenIdConnect_Result}
-*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#303)*
+*Defined in [fuchsia.identity.internalaccount_handler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/identity/fidl/account_handler.fidl;l=303)*
 
 
 <table>
@@ -825,7 +825,7 @@ necessary.</p>
         </tr></table>
 
 ### AccountHandlerContext_GetOauth_Result {#AccountHandlerContext_GetOauth_Result}
-*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#280)*
+*Defined in [fuchsia.identity.internalaccount_handler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/identity/fidl/account_handler.fidl;l=280)*
 
 
 <table>
@@ -844,7 +844,7 @@ necessary.</p>
         </tr></table>
 
 ### AccountHandlerContext_GetOpenIdConnect_Result {#AccountHandlerContext_GetOpenIdConnect_Result}
-*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#291)*
+*Defined in [fuchsia.identity.internalaccount_handler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/identity/fidl/account_handler.fidl;l=291)*
 
 
 <table>
@@ -863,7 +863,7 @@ necessary.</p>
         </tr></table>
 
 ### AccountHandlerContext_GetStorageUnlockAuthMechanism_Result {#AccountHandlerContext_GetStorageUnlockAuthMechanism_Result}
-*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#314)*
+*Defined in [fuchsia.identity.internalaccount_handler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/identity/fidl/account_handler.fidl;l=314)*
 
 
 <table>
@@ -882,7 +882,7 @@ necessary.</p>
         </tr></table>
 
 ### AccountHandlerControl_CreateAccount_Result {#AccountHandlerControl_CreateAccount_Result}
-*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#97)*
+*Defined in [fuchsia.identity.internalaccount_handler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/identity/fidl/account_handler.fidl;l=97)*
 
 
 <table>
@@ -901,7 +901,7 @@ necessary.</p>
         </tr></table>
 
 ### AccountHandlerControl_EncryptAccountData_Result {#AccountHandlerControl_EncryptAccountData_Result}
-*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#195)*
+*Defined in [fuchsia.identity.internalaccount_handler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/identity/fidl/account_handler.fidl;l=195)*
 
 
 <table>
@@ -920,7 +920,7 @@ necessary.</p>
         </tr></table>
 
 ### AccountHandlerControl_FinalizeAccountTransfer_Result {#AccountHandlerControl_FinalizeAccountTransfer_Result}
-*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#178)*
+*Defined in [fuchsia.identity.internalaccount_handler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/identity/fidl/account_handler.fidl;l=178)*
 
 
 <table>
@@ -939,7 +939,7 @@ necessary.</p>
         </tr></table>
 
 ### AccountHandlerControl_GetAccount_Result {#AccountHandlerControl_GetAccount_Result}
-*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#227)*
+*Defined in [fuchsia.identity.internalaccount_handler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/identity/fidl/account_handler.fidl;l=227)*
 
 
 <table>
@@ -958,7 +958,7 @@ necessary.</p>
         </tr></table>
 
 ### AccountHandlerControl_GetGlobalIdHash_Result {#AccountHandlerControl_GetGlobalIdHash_Result}
-*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#257)*
+*Defined in [fuchsia.identity.internalaccount_handler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/identity/fidl/account_handler.fidl;l=257)*
 
 
 <table>
@@ -977,7 +977,7 @@ necessary.</p>
         </tr></table>
 
 ### AccountHandlerControl_GetPublicKey_Result {#AccountHandlerControl_GetPublicKey_Result}
-*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#240)*
+*Defined in [fuchsia.identity.internalaccount_handler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/identity/fidl/account_handler.fidl;l=240)*
 
 
 <table>
@@ -996,7 +996,7 @@ necessary.</p>
         </tr></table>
 
 ### AccountHandlerControl_LockAccount_Result {#AccountHandlerControl_LockAccount_Result}
-*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#120)*
+*Defined in [fuchsia.identity.internalaccount_handler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/identity/fidl/account_handler.fidl;l=120)*
 
 
 <table>
@@ -1015,7 +1015,7 @@ necessary.</p>
         </tr></table>
 
 ### AccountHandlerControl_PerformAccountTransfer_Result {#AccountHandlerControl_PerformAccountTransfer_Result}
-*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#165)*
+*Defined in [fuchsia.identity.internalaccount_handler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/identity/fidl/account_handler.fidl;l=165)*
 
 
 <table>
@@ -1034,7 +1034,7 @@ necessary.</p>
         </tr></table>
 
 ### AccountHandlerControl_Preload_Result {#AccountHandlerControl_Preload_Result}
-*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#105)*
+*Defined in [fuchsia.identity.internalaccount_handler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/identity/fidl/account_handler.fidl;l=105)*
 
 
 <table>
@@ -1053,7 +1053,7 @@ necessary.</p>
         </tr></table>
 
 ### AccountHandlerControl_PrepareForAccountTransfer_Result {#AccountHandlerControl_PrepareForAccountTransfer_Result}
-*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#145)*
+*Defined in [fuchsia.identity.internalaccount_handler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/identity/fidl/account_handler.fidl;l=145)*
 
 
 <table>
@@ -1072,7 +1072,7 @@ necessary.</p>
         </tr></table>
 
 ### AccountHandlerControl_RemoveAccount_Result {#AccountHandlerControl_RemoveAccount_Result}
-*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#208)*
+*Defined in [fuchsia.identity.internalaccount_handler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/identity/fidl/account_handler.fidl;l=208)*
 
 
 <table>
@@ -1091,7 +1091,7 @@ necessary.</p>
         </tr></table>
 
 ### AccountHandlerControl_UnlockAccount_Result {#AccountHandlerControl_UnlockAccount_Result}
-*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#114)*
+*Defined in [fuchsia.identity.internalaccount_handler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/identity/fidl/account_handler.fidl;l=114)*
 
 
 <table>
@@ -1117,7 +1117,7 @@ necessary.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="HASH_SALT_SIZE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#14">HASH_SALT_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:src/identity/fidl/account_handler.fidl;l=14">HASH_SALT_SIZE</a></td>
             <td>
                     <code>32</code>
                 </td>
@@ -1125,7 +1125,7 @@ necessary.</p>
             <td></td>
         </tr>
     <tr id="HASH_SIZE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#13">HASH_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:src/identity/fidl/account_handler.fidl;l=13">HASH_SIZE</a></td>
             <td>
                     <code>32</code>
                 </td>
@@ -1141,18 +1141,18 @@ necessary.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="EncryptedAccountData">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#324">EncryptedAccountData</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:src/identity/fidl/account_handler.fidl;l=324">EncryptedAccountData</a></td>
             <td>
                 <code>vector</code>[<code>16000</code>]</td>
             <td><p>Encrypted form of AccountData.</p>
 </td>
         </tr><tr id="GlobalIdHash">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#15">GlobalIdHash</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:src/identity/fidl/account_handler.fidl;l=15">GlobalIdHash</a></td>
             <td>
                 <code>array</code>[<code><a class='link' href='#HASH_SIZE'>HASH_SIZE</a></code>]</td>
             <td></td>
         </tr><tr id="HashSalt">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#16">HashSalt</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:src/identity/fidl/account_handler.fidl;l=16">HashSalt</a></td>
             <td>
                 <code>array</code>[<code><a class='link' href='#HASH_SALT_SIZE'>HASH_SALT_SIZE</a></code>]</td>
             <td></td>

@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## State {#State}
-*Defined in [fuchsia.net.routes/routes.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.routes/routes.fidl#38)*
+*Defined in [fuchsia.net.routesroutes.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.routes/routes.fidl;l=38)*
 
 <p>Provides access to the system's routing state.</p>
 
@@ -52,7 +52,7 @@ resolved route.</li>
 ## **STRUCTS**
 
 ### State_Resolve_Response {#State_Resolve_Response}
-*Defined in [fuchsia.net.routes/routes.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.routes/routes.fidl#50)*
+*Defined in [fuchsia.net.routesroutes.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.routes/routes.fidl;l=50)*
 
 
 
@@ -76,7 +76,7 @@ resolved route.</li>
 ### Destination {#Destination}
 
 
-*Defined in [fuchsia.net.routes/routes.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.routes/routes.fidl#13)*
+*Defined in [fuchsia.net.routesroutes.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.routes/routes.fidl;l=13)*
 
 <p>Collection of addresses and identifiers describing a network destination.</p>
 <p>A <code>Destination</code> is the &quot;next-hop&quot; for a routed packet.</p>
@@ -124,7 +124,7 @@ MAC address.</p>
 ## **UNIONS**
 
 ### Resolved {#Resolved}
-*Defined in [fuchsia.net.routes/routes.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.routes/routes.fidl#29)*
+*Defined in [fuchsia.net.routesroutes.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.routes/routes.fidl;l=29)*
 
 <p>A resolved route.</p>
 <p>Contains the information for the &quot;next-hop&quot; or immediate-destination that is the result of a
@@ -148,7 +148,7 @@ route resolution. A resolved route is only meaningful in the context of a reques
         </tr></table>
 
 ### State_Resolve_Result {#State_Resolve_Result}
-*Defined in [fuchsia.net.routes/routes.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.routes/routes.fidl#50)*
+*Defined in [fuchsia.net.routesroutes.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.routes/routes.fidl;l=50)*
 
 
 <table>

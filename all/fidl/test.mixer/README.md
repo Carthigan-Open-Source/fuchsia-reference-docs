@@ -8,7 +8,7 @@
 ## **STRUCTS**
 
 ### ExampleStruct {#ExampleStruct}
-*Defined in [test.mixer/mixer.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/tools/fidl/gidl/mixer/testdata/mixer.test.fidl#11)*
+*Defined in [test.mixermixer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/fidl/gidl/mixer/testdata/mixer.test.fidl;l=11)*
 
 
 
@@ -30,7 +30,7 @@
 ### ExampleEnum {#ExampleEnum}
 Type: <code>uint8</code>
 
-*Defined in [test.mixer/mixer.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/tools/fidl/gidl/mixer/testdata/mixer.test.fidl#7)*
+*Defined in [test.mixermixer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/fidl/gidl/mixer/testdata/mixer.test.fidl;l=7)*
 
 
 
@@ -48,7 +48,7 @@ Type: <code>uint8</code>
 ### ExampleTable {#ExampleTable}
 
 
-*Defined in [test.mixer/mixer.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/tools/fidl/gidl/mixer/testdata/mixer.test.fidl#15)*
+*Defined in [test.mixermixer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/fidl/gidl/mixer/testdata/mixer.test.fidl;l=15)*
 
 
 
@@ -75,7 +75,7 @@ Type: <code>uint8</code>
 ## **UNIONS**
 
 ### ExampleFlexibleUnion {#ExampleFlexibleUnion}
-*Defined in [test.mixer/mixer.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/tools/fidl/gidl/mixer/testdata/mixer.test.fidl#24)*
+*Defined in [test.mixermixer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/fidl/gidl/mixer/testdata/mixer.test.fidl;l=24)*
 
 
 <table>
@@ -88,7 +88,7 @@ Type: <code>uint8</code>
         </tr></table>
 
 ### ExampleStrictUnion {#ExampleStrictUnion}
-*Defined in [test.mixer/mixer.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/tools/fidl/gidl/mixer/testdata/mixer.test.fidl#20)*
+*Defined in [test.mixermixer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/fidl/gidl/mixer/testdata/mixer.test.fidl;l=20)*
 
 
 <table>
@@ -107,7 +107,7 @@ Type: <code>uint8</code>
 ### ExampleBits {#ExampleBits}
 Type: <code>uint8</code>
 
-*Defined in [test.mixer/mixer.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/tools/fidl/gidl/mixer/testdata/mixer.test.fidl#3)*
+*Defined in [test.mixermixer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/fidl/gidl/mixer/testdata/mixer.test.fidl;l=3)*
 
 
 

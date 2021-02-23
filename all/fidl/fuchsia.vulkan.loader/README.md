@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Loader {#Loader}
-*Defined in [fuchsia.vulkan.loader/loader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.vulkan.loader/loader.fidl#11)*
+*Defined in [fuchsia.vulkan.loaderloader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.vulkan.loader/loader.fidl;l=11)*
 
 <p>Service to provide Vulkan libraries to the loader.</p>
 

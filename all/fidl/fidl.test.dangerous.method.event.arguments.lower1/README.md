@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## DangerousResponseArguments {#DangerousResponseArguments}
-*Defined in [fidl.test.dangerous.method.event.arguments.lower1/fidl.test.dangerous.method.event.arguments.lower1.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.method.event.arguments.lower1.test.fidl#7)*
+*Defined in [fidl.test.dangerous.method.event.arguments.lower1fidl.test.dangerous.method.event.arguments.lower1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.method.event.arguments.lower1.test.fidl;l=7)*
 
 
 ### Event0 {#fidl.test.dangerous.method.event.arguments.lower1/DangerousResponseArguments.Event0}
@@ -854,7 +854,7 @@
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="argtype">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.method.event.arguments.lower1.test.fidl#6">argtype</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.method.event.arguments.lower1.test.fidl;l=6">argtype</a></td>
             <td>
                 <code>uint32</code></td>
             <td></td>

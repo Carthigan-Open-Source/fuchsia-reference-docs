@@ -13,7 +13,7 @@ sychronization.</p>
 ## **PROTOCOLS**
 
 ## KeyManager {#KeyManager}
-*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#169)*
+*Defined in [fuchsia.identity.keyskey_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.keys/key_manager.fidl;l=169)*
 
 <p><code>KeyManager</code> provides access to key material that is consistent across all
 devices provisioned with the identity that the <code>KeyManager</code> was acquired
@@ -261,7 +261,7 @@ with uid populated.
         </tr></table>
 
 ## KeySet {#KeySet}
-*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#369)*
+*Defined in [fuchsia.identity.keyskey_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.keys/key_manager.fidl;l=369)*
 
 <p><code>KeySet</code> provides access to a set of keys that is consistent across devices
 provisioned with the identity that it applies to.</p>
@@ -564,7 +564,7 @@ than the previous request.</p>
 ## **STRUCTS**
 
 ### KeyManager_DeleteKeySet_Response {#KeyManager_DeleteKeySet_Response}
-*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#261)*
+*Defined in [fuchsia.identity.keyskey_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.keys/key_manager.fidl;l=261)*
 
 
 
@@ -573,7 +573,7 @@ than the previous request.</p>
 </table>
 
 ### KeyManager_DeleteKeySingleton_Response {#KeyManager_DeleteKeySingleton_Response}
-*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#213)*
+*Defined in [fuchsia.identity.keyskey_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.keys/key_manager.fidl;l=213)*
 
 
 
@@ -582,7 +582,7 @@ than the previous request.</p>
 </table>
 
 ### KeyManager_FreezeKeySet_Response {#KeyManager_FreezeKeySet_Response}
-*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#250)*
+*Defined in [fuchsia.identity.keyskey_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.keys/key_manager.fidl;l=250)*
 
 
 
@@ -591,7 +591,7 @@ than the previous request.</p>
 </table>
 
 ### KeyManager_GetKeySet_Response {#KeyManager_GetKeySet_Response}
-*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#239)*
+*Defined in [fuchsia.identity.keyskey_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.keys/key_manager.fidl;l=239)*
 
 
 
@@ -600,7 +600,7 @@ than the previous request.</p>
 </table>
 
 ### KeyManager_GetOrCreateKeySet_Response {#KeyManager_GetOrCreateKeySet_Response}
-*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#230)*
+*Defined in [fuchsia.identity.keyskey_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.keys/key_manager.fidl;l=230)*
 
 
 
@@ -609,7 +609,7 @@ than the previous request.</p>
 </table>
 
 ### KeyManager_WatchKeySingleton_Response {#KeyManager_WatchKeySingleton_Response}
-*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#202)*
+*Defined in [fuchsia.identity.keyskey_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.keys/key_manager.fidl;l=202)*
 
 
 
@@ -639,7 +639,7 @@ than the previous request.</p>
 </table>
 
 ### KeyManager_WatchOrCreateKeySingleton_Response {#KeyManager_WatchOrCreateKeySingleton_Response}
-*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#184)*
+*Defined in [fuchsia.identity.keyskey_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.keys/key_manager.fidl;l=184)*
 
 
 
@@ -669,7 +669,7 @@ than the previous request.</p>
 </table>
 
 ### KeySet_AddKey_Response {#KeySet_AddKey_Response}
-*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#438)*
+*Defined in [fuchsia.identity.keyskey_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.keys/key_manager.fidl;l=438)*
 
 
 
@@ -678,7 +678,7 @@ than the previous request.</p>
 </table>
 
 ### KeySet_DeleteKey_Response {#KeySet_DeleteKey_Response}
-*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#429)*
+*Defined in [fuchsia.identity.keyskey_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.keys/key_manager.fidl;l=429)*
 
 
 
@@ -687,7 +687,7 @@ than the previous request.</p>
 </table>
 
 ### KeySet_MarkId_Response {#KeySet_MarkId_Response}
-*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#450)*
+*Defined in [fuchsia.identity.keyskey_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.keys/key_manager.fidl;l=450)*
 
 
 
@@ -696,7 +696,7 @@ than the previous request.</p>
 </table>
 
 ### KeySet_WatchAllIds_Response {#KeySet_WatchAllIds_Response}
-*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#405)*
+*Defined in [fuchsia.identity.keyskey_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.keys/key_manager.fidl;l=405)*
 
 
 
@@ -712,7 +712,7 @@ than the previous request.</p>
 </table>
 
 ### KeySet_WatchKey_Response {#KeySet_WatchKey_Response}
-*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#420)*
+*Defined in [fuchsia.identity.keyskey_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.keys/key_manager.fidl;l=420)*
 
 
 
@@ -735,7 +735,7 @@ than the previous request.</p>
 </table>
 
 ### KeySet_WatchMaxCommittedMarkedId_Response {#KeySet_WatchMaxCommittedMarkedId_Response}
-*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#461)*
+*Defined in [fuchsia.identity.keyskey_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.keys/key_manager.fidl;l=461)*
 
 
 
@@ -751,7 +751,7 @@ than the previous request.</p>
 </table>
 
 ### KeySet_WatchMaxPendingMarkedId_Response {#KeySet_WatchMaxPendingMarkedId_Response}
-*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#471)*
+*Defined in [fuchsia.identity.keyskey_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.keys/key_manager.fidl;l=471)*
 
 
 
@@ -767,7 +767,7 @@ than the previous request.</p>
 </table>
 
 ### KeySet_WatchSynchronizedIds_Response {#KeySet_WatchSynchronizedIds_Response}
-*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#390)*
+*Defined in [fuchsia.identity.keyskey_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.keys/key_manager.fidl;l=390)*
 
 
 
@@ -789,7 +789,7 @@ than the previous request.</p>
 ### Error {#Error}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#30)*
+*Defined in [fuchsia.identity.keyskey_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.keys/key_manager.fidl;l=30)*
 
 <p>Specifies the reason that a <code>fuchsia.identity.keys</code> method failed.</p>
 
@@ -843,7 +843,7 @@ frozen state.</p>
 ### SynchronizationState {#SynchronizationState}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#124)*
+*Defined in [fuchsia.identity.keyskey_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.keys/key_manager.fidl;l=124)*
 
 <p>Summarizes the sychronization between the device's local state and the
 master definition for some item (such as a <code>KeySingleton</code> or <code>KeySet</code>) in an
@@ -964,7 +964,7 @@ state if committing the deletion fails.</p>
 ### KeySetProperties {#KeySetProperties}
 
 
-*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#302)*
+*Defined in [fuchsia.identity.keyskey_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.keys/key_manager.fidl;l=302)*
 
 <p>Specifies the properties of a <code>KeySet</code>. These properties are provided when
 the <code>KeySet</code> is created and do not change during its lifetime.</p>
@@ -1047,7 +1047,7 @@ with access to the identity is remotely revoked.
 ### KeySingletonProperties {#KeySingletonProperties}
 
 
-*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#277)*
+*Defined in [fuchsia.identity.keyskey_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.keys/key_manager.fidl;l=277)*
 
 <p>Specifies the properties of a <code>KeySingleton</code>. These properties are provided
 when the <code>KeySingleton</code> is created and do not change during its lifetime.</p>
@@ -1102,7 +1102,7 @@ must be between one and MAX_KEY_LEN inclusive.</p>
 ## **UNIONS**
 
 ### Key {#Key}
-*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#269)*
+*Defined in [fuchsia.identity.keyskey_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.keys/key_manager.fidl;l=269)*
 
 <p>Defines the key material in a <code>KeySingleton</code> or each member of a <code>KeySet</code>.</p>
 <p>Note: Currently all keys are defined as fixed length arrays of random data
@@ -1121,7 +1121,7 @@ in a future version of the API.</p>
         </tr></table>
 
 ### KeyManager_DeleteKeySet_Result {#KeyManager_DeleteKeySet_Result}
-*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#261)*
+*Defined in [fuchsia.identity.keyskey_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.keys/key_manager.fidl;l=261)*
 
 
 <table>
@@ -1140,7 +1140,7 @@ in a future version of the API.</p>
         </tr></table>
 
 ### KeyManager_DeleteKeySingleton_Result {#KeyManager_DeleteKeySingleton_Result}
-*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#213)*
+*Defined in [fuchsia.identity.keyskey_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.keys/key_manager.fidl;l=213)*
 
 
 <table>
@@ -1159,7 +1159,7 @@ in a future version of the API.</p>
         </tr></table>
 
 ### KeyManager_FreezeKeySet_Result {#KeyManager_FreezeKeySet_Result}
-*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#250)*
+*Defined in [fuchsia.identity.keyskey_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.keys/key_manager.fidl;l=250)*
 
 
 <table>
@@ -1178,7 +1178,7 @@ in a future version of the API.</p>
         </tr></table>
 
 ### KeyManager_GetKeySet_Result {#KeyManager_GetKeySet_Result}
-*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#239)*
+*Defined in [fuchsia.identity.keyskey_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.keys/key_manager.fidl;l=239)*
 
 
 <table>
@@ -1197,7 +1197,7 @@ in a future version of the API.</p>
         </tr></table>
 
 ### KeyManager_GetOrCreateKeySet_Result {#KeyManager_GetOrCreateKeySet_Result}
-*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#230)*
+*Defined in [fuchsia.identity.keyskey_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.keys/key_manager.fidl;l=230)*
 
 
 <table>
@@ -1216,7 +1216,7 @@ in a future version of the API.</p>
         </tr></table>
 
 ### KeyManager_WatchKeySingleton_Result {#KeyManager_WatchKeySingleton_Result}
-*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#202)*
+*Defined in [fuchsia.identity.keyskey_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.keys/key_manager.fidl;l=202)*
 
 
 <table>
@@ -1235,7 +1235,7 @@ in a future version of the API.</p>
         </tr></table>
 
 ### KeyManager_WatchOrCreateKeySingleton_Result {#KeyManager_WatchOrCreateKeySingleton_Result}
-*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#184)*
+*Defined in [fuchsia.identity.keyskey_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.keys/key_manager.fidl;l=184)*
 
 
 <table>
@@ -1254,7 +1254,7 @@ in a future version of the API.</p>
         </tr></table>
 
 ### KeySet_AddKey_Result {#KeySet_AddKey_Result}
-*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#438)*
+*Defined in [fuchsia.identity.keyskey_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.keys/key_manager.fidl;l=438)*
 
 
 <table>
@@ -1273,7 +1273,7 @@ in a future version of the API.</p>
         </tr></table>
 
 ### KeySet_DeleteKey_Result {#KeySet_DeleteKey_Result}
-*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#429)*
+*Defined in [fuchsia.identity.keyskey_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.keys/key_manager.fidl;l=429)*
 
 
 <table>
@@ -1292,7 +1292,7 @@ in a future version of the API.</p>
         </tr></table>
 
 ### KeySet_MarkId_Result {#KeySet_MarkId_Result}
-*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#450)*
+*Defined in [fuchsia.identity.keyskey_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.keys/key_manager.fidl;l=450)*
 
 
 <table>
@@ -1311,7 +1311,7 @@ in a future version of the API.</p>
         </tr></table>
 
 ### KeySet_WatchAllIds_Result {#KeySet_WatchAllIds_Result}
-*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#405)*
+*Defined in [fuchsia.identity.keyskey_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.keys/key_manager.fidl;l=405)*
 
 
 <table>
@@ -1330,7 +1330,7 @@ in a future version of the API.</p>
         </tr></table>
 
 ### KeySet_WatchKey_Result {#KeySet_WatchKey_Result}
-*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#420)*
+*Defined in [fuchsia.identity.keyskey_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.keys/key_manager.fidl;l=420)*
 
 
 <table>
@@ -1349,7 +1349,7 @@ in a future version of the API.</p>
         </tr></table>
 
 ### KeySet_WatchMaxCommittedMarkedId_Result {#KeySet_WatchMaxCommittedMarkedId_Result}
-*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#461)*
+*Defined in [fuchsia.identity.keyskey_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.keys/key_manager.fidl;l=461)*
 
 
 <table>
@@ -1368,7 +1368,7 @@ in a future version of the API.</p>
         </tr></table>
 
 ### KeySet_WatchMaxPendingMarkedId_Result {#KeySet_WatchMaxPendingMarkedId_Result}
-*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#471)*
+*Defined in [fuchsia.identity.keyskey_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.keys/key_manager.fidl;l=471)*
 
 
 <table>
@@ -1387,7 +1387,7 @@ in a future version of the API.</p>
         </tr></table>
 
 ### KeySet_WatchSynchronizedIds_Result {#KeySet_WatchSynchronizedIds_Result}
-*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#390)*
+*Defined in [fuchsia.identity.keyskey_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.keys/key_manager.fidl;l=390)*
 
 
 <table>
@@ -1413,7 +1413,7 @@ in a future version of the API.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_KEYSET_SIZE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#25">MAX_KEYSET_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.keys/key_manager.fidl;l=25">MAX_KEYSET_SIZE</a></td>
             <td>
                     <code>64</code>
                 </td>
@@ -1422,7 +1422,7 @@ in a future version of the API.</p>
 </td>
         </tr>
     <tr id="MAX_KEY_LEN">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#22">MAX_KEY_LEN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.keys/key_manager.fidl;l=22">MAX_KEY_LEN</a></td>
             <td>
                     <code>64</code>
                 </td>
@@ -1431,7 +1431,7 @@ in a future version of the API.</p>
 </td>
         </tr>
     <tr id="MAX_METADATA_LEN">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#20">MAX_METADATA_LEN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.keys/key_manager.fidl;l=20">MAX_METADATA_LEN</a></td>
             <td>
                     <code>128</code>
                 </td>
@@ -1440,7 +1440,7 @@ in a future version of the API.</p>
 </td>
         </tr>
     <tr id="MAX_NAME_LEN">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#18">MAX_NAME_LEN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.keys/key_manager.fidl;l=18">MAX_NAME_LEN</a></td>
             <td>
                     <code>128</code>
                 </td>
@@ -1449,7 +1449,7 @@ in a future version of the API.</p>
 </td>
         </tr>
     <tr id="TWICE_MAX_KEYSET_SIZE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#27">TWICE_MAX_KEYSET_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.keys/key_manager.fidl;l=27">TWICE_MAX_KEYSET_SIZE</a></td>
             <td>
                     <code>128</code>
                 </td>
@@ -1466,7 +1466,7 @@ in a future version of the API.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="KeyId">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#15">KeyId</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.keys/key_manager.fidl;l=15">KeyId</a></td>
             <td>
                 <code>uint32</code></td>
             <td></td>

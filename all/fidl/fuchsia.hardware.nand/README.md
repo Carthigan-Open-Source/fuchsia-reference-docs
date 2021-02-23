@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## RamNand {#RamNand}
-*Defined in [fuchsia.hardware.nand/ram-nand.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.nand/ram-nand.fidl#77)*
+*Defined in [fuchsia.hardware.nandram-nand.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.nand/ram-nand.fidl;l=77)*
 
 
 ### Unlink {#fuchsia.hardware.nand/RamNand.Unlink}
@@ -30,7 +30,7 @@
         </tr></table>
 
 ## RamNandCtl {#RamNandCtl}
-*Defined in [fuchsia.hardware.nand/ram-nand.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.nand/ram-nand.fidl#70)*
+*Defined in [fuchsia.hardware.nandram-nand.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.nand/ram-nand.fidl;l=70)*
 
 
 ### CreateDevice {#fuchsia.hardware.nand/RamNandCtl.CreateDevice}
@@ -69,7 +69,7 @@ topological name, just the last component).</p>
 ## **STRUCTS**
 
 ### Info {#Info}
-*Defined in [fuchsia.hardware.nand/nand.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.nand/nand.fidl#19)*
+*Defined in [fuchsia.hardware.nandnand.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.nand/nand.fidl;l=19)*
 
 
 
@@ -127,7 +127,7 @@ topological name, just the last component).</p>
 </table>
 
 ### Partition {#Partition}
-*Defined in [fuchsia.hardware.nand/ram-nand.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.nand/ram-nand.fidl#13)*
+*Defined in [fuchsia.hardware.nandram-nand.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.nand/ram-nand.fidl;l=13)*
 
 
 
@@ -205,7 +205,7 @@ topological name, just the last component).</p>
 </table>
 
 ### PartitionMap {#PartitionMap}
-*Defined in [fuchsia.hardware.nand/ram-nand.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.nand/ram-nand.fidl#39)*
+*Defined in [fuchsia.hardware.nandram-nand.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.nand/ram-nand.fidl;l=39)*
 
 
 
@@ -236,7 +236,7 @@ topological name, just the last component).</p>
 </table>
 
 ### RamNandInfo {#RamNandInfo}
-*Defined in [fuchsia.hardware.nand/ram-nand.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.nand/ram-nand.fidl#49)*
+*Defined in [fuchsia.hardware.nandram-nand.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.nand/ram-nand.fidl;l=49)*
 
 <p>Defines how a newly created ram-nand volume should operate.</p>
 
@@ -296,7 +296,7 @@ it will be extracted from this map.</p>
 ### Class {#Class}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.nand/nand.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.nand/nand.fidl#10)*
+*Defined in [fuchsia.hardware.nandnand.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.nand/nand.fidl;l=10)*
 
 
 
@@ -335,7 +335,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="GUID_LEN">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.nand/nand.fidl#8">GUID_LEN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.nand/nand.fidl;l=8">GUID_LEN</a></td>
             <td>
                     <code>16</code>
                 </td>
@@ -343,7 +343,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
     <tr id="MAX_PARTITIONS">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.nand/ram-nand.fidl#9">MAX_PARTITIONS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.nand/ram-nand.fidl;l=9">MAX_PARTITIONS</a></td>
             <td>
                     <code>10</code>
                 </td>
@@ -351,7 +351,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
     <tr id="NAME_LEN">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.nand/ram-nand.fidl#10">NAME_LEN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.nand/ram-nand.fidl;l=10">NAME_LEN</a></td>
             <td>
                     <code>32</code>
                 </td>

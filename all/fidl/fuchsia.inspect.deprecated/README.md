@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Inspect {#Inspect}
-*Defined in [fuchsia.inspect.deprecated/inspect.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.inspect.deprecated/inspect.fidl#44)*
+*Defined in [fuchsia.inspect.deprecatedinspect.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.inspect.deprecated/inspect.fidl;l=44)*
 
 
 ### ListChildren {#fuchsia.inspect.deprecated/Inspect.ListChildren}
@@ -81,7 +81,7 @@
 ## **STRUCTS**
 
 ### Metric {#Metric}
-*Defined in [fuchsia.inspect.deprecated/inspect.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.inspect.deprecated/inspect.fidl#29)*
+*Defined in [fuchsia.inspect.deprecatedinspect.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.inspect.deprecated/inspect.fidl;l=29)*
 
 
 
@@ -104,7 +104,7 @@
 </table>
 
 ### Object {#Object}
-*Defined in [fuchsia.inspect.deprecated/inspect.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.inspect.deprecated/inspect.fidl#35)*
+*Defined in [fuchsia.inspect.deprecatedinspect.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.inspect.deprecated/inspect.fidl;l=35)*
 
 
 
@@ -134,7 +134,7 @@
 </table>
 
 ### Property {#Property}
-*Defined in [fuchsia.inspect.deprecated/inspect.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.inspect.deprecated/inspect.fidl#16)*
+*Defined in [fuchsia.inspect.deprecatedinspect.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.inspect.deprecated/inspect.fidl;l=16)*
 
 
 
@@ -165,7 +165,7 @@
 ## **UNIONS**
 
 ### MetricValue {#MetricValue}
-*Defined in [fuchsia.inspect.deprecated/inspect.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.inspect.deprecated/inspect.fidl#22)*
+*Defined in [fuchsia.inspect.deprecatedinspect.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.inspect.deprecated/inspect.fidl;l=22)*
 
 
 <table>
@@ -190,7 +190,7 @@
         </tr></table>
 
 ### PropertyValue {#PropertyValue}
-*Defined in [fuchsia.inspect.deprecated/inspect.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.inspect.deprecated/inspect.fidl#10)*
+*Defined in [fuchsia.inspect.deprecatedinspect.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.inspect.deprecated/inspect.fidl;l=10)*
 
 
 <table>

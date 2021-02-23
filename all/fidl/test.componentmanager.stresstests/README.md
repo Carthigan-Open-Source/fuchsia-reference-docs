@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## ChildRealm {#ChildRealm}
-*Defined in [test.componentmanager.stresstests/stress.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/stress_tests/stress.test.fidl#9)*
+*Defined in [test.componentmanager.stresstestsstress.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/sys/component_manager/stress_tests/stress.test.fidl;l=9)*
 
 <p>The way for parent to conrtol lifecycle of its child in a stress test.</p>
 

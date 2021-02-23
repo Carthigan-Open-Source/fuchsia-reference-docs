@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## BtiDevice {#BtiDevice}
-*Defined in [fuchsia.hardware.btitest/bti.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/bus/drivers/platform/test/bti.test.fidl#7)*
+*Defined in [fuchsia.hardware.btitestbti.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/bus/drivers/platform/test/bti.test.fidl;l=7)*
 
 
 ### Crash {#fuchsia.hardware.btitest/BtiDevice.Crash}

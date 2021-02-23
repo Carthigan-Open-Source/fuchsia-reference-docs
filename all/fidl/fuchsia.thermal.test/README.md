@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## TemperatureLogger {#TemperatureLogger}
-*Defined in [fuchsia.thermal.test/temperaturelogger.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/power/temperature-logger/fuchsia.thermal.test/temperaturelogger.test.fidl#17)*
+*Defined in [fuchsia.thermal.testtemperaturelogger.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/power/temperature-logger/fuchsia.thermal.test/temperaturelogger.test.fidl;l=17)*
 
 <p>A protocol for managing on-demand temperature logging.</p>
 
@@ -103,7 +103,7 @@ failed.</li>
 ## **STRUCTS**
 
 ### TemperatureLogger_StartLoggingForever_Response {#TemperatureLogger_StartLoggingForever_Response}
-*Defined in [fuchsia.thermal.test/temperaturelogger.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/power/temperature-logger/fuchsia.thermal.test/temperaturelogger.test.fidl#44)*
+*Defined in [fuchsia.thermal.testtemperaturelogger.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/power/temperature-logger/fuchsia.thermal.test/temperaturelogger.test.fidl;l=44)*
 
 
 
@@ -112,7 +112,7 @@ failed.</li>
 </table>
 
 ### TemperatureLogger_StartLogging_Response {#TemperatureLogger_StartLogging_Response}
-*Defined in [fuchsia.thermal.test/temperaturelogger.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/power/temperature-logger/fuchsia.thermal.test/temperaturelogger.test.fidl#32)*
+*Defined in [fuchsia.thermal.testtemperaturelogger.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/power/temperature-logger/fuchsia.thermal.test/temperaturelogger.test.fidl;l=32)*
 
 
 
@@ -127,7 +127,7 @@ failed.</li>
 ### TemperatureLoggerError {#TemperatureLoggerError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.thermal.test/temperaturelogger.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/power/temperature-logger/fuchsia.thermal.test/temperaturelogger.test.fidl#8)*
+*Defined in [fuchsia.thermal.testtemperaturelogger.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/power/temperature-logger/fuchsia.thermal.test/temperaturelogger.test.fidl;l=8)*
 
 <p>Errors associated with TemperatureLogger methods.</p>
 
@@ -152,7 +152,7 @@ Type: <code>uint32</code>
 ## **UNIONS**
 
 ### TemperatureLogger_StartLoggingForever_Result {#TemperatureLogger_StartLoggingForever_Result}
-*Defined in [fuchsia.thermal.test/temperaturelogger.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/power/temperature-logger/fuchsia.thermal.test/temperaturelogger.test.fidl#44)*
+*Defined in [fuchsia.thermal.testtemperaturelogger.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/power/temperature-logger/fuchsia.thermal.test/temperaturelogger.test.fidl;l=44)*
 
 
 <table>
@@ -171,7 +171,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### TemperatureLogger_StartLogging_Result {#TemperatureLogger_StartLogging_Result}
-*Defined in [fuchsia.thermal.test/temperaturelogger.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/power/temperature-logger/fuchsia.thermal.test/temperaturelogger.test.fidl#32)*
+*Defined in [fuchsia.thermal.testtemperaturelogger.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/power/temperature-logger/fuchsia.thermal.test/temperaturelogger.test.fidl;l=32)*
 
 
 <table>
