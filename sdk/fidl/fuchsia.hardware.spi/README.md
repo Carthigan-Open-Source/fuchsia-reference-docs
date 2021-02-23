@@ -11,16 +11,21 @@
 
 ### Exchange {#fuchsia.hardware.spi/Device.Exchange}
 
-<p>Full-duplex SPI transaction. Received data will exactly equal the length of the transmit
-buffer.</p>
+<p>Simultaneously transmits and receives data. The size fields of tx_buffer and rx_buffer must
+be the same.</p>
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>txdata</code></td>
+            <td><code>tx_buffer</code></td>
             <td>
-                <code>vector&lt;uint8&gt;[8196]</code>
+                <code><a class='link' href='../fuchsia.hardware.sharedmemory/'>fuchsia.hardware.sharedmemory</a>/<a class='link' href='../fuchsia.hardware.sharedmemory/#SharedVmoBuffer'>SharedVmoBuffer</a></code>
+            </td>
+        </tr><tr>
+            <td><code>rx_buffer</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.hardware.sharedmemory/'>fuchsia.hardware.sharedmemory</a>/<a class='link' href='../fuchsia.hardware.sharedmemory/#SharedVmoBuffer'>SharedVmoBuffer</a></code>
             </td>
         </tr></table>
 
@@ -29,14 +34,9 @@ buffer.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>status</code></td>
+            <td><code>result</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr><tr>
-            <td><code>rxdata</code></td>
-            <td>
-                <code>vector&lt;uint8&gt;[8196]</code>
+                <code><a class='link' href='../fuchsia.hardware.sharedmemory/'>fuchsia.hardware.sharedmemory</a>/<a class='link' href='../fuchsia.hardware.sharedmemory/#SharedVmoIo_Exchange_Result'>SharedVmoIo_Exchange_Result</a></code>
             </td>
         </tr></table>
 
@@ -71,6 +71,8 @@ buffer.</p>
 
 ### ExchangeVector {#fuchsia.hardware.spi/Device.ExchangeVector}
 
+<p>Full-duplex SPI transaction. Received data will exactly equal the length of the transmit
+buffer.</p>
 
 #### Request
 <table>
@@ -98,61 +100,17 @@ buffer.</p>
             </td>
         </tr></table>
 
-### ExchangeVmo {#fuchsia.hardware.spi/Device.ExchangeVmo}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>tx_vmo_id</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-        </tr><tr>
-            <td><code>tx_offset</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr><tr>
-            <td><code>rx_vmo_id</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-        </tr><tr>
-            <td><code>rx_offset</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr><tr>
-            <td><code>size</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr></table>
-
 ### Receive {#fuchsia.hardware.spi/Device.Receive}
 
-<p>Half-duplex receive data from a SPI device; always reads the full size requested.</p>
+<p>Receives data from the device into buffer.</p>
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>size</code></td>
+            <td><code>buffer</code></td>
             <td>
-                <code>uint32</code>
+                <code><a class='link' href='../fuchsia.hardware.sharedmemory/'>fuchsia.hardware.sharedmemory</a>/<a class='link' href='../fuchsia.hardware.sharedmemory/#SharedVmoBuffer'>SharedVmoBuffer</a></code>
             </td>
         </tr></table>
 
@@ -161,14 +119,9 @@ buffer.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>status</code></td>
+            <td><code>result</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr><tr>
-            <td><code>data</code></td>
-            <td>
-                <code>vector&lt;uint8&gt;[8196]</code>
+                <code><a class='link' href='../fuchsia.hardware.sharedmemory/'>fuchsia.hardware.sharedmemory</a>/<a class='link' href='../fuchsia.hardware.sharedmemory/#SharedVmoIo_Receive_Result'>SharedVmoIo_Receive_Result</a></code>
             </td>
         </tr></table>
 
@@ -198,6 +151,7 @@ buffer.</p>
 
 ### ReceiveVector {#fuchsia.hardware.spi/Device.ReceiveVector}
 
+<p>Half-duplex receive data from a SPI device; always reads the full size requested.</p>
 
 #### Request
 <table>
@@ -225,42 +179,14 @@ buffer.</p>
             </td>
         </tr></table>
 
-### ReceiveVmo {#fuchsia.hardware.spi/Device.ReceiveVmo}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>vmo_id</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-        </tr><tr>
-            <td><code>offset</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr><tr>
-            <td><code>size</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr></table>
-
 ### RegisterVmo {#fuchsia.hardware.spi/Device.RegisterVmo}
 
+<p>Registers a VMO and transfers ownership to the driver.
+vmo_id: The ID chosen by the client that will be used in operations on this VMO.
+vmo: The handle, offset, and size of this VMO. IO operations on this VMO will be relative to
+the offset and size specified here.
+rights: A bit field of SharedVmoRight values indicating how this VMO may be used. Callers
+should assume that the driver will map and/or pin the VMO using these rights.</p>
 
 #### Request
 <table>
@@ -273,17 +199,12 @@ buffer.</p>
         </tr><tr>
             <td><code>vmo</code></td>
             <td>
-                <code>handle&lt;vmo&gt;</code>
+                <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Range'>Range</a></code>
             </td>
         </tr><tr>
-            <td><code>offset</code></td>
+            <td><code>rights</code></td>
             <td>
-                <code>uint64</code>
-            </td>
-        </tr><tr>
-            <td><code>size</code></td>
-            <td>
-                <code>uint64</code>
+                <code><a class='link' href='../fuchsia.hardware.sharedmemory/'>fuchsia.hardware.sharedmemory</a>/<a class='link' href='../fuchsia.hardware.sharedmemory/#SharedVmoRight'>SharedVmoRight</a></code>
             </td>
         </tr></table>
 
@@ -292,9 +213,9 @@ buffer.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>status</code></td>
+            <td><code>result</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code><a class='link' href='../fuchsia.hardware.sharedmemory/'>fuchsia.hardware.sharedmemory</a>/<a class='link' href='../fuchsia.hardware.sharedmemory/#SharedVmoRegister_RegisterVmo_Result'>SharedVmoRegister_RegisterVmo_Result</a></code>
             </td>
         </tr></table>
 
@@ -335,15 +256,15 @@ buffer.</p>
 
 ### Transmit {#fuchsia.hardware.spi/Device.Transmit}
 
-<p>Half-duplex transmit data to a SPI device; always transmits the entire buffer on success.</p>
+<p>Sends the data in buffer to the device.</p>
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>data</code></td>
+            <td><code>buffer</code></td>
             <td>
-                <code>vector&lt;uint8&gt;[8196]</code>
+                <code><a class='link' href='../fuchsia.hardware.sharedmemory/'>fuchsia.hardware.sharedmemory</a>/<a class='link' href='../fuchsia.hardware.sharedmemory/#SharedVmoBuffer'>SharedVmoBuffer</a></code>
             </td>
         </tr></table>
 
@@ -352,9 +273,9 @@ buffer.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>status</code></td>
+            <td><code>result</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code><a class='link' href='../fuchsia.hardware.sharedmemory/'>fuchsia.hardware.sharedmemory</a>/<a class='link' href='../fuchsia.hardware.sharedmemory/#SharedVmoIo_Transmit_Result'>SharedVmoIo_Transmit_Result</a></code>
             </td>
         </tr></table>
 
@@ -384,7 +305,7 @@ buffer.</p>
 
 ### TransmitVector {#fuchsia.hardware.spi/Device.TransmitVector}
 
-<p>New names for the above methods.</p>
+<p>Half-duplex transmit data to a SPI device; always transmits the entire buffer on success.</p>
 
 #### Request
 <table>
@@ -407,43 +328,9 @@ buffer.</p>
             </td>
         </tr></table>
 
-### TransmitVmo {#fuchsia.hardware.spi/Device.TransmitVmo}
-
-<p>See Transmit(), Receive(), and Exchange() above.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>vmo_id</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-        </tr><tr>
-            <td><code>offset</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr><tr>
-            <td><code>size</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr></table>
-
 ### UnregisterVmo {#fuchsia.hardware.spi/Device.UnregisterVmo}
 
+<p>Unmaps and/or unpins the VMO and returns the handle to the caller.</p>
 
 #### Request
 <table>
@@ -460,14 +347,9 @@ buffer.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>status</code></td>
+            <td><code>result</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr><tr>
-            <td><code>vmo</code></td>
-            <td>
-                <code>handle&lt;vmo&gt;</code>
+                <code><a class='link' href='../fuchsia.hardware.sharedmemory/'>fuchsia.hardware.sharedmemory</a>/<a class='link' href='../fuchsia.hardware.sharedmemory/#SharedVmoRegister_UnregisterVmo_Result'>SharedVmoRegister_UnregisterVmo_Result</a></code>
             </td>
         </tr></table>
 
@@ -500,7 +382,7 @@ buffer.</p>
 ## **STRUCTS**
 
 ### Device_ExchangeNew_Response {#Device_ExchangeNew_Response}
-*Defined in [fuchsia.hardware.spi/spi.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.spi/spi.fidl#49)*
+*Defined in [fuchsia.hardware.spi/spi.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.spi/spi.fidl#34)*
 
 
 
@@ -509,7 +391,7 @@ buffer.</p>
 </table>
 
 ### Device_ReceiveNew_Response {#Device_ReceiveNew_Response}
-*Defined in [fuchsia.hardware.spi/spi.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.spi/spi.fidl#47)*
+*Defined in [fuchsia.hardware.spi/spi.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.spi/spi.fidl#32)*
 
 
 
@@ -518,7 +400,7 @@ buffer.</p>
 </table>
 
 ### Device_RegisterVmoNew_Response {#Device_RegisterVmoNew_Response}
-*Defined in [fuchsia.hardware.spi/spi.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.spi/spi.fidl#43)*
+*Defined in [fuchsia.hardware.spi/spi.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.spi/spi.fidl#28)*
 
 
 
@@ -527,7 +409,7 @@ buffer.</p>
 </table>
 
 ### Device_TransmitNew_Response {#Device_TransmitNew_Response}
-*Defined in [fuchsia.hardware.spi/spi.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.spi/spi.fidl#46)*
+*Defined in [fuchsia.hardware.spi/spi.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.spi/spi.fidl#31)*
 
 
 
@@ -536,7 +418,7 @@ buffer.</p>
 </table>
 
 ### Device_UnregisterVmoNew_Response {#Device_UnregisterVmoNew_Response}
-*Defined in [fuchsia.hardware.spi/spi.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.spi/spi.fidl#44)*
+*Defined in [fuchsia.hardware.spi/spi.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.spi/spi.fidl#29)*
 
 
 
@@ -560,7 +442,7 @@ buffer.</p>
 ## **UNIONS**
 
 ### Device_ExchangeNew_Result {#Device_ExchangeNew_Result}
-*Defined in [fuchsia.hardware.spi/spi.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.spi/spi.fidl#49)*
+*Defined in [fuchsia.hardware.spi/spi.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.spi/spi.fidl#34)*
 
 
 <table>
@@ -579,7 +461,7 @@ buffer.</p>
         </tr></table>
 
 ### Device_ReceiveNew_Result {#Device_ReceiveNew_Result}
-*Defined in [fuchsia.hardware.spi/spi.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.spi/spi.fidl#47)*
+*Defined in [fuchsia.hardware.spi/spi.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.spi/spi.fidl#32)*
 
 
 <table>
@@ -598,7 +480,7 @@ buffer.</p>
         </tr></table>
 
 ### Device_RegisterVmoNew_Result {#Device_RegisterVmoNew_Result}
-*Defined in [fuchsia.hardware.spi/spi.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.spi/spi.fidl#43)*
+*Defined in [fuchsia.hardware.spi/spi.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.spi/spi.fidl#28)*
 
 
 <table>
@@ -617,7 +499,7 @@ buffer.</p>
         </tr></table>
 
 ### Device_TransmitNew_Result {#Device_TransmitNew_Result}
-*Defined in [fuchsia.hardware.spi/spi.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.spi/spi.fidl#46)*
+*Defined in [fuchsia.hardware.spi/spi.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.spi/spi.fidl#31)*
 
 
 <table>
@@ -636,7 +518,7 @@ buffer.</p>
         </tr></table>
 
 ### Device_UnregisterVmoNew_Result {#Device_UnregisterVmoNew_Result}
-*Defined in [fuchsia.hardware.spi/spi.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.spi/spi.fidl#44)*
+*Defined in [fuchsia.hardware.spi/spi.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.spi/spi.fidl#29)*
 
 
 <table>
