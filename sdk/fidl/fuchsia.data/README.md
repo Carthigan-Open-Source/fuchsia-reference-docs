@@ -8,7 +8,7 @@
 ## **STRUCTS**
 
 ### DictionaryEntry {#DictionaryEntry}
-*Defined in [fuchsia.data/data.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.data/data.fidl#23)*
+*Defined in [fuchsia.datadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.data/data.fidl;l=23)*
 
 <p>A key/value pair in a <code>Dictionary</code>.</p>
 
@@ -40,7 +40,7 @@
 ### Dictionary {#Dictionary}
 
 
-*Defined in [fuchsia.data/data.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.data/data.fidl#15)*
+*Defined in [fuchsia.datadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.data/data.fidl;l=15)*
 
 <p>A dictionary is a sequence of key/value pairs.
 Keys must be unique and sorted in lexicographically increasing order.</p>
@@ -62,7 +62,7 @@ Keys must be unique and sorted in lexicographically increasing order.</p>
 ## **UNIONS**
 
 ### DictionaryValue {#DictionaryValue}
-*Defined in [fuchsia.data/data.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.data/data.fidl#32)*
+*Defined in [fuchsia.datadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.data/data.fidl;l=32)*
 
 <p>A dictionary's value is a string, or a list of strings.</p>
 
@@ -89,7 +89,7 @@ Keys must be unique and sorted in lexicographically increasing order.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_KEY_LENGTH">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.data/data.fidl#10">MAX_KEY_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.data/data.fidl;l=10">MAX_KEY_LENGTH</a></td>
             <td>
                     <code>1024</code>
                 </td>
@@ -97,7 +97,7 @@ Keys must be unique and sorted in lexicographically increasing order.</p>
             <td></td>
         </tr>
     <tr id="MAX_NUM_ENTRIES">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.data/data.fidl#9">MAX_NUM_ENTRIES</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.data/data.fidl;l=9">MAX_NUM_ENTRIES</a></td>
             <td>
                     <code>1024</code>
                 </td>
@@ -105,7 +105,7 @@ Keys must be unique and sorted in lexicographically increasing order.</p>
             <td></td>
         </tr>
     <tr id="MAX_NUM_VALUE_ITEMS">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.data/data.fidl#8">MAX_NUM_VALUE_ITEMS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.data/data.fidl;l=8">MAX_NUM_VALUE_ITEMS</a></td>
             <td>
                     <code>1024</code>
                 </td>
@@ -113,7 +113,7 @@ Keys must be unique and sorted in lexicographically increasing order.</p>
             <td></td>
         </tr>
     <tr id="MAX_VALUE_LENGTH">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.data/data.fidl#11">MAX_VALUE_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.data/data.fidl;l=11">MAX_VALUE_LENGTH</a></td>
             <td>
                     <code>1024</code>
                 </td>

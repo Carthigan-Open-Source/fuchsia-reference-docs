@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Loader {#Loader}
-*Defined in [fuchsia.ldsvc/ldsvc.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ldsvc/ldsvc.fidl#18)*
+*Defined in [fuchsia.ldsvcldsvc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ldsvc/ldsvc.fidl;l=18)*
 
 <p>See ///docs/zircon/program_loading.md for a more complete
 description of this and related process bootstrapping protocols, and

@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## ChannelControl {#ChannelControl}
-*Defined in [fuchsia.update.channelcontrol/channelcontrol.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.update.channelcontrol/channelcontrol.fidl#11)*
+*Defined in [fuchsia.update.channelcontrolchannelcontrol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.update.channelcontrol/channelcontrol.fidl;l=11)*
 
 <p>Control the target update channel, this is the channel we will use on the next update check.</p>
 

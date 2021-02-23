@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Acpi {#Acpi}
-*Defined in [fuchsia.hardware.acpi/acpi.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.acpi/acpi.fidl#25)*
+*Defined in [fuchsia.hardware.acpiacpi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.acpi/acpi.fidl;l=25)*
 
 <p>Defines access to raw system ACPI data.</p>
 <p>This interface is intended only for low-level debugging tools.</p>
@@ -77,7 +77,7 @@ which instance of the named table to return. A value of |n| returns the
 ## **STRUCTS**
 
 ### Acpi_ListTableEntries_Response {#Acpi_ListTableEntries_Response}
-*Defined in [fuchsia.hardware.acpi/acpi.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.acpi/acpi.fidl#27)*
+*Defined in [fuchsia.hardware.acpiacpi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.acpi/acpi.fidl;l=27)*
 
 
 
@@ -93,7 +93,7 @@ which instance of the named table to return. A value of |n| returns the
 </table>
 
 ### Acpi_ReadNamedTable_Response {#Acpi_ReadNamedTable_Response}
-*Defined in [fuchsia.hardware.acpi/acpi.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.acpi/acpi.fidl#39)*
+*Defined in [fuchsia.hardware.acpiacpi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.acpi/acpi.fidl;l=39)*
 
 
 
@@ -109,7 +109,7 @@ which instance of the named table to return. A value of |n| returns the
 </table>
 
 ### TableInfo {#TableInfo}
-*Defined in [fuchsia.hardware.acpi/acpi.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.acpi/acpi.fidl#14)*
+*Defined in [fuchsia.hardware.acpiacpi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.acpi/acpi.fidl;l=14)*
 
 <p>Metadata about an ACPI table entry.</p>
 
@@ -143,7 +143,7 @@ which instance of the named table to return. A value of |n| returns the
 ## **UNIONS**
 
 ### Acpi_ListTableEntries_Result {#Acpi_ListTableEntries_Result}
-*Defined in [fuchsia.hardware.acpi/acpi.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.acpi/acpi.fidl#27)*
+*Defined in [fuchsia.hardware.acpiacpi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.acpi/acpi.fidl;l=27)*
 
 
 <table>
@@ -162,7 +162,7 @@ which instance of the named table to return. A value of |n| returns the
         </tr></table>
 
 ### Acpi_ReadNamedTable_Result {#Acpi_ReadNamedTable_Result}
-*Defined in [fuchsia.hardware.acpi/acpi.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.acpi/acpi.fidl#39)*
+*Defined in [fuchsia.hardware.acpiacpi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.acpi/acpi.fidl;l=39)*
 
 
 <table>
@@ -188,7 +188,7 @@ which instance of the named table to return. A value of |n| returns the
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_ACPI_TABLE_ENTRIES">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.acpi/acpi.fidl#8">MAX_ACPI_TABLE_ENTRIES</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.acpi/acpi.fidl;l=8">MAX_ACPI_TABLE_ENTRIES</a></td>
             <td>
                     <code>512</code>
                 </td>
@@ -204,7 +204,7 @@ which instance of the named table to return. A value of |n| returns the
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="AcpiTableSignature">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.acpi/acpi.fidl#11">AcpiTableSignature</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.acpi/acpi.fidl;l=11">AcpiTableSignature</a></td>
             <td>
                 <code>array</code>[<code>4</code>]</td>
             <td><p>An ACPI table name signature. This consists of four ASCII characters.</p>

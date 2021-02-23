@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Harness {#Harness}
-*Defined in [fuchsia.test.manager/test_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test.manager/test_manager.fidl#60)*
+*Defined in [fuchsia.test.managertest_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=60)*
 
 <p>Launches a test that implements the <code>fuchsia.test.Suite</code> protocol
 (either directly or via a runner adapter). The test must be a
@@ -55,7 +55,7 @@ call will suceed but call on suite protocol will fail with <code>PEER_CLOSED</co
         </tr></table>
 
 ## SuiteController {#SuiteController}
-*Defined in [fuchsia.test.manager/test_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test.manager/test_manager.fidl#46)*
+*Defined in [fuchsia.test.managertest_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=46)*
 
 <p>Controller for running suite. Suite would be destroyed when client end of this protocol is closed.</p>
 
@@ -75,7 +75,7 @@ call will suceed but call on suite protocol will fail with <code>PEER_CLOSED</co
 ## **STRUCTS**
 
 ### Harness_LaunchSuite_Response {#Harness_LaunchSuite_Response}
-*Defined in [fuchsia.test.manager/test_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test.manager/test_manager.fidl#62)*
+*Defined in [fuchsia.test.managertest_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=62)*
 
 
 
@@ -90,7 +90,7 @@ call will suceed but call on suite protocol will fail with <code>PEER_CLOSED</co
 ### LaunchError {#LaunchError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.test.manager/test_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test.manager/test_manager.fidl#27)*
+*Defined in [fuchsia.test.managertest_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=27)*
 
 <p>Error for <code>LaunchSuite</code> call.</p>
 
@@ -131,7 +131,7 @@ expose.</p>
 ### LaunchOptions {#LaunchOptions}
 
 
-*Defined in [fuchsia.test.manager/test_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test.manager/test_manager.fidl#21)*
+*Defined in [fuchsia.test.managertest_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=21)*
 
 <p>Options to run particular test suite.</p>
 
@@ -153,7 +153,7 @@ expose.</p>
 ## **UNIONS**
 
 ### Harness_LaunchSuite_Result {#Harness_LaunchSuite_Result}
-*Defined in [fuchsia.test.manager/test_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test.manager/test_manager.fidl#62)*
+*Defined in [fuchsia.test.managertest_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=62)*
 
 
 <table>
@@ -172,7 +172,7 @@ expose.</p>
         </tr></table>
 
 ### LogsIterator {#LogsIterator}
-*Defined in [fuchsia.test.manager/test_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test.manager/test_manager.fidl#13)*
+*Defined in [fuchsia.test.managertest_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=13)*
 
 <p>Holds the server end of an iterator over the isolated logs of a test.</p>
 

@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Emulator {#Emulator}
-*Defined in [fuchsia.hardware.bluetooth/emulator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.bluetooth/emulator.fidl#12)*
+*Defined in [fuchsia.hardware.bluetoothemulator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.bluetooth/emulator.fidl;l=12)*
 
 <p>Represents the bt-emulator device protocol. A bt-emulator device is used for configuring and
 publishing fake bt-hci devices.</p>
@@ -31,7 +31,7 @@ device.</p>
 
 
 ## Hci {#Hci}
-*Defined in [fuchsia.hardware.bluetooth/hci.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.bluetooth/hci.fidl#10)*
+*Defined in [fuchsia.hardware.bluetoothhci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.bluetooth/hci.fidl;l=10)*
 
 
 ### OpenAclDataChannel {#fuchsia.hardware.bluetooth/Hci.OpenAclDataChannel}
@@ -89,7 +89,7 @@ channel is already associated with a handle to another zircon channel.</p>
 
 
 ## Host {#Host}
-*Defined in [fuchsia.hardware.bluetooth/host.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.bluetooth/host.fidl#10)*
+*Defined in [fuchsia.hardware.bluetoothhost.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.bluetooth/host.fidl;l=10)*
 
 
 ### Open {#fuchsia.hardware.bluetooth/Host.Open}

@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Provider {#Provider}
-*Defined in [fuchsia.tee.manager/provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.tee.manager/provider.fidl#13)*
+*Defined in [fuchsia.tee.managerprovider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.tee.manager/provider.fidl;l=13)*
 
 <p>Provider provides service access and support to the TEE driver
 for things like persistent storage, since the TEE may make upward RPC-like

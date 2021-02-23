@@ -8,7 +8,7 @@ This API is not to be used within the Fuchsia tree.</p>
 ## **PROTOCOLS**
 
 ## ApiRegistry {#ApiRegistry}
-*Defined in [fuchsia.castsetup/server.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.castsetup/server.fidl#31)*
+*Defined in [fuchsia.castsetupserver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.castsetup/server.fidl;l=31)*
 
 <p>Registry that hosts APIs on behalf of clients.</p>
 
@@ -50,7 +50,7 @@ adhere to.</p>
 
 
 ## ApiRequestHandler {#ApiRequestHandler}
-*Defined in [fuchsia.castsetup/server.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.castsetup/server.fidl#17)*
+*Defined in [fuchsia.castsetupserver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.castsetup/server.fidl;l=17)*
 
 <p>Registered API that handles an incoming request.</p>
 
@@ -86,7 +86,7 @@ The response <code>data</code> must be JSON.</p>
         </tr></table>
 
 ## StateWatcher {#StateWatcher}
-*Defined in [fuchsia.castsetup/cast_setup.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.castsetup/cast_setup.fidl#9)*
+*Defined in [fuchsia.castsetupcast_setup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.castsetup/cast_setup.fidl;l=9)*
 
 <p>Interface that allows watching of changes to the cast setup state.</p>
 
@@ -122,7 +122,7 @@ change.</p>
 ### ApiMode {#ApiMode}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.castsetup/server.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.castsetup/server.fidl#24)*
+*Defined in [fuchsia.castsetupserver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.castsetup/server.fidl;l=24)*
 
 <p>API operation mode to specify during registration.</p>
 
@@ -141,7 +141,7 @@ Type: <code>uint32</code>
 ### SecurityState {#SecurityState}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.castsetup/server.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.castsetup/server.fidl#10)*
+*Defined in [fuchsia.castsetupserver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.castsetup/server.fidl;l=10)*
 
 <p>Specifies the required security for a client of the API.</p>
 
@@ -164,7 +164,7 @@ Type: <code>uint32</code>
 ### State {#State}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.castsetup/cast_setup.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.castsetup/cast_setup.fidl#16)*
+*Defined in [fuchsia.castsetupcast_setup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.castsetup/cast_setup.fidl;l=16)*
 
 <p>Enum of different possible setup states</p>
 

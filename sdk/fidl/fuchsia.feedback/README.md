@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## ComponentDataRegister {#ComponentDataRegister}
-*Defined in [fuchsia.feedback/data_register.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/data_register.fidl#19)*
+*Defined in [fuchsia.feedbackdata_register.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.feedback/data_register.fidl;l=19)*
 
 <p>Registers data useful to attach in feedback reports (crash, user feedback or bug reports).</p>
 <p>This can be used by components to augment the data attached to all feedback reports. By default
@@ -74,7 +74,7 @@ annotation keys per namespace, picking up the latest values.</p>
     </table>
 
 ## CrashReporter {#CrashReporter}
-*Defined in [fuchsia.feedback/crash_reporter.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/crash_reporter.fidl#12)*
+*Defined in [fuchsia.feedbackcrash_reporter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.feedback/crash_reporter.fidl;l=12)*
 
 <p>Provides the ability to file crash reports.</p>
 
@@ -106,7 +106,7 @@ crash report to a remote crash server depending on the FIDL server's configurati
         </tr></table>
 
 ## CrashReportingProductRegister {#CrashReportingProductRegister}
-*Defined in [fuchsia.feedback/crash_register.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/crash_register.fidl#16)*
+*Defined in [fuchsia.feedbackcrash_register.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.feedback/crash_register.fidl;l=16)*
 
 <p>Allows a component to choose a different crash reporting product to file crashes for that
 component under.</p>
@@ -170,7 +170,7 @@ attriburted to the wrong product, leading to potentially incorrect crash data.</
     </table>
 
 ## DataProvider {#DataProvider}
-*Defined in [fuchsia.feedback/data_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/data_provider.fidl#14)*
+*Defined in [fuchsia.feedbackdata_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.feedback/data_provider.fidl;l=14)*
 
 <p>Provides data useful to attach to feedback reports, e.g., a crash report filed by the system, a
 user feedback report filed by a user or a bug report filed by a developer.</p>
@@ -232,7 +232,7 @@ There are also a lot of clients that are not interested in the screenshot.</p>
         </tr></table>
 
 ## DataProviderController {#DataProviderController}
-*Defined in [fuchsia.feedback/data_provider_controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/data_provider_controller.fidl#10)*
+*Defined in [fuchsia.feedbackdata_provider_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.feedback/data_provider_controller.fidl;l=10)*
 
 <p>Used to externally control the data provider, say when disk space is becoming scarce or user
 privacy settings change.</p>
@@ -258,7 +258,7 @@ current boot and can make debugging difficult.</p>
     </table>
 
 ## DeviceIdProvider {#DeviceIdProvider}
-*Defined in [fuchsia.feedback/device_id_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/device_id_provider.fidl#13)*
+*Defined in [fuchsia.feedbackdevice_id_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.feedback/device_id_provider.fidl;l=13)*
 
 <p>Provides the device's feedback ID.</p>
 <p>The feedback ID is a persisted UUID used to group feedback reports. The ID
@@ -288,7 +288,7 @@ last call has changed.</p>
         </tr></table>
 
 ## LastRebootInfoProvider {#LastRebootInfoProvider}
-*Defined in [fuchsia.feedback/last_reboot_info.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/last_reboot_info.fidl#11)*
+*Defined in [fuchsia.feedbacklast_reboot_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.feedback/last_reboot_info.fidl;l=11)*
 
 <p>Get information about why a device last shutdown. The term reboot is used instead of shutdown
 since many developers phrase their questions about shutdowns in terms of reboots and most
@@ -318,7 +318,7 @@ components are interested in knowing why the system just rebooted.</p>
 ## **STRUCTS**
 
 ### Annotation {#Annotation}
-*Defined in [fuchsia.feedback/annotation.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/annotation.fidl#9)*
+*Defined in [fuchsia.feedbackannotation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.feedback/annotation.fidl;l=9)*
 
 <p>An annotation and its plain ASCII string key.
 Annotations are short strings, e.g., the board name or the build version.</p>
@@ -343,7 +343,7 @@ Annotations are short strings, e.g., the board name or the build version.</p>
 </table>
 
 ### Attachment {#Attachment}
-*Defined in [fuchsia.feedback/attachment.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/attachment.fidl#11)*
+*Defined in [fuchsia.feedbackattachment.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.feedback/attachment.fidl;l=11)*
 
 <p>An attachment and its plain ASCII string key.
 Attachments are larger objects, e.g., log files. They may be binary or text data.</p>
@@ -368,7 +368,7 @@ Attachments are larger objects, e.g., log files. They may be binary or text data
 </table>
 
 ### CrashReporter_File_Response {#CrashReporter_File_Response}
-*Defined in [fuchsia.feedback/crash_reporter.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/crash_reporter.fidl#17)*
+*Defined in [fuchsia.feedbackcrash_reporter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.feedback/crash_reporter.fidl;l=17)*
 
 
 
@@ -377,7 +377,7 @@ Attachments are larger objects, e.g., log files. They may be binary or text data
 </table>
 
 ### Screenshot {#Screenshot}
-*Defined in [fuchsia.feedback/data_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/data_provider.fidl#76)*
+*Defined in [fuchsia.feedbackdata_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.feedback/data_provider.fidl;l=76)*
 
 <p>An encoded image of the screen.</p>
 
@@ -407,7 +407,7 @@ Attachments are larger objects, e.g., log files. They may be binary or text data
 ### ImageEncoding {#ImageEncoding}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.feedback/data_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/data_provider.fidl#71)*
+*Defined in [fuchsia.feedbackdata_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.feedback/data_provider.fidl;l=71)*
 
 <p>The encoding used for the image.</p>
 <p>Today, only PNG is supported, but in the future the screenshot could be
@@ -424,7 +424,7 @@ returned in other encodings if need arises.</p>
 ### RebootReason {#RebootReason}
 Type: <code>uint16</code>
 
-*Defined in [fuchsia.feedback/last_reboot_info.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/last_reboot_info.fidl#37)*
+*Defined in [fuchsia.feedbacklast_reboot_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.feedback/last_reboot_info.fidl;l=37)*
 
 <p>Reasons why a device last rebooted.</p>
 
@@ -518,7 +518,7 @@ See <a class='link' href='#fuchsia.recovery.FactoryReset'>fuchsia.recovery.Facto
 ### ComponentData {#ComponentData}
 
 
-*Defined in [fuchsia.feedback/data_register.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/data_register.fidl#70)*
+*Defined in [fuchsia.feedbackdata_register.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.feedback/data_register.fidl;l=70)*
 
 <p>Data known to a component, but not exposed to the platform, to attach to feedback reports.</p>
 
@@ -569,7 +569,7 @@ grouped together (here related to &quot;build&quot;) when sorted lexicographical
 ### CrashReport {#CrashReport}
 
 
-*Defined in [fuchsia.feedback/crash_reporter.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/crash_reporter.fidl#27)*
+*Defined in [fuchsia.feedbackcrash_reporter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.feedback/crash_reporter.fidl;l=27)*
 
 <p>Represents a crash report.</p>
 
@@ -670,7 +670,7 @@ each corresponding to the field being set to true, set to false, or not set resp
 ### CrashReportingProduct {#CrashReportingProduct}
 
 
-*Defined in [fuchsia.feedback/crash_register.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/crash_register.fidl#38)*
+*Defined in [fuchsia.feedbackcrash_register.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.feedback/crash_register.fidl;l=38)*
 
 <p>Product release information to report to the crash server.</p>
 
@@ -711,7 +711,7 @@ each corresponding to the field being set to true, set to false, or not set resp
 ### GenericCrashReport {#GenericCrashReport}
 
 
-*Defined in [fuchsia.feedback/crash_reporter.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/crash_reporter.fidl#102)*
+*Defined in [fuchsia.feedbackcrash_reporter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.feedback/crash_reporter.fidl;l=102)*
 
 <p>Represents a generic crash report.</p>
 
@@ -737,7 +737,7 @@ ZX_ERR_INVALID_ARGS epitaph.</p>
 ### GetSnapshotParameters {#GetSnapshotParameters}
 
 
-*Defined in [fuchsia.feedback/data_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/data_provider.fidl#34)*
+*Defined in [fuchsia.feedbackdata_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.feedback/data_provider.fidl;l=34)*
 
 <p>Parameters for the DataProvider::GetSnapshot() method.</p>
 
@@ -764,7 +764,7 @@ the total time by using a timeout on the call to GetSnapshot() on their side.</p
 ### LastReboot {#LastReboot}
 
 
-*Defined in [fuchsia.feedback/last_reboot_info.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/last_reboot_info.fidl#16)*
+*Defined in [fuchsia.feedbacklast_reboot_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.feedback/last_reboot_info.fidl;l=16)*
 
 <p>Information about why a device last rebooted.</p>
 
@@ -807,7 +807,7 @@ always have a value this field is provided.</p>
 ### NativeCrashReport {#NativeCrashReport}
 
 
-*Defined in [fuchsia.feedback/crash_reporter.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/crash_reporter.fidl#117)*
+*Defined in [fuchsia.feedbackcrash_reporter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.feedback/crash_reporter.fidl;l=117)*
 
 <p>Represents a crash report for a native exception out of which the client has built a minidump.</p>
 
@@ -827,7 +827,7 @@ always have a value this field is provided.</p>
 ### RuntimeCrashReport {#RuntimeCrashReport}
 
 
-*Defined in [fuchsia.feedback/crash_reporter.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/crash_reporter.fidl#126)*
+*Defined in [fuchsia.feedbackcrash_reporter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.feedback/crash_reporter.fidl;l=126)*
 
 <p>Represents a crash report for a runtime exception, applicable to most languages.</p>
 
@@ -863,7 +863,7 @@ always have a value this field is provided.</p>
 ### Snapshot {#Snapshot}
 
 
-*Defined in [fuchsia.feedback/data_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/data_provider.fidl#52)*
+*Defined in [fuchsia.feedbackdata_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.feedback/data_provider.fidl;l=52)*
 
 <p>Represents a snapshot.</p>
 <p>Clients typically upload the data straight to servers. So the data comes in the form of
@@ -900,7 +900,7 @@ separately to index or augment them so we provide them separately as well.</p>
 ## **UNIONS**
 
 ### CrashReporter_File_Result {#CrashReporter_File_Result}
-*Defined in [fuchsia.feedback/crash_reporter.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/crash_reporter.fidl#17)*
+*Defined in [fuchsia.feedbackcrash_reporter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.feedback/crash_reporter.fidl;l=17)*
 
 
 <table>
@@ -919,7 +919,7 @@ separately to index or augment them so we provide them separately as well.</p>
         </tr></table>
 
 ### SpecificCrashReport {#SpecificCrashReport}
-*Defined in [fuchsia.feedback/crash_reporter.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/crash_reporter.fidl#90)*
+*Defined in [fuchsia.feedbackcrash_reporter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.feedback/crash_reporter.fidl;l=90)*
 
 <p>Represents a specific crash report.</p>
 <p>Add a new member when the server needs to special case how it handles certain annotations and
@@ -957,7 +957,7 @@ attachments for a given type of crashes, e.g., a <code>RuntimeCrashReport</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_CRASH_SIGNATURE_LENGTH">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/crash_reporter.fidl#24">MAX_CRASH_SIGNATURE_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.feedback/crash_reporter.fidl;l=24">MAX_CRASH_SIGNATURE_LENGTH</a></td>
             <td>
                     <code>128</code>
                 </td>
@@ -965,7 +965,7 @@ attachments for a given type of crashes, e.g., a <code>RuntimeCrashReport</code>
             <td></td>
         </tr>
     <tr id="MAX_EVENT_ID_LENGTH">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/crash_reporter.fidl#23">MAX_EVENT_ID_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.feedback/crash_reporter.fidl;l=23">MAX_EVENT_ID_LENGTH</a></td>
             <td>
                     <code>128</code>
                 </td>
@@ -973,7 +973,7 @@ attachments for a given type of crashes, e.g., a <code>RuntimeCrashReport</code>
             <td></td>
         </tr>
     <tr id="MAX_EXCEPTION_MESSAGE_LENGTH">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/crash_reporter.fidl#123">MAX_EXCEPTION_MESSAGE_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.feedback/crash_reporter.fidl;l=123">MAX_EXCEPTION_MESSAGE_LENGTH</a></td>
             <td>
                     <code>2048</code>
                 </td>
@@ -981,7 +981,7 @@ attachments for a given type of crashes, e.g., a <code>RuntimeCrashReport</code>
             <td></td>
         </tr>
     <tr id="MAX_EXCEPTION_TYPE_LENGTH">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/crash_reporter.fidl#122">MAX_EXCEPTION_TYPE_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.feedback/crash_reporter.fidl;l=122">MAX_EXCEPTION_TYPE_LENGTH</a></td>
             <td>
                     <code>128</code>
                 </td>
@@ -989,7 +989,7 @@ attachments for a given type of crashes, e.g., a <code>RuntimeCrashReport</code>
             <td></td>
         </tr>
     <tr id="MAX_NAMESPACE_LENGTH">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/data_register.fidl#66">MAX_NAMESPACE_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.feedback/data_register.fidl;l=66">MAX_NAMESPACE_LENGTH</a></td>
             <td>
                     <code>32</code>
                 </td>
@@ -997,7 +997,7 @@ attachments for a given type of crashes, e.g., a <code>RuntimeCrashReport</code>
             <td></td>
         </tr>
     <tr id="MAX_NUM_ANNOTATIONS_PER_CRASH_REPORT">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/crash_reporter.fidl#21">MAX_NUM_ANNOTATIONS_PER_CRASH_REPORT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.feedback/crash_reporter.fidl;l=21">MAX_NUM_ANNOTATIONS_PER_CRASH_REPORT</a></td>
             <td>
                     <code>32</code>
                 </td>
@@ -1005,7 +1005,7 @@ attachments for a given type of crashes, e.g., a <code>RuntimeCrashReport</code>
             <td></td>
         </tr>
     <tr id="MAX_NUM_ANNOTATIONS_PER_NAMESPACE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/data_register.fidl#67">MAX_NUM_ANNOTATIONS_PER_NAMESPACE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.feedback/data_register.fidl;l=67">MAX_NUM_ANNOTATIONS_PER_NAMESPACE</a></td>
             <td>
                     <code>16</code>
                 </td>
@@ -1013,7 +1013,7 @@ attachments for a given type of crashes, e.g., a <code>RuntimeCrashReport</code>
             <td></td>
         </tr>
     <tr id="MAX_NUM_ANNOTATIONS_PROVIDED">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/data_provider.fidl#31">MAX_NUM_ANNOTATIONS_PROVIDED</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.feedback/data_provider.fidl;l=31">MAX_NUM_ANNOTATIONS_PROVIDED</a></td>
             <td>
                     <code>64</code>
                 </td>
@@ -1021,7 +1021,7 @@ attachments for a given type of crashes, e.g., a <code>RuntimeCrashReport</code>
             <td></td>
         </tr>
     <tr id="MAX_NUM_ATTACHMENTS_PER_CRASH_REPORT">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/crash_reporter.fidl#22">MAX_NUM_ATTACHMENTS_PER_CRASH_REPORT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.feedback/crash_reporter.fidl;l=22">MAX_NUM_ATTACHMENTS_PER_CRASH_REPORT</a></td>
             <td>
                     <code>16</code>
                 </td>
@@ -1029,7 +1029,7 @@ attachments for a given type of crashes, e.g., a <code>RuntimeCrashReport</code>
             <td></td>
         </tr>
     <tr id="MAX_PROGRAM_NAME_LENGTH">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/crash_reporter.fidl#20">MAX_PROGRAM_NAME_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.feedback/crash_reporter.fidl;l=20">MAX_PROGRAM_NAME_LENGTH</a></td>
             <td>
                     <code>1024</code>
                 </td>

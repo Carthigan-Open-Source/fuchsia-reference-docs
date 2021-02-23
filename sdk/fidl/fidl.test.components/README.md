@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Trigger {#Trigger}
-*Defined in [fidl.test.components/components.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/fidl/components.fidl#9)*
+*Defined in [fidl.test.componentscomponents.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/sys/component_manager/tests/fidl/components.fidl;l=9)*
 
 <p>Simple FIDL protocol for tests that allows triggering an action.</p>
 

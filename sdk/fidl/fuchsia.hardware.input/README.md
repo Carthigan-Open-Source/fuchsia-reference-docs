@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Device {#Device}
-*Defined in [fuchsia.hardware.input/input.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.input/input.fidl#61)*
+*Defined in [fuchsia.hardware.inputinput.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.input/input.fidl;l=61)*
 
 
 ### GetBootProtocol {#fuchsia.hardware.input/Device.GetBootProtocol}
@@ -278,7 +278,7 @@ wait on the event from <code>GetReportsEvent</code>.</p>
 
 
 ## DeviceReportsReader {#DeviceReportsReader}
-*Defined in [fuchsia.hardware.input/input.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.input/input.fidl#50)*
+*Defined in [fuchsia.hardware.inputinput.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.input/input.fidl;l=50)*
 
 <p>Each <code>DeviceReportsReader</code> has its own FIFO of reports in the driver.
 Calling <code>ReadReports</code> drains the Report FIFO. If the Report FIFO
@@ -313,7 +313,7 @@ again will return ZX_ERR_ALREADY_BOUND.</p>
 ## **STRUCTS**
 
 ### DeviceIds {#DeviceIds}
-*Defined in [fuchsia.hardware.input/input.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.input/input.fidl#33)*
+*Defined in [fuchsia.hardware.inputinput.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.input/input.fidl;l=33)*
 
 <p>DeviceIds lets a clients determine the vendor and product id for a device.
 If the device is real HID device, then the id information
@@ -348,7 +348,7 @@ will be used instead.</p>
 </table>
 
 ### DeviceReportsReader_ReadReports_Response {#DeviceReportsReader_ReadReports_Response}
-*Defined in [fuchsia.hardware.input/input.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.input/input.fidl#56)*
+*Defined in [fuchsia.hardware.inputinput.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.input/input.fidl;l=56)*
 
 
 
@@ -364,7 +364,7 @@ will be used instead.</p>
 </table>
 
 ### Device_GetDeviceReportsReader_Response {#Device_GetDeviceReportsReader_Response}
-*Defined in [fuchsia.hardware.input/input.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.input/input.fidl#74)*
+*Defined in [fuchsia.hardware.inputinput.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.input/input.fidl;l=74)*
 
 
 
@@ -373,7 +373,7 @@ will be used instead.</p>
 </table>
 
 ### Report {#Report}
-*Defined in [fuchsia.hardware.input/input.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.input/input.fidl#40)*
+*Defined in [fuchsia.hardware.inputinput.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.input/input.fidl;l=40)*
 
 <p>A single HID Report.</p>
 
@@ -405,7 +405,7 @@ will be used instead.</p>
 ### BootProtocol {#BootProtocol}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.input/input.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.input/input.fidl#11)*
+*Defined in [fuchsia.hardware.inputinput.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.input/input.fidl;l=11)*
 
 
 
@@ -427,7 +427,7 @@ Type: <code>uint32</code>
 ### ReportType {#ReportType}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.input/input.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.input/input.fidl#22)*
+*Defined in [fuchsia.hardware.inputinput.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.input/input.fidl;l=22)*
 
 
 
@@ -453,7 +453,7 @@ Type: <code>uint8</code>
 ## **UNIONS**
 
 ### DeviceReportsReader_ReadReports_Result {#DeviceReportsReader_ReadReports_Result}
-*Defined in [fuchsia.hardware.input/input.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.input/input.fidl#56)*
+*Defined in [fuchsia.hardware.inputinput.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.input/input.fidl;l=56)*
 
 
 <table>
@@ -472,7 +472,7 @@ Type: <code>uint8</code>
         </tr></table>
 
 ### Device_GetDeviceReportsReader_Result {#Device_GetDeviceReportsReader_Result}
-*Defined in [fuchsia.hardware.input/input.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.input/input.fidl#74)*
+*Defined in [fuchsia.hardware.inputinput.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.input/input.fidl;l=74)*
 
 
 <table>
@@ -498,7 +498,7 @@ Type: <code>uint8</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_DESC_LEN">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.input/input.fidl#17">MAX_DESC_LEN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.input/input.fidl;l=17">MAX_DESC_LEN</a></td>
             <td>
                     <code>8192</code>
                 </td>
@@ -506,7 +506,7 @@ Type: <code>uint8</code>
             <td></td>
         </tr>
     <tr id="MAX_REPORTS_COUNT">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.input/input.fidl#20">MAX_REPORTS_COUNT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.input/input.fidl;l=20">MAX_REPORTS_COUNT</a></td>
             <td>
                     <code>50</code>
                 </td>
@@ -514,7 +514,7 @@ Type: <code>uint8</code>
             <td></td>
         </tr>
     <tr id="MAX_REPORT_DATA">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.input/input.fidl#19">MAX_REPORT_DATA</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.input/input.fidl;l=19">MAX_REPORT_DATA</a></td>
             <td>
                     <code>8192</code>
                 </td>
@@ -522,7 +522,7 @@ Type: <code>uint8</code>
             <td></td>
         </tr>
     <tr id="MAX_REPORT_LEN">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.input/input.fidl#18">MAX_REPORT_LEN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.input/input.fidl;l=18">MAX_REPORT_LEN</a></td>
             <td>
                     <code>8192</code>
                 </td>
@@ -538,7 +538,7 @@ Type: <code>uint8</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ReportId">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.input/input.fidl#9">ReportId</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.input/input.fidl;l=9">ReportId</a></td>
             <td>
                 <code>uint8</code></td>
             <td></td>

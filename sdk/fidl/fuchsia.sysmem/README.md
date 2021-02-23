@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Allocator {#Allocator}
-*Defined in [fuchsia.sysmem/allocator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/allocator.fidl#13)*
+*Defined in [fuchsia.sysmemallocator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/allocator.fidl;l=13)*
 
 <p>Allocates system memory buffers.</p>
 
@@ -188,7 +188,7 @@ zx_object_get_info() ZX_INFO_HANDLE_BASIC related_koid.</p>
         </tr></table>
 
 ## BufferCollection {#BufferCollection}
-*Defined in [fuchsia.sysmem/collection.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/collection.fidl#174)*
+*Defined in [fuchsia.sysmemcollection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/collection.fidl;l=174)*
 
 <p>BufferCollection is a connection directly from a participant to sysmem re.
 a logical BufferCollection; typically the logical BufferCollection is shared
@@ -609,7 +609,7 @@ instead.</p>
         </tr></table>
 
 ## BufferCollectionEvents {#BufferCollectionEvents}
-*Defined in [fuchsia.sysmem/collection.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/collection.fidl#373)*
+*Defined in [fuchsia.sysmemcollection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/collection.fidl;l=373)*
 
 <p>This interface intentionally doesn't include any event for
 OnOldBufferClosed(), because such an event could arrive at a participant too
@@ -706,7 +706,7 @@ used to create this BufferCollection.</p>
 
 
 ## BufferCollectionToken {#BufferCollectionToken}
-*Defined in [fuchsia.sysmem/collection.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/collection.fidl#17)*
+*Defined in [fuchsia.sysmemcollection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/collection.fidl;l=17)*
 
 <p>A BufferCollectionToken is not a BufferCollection, but rather a way to
 identify a potential shared BufferCollection prior to the BufferCollection
@@ -912,7 +912,7 @@ validity first if the token isn't already known to be (is/was) valid.</p>
     </table>
 
 ## DriverConnector {#DriverConnector}
-*Defined in [fuchsia.sysmem/driver_connector.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/driver_connector.fidl#26)*
+*Defined in [fuchsia.sysmemdriver_connector.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/driver_connector.fidl;l=26)*
 
 <p>Once a channel with this interface is established to a driver (typically in
 advance), this interface allows asynchronously sending the server end of an
@@ -948,7 +948,7 @@ will close).</p>
 
 
 ## SecureMem {#SecureMem}
-*Defined in [fuchsia.sysmem/secure_mem.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/secure_mem.fidl#27)*
+*Defined in [fuchsia.sysmemsecure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=27)*
 
 <p>SecureMem</p>
 <p>The client is sysmem.  The server is securemem driver.</p>
@@ -1059,7 +1059,7 @@ server propagation of zx_status_t failures</li>
 ## **STRUCTS**
 
 ### BufferCollectionConstraints {#BufferCollectionConstraints}
-*Defined in [fuchsia.sysmem/constraints.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/constraints.fidl#24)*
+*Defined in [fuchsia.sysmemconstraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/constraints.fidl;l=24)*
 
 <p>Constraints on BufferCollection parameters.  These constraints can be
 specified per-participant.  The sysmem service implements aggregation of
@@ -1203,7 +1203,7 @@ BufferCollectionConstraints) are retained.</p>
 </table>
 
 ### BufferCollectionConstraintsAuxBuffers {#BufferCollectionConstraintsAuxBuffers}
-*Defined in [fuchsia.sysmem/constraints.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/constraints.fidl#120)*
+*Defined in [fuchsia.sysmemconstraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/constraints.fidl;l=120)*
 
 
 
@@ -1243,7 +1243,7 @@ need_clear_aux_buffers_for_secure true.</p>
 </table>
 
 ### BufferCollectionInfo {#BufferCollectionInfo}
-*Defined in [fuchsia.sysmem/collections_deprecated.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/collections_deprecated.fidl#12)*
+*Defined in [fuchsia.sysmemcollections_deprecated.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/collections_deprecated.fidl;l=12)*
 
 <p>Information about a buffer collection and its buffers.</p>
 
@@ -1294,7 +1294,7 @@ This property is only present when the buffers are backed by VMOs.</p>
 </table>
 
 ### BufferCollectionInfo_2 {#BufferCollectionInfo_2}
-*Defined in [fuchsia.sysmem/constraints.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/constraints.fidl#164)*
+*Defined in [fuchsia.sysmemconstraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/constraints.fidl;l=164)*
 
 <p>Information about a buffer collection and its buffers.</p>
 
@@ -1338,7 +1338,7 @@ parameter to BufferCollectionToken.Duplicate() calls.</p>
 </table>
 
 ### BufferFormat {#BufferFormat}
-*Defined in [fuchsia.sysmem/formats_deprecated.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/formats_deprecated.fidl#10)*
+*Defined in [fuchsia.sysmemformats_deprecated.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/formats_deprecated.fidl;l=10)*
 
 <p>Describes how the contents of buffers are represented.
 Buffers of each type are described by their own tables.</p>
@@ -1366,7 +1366,7 @@ no other value is correct.</p>
 </table>
 
 ### BufferMemoryConstraints {#BufferMemoryConstraints}
-*Defined in [fuchsia.sysmem/constraints.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/constraints.fidl#233)*
+*Defined in [fuchsia.sysmemconstraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/constraints.fidl;l=233)*
 
 
 
@@ -1450,7 +1450,7 @@ memory is allocated on should leave this field 0.</p>
 </table>
 
 ### BufferMemorySettings {#BufferMemorySettings}
-*Defined in [fuchsia.sysmem/constraints.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/constraints.fidl#276)*
+*Defined in [fuchsia.sysmemconstraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/constraints.fidl;l=276)*
 
 
 
@@ -1496,7 +1496,7 @@ See above in this file for heap identifier values.</p>
 </table>
 
 ### BufferUsage {#BufferUsage}
-*Defined in [fuchsia.sysmem/usages.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#10)*
+*Defined in [fuchsia.sysmemusages.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/usages.fidl;l=10)*
 
 
 
@@ -1540,7 +1540,7 @@ See above in this file for heap identifier values.</p>
 </table>
 
 ### ColorSpace {#ColorSpace}
-*Defined in [fuchsia.sysmem/image_formats.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/image_formats.fidl#109)*
+*Defined in [fuchsia.sysmemimage_formats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/image_formats.fidl;l=109)*
 
 <p>Describes how the pixels within an image are meant to be presented.
 Simple color spaces need only a type.
@@ -1559,7 +1559,7 @@ Parametric color spaces may require additional properties.</p>
 </table>
 
 ### FormatModifier {#FormatModifier}
-*Defined in [fuchsia.sysmem/format_modifier.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#8)*
+*Defined in [fuchsia.sysmemformat_modifier.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=8)*
 
 
 
@@ -1579,7 +1579,7 @@ compatibility reasons.</p>
 </table>
 
 ### ImageFormat {#ImageFormat}
-*Defined in [fuchsia.sysmem/image_formats_deprecated.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/image_formats_deprecated.fidl#10)*
+*Defined in [fuchsia.sysmemimage_formats_deprecated.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/image_formats_deprecated.fidl;l=10)*
 
 <p>Describes how an image is represented.</p>
 
@@ -1637,7 +1637,7 @@ Defaults to 1 if not specified.</p>
 </table>
 
 ### ImageFormatConstraints {#ImageFormatConstraints}
-*Defined in [fuchsia.sysmem/constraints.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/constraints.fidl#289)*
+*Defined in [fuchsia.sysmemconstraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/constraints.fidl;l=289)*
 
 <p>Describes constraints on layout of image data in buffers.</p>
 
@@ -1885,7 +1885,7 @@ dimensions / alternate required bounds for another main aspect ratio.
 </table>
 
 ### ImageFormat_2 {#ImageFormat_2}
-*Defined in [fuchsia.sysmem/constraints.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/constraints.fidl#417)*
+*Defined in [fuchsia.sysmemconstraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/constraints.fidl;l=417)*
 
 <p>Describes how an image is represented.</p>
 
@@ -1992,7 +1992,7 @@ consumer may determine the actual pixel_aspect_ratio by OOB means.</p>
 </table>
 
 ### ImagePlane {#ImagePlane}
-*Defined in [fuchsia.sysmem/image_formats_deprecated.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/image_formats_deprecated.fidl#31)*
+*Defined in [fuchsia.sysmemimage_formats_deprecated.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/image_formats_deprecated.fidl;l=31)*
 
 
 
@@ -2018,7 +2018,7 @@ Only meaningful for linear buffer formats.</p>
 </table>
 
 ### ImageSpec {#ImageSpec}
-*Defined in [fuchsia.sysmem/image_formats_deprecated.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/image_formats_deprecated.fidl#42)*
+*Defined in [fuchsia.sysmemimage_formats_deprecated.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/image_formats_deprecated.fidl;l=42)*
 
 <p>Describes constraints for allocating images of some desired form.</p>
 
@@ -2069,7 +2069,7 @@ Defaults to 1 if not specified.</p>
 </table>
 
 ### PhysicalSecureHeap {#PhysicalSecureHeap}
-*Defined in [fuchsia.sysmem/secure_mem.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/secure_mem.fidl#88)*
+*Defined in [fuchsia.sysmemsecure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=88)*
 
 
 
@@ -2102,7 +2102,7 @@ Defaults to 1 if not specified.</p>
 </table>
 
 ### PhysicalSecureHeaps {#PhysicalSecureHeaps}
-*Defined in [fuchsia.sysmem/secure_mem.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/secure_mem.fidl#104)*
+*Defined in [fuchsia.sysmemsecure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=104)*
 
 
 
@@ -2127,7 +2127,7 @@ Defaults to 1 if not specified.</p>
 </table>
 
 ### PixelFormat {#PixelFormat}
-*Defined in [fuchsia.sysmem/image_formats.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/image_formats.fidl#12)*
+*Defined in [fuchsia.sysmemimage_formats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/image_formats.fidl;l=12)*
 
 <p>Describes how the pixels within an image are represented.
 Simple formats need only a type.
@@ -2162,7 +2162,7 @@ Parametric pixel formats may require additional properties.</p>
 </table>
 
 ### SecureMem_GetPhysicalSecureHeaps_Response {#SecureMem_GetPhysicalSecureHeaps_Response}
-*Defined in [fuchsia.sysmem/secure_mem.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/secure_mem.fidl#49)*
+*Defined in [fuchsia.sysmemsecure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=49)*
 
 
 
@@ -2178,7 +2178,7 @@ Parametric pixel formats may require additional properties.</p>
 </table>
 
 ### SecureMem_SetPhysicalSecureHeaps_Response {#SecureMem_SetPhysicalSecureHeaps_Response}
-*Defined in [fuchsia.sysmem/secure_mem.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/secure_mem.fidl#85)*
+*Defined in [fuchsia.sysmemsecure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=85)*
 
 
 
@@ -2187,7 +2187,7 @@ Parametric pixel formats may require additional properties.</p>
 </table>
 
 ### SingleBufferInfo {#SingleBufferInfo}
-*Defined in [fuchsia.sysmem/constraints.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/constraints.fidl#189)*
+*Defined in [fuchsia.sysmemconstraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/constraints.fidl;l=189)*
 
 
 
@@ -2210,7 +2210,7 @@ Parametric pixel formats may require additional properties.</p>
 </table>
 
 ### SingleBufferSettings {#SingleBufferSettings}
-*Defined in [fuchsia.sysmem/constraints.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/constraints.fidl#200)*
+*Defined in [fuchsia.sysmemconstraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/constraints.fidl;l=200)*
 
 <p>After the initial buffer allocation, it's allowed to close old buffers and
 allocate new buffers.  When a new buffer is allocated its settings can
@@ -2250,7 +2250,7 @@ buffers.</p>
 </table>
 
 ### VmoBuffer {#VmoBuffer}
-*Defined in [fuchsia.sysmem/constraints.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/constraints.fidl#147)*
+*Defined in [fuchsia.sysmemconstraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/constraints.fidl;l=147)*
 
 
 
@@ -2286,7 +2286,7 @@ BufferMemorySettings.size_bytes before the end of the VMO.</p>
 ### CoherencyDomain {#CoherencyDomain}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.sysmem/constraints.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/constraints.fidl#269)*
+*Defined in [fuchsia.sysmemconstraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/constraints.fidl;l=269)*
 
 <p>Inaccessible is only for cases where there is no CPU-based access to the
 buffers.  A secure_required buffer can still have CoherencyDomain Cpu or
@@ -2315,7 +2315,7 @@ data from the Inaccessible buffers to buffers that are visible to the CPU.</p>
 ### ColorSpaceType {#ColorSpaceType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.sysmem/image_formats.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/image_formats.fidl#139)*
+*Defined in [fuchsia.sysmemimage_formats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/image_formats.fidl;l=139)*
 
 <p>This list has a separate entry for each variant of a color space standard.</p>
 <p>For this reason, should we ever add support for the RGB variant of 709, for
@@ -2392,7 +2392,7 @@ insufficiently-defined combos).</p>
 ### HeapType {#HeapType}
 Type: <code>uint64</code>
 
-*Defined in [fuchsia.sysmem/constraints.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/constraints.fidl#216)*
+*Defined in [fuchsia.sysmemconstraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/constraints.fidl;l=216)*
 
 <p>Known heap types.
 Device specific types should have bit 60 set. Top order bit is reserved
@@ -2429,7 +2429,7 @@ and should not be set.</p>
 ### PixelFormatType {#PixelFormatType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.sysmem/image_formats.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/image_formats.fidl#31)*
+*Defined in [fuchsia.sysmemimage_formats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/image_formats.fidl;l=31)*
 
 <p>The ordering of the channels in the format name reflects how
 the actual layout of the channel.</p>
@@ -2548,7 +2548,7 @@ Compatible with VK_FORMAT_R8G8_UNORM.</p>
 ## **UNIONS**
 
 ### SecureMem_GetPhysicalSecureHeaps_Result {#SecureMem_GetPhysicalSecureHeaps_Result}
-*Defined in [fuchsia.sysmem/secure_mem.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/secure_mem.fidl#49)*
+*Defined in [fuchsia.sysmemsecure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=49)*
 
 
 <table>
@@ -2567,7 +2567,7 @@ Compatible with VK_FORMAT_R8G8_UNORM.</p>
         </tr></table>
 
 ### SecureMem_SetPhysicalSecureHeaps_Result {#SecureMem_SetPhysicalSecureHeaps_Result}
-*Defined in [fuchsia.sysmem/secure_mem.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/secure_mem.fidl#85)*
+*Defined in [fuchsia.sysmemsecure_mem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=85)*
 
 
 <table>
@@ -2593,7 +2593,7 @@ Compatible with VK_FORMAT_R8G8_UNORM.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="FORMAT_MODIFIER_ARM_AFBC_16X16">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#74">FORMAT_MODIFIER_ARM_AFBC_16X16</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=74">FORMAT_MODIFIER_ARM_AFBC_16X16</a></td>
             <td>
                     <code>576460752303423489</code>
                 </td>
@@ -2601,7 +2601,7 @@ Compatible with VK_FORMAT_R8G8_UNORM.</p>
             <td></td>
         </tr>
     <tr id="FORMAT_MODIFIER_ARM_AFBC_16X16_SPLIT_BLOCK_SPARSE_YUV">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#83">FORMAT_MODIFIER_ARM_AFBC_16X16_SPLIT_BLOCK_SPARSE_YUV</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=83">FORMAT_MODIFIER_ARM_AFBC_16X16_SPLIT_BLOCK_SPARSE_YUV</a></td>
             <td>
                     <code>576460752303423601</code>
                 </td>
@@ -2609,7 +2609,7 @@ Compatible with VK_FORMAT_R8G8_UNORM.</p>
             <td></td>
         </tr>
     <tr id="FORMAT_MODIFIER_ARM_AFBC_16X16_SPLIT_BLOCK_SPARSE_YUV_TE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#84">FORMAT_MODIFIER_ARM_AFBC_16X16_SPLIT_BLOCK_SPARSE_YUV_TE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=84">FORMAT_MODIFIER_ARM_AFBC_16X16_SPLIT_BLOCK_SPARSE_YUV_TE</a></td>
             <td>
                     <code>576460752303427697</code>
                 </td>
@@ -2617,7 +2617,7 @@ Compatible with VK_FORMAT_R8G8_UNORM.</p>
             <td></td>
         </tr>
     <tr id="FORMAT_MODIFIER_ARM_AFBC_16X16_SPLIT_BLOCK_SPARSE_YUV_TE_TILED_HEADER">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#87">FORMAT_MODIFIER_ARM_AFBC_16X16_SPLIT_BLOCK_SPARSE_YUV_TE_TILED_HEADER</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=87">FORMAT_MODIFIER_ARM_AFBC_16X16_SPLIT_BLOCK_SPARSE_YUV_TE_TILED_HEADER</a></td>
             <td>
                     <code>576460752303435889</code>
                 </td>
@@ -2625,7 +2625,7 @@ Compatible with VK_FORMAT_R8G8_UNORM.</p>
             <td></td>
         </tr>
     <tr id="FORMAT_MODIFIER_ARM_AFBC_16X16_SPLIT_BLOCK_SPARSE_YUV_TILED_HEADER">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#86">FORMAT_MODIFIER_ARM_AFBC_16X16_SPLIT_BLOCK_SPARSE_YUV_TILED_HEADER</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=86">FORMAT_MODIFIER_ARM_AFBC_16X16_SPLIT_BLOCK_SPARSE_YUV_TILED_HEADER</a></td>
             <td>
                     <code>576460752303431793</code>
                 </td>
@@ -2633,7 +2633,7 @@ Compatible with VK_FORMAT_R8G8_UNORM.</p>
             <td></td>
         </tr>
     <tr id="FORMAT_MODIFIER_ARM_AFBC_16X16_TE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#78">FORMAT_MODIFIER_ARM_AFBC_16X16_TE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=78">FORMAT_MODIFIER_ARM_AFBC_16X16_TE</a></td>
             <td>
                     <code>576460752303427585</code>
                 </td>
@@ -2641,7 +2641,7 @@ Compatible with VK_FORMAT_R8G8_UNORM.</p>
             <td></td>
         </tr>
     <tr id="FORMAT_MODIFIER_ARM_AFBC_16X16_YUV_TILED_HEADER">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#81">FORMAT_MODIFIER_ARM_AFBC_16X16_YUV_TILED_HEADER</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=81">FORMAT_MODIFIER_ARM_AFBC_16X16_YUV_TILED_HEADER</a></td>
             <td>
                     <code>576460752303431697</code>
                 </td>
@@ -2649,7 +2649,7 @@ Compatible with VK_FORMAT_R8G8_UNORM.</p>
             <td></td>
         </tr>
     <tr id="FORMAT_MODIFIER_ARM_AFBC_32X8">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#75">FORMAT_MODIFIER_ARM_AFBC_32X8</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=75">FORMAT_MODIFIER_ARM_AFBC_32X8</a></td>
             <td>
                     <code>576460752303423490</code>
                 </td>
@@ -2657,7 +2657,7 @@ Compatible with VK_FORMAT_R8G8_UNORM.</p>
             <td></td>
         </tr>
     <tr id="FORMAT_MODIFIER_ARM_AFBC_32X8_TE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#79">FORMAT_MODIFIER_ARM_AFBC_32X8_TE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=79">FORMAT_MODIFIER_ARM_AFBC_32X8_TE</a></td>
             <td>
                     <code>576460752303427586</code>
                 </td>
@@ -2665,7 +2665,7 @@ Compatible with VK_FORMAT_R8G8_UNORM.</p>
             <td></td>
         </tr>
     <tr id="FORMAT_MODIFIER_ARM_BCH_BIT">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#66">FORMAT_MODIFIER_ARM_BCH_BIT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=66">FORMAT_MODIFIER_ARM_BCH_BIT</a></td>
             <td>
                     <code>2048</code>
                 </td>
@@ -2673,7 +2673,7 @@ Compatible with VK_FORMAT_R8G8_UNORM.</p>
             <td></td>
         </tr>
     <tr id="FORMAT_MODIFIER_ARM_LINEAR_TE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#77">FORMAT_MODIFIER_ARM_LINEAR_TE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=77">FORMAT_MODIFIER_ARM_LINEAR_TE</a></td>
             <td>
                     <code>576460752303427584</code>
                 </td>
@@ -2681,7 +2681,7 @@ Compatible with VK_FORMAT_R8G8_UNORM.</p>
             <td></td>
         </tr>
     <tr id="FORMAT_MODIFIER_ARM_SPARSE_BIT">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#64">FORMAT_MODIFIER_ARM_SPARSE_BIT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=64">FORMAT_MODIFIER_ARM_SPARSE_BIT</a></td>
             <td>
                     <code>64</code>
                 </td>
@@ -2689,7 +2689,7 @@ Compatible with VK_FORMAT_R8G8_UNORM.</p>
             <td></td>
         </tr>
     <tr id="FORMAT_MODIFIER_ARM_SPLIT_BLOCK_BIT">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#62">FORMAT_MODIFIER_ARM_SPLIT_BLOCK_BIT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=62">FORMAT_MODIFIER_ARM_SPLIT_BLOCK_BIT</a></td>
             <td>
                     <code>32</code>
                 </td>
@@ -2697,7 +2697,7 @@ Compatible with VK_FORMAT_R8G8_UNORM.</p>
             <td></td>
         </tr>
     <tr id="FORMAT_MODIFIER_ARM_TE_BIT">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#68">FORMAT_MODIFIER_ARM_TE_BIT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=68">FORMAT_MODIFIER_ARM_TE_BIT</a></td>
             <td>
                     <code>4096</code>
                 </td>
@@ -2705,7 +2705,7 @@ Compatible with VK_FORMAT_R8G8_UNORM.</p>
             <td></td>
         </tr>
     <tr id="FORMAT_MODIFIER_ARM_TILED_HEADER_BIT">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#70">FORMAT_MODIFIER_ARM_TILED_HEADER_BIT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=70">FORMAT_MODIFIER_ARM_TILED_HEADER_BIT</a></td>
             <td>
                     <code>8192</code>
                 </td>
@@ -2713,7 +2713,7 @@ Compatible with VK_FORMAT_R8G8_UNORM.</p>
             <td></td>
         </tr>
     <tr id="FORMAT_MODIFIER_ARM_YUV_BIT">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#60">FORMAT_MODIFIER_ARM_YUV_BIT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=60">FORMAT_MODIFIER_ARM_YUV_BIT</a></td>
             <td>
                     <code>16</code>
                 </td>
@@ -2721,7 +2721,7 @@ Compatible with VK_FORMAT_R8G8_UNORM.</p>
             <td></td>
         </tr>
     <tr id="FORMAT_MODIFIER_GOOGLE_GOLDFISH_OPTIMAL">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#90">FORMAT_MODIFIER_GOOGLE_GOLDFISH_OPTIMAL</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=90">FORMAT_MODIFIER_GOOGLE_GOLDFISH_OPTIMAL</a></td>
             <td>
                     <code>648518346341351425</code>
                 </td>
@@ -2729,7 +2729,7 @@ Compatible with VK_FORMAT_R8G8_UNORM.</p>
             <td></td>
         </tr>
     <tr id="FORMAT_MODIFIER_INTEL_I915_X_TILED">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#41">FORMAT_MODIFIER_INTEL_I915_X_TILED</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=41">FORMAT_MODIFIER_INTEL_I915_X_TILED</a></td>
             <td>
                     <code>72057594037927937</code>
                 </td>
@@ -2737,7 +2737,7 @@ Compatible with VK_FORMAT_R8G8_UNORM.</p>
             <td></td>
         </tr>
     <tr id="FORMAT_MODIFIER_INTEL_I915_YF_TILED">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#43">FORMAT_MODIFIER_INTEL_I915_YF_TILED</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=43">FORMAT_MODIFIER_INTEL_I915_YF_TILED</a></td>
             <td>
                     <code>72057594037927939</code>
                 </td>
@@ -2745,7 +2745,7 @@ Compatible with VK_FORMAT_R8G8_UNORM.</p>
             <td></td>
         </tr>
     <tr id="FORMAT_MODIFIER_INTEL_I915_Y_TILED">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#42">FORMAT_MODIFIER_INTEL_I915_Y_TILED</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=42">FORMAT_MODIFIER_INTEL_I915_Y_TILED</a></td>
             <td>
                     <code>72057594037927938</code>
                 </td>
@@ -2753,7 +2753,7 @@ Compatible with VK_FORMAT_R8G8_UNORM.</p>
             <td></td>
         </tr>
     <tr id="FORMAT_MODIFIER_INVALID">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#32">FORMAT_MODIFIER_INVALID</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=32">FORMAT_MODIFIER_INVALID</a></td>
             <td>
                     <code><a class='link' href='#FORMAT_MODIFIER_VALUE_RESERVED'>FORMAT_MODIFIER_VALUE_RESERVED</a></code>
                 </td>
@@ -2761,7 +2761,7 @@ Compatible with VK_FORMAT_R8G8_UNORM.</p>
             <td></td>
         </tr>
     <tr id="FORMAT_MODIFIER_LINEAR">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#34">FORMAT_MODIFIER_LINEAR</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=34">FORMAT_MODIFIER_LINEAR</a></td>
             <td>
                     <code>0</code>
                 </td>
@@ -2769,7 +2769,7 @@ Compatible with VK_FORMAT_R8G8_UNORM.</p>
             <td></td>
         </tr>
     <tr id="FORMAT_MODIFIER_NONE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#17">FORMAT_MODIFIER_NONE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=17">FORMAT_MODIFIER_NONE</a></td>
             <td>
                     <code>0</code>
                 </td>
@@ -2777,7 +2777,7 @@ Compatible with VK_FORMAT_R8G8_UNORM.</p>
             <td></td>
         </tr>
     <tr id="FORMAT_MODIFIER_VALUE_RESERVED">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#30">FORMAT_MODIFIER_VALUE_RESERVED</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=30">FORMAT_MODIFIER_VALUE_RESERVED</a></td>
             <td>
                     <code>72057594037927935</code>
                 </td>
@@ -2785,7 +2785,7 @@ Compatible with VK_FORMAT_R8G8_UNORM.</p>
             <td></td>
         </tr>
     <tr id="FORMAT_MODIFIER_VENDOR_AMD">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#21">FORMAT_MODIFIER_VENDOR_AMD</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=21">FORMAT_MODIFIER_VENDOR_AMD</a></td>
             <td>
                     <code>144115188075855872</code>
                 </td>
@@ -2793,7 +2793,7 @@ Compatible with VK_FORMAT_R8G8_UNORM.</p>
             <td></td>
         </tr>
     <tr id="FORMAT_MODIFIER_VENDOR_ARM">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#27">FORMAT_MODIFIER_VENDOR_ARM</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=27">FORMAT_MODIFIER_VENDOR_ARM</a></td>
             <td>
                     <code>576460752303423488</code>
                 </td>
@@ -2801,7 +2801,7 @@ Compatible with VK_FORMAT_R8G8_UNORM.</p>
             <td></td>
         </tr>
     <tr id="FORMAT_MODIFIER_VENDOR_BROADCOM">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#26">FORMAT_MODIFIER_VENDOR_BROADCOM</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=26">FORMAT_MODIFIER_VENDOR_BROADCOM</a></td>
             <td>
                     <code>504403158265495552</code>
                 </td>
@@ -2809,7 +2809,7 @@ Compatible with VK_FORMAT_R8G8_UNORM.</p>
             <td></td>
         </tr>
     <tr id="FORMAT_MODIFIER_VENDOR_GOOGLE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#28">FORMAT_MODIFIER_VENDOR_GOOGLE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=28">FORMAT_MODIFIER_VENDOR_GOOGLE</a></td>
             <td>
                     <code>648518346341351424</code>
                 </td>
@@ -2817,7 +2817,7 @@ Compatible with VK_FORMAT_R8G8_UNORM.</p>
             <td></td>
         </tr>
     <tr id="FORMAT_MODIFIER_VENDOR_INTEL">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#20">FORMAT_MODIFIER_VENDOR_INTEL</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=20">FORMAT_MODIFIER_VENDOR_INTEL</a></td>
             <td>
                     <code>72057594037927936</code>
                 </td>
@@ -2825,7 +2825,7 @@ Compatible with VK_FORMAT_R8G8_UNORM.</p>
             <td></td>
         </tr>
     <tr id="FORMAT_MODIFIER_VENDOR_NONE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#19">FORMAT_MODIFIER_VENDOR_NONE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=19">FORMAT_MODIFIER_VENDOR_NONE</a></td>
             <td>
                     <code>0</code>
                 </td>
@@ -2833,7 +2833,7 @@ Compatible with VK_FORMAT_R8G8_UNORM.</p>
             <td></td>
         </tr>
     <tr id="FORMAT_MODIFIER_VENDOR_NVIDIA">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#22">FORMAT_MODIFIER_VENDOR_NVIDIA</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=22">FORMAT_MODIFIER_VENDOR_NVIDIA</a></td>
             <td>
                     <code>216172782113783808</code>
                 </td>
@@ -2841,7 +2841,7 @@ Compatible with VK_FORMAT_R8G8_UNORM.</p>
             <td></td>
         </tr>
     <tr id="FORMAT_MODIFIER_VENDOR_QCOM">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#24">FORMAT_MODIFIER_VENDOR_QCOM</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=24">FORMAT_MODIFIER_VENDOR_QCOM</a></td>
             <td>
                     <code>360287970189639680</code>
                 </td>
@@ -2849,7 +2849,7 @@ Compatible with VK_FORMAT_R8G8_UNORM.</p>
             <td></td>
         </tr>
     <tr id="FORMAT_MODIFIER_VENDOR_SAMSUNG">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#23">FORMAT_MODIFIER_VENDOR_SAMSUNG</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=23">FORMAT_MODIFIER_VENDOR_SAMSUNG</a></td>
             <td>
                     <code>288230376151711744</code>
                 </td>
@@ -2857,7 +2857,7 @@ Compatible with VK_FORMAT_R8G8_UNORM.</p>
             <td></td>
         </tr>
     <tr id="FORMAT_MODIFIER_VENDOR_VIVANTE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#25">FORMAT_MODIFIER_VENDOR_VIVANTE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=25">FORMAT_MODIFIER_VENDOR_VIVANTE</a></td>
             <td>
                     <code>432345564227567616</code>
                 </td>
@@ -2865,7 +2865,7 @@ Compatible with VK_FORMAT_R8G8_UNORM.</p>
             <td></td>
         </tr>
     <tr id="MAX_COUNT_BUFFER_COLLECTION_CONSTRAINTS_IMAGE_FORMAT_CONSTRAINTS">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/constraints.fidl#9">MAX_COUNT_BUFFER_COLLECTION_CONSTRAINTS_IMAGE_FORMAT_CONSTRAINTS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/constraints.fidl;l=9">MAX_COUNT_BUFFER_COLLECTION_CONSTRAINTS_IMAGE_FORMAT_CONSTRAINTS</a></td>
             <td>
                     <code>32</code>
                 </td>
@@ -2873,7 +2873,7 @@ Compatible with VK_FORMAT_R8G8_UNORM.</p>
             <td></td>
         </tr>
     <tr id="MAX_COUNT_BUFFER_COLLECTION_INFO_BUFFERS">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/constraints.fidl#12">MAX_COUNT_BUFFER_COLLECTION_INFO_BUFFERS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/constraints.fidl;l=12">MAX_COUNT_BUFFER_COLLECTION_INFO_BUFFERS</a></td>
             <td>
                     <code>64</code>
                 </td>
@@ -2881,7 +2881,7 @@ Compatible with VK_FORMAT_R8G8_UNORM.</p>
             <td></td>
         </tr>
     <tr id="MAX_COUNT_BUFFER_MEMORY_CONSTRAINTS_HEAP_PERMITTED">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/constraints.fidl#10">MAX_COUNT_BUFFER_MEMORY_CONSTRAINTS_HEAP_PERMITTED</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/constraints.fidl;l=10">MAX_COUNT_BUFFER_MEMORY_CONSTRAINTS_HEAP_PERMITTED</a></td>
             <td>
                     <code>32</code>
                 </td>
@@ -2889,7 +2889,7 @@ Compatible with VK_FORMAT_R8G8_UNORM.</p>
             <td></td>
         </tr>
     <tr id="MAX_COUNT_IMAGE_FORMAT_CONSTRAINTS_COLOR_SPACES">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/constraints.fidl#11">MAX_COUNT_IMAGE_FORMAT_CONSTRAINTS_COLOR_SPACES</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/constraints.fidl;l=11">MAX_COUNT_IMAGE_FORMAT_CONSTRAINTS_COLOR_SPACES</a></td>
             <td>
                     <code>32</code>
                 </td>
@@ -2897,7 +2897,7 @@ Compatible with VK_FORMAT_R8G8_UNORM.</p>
             <td></td>
         </tr>
     <tr id="MAX_HEAPS_COUNT">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/secure_mem.fidl#101">MAX_HEAPS_COUNT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/secure_mem.fidl;l=101">MAX_HEAPS_COUNT</a></td>
             <td>
                     <code>32</code>
                 </td>
@@ -2905,7 +2905,7 @@ Compatible with VK_FORMAT_R8G8_UNORM.</p>
             <td></td>
         </tr>
     <tr id="VULKAN_BUFFER_USAGE_INDEX_BUFFER">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#65">VULKAN_BUFFER_USAGE_INDEX_BUFFER</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/usages.fidl;l=65">VULKAN_BUFFER_USAGE_INDEX_BUFFER</a></td>
             <td>
                     <code>4194304</code>
                 </td>
@@ -2913,7 +2913,7 @@ Compatible with VK_FORMAT_R8G8_UNORM.</p>
             <td></td>
         </tr>
     <tr id="VULKAN_BUFFER_USAGE_INDIRECT_BUFFER">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#67">VULKAN_BUFFER_USAGE_INDIRECT_BUFFER</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/usages.fidl;l=67">VULKAN_BUFFER_USAGE_INDIRECT_BUFFER</a></td>
             <td>
                     <code>16777216</code>
                 </td>
@@ -2921,7 +2921,7 @@ Compatible with VK_FORMAT_R8G8_UNORM.</p>
             <td></td>
         </tr>
     <tr id="VULKAN_BUFFER_USAGE_STORAGE_BUFFER">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#64">VULKAN_BUFFER_USAGE_STORAGE_BUFFER</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/usages.fidl;l=64">VULKAN_BUFFER_USAGE_STORAGE_BUFFER</a></td>
             <td>
                     <code>2097152</code>
                 </td>
@@ -2929,7 +2929,7 @@ Compatible with VK_FORMAT_R8G8_UNORM.</p>
             <td></td>
         </tr>
     <tr id="VULKAN_BUFFER_USAGE_STORAGE_TEXEL_BUFFER">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#62">VULKAN_BUFFER_USAGE_STORAGE_TEXEL_BUFFER</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/usages.fidl;l=62">VULKAN_BUFFER_USAGE_STORAGE_TEXEL_BUFFER</a></td>
             <td>
                     <code>524288</code>
                 </td>
@@ -2937,7 +2937,7 @@ Compatible with VK_FORMAT_R8G8_UNORM.</p>
             <td></td>
         </tr>
     <tr id="VULKAN_BUFFER_USAGE_TRANSFER_DST">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#60">VULKAN_BUFFER_USAGE_TRANSFER_DST</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/usages.fidl;l=60">VULKAN_BUFFER_USAGE_TRANSFER_DST</a></td>
             <td>
                     <code>131072</code>
                 </td>
@@ -2945,7 +2945,7 @@ Compatible with VK_FORMAT_R8G8_UNORM.</p>
             <td></td>
         </tr>
     <tr id="VULKAN_BUFFER_USAGE_TRANSFER_SRC">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#59">VULKAN_BUFFER_USAGE_TRANSFER_SRC</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/usages.fidl;l=59">VULKAN_BUFFER_USAGE_TRANSFER_SRC</a></td>
             <td>
                     <code>65536</code>
                 </td>
@@ -2953,7 +2953,7 @@ Compatible with VK_FORMAT_R8G8_UNORM.</p>
             <td></td>
         </tr>
     <tr id="VULKAN_BUFFER_USAGE_UNIFORM_BUFFER">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#63">VULKAN_BUFFER_USAGE_UNIFORM_BUFFER</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/usages.fidl;l=63">VULKAN_BUFFER_USAGE_UNIFORM_BUFFER</a></td>
             <td>
                     <code>1048576</code>
                 </td>
@@ -2961,7 +2961,7 @@ Compatible with VK_FORMAT_R8G8_UNORM.</p>
             <td></td>
         </tr>
     <tr id="VULKAN_BUFFER_USAGE_UNIFORM_TEXEL_BUFFER">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#61">VULKAN_BUFFER_USAGE_UNIFORM_TEXEL_BUFFER</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/usages.fidl;l=61">VULKAN_BUFFER_USAGE_UNIFORM_TEXEL_BUFFER</a></td>
             <td>
                     <code>262144</code>
                 </td>
@@ -2969,7 +2969,7 @@ Compatible with VK_FORMAT_R8G8_UNORM.</p>
             <td></td>
         </tr>
     <tr id="VULKAN_BUFFER_USAGE_VERTEX_BUFFER">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#66">VULKAN_BUFFER_USAGE_VERTEX_BUFFER</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/usages.fidl;l=66">VULKAN_BUFFER_USAGE_VERTEX_BUFFER</a></td>
             <td>
                     <code>8388608</code>
                 </td>
@@ -2977,7 +2977,7 @@ Compatible with VK_FORMAT_R8G8_UNORM.</p>
             <td></td>
         </tr>
     <tr id="VULKAN_IMAGE_USAGE_COLOR_ATTACHMENT">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#42">VULKAN_IMAGE_USAGE_COLOR_ATTACHMENT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/usages.fidl;l=42">VULKAN_IMAGE_USAGE_COLOR_ATTACHMENT</a></td>
             <td>
                     <code>16</code>
                 </td>
@@ -2985,7 +2985,7 @@ Compatible with VK_FORMAT_R8G8_UNORM.</p>
             <td></td>
         </tr>
     <tr id="VULKAN_IMAGE_USAGE_INPUT_ATTACHMENT">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#45">VULKAN_IMAGE_USAGE_INPUT_ATTACHMENT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/usages.fidl;l=45">VULKAN_IMAGE_USAGE_INPUT_ATTACHMENT</a></td>
             <td>
                     <code>128</code>
                 </td>
@@ -2993,7 +2993,7 @@ Compatible with VK_FORMAT_R8G8_UNORM.</p>
             <td></td>
         </tr>
     <tr id="VULKAN_IMAGE_USAGE_SAMPLED">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#40">VULKAN_IMAGE_USAGE_SAMPLED</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/usages.fidl;l=40">VULKAN_IMAGE_USAGE_SAMPLED</a></td>
             <td>
                     <code>4</code>
                 </td>
@@ -3001,7 +3001,7 @@ Compatible with VK_FORMAT_R8G8_UNORM.</p>
             <td></td>
         </tr>
     <tr id="VULKAN_IMAGE_USAGE_STENCIL_ATTACHMENT">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#43">VULKAN_IMAGE_USAGE_STENCIL_ATTACHMENT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/usages.fidl;l=43">VULKAN_IMAGE_USAGE_STENCIL_ATTACHMENT</a></td>
             <td>
                     <code>32</code>
                 </td>
@@ -3009,7 +3009,7 @@ Compatible with VK_FORMAT_R8G8_UNORM.</p>
             <td></td>
         </tr>
     <tr id="VULKAN_IMAGE_USAGE_STORAGE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#41">VULKAN_IMAGE_USAGE_STORAGE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/usages.fidl;l=41">VULKAN_IMAGE_USAGE_STORAGE</a></td>
             <td>
                     <code>8</code>
                 </td>
@@ -3017,7 +3017,7 @@ Compatible with VK_FORMAT_R8G8_UNORM.</p>
             <td></td>
         </tr>
     <tr id="VULKAN_IMAGE_USAGE_TRANSFER_DST">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#39">VULKAN_IMAGE_USAGE_TRANSFER_DST</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/usages.fidl;l=39">VULKAN_IMAGE_USAGE_TRANSFER_DST</a></td>
             <td>
                     <code>2</code>
                 </td>
@@ -3025,7 +3025,7 @@ Compatible with VK_FORMAT_R8G8_UNORM.</p>
             <td></td>
         </tr>
     <tr id="VULKAN_IMAGE_USAGE_TRANSFER_SRC">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#38">VULKAN_IMAGE_USAGE_TRANSFER_SRC</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/usages.fidl;l=38">VULKAN_IMAGE_USAGE_TRANSFER_SRC</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -3033,7 +3033,7 @@ Compatible with VK_FORMAT_R8G8_UNORM.</p>
             <td></td>
         </tr>
     <tr id="VULKAN_IMAGE_USAGE_TRANSIENT_ATTACHMENT">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#44">VULKAN_IMAGE_USAGE_TRANSIENT_ATTACHMENT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/usages.fidl;l=44">VULKAN_IMAGE_USAGE_TRANSIENT_ATTACHMENT</a></td>
             <td>
                     <code>64</code>
                 </td>
@@ -3041,7 +3041,7 @@ Compatible with VK_FORMAT_R8G8_UNORM.</p>
             <td></td>
         </tr>
     <tr id="cpuUsageRead">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#29">cpuUsageRead</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/usages.fidl;l=29">cpuUsageRead</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -3049,7 +3049,7 @@ Compatible with VK_FORMAT_R8G8_UNORM.</p>
             <td></td>
         </tr>
     <tr id="cpuUsageReadOften">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#30">cpuUsageReadOften</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/usages.fidl;l=30">cpuUsageReadOften</a></td>
             <td>
                     <code>2</code>
                 </td>
@@ -3057,7 +3057,7 @@ Compatible with VK_FORMAT_R8G8_UNORM.</p>
             <td></td>
         </tr>
     <tr id="cpuUsageWrite">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#31">cpuUsageWrite</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/usages.fidl;l=31">cpuUsageWrite</a></td>
             <td>
                     <code>4</code>
                 </td>
@@ -3065,7 +3065,7 @@ Compatible with VK_FORMAT_R8G8_UNORM.</p>
             <td></td>
         </tr>
     <tr id="cpuUsageWriteOften">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#32">cpuUsageWriteOften</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/usages.fidl;l=32">cpuUsageWriteOften</a></td>
             <td>
                     <code>8</code>
                 </td>
@@ -3073,7 +3073,7 @@ Compatible with VK_FORMAT_R8G8_UNORM.</p>
             <td></td>
         </tr>
     <tr id="displayUsageCursor">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#71">displayUsageCursor</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/usages.fidl;l=71">displayUsageCursor</a></td>
             <td>
                     <code>2</code>
                 </td>
@@ -3081,7 +3081,7 @@ Compatible with VK_FORMAT_R8G8_UNORM.</p>
             <td></td>
         </tr>
     <tr id="displayUsageLayer">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#70">displayUsageLayer</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/usages.fidl;l=70">displayUsageLayer</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -3089,7 +3089,7 @@ Compatible with VK_FORMAT_R8G8_UNORM.</p>
             <td></td>
         </tr>
     <tr id="noneUsage">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#25">noneUsage</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/usages.fidl;l=25">noneUsage</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -3097,7 +3097,7 @@ Compatible with VK_FORMAT_R8G8_UNORM.</p>
             <td></td>
         </tr>
     <tr id="videoUsageCapture">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#80">videoUsageCapture</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/usages.fidl;l=80">videoUsageCapture</a></td>
             <td>
                     <code>8</code>
                 </td>
@@ -3105,7 +3105,7 @@ Compatible with VK_FORMAT_R8G8_UNORM.</p>
             <td></td>
         </tr>
     <tr id="videoUsageDecryptorOutput">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#93">videoUsageDecryptorOutput</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/usages.fidl;l=93">videoUsageDecryptorOutput</a></td>
             <td>
                     <code>16</code>
                 </td>
@@ -3113,7 +3113,7 @@ Compatible with VK_FORMAT_R8G8_UNORM.</p>
             <td></td>
         </tr>
     <tr id="videoUsageHwDecoder">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#75">videoUsageHwDecoder</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/usages.fidl;l=75">videoUsageHwDecoder</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -3121,7 +3121,7 @@ Compatible with VK_FORMAT_R8G8_UNORM.</p>
             <td></td>
         </tr>
     <tr id="videoUsageHwDecoderInternal">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#97">videoUsageHwDecoderInternal</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/usages.fidl;l=97">videoUsageHwDecoderInternal</a></td>
             <td>
                     <code>32</code>
                 </td>
@@ -3129,7 +3129,7 @@ Compatible with VK_FORMAT_R8G8_UNORM.</p>
             <td></td>
         </tr>
     <tr id="videoUsageHwEncoder">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#76">videoUsageHwEncoder</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/usages.fidl;l=76">videoUsageHwEncoder</a></td>
             <td>
                     <code>2</code>
                 </td>
@@ -3137,7 +3137,7 @@ Compatible with VK_FORMAT_R8G8_UNORM.</p>
             <td></td>
         </tr>
     <tr id="videoUsageHwProtected">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#79">videoUsageHwProtected</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/usages.fidl;l=79">videoUsageHwProtected</a></td>
             <td>
                     <code>4</code>
                 </td>
@@ -3145,7 +3145,7 @@ Compatible with VK_FORMAT_R8G8_UNORM.</p>
             <td></td>
         </tr>
     <tr id="vulkanUsageColorAttachment">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#52">vulkanUsageColorAttachment</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/usages.fidl;l=52">vulkanUsageColorAttachment</a></td>
             <td>
                     <code>16</code>
                 </td>
@@ -3153,7 +3153,7 @@ Compatible with VK_FORMAT_R8G8_UNORM.</p>
             <td></td>
         </tr>
     <tr id="vulkanUsageInputAttachment">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#55">vulkanUsageInputAttachment</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/usages.fidl;l=55">vulkanUsageInputAttachment</a></td>
             <td>
                     <code>128</code>
                 </td>
@@ -3161,7 +3161,7 @@ Compatible with VK_FORMAT_R8G8_UNORM.</p>
             <td></td>
         </tr>
     <tr id="vulkanUsageSampled">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#50">vulkanUsageSampled</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/usages.fidl;l=50">vulkanUsageSampled</a></td>
             <td>
                     <code>4</code>
                 </td>
@@ -3169,7 +3169,7 @@ Compatible with VK_FORMAT_R8G8_UNORM.</p>
             <td></td>
         </tr>
     <tr id="vulkanUsageStencilAttachment">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#53">vulkanUsageStencilAttachment</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/usages.fidl;l=53">vulkanUsageStencilAttachment</a></td>
             <td>
                     <code>32</code>
                 </td>
@@ -3177,7 +3177,7 @@ Compatible with VK_FORMAT_R8G8_UNORM.</p>
             <td></td>
         </tr>
     <tr id="vulkanUsageStorage">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#51">vulkanUsageStorage</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/usages.fidl;l=51">vulkanUsageStorage</a></td>
             <td>
                     <code>8</code>
                 </td>
@@ -3185,7 +3185,7 @@ Compatible with VK_FORMAT_R8G8_UNORM.</p>
             <td></td>
         </tr>
     <tr id="vulkanUsageTransferDst">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#49">vulkanUsageTransferDst</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/usages.fidl;l=49">vulkanUsageTransferDst</a></td>
             <td>
                     <code>2</code>
                 </td>
@@ -3193,7 +3193,7 @@ Compatible with VK_FORMAT_R8G8_UNORM.</p>
             <td></td>
         </tr>
     <tr id="vulkanUsageTransferSrc">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#48">vulkanUsageTransferSrc</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/usages.fidl;l=48">vulkanUsageTransferSrc</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -3201,7 +3201,7 @@ Compatible with VK_FORMAT_R8G8_UNORM.</p>
             <td></td>
         </tr>
     <tr id="vulkanUsageTransientAttachment">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#54">vulkanUsageTransientAttachment</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/usages.fidl;l=54">vulkanUsageTransientAttachment</a></td>
             <td>
                     <code>64</code>
                 </td>

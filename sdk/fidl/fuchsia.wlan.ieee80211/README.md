@@ -12,7 +12,7 @@
 ### ReasonCode {#ReasonCode}
 Type: <code>uint16</code>
 
-*Defined in [fuchsia.wlan.ieee80211/reason_code.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.ieee80211/reason_code.fidl#9)*
+*Defined in [fuchsia.wlan.ieee80211reason_code.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.ieee80211/reason_code.fidl;l=9)*
 
 <p>802.11 reason codes.  These values are common throughout the standard.
 IEEE Std 802.11-2016, 9.4.1.7, Table 9-45</p>
@@ -273,7 +273,7 @@ IEEE Std 802.11-2016, 9.4.1.7, Table 9-45</p>
 ### StatusCode {#StatusCode}
 Type: <code>uint16</code>
 
-*Defined in [fuchsia.wlan.ieee80211/status_code.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.ieee80211/status_code.fidl#9)*
+*Defined in [fuchsia.wlan.ieee80211status_code.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.ieee80211/status_code.fidl;l=9)*
 
 <p>802.11 status codes.  These values are common throughout the standard.
 IEEE Std 802.11-2016, 9.4.1.9, Table 9-46</p>

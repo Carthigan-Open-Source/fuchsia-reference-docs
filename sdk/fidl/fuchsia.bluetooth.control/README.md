@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Control {#Control}
-*Defined in [fuchsia.bluetooth.control/control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.control/control.fidl#56)*
+*Defined in [fuchsia.bluetooth.controlcontrol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth.control/control.fidl;l=56)*
 
 <p>Primary Bluetooth control service to access bluetooth</p>
 
@@ -468,7 +468,7 @@ Setting a pairing delegate closes the previously assigned pairing Delegate.</p>
         </tr></table>
 
 ## PairingDelegate {#PairingDelegate}
-*Defined in [fuchsia.bluetooth.control/pairing_delegate.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.control/pairing_delegate.fidl#55)*
+*Defined in [fuchsia.bluetooth.controlpairing_delegate.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth.control/pairing_delegate.fidl;l=55)*
 
 
 ### OnLocalKeypress {#fuchsia.bluetooth.control/PairingDelegate.OnLocalKeypress}
@@ -590,7 +590,7 @@ once for each key-press.</p>
 ## **STRUCTS**
 
 ### AdapterInfo {#AdapterInfo}
-*Defined in [fuchsia.bluetooth.control/control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.control/control.fidl#11)*
+*Defined in [fuchsia.bluetooth.controlcontrol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth.control/control.fidl;l=11)*
 
 <p>Bluetooth controller and its associated host-subsystem state that is present
 on the current platform.</p>
@@ -635,7 +635,7 @@ all optional members of <code>state</code> will also be present.</p>
 </table>
 
 ### AdapterState {#AdapterState}
-*Defined in [fuchsia.bluetooth.control/control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.control/control.fidl#29)*
+*Defined in [fuchsia.bluetooth.controlcontrol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth.control/control.fidl;l=29)*
 
 <p>Contains static global information about a local Bluetooth adapter,
 including its current state.  Each adapter instance represents a physical</p>
@@ -674,7 +674,7 @@ including its current state.  Each adapter instance represents a physical</p>
 </table>
 
 ### BREDRData {#BREDRData}
-*Defined in [fuchsia.bluetooth.control/bonding.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.control/bonding.fidl#71)*
+*Defined in [fuchsia.bluetooth.controlbonding.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth.control/bonding.fidl;l=71)*
 
 
 
@@ -711,7 +711,7 @@ including its current state.  Each adapter instance represents a physical</p>
 </table>
 
 ### BondingData {#BondingData}
-*Defined in [fuchsia.bluetooth.control/bonding.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.control/bonding.fidl#89)*
+*Defined in [fuchsia.bluetooth.controlbonding.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth.control/bonding.fidl;l=89)*
 
 
 
@@ -755,7 +755,7 @@ including its current state.  Each adapter instance represents a physical</p>
 </table>
 
 ### DeviceClass {#DeviceClass}
-*Defined in [fuchsia.bluetooth.control/control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.control/control.fidl#50)*
+*Defined in [fuchsia.bluetooth.controlcontrol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth.control/control.fidl;l=50)*
 
 <p>Device Class represents the Major and Minor Device Class and Service Class of an adapter
 Values are defined in https://www.bluetooth.com/specifications/assigned-numbers/baseband</p>
@@ -773,7 +773,7 @@ Values are defined in https://www.bluetooth.com/specifications/assigned-numbers/
 </table>
 
 ### HostData {#HostData}
-*Defined in [fuchsia.bluetooth.control/bonding.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.control/bonding.fidl#108)*
+*Defined in [fuchsia.bluetooth.controlbonding.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth.control/bonding.fidl;l=108)*
 
 <p>Represents persistent local host data.</p>
 
@@ -794,7 +794,7 @@ care to assign an IRK that consistent with the local bt-host identity.</p>
 </table>
 
 ### LEConnectionParameters {#LEConnectionParameters}
-*Defined in [fuchsia.bluetooth.control/bonding.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.control/bonding.fidl#37)*
+*Defined in [fuchsia.bluetooth.controlbonding.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth.control/bonding.fidl;l=37)*
 
 
 
@@ -824,7 +824,7 @@ care to assign an IRK that consistent with the local bt-host identity.</p>
 </table>
 
 ### LEData {#LEData}
-*Defined in [fuchsia.bluetooth.control/bonding.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.control/bonding.fidl#49)*
+*Defined in [fuchsia.bluetooth.controlbonding.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth.control/bonding.fidl;l=49)*
 
 
 
@@ -882,7 +882,7 @@ care to assign an IRK that consistent with the local bt-host identity.</p>
 </table>
 
 ### LTK {#LTK}
-*Defined in [fuchsia.bluetooth.control/bonding.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.control/bonding.fidl#29)*
+*Defined in [fuchsia.bluetooth.controlbonding.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth.control/bonding.fidl;l=29)*
 
 
 
@@ -919,7 +919,7 @@ care to assign an IRK that consistent with the local bt-host identity.</p>
 </table>
 
 ### LocalKey {#LocalKey}
-*Defined in [fuchsia.bluetooth.control/bonding.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.control/bonding.fidl#23)*
+*Defined in [fuchsia.bluetooth.controlbonding.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth.control/bonding.fidl;l=23)*
 
 
 
@@ -935,7 +935,7 @@ care to assign an IRK that consistent with the local bt-host identity.</p>
 </table>
 
 ### RemoteDevice {#RemoteDevice}
-*Defined in [fuchsia.bluetooth.control/remote_device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.control/remote_device.fidl#77)*
+*Defined in [fuchsia.bluetooth.controlremote_device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth.control/remote_device.fidl;l=77)*
 
 <p>Represents a remote BR/EDR, LE, or dual-mode BR/EDR/LE device.</p>
 
@@ -1030,7 +1030,7 @@ adapter and this device.</p>
 </table>
 
 ### RemoteKey {#RemoteKey}
-*Defined in [fuchsia.bluetooth.control/bonding.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.control/bonding.fidl#14)*
+*Defined in [fuchsia.bluetooth.controlbonding.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth.control/bonding.fidl;l=14)*
 
 
 
@@ -1053,7 +1053,7 @@ adapter and this device.</p>
 </table>
 
 ### SecurityProperties {#SecurityProperties}
-*Defined in [fuchsia.bluetooth.control/bonding.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.control/bonding.fidl#7)*
+*Defined in [fuchsia.bluetooth.controlbonding.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth.control/bonding.fidl;l=7)*
 
 
 
@@ -1089,7 +1089,7 @@ adapter and this device.</p>
 ### AddressType {#AddressType}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.bluetooth.control/bonding.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.control/bonding.fidl#43)*
+*Defined in [fuchsia.bluetooth.controlbonding.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth.control/bonding.fidl;l=43)*
 
 
 
@@ -1111,7 +1111,7 @@ Type: <code>uint8</code>
 ### Appearance {#Appearance}
 Type: <code>uint16</code>
 
-*Defined in [fuchsia.bluetooth.control/remote_device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.control/remote_device.fidl#14)*
+*Defined in [fuchsia.bluetooth.controlremote_device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth.control/remote_device.fidl;l=14)*
 
 <p>Possible values for the LE Appearance property which describes the external
 appearance of a
@@ -1338,7 +1338,7 @@ https://www.bluetooth.com/specifications/gatt/viewer?attributeXmlFile=org.blueto
 ### InputCapabilityType {#InputCapabilityType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.bluetooth.control/pairing_delegate.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.control/pairing_delegate.fidl#11)*
+*Defined in [fuchsia.bluetooth.controlpairing_delegate.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth.control/pairing_delegate.fidl;l=11)*
 
 <p>Input and Output Capabilities for pairing exchanges.
 See Volume 3, Part C, Table 5.3 and 5.4</p>
@@ -1362,7 +1362,7 @@ See Volume 3, Part C, Table 5.3 and 5.4</p>
 ### OutputCapabilityType {#OutputCapabilityType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.bluetooth.control/pairing_delegate.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.control/pairing_delegate.fidl#17)*
+*Defined in [fuchsia.bluetooth.controlpairing_delegate.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth.control/pairing_delegate.fidl;l=17)*
 
 
 
@@ -1380,7 +1380,7 @@ Type: <code>uint32</code>
 ### PairingKeypressType {#PairingKeypressType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.bluetooth.control/pairing_delegate.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.control/pairing_delegate.fidl#41)*
+*Defined in [fuchsia.bluetooth.controlpairing_delegate.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth.control/pairing_delegate.fidl;l=41)*
 
 
 
@@ -1410,7 +1410,7 @@ Type: <code>uint32</code>
 ### PairingMethod {#PairingMethod}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.bluetooth.control/pairing_delegate.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.control/pairing_delegate.fidl#24)*
+*Defined in [fuchsia.bluetooth.controlpairing_delegate.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth.control/pairing_delegate.fidl;l=24)*
 
 <p>Different types required by the Security Manager for pairing methods.
 Bluetooth SIG has different requirements for different device capabilities.</p>
@@ -1445,7 +1445,7 @@ the passkeys match.</p>
 ### PairingSecurityLevel {#PairingSecurityLevel}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.bluetooth.control/pairing_options.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.control/pairing_options.fidl#9)*
+*Defined in [fuchsia.bluetooth.controlpairing_options.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth.control/pairing_options.fidl;l=9)*
 
 <p>The security level required for this pairing - corresponds to the security
 levels defined in the Security Manager Protocol in Vol 3, Part H, Section 2.3.1</p>
@@ -1468,7 +1468,7 @@ fully protect against passive eavesdroppers</p>
 ### TechnologyType {#TechnologyType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.bluetooth.control/remote_device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.control/remote_device.fidl#70)*
+*Defined in [fuchsia.bluetooth.controlremote_device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth.control/remote_device.fidl;l=70)*
 
 
 
@@ -1494,7 +1494,7 @@ Type: <code>uint32</code>
 ### PairingOptions {#PairingOptions}
 
 
-*Defined in [fuchsia.bluetooth.control/pairing_options.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.control/pairing_options.fidl#20)*
+*Defined in [fuchsia.bluetooth.controlpairing_options.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth.control/pairing_options.fidl;l=20)*
 
 <p>Parameters that give a caller more fine-grained control over the pairing process. All of the
 fields of this table are optional and pairing can still succeed if none of them are set.</p>

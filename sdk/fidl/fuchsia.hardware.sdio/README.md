@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Device {#Device}
-*Defined in [fuchsia.hardware.sdio/sdio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.sdio/sdio.fidl#68)*
+*Defined in [fuchsia.hardware.sdiosdio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.sdio/sdio.fidl;l=68)*
 
 
 ### DisableFn {#fuchsia.hardware.sdio/Device.DisableFn}
@@ -310,7 +310,7 @@ Aborts an I/O operation occurring on the specified function.</p>
 ## **STRUCTS**
 
 ### Device_DisableFnIntr_Response {#Device_DisableFnIntr_Response}
-*Defined in [fuchsia.hardware.sdio/sdio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.sdio/sdio.fidl#73)*
+*Defined in [fuchsia.hardware.sdiosdio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.sdio/sdio.fidl;l=73)*
 
 
 
@@ -319,7 +319,7 @@ Aborts an I/O operation occurring on the specified function.</p>
 </table>
 
 ### Device_DisableFn_Response {#Device_DisableFn_Response}
-*Defined in [fuchsia.hardware.sdio/sdio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.sdio/sdio.fidl#71)*
+*Defined in [fuchsia.hardware.sdiosdio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.sdio/sdio.fidl;l=71)*
 
 
 
@@ -328,7 +328,7 @@ Aborts an I/O operation occurring on the specified function.</p>
 </table>
 
 ### Device_DoRwByte_Response {#Device_DoRwByte_Response}
-*Defined in [fuchsia.hardware.sdio/sdio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.sdio/sdio.fidl#77)*
+*Defined in [fuchsia.hardware.sdiosdio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.sdio/sdio.fidl;l=77)*
 
 
 
@@ -344,7 +344,7 @@ Aborts an I/O operation occurring on the specified function.</p>
 </table>
 
 ### Device_DoRwTxn_Response {#Device_DoRwTxn_Response}
-*Defined in [fuchsia.hardware.sdio/sdio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.sdio/sdio.fidl#76)*
+*Defined in [fuchsia.hardware.sdiosdio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.sdio/sdio.fidl;l=76)*
 
 
 
@@ -360,7 +360,7 @@ Aborts an I/O operation occurring on the specified function.</p>
 </table>
 
 ### Device_DoVendorControlRwByte_Response {#Device_DoVendorControlRwByte_Response}
-*Defined in [fuchsia.hardware.sdio/sdio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.sdio/sdio.fidl#86)*
+*Defined in [fuchsia.hardware.sdiosdio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.sdio/sdio.fidl;l=86)*
 
 
 
@@ -376,7 +376,7 @@ Aborts an I/O operation occurring on the specified function.</p>
 </table>
 
 ### Device_EnableFnIntr_Response {#Device_EnableFnIntr_Response}
-*Defined in [fuchsia.hardware.sdio/sdio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.sdio/sdio.fidl#72)*
+*Defined in [fuchsia.hardware.sdiosdio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.sdio/sdio.fidl;l=72)*
 
 
 
@@ -385,7 +385,7 @@ Aborts an I/O operation occurring on the specified function.</p>
 </table>
 
 ### Device_EnableFn_Response {#Device_EnableFn_Response}
-*Defined in [fuchsia.hardware.sdio/sdio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.sdio/sdio.fidl#70)*
+*Defined in [fuchsia.hardware.sdiosdio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.sdio/sdio.fidl;l=70)*
 
 
 
@@ -394,7 +394,7 @@ Aborts an I/O operation occurring on the specified function.</p>
 </table>
 
 ### Device_GetBlockSize_Response {#Device_GetBlockSize_Response}
-*Defined in [fuchsia.hardware.sdio/sdio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.sdio/sdio.fidl#75)*
+*Defined in [fuchsia.hardware.sdiosdio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.sdio/sdio.fidl;l=75)*
 
 
 
@@ -410,7 +410,7 @@ Aborts an I/O operation occurring on the specified function.</p>
 </table>
 
 ### Device_GetDevHwInfo_Response {#Device_GetDevHwInfo_Response}
-*Defined in [fuchsia.hardware.sdio/sdio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.sdio/sdio.fidl#69)*
+*Defined in [fuchsia.hardware.sdiosdio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.sdio/sdio.fidl;l=69)*
 
 
 
@@ -426,7 +426,7 @@ Aborts an I/O operation occurring on the specified function.</p>
 </table>
 
 ### Device_GetInBandIntr_Response {#Device_GetInBandIntr_Response}
-*Defined in [fuchsia.hardware.sdio/sdio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.sdio/sdio.fidl#78)*
+*Defined in [fuchsia.hardware.sdiosdio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.sdio/sdio.fidl;l=78)*
 
 
 
@@ -442,7 +442,7 @@ Aborts an I/O operation occurring on the specified function.</p>
 </table>
 
 ### Device_IntrPending_Response {#Device_IntrPending_Response}
-*Defined in [fuchsia.hardware.sdio/sdio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.sdio/sdio.fidl#83)*
+*Defined in [fuchsia.hardware.sdiosdio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.sdio/sdio.fidl;l=83)*
 
 
 
@@ -458,7 +458,7 @@ Aborts an I/O operation occurring on the specified function.</p>
 </table>
 
 ### Device_IoAbort_Response {#Device_IoAbort_Response}
-*Defined in [fuchsia.hardware.sdio/sdio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.sdio/sdio.fidl#81)*
+*Defined in [fuchsia.hardware.sdiosdio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.sdio/sdio.fidl;l=81)*
 
 
 
@@ -467,7 +467,7 @@ Aborts an I/O operation occurring on the specified function.</p>
 </table>
 
 ### Device_UpdateBlockSize_Response {#Device_UpdateBlockSize_Response}
-*Defined in [fuchsia.hardware.sdio/sdio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.sdio/sdio.fidl#74)*
+*Defined in [fuchsia.hardware.sdiosdio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.sdio/sdio.fidl;l=74)*
 
 
 
@@ -476,7 +476,7 @@ Aborts an I/O operation occurring on the specified function.</p>
 </table>
 
 ### SdioDeviceHwInfo {#SdioDeviceHwInfo}
-*Defined in [fuchsia.hardware.sdio/sdio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.sdio/sdio.fidl#40)*
+*Defined in [fuchsia.hardware.sdiosdio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.sdio/sdio.fidl;l=40)*
 
 
 
@@ -514,7 +514,7 @@ Aborts an I/O operation occurring on the specified function.</p>
 </table>
 
 ### SdioFuncHwInfo {#SdioFuncHwInfo}
-*Defined in [fuchsia.hardware.sdio/sdio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.sdio/sdio.fidl#12)*
+*Defined in [fuchsia.hardware.sdiosdio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.sdio/sdio.fidl;l=12)*
 
 
 
@@ -558,7 +558,7 @@ Aborts an I/O operation occurring on the specified function.</p>
 </table>
 
 ### SdioHwInfo {#SdioHwInfo}
-*Defined in [fuchsia.hardware.sdio/sdio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.sdio/sdio.fidl#48)*
+*Defined in [fuchsia.hardware.sdiosdio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.sdio/sdio.fidl;l=48)*
 
 
 
@@ -588,7 +588,7 @@ Aborts an I/O operation occurring on the specified function.</p>
 </table>
 
 ### SdioRwTxn {#SdioRwTxn}
-*Defined in [fuchsia.hardware.sdio/sdio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.sdio/sdio.fidl#54)*
+*Defined in [fuchsia.hardware.sdiosdio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.sdio/sdio.fidl;l=54)*
 
 
 
@@ -662,7 +662,7 @@ Aborts an I/O operation occurring on the specified function.</p>
 ### SdioDeviceCapabilities {#SdioDeviceCapabilities}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.sdio/sdio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.sdio/sdio.fidl#20)*
+*Defined in [fuchsia.hardware.sdiosdio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.sdio/sdio.fidl;l=20)*
 
 
 
@@ -744,7 +744,7 @@ Type: <code>uint32</code>
 ## **UNIONS**
 
 ### Device_DisableFnIntr_Result {#Device_DisableFnIntr_Result}
-*Defined in [fuchsia.hardware.sdio/sdio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.sdio/sdio.fidl#73)*
+*Defined in [fuchsia.hardware.sdiosdio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.sdio/sdio.fidl;l=73)*
 
 
 <table>
@@ -763,7 +763,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Device_DisableFn_Result {#Device_DisableFn_Result}
-*Defined in [fuchsia.hardware.sdio/sdio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.sdio/sdio.fidl#71)*
+*Defined in [fuchsia.hardware.sdiosdio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.sdio/sdio.fidl;l=71)*
 
 
 <table>
@@ -782,7 +782,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Device_DoRwByte_Result {#Device_DoRwByte_Result}
-*Defined in [fuchsia.hardware.sdio/sdio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.sdio/sdio.fidl#77)*
+*Defined in [fuchsia.hardware.sdiosdio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.sdio/sdio.fidl;l=77)*
 
 
 <table>
@@ -801,7 +801,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Device_DoRwTxn_Result {#Device_DoRwTxn_Result}
-*Defined in [fuchsia.hardware.sdio/sdio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.sdio/sdio.fidl#76)*
+*Defined in [fuchsia.hardware.sdiosdio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.sdio/sdio.fidl;l=76)*
 
 
 <table>
@@ -820,7 +820,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Device_DoVendorControlRwByte_Result {#Device_DoVendorControlRwByte_Result}
-*Defined in [fuchsia.hardware.sdio/sdio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.sdio/sdio.fidl#86)*
+*Defined in [fuchsia.hardware.sdiosdio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.sdio/sdio.fidl;l=86)*
 
 
 <table>
@@ -839,7 +839,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Device_EnableFnIntr_Result {#Device_EnableFnIntr_Result}
-*Defined in [fuchsia.hardware.sdio/sdio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.sdio/sdio.fidl#72)*
+*Defined in [fuchsia.hardware.sdiosdio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.sdio/sdio.fidl;l=72)*
 
 
 <table>
@@ -858,7 +858,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Device_EnableFn_Result {#Device_EnableFn_Result}
-*Defined in [fuchsia.hardware.sdio/sdio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.sdio/sdio.fidl#70)*
+*Defined in [fuchsia.hardware.sdiosdio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.sdio/sdio.fidl;l=70)*
 
 
 <table>
@@ -877,7 +877,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Device_GetBlockSize_Result {#Device_GetBlockSize_Result}
-*Defined in [fuchsia.hardware.sdio/sdio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.sdio/sdio.fidl#75)*
+*Defined in [fuchsia.hardware.sdiosdio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.sdio/sdio.fidl;l=75)*
 
 
 <table>
@@ -896,7 +896,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Device_GetDevHwInfo_Result {#Device_GetDevHwInfo_Result}
-*Defined in [fuchsia.hardware.sdio/sdio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.sdio/sdio.fidl#69)*
+*Defined in [fuchsia.hardware.sdiosdio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.sdio/sdio.fidl;l=69)*
 
 
 <table>
@@ -915,7 +915,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Device_GetInBandIntr_Result {#Device_GetInBandIntr_Result}
-*Defined in [fuchsia.hardware.sdio/sdio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.sdio/sdio.fidl#78)*
+*Defined in [fuchsia.hardware.sdiosdio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.sdio/sdio.fidl;l=78)*
 
 
 <table>
@@ -934,7 +934,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Device_IntrPending_Result {#Device_IntrPending_Result}
-*Defined in [fuchsia.hardware.sdio/sdio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.sdio/sdio.fidl#83)*
+*Defined in [fuchsia.hardware.sdiosdio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.sdio/sdio.fidl;l=83)*
 
 
 <table>
@@ -953,7 +953,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Device_IoAbort_Result {#Device_IoAbort_Result}
-*Defined in [fuchsia.hardware.sdio/sdio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.sdio/sdio.fidl#81)*
+*Defined in [fuchsia.hardware.sdiosdio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.sdio/sdio.fidl;l=81)*
 
 
 <table>
@@ -972,7 +972,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Device_UpdateBlockSize_Result {#Device_UpdateBlockSize_Result}
-*Defined in [fuchsia.hardware.sdio/sdio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.sdio/sdio.fidl#74)*
+*Defined in [fuchsia.hardware.sdiosdio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.sdio/sdio.fidl;l=74)*
 
 
 <table>
@@ -998,7 +998,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_TRANSFER_SIZE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.sdio/sdio.fidl#10">MAX_TRANSFER_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.sdio/sdio.fidl;l=10">MAX_TRANSFER_SIZE</a></td>
             <td>
                     <code>2097152</code>
                 </td>

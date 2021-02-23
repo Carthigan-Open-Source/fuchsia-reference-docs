@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Bus {#Bus}
-*Defined in [fuchsia.hardware.pci/pci.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.pci/pci.fidl#52)*
+*Defined in [fuchsia.hardware.pcipci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=52)*
 
 
 ### GetDevices {#fuchsia.hardware.pci/Bus.GetDevices}
@@ -52,7 +52,7 @@
 ## **STRUCTS**
 
 ### BaseAddress {#BaseAddress}
-*Defined in [fuchsia.hardware.pci/pci.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.pci/pci.fidl#22)*
+*Defined in [fuchsia.hardware.pcipci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=22)*
 
 
 
@@ -103,7 +103,7 @@
 </table>
 
 ### Capability {#Capability}
-*Defined in [fuchsia.hardware.pci/pci.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.pci/pci.fidl#31)*
+*Defined in [fuchsia.hardware.pcipci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=31)*
 
 
 
@@ -126,7 +126,7 @@
 </table>
 
 ### Device {#Device}
-*Defined in [fuchsia.hardware.pci/pci.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.pci/pci.fidl#41)*
+*Defined in [fuchsia.hardware.pcipci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=41)*
 
 
 
@@ -184,7 +184,7 @@
 </table>
 
 ### ExtendedCapability {#ExtendedCapability}
-*Defined in [fuchsia.hardware.pci/pci.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.pci/pci.fidl#36)*
+*Defined in [fuchsia.hardware.pcipci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=36)*
 
 
 
@@ -207,7 +207,7 @@
 </table>
 
 ### HostBridgeInfo {#HostBridgeInfo}
-*Defined in [fuchsia.hardware.pci/pci.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.pci/pci.fidl#16)*
+*Defined in [fuchsia.hardware.pcipci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=16)*
 
 
 
@@ -250,7 +250,7 @@
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="BASE_ADDRESS_COUNT">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.pci/pci.fidl#14">BASE_ADDRESS_COUNT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=14">BASE_ADDRESS_COUNT</a></td>
             <td>
                     <code>6</code>
                 </td>
@@ -258,7 +258,7 @@
             <td></td>
         </tr>
     <tr id="BASE_CONFIG_SIZE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.pci/pci.fidl#13">BASE_CONFIG_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=13">BASE_CONFIG_SIZE</a></td>
             <td>
                     <code>256</code>
                 </td>
@@ -266,7 +266,7 @@
             <td></td>
         </tr>
     <tr id="MAX_CAPABILITIES">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.pci/pci.fidl#9">MAX_CAPABILITIES</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=9">MAX_CAPABILITIES</a></td>
             <td>
                     <code>32</code>
                 </td>
@@ -274,7 +274,7 @@
             <td></td>
         </tr>
     <tr id="MAX_DEVICES">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.pci/pci.fidl#8">MAX_DEVICES</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=8">MAX_DEVICES</a></td>
             <td>
                     <code>64</code>
                 </td>
@@ -282,7 +282,7 @@
             <td></td>
         </tr>
     <tr id="MAX_EXT_CAPABILITIES">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.pci/pci.fidl#10">MAX_EXT_CAPABILITIES</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=10">MAX_EXT_CAPABILITIES</a></td>
             <td>
                     <code>32</code>
                 </td>

@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Iovar {#Iovar}
-*Defined in [fuchsia.factory.wlan/iovar.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.factory.wlan/iovar.fidl#13)*
+*Defined in [fuchsia.factory.wlaniovar.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.factory.wlan/iovar.fidl;l=13)*
 
 <p>Allows the factory testing tool to communicate to the firmware via the driver using
 a pre-formatted command buffer to observe and/or control the WLAN hardware's behavior.</p>
@@ -103,7 +103,7 @@ a pre-formatted command buffer to observe and/or control the WLAN hardware's beh
 ## **STRUCTS**
 
 ### Iovar_Get_Response {#Iovar_Get_Response}
-*Defined in [fuchsia.factory.wlan/iovar.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.factory.wlan/iovar.fidl#20)*
+*Defined in [fuchsia.factory.wlaniovar.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.factory.wlan/iovar.fidl;l=20)*
 
 
 
@@ -119,7 +119,7 @@ a pre-formatted command buffer to observe and/or control the WLAN hardware's beh
 </table>
 
 ### Iovar_Set_Response {#Iovar_Set_Response}
-*Defined in [fuchsia.factory.wlan/iovar.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.factory.wlan/iovar.fidl#26)*
+*Defined in [fuchsia.factory.wlaniovar.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.factory.wlan/iovar.fidl;l=26)*
 
 
 
@@ -136,7 +136,7 @@ a pre-formatted command buffer to observe and/or control the WLAN hardware's beh
 ## **UNIONS**
 
 ### Iovar_Get_Result {#Iovar_Get_Result}
-*Defined in [fuchsia.factory.wlan/iovar.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.factory.wlan/iovar.fidl#20)*
+*Defined in [fuchsia.factory.wlaniovar.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.factory.wlan/iovar.fidl;l=20)*
 
 
 <table>
@@ -155,7 +155,7 @@ a pre-formatted command buffer to observe and/or control the WLAN hardware's beh
         </tr></table>
 
 ### Iovar_Set_Result {#Iovar_Set_Result}
-*Defined in [fuchsia.factory.wlan/iovar.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.factory.wlan/iovar.fidl#26)*
+*Defined in [fuchsia.factory.wlaniovar.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.factory.wlan/iovar.fidl;l=26)*
 
 
 <table>
@@ -181,7 +181,7 @@ a pre-formatted command buffer to observe and/or control the WLAN hardware's beh
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_BUFFER_SIZE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.factory.wlan/iovar.fidl#9">MAX_BUFFER_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.factory.wlan/iovar.fidl;l=9">MAX_BUFFER_SIZE</a></td>
             <td>
                     <code>16384</code>
                 </td>

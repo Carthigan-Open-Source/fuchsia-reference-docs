@@ -40,7 +40,7 @@ processed by the networking stack where the DoS would first manifest.</p>
 ## **PROTOCOLS**
 
 ## Controller {#Controller}
-*Defined in [fuchsia.net.neighbor/neighbor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/neighbor.fidl#78)*
+*Defined in [fuchsia.net.neighborneighbor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.neighbor/neighbor.fidl;l=78)*
 
 <p>Modify the neighbor table and related interface configuration.</p>
 
@@ -226,7 +226,7 @@ constraints.</li>
         </tr></table>
 
 ## EntryIterator {#EntryIterator}
-*Defined in [fuchsia.net.neighbor/entry-iterator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/entry-iterator.fidl#19)*
+*Defined in [fuchsia.net.neighborentry-iterator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.neighbor/entry-iterator.fidl;l=19)*
 
 <p>Returns entries and events from the neighbor table. Clients can open an
 iterator using the <a class='link' href='#View.EntryIterator'>View.EntryIterator</a> method.</p>
@@ -271,7 +271,7 @@ invocation of this method.</li>
         </tr></table>
 
 ## View {#View}
-*Defined in [fuchsia.net.neighbor/neighbor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/neighbor.fidl#55)*
+*Defined in [fuchsia.net.neighborneighbor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.neighbor/neighbor.fidl;l=55)*
 
 <p>Inspect the neighbor table and related interface configuration.</p>
 
@@ -347,7 +347,7 @@ and optionally watching for state changes.</p>
 ## **STRUCTS**
 
 ### Controller_AddEntry_Response {#Controller_AddEntry_Response}
-*Defined in [fuchsia.net.neighbor/neighbor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/neighbor.fidl#91)*
+*Defined in [fuchsia.net.neighborneighbor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.neighbor/neighbor.fidl;l=91)*
 
 
 
@@ -356,7 +356,7 @@ and optionally watching for state changes.</p>
 </table>
 
 ### Controller_ClearEntries_Response {#Controller_ClearEntries_Response}
-*Defined in [fuchsia.net.neighbor/neighbor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/neighbor.fidl#114)*
+*Defined in [fuchsia.net.neighborneighbor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.neighbor/neighbor.fidl;l=114)*
 
 
 
@@ -365,7 +365,7 @@ and optionally watching for state changes.</p>
 </table>
 
 ### Controller_RemoveEntry_Response {#Controller_RemoveEntry_Response}
-*Defined in [fuchsia.net.neighbor/neighbor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/neighbor.fidl#103)*
+*Defined in [fuchsia.net.neighborneighbor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.neighbor/neighbor.fidl;l=103)*
 
 
 
@@ -374,7 +374,7 @@ and optionally watching for state changes.</p>
 </table>
 
 ### Controller_UpdateUnreachabilityConfig_Response {#Controller_UpdateUnreachabilityConfig_Response}
-*Defined in [fuchsia.net.neighbor/neighbor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/neighbor.fidl#134)*
+*Defined in [fuchsia.net.neighborneighbor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.neighbor/neighbor.fidl;l=134)*
 
 
 
@@ -383,7 +383,7 @@ and optionally watching for state changes.</p>
 </table>
 
 ### IdleEvent {#IdleEvent}
-*Defined in [fuchsia.net.neighbor/entry-iterator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/entry-iterator.fidl#62)*
+*Defined in [fuchsia.net.neighborentry-iterator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.neighbor/entry-iterator.fidl;l=62)*
 
 <p>Empty event for indicating there are no more <a class='link' href='#EntryIteratorItem.existing'>EntryIteratorItem.existing</a>
 items to yield.</p>
@@ -394,7 +394,7 @@ items to yield.</p>
 </table>
 
 ### View_GetUnreachabilityConfig_Response {#View_GetUnreachabilityConfig_Response}
-*Defined in [fuchsia.net.neighbor/neighbor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/neighbor.fidl#73)*
+*Defined in [fuchsia.net.neighborneighbor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.neighbor/neighbor.fidl;l=73)*
 
 
 
@@ -418,7 +418,7 @@ items to yield.</p>
 ### DelayState {#DelayState}
 
 
-*Defined in [fuchsia.net.neighbor/entry-state.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/entry-state.fidl#78)*
+*Defined in [fuchsia.net.neighborentry-state.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.neighbor/entry-state.fidl;l=78)*
 
 
 
@@ -429,7 +429,7 @@ items to yield.</p>
 ### Entry {#Entry}
 
 
-*Defined in [fuchsia.net.neighbor/entry.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/entry.fidl#20)*
+*Defined in [fuchsia.net.neighborentry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.neighbor/entry.fidl;l=20)*
 
 <p>Information on a neighboring device in the local network.</p>
 <p>There are two types of entries available in the neighbor table.</p>
@@ -493,7 +493,7 @@ Absent for dynamic entries in <a class='link' href='#EntryState.incomplete'>Entr
 ### EntryIteratorOptions {#EntryIteratorOptions}
 
 
-*Defined in [fuchsia.net.neighbor/entry-iterator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/entry-iterator.fidl#8)*
+*Defined in [fuchsia.net.neighborentry-iterator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.neighbor/entry-iterator.fidl;l=8)*
 
 <p>Options for modifying the behavior of an <a class='link' href='#EntryIterator'>EntryIterator</a>.</p>
 
@@ -505,7 +505,7 @@ Absent for dynamic entries in <a class='link' href='#EntryState.incomplete'>Entr
 ### IncompleteState {#IncompleteState}
 
 
-*Defined in [fuchsia.net.neighbor/entry-state.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/entry-state.fidl#61)*
+*Defined in [fuchsia.net.neighborentry-state.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.neighbor/entry-state.fidl;l=61)*
 
 
 
@@ -516,7 +516,7 @@ Absent for dynamic entries in <a class='link' href='#EntryState.incomplete'>Entr
 ### ProbeState {#ProbeState}
 
 
-*Defined in [fuchsia.net.neighbor/entry-state.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/entry-state.fidl#81)*
+*Defined in [fuchsia.net.neighborentry-state.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.neighbor/entry-state.fidl;l=81)*
 
 
 
@@ -527,7 +527,7 @@ Absent for dynamic entries in <a class='link' href='#EntryState.incomplete'>Entr
 ### ReachableState {#ReachableState}
 
 
-*Defined in [fuchsia.net.neighbor/entry-state.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/entry-state.fidl#64)*
+*Defined in [fuchsia.net.neighborentry-state.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.neighbor/entry-state.fidl;l=64)*
 
 
 
@@ -551,7 +551,7 @@ the one cached.</p>
 ### StaleState {#StaleState}
 
 
-*Defined in [fuchsia.net.neighbor/entry-state.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/entry-state.fidl#75)*
+*Defined in [fuchsia.net.neighborentry-state.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.neighbor/entry-state.fidl;l=75)*
 
 
 
@@ -562,7 +562,7 @@ the one cached.</p>
 ### StaticState {#StaticState}
 
 
-*Defined in [fuchsia.net.neighbor/entry-state.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/entry-state.fidl#84)*
+*Defined in [fuchsia.net.neighborentry-state.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.neighbor/entry-state.fidl;l=84)*
 
 
 
@@ -573,7 +573,7 @@ the one cached.</p>
 ### UnreachabilityConfig {#UnreachabilityConfig}
 
 
-*Defined in [fuchsia.net.neighbor/unreachability-config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/unreachability-config.fidl#22)*
+*Defined in [fuchsia.net.neighborunreachability-config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.neighbor/unreachability-config.fidl;l=22)*
 
 <p>Configuration options related to the operation of Neighbor Unreachability
 Detection (NUD), as defined by RFC 4861 section 7.3.</p>
@@ -721,7 +721,7 @@ determines its link-layer address has changed.</p>
 ### UnreachableState {#UnreachableState}
 
 
-*Defined in [fuchsia.net.neighbor/entry-state.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/entry-state.fidl#87)*
+*Defined in [fuchsia.net.neighborentry-state.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.neighbor/entry-state.fidl;l=87)*
 
 
 
@@ -734,7 +734,7 @@ determines its link-layer address has changed.</p>
 ## **UNIONS**
 
 ### Controller_AddEntry_Result {#Controller_AddEntry_Result}
-*Defined in [fuchsia.net.neighbor/neighbor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/neighbor.fidl#91)*
+*Defined in [fuchsia.net.neighborneighbor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.neighbor/neighbor.fidl;l=91)*
 
 
 <table>
@@ -753,7 +753,7 @@ determines its link-layer address has changed.</p>
         </tr></table>
 
 ### Controller_ClearEntries_Result {#Controller_ClearEntries_Result}
-*Defined in [fuchsia.net.neighbor/neighbor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/neighbor.fidl#114)*
+*Defined in [fuchsia.net.neighborneighbor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.neighbor/neighbor.fidl;l=114)*
 
 
 <table>
@@ -772,7 +772,7 @@ determines its link-layer address has changed.</p>
         </tr></table>
 
 ### Controller_RemoveEntry_Result {#Controller_RemoveEntry_Result}
-*Defined in [fuchsia.net.neighbor/neighbor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/neighbor.fidl#103)*
+*Defined in [fuchsia.net.neighborneighbor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.neighbor/neighbor.fidl;l=103)*
 
 
 <table>
@@ -791,7 +791,7 @@ determines its link-layer address has changed.</p>
         </tr></table>
 
 ### Controller_UpdateUnreachabilityConfig_Result {#Controller_UpdateUnreachabilityConfig_Result}
-*Defined in [fuchsia.net.neighbor/neighbor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/neighbor.fidl#134)*
+*Defined in [fuchsia.net.neighborneighbor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.neighbor/neighbor.fidl;l=134)*
 
 
 <table>
@@ -810,7 +810,7 @@ determines its link-layer address has changed.</p>
         </tr></table>
 
 ### EntryIteratorItem {#EntryIteratorItem}
-*Defined in [fuchsia.net.neighbor/entry-iterator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/entry-iterator.fidl#42)*
+*Defined in [fuchsia.net.neighborentry-iterator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.neighbor/entry-iterator.fidl;l=42)*
 
 <p>Items returned from <a class='link' href='#EntryIterator.GetNext'>EntryIterator.GetNext</a>.</p>
 
@@ -854,7 +854,7 @@ occurred.</p>
         </tr></table>
 
 ### EntryState {#EntryState}
-*Defined in [fuchsia.net.neighbor/entry-state.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/entry-state.fidl#20)*
+*Defined in [fuchsia.net.neighborentry-state.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.neighbor/entry-state.fidl;l=20)*
 
 <p>Neighbor table entry state.</p>
 <p>Modeled after RFC 4861 section 7.3.2. Descriptions are kept
@@ -937,7 +937,7 @@ after transmitting the maximum number of reachability probes.</p>
         </tr></table>
 
 ### View_GetUnreachabilityConfig_Result {#View_GetUnreachabilityConfig_Result}
-*Defined in [fuchsia.net.neighbor/neighbor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/neighbor.fidl#73)*
+*Defined in [fuchsia.net.neighborneighbor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.neighbor/neighbor.fidl;l=73)*
 
 
 <table>
@@ -963,7 +963,7 @@ after transmitting the maximum number of reachability probes.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="DEFAULT_BASE_REACHABLE_TIME">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/unreachability-config.fidl#113">DEFAULT_BASE_REACHABLE_TIME</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.neighbor/unreachability-config.fidl;l=113">DEFAULT_BASE_REACHABLE_TIME</a></td>
             <td>
                     <code>30000000000</code>
                 </td>
@@ -973,7 +973,7 @@ recommended by RFC 4861 section 10.</p>
 </td>
         </tr>
     <tr id="DEFAULT_DELAY_FIRST_PROBE_TIME">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/unreachability-config.fidl#122">DEFAULT_DELAY_FIRST_PROBE_TIME</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.neighbor/unreachability-config.fidl;l=122">DEFAULT_DELAY_FIRST_PROBE_TIME</a></td>
             <td>
                     <code>5000000000</code>
                 </td>
@@ -984,7 +984,7 @@ recommended by RFC
 </td>
         </tr>
     <tr id="DEFAULT_MAX_ANYCAST_DELAY_TIME">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/unreachability-config.fidl#126">DEFAULT_MAX_ANYCAST_DELAY_TIME</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.neighbor/unreachability-config.fidl;l=126">DEFAULT_MAX_ANYCAST_DELAY_TIME</a></td>
             <td>
                     <code>1000000000</code>
                 </td>
@@ -994,7 +994,7 @@ recommended by RFC 4861 section 10.</p>
 </td>
         </tr>
     <tr id="DEFAULT_MAX_MULTICAST_PROBES">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/unreachability-config.fidl#138">DEFAULT_MAX_MULTICAST_PROBES</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.neighbor/unreachability-config.fidl;l=138">DEFAULT_MAX_MULTICAST_PROBES</a></td>
             <td>
                     <code>3</code>
                 </td>
@@ -1004,7 +1004,7 @@ recommended by RFC 4861 section 10.</p>
 </td>
         </tr>
     <tr id="DEFAULT_MAX_RANDOM_FACTOR">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/unreachability-config.fidl#134">DEFAULT_MAX_RANDOM_FACTOR</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.neighbor/unreachability-config.fidl;l=134">DEFAULT_MAX_RANDOM_FACTOR</a></td>
             <td>
                     <code>1.5</code>
                 </td>
@@ -1014,7 +1014,7 @@ by RFC 4861 section 10.</p>
 </td>
         </tr>
     <tr id="DEFAULT_MAX_REACHABILITY_CONFIRMATIONS">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/unreachability-config.fidl#146">DEFAULT_MAX_REACHABILITY_CONFIRMATIONS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.neighbor/unreachability-config.fidl;l=146">DEFAULT_MAX_REACHABILITY_CONFIRMATIONS</a></td>
             <td>
                     <code>3</code>
                 </td>
@@ -1024,7 +1024,7 @@ recommended by RFC 4861 section 10.</p>
 </td>
         </tr>
     <tr id="DEFAULT_MAX_UNICAST_PROBES">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/unreachability-config.fidl#142">DEFAULT_MAX_UNICAST_PROBES</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.neighbor/unreachability-config.fidl;l=142">DEFAULT_MAX_UNICAST_PROBES</a></td>
             <td>
                     <code>3</code>
                 </td>
@@ -1034,7 +1034,7 @@ recommended by RFC 4861 section 10.</p>
 </td>
         </tr>
     <tr id="DEFAULT_MIN_RANDOM_FACTOR">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/unreachability-config.fidl#130">DEFAULT_MIN_RANDOM_FACTOR</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.neighbor/unreachability-config.fidl;l=130">DEFAULT_MIN_RANDOM_FACTOR</a></td>
             <td>
                     <code>0.5</code>
                 </td>
@@ -1044,7 +1044,7 @@ by RFC 4861 section 10.</p>
 </td>
         </tr>
     <tr id="DEFAULT_RETRANSMIT_TIMER">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/unreachability-config.fidl#117">DEFAULT_RETRANSMIT_TIMER</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.neighbor/unreachability-config.fidl;l=117">DEFAULT_RETRANSMIT_TIMER</a></td>
             <td>
                     <code>1000000000</code>
                 </td>
@@ -1054,7 +1054,7 @@ by RFC 4861 section 10.</p>
 </td>
         </tr>
     <tr id="MAX_ITEM_BATCH_SIZE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/entry-iterator.fidl#80">MAX_ITEM_BATCH_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.neighbor/entry-iterator.fidl;l=80">MAX_ITEM_BATCH_SIZE</a></td>
             <td>
                     <code>256</code>
                 </td>

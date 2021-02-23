@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Echo {#Echo}
-*Defined in [fidl.examples.echo/echo.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/examples/fidl/services/echo.test.fidl#13)*
+*Defined in [fidl.examples.echoecho.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:garnet/examples/fidl/services/echo.test.fidl;l=13)*
 
 
 ### EchoString {#fidl.examples.echo/Echo.EchoString}
