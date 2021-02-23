@@ -1800,6 +1800,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.hardware.sharedmemory/index">fuchsia.hardware.sharedmemory</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.hardware.skipblock/index">fuchsia.hardware.skipblock</a></td>
     <td></td>
 </tr>

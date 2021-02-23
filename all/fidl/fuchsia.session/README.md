@@ -294,7 +294,7 @@ could not be started. No session will be running at this point.</li>
         </tr></table>
 
 ## ViewController {#ViewController}
-*Defined in [fuchsia.session/graphical_presenter.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/graphical_presenter.fidl#102)*
+*Defined in [fuchsia.session/graphical_presenter.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/graphical_presenter.fidl#105)*
 
 <p>An interface that gives clients of <code>GraphicalPresenter</code> control over a view
 that was presented.</p>
@@ -577,7 +577,7 @@ Type: <code>uint32</code>
 ### ViewControllerEpitaph {#ViewControllerEpitaph}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.session/graphical_presenter.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/graphical_presenter.fidl#48)*
+*Defined in [fuchsia.session/graphical_presenter.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/graphical_presenter.fidl#49)*
 
 <p>Epitaph returned when <code>ViewController</code> is closed to signal an error.</p>
 
@@ -678,7 +678,7 @@ Type: <code>uint32</code>
 ### ViewSpec {#ViewSpec}
 
 
-*Defined in [fuchsia.session/graphical_presenter.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/graphical_presenter.fidl#57)*
+*Defined in [fuchsia.session/graphical_presenter.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/graphical_presenter.fidl#59)*
 
 <p>A description of a view that can be presented by a <code>GraphicalPresenter</code>.</p>
 
