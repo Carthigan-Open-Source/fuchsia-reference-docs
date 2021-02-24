@@ -41,4 +41,4 @@ Available verbs:
       Removes all non-existent paths from symbol-index.
 ```
 
-[symbol-index source code](https://fuchsia.googlesource.com/fuchsia/+/HEAD/tools/devshell/contrib/symbol-index)
+[symbol-index source code](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/devshell/contrib/symbol-index)

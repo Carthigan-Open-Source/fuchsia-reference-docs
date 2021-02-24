@@ -6,4 +6,4 @@ print the current fuchsia build directory
 equivalent to `fx exec echo ${FUCHSIA_BUILD_DIR}`
 ```
 
-[get-build-dir source code](https://fuchsia.googlesource.com/fuchsia/+/HEAD/tools/devshell/get-build-dir)
+[get-build-dir source code](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/devshell/get-build-dir)

@@ -17,4 +17,4 @@ HOST and DIR are persisted in the file //.fx-remote-config and are reused as
 defaults in future invocations of any 'fx *-remote' tools.
 ```
 
-[mkzedboot-remote source code](https://fuchsia.googlesource.com/fuchsia/+/HEAD/tools/devshell/mkzedboot-remote)
+[mkzedboot-remote source code](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/devshell/mkzedboot-remote)

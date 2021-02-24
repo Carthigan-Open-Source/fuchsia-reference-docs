@@ -10,4 +10,4 @@ usage: fx fdt [VERSION]
             VERSION is either a CIPD hash or "latest".
 ```
 
-[fdt source code](https://fuchsia.googlesource.com/fuchsia/+/HEAD/tools/devshell/fdt)
+[fdt source code](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/devshell/fdt)

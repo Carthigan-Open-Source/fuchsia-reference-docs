@@ -13,4 +13,4 @@ Use fx --dir and/or fx -d flags to change the selected build directory or
 target device.
 ```
 
-[run-e2e-tests source code](https://fuchsia.googlesource.com/fuchsia/+/HEAD/tools/devshell/contrib/run-e2e-tests)
+[run-e2e-tests source code](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/devshell/contrib/run-e2e-tests)

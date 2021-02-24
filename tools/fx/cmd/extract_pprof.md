@@ -22,4 +22,4 @@ usage: fx extract_pprof --inspect FILE --component CMX
   --component Component to extract pprof data for (i.e. netstack.cmx)
 ```
 
-[extract_pprof source code](https://fuchsia.googlesource.com/fuchsia/+/HEAD/tools/devshell/contrib/extract_pprof)
+[extract_pprof source code](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/devshell/contrib/extract_pprof)

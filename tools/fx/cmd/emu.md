@@ -36,4 +36,4 @@ usage: fx emu [-a <mode>] [-c <text>] [-N [-I <ifname>]] [-u <path>] [-g <port> 
   --no-build do not attempt to build the fvm and zbi tools and the zbi image
 ```
 
-[emu source code](https://fuchsia.googlesource.com/fuchsia/+/HEAD/tools/devshell/emu)
+[emu source code](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/devshell/emu)

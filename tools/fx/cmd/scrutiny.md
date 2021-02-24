@@ -9,21 +9,11 @@ available commands. The set of available commands changes based on which plugins
 are loaded.
 
 USAGE:
-scrutiny [OPTIONS]
+scrutiny shell [OPTIONS]
 
 FLAGS:
   -h, --help       Prints help information
   -V, --version    Prints version information
-
-OPTIONS:
-  -c <command>           Run a single command
-  -l <log>               Path to output scrutiny.log [default: /tmp/scrutiny.log]
-  -m <model>             The uri of the data model. [default: /tmp/scrutiny/]
-  -p <port>              The port to run the scrutiny service on. [default: 8080]
-  -v <verbosity>         The verbosity level of logging [default: info]  [possible values: off, error, warn, info, debug, trace]
-  -i <visualizer>        The root path (relative to $FUCHSIA_DIR) for the visualizer interface. .html, .css, and .json
-                         files relative to this root path will be served relative to the scrutiny service root.
-                         [default: /scripts/scrutiny]
 
 EXAMPLES:
 To run these examples first launch scrutiny with fx scrutiny from the cmdline. The
@@ -55,4 +45,4 @@ This small webserver provides access to a component graph visualization along
 with some basic UIs for searching package contents.
 ```
 
-[scrutiny source code](https://fuchsia.googlesource.com/fuchsia/+/HEAD/tools/devshell/contrib/scrutiny)
+[scrutiny source code](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/devshell/contrib/scrutiny)

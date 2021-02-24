@@ -9,4 +9,4 @@ usage: fx mkinstaller [options] <usb device or filename>
  -b            specify block size to use when reading/writing.
 ```
 
-[mkinstaller source code](https://fuchsia.googlesource.com/fuchsia/+/HEAD/tools/devshell/contrib/mkinstaller)
+[mkinstaller source code](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/devshell/contrib/mkinstaller)

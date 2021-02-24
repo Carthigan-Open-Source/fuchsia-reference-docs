@@ -49,4 +49,4 @@ data in the snapshot and then filters them (via grep) through
 all the --select strings.
 ```
 
-[triage source code](https://fuchsia.googlesource.com/fuchsia/+/HEAD/tools/devshell/contrib/triage)
+[triage source code](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/devshell/contrib/triage)

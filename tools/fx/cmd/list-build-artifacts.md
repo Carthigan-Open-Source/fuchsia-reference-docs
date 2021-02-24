@@ -37,4 +37,4 @@ the GN graph relative to the build directory.
 
 ```
 
-[list-build-artifacts source code](https://fuchsia.googlesource.com/fuchsia/+/HEAD/tools/devshell/list-build-artifacts)
+[list-build-artifacts source code](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/devshell/list-build-artifacts)

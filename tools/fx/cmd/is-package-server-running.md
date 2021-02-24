@@ -8,4 +8,4 @@ This command is to be used primarily by other commands, such as `fx test`.
 
 ```
 
-[is-package-server-running source code](https://fuchsia.googlesource.com/fuchsia/+/HEAD/tools/devshell/is-package-server-running)
+[is-package-server-running source code](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/devshell/is-package-server-running)

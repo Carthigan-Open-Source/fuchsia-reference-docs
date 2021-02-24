@@ -6,4 +6,4 @@ directly run the build system. Don't use for regular workflows.
 usage: run `fx ninja help`
 ```
 
-[ninja source code](https://fuchsia.googlesource.com/fuchsia/+/HEAD/tools/devshell/ninja.fx)
+[ninja source code](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/devshell/ninja.fx)

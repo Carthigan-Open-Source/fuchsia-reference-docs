@@ -4,6 +4,7 @@ Command | Description
 ------- | -----------
 [cp](cmd/cp.md) | copy a file to/from a target device
 [flash](cmd/flash.md) | flash and, optionally, pave a connected device
+[node-names](cmd/node-names.md) | find other names for the same node
 [reboot](cmd/reboot.md) | reboot a target fuchsia system
 [scp](cmd/scp.md) | invoke scp with the build ssh config
 [serial](cmd/serial.md) | attach to a serial console

@@ -6,4 +6,4 @@ JQ for JSON5
 Usage: fx jq5
 ```
 
-[jq5 source code](https://fuchsia.googlesource.com/fuchsia/+/HEAD/tools/devshell/jq5.fx)
+[jq5 source code](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/devshell/jq5.fx)

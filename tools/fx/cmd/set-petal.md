@@ -14,4 +14,4 @@ top-of-tree (HEAD) instead of the globally integration version. This means a
 will be faster but may be less stable.
 ```
 
-[set-petal source code](https://fuchsia.googlesource.com/fuchsia/+/HEAD/tools/devshell/contrib/set-petal)
+[set-petal source code](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/devshell/contrib/set-petal)

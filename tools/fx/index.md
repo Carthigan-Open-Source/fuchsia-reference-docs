@@ -66,6 +66,7 @@ Command | Category | Description
 [netls](cmd/netls.md) | [Device discovery](device_discovery) | list running fuchsia systems on the local network
 [ninja](cmd/ninja.md) | [Build](build) | directly run the build system. Don't use for regular workflows.
 [ninjatrace2json](cmd/ninjatrace2json.md) | [Build](build) | Collect Ninja trace information for analysis in chrome://tracing
+[node-names](cmd/node-names.md) | [Device management](device_management) | find other names for the same node
 [ota](cmd/ota.md) | [Software delivery](software_delivery) | perform a system OTA on a connected device
 [pave](cmd/pave.md) | [Software delivery](software_delivery) | run bootserver for paving
 [pave-remote](cmd/pave-remote.md) | [Other](other) | Remotely build, fetch and pave
@@ -111,7 +112,7 @@ Command | Category | Description
 ## Contrib subcommands
 
 Subcommands that have been contributed by project members that have other levels of support, ownership, or both.
-The [OWNERS file](https://fuchsia.googlesource.com/fuchsia/+/HEAD/tools/devshell/contrib/OWNERS) in the
+The [OWNERS file](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/devshell/contrib/OWNERS) in the
 contrib directory provides a pointer to the member that supports each script.
 
 Command | Category | Description

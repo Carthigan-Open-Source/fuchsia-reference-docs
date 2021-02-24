@@ -6,4 +6,4 @@ DEPRECATED! [deprecated] alias for fx ota
 Deprecated: just runs 'fx ota' after a few seconds of intentional pause
 ```
 
-[update source code](https://fuchsia.googlesource.com/fuchsia/+/HEAD/tools/devshell/update)
+[update source code](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/devshell/update)

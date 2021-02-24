@@ -25,4 +25,4 @@ If no name is supplied, the name defaults to "devhost", otherwise
 it contains the address given.
 ```
 
-[add-update-source source code](https://fuchsia.googlesource.com/fuchsia/+/HEAD/tools/devshell/add-update-source)
+[add-update-source source code](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/devshell/add-update-source)

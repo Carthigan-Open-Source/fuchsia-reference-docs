@@ -13,4 +13,4 @@ It is useful if one has by some mechanism deleted the ninja artifacts, but
 not the args.gn, e.g. if one CTRL+C's a regen step (gn bug).
 ```
 
-[gen source code](https://fuchsia.googlesource.com/fuchsia/+/HEAD/tools/devshell/gen)
+[gen source code](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/devshell/gen)

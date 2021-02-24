@@ -9,4 +9,4 @@ create a Ninja build environment sufficient to regenerate the build.
 This is equivalent of running `gn clean` on ZIRCON_BUILDROOT and FUCHSIA_BUILD_DIR
 ```
 
-[clean source code](https://fuchsia.googlesource.com/fuchsia/+/HEAD/tools/devshell/clean)
+[clean source code](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/devshell/clean)

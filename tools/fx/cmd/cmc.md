@@ -6,4 +6,4 @@ Component manifest compiler
 Usage: fx cmc
 ```
 
-[cmc source code](https://fuchsia.googlesource.com/fuchsia/+/HEAD/tools/devshell/cmc.fx)
+[cmc source code](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/devshell/cmc.fx)

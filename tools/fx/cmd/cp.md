@@ -13,4 +13,4 @@ Copies a file from the host to the target device, or vice versa.
 The default is to copy files to the target.
 ```
 
-[cp source code](https://fuchsia.googlesource.com/fuchsia/+/HEAD/tools/devshell/cp)
+[cp source code](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/devshell/cp)

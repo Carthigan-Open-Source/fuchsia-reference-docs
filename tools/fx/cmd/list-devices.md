@@ -8,4 +8,4 @@ usage: fx list-devices
 Note: Does not include devices on zedboot.
 ```
 
-[list-devices source code](https://fuchsia.googlesource.com/fuchsia/+/HEAD/tools/devshell/list-devices)
+[list-devices source code](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/devshell/list-devices)

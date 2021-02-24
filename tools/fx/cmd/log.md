@@ -33,4 +33,4 @@ For more information on flags supported by the on-device log_listener, see
 https://fuchsia.dev/fuchsia-src/reference/diagnostics/consumers/log_listener.
 ```
 
-[log source code](https://fuchsia.googlesource.com/fuchsia/+/HEAD/tools/devshell/log)
+[log source code](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/devshell/log)

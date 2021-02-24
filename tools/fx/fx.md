@@ -46,4 +46,4 @@ Global fx options: fx [OPTION]  ...
             Device provisioning based on legacy fastboot instead of ffx.
 ```
 
-[fx source code](https://fuchsia.googlesource.com/fuchsia/+/HEAD/scripts/fx)
+[fx source code](https://cs.opensource.google/fuchsia/fuchsia/+/master:scripts/fx)

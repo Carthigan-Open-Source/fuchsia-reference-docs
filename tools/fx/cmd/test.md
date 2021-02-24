@@ -97,4 +97,4 @@ Fuchsia package names, or Fuchsia-tree directories. Partial tree paths
 will execute all descendent tests.
 ```
 
-[test source code](https://fuchsia.googlesource.com/fuchsia/+/HEAD/tools/devshell/test)
+[test source code](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/devshell/test)

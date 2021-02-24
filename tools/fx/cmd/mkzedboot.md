@@ -13,4 +13,4 @@ The default for --build is defined by the "incremental" feature:
    'fx --disable=incremental mkzedboot'  defaults to '--no-build'
 ```
 
-[mkzedboot source code](https://fuchsia.googlesource.com/fuchsia/+/HEAD/tools/devshell/mkzedboot)
+[mkzedboot source code](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/devshell/mkzedboot)

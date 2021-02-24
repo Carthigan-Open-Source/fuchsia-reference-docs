@@ -6,4 +6,4 @@ run bootserver for initializing partition tables
 usage: fx init-partition-tables <BLOCK_DEVICE_PATH>
 ```
 
-[init-partition-tables source code](https://fuchsia.googlesource.com/fuchsia/+/HEAD/tools/devshell/contrib/init-partition-tables)
+[init-partition-tables source code](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/devshell/contrib/init-partition-tables)
