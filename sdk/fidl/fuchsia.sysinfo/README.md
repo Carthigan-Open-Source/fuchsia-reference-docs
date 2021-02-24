@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## SysInfo {#SysInfo}
-*Defined in [fuchsia.sysinfosysinfo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysinfo/sysinfo.fidl;l=24)*
+*Defined in [fuchsia.sysinfo/sysinfo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysinfo/sysinfo.fidl;l=24)*
 
 
 ### GetBoardName {#fuchsia.sysinfo/SysInfo.GetBoardName}
@@ -114,7 +114,7 @@
 ## **STRUCTS**
 
 ### InterruptControllerInfo {#InterruptControllerInfo}
-*Defined in [fuchsia.sysinfosysinfo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysinfo/sysinfo.fidl;l=19)*
+*Defined in [fuchsia.sysinfo/sysinfo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysinfo/sysinfo.fidl;l=19)*
 
 
 
@@ -136,7 +136,7 @@
 ### InterruptControllerType {#InterruptControllerType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.sysinfosysinfo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysinfo/sysinfo.fidl;l=12)*
+*Defined in [fuchsia.sysinfo/sysinfo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysinfo/sysinfo.fidl;l=12)*
 
 
 

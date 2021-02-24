@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Lifecycle {#Lifecycle}
-*Defined in [fuchsia.bluetooth.componentcomponent.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/connectivity/bluetooth/fidl/component.fidl;l=16)*
+*Defined in [fuchsia.bluetooth.component/component.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/connectivity/bluetooth/fidl/component.fidl;l=16)*
 
 <p>Protocol for querying the lifecycle of a component beyond that which
 is provided by zircon primitives.</p>
@@ -42,7 +42,7 @@ is provided by zircon primitives.</p>
 ### LifecycleState {#LifecycleState}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.bluetooth.componentcomponent.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/connectivity/bluetooth/fidl/component.fidl;l=8)*
+*Defined in [fuchsia.bluetooth.component/component.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/connectivity/bluetooth/fidl/component.fidl;l=8)*
 
 <p>States that a component can be in.</p>
 

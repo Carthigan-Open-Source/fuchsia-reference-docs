@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Log {#Log}
-*Defined in [fuchsia.loggerlogger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.logger/logger.fidl;l=114)*
+*Defined in [fuchsia.logger/logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.logger/logger.fidl;l=114)*
 
 <p>Interface for LogListenerSafe to register to listen to logs.</p>
 
@@ -123,7 +123,7 @@ A null <code>options</code> indicates no filtering is requested.</p>
 
 
 ## LogListener {#LogListener}
-*Defined in [fuchsia.loggerlogger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.logger/logger.fidl;l=171)*
+*Defined in [fuchsia.logger/logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.logger/logger.fidl;l=171)*
 
 <p>Included temporarily for backwards compatiblity. Use <code>LogListenerSafe</code>.</p>
 
@@ -168,7 +168,7 @@ A null <code>options</code> indicates no filtering is requested.</p>
 
 
 ## LogListenerSafe {#LogListenerSafe}
-*Defined in [fuchsia.loggerlogger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.logger/logger.fidl;l=178)*
+*Defined in [fuchsia.logger/logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.logger/logger.fidl;l=178)*
 
 <p>A listener who will notify the <code>Log</code> of the receipt of each message.</p>
 
@@ -229,7 +229,7 @@ each batch in order to continue receiving future messages.</p>
     </table>
 
 ## LogSink {#LogSink}
-*Defined in [fuchsia.loggerlogger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.logger/logger.fidl;l=140)*
+*Defined in [fuchsia.logger/logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.logger/logger.fidl;l=140)*
 
 <p>Drains a program's logs.</p>
 
@@ -310,7 +310,7 @@ conveyed, clients should emit messages based on their default
 ## **STRUCTS**
 
 ### LogFilterOptions {#LogFilterOptions}
-*Defined in [fuchsia.loggerlogger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.logger/logger.fidl;l=59)*
+*Defined in [fuchsia.logger/logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.logger/logger.fidl;l=59)*
 
 
 
@@ -376,7 +376,7 @@ Listener would be discarded if the limit is not followed.</p>
 </table>
 
 ### LogInterestSelector {#LogInterestSelector}
-*Defined in [fuchsia.loggerlogger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.logger/logger.fidl;l=86)*
+*Defined in [fuchsia.logger/logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.logger/logger.fidl;l=86)*
 
 <p>Conveyance to couple a specified Interest with it's designated target,
 specified via a ComponentSelector.</p>
@@ -401,7 +401,7 @@ specified via a ComponentSelector.</p>
 </table>
 
 ### LogMessage {#LogMessage}
-*Defined in [fuchsia.loggerlogger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.logger/logger.fidl;l=97)*
+*Defined in [fuchsia.logger/logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.logger/logger.fidl;l=97)*
 
 
 
@@ -469,7 +469,7 @@ count.</p>
 ### LogLevelFilter {#LogLevelFilter}
 Type: <code>int8</code>
 
-*Defined in [fuchsia.loggerlogger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.logger/logger.fidl;l=15)*
+*Defined in [fuchsia.logger/logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.logger/logger.fidl;l=15)*
 
 <p>Log levels used with log related filtering.
 Filtering uses a heuristic based on a threshold of

@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Controller {#Controller}
-*Defined in [fuchsia.camera2.halhal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.camera2.hal/hal.fidl;l=46)*
+*Defined in [fuchsia.camera2.hal/hal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.camera2.hal/hal.fidl;l=46)*
 
 <p>This is the interface to the camera driver
 which allows setting up a given configuration
@@ -129,7 +129,7 @@ Returns ZX_ERR_STOP if no new configurations are available.</p>
 ## **STRUCTS**
 
 ### Config {#Config}
-*Defined in [fuchsia.camera2.halhal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.camera2.hal/hal.fidl;l=37)*
+*Defined in [fuchsia.camera2.hal/hal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.camera2.hal/hal.fidl;l=37)*
 
 <p>Represents one configuration</p>
 
@@ -146,7 +146,7 @@ Returns ZX_ERR_STOP if no new configurations are available.</p>
 </table>
 
 ### StreamConfig {#StreamConfig}
-*Defined in [fuchsia.camera2.halhal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.camera2.hal/hal.fidl;l=18)*
+*Defined in [fuchsia.camera2.hal/hal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.camera2.hal/hal.fidl;l=18)*
 
 <p>Represents one stream within a particular configuration.</p>
 

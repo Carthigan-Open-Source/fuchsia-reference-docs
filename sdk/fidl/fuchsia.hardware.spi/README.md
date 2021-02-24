@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Device {#Device}
-*Defined in [fuchsia.hardware.spispi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.spi/spi.fidl;l=12)*
+*Defined in [fuchsia.hardware.spi/spi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.spi/spi.fidl;l=12)*
 
 
 ### Exchange {#fuchsia.hardware.spi/Device.Exchange}

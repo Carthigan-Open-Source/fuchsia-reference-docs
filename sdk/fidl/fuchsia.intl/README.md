@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## PropertyProvider {#PropertyProvider}
-*Defined in [fuchsia.intlproperty_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.intl/property_provider.fidl;l=16)*
+*Defined in [fuchsia.intl/property_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.intl/property_provider.fidl;l=16)*
 
 <p>Provides internationalization properties.</p>
 <p>Components that need to change their behavior in response to the user's internationalization
@@ -51,7 +51,7 @@ override it and apply additional customizations.</p>
 ## **STRUCTS**
 
 ### CalendarId {#CalendarId}
-*Defined in [fuchsia.intlintl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.intl/intl.fidl;l=39)*
+*Defined in [fuchsia.intl/intl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.intl/intl.fidl;l=39)*
 
 <p>Typed identifier for a single calendar system. Currently consists only of a calendar ID.</p>
 
@@ -74,7 +74,7 @@ https://unicode.org/repos/cldr/trunk/common/bcp47/calendar.xml).</p>
 </table>
 
 ### LocaleId {#LocaleId}
-*Defined in [fuchsia.intlintl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.intl/intl.fidl;l=18)*
+*Defined in [fuchsia.intl/intl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.intl/intl.fidl;l=18)*
 
 <p>Typed identifier for a single Locale, which is a set of internationalization-related properties.</p>
 <p>Most APIs that consume locales will probably want to accept a vector of locales to account for
@@ -106,7 +106,7 @@ Egyptian Arabic with &quot;Latin&quot; numerals and first day of week on Monday<
 </table>
 
 ### TimeZoneId {#TimeZoneId}
-*Defined in [fuchsia.intlintl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.intl/intl.fidl;l=54)*
+*Defined in [fuchsia.intl/intl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.intl/intl.fidl;l=54)*
 
 <p>Typed identifier for a time zone.</p>
 
@@ -130,7 +130,7 @@ Egyptian Arabic with &quot;Latin&quot; numerals and first day of week on Monday<
 ### TemperatureUnit {#TemperatureUnit}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.intlintl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.intl/intl.fidl;l=60)*
+*Defined in [fuchsia.intl/intl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.intl/intl.fidl;l=60)*
 
 <p>Selection of <a href="https://en.wikipedia.org/wiki/Degree_(temperature)">temperature units</a>.</p>
 
@@ -155,7 +155,7 @@ Type: <code>uint32</code>
 ### Profile {#Profile}
 
 
-*Defined in [fuchsia.intlintl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.intl/intl.fidl;l=74)*
+*Defined in [fuchsia.intl/intl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.intl/intl.fidl;l=74)*
 
 <p>A collection of ranked internationalization properties.</p>
 <p>There is no implied origin for this information; it might come from a user account, device
@@ -219,7 +219,7 @@ used.</p>
 ### RegulatoryDomain {#RegulatoryDomain}
 
 
-*Defined in [fuchsia.intlintl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.intl/intl.fidl;l=8)*
+*Defined in [fuchsia.intl/intl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.intl/intl.fidl;l=8)*
 
 <p>Typed identifier for a regulatory domain as specified in the IEEE 802.11 standard.</p>
 

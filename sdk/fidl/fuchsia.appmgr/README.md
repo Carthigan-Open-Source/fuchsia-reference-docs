@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Startup {#Startup}
-*Defined in [fuchsia.appmgrstartup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/sys/appmgr/fidl/fuchsia.appmgr/startup.fidl;l=8)*
+*Defined in [fuchsia.appmgr/startup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/sys/appmgr/fidl/fuchsia.appmgr/startup.fidl;l=8)*
 
 
 ### LaunchAppmgr {#fuchsia.appmgr/Startup.LaunchAppmgr}

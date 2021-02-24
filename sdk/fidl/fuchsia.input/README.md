@@ -12,7 +12,7 @@
 ### Key {#Key}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.inputkeys.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.input/keys.fidl;l=17)*
+*Defined in [fuchsia.input/keys.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.input/keys.fidl;l=17)*
 
 <p>A Fuchsia key represents a control that can be pressed or released such as a key or
 a button on a keyboard or another input device.</p>

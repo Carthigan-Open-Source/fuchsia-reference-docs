@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Device {#Device}
-*Defined in [fuchsia.hardware.temperaturetemperature.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.temperature/temperature.fidl;l=10)*
+*Defined in [fuchsia.hardware.temperature/temperature.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.temperature/temperature.fidl;l=10)*
 
 
 ### GetTemperatureCelsius {#fuchsia.hardware.temperature/Device.GetTemperatureCelsius}

@@ -8,7 +8,7 @@
 ## **STRUCTS**
 
 ### Inset {#Inset}
-*Defined in [fuchsia.mathmath.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.math/math.fidl;l=250)*
+*Defined in [fuchsia.math/math.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.math/math.fidl;l=250)*
 
 <p>An integer offset to apply to each edge of a rectangle.</p>
 <p>This type does not specify units. Protocols that use this type should
@@ -57,7 +57,7 @@ the rectangle.</p>
 </table>
 
 ### InsetF {#InsetF}
-*Defined in [fuchsia.mathmath.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.math/math.fidl;l=273)*
+*Defined in [fuchsia.math/math.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.math/math.fidl;l=273)*
 
 <p>A floating point offset to apply to each edge of a rectangle.</p>
 <p>This type does not specify units. Protocols that use this type should
@@ -106,7 +106,7 @@ the rectangle.</p>
 </table>
 
 ### Point {#Point}
-*Defined in [fuchsia.mathmath.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.math/math.fidl;l=12)*
+*Defined in [fuchsia.math/math.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.math/math.fidl;l=12)*
 
 <p>An integer position in a 2D cartesian space.</p>
 <p>This type does not specify units. Protocols that use this type should
@@ -135,7 +135,7 @@ units.</p>
 </table>
 
 ### Point3F {#Point3F}
-*Defined in [fuchsia.mathmath.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.math/math.fidl;l=38)*
+*Defined in [fuchsia.math/math.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.math/math.fidl;l=38)*
 
 <p>A floating point position in a 3D cartesian space.</p>
 <p>This type does not specify units. Protocols that use this type should
@@ -172,7 +172,7 @@ units.</p>
 </table>
 
 ### PointF {#PointF}
-*Defined in [fuchsia.mathmath.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.math/math.fidl;l=25)*
+*Defined in [fuchsia.math/math.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.math/math.fidl;l=25)*
 
 <p>A floating point position in a 2D cartesian space.</p>
 <p>This type does not specify units. Protocols that use this type should
@@ -201,7 +201,7 @@ units.</p>
 </table>
 
 ### RRectF {#RRectF}
-*Defined in [fuchsia.mathmath.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.math/math.fidl;l=152)*
+*Defined in [fuchsia.math/math.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.math/math.fidl;l=152)*
 
 <p>A floating point rounded rectangle with the custom radii for all four
 corners.</p>
@@ -337,7 +337,7 @@ y-axis.</p>
 </table>
 
 ### Rect {#Rect}
-*Defined in [fuchsia.mathmath.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.math/math.fidl;l=90)*
+*Defined in [fuchsia.math/math.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.math/math.fidl;l=90)*
 
 <p>An integral, rectangular, axis-aligned region in a 2D cartesian
 space.</p>
@@ -389,7 +389,7 @@ includes y values starting at <code>y</code> and decreasing along the y-axis.</p
 </table>
 
 ### RectF {#RectF}
-*Defined in [fuchsia.mathmath.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.math/math.fidl;l=118)*
+*Defined in [fuchsia.math/math.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.math/math.fidl;l=118)*
 
 <p>A floating point, rectangular, axis-aligned region in a 2D cartesian
 space.</p>
@@ -441,7 +441,7 @@ includes y values starting at <code>y</code> and decreasing along the y-axis.</p
 </table>
 
 ### Size {#Size}
-*Defined in [fuchsia.mathmath.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.math/math.fidl;l=58)*
+*Defined in [fuchsia.math/math.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.math/math.fidl;l=58)*
 
 <p>The integer dimensions of a rectangular region in a 2D cartesian space.</p>
 <p>This type does not specify units. Protocols that use this type should
@@ -473,7 +473,7 @@ dimensions are meaningful, and, if they are meaningful, what they mean.</p>
 </table>
 
 ### SizeF {#SizeF}
-*Defined in [fuchsia.mathmath.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.math/math.fidl;l=76)*
+*Defined in [fuchsia.math/math.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.math/math.fidl;l=76)*
 
 <p>The floating point dimensions of a rectangular region in a 2D cartesian
 space.</p>
@@ -506,7 +506,7 @@ dimensions are meaningful, and, if they are meaningful, what they mean.</p>
 </table>
 
 ### Transform {#Transform}
-*Defined in [fuchsia.mathmath.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.math/math.fidl;l=228)*
+*Defined in [fuchsia.math/math.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.math/math.fidl;l=228)*
 
 <p>A projective transformation of a 3D cartesian space.</p>
 <p>A transform consists of a 4x4 matrix that operates in homogeneous

@@ -14,7 +14,7 @@ Controlling PTY.</p>
 ## **PROTOCOLS**
 
 ## Device {#Device}
-*Defined in [fuchsia.hardware.ptypty.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.pty/pty.fidl;l=41)*
+*Defined in [fuchsia.hardware.pty/pty.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.pty/pty.fidl;l=41)*
 
 
 ### AdvisoryLock {#fuchsia.hardware.pty/Device.AdvisoryLock}
@@ -785,7 +785,7 @@ Does not affect the seek offset.</p>
 ## **STRUCTS**
 
 ### WindowSize {#WindowSize}
-*Defined in [fuchsia.hardware.ptypty.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.pty/pty.fidl;l=23)*
+*Defined in [fuchsia.hardware.pty/pty.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.pty/pty.fidl;l=23)*
 
 
 

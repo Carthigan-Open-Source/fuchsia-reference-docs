@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Actor {#Actor}
-*Defined in [fuchsia.thermalthermal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.thermal/thermal.fidl;l=79)*
+*Defined in [fuchsia.thermal/thermal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.thermal/thermal.fidl;l=79)*
 
 <p>The protocol to receive thermal state updates from the fuchsia.thermal/Controller.</p>
 
@@ -55,7 +55,7 @@ ranges, which are defined based on the Actor's specified <code>trip_points</code
     </table>
 
 ## Controller {#Controller}
-*Defined in [fuchsia.thermalthermal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.thermal/thermal.fidl;l=48)*
+*Defined in [fuchsia.thermal/thermal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.thermal/thermal.fidl;l=48)*
 
 <p>A protocol providing the API for a client service to subscribe to receive thermal state updates.</p>
 
@@ -126,7 +126,7 @@ be returned.</li>
 ## **STRUCTS**
 
 ### Controller_Subscribe_Response {#Controller_Subscribe_Response}
-*Defined in [fuchsia.thermalthermal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.thermal/thermal.fidl;l=75)*
+*Defined in [fuchsia.thermal/thermal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.thermal/thermal.fidl;l=75)*
 
 
 
@@ -135,7 +135,7 @@ be returned.</li>
 </table>
 
 ### TripPoint {#TripPoint}
-*Defined in [fuchsia.thermalthermal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.thermal/thermal.fidl;l=38)*
+*Defined in [fuchsia.thermal/thermal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.thermal/thermal.fidl;l=38)*
 
 <p>Configuration for a single trip point. The trip point will be activated when the thermal load
 is greater than or equal to <code>activate_at</code>, and deactivated when it is less than
@@ -171,7 +171,7 @@ states.</p>
 ### ActorType {#ActorType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.thermalthermal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.thermal/thermal.fidl;l=9)*
+*Defined in [fuchsia.thermal/thermal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.thermal/thermal.fidl;l=9)*
 
 <p>A value to indicate which type of subsystem an Actor connection represents. The Controller may
 leverage this extra information to thermally limit only specific subsystems as needed.</p>
@@ -191,7 +191,7 @@ leverage this extra information to thermally limit only specific subsystems as n
 ### Error {#Error}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.thermalthermal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.thermal/thermal.fidl;l=15)*
+*Defined in [fuchsia.thermal/thermal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.thermal/thermal.fidl;l=15)*
 
 <p>Error codes for the thermal protocol.</p>
 
@@ -216,7 +216,7 @@ Type: <code>uint32</code>
 ## **UNIONS**
 
 ### Controller_Subscribe_Result {#Controller_Subscribe_Result}
-*Defined in [fuchsia.thermalthermal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.thermal/thermal.fidl;l=75)*
+*Defined in [fuchsia.thermal/thermal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.thermal/thermal.fidl;l=75)*
 
 
 <table>

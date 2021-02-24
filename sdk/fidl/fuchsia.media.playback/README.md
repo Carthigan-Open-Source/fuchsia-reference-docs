@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## ElementarySource {#ElementarySource}
-*Defined in [fuchsia.media.playbacksource_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.media.playback/source_manager.fidl;l=53)*
+*Defined in [fuchsia.media.playback/source_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.media.playback/source_manager.fidl;l=53)*
 
 <p><code>Source</code> variant for providing elementary streams directly to the player.</p>
 
@@ -83,7 +83,7 @@ closing the <code>SimpleStreamSink</code>. <code>ticks_per_second_numerator</cod
         </tr></table>
 
 ## Player {#Player}
-*Defined in [fuchsia.media.playbackplayer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.media.playback/player.fidl;l=15)*
+*Defined in [fuchsia.media.playback/player.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.media.playback/player.fidl;l=15)*
 
 <p>Plays media.</p>
 
@@ -370,7 +370,7 @@ transition.</p>
 
 
 ## SeekingReader {#SeekingReader}
-*Defined in [fuchsia.media.playbackseeking_reader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.media.playback/seeking_reader.fidl;l=11)*
+*Defined in [fuchsia.media.playback/seeking_reader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.media.playback/seeking_reader.fidl;l=11)*
 
 
 ### Describe {#fuchsia.media.playback/SeekingReader.Describe}
@@ -432,7 +432,7 @@ transition.</p>
         </tr></table>
 
 ## Source {#Source}
-*Defined in [fuchsia.media.playbacksource_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.media.playback/source_manager.fidl;l=46)*
+*Defined in [fuchsia.media.playback/source_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.media.playback/source_manager.fidl;l=46)*
 
 <p>A source of content that may be used by a player.</p>
 
@@ -452,7 +452,7 @@ transition.</p>
         </tr></table>
 
 ## SourceManager {#SourceManager}
-*Defined in [fuchsia.media.playbacksource_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.media.playback/source_manager.fidl;l=11)*
+*Defined in [fuchsia.media.playback/source_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.media.playback/source_manager.fidl;l=11)*
 
 <p>Manages sources on behalf of a Player.</p>
 
@@ -606,7 +606,7 @@ transition.</p>
 ## **STRUCTS**
 
 ### PlayerStatus {#PlayerStatus}
-*Defined in [fuchsia.media.playbackplayer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.media.playback/player.fidl;l=51)*
+*Defined in [fuchsia.media.playback/player.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.media.playback/player.fidl;l=51)*
 
 <p>Player status information.</p>
 
@@ -737,7 +737,7 @@ null if the timeline function is currently undefined.</p>
 </table>
 
 ### Problem {#Problem}
-*Defined in [fuchsia.media.playbackproblem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.media.playback/problem.fidl;l=17)*
+*Defined in [fuchsia.media.playback/problem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.media.playback/problem.fidl;l=17)*
 
 <p>Models a problem preventing intended operation.</p>
 <p>A <code>Problem</code> is generally surfaced as part of a component's status, probably
@@ -771,7 +771,7 @@ general means of dismissing a problem.</p>
 </table>
 
 ### SourceStatus {#SourceStatus}
-*Defined in [fuchsia.media.playbacksource_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.media.playback/source_manager.fidl;l=89)*
+*Defined in [fuchsia.media.playback/source_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.media.playback/source_manager.fidl;l=89)*
 
 <p>Source status information.</p>
 

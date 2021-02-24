@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## DeviceManager {#DeviceManager}
-*Defined in [fuchsia.hardware.block.verifieddevicemanager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.block.verified/devicemanager.fidl;l=64)*
+*Defined in [fuchsia.hardware.block.verified/devicemanager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.block.verified/devicemanager.fidl;l=64)*
 
 <p>An interface to the block-verified driver, as bound to a single block
 device with a block-verified-formatted superblock.  When bound, the device
@@ -182,7 +182,7 @@ protocol in the device tree, then return.</p>
 ## **STRUCTS**
 
 ### DeviceManager_CloseAndGenerateSeal_Response {#DeviceManager_CloseAndGenerateSeal_Response}
-*Defined in [fuchsia.hardware.block.verifieddevicemanager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.block.verified/devicemanager.fidl;l=99)*
+*Defined in [fuchsia.hardware.block.verified/devicemanager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.block.verified/devicemanager.fidl;l=99)*
 
 
 
@@ -198,7 +198,7 @@ protocol in the device tree, then return.</p>
 </table>
 
 ### DeviceManager_Close_Response {#DeviceManager_Close_Response}
-*Defined in [fuchsia.hardware.block.verifieddevicemanager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.block.verified/devicemanager.fidl;l=137)*
+*Defined in [fuchsia.hardware.block.verified/devicemanager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.block.verified/devicemanager.fidl;l=137)*
 
 
 
@@ -207,7 +207,7 @@ protocol in the device tree, then return.</p>
 </table>
 
 ### DeviceManager_OpenForVerifiedRead_Response {#DeviceManager_OpenForVerifiedRead_Response}
-*Defined in [fuchsia.hardware.block.verifieddevicemanager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.block.verified/devicemanager.fidl;l=126)*
+*Defined in [fuchsia.hardware.block.verified/devicemanager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.block.verified/devicemanager.fidl;l=126)*
 
 
 
@@ -216,7 +216,7 @@ protocol in the device tree, then return.</p>
 </table>
 
 ### DeviceManager_OpenForWrite_Response {#DeviceManager_OpenForWrite_Response}
-*Defined in [fuchsia.hardware.block.verifieddevicemanager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.block.verified/devicemanager.fidl;l=77)*
+*Defined in [fuchsia.hardware.block.verified/devicemanager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.block.verified/devicemanager.fidl;l=77)*
 
 
 
@@ -225,7 +225,7 @@ protocol in the device tree, then return.</p>
 </table>
 
 ### Sha256Seal {#Sha256Seal}
-*Defined in [fuchsia.hardware.block.verifieddevicemanager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.block.verified/devicemanager.fidl;l=40)*
+*Defined in [fuchsia.hardware.block.verified/devicemanager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.block.verified/devicemanager.fidl;l=40)*
 
 <p>A cryptographic seal of the superblock generated with the SHA256 hash function</p>
 
@@ -249,7 +249,7 @@ protocol in the device tree, then return.</p>
 ### BlockSize {#BlockSize}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.block.verifieddevicemanager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.block.verified/devicemanager.fidl;l=18)*
+*Defined in [fuchsia.hardware.block.verified/devicemanager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.block.verified/devicemanager.fidl;l=18)*
 
 <p>The block size this device is expected to see in its backing storage, which
 impacts hash tree layout and total available data size.  At present, the only
@@ -267,7 +267,7 @@ supported block size is blocks of 4096 bytes.</p>
 ### HashFunction {#HashFunction}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.block.verifieddevicemanager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.block.verified/devicemanager.fidl;l=11)*
+*Defined in [fuchsia.hardware.block.verified/devicemanager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.block.verified/devicemanager.fidl;l=11)*
 
 <p>Hash function to use in the Merkle tree that verifies content.  At present,
 the only supported value for this field is SHA256.</p>
@@ -287,7 +287,7 @@ the only supported value for this field is SHA256.</p>
 ### Config {#Config}
 
 
-*Defined in [fuchsia.hardware.block.verifieddevicemanager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.block.verified/devicemanager.fidl;l=30)*
+*Defined in [fuchsia.hardware.block.verified/devicemanager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.block.verified/devicemanager.fidl;l=30)*
 
 <p>Properties of the device that must be decided upon in advance by the client.
 A Config must be presented to the device whenver the user wants to open it
@@ -324,7 +324,7 @@ a Seal over the superblock.</p>
 ## **UNIONS**
 
 ### DeviceManager_CloseAndGenerateSeal_Result {#DeviceManager_CloseAndGenerateSeal_Result}
-*Defined in [fuchsia.hardware.block.verifieddevicemanager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.block.verified/devicemanager.fidl;l=99)*
+*Defined in [fuchsia.hardware.block.verified/devicemanager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.block.verified/devicemanager.fidl;l=99)*
 
 
 <table>
@@ -343,7 +343,7 @@ a Seal over the superblock.</p>
         </tr></table>
 
 ### DeviceManager_Close_Result {#DeviceManager_Close_Result}
-*Defined in [fuchsia.hardware.block.verifieddevicemanager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.block.verified/devicemanager.fidl;l=137)*
+*Defined in [fuchsia.hardware.block.verified/devicemanager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.block.verified/devicemanager.fidl;l=137)*
 
 
 <table>
@@ -362,7 +362,7 @@ a Seal over the superblock.</p>
         </tr></table>
 
 ### DeviceManager_OpenForVerifiedRead_Result {#DeviceManager_OpenForVerifiedRead_Result}
-*Defined in [fuchsia.hardware.block.verifieddevicemanager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.block.verified/devicemanager.fidl;l=126)*
+*Defined in [fuchsia.hardware.block.verified/devicemanager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.block.verified/devicemanager.fidl;l=126)*
 
 
 <table>
@@ -381,7 +381,7 @@ a Seal over the superblock.</p>
         </tr></table>
 
 ### DeviceManager_OpenForWrite_Result {#DeviceManager_OpenForWrite_Result}
-*Defined in [fuchsia.hardware.block.verifieddevicemanager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.block.verified/devicemanager.fidl;l=77)*
+*Defined in [fuchsia.hardware.block.verified/devicemanager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.block.verified/devicemanager.fidl;l=77)*
 
 
 <table>
@@ -400,7 +400,7 @@ a Seal over the superblock.</p>
         </tr></table>
 
 ### Seal {#Seal}
-*Defined in [fuchsia.hardware.block.verifieddevicemanager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.block.verified/devicemanager.fidl;l=49)*
+*Defined in [fuchsia.hardware.block.verified/devicemanager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.block.verified/devicemanager.fidl;l=49)*
 
 <p>Data representing a cryptographic seal of the contents of the device.
 This currently contains the hash of the superblock, and the superblock

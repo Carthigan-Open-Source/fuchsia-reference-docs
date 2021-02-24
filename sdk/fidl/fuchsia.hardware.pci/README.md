@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Bus {#Bus}
-*Defined in [fuchsia.hardware.pcipci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=52)*
+*Defined in [fuchsia.hardware.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=52)*
 
 
 ### GetDevices {#fuchsia.hardware.pci/Bus.GetDevices}
@@ -52,7 +52,7 @@
 ## **STRUCTS**
 
 ### BaseAddress {#BaseAddress}
-*Defined in [fuchsia.hardware.pcipci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=22)*
+*Defined in [fuchsia.hardware.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=22)*
 
 
 
@@ -103,7 +103,7 @@
 </table>
 
 ### Capability {#Capability}
-*Defined in [fuchsia.hardware.pcipci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=31)*
+*Defined in [fuchsia.hardware.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=31)*
 
 
 
@@ -126,7 +126,7 @@
 </table>
 
 ### Device {#Device}
-*Defined in [fuchsia.hardware.pcipci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=41)*
+*Defined in [fuchsia.hardware.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=41)*
 
 
 
@@ -184,7 +184,7 @@
 </table>
 
 ### ExtendedCapability {#ExtendedCapability}
-*Defined in [fuchsia.hardware.pcipci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=36)*
+*Defined in [fuchsia.hardware.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=36)*
 
 
 
@@ -207,7 +207,7 @@
 </table>
 
 ### HostBridgeInfo {#HostBridgeInfo}
-*Defined in [fuchsia.hardware.pcipci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=16)*
+*Defined in [fuchsia.hardware.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=16)*
 
 
 

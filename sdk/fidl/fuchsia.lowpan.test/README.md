@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## DeviceTest {#DeviceTest}
-*Defined in [fuchsia.lowpan.testdevice_test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.lowpan.test/device_test.fidl;l=12)*
+*Defined in [fuchsia.lowpan.test/device_test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.lowpan.test/device_test.fidl;l=12)*
 
 
 ### GetCurrentChannel {#fuchsia.lowpan.test/DeviceTest.GetCurrentChannel}
@@ -265,7 +265,7 @@ previous network.</p>
 ### MacAddressFilterMode {#MacAddressFilterMode}
 Type: <code>int32</code>
 
-*Defined in [fuchsia.lowpan.testdevice_test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.lowpan.test/device_test.fidl;l=96)*
+*Defined in [fuchsia.lowpan.test/device_test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.lowpan.test/device_test.fidl;l=96)*
 
 <p>Describes the address filtering mode of the interface.</p>
 
@@ -303,7 +303,7 @@ dropped.</p>
 ### MacAddressFilterItem {#MacAddressFilterItem}
 
 
-*Defined in [fuchsia.lowpan.testdevice_test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.lowpan.test/device_test.fidl;l=65)*
+*Defined in [fuchsia.lowpan.test/device_test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.lowpan.test/device_test.fidl;l=65)*
 
 <p>An item in the MAC filter list.</p>
 
@@ -334,7 +334,7 @@ what the mesh topology ultimately looks like.</p>
 ### MacAddressFilterSettings {#MacAddressFilterSettings}
 
 
-*Defined in [fuchsia.lowpan.testdevice_test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.lowpan.test/device_test.fidl;l=81)*
+*Defined in [fuchsia.lowpan.test/device_test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.lowpan.test/device_test.fidl;l=81)*
 
 
 
@@ -365,7 +365,7 @@ the epitaph <code>ZX_ERR_INVALID_ARGUMENT</code>.</p>
 ### NeighborInfo {#NeighborInfo}
 
 
-*Defined in [fuchsia.lowpan.testdevice_test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.lowpan.test/device_test.fidl;l=119)*
+*Defined in [fuchsia.lowpan.test/device_test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.lowpan.test/device_test.fidl;l=119)*
 
 <p>Neighbor Table Entry</p>
 <p>See also: https://github.com/openthread/wpantund/blob/8db2a71c9597e08949dfc38d8c10f830e3de565c/third_party/openthread/src/ncp/spinel.h#L2356-L2373</p>

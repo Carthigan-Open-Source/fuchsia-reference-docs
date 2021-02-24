@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## ArchiveIterator {#ArchiveIterator}
-*Defined in [fuchsia.developer.remotecontroldiagnostics-bridge.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.remotecontrol/diagnostics-bridge.fidl;l=40)*
+*Defined in [fuchsia.developer.remotecontrol/diagnostics-bridge.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.remotecontrol/diagnostics-bridge.fidl;l=40)*
 
 
 ### GetNext {#fuchsia.developer.remotecontrol/ArchiveIterator.GetNext}
@@ -29,7 +29,7 @@
         </tr></table>
 
 ## RemoteControl {#RemoteControl}
-*Defined in [fuchsia.developer.remotecontrolremote-control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl;l=24)*
+*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl;l=24)*
 
 
 ### Connect {#fuchsia.developer.remotecontrol/RemoteControl.Connect}
@@ -129,7 +129,7 @@
         </tr></table>
 
 ## RemoteDiagnosticsBridge {#RemoteDiagnosticsBridge}
-*Defined in [fuchsia.developer.remotecontroldiagnostics-bridge.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.remotecontrol/diagnostics-bridge.fidl;l=45)*
+*Defined in [fuchsia.developer.remotecontrol/diagnostics-bridge.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.remotecontrol/diagnostics-bridge.fidl;l=45)*
 
 
 ### Hello {#fuchsia.developer.remotecontrol/RemoteDiagnosticsBridge.Hello}
@@ -180,7 +180,7 @@
 ## **STRUCTS**
 
 ### ArchiveIterator_GetNext_Response {#ArchiveIterator_GetNext_Response}
-*Defined in [fuchsia.developer.remotecontroldiagnostics-bridge.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.remotecontrol/diagnostics-bridge.fidl;l=41)*
+*Defined in [fuchsia.developer.remotecontrol/diagnostics-bridge.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.remotecontrol/diagnostics-bridge.fidl;l=41)*
 
 
 
@@ -196,7 +196,7 @@
 </table>
 
 ### RemoteControl_Connect_Response {#RemoteControl_Connect_Response}
-*Defined in [fuchsia.developer.remotecontrolremote-control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl;l=39)*
+*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl;l=39)*
 
 
 
@@ -212,7 +212,7 @@
 </table>
 
 ### RemoteControl_IdentifyHost_Response {#RemoteControl_IdentifyHost_Response}
-*Defined in [fuchsia.developer.remotecontrolremote-control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl;l=32)*
+*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl;l=32)*
 
 
 
@@ -228,7 +228,7 @@
 </table>
 
 ### RemoteControl_OpenHub_Response {#RemoteControl_OpenHub_Response}
-*Defined in [fuchsia.developer.remotecontrolremote-control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl;l=30)*
+*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl;l=30)*
 
 
 
@@ -237,7 +237,7 @@
 </table>
 
 ### RemoteControl_Select_Response {#RemoteControl_Select_Response}
-*Defined in [fuchsia.developer.remotecontrolremote-control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl;l=43)*
+*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl;l=43)*
 
 
 
@@ -253,7 +253,7 @@
 </table>
 
 ### RemoteDiagnosticsBridge_StreamDiagnostics_Response {#RemoteDiagnosticsBridge_StreamDiagnostics_Response}
-*Defined in [fuchsia.developer.remotecontroldiagnostics-bridge.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.remotecontrol/diagnostics-bridge.fidl;l=47)*
+*Defined in [fuchsia.developer.remotecontrol/diagnostics-bridge.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.remotecontrol/diagnostics-bridge.fidl;l=47)*
 
 
 
@@ -262,7 +262,7 @@
 </table>
 
 ### ServiceMatch {#ServiceMatch}
-*Defined in [fuchsia.developer.remotecontrolservice-discovery.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.remotecontrol/service-discovery.fidl;l=29)*
+*Defined in [fuchsia.developer.remotecontrol/service-discovery.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.remotecontrol/service-discovery.fidl;l=29)*
 
 
 
@@ -298,7 +298,7 @@
 ### ArchiveIteratorError {#ArchiveIteratorError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.developer.remotecontroldiagnostics-bridge.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.remotecontrol/diagnostics-bridge.fidl;l=34)*
+*Defined in [fuchsia.developer.remotecontrol/diagnostics-bridge.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.remotecontrol/diagnostics-bridge.fidl;l=34)*
 
 
 
@@ -320,7 +320,7 @@ Type: <code>uint32</code>
 ### ConnectError {#ConnectError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.developer.remotecontrolservice-discovery.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.remotecontrol/service-discovery.fidl;l=13)*
+*Defined in [fuchsia.developer.remotecontrol/service-discovery.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.remotecontrol/service-discovery.fidl;l=13)*
 
 
 
@@ -346,7 +346,7 @@ Type: <code>uint32</code>
 ### IdentifyHostError {#IdentifyHostError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.developer.remotecontrolhost-identification.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.remotecontrol/host-identification.fidl;l=19)*
+*Defined in [fuchsia.developer.remotecontrol/host-identification.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.remotecontrol/host-identification.fidl;l=19)*
 
 
 
@@ -364,7 +364,7 @@ Type: <code>uint32</code>
 ### RebootType {#RebootType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.developer.remotecontrolremote-control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl;l=14)*
+*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl;l=14)*
 
 
 
@@ -386,7 +386,7 @@ Type: <code>uint32</code>
 ### SelectError {#SelectError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.developer.remotecontrolservice-discovery.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.remotecontrol/service-discovery.fidl;l=24)*
+*Defined in [fuchsia.developer.remotecontrol/service-discovery.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.remotecontrol/service-discovery.fidl;l=24)*
 
 
 
@@ -400,7 +400,7 @@ Type: <code>uint32</code>
 ### StreamError {#StreamError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.developer.remotecontroldiagnostics-bridge.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.remotecontrol/diagnostics-bridge.fidl;l=12)*
+*Defined in [fuchsia.developer.remotecontrol/diagnostics-bridge.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.remotecontrol/diagnostics-bridge.fidl;l=12)*
 
 
 
@@ -430,7 +430,7 @@ Type: <code>uint32</code>
 ### ArchiveIteratorEntry {#ArchiveIteratorEntry}
 
 
-*Defined in [fuchsia.developer.remotecontroldiagnostics-bridge.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.remotecontrol/diagnostics-bridge.fidl;l=29)*
+*Defined in [fuchsia.developer.remotecontrol/diagnostics-bridge.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.remotecontrol/diagnostics-bridge.fidl;l=29)*
 
 
 
@@ -455,7 +455,7 @@ Type: <code>uint32</code>
 ### BridgeStreamParameters {#BridgeStreamParameters}
 
 
-*Defined in [fuchsia.developer.remotecontroldiagnostics-bridge.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.remotecontrol/diagnostics-bridge.fidl;l=23)*
+*Defined in [fuchsia.developer.remotecontrol/diagnostics-bridge.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.remotecontrol/diagnostics-bridge.fidl;l=23)*
 
 
 
@@ -480,7 +480,7 @@ Type: <code>uint32</code>
 ### IdentifyHostResponse {#IdentifyHostResponse}
 
 
-*Defined in [fuchsia.developer.remotecontrolhost-identification.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.remotecontrol/host-identification.fidl;l=11)*
+*Defined in [fuchsia.developer.remotecontrol/host-identification.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.remotecontrol/host-identification.fidl;l=11)*
 
 
 
@@ -521,7 +521,7 @@ Type: <code>uint32</code>
 ## **UNIONS**
 
 ### ArchiveIterator_GetNext_Result {#ArchiveIterator_GetNext_Result}
-*Defined in [fuchsia.developer.remotecontroldiagnostics-bridge.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.remotecontrol/diagnostics-bridge.fidl;l=41)*
+*Defined in [fuchsia.developer.remotecontrol/diagnostics-bridge.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.remotecontrol/diagnostics-bridge.fidl;l=41)*
 
 
 <table>
@@ -540,7 +540,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### RemoteControl_Connect_Result {#RemoteControl_Connect_Result}
-*Defined in [fuchsia.developer.remotecontrolremote-control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl;l=39)*
+*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl;l=39)*
 
 
 <table>
@@ -559,7 +559,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### RemoteControl_IdentifyHost_Result {#RemoteControl_IdentifyHost_Result}
-*Defined in [fuchsia.developer.remotecontrolremote-control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl;l=32)*
+*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl;l=32)*
 
 
 <table>
@@ -578,7 +578,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### RemoteControl_OpenHub_Result {#RemoteControl_OpenHub_Result}
-*Defined in [fuchsia.developer.remotecontrolremote-control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl;l=30)*
+*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl;l=30)*
 
 
 <table>
@@ -597,7 +597,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### RemoteControl_Select_Result {#RemoteControl_Select_Result}
-*Defined in [fuchsia.developer.remotecontrolremote-control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl;l=43)*
+*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl;l=43)*
 
 
 <table>
@@ -616,7 +616,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### RemoteDiagnosticsBridge_StreamDiagnostics_Result {#RemoteDiagnosticsBridge_StreamDiagnostics_Result}
-*Defined in [fuchsia.developer.remotecontroldiagnostics-bridge.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.remotecontrol/diagnostics-bridge.fidl;l=47)*
+*Defined in [fuchsia.developer.remotecontrol/diagnostics-bridge.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.remotecontrol/diagnostics-bridge.fidl;l=47)*
 
 
 <table>

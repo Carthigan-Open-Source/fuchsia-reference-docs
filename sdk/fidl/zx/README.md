@@ -12,7 +12,7 @@
 ### obj_type {#obj_type}
 Type: <code>uint32</code>
 
-*Defined in [zxzx_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:zircon/vdso/zx_common.fidl;l=60)*
+*Defined in [zx/zx_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:zircon/vdso/zx_common.fidl;l=60)*
 
 
 

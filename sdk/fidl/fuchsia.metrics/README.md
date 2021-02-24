@@ -17,7 +17,7 @@ details on how to use these interfaces with Cobalt, see README.md.</p>
 ## **PROTOCOLS**
 
 ## MetricEventLogger {#MetricEventLogger}
-*Defined in [fuchsia.metricsmetric_event_logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.metrics/metric_event_logger.fidl;l=88)*
+*Defined in [fuchsia.metrics/metric_event_logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.metrics/metric_event_logger.fidl;l=88)*
 
 <p>A logger for events that are associated with one project's metrics.</p>
 
@@ -243,7 +243,7 @@ these parameters.</p>
         </tr></table>
 
 ## MetricEventLoggerFactory {#MetricEventLoggerFactory}
-*Defined in [fuchsia.metricsmetric_event_logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.metrics/metric_event_logger.fidl;l=71)*
+*Defined in [fuchsia.metrics/metric_event_logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.metrics/metric_event_logger.fidl;l=71)*
 
 <p>A factory that is used to create a MetricEventLogger for a specific project.</p>
 
@@ -282,7 +282,7 @@ these parameters.</p>
 ## **STRUCTS**
 
 ### CustomEventValue {#CustomEventValue}
-*Defined in [fuchsia.metricsmetric_event_logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.metrics/metric_event_logger.fidl;l=186)*
+*Defined in [fuchsia.metrics/metric_event_logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.metrics/metric_event_logger.fidl;l=186)*
 
 <p>A value for a custom event. This is used by the method LogCustomEvent().</p>
 
@@ -308,7 +308,7 @@ these parameters.</p>
 </table>
 
 ### HistogramBucket {#HistogramBucket}
-*Defined in [fuchsia.metricsmetric_event_logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.metrics/metric_event_logger.fidl;l=203)*
+*Defined in [fuchsia.metrics/metric_event_logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.metrics/metric_event_logger.fidl;l=203)*
 
 <p>One bucket of a histogram, used by the method LogIntegerHistogram.</p>
 
@@ -336,7 +336,7 @@ of a sequence of N+1 integer-range buckets that are indexed from
 </table>
 
 ### MetricEvent {#MetricEvent}
-*Defined in [fuchsia.metricsmetric_event_logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.metrics/metric_event_logger.fidl;l=157)*
+*Defined in [fuchsia.metrics/metric_event_logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.metrics/metric_event_logger.fidl;l=157)*
 
 <p>A specification of an event that occurred to be passed to LogMetricEvents().</p>
 
@@ -377,7 +377,7 @@ dimensions.</p>
 ### Status {#Status}
 Type: <code>int32</code>
 
-*Defined in [fuchsia.metricsmetric_event_logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.metrics/metric_event_logger.fidl;l=37)*
+*Defined in [fuchsia.metrics/metric_event_logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.metrics/metric_event_logger.fidl;l=37)*
 
 <p>Response codes for MetricEventLogger operations.</p>
 
@@ -422,7 +422,7 @@ Events at this time. Try again later. This condition should be rare.</p>
 ### ProjectSpec {#ProjectSpec}
 
 
-*Defined in [fuchsia.metricsmetric_event_logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.metrics/metric_event_logger.fidl;l=60)*
+*Defined in [fuchsia.metrics/metric_event_logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.metrics/metric_event_logger.fidl;l=60)*
 
 <p>A specification identifying a project to log events for.</p>
 
@@ -453,7 +453,7 @@ customer ID for the default &quot;fuchsia&quot; customer.</p>
 ## **UNIONS**
 
 ### MetricEventPayload {#MetricEventPayload}
-*Defined in [fuchsia.metricsmetric_event_logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.metrics/metric_event_logger.fidl;l=170)*
+*Defined in [fuchsia.metrics/metric_event_logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.metrics/metric_event_logger.fidl;l=170)*
 
 <p>The variadic part of a MetricEvent.</p>
 
@@ -490,7 +490,7 @@ LogIntegerHistogram().</p>
         </tr></table>
 
 ### Value {#Value}
-*Defined in [fuchsia.metricsmetric_event_logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.metrics/metric_event_logger.fidl;l=195)*
+*Defined in [fuchsia.metrics/metric_event_logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.metrics/metric_event_logger.fidl;l=195)*
 
 <p>A custom event value that may be a string, int, double, or index.</p>
 

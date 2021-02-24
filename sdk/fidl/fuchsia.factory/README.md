@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## AlphaFactoryStoreProvider {#AlphaFactoryStoreProvider}
-*Defined in [fuchsia.factoryfactory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.factory/factory.fidl;l=65)*
+*Defined in [fuchsia.factory/factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.factory/factory.fidl;l=65)*
 
 
 ### GetFactoryStore {#fuchsia.factory/AlphaFactoryStoreProvider.GetFactoryStore}
@@ -25,7 +25,7 @@
 
 
 ## CastCredentialsFactoryStoreProvider {#CastCredentialsFactoryStoreProvider}
-*Defined in [fuchsia.factoryfactory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.factory/factory.fidl;l=26)*
+*Defined in [fuchsia.factory/factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.factory/factory.fidl;l=26)*
 
 <p>This protocol exposes a method to connect to a directory containing
 Cast-specific factory data: public certificates and keys for
@@ -47,7 +47,7 @@ authentication with Cast servers.</p>
 
 
 ## FactoryStoreProvider {#FactoryStoreProvider}
-*Defined in [fuchsia.factoryfactory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.factory/factory.fidl;l=18)*
+*Defined in [fuchsia.factory/factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.factory/factory.fidl;l=18)*
 
 <p>This protocol is a base protocol for all providers of factory store
 directories. It exposes a single method to allow clients to establish a
@@ -72,7 +72,7 @@ before being exposed to clients.</p>
 
 
 ## MiscFactoryStoreProvider {#MiscFactoryStoreProvider}
-*Defined in [fuchsia.factoryfactory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.factory/factory.fidl;l=60)*
+*Defined in [fuchsia.factory/factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.factory/factory.fidl;l=60)*
 
 <p>This protocol exposes a method to connect to a directory containing
 miscellaneous factory data such as tuning/calibration files, region-specific
@@ -96,7 +96,7 @@ appear here.</p>
 
 
 ## PlayReadyFactoryStoreProvider {#PlayReadyFactoryStoreProvider}
-*Defined in [fuchsia.factoryfactory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.factory/factory.fidl;l=42)*
+*Defined in [fuchsia.factory/factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.factory/factory.fidl;l=42)*
 
 <p>This protocol exposes a method to connect to a directory containing
 PlayReady-specific factory data: public certificates and keys for
@@ -118,7 +118,7 @@ authentication with PlayReady systems.</p>
 
 
 ## WeaveFactoryStoreProvider {#WeaveFactoryStoreProvider}
-*Defined in [fuchsia.factoryfactory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.factory/factory.fidl;l=50)*
+*Defined in [fuchsia.factory/factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.factory/factory.fidl;l=50)*
 
 <p>This protocol  exposes a method to connect to a directory containing
 Weave-specific factory data: public certificates, signing keys, and
@@ -140,7 +140,7 @@ identity files for interoperation with a Weave-based home-area-network.</p>
 
 
 ## WidevineFactoryStoreProvider {#WidevineFactoryStoreProvider}
-*Defined in [fuchsia.factoryfactory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.factory/factory.fidl;l=34)*
+*Defined in [fuchsia.factory/factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.factory/factory.fidl;l=34)*
 
 <p>This protocol exposes a method to connect to a directory containing
 Widevine-specific factory data: public certificates and keys for

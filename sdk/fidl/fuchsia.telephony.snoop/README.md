@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Publisher {#Publisher}
-*Defined in [fuchsia.telephony.snooptel-snoop.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.telephony.snoop/tel-snoop.fidl;l=27)*
+*Defined in [fuchsia.telephony.snoop/tel-snoop.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.telephony.snoop/tel-snoop.fidl;l=27)*
 
 <p>Protocol for forwarding messages to Snooper.</p>
 
@@ -26,7 +26,7 @@
 
 
 ## Snooper {#Snooper}
-*Defined in [fuchsia.telephony.snooptel-snoop.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.telephony.snoop/tel-snoop.fidl;l=33)*
+*Defined in [fuchsia.telephony.snoop/tel-snoop.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.telephony.snoop/tel-snoop.fidl;l=33)*
 
 <p>Protocol for forwarding Message from Snooper.</p>
 
@@ -71,7 +71,7 @@
 ## **STRUCTS**
 
 ### QmiMessage {#QmiMessage}
-*Defined in [fuchsia.telephony.snooptel-snoop.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.telephony.snoop/tel-snoop.fidl;l=14)*
+*Defined in [fuchsia.telephony.snoop/tel-snoop.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.telephony.snoop/tel-snoop.fidl;l=14)*
 
 
 
@@ -114,7 +114,7 @@
 ### Direction {#Direction}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.telephony.snooptel-snoop.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.telephony.snoop/tel-snoop.fidl;l=9)*
+*Defined in [fuchsia.telephony.snoop/tel-snoop.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.telephony.snoop/tel-snoop.fidl;l=9)*
 
 
 
@@ -136,7 +136,7 @@ Type: <code>uint32</code>
 ## **UNIONS**
 
 ### Message {#Message}
-*Defined in [fuchsia.telephony.snooptel-snoop.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.telephony.snoop/tel-snoop.fidl;l=22)*
+*Defined in [fuchsia.telephony.snoop/tel-snoop.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.telephony.snoop/tel-snoop.fidl;l=22)*
 
 
 <table>

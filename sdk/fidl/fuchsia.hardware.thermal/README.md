@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Device {#Device}
-*Defined in [fuchsia.hardware.thermalthermal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.thermal/thermal.fidl;l=104)*
+*Defined in [fuchsia.hardware.thermal/thermal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.thermal/thermal.fidl;l=104)*
 
 
 ### GetDeviceInfo {#fuchsia.hardware.thermal/Device.GetDeviceInfo}
@@ -312,7 +312,7 @@ device will notify on an event.</p>
 ## **STRUCTS**
 
 ### OperatingPoint {#OperatingPoint}
-*Defined in [fuchsia.hardware.thermalthermal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.thermal/thermal.fidl;l=33)*
+*Defined in [fuchsia.hardware.thermal/thermal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.thermal/thermal.fidl;l=33)*
 
 <p>scpi_opp_t is typedef'd to this.</p>
 
@@ -346,7 +346,7 @@ device will notify on an event.</p>
 </table>
 
 ### OperatingPointEntry {#OperatingPointEntry}
-*Defined in [fuchsia.hardware.thermalthermal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.thermal/thermal.fidl;l=44)*
+*Defined in [fuchsia.hardware.thermal/thermal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.thermal/thermal.fidl;l=44)*
 
 <p>scpi_opp_entry_t is typedef'd to this.</p>
 
@@ -372,7 +372,7 @@ device will notify on an event.</p>
 </table>
 
 ### ThermalDeviceInfo {#ThermalDeviceInfo}
-*Defined in [fuchsia.hardware.thermalthermal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.thermal/thermal.fidl;l=84)*
+*Defined in [fuchsia.hardware.thermal/thermal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.thermal/thermal.fidl;l=84)*
 
 
 
@@ -445,7 +445,7 @@ device will notify on an event.</p>
 </table>
 
 ### ThermalInfo {#ThermalInfo}
-*Defined in [fuchsia.hardware.thermalthermal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.thermal/thermal.fidl;l=53)*
+*Defined in [fuchsia.hardware.thermal/thermal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.thermal/thermal.fidl;l=53)*
 
 <p>Temperature units are degrees Celsius.</p>
 
@@ -495,7 +495,7 @@ device will notify on an event.</p>
 </table>
 
 ### ThermalTemperatureInfo {#ThermalTemperatureInfo}
-*Defined in [fuchsia.hardware.thermalthermal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.thermal/thermal.fidl;l=68)*
+*Defined in [fuchsia.hardware.thermal/thermal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.thermal/thermal.fidl;l=68)*
 
 <p>Temperature units are degrees Celsius.</p>
 
@@ -559,7 +559,7 @@ device will notify on an event.</p>
 ### PowerDomain {#PowerDomain}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.thermalthermal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.thermal/thermal.fidl;l=26)*
+*Defined in [fuchsia.hardware.thermal/thermal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.thermal/thermal.fidl;l=26)*
 
 <p>Devices with big-little architecture may have different operating points for each cluster.
 Other devices use <code>BIG_CLUSTER_POWER_DOMAIN</code> for getting/setting the operating point.</p>

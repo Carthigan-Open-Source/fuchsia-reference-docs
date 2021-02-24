@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Client {#Client}
-*Defined in [fuchsia.net.dhcpv6client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.dhcpv6/client.fidl;l=87)*
+*Defined in [fuchsia.net.dhcpv6/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.dhcpv6/client.fidl;l=87)*
 
 <p>Provides methods to watch for discovered network configurations.</p>
 
@@ -41,7 +41,7 @@ cause the <code>DnsServerWatcher</code> channel to be closed.</p>
         </tr></table>
 
 ## ClientProvider {#ClientProvider}
-*Defined in [fuchsia.net.dhcpv6client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.dhcpv6/client.fidl;l=76)*
+*Defined in [fuchsia.net.dhcpv6/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.dhcpv6/client.fidl;l=76)*
 
 <p>Provides a method to create new clients.</p>
 
@@ -83,7 +83,7 @@ with an epitaph explaining the reason.</li>
 ### RequestableOptionCode {#RequestableOptionCode}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.net.dhcpv6client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.dhcpv6/client.fidl;l=19)*
+*Defined in [fuchsia.net.dhcpv6/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.dhcpv6/client.fidl;l=19)*
 
 <p>Supported DHCPv6 option codes that can be included in the client's
 <a href="https://tools.ietf.org/html/rfc8415#section-21.7">Option Request Option</a>.</p>
@@ -105,7 +105,7 @@ Type: <code>uint32</code>
 ### NewClientParams {#NewClientParams}
 
 
-*Defined in [fuchsia.net.dhcpv6client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.dhcpv6/client.fidl;l=43)*
+*Defined in [fuchsia.net.dhcpv6/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.dhcpv6/client.fidl;l=43)*
 
 <p>Parameters for calling <a class='link' href='#ClientProvider.NewClient'>ClientProvider.NewClient</a>.</p>
 
@@ -155,7 +155,7 @@ ID).</li>
 ### OperationalModels {#OperationalModels}
 
 
-*Defined in [fuchsia.net.dhcpv6client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.dhcpv6/client.fidl;l=38)*
+*Defined in [fuchsia.net.dhcpv6/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.dhcpv6/client.fidl;l=38)*
 
 <p>Operational models for a client.</p>
 <p>The client will run all the provided models in parallel.</p>
@@ -177,7 +177,7 @@ ID).</li>
 ### Stateless {#Stateless}
 
 
-*Defined in [fuchsia.net.dhcpv6client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.dhcpv6/client.fidl;l=26)*
+*Defined in [fuchsia.net.dhcpv6/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.dhcpv6/client.fidl;l=26)*
 
 <p>A DHCPv6 operational model where the client only sends information
 requests and handles corresponding replies, as defined in

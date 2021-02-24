@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Launcher {#Launcher}
-*Defined in [fuchsia.castremotecontrolremote_control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.castremotecontrol/remote_control.fidl;l=18)*
+*Defined in [fuchsia.castremotecontrol/remote_control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.castremotecontrol/remote_control.fidl;l=18)*
 
 
 ### Launch {#fuchsia.castremotecontrol/Launcher.Launch}
@@ -40,7 +40,7 @@ identified by |device_id|.</p>
 ## **STRUCTS**
 
 ### Launcher_Launch_Response {#Launcher_Launch_Response}
-*Defined in [fuchsia.castremotecontrolremote_control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.castremotecontrol/remote_control.fidl;l=21)*
+*Defined in [fuchsia.castremotecontrol/remote_control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.castremotecontrol/remote_control.fidl;l=21)*
 
 
 
@@ -55,7 +55,7 @@ identified by |device_id|.</p>
 ### LaunchError {#LaunchError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.castremotecontrolremote_control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.castremotecontrol/remote_control.fidl;l=9)*
+*Defined in [fuchsia.castremotecontrol/remote_control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.castremotecontrol/remote_control.fidl;l=9)*
 
 
 
@@ -77,7 +77,7 @@ Type: <code>uint32</code>
 ## **UNIONS**
 
 ### Launcher_Launch_Result {#Launcher_Launch_Result}
-*Defined in [fuchsia.castremotecontrolremote_control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.castremotecontrol/remote_control.fidl;l=21)*
+*Defined in [fuchsia.castremotecontrol/remote_control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.castremotecontrol/remote_control.fidl;l=21)*
 
 
 <table>

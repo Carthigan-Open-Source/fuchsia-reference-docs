@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Heap {#Heap}
-*Defined in [fuchsia.sysmem2heap.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem2/heap.fidl;l=32)*
+*Defined in [fuchsia.sysmem2/heap.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem2/heap.fidl;l=32)*
 
 <p>Manages resources on a specific sysmem heap.</p>
 
@@ -154,7 +154,7 @@ triggered only once per Heap instance.</p>
 ### CoherencyDomain {#CoherencyDomain}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.sysmem2constraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem2/constraints.fidl;l=211)*
+*Defined in [fuchsia.sysmem2/constraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem2/constraints.fidl;l=211)*
 
 <p>Inaccessible is only for cases where there is no CPU-based access to the
 buffers.  A secure_required buffer can still have CoherencyDomain Cpu or
@@ -183,7 +183,7 @@ data from the Inaccessible buffers to buffers that are visible to the CPU.</p>
 ### ColorSpaceType {#ColorSpaceType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.sysmem2image_formats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem2/image_formats.fidl;l=147)*
+*Defined in [fuchsia.sysmem2/image_formats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem2/image_formats.fidl;l=147)*
 
 <p>This list has a separate entry for each variant of a color space standard.</p>
 <p>For this reason, should we ever add support for the RGB variant of 709, for
@@ -260,7 +260,7 @@ insufficiently-defined combos).</p>
 ### HeapType {#HeapType}
 Type: <code>uint64</code>
 
-*Defined in [fuchsia.sysmem2constraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem2/constraints.fidl;l=160)*
+*Defined in [fuchsia.sysmem2/constraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem2/constraints.fidl;l=160)*
 
 <p>Known heap types.
 Device specific types should have bit 60 set. Top order bit is reserved
@@ -297,7 +297,7 @@ and should not be set.</p>
 ### PixelFormatType {#PixelFormatType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.sysmem2image_formats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem2/image_formats.fidl;l=41)*
+*Defined in [fuchsia.sysmem2/image_formats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem2/image_formats.fidl;l=41)*
 
 <p>The ordering of the channels in the format name reflects the actual layout
 of the channel.</p>
@@ -416,7 +416,7 @@ Compatible with VK_FORMAT_R8G8_UNORM.</p>
 ### BufferCollectionConstraints {#BufferCollectionConstraints}
 
 
-*Defined in [fuchsia.sysmem2constraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem2/constraints.fidl;l=27)*
+*Defined in [fuchsia.sysmem2/constraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem2/constraints.fidl;l=27)*
 
 <p>Constraints on BufferCollection parameters.  These constraints can be
 specified per-participant.  The sysmem service implements aggregation of
@@ -588,7 +588,7 @@ need_clear_aux_buffers_for_secure true.</p>
 ### BufferCollectionInfo {#BufferCollectionInfo}
 
 
-*Defined in [fuchsia.sysmem2results.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem2/results.fidl;l=51)*
+*Defined in [fuchsia.sysmem2/results.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem2/results.fidl;l=51)*
 
 <p>Information about a buffer collection and its buffers.</p>
 
@@ -631,7 +631,7 @@ use to the participant.</p>
 ### BufferMemoryConstraints {#BufferMemoryConstraints}
 
 
-*Defined in [fuchsia.sysmem2constraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem2/constraints.fidl;l=176)*
+*Defined in [fuchsia.sysmem2/constraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem2/constraints.fidl;l=176)*
 
 
 
@@ -710,7 +710,7 @@ memory is allocated on should leave this field un-set.</p>
 ### BufferMemorySettings {#BufferMemorySettings}
 
 
-*Defined in [fuchsia.sysmem2results.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem2/results.fidl;l=94)*
+*Defined in [fuchsia.sysmem2/results.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem2/results.fidl;l=94)*
 
 <p>These are memory-related settings for all buffers of a buffer collection.</p>
 
@@ -759,7 +759,7 @@ See above in this file for heap identifier values.</p>
 ### BufferUsage {#BufferUsage}
 
 
-*Defined in [fuchsia.sysmem2usages.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=11)*
+*Defined in [fuchsia.sysmem2/usages.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem2/usages.fidl;l=11)*
 
 
 
@@ -805,7 +805,7 @@ See above in this file for heap identifier values.</p>
 ### CoherencyDomainSupport {#CoherencyDomainSupport}
 
 
-*Defined in [fuchsia.sysmem2heap.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem2/heap.fidl;l=15)*
+*Defined in [fuchsia.sysmem2/heap.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem2/heap.fidl;l=15)*
 
 <p>Sysmem Heaps can have different support for different coherency
 domains. This table contains the support status for each coherency
@@ -842,7 +842,7 @@ in the CoherencyDomain enum.</p>
 ### ColorSpace {#ColorSpace}
 
 
-*Defined in [fuchsia.sysmem2image_formats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem2/image_formats.fidl;l=117)*
+*Defined in [fuchsia.sysmem2/image_formats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem2/image_formats.fidl;l=117)*
 
 <p>Describes how the pixels within an image are meant to be presented.
 Simple color spaces need only a type.
@@ -863,7 +863,7 @@ Parametric color spaces may require additional properties.</p>
 ### HeapProperties {#HeapProperties}
 
 
-*Defined in [fuchsia.sysmem2heap.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem2/heap.fidl;l=24)*
+*Defined in [fuchsia.sysmem2/heap.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem2/heap.fidl;l=24)*
 
 <p>Memory properties for a sysmem Heap.
 Heaps send its properties to sysmem device at registration time based
@@ -893,7 +893,7 @@ on which sysmem can select the correct Heap to use.</p>
 ### ImageFormat {#ImageFormat}
 
 
-*Defined in [fuchsia.sysmem2constraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem2/constraints.fidl;l=342)*
+*Defined in [fuchsia.sysmem2/constraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem2/constraints.fidl;l=342)*
 
 <p>Describes how an image is represented.</p>
 
@@ -989,7 +989,7 @@ means.</p>
 ### ImageFormatConstraints {#ImageFormatConstraints}
 
 
-*Defined in [fuchsia.sysmem2constraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem2/constraints.fidl;l=219)*
+*Defined in [fuchsia.sysmem2/constraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem2/constraints.fidl;l=219)*
 
 <p>Describes constraints on layout of image data in buffers.</p>
 
@@ -1223,7 +1223,7 @@ un-set is treated as 0xFFFFFFFF.</p>
 ### PixelFormat {#PixelFormat}
 
 
-*Defined in [fuchsia.sysmem2image_formats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem2/image_formats.fidl;l=15)*
+*Defined in [fuchsia.sysmem2/image_formats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem2/image_formats.fidl;l=15)*
 
 <p>Describes how the pixels within an image are represented.
 Simple formats need only a type.
@@ -1258,7 +1258,7 @@ vendor-defined.  See format_modifier.fidl for potentially-valid values.</p>
 ### SingleBufferSettings {#SingleBufferSettings}
 
 
-*Defined in [fuchsia.sysmem2results.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem2/results.fidl;l=79)*
+*Defined in [fuchsia.sysmem2/results.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem2/results.fidl;l=79)*
 
 <p>These settings and constraints apply to all the buffers in the collection.</p>
 
@@ -1290,7 +1290,7 @@ buffers.</p>
 ### VmoBuffer {#VmoBuffer}
 
 
-*Defined in [fuchsia.sysmem2results.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem2/results.fidl;l=21)*
+*Defined in [fuchsia.sysmem2/results.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem2/results.fidl;l=21)*
 
 
 

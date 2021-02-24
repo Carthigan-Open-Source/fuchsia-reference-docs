@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Device {#Device}
-*Defined in [fuchsia.recovery.policydevice.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.recovery.policy/device.fidl;l=12)*
+*Defined in [fuchsia.recovery.policy/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.recovery.policy/device.fidl;l=12)*
 
 <p>A protocol for controlling whether factory reset can be triggered by holding
 the physical button.

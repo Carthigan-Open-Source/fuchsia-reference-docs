@@ -8,7 +8,7 @@
 ## **STRUCTS**
 
 ### BeaconInfo {#BeaconInfo}
-*Defined in [fuchsia.lowpanbeacon_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.lowpan/beacon_info.fidl;l=9)*
+*Defined in [fuchsia.lowpan/beacon_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.lowpan/beacon_info.fidl;l=9)*
 
 
 
@@ -74,7 +74,7 @@ flags associated with this beacon, like
 </table>
 
 ### Ipv6Subnet {#Ipv6Subnet}
-*Defined in [fuchsia.lowpanmisc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.lowpan/misc.fidl;l=27)*
+*Defined in [fuchsia.lowpan/misc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.lowpan/misc.fidl;l=27)*
 
 
 
@@ -100,7 +100,7 @@ Must be between 0 and 128, inclusive.</p>
 </table>
 
 ### ProvisioningParams {#ProvisioningParams}
-*Defined in [fuchsia.lowpanprovisioning_params.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.lowpan/provisioning_params.fidl;l=7)*
+*Defined in [fuchsia.lowpan/provisioning_params.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.lowpan/provisioning_params.fidl;l=7)*
 
 
 
@@ -132,7 +132,7 @@ the network.</p>
 ### ConnectivityState {#ConnectivityState}
 Type: <code>int32</code>
 
-*Defined in [fuchsia.lowpanstate.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.lowpan/state.fidl;l=11)*
+*Defined in [fuchsia.lowpan/state.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.lowpan/state.fidl;l=11)*
 
 <p>LoWPAN Connectivity State</p>
 <p>This enum describes the level of connectivity being provided
@@ -241,7 +241,7 @@ except that the device remains unprovisioned.</p>
 ### Role {#Role}
 Type: <code>int32</code>
 
-*Defined in [fuchsia.lowpanrole.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.lowpan/role.fidl;l=10)*
+*Defined in [fuchsia.lowpan/role.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.lowpan/role.fidl;l=10)*
 
 <p>LoWPAN Role Type.</p>
 <p>This type describes the role a device can assume on a network.</p>
@@ -319,7 +319,7 @@ considered as a synonym to Role::ROUTER.</p>
 ### ChannelInfo {#ChannelInfo}
 
 
-*Defined in [fuchsia.lowpanchannel_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.lowpan/channel_info.fidl;l=7)*
+*Defined in [fuchsia.lowpan/channel_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.lowpan/channel_info.fidl;l=7)*
 
 
 
@@ -418,7 +418,7 @@ to be used.</p>
 ### Identity {#Identity}
 
 
-*Defined in [fuchsia.lowpanidentity.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.lowpan/identity.fidl;l=7)*
+*Defined in [fuchsia.lowpan/identity.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.lowpan/identity.fidl;l=7)*
 
 
 
@@ -499,7 +499,7 @@ must be ignored when read and zero when set.</p>
 ## **UNIONS**
 
 ### Credential {#Credential}
-*Defined in [fuchsia.lowpancredential.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.lowpan/credential.fidl;l=14)*
+*Defined in [fuchsia.lowpan/credential.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.lowpan/credential.fidl;l=14)*
 
 <p>Describes a LoWPAN credential.</p>
 <p>Currently only supports a symmetric master key,

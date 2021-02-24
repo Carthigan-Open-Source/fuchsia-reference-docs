@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## DebugAgent {#DebugAgent}
-*Defined in [fuchsia.debuggerdebug_agent.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.debugger/debug_agent.fidl;l=10)*
+*Defined in [fuchsia.debugger/debug_agent.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.debugger/debug_agent.fidl;l=10)*
 
 
 ### Connect {#fuchsia.debugger/DebugAgent.Connect}

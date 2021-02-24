@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Device {#Device}
-*Defined in [fuchsia.hardware.i2ci2c.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.i2c/i2c.fidl;l=31)*
+*Defined in [fuchsia.hardware.i2c/i2c.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.i2c/i2c.fidl;l=31)*
 
 
 ### SubordinateTransfer {#fuchsia.hardware.i2c/Device.SubordinateTransfer}
@@ -40,7 +40,7 @@
         </tr></table>
 
 ## Device2 {#Device2}
-*Defined in [fuchsia.hardware.i2ci2c.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.i2c/i2c.fidl;l=39)*
+*Defined in [fuchsia.hardware.i2c/i2c.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.i2c/i2c.fidl;l=39)*
 
 
 ### Transfer {#fuchsia.hardware.i2c/Device2.Transfer}
@@ -95,7 +95,7 @@ read.</p>
 ## **STRUCTS**
 
 ### Device2_Transfer_Response {#Device2_Transfer_Response}
-*Defined in [fuchsia.hardware.i2ci2c.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.i2c/i2c.fidl;l=58)*
+*Defined in [fuchsia.hardware.i2c/i2c.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.i2c/i2c.fidl;l=58)*
 
 
 
@@ -111,7 +111,7 @@ read.</p>
 </table>
 
 ### Segment {#Segment}
-*Defined in [fuchsia.hardware.i2ci2c.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.i2c/i2c.fidl;l=25)*
+*Defined in [fuchsia.hardware.i2c/i2c.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.i2c/i2c.fidl;l=25)*
 
 <p>Segment header for a serialized SubordinateTransfer.
 TODO(fxbug.dev/32864): Avoid requiring serialization and have SubordinateTransfer take an argument of
@@ -143,7 +143,7 @@ TODO(fxbug.dev/32864): Avoid requiring serialization and have SubordinateTransfe
 ### SegmentType {#SegmentType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.i2ci2c.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.i2c/i2c.fidl;l=12)*
+*Defined in [fuchsia.hardware.i2c/i2c.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.i2c/i2c.fidl;l=12)*
 
 
 
@@ -172,7 +172,7 @@ Type: <code>uint32</code>
 ## **UNIONS**
 
 ### Device2_Transfer_Result {#Device2_Transfer_Result}
-*Defined in [fuchsia.hardware.i2ci2c.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.i2c/i2c.fidl;l=58)*
+*Defined in [fuchsia.hardware.i2c/i2c.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.i2c/i2c.fidl;l=58)*
 
 
 <table>

@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## DeviceManager {#DeviceManager}
-*Defined in [fuchsia.hardware.block.encrypteddevicemanager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.block.encrypted/devicemanager.fidl;l=21)*
+*Defined in [fuchsia.hardware.block.encrypted/devicemanager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.block.encrypted/devicemanager.fidl;l=21)*
 
 <p>An interface to the zxcrypt driver, as bound to a single block device with
 a zxcrypt superblock.  zxcrypt devices are encrypted, and before their

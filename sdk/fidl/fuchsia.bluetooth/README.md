@@ -8,7 +8,7 @@
 ## **STRUCTS**
 
 ### Address {#Address}
-*Defined in [fuchsia.bluetoothaddress.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth/address.fidl;l=16)*
+*Defined in [fuchsia.bluetooth/address.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth/address.fidl;l=16)*
 
 <p>Represents a 48-bit Bluetooth Device Address.</p>
 
@@ -34,7 +34,7 @@
 </table>
 
 ### Bool {#Bool}
-*Defined in [fuchsia.bluetoothdeprecated.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth/deprecated.fidl;l=12)*
+*Defined in [fuchsia.bluetooth/deprecated.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth/deprecated.fidl;l=12)*
 
 
 
@@ -50,7 +50,7 @@
 </table>
 
 ### DeviceClass {#DeviceClass}
-*Defined in [fuchsia.bluetoothdevice_class.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth/device_class.fidl;l=14)*
+*Defined in [fuchsia.bluetooth/device_class.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth/device_class.fidl;l=14)*
 
 <p>The &quot;Class of Device/Service&quot; is a variable-format field that defines the category of a
 Bluetooth device. The bitfield is divided into segments called &quot;major service class&quot;,
@@ -72,7 +72,7 @@ https://www.bluetooth.com/specifications/assigned-numbers/baseband.</p>
 </table>
 
 ### Error {#Error}
-*Defined in [fuchsia.bluetoothdeprecated.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth/deprecated.fidl;l=44)*
+*Defined in [fuchsia.bluetooth/deprecated.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth/deprecated.fidl;l=44)*
 
 
 
@@ -102,7 +102,7 @@ https://www.bluetooth.com/specifications/assigned-numbers/baseband.</p>
 </table>
 
 ### HostId {#HostId}
-*Defined in [fuchsia.bluetoothid.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth/id.fidl;l=8)*
+*Defined in [fuchsia.bluetooth/id.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth/id.fidl;l=8)*
 
 <p>64-bit unique value used by the system to identify host adapters.</p>
 
@@ -119,7 +119,7 @@ https://www.bluetooth.com/specifications/assigned-numbers/baseband.</p>
 </table>
 
 ### Int8 {#Int8}
-*Defined in [fuchsia.bluetoothdeprecated.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth/deprecated.fidl;l=17)*
+*Defined in [fuchsia.bluetooth/deprecated.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth/deprecated.fidl;l=17)*
 
 
 
@@ -135,7 +135,7 @@ https://www.bluetooth.com/specifications/assigned-numbers/baseband.</p>
 </table>
 
 ### PeerId {#PeerId}
-*Defined in [fuchsia.bluetoothid.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth/id.fidl;l=13)*
+*Defined in [fuchsia.bluetooth/id.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth/id.fidl;l=13)*
 
 <p>64-bit unique value used by the system to identify peer devices.</p>
 
@@ -152,7 +152,7 @@ https://www.bluetooth.com/specifications/assigned-numbers/baseband.</p>
 </table>
 
 ### Status {#Status}
-*Defined in [fuchsia.bluetoothdeprecated.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth/deprecated.fidl;l=62)*
+*Defined in [fuchsia.bluetooth/deprecated.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth/deprecated.fidl;l=62)*
 
 
 
@@ -168,7 +168,7 @@ https://www.bluetooth.com/specifications/assigned-numbers/baseband.</p>
 </table>
 
 ### UInt16 {#UInt16}
-*Defined in [fuchsia.bluetoothdeprecated.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth/deprecated.fidl;l=22)*
+*Defined in [fuchsia.bluetooth/deprecated.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth/deprecated.fidl;l=22)*
 
 
 
@@ -184,7 +184,7 @@ https://www.bluetooth.com/specifications/assigned-numbers/baseband.</p>
 </table>
 
 ### Uuid {#Uuid}
-*Defined in [fuchsia.bluetoothuuid.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth/uuid.fidl;l=10)*
+*Defined in [fuchsia.bluetooth/uuid.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth/uuid.fidl;l=10)*
 
 <p>Represents a Bluetooth UUID in its 128-bit canonical form. While the Bluetooth standard supports
 16- and 32-bit short form UUIDs over the wire, the Fuchsia FIDL libraries require all UUIDs to
@@ -210,7 +210,7 @@ be represented in their canonical 128-bit form.</p>
 ### AddressType {#AddressType}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.bluetoothaddress.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth/address.fidl;l=7)*
+*Defined in [fuchsia.bluetooth/address.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth/address.fidl;l=7)*
 
 
 
@@ -230,7 +230,7 @@ Type: <code>uint8</code>
 ### Appearance {#Appearance}
 Type: <code>uint16</code>
 
-*Defined in [fuchsia.bluetoothappearance.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth/appearance.fidl;l=13)*
+*Defined in [fuchsia.bluetooth/appearance.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth/appearance.fidl;l=13)*
 
 <p>Possible values for the LE Appearance property which describes the external
 appearance of a peer at a high level.
@@ -458,7 +458,7 @@ assigned numbers document may have additional entries.</p>
 ### ConnectionRole {#ConnectionRole}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.bluetoothconnection_role.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth/connection_role.fidl;l=10)*
+*Defined in [fuchsia.bluetooth/connection_role.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth/connection_role.fidl;l=10)*
 
 <p>Refers to the role of a Bluetooth device (local or peer) in a physical channel piconet. See
 <a href="/src/connectivity/bluetooth/docs/vocabulary.md">Bluetooth Vocabulary Guide</a> for more
@@ -483,7 +483,7 @@ information.</p>
 ### ErrorCode {#ErrorCode}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.bluetoothdeprecated.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth/deprecated.fidl;l=27)*
+*Defined in [fuchsia.bluetooth/deprecated.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth/deprecated.fidl;l=27)*
 
 
 

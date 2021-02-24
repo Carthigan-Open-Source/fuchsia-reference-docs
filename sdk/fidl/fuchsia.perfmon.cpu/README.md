@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Controller {#Controller}
-*Defined in [fuchsia.perfmon.cpuperfmon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.perfmon.cpu/perfmon.fidl;l=134)*
+*Defined in [fuchsia.perfmon.cpu/perfmon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.perfmon.cpu/perfmon.fidl;l=134)*
 
 
 ### GetAllocation {#fuchsia.perfmon.cpu/Controller.GetAllocation}
@@ -216,7 +216,7 @@ May be called multiple times.</p>
 ## **STRUCTS**
 
 ### Allocation {#Allocation}
-*Defined in [fuchsia.perfmon.cpuperfmon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.perfmon.cpu/perfmon.fidl;l=124)*
+*Defined in [fuchsia.perfmon.cpu/perfmon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.perfmon.cpu/perfmon.fidl;l=124)*
 
 <p>The allocation configuration for a data collection run.
 This is generally the first call to allocate resources for a trace,
@@ -246,7 +246,7 @@ Each cpu gets same buffer size.</p>
 </table>
 
 ### Config {#Config}
-*Defined in [fuchsia.perfmon.cpuperfmon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.perfmon.cpu/perfmon.fidl;l=116)*
+*Defined in [fuchsia.perfmon.cpu/perfmon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.perfmon.cpu/perfmon.fidl;l=116)*
 
 <p>Passed to <code>StageConfig()</code> to select the data to be collected.</p>
 
@@ -264,7 +264,7 @@ Each cpu gets same buffer size.</p>
 </table>
 
 ### Controller_Initialize_Response {#Controller_Initialize_Response}
-*Defined in [fuchsia.perfmon.cpuperfmon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.perfmon.cpu/perfmon.fidl;l=142)*
+*Defined in [fuchsia.perfmon.cpu/perfmon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.perfmon.cpu/perfmon.fidl;l=142)*
 
 
 
@@ -273,7 +273,7 @@ Each cpu gets same buffer size.</p>
 </table>
 
 ### Controller_StageConfig_Response {#Controller_StageConfig_Response}
-*Defined in [fuchsia.perfmon.cpuperfmon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.perfmon.cpu/perfmon.fidl;l=157)*
+*Defined in [fuchsia.perfmon.cpu/perfmon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.perfmon.cpu/perfmon.fidl;l=157)*
 
 
 
@@ -282,7 +282,7 @@ Each cpu gets same buffer size.</p>
 </table>
 
 ### Controller_Start_Response {#Controller_Start_Response}
-*Defined in [fuchsia.perfmon.cpuperfmon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.perfmon.cpu/perfmon.fidl;l=171)*
+*Defined in [fuchsia.perfmon.cpu/perfmon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.perfmon.cpu/perfmon.fidl;l=171)*
 
 
 
@@ -291,7 +291,7 @@ Each cpu gets same buffer size.</p>
 </table>
 
 ### EventConfig {#EventConfig}
-*Defined in [fuchsia.perfmon.cpuperfmon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.perfmon.cpu/perfmon.fidl;l=95)*
+*Defined in [fuchsia.perfmon.cpu/perfmon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.perfmon.cpu/perfmon.fidl;l=95)*
 
 
 
@@ -335,7 +335,7 @@ Otherwise data for the event is collected once, when tracing stops.</li>
 </table>
 
 ### Properties {#Properties}
-*Defined in [fuchsia.perfmon.cpuperfmon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.perfmon.cpu/perfmon.fidl;l=34)*
+*Defined in [fuchsia.perfmon.cpu/perfmon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.perfmon.cpu/perfmon.fidl;l=34)*
 
 <p>The properties of this system.</p>
 
@@ -439,7 +439,7 @@ These values are for informational/display purposes.</p>
 ## **UNIONS**
 
 ### Controller_Initialize_Result {#Controller_Initialize_Result}
-*Defined in [fuchsia.perfmon.cpuperfmon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.perfmon.cpu/perfmon.fidl;l=142)*
+*Defined in [fuchsia.perfmon.cpu/perfmon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.perfmon.cpu/perfmon.fidl;l=142)*
 
 
 <table>
@@ -458,7 +458,7 @@ These values are for informational/display purposes.</p>
         </tr></table>
 
 ### Controller_StageConfig_Result {#Controller_StageConfig_Result}
-*Defined in [fuchsia.perfmon.cpuperfmon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.perfmon.cpu/perfmon.fidl;l=157)*
+*Defined in [fuchsia.perfmon.cpu/perfmon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.perfmon.cpu/perfmon.fidl;l=157)*
 
 
 <table>
@@ -477,7 +477,7 @@ These values are for informational/display purposes.</p>
         </tr></table>
 
 ### Controller_Start_Result {#Controller_Start_Result}
-*Defined in [fuchsia.perfmon.cpuperfmon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.perfmon.cpu/perfmon.fidl;l=171)*
+*Defined in [fuchsia.perfmon.cpu/perfmon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.perfmon.cpu/perfmon.fidl;l=171)*
 
 
 <table>
@@ -502,7 +502,7 @@ These values are for informational/display purposes.</p>
 ### EventConfigFlags {#EventConfigFlags}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.perfmon.cpuperfmon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.perfmon.cpu/perfmon.fidl;l=71)*
+*Defined in [fuchsia.perfmon.cpu/perfmon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.perfmon.cpu/perfmon.fidl;l=71)*
 
 <p>Bits for EventConfig.flags field.</p>
 
@@ -544,7 +544,7 @@ This is only available when the underlying system supports it.</p>
 ### PropertyFlags {#PropertyFlags}
 Type: <code>uint64</code>
 
-*Defined in [fuchsia.perfmon.cpuperfmon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.perfmon.cpu/perfmon.fidl;l=28)*
+*Defined in [fuchsia.perfmon.cpu/perfmon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.perfmon.cpu/perfmon.fidl;l=28)*
 
 <p>Bits for Properties.flags field.</p>
 

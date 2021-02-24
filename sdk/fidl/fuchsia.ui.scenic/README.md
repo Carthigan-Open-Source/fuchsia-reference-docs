@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Scenic {#Scenic}
-*Defined in [fuchsia.ui.scenicscenic.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.scenic/scenic.fidl;l=22)*
+*Defined in [fuchsia.ui.scenic/scenic.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.scenic/scenic.fidl;l=22)*
 
 
 ### CreateSession {#fuchsia.ui.scenic/Scenic.CreateSession}
@@ -128,7 +128,7 @@ not contain BGRA data if <code>success</code> is false.</p>
         </tr></table>
 
 ## Session {#Session}
-*Defined in [fuchsia.ui.scenicsession.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.scenic/session.fidl;l=54)*
+*Defined in [fuchsia.ui.scenic/session.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.scenic/session.fidl;l=54)*
 
 <p>Client use Sessions to interact with a Scenic instance by enqueuing commands
 that create or modify resources.</p>
@@ -414,7 +414,7 @@ output in things such as logging and trace events.</p>
 
 
 ## SessionListener {#SessionListener}
-*Defined in [fuchsia.ui.scenicsession.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.scenic/session.fidl;l=231)*
+*Defined in [fuchsia.ui.scenic/session.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.scenic/session.fidl;l=231)*
 
 <p>Listens for events which occur within the session.</p>
 
@@ -452,7 +452,7 @@ Use <code>SetEventMaskCmd</code> to enable event delivery for a resource.</p>
 
 
 ## Snapshot {#Snapshot}
-*Defined in [fuchsia.ui.scenicsnapshot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.scenic/snapshot.fidl;l=9)*
+*Defined in [fuchsia.ui.scenic/snapshot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.scenic/snapshot.fidl;l=9)*
 
 <p>Defines an interface to take view snapshots.</p>
 
@@ -461,7 +461,7 @@ Use <code>SetEventMaskCmd</code> to enable event delivery for a resource.</p>
 ## **STRUCTS**
 
 ### ScreenshotData {#ScreenshotData}
-*Defined in [fuchsia.ui.scenicscenic.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.scenic/scenic.fidl;l=16)*
+*Defined in [fuchsia.ui.scenic/scenic.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.scenic/scenic.fidl;l=16)*
 
 <p>Scenic.TakeScreenshot() returns a raw BGRA formatted image in
 sRGB color space and with a non-linear transfer function in this
@@ -495,7 +495,7 @@ struct.</p>
 ### Present2Args {#Present2Args}
 
 
-*Defined in [fuchsia.ui.scenicsession.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.scenic/session.fidl;l=13)*
+*Defined in [fuchsia.ui.scenic/session.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.scenic/session.fidl;l=13)*
 
 <p>Arguments passed into Present2(). Note that every argument is mandatory.</p>
 
@@ -563,7 +563,7 @@ least one future time.</p>
 ## **UNIONS**
 
 ### Command {#Command}
-*Defined in [fuchsia.ui.sceniccommands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.scenic/commands.fidl;l=11)*
+*Defined in [fuchsia.ui.scenic/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.scenic/commands.fidl;l=11)*
 
 
 <table>
@@ -594,7 +594,7 @@ least one future time.</p>
         </tr></table>
 
 ### Event {#Event}
-*Defined in [fuchsia.ui.scenicevents.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.scenic/events.fidl;l=10)*
+*Defined in [fuchsia.ui.scenic/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.scenic/events.fidl;l=10)*
 
 
 <table>

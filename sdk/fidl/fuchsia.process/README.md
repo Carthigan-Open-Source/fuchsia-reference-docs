@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Launcher {#Launcher}
-*Defined in [fuchsia.processlauncher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.process/launcher.fidl;l=118)*
+*Defined in [fuchsia.process/launcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.process/launcher.fidl;l=118)*
 
 <p>A low-level interface for launching processes.</p>
 <p>This interface is used for manually assembling a process. The caller supplies
@@ -158,7 +158,7 @@ state and is ready to launch another process.</p>
         </tr></table>
 
 ## Resolver {#Resolver}
-*Defined in [fuchsia.processresolver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.process/resolver.fidl;l=29)*
+*Defined in [fuchsia.process/resolver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.process/resolver.fidl;l=29)*
 
 <p>An interface for resolving names to executables and library loaders.</p>
 <p>An executable itself is often not sufficient to create a working process
@@ -221,7 +221,7 @@ library loader scoped to that package.</p>
 ## **STRUCTS**
 
 ### HandleInfo {#HandleInfo}
-*Defined in [fuchsia.processlauncher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.process/launcher.fidl;l=18)*
+*Defined in [fuchsia.process/launcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.process/launcher.fidl;l=18)*
 
 <p>Information about a handle provided to a process at startup.</p>
 <p>Processes are given a set of initial handles as part of the bootstrapping
@@ -254,7 +254,7 @@ arguments.</p>
 </table>
 
 ### LaunchInfo {#LaunchInfo}
-*Defined in [fuchsia.processlauncher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.process/launcher.fidl;l=47)*
+*Defined in [fuchsia.process/launcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.process/launcher.fidl;l=47)*
 
 <p>The information needed to launch a process.</p>
 
@@ -288,7 +288,7 @@ arguments.</p>
 </table>
 
 ### NameInfo {#NameInfo}
-*Defined in [fuchsia.processlauncher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.process/launcher.fidl;l=36)*
+*Defined in [fuchsia.process/launcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.process/launcher.fidl;l=36)*
 
 <p>A namespace entry provided to a process at startup.</p>
 <p>Processes are given a set of initial handles as part of the bootstrapping
@@ -319,7 +319,7 @@ their intended use by the new process as namespace entries.</p>
 </table>
 
 ### ProcessStartData {#ProcessStartData}
-*Defined in [fuchsia.processlauncher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.process/launcher.fidl;l=61)*
+*Defined in [fuchsia.process/launcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.process/launcher.fidl;l=61)*
 
 <p>The information required to start a process.</p>
 <p>To start the process, call <code>zx_process_start</code> with the arguments provided.</p>

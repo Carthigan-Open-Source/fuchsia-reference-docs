@@ -8,7 +8,7 @@
 ## **STRUCTS**
 
 ### DictionaryEntry {#DictionaryEntry}
-*Defined in [fuchsia.datadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.data/data.fidl;l=23)*
+*Defined in [fuchsia.data/data.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.data/data.fidl;l=23)*
 
 <p>A key/value pair in a <code>Dictionary</code>.</p>
 
@@ -40,7 +40,7 @@
 ### Dictionary {#Dictionary}
 
 
-*Defined in [fuchsia.datadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.data/data.fidl;l=15)*
+*Defined in [fuchsia.data/data.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.data/data.fidl;l=15)*
 
 <p>A dictionary is a sequence of key/value pairs.
 Keys must be unique and sorted in lexicographically increasing order.</p>
@@ -62,7 +62,7 @@ Keys must be unique and sorted in lexicographically increasing order.</p>
 ## **UNIONS**
 
 ### DictionaryValue {#DictionaryValue}
-*Defined in [fuchsia.datadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.data/data.fidl;l=32)*
+*Defined in [fuchsia.data/data.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.data/data.fidl;l=32)*
 
 <p>A dictionary's value is a string, or a list of strings.</p>
 

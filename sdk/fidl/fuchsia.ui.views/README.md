@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Focuser {#Focuser}
-*Defined in [fuchsia.ui.viewsfocuser.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.views/focuser.fidl;l=17)*
+*Defined in [fuchsia.ui.views/focuser.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.views/focuser.fidl;l=17)*
 
 <p>A method of programmatically transferring view focus.</p>
 <p>The protocol client has implicit access to a requestor ViewRef, which is
@@ -55,7 +55,7 @@ etc. A denied request is indicated with a Error.</li>
         </tr></table>
 
 ## View {#View}
-*Defined in [fuchsia.ui.viewsview.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.views/view.fidl;l=79)*
+*Defined in [fuchsia.ui.views/view.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.views/view.fidl;l=79)*
 
 <p>A View is an interface that a component implements to offer Scenic view(s)
 to its clients.</p>
@@ -149,7 +149,7 @@ with an error.</p>
 
 
 ## ViewRefFocused {#ViewRefFocused}
-*Defined in [fuchsia.ui.viewsview_ref_focused.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.views/view_ref_focused.fidl;l=23)*
+*Defined in [fuchsia.ui.views/view_ref_focused.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.views/view_ref_focused.fidl;l=23)*
 
 <p>A method of enabling a ViewRef creator to determine if its ViewRef has
 gained or lost focus in the view tree.</p>
@@ -203,7 +203,7 @@ returns. Non-compliance results in channel closure.</p>
         </tr></table>
 
 ## ViewRefInstalled {#ViewRefInstalled}
-*Defined in [fuchsia.ui.viewsview_ref_installed.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.views/view_ref_installed.fidl;l=25)*
+*Defined in [fuchsia.ui.views/view_ref_installed.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.views/view_ref_installed.fidl;l=25)*
 
 <p>A method of enabling ViewRef holders to determine if a ViewRef has been
 &quot;installed&quot; in the view tree: the time it is first connected, transitively,
@@ -260,7 +260,7 @@ the ViewRef is valid.</p>
 ## **STRUCTS**
 
 ### Focuser_RequestFocus_Response {#Focuser_RequestFocus_Response}
-*Defined in [fuchsia.ui.viewsfocuser.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.views/focuser.fidl;l=37)*
+*Defined in [fuchsia.ui.views/focuser.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.views/focuser.fidl;l=37)*
 
 
 
@@ -269,7 +269,7 @@ the ViewRef is valid.</p>
 </table>
 
 ### ViewHolderToken {#ViewHolderToken}
-*Defined in [fuchsia.ui.viewsview_token.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.views/view_token.fidl;l=16)*
+*Defined in [fuchsia.ui.views/view_token.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.views/view_token.fidl;l=16)*
 
 <p>Token that uniquely identifies an attachment point for a <code>View</code> in the
 global scene graph.  Each <code>ViewHolderToken</code> has exactly one corresponding
@@ -291,7 +291,7 @@ a <code>View</code> resource using the corresponding <code>ViewToken</code>.</p>
 </table>
 
 ### ViewRef {#ViewRef}
-*Defined in [fuchsia.ui.viewsview_ref.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.views/view_ref.fidl;l=30)*
+*Defined in [fuchsia.ui.views/view_ref.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.views/view_ref.fidl;l=30)*
 
 <p>A ViewRef is a handle to a kernel object which identifies a unique View
 across the system. Two ViewRefs to the same View have the same KOID.</p>
@@ -323,7 +323,7 @@ Scenic signals to all FocusChain holders that the ViewRef is now invalid.</p>
 </table>
 
 ### ViewRefControl {#ViewRefControl}
-*Defined in [fuchsia.ui.viewsview_ref.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.views/view_ref.fidl;l=48)*
+*Defined in [fuchsia.ui.views/view_ref.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.views/view_ref.fidl;l=48)*
 
 <p>A ViewRefControl is the peer to a ViewRef. Their <code>reference</code>s are linked.</p>
 <p>Like ViewRef, a ViewRefControl is a typed handle to an eventpair.  Unlike
@@ -351,7 +351,7 @@ is not created.</p>
 </table>
 
 ### ViewRefInstalled_Watch_Response {#ViewRefInstalled_Watch_Response}
-*Defined in [fuchsia.ui.viewsview_ref_installed.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.views/view_ref_installed.fidl;l=41)*
+*Defined in [fuchsia.ui.views/view_ref_installed.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.views/view_ref_installed.fidl;l=41)*
 
 
 
@@ -360,7 +360,7 @@ is not created.</p>
 </table>
 
 ### ViewToken {#ViewToken}
-*Defined in [fuchsia.ui.viewsview_token.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.views/view_token.fidl;l=27)*
+*Defined in [fuchsia.ui.views/view_token.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.views/view_token.fidl;l=27)*
 
 <p>Token that uniquely identifies a <code>View</code>, which is the root point for a
 subgraph in the global scene graph. Each <code>ViewToken</code> has exactly one
@@ -388,7 +388,7 @@ create a <code>ViewHolder</code> resource using the corresponding <code>ViewHold
 ### Error {#Error}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.viewsfocuser.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.views/focuser.fidl;l=8)*
+*Defined in [fuchsia.ui.views/focuser.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.views/focuser.fidl;l=8)*
 
 <p>Problematic situations that occur on Focuser.RequestFocus.</p>
 
@@ -404,7 +404,7 @@ Type: <code>uint32</code>
 ### ViewRefInstalledError {#ViewRefInstalledError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.viewsview_ref_installed.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.views/view_ref_installed.fidl;l=8)*
+*Defined in [fuchsia.ui.views/view_ref_installed.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.views/view_ref_installed.fidl;l=8)*
 
 <p>A collection of error codes related to |ViewRefInstalled|.</p>
 
@@ -424,7 +424,7 @@ Type: <code>uint32</code>
 ### FocusState {#FocusState}
 
 
-*Defined in [fuchsia.ui.viewsview_ref_focused.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.views/view_ref_focused.fidl;l=8)*
+*Defined in [fuchsia.ui.views/view_ref_focused.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.views/view_ref_focused.fidl;l=8)*
 
 <p>A ViewRef's state of focus.</p>
 
@@ -447,7 +447,7 @@ Type: <code>uint32</code>
 ## **UNIONS**
 
 ### Command {#Command}
-*Defined in [fuchsia.ui.viewscommands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.views/commands.fidl;l=10)*
+*Defined in [fuchsia.ui.views/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.views/commands.fidl;l=10)*
 
 <p>DO NOT USE - Retained for ABI stability in fuchsia.ui.scenic.Command</p>
 <p>DO NOT USE</p>
@@ -462,7 +462,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Focuser_RequestFocus_Result {#Focuser_RequestFocus_Result}
-*Defined in [fuchsia.ui.viewsfocuser.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.views/focuser.fidl;l=37)*
+*Defined in [fuchsia.ui.views/focuser.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.views/focuser.fidl;l=37)*
 
 
 <table>
@@ -481,7 +481,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### ViewRefInstalled_Watch_Result {#ViewRefInstalled_Watch_Result}
-*Defined in [fuchsia.ui.viewsview_ref_installed.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.views/view_ref_installed.fidl;l=41)*
+*Defined in [fuchsia.ui.views/view_ref_installed.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.views/view_ref_installed.fidl;l=41)*
 
 
 <table>

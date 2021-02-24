@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Netstack {#Netstack}
-*Defined in [fuchsia.netstacknetstack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.netstack/netstack.fidl;l=134)*
+*Defined in [fuchsia.netstack/netstack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.netstack/netstack.fidl;l=134)*
 
 
 ### AddEthernetDevice {#fuchsia.netstack/Netstack.AddEthernetDevice}
@@ -349,7 +349,7 @@ table.  Returns true if a transaction can be started.</p>
         </tr></table>
 
 ## RouteTableTransaction {#RouteTableTransaction}
-*Defined in [fuchsia.netstacknetstack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.netstack/netstack.fidl;l=181)*
+*Defined in [fuchsia.netstack/netstack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.netstack/netstack.fidl;l=181)*
 
 
 ### AddRoute {#fuchsia.netstack/RouteTableTransaction.AddRoute}
@@ -405,7 +405,7 @@ table.  Returns true if a transaction can be started.</p>
 ## **STRUCTS**
 
 ### InterfaceConfig {#InterfaceConfig}
-*Defined in [fuchsia.netstacknetstack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.netstack/netstack.fidl;l=33)*
+*Defined in [fuchsia.netstack/netstack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.netstack/netstack.fidl;l=33)*
 
 
 
@@ -437,7 +437,7 @@ and destruction of the interface, or in accessing the interface using netdump.</
 </table>
 
 ### NetErr {#NetErr}
-*Defined in [fuchsia.netstacknetstack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.netstack/netstack.fidl;l=28)*
+*Defined in [fuchsia.netstack/netstack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.netstack/netstack.fidl;l=28)*
 
 
 
@@ -460,7 +460,7 @@ and destruction of the interface, or in accessing the interface using netdump.</
 </table>
 
 ### NetInterface {#NetInterface}
-*Defined in [fuchsia.netstacknetstack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.netstack/netstack.fidl;l=52)*
+*Defined in [fuchsia.netstack/netstack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.netstack/netstack.fidl;l=52)*
 
 <p>https://linux.die.net/man/7/netdevice</p>
 
@@ -551,7 +551,7 @@ unspecified IPv4 address (0.0.0.0).</p>
 </table>
 
 ### NetInterface2 {#NetInterface2}
-*Defined in [fuchsia.netstacknetstack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.netstack/netstack.fidl;l=82)*
+*Defined in [fuchsia.netstack/netstack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.netstack/netstack.fidl;l=82)*
 
 <p>New version that includes a metric value.</p>
 
@@ -649,7 +649,7 @@ unspecified IPv4 address (0.0.0.0).</p>
 </table>
 
 ### Netstack_AddEthernetDevice_Response {#Netstack_AddEthernetDevice_Response}
-*Defined in [fuchsia.netstacknetstack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.netstack/netstack.fidl;l=162)*
+*Defined in [fuchsia.netstack/netstack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.netstack/netstack.fidl;l=162)*
 
 
 
@@ -665,7 +665,7 @@ unspecified IPv4 address (0.0.0.0).</p>
 </table>
 
 ### Netstack_GetDhcpClient_Response {#Netstack_GetDhcpClient_Response}
-*Defined in [fuchsia.netstacknetstack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.netstack/netstack.fidl;l=167)*
+*Defined in [fuchsia.netstack/netstack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.netstack/netstack.fidl;l=167)*
 
 
 
@@ -674,7 +674,7 @@ unspecified IPv4 address (0.0.0.0).</p>
 </table>
 
 ### RouteTableEntry {#RouteTableEntry}
-*Defined in [fuchsia.netstacknetstack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.netstack/netstack.fidl;l=110)*
+*Defined in [fuchsia.netstack/netstack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.netstack/netstack.fidl;l=110)*
 
 
 
@@ -711,7 +711,7 @@ unspecified IPv4 address (0.0.0.0).</p>
 </table>
 
 ### RouteTableEntry2 {#RouteTableEntry2}
-*Defined in [fuchsia.netstacknetstack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.netstack/netstack.fidl;l=120)*
+*Defined in [fuchsia.netstack/netstack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.netstack/netstack.fidl;l=120)*
 
 <p>New version that includes a metric value.</p>
 
@@ -756,7 +756,7 @@ unspecified IPv4 address (0.0.0.0).</p>
 </table>
 
 ### SocketAddress {#SocketAddress}
-*Defined in [fuchsia.netstacknetstack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.netstack/netstack.fidl;l=128)*
+*Defined in [fuchsia.netstack/netstack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.netstack/netstack.fidl;l=128)*
 
 
 
@@ -785,7 +785,7 @@ unspecified IPv4 address (0.0.0.0).</p>
 ### Protocol {#Protocol}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.netstacknetstack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.netstack/netstack.fidl;l=13)*
+*Defined in [fuchsia.netstack/netstack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.netstack/netstack.fidl;l=13)*
 
 
 
@@ -807,7 +807,7 @@ Type: <code>uint32</code>
 ### Status {#Status}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.netstacknetstack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.netstack/netstack.fidl;l=19)*
+*Defined in [fuchsia.netstack/netstack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.netstack/netstack.fidl;l=19)*
 
 
 
@@ -845,7 +845,7 @@ Type: <code>uint32</code>
 ## **UNIONS**
 
 ### Netstack_AddEthernetDevice_Result {#Netstack_AddEthernetDevice_Result}
-*Defined in [fuchsia.netstacknetstack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.netstack/netstack.fidl;l=162)*
+*Defined in [fuchsia.netstack/netstack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.netstack/netstack.fidl;l=162)*
 
 
 <table>
@@ -864,7 +864,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Netstack_GetDhcpClient_Result {#Netstack_GetDhcpClient_Result}
-*Defined in [fuchsia.netstacknetstack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.netstack/netstack.fidl;l=167)*
+*Defined in [fuchsia.netstack/netstack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.netstack/netstack.fidl;l=167)*
 
 
 <table>
@@ -889,7 +889,7 @@ Type: <code>uint32</code>
 ### Flags {#Flags}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.netstacknetstack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.netstack/netstack.fidl;l=44)*
+*Defined in [fuchsia.netstack/netstack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.netstack/netstack.fidl;l=44)*
 
 <p>Flags describe an interface's runtime configuration.</p>
 

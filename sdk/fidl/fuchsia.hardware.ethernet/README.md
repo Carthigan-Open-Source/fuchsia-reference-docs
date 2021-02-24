@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Device {#Device}
-*Defined in [fuchsia.hardware.ethernetethernet.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.ethernet/ethernet.fidl;l=78)*
+*Defined in [fuchsia.hardware.ethernet/ethernet.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.ethernet/ethernet.fidl;l=78)*
 
 <p>Operation</p>
 <p>Packets are transmitted by writing data into the IO buffer and writing
@@ -355,7 +355,7 @@ obtained and an io buffer vmo has been registered.</p>
 ## **STRUCTS**
 
 ### Fifos {#Fifos}
-*Defined in [fuchsia.hardware.ethernetethernet.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.ethernet/ethernet.fidl;l=29)*
+*Defined in [fuchsia.hardware.ethernet/ethernet.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.ethernet/ethernet.fidl;l=29)*
 
 
 
@@ -392,7 +392,7 @@ obtained and an io buffer vmo has been registered.</p>
 </table>
 
 ### Info {#Info}
-*Defined in [fuchsia.hardware.ethernetethernet.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.ethernet/ethernet.fidl;l=22)*
+*Defined in [fuchsia.hardware.ethernet/ethernet.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.ethernet/ethernet.fidl;l=22)*
 
 
 
@@ -422,7 +422,7 @@ obtained and an io buffer vmo has been registered.</p>
 </table>
 
 ### MacAddress {#MacAddress}
-*Defined in [fuchsia.hardware.ethernetethernet.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.ethernet/ethernet.fidl;l=10)*
+*Defined in [fuchsia.hardware.ethernet/ethernet.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.ethernet/ethernet.fidl;l=10)*
 
 
 
@@ -450,7 +450,7 @@ obtained and an io buffer vmo has been registered.</p>
 ### DeviceStatus {#DeviceStatus}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.ethernetethernet.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.ethernet/ethernet.fidl;l=44)*
+*Defined in [fuchsia.hardware.ethernet/ethernet.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.ethernet/ethernet.fidl;l=44)*
 
 
 
@@ -464,7 +464,7 @@ Type: <code>uint32</code>
 ### Features {#Features}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.ethernetethernet.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.ethernet/ethernet.fidl;l=15)*
+*Defined in [fuchsia.hardware.ethernet/ethernet.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.ethernet/ethernet.fidl;l=15)*
 
 <p>Features distinguishes between NICs with different features.</p>
 

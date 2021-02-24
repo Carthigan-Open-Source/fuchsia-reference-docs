@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Controller {#Controller}
-*Defined in [fuchsia.tracing.kernelktrace.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.tracing.kernel/ktrace.fidl;l=12)*
+*Defined in [fuchsia.tracing.kernel/ktrace.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.tracing.kernel/ktrace.fidl;l=12)*
 
 
 ### Rewind {#fuchsia.tracing.kernel/Controller.Rewind}
@@ -75,7 +75,7 @@
         </tr></table>
 
 ## Reader {#Reader}
-*Defined in [fuchsia.tracing.kernelktrace.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.tracing.kernel/ktrace.fidl;l=26)*
+*Defined in [fuchsia.tracing.kernel/ktrace.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.tracing.kernel/ktrace.fidl;l=26)*
 
 
 ### GetBytesWritten {#fuchsia.tracing.kernel/Reader.GetBytesWritten}

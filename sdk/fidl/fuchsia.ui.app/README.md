@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## View {#View}
-*Defined in [fuchsia.ui.appview.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.app/view.fidl;l=47)*
+*Defined in [fuchsia.ui.app/view.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.app/view.fidl;l=47)*
 
 <p>A View is an interface that a component implements to offer a Scenic
 view to its clients.  A Scenic view is container of Scenic graph nodes,
@@ -83,7 +83,7 @@ View's client should set the configuration prior to calling
 
 
 ## ViewProvider {#ViewProvider}
-*Defined in [fuchsia.ui.appview_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.app/view_provider.fidl;l=21)*
+*Defined in [fuchsia.ui.app/view_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.app/view_provider.fidl;l=21)*
 
 <p>ViewProvider is the standard mechanism for two modules to each obtain half
 of a shared eventpair token.  The shared token is a capability allowing the
@@ -174,7 +174,7 @@ will fail.</p>
 ## **STRUCTS**
 
 ### ViewConfig {#ViewConfig}
-*Defined in [fuchsia.ui.appview_config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.app/view_config.fidl;l=12)*
+*Defined in [fuchsia.ui.app/view_config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.app/view_config.fidl;l=12)*
 
 <p>Collection of properties that provide affect the rendering of a view's
 contents. This might include internationalization settings, font scaling,

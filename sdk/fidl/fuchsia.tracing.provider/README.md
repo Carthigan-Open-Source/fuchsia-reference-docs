@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Provider {#Provider}
-*Defined in [fuchsia.tracing.providerprovider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.tracing.provider/provider.fidl;l=23)*
+*Defined in [fuchsia.tracing.provider/provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.tracing.provider/provider.fidl;l=23)*
 
 <p>The provider interface which applications must implement and register
 with the <code>TraceRegistry</code> to participate in tracing.</p>
@@ -84,7 +84,7 @@ finished.</p>
 
 
 ## Registry {#Registry}
-*Defined in [fuchsia.tracing.providerprovider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.tracing.provider/provider.fidl;l=65)*
+*Defined in [fuchsia.tracing.provider/provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.tracing.provider/provider.fidl;l=65)*
 
 <p>The service which trace providers use to register themselves with
 the tracing system.
@@ -175,7 +175,7 @@ provider. Both of these are used in logging and diagnostic messages.</p>
 ## **STRUCTS**
 
 ### ProviderConfig {#ProviderConfig}
-*Defined in [fuchsia.tracing.providerprovider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.tracing.provider/provider.fidl;l=113)*
+*Defined in [fuchsia.tracing.provider/provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.tracing.provider/provider.fidl;l=113)*
 
 <p>Trace provider configuration.</p>
 
@@ -220,7 +220,7 @@ any in-flight trace data.</p>
 </table>
 
 ### StartOptions {#StartOptions}
-*Defined in [fuchsia.tracing.providerprovider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.tracing.provider/provider.fidl;l=164)*
+*Defined in [fuchsia.tracing.provider/provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.tracing.provider/provider.fidl;l=164)*
 
 <p>Additional options to control tracing at start.</p>
 
@@ -255,7 +255,7 @@ collected in the same buffer.</p>
 ### BufferDisposition {#BufferDisposition}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.tracing.providerprovider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.tracing.provider/provider.fidl;l=138)*
+*Defined in [fuchsia.tracing.provider/provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.tracing.provider/provider.fidl;l=138)*
 
 <p>Choices for clearing/retaining trace buffer contents at Start.
 A brief summary of buffer contents:
@@ -299,7 +299,7 @@ preceding Stop and the current contents are to be retained.</p>
 ### BufferingMode {#BufferingMode}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.tracing.providerprovider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.tracing.provider/provider.fidl;l=87)*
+*Defined in [fuchsia.tracing.provider/provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.tracing.provider/provider.fidl;l=87)*
 
 <p>The trace buffering mode.</p>
 
