@@ -14,4 +14,4 @@ USAGE:
   Runs smoke testing every time you save changes to your work.
 ```
 
-[smoke-test source code](https://fuchsia.googlesource.com/fuchsia/+/HEAD/tools/devshell/contrib/smoke-test.fx)
+[smoke-test source code](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/devshell/contrib/smoke-test.fx)

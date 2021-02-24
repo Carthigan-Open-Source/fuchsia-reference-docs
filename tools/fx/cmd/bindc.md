@@ -28,4 +28,4 @@ ARGS:
     <input>    The bind program input file. This should be in the format described in //tools/bindc/README.md.
 ```
 
-[bindc source code](https://fuchsia.googlesource.com/fuchsia/+/HEAD/tools/devshell/contrib/bindc.fx)
+[bindc source code](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/devshell/contrib/bindc.fx)

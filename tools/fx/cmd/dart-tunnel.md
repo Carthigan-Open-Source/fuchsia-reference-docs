@@ -21,4 +21,4 @@ Arguments:
   -h|--help    Print out this message.
 ```
 
-[dart-tunnel source code](https://fuchsia.googlesource.com/fuchsia/+/HEAD/tools/devshell/contrib/dart-tunnel)
+[dart-tunnel source code](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/devshell/contrib/dart-tunnel)

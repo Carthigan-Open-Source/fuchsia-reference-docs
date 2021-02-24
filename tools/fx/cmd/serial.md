@@ -16,4 +16,4 @@ In order to have arrow keys work, execute `export TERM=xterm; /boot/bin/sh`
 on in the console.
 ```
 
-[serial source code](https://fuchsia.googlesource.com/fuchsia/+/HEAD/tools/devshell/serial)
+[serial source code](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/devshell/serial)

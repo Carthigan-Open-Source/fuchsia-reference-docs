@@ -33,4 +33,4 @@ Flags after -- are parsed by zxdb.  See zxdb's documentation for more
 details.
 ```
 
-[debug source code](https://fuchsia.googlesource.com/fuchsia/+/HEAD/tools/devshell/contrib/debug)
+[debug source code](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/devshell/contrib/debug)

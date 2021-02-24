@@ -44,4 +44,4 @@ Examples:
     fx lint --verbose --files="$(echo sdk/**/*.cc sdk/**/*.fidl)"
 ```
 
-[lint source code](https://fuchsia.googlesource.com/fuchsia/+/HEAD/tools/devshell/contrib/lint)
+[lint source code](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/devshell/contrib/lint)

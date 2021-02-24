@@ -6,4 +6,4 @@ view commits not yet published to global integration
 No help found. Try `fx pending-commits -h`
 ```
 
-[pending-commits source code](https://fuchsia.googlesource.com/fuchsia/+/HEAD/tools/devshell/contrib/pending-commits)
+[pending-commits source code](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/devshell/contrib/pending-commits)

@@ -6,4 +6,4 @@ Run a ZBI test
 Run `fx run-zbi-test --help` for usage.
 ```
 
-[run-zbi-test source code](https://fuchsia.googlesource.com/fuchsia/+/HEAD/tools/devshell/contrib/run-zbi-test)
+[run-zbi-test source code](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/devshell/contrib/run-zbi-test)

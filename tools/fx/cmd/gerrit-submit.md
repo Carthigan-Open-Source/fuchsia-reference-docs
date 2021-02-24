@@ -57,4 +57,4 @@ optional arguments:
                      unresolved comments on them.
 ```
 
-[gerrit-submit source code](https://fuchsia.googlesource.com/fuchsia/+/HEAD/tools/devshell/contrib/gerrit-submit.fx)
+[gerrit-submit source code](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/devshell/contrib/gerrit-submit.fx)

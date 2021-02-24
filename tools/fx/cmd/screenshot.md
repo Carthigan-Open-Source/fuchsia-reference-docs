@@ -20,4 +20,4 @@ Example usage:
   fx screenshot --trim --png --landscape
 ```
 
-[screenshot source code](https://fuchsia.googlesource.com/fuchsia/+/HEAD/tools/devshell/contrib/screenshot)
+[screenshot source code](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/devshell/contrib/screenshot)

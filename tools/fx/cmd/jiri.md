@@ -8,4 +8,4 @@ Usage: run `fx jiri help`
 Or check https://fuchsia.googlesource.com/jiri/+/HEAD/README.md for more information
 ```
 
-[jiri source code](https://fuchsia.googlesource.com/fuchsia/+/HEAD/tools/devshell/jiri.fx)
+[jiri source code](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/devshell/jiri.fx)

@@ -9,4 +9,4 @@ This simply executes the command line with the build directory as the
 current working directory.  It's most useful when combined with `fx multi`.
 ```
 
-[run-in-build source code](https://fuchsia.googlesource.com/fuchsia/+/HEAD/tools/devshell/contrib/run-in-build)
+[run-in-build source code](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/devshell/contrib/run-in-build)

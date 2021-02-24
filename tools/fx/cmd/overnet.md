@@ -6,4 +6,4 @@ start an overnet host-pipe to target device
 No help found. Try `fx overnet -h`
 ```
 
-[overnet source code](https://fuchsia.googlesource.com/fuchsia/+/HEAD/tools/devshell/contrib/overnet)
+[overnet source code](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/devshell/contrib/overnet)

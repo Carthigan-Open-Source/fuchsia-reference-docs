@@ -19,4 +19,4 @@ The default for --build is defined by the "incremental" feature:
 A package server needs to be running and this command will fail if it is not.
 ```
 
-[ota source code](https://fuchsia.googlesource.com/fuchsia/+/HEAD/tools/devshell/ota)
+[ota source code](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/devshell/ota)

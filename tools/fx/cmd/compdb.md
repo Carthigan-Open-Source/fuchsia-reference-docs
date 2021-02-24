@@ -6,4 +6,4 @@ DEPRECATED
 No help found. Try `fx compdb -h`
 ```
 
-[compdb source code](https://fuchsia.googlesource.com/fuchsia/+/HEAD/tools/devshell/contrib/compdb)
+[compdb source code](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/devshell/contrib/compdb)

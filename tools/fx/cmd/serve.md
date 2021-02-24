@@ -15,4 +15,4 @@ it will not run 'pave' at all, and only act as a proxy for 'fx serve-updates'
 To enable incremental package serving, run "fx --enable=incremental serve ..."
 ```
 
-[serve source code](https://fuchsia.googlesource.com/fuchsia/+/HEAD/tools/devshell/serve)
+[serve source code](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/devshell/serve)

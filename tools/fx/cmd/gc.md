@@ -8,4 +8,4 @@ This command is essentially an alias for:
 It is a temporary helper until online space management is available.
 ```
 
-[gc source code](https://fuchsia.googlesource.com/fuchsia/+/HEAD/tools/devshell/contrib/gc)
+[gc source code](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/devshell/contrib/gc)

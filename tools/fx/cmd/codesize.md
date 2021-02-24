@@ -6,4 +6,4 @@ Code size attribution on binaries from the system image
 No help found. Try `fx codesize -h`
 ```
 
-[codesize source code](https://fuchsia.googlesource.com/fuchsia/+/HEAD/tools/devshell/contrib/codesize)
+[codesize source code](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/devshell/contrib/codesize)

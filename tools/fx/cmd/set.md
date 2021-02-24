@@ -4,8 +4,7 @@ set up a build directory
 
 ```none
 usage: fx set PRODUCT.BOARD [--with GNLABEL1,GNLABEL2,...]
-              [--release] [--auto-dir | --build-dir BUILDDIR]
-              [--args ARG] [--help-args [ARG]] [--variant VARIANT]
+              [--release] [--auto-dir] [--args ARG] [--variant VARIANT]
               [--with-base GNLABEL1,GNLABEL2,...]
 
 where PRODUCT is an entry from `//products` or `//vendor/*/products` and
@@ -55,12 +54,6 @@ optional arguments:
                         attempts to make builds faster using remote build
                         servers. Defaults to detecting whether goma has been
                         set up via `fx goma`.
-  --help-args           Display GN arguments documentation.  If --help-args
-                        is followed by a GN build argument identifier, just
-                        that argument's documentation is displayed.
-                        If --help-args is used alone, all GN build arguments
-                        are displayed (lots of output).
-                        This option requires an existing build directory.
   --ide                 Pass --ide=VALUE to gn when generating to create project
                         files usable with that IDE. Useful values include "vs"
                         for Visual Studio or "xcode" for Xcode.
@@ -119,4 +112,4 @@ Example:
      universe: //bundles:tests (all test packages)
 ```
 
-[set source code](https://fuchsia.googlesource.com/fuchsia/+/HEAD/tools/devshell/set)
+[set source code](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/devshell/set)

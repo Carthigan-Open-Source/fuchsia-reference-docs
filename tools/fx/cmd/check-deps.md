@@ -6,4 +6,4 @@ checks dependency graph in areas
 usage: fx check-deps
 ```
 
-[check-deps source code](https://fuchsia.googlesource.com/fuchsia/+/HEAD/tools/devshell/contrib/check-deps)
+[check-deps source code](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/devshell/contrib/check-deps)

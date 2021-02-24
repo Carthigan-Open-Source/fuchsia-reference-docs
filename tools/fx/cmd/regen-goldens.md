@@ -20,4 +20,4 @@ Supported tools:
   fidlgen_llcpp, fidlgen_rust, fidlgen_syzkaller
 ```
 
-[regen-goldens source code](https://fuchsia.googlesource.com/fuchsia/+/HEAD/tools/devshell/contrib/regen-goldens)
+[regen-goldens source code](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/devshell/contrib/regen-goldens)

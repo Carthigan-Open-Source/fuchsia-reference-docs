@@ -11,4 +11,4 @@ NOTE: once the incremental workflow lands, `fx ota` should always
 execute, and this command won't be needed anymore.
 ```
 
-[update-if-in-base source code](https://fuchsia.googlesource.com/fuchsia/+/HEAD/tools/devshell/update-if-in-base)
+[update-if-in-base source code](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/devshell/update-if-in-base)

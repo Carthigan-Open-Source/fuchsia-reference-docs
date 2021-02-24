@@ -8,4 +8,4 @@ Usage: traceutil <flags> <subcommand> <subcommand args>
 See 'fx traceutil --help' for more help
 ```
 
-[traceutil source code](https://fuchsia.googlesource.com/fuchsia/+/HEAD/tools/devshell/contrib/traceutil)
+[traceutil source code](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/devshell/contrib/traceutil)

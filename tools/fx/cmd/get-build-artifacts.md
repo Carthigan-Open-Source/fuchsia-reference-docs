@@ -6,4 +6,4 @@ DEPRECATED! Renamed to `list-build-artifacts`
 No help found. Try `fx get-build-artifacts -h`
 ```
 
-[get-build-artifacts source code](https://fuchsia.googlesource.com/fuchsia/+/HEAD/tools/devshell/get-build-artifacts)
+[get-build-artifacts source code](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/devshell/get-build-artifacts)

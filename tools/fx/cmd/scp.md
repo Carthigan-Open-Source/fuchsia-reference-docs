@@ -13,4 +13,4 @@ Example usage:
   fx scp "[$(fx get-device-addr)]:source_file" dest_file
 ```
 
-[scp source code](https://fuchsia.googlesource.com/fuchsia/+/HEAD/tools/devshell/scp)
+[scp source code](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/devshell/scp)

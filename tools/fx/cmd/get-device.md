@@ -6,4 +6,4 @@ print the current selected device name
 No help found. Try `fx get-device -h`
 ```
 
-[get-device source code](https://fuchsia.googlesource.com/fuchsia/+/HEAD/tools/devshell/get-device)
+[get-device source code](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/devshell/get-device)

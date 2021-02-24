@@ -8,4 +8,4 @@ usage: run `fx fargo help`
 Or check https://fuchsia.googlesource.com/fargo/+/HEAD/README.md for more information
 ```
 
-[fargo source code](https://fuchsia.googlesource.com/fuchsia/+/HEAD/tools/devshell/fargo.fx)
+[fargo source code](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/devshell/fargo.fx)

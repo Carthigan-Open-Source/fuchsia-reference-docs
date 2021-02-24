@@ -51,4 +51,4 @@ are prepended to any SWITCHES... on the `fx multi set` command line.
 
 ```
 
-[multi source code](https://fuchsia.googlesource.com/fuchsia/+/HEAD/tools/devshell/multi)
+[multi source code](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/devshell/multi)
