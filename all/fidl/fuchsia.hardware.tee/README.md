@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## DeviceConnector {#DeviceConnector}
-*Defined in [fuchsia.hardware.teedevice_connector.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.tee/device_connector.fidl;l=11)*
+*Defined in [fuchsia.hardware.tee/device_connector.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.tee/device_connector.fidl;l=11)*
 
 <p>Protocol used by the TEE Manager to proxy requests for TEE access to the driver.</p>
 

@@ -9,7 +9,7 @@ related to latitude and longitude.</p>
 ## **PROTOCOLS**
 
 ## RegulatoryRegionConfigurator {#RegulatoryRegionConfigurator}
-*Defined in [fuchsia.location.namedplacenamedplace.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.location.namedplace/namedplace.fidl;l=20)*
+*Defined in [fuchsia.location.namedplace/namedplace.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.location.namedplace/namedplace.fidl;l=20)*
 
 <p>The RegulatoryRegionConfigurator protocol provides mechanisms to
 inform Location Services of the inputs that should be used to
@@ -55,7 +55,7 @@ service2.SetRegion(&quot;BB&quot;);
 
 
 ## RegulatoryRegionWatcher {#RegulatoryRegionWatcher}
-*Defined in [fuchsia.location.namedplacenamedplace.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.location.namedplace/namedplace.fidl;l=56)*
+*Defined in [fuchsia.location.namedplace/namedplace.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.location.namedplace/namedplace.fidl;l=56)*
 
 <p>The RegulatoryRegionWatcher protocol provides the mechanism for
 radio subsystems to learn the currently applicable regulatory

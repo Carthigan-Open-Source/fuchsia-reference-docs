@@ -8,7 +8,7 @@
 ## **STRUCTS**
 
 ### BssDescription {#BssDescription}
-*Defined in [fuchsia.wlan.internalwlan_internal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.internal/wlan_internal.fidl;l=58)*
+*Defined in [fuchsia.wlan.internal/wlan_internal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.internal/wlan_internal.fidl;l=58)*
 
 
 
@@ -88,7 +88,7 @@
 </table>
 
 ### HtCapabilities {#HtCapabilities}
-*Defined in [fuchsia.wlan.internalwlan_internal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.internal/wlan_internal.fidl;l=38)*
+*Defined in [fuchsia.wlan.internal/wlan_internal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.internal/wlan_internal.fidl;l=38)*
 
 
 
@@ -104,7 +104,7 @@
 </table>
 
 ### HtOperation {#HtOperation}
-*Defined in [fuchsia.wlan.internalwlan_internal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.internal/wlan_internal.fidl;l=43)*
+*Defined in [fuchsia.wlan.internal/wlan_internal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.internal/wlan_internal.fidl;l=43)*
 
 
 
@@ -120,7 +120,7 @@
 </table>
 
 ### VhtCapabilities {#VhtCapabilities}
-*Defined in [fuchsia.wlan.internalwlan_internal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.internal/wlan_internal.fidl;l=48)*
+*Defined in [fuchsia.wlan.internal/wlan_internal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.internal/wlan_internal.fidl;l=48)*
 
 
 
@@ -136,7 +136,7 @@
 </table>
 
 ### VhtOperation {#VhtOperation}
-*Defined in [fuchsia.wlan.internalwlan_internal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.internal/wlan_internal.fidl;l=53)*
+*Defined in [fuchsia.wlan.internal/wlan_internal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.internal/wlan_internal.fidl;l=53)*
 
 
 
@@ -152,7 +152,7 @@
 </table>
 
 ### WmmAcParams {#WmmAcParams}
-*Defined in [fuchsia.wlan.internalwlan_internal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.internal/wlan_internal.fidl;l=90)*
+*Defined in [fuchsia.wlan.internal/wlan_internal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.internal/wlan_internal.fidl;l=90)*
 
 <p>WFA WMM v1.2, 2.2.2</p>
 
@@ -206,7 +206,7 @@ is different for each standard (e.g. 9 microseconds, 13 microseconds, etc.)</p>
 </table>
 
 ### WmmStatusResponse {#WmmStatusResponse}
-*Defined in [fuchsia.wlan.internalwlan_internal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.internal/wlan_internal.fidl;l=81)*
+*Defined in [fuchsia.wlan.internal/wlan_internal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.internal/wlan_internal.fidl;l=81)*
 
 
 
@@ -256,7 +256,7 @@ is different for each standard (e.g. 9 microseconds, 13 microseconds, etc.)</p>
 ### BssTypes {#BssTypes}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.wlan.internalwlan_internal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.internal/wlan_internal.fidl;l=9)*
+*Defined in [fuchsia.wlan.internal/wlan_internal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.internal/wlan_internal.fidl;l=9)*
 
 
 

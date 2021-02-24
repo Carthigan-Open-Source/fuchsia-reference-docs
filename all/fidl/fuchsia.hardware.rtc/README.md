@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Device {#Device}
-*Defined in [fuchsia.hardware.rtcrtc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.rtc/rtc.fidl;l=20)*
+*Defined in [fuchsia.hardware.rtc/rtc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.rtc/rtc.fidl;l=20)*
 
 
 ### Get {#fuchsia.hardware.rtc/Device.Get}
@@ -59,7 +59,7 @@
 ## **STRUCTS**
 
 ### Time {#Time}
-*Defined in [fuchsia.hardware.rtcrtc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.rtc/rtc.fidl;l=10)*
+*Defined in [fuchsia.hardware.rtc/rtc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.rtc/rtc.fidl;l=10)*
 
 
 

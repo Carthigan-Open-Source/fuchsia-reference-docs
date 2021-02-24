@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## TestDevice {#TestDevice}
-*Defined in [fuchsia.device.power.testtest.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tests/ddk-power/test.fidl;l=21)*
+*Defined in [fuchsia.device.power.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tests/ddk-power/test.fidl;l=21)*
 
 
 ### AddDeviceWithPowerArgs {#fuchsia.device.power.test/TestDevice.AddDeviceWithPowerArgs}
@@ -152,7 +152,7 @@
 ## **STRUCTS**
 
 ### TestDevice_AddDeviceWithPowerArgs_Response {#TestDevice_AddDeviceWithPowerArgs_Response}
-*Defined in [fuchsia.device.power.testtest.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tests/ddk-power/test.fidl;l=24)*
+*Defined in [fuchsia.device.power.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tests/ddk-power/test.fidl;l=24)*
 
 
 
@@ -161,7 +161,7 @@
 </table>
 
 ### TestDevice_GetCurrentDeviceAutoSuspendConfig_Response {#TestDevice_GetCurrentDeviceAutoSuspendConfig_Response}
-*Defined in [fuchsia.device.power.testtest.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tests/ddk-power/test.fidl;l=30)*
+*Defined in [fuchsia.device.power.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tests/ddk-power/test.fidl;l=30)*
 
 
 
@@ -184,7 +184,7 @@
 </table>
 
 ### TestDevice_GetCurrentDevicePowerState_Response {#TestDevice_GetCurrentDevicePowerState_Response}
-*Defined in [fuchsia.device.power.testtest.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tests/ddk-power/test.fidl;l=26)*
+*Defined in [fuchsia.device.power.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tests/ddk-power/test.fidl;l=26)*
 
 
 
@@ -200,7 +200,7 @@
 </table>
 
 ### TestDevice_GetCurrentSuspendReason_Response {#TestDevice_GetCurrentSuspendReason_Response}
-*Defined in [fuchsia.device.power.testtest.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tests/ddk-power/test.fidl;l=28)*
+*Defined in [fuchsia.device.power.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tests/ddk-power/test.fidl;l=28)*
 
 
 
@@ -216,7 +216,7 @@
 </table>
 
 ### TestDevice_GetSuspendCompletionEvent_Response {#TestDevice_GetSuspendCompletionEvent_Response}
-*Defined in [fuchsia.device.power.testtest.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tests/ddk-power/test.fidl;l=34)*
+*Defined in [fuchsia.device.power.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tests/ddk-power/test.fidl;l=34)*
 
 
 
@@ -232,7 +232,7 @@
 </table>
 
 ### TestDevice_SetTestStatusInfo_Response {#TestDevice_SetTestStatusInfo_Response}
-*Defined in [fuchsia.device.power.testtest.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tests/ddk-power/test.fidl;l=32)*
+*Defined in [fuchsia.device.power.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tests/ddk-power/test.fidl;l=32)*
 
 
 
@@ -241,7 +241,7 @@
 </table>
 
 ### TestStatusInfo {#TestStatusInfo}
-*Defined in [fuchsia.device.power.testtest.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tests/ddk-power/test.fidl;l=10)*
+*Defined in [fuchsia.device.power.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tests/ddk-power/test.fidl;l=10)*
 
 
 
@@ -290,7 +290,7 @@
 ## **UNIONS**
 
 ### TestDevice_AddDeviceWithPowerArgs_Result {#TestDevice_AddDeviceWithPowerArgs_Result}
-*Defined in [fuchsia.device.power.testtest.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tests/ddk-power/test.fidl;l=24)*
+*Defined in [fuchsia.device.power.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tests/ddk-power/test.fidl;l=24)*
 
 
 <table>
@@ -309,7 +309,7 @@
         </tr></table>
 
 ### TestDevice_GetCurrentDeviceAutoSuspendConfig_Result {#TestDevice_GetCurrentDeviceAutoSuspendConfig_Result}
-*Defined in [fuchsia.device.power.testtest.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tests/ddk-power/test.fidl;l=30)*
+*Defined in [fuchsia.device.power.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tests/ddk-power/test.fidl;l=30)*
 
 
 <table>
@@ -328,7 +328,7 @@
         </tr></table>
 
 ### TestDevice_GetCurrentDevicePowerState_Result {#TestDevice_GetCurrentDevicePowerState_Result}
-*Defined in [fuchsia.device.power.testtest.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tests/ddk-power/test.fidl;l=26)*
+*Defined in [fuchsia.device.power.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tests/ddk-power/test.fidl;l=26)*
 
 
 <table>
@@ -347,7 +347,7 @@
         </tr></table>
 
 ### TestDevice_GetCurrentSuspendReason_Result {#TestDevice_GetCurrentSuspendReason_Result}
-*Defined in [fuchsia.device.power.testtest.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tests/ddk-power/test.fidl;l=28)*
+*Defined in [fuchsia.device.power.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tests/ddk-power/test.fidl;l=28)*
 
 
 <table>
@@ -366,7 +366,7 @@
         </tr></table>
 
 ### TestDevice_GetSuspendCompletionEvent_Result {#TestDevice_GetSuspendCompletionEvent_Result}
-*Defined in [fuchsia.device.power.testtest.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tests/ddk-power/test.fidl;l=34)*
+*Defined in [fuchsia.device.power.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tests/ddk-power/test.fidl;l=34)*
 
 
 <table>
@@ -385,7 +385,7 @@
         </tr></table>
 
 ### TestDevice_SetTestStatusInfo_Result {#TestDevice_SetTestStatusInfo_Result}
-*Defined in [fuchsia.device.power.testtest.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tests/ddk-power/test.fidl;l=32)*
+*Defined in [fuchsia.device.power.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tests/ddk-power/test.fidl;l=32)*
 
 
 <table>

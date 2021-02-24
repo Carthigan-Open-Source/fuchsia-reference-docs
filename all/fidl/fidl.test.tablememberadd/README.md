@@ -14,7 +14,7 @@
 ### Profile {#Profile}
 
 
-*Defined in [fidl.test.tablememberaddstep_00_before.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/source_compatibility/table-member-add/fidl/step_00_before.test.fidl;l=11)*
+*Defined in [fidl.test.tablememberadd/step_00_before.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/source_compatibility/table-member-add/fidl/step_00_before.test.fidl;l=11)*
 
 
 
@@ -39,7 +39,7 @@
 ### Profile {#Profile}
 
 
-*Defined in [fidl.test.tablememberaddstep_01_after.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/source_compatibility/table-member-add/fidl/step_01_after.test.fidl;l=11)*
+*Defined in [fidl.test.tablememberadd/step_01_after.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/source_compatibility/table-member-add/fidl/step_01_after.test.fidl;l=11)*
 
 
 

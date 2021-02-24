@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Volume {#Volume}
-*Defined in [fuchsia.hardware.block.volumevolume.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.block.volume/volume.fidl;l=125)*
+*Defined in [fuchsia.hardware.block.volume/volume.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.block.volume/volume.fidl;l=125)*
 
 <p>Volume is a partition which may access virtually-mapped blocks within a device.</p>
 
@@ -395,7 +395,7 @@ freed, even if part of the requested range contains unallocated slices.</p>
         </tr></table>
 
 ## VolumeManager {#VolumeManager}
-*Defined in [fuchsia.hardware.block.volumevolume.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.block.volume/volume.fidl;l=52)*
+*Defined in [fuchsia.hardware.block.volume/volume.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.block.volume/volume.fidl;l=52)*
 
 <p>VolumeManager controls a collection of Volumes.</p>
 
@@ -614,7 +614,7 @@ future.</p>
 ## **STRUCTS**
 
 ### VolumeInfo {#VolumeInfo}
-*Defined in [fuchsia.hardware.block.volumevolume.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.block.volume/volume.fidl;l=12)*
+*Defined in [fuchsia.hardware.block.volume/volume.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.block.volume/volume.fidl;l=12)*
 
 <p>VolumeInfo describes characteristics of either a single Volume, or all
 Volumes combined.</p>
@@ -657,7 +657,7 @@ Volumes combined.</p>
 </table>
 
 ### VolumeManagerInfo {#VolumeManagerInfo}
-*Defined in [fuchsia.hardware.block.volumevolume.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.block.volume/volume.fidl;l=30)*
+*Defined in [fuchsia.hardware.block.volume/volume.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.block.volume/volume.fidl;l=30)*
 
 <p>VolumeManagerInfo describes the properties of the existing volume manager.
 This properties are specific for the VolumeManager and are not specific
@@ -698,7 +698,7 @@ and adjusts the result of <code>current_slice_count</code> to reflect the curren
 </table>
 
 ### VsliceRange {#VsliceRange}
-*Defined in [fuchsia.hardware.block.volumevolume.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.block.volume/volume.fidl;l=115)*
+*Defined in [fuchsia.hardware.block.volume/volume.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.block.volume/volume.fidl;l=115)*
 
 <p>VsliceRange describes a range of virtual slices: start, length, and allocated status.</p>
 <p>These ranges are returned in an ordered container, which implicitly describes the

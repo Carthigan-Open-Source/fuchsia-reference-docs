@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Baker {#Baker}
-*Defined in [banjo.examples.interfaceinterface.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/interface.test.fidl;l=36)*
+*Defined in [banjo.examples.interface/interface.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/interface.test.fidl;l=36)*
 
 <p>Protocol for a baker who outsources all of it's baking duties to others.</p>
 
@@ -46,7 +46,7 @@
     </table>
 
 ## CookieMaker {#CookieMaker}
-*Defined in [banjo.examples.interfaceinterface.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/interface.test.fidl;l=21)*
+*Defined in [banjo.examples.interface/interface.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/interface.test.fidl;l=21)*
 
 <p>An interface for a device that's able to create and deliver cookies!</p>
 
@@ -143,7 +143,7 @@ Must be called only after Bake finishes.</p>
 ### CookieKind {#CookieKind}
 Type: <code>uint32</code>
 
-*Defined in [banjo.examples.interfaceinterface.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/interface.test.fidl;l=10)*
+*Defined in [banjo.examples.interface/interface.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/interface.test.fidl;l=10)*
 
 <p>Types of cookies CookieMaker can prep.</p>
 

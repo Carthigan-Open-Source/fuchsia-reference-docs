@@ -8,7 +8,7 @@
 ## **STRUCTS**
 
 ### DatagramSocketRecvMsgRequest {#DatagramSocketRecvMsgRequest}
-*Defined in [benchmarkfidlsocketbenchmarkfidlsocket_socket.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlsocket_socket.test.fidl;l=9)*
+*Defined in [benchmarkfidlsocket/benchmarkfidlsocket_socket.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlsocket_socket.test.fidl;l=9)*
 
 
 
@@ -45,7 +45,7 @@
 </table>
 
 ### DatagramSocketRecvMsgResponse {#DatagramSocketRecvMsgResponse}
-*Defined in [benchmarkfidlsocketbenchmarkfidlsocket_socket.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlsocket_socket.test.fidl;l=16)*
+*Defined in [benchmarkfidlsocket/benchmarkfidlsocket_socket.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlsocket_socket.test.fidl;l=16)*
 
 
 
@@ -82,7 +82,7 @@
 </table>
 
 ### DatagramSocketRecvMsgResultStruct {#DatagramSocketRecvMsgResultStruct}
-*Defined in [benchmarkfidlsocketbenchmarkfidlsocket_socket.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlsocket_socket.test.fidl;l=28)*
+*Defined in [benchmarkfidlsocket/benchmarkfidlsocket_socket.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlsocket_socket.test.fidl;l=28)*
 
 
 
@@ -98,7 +98,7 @@
 </table>
 
 ### DatagramSocketSendMsg2Request {#DatagramSocketSendMsg2Request}
-*Defined in [benchmarkfidlsocketbenchmarkfidlsocket_socket.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlsocket_socket.test.fidl;l=34)*
+*Defined in [benchmarkfidlsocket/benchmarkfidlsocket_socket.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlsocket_socket.test.fidl;l=34)*
 
 
 
@@ -135,7 +135,7 @@
 </table>
 
 ### DatagramSocketSendMsg2Response {#DatagramSocketSendMsg2Response}
-*Defined in [benchmarkfidlsocketbenchmarkfidlsocket_socket.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlsocket_socket.test.fidl;l=41)*
+*Defined in [benchmarkfidlsocket/benchmarkfidlsocket_socket.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlsocket_socket.test.fidl;l=41)*
 
 
 
@@ -151,7 +151,7 @@
 </table>
 
 ### DatagramSocketSendMsg2ResultStruct {#DatagramSocketSendMsg2ResultStruct}
-*Defined in [benchmarkfidlsocketbenchmarkfidlsocket_socket.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlsocket_socket.test.fidl;l=50)*
+*Defined in [benchmarkfidlsocket/benchmarkfidlsocket_socket.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlsocket_socket.test.fidl;l=50)*
 
 
 
@@ -175,7 +175,7 @@
 ## **UNIONS**
 
 ### DatagramSocketRecvMsgResult {#DatagramSocketRecvMsgResult}
-*Defined in [benchmarkfidlsocketbenchmarkfidlsocket_socket.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlsocket_socket.test.fidl;l=23)*
+*Defined in [benchmarkfidlsocket/benchmarkfidlsocket_socket.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlsocket_socket.test.fidl;l=23)*
 
 
 <table>
@@ -194,7 +194,7 @@
         </tr></table>
 
 ### DatagramSocketSendMsg2Result {#DatagramSocketSendMsg2Result}
-*Defined in [benchmarkfidlsocketbenchmarkfidlsocket_socket.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlsocket_socket.test.fidl;l=45)*
+*Defined in [benchmarkfidlsocket/benchmarkfidlsocket_socket.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlsocket_socket.test.fidl;l=45)*
 
 
 <table>

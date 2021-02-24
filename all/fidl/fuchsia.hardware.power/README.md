@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Source {#Source}
-*Defined in [fuchsia.hardware.powerpower.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.power/power.fidl;l=61)*
+*Defined in [fuchsia.hardware.power/power.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.power/power.fidl;l=61)*
 
 
 ### GetBatteryInfo {#fuchsia.hardware.power/Source.GetBatteryInfo}
@@ -91,7 +91,7 @@ state is read via <code>GetPowerInfo</code>.</p>
 ## **STRUCTS**
 
 ### BatteryInfo {#BatteryInfo}
-*Defined in [fuchsia.hardware.powerpower.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.power/power.fidl;l=32)*
+*Defined in [fuchsia.hardware.power/power.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.power/power.fidl;l=32)*
 
 
 
@@ -190,7 +190,7 @@ negative is discharging</p>
 </table>
 
 ### SourceInfo {#SourceInfo}
-*Defined in [fuchsia.hardware.powerpower.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.power/power.fidl;l=19)*
+*Defined in [fuchsia.hardware.power/power.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.power/power.fidl;l=19)*
 
 
 
@@ -219,7 +219,7 @@ negative is discharging</p>
 ### BatteryUnit {#BatteryUnit}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.powerpower.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.power/power.fidl;l=24)*
+*Defined in [fuchsia.hardware.power/power.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.power/power.fidl;l=24)*
 
 
 
@@ -239,7 +239,7 @@ Type: <code>uint32</code>
 ### PowerType {#PowerType}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.powerpower.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.power/power.fidl;l=8)*
+*Defined in [fuchsia.hardware.power/power.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.power/power.fidl;l=8)*
 
 
 

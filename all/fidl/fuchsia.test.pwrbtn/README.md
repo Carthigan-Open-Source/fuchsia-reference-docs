@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Tests {#Tests}
-*Defined in [fuchsia.test.pwrbtnpwrbtn.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/bringup/bin/pwrbtn-monitor/test/fidl/pwrbtn.test.fidl;l=8)*
+*Defined in [fuchsia.test.pwrbtn/pwrbtn.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/bringup/bin/pwrbtn-monitor/test/fidl/pwrbtn.test.fidl;l=8)*
 
 
 ### Run {#fuchsia.test.pwrbtn/Tests.Run}

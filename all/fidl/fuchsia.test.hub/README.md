@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## HubReport {#HubReport}
-*Defined in [fuchsia.test.hubhub.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/sys/component_manager/tests/fidl/hub.fidl;l=16)*
+*Defined in [fuchsia.test.hub/hub.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/sys/component_manager/tests/fidl/hub.fidl;l=16)*
 
 <p>A protocol used in testing by a component instance to propagate its view of
 hub directory to the integration test.</p>

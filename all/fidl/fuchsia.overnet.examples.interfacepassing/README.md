@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Example {#Example}
-*Defined in [fuchsia.overnet.examples.interfacepassinginterface_passing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/connectivity/overnet/examples/interface_passing/service/interface_passing.fidl;l=10)*
+*Defined in [fuchsia.overnet.examples.interfacepassing/interface_passing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/connectivity/overnet/examples/interface_passing/service/interface_passing.fidl;l=10)*
 
 
 ### Request {#fuchsia.overnet.examples.interfacepassing/Example.Request}

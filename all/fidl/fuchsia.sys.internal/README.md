@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## ComponentEventListener {#ComponentEventListener}
-*Defined in [fuchsia.sys.internalcomponent_event_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sys.internal/component_event_provider.fidl;l=24)*
+*Defined in [fuchsia.sys.internal/component_event_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sys.internal/component_event_provider.fidl;l=24)*
 
 <p>Listener for events about the lifecycle of components.</p>
 <p>When the listener is created it will receive <code>OnStart</code> calls for all
@@ -69,7 +69,7 @@ and provides a handle to it.</p>
 
 
 ## ComponentEventProvider {#ComponentEventProvider}
-*Defined in [fuchsia.sys.internalcomponent_event_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sys.internal/component_event_provider.fidl;l=12)*
+*Defined in [fuchsia.sys.internal/component_event_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sys.internal/component_event_provider.fidl;l=12)*
 
 <p>Service exposed by appmgr that enables a component (such as archivist) to listen for
 lifecycle events of components in the realm tree.</p>
@@ -92,7 +92,7 @@ was connected to.</p>
 
 
 ## CrashIntrospect {#CrashIntrospect}
-*Defined in [fuchsia.sys.internalcrash_introspect.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sys.internal/crash_introspect.fidl;l=11)*
+*Defined in [fuchsia.sys.internal/crash_introspect.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sys.internal/crash_introspect.fidl;l=11)*
 
 
 ### FindComponentByThreadKoid {#fuchsia.sys.internal/CrashIntrospect.FindComponentByThreadKoid}
@@ -120,7 +120,7 @@ was connected to.</p>
         </tr></table>
 
 ## LogConnectionListener {#LogConnectionListener}
-*Defined in [fuchsia.sys.internallog_connector.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sys.internal/log_connector.fidl;l=40)*
+*Defined in [fuchsia.sys.internal/log_connector.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sys.internal/log_connector.fidl;l=40)*
 
 <p><code>LogConnectorListener</code> receives attributed log connections from a consumer such as the Archivist.
 This protocol is meant to be used with a <code>LogConnector</code>.</p>
@@ -142,7 +142,7 @@ This protocol is meant to be used with a <code>LogConnector</code>.</p>
 
 
 ## LogConnector {#LogConnector}
-*Defined in [fuchsia.sys.internallog_connector.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sys.internal/log_connector.fidl;l=29)*
+*Defined in [fuchsia.sys.internal/log_connector.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sys.internal/log_connector.fidl;l=29)*
 
 <p><code>LogConnector</code> is implemented once per-realm by appmgr. Clients of this protocol call <code>TakeLogConnectionListener</code> to
 receive logs within the client's realm.</p>
@@ -181,7 +181,7 @@ in order to allow appmgr to construct and buffer <code>LogConnectionListener</co
 ## **STRUCTS**
 
 ### CrashIntrospect_FindComponentByThreadKoid_Response {#CrashIntrospect_FindComponentByThreadKoid_Response}
-*Defined in [fuchsia.sys.internalcrash_introspect.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sys.internal/crash_introspect.fidl;l=18)*
+*Defined in [fuchsia.sys.internal/crash_introspect.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sys.internal/crash_introspect.fidl;l=18)*
 
 
 
@@ -197,7 +197,7 @@ in order to allow appmgr to construct and buffer <code>LogConnectionListener</co
 </table>
 
 ### LogConnection {#LogConnection}
-*Defined in [fuchsia.sys.internallog_connector.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sys.internal/log_connector.fidl;l=10)*
+*Defined in [fuchsia.sys.internal/log_connector.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sys.internal/log_connector.fidl;l=10)*
 
 <p>An incoming connection for logging from a component, attributed by appmgr.</p>
 
@@ -231,7 +231,7 @@ in order to allow appmgr to construct and buffer <code>LogConnectionListener</co
 ### SourceIdentity {#SourceIdentity}
 
 
-*Defined in [fuchsia.sys.internalsource_identity.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sys.internal/source_identity.fidl;l=13)*
+*Defined in [fuchsia.sys.internal/source_identity.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sys.internal/source_identity.fidl;l=13)*
 
 <p>Identifies a component uniquely within the observing realm.
 Example: hub/r/sys/4566/c/http.cmx/19226
@@ -282,7 +282,7 @@ instance_id: 19226</p>
 ## **UNIONS**
 
 ### CrashIntrospect_FindComponentByThreadKoid_Result {#CrashIntrospect_FindComponentByThreadKoid_Result}
-*Defined in [fuchsia.sys.internalcrash_introspect.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sys.internal/crash_introspect.fidl;l=18)*
+*Defined in [fuchsia.sys.internal/crash_introspect.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sys.internal/crash_introspect.fidl;l=18)*
 
 
 <table>

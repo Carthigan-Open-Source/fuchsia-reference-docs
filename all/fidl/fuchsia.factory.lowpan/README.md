@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## FactoryDevice {#FactoryDevice}
-*Defined in [fuchsia.factory.lowpanfactory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.factory.lowpan/factory.fidl;l=18)*
+*Defined in [fuchsia.factory.lowpan/factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.factory.lowpan/factory.fidl;l=18)*
 
 <p>Protocol for sending factory commands to a LoWPAN device.</p>
 <p>Not to be confused with <code>FactoryDriver</code>.</p>
@@ -45,7 +45,7 @@ to return the device to normal behavior.</p>
         </tr></table>
 
 ## FactoryDriver {#FactoryDriver}
-*Defined in [fuchsia.factory.lowpanfactory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.factory.lowpan/factory.fidl;l=49)*
+*Defined in [fuchsia.factory.lowpan/factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.factory.lowpan/factory.fidl;l=49)*
 
 <p>Protocol representing a LoWPAN driver instance that can serve <code>FactoryDevice</code> instances.</p>
 <p>Not to be confused with <code>FactoryDevice</code>.</p>
@@ -70,7 +70,7 @@ a call to <code>FactoryRegister.Register()</code>.</p>
 
 
 ## FactoryLookup {#FactoryLookup}
-*Defined in [fuchsia.factory.lowpanfactory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.factory.lowpan/factory.fidl;l=37)*
+*Defined in [fuchsia.factory.lowpan/factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.factory.lowpan/factory.fidl;l=37)*
 
 <p>Protocol for looking up the LoWPAN factory protocol for a LoWPAN interface.</p>
 <p>This protocol is implemented by the LoWPAN service and used by client tools that need to issue
@@ -107,7 +107,7 @@ factory commands.</p>
         </tr></table>
 
 ## FactoryRegister {#FactoryRegister}
-*Defined in [fuchsia.factory.lowpanfactory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.factory.lowpan/factory.fidl;l=58)*
+*Defined in [fuchsia.factory.lowpan/factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.factory.lowpan/factory.fidl;l=58)*
 
 <p>Protocol for registering the factory instance of a LoWPAN driver with the LoWPAN service.</p>
 <p>This protocol is implemented by the LoWPAN service and used by LoWPAN drivers.</p>
@@ -150,7 +150,7 @@ using the given interface name.</p>
 ## **STRUCTS**
 
 ### FactoryLookup_Lookup_Response {#FactoryLookup_Lookup_Response}
-*Defined in [fuchsia.factory.lowpanfactory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.factory.lowpan/factory.fidl;l=39)*
+*Defined in [fuchsia.factory.lowpan/factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.factory.lowpan/factory.fidl;l=39)*
 
 
 
@@ -159,7 +159,7 @@ using the given interface name.</p>
 </table>
 
 ### FactoryRegister_Register_Response {#FactoryRegister_Register_Response}
-*Defined in [fuchsia.factory.lowpanfactory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.factory.lowpan/factory.fidl;l=64)*
+*Defined in [fuchsia.factory.lowpan/factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.factory.lowpan/factory.fidl;l=64)*
 
 
 
@@ -176,7 +176,7 @@ using the given interface name.</p>
 ## **UNIONS**
 
 ### FactoryLookup_Lookup_Result {#FactoryLookup_Lookup_Result}
-*Defined in [fuchsia.factory.lowpanfactory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.factory.lowpan/factory.fidl;l=39)*
+*Defined in [fuchsia.factory.lowpan/factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.factory.lowpan/factory.fidl;l=39)*
 
 
 <table>
@@ -195,7 +195,7 @@ using the given interface name.</p>
         </tr></table>
 
 ### FactoryRegister_Register_Result {#FactoryRegister_Register_Result}
-*Defined in [fuchsia.factory.lowpanfactory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.factory.lowpan/factory.fidl;l=64)*
+*Defined in [fuchsia.factory.lowpan/factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.factory.lowpan/factory.fidl;l=64)*
 
 
 <table>

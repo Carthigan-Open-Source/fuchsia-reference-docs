@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Echo {#Echo}
-*Defined in [fidl.test.miscfidl_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/lib/fidl/cpp/test/fidl_test.test.fidl;l=148)*
+*Defined in [fidl.test.misc/fidl_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/lib/fidl/cpp/test/fidl_test.test.fidl;l=148)*
 
 
 ### EchoString {#fidl.test.misc/Echo.EchoString}
@@ -38,7 +38,7 @@
 ## **STRUCTS**
 
 ### Empty {#Empty}
-*Defined in [fidl.test.miscfidl_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/lib/fidl/cpp/test/fidl_test.test.fidl;l=39)*
+*Defined in [fidl.test.misc/fidl_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/lib/fidl/cpp/test/fidl_test.test.fidl;l=39)*
 
 
 
@@ -47,7 +47,7 @@
 </table>
 
 ### EmptyStructSandwich {#EmptyStructSandwich}
-*Defined in [fidl.test.miscfidl_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/lib/fidl/cpp/test/fidl_test.test.fidl;l=46)*
+*Defined in [fidl.test.misc/fidl_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/lib/fidl/cpp/test/fidl_test.test.fidl;l=46)*
 
 
 
@@ -77,7 +77,7 @@
 </table>
 
 ### Has2OptionalFieldStruct {#Has2OptionalFieldStruct}
-*Defined in [fidl.test.miscfidl_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/lib/fidl/cpp/test/fidl_test.test.fidl;l=34)*
+*Defined in [fidl.test.misc/fidl_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/lib/fidl/cpp/test/fidl_test.test.fidl;l=34)*
 
 
 
@@ -100,7 +100,7 @@
 </table>
 
 ### HasOptionalFieldStruct {#HasOptionalFieldStruct}
-*Defined in [fidl.test.miscfidl_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/lib/fidl/cpp/test/fidl_test.test.fidl;l=30)*
+*Defined in [fidl.test.misc/fidl_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/lib/fidl/cpp/test/fidl_test.test.fidl;l=30)*
 
 
 
@@ -116,7 +116,7 @@
 </table>
 
 ### InlineXUnionInStruct {#InlineXUnionInStruct}
-*Defined in [fidl.test.miscfidl_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/lib/fidl/cpp/test/fidl_test.test.fidl;l=103)*
+*Defined in [fidl.test.misc/fidl_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/lib/fidl/cpp/test/fidl_test.test.fidl;l=103)*
 
 
 
@@ -146,7 +146,7 @@
 </table>
 
 ### Int64Struct {#Int64Struct}
-*Defined in [fidl.test.miscfidl_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/lib/fidl/cpp/test/fidl_test.test.fidl;l=26)*
+*Defined in [fidl.test.misc/fidl_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/lib/fidl/cpp/test/fidl_test.test.fidl;l=26)*
 
 
 
@@ -162,7 +162,7 @@
 </table>
 
 ### OptionalXUnionInStruct {#OptionalXUnionInStruct}
-*Defined in [fidl.test.miscfidl_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/lib/fidl/cpp/test/fidl_test.test.fidl;l=109)*
+*Defined in [fidl.test.misc/fidl_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/lib/fidl/cpp/test/fidl_test.test.fidl;l=109)*
 
 
 
@@ -192,7 +192,7 @@
 </table>
 
 ### SampleXUnionInStruct {#SampleXUnionInStruct}
-*Defined in [fidl.test.miscfidl_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/lib/fidl/cpp/test/fidl_test.test.fidl;l=99)*
+*Defined in [fidl.test.misc/fidl_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/lib/fidl/cpp/test/fidl_test.test.fidl;l=99)*
 
 
 
@@ -208,7 +208,7 @@
 </table>
 
 ### VariousDefaults {#VariousDefaults}
-*Defined in [fidl.test.miscfidl_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/lib/fidl/cpp/test/fidl_test.test.fidl;l=140)*
+*Defined in [fidl.test.misc/fidl_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/lib/fidl/cpp/test/fidl_test.test.fidl;l=140)*
 
 
 
@@ -258,7 +258,7 @@
 ### FlexibleEnum {#FlexibleEnum}
 Type: <code>uint32</code>
 
-*Defined in [fidl.test.miscfidl_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/lib/fidl/cpp/test/fidl_test.test.fidl;l=133)*
+*Defined in [fidl.test.misc/fidl_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/lib/fidl/cpp/test/fidl_test.test.fidl;l=133)*
 
 
 
@@ -284,7 +284,7 @@ Type: <code>uint32</code>
 ### StrictEnum {#StrictEnum}
 Type: <code>uint32</code>
 
-*Defined in [fidl.test.miscfidl_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/lib/fidl/cpp/test/fidl_test.test.fidl;l=127)*
+*Defined in [fidl.test.misc/fidl_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/lib/fidl/cpp/test/fidl_test.test.fidl;l=127)*
 
 
 
@@ -310,7 +310,7 @@ Type: <code>uint32</code>
 ### ComplexTable {#ComplexTable}
 
 
-*Defined in [fidl.test.miscfidl_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/lib/fidl/cpp/test/fidl_test.test.fidl;l=87)*
+*Defined in [fidl.test.misc/fidl_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/lib/fidl/cpp/test/fidl_test.test.fidl;l=87)*
 
 
 
@@ -342,7 +342,7 @@ Type: <code>uint32</code>
 ### NewerSimpleTable {#NewerSimpleTable}
 
 
-*Defined in [fidl.test.miscfidl_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/lib/fidl/cpp/test/fidl_test.test.fidl;l=77)*
+*Defined in [fidl.test.misc/fidl_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/lib/fidl/cpp/test/fidl_test.test.fidl;l=77)*
 
 
 
@@ -402,7 +402,7 @@ Type: <code>uint32</code>
 ### OlderSimpleTable {#OlderSimpleTable}
 
 
-*Defined in [fidl.test.miscfidl_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/lib/fidl/cpp/test/fidl_test.test.fidl;l=70)*
+*Defined in [fidl.test.misc/fidl_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/lib/fidl/cpp/test/fidl_test.test.fidl;l=70)*
 
 
 
@@ -427,7 +427,7 @@ Type: <code>uint32</code>
 ### PrimitiveArrayInTable {#PrimitiveArrayInTable}
 
 
-*Defined in [fidl.test.miscfidl_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/lib/fidl/cpp/test/fidl_test.test.fidl;l=121)*
+*Defined in [fidl.test.misc/fidl_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/lib/fidl/cpp/test/fidl_test.test.fidl;l=121)*
 
 
 
@@ -459,7 +459,7 @@ Type: <code>uint32</code>
 ### SimpleTable {#SimpleTable}
 
 
-*Defined in [fidl.test.miscfidl_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/lib/fidl/cpp/test/fidl_test.test.fidl;l=60)*
+*Defined in [fidl.test.misc/fidl_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/lib/fidl/cpp/test/fidl_test.test.fidl;l=60)*
 
 
 
@@ -505,7 +505,7 @@ Type: <code>uint32</code>
 ### XUnionInTable {#XUnionInTable}
 
 
-*Defined in [fidl.test.miscfidl_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/lib/fidl/cpp/test/fidl_test.test.fidl;l=115)*
+*Defined in [fidl.test.misc/fidl_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/lib/fidl/cpp/test/fidl_test.test.fidl;l=115)*
 
 
 
@@ -539,7 +539,7 @@ Type: <code>uint32</code>
 ## **UNIONS**
 
 ### SampleXUnion {#SampleXUnion}
-*Defined in [fidl.test.miscfidl_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/lib/fidl/cpp/test/fidl_test.test.fidl;l=93)*
+*Defined in [fidl.test.misc/fidl_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/lib/fidl/cpp/test/fidl_test.test.fidl;l=93)*
 
 
 <table>
@@ -564,7 +564,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### SimpleUnion {#SimpleUnion}
-*Defined in [fidl.test.miscfidl_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/lib/fidl/cpp/test/fidl_test.test.fidl;l=52)*
+*Defined in [fidl.test.misc/fidl_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/lib/fidl/cpp/test/fidl_test.test.fidl;l=52)*
 
 
 <table>
@@ -601,7 +601,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### XUnionContainingEmptyStruct {#XUnionContainingEmptyStruct}
-*Defined in [fidl.test.miscfidl_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/lib/fidl/cpp/test/fidl_test.test.fidl;l=42)*
+*Defined in [fidl.test.misc/fidl_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/lib/fidl/cpp/test/fidl_test.test.fidl;l=42)*
 
 
 <table>
@@ -620,7 +620,7 @@ Type: <code>uint32</code>
 ### FlexibleBits {#FlexibleBits}
 Type: <code>uint8</code>
 
-*Defined in [fidl.test.miscfidl_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/lib/fidl/cpp/test/fidl_test.test.fidl;l=20)*
+*Defined in [fidl.test.misc/fidl_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/lib/fidl/cpp/test/fidl_test.test.fidl;l=20)*
 
 <p>The members should be kept in sync with those in <a class='link' href='#StrictBits'>StrictBits</a>, as we have
 tests parameterized on both bits types.</p>
@@ -644,7 +644,7 @@ tests parameterized on both bits types.</p>
 ### StrictBits {#StrictBits}
 Type: <code>uint8</code>
 
-*Defined in [fidl.test.miscfidl_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/lib/fidl/cpp/test/fidl_test.test.fidl;l=12)*
+*Defined in [fidl.test.misc/fidl_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/lib/fidl/cpp/test/fidl_test.test.fidl;l=12)*
 
 
 
@@ -666,7 +666,7 @@ Type: <code>uint8</code>
 ### Uint32Bits {#Uint32Bits}
 Type: <code>uint32</code>
 
-*Defined in [fidl.test.miscfidl_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/lib/fidl/cpp/test/fidl_test.test.fidl;l=7)*
+*Defined in [fidl.test.misc/fidl_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/lib/fidl/cpp/test/fidl_test.test.fidl;l=7)*
 
 
 

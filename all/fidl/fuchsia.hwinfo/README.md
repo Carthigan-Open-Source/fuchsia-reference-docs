@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Board {#Board}
-*Defined in [fuchsia.hwinfohwinfo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hwinfo/hwinfo.fidl;l=59)*
+*Defined in [fuchsia.hwinfo/hwinfo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hwinfo/hwinfo.fidl;l=59)*
 
 <p>Board provides an interface to retrieve hardware-specific information.</p>
 
@@ -30,7 +30,7 @@
         </tr></table>
 
 ## Device {#Device}
-*Defined in [fuchsia.hwinfohwinfo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hwinfo/hwinfo.fidl;l=47)*
+*Defined in [fuchsia.hwinfo/hwinfo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hwinfo/hwinfo.fidl;l=47)*
 
 <p>Device provides an interface to retrieve device-specific properties.</p>
 
@@ -54,7 +54,7 @@
         </tr></table>
 
 ## Product {#Product}
-*Defined in [fuchsia.hwinfohwinfo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hwinfo/hwinfo.fidl;l=53)*
+*Defined in [fuchsia.hwinfo/hwinfo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hwinfo/hwinfo.fidl;l=53)*
 
 <p>Product provides an interface to retrieve product-specific properties.</p>
 
@@ -90,7 +90,7 @@
 ### BoardInfo {#BoardInfo}
 
 
-*Defined in [fuchsia.hwinfohwinfo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hwinfo/hwinfo.fidl;l=40)*
+*Defined in [fuchsia.hwinfo/hwinfo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hwinfo/hwinfo.fidl;l=40)*
 
 <p>Collection of properties that are common among a set of devices based on
 hardware type</p>
@@ -117,7 +117,7 @@ hardware type</p>
 ### DeviceInfo {#DeviceInfo}
 
 
-*Defined in [fuchsia.hwinfohwinfo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hwinfo/hwinfo.fidl;l=11)*
+*Defined in [fuchsia.hwinfo/hwinfo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hwinfo/hwinfo.fidl;l=11)*
 
 <p>Collection of properties that is unique per device.</p>
 
@@ -150,7 +150,7 @@ hardware type</p>
 ### ProductInfo {#ProductInfo}
 
 
-*Defined in [fuchsia.hwinfohwinfo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hwinfo/hwinfo.fidl;l=19)*
+*Defined in [fuchsia.hwinfo/hwinfo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hwinfo/hwinfo.fidl;l=19)*
 
 <p>Collection of properties that is shared with other devices within the same
 product line.</p>

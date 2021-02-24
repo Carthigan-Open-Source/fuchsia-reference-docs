@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## KeyListener {#KeyListener}
-*Defined in [fuchsia.ui.input2keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.input2/keyboard.fidl;l=23)*
+*Defined in [fuchsia.ui.input2/keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.input2/keyboard.fidl;l=23)*
 
 <p>Client should implement this protocol to get notified of key events.
 Returning HANDLED will stop event propagation to other clients.
@@ -42,7 +42,7 @@ This notification is triggered on the following conditions:</p>
         </tr></table>
 
 ## Keyboard {#Keyboard}
-*Defined in [fuchsia.ui.input2keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.input2/keyboard.fidl;l=12)*
+*Defined in [fuchsia.ui.input2/keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.input2/keyboard.fidl;l=12)*
 
 <p>Components may request this service from their namespace to
 be notified of physical key events.</p>
@@ -73,7 +73,7 @@ be notified of physical key events.</p>
     </table>
 
 ## KeyboardLayoutState {#KeyboardLayoutState}
-*Defined in [fuchsia.ui.input2layout.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.input2/layout.fidl;l=13)*
+*Defined in [fuchsia.ui.input2/layout.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.input2/layout.fidl;l=13)*
 
 <p>Input method editors should implement this protocol to populate
 <code>KeyEvent.symbol</code> field based on current key layout.</p>
@@ -104,7 +104,7 @@ subsequent calls return when the value changes.</p>
 ## **STRUCTS**
 
 ### PhysicalKeyMapEntry {#PhysicalKeyMapEntry}
-*Defined in [fuchsia.ui.input2layout.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.input2/layout.fidl;l=42)*
+*Defined in [fuchsia.ui.input2/layout.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.input2/layout.fidl;l=42)*
 
 <p>A mapping of a physical key to a key.</p>
 
@@ -130,7 +130,7 @@ subsequent calls return when the value changes.</p>
 </table>
 
 ### SemanticKeyMapEntry {#SemanticKeyMapEntry}
-*Defined in [fuchsia.ui.input2layout.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.input2/layout.fidl;l=97)*
+*Defined in [fuchsia.ui.input2/layout.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.input2/layout.fidl;l=97)*
 
 <p>A mapping of a key to the semantic meaning.</p>
 
@@ -162,7 +162,7 @@ subsequent calls return when the value changes.</p>
 ### Key {#Key}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.input2keys.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.input2/keys.fidl;l=18)*
+*Defined in [fuchsia.ui.input2/keys.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.input2/keys.fidl;l=18)*
 
 <p>A Fuchsia key represents a control that can be pressed or released
 such as a button on a keyboard.</p>
@@ -835,7 +835,7 @@ Corresponds to USB HID page 0x0007 usage 0x0063</p>
 ### KeyEventPhase {#KeyEventPhase}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.input2events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.input2/events.fidl;l=8)*
+*Defined in [fuchsia.ui.input2/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.input2/events.fidl;l=8)*
 
 <p>Phase of the keyboard key input.</p>
 
@@ -856,7 +856,7 @@ Type: <code>uint32</code>
 ### SemanticKeyAction {#SemanticKeyAction}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.input2semantic_keys.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.input2/semantic_keys.fidl;l=11)*
+*Defined in [fuchsia.ui.input2/semantic_keys.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.input2/semantic_keys.fidl;l=11)*
 
 <p>Semantic Key represents the meaning of a non-symbolic key on a keyboard.</p>
 <p>Definition of each key is derived from W3C named values of a key attribute:
@@ -1065,7 +1065,7 @@ such as closing a dialog or exiting full screen mode.</p>
 ### Status {#Status}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.input2keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.input2/keyboard.fidl;l=28)*
+*Defined in [fuchsia.ui.input2/keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.input2/keyboard.fidl;l=28)*
 
 <p>Return type for clients key events listener.</p>
 
@@ -1088,7 +1088,7 @@ Type: <code>uint32</code>
 ### KeyEvent {#KeyEvent}
 
 
-*Defined in [fuchsia.ui.input2events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.input2/events.fidl;l=44)*
+*Defined in [fuchsia.ui.input2/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.input2/events.fidl;l=44)*
 
 <p>Keyboard event is generated to reflect key input.</p>
 
@@ -1167,7 +1167,7 @@ without taking into account the keyboard’s current <code>KeyboardLayout</code>
 ### KeyboardLayout {#KeyboardLayout}
 
 
-*Defined in [fuchsia.ui.input2layout.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.input2/layout.fidl;l=28)*
+*Defined in [fuchsia.ui.input2/layout.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.input2/layout.fidl;l=28)*
 
 <p>Collection of key maps.</p>
 <p>A physical key is first converted to key using <code>key_map</code>.
@@ -1200,7 +1200,7 @@ See <code>KeySymbolMap</code> for modifiers matching criteria and examples.</p>
 ### PhysicalKeyMap {#PhysicalKeyMap}
 
 
-*Defined in [fuchsia.ui.input2layout.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.input2/layout.fidl;l=36)*
+*Defined in [fuchsia.ui.input2/layout.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.input2/layout.fidl;l=36)*
 
 <p>Key map describes a conversion of a physical key to a key.
 Physical keys not included here are translated directly into keys.</p>
@@ -1221,7 +1221,7 @@ Physical keys not included here are translated directly into keys.</p>
 ### SemanticKeyMap {#SemanticKeyMap}
 
 
-*Defined in [fuchsia.ui.input2layout.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.input2/layout.fidl;l=79)*
+*Defined in [fuchsia.ui.input2/layout.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.input2/layout.fidl;l=79)*
 
 <p>Key map describes a conversion of a key to symbol representation.</p>
 <p>The map should be validated using key event modifier states.
@@ -1287,7 +1287,7 @@ Also it may be applied if Caps Lock is off.</p>
 ## **UNIONS**
 
 ### SemanticKey {#SemanticKey}
-*Defined in [fuchsia.ui.input2events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.input2/events.fidl;l=29)*
+*Defined in [fuchsia.ui.input2/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.input2/events.fidl;l=29)*
 
 <p>Semantic for a physical key typed by the user.
 For letter or symbolic keys, is a string representation of the key typed.
@@ -1326,7 +1326,7 @@ Key.GRAVE_ACCENT:
 ### Modifiers {#Modifiers}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.input2modifiers.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.input2/modifiers.fidl;l=9)*
+*Defined in [fuchsia.ui.input2/modifiers.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.input2/modifiers.fidl;l=9)*
 
 <p>Modifiers are special keys that modify the purpose or the function
 of other keys when used in combination with them.</p>

@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Device {#Device}
-*Defined in [fuchsia.hardware.mediacodecmediacodec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.mediacodec/mediacodec.fidl;l=11)*
+*Defined in [fuchsia.hardware.mediacodec/mediacodec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.mediacodec/mediacodec.fidl;l=11)*
 
 
 ### GetCodecFactory {#fuchsia.hardware.mediacodec/Device.GetCodecFactory}
@@ -46,7 +46,7 @@ directory.</p>
 
 
 ## Tester {#Tester}
-*Defined in [fuchsia.hardware.mediacodectester.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.mediacodec/tester.fidl;l=11)*
+*Defined in [fuchsia.hardware.mediacodec/tester.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.mediacodec/tester.fidl;l=11)*
 
 <p>This protocol is used by a client to run the amlogic video decoder tests.</p>
 

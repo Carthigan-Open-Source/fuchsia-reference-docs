@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## InstanceDevice {#InstanceDevice}
-*Defined in [fuchsia.device.instancelifecycle.testinstancelifecycle.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tests/ddk-instance-lifecycle-test/instancelifecycle.test.fidl;l=16)*
+*Defined in [fuchsia.device.instancelifecycle.test/instancelifecycle.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tests/ddk-instance-lifecycle-test/instancelifecycle.test.fidl;l=16)*
 
 
 ### RemoveDevice {#fuchsia.device.instancelifecycle.test/InstanceDevice.RemoveDevice}
@@ -46,7 +46,7 @@
         </tr></table>
 
 ## Lifecycle {#Lifecycle}
-*Defined in [fuchsia.device.instancelifecycle.testinstancelifecycle.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tests/ddk-instance-lifecycle-test/instancelifecycle.test.fidl;l=24)*
+*Defined in [fuchsia.device.instancelifecycle.test/instancelifecycle.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tests/ddk-instance-lifecycle-test/instancelifecycle.test.fidl;l=24)*
 
 
 ### OnClose {#fuchsia.device.instancelifecycle.test/Lifecycle.OnClose}
@@ -94,7 +94,7 @@
     </table>
 
 ## TestDevice {#TestDevice}
-*Defined in [fuchsia.device.instancelifecycle.testinstancelifecycle.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tests/ddk-instance-lifecycle-test/instancelifecycle.test.fidl;l=9)*
+*Defined in [fuchsia.device.instancelifecycle.test/instancelifecycle.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tests/ddk-instance-lifecycle-test/instancelifecycle.test.fidl;l=9)*
 
 
 ### CreateDevice {#fuchsia.device.instancelifecycle.test/TestDevice.CreateDevice}
@@ -133,7 +133,7 @@
 ## **STRUCTS**
 
 ### InstanceDevice_SubscribeToLifecycle_Response {#InstanceDevice_SubscribeToLifecycle_Response}
-*Defined in [fuchsia.device.instancelifecycle.testinstancelifecycle.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tests/ddk-instance-lifecycle-test/instancelifecycle.test.fidl;l=18)*
+*Defined in [fuchsia.device.instancelifecycle.test/instancelifecycle.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tests/ddk-instance-lifecycle-test/instancelifecycle.test.fidl;l=18)*
 
 
 
@@ -142,7 +142,7 @@
 </table>
 
 ### TestDevice_CreateDevice_Response {#TestDevice_CreateDevice_Response}
-*Defined in [fuchsia.device.instancelifecycle.testinstancelifecycle.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tests/ddk-instance-lifecycle-test/instancelifecycle.test.fidl;l=13)*
+*Defined in [fuchsia.device.instancelifecycle.test/instancelifecycle.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tests/ddk-instance-lifecycle-test/instancelifecycle.test.fidl;l=13)*
 
 
 
@@ -159,7 +159,7 @@
 ## **UNIONS**
 
 ### InstanceDevice_SubscribeToLifecycle_Result {#InstanceDevice_SubscribeToLifecycle_Result}
-*Defined in [fuchsia.device.instancelifecycle.testinstancelifecycle.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tests/ddk-instance-lifecycle-test/instancelifecycle.test.fidl;l=18)*
+*Defined in [fuchsia.device.instancelifecycle.test/instancelifecycle.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tests/ddk-instance-lifecycle-test/instancelifecycle.test.fidl;l=18)*
 
 
 <table>
@@ -178,7 +178,7 @@
         </tr></table>
 
 ### TestDevice_CreateDevice_Result {#TestDevice_CreateDevice_Result}
-*Defined in [fuchsia.device.instancelifecycle.testinstancelifecycle.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tests/ddk-instance-lifecycle-test/instancelifecycle.test.fidl;l=13)*
+*Defined in [fuchsia.device.instancelifecycle.test/instancelifecycle.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tests/ddk-instance-lifecycle-test/instancelifecycle.test.fidl;l=13)*
 
 
 <table>

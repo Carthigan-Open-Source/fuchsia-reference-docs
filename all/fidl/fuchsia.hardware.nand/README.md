@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## RamNand {#RamNand}
-*Defined in [fuchsia.hardware.nandram-nand.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.nand/ram-nand.fidl;l=77)*
+*Defined in [fuchsia.hardware.nand/ram-nand.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.nand/ram-nand.fidl;l=77)*
 
 
 ### Unlink {#fuchsia.hardware.nand/RamNand.Unlink}
@@ -30,7 +30,7 @@
         </tr></table>
 
 ## RamNandCtl {#RamNandCtl}
-*Defined in [fuchsia.hardware.nandram-nand.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.nand/ram-nand.fidl;l=70)*
+*Defined in [fuchsia.hardware.nand/ram-nand.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.nand/ram-nand.fidl;l=70)*
 
 
 ### CreateDevice {#fuchsia.hardware.nand/RamNandCtl.CreateDevice}
@@ -69,7 +69,7 @@ topological name, just the last component).</p>
 ## **STRUCTS**
 
 ### Info {#Info}
-*Defined in [fuchsia.hardware.nandnand.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.nand/nand.fidl;l=19)*
+*Defined in [fuchsia.hardware.nand/nand.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.nand/nand.fidl;l=19)*
 
 
 
@@ -127,7 +127,7 @@ topological name, just the last component).</p>
 </table>
 
 ### Partition {#Partition}
-*Defined in [fuchsia.hardware.nandram-nand.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.nand/ram-nand.fidl;l=13)*
+*Defined in [fuchsia.hardware.nand/ram-nand.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.nand/ram-nand.fidl;l=13)*
 
 
 
@@ -205,7 +205,7 @@ topological name, just the last component).</p>
 </table>
 
 ### PartitionMap {#PartitionMap}
-*Defined in [fuchsia.hardware.nandram-nand.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.nand/ram-nand.fidl;l=39)*
+*Defined in [fuchsia.hardware.nand/ram-nand.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.nand/ram-nand.fidl;l=39)*
 
 
 
@@ -236,7 +236,7 @@ topological name, just the last component).</p>
 </table>
 
 ### RamNandInfo {#RamNandInfo}
-*Defined in [fuchsia.hardware.nandram-nand.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.nand/ram-nand.fidl;l=49)*
+*Defined in [fuchsia.hardware.nand/ram-nand.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.nand/ram-nand.fidl;l=49)*
 
 <p>Defines how a newly created ram-nand volume should operate.</p>
 
@@ -296,7 +296,7 @@ it will be extracted from this map.</p>
 ### Class {#Class}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.nandnand.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.nand/nand.fidl;l=10)*
+*Defined in [fuchsia.hardware.nand/nand.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.nand/nand.fidl;l=10)*
 
 
 

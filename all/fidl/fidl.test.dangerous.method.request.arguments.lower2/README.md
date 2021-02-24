@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## DangerousRequestArguments {#DangerousRequestArguments}
-*Defined in [fidl.test.dangerous.method.request.arguments.lower2fidl.test.dangerous.method.request.arguments.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.method.request.arguments.lower2.test.fidl;l=7)*
+*Defined in [fidl.test.dangerous.method.request.arguments.lower2/fidl.test.dangerous.method.request.arguments.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.method.request.arguments.lower2.test.fidl;l=7)*
 
 
 ### Method0 {#fidl.test.dangerous.method.request.arguments.lower2/DangerousRequestArguments.Method0}

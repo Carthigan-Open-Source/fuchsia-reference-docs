@@ -14,7 +14,7 @@
 ### Metadata {#Metadata}
 
 
-*Defined in [fuchsia.hardware.gpu.amlogicmetadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.gpu.amlogic/metadata.fidl;l=10)*
+*Defined in [fuchsia.hardware.gpu.amlogic/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.gpu.amlogic/metadata.fidl;l=10)*
 
 
 

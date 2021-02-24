@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## ComponentController {#ComponentController}
-*Defined in [fuchsia.syscomponent_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sys/component_controller.fidl;l=40)*
+*Defined in [fuchsia.sys/component_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sys/component_controller.fidl;l=40)*
 
 <p>An interface for controlling components.</p>
 <p>Closing this interface implicitly kills the controlled component unless
@@ -79,7 +79,7 @@ return code is guaranteed not to be 0.</p>
         </tr></table>
 
 ## Environment {#Environment}
-*Defined in [fuchsia.sysenvironment.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sys/environment.fidl;l=34)*
+*Defined in [fuchsia.sys/environment.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sys/environment.fidl;l=34)*
 
 <p>An interface for managing a set of applications.</p>
 <p>Applications run inside environments, which provide ambient services and
@@ -193,7 +193,7 @@ environment services provided by this environment's <code>host_directory</code>.
 
 
 ## EnvironmentController {#EnvironmentController}
-*Defined in [fuchsia.sysenvironment_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sys/environment_controller.fidl;l=15)*
+*Defined in [fuchsia.sys/environment_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sys/environment_controller.fidl;l=15)*
 
 <p>An interface for controlling an environment.</p>
 <p>Closing this interface implicitly kills the controlled environment unless
@@ -244,7 +244,7 @@ killed.</p>
     </table>
 
 ## JobProvider {#JobProvider}
-*Defined in [fuchsia.sysjob_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sys/job_provider.fidl;l=13)*
+*Defined in [fuchsia.sys/job_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sys/job_provider.fidl;l=13)*
 
 <p>An interface for providing a job handle. Instances of this interface are
 created in the context of an already-identified realm, so there is no need
@@ -271,7 +271,7 @@ to explicitly identify the realm below.</p>
         </tr></table>
 
 ## Launcher {#Launcher}
-*Defined in [fuchsia.syslauncher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sys/launcher.fidl;l=81)*
+*Defined in [fuchsia.sys/launcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sys/launcher.fidl;l=81)*
 
 <p>An interface for creating component instances.</p>
 <p>Typically obtained via <code>Environment.GetLauncher</code>.</p>
@@ -305,7 +305,7 @@ requested, the component instance is killed when the interface is closed.</p>
 
 
 ## Loader {#Loader}
-*Defined in [fuchsia.sysloader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sys/loader.fidl;l=9)*
+*Defined in [fuchsia.sys/loader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sys/loader.fidl;l=9)*
 
 <p>An interface for loading from packages.</p>
 
@@ -337,7 +337,7 @@ have both the <code>READABLE</code> and <code>EXECUTABLE</code> rights.</p>
         </tr></table>
 
 ## Runner {#Runner}
-*Defined in [fuchsia.sysrunner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sys/runner.fidl;l=65)*
+*Defined in [fuchsia.sys/runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sys/runner.fidl;l=65)*
 
 <p>An interface for running components.</p>
 <p>Typically exposed by components that provide execution environments for
@@ -377,7 +377,7 @@ started.</p>
 
 
 ## ServiceProvider {#ServiceProvider}
-*Defined in [fuchsia.sysservice_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sys/service_provider.fidl;l=17)*
+*Defined in [fuchsia.sys/service_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sys/service_provider.fidl;l=17)*
 
 <p>An interface through which a client may request services from a host.
 Instances of this interface are created within the context of an
@@ -414,7 +414,7 @@ or able to provide the requested service, it should close the <code>channel</cod
 ## **STRUCTS**
 
 ### EnvironmentOptions {#EnvironmentOptions}
-*Defined in [fuchsia.sysenvironment.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sys/environment.fidl;l=12)*
+*Defined in [fuchsia.sys/environment.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sys/environment.fidl;l=12)*
 
 
 
@@ -461,7 +461,7 @@ be persistent, and instead be deleted when this environment is killed.</p>
 </table>
 
 ### FileDescriptor {#FileDescriptor}
-*Defined in [fuchsia.syslauncher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sys/launcher.fidl;l=11)*
+*Defined in [fuchsia.sys/launcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sys/launcher.fidl;l=11)*
 
 <p>An FDIO file descriptor.</p>
 
@@ -515,7 +515,7 @@ be persistent, and instead be deleted when this environment is killed.</p>
 </table>
 
 ### FlatNamespace {#FlatNamespace}
-*Defined in [fuchsia.sysflat_namespace.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sys/flat_namespace.fidl;l=9)*
+*Defined in [fuchsia.sys/flat_namespace.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sys/flat_namespace.fidl;l=9)*
 
 
 
@@ -541,7 +541,7 @@ be persistent, and instead be deleted when this environment is killed.</p>
 </table>
 
 ### LaunchInfo {#LaunchInfo}
-*Defined in [fuchsia.syslauncher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sys/launcher.fidl;l=25)*
+*Defined in [fuchsia.sys/launcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sys/launcher.fidl;l=25)*
 
 <p>Information used to create an instance of a component and obtain
 services from it.</p>
@@ -621,7 +621,7 @@ services are in addition to those coming from Environment.</p>
 </table>
 
 ### Package {#Package}
-*Defined in [fuchsia.sysrunner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sys/runner.fidl;l=43)*
+*Defined in [fuchsia.sys/runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sys/runner.fidl;l=43)*
 
 <p>A binary representation of a component.</p>
 <p>Typically provided to <code>Runner.StartComponent</code> when starting a component.</p>
@@ -661,7 +661,7 @@ directory containing the package.</p>
 </table>
 
 ### ProgramMetadata {#ProgramMetadata}
-*Defined in [fuchsia.sysrunner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sys/runner.fidl;l=30)*
+*Defined in [fuchsia.sys/runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sys/runner.fidl;l=30)*
 
 <p>Program information about a component.</p>
 
@@ -689,7 +689,7 @@ component, or &quot;data&quot; for a flutter/dart component.</p>
 </table>
 
 ### ServiceList {#ServiceList}
-*Defined in [fuchsia.syslauncher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sys/launcher.fidl;l=64)*
+*Defined in [fuchsia.sys/launcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sys/launcher.fidl;l=64)*
 
 
 
@@ -722,7 +722,7 @@ component, or &quot;data&quot; for a flutter/dart component.</p>
 </table>
 
 ### StartupInfo {#StartupInfo}
-*Defined in [fuchsia.sysrunner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sys/runner.fidl;l=14)*
+*Defined in [fuchsia.sys/runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sys/runner.fidl;l=14)*
 
 <p>Information given to components at startup.</p>
 <p>For ELF binaries, this information is provided in the initialization
@@ -765,7 +765,7 @@ obtained from its component manifest.</p>
 ### TerminationReason {#TerminationReason}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.syscomponent_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sys/component_controller.fidl;l=7)*
+*Defined in [fuchsia.sys/component_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sys/component_controller.fidl;l=7)*
 
 
 

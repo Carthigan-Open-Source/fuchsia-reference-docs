@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Simple {#Simple}
-*Defined in [fidl.test.simplesimple.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:zircon/system/ulib/fidl-async/test/simple.test.fidl;l=7)*
+*Defined in [fidl.test.simple/simple.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:zircon/system/ulib/fidl-async/test/simple.test.fidl;l=7)*
 
 
 ### Close {#fidl.test.simple/Simple.Close}

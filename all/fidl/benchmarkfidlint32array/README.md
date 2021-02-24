@@ -8,7 +8,7 @@
 ## **STRUCTS**
 
 ### Int32Array256 {#Int32Array256}
-*Defined in [benchmarkfidlint32arraybenchmarkfidlint32array_int32_array.gen.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlint32array_int32_array.gen.test.fidl;l=9)*
+*Defined in [benchmarkfidlint32array/benchmarkfidlint32array_int32_array.gen.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlint32array_int32_array.gen.test.fidl;l=9)*
 
 
 

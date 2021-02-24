@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## TextFieldLegacy {#TextFieldLegacy}
-*Defined in [fuchsia.ui.texttext_field_legacy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.text/text_field_legacy.fidl;l=80)*
+*Defined in [fuchsia.ui.text/text_field_legacy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.text/text_field_legacy.fidl;l=80)*
 
 <p>Represents a text field or other kind of editing interface that wants to receive text input
 from the operating system. This interface is also what is passed to a keyboard to allow it
@@ -306,7 +306,7 @@ see TextState's comments.</p>
 
 
 ## TextInputContextLegacy {#TextInputContextLegacy}
-*Defined in [fuchsia.ui.texttext_manager_legacy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.text/text_manager_legacy.fidl;l=15)*
+*Defined in [fuchsia.ui.text/text_manager_legacy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.text/text_manager_legacy.fidl;l=15)*
 
 <p>A service provided to keyboard apps that allows them to access a TextField
 interface for the currently focused text field. Requests to this TextField
@@ -387,7 +387,7 @@ as the routing for keyboard events and keymaps evolves.</p>
 ## **STRUCTS**
 
 ### Position {#Position}
-*Defined in [fuchsia.ui.textprimitives.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.text/primitives.fidl;l=18)*
+*Defined in [fuchsia.ui.text/primitives.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.text/primitives.fidl;l=18)*
 
 <p>Indicates a character position in a text field, either between two grapheme clusters
 or at the very edge of the document.</p>
@@ -412,7 +412,7 @@ revisions.</p>
 </table>
 
 ### Range {#Range}
-*Defined in [fuchsia.ui.textprimitives.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.text/primitives.fidl;l=50)*
+*Defined in [fuchsia.ui.text/primitives.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.text/primitives.fidl;l=50)*
 
 <p>A range is the grapheme clusters between <code>start</code> and <code>end</code>. When sending
 ranges to clients, TextField must ensure <code>start</code> is always upstream of
@@ -439,7 +439,7 @@ ranges to clients, TextField must ensure <code>start</code> is always upstream o
 </table>
 
 ### Selection {#Selection}
-*Defined in [fuchsia.ui.textprimitives.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.text/primitives.fidl;l=31)*
+*Defined in [fuchsia.ui.text/primitives.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.text/primitives.fidl;l=31)*
 
 <p>A selection is the current range of the text that is selected by the user,
 or the current position of the blinking input caret.</p>
@@ -482,7 +482,7 @@ special code is needed to handle crossing the boundary in the model.</p>
 ### Affinity {#Affinity}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.textprimitives.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.text/primitives.fidl;l=61)*
+*Defined in [fuchsia.ui.text/primitives.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.text/primitives.fidl;l=61)*
 
 <p>Whether a Position is visually upstream or downstream when ambiguous.</p>
 <p>For example, when a position exists at a soft line break, a single offset has
@@ -505,7 +505,7 @@ cases. (Something similar happens with between runs of bidirectional text.)</p>
 ### ErrorLegacy {#ErrorLegacy}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.texttext_field_legacy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.text/text_field_legacy.fidl;l=46)*
+*Defined in [fuchsia.ui.text/text_field_legacy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.text/text_field_legacy.fidl;l=46)*
 
 <p>Indicates errors that can occur with various TextFieldLegacy methods. Until FIDL supports
 result return types, if Error has any value except OK, the client must ignore
@@ -547,7 +547,7 @@ two position is unknowably large.</p>
 ### SelectionAnchor {#SelectionAnchor}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.textprimitives.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.text/primitives.fidl;l=41)*
+*Defined in [fuchsia.ui.text/primitives.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.text/primitives.fidl;l=41)*
 
 <p>Selection anchor states which edge of the selection is the anchor, and which
 is the focus. While holding down shift and using the arrow keys, or while
@@ -573,7 +573,7 @@ place, and the focus is the edge that moves around.</p>
 ### TextFieldStateLegacy {#TextFieldStateLegacy}
 
 
-*Defined in [fuchsia.ui.texttext_field_legacy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.text/text_field_legacy.fidl;l=11)*
+*Defined in [fuchsia.ui.text/text_field_legacy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.text/text_field_legacy.fidl;l=11)*
 
 <p>Lists the Positions for selection and other related ranges, at a particular
 revision number. Any time the revision number is incremented, all these Positions

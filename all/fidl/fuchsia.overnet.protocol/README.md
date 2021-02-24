@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Diagnostic {#Diagnostic}
-*Defined in [fuchsia.overnet.protocoldiagnostic.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/diagnostic.fidl;l=168)*
+*Defined in [fuchsia.overnet.protocol/diagnostic.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/diagnostic.fidl;l=168)*
 
 <p>Diagnostic information exported by Overnet peers.
 This interface is additionally exported to the Overnet mesh.</p>
@@ -41,7 +41,7 @@ This interface is additionally exported to the Overnet mesh.</p>
 ## **STRUCTS**
 
 ### BeginTransfer {#BeginTransfer}
-*Defined in [fuchsia.overnet.protocolpeer_protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/peer_protocol.fidl;l=118)*
+*Defined in [fuchsia.overnet.protocol/peer_protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/peer_protocol.fidl;l=118)*
 
 <p>Body for <a class='link' href='#StreamControl.begin_transfer'>StreamControl.begin_transfer</a>.</p>
 
@@ -67,7 +67,7 @@ This interface is additionally exported to the Overnet mesh.</p>
 </table>
 
 ### ChannelHandle {#ChannelHandle}
-*Defined in [fuchsia.overnet.protocolzircon_proxy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/zircon_proxy.fidl;l=27)*
+*Defined in [fuchsia.overnet.protocol/zircon_proxy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/zircon_proxy.fidl;l=27)*
 
 <p>A proxied channel.</p>
 
@@ -94,7 +94,7 @@ The protocol over said stream will be a <code>ZirconChannel</code>.</p>
 </table>
 
 ### ConnectToService {#ConnectToService}
-*Defined in [fuchsia.overnet.protocolpeer_protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/peer_protocol.fidl;l=47)*
+*Defined in [fuchsia.overnet.protocol/peer_protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/peer_protocol.fidl;l=47)*
 
 <p>Create a new stream, labelled <code>stream_id</code>, to communicate with the
 advertised service <code>service_name</code>.</p>
@@ -137,7 +137,7 @@ advertised service <code>service_name</code>.</p>
 </table>
 
 ### Empty {#Empty}
-*Defined in [fuchsia.overnet.protocolpeer_protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/peer_protocol.fidl;l=42)*
+*Defined in [fuchsia.overnet.protocol/peer_protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/peer_protocol.fidl;l=42)*
 
 
 
@@ -146,7 +146,7 @@ advertised service <code>service_name</code>.</p>
 </table>
 
 ### LinkControlMessage {#LinkControlMessage}
-*Defined in [fuchsia.overnet.protocollink_protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/link_protocol.fidl;l=14)*
+*Defined in [fuchsia.overnet.protocol/link_protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/link_protocol.fidl;l=16)*
 
 <p>Control message sent over a link.</p>
 
@@ -170,7 +170,7 @@ advertised service <code>service_name</code>.</p>
 </table>
 
 ### LinkStatus {#LinkStatus}
-*Defined in [fuchsia.overnet.protocolpeer_protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/peer_protocol.fidl;l=87)*
+*Defined in [fuchsia.overnet.protocol/peer_protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/peer_protocol.fidl;l=87)*
 
 <p>Status packet for a single link. A link is a unidirectional connection
 between two peers, and is owned by the first peer. The target node is
@@ -208,7 +208,7 @@ for each of it's held links.</p>
 </table>
 
 ### NodeId {#NodeId}
-*Defined in [fuchsia.overnet.protocollabels.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/labels.fidl;l=14)*
+*Defined in [fuchsia.overnet.protocol/labels.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/labels.fidl;l=14)*
 
 <p>Address of a node on the overlay network.</p>
 
@@ -225,7 +225,7 @@ for each of it's held links.</p>
 </table>
 
 ### OpenTransfer {#OpenTransfer}
-*Defined in [fuchsia.overnet.protocolpeer_protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/peer_protocol.fidl;l=64)*
+*Defined in [fuchsia.overnet.protocol/peer_protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/peer_protocol.fidl;l=64)*
 
 <p>Create a new stream, labelled <code>stream_id</code>, to finalize the transfer
 labelled <code>transfer_key</code>.</p>
@@ -252,7 +252,7 @@ labelled <code>transfer_key</code>.</p>
 </table>
 
 ### Route {#Route}
-*Defined in [fuchsia.overnet.protocollink_protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/link_protocol.fidl;l=39)*
+*Defined in [fuchsia.overnet.protocol/link_protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/link_protocol.fidl;l=41)*
 
 <p>Update route visibility via a node.</p>
 
@@ -278,7 +278,7 @@ labelled <code>transfer_key</code>.</p>
 </table>
 
 ### SetRoute {#SetRoute}
-*Defined in [fuchsia.overnet.protocollink_protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/link_protocol.fidl;l=31)*
+*Defined in [fuchsia.overnet.protocol/link_protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/link_protocol.fidl;l=33)*
 
 <p>Partial send of new routes.</p>
 
@@ -304,7 +304,7 @@ labelled <code>transfer_key</code>.</p>
 </table>
 
 ### SocketHandle {#SocketHandle}
-*Defined in [fuchsia.overnet.protocolzircon_proxy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/zircon_proxy.fidl;l=44)*
+*Defined in [fuchsia.overnet.protocol/zircon_proxy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/zircon_proxy.fidl;l=44)*
 
 <p>A proxied socket.</p>
 
@@ -339,7 +339,7 @@ The protocol over said stream will be a <code>ZirconSocket</code>.</p>
 </table>
 
 ### StreamId {#StreamId}
-*Defined in [fuchsia.overnet.protocollabels.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/labels.fidl;l=9)*
+*Defined in [fuchsia.overnet.protocol/labels.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/labels.fidl;l=9)*
 
 <p>Identifies a single overnet stream between two processes on the Overnet
 mesh.</p>
@@ -357,7 +357,7 @@ mesh.</p>
 </table>
 
 ### TransferInitiator {#TransferInitiator}
-*Defined in [fuchsia.overnet.protocolpeer_protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/peer_protocol.fidl;l=141)*
+*Defined in [fuchsia.overnet.protocol/peer_protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/peer_protocol.fidl;l=141)*
 
 <p>Body for <a class='link' href='#StreamRef.transfer_initiator'>StreamRef.transfer_initiator</a>.</p>
 
@@ -394,7 +394,7 @@ Note that this <em>may</em> be the same node that receives this message.</p>
 </table>
 
 ### TransferWaiter {#TransferWaiter}
-*Defined in [fuchsia.overnet.protocolpeer_protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/peer_protocol.fidl;l=154)*
+*Defined in [fuchsia.overnet.protocol/peer_protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/peer_protocol.fidl;l=154)*
 
 <p>Body for <a class='link' href='#StreamRef.transfer_waiter'>StreamRef.transfer_waiter</a>.</p>
 
@@ -422,7 +422,7 @@ be processed <em>prior</em> to processing any messages from the new endpoint.</p
 </table>
 
 ### ZirconChannelMessage {#ZirconChannelMessage}
-*Defined in [fuchsia.overnet.protocolzircon_proxy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/zircon_proxy.fidl;l=10)*
+*Defined in [fuchsia.overnet.protocol/zircon_proxy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/zircon_proxy.fidl;l=10)*
 
 <p>A single message proxied from a Zircon channel over an Overnet stream.</p>
 
@@ -454,7 +454,7 @@ be processed <em>prior</em> to processing any messages from the new endpoint.</p
 ### Implementation {#Implementation}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.overnet.protocoldiagnostic.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/diagnostic.fidl;l=117)*
+*Defined in [fuchsia.overnet.protocol/diagnostic.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/diagnostic.fidl;l=117)*
 
 <p>The implementation of a node that's running.</p>
 
@@ -485,7 +485,7 @@ Type: <code>uint32</code>
 ### OperatingSystem {#OperatingSystem}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.overnet.protocoldiagnostic.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/diagnostic.fidl;l=107)*
+*Defined in [fuchsia.overnet.protocol/diagnostic.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/diagnostic.fidl;l=107)*
 
 <p>The operating system running a node.</p>
 
@@ -511,7 +511,7 @@ Type: <code>uint32</code>
 ### SocketType {#SocketType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.overnet.protocolzircon_proxy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/zircon_proxy.fidl;l=36)*
+*Defined in [fuchsia.overnet.protocol/zircon_proxy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/zircon_proxy.fidl;l=36)*
 
 <p>The type of socket being communicated via <a class='link' href='#SocketHandle'>SocketHandle</a>.</p>
 
@@ -536,7 +536,7 @@ Type: <code>uint32</code>
 ### AscenddLinkConfig {#AscenddLinkConfig}
 
 
-*Defined in [fuchsia.overnet.protocoldiagnostic.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/diagnostic.fidl;l=99)*
+*Defined in [fuchsia.overnet.protocol/diagnostic.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/diagnostic.fidl;l=99)*
 
 <p>An ascendd link configuration.</p>
 
@@ -564,7 +564,7 @@ Type: <code>uint32</code>
 ### ConfigRequest {#ConfigRequest}
 
 
-*Defined in [fuchsia.overnet.protocolpeer_protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/peer_protocol.fidl;l=26)*
+*Defined in [fuchsia.overnet.protocol/peer_protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/peer_protocol.fidl;l=26)*
 
 <p>Overall connection configuration request</p>
 
@@ -576,7 +576,7 @@ Type: <code>uint32</code>
 ### ConfigResponse {#ConfigResponse}
 
 
-*Defined in [fuchsia.overnet.protocolpeer_protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/peer_protocol.fidl;l=31)*
+*Defined in [fuchsia.overnet.protocol/peer_protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/peer_protocol.fidl;l=31)*
 
 <p>Overall connection configuration response - sent as the first response
 message on the connection stream.</p>
@@ -589,7 +589,7 @@ message on the connection stream.</p>
 ### ConnectToServiceOptions {#ConnectToServiceOptions}
 
 
-*Defined in [fuchsia.overnet.protocolpeer_protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/peer_protocol.fidl;l=59)*
+*Defined in [fuchsia.overnet.protocol/peer_protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/peer_protocol.fidl;l=59)*
 
 <p>Options for service connection formation.</p>
 
@@ -601,7 +601,7 @@ message on the connection stream.</p>
 ### LinkDiagnosticInfo {#LinkDiagnosticInfo}
 
 
-*Defined in [fuchsia.overnet.protocoldiagnostic.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/diagnostic.fidl;l=52)*
+*Defined in [fuchsia.overnet.protocol/diagnostic.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/diagnostic.fidl;l=52)*
 
 <p>Diagnostic data on a single link.</p>
 
@@ -701,19 +701,28 @@ message on the connection stream.</p>
 ### LinkIntroduction {#LinkIntroduction}
 
 
-*Defined in [fuchsia.overnet.protocollink_protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/link_protocol.fidl;l=55)*
+*Defined in [fuchsia.overnet.protocol/link_protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/link_protocol.fidl;l=57)*
 
 <p>Introduction data for a link - basic configuration stuff will go here.</p>
 
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    </table>
+    <tr id="LinkIntroduction.you_are">
+            <td>1</td>
+            <td><code>you_are</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#SocketAddress'>SocketAddress</a></code>
+            </td>
+            <td><p>For IP based link protocols: the address of the receiver of this introduction, as observed
+by the sender.</p>
+</td>
+        </tr></table>
 
 ### LinkMetrics {#LinkMetrics}
 
 
-*Defined in [fuchsia.overnet.protocolpeer_protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/peer_protocol.fidl;l=79)*
+*Defined in [fuchsia.overnet.protocol/peer_protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/peer_protocol.fidl;l=79)*
 
 <p>Metrics associated with a link.
 Note that a link is a uni-directional connection between two nodes.</p>
@@ -734,7 +743,7 @@ Note that a link is a uni-directional connection between two nodes.</p>
 ### NodeDescription {#NodeDescription}
 
 
-*Defined in [fuchsia.overnet.protocoldiagnostic.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/diagnostic.fidl;l=129)*
+*Defined in [fuchsia.overnet.protocol/diagnostic.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/diagnostic.fidl;l=129)*
 
 <p>Diagnostic data on a single node.</p>
 
@@ -779,7 +788,7 @@ Currently used: 'fuchsia', 'linux', 'mac'</p>
 ### PeerConnectionDiagnosticInfo {#PeerConnectionDiagnosticInfo}
 
 
-*Defined in [fuchsia.overnet.protocoldiagnostic.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/diagnostic.fidl;l=10)*
+*Defined in [fuchsia.overnet.protocol/diagnostic.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/diagnostic.fidl;l=10)*
 
 <p>Diagnostic data on a single peer connection.</p>
 
@@ -943,7 +952,7 @@ Currently used: 'fuchsia', 'linux', 'mac'</p>
 ### PeerDescription {#PeerDescription}
 
 
-*Defined in [fuchsia.overnet.protocolpeer_protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/peer_protocol.fidl;l=72)*
+*Defined in [fuchsia.overnet.protocol/peer_protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/peer_protocol.fidl;l=72)*
 
 <p>Description of a single node.</p>
 
@@ -963,7 +972,7 @@ Currently used: 'fuchsia', 'linux', 'mac'</p>
 ### ProbeResult {#ProbeResult}
 
 
-*Defined in [fuchsia.overnet.protocoldiagnostic.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/diagnostic.fidl;l=142)*
+*Defined in [fuchsia.overnet.protocol/diagnostic.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/diagnostic.fidl;l=142)*
 
 <p>Composition of results from Diagnostic/Probe.</p>
 
@@ -1007,7 +1016,7 @@ Currently used: 'fuchsia', 'linux', 'mac'</p>
 ### RouteMetrics {#RouteMetrics}
 
 
-*Defined in [fuchsia.overnet.protocollink_protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/link_protocol.fidl;l=47)*
+*Defined in [fuchsia.overnet.protocol/link_protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/link_protocol.fidl;l=49)*
 
 <p>Metrics that may be used to determine the optimimum route for a packet.</p>
 
@@ -1037,7 +1046,7 @@ Currently used: 'fuchsia', 'linux', 'mac'</p>
 ## **UNIONS**
 
 ### LinkConfig {#LinkConfig}
-*Defined in [fuchsia.overnet.protocoldiagnostic.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/diagnostic.fidl;l=78)*
+*Defined in [fuchsia.overnet.protocol/diagnostic.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/diagnostic.fidl;l=78)*
 
 <p>A description of the configuration of a given link.</p>
 
@@ -1097,7 +1106,7 @@ The text is the canonicalized unparsed serial descriptor for this serial port.</
         </tr></table>
 
 ### LinkControlFrame {#LinkControlFrame}
-*Defined in [fuchsia.overnet.protocollink_protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/link_protocol.fidl;l=8)*
+*Defined in [fuchsia.overnet.protocol/link_protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/link_protocol.fidl;l=10)*
 
 <p>Control frame sent over a link.</p>
 
@@ -1117,7 +1126,7 @@ The text is the canonicalized unparsed serial descriptor for this serial port.</
         </tr></table>
 
 ### LinkControlPayload {#LinkControlPayload}
-*Defined in [fuchsia.overnet.protocollink_protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/link_protocol.fidl;l=20)*
+*Defined in [fuchsia.overnet.protocol/link_protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/link_protocol.fidl;l=22)*
 
 <p>Control message payload.</p>
 
@@ -1142,7 +1151,7 @@ of a given update round to signify that the update is done.</p>
         </tr></table>
 
 ### PeerMessage {#PeerMessage}
-*Defined in [fuchsia.overnet.protocolpeer_protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/peer_protocol.fidl;l=14)*
+*Defined in [fuchsia.overnet.protocol/peer_protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/peer_protocol.fidl;l=14)*
 
 <p>Peer-to-peer protocol between two Overnet nodes.
 Client QUIC connections send this xunion to servers over QUIC stream 0.</p>
@@ -1184,7 +1193,7 @@ Client QUIC connections send this xunion to servers over QUIC stream 0.</p>
         </tr></table>
 
 ### PeerReply {#PeerReply}
-*Defined in [fuchsia.overnet.protocolpeer_protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/peer_protocol.fidl;l=36)*
+*Defined in [fuchsia.overnet.protocol/peer_protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/peer_protocol.fidl;l=36)*
 
 <p>Reply messages for PeerMessage, where appropriate.
 The ConfigResponse message must have been sent already.</p>
@@ -1206,7 +1215,7 @@ The ConfigResponse message must have been sent already.</p>
         </tr></table>
 
 ### StreamControl {#StreamControl}
-*Defined in [fuchsia.overnet.protocolpeer_protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/peer_protocol.fidl;l=102)*
+*Defined in [fuchsia.overnet.protocol/peer_protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/peer_protocol.fidl;l=102)*
 
 <p>Stream control message: sent instead of usual stream frames if the frame
 type is 1 (StreamControl).
@@ -1248,7 +1257,7 @@ This should be the last message sent on a drain stream.</p>
         </tr></table>
 
 ### StreamRef {#StreamRef}
-*Defined in [fuchsia.overnet.protocolpeer_protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/peer_protocol.fidl;l=127)*
+*Defined in [fuchsia.overnet.protocol/peer_protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/peer_protocol.fidl;l=127)*
 
 <p>A StreamRef identifies a new proxied stream, and details how that stream
 will come to be on the receiving node.</p>
@@ -1282,7 +1291,7 @@ await contact from the peer.</p>
         </tr></table>
 
 ### ZirconHandle {#ZirconHandle}
-*Defined in [fuchsia.overnet.protocolzircon_proxy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/zircon_proxy.fidl;l=19)*
+*Defined in [fuchsia.overnet.protocol/zircon_proxy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/zircon_proxy.fidl;l=19)*
 
 <p>A single handle to be proxied.
 Not all Zircon types are supported.</p>
@@ -1311,7 +1320,7 @@ Not all Zircon types are supported.</p>
 ### ChannelRights {#ChannelRights}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.overnet.protocolzircon_proxy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/zircon_proxy.fidl;l=57)*
+*Defined in [fuchsia.overnet.protocol/zircon_proxy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/zircon_proxy.fidl;l=57)*
 
 <p>Channel rights.
 Overnet treats rights as per-object type, to reduce the space of things that can be communicated
@@ -1332,7 +1341,7 @@ over its wire format. Transfer rights are always assumed present.</p>
 ### ProbeSelector {#ProbeSelector}
 Type: <code>uint64</code>
 
-*Defined in [fuchsia.overnet.protocoldiagnostic.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/diagnostic.fidl;l=154)*
+*Defined in [fuchsia.overnet.protocol/diagnostic.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/diagnostic.fidl;l=154)*
 
 <p>Selector bits for what to probe during Diagnostic/Probe.</p>
 
@@ -1363,7 +1372,7 @@ Type: <code>uint64</code>
 ### SocketRights {#SocketRights}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.overnet.protocolzircon_proxy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/zircon_proxy.fidl;l=65)*
+*Defined in [fuchsia.overnet.protocol/zircon_proxy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/zircon_proxy.fidl;l=65)*
 
 <p>Socket rights.
 Overnet treats rights as per-object type, to reduce the space of things that can be communicated

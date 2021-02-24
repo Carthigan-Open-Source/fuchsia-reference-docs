@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Device {#Device}
-*Defined in [fuchsia.hardware.usb.deviceusb-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.usb.device/usb-device.fidl;l=19)*
+*Defined in [fuchsia.hardware.usb.device/usb-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.usb.device/usb-device.fidl;l=19)*
 
 
 ### GetConfiguration {#fuchsia.hardware.usb.device/Device.GetConfiguration}

@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## ApPolicy {#ApPolicy}
-*Defined in [fuchsia.wlan.ap.policywlan_ap.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.ap/wlan_ap.fidl;l=11)*
+*Defined in [fuchsia.wlan.ap.policy/wlan_ap.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.ap/wlan_ap.fidl;l=11)*
 
 
 ### OpenControlChannels {#fuchsia.wlan.ap.policy/ApPolicy.OpenControlChannels}
@@ -30,7 +30,7 @@
 
 
 ## Requests {#Requests}
-*Defined in [fuchsia.wlan.ap.policywlan_ap.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.ap/wlan_ap.fidl;l=16)*
+*Defined in [fuchsia.wlan.ap.policy/wlan_ap.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.ap/wlan_ap.fidl;l=16)*
 
 
 ### StartAccessPoint {#fuchsia.wlan.ap.policy/Requests.StartAccessPoint}
@@ -82,7 +82,7 @@
         </tr></table>
 
 ## StateUpdates {#StateUpdates}
-*Defined in [fuchsia.wlan.ap.policywlan_ap.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.ap/wlan_ap.fidl;l=22)*
+*Defined in [fuchsia.wlan.ap.policy/wlan_ap.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.ap/wlan_ap.fidl;l=22)*
 
 
 ### OnAccessPointClientUpdate {#fuchsia.wlan.ap.policy/StateUpdates.OnAccessPointClientUpdate}
@@ -135,7 +135,7 @@
 ## **STRUCTS**
 
 ### AccessPointParams {#AccessPointParams}
-*Defined in [fuchsia.wlan.ap.policywlan_ap.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.ap/wlan_ap.fidl;l=33)*
+*Defined in [fuchsia.wlan.ap.policy/wlan_ap.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.ap/wlan_ap.fidl;l=33)*
 
 
 
@@ -165,7 +165,7 @@
 </table>
 
 ### ApClient {#ApClient}
-*Defined in [fuchsia.wlan.ap.policywlan_ap.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.ap/wlan_ap.fidl;l=60)*
+*Defined in [fuchsia.wlan.ap.policy/wlan_ap.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.ap/wlan_ap.fidl;l=60)*
 
 
 
@@ -181,7 +181,7 @@
 </table>
 
 ### Status {#Status}
-*Defined in [fuchsia.wlan.ap.policywlan_ap.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.ap/wlan_ap.fidl;l=27)*
+*Defined in [fuchsia.wlan.ap.policy/wlan_ap.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.ap/wlan_ap.fidl;l=27)*
 
 
 
@@ -210,7 +210,7 @@
 ### ApBand {#ApBand}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.wlan.ap.policywlan_ap.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.ap/wlan_ap.fidl;l=40)*
+*Defined in [fuchsia.wlan.ap.policy/wlan_ap.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.ap/wlan_ap.fidl;l=40)*
 
 
 
@@ -236,7 +236,7 @@ operating mode and environment</p>
 ### ApState {#ApState}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.wlan.ap.policywlan_ap.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.ap/wlan_ap.fidl;l=51)*
+*Defined in [fuchsia.wlan.ap.policy/wlan_ap.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.ap/wlan_ap.fidl;l=51)*
 
 
 

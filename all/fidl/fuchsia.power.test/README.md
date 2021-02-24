@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## BatterySimulator {#BatterySimulator}
-*Defined in [fuchsia.power.testsimulator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.power/simulator.fidl;l=54)*
+*Defined in [fuchsia.power.test/simulator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.power/simulator.fidl;l=54)*
 
 <p>Simulator interface for battery simulation</p>
 
@@ -177,7 +177,7 @@ This should be called after DisconnectRealBattery</p>
 
 
 ## BatterySimulatorController {#BatterySimulatorController}
-*Defined in [fuchsia.power.testsimulator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.power/simulator.fidl;l=11)*
+*Defined in [fuchsia.power.test/simulator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.power/simulator.fidl;l=11)*
 
 <p>Controller interface to allow modification of battery state.</p>
 

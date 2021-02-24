@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## LoggerQuerier {#LoggerQuerier}
-*Defined in [fuchsia.cobalt.testquery.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.cobalt.test/query.test.fidl;l=32)*
+*Defined in [fuchsia.cobalt.test/query.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.cobalt.test/query.test.fidl;l=32)*
 
 <p>LoggerQuerier provides a way to query mock cobalt services to check that
 clients of cobalt are logging events as expected.</p>
@@ -122,7 +122,7 @@ without sleeps or timeouts.</p>
 ## **STRUCTS**
 
 ### LoggerQuerier_WatchLogs_Response {#LoggerQuerier_WatchLogs_Response}
-*Defined in [fuchsia.cobalt.testquery.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.cobalt.test/query.test.fidl;l=59)*
+*Defined in [fuchsia.cobalt.test/query.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.cobalt.test/query.test.fidl;l=59)*
 
 
 
@@ -151,7 +151,7 @@ without sleeps or timeouts.</p>
 ### LogMethod {#LogMethod}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.cobalt.testquery.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.cobalt.test/query.test.fidl;l=13)*
+*Defined in [fuchsia.cobalt.test/query.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.cobalt.test/query.test.fidl;l=13)*
 
 <p>This is currently not exhaustive.</p>
 
@@ -194,7 +194,7 @@ Type: <code>uint32</code>
 ### QueryError {#QueryError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.cobalt.testquery.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.cobalt.test/query.test.fidl;l=24)*
+*Defined in [fuchsia.cobalt.test/query.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.cobalt.test/query.test.fidl;l=24)*
 
 
 
@@ -213,7 +213,7 @@ Type: <code>uint32</code>
 ## **UNIONS**
 
 ### LoggerQuerier_WatchLogs_Result {#LoggerQuerier_WatchLogs_Result}
-*Defined in [fuchsia.cobalt.testquery.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.cobalt.test/query.test.fidl;l=59)*
+*Defined in [fuchsia.cobalt.test/query.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.cobalt.test/query.test.fidl;l=59)*
 
 
 <table>

@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## CommandListener {#CommandListener}
-*Defined in [fuchsia.netemul.guestfuchsia.netemul.guest_interaction.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/virtualization/lib/guest_interaction/fidl/fuchsia.netemul.guest_interaction.fidl;l=30)*
+*Defined in [fuchsia.netemul.guest/fuchsia.netemul.guest_interaction.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/virtualization/lib/guest_interaction/fidl/fuchsia.netemul.guest_interaction.fidl;l=30)*
 
 
 ### OnStarted {#fuchsia.netemul.guest/CommandListener.OnStarted}
@@ -48,7 +48,7 @@ or not the subprocess was successfully started.</p>
         </tr></table>
 
 ## GuestDiscovery {#GuestDiscovery}
-*Defined in [fuchsia.netemul.guestfuchsia.netemul.guest_interaction.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/virtualization/lib/guest_interaction/fidl/fuchsia.netemul.guest_interaction.fidl;l=15)*
+*Defined in [fuchsia.netemul.guest/fuchsia.netemul.guest_interaction.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/virtualization/lib/guest_interaction/fidl/fuchsia.netemul.guest_interaction.fidl;l=15)*
 
 <p>Enables discovery of guest VM's for control in tests.</p>
 
@@ -81,7 +81,7 @@ used instead.</p>
 
 
 ## GuestInteraction {#GuestInteraction}
-*Defined in [fuchsia.netemul.guestfuchsia.netemul.guest_interaction.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/virtualization/lib/guest_interaction/fidl/fuchsia.netemul.guest_interaction.fidl;l=39)*
+*Defined in [fuchsia.netemul.guest/fuchsia.netemul.guest_interaction.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/virtualization/lib/guest_interaction/fidl/fuchsia.netemul.guest_interaction.fidl;l=39)*
 
 
 ### ExecuteCommand {#fuchsia.netemul.guest/GuestInteraction.ExecuteCommand}
@@ -193,7 +193,7 @@ location on the guest under test.</p>
 ## **STRUCTS**
 
 ### EnvironmentVariable {#EnvironmentVariable}
-*Defined in [fuchsia.netemul.guestfuchsia.netemul.guest_interaction.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/virtualization/lib/guest_interaction/fidl/fuchsia.netemul.guest_interaction.fidl;l=25)*
+*Defined in [fuchsia.netemul.guest/fuchsia.netemul.guest_interaction.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/virtualization/lib/guest_interaction/fidl/fuchsia.netemul.guest_interaction.fidl;l=25)*
 
 <p>Represents a key/value pair to be injected into an environment where a command is executed.</p>
 

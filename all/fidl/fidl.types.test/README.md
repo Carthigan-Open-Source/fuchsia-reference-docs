@@ -8,7 +8,7 @@
 ## **STRUCTS**
 
 ### CopyableStruct {#CopyableStruct}
-*Defined in [fidl.types.testtypes.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:zircon/system/ulib/fidl-async-2/test/types.test.fidl;l=8)*
+*Defined in [fidl.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:zircon/system/ulib/fidl-async-2/test/types.test.fidl;l=8)*
 
 
 
@@ -24,7 +24,7 @@
 </table>
 
 ### EmptyStruct {#EmptyStruct}
-*Defined in [fidl.types.testtypes.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:zircon/system/ulib/fidl-async-2/test/types.test.fidl;l=28)*
+*Defined in [fidl.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:zircon/system/ulib/fidl-async-2/test/types.test.fidl;l=28)*
 
 
 
@@ -33,7 +33,7 @@
 </table>
 
 ### MoveOnlyStruct {#MoveOnlyStruct}
-*Defined in [fidl.types.testtypes.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:zircon/system/ulib/fidl-async-2/test/types.test.fidl;l=13)*
+*Defined in [fidl.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:zircon/system/ulib/fidl-async-2/test/types.test.fidl;l=13)*
 
 
 
@@ -49,7 +49,7 @@
 </table>
 
 ### StructWithArrays {#StructWithArrays}
-*Defined in [fidl.types.testtypes.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:zircon/system/ulib/fidl-async-2/test/types.test.fidl;l=21)*
+*Defined in [fidl.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:zircon/system/ulib/fidl-async-2/test/types.test.fidl;l=21)*
 
 
 
@@ -79,7 +79,7 @@
 </table>
 
 ### StructWithSubStruct {#StructWithSubStruct}
-*Defined in [fidl.types.testtypes.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:zircon/system/ulib/fidl-async-2/test/types.test.fidl;l=32)*
+*Defined in [fidl.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:zircon/system/ulib/fidl-async-2/test/types.test.fidl;l=32)*
 
 
 

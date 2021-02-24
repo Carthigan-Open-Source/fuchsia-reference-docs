@@ -8,7 +8,7 @@
 ## **STRUCTS**
 
 ### ReferenceMe {#ReferenceMe}
-*Defined in [someotherlibrarysomeotherlibrary.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/fidl/fidlc/testdata/type_aliases/someotherlibrary.test.fidl;l=3)*
+*Defined in [someotherlibrary/someotherlibrary.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/fidl/fidlc/testdata/type_aliases/someotherlibrary.test.fidl;l=3)*
 
 
 

@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Device {#Device}
-*Defined in [fuchsia.hardware.cpu.ctrlctrl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.cpu.ctrl/ctrl.fidl;l=24)*
+*Defined in [fuchsia.hardware.cpu.ctrl/ctrl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.cpu.ctrl/ctrl.fidl;l=24)*
 
 
 ### GetLogicalCoreId {#fuchsia.hardware.cpu.ctrl/Device.GetLogicalCoreId}
@@ -88,7 +88,7 @@ domain.</p>
 ## **STRUCTS**
 
 ### CpuPerformanceStateInfo {#CpuPerformanceStateInfo}
-*Defined in [fuchsia.hardware.cpu.ctrlctrl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.cpu.ctrl/ctrl.fidl;l=16)*
+*Defined in [fuchsia.hardware.cpu.ctrl/ctrl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.cpu.ctrl/ctrl.fidl;l=16)*
 
 <p>A collection of some basic information for a given performance state.</p>
 
@@ -113,7 +113,7 @@ domain.</p>
 </table>
 
 ### Device_GetPerformanceStateInfo_Response {#Device_GetPerformanceStateInfo_Response}
-*Defined in [fuchsia.hardware.cpu.ctrlctrl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.cpu.ctrl/ctrl.fidl;l=27)*
+*Defined in [fuchsia.hardware.cpu.ctrl/ctrl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.cpu.ctrl/ctrl.fidl;l=27)*
 
 
 
@@ -137,7 +137,7 @@ domain.</p>
 ## **UNIONS**
 
 ### Device_GetPerformanceStateInfo_Result {#Device_GetPerformanceStateInfo_Result}
-*Defined in [fuchsia.hardware.cpu.ctrlctrl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.cpu.ctrl/ctrl.fidl;l=27)*
+*Defined in [fuchsia.hardware.cpu.ctrl/ctrl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.cpu.ctrl/ctrl.fidl;l=27)*
 
 
 <table>

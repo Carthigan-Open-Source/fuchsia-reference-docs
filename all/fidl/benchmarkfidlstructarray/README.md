@@ -8,7 +8,7 @@
 ## **STRUCTS**
 
 ### StructArray256 {#StructArray256}
-*Defined in [benchmarkfidlstructarraybenchmarkfidlstructarray_struct_array.gen.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlstructarray_struct_array.gen.test.fidl;l=15)*
+*Defined in [benchmarkfidlstructarray/benchmarkfidlstructarray_struct_array.gen.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlstructarray_struct_array.gen.test.fidl;l=15)*
 
 
 
@@ -24,7 +24,7 @@
 </table>
 
 ### StructArrayElement {#StructArrayElement}
-*Defined in [benchmarkfidlstructarraybenchmarkfidlstructarray_struct_array.gen.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlstructarray_struct_array.gen.test.fidl;l=9)*
+*Defined in [benchmarkfidlstructarray/benchmarkfidlstructarray_struct_array.gen.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlstructarray_struct_array.gen.test.fidl;l=9)*
 
 
 

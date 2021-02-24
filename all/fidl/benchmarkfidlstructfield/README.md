@@ -8,7 +8,7 @@
 ## **STRUCTS**
 
 ### StructField16 {#StructField16}
-*Defined in [benchmarkfidlstructfieldbenchmarkfidlstructfield_struct_field.gen.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlstructfield_struct_field.gen.test.fidl;l=9)*
+*Defined in [benchmarkfidlstructfield/benchmarkfidlstructfield_struct_field.gen.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlstructfield_struct_field.gen.test.fidl;l=9)*
 
 
 
@@ -129,7 +129,7 @@
 </table>
 
 ### StructField256 {#StructField256}
-*Defined in [benchmarkfidlstructfieldbenchmarkfidlstructfield_struct_field.gen.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlstructfield_struct_field.gen.test.fidl;l=29)*
+*Defined in [benchmarkfidlstructfield/benchmarkfidlstructfield_struct_field.gen.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlstructfield_struct_field.gen.test.fidl;l=29)*
 
 
 

@@ -8,7 +8,7 @@
 ## **STRUCTS**
 
 ### BoolStruct {#BoolStruct}
-*Defined in [fidl.test.codingextra_messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/c/walker_tests/extra_messages.test.fidl;l=206)*
+*Defined in [fidl.test.coding/extra_messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/c/walker_tests/extra_messages.test.fidl;l=206)*
 
 
 
@@ -24,7 +24,7 @@
 </table>
 
 ### Int16BitsStruct {#Int16BitsStruct}
-*Defined in [fidl.test.codingextra_messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/c/walker_tests/extra_messages.test.fidl;l=91)*
+*Defined in [fidl.test.coding/extra_messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/c/walker_tests/extra_messages.test.fidl;l=91)*
 
 
 
@@ -40,7 +40,7 @@
 </table>
 
 ### Int16EnumStruct {#Int16EnumStruct}
-*Defined in [fidl.test.codingextra_messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/c/walker_tests/extra_messages.test.fidl;l=136)*
+*Defined in [fidl.test.coding/extra_messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/c/walker_tests/extra_messages.test.fidl;l=136)*
 
 
 
@@ -56,7 +56,7 @@
 </table>
 
 ### Int32BitsStruct {#Int32BitsStruct}
-*Defined in [fidl.test.codingextra_messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/c/walker_tests/extra_messages.test.fidl;l=101)*
+*Defined in [fidl.test.coding/extra_messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/c/walker_tests/extra_messages.test.fidl;l=101)*
 
 
 
@@ -72,7 +72,7 @@
 </table>
 
 ### Int32EnumStruct {#Int32EnumStruct}
-*Defined in [fidl.test.codingextra_messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/c/walker_tests/extra_messages.test.fidl;l=156)*
+*Defined in [fidl.test.coding/extra_messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/c/walker_tests/extra_messages.test.fidl;l=156)*
 
 
 
@@ -88,7 +88,7 @@
 </table>
 
 ### Int64EnumStruct {#Int64EnumStruct}
-*Defined in [fidl.test.codingextra_messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/c/walker_tests/extra_messages.test.fidl;l=176)*
+*Defined in [fidl.test.coding/extra_messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/c/walker_tests/extra_messages.test.fidl;l=176)*
 
 
 
@@ -104,7 +104,7 @@
 </table>
 
 ### Int8EnumStruct {#Int8EnumStruct}
-*Defined in [fidl.test.codingextra_messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/c/walker_tests/extra_messages.test.fidl;l=116)*
+*Defined in [fidl.test.coding/extra_messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/c/walker_tests/extra_messages.test.fidl;l=116)*
 
 
 
@@ -120,7 +120,7 @@
 </table>
 
 ### IntStruct {#IntStruct}
-*Defined in [fidl.test.codingextra_messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/c/walker_tests/extra_messages.test.fidl;l=12)*
+*Defined in [fidl.test.coding/extra_messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/c/walker_tests/extra_messages.test.fidl;l=12)*
 
 
 
@@ -136,7 +136,7 @@
 </table>
 
 ### LLCPPStyleUnionStruct {#LLCPPStyleUnionStruct}
-*Defined in [fidl.test.codingextra_messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/c/walker_tests/extra_messages.test.fidl;l=81)*
+*Defined in [fidl.test.coding/extra_messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/c/walker_tests/extra_messages.test.fidl;l=81)*
 
 
 
@@ -152,7 +152,7 @@
 </table>
 
 ### OptionalBoolStruct {#OptionalBoolStruct}
-*Defined in [fidl.test.codingextra_messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/c/walker_tests/extra_messages.test.fidl;l=210)*
+*Defined in [fidl.test.coding/extra_messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/c/walker_tests/extra_messages.test.fidl;l=210)*
 
 
 
@@ -168,7 +168,7 @@
 </table>
 
 ### RecursiveOptional {#RecursiveOptional}
-*Defined in [fidl.test.codingextra_messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/c/walker_tests/extra_messages.test.fidl;l=198)*
+*Defined in [fidl.test.coding/extra_messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/c/walker_tests/extra_messages.test.fidl;l=198)*
 
 
 
@@ -184,7 +184,7 @@
 </table>
 
 ### SampleNullableXUnionStruct {#SampleNullableXUnionStruct}
-*Defined in [fidl.test.codingextra_messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/c/walker_tests/extra_messages.test.fidl;l=73)*
+*Defined in [fidl.test.coding/extra_messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/c/walker_tests/extra_messages.test.fidl;l=73)*
 
 
 
@@ -200,7 +200,7 @@
 </table>
 
 ### SampleStrictXUnionStruct {#SampleStrictXUnionStruct}
-*Defined in [fidl.test.codingextra_messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/c/walker_tests/extra_messages.test.fidl;l=65)*
+*Defined in [fidl.test.coding/extra_messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/c/walker_tests/extra_messages.test.fidl;l=65)*
 
 
 
@@ -216,7 +216,7 @@
 </table>
 
 ### SampleXUnionStruct {#SampleXUnionStruct}
-*Defined in [fidl.test.codingextra_messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/c/walker_tests/extra_messages.test.fidl;l=69)*
+*Defined in [fidl.test.coding/extra_messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/c/walker_tests/extra_messages.test.fidl;l=69)*
 
 
 
@@ -232,7 +232,7 @@
 </table>
 
 ### StringStruct {#StringStruct}
-*Defined in [fidl.test.codingextra_messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/c/walker_tests/extra_messages.test.fidl;l=194)*
+*Defined in [fidl.test.coding/extra_messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/c/walker_tests/extra_messages.test.fidl;l=194)*
 
 
 
@@ -248,7 +248,7 @@
 </table>
 
 ### Uint16EnumStruct {#Uint16EnumStruct}
-*Defined in [fidl.test.codingextra_messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/c/walker_tests/extra_messages.test.fidl;l=146)*
+*Defined in [fidl.test.coding/extra_messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/c/walker_tests/extra_messages.test.fidl;l=146)*
 
 
 
@@ -264,7 +264,7 @@
 </table>
 
 ### Uint32EnumStruct {#Uint32EnumStruct}
-*Defined in [fidl.test.codingextra_messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/c/walker_tests/extra_messages.test.fidl;l=166)*
+*Defined in [fidl.test.coding/extra_messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/c/walker_tests/extra_messages.test.fidl;l=166)*
 
 
 
@@ -280,7 +280,7 @@
 </table>
 
 ### Uint32VectorStruct {#Uint32VectorStruct}
-*Defined in [fidl.test.codingextra_messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/c/walker_tests/extra_messages.test.fidl;l=190)*
+*Defined in [fidl.test.coding/extra_messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/c/walker_tests/extra_messages.test.fidl;l=190)*
 
 
 
@@ -296,7 +296,7 @@
 </table>
 
 ### Uint64EnumStruct {#Uint64EnumStruct}
-*Defined in [fidl.test.codingextra_messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/c/walker_tests/extra_messages.test.fidl;l=186)*
+*Defined in [fidl.test.coding/extra_messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/c/walker_tests/extra_messages.test.fidl;l=186)*
 
 
 
@@ -312,7 +312,7 @@
 </table>
 
 ### Uint8EnumStruct {#Uint8EnumStruct}
-*Defined in [fidl.test.codingextra_messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/c/walker_tests/extra_messages.test.fidl;l=126)*
+*Defined in [fidl.test.coding/extra_messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/c/walker_tests/extra_messages.test.fidl;l=126)*
 
 
 
@@ -334,7 +334,7 @@
 ### Int16Enum {#Int16Enum}
 Type: <code>int16</code>
 
-*Defined in [fidl.test.codingextra_messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/c/walker_tests/extra_messages.test.fidl;l=130)*
+*Defined in [fidl.test.coding/extra_messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/c/walker_tests/extra_messages.test.fidl;l=130)*
 
 
 
@@ -356,7 +356,7 @@ Type: <code>int16</code>
 ### Int32Enum {#Int32Enum}
 Type: <code>int32</code>
 
-*Defined in [fidl.test.codingextra_messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/c/walker_tests/extra_messages.test.fidl;l=150)*
+*Defined in [fidl.test.coding/extra_messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/c/walker_tests/extra_messages.test.fidl;l=150)*
 
 
 
@@ -378,7 +378,7 @@ Type: <code>int32</code>
 ### Int64Enum {#Int64Enum}
 Type: <code>int64</code>
 
-*Defined in [fidl.test.codingextra_messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/c/walker_tests/extra_messages.test.fidl;l=170)*
+*Defined in [fidl.test.coding/extra_messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/c/walker_tests/extra_messages.test.fidl;l=170)*
 
 
 
@@ -400,7 +400,7 @@ Type: <code>int64</code>
 ### Int8Enum {#Int8Enum}
 Type: <code>int8</code>
 
-*Defined in [fidl.test.codingextra_messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/c/walker_tests/extra_messages.test.fidl;l=110)*
+*Defined in [fidl.test.coding/extra_messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/c/walker_tests/extra_messages.test.fidl;l=110)*
 
 
 
@@ -422,7 +422,7 @@ Type: <code>int8</code>
 ### Uint16Enum {#Uint16Enum}
 Type: <code>uint16</code>
 
-*Defined in [fidl.test.codingextra_messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/c/walker_tests/extra_messages.test.fidl;l=140)*
+*Defined in [fidl.test.coding/extra_messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/c/walker_tests/extra_messages.test.fidl;l=140)*
 
 
 
@@ -444,7 +444,7 @@ Type: <code>uint16</code>
 ### Uint32Enum {#Uint32Enum}
 Type: <code>uint32</code>
 
-*Defined in [fidl.test.codingextra_messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/c/walker_tests/extra_messages.test.fidl;l=160)*
+*Defined in [fidl.test.coding/extra_messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/c/walker_tests/extra_messages.test.fidl;l=160)*
 
 
 
@@ -466,7 +466,7 @@ Type: <code>uint32</code>
 ### Uint64Enum {#Uint64Enum}
 Type: <code>uint64</code>
 
-*Defined in [fidl.test.codingextra_messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/c/walker_tests/extra_messages.test.fidl;l=180)*
+*Defined in [fidl.test.coding/extra_messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/c/walker_tests/extra_messages.test.fidl;l=180)*
 
 
 
@@ -488,7 +488,7 @@ Type: <code>uint64</code>
 ### Uint8Enum {#Uint8Enum}
 Type: <code>uint8</code>
 
-*Defined in [fidl.test.codingextra_messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/c/walker_tests/extra_messages.test.fidl;l=120)*
+*Defined in [fidl.test.coding/extra_messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/c/walker_tests/extra_messages.test.fidl;l=120)*
 
 
 
@@ -514,7 +514,7 @@ Type: <code>uint8</code>
 ### NewerSimpleTable {#NewerSimpleTable}
 
 
-*Defined in [fidl.test.codingextra_messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/c/walker_tests/extra_messages.test.fidl;l=37)*
+*Defined in [fidl.test.coding/extra_messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/c/walker_tests/extra_messages.test.fidl;l=37)*
 
 
 
@@ -574,7 +574,7 @@ Type: <code>uint8</code>
 ### OlderSimpleTable {#OlderSimpleTable}
 
 
-*Defined in [fidl.test.codingextra_messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/c/walker_tests/extra_messages.test.fidl;l=32)*
+*Defined in [fidl.test.coding/extra_messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/c/walker_tests/extra_messages.test.fidl;l=32)*
 
 
 
@@ -599,7 +599,7 @@ Type: <code>uint8</code>
 ### RecursiveTable {#RecursiveTable}
 
 
-*Defined in [fidl.test.codingextra_messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/c/walker_tests/extra_messages.test.fidl;l=202)*
+*Defined in [fidl.test.coding/extra_messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/c/walker_tests/extra_messages.test.fidl;l=202)*
 
 
 
@@ -617,7 +617,7 @@ Type: <code>uint8</code>
 ### ResourceSimpleTable {#ResourceSimpleTable}
 
 
-*Defined in [fidl.test.codingextra_messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/c/walker_tests/extra_messages.test.fidl;l=24)*
+*Defined in [fidl.test.coding/extra_messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/c/walker_tests/extra_messages.test.fidl;l=24)*
 
 
 
@@ -663,7 +663,7 @@ Type: <code>uint8</code>
 ### SimpleTable {#SimpleTable}
 
 
-*Defined in [fidl.test.codingextra_messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/c/walker_tests/extra_messages.test.fidl;l=16)*
+*Defined in [fidl.test.coding/extra_messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/c/walker_tests/extra_messages.test.fidl;l=16)*
 
 
 
@@ -711,7 +711,7 @@ Type: <code>uint8</code>
 ## **UNIONS**
 
 ### LLCPPStyleUnion {#LLCPPStyleUnion}
-*Defined in [fidl.test.codingextra_messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/c/walker_tests/extra_messages.test.fidl;l=77)*
+*Defined in [fidl.test.coding/extra_messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/c/walker_tests/extra_messages.test.fidl;l=77)*
 
 
 <table>
@@ -724,7 +724,7 @@ Type: <code>uint8</code>
         </tr></table>
 
 ### SampleStrictXUnion {#SampleStrictXUnion}
-*Defined in [fidl.test.codingextra_messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/c/walker_tests/extra_messages.test.fidl;l=59)*
+*Defined in [fidl.test.coding/extra_messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/c/walker_tests/extra_messages.test.fidl;l=59)*
 
 
 <table>
@@ -749,7 +749,7 @@ Type: <code>uint8</code>
         </tr></table>
 
 ### SampleUnion {#SampleUnion}
-*Defined in [fidl.test.codingextra_messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/c/walker_tests/extra_messages.test.fidl;l=47)*
+*Defined in [fidl.test.coding/extra_messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/c/walker_tests/extra_messages.test.fidl;l=47)*
 
 
 <table>
@@ -774,7 +774,7 @@ Type: <code>uint8</code>
         </tr></table>
 
 ### SampleXUnion {#SampleXUnion}
-*Defined in [fidl.test.codingextra_messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/c/walker_tests/extra_messages.test.fidl;l=53)*
+*Defined in [fidl.test.coding/extra_messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/c/walker_tests/extra_messages.test.fidl;l=53)*
 
 
 <table>
@@ -805,7 +805,7 @@ Type: <code>uint8</code>
 ### Int16Bits {#Int16Bits}
 Type: <code>uint16</code>
 
-*Defined in [fidl.test.codingextra_messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/c/walker_tests/extra_messages.test.fidl;l=85)*
+*Defined in [fidl.test.coding/extra_messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/c/walker_tests/extra_messages.test.fidl;l=85)*
 
 
 
@@ -827,7 +827,7 @@ Type: <code>uint16</code>
 ### Int32Bits {#Int32Bits}
 Type: <code>uint32</code>
 
-*Defined in [fidl.test.codingextra_messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/c/walker_tests/extra_messages.test.fidl;l=95)*
+*Defined in [fidl.test.coding/extra_messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/c/walker_tests/extra_messages.test.fidl;l=95)*
 
 
 

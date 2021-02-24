@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## StdioPuppet {#StdioPuppet}
-*Defined in [test.log.stdiostdio.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/diagnostics/archivist/tests/logs-basic-integration/fidl/stdio.test.fidl;l=11)*
+*Defined in [test.log.stdio/stdio.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/diagnostics/archivist/tests/logs-basic-integration/fidl/stdio.test.fidl;l=11)*
 
 <p><code>StdioPuppet</code> is a test interface through which a test controller commands
 a puppet to write logs to stdio. This allows the controller to verify stdio

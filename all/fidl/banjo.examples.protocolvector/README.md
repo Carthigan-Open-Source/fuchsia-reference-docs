@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Vector {#Vector}
-*Defined in [banjo.examples.protocolvectorprotocolvector.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/protocolvector.test.fidl;l=12)*
+*Defined in [banjo.examples.protocolvector/protocolvector.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/protocolvector.test.fidl;l=12)*
 
 
 ### Bool {#banjo.examples.protocolvector/Vector.Bool}
@@ -298,7 +298,7 @@
         </tr></table>
 
 ## Vector2 {#Vector2}
-*Defined in [banjo.examples.protocolvectorprotocolvector.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/protocolvector.test.fidl;l=30)*
+*Defined in [banjo.examples.protocolvector/protocolvector.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/protocolvector.test.fidl;l=30)*
 
 
 ### Bool {#banjo.examples.protocolvector/Vector2.Bool}
@@ -590,7 +590,7 @@
         </tr></table>
 
 ## VectorOfVectors {#VectorOfVectors}
-*Defined in [banjo.examples.protocolvectorprotocolvector.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/protocolvector.test.fidl;l=46)*
+*Defined in [banjo.examples.protocolvector/protocolvector.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/protocolvector.test.fidl;l=46)*
 
 
 ### Bool {#banjo.examples.protocolvector/VectorOfVectors.Bool}

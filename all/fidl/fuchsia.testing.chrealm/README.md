@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## TestService {#TestService}
-*Defined in [fuchsia.testing.chrealmtest_service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/sys/tools/chrealm/integration_tests/fidl/fuchsia.testing.chrealm/test_service.fidl;l=9)*
+*Defined in [fuchsia.testing.chrealm/test_service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/sys/tools/chrealm/integration_tests/fidl/fuchsia.testing.chrealm/test_service.fidl;l=9)*
 
 
 ### GetMessage {#fuchsia.testing.chrealm/TestService.GetMessage}

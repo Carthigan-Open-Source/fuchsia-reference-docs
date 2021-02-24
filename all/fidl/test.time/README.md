@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## TimeSourceControl {#TimeSourceControl}
-*Defined in [test.timetest.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/sys/time/timekeeper_integration/fidl/test.fidl;l=14)*
+*Defined in [test.time/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/sys/time/timekeeper_integration/fidl/test.fidl;l=14)*
 
 <p>A control protocol implemented by a test component. During an integration test, Timekeeper
 launches and establishes a time source channel to the dev time source. This protocol allows

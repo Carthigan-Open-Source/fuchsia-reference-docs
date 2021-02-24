@@ -15,7 +15,7 @@ other parts of the system.</p>
 ## **PROTOCOLS**
 
 ## Account {#Account}
-*Defined in [fuchsia.identity.accountauth_target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/auth_target.fidl;l=70)*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/auth_target.fidl;l=70)*
 
 <p>A protocol that exposes information about the personae and recovery account
 for a Fuchsia account and provides methods to manipulate these. It also
@@ -403,7 +403,7 @@ provisioned on the current device using TokenManager.</p>
         </tr></table>
 
 ## AccountListener {#AccountListener}
-*Defined in [fuchsia.identity.accountaccount_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/account_manager.fidl;l=180)*
+*Defined in [fuchsia.identity.account/account_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/account_manager.fidl;l=180)*
 
 <p>A protocol to receive events when the set of accounts on a device or the
 authentication states of these accounts change.</p>
@@ -507,7 +507,7 @@ empty.</p>
     </table>
 
 ## AccountManager {#AccountManager}
-*Defined in [fuchsia.identity.accountaccount_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/account_manager.fidl;l=17)*
+*Defined in [fuchsia.identity.account/account_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/account_manager.fidl;l=17)*
 
 <p>AccountManager manages the overall state of Fuchsia accounts and personae on
 a Fuchsia device, installation of the AuthProviders that are used to obtain
@@ -797,7 +797,7 @@ of the credentials may have been deleted.</p>
         </tr></table>
 
 ## AuthListener {#AuthListener}
-*Defined in [fuchsia.identity.accountauth_target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/auth_target.fidl;l=21)*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/auth_target.fidl;l=21)*
 
 <p>A protocol to receive events when the authentication state of an account
 changes.</p>
@@ -849,7 +849,7 @@ changes.</p>
     </table>
 
 ## AuthTarget {#AuthTarget}
-*Defined in [fuchsia.identity.accountauth_target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/auth_target.fidl;l=36)*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/auth_target.fidl;l=36)*
 
 <p>A protocol that is extended by other protocols defining an entity
 (referred to as the &quot;target&quot;) with an authentication state, such as a
@@ -932,7 +932,7 @@ callback</p>
         </tr></table>
 
 ## Persona {#Persona}
-*Defined in [fuchsia.identity.accountauth_target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/auth_target.fidl;l=179)*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/auth_target.fidl;l=179)*
 
 <p>A protocol that exposes basic information about a Fuchsia persona and access
 to the authentication tokens that are visible through it.</p>
@@ -1114,7 +1114,7 @@ callback</p>
 ## **STRUCTS**
 
 ### AccountAuthState {#AccountAuthState}
-*Defined in [fuchsia.identity.accountaccount_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/account_manager.fidl;l=128)*
+*Defined in [fuchsia.identity.account/account_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/account_manager.fidl;l=128)*
 
 <p>An <code>AuthState</code> along with the account that it applies to.</p>
 
@@ -1140,7 +1140,7 @@ callback</p>
 </table>
 
 ### AccountListenerOptions {#AccountListenerOptions}
-*Defined in [fuchsia.identity.accountaccount_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/account_manager.fidl;l=149)*
+*Defined in [fuchsia.identity.account/account_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/account_manager.fidl;l=149)*
 
 <p>The configuration for an AccountListener, defining the set of events that it
 will receive.</p>
@@ -1199,7 +1199,7 @@ sent. May only be populated if a scenario is provided.</p>
 </table>
 
 ### AccountManager_GetAccountAuthStates_Response {#AccountManager_GetAccountAuthStates_Response}
-*Defined in [fuchsia.identity.accountaccount_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/account_manager.fidl;l=30)*
+*Defined in [fuchsia.identity.account/account_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/account_manager.fidl;l=30)*
 
 
 
@@ -1215,7 +1215,7 @@ sent. May only be populated if a scenario is provided.</p>
 </table>
 
 ### AccountManager_GetAccount_Response {#AccountManager_GetAccount_Response}
-*Defined in [fuchsia.identity.accountaccount_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/account_manager.fidl;l=46)*
+*Defined in [fuchsia.identity.account/account_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/account_manager.fidl;l=46)*
 
 
 
@@ -1224,7 +1224,7 @@ sent. May only be populated if a scenario is provided.</p>
 </table>
 
 ### AccountManager_GetAuthenticationMechanisms_Response {#AccountManager_GetAuthenticationMechanisms_Response}
-*Defined in [fuchsia.identity.accountaccount_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/account_manager.fidl;l=123)*
+*Defined in [fuchsia.identity.account/account_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/account_manager.fidl;l=123)*
 
 
 
@@ -1240,7 +1240,7 @@ sent. May only be populated if a scenario is provided.</p>
 </table>
 
 ### AccountManager_ProvisionFromAuthProvider_Response {#AccountManager_ProvisionFromAuthProvider_Response}
-*Defined in [fuchsia.identity.accountaccount_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/account_manager.fidl;l=102)*
+*Defined in [fuchsia.identity.account/account_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/account_manager.fidl;l=102)*
 
 
 
@@ -1256,7 +1256,7 @@ sent. May only be populated if a scenario is provided.</p>
 </table>
 
 ### AccountManager_ProvisionNewAccount_Response {#AccountManager_ProvisionNewAccount_Response}
-*Defined in [fuchsia.identity.accountaccount_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/account_manager.fidl;l=119)*
+*Defined in [fuchsia.identity.account/account_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/account_manager.fidl;l=119)*
 
 
 
@@ -1272,7 +1272,7 @@ sent. May only be populated if a scenario is provided.</p>
 </table>
 
 ### AccountManager_RegisterAccountListener_Response {#AccountManager_RegisterAccountListener_Response}
-*Defined in [fuchsia.identity.accountaccount_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/account_manager.fidl;l=61)*
+*Defined in [fuchsia.identity.account/account_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/account_manager.fidl;l=61)*
 
 
 
@@ -1281,7 +1281,7 @@ sent. May only be populated if a scenario is provided.</p>
 </table>
 
 ### AccountManager_RemoveAccount_Response {#AccountManager_RemoveAccount_Response}
-*Defined in [fuchsia.identity.accountaccount_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/account_manager.fidl;l=74)*
+*Defined in [fuchsia.identity.account/account_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/account_manager.fidl;l=74)*
 
 
 
@@ -1290,7 +1290,7 @@ sent. May only be populated if a scenario is provided.</p>
 </table>
 
 ### Account_CreateAuthMechanismEnrollment_Response {#Account_CreateAuthMechanismEnrollment_Response}
-*Defined in [fuchsia.identity.accountauth_target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/auth_target.fidl;l=138)*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/auth_target.fidl;l=138)*
 
 
 
@@ -1306,7 +1306,7 @@ sent. May only be populated if a scenario is provided.</p>
 </table>
 
 ### Account_GetAuthMechanismEnrollments_Response {#Account_GetAuthMechanismEnrollments_Response}
-*Defined in [fuchsia.identity.accountauth_target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/auth_target.fidl;l=125)*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/auth_target.fidl;l=125)*
 
 
 
@@ -1322,7 +1322,7 @@ sent. May only be populated if a scenario is provided.</p>
 </table>
 
 ### Account_GetDataDirectory_Response {#Account_GetDataDirectory_Response}
-*Defined in [fuchsia.identity.accountauth_target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/auth_target.fidl;l=169)*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/auth_target.fidl;l=169)*
 
 
 
@@ -1331,7 +1331,7 @@ sent. May only be populated if a scenario is provided.</p>
 </table>
 
 ### Account_GetDefaultPersona_Response {#Account_GetDefaultPersona_Response}
-*Defined in [fuchsia.identity.accountauth_target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/auth_target.fidl;l=95)*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/auth_target.fidl;l=95)*
 
 
 
@@ -1347,7 +1347,7 @@ sent. May only be populated if a scenario is provided.</p>
 </table>
 
 ### Account_GetPersona_Response {#Account_GetPersona_Response}
-*Defined in [fuchsia.identity.accountauth_target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/auth_target.fidl;l=102)*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/auth_target.fidl;l=102)*
 
 
 
@@ -1356,7 +1356,7 @@ sent. May only be populated if a scenario is provided.</p>
 </table>
 
 ### Account_GetRecoveryAccount_Response {#Account_GetRecoveryAccount_Response}
-*Defined in [fuchsia.identity.accountauth_target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/auth_target.fidl;l=112)*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/auth_target.fidl;l=112)*
 
 
 
@@ -1372,7 +1372,7 @@ sent. May only be populated if a scenario is provided.</p>
 </table>
 
 ### Account_Lock_Response {#Account_Lock_Response}
-*Defined in [fuchsia.identity.accountauth_target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/auth_target.fidl;l=155)*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/auth_target.fidl;l=155)*
 
 
 
@@ -1381,7 +1381,7 @@ sent. May only be populated if a scenario is provided.</p>
 </table>
 
 ### Account_RemoveAuthMechanismEnrollment_Response {#Account_RemoveAuthMechanismEnrollment_Response}
-*Defined in [fuchsia.identity.accountauth_target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/auth_target.fidl;l=145)*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/auth_target.fidl;l=145)*
 
 
 
@@ -1390,7 +1390,7 @@ sent. May only be populated if a scenario is provided.</p>
 </table>
 
 ### Account_SetRecoveryAccount_Response {#Account_SetRecoveryAccount_Response}
-*Defined in [fuchsia.identity.accountauth_target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/auth_target.fidl;l=121)*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/auth_target.fidl;l=121)*
 
 
 
@@ -1399,7 +1399,7 @@ sent. May only be populated if a scenario is provided.</p>
 </table>
 
 ### AuthChangeGranularity {#AuthChangeGranularity}
-*Defined in [fuchsia.identity.accountauth_state.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/auth_state.fidl;l=120)*
+*Defined in [fuchsia.identity.account/auth_state.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/auth_state.fidl;l=120)*
 
 <p>An expression of the types of changes to an auth state that should be
 reported over listener interfaces. By default no changes will be reported.</p>
@@ -1437,7 +1437,7 @@ be reported.</p>
 </table>
 
 ### AuthMechanismEnrollmentMetadata {#AuthMechanismEnrollmentMetadata}
-*Defined in [fuchsia.identity.accountcommon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/common.fidl;l=137)*
+*Defined in [fuchsia.identity.account/common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/common.fidl;l=137)*
 
 <p>Metadata about an enrollment, such as a human readable name.</p>
 
@@ -1464,7 +1464,7 @@ fingerprint authenticator.</p>
 </table>
 
 ### AuthMechanismProperties {#AuthMechanismProperties}
-*Defined in [fuchsia.identity.accountcommon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/common.fidl;l=122)*
+*Defined in [fuchsia.identity.account/common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/common.fidl;l=122)*
 
 <p>Properties describing the authentication mechanism.</p>
 
@@ -1490,7 +1490,7 @@ fingerprint authenticator.</p>
 </table>
 
 ### AuthState {#AuthState}
-*Defined in [fuchsia.identity.accountauth_state.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/auth_state.fidl;l=98)*
+*Defined in [fuchsia.identity.account/auth_state.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/auth_state.fidl;l=98)*
 
 <p>An assessment of the current presence and engagement of an account owner,
 under the provided scenario, including the system's confidence in that
@@ -1536,7 +1536,7 @@ engaged.</p>
 </table>
 
 ### AuthTarget_GetAuthState_Response {#AuthTarget_GetAuthState_Response}
-*Defined in [fuchsia.identity.accountauth_target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/auth_target.fidl;l=42)*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/auth_target.fidl;l=42)*
 
 
 
@@ -1552,7 +1552,7 @@ engaged.</p>
 </table>
 
 ### AuthTarget_RegisterAuthListener_Response {#AuthTarget_RegisterAuthListener_Response}
-*Defined in [fuchsia.identity.accountauth_target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/auth_target.fidl;l=58)*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/auth_target.fidl;l=58)*
 
 
 
@@ -1561,7 +1561,7 @@ engaged.</p>
 </table>
 
 ### InitialAccountState {#InitialAccountState}
-*Defined in [fuchsia.identity.accountaccount_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/account_manager.fidl;l=137)*
+*Defined in [fuchsia.identity.account/account_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/account_manager.fidl;l=137)*
 
 <p>The initial state of an account, reported through an <code>AccountListener</code>.</p>
 
@@ -1589,7 +1589,7 @@ created.</p>
 </table>
 
 ### Persona_GetKeyManager_Response {#Persona_GetKeyManager_Response}
-*Defined in [fuchsia.identity.accountauth_target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/auth_target.fidl;l=219)*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/auth_target.fidl;l=219)*
 
 
 
@@ -1598,7 +1598,7 @@ created.</p>
 </table>
 
 ### Persona_GetTokenManager_Response {#Persona_GetTokenManager_Response}
-*Defined in [fuchsia.identity.accountauth_target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/auth_target.fidl;l=200)*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/auth_target.fidl;l=200)*
 
 
 
@@ -1607,7 +1607,7 @@ created.</p>
 </table>
 
 ### Scenario {#Scenario}
-*Defined in [fuchsia.identity.accountauth_state.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/auth_state.fidl;l=64)*
+*Defined in [fuchsia.identity.account/auth_state.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/auth_state.fidl;l=64)*
 
 <p>Defines the context to consider when creating authentication states.</p>
 
@@ -1642,7 +1642,7 @@ authentication states.</p>
 ### AuthStateSummary {#AuthStateSummary}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.identity.accountauth_state.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/auth_state.fidl;l=76)*
+*Defined in [fuchsia.identity.account/auth_state.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/auth_state.fidl;l=76)*
 
 <p>A high level assessment of whether the account owner is present and engaged.</p>
 
@@ -1676,7 +1676,7 @@ be said to be actively using it.</p>
 ### Engagement {#Engagement}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.identity.accountauth_state.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/auth_state.fidl;l=24)*
+*Defined in [fuchsia.identity.account/auth_state.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/auth_state.fidl;l=24)*
 
 <p>An assessment of whether the account owner is engaged.</p>
 
@@ -1708,7 +1708,7 @@ current engagement of the account owner.</p>
 ### Error {#Error}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.identity.accountcommon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/common.fidl;l=65)*
+*Defined in [fuchsia.identity.account/common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/common.fidl;l=65)*
 
 <p>Specifies the reason that a fuchsia.identity.account method failed.</p>
 
@@ -1782,7 +1782,7 @@ attempt. User consent or input is required before any retry.</p>
 ### Lifetime {#Lifetime}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.identity.accountcommon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/common.fidl;l=36)*
+*Defined in [fuchsia.identity.account/common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/common.fidl;l=36)*
 
 <p>Provides an upper bound to how long a Fuchsia account can live on the
 current device.</p>
@@ -1805,7 +1805,7 @@ was created in.</p>
 ### Presence {#Presence}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.identity.accountauth_state.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/auth_state.fidl;l=8)*
+*Defined in [fuchsia.identity.account/auth_state.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/auth_state.fidl;l=8)*
 
 <p>An assessment of whether the account owner is present.</p>
 
@@ -1837,7 +1837,7 @@ current presence of the account owner.</p>
 ### ThreatScenario {#ThreatScenario}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.identity.accountauth_state.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/auth_state.fidl;l=40)*
+*Defined in [fuchsia.identity.account/auth_state.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/auth_state.fidl;l=40)*
 
 <p>A type of attacker to consider when creating authentication states.</p>
 
@@ -1877,7 +1877,7 @@ government agencies.</p>
 ## **UNIONS**
 
 ### AccountManager_GetAccountAuthStates_Result {#AccountManager_GetAccountAuthStates_Result}
-*Defined in [fuchsia.identity.accountaccount_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/account_manager.fidl;l=30)*
+*Defined in [fuchsia.identity.account/account_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/account_manager.fidl;l=30)*
 
 
 <table>
@@ -1896,7 +1896,7 @@ government agencies.</p>
         </tr></table>
 
 ### AccountManager_GetAccount_Result {#AccountManager_GetAccount_Result}
-*Defined in [fuchsia.identity.accountaccount_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/account_manager.fidl;l=46)*
+*Defined in [fuchsia.identity.account/account_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/account_manager.fidl;l=46)*
 
 
 <table>
@@ -1915,7 +1915,7 @@ government agencies.</p>
         </tr></table>
 
 ### AccountManager_GetAuthenticationMechanisms_Result {#AccountManager_GetAuthenticationMechanisms_Result}
-*Defined in [fuchsia.identity.accountaccount_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/account_manager.fidl;l=123)*
+*Defined in [fuchsia.identity.account/account_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/account_manager.fidl;l=123)*
 
 
 <table>
@@ -1934,7 +1934,7 @@ government agencies.</p>
         </tr></table>
 
 ### AccountManager_ProvisionFromAuthProvider_Result {#AccountManager_ProvisionFromAuthProvider_Result}
-*Defined in [fuchsia.identity.accountaccount_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/account_manager.fidl;l=102)*
+*Defined in [fuchsia.identity.account/account_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/account_manager.fidl;l=102)*
 
 
 <table>
@@ -1953,7 +1953,7 @@ government agencies.</p>
         </tr></table>
 
 ### AccountManager_ProvisionNewAccount_Result {#AccountManager_ProvisionNewAccount_Result}
-*Defined in [fuchsia.identity.accountaccount_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/account_manager.fidl;l=119)*
+*Defined in [fuchsia.identity.account/account_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/account_manager.fidl;l=119)*
 
 
 <table>
@@ -1972,7 +1972,7 @@ government agencies.</p>
         </tr></table>
 
 ### AccountManager_RegisterAccountListener_Result {#AccountManager_RegisterAccountListener_Result}
-*Defined in [fuchsia.identity.accountaccount_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/account_manager.fidl;l=61)*
+*Defined in [fuchsia.identity.account/account_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/account_manager.fidl;l=61)*
 
 
 <table>
@@ -1991,7 +1991,7 @@ government agencies.</p>
         </tr></table>
 
 ### AccountManager_RemoveAccount_Result {#AccountManager_RemoveAccount_Result}
-*Defined in [fuchsia.identity.accountaccount_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/account_manager.fidl;l=74)*
+*Defined in [fuchsia.identity.account/account_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/account_manager.fidl;l=74)*
 
 
 <table>
@@ -2010,7 +2010,7 @@ government agencies.</p>
         </tr></table>
 
 ### Account_CreateAuthMechanismEnrollment_Result {#Account_CreateAuthMechanismEnrollment_Result}
-*Defined in [fuchsia.identity.accountauth_target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/auth_target.fidl;l=138)*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/auth_target.fidl;l=138)*
 
 
 <table>
@@ -2029,7 +2029,7 @@ government agencies.</p>
         </tr></table>
 
 ### Account_GetAuthMechanismEnrollments_Result {#Account_GetAuthMechanismEnrollments_Result}
-*Defined in [fuchsia.identity.accountauth_target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/auth_target.fidl;l=125)*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/auth_target.fidl;l=125)*
 
 
 <table>
@@ -2048,7 +2048,7 @@ government agencies.</p>
         </tr></table>
 
 ### Account_GetDataDirectory_Result {#Account_GetDataDirectory_Result}
-*Defined in [fuchsia.identity.accountauth_target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/auth_target.fidl;l=169)*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/auth_target.fidl;l=169)*
 
 
 <table>
@@ -2067,7 +2067,7 @@ government agencies.</p>
         </tr></table>
 
 ### Account_GetDefaultPersona_Result {#Account_GetDefaultPersona_Result}
-*Defined in [fuchsia.identity.accountauth_target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/auth_target.fidl;l=95)*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/auth_target.fidl;l=95)*
 
 
 <table>
@@ -2086,7 +2086,7 @@ government agencies.</p>
         </tr></table>
 
 ### Account_GetPersona_Result {#Account_GetPersona_Result}
-*Defined in [fuchsia.identity.accountauth_target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/auth_target.fidl;l=102)*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/auth_target.fidl;l=102)*
 
 
 <table>
@@ -2105,7 +2105,7 @@ government agencies.</p>
         </tr></table>
 
 ### Account_GetRecoveryAccount_Result {#Account_GetRecoveryAccount_Result}
-*Defined in [fuchsia.identity.accountauth_target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/auth_target.fidl;l=112)*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/auth_target.fidl;l=112)*
 
 
 <table>
@@ -2124,7 +2124,7 @@ government agencies.</p>
         </tr></table>
 
 ### Account_Lock_Result {#Account_Lock_Result}
-*Defined in [fuchsia.identity.accountauth_target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/auth_target.fidl;l=155)*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/auth_target.fidl;l=155)*
 
 
 <table>
@@ -2143,7 +2143,7 @@ government agencies.</p>
         </tr></table>
 
 ### Account_RemoveAuthMechanismEnrollment_Result {#Account_RemoveAuthMechanismEnrollment_Result}
-*Defined in [fuchsia.identity.accountauth_target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/auth_target.fidl;l=145)*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/auth_target.fidl;l=145)*
 
 
 <table>
@@ -2162,7 +2162,7 @@ government agencies.</p>
         </tr></table>
 
 ### Account_SetRecoveryAccount_Result {#Account_SetRecoveryAccount_Result}
-*Defined in [fuchsia.identity.accountauth_target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/auth_target.fidl;l=121)*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/auth_target.fidl;l=121)*
 
 
 <table>
@@ -2181,7 +2181,7 @@ government agencies.</p>
         </tr></table>
 
 ### AuthTarget_GetAuthState_Result {#AuthTarget_GetAuthState_Result}
-*Defined in [fuchsia.identity.accountauth_target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/auth_target.fidl;l=42)*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/auth_target.fidl;l=42)*
 
 
 <table>
@@ -2200,7 +2200,7 @@ government agencies.</p>
         </tr></table>
 
 ### AuthTarget_RegisterAuthListener_Result {#AuthTarget_RegisterAuthListener_Result}
-*Defined in [fuchsia.identity.accountauth_target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/auth_target.fidl;l=58)*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/auth_target.fidl;l=58)*
 
 
 <table>
@@ -2219,7 +2219,7 @@ government agencies.</p>
         </tr></table>
 
 ### Persona_GetKeyManager_Result {#Persona_GetKeyManager_Result}
-*Defined in [fuchsia.identity.accountauth_target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/auth_target.fidl;l=219)*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/auth_target.fidl;l=219)*
 
 
 <table>
@@ -2238,7 +2238,7 @@ government agencies.</p>
         </tr></table>
 
 ### Persona_GetTokenManager_Result {#Persona_GetTokenManager_Result}
-*Defined in [fuchsia.identity.accountauth_target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/auth_target.fidl;l=200)*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.account/auth_target.fidl;l=200)*
 
 
 <table>

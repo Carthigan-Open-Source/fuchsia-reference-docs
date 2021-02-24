@@ -12,7 +12,7 @@
 ### MessageIds {#MessageIds}
 Type: <code>uint64</code>
 
-*Defined in [fuchsia.intl.l10nstrings.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/ui/a11y/lib/screen_reader/i18n/strings.fidl;l=5)*
+*Defined in [fuchsia.intl.l10n/strings.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/ui/a11y/lib/screen_reader/i18n/strings.fidl;l=5)*
 
 
 

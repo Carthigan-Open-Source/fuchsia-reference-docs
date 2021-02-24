@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Test1 {#Test1}
-*Defined in [bindingstesttest.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/component/test.test.fidl;l=9)*
+*Defined in [bindingstest/test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/component/test.test.fidl;l=9)*
 
 
 ### Echo {#bindingstest/Test1.Echo}

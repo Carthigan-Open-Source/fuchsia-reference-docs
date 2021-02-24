@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## TransitionMethods {#TransitionMethods}
-*Defined in [llcpptest.transitional.testtransitional.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/transitional.test.fidl;l=9)*
+*Defined in [llcpptest.transitional.test/transitional.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/transitional.test.fidl;l=9)*
 
 <p>Protocol with a non-transitional method and transitional method.
 Only the non-transitional method should need to be implemented.</p>

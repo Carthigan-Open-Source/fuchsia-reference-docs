@@ -12,7 +12,7 @@
 ### Errno {#Errno}
 Type: <code>int32</code>
 
-*Defined in [fuchsia.posixerror.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.posix/error.fidl;l=10)*
+*Defined in [fuchsia.posix/error.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.posix/error.fidl;l=10)*
 
 <p>POSIX style errnos.</p>
 <p>See https://pubs.opengroup.org/onlinepubs/9699919799/basedefs/errno.h.html for more information.</p>

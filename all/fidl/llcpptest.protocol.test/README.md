@@ -6,11 +6,11 @@
 ## **PROTOCOLS**
 
 ## Empty {#Empty}
-*Defined in [llcpptest.protocol.testprotocol.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/protocol.test.fidl;l=51)*
+*Defined in [llcpptest.protocol.test/protocol.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/protocol.test.fidl;l=51)*
 
 
 ## ErrorMethods {#ErrorMethods}
-*Defined in [llcpptest.protocol.testprotocol.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/protocol.test.fidl;l=34)*
+*Defined in [llcpptest.protocol.test/protocol.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/protocol.test.fidl;l=34)*
 
 <p>Protocol for testing methods with error types.
 In the implementation, each method is hardcoded to return either the
@@ -66,7 +66,7 @@ e.g. ReturnPrimitiveError will always return the error case.</p>
         </tr></table>
 
 ## Frobinator {#Frobinator}
-*Defined in [llcpptest.protocol.testprotocol.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/protocol.test.fidl;l=39)*
+*Defined in [llcpptest.protocol.test/protocol.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/protocol.test.fidl;l=39)*
 
 
 ### Frob {#llcpptest.protocol.test/Frobinator.Frob}
@@ -124,7 +124,7 @@ e.g. ReturnPrimitiveError will always return the error case.</p>
         </tr></table>
 
 ## HandleProvider {#HandleProvider}
-*Defined in [llcpptest.protocol.testprotocol.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/protocol.test.fidl;l=45)*
+*Defined in [llcpptest.protocol.test/protocol.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/protocol.test.fidl;l=45)*
 
 
 ### GetHandle {#llcpptest.protocol.test/HandleProvider.GetHandle}
@@ -194,7 +194,7 @@ e.g. ReturnPrimitiveError will always return the error case.</p>
 ## **STRUCTS**
 
 ### ErrorMethods_ManyArgsCustomError_Response {#ErrorMethods_ManyArgsCustomError_Response}
-*Defined in [llcpptest.protocol.testprotocol.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/protocol.test.fidl;l=36)*
+*Defined in [llcpptest.protocol.test/protocol.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/protocol.test.fidl;l=36)*
 
 
 
@@ -224,7 +224,7 @@ e.g. ReturnPrimitiveError will always return the error case.</p>
 </table>
 
 ### ErrorMethods_NoArgsPrimitiveError_Response {#ErrorMethods_NoArgsPrimitiveError_Response}
-*Defined in [llcpptest.protocol.testprotocol.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/protocol.test.fidl;l=35)*
+*Defined in [llcpptest.protocol.test/protocol.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/protocol.test.fidl;l=35)*
 
 
 
@@ -233,7 +233,7 @@ e.g. ReturnPrimitiveError will always return the error case.</p>
 </table>
 
 ### HandleStruct {#HandleStruct}
-*Defined in [llcpptest.protocol.testprotocol.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/protocol.test.fidl;l=14)*
+*Defined in [llcpptest.protocol.test/protocol.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/protocol.test.fidl;l=14)*
 
 
 
@@ -249,7 +249,7 @@ e.g. ReturnPrimitiveError will always return the error case.</p>
 </table>
 
 ### HandleUnionStruct {#HandleUnionStruct}
-*Defined in [llcpptest.protocol.testprotocol.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/protocol.test.fidl;l=26)*
+*Defined in [llcpptest.protocol.test/protocol.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/protocol.test.fidl;l=26)*
 
 
 
@@ -265,7 +265,7 @@ e.g. ReturnPrimitiveError will always return the error case.</p>
 </table>
 
 ### VectorStruct {#VectorStruct}
-*Defined in [llcpptest.protocol.testprotocol.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/protocol.test.fidl;l=18)*
+*Defined in [llcpptest.protocol.test/protocol.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/protocol.test.fidl;l=18)*
 
 
 
@@ -287,7 +287,7 @@ e.g. ReturnPrimitiveError will always return the error case.</p>
 ### MyError {#MyError}
 Type: <code>int32</code>
 
-*Defined in [llcpptest.protocol.testprotocol.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/protocol.test.fidl;l=9)*
+*Defined in [llcpptest.protocol.test/protocol.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/protocol.test.fidl;l=9)*
 
 
 
@@ -309,7 +309,7 @@ Type: <code>int32</code>
 ## **UNIONS**
 
 ### ErrorMethods_ManyArgsCustomError_Result {#ErrorMethods_ManyArgsCustomError_Result}
-*Defined in [llcpptest.protocol.testprotocol.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/protocol.test.fidl;l=36)*
+*Defined in [llcpptest.protocol.test/protocol.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/protocol.test.fidl;l=36)*
 
 
 <table>
@@ -328,7 +328,7 @@ Type: <code>int32</code>
         </tr></table>
 
 ### ErrorMethods_NoArgsPrimitiveError_Result {#ErrorMethods_NoArgsPrimitiveError_Result}
-*Defined in [llcpptest.protocol.testprotocol.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/protocol.test.fidl;l=35)*
+*Defined in [llcpptest.protocol.test/protocol.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/protocol.test.fidl;l=35)*
 
 
 <table>
@@ -347,7 +347,7 @@ Type: <code>int32</code>
         </tr></table>
 
 ### HandleUnion {#HandleUnion}
-*Defined in [llcpptest.protocol.testprotocol.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/protocol.test.fidl;l=22)*
+*Defined in [llcpptest.protocol.test/protocol.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/protocol.test.fidl;l=22)*
 
 
 <table>

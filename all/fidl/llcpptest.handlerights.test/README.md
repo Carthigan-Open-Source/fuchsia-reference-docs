@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## HandleRights {#HandleRights}
-*Defined in [llcpptest.handlerights.testhandle_rights.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/handle_rights.test.fidl;l=9)*
+*Defined in [llcpptest.handlerights.test/handle_rights.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/handle_rights.test.fidl;l=9)*
 
 
 ### AsyncGetHandleWithTooFewRights {#llcpptest.handlerights.test/HandleRights.AsyncGetHandleWithTooFewRights}

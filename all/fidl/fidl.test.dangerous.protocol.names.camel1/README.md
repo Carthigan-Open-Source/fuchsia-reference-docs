@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Abstract {#Abstract}
-*Defined in [fidl.test.dangerous.protocol.names.camel1fidl.test.dangerous.protocol.names.camel1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.camel1.test.fidl;l=6)*
+*Defined in [fidl.test.dangerous.protocol.names.camel1/fidl.test.dangerous.protocol.names.camel1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.camel1.test.fidl;l=6)*
 
 
 ### JustOneMethod {#fidl.test.dangerous.protocol.names.camel1/Abstract.JustOneMethod}
@@ -20,7 +20,7 @@
 
 
 ## AndEq {#AndEq}
-*Defined in [fidl.test.dangerous.protocol.names.camel1fidl.test.dangerous.protocol.names.camel1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.camel1.test.fidl;l=7)*
+*Defined in [fidl.test.dangerous.protocol.names.camel1/fidl.test.dangerous.protocol.names.camel1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.camel1.test.fidl;l=7)*
 
 
 ### JustOneMethod {#fidl.test.dangerous.protocol.names.camel1/AndEq.JustOneMethod}
@@ -34,7 +34,7 @@
 
 
 ## Async {#Async}
-*Defined in [fidl.test.dangerous.protocol.names.camel1fidl.test.dangerous.protocol.names.camel1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.camel1.test.fidl;l=8)*
+*Defined in [fidl.test.dangerous.protocol.names.camel1/fidl.test.dangerous.protocol.names.camel1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.camel1.test.fidl;l=8)*
 
 
 ### JustOneMethod {#fidl.test.dangerous.protocol.names.camel1/Async.JustOneMethod}
@@ -48,7 +48,7 @@
 
 
 ## Auto {#Auto}
-*Defined in [fidl.test.dangerous.protocol.names.camel1fidl.test.dangerous.protocol.names.camel1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.camel1.test.fidl;l=9)*
+*Defined in [fidl.test.dangerous.protocol.names.camel1/fidl.test.dangerous.protocol.names.camel1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.camel1.test.fidl;l=9)*
 
 
 ### JustOneMethod {#fidl.test.dangerous.protocol.names.camel1/Auto.JustOneMethod}
@@ -62,7 +62,7 @@
 
 
 ## Bitor {#Bitor}
-*Defined in [fidl.test.dangerous.protocol.names.camel1fidl.test.dangerous.protocol.names.camel1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.camel1.test.fidl;l=10)*
+*Defined in [fidl.test.dangerous.protocol.names.camel1/fidl.test.dangerous.protocol.names.camel1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.camel1.test.fidl;l=10)*
 
 
 ### JustOneMethod {#fidl.test.dangerous.protocol.names.camel1/Bitor.JustOneMethod}
@@ -76,7 +76,7 @@
 
 
 ## Byte {#Byte}
-*Defined in [fidl.test.dangerous.protocol.names.camel1fidl.test.dangerous.protocol.names.camel1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.camel1.test.fidl;l=11)*
+*Defined in [fidl.test.dangerous.protocol.names.camel1/fidl.test.dangerous.protocol.names.camel1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.camel1.test.fidl;l=11)*
 
 
 ### JustOneMethod {#fidl.test.dangerous.protocol.names.camel1/Byte.JustOneMethod}
@@ -90,7 +90,7 @@
 
 
 ## Chan {#Chan}
-*Defined in [fidl.test.dangerous.protocol.names.camel1fidl.test.dangerous.protocol.names.camel1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.camel1.test.fidl;l=12)*
+*Defined in [fidl.test.dangerous.protocol.names.camel1/fidl.test.dangerous.protocol.names.camel1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.camel1.test.fidl;l=12)*
 
 
 ### JustOneMethod {#fidl.test.dangerous.protocol.names.camel1/Chan.JustOneMethod}
@@ -104,7 +104,7 @@
 
 
 ## Class {#Class}
-*Defined in [fidl.test.dangerous.protocol.names.camel1fidl.test.dangerous.protocol.names.camel1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.camel1.test.fidl;l=13)*
+*Defined in [fidl.test.dangerous.protocol.names.camel1/fidl.test.dangerous.protocol.names.camel1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.camel1.test.fidl;l=13)*
 
 
 ### JustOneMethod {#fidl.test.dangerous.protocol.names.camel1/Class.JustOneMethod}
@@ -118,7 +118,7 @@
 
 
 ## CodingTraits {#CodingTraits}
-*Defined in [fidl.test.dangerous.protocol.names.camel1fidl.test.dangerous.protocol.names.camel1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.camel1.test.fidl;l=14)*
+*Defined in [fidl.test.dangerous.protocol.names.camel1/fidl.test.dangerous.protocol.names.camel1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.camel1.test.fidl;l=14)*
 
 
 ### JustOneMethod {#fidl.test.dangerous.protocol.names.camel1/CodingTraits.JustOneMethod}
@@ -132,7 +132,7 @@
 
 
 ## ConstCast {#ConstCast}
-*Defined in [fidl.test.dangerous.protocol.names.camel1fidl.test.dangerous.protocol.names.camel1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.camel1.test.fidl;l=15)*
+*Defined in [fidl.test.dangerous.protocol.names.camel1/fidl.test.dangerous.protocol.names.camel1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.camel1.test.fidl;l=15)*
 
 
 ### JustOneMethod {#fidl.test.dangerous.protocol.names.camel1/ConstCast.JustOneMethod}
@@ -146,7 +146,7 @@
 
 
 ## Covariant {#Covariant}
-*Defined in [fidl.test.dangerous.protocol.names.camel1fidl.test.dangerous.protocol.names.camel1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.camel1.test.fidl;l=16)*
+*Defined in [fidl.test.dangerous.protocol.names.camel1/fidl.test.dangerous.protocol.names.camel1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.camel1.test.fidl;l=16)*
 
 
 ### JustOneMethod {#fidl.test.dangerous.protocol.names.camel1/Covariant.JustOneMethod}
@@ -160,7 +160,7 @@
 
 
 ## Default {#Default}
-*Defined in [fidl.test.dangerous.protocol.names.camel1fidl.test.dangerous.protocol.names.camel1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.camel1.test.fidl;l=17)*
+*Defined in [fidl.test.dangerous.protocol.names.camel1/fidl.test.dangerous.protocol.names.camel1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.camel1.test.fidl;l=17)*
 
 
 ### JustOneMethod {#fidl.test.dangerous.protocol.names.camel1/Default.JustOneMethod}
@@ -174,7 +174,7 @@
 
 
 ## Do {#Do}
-*Defined in [fidl.test.dangerous.protocol.names.camel1fidl.test.dangerous.protocol.names.camel1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.camel1.test.fidl;l=18)*
+*Defined in [fidl.test.dangerous.protocol.names.camel1/fidl.test.dangerous.protocol.names.camel1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.camel1.test.fidl;l=18)*
 
 
 ### JustOneMethod {#fidl.test.dangerous.protocol.names.camel1/Do.JustOneMethod}
@@ -188,7 +188,7 @@
 
 
 ## Else {#Else}
-*Defined in [fidl.test.dangerous.protocol.names.camel1fidl.test.dangerous.protocol.names.camel1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.camel1.test.fidl;l=19)*
+*Defined in [fidl.test.dangerous.protocol.names.camel1/fidl.test.dangerous.protocol.names.camel1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.camel1.test.fidl;l=19)*
 
 
 ### JustOneMethod {#fidl.test.dangerous.protocol.names.camel1/Else.JustOneMethod}
@@ -202,7 +202,7 @@
 
 
 ## Empty {#Empty}
-*Defined in [fidl.test.dangerous.protocol.names.camel1fidl.test.dangerous.protocol.names.camel1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.camel1.test.fidl;l=20)*
+*Defined in [fidl.test.dangerous.protocol.names.camel1/fidl.test.dangerous.protocol.names.camel1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.camel1.test.fidl;l=20)*
 
 
 ### JustOneMethod {#fidl.test.dangerous.protocol.names.camel1/Empty.JustOneMethod}
@@ -216,7 +216,7 @@
 
 
 ## Extends {#Extends}
-*Defined in [fidl.test.dangerous.protocol.names.camel1fidl.test.dangerous.protocol.names.camel1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.camel1.test.fidl;l=21)*
+*Defined in [fidl.test.dangerous.protocol.names.camel1/fidl.test.dangerous.protocol.names.camel1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.camel1.test.fidl;l=21)*
 
 
 ### JustOneMethod {#fidl.test.dangerous.protocol.names.camel1/Extends.JustOneMethod}
@@ -230,7 +230,7 @@
 
 
 ## Fallthrough {#Fallthrough}
-*Defined in [fidl.test.dangerous.protocol.names.camel1fidl.test.dangerous.protocol.names.camel1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.camel1.test.fidl;l=22)*
+*Defined in [fidl.test.dangerous.protocol.names.camel1/fidl.test.dangerous.protocol.names.camel1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.camel1.test.fidl;l=22)*
 
 
 ### JustOneMethod {#fidl.test.dangerous.protocol.names.camel1/Fallthrough.JustOneMethod}
@@ -244,7 +244,7 @@
 
 
 ## Final {#Final}
-*Defined in [fidl.test.dangerous.protocol.names.camel1fidl.test.dangerous.protocol.names.camel1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.camel1.test.fidl;l=23)*
+*Defined in [fidl.test.dangerous.protocol.names.camel1/fidl.test.dangerous.protocol.names.camel1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.camel1.test.fidl;l=23)*
 
 
 ### JustOneMethod {#fidl.test.dangerous.protocol.names.camel1/Final.JustOneMethod}
@@ -258,7 +258,7 @@
 
 
 ## For {#For}
-*Defined in [fidl.test.dangerous.protocol.names.camel1fidl.test.dangerous.protocol.names.camel1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.camel1.test.fidl;l=24)*
+*Defined in [fidl.test.dangerous.protocol.names.camel1/fidl.test.dangerous.protocol.names.camel1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.camel1.test.fidl;l=24)*
 
 
 ### JustOneMethod {#fidl.test.dangerous.protocol.names.camel1/For.JustOneMethod}
@@ -272,7 +272,7 @@
 
 
 ## Futures {#Futures}
-*Defined in [fidl.test.dangerous.protocol.names.camel1fidl.test.dangerous.protocol.names.camel1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.camel1.test.fidl;l=25)*
+*Defined in [fidl.test.dangerous.protocol.names.camel1/fidl.test.dangerous.protocol.names.camel1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.camel1.test.fidl;l=25)*
 
 
 ### JustOneMethod {#fidl.test.dangerous.protocol.names.camel1/Futures.JustOneMethod}
@@ -286,7 +286,7 @@
 
 
 ## HasInvalidTag {#HasInvalidTag}
-*Defined in [fidl.test.dangerous.protocol.names.camel1fidl.test.dangerous.protocol.names.camel1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.camel1.test.fidl;l=26)*
+*Defined in [fidl.test.dangerous.protocol.names.camel1/fidl.test.dangerous.protocol.names.camel1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.camel1.test.fidl;l=26)*
 
 
 ### JustOneMethod {#fidl.test.dangerous.protocol.names.camel1/HasInvalidTag.JustOneMethod}
@@ -300,7 +300,7 @@
 
 
 ## Implements {#Implements}
-*Defined in [fidl.test.dangerous.protocol.names.camel1fidl.test.dangerous.protocol.names.camel1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.camel1.test.fidl;l=27)*
+*Defined in [fidl.test.dangerous.protocol.names.camel1/fidl.test.dangerous.protocol.names.camel1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.camel1.test.fidl;l=27)*
 
 
 ### JustOneMethod {#fidl.test.dangerous.protocol.names.camel1/Implements.JustOneMethod}
@@ -314,7 +314,7 @@
 
 
 ## Inline {#Inline}
-*Defined in [fidl.test.dangerous.protocol.names.camel1fidl.test.dangerous.protocol.names.camel1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.camel1.test.fidl;l=28)*
+*Defined in [fidl.test.dangerous.protocol.names.camel1/fidl.test.dangerous.protocol.names.camel1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.camel1.test.fidl;l=28)*
 
 
 ### JustOneMethod {#fidl.test.dangerous.protocol.names.camel1/Inline.JustOneMethod}
@@ -328,7 +328,7 @@
 
 
 ## Int64 {#Int64}
-*Defined in [fidl.test.dangerous.protocol.names.camel1fidl.test.dangerous.protocol.names.camel1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.camel1.test.fidl;l=29)*
+*Defined in [fidl.test.dangerous.protocol.names.camel1/fidl.test.dangerous.protocol.names.camel1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.camel1.test.fidl;l=29)*
 
 
 ### JustOneMethod {#fidl.test.dangerous.protocol.names.camel1/Int64.JustOneMethod}
@@ -342,7 +342,7 @@
 
 
 ## Is {#Is}
-*Defined in [fidl.test.dangerous.protocol.names.camel1fidl.test.dangerous.protocol.names.camel1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.camel1.test.fidl;l=30)*
+*Defined in [fidl.test.dangerous.protocol.names.camel1/fidl.test.dangerous.protocol.names.camel1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.camel1.test.fidl;l=30)*
 
 
 ### JustOneMethod {#fidl.test.dangerous.protocol.names.camel1/Is.JustOneMethod}
@@ -356,7 +356,7 @@
 
 
 ## List {#List}
-*Defined in [fidl.test.dangerous.protocol.names.camel1fidl.test.dangerous.protocol.names.camel1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.camel1.test.fidl;l=31)*
+*Defined in [fidl.test.dangerous.protocol.names.camel1/fidl.test.dangerous.protocol.names.camel1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.camel1.test.fidl;l=31)*
 
 
 ### JustOneMethod {#fidl.test.dangerous.protocol.names.camel1/List.JustOneMethod}
@@ -370,7 +370,7 @@
 
 
 ## Map {#Map}
-*Defined in [fidl.test.dangerous.protocol.names.camel1fidl.test.dangerous.protocol.names.camel1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.camel1.test.fidl;l=32)*
+*Defined in [fidl.test.dangerous.protocol.names.camel1/fidl.test.dangerous.protocol.names.camel1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.camel1.test.fidl;l=32)*
 
 
 ### JustOneMethod {#fidl.test.dangerous.protocol.names.camel1/Map.JustOneMethod}
@@ -384,7 +384,7 @@
 
 
 ## Module {#Module}
-*Defined in [fidl.test.dangerous.protocol.names.camel1fidl.test.dangerous.protocol.names.camel1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.camel1.test.fidl;l=33)*
+*Defined in [fidl.test.dangerous.protocol.names.camel1/fidl.test.dangerous.protocol.names.camel1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.camel1.test.fidl;l=33)*
 
 
 ### JustOneMethod {#fidl.test.dangerous.protocol.names.camel1/Module.JustOneMethod}
@@ -398,7 +398,7 @@
 
 
 ## Namespace {#Namespace}
-*Defined in [fidl.test.dangerous.protocol.names.camel1fidl.test.dangerous.protocol.names.camel1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.camel1.test.fidl;l=34)*
+*Defined in [fidl.test.dangerous.protocol.names.camel1/fidl.test.dangerous.protocol.names.camel1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.camel1.test.fidl;l=34)*
 
 
 ### JustOneMethod {#fidl.test.dangerous.protocol.names.camel1/Namespace.JustOneMethod}
@@ -412,7 +412,7 @@
 
 
 ## Noexcept {#Noexcept}
-*Defined in [fidl.test.dangerous.protocol.names.camel1fidl.test.dangerous.protocol.names.camel1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.camel1.test.fidl;l=35)*
+*Defined in [fidl.test.dangerous.protocol.names.camel1/fidl.test.dangerous.protocol.names.camel1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.camel1.test.fidl;l=35)*
 
 
 ### JustOneMethod {#fidl.test.dangerous.protocol.names.camel1/Noexcept.JustOneMethod}
@@ -426,7 +426,7 @@
 
 
 ## Null {#Null}
-*Defined in [fidl.test.dangerous.protocol.names.camel1fidl.test.dangerous.protocol.names.camel1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.camel1.test.fidl;l=36)*
+*Defined in [fidl.test.dangerous.protocol.names.camel1/fidl.test.dangerous.protocol.names.camel1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.camel1.test.fidl;l=36)*
 
 
 ### JustOneMethod {#fidl.test.dangerous.protocol.names.camel1/Null.JustOneMethod}
@@ -440,7 +440,7 @@
 
 
 ## Offset {#Offset}
-*Defined in [fidl.test.dangerous.protocol.names.camel1fidl.test.dangerous.protocol.names.camel1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.camel1.test.fidl;l=38)*
+*Defined in [fidl.test.dangerous.protocol.names.camel1/fidl.test.dangerous.protocol.names.camel1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.camel1.test.fidl;l=38)*
 
 
 ### JustOneMethod {#fidl.test.dangerous.protocol.names.camel1/Offset.JustOneMethod}
@@ -454,7 +454,7 @@
 
 
 ## Operator {#Operator}
-*Defined in [fidl.test.dangerous.protocol.names.camel1fidl.test.dangerous.protocol.names.camel1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.camel1.test.fidl;l=39)*
+*Defined in [fidl.test.dangerous.protocol.names.camel1/fidl.test.dangerous.protocol.names.camel1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.camel1.test.fidl;l=39)*
 
 
 ### JustOneMethod {#fidl.test.dangerous.protocol.names.camel1/Operator.JustOneMethod}
@@ -468,7 +468,7 @@
 
 
 ## Override {#Override}
-*Defined in [fidl.test.dangerous.protocol.names.camel1fidl.test.dangerous.protocol.names.camel1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.camel1.test.fidl;l=40)*
+*Defined in [fidl.test.dangerous.protocol.names.camel1/fidl.test.dangerous.protocol.names.camel1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.camel1.test.fidl;l=40)*
 
 
 ### JustOneMethod {#fidl.test.dangerous.protocol.names.camel1/Override.JustOneMethod}
@@ -482,7 +482,7 @@
 
 
 ## Private {#Private}
-*Defined in [fidl.test.dangerous.protocol.names.camel1fidl.test.dangerous.protocol.names.camel1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.camel1.test.fidl;l=41)*
+*Defined in [fidl.test.dangerous.protocol.names.camel1/fidl.test.dangerous.protocol.names.camel1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.camel1.test.fidl;l=41)*
 
 
 ### JustOneMethod {#fidl.test.dangerous.protocol.names.camel1/Private.JustOneMethod}
@@ -496,7 +496,7 @@
 
 
 ## Pub {#Pub}
-*Defined in [fidl.test.dangerous.protocol.names.camel1fidl.test.dangerous.protocol.names.camel1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.camel1.test.fidl;l=42)*
+*Defined in [fidl.test.dangerous.protocol.names.camel1/fidl.test.dangerous.protocol.names.camel1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.camel1.test.fidl;l=42)*
 
 
 ### JustOneMethod {#fidl.test.dangerous.protocol.names.camel1/Pub.JustOneMethod}
@@ -510,7 +510,7 @@
 
 
 ## Ref {#Ref}
-*Defined in [fidl.test.dangerous.protocol.names.camel1fidl.test.dangerous.protocol.names.camel1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.camel1.test.fidl;l=43)*
+*Defined in [fidl.test.dangerous.protocol.names.camel1/fidl.test.dangerous.protocol.names.camel1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.camel1.test.fidl;l=43)*
 
 
 ### JustOneMethod {#fidl.test.dangerous.protocol.names.camel1/Ref.JustOneMethod}
@@ -524,7 +524,7 @@
 
 
 ## Result {#Result}
-*Defined in [fidl.test.dangerous.protocol.names.camel1fidl.test.dangerous.protocol.names.camel1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.camel1.test.fidl;l=44)*
+*Defined in [fidl.test.dangerous.protocol.names.camel1/fidl.test.dangerous.protocol.names.camel1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.camel1.test.fidl;l=44)*
 
 
 ### JustOneMethod {#fidl.test.dangerous.protocol.names.camel1/Result.JustOneMethod}
@@ -538,7 +538,7 @@
 
 
 ## Rune {#Rune}
-*Defined in [fidl.test.dangerous.protocol.names.camel1fidl.test.dangerous.protocol.names.camel1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.camel1.test.fidl;l=45)*
+*Defined in [fidl.test.dangerous.protocol.names.camel1/fidl.test.dangerous.protocol.names.camel1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.camel1.test.fidl;l=45)*
 
 
 ### JustOneMethod {#fidl.test.dangerous.protocol.names.camel1/Rune.JustOneMethod}
@@ -552,7 +552,7 @@
 
 
 ## Send {#Send}
-*Defined in [fidl.test.dangerous.protocol.names.camel1fidl.test.dangerous.protocol.names.camel1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.camel1.test.fidl;l=46)*
+*Defined in [fidl.test.dangerous.protocol.names.camel1/fidl.test.dangerous.protocol.names.camel1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.camel1.test.fidl;l=46)*
 
 
 ### JustOneMethod {#fidl.test.dangerous.protocol.names.camel1/Send.JustOneMethod}
@@ -566,7 +566,7 @@
 
 
 ## Signed {#Signed}
-*Defined in [fidl.test.dangerous.protocol.names.camel1fidl.test.dangerous.protocol.names.camel1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.camel1.test.fidl;l=47)*
+*Defined in [fidl.test.dangerous.protocol.names.camel1/fidl.test.dangerous.protocol.names.camel1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.camel1.test.fidl;l=47)*
 
 
 ### JustOneMethod {#fidl.test.dangerous.protocol.names.camel1/Signed.JustOneMethod}
@@ -580,7 +580,7 @@
 
 
 ## StaticAssert {#StaticAssert}
-*Defined in [fidl.test.dangerous.protocol.names.camel1fidl.test.dangerous.protocol.names.camel1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.camel1.test.fidl;l=48)*
+*Defined in [fidl.test.dangerous.protocol.names.camel1/fidl.test.dangerous.protocol.names.camel1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.camel1.test.fidl;l=48)*
 
 
 ### JustOneMethod {#fidl.test.dangerous.protocol.names.camel1/StaticAssert.JustOneMethod}
@@ -594,7 +594,7 @@
 
 
 ## Struct {#Struct}
-*Defined in [fidl.test.dangerous.protocol.names.camel1fidl.test.dangerous.protocol.names.camel1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.camel1.test.fidl;l=49)*
+*Defined in [fidl.test.dangerous.protocol.names.camel1/fidl.test.dangerous.protocol.names.camel1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.camel1.test.fidl;l=49)*
 
 
 ### JustOneMethod {#fidl.test.dangerous.protocol.names.camel1/Struct.JustOneMethod}
@@ -608,7 +608,7 @@
 
 
 ## Synchronized {#Synchronized}
-*Defined in [fidl.test.dangerous.protocol.names.camel1fidl.test.dangerous.protocol.names.camel1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.camel1.test.fidl;l=50)*
+*Defined in [fidl.test.dangerous.protocol.names.camel1/fidl.test.dangerous.protocol.names.camel1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.camel1.test.fidl;l=50)*
 
 
 ### JustOneMethod {#fidl.test.dangerous.protocol.names.camel1/Synchronized.JustOneMethod}
@@ -622,7 +622,7 @@
 
 
 ## Throw {#Throw}
-*Defined in [fidl.test.dangerous.protocol.names.camel1fidl.test.dangerous.protocol.names.camel1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.camel1.test.fidl;l=51)*
+*Defined in [fidl.test.dangerous.protocol.names.camel1/fidl.test.dangerous.protocol.names.camel1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.camel1.test.fidl;l=51)*
 
 
 ### JustOneMethod {#fidl.test.dangerous.protocol.names.camel1/Throw.JustOneMethod}
@@ -636,7 +636,7 @@
 
 
 ## Try {#Try}
-*Defined in [fidl.test.dangerous.protocol.names.camel1fidl.test.dangerous.protocol.names.camel1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.camel1.test.fidl;l=52)*
+*Defined in [fidl.test.dangerous.protocol.names.camel1/fidl.test.dangerous.protocol.names.camel1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.camel1.test.fidl;l=52)*
 
 
 ### JustOneMethod {#fidl.test.dangerous.protocol.names.camel1/Try.JustOneMethod}
@@ -650,7 +650,7 @@
 
 
 ## Typename {#Typename}
-*Defined in [fidl.test.dangerous.protocol.names.camel1fidl.test.dangerous.protocol.names.camel1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.camel1.test.fidl;l=53)*
+*Defined in [fidl.test.dangerous.protocol.names.camel1/fidl.test.dangerous.protocol.names.camel1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.camel1.test.fidl;l=53)*
 
 
 ### JustOneMethod {#fidl.test.dangerous.protocol.names.camel1/Typename.JustOneMethod}
@@ -664,7 +664,7 @@
 
 
 ## Uint64 {#Uint64}
-*Defined in [fidl.test.dangerous.protocol.names.camel1fidl.test.dangerous.protocol.names.camel1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.camel1.test.fidl;l=54)*
+*Defined in [fidl.test.dangerous.protocol.names.camel1/fidl.test.dangerous.protocol.names.camel1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.camel1.test.fidl;l=54)*
 
 
 ### JustOneMethod {#fidl.test.dangerous.protocol.names.camel1/Uint64.JustOneMethod}
@@ -678,7 +678,7 @@
 
 
 ## UnknownBytes {#UnknownBytes}
-*Defined in [fidl.test.dangerous.protocol.names.camel1fidl.test.dangerous.protocol.names.camel1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.camel1.test.fidl;l=55)*
+*Defined in [fidl.test.dangerous.protocol.names.camel1/fidl.test.dangerous.protocol.names.camel1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.camel1.test.fidl;l=55)*
 
 
 ### JustOneMethod {#fidl.test.dangerous.protocol.names.camel1/UnknownBytes.JustOneMethod}
@@ -692,7 +692,7 @@
 
 
 ## Unsized {#Unsized}
-*Defined in [fidl.test.dangerous.protocol.names.camel1fidl.test.dangerous.protocol.names.camel1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.camel1.test.fidl;l=56)*
+*Defined in [fidl.test.dangerous.protocol.names.camel1/fidl.test.dangerous.protocol.names.camel1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.camel1.test.fidl;l=56)*
 
 
 ### JustOneMethod {#fidl.test.dangerous.protocol.names.camel1/Unsized.JustOneMethod}
@@ -706,7 +706,7 @@
 
 
 ## ValueOf {#ValueOf}
-*Defined in [fidl.test.dangerous.protocol.names.camel1fidl.test.dangerous.protocol.names.camel1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.camel1.test.fidl;l=57)*
+*Defined in [fidl.test.dangerous.protocol.names.camel1/fidl.test.dangerous.protocol.names.camel1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.camel1.test.fidl;l=57)*
 
 
 ### JustOneMethod {#fidl.test.dangerous.protocol.names.camel1/ValueOf.JustOneMethod}
@@ -720,7 +720,7 @@
 
 
 ## Vec {#Vec}
-*Defined in [fidl.test.dangerous.protocol.names.camel1fidl.test.dangerous.protocol.names.camel1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.camel1.test.fidl;l=58)*
+*Defined in [fidl.test.dangerous.protocol.names.camel1/fidl.test.dangerous.protocol.names.camel1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.camel1.test.fidl;l=58)*
 
 
 ### JustOneMethod {#fidl.test.dangerous.protocol.names.camel1/Vec.JustOneMethod}
@@ -734,7 +734,7 @@
 
 
 ## WcharT {#WcharT}
-*Defined in [fidl.test.dangerous.protocol.names.camel1fidl.test.dangerous.protocol.names.camel1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.camel1.test.fidl;l=59)*
+*Defined in [fidl.test.dangerous.protocol.names.camel1/fidl.test.dangerous.protocol.names.camel1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.camel1.test.fidl;l=59)*
 
 
 ### JustOneMethod {#fidl.test.dangerous.protocol.names.camel1/WcharT.JustOneMethod}
@@ -748,7 +748,7 @@
 
 
 ## With {#With}
-*Defined in [fidl.test.dangerous.protocol.names.camel1fidl.test.dangerous.protocol.names.camel1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.camel1.test.fidl;l=60)*
+*Defined in [fidl.test.dangerous.protocol.names.camel1/fidl.test.dangerous.protocol.names.camel1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.camel1.test.fidl;l=60)*
 
 
 ### JustOneMethod {#fidl.test.dangerous.protocol.names.camel1/With.JustOneMethod}
@@ -762,7 +762,7 @@
 
 
 ## Yield {#Yield}
-*Defined in [fidl.test.dangerous.protocol.names.camel1fidl.test.dangerous.protocol.names.camel1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.camel1.test.fidl;l=61)*
+*Defined in [fidl.test.dangerous.protocol.names.camel1/fidl.test.dangerous.protocol.names.camel1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.camel1.test.fidl;l=61)*
 
 
 ### JustOneMethod {#fidl.test.dangerous.protocol.names.camel1/Yield.JustOneMethod}

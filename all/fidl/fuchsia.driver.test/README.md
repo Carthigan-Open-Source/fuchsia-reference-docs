@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Logger {#Logger}
-*Defined in [fuchsia.driver.testlogger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.driver.test/logger.fidl;l=22)*
+*Defined in [fuchsia.driver.test/logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.driver.test/logger.fidl;l=22)*
 
 
 ### LogMessage {#fuchsia.driver.test/Logger.LogMessage}
@@ -51,7 +51,7 @@
 ## **STRUCTS**
 
 ### TestCaseResult {#TestCaseResult}
-*Defined in [fuchsia.driver.testlogger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.driver.test/logger.fidl;l=12)*
+*Defined in [fuchsia.driver.test/logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.driver.test/logger.fidl;l=12)*
 
 <p>Contains the counts of test results within the test case.</p>
 

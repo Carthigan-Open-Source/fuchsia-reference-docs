@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Reflector {#Reflector}
-*Defined in [test.pkg.reflectorreflector.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/sys/pkg/testing/dir-reflector/reflector.test.fidl;l=10)*
+*Defined in [test.pkg.reflector/reflector.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/sys/pkg/testing/dir-reflector/reflector.test.fidl;l=10)*
 
 
 ### Reflect {#test.pkg.reflector/Reflector.Reflect}

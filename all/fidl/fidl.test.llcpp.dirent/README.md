@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## DirEntTestInterface {#DirEntTestInterface}
-*Defined in [fidl.test.llcpp.direntdirent.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/c/llcpp_interop_tests/dirent.test.fidl;l=22)*
+*Defined in [fidl.test.llcpp.dirent/dirent.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/c/llcpp_interop_tests/dirent.test.fidl;l=22)*
 
 <p>Test interface implemented by LLCPP, with a manually written server,
 since types with more than one level of indirections are not handled by the C binding.</p>
@@ -119,7 +119,7 @@ But here we send an eventpair which the server will signal upon receipt of messa
 ## **STRUCTS**
 
 ### DirEnt {#DirEnt}
-*Defined in [fidl.test.llcpp.direntdirent.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/c/llcpp_interop_tests/dirent.test.fidl;l=12)*
+*Defined in [fidl.test.llcpp.dirent/dirent.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/c/llcpp_interop_tests/dirent.test.fidl;l=12)*
 
 <p>Fake dirent structure to exercise linearization codepaths.</p>
 

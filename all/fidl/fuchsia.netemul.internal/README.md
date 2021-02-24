@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## NetworkDeviceInstance {#NetworkDeviceInstance}
-*Defined in [fuchsia.netemul.internalinternal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/connectivity/network/testing/netemul/lib/fidl/internal.fidl;l=17)*
+*Defined in [fuchsia.netemul.internal/internal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/connectivity/network/testing/netemul/lib/fidl/internal.fidl;l=17)*
 
 <p>A Network Device instance which also implements <code>fuchsia.device/Controller</code>.</p>
 <p>Netemul's network devices implement this protocol instead of just

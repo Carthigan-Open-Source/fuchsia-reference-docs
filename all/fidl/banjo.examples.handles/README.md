@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Doer {#Doer}
-*Defined in [banjo.examples.handleshandles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/handles.test.fidl;l=14)*
+*Defined in [banjo.examples.handles/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/handles.test.fidl;l=14)*
 
 
 ### DoSomething {#banjo.examples.handles/Doer.DoSomething}
@@ -52,7 +52,7 @@
 ## **STRUCTS**
 
 ### Container {#Container}
-*Defined in [banjo.examples.handleshandles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/handles.test.fidl;l=9)*
+*Defined in [banjo.examples.handles/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/handles.test.fidl;l=9)*
 
 
 

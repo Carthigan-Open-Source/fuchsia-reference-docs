@@ -8,7 +8,7 @@
 ## **STRUCTS**
 
 ### OptionalStructTree {#OptionalStructTree}
-*Defined in [benchmarkfidloptionalstructtreebenchmarkfidloptionalstructtree_optional_struct_tree.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidloptionalstructtree_optional_struct_tree.test.fidl;l=9)*
+*Defined in [benchmarkfidloptionalstructtree/benchmarkfidloptionalstructtree_optional_struct_tree.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidloptionalstructtree_optional_struct_tree.test.fidl;l=9)*
 
 
 

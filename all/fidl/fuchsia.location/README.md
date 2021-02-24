@@ -13,7 +13,7 @@
 ### Error {#Error}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.locationtypes.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.location/types.fidl;l=9)*
+*Defined in [fuchsia.location/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.location/types.fidl;l=9)*
 
 <p>Describes possible errors.</p>
 

@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Device {#Device}
-*Defined in [fuchsia.device.testtest.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.device.test/test.fidl;l=33)*
+*Defined in [fuchsia.device.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.device.test/test.fidl;l=33)*
 
 <p>Interface for controlling a device created via RootDevice.CreateDevice</p>
 
@@ -81,7 +81,7 @@ the socket set by SetOutputSocket().</p>
 
 
 ## RootDevice {#RootDevice}
-*Defined in [fuchsia.device.testtest.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.device.test/test.fidl;l=54)*
+*Defined in [fuchsia.device.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.device.test/test.fidl;l=54)*
 
 <p>Interface for creating devices within a devhost.</p>
 
@@ -124,7 +124,7 @@ If <code>name</code> contains a trailing &quot;.so&quot;, it will be removed.</p
         </tr></table>
 
 ## Test {#Test}
-*Defined in [fuchsia.device.testtest.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.device.test/test.fidl;l=24)*
+*Defined in [fuchsia.device.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.device.test/test.fidl;l=24)*
 
 
 ### RunTests {#fuchsia.device.test/Test.RunTests}
@@ -159,7 +159,7 @@ the socket set by SetOutputSocket().</p>
 ## **STRUCTS**
 
 ### TestReport {#TestReport}
-*Defined in [fuchsia.device.testtest.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.device.test/test.fidl;l=14)*
+*Defined in [fuchsia.device.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.device.test/test.fidl;l=14)*
 
 <p>Returns the result summary of a test run</p>
 

@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## DisplayListener {#DisplayListener}
-*Defined in [fuchsia.ui.displaydisplay_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.display/display_manager.fidl;l=43)*
+*Defined in [fuchsia.ui.display/display_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.display/display_manager.fidl;l=43)*
 
 <p>Display Listener protocol implemented by clients.</p>
 
@@ -68,7 +68,7 @@ gained more than once.</p>
 
 
 ## DisplayManager {#DisplayManager}
-*Defined in [fuchsia.ui.displaydisplay_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.display/display_manager.fidl;l=64)*
+*Defined in [fuchsia.ui.display/display_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.display/display_manager.fidl;l=64)*
 
 <p><code>DisplayManager</code> is a service that informs the client of new or removed
 displays and allows changing of display configuration. Every display is
@@ -95,7 +95,7 @@ apis (e.g. Scenic).</p>
 ## **STRUCTS**
 
 ### DisplayRef {#DisplayRef}
-*Defined in [fuchsia.ui.displaydisplay_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.display/display_manager.fidl;l=14)*
+*Defined in [fuchsia.ui.display/display_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.display/display_manager.fidl;l=14)*
 
 <p>Unique identifier for a display.
 Also serves as a capability, enabling the owner to perform certain
@@ -123,7 +123,7 @@ operations on displays in the DisplayManager protocol and other protocols
 ### Info {#Info}
 
 
-*Defined in [fuchsia.ui.displaydisplay_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.display/display_manager.fidl;l=28)*
+*Defined in [fuchsia.ui.display/display_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.display/display_manager.fidl;l=28)*
 
 
 

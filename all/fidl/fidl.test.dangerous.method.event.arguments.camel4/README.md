@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## DangerousResponseArguments {#DangerousResponseArguments}
-*Defined in [fidl.test.dangerous.method.event.arguments.camel4fidl.test.dangerous.method.event.arguments.camel4.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.method.event.arguments.camel4.test.fidl;l=7)*
+*Defined in [fidl.test.dangerous.method.event.arguments.camel4/fidl.test.dangerous.method.event.arguments.camel4.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.method.event.arguments.camel4.test.fidl;l=7)*
 
 
 ### Event0 {#fidl.test.dangerous.method.event.arguments.camel4/DangerousResponseArguments.Event0}

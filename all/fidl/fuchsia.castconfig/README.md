@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Provider {#Provider}
-*Defined in [fuchsia.castconfigcast_config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.castconfig/cast_config.fidl;l=19)*
+*Defined in [fuchsia.castconfig/cast_config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.castconfig/cast_config.fidl;l=19)*
 
 <p>Interface that provides cast config data.</p>
 
@@ -66,7 +66,7 @@ https://fuchsia.dev/fuchsia-src/development/api/fidl.md#delay-responses-using-ha
 ## **STRUCTS**
 
 ### Provider_Watch_Response {#Provider_Watch_Response}
-*Defined in [fuchsia.castconfigcast_config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.castconfig/cast_config.fidl;l=25)*
+*Defined in [fuchsia.castconfig/cast_config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.castconfig/cast_config.fidl;l=25)*
 
 
 
@@ -88,7 +88,7 @@ https://fuchsia.dev/fuchsia-src/development/api/fidl.md#delay-responses-using-ha
 ### ErrorCode {#ErrorCode}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.castconfigcast_config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.castconfig/cast_config.fidl;l=10)*
+*Defined in [fuchsia.castconfig/cast_config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.castconfig/cast_config.fidl;l=10)*
 
 <p>Error codes for the Watch operation.</p>
 
@@ -113,7 +113,7 @@ Type: <code>uint32</code>
 ## **UNIONS**
 
 ### Provider_Watch_Result {#Provider_Watch_Result}
-*Defined in [fuchsia.castconfigcast_config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.castconfig/cast_config.fidl;l=25)*
+*Defined in [fuchsia.castconfig/cast_config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.castconfig/cast_config.fidl;l=25)*
 
 
 <table>

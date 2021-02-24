@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Filter {#Filter}
-*Defined in [fuchsia.net.filtercommands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.filter/commands.fidl;l=20)*
+*Defined in [fuchsia.net.filter/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.filter/commands.fidl;l=20)*
 
 
 ### Enable {#fuchsia.net.filter/Filter.Enable}
@@ -257,7 +257,7 @@ generation number won't match and err_generation_mismatch will be returned.</p>
 ## **STRUCTS**
 
 ### Nat {#Nat}
-*Defined in [fuchsia.net.filterruleset.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.filter/ruleset.fidl;l=55)*
+*Defined in [fuchsia.net.filter/ruleset.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.filter/ruleset.fidl;l=55)*
 
 <p>NAT is a special rule for Network Address Translation, which rewrites
 the address of an outgoing packet.</p>
@@ -296,7 +296,7 @@ the address of an outgoing packet.</p>
 </table>
 
 ### PortRange {#PortRange}
-*Defined in [fuchsia.net.filterruleset.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.filter/ruleset.fidl;l=30)*
+*Defined in [fuchsia.net.filter/ruleset.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.filter/ruleset.fidl;l=30)*
 
 <p>PortRange specifies an inclusive range of port numbers.</p>
 
@@ -320,7 +320,7 @@ the address of an outgoing packet.</p>
 </table>
 
 ### Rdr {#Rdr}
-*Defined in [fuchsia.net.filterruleset.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.filter/ruleset.fidl;l=64)*
+*Defined in [fuchsia.net.filter/ruleset.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.filter/ruleset.fidl;l=64)*
 
 <p>RDR is a special rule for Redirector, which forwards an incoming packet
 to a machine inside the firewall.</p>
@@ -373,7 +373,7 @@ to a machine inside the firewall.</p>
 </table>
 
 ### Rule {#Rule}
-*Defined in [fuchsia.net.filterruleset.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.filter/ruleset.fidl;l=36)*
+*Defined in [fuchsia.net.filter/ruleset.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.filter/ruleset.fidl;l=36)*
 
 <p>Rule describes the conditions and the action of a rule.</p>
 
@@ -475,7 +475,7 @@ to a machine inside the firewall.</p>
 ### Action {#Action}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.net.filterruleset.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.filter/ruleset.fidl;l=15)*
+*Defined in [fuchsia.net.filter/ruleset.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.filter/ruleset.fidl;l=15)*
 
 
 
@@ -497,7 +497,7 @@ Type: <code>uint32</code>
 ### Direction {#Direction}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.net.filterruleset.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.filter/ruleset.fidl;l=10)*
+*Defined in [fuchsia.net.filter/ruleset.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.filter/ruleset.fidl;l=10)*
 
 <p>Direction is which way (Incoming or Outgoing) a packet is moving in the stack.</p>
 
@@ -516,7 +516,7 @@ Type: <code>uint32</code>
 ### SocketProtocol {#SocketProtocol}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.net.filterruleset.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.filter/ruleset.fidl;l=21)*
+*Defined in [fuchsia.net.filter/ruleset.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.filter/ruleset.fidl;l=21)*
 
 
 
@@ -546,7 +546,7 @@ Type: <code>uint32</code>
 ### Status {#Status}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.net.filtercommands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.filter/commands.fidl;l=8)*
+*Defined in [fuchsia.net.filter/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.filter/commands.fidl;l=8)*
 
 <p>Status codes for commands.</p>
 

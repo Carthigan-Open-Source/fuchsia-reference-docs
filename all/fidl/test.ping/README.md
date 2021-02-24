@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Ping {#Ping}
-*Defined in [test.pingping.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/sys/base-resolver/tests/ping.test.fidl;l=11)*
+*Defined in [test.ping/ping.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/sys/base-resolver/tests/ping.test.fidl;l=11)*
 
 
 ### Ping {#test.ping/Ping.Ping}

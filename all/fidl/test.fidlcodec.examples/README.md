@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Echo {#Echo}
-*Defined in [test.fidlcodec.examplestypes.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl_codec/testdata/types.test.fidl;l=9)*
+*Defined in [test.fidlcodec.examples/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl_codec/testdata/types.test.fidl;l=9)*
 
 
 ### EchoString {#test.fidlcodec.examples/Echo.EchoString}
@@ -34,7 +34,7 @@
         </tr></table>
 
 ## FidlCodecTestInterface {#FidlCodecTestInterface}
-*Defined in [test.fidlcodec.examplestypes.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl_codec/testdata/types.test.fidl;l=13)*
+*Defined in [test.fidlcodec.examples/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl_codec/testdata/types.test.fidl;l=13)*
 
 
 ### Array1 {#test.fidlcodec.examples/FidlCodecTestInterface.Array1}
@@ -1113,7 +1113,7 @@
 
 
 ## FidlCodecXUnion {#FidlCodecXUnion}
-*Defined in [test.fidlcodec.examplesxunionmigration.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl_codec/testdata/xunionmigration.fidl;l=7)*
+*Defined in [test.fidlcodec.examples/xunionmigration.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl_codec/testdata/xunionmigration.fidl;l=7)*
 
 
 ### SendAfterMigration {#test.fidlcodec.examples/FidlCodecXUnion.SendAfterMigration}
@@ -1137,7 +1137,7 @@
 
 
 ## ParamProtocol {#ParamProtocol}
-*Defined in [test.fidlcodec.examplestypes.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl_codec/testdata/types.test.fidl;l=275)*
+*Defined in [test.fidlcodec.examples/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl_codec/testdata/types.test.fidl;l=275)*
 
 
 ### Method {#test.fidlcodec.examples/ParamProtocol.Method}
@@ -1155,7 +1155,7 @@
 ## **STRUCTS**
 
 ### BoolStructType {#BoolStructType}
-*Defined in [test.fidlcodec.examplestypes.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl_codec/testdata/types.test.fidl;l=96)*
+*Defined in [test.fidlcodec.examples/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl_codec/testdata/types.test.fidl;l=96)*
 
 
 
@@ -1171,7 +1171,7 @@
 </table>
 
 ### HandleStruct {#HandleStruct}
-*Defined in [test.fidlcodec.examplestypes.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl_codec/testdata/types.test.fidl;l=243)*
+*Defined in [test.fidlcodec.examples/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl_codec/testdata/types.test.fidl;l=243)*
 
 
 
@@ -1201,7 +1201,7 @@
 </table>
 
 ### OptHandleStruct {#OptHandleStruct}
-*Defined in [test.fidlcodec.examplestypes.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl_codec/testdata/types.test.fidl;l=249)*
+*Defined in [test.fidlcodec.examples/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl_codec/testdata/types.test.fidl;l=249)*
 
 
 
@@ -1224,7 +1224,7 @@
 </table>
 
 ### PrimitiveTypes {#PrimitiveTypes}
-*Defined in [test.fidlcodec.examplestypes.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl_codec/testdata/types.test.fidl;l=100)*
+*Defined in [test.fidlcodec.examples/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl_codec/testdata/types.test.fidl;l=100)*
 
 
 
@@ -1317,7 +1317,7 @@
 </table>
 
 ### SmallStruct {#SmallStruct}
-*Defined in [test.fidlcodec.examplestypes.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl_codec/testdata/types.test.fidl;l=115)*
+*Defined in [test.fidlcodec.examples/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl_codec/testdata/types.test.fidl;l=115)*
 
 
 
@@ -1347,7 +1347,7 @@
 </table>
 
 ### SmallUnevenStruct {#SmallUnevenStruct}
-*Defined in [test.fidlcodec.examplestypes.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl_codec/testdata/types.test.fidl;l=121)*
+*Defined in [test.fidlcodec.examples/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl_codec/testdata/types.test.fidl;l=121)*
 
 
 
@@ -1370,7 +1370,7 @@
 </table>
 
 ### TraversalMain {#TraversalMain}
-*Defined in [test.fidlcodec.examplestypes.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl_codec/testdata/types.test.fidl;l=270)*
+*Defined in [test.fidlcodec.examples/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl_codec/testdata/types.test.fidl;l=270)*
 
 
 
@@ -1393,7 +1393,7 @@
 </table>
 
 ### TraversalOrder {#TraversalOrder}
-*Defined in [test.fidlcodec.examplestypes.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl_codec/testdata/types.test.fidl;l=259)*
+*Defined in [test.fidlcodec.examples/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl_codec/testdata/types.test.fidl;l=259)*
 
 
 
@@ -1423,7 +1423,7 @@
 </table>
 
 ### TraversalStruct {#TraversalStruct}
-*Defined in [test.fidlcodec.examplestypes.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl_codec/testdata/types.test.fidl;l=265)*
+*Defined in [test.fidlcodec.examples/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl_codec/testdata/types.test.fidl;l=265)*
 
 
 
@@ -1446,7 +1446,7 @@
 </table>
 
 ### TwoStringStruct {#TwoStringStruct}
-*Defined in [test.fidlcodec.examplestypes.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl_codec/testdata/types.test.fidl;l=126)*
+*Defined in [test.fidlcodec.examples/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl_codec/testdata/types.test.fidl;l=126)*
 
 
 
@@ -1469,7 +1469,7 @@
 </table>
 
 ### U8U16UnionStructType {#U8U16UnionStructType}
-*Defined in [test.fidlcodec.examplestypes.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl_codec/testdata/types.test.fidl;l=177)*
+*Defined in [test.fidlcodec.examples/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl_codec/testdata/types.test.fidl;l=177)*
 
 
 
@@ -1491,7 +1491,7 @@
 ### DefaultEnum {#DefaultEnum}
 Type: <code>uint32</code>
 
-*Defined in [test.fidlcodec.examplestypes.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl_codec/testdata/types.test.fidl;l=181)*
+*Defined in [test.fidlcodec.examples/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl_codec/testdata/types.test.fidl;l=181)*
 
 
 
@@ -1505,7 +1505,7 @@ Type: <code>uint32</code>
 ### I16Enum {#I16Enum}
 Type: <code>int16</code>
 
-*Defined in [test.fidlcodec.examplestypes.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl_codec/testdata/types.test.fidl;l=189)*
+*Defined in [test.fidlcodec.examples/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl_codec/testdata/types.test.fidl;l=189)*
 
 
 
@@ -1519,7 +1519,7 @@ Type: <code>int16</code>
 ### I32Enum {#I32Enum}
 Type: <code>int32</code>
 
-*Defined in [test.fidlcodec.examplestypes.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl_codec/testdata/types.test.fidl;l=193)*
+*Defined in [test.fidlcodec.examples/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl_codec/testdata/types.test.fidl;l=193)*
 
 
 
@@ -1533,7 +1533,7 @@ Type: <code>int32</code>
 ### I64Enum {#I64Enum}
 Type: <code>int64</code>
 
-*Defined in [test.fidlcodec.examplestypes.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl_codec/testdata/types.test.fidl;l=197)*
+*Defined in [test.fidlcodec.examples/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl_codec/testdata/types.test.fidl;l=197)*
 
 
 
@@ -1547,7 +1547,7 @@ Type: <code>int64</code>
 ### I8Enum {#I8Enum}
 Type: <code>int8</code>
 
-*Defined in [test.fidlcodec.examplestypes.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl_codec/testdata/types.test.fidl;l=185)*
+*Defined in [test.fidlcodec.examples/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl_codec/testdata/types.test.fidl;l=185)*
 
 
 
@@ -1565,7 +1565,7 @@ Type: <code>int8</code>
 ### HandleTable {#HandleTable}
 
 
-*Defined in [test.fidlcodec.examplestypes.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl_codec/testdata/types.test.fidl;l=254)*
+*Defined in [test.fidlcodec.examples/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl_codec/testdata/types.test.fidl;l=254)*
 
 
 
@@ -1590,7 +1590,7 @@ Type: <code>int8</code>
 ### ReservedExample {#ReservedExample}
 
 
-*Defined in [test.fidlcodec.examplesreserved_member.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl_codec/testdata/reserved_member.test.fidl;l=7)*
+*Defined in [test.fidlcodec.examples/reserved_member.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl_codec/testdata/reserved_member.test.fidl;l=7)*
 
 
 
@@ -1615,7 +1615,7 @@ Type: <code>int8</code>
 ### ValueTable {#ValueTable}
 
 
-*Defined in [test.fidlcodec.examplestypes.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl_codec/testdata/types.test.fidl;l=236)*
+*Defined in [test.fidlcodec.examples/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl_codec/testdata/types.test.fidl;l=236)*
 
 
 
@@ -1656,7 +1656,7 @@ Type: <code>int8</code>
 ## **UNIONS**
 
 ### DataElement {#DataElement}
-*Defined in [test.fidlcodec.examplestypes.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl_codec/testdata/types.test.fidl;l=162)*
+*Defined in [test.fidlcodec.examples/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl_codec/testdata/types.test.fidl;l=162)*
 
 
 <table>
@@ -1735,7 +1735,7 @@ Type: <code>int8</code>
         </tr></table>
 
 ### IntStructUnion {#IntStructUnion}
-*Defined in [test.fidlcodec.examplestypes.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl_codec/testdata/types.test.fidl;l=131)*
+*Defined in [test.fidlcodec.examples/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl_codec/testdata/types.test.fidl;l=131)*
 
 
 <table>
@@ -1754,7 +1754,7 @@ Type: <code>int8</code>
         </tr></table>
 
 ### IntStructXunion {#IntStructXunion}
-*Defined in [test.fidlcodec.examplestypes.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl_codec/testdata/types.test.fidl;l=136)*
+*Defined in [test.fidlcodec.examples/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl_codec/testdata/types.test.fidl;l=136)*
 
 
 <table>
@@ -1773,7 +1773,7 @@ Type: <code>int8</code>
         </tr></table>
 
 ### NowAsXUnion {#NowAsXUnion}
-*Defined in [test.fidlcodec.examplesxunionmigration.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl_codec/testdata/xunionmigration.fidl;l=11)*
+*Defined in [test.fidlcodec.examples/xunionmigration.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl_codec/testdata/xunionmigration.fidl;l=11)*
 
 
 <table>
@@ -1792,7 +1792,7 @@ Type: <code>int8</code>
         </tr></table>
 
 ### OriginalUnion {#OriginalUnion}
-*Defined in [test.fidlcodec.examplesxunionmigration.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl_codec/testdata/xunionmigration.fidl;l=16)*
+*Defined in [test.fidlcodec.examples/xunionmigration.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl_codec/testdata/xunionmigration.fidl;l=16)*
 
 
 <table>
@@ -1811,7 +1811,7 @@ Type: <code>int8</code>
         </tr></table>
 
 ### U8U16Union {#U8U16Union}
-*Defined in [test.fidlcodec.examplestypes.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl_codec/testdata/types.test.fidl;l=141)*
+*Defined in [test.fidlcodec.examples/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl_codec/testdata/types.test.fidl;l=141)*
 
 
 <table>
@@ -1830,7 +1830,7 @@ Type: <code>int8</code>
         </tr></table>
 
 ### U8U16UnionReserved {#U8U16UnionReserved}
-*Defined in [test.fidlcodec.examplestypes.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl_codec/testdata/types.test.fidl;l=146)*
+*Defined in [test.fidlcodec.examples/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl_codec/testdata/types.test.fidl;l=146)*
 
 
 <table>
@@ -1855,7 +1855,7 @@ Type: <code>int8</code>
         </tr></table>
 
 ### U8U16Xunion {#U8U16Xunion}
-*Defined in [test.fidlcodec.examplestypes.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl_codec/testdata/types.test.fidl;l=152)*
+*Defined in [test.fidlcodec.examples/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl_codec/testdata/types.test.fidl;l=152)*
 
 
 <table>
@@ -1880,7 +1880,7 @@ Type: <code>int8</code>
 ### DefaultBits {#DefaultBits}
 Type: <code>uint32</code>
 
-*Defined in [test.fidlcodec.examplestypes.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl_codec/testdata/types.test.fidl;l=201)*
+*Defined in [test.fidlcodec.examples/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl_codec/testdata/types.test.fidl;l=201)*
 
 
 
@@ -1906,7 +1906,7 @@ Type: <code>uint32</code>
 ### I16Bits {#I16Bits}
 Type: <code>uint16</code>
 
-*Defined in [test.fidlcodec.examplestypes.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl_codec/testdata/types.test.fidl;l=215)*
+*Defined in [test.fidlcodec.examples/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl_codec/testdata/types.test.fidl;l=215)*
 
 
 
@@ -1932,7 +1932,7 @@ Type: <code>uint16</code>
 ### I32Bits {#I32Bits}
 Type: <code>uint64</code>
 
-*Defined in [test.fidlcodec.examplestypes.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl_codec/testdata/types.test.fidl;l=222)*
+*Defined in [test.fidlcodec.examples/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl_codec/testdata/types.test.fidl;l=222)*
 
 
 
@@ -1958,7 +1958,7 @@ Type: <code>uint64</code>
 ### I64Bits {#I64Bits}
 Type: <code>uint64</code>
 
-*Defined in [test.fidlcodec.examplestypes.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl_codec/testdata/types.test.fidl;l=229)*
+*Defined in [test.fidlcodec.examples/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl_codec/testdata/types.test.fidl;l=229)*
 
 
 
@@ -1984,7 +1984,7 @@ Type: <code>uint64</code>
 ### I8Bits {#I8Bits}
 Type: <code>uint8</code>
 
-*Defined in [test.fidlcodec.examplestypes.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl_codec/testdata/types.test.fidl;l=208)*
+*Defined in [test.fidlcodec.examples/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl_codec/testdata/types.test.fidl;l=208)*
 
 
 

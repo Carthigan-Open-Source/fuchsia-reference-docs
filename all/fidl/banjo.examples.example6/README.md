@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Hello {#Hello}
-*Defined in [banjo.examples.example6example6.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/example6.test.fidl;l=10)*
+*Defined in [banjo.examples.example6/example6.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/example6.test.fidl;l=10)*
 
 
 ### Say {#banjo.examples.example6/Hello.Say}

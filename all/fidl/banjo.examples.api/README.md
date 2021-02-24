@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Api {#Api}
-*Defined in [banjo.examples.apiapi.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/api.test.fidl;l=9)*
+*Defined in [banjo.examples.api/api.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/api.test.fidl;l=9)*
 
 
 ### bool {#banjo.examples.api/Api.bool}

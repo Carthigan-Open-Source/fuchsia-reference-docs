@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Test {#Test}
-*Defined in [test.fidl.connectortest.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/sys/lib/fidl-connector/test.fidl;l=9)*
+*Defined in [test.fidl.connector/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/sys/lib/fidl-connector/test.fidl;l=9)*
 
 
 ### Disconnect {#test.fidl.connector/Test.Disconnect}

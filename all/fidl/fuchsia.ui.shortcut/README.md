@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Listener {#Listener}
-*Defined in [fuchsia.ui.shortcutregistry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.shortcut/registry.fidl;l=95)*
+*Defined in [fuchsia.ui.shortcut/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.shortcut/registry.fidl;l=95)*
 
 <p>Client should implement this protocol to get notified of shortcut activation.
 Only focused ViewRefs will be notified of matching shortcut activations.
@@ -37,7 +37,7 @@ For the full disambiguation procedure, see package-level documentation.</p>
         </tr></table>
 
 ## Manager {#Manager}
-*Defined in [fuchsia.ui.shortcutmanager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.shortcut/manager.fidl;l=17)*
+*Defined in [fuchsia.ui.shortcut/manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.shortcut/manager.fidl;l=17)*
 
 <p>Shortcuts manager handles keyboard events, detects shortcut activations,
 notifies clients.</p>
@@ -117,7 +117,7 @@ Returns true if shortcut was matched and client handled it, false otherwise.
         </tr></table>
 
 ## Registry {#Registry}
-*Defined in [fuchsia.ui.shortcutregistry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.shortcut/registry.fidl;l=20)*
+*Defined in [fuchsia.ui.shortcut/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.shortcut/registry.fidl;l=20)*
 
 <p>Components may request this service from their namespace to
 register and be notified of shortcuts.
@@ -177,7 +177,7 @@ For the full disambiguation procedure, see package-level documentation.</p>
 ### Trigger {#Trigger}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.shortcutregistry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.shortcut/registry.fidl;l=80)*
+*Defined in [fuchsia.ui.shortcut/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.shortcut/registry.fidl;l=80)*
 
 <p>Shortcut activation variations.
 Enumerates keyboard interaction options for shortcuts' activations.</p>
@@ -203,7 +203,7 @@ Enumerates keyboard interaction options for shortcuts' activations.</p>
 ### Shortcut {#Shortcut}
 
 
-*Defined in [fuchsia.ui.shortcutregistry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.shortcut/registry.fidl;l=31)*
+*Defined in [fuchsia.ui.shortcut/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.shortcut/registry.fidl;l=31)*
 
 <p>Shortcut descriptor.</p>
 

@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Controller {#Controller}
-*Defined in [fuchsia.developer.tilestiles.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.tiles/tiles.fidl;l=11)*
+*Defined in [fuchsia.developer.tiles/tiles.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.tiles/tiles.fidl;l=11)*
 
 
 ### AddTileFromURL {#fuchsia.developer.tiles/Controller.AddTileFromURL}

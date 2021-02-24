@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Source {#Source}
-*Defined in [fuchsia.diagnostics.streamsource.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.diagnostics.stream/source.fidl;l=29)*
+*Defined in [fuchsia.diagnostics.stream/source.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.diagnostics.stream/source.fidl;l=29)*
 
 <p>A component with records for the Diagnostics system to retrieve.</p>
 <p>To record diagnostics, a component allocates a VMO and begins writing records into the buffer,
@@ -82,7 +82,7 @@ be re-sent via <code>OnBufferInit</code> after they're zeroed.</p>
 ## **STRUCTS**
 
 ### Argument {#Argument}
-*Defined in [fuchsia.diagnostics.streamrecord.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.diagnostics.stream/record.fidl;l=34)*
+*Defined in [fuchsia.diagnostics.stream/record.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.diagnostics.stream/record.fidl;l=34)*
 
 <p>A named key-value pair in the diagnostic record.</p>
 
@@ -108,7 +108,7 @@ be re-sent via <code>OnBufferInit</code> after they're zeroed.</p>
 </table>
 
 ### Record {#Record}
-*Defined in [fuchsia.diagnostics.streamrecord.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.diagnostics.stream/record.fidl;l=23)*
+*Defined in [fuchsia.diagnostics.stream/record.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.diagnostics.stream/record.fidl;l=23)*
 
 <p>A record in the diagnostic stream.</p>
 
@@ -150,7 +150,7 @@ be re-sent via <code>OnBufferInit</code> after they're zeroed.</p>
 ## **UNIONS**
 
 ### Value {#Value}
-*Defined in [fuchsia.diagnostics.streamrecord.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.diagnostics.stream/record.fidl;l=43)*
+*Defined in [fuchsia.diagnostics.stream/record.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.diagnostics.stream/record.fidl;l=43)*
 
 <p>An argument value which can be one of several types.</p>
 

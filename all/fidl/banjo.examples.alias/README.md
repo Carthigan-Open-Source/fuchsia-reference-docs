@@ -8,7 +8,7 @@
 ## **STRUCTS**
 
 ### SomeStruct {#SomeStruct}
-*Defined in [banjo.examples.aliasalias.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/alias.test.fidl;l=9)*
+*Defined in [banjo.examples.alias/alias.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/alias.test.fidl;l=9)*
 
 
 

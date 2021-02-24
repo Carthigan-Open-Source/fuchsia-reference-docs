@@ -8,7 +8,7 @@
 ## **STRUCTS**
 
 ### ExecuteImmediateCommandsRequest {#ExecuteImmediateCommandsRequest}
-*Defined in [benchmarkfidlgpumagmabenchmarkfidlgpumagma_gpu_magma.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlgpumagma_gpu_magma.test.fidl;l=10)*
+*Defined in [benchmarkfidlgpumagma/benchmarkfidlgpumagma_gpu_magma.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlgpumagma_gpu_magma.test.fidl;l=10)*
 
 
 

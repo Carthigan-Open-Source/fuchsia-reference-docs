@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Tree {#Tree}
-*Defined in [fuchsia.inspecttree.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.inspect/tree.fidl;l=43)*
+*Defined in [fuchsia.inspect/tree.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.inspect/tree.fidl;l=43)*
 
 <p>The Tree protocol represents a hierarchy of Inspect VMOs.</p>
 <p>Link values stored in an Inspect file contain references to new
@@ -85,7 +85,7 @@ ListChildNames and OpenChild.</p>
 
 
 ## TreeNameIterator {#TreeNameIterator}
-*Defined in [fuchsia.inspecttree.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.inspect/tree.fidl;l=23)*
+*Defined in [fuchsia.inspect/tree.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.inspect/tree.fidl;l=23)*
 
 <p>Iterator protocol for listing the names of children of a particular Tree.</p>
 
@@ -124,7 +124,7 @@ Implementors may eagerly close the channel after sending the last batch.</p>
 ### TreeContent {#TreeContent}
 
 
-*Defined in [fuchsia.inspecttree.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.inspect/tree.fidl;l=17)*
+*Defined in [fuchsia.inspect/tree.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.inspect/tree.fidl;l=17)*
 
 <p>The content of a specific Inspect Tree.</p>
 

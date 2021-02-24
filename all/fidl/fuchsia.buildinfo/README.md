@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Provider {#Provider}
-*Defined in [fuchsia.buildinfobuildinfo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.buildinfo/buildinfo.fidl;l=33)*
+*Defined in [fuchsia.buildinfo/buildinfo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.buildinfo/buildinfo.fidl;l=33)*
 
 <p>Returns build information about a Fuchsia system.</p>
 
@@ -65,7 +65,7 @@ much longer than the maximum FIDL message size.</p>
 ### BuildInfo {#BuildInfo}
 
 
-*Defined in [fuchsia.buildinfobuildinfo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.buildinfo/buildinfo.fidl;l=11)*
+*Defined in [fuchsia.buildinfo/buildinfo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.buildinfo/buildinfo.fidl;l=11)*
 
 
 

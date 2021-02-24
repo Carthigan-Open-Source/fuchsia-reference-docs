@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## DebugData {#DebugData}
-*Defined in [fuchsia.debugdatadebugdata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.debugdata/debugdata.fidl;l=16)*
+*Defined in [fuchsia.debugdata/debugdata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.debugdata/debugdata.fidl;l=16)*
 
 <p>DebugData defines the interface for instrumentation configuration and data
 publishing.</p>

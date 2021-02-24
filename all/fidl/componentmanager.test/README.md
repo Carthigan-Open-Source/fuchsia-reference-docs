@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## TestOutcomeReport {#TestOutcomeReport}
-*Defined in [componentmanager.testcomponentmanager.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/sys/component_manager/tests/utc-time/componentmanager.test.fidl;l=24)*
+*Defined in [componentmanager.test/componentmanager.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/sys/component_manager/tests/utc-time/componentmanager.test.fidl;l=24)*
 
 
 ### Report {#componentmanager.test/TestOutcomeReport.Report}
@@ -33,7 +33,7 @@
 ## **STRUCTS**
 
 ### FailedOutcome {#FailedOutcome}
-*Defined in [componentmanager.testcomponentmanager.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/sys/component_manager/tests/utc-time/componentmanager.test.fidl;l=19)*
+*Defined in [componentmanager.test/componentmanager.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/sys/component_manager/tests/utc-time/componentmanager.test.fidl;l=19)*
 
 
 
@@ -49,7 +49,7 @@
 </table>
 
 ### SuccessOutcome {#SuccessOutcome}
-*Defined in [componentmanager.testcomponentmanager.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/sys/component_manager/tests/utc-time/componentmanager.test.fidl;l=14)*
+*Defined in [componentmanager.test/componentmanager.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/sys/component_manager/tests/utc-time/componentmanager.test.fidl;l=14)*
 
 
 
@@ -80,7 +80,7 @@
 ## **UNIONS**
 
 ### TestOutcome {#TestOutcome}
-*Defined in [componentmanager.testcomponentmanager.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/sys/component_manager/tests/utc-time/componentmanager.test.fidl;l=9)*
+*Defined in [componentmanager.test/componentmanager.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/sys/component_manager/tests/utc-time/componentmanager.test.fidl;l=9)*
 
 
 <table>

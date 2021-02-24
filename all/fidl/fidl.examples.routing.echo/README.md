@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Echo {#Echo}
-*Defined in [fidl.examples.routing.echoecho.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:examples/components/routing/fidl/echo.fidl;l=8)*
+*Defined in [fidl.examples.routing.echo/echo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:examples/components/routing/fidl/echo.fidl;l=8)*
 
 
 ### EchoString {#fidl.examples.routing.echo/Echo.EchoString}

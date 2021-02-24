@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Driver {#Driver}
-*Defined in [fuchsia.driver.frameworkdriver_host.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.driver.framework/driver_host.fidl;l=56)*
+*Defined in [fuchsia.driver.framework/driver_host.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.driver.framework/driver_host.fidl;l=56)*
 
 <p>Protocol through which a driver's lifecycle can be managed.</p>
 <p>Closing the protocol's channel is used to signal:</p>
@@ -16,7 +16,7 @@
 </ol>
 
 ## DriverHost {#DriverHost}
-*Defined in [fuchsia.driver.frameworkdriver_host.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.driver.framework/driver_host.fidl;l=61)*
+*Defined in [fuchsia.driver.framework/driver_host.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.driver.framework/driver_host.fidl;l=61)*
 
 <p>Protocol through which a driver host can be managed.</p>
 
@@ -42,7 +42,7 @@
 
 
 ## DriverIndex {#DriverIndex}
-*Defined in [fuchsia.driver.frameworkdriver_index.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.driver.framework/driver_index.fidl;l=13)*
+*Defined in [fuchsia.driver.framework/driver_index.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.driver.framework/driver_index.fidl;l=13)*
 
 <p>Protocol through which the driver index can be queried.</p>
 
@@ -72,7 +72,7 @@
         </tr></table>
 
 ## Node {#Node}
-*Defined in [fuchsia.driver.frameworktopology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=65)*
+*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=65)*
 
 <p>Protocol through which a driver manages a node that it is bound to.</p>
 
@@ -106,7 +106,7 @@ appropriate driver to bind the child to.</p>
 
 
 ## NodeController {#NodeController}
-*Defined in [fuchsia.driver.frameworktopology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=59)*
+*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=59)*
 
 <p>Protocol through which a parent node controls one of its children.</p>
 
@@ -126,7 +126,7 @@ appropriate driver to bind the child to.</p>
 ## **STRUCTS**
 
 ### DriverIndex_MatchDriver_Response {#DriverIndex_MatchDriver_Response}
-*Defined in [fuchsia.driver.frameworkdriver_index.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.driver.framework/driver_index.fidl;l=16)*
+*Defined in [fuchsia.driver.framework/driver_index.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.driver.framework/driver_index.fidl;l=16)*
 
 
 
@@ -157,7 +157,7 @@ appropriate driver to bind the child to.</p>
 ### DriverStartArgs {#DriverStartArgs}
 
 
-*Defined in [fuchsia.driver.frameworkdriver_host.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.driver.framework/driver_host.fidl;l=14)*
+*Defined in [fuchsia.driver.framework/driver_host.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.driver.framework/driver_host.fidl;l=14)*
 
 <p>Arguments for starting a driver.</p>
 
@@ -246,7 +246,7 @@ driver will be launched in a new driver host.</li>
 ### NodeAddArgs {#NodeAddArgs}
 
 
-*Defined in [fuchsia.driver.frameworktopology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=44)*
+*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=44)*
 
 <p>Arguments for adding a node.</p>
 
@@ -290,7 +290,7 @@ driver will be launched in a new driver host.</li>
 ### NodeProperty {#NodeProperty}
 
 
-*Defined in [fuchsia.driver.frameworktopology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=35)*
+*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=35)*
 
 <p>Definition of a property for a node. A property is commonly used to match a
 node to a driver for driver binding.</p>
@@ -319,7 +319,7 @@ node to a driver for driver binding.</p>
 ### NodeSymbol {#NodeSymbol}
 
 
-*Defined in [fuchsia.driver.frameworktopology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=25)*
+*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=25)*
 
 <p>Definition of a symbol provided by a driver for a node. A symbol is local to
 a driver host.</p>
@@ -350,7 +350,7 @@ a driver host.</p>
 ## **UNIONS**
 
 ### DriverIndex_MatchDriver_Result {#DriverIndex_MatchDriver_Result}
-*Defined in [fuchsia.driver.frameworkdriver_index.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.driver.framework/driver_index.fidl;l=16)*
+*Defined in [fuchsia.driver.framework/driver_index.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.driver.framework/driver_index.fidl;l=16)*
 
 
 <table>

@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## PublicationResponder {#PublicationResponder}
-*Defined in [fuchsia.net.mdnsmdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=246)*
+*Defined in [fuchsia.net.mdns/mdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=246)*
 
 <p>Client-supplied publication responder interface.</p>
 
@@ -83,7 +83,7 @@ subtype collection is empty.</p>
         </tr></table>
 
 ## PublicationResponder2 {#PublicationResponder2}
-*Defined in [fuchsia.net.mdnsmdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=286)*
+*Defined in [fuchsia.net.mdns/mdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=286)*
 
 <p>Client-supplied publication responder interface.</p>
 
@@ -162,7 +162,7 @@ subtype collection is empty.</p>
         </tr></table>
 
 ## Publisher {#Publisher}
-*Defined in [fuchsia.net.mdnsmdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=84)*
+*Defined in [fuchsia.net.mdns/mdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=84)*
 
 <p>Discoverable protocol for publishing service instances.</p>
 
@@ -272,7 +272,7 @@ publication will be closed.</p>
         </tr></table>
 
 ## Resolver {#Resolver}
-*Defined in [fuchsia.net.mdnsmdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=55)*
+*Defined in [fuchsia.net.mdns/mdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=55)*
 
 <p>Discoverable protocol for resolving host names to IP addresses.</p>
 
@@ -317,7 +317,7 @@ unsuccessful resolution is indicated when both addresses are null.</p>
         </tr></table>
 
 ## ServiceSubscriber {#ServiceSubscriber}
-*Defined in [fuchsia.net.mdnsmdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=152)*
+*Defined in [fuchsia.net.mdns/mdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=152)*
 
 <p>Client-implemented interface for subscribers. Method replies are used to
 throttle traffic. The service won't necessarily wait for a reply before
@@ -410,7 +410,7 @@ instance have changed.</p>
     </table>
 
 ## ServiceSubscriber2 {#ServiceSubscriber2}
-*Defined in [fuchsia.net.mdnsmdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=170)*
+*Defined in [fuchsia.net.mdns/mdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=170)*
 
 <p>Client-implemented interface for subscribers. Method replies are used to
 throttle traffic. The service won't necessarily wait for a reply before
@@ -503,7 +503,7 @@ instance have changed.</p>
     </table>
 
 ## Subscriber {#Subscriber}
-*Defined in [fuchsia.net.mdnsmdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=70)*
+*Defined in [fuchsia.net.mdns/mdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=70)*
 
 <p>Discoverable protocol for finding service instances.</p>
 
@@ -556,7 +556,7 @@ unbound.</p>
 ## **STRUCTS**
 
 ### Publication {#Publication}
-*Defined in [fuchsia.net.mdnsmdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=316)*
+*Defined in [fuchsia.net.mdns/mdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=316)*
 
 <p>Describes an initial instance announcement or query response. In typical
 use, the default SRV priority, SRV weight and TTL values should be used. TTL
@@ -628,7 +628,7 @@ channel being closed.</p>
 </table>
 
 ### Publisher_PublishServiceInstance2_Response {#Publisher_PublishServiceInstance2_Response}
-*Defined in [fuchsia.net.mdnsmdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=120)*
+*Defined in [fuchsia.net.mdns/mdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=120)*
 
 
 
@@ -637,7 +637,7 @@ channel being closed.</p>
 </table>
 
 ### Publisher_PublishServiceInstance_Response {#Publisher_PublishServiceInstance_Response}
-*Defined in [fuchsia.net.mdnsmdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=102)*
+*Defined in [fuchsia.net.mdns/mdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=102)*
 
 
 
@@ -652,7 +652,7 @@ channel being closed.</p>
 ### Error {#Error}
 Type: <code>int32</code>
 
-*Defined in [fuchsia.net.mdnsmdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=133)*
+*Defined in [fuchsia.net.mdns/mdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=133)*
 
 <p>Error values for instance publishing.</p>
 
@@ -684,7 +684,7 @@ a conflicting instance.</p>
 ### PublicationCause {#PublicationCause}
 Type: <code>int32</code>
 
-*Defined in [fuchsia.net.mdnsmdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=272)*
+*Defined in [fuchsia.net.mdns/mdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=272)*
 
 <p>Describes the cause of a publication.</p>
 
@@ -712,7 +712,7 @@ unicast response.</p>
 ### ResourceType {#ResourceType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.net.mdnsmdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=186)*
+*Defined in [fuchsia.net.mdns/mdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=186)*
 
 <p>DNS resource types.</p>
 
@@ -737,7 +737,7 @@ Type: <code>uint32</code>
 ### ServiceInstance {#ServiceInstance}
 
 
-*Defined in [fuchsia.net.mdnsmdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=194)*
+*Defined in [fuchsia.net.mdns/mdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=194)*
 
 <p>Describes a service instance.</p>
 
@@ -807,7 +807,7 @@ Type: <code>uint32</code>
 ### ServiceInstance2 {#ServiceInstance2}
 
 
-*Defined in [fuchsia.net.mdnsmdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=220)*
+*Defined in [fuchsia.net.mdns/mdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=220)*
 
 <p>Describes a service instance.</p>
 
@@ -879,7 +879,7 @@ Type: <code>uint32</code>
 ## **UNIONS**
 
 ### Publisher_PublishServiceInstance2_Result {#Publisher_PublishServiceInstance2_Result}
-*Defined in [fuchsia.net.mdnsmdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=120)*
+*Defined in [fuchsia.net.mdns/mdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=120)*
 
 
 <table>
@@ -898,7 +898,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Publisher_PublishServiceInstance_Result {#Publisher_PublishServiceInstance_Result}
-*Defined in [fuchsia.net.mdnsmdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=102)*
+*Defined in [fuchsia.net.mdns/mdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=102)*
 
 
 <table>
@@ -923,7 +923,7 @@ Type: <code>uint32</code>
 ### Media {#Media}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.net.mdnsmdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=124)*
+*Defined in [fuchsia.net.mdns/mdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.mdns/mdns.fidl;l=124)*
 
 <p>Specifies network media on which a service instance should be published.</p>
 

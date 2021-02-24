@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## this_is_an_interface {#this_is_an_interface}
-*Defined in [banjo.examples.typestypes.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/types.test.fidl;l=17)*
+*Defined in [banjo.examples.types/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/types.test.fidl;l=17)*
 
 
 ### Copy {#banjo.examples.types/this_is_an_interface.Copy}
@@ -43,7 +43,7 @@
 ## **STRUCTS**
 
 ### arrays {#arrays}
-*Defined in [banjo.examples.typestypes.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/types.test.fidl;l=57)*
+*Defined in [banjo.examples.types/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/types.test.fidl;l=57)*
 
 
 
@@ -304,7 +304,7 @@
 </table>
 
 ### default_values {#default_values}
-*Defined in [banjo.examples.typestypes.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/types.test.fidl;l=41)*
+*Defined in [banjo.examples.types/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/types.test.fidl;l=41)*
 
 
 
@@ -390,7 +390,7 @@
 </table>
 
 ### handles {#handles}
-*Defined in [banjo.examples.typestypes.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/types.test.fidl;l=233)*
+*Defined in [banjo.examples.types/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/types.test.fidl;l=233)*
 
 
 
@@ -707,7 +707,7 @@
 </table>
 
 ### interfaces {#interfaces}
-*Defined in [banjo.examples.typestypes.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/types.test.fidl;l=22)*
+*Defined in [banjo.examples.types/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/types.test.fidl;l=22)*
 
 
 
@@ -730,7 +730,7 @@
 </table>
 
 ### primitive_types {#primitive_types}
-*Defined in [banjo.examples.typestypes.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/types.test.fidl;l=27)*
+*Defined in [banjo.examples.types/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/types.test.fidl;l=27)*
 
 
 
@@ -816,7 +816,7 @@
 </table>
 
 ### strings {#strings}
-*Defined in [banjo.examples.typestypes.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/types.test.fidl;l=283)*
+*Defined in [banjo.examples.types/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/types.test.fidl;l=283)*
 
 
 
@@ -867,7 +867,7 @@
 </table>
 
 ### structs {#structs}
-*Defined in [banjo.examples.typestypes.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/types.test.fidl;l=328)*
+*Defined in [banjo.examples.types/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/types.test.fidl;l=328)*
 
 
 
@@ -890,7 +890,7 @@
 </table>
 
 ### this_is_a_struct {#this_is_a_struct}
-*Defined in [banjo.examples.typestypes.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/types.test.fidl;l=9)*
+*Defined in [banjo.examples.types/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/types.test.fidl;l=9)*
 
 
 
@@ -906,7 +906,7 @@
 </table>
 
 ### unions {#unions}
-*Defined in [banjo.examples.typestypes.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/types.test.fidl;l=333)*
+*Defined in [banjo.examples.types/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/types.test.fidl;l=333)*
 
 
 
@@ -929,7 +929,7 @@
 </table>
 
 ### vectors {#vectors}
-*Defined in [banjo.examples.typestypes.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/types.test.fidl;l=100)*
+*Defined in [banjo.examples.types/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/types.test.fidl;l=100)*
 
 
 
@@ -1784,7 +1784,7 @@
 ### default_enum {#default_enum}
 Type: <code>uint32</code>
 
-*Defined in [banjo.examples.typestypes.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/types.test.fidl;l=292)*
+*Defined in [banjo.examples.types/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/types.test.fidl;l=292)*
 
 
 
@@ -1798,7 +1798,7 @@ Type: <code>uint32</code>
 ### i16_enum {#i16_enum}
 Type: <code>int16</code>
 
-*Defined in [banjo.examples.typestypes.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/types.test.fidl;l=300)*
+*Defined in [banjo.examples.types/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/types.test.fidl;l=300)*
 
 
 
@@ -1812,7 +1812,7 @@ Type: <code>int16</code>
 ### i32_enum {#i32_enum}
 Type: <code>int32</code>
 
-*Defined in [banjo.examples.typestypes.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/types.test.fidl;l=304)*
+*Defined in [banjo.examples.types/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/types.test.fidl;l=304)*
 
 
 
@@ -1826,7 +1826,7 @@ Type: <code>int32</code>
 ### i64_enum {#i64_enum}
 Type: <code>int64</code>
 
-*Defined in [banjo.examples.typestypes.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/types.test.fidl;l=308)*
+*Defined in [banjo.examples.types/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/types.test.fidl;l=308)*
 
 
 
@@ -1840,7 +1840,7 @@ Type: <code>int64</code>
 ### i8_enum {#i8_enum}
 Type: <code>int8</code>
 
-*Defined in [banjo.examples.typestypes.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/types.test.fidl;l=296)*
+*Defined in [banjo.examples.types/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/types.test.fidl;l=296)*
 
 
 
@@ -1854,7 +1854,7 @@ Type: <code>int8</code>
 ### u16_enum {#u16_enum}
 Type: <code>uint16</code>
 
-*Defined in [banjo.examples.typestypes.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/types.test.fidl;l=316)*
+*Defined in [banjo.examples.types/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/types.test.fidl;l=316)*
 
 
 
@@ -1868,7 +1868,7 @@ Type: <code>uint16</code>
 ### u32_enum {#u32_enum}
 Type: <code>uint32</code>
 
-*Defined in [banjo.examples.typestypes.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/types.test.fidl;l=320)*
+*Defined in [banjo.examples.types/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/types.test.fidl;l=320)*
 
 
 
@@ -1882,7 +1882,7 @@ Type: <code>uint32</code>
 ### u64_enum {#u64_enum}
 Type: <code>uint64</code>
 
-*Defined in [banjo.examples.typestypes.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/types.test.fidl;l=324)*
+*Defined in [banjo.examples.types/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/types.test.fidl;l=324)*
 
 
 
@@ -1896,7 +1896,7 @@ Type: <code>uint64</code>
 ### u8_enum {#u8_enum}
 Type: <code>uint8</code>
 
-*Defined in [banjo.examples.typestypes.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/types.test.fidl;l=312)*
+*Defined in [banjo.examples.types/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/types.test.fidl;l=312)*
 
 
 
@@ -1914,7 +1914,7 @@ Type: <code>uint8</code>
 ## **UNIONS**
 
 ### this_is_a_union {#this_is_a_union}
-*Defined in [banjo.examples.typestypes.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/types.test.fidl;l=13)*
+*Defined in [banjo.examples.types/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/types.test.fidl;l=13)*
 
 
 <table>
@@ -1927,7 +1927,7 @@ Type: <code>uint8</code>
         </tr></table>
 
 ### union_types {#union_types}
-*Defined in [banjo.examples.typestypes.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/types.test.fidl;l=338)*
+*Defined in [banjo.examples.types/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/types.test.fidl;l=338)*
 
 
 <table>

@@ -12,7 +12,7 @@
 ### Error {#Error}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.componenterror.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.component/error.fidl;l=8)*
+*Defined in [fuchsia.component/error.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.component/error.fidl;l=8)*
 
 <p>Standard error codes for component framework protocols.</p>
 

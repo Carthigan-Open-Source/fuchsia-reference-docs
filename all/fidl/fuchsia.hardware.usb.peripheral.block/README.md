@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Device {#Device}
-*Defined in [fuchsia.hardware.usb.peripheral.blockusb-peripheral-block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.usb.peripheral.block/usb-peripheral-block.fidl;l=13)*
+*Defined in [fuchsia.hardware.usb.peripheral.block/usb-peripheral-block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.usb.peripheral.block/usb-peripheral-block.fidl;l=13)*
 
 <p>Represents a simulated USB block device whose cache can be controlled.
 This allows for integration testing of USB mass storage devices

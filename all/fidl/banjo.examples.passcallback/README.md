@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## ActionNotify {#ActionNotify}
-*Defined in [banjo.examples.passcallbackpasscallback.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/passcallback.test.fidl;l=27)*
+*Defined in [banjo.examples.passcallback/passcallback.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/passcallback.test.fidl;l=27)*
 
 
 ### Callback {#banjo.examples.passcallback/ActionNotify.Callback}
@@ -34,7 +34,7 @@
     </table>
 
 ## ActionProtocol {#ActionProtocol}
-*Defined in [banjo.examples.passcallbackpasscallback.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/passcallback.test.fidl;l=32)*
+*Defined in [banjo.examples.passcallback/passcallback.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/passcallback.test.fidl;l=32)*
 
 
 ### GetCallback {#banjo.examples.passcallback/ActionProtocol.GetCallback}
@@ -100,7 +100,7 @@
 ## **STRUCTS**
 
 ### Point {#Point}
-*Defined in [banjo.examples.passcallbackpasscallback.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/passcallback.test.fidl;l=9)*
+*Defined in [banjo.examples.passcallback/passcallback.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/passcallback.test.fidl;l=9)*
 
 
 
@@ -129,7 +129,7 @@
 ### Action {#Action}
 Type: <code>uint32</code>
 
-*Defined in [banjo.examples.passcallbackpasscallback.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/passcallback.test.fidl;l=21)*
+*Defined in [banjo.examples.passcallback/passcallback.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/passcallback.test.fidl;l=21)*
 
 
 
@@ -147,7 +147,7 @@ Type: <code>uint32</code>
 ### Direction {#Direction}
 Type: <code>uint8</code>
 
-*Defined in [banjo.examples.passcallbackpasscallback.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/passcallback.test.fidl;l=14)*
+*Defined in [banjo.examples.passcallback/passcallback.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/passcallback.test.fidl;l=14)*
 
 
 

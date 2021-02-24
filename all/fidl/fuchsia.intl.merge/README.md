@@ -14,7 +14,7 @@
 ### Data {#Data}
 
 
-*Defined in [fuchsia.intl.mergemerge.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/intl/intl_property_provider_impl/merge.fidl;l=13)*
+*Defined in [fuchsia.intl.merge/merge.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/intl/intl_property_provider_impl/merge.fidl;l=13)*
 
 <p>Raw inputs for producing a <code>fuchsia.intl.Profile</code>. This is only used
 internally in <code>IntlPropertyProviderImpl</code>, for keeping track of incoming

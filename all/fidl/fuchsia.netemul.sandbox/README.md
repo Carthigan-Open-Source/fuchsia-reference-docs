@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Sandbox {#Sandbox}
-*Defined in [fuchsia.netemul.sandboxsandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/connectivity/network/testing/netemul/lib/fidl/sandbox.fidl;l=21)*
+*Defined in [fuchsia.netemul.sandbox/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/connectivity/network/testing/netemul/lib/fidl/sandbox.fidl;l=21)*
 
 <p>Every connection to <code>Sandbox</code> represents a self-contained
 context where ManagedEnvironments can be created. The

@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Example {#Example}
-*Defined in [fidl.test.protocolmethodremovestep_00_before.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/source_compatibility/protocol-method-remove/fidl/step_00_before.test.fidl;l=7)*
+*Defined in [fidl.test.protocolmethodremove/step_00_before.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/source_compatibility/protocol-method-remove/fidl/step_00_before.test.fidl;l=7)*
 
 
 ### ExistingMethod {#fidl.test.protocolmethodremove/Example.ExistingMethod}
@@ -30,7 +30,7 @@
 
 
 ## Example {#Example}
-*Defined in [fidl.test.protocolmethodremovestep_01_during.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/source_compatibility/protocol-method-remove/fidl/step_01_during.test.fidl;l=7)*
+*Defined in [fidl.test.protocolmethodremove/step_01_during.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/source_compatibility/protocol-method-remove/fidl/step_01_during.test.fidl;l=7)*
 
 
 ### ExistingMethod {#fidl.test.protocolmethodremove/Example.ExistingMethod}
@@ -54,7 +54,7 @@
 
 
 ## Example {#Example}
-*Defined in [fidl.test.protocolmethodremovestep_03_after.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/source_compatibility/protocol-method-remove/fidl/step_03_after.test.fidl;l=7)*
+*Defined in [fidl.test.protocolmethodremove/step_03_after.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/source_compatibility/protocol-method-remove/fidl/step_03_after.test.fidl;l=7)*
 
 
 ### ExistingMethod {#fidl.test.protocolmethodremove/Example.ExistingMethod}

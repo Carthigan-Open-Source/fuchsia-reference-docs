@@ -18,7 +18,7 @@
 ### Flags {#Flags}
 Type: <code>uint32</code>
 
-*Defined in [fidl.test.bitsflexiblestrictstep_00_before.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/source_compatibility/bits-flexible-strict/fidl/step_00_before.test.fidl;l=7)*
+*Defined in [fidl.test.bitsflexiblestrict/step_00_before.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/source_compatibility/bits-flexible-strict/fidl/step_00_before.test.fidl;l=7)*
 
 
 
@@ -36,7 +36,7 @@ Type: <code>uint32</code>
 ### Flags {#Flags}
 Type: <code>uint32</code>
 
-*Defined in [fidl.test.bitsflexiblestrictstep_02_after.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/source_compatibility/bits-flexible-strict/fidl/step_02_after.test.fidl;l=7)*
+*Defined in [fidl.test.bitsflexiblestrict/step_02_after.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/source_compatibility/bits-flexible-strict/fidl/step_02_after.test.fidl;l=7)*
 
 
 
