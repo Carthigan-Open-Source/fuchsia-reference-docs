@@ -68,36 +68,6 @@ will be closed.</p>
             </td>
         </tr></table>
 
-### Watch2 {#fuchsia.settings/Accessibility.Watch2}
-
-<p>Gets the current value of all accessibility settings. Returns
-immediately on first call; subsequent calls return when any of the
-values change.</p>
-<ul>
-<li><code>settings</code> all current values of the accessibility settings.</li>
-</ul>
-<ul>
-<li>see <a class='link' href='#AccessibilitySettings'>AccessibilitySettings</a> for their meaning.</li>
-</ul>
-<p>If this call fails, it is considered a fatal error and the channel
-will be closed.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>settings</code></td>
-            <td>
-                <code><a class='link' href='#AccessibilitySettings'>AccessibilitySettings</a></code>
-            </td>
-        </tr></table>
-
 ## Audio {#Audio}
 *Defined in [fuchsia.settingsaudio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.settings/audio.fidl;l=14)*
 
@@ -132,29 +102,6 @@ no-op, and will not make any changes.</p>
         </tr></table>
 
 ### Watch {#fuchsia.settings/Audio.Watch}
-
-<p>Gets the current [AudioSettings]. Returns immediately on first call;
-subsequent calls return when the value changes.</p>
-<p>If this call fails, it is considered a fatal error and the channel
-will be closed.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>settings</code></td>
-            <td>
-                <code><a class='link' href='#AudioSettings'>AudioSettings</a></code>
-            </td>
-        </tr></table>
-
-### Watch2 {#fuchsia.settings/Audio.Watch2}
 
 <p>Gets the current [AudioSettings]. Returns immediately on first call;
 subsequent calls return when the value changes.</p>
@@ -243,29 +190,6 @@ no-op, and will not make any changes.</p>
         </tr></table>
 
 ### Watch {#fuchsia.settings/Display.Watch}
-
-<p>Gets the current [DisplaySettings]. Returns immediately on first call;
-subsequent calls return when the value changes.</p>
-<p>If this call fails, it is considered a fatal error and the channel
-will be closed.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>settings</code></td>
-            <td>
-                <code><a class='link' href='#DisplaySettings'>DisplaySettings</a></code>
-            </td>
-        </tr></table>
-
-### Watch2 {#fuchsia.settings/Display.Watch2}
 
 <p>Gets the current [DisplaySettings]. Returns immediately on first call;
 subsequent calls return when the value changes.</p>
@@ -627,29 +551,6 @@ will be closed.</p>
             </td>
         </tr></table>
 
-### Watch2 {#fuchsia.settings/Intl.Watch2}
-
-<p>Gets the current [IntlSettings]. Returns immediately on first call;
-subsequent calls return when the value changes.</p>
-<p>If this call fails, it is considered a fatal error and the channel
-will be closed.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>settings</code></td>
-            <td>
-                <code><a class='link' href='#IntlSettings'>IntlSettings</a></code>
-            </td>
-        </tr></table>
-
 ## Light {#Light}
 *Defined in [fuchsia.settingslight.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.settings/light.fidl;l=82)*
 
@@ -863,30 +764,6 @@ wait on a value change before returning the new value. This follows the hanging 
             </td>
         </tr></table>
 
-### Watch2 {#fuchsia.settings/Privacy.Watch2}
-
-<p>Notifies of a change in privacy settings.</p>
-<p>On a given connection, the server will return immediately if this is the first call made,
-or if the <code>settings</code> value has changed since a previous call. Otherwise, the server will
-wait on a value change before returning the new value. This follows the hanging get pattern.</p>
-<p>If this call fails, it is considered a fatal error and the channel will be closed.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>settings</code></td>
-            <td>
-                <code><a class='link' href='#PrivacySettings'>PrivacySettings</a></code>
-            </td>
-        </tr></table>
-
 ## Setup {#Setup}
 *Defined in [fuchsia.settingssetup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.settings/setup.fidl;l=12)*
 
@@ -979,7 +856,7 @@ will be closed.</p>
 ## **STRUCTS**
 
 ### Accessibility_Set_Response {#Accessibility_Set_Response}
-*Defined in [fuchsia.settingsaccessibility.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.settings/accessibility.fidl;l=41)*
+*Defined in [fuchsia.settingsaccessibility.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.settings/accessibility.fidl;l=28)*
 
 
 
@@ -988,7 +865,7 @@ will be closed.</p>
 </table>
 
 ### Audio_Set_Response {#Audio_Set_Response}
-*Defined in [fuchsia.settingsaudio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.settings/audio.fidl;l=33)*
+*Defined in [fuchsia.settingsaudio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.settings/audio.fidl;l=24)*
 
 
 
@@ -997,7 +874,7 @@ will be closed.</p>
 </table>
 
 ### Display_Set_Response {#Display_Set_Response}
-*Defined in [fuchsia.settingsdisplay.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.settings/display.fidl;l=51)*
+*Defined in [fuchsia.settingsdisplay.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.settings/display.fidl;l=42)*
 
 
 
@@ -1042,7 +919,7 @@ will be closed.</p>
 </table>
 
 ### Intl_Set_Response {#Intl_Set_Response}
-*Defined in [fuchsia.settingsintl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.settings/intl.fidl;l=35)*
+*Defined in [fuchsia.settingsintl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.settings/intl.fidl;l=26)*
 
 
 
@@ -1069,7 +946,7 @@ will be closed.</p>
 </table>
 
 ### Privacy_Set_Response {#Privacy_Set_Response}
-*Defined in [fuchsia.settingsprivacy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.settings/privacy.fidl;l=36)*
+*Defined in [fuchsia.settingsprivacy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.settings/privacy.fidl;l=25)*
 
 
 
@@ -1102,7 +979,7 @@ will be closed.</p>
 ### AudioStreamSettingSource {#AudioStreamSettingSource}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.settingsaudio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.settings/audio.fidl;l=37)*
+*Defined in [fuchsia.settingsaudio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.settings/audio.fidl;l=28)*
 
 <p>The source of the volume settings. The volume is set according to the source.</p>
 
@@ -1125,7 +1002,7 @@ calculates and changes the volume. The volume is not stored for this source.</p>
 ### CaptionFontFamily {#CaptionFontFamily}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.settingsaccessibility.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.settings/accessibility.fidl;l=113)*
+*Defined in [fuchsia.settingsaccessibility.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.settings/accessibility.fidl;l=100)*
 
 <p>Font family groups for closed captions, specified by 47 CFR §79.102(k).</p>
 
@@ -1168,7 +1045,7 @@ Type: <code>uint32</code>
 ### ColorBlindnessType {#ColorBlindnessType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.settingsaccessibility.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.settings/accessibility.fidl;l=66)*
+*Defined in [fuchsia.settingsaccessibility.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.settings/accessibility.fidl;l=53)*
 
 
 
@@ -1235,7 +1112,7 @@ Type: <code>uint32</code>
 ### EdgeStyle {#EdgeStyle}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.settingsaccessibility.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.settings/accessibility.fidl;l=125)*
+*Defined in [fuchsia.settingsaccessibility.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.settings/accessibility.fidl;l=112)*
 
 <p>Edge style for fonts as specified in 47 CFR §79.103(c)(7)</p>
 
@@ -1290,7 +1167,7 @@ Type: <code>uint32</code>
 ### HourCycle {#HourCycle}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.settingsintl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.settings/intl.fidl;l=40)*
+*Defined in [fuchsia.settingsintl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.settings/intl.fidl;l=31)*
 
 <p>Whether if the time format should be using 12 hour or 24 hour clock. H indicates the
 maximum number that the hour indicator will ever show.</p>
@@ -1383,7 +1260,7 @@ Type: <code>uint32</code>
 ### LowLightMode {#LowLightMode}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.settingsdisplay.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.settings/display.fidl;l=89)*
+*Defined in [fuchsia.settingsdisplay.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.settings/display.fidl;l=80)*
 
 
 
@@ -1436,7 +1313,7 @@ Type: <code>uint32</code>
 ### ThemeType {#ThemeType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.settingsdisplay.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.settings/display.fidl;l=102)*
+*Defined in [fuchsia.settingsdisplay.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.settings/display.fidl;l=93)*
 
 
 
@@ -1467,7 +1344,7 @@ Type: <code>uint32</code>
 ### AccessibilitySettings {#AccessibilitySettings}
 
 
-*Defined in [fuchsia.settingsaccessibility.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.settings/accessibility.fidl;l=45)*
+*Defined in [fuchsia.settingsaccessibility.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.settings/accessibility.fidl;l=32)*
 
 <p>Supported accessibility settings.</p>
 
@@ -1528,7 +1405,7 @@ that explains what is happening visually while there is no dialogue.</p>
 ### AudioInput {#AudioInput}
 
 
-*Defined in [fuchsia.settingsaudio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.settings/audio.fidl;l=79)*
+*Defined in [fuchsia.settingsaudio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.settings/audio.fidl;l=70)*
 
 
 
@@ -1547,7 +1424,7 @@ that explains what is happening visually while there is no dialogue.</p>
 ### AudioSettings {#AudioSettings}
 
 
-*Defined in [fuchsia.settingsaudio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.settings/audio.fidl;l=70)*
+*Defined in [fuchsia.settingsaudio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.settings/audio.fidl;l=61)*
 
 
 
@@ -1575,7 +1452,7 @@ one AudioStreamSettings for each fuchsia.media.AudioRenderUsage.</p>
 ### AudioStreamSettings {#AudioStreamSettings}
 
 
-*Defined in [fuchsia.settingsaudio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.settings/audio.fidl;l=58)*
+*Defined in [fuchsia.settingsaudio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.settings/audio.fidl;l=49)*
 
 
 
@@ -1611,7 +1488,7 @@ one AudioStreamSettings for each fuchsia.media.AudioRenderUsage.</p>
 ### CaptionFontStyle {#CaptionFontStyle}
 
 
-*Defined in [fuchsia.settingsaccessibility.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.settings/accessibility.fidl;l=100)*
+*Defined in [fuchsia.settingsaccessibility.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.settings/accessibility.fidl;l=87)*
 
 <p>Font, size, and color of closed captions text.</p>
 
@@ -1656,7 +1533,7 @@ establishes).</p>
 ### CaptionsSettings {#CaptionsSettings}
 
 
-*Defined in [fuchsia.settingsaccessibility.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.settings/accessibility.fidl;l=82)*
+*Defined in [fuchsia.settingsaccessibility.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.settings/accessibility.fidl;l=69)*
 
 <p>What kind of sources get closed captions, and how they look.</p>
 
@@ -1749,7 +1626,7 @@ is currently running. Read-only field, cannot be set by client.</p>
 ### DisplaySettings {#DisplaySettings}
 
 
-*Defined in [fuchsia.settingsdisplay.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.settings/display.fidl;l=59)*
+*Defined in [fuchsia.settingsdisplay.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.settings/display.fidl;l=50)*
 
 <p>DisplaySettings are used to determine the output state of the display.
 The display can be toggled between two modes, auto-brightness on and
@@ -1997,7 +1874,7 @@ software state of an InputDevice.</p>
 ### IntlSettings {#IntlSettings}
 
 
-*Defined in [fuchsia.settingsintl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.settings/intl.fidl;l=57)*
+*Defined in [fuchsia.settingsintl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.settings/intl.fidl;l=48)*
 
 <p>Collection of internationalization-related settings.</p>
 
@@ -2090,7 +1967,7 @@ visible until the light group is back on.</p>
 ### LightSensorData {#LightSensorData}
 
 
-*Defined in [fuchsia.settingsdisplay.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.settings/display.fidl;l=73)*
+*Defined in [fuchsia.settingsdisplay.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.settings/display.fidl;l=64)*
 
 
 
@@ -2181,7 +2058,7 @@ turns the microphone off.</p>
 ### PrivacySettings {#PrivacySettings}
 
 
-*Defined in [fuchsia.settingsprivacy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.settings/privacy.fidl;l=39)*
+*Defined in [fuchsia.settingsprivacy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.settings/privacy.fidl;l=28)*
 
 
 
@@ -2247,7 +2124,7 @@ over during setup.</p>
 ### Theme {#Theme}
 
 
-*Defined in [fuchsia.settingsdisplay.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.settings/display.fidl;l=81)*
+*Defined in [fuchsia.settingsdisplay.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.settings/display.fidl;l=72)*
 
 
 
@@ -2272,7 +2149,7 @@ over during setup.</p>
 ### Volume {#Volume}
 
 
-*Defined in [fuchsia.settingsaudio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.settings/audio.fidl;l=48)*
+*Defined in [fuchsia.settingsaudio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.settings/audio.fidl;l=39)*
 
 
 
@@ -2303,7 +2180,7 @@ regardless of <code>level</code>.</p>
 ## **UNIONS**
 
 ### Accessibility_Set_Result {#Accessibility_Set_Result}
-*Defined in [fuchsia.settingsaccessibility.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.settings/accessibility.fidl;l=41)*
+*Defined in [fuchsia.settingsaccessibility.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.settings/accessibility.fidl;l=28)*
 
 
 <table>
@@ -2322,7 +2199,7 @@ regardless of <code>level</code>.</p>
         </tr></table>
 
 ### Audio_Set_Result {#Audio_Set_Result}
-*Defined in [fuchsia.settingsaudio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.settings/audio.fidl;l=33)*
+*Defined in [fuchsia.settingsaudio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.settings/audio.fidl;l=24)*
 
 
 <table>
@@ -2341,7 +2218,7 @@ regardless of <code>level</code>.</p>
         </tr></table>
 
 ### Display_Set_Result {#Display_Set_Result}
-*Defined in [fuchsia.settingsdisplay.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.settings/display.fidl;l=51)*
+*Defined in [fuchsia.settingsdisplay.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.settings/display.fidl;l=42)*
 
 
 <table>
@@ -2436,7 +2313,7 @@ regardless of <code>level</code>.</p>
         </tr></table>
 
 ### Intl_Set_Result {#Intl_Set_Result}
-*Defined in [fuchsia.settingsintl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.settings/intl.fidl;l=35)*
+*Defined in [fuchsia.settingsintl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.settings/intl.fidl;l=26)*
 
 
 <table>
@@ -2527,7 +2404,7 @@ INVALID_VALUE.</p>
         </tr></table>
 
 ### Privacy_Set_Result {#Privacy_Set_Result}
-*Defined in [fuchsia.settingsprivacy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.settings/privacy.fidl;l=36)*
+*Defined in [fuchsia.settingsprivacy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.settings/privacy.fidl;l=25)*
 
 
 <table>
@@ -2608,7 +2485,7 @@ Type: <code>uint32</code>
 ### ThemeMode {#ThemeMode}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.settingsdisplay.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.settings/display.fidl;l=119)*
+*Defined in [fuchsia.settingsdisplay.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.settings/display.fidl;l=110)*
 
 
 
