@@ -13,9 +13,7 @@ Inspect()
 
 ```dart
 factory Inspect() {
-  // TODO(fxb/68973): Don't serve after soft transition.
-  return _singleton ??= InspectImpl(VmoWriter.withSize(vmoSize))
-    ..serve(StartupContext.fromStartupInfo().outgoing);
+  return _singleton ??= InspectImpl(VmoWriter.withSize(vmoSize));
 }
 ```
 

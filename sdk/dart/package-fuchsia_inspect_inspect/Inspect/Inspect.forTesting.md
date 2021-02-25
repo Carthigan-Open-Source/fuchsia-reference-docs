@@ -15,9 +15,7 @@ host tests.</p>
 
 ```dart
 factory Inspect.forTesting(FakeVmoHolder vmo) {
-  // TODO(fxb/68973): Don't serve after soft transition.
-  return InspectImpl(VmoWriter.withVmo(vmo))
-    ..serve(StartupContext.fromStartupInfo().outgoing);
+  return InspectImpl(VmoWriter.withVmo(vmo));
 }
 ```
 
