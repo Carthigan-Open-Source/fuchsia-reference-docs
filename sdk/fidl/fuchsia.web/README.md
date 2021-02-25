@@ -860,7 +860,7 @@ Specifying <code>AUTO</code> requires that the <a class='link' href='#Context'>C
 service. If the service is not available, the <a class='link' href='#Frame'>Frame</a> will disconnect with
 <code>ZX_ERR_INVALID_ARGS</code>.
 Valid themes are <code>LIGHT</code>, <code>DARK</code>, and <code>AUTO</code>. The default color scheme is <code>LIGHT</code>.
-If <code>DEFAULT is specified, the &lt;a class='link' href='#Frame'&gt;Frame&lt;/a&gt; will disconnect with </code>ZX_ERR_INVALID_ARGS`.</p>
+If <code>DEFAULT</code> is specified, the <a class='link' href='#Frame'>Frame</a> will disconnect with <code>ZX_ERR_INVALID_ARGS</code>.</p>
 
 #### Request
 <table>

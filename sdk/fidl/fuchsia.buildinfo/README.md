@@ -33,7 +33,7 @@
 ### GetSnapshotInfo {#fuchsia.buildinfo/Provider.GetSnapshotInfo}
 
 <p>Returns a vmo containing the jiri snapshot of the most recent
-‘jiri update’. Returned as a vmo because snapshots are typically
+'jiri update'. Returned as a vmo because snapshots are typically
 much longer than the maximum FIDL message size.</p>
 
 #### Request
@@ -107,7 +107,7 @@ latest_commit_date.</p>
             </td>
             <td><p>The timestamp of the most recent commit to the integration repository
 (specifically, the &quot;CommitDate&quot; field) formatted in strict ISO 8601 format in
-the UTC timezone. Example: “2019-03-28T15:42:20+00:00”</p>
+the UTC timezone. Example: &quot;2019-03-28T15:42:20+00:00&quot;</p>
 </td>
         </tr></table>
 

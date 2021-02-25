@@ -51,7 +51,7 @@ executed until Present() is called.</p>
 ### AddChild {#fuchsia.ui.scenic.internal/Flatland.AddChild}
 
 <p>Adds a child Transform to a parent Transform. The new child Transform, and any Content
-attached to it or its children, will be rendered on top of the parent’s Content, as well as
+attached to it or its children, will be rendered on top of the parent's Content, as well as
 any previously added children.</p>
 
 #### Request
@@ -990,7 +990,7 @@ may lay out content properly before their first call to Present().</p>
             <td>
                 <code><a class='link' href='#Vec2'>Vec2</a></code>
             </td>
-            <td><p>The layout size of a Graph in logical pixels, defined by the parent’s call to
+            <td><p>The layout size of a Graph in logical pixels, defined by the parent's call to
 SetLinkProperties(). Clients should re-layout their content when this value changes.</p>
 </td>
         </tr><tr id="LayoutInfo.pixel_scale">

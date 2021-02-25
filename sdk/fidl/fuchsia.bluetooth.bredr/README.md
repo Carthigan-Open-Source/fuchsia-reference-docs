@@ -1388,7 +1388,7 @@ Required.</p>
             <td><p>The data format over the transport for linear samples.
 Ignored for non-linear coding formats.
 Optional.
-SIGNED indicates 2’s complement sign encoding.
+SIGNED indicates 2's complement sign encoding.
 FLOAT is not supported.</p>
 </td>
         </tr><tr id="ScoConnectionParameters.io_pcm_sample_payload_msb_position">

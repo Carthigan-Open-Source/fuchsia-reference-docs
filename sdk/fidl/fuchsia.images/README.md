@@ -277,7 +277,7 @@ other party, and re-establish the connection to recover.</p>
 <p>Adds a BufferCollection resource to the image pipe.</p>
 <p>The producer is expected to set constraints on this resource for images added
 via <code>AddImage()</code>. The consumer can set its constraints on
-<code>buffer_collection_token</code> before or after. Note that the buffers won’t be
+<code>buffer_collection_token</code> before or after. Note that the buffers won't be
 allocated until all BufferCollectionToken instances are used to set
 constraints, on both the producer and consumer side. See collection.fidl for
 details.</p>
@@ -366,10 +366,10 @@ monotonically non-decreasing.</p>
 <p><code>presentation_info</code> returns timing information about the submitted frame
 and future frames (see presentation_info.fidl).</p>
 <p>The producer may decide not to signal <code>acquire_fences</code> for an image.
-In that case, if a later image is enqueued and later image’s
+In that case, if a later image is enqueued and later image's
 <code>presentation_time</code> is reached, the consumer presents the later image when
-later image’s <code>acquire_fences</code> are signaled. The consumer also signals
-earlier image’s <code>release_fences</code> and removes it from the presentation queue.
+later image's <code>acquire_fences</code> are signaled. The consumer also signals
+earlier image's <code>release_fences</code> and removes it from the presentation queue.
 This sequence works as a cancellation mechanism.</p>
 <p>The following errors will cause the connection to be closed:</p>
 <ul>

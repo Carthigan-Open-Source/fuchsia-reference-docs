@@ -947,7 +947,7 @@ concurrent or subsequent keyboard input.</p>
             <td><code>HOME</code></td>
             <td><code>38</code></td>
             <td><p>The Home key, used with keyboard entry, to go to start of content.
-For the mobile phone Home key (which goes to the phone’s main screen),
+For the mobile phone Home key (which goes to the phone's main screen),
 use &quot;GO_HOME&quot;.</p>
 </td>
         </tr><tr id="SemanticKeyAction.PAGE_DOWN">
@@ -1039,7 +1039,7 @@ overtyping.</p>
         </tr><tr id="SemanticKeyAction.CONTEXT_MENU">
             <td><code>CONTEXT_MENU</code></td>
             <td><code>129</code></td>
-            <td><p>Show the application’s context menu.
+            <td><p>Show the application's context menu.
 This key is commonly found between the right Meta key and the right
 Control key.</p>
 </td>
@@ -1058,7 +1058,7 @@ such as closing a dialog or exiting full screen mode.</p>
         </tr><tr id="SemanticKeyAction.GO_HOME">
             <td><code>GO_HOME</code></td>
             <td><code>178</code></td>
-            <td><p>The Home key, which goes to the phone’s main screen.</p>
+            <td><p>The Home key, which goes to the phone's main screen.</p>
 </td>
         </tr></table>
 
@@ -1139,7 +1139,7 @@ layout and modifiers into account.</p>
 <p>Use this value for the following purposes:</p>
 <ul>
 <li>typing text when implementing an input method editor (IME) or when IME services
-are not available (this won’t work for languages that require composition)</li>
+are not available (this won't work for languages that require composition)</li>
 </ul>
 <p>The input system derives this value from the combination of <code>physical_key</code> and
 <code>modifiers</code> by consulting the key symbol map of <code>KeyboardLayout</code> that was active
@@ -1160,7 +1160,7 @@ interim between press and release.</p>
 <li>synthesizing input events into virtual machines, since VMs will do own layout mapping</li>
 </ul>
 <p>The input system derives this value from the data reported by the keyboard itself
-without taking into account the keyboard’s current <code>KeyboardLayout</code> or modifiers.</p>
+without taking into account the keyboard's current <code>KeyboardLayout</code> or modifiers.</p>
 </td>
         </tr></table>
 

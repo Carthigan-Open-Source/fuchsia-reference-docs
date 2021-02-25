@@ -1842,7 +1842,7 @@ When false, that functionality is disabled.</p>
 
 *Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.settings/input.fidl;l=98)*
 
-<p>A subset of |DeviceState|’s properties that clients may pass to change the
+<p>A subset of |DeviceState|'s properties that clients may pass to change the
 software state of an InputDevice.</p>
 
 
@@ -2100,7 +2100,7 @@ over during setup.</p>
 
 *Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.settings/input.fidl;l=91)*
 
-<p>Describes what the |source|’s |state| is.</p>
+<p>Describes what the |source|'s |state| is.</p>
 
 
 <table>
