@@ -41,7 +41,7 @@ This interface is additionally exported to the Overnet mesh.</p>
 ## **STRUCTS**
 
 ### BeginTransfer {#BeginTransfer}
-*Defined in [fuchsia.overnet.protocol/peer_protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/peer_protocol.fidl;l=118)*
+*Defined in [fuchsia.overnet.protocol/peer_protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/peer_protocol.fidl;l=96)*
 
 <p>Body for <a class='link' href='#StreamControl.begin_transfer'>StreamControl.begin_transfer</a>.</p>
 
@@ -165,44 +165,6 @@ advertised service <code>service_name</code>.</p>
                 <code><a class='link' href='#LinkControlPayload'>LinkControlPayload</a></code>
             </td>
             <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### LinkStatus {#LinkStatus}
-*Defined in [fuchsia.overnet.protocol/peer_protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/peer_protocol.fidl;l=87)*
-
-<p>Status packet for a single link. A link is a unidirectional connection
-between two peers, and is owned by the first peer. The target node is
-identified by <code>to</code>.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="LinkStatus.to">
-            <td><code>to</code></td>
-            <td>
-                <code><a class='link' href='#NodeId'>NodeId</a></code>
-            </td>
-            <td><p>Link target node.</p>
-</td>
-            <td>No default</td>
-        </tr><tr id="LinkStatus.local_id">
-            <td><code>local_id</code></td>
-            <td>
-                <code><a class='link' href='#LinkId'>LinkId</a></code>
-            </td>
-            <td><p>An identifier (chosen by the link owner) to label this link.
-The link owner must guarantee that the tuple (to, local_id) is unique
-for each of it's held links.</p>
-</td>
-            <td>No default</td>
-        </tr><tr id="LinkStatus.metrics">
-            <td><code>metrics</code></td>
-            <td>
-                <code><a class='link' href='#LinkMetrics'>LinkMetrics</a></code>
-            </td>
-            <td><p>Metrics associated with this link.</p>
-</td>
             <td>No default</td>
         </tr>
 </table>
@@ -357,7 +319,7 @@ mesh.</p>
 </table>
 
 ### TransferInitiator {#TransferInitiator}
-*Defined in [fuchsia.overnet.protocol/peer_protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/peer_protocol.fidl;l=141)*
+*Defined in [fuchsia.overnet.protocol/peer_protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/peer_protocol.fidl;l=119)*
 
 <p>Body for <a class='link' href='#StreamRef.transfer_initiator'>StreamRef.transfer_initiator</a>.</p>
 
@@ -394,7 +356,7 @@ Note that this <em>may</em> be the same node that receives this message.</p>
 </table>
 
 ### TransferWaiter {#TransferWaiter}
-*Defined in [fuchsia.overnet.protocol/peer_protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/peer_protocol.fidl;l=154)*
+*Defined in [fuchsia.overnet.protocol/peer_protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/peer_protocol.fidl;l=132)*
 
 <p>Body for <a class='link' href='#StreamRef.transfer_waiter'>StreamRef.transfer_waiter</a>.</p>
 
@@ -716,27 +678,6 @@ message on the connection stream.</p>
             </td>
             <td><p>For IP based link protocols: the address of the receiver of this introduction, as observed
 by the sender.</p>
-</td>
-        </tr></table>
-
-### LinkMetrics {#LinkMetrics}
-
-
-*Defined in [fuchsia.overnet.protocol/peer_protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/peer_protocol.fidl;l=79)*
-
-<p>Metrics associated with a link.
-Note that a link is a uni-directional connection between two nodes.</p>
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr id="LinkMetrics.round_trip_time">
-            <td>1</td>
-            <td><code>round_trip_time</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td><p>Current round trip time for requests across this link in microseconds.</p>
 </td>
         </tr></table>
 
@@ -1215,7 +1156,7 @@ The ConfigResponse message must have been sent already.</p>
         </tr></table>
 
 ### StreamControl {#StreamControl}
-*Defined in [fuchsia.overnet.protocol/peer_protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/peer_protocol.fidl;l=102)*
+*Defined in [fuchsia.overnet.protocol/peer_protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/peer_protocol.fidl;l=80)*
 
 <p>Stream control message: sent instead of usual stream frames if the frame
 type is 1 (StreamControl).
@@ -1257,7 +1198,7 @@ This should be the last message sent on a drain stream.</p>
         </tr></table>
 
 ### StreamRef {#StreamRef}
-*Defined in [fuchsia.overnet.protocol/peer_protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/peer_protocol.fidl;l=127)*
+*Defined in [fuchsia.overnet.protocol/peer_protocol.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/peer_protocol.fidl;l=105)*
 
 <p>A StreamRef identifies a new proxied stream, and details how that stream
 will come to be on the receiving node.</p>
