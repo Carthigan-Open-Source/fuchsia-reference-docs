@@ -145,6 +145,102 @@ Type: <code>uint32</code>
 
 
 
+## **BITS**
+
+### rights {#rights}
+Type: <code>uint32</code>
+
+*Defined in [zx/rights.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:zircon/vdso/rights.fidl;l=8)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="rights.DUPLICATE">
+            <td>DUPLICATE</td>
+            <td>1</td>
+            <td></td>
+        </tr><tr id="rights.TRANSFER">
+            <td>TRANSFER</td>
+            <td>2</td>
+            <td></td>
+        </tr><tr id="rights.READ">
+            <td>READ</td>
+            <td>4</td>
+            <td></td>
+        </tr><tr id="rights.WRITE">
+            <td>WRITE</td>
+            <td>8</td>
+            <td></td>
+        </tr><tr id="rights.EXECUTE">
+            <td>EXECUTE</td>
+            <td>16</td>
+            <td></td>
+        </tr><tr id="rights.MAP">
+            <td>MAP</td>
+            <td>32</td>
+            <td></td>
+        </tr><tr id="rights.GET_PROPERTY">
+            <td>GET_PROPERTY</td>
+            <td>64</td>
+            <td></td>
+        </tr><tr id="rights.SET_PROPERTY">
+            <td>SET_PROPERTY</td>
+            <td>128</td>
+            <td></td>
+        </tr><tr id="rights.ENUMERATE">
+            <td>ENUMERATE</td>
+            <td>256</td>
+            <td></td>
+        </tr><tr id="rights.DESTROY">
+            <td>DESTROY</td>
+            <td>512</td>
+            <td></td>
+        </tr><tr id="rights.SET_POLICY">
+            <td>SET_POLICY</td>
+            <td>1024</td>
+            <td></td>
+        </tr><tr id="rights.GET_POLICY">
+            <td>GET_POLICY</td>
+            <td>2048</td>
+            <td></td>
+        </tr><tr id="rights.SIGNAL">
+            <td>SIGNAL</td>
+            <td>4096</td>
+            <td></td>
+        </tr><tr id="rights.SIGNAL_PEER">
+            <td>SIGNAL_PEER</td>
+            <td>8192</td>
+            <td></td>
+        </tr><tr id="rights.WAIT">
+            <td>WAIT</td>
+            <td>16384</td>
+            <td></td>
+        </tr><tr id="rights.INSPECT">
+            <td>INSPECT</td>
+            <td>32768</td>
+            <td></td>
+        </tr><tr id="rights.MANAGE_JOB">
+            <td>MANAGE_JOB</td>
+            <td>65536</td>
+            <td></td>
+        </tr><tr id="rights.MANAGE_PROCESS">
+            <td>MANAGE_PROCESS</td>
+            <td>131072</td>
+            <td></td>
+        </tr><tr id="rights.MANAGE_THREAD">
+            <td>MANAGE_THREAD</td>
+            <td>262144</td>
+            <td></td>
+        </tr><tr id="rights.APPLY_PROFILE">
+            <td>APPLY_PROFILE</td>
+            <td>524288</td>
+            <td></td>
+        </tr><tr id="rights.SAME_RIGHTS">
+            <td>SAME_RIGHTS</td>
+            <td>2147483648</td>
+            <td></td>
+        </tr></table>
+
 
 
 ## **CONSTANTS**
