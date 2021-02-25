@@ -431,6 +431,8 @@ toc:
     path: /reference/fidl/fuchsia.test
   - title: fuchsia.test.echofactory
     path: /reference/fidl/fuchsia.test.echofactory
+  - title: fuchsia.test.internal
+    path: /reference/fidl/fuchsia.test.internal
   - title: fuchsia.test.manager
     path: /reference/fidl/fuchsia.test.manager
   - title: fuchsia.thermal
