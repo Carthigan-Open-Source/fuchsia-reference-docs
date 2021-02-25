@@ -1199,6 +1199,8 @@ toc:
     path: /reference/fidl/fuchsia.test.echos
   - title: fuchsia.test.hub
     path: /reference/fidl/fuchsia.test.hub
+  - title: fuchsia.test.internal
+    path: /reference/fidl/fuchsia.test.internal
   - title: fuchsia.test.manager
     path: /reference/fidl/fuchsia.test.manager
   - title: fuchsia.test.pwrbtn

@@ -2431,6 +2431,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.test.internal/index">fuchsia.test.internal</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.test.manager/index">fuchsia.test.manager</a></td>
     <td></td>
 </tr>
