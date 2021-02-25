@@ -56,7 +56,7 @@ instance. This is intended to change and may result in changes to the protocol.<
 
 ### Execute {#fuchsia.testing.sl4f/FacadeProvider.Execute}
 
-<p>Executes ‘command’ on ‘facade’. Returns an optional result JSON blob and error string.</p>
+<p>Executes 'command' on 'facade'. Returns an optional result JSON blob and error string.</p>
 
 #### Request
 <table>

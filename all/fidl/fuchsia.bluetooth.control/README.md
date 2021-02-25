@@ -518,7 +518,7 @@ by the peer, a timeout, or disconnection) which is indicated by <code>status</co
 
 ### OnPairingRequest {#fuchsia.bluetooth.control/PairingDelegate.OnPairingRequest}
 
-<p>Called for most pairing requests. The delegate must respond with “true” or “false” to
+<p>Called for most pairing requests. The delegate must respond with &quot;true&quot; or &quot;false&quot; to
 either accept or reject the pairing request. If the pairing method requires a passkey
 this is returned as well.</p>
 <p>Any response from this method will be ignored if the OnPairingComplete

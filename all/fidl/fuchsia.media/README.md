@@ -3654,7 +3654,7 @@ because those encodings are regarded as uncompressed.</p>
             <td>
                 <code>vector&lt;uint8&gt;[8192]?</code>
             </td>
-            <td><p>Type-specific, opaque ‘out-of-band’ parameters describing the compression of the stream.</p>
+            <td><p>Type-specific, opaque 'out-of-band' parameters describing the compression of the stream.</p>
 </td>
             <td>No default</td>
         </tr>

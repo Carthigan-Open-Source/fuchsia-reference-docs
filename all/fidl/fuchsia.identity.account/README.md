@@ -1851,7 +1851,7 @@ Type: <code>uint32</code>
         </tr><tr id="ThreatScenario.BASIC_ATTACKER">
             <td><code>BASIC_ATTACKER</code></td>
             <td><code>2</code></td>
-            <td><p>People that may typically and frequently gain access to a user’s device
+            <td><p>People that may typically and frequently gain access to a user's device
 are considered. Examples include nefarious roommates, coworkers,
 houseguests, family members, or thieves. We assume limited technical
 skills and/or motivation and commonly available technology.</p>

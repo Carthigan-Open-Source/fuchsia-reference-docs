@@ -50,7 +50,7 @@
 larger region managed by hardware.  It is possible to share the same
 regions across different connections, but within a connection, we
 require the claimed regions to be disjoint. Otherwise,
-`ZX_ERROR_INVALID_ARGS1 is returned.</p>
+<code>ZX_ERROR_INVALID_ARGS1</code> is returned.</p>
 
 #### Request
 <table>

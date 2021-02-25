@@ -257,7 +257,7 @@ is not already. When this function successfully returns, <code>child</code> is
 running and <code>exposed_dir</code> is bound to a directory that contains the
 capabilities which the child exposed to its realm via
 <code>ComponentDecl.exposes</code> (specified via &quot;expose&quot; declarations in the
-component’s manifest).</p>
+component's manifest).</p>
 <p><code>exposed_dir</code> is a valid channel as long as <code>child</code> is running. <code>child</code>
 will remain running until it either stops on its own, or <code>DestroyChild</code>
 causes the child instance to be destroyed.</p>
@@ -886,7 +886,7 @@ Keys must be unique and sorted in lexicographically increasing order.</p>
 ### ParentRef {#ParentRef}
 *Defined in [fuchsia.sys2/relative_refs.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sys2/decls/relative_refs.fidl;l=22)*
 
-<p>A reference to a component’s parent instance.</p>
+<p>A reference to a component's parent instance.</p>
 
 
 <table>
@@ -1591,7 +1591,7 @@ may <code>offer</code> these capabilities to its children, but not <code>use</co
             <td>
                 <code>vector&lt;<a class='link' href='#OfferDecl'>OfferDecl</a>&gt;</code>
             </td>
-            <td><p>List of capabilities offered to the component’s children. These consist
+            <td><p>List of capabilities offered to the component's children. These consist
 of capabilities that the given children may <code>use</code>, which may come from a
 child, the parent, or the component's own outgoing namespace.</p>
 <p>The offered capabilities must be unique and non-overlapping.</p>

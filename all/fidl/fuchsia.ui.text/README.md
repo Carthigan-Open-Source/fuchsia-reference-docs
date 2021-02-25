@@ -445,7 +445,7 @@ ranges to clients, TextField must ensure <code>start</code> is always upstream o
 or the current position of the blinking input caret.</p>
 <p>A zero-length selection is a caret. Affinity only has an effect on carets.</p>
 <p>Even in mixed RTL and LTR text situations, a selection is still just the
-string-wise slice between <code>focus</code> and <code>anchor</code> — graphical representations
+string-wise slice between <code>focus</code> and <code>anchor</code> - graphical representations
 of selections flip directions when crossing the RTL/LTR boundary, but no
 special code is needed to handle crossing the boundary in the model.</p>
 

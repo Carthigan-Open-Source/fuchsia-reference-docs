@@ -12,7 +12,7 @@
 ### Ping {#test.ping/Ping.Ping}
 
 <p>Returns a string that is the concatenation of the input <code>ping</code>
-and the string &quot; pong&quot;.</p>
+a space and the string &quot;pong&quot;.</p>
 
 #### Request
 <table>
