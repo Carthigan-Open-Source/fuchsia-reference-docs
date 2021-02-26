@@ -36,7 +36,7 @@ returned ContentLinkStatus.</p>
         </tr></table>
 
 ## Flatland {#Flatland}
-*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl;l=148)*
+*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl;l=196)*
 
 <p>Each Flatland instance contains a Graph, which consists of a set of objects, and the
 relationships between those objects. The client can specify a subset of those objects
@@ -266,9 +266,9 @@ TODO(fxbug.dev/63305): remove <code>num_presents_allowed</code> from this event.
 
 ### OnPresentTokensReturned {#fuchsia.ui.scenic.internal/Flatland.OnPresentTokensReturned}
 
+<p>Clients may use the timing of this event to begin their rendering work.</p>
 <p>This event is fired to give the client additional present tokens, indicating that the
-client can call Present() additional times. <code>present_tokens</code> will always be greater than
-zero.</p>
+client can call Present() additional times.</p>
 
 
 
@@ -288,49 +288,31 @@ zero.</p>
 <p>If executing an operation produces an error (e.g., CreateTransform(0)), Present() will
 return an error. Operations that produce errors are ignored. Future operations are still
 executed.</p>
-<p><code>requested_presentation_time</code> specifies the time on or after which the results of the
-Present() should take visible effect, expressed in nanoseconds in the <code>CLOCK_MONOTONIC</code>
-timebase. A <code>requested_presentation_time</code> in the present or past (such as 0) schedules the
-Present() to take visible effect as soon as possible (i.e. during the next frame). A
-<code>requested_presentation_time</code> in the future schedules the Present() to take visible effect
-as closely as possible to or after the stated time, but no earlier. Times must be
-monotonically increasing.</p>
-<p>Flatland will not access any content or shared buffers created since the previous
-Present() until the caller signals all <code>acquire_fences</code>. As a result, the updates
-associated with a Present() will not be visible to the user until the caller signals all
-<code>acquire_fences</code>. If the <code>acquire_fences</code> are not signalled before the
-<code>requested_presentation_time</code> is reached, the Present() will be delayed.</p>
-<p>Flatland will signal all <code>release_fences</code> when the resources and shared buffers from this
-Present() are no longer in use. Callers should not modify shared resources, such as
-BufferCollections, until after these fences are signaled.</p>
-<p>TODO(fxbug.dev/36166): Present should stop execution, and kill the channel, when irrecoverable errors
-are detected.</p>
 <p>The client may only call Present() when they have a non-zero number of &quot;present tokens&quot;,
-which are tracked by the server. The server increments the counter when it fires the
+which are tracked by the server. The server may increment the counter when it fires the
 OnPresentTokensReturned() event, which informs the client when it receives additional
 tokens. Each Present() call uses one &quot;present token&quot; and decrements the server count by
 one. If the client calls Present() when no tokens remain, it will return
 <code>NO_PRESENTS_REMAINING</code>.</p>
 <p>The client should assume that prior to receiving any OnPresentTokensReturned() events, they
 have one present token.</p>
+<p>Every Present() call results in one OnPresentTokensReturned() event, and one
+OnFramePresented() event, typically in that order.</p>
+<p>When the commands flushed by Present() make it to display, an <code>OnFramePresented</code>
+event is fired. This event includes information pertaining to all Present()s that had content
+that were part of that frame.</p>
+<p>See <code>PresentArgs</code> documentation above for more detailed information on what arguments are
+passed in and their role.</p>
+<p>TODO(fxbug.dev/36166): Present should stop execution, and kill the channel, when irrecoverable
+errors are detected.</p>
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>requested_presentation_time</code></td>
+            <td><code>args</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
-            </td>
-        </tr><tr>
-            <td><code>acquire_fences</code></td>
-            <td>
-                <code>vector&lt;event&gt;[16]</code>
-            </td>
-        </tr><tr>
-            <td><code>release_fences</code></td>
-            <td>
-                <code>vector&lt;event&gt;[16]</code>
+                <code><a class='link' href='#PresentArgs'>PresentArgs</a></code>
             </td>
         </tr></table>
 
@@ -781,7 +763,7 @@ with an empty array being returned if no compositors were found at all.</p>
 </table>
 
 ### Flatland_Present_Response {#Flatland_Present_Response}
-*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl;l=186)*
+*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl;l=225)*
 
 
 
@@ -1027,12 +1009,78 @@ LayoutInfo.</p>
 </td>
         </tr></table>
 
+### PresentArgs {#PresentArgs}
+
+
+*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl;l=141)*
+
+<p>Arguments passed into Present(). All arguments are optional, and if an
+argument is omitted Flatland will use a reasonable default, specified below.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="PresentArgs.requested_presentation_time">
+            <td>1</td>
+            <td><code>requested_presentation_time</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
+            </td>
+            <td><p><code>requested_presentation_time</code> specifies the time on or after which the client would like the
+enqueued operations to take visible effect (light up pixels on the screen), expressed in
+nanoseconds in the <code>CLOCK_MONOTONIC</code> timebase.</p>
+<p>The default <code>requested_presentation_time</code> is 0.</p>
+<p>Using a <code>requested_presentation_time</code> in the present or past (such as 0) schedules enqueued
+operations to take visible effect as soon as possible, during the next frame to be prepared.</p>
+<p>Using a <code>requested_presentation_time</code> in the future schedules the enqueued operations to
+take visible effect on or as closely as possible after the stated time, but no earlier.</p>
+<p>Each rendered frame has a target presentation time. This is when Flatland aims to have the
+frame presented to the user. Before rendering a frame, Flatland applies all
+enqueued operations associated with all squashable calls to Present() whose
+<code>requested_presentation_time</code> is on or before the frame's target presentation time.</p>
+</td>
+        </tr><tr id="PresentArgs.acquire_fences">
+            <td>2</td>
+            <td><code>acquire_fences</code></td>
+            <td>
+                <code>vector&lt;event&gt;[16]</code>
+            </td>
+            <td><p>Flatland will wait until all of a session's <code>acquire_fences</code> are ready before it will
+execute the presented commands.</p>
+<p>The default <code>acquire_fences</code> value is the empty vector.</p>
+</td>
+        </tr><tr id="PresentArgs.release_fences">
+            <td>3</td>
+            <td><code>release_fences</code></td>
+            <td>
+                <code>vector&lt;event&gt;[16]</code>
+            </td>
+            <td><p>Flatland will signal all <code>release_fences</code> when the resources and shared buffers from this
+Present() are no longer in use. Callers should not modify shared resources, such as
+BufferCollections, until after these fences are signaled.</p>
+<p>If an error occurrs, release fences are not necessarily fired as Flatland can close the
+client's instance at any point.</p>
+<p>The default <code>release_fences</code> value is the empty vector.</p>
+</td>
+        </tr><tr id="PresentArgs.squashable">
+            <td>4</td>
+            <td><code>squashable</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>If <code>squashable</code> is true, then an update can be combined with those that
+come after it. If <code>squashable</code> is false, then the update is guaranteed
+to be shown for at least one vsync interval.</p>
+<p>The default <code>squashable</code> value is true.</p>
+</td>
+        </tr></table>
+
 
 
 ## **UNIONS**
 
 ### Flatland_Present_Result {#Flatland_Present_Result}
-*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl;l=186)*
+*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl;l=225)*
 
 
 <table>
@@ -1053,6 +1101,20 @@ LayoutInfo.</p>
 
 
 
+
+## **CONSTANTS**
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_ACQUIRE_RELEASE_FENCE_COUNT">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl;l=137">MAX_ACQUIRE_RELEASE_FENCE_COUNT</a></td>
+            <td>
+                    <code>16</code>
+                </td>
+                <td><code>int32</code></td>
+            <td></td>
+        </tr>
+    
+</table>
 
 
 
