@@ -356,6 +356,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fidl.test.bitsconstants/index">fidl.test.bitsconstants</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fidl.test.bitsflexiblestrict/index">fidl.test.bitsflexiblestrict</a></td>
     <td></td>
 </tr>

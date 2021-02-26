@@ -163,6 +163,38 @@
         </tr>
 </table>
 
+### EventWithDefaultRights {#EventWithDefaultRights}
+*Defined in [conformance/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/conformance_suite/handles.test.fidl;l=62)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="EventWithDefaultRights.h">
+            <td><code>h</code></td>
+            <td>
+                <code>handle&lt;event&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### EventWithReducedRights {#EventWithReducedRights}
+*Defined in [conformance/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/conformance_suite/handles.test.fidl;l=68)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="EventWithReducedRights.h">
+            <td><code>h</code></td>
+            <td>
+                <code>handle&lt;event&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### FidlvizDemo {#FidlvizDemo}
 *Defined in [conformance/mix_and_match.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/conformance_suite/mix_and_match.test.fidl;l=106)*
 

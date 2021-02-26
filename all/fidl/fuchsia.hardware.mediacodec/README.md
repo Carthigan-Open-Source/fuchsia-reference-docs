@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Device {#Device}
-*Defined in [fuchsia.hardware.mediacodec/mediacodec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.mediacodec/mediacodec.fidl;l=11)*
+*Defined in [fuchsia.hardware.mediacodec/mediacodec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.mediacodec/mediacodec.fidl;l=10)*
 
 
 ### GetCodecFactory {#fuchsia.hardware.mediacodec/Device.GetCodecFactory}

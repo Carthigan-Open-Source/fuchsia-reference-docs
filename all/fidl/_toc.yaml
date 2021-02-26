@@ -177,6 +177,8 @@ toc:
     path: /reference/fidl/fidl.test.bindingsdenylist
   - title: fidl.test.bits
     path: /reference/fidl/fidl.test.bits
+  - title: fidl.test.bitsconstants
+    path: /reference/fidl/fidl.test.bitsconstants
   - title: fidl.test.bitsflexiblestrict
     path: /reference/fidl/fidl.test.bitsflexiblestrict
   - title: fidl.test.bitsmemberadd
