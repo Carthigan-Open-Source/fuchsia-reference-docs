@@ -73,7 +73,7 @@ instead.</p>
 
 
 ## Example {#Example}
-*Defined in [fidl.test.coding.fuchsia/llcpp.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/c/walker_tests/llcpp.test.fidl;l=18)*
+*Defined in [fidl.test.coding.fuchsia/llcpp.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/llcpp.test.fidl;l=18)*
 
 
 ### OnEvent {#fidl.test.coding.fuchsia/Example.OnEvent}
@@ -264,7 +264,7 @@ instead.</p>
 
 
 ## Llcpp {#Llcpp}
-*Defined in [fidl.test.coding.fuchsia/llcpp.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/c/walker_tests/llcpp.test.fidl;l=13)*
+*Defined in [fidl.test.coding.fuchsia/llcpp.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/llcpp.test.fidl;l=13)*
 
 
 ### Action {#fidl.test.coding.fuchsia/Llcpp.Action}
@@ -306,7 +306,7 @@ instead.</p>
         </tr></table>
 
 ## Simple {#Simple}
-*Defined in [fidl.test.coding.fuchsia/llcpp.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/c/walker_tests/llcpp.test.fidl;l=24)*
+*Defined in [fidl.test.coding.fuchsia/llcpp.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/llcpp.test.fidl;l=24)*
 
 
 ### Close {#fidl.test.coding.fuchsia/Simple.Close}
@@ -493,7 +493,7 @@ instead.</p>
 
 
 ## TypesTest {#TypesTest}
-*Defined in [fidl.test.coding.fuchsia/llcpp.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/c/walker_tests/llcpp.test.fidl;l=32)*
+*Defined in [fidl.test.coding.fuchsia/llcpp.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/llcpp.test.fidl;l=32)*
 
 
 ### NonNullableChannel {#fidl.test.coding.fuchsia/TypesTest.NonNullableChannel}
@@ -1181,7 +1181,7 @@ instead.</p>
 ### TestEnum {#TestEnum}
 Type: <code>uint32</code>
 
-*Defined in [fidl.test.coding.fuchsia/llcpp.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/c/walker_tests/llcpp.test.fidl;l=9)*
+*Defined in [fidl.test.coding.fuchsia/llcpp.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/llcpp.test.fidl;l=9)*
 
 
 
