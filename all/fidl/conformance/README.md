@@ -785,6 +785,36 @@
         </tr>
 </table>
 
+### LargeArrays {#LargeArrays}
+*Defined in [conformance/arrays_and_vectors.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/conformance_suite/arrays_and_vectors.test.fidl;l=35)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="LargeArrays.a33">
+            <td><code>a33</code></td>
+            <td>
+                <code>[33]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="LargeArrays.a100">
+            <td><code>a100</code></td>
+            <td>
+                <code>uint8[100]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="LargeArrays.nested">
+            <td><code>nested</code></td>
+            <td>
+                <code>vector&lt;array&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### LaunchInfo {#LaunchInfo}
 *Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/conformance_suite/transformer.test.fidl;l=551)*
 
