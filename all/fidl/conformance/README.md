@@ -39,6 +39,54 @@
         </tr>
 </table>
 
+### ArrayOfVectorOfEventInStructWithReducedRights {#ArrayOfVectorOfEventInStructWithReducedRights}
+*Defined in [conformance/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/conformance_suite/handles.test.fidl;l=74)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ArrayOfVectorOfEventInStructWithReducedRights.h">
+            <td><code>h</code></td>
+            <td>
+                <code>[1]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### ArrayOfVectorOfEventInTableWithReducedRightsStruct {#ArrayOfVectorOfEventInTableWithReducedRightsStruct}
+*Defined in [conformance/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/conformance_suite/handles.test.fidl;l=92)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ArrayOfVectorOfEventInTableWithReducedRightsStruct.t">
+            <td><code>t</code></td>
+            <td>
+                <code><a class='link' href='#ArrayOfVectorOfEventInTableWithReducedRights'>ArrayOfVectorOfEventInTableWithReducedRights</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### ArrayOfVectorOfEventInUnionWithReducedRightsStruct {#ArrayOfVectorOfEventInUnionWithReducedRightsStruct}
+*Defined in [conformance/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/conformance_suite/handles.test.fidl;l=112)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ArrayOfVectorOfEventInUnionWithReducedRightsStruct.u">
+            <td><code>u</code></td>
+            <td>
+                <code><a class='link' href='#ArrayOfVectorOfEventInUnionWithReducedRights'>ArrayOfVectorOfEventInUnionWithReducedRights</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### ArrayStruct {#ArrayStruct}
 *Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/conformance_suite/transformer.test.fidl;l=279)*
 
@@ -4822,6 +4870,54 @@
         </tr>
 </table>
 
+### VectorOfArrayOfEventInStructWithReducedRights {#VectorOfArrayOfEventInStructWithReducedRights}
+*Defined in [conformance/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/conformance_suite/handles.test.fidl;l=80)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="VectorOfArrayOfEventInStructWithReducedRights.h">
+            <td><code>h</code></td>
+            <td>
+                <code>vector&lt;array&gt;[1]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### VectorOfArrayOfEventInTableWithReducedRightsStruct {#VectorOfArrayOfEventInTableWithReducedRightsStruct}
+*Defined in [conformance/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/conformance_suite/handles.test.fidl;l=102)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="VectorOfArrayOfEventInTableWithReducedRightsStruct.t">
+            <td><code>t</code></td>
+            <td>
+                <code><a class='link' href='#VectorOfArrayOfEventInTableWithReducedRights'>VectorOfArrayOfEventInTableWithReducedRights</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### VectorOfArrayOfEventInUnionWithReducedRightsStruct {#VectorOfArrayOfEventInUnionWithReducedRightsStruct}
+*Defined in [conformance/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/conformance_suite/handles.test.fidl;l=122)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="VectorOfArrayOfEventInUnionWithReducedRightsStruct.u">
+            <td><code>u</code></td>
+            <td>
+                <code><a class='link' href='#VectorOfArrayOfEventInUnionWithReducedRights'>VectorOfArrayOfEventInUnionWithReducedRights</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### VectorOfHandles {#VectorOfHandles}
 *Defined in [conformance/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/conformance_suite/handles.test.fidl;l=25)*
 
@@ -5245,6 +5341,24 @@ Type: <code>uint32</code>
 
 
 ## **TABLES**
+
+### ArrayOfVectorOfEventInTableWithReducedRights {#ArrayOfVectorOfEventInTableWithReducedRights}
+
+
+*Defined in [conformance/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/conformance_suite/handles.test.fidl;l=86)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="ArrayOfVectorOfEventInTableWithReducedRights.h">
+            <td>1</td>
+            <td><code>h</code></td>
+            <td>
+                <code>[1]</code>
+            </td>
+            <td></td>
+        </tr></table>
 
 ### CompatTableString {#CompatTableString}
 
@@ -6029,6 +6143,24 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
+### VectorOfArrayOfEventInTableWithReducedRights {#VectorOfArrayOfEventInTableWithReducedRights}
+
+
+*Defined in [conformance/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/conformance_suite/handles.test.fidl;l=96)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="VectorOfArrayOfEventInTableWithReducedRights.h">
+            <td>1</td>
+            <td><code>h</code></td>
+            <td>
+                <code>vector&lt;array&gt;[1]</code>
+            </td>
+            <td></td>
+        </tr></table>
+
 ### XUnionInTable {#XUnionInTable}
 
 
@@ -6064,6 +6196,19 @@ Type: <code>uint32</code>
 
 
 ## **UNIONS**
+
+### ArrayOfVectorOfEventInUnionWithReducedRights {#ArrayOfVectorOfEventInUnionWithReducedRights}
+*Defined in [conformance/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/conformance_suite/handles.test.fidl;l=106)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="ArrayOfVectorOfEventInUnionWithReducedRights.h">
+            <td><code>h</code></td>
+            <td>
+                <code>[1]</code>
+            </td>
+            <td></td>
+        </tr></table>
 
 ### CompatUnion {#CompatUnion}
 *Defined in [conformance/transformer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/conformance_suite/transformer.test.fidl;l=568)*
@@ -6800,6 +6945,19 @@ Type: <code>uint32</code>
             <td><code>v</code></td>
             <td>
                 <code>vector&lt;vector&lt;<a class='link' href='#StructSize3Align1'>StructSize3Align1</a>&gt;&gt;</code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### VectorOfArrayOfEventInUnionWithReducedRights {#VectorOfArrayOfEventInUnionWithReducedRights}
+*Defined in [conformance/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/conformance_suite/handles.test.fidl;l=116)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="VectorOfArrayOfEventInUnionWithReducedRights.h">
+            <td><code>h</code></td>
+            <td>
+                <code>vector&lt;array&gt;[1]</code>
             </td>
             <td></td>
         </tr></table>
