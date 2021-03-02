@@ -5,8 +5,57 @@
 
 ## **PROTOCOLS**
 
+## Allocator {#Allocator}
+*Defined in [fuchsia.ui.scenic.internal/allocator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.scenic.internal/allocator.fidl;l=27)*
+
+
+### RegisterBufferCollection {#fuchsia.ui.scenic.internal/Allocator.RegisterBufferCollection}
+
+<p>A BufferCollection is a set of VMOs created by Sysmem and shared by a number of
+participants, one of which is the Flatland Renderer. Some content, such as Images, use a
+BufferCollection as their backing memory.</p>
+<p>Clients can send <code>export_token</code> to register buffer collections with Allocator to be used
+later in <a class='link' href='#Flatland'>Flatland</a> instances or other Scenic APIs. For
+example, by passing a <a class='link' href='#BufferCollectionImportToken'>BufferCollectionImportToken</a> containing the matching peer of
+<a class='link' href='#BufferCollectionExportToken'>BufferCollectionExportToken</a>, they can create image resources via
+<a class='link' href='#Flatland.CreateImage'>Flatland.CreateImage</a>. Clients should wait for the response
+before using <code>export_token</code>.</p>
+<p>Flatland participates in the allocation of buffers by setting constraints on the
+BufferCollection referenced by <code>buffer_collection_token</code>. It will not block on buffers
+being allocated until the client creates content using the BufferCollection.</p>
+<p>The buffer collection registered with <code>export_token</code> is available and kept alive as long
+as the client holds a valid <a class='link' href='#BufferCollectionImportToken'>BufferCollectionImportToken</a>. They will be garbage collected
+when all <a class='link' href='#BufferCollectionImportToken'>BufferCollectionImportToken</a>s are closed and all the associated Image resources
+are released.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>export_token</code></td>
+            <td>
+                <code><a class='link' href='#BufferCollectionExportToken'>BufferCollectionExportToken</a></code>
+            </td>
+        </tr><tr>
+            <td><code>buffer_collection_token</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.sysmem/'>fuchsia.sysmem</a>/<a class='link' href='../fuchsia.sysmem/#BufferCollectionToken'>BufferCollectionToken</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Allocator_RegisterBufferCollection_Result'>Allocator_RegisterBufferCollection_Result</a></code>
+            </td>
+        </tr></table>
+
 ## ContentLink {#ContentLink}
-*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl;l=88)*
+*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl;l=87)*
 
 <p>A protocol that provides information about a particular Link to the parent client. Flatland
 instances may contain any number of ContentLinks, each of which may or may not be attached to
@@ -36,7 +85,7 @@ returned ContentLinkStatus.</p>
         </tr></table>
 
 ## Flatland {#Flatland}
-*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl;l=196)*
+*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl;l=191)*
 
 <p>Each Flatland instance contains a Graph, which consists of a set of objects, and the
 relationships between those objects. The client can specify a subset of those objects
@@ -86,8 +135,9 @@ Links without returning the associated Token to the caller.</p>
 ### CreateImage {#fuchsia.ui.scenic.internal/Flatland.CreateImage}
 
 <p>An Image is a bitmap backed by a specific VMO in a BufferCollection.</p>
-<p>Image creation requires an allocated BufferCollection. This function will fail unless all
-clients of the specified BufferCollection have set their constraints.</p>
+<p>Image creation requires an allocated BufferCollection registered with Allocator. This
+function will fail unless all clients of the specified BufferCollection have set their
+constraints.</p>
 <p>The Image must reference a valid VMO index and must have ImageProperties that fall within
 the constraints specified by the backing BufferCollection (i.e. width and height within a
 valid range, accepted pixel format, etc.)</p>
@@ -103,9 +153,9 @@ use for another piece of Content (see ReleaseImage() for more details).</p>
                 <code><a class='link' href='#ContentId'>ContentId</a></code>
             </td>
         </tr><tr>
-            <td><code>buffer_id</code></td>
+            <td><code>import_token</code></td>
             <td>
-                <code><a class='link' href='#BufferCollectionId'>BufferCollectionId</a></code>
+                <code><a class='link' href='#BufferCollectionImportToken'>BufferCollectionImportToken</a></code>
             </td>
         </tr><tr>
             <td><code>vmo_index</code></td>
@@ -184,29 +234,6 @@ in use (see ReleaseTransform() for more details).</p>
             <td><code>transform_id</code></td>
             <td>
                 <code><a class='link' href='#TransformId'>TransformId</a></code>
-            </td>
-        </tr></table>
-
-
-
-### DeregisterBufferCollection {#fuchsia.ui.scenic.internal/Flatland.DeregisterBufferCollection}
-
-<p>Deregistered buffer collections will be garbage collected by the system when they are no
-longer referenced by any Images, and thus no longer necessary for rendering. This includes
-references from released Images that have not yet been fully garbage collected, such as
-Images still referenced by a Transform or Images involved in a current or pending render.</p>
-<p>Once released, the id immediately goes out of scope for future function calls and can be
-reused when creating new BufferCollections.</p>
-<p>It is an error to call functions with a released id (unless that id has been reused to
-construct a new buffer collection).</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>id</code></td>
-            <td>
-                <code><a class='link' href='#BufferCollectionId'>BufferCollectionId</a></code>
             </td>
         </tr></table>
 
@@ -327,34 +354,6 @@ errors are detected.</p>
             </td>
         </tr></table>
 
-### RegisterBufferCollection {#fuchsia.ui.scenic.internal/Flatland.RegisterBufferCollection}
-
-<p>A BufferCollection is a set of VMOs created by Sysmem and shared by a number of
-participants, one of which is the Flatland Renderer. Some content, such as Images, use a
-BufferCollection as their backing memory.</p>
-<p>Flatland participates in the allocation of buffers by setting constraints on the
-BufferCollection referenced by the token. It will not block on buffers being allocated
-until the client creates content using the BufferCollection.</p>
-<p>Zero is not a valid buffer collection id. All other values are valid, assuming they are not
-already in use (see UnregisterBufferCollection() for more details).</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>buffer_id</code></td>
-            <td>
-                <code><a class='link' href='#BufferCollectionId'>BufferCollectionId</a></code>
-            </td>
-        </tr><tr>
-            <td><code>token</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.sysmem/'>fuchsia.sysmem</a>/<a class='link' href='../fuchsia.sysmem/#BufferCollectionToken'>BufferCollectionToken</a></code>
-            </td>
-        </tr></table>
-
-
-
 ### ReleaseImage {#fuchsia.ui.scenic.internal/Flatland.ReleaseImage}
 
 <p>Released Images will be garbage collected by the system once they are no longer necessary
@@ -404,7 +403,7 @@ presented operations have been executed.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>token</code></td>
+            <td><code>tokid</code></td>
             <td>
                 <code><a class='link' href='#ContentLinkToken'>ContentLinkToken</a></code>
             </td>
@@ -654,7 +653,7 @@ presented operations have been executed.</p>
         </tr></table>
 
 ## GraphLink {#GraphLink}
-*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl;l=58)*
+*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl;l=57)*
 
 <p>A protocol that provides information about a particular Link to the child client. Each Flatland
 instance may only specify a single root transform, so other objects in the graph can only be
@@ -745,8 +744,52 @@ with an empty array being returned if no compositors were found at all.</p>
 
 ## **STRUCTS**
 
+### Allocator_RegisterBufferCollection_Response {#Allocator_RegisterBufferCollection_Response}
+*Defined in [fuchsia.ui.scenic.internal/allocator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.scenic.internal/allocator.fidl;l=49)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### BufferCollectionExportToken {#BufferCollectionExportToken}
+*Defined in [fuchsia.ui.scenic.internal/allocator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.scenic.internal/allocator.fidl;l=16)*
+
+<p>A typed wrapper for an eventpair, representing the registry endpoint of a buffer collection.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BufferCollectionExportToken.value">
+            <td><code>value</code></td>
+            <td>
+                <code>handle&lt;eventpair&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### BufferCollectionImportToken {#BufferCollectionImportToken}
+*Defined in [fuchsia.ui.scenic.internal/allocator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.scenic.internal/allocator.fidl;l=22)*
+
+<p>A typed wrapper for an eventpair, representing the Image import endpoint of a buffer
+collection.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BufferCollectionImportToken.value">
+            <td><code>value</code></td>
+            <td>
+                <code>handle&lt;eventpair&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### ContentLinkToken {#ContentLinkToken}
-*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl;l=103)*
+*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl;l=102)*
 
 <p>A typed wrapper for an eventpair, representing the parent endpoint of a Link.</p>
 
@@ -763,7 +806,7 @@ with an empty array being returned if no compositors were found at all.</p>
 </table>
 
 ### Flatland_Present_Response {#Flatland_Present_Response}
-*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl;l=225)*
+*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl;l=220)*
 
 
 
@@ -772,7 +815,7 @@ with an empty array being returned if no compositors were found at all.</p>
 </table>
 
 ### GraphLinkToken {#GraphLinkToken}
-*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl;l=98)*
+*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl;l=97)*
 
 <p>A typed wrapper for an eventpair, representing the child endpoint of a Link.</p>
 
@@ -812,7 +855,7 @@ with an empty array being returned if no compositors were found at all.</p>
 </table>
 
 ### Vec2 {#Vec2}
-*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl;l=18)*
+*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl;l=17)*
 
 
 
@@ -841,7 +884,7 @@ with an empty array being returned if no compositors were found at all.</p>
 ### ContentLinkStatus {#ContentLinkStatus}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl;l=78)*
+*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl;l=77)*
 
 
 
@@ -858,7 +901,7 @@ displayed.</p>
 ### Error {#Error}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl;l=12)*
+*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl;l=11)*
 
 
 
@@ -876,7 +919,7 @@ Type: <code>uint32</code>
 ### GraphLinkStatus {#GraphLinkStatus}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl;l=47)*
+*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl;l=46)*
 
 <p>GraphLinks will be informed when they are actively attached to a output display (either
 directly, or through a chain of parent links) and when they are not. Until they are connected to
@@ -897,7 +940,7 @@ a display, some pieces of information (such as pixel scale) may be unavailable.<
 ### Orientation {#Orientation}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl;l=23)*
+*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl;l=22)*
 
 
 
@@ -920,6 +963,20 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
+### RegisterBufferCollectionError {#RegisterBufferCollectionError}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.ui.scenic.internal/allocator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.scenic.internal/allocator.fidl;l=11)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="RegisterBufferCollectionError.BAD_OPERATION">
+            <td><code>BAD_OPERATION</code></td>
+            <td><code>0</code></td>
+            <td></td>
+        </tr></table>
+
 
 
 ## **TABLES**
@@ -927,7 +984,7 @@ Type: <code>uint32</code>
 ### ImageProperties {#ImageProperties}
 
 
-*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl;l=117)*
+*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl;l=116)*
 
 <p>The properties of an Image as defined by the client. These properties determine how an Image
 uses the backing BufferCollection. See CreateImage() for more information.</p>
@@ -956,7 +1013,7 @@ uses the backing BufferCollection. See CreateImage() for more information.</p>
 ### LayoutInfo {#LayoutInfo}
 
 
-*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl;l=34)*
+*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl;l=33)*
 
 <p>The return type of GraphLink::GetLayout(). This table contains most of the information necessary
 for a client to decide how to layout their content in a Flatland instance. This data may be
@@ -990,7 +1047,7 @@ value changes.</p>
 ### LinkProperties {#LinkProperties}
 
 
-*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl;l=109)*
+*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl;l=108)*
 
 <p>The properties of a Link as defined by the parent. This data, along with the set of attached
 Transforms, will be used to compute the LayoutInfo for the child of the Link.</p>
@@ -1012,7 +1069,7 @@ LayoutInfo.</p>
 ### PresentArgs {#PresentArgs}
 
 
-*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl;l=141)*
+*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl;l=136)*
 
 <p>Arguments passed into Present(). All arguments are optional, and if an
 argument is omitted Flatland will use a reasonable default, specified below.</p>
@@ -1079,8 +1136,27 @@ to be shown for at least one vsync interval.</p>
 
 ## **UNIONS**
 
+### Allocator_RegisterBufferCollection_Result {#Allocator_RegisterBufferCollection_Result}
+*Defined in [fuchsia.ui.scenic.internal/allocator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.scenic.internal/allocator.fidl;l=49)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Allocator_RegisterBufferCollection_Result.response">
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Allocator_RegisterBufferCollection_Response'>Allocator_RegisterBufferCollection_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr id="Allocator_RegisterBufferCollection_Result.err">
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#RegisterBufferCollectionError'>RegisterBufferCollectionError</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
 ### Flatland_Present_Result {#Flatland_Present_Result}
-*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl;l=225)*
+*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl;l=220)*
 
 
 <table>
@@ -1106,7 +1182,7 @@ to be shown for at least one vsync interval.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_ACQUIRE_RELEASE_FENCE_COUNT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl;l=137">MAX_ACQUIRE_RELEASE_FENCE_COUNT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl;l=132">MAX_ACQUIRE_RELEASE_FENCE_COUNT</a></td>
             <td>
                     <code>16</code>
                 </td>
@@ -1121,22 +1197,15 @@ to be shown for at least one vsync interval.</p>
 ## **TYPE ALIASES**
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="BufferCollectionId">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl;l=130">BufferCollectionId</a></td>
-            <td>
-                <code>uint64</code></td>
-            <td><p>A user-defined identifier for a particular BufferCollection. See RegisterBufferCollection()
-for more information.</p>
-</td>
-        </tr><tr id="ContentId">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl;l=134">ContentId</a></td>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ContentId">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl;l=129">ContentId</a></td>
             <td>
                 <code>uint64</code></td>
             <td><p>A user-defined identifier for a particular piece of Content. See Content creation functions
 (e.g. CreateLink(), CreateImage()) for more information.</p>
 </td>
         </tr><tr id="TransformId">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl;l=126">TransformId</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl;l=125">TransformId</a></td>
             <td>
                 <code>uint64</code></td>
             <td><p>A user-defined identifier for a particular transform. See CreateTransform() and
