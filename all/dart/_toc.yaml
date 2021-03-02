@@ -1932,6 +1932,13 @@ toc:
 - heading: fuchsia_logger
 - title: logger
   path: /reference/dart/package-fuchsia_logger_logger/package-fuchsia_logger_logger-library.md
+  section:
+  - heading: Functions
+  - title: setupLogger
+    path: /reference/dart/package-fuchsia_logger_logger/setupLogger.md
+  - heading: Top-level Properties
+  - title: log
+    path: /reference/dart/package-fuchsia_logger_logger/log.md
 - heading: fuchsia_modular
 - title: agent
   path: /reference/dart/package-fuchsia_modular_agent/package-fuchsia_modular_agent-library.md
@@ -1990,13 +1997,6 @@ toc:
       path: /reference/dart/package-fuchsia_modular_lifecycle/Lifecycle/runtimeType.md
 - title: logger
   path: /reference/dart/package-fuchsia_modular_logger/package-fuchsia_modular_logger-library.md
-  section:
-  - heading: Functions
-  - title: setupLogger
-    path: /reference/dart/package-fuchsia_logger_logger/setupLogger.md
-  - heading: Top-level Properties
-  - title: log
-    path: /reference/dart/package-fuchsia_logger_logger/log.md
 - title: module
   path: /reference/dart/package-fuchsia_modular_module/package-fuchsia_modular_module-library.md
   section:
@@ -2286,6 +2286,34 @@ toc:
   path: /reference/dart/package-fuchsia_services_services/package-fuchsia_services_services-library.md
   section:
   - heading: Classes
+  - title: ComponentContext
+    path: /reference/dart/package-fuchsia_services_services/ComponentContext-class.md
+    section:
+    - heading: Constructors
+    - title: ComponentContext
+      path: /reference/dart/package-fuchsia_services_services/ComponentContext/ComponentContext.md
+    - title: ComponentContext.create
+      path: /reference/dart/package-fuchsia_services_services/ComponentContext/ComponentContext.create.md
+    - title: ComponentContext.createAndServe
+      path: /reference/dart/package-fuchsia_services_services/ComponentContext/ComponentContext.createAndServe.md
+    - heading: Methods
+    - title: noSuchMethod
+      path: /reference/dart/package-fuchsia_services_services/ComponentContext/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/package-fuchsia_services_services/ComponentContext/operator_equals.md
+    - title: toString
+      path: /reference/dart/package-fuchsia_services_services/ComponentContext/toString.md
+    - heading: Properties
+    - title: hashCode
+      path: /reference/dart/package-fuchsia_services_services/ComponentContext/hashCode.md
+    - title: outgoing
+      path: /reference/dart/package-fuchsia_services_services/ComponentContext/outgoing.md
+    - title: runtimeType
+      path: /reference/dart/package-fuchsia_services_services/ComponentContext/runtimeType.md
+    - title: svc
+      path: /reference/dart/package-fuchsia_services_services/ComponentContext/svc.md
+    - title: viewRef
+      path: /reference/dart/package-fuchsia_services_services/ComponentContext/viewRef.md
   - title: Incoming
     path: /reference/dart/package-fuchsia_services_services/Incoming-class.md
     section:
@@ -2365,6 +2393,8 @@ toc:
       path: /reference/dart/package-fuchsia_services_services/Outgoing/rootDir.md
     - title: serve
       path: /reference/dart/package-fuchsia_services_services/Outgoing/serve.md
+    - title: serveFromStartupInfo
+      path: /reference/dart/package-fuchsia_services_services/Outgoing/serveFromStartupInfo.md
     - title: toString
       path: /reference/dart/package-fuchsia_services_services/Outgoing/toString.md
     - heading: Properties

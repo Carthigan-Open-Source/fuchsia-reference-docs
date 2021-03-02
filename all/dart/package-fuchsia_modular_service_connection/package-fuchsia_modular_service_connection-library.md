@@ -6,6 +6,10 @@
 
 ## Classes
 
+##### [ComponentContext](../package-fuchsia_services_services/ComponentContext-class.md)
+
+Context information that this component received at startup. [...](../package-fuchsia_services_services/ComponentContext-class.md)
+
 ##### [Incoming](../package-fuchsia_services_services/Incoming-class.md)
 
 Helper class to connect to incoming services. [...](../package-fuchsia_services_services/Incoming-class.md)
