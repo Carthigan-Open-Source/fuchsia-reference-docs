@@ -36,6 +36,42 @@ This interface is additionally exported to the Overnet mesh.</p>
             </td>
         </tr></table>
 
+## UdpReachable {#UdpReachable}
+*Defined in [fuchsia.overnet.protocol/relay.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/relay.fidl;l=17)*
+
+<p>This capability is advertised via Overnet's peer discovery protocol when a given node is
+reachable via UDP.
+This allows discovery of UDP Overnet connectivity via Overnet, enabling for example:</p>
+<ul>
+<li>Using a low bandwidth (serial? bluetooth?) link to discover and bootstrap a higher bandwidth
+UDP based link.</li>
+<li>Using an intermediate UDP based node to discover and connect directly to other UDP based
+nodes.</li>
+</ul>
+
+### GetPossibleAddressList {#fuchsia.overnet.protocol/UdpReachable.GetPossibleAddressList}
+
+<p>Hanging-get style returns the latest list of socket addresses that this node <em>may</em> be
+reachable from.
+This can change over time as extra sockets are added or removed, or NAT-ed addresses
+for existing sockets are learned, or indeed as connected networks change.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>address</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#SocketAddress'>SocketAddress</a>&gt;</code>
+            </td>
+        </tr></table>
+
 
 
 ## **STRUCTS**
