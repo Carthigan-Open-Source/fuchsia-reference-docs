@@ -80,6 +80,11 @@ Serves root dir to request channel and serve <code>fuchsia.io.Directory</code>
 over it.   
 
 
+##### [serveFromStartupInfo](../package-fuchsia_services_services/Outgoing/serveFromStartupInfo.md)() void
+
+Serves root dir to the out/ directory. [...](../package-fuchsia_services_services/Outgoing/serveFromStartupInfo.md)  
+
+
 ##### [toString](../package-fuchsia_services_services/Outgoing/toString.md)() String
 
 Returns a string representation of this object.   
