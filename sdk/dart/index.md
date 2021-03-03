@@ -19,6 +19,9 @@
 ##### [inspect](package-fuchsia_inspect_inspect/package-fuchsia_inspect_inspect-library.md)
  
 
+##### [reader](package-fuchsia_inspect_reader/package-fuchsia_inspect_reader-library.md)
+ 
+
 ##### [testing](package-fuchsia_inspect_testing/package-fuchsia_inspect_testing-library.md)
  
 

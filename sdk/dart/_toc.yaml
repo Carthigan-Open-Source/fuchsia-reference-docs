@@ -1777,6 +1777,139 @@ toc:
   - heading: Functions
   - title: uniqueName
     path: /reference/dart/package-fuchsia_inspect_inspect/uniqueName.md
+- title: reader
+  path: /reference/dart/package-fuchsia_inspect_reader/package-fuchsia_inspect_reader-library.md
+  section:
+  - heading: Classes
+  - title: ArchiveReader
+    path: /reference/dart/package-fuchsia_inspect_reader/ArchiveReader-class.md
+    section:
+    - heading: Methods
+    - title: forInspect
+      path: /reference/dart/package-fuchsia_inspect_reader/ArchiveReader/forInspect.md
+    - title: noSuchMethod
+      path: /reference/dart/package-fuchsia_inspect_reader/ArchiveReader/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/package-fuchsia_inspect_reader/ArchiveReader/operator_equals.md
+    - title: snapshot
+      path: /reference/dart/package-fuchsia_inspect_reader/ArchiveReader/snapshot.md
+    - title: toString
+      path: /reference/dart/package-fuchsia_inspect_reader/ArchiveReader/toString.md
+    - heading: Properties
+    - title: diagnosticsConfiguration
+      path: /reference/dart/package-fuchsia_inspect_reader/ArchiveReader/diagnosticsConfiguration.md
+    - title: hashCode
+      path: /reference/dart/package-fuchsia_inspect_reader/ArchiveReader/hashCode.md
+    - title: runtimeType
+      path: /reference/dart/package-fuchsia_inspect_reader/ArchiveReader/runtimeType.md
+    - title: selectors
+      path: /reference/dart/package-fuchsia_inspect_reader/ArchiveReader/selectors.md
+  - title: DiagnosticsConfiguration
+    path: /reference/dart/package-fuchsia_inspect_reader/DiagnosticsConfiguration-class.md
+    section:
+    - heading: Constructors
+    - title: DiagnosticsConfiguration
+      path: /reference/dart/package-fuchsia_inspect_reader/DiagnosticsConfiguration/DiagnosticsConfiguration.md
+    - heading: Methods
+    - title: buildMetadata
+      path: /reference/dart/package-fuchsia_inspect_reader/DiagnosticsConfiguration/buildMetadata.md
+    - title: noSuchMethod
+      path: /reference/dart/package-fuchsia_inspect_reader/DiagnosticsConfiguration/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/package-fuchsia_inspect_reader/DiagnosticsConfiguration/operator_equals.md
+    - title: toString
+      path: /reference/dart/package-fuchsia_inspect_reader/DiagnosticsConfiguration/toString.md
+    - heading: Properties
+    - title: dataType
+      path: /reference/dart/package-fuchsia_inspect_reader/DiagnosticsConfiguration/dataType.md
+    - title: hashCode
+      path: /reference/dart/package-fuchsia_inspect_reader/DiagnosticsConfiguration/hashCode.md
+    - title: runtimeType
+      path: /reference/dart/package-fuchsia_inspect_reader/DiagnosticsConfiguration/runtimeType.md
+  - title: DiagnosticsData
+    path: /reference/dart/package-fuchsia_inspect_reader/DiagnosticsData-class.md
+    section:
+    - heading: Constructors
+    - title: DiagnosticsData
+      path: /reference/dart/package-fuchsia_inspect_reader/DiagnosticsData/DiagnosticsData.md
+    - heading: Methods
+    - title: noSuchMethod
+      path: /reference/dart/package-fuchsia_inspect_reader/DiagnosticsData/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/package-fuchsia_inspect_reader/DiagnosticsData/operator_equals.md
+    - title: toString
+      path: /reference/dart/package-fuchsia_inspect_reader/DiagnosticsData/toString.md
+    - heading: Properties
+    - title: dataType
+      path: /reference/dart/package-fuchsia_inspect_reader/DiagnosticsData/dataType.md
+    - title: hashCode
+      path: /reference/dart/package-fuchsia_inspect_reader/DiagnosticsData/hashCode.md
+    - title: metadata
+      path: /reference/dart/package-fuchsia_inspect_reader/DiagnosticsData/metadata.md
+    - title: moniker
+      path: /reference/dart/package-fuchsia_inspect_reader/DiagnosticsData/moniker.md
+    - title: payload
+      path: /reference/dart/package-fuchsia_inspect_reader/DiagnosticsData/payload.md
+    - title: runtimeType
+      path: /reference/dart/package-fuchsia_inspect_reader/DiagnosticsData/runtimeType.md
+    - title: version
+      path: /reference/dart/package-fuchsia_inspect_reader/DiagnosticsData/version.md
+  - title: InspectConfiguration
+    path: /reference/dart/package-fuchsia_inspect_reader/InspectConfiguration-class.md
+    section:
+    - heading: Constructors
+    - title: InspectConfiguration
+      path: /reference/dart/package-fuchsia_inspect_reader/InspectConfiguration/InspectConfiguration.md
+    - heading: Methods
+    - title: buildMetadata
+      path: /reference/dart/package-fuchsia_inspect_reader/InspectConfiguration/buildMetadata.md
+    - heading: Properties
+    - title: dataType
+      path: /reference/dart/package-fuchsia_inspect_reader/InspectConfiguration/dataType.md
+  - title: InspectMetadata
+    path: /reference/dart/package-fuchsia_inspect_reader/InspectMetadata-class.md
+    section:
+    - heading: Constructors
+    - title: InspectMetadata
+      path: /reference/dart/package-fuchsia_inspect_reader/InspectMetadata/InspectMetadata.md
+    - heading: Methods
+    - title: noSuchMethod
+      path: /reference/dart/package-fuchsia_inspect_reader/InspectMetadata/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/package-fuchsia_inspect_reader/InspectMetadata/operator_equals.md
+    - title: toString
+      path: /reference/dart/package-fuchsia_inspect_reader/InspectMetadata/toString.md
+    - heading: Properties
+    - title: componentUrl
+      path: /reference/dart/package-fuchsia_inspect_reader/InspectMetadata/componentUrl.md
+    - title: errors
+      path: /reference/dart/package-fuchsia_inspect_reader/InspectMetadata/errors.md
+    - title: filename
+      path: /reference/dart/package-fuchsia_inspect_reader/InspectMetadata/filename.md
+    - title: hashCode
+      path: /reference/dart/package-fuchsia_inspect_reader/InspectMetadata/hashCode.md
+    - title: runtimeType
+      path: /reference/dart/package-fuchsia_inspect_reader/InspectMetadata/runtimeType.md
+    - title: timeStamp
+      path: /reference/dart/package-fuchsia_inspect_reader/InspectMetadata/timeStamp.md
+  - title: Selector
+    path: /reference/dart/package-fuchsia_inspect_reader/Selector-class.md
+    section:
+    - heading: Constructors
+    - title: Selector.fromRawSelector
+      path: /reference/dart/package-fuchsia_inspect_reader/Selector/Selector.fromRawSelector.md
+    - heading: Methods
+    - title: noSuchMethod
+      path: /reference/dart/package-fuchsia_inspect_reader/Selector/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/package-fuchsia_inspect_reader/Selector/operator_equals.md
+    - title: toString
+      path: /reference/dart/package-fuchsia_inspect_reader/Selector/toString.md
+    - heading: Properties
+    - title: hashCode
+      path: /reference/dart/package-fuchsia_inspect_reader/Selector/hashCode.md
+    - title: runtimeType
+      path: /reference/dart/package-fuchsia_inspect_reader/Selector/runtimeType.md
 - title: testing
   path: /reference/dart/package-fuchsia_inspect_testing/package-fuchsia_inspect_testing-library.md
   section:
@@ -1932,13 +2065,6 @@ toc:
 - heading: fuchsia_logger
 - title: logger
   path: /reference/dart/package-fuchsia_logger_logger/package-fuchsia_logger_logger-library.md
-  section:
-  - heading: Functions
-  - title: setupLogger
-    path: /reference/dart/package-fuchsia_logger_logger/setupLogger.md
-  - heading: Top-level Properties
-  - title: log
-    path: /reference/dart/package-fuchsia_logger_logger/log.md
 - heading: fuchsia_modular
 - title: agent
   path: /reference/dart/package-fuchsia_modular_agent/package-fuchsia_modular_agent-library.md
@@ -1997,6 +2123,13 @@ toc:
       path: /reference/dart/package-fuchsia_modular_lifecycle/Lifecycle/runtimeType.md
 - title: logger
   path: /reference/dart/package-fuchsia_modular_logger/package-fuchsia_modular_logger-library.md
+  section:
+  - heading: Functions
+  - title: setupLogger
+    path: /reference/dart/package-fuchsia_logger_logger/setupLogger.md
+  - heading: Top-level Properties
+  - title: log
+    path: /reference/dart/package-fuchsia_logger_logger/log.md
 - title: module
   path: /reference/dart/package-fuchsia_modular_module/package-fuchsia_modular_module-library.md
   section:
