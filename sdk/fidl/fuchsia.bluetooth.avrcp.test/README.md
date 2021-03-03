@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## ControllerExt {#ControllerExt}
-*Defined in [fuchsia.bluetooth.avrcp.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth.avrcp.test/test.fidl;l=26)*
+*Defined in [fuchsia.bluetooth.avrcp.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth.avrcp.test/test.fidl;l=24)*
 
 <p>Provides additional methods not in <code>Controller</code> that are strictly for testing and debug.</p>
 
@@ -118,9 +118,7 @@ The test protocol provides additional methods not exposed by primary controller 
 that are designed to be used for PTS qualification testing and debugging purposes only.
 WARNING: This test controller can cause breaking side-effects for other controller clients
 connected to this the same peer. Use with caution and avoid having additional primary
-controller clients interacting with the same remote peer while using the test controller.
-TODO (fxbug.dev/898): change peer_id to fuchsia.bluetooth.PeerId type after BrEdr profile service
-switches.</p>
+controller clients interacting with the same remote peer while using the test controller.</p>
 
 #### Request
 <table>
@@ -128,7 +126,7 @@ switches.</p>
     <tr>
             <td><code>peer_id</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#PeerIdString'>PeerIdString</a></code>
+                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#PeerId'>PeerId</a></code>
             </td>
         </tr><tr>
             <td><code>client</code></td>
@@ -153,7 +151,7 @@ switches.</p>
 ## **STRUCTS**
 
 ### ControllerExt_GetEventsSupported_Response {#ControllerExt_GetEventsSupported_Response}
-*Defined in [fuchsia.bluetooth.avrcp.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth.avrcp.test/test.fidl;l=33)*
+*Defined in [fuchsia.bluetooth.avrcp.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth.avrcp.test/test.fidl;l=31)*
 
 
 
@@ -169,7 +167,7 @@ switches.</p>
 </table>
 
 ### ControllerExt_SendRawVendorDependentCommand_Response {#ControllerExt_SendRawVendorDependentCommand_Response}
-*Defined in [fuchsia.bluetooth.avrcp.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth.avrcp.test/test.fidl;l=44)*
+*Defined in [fuchsia.bluetooth.avrcp.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth.avrcp.test/test.fidl;l=42)*
 
 
 
@@ -185,7 +183,7 @@ switches.</p>
 </table>
 
 ### PeerManagerExt_GetControllerForTarget_Response {#PeerManagerExt_GetControllerForTarget_Response}
-*Defined in [fuchsia.bluetooth.avrcp.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth.avrcp.test/test.fidl;l=22)*
+*Defined in [fuchsia.bluetooth.avrcp.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth.avrcp.test/test.fidl;l=20)*
 
 
 
@@ -202,7 +200,7 @@ switches.</p>
 ## **UNIONS**
 
 ### ControllerExt_GetEventsSupported_Result {#ControllerExt_GetEventsSupported_Result}
-*Defined in [fuchsia.bluetooth.avrcp.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth.avrcp.test/test.fidl;l=33)*
+*Defined in [fuchsia.bluetooth.avrcp.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth.avrcp.test/test.fidl;l=31)*
 
 
 <table>
@@ -221,7 +219,7 @@ switches.</p>
         </tr></table>
 
 ### ControllerExt_SendRawVendorDependentCommand_Result {#ControllerExt_SendRawVendorDependentCommand_Result}
-*Defined in [fuchsia.bluetooth.avrcp.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth.avrcp.test/test.fidl;l=44)*
+*Defined in [fuchsia.bluetooth.avrcp.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth.avrcp.test/test.fidl;l=42)*
 
 
 <table>
@@ -240,7 +238,7 @@ switches.</p>
         </tr></table>
 
 ### PeerManagerExt_GetControllerForTarget_Result {#PeerManagerExt_GetControllerForTarget_Result}
-*Defined in [fuchsia.bluetooth.avrcp.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth.avrcp.test/test.fidl;l=22)*
+*Defined in [fuchsia.bluetooth.avrcp.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth.avrcp.test/test.fidl;l=20)*
 
 
 <table>
