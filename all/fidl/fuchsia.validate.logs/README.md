@@ -36,7 +36,7 @@ Returns an error if record contains unsupported type</p>
         </tr></table>
 
 ## LogSinkPuppet {#LogSinkPuppet}
-*Defined in [fuchsia.validate.logs/sink-puppet.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/diagnostics/validator/logs/sink/fidl/sink-puppet.test.fidl;l=26)*
+*Defined in [fuchsia.validate.logs/sink-puppet.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/diagnostics/validator/logs/sink/fidl/sink-puppet.test.fidl;l=27)*
 
 
 ### EmitLog {#fuchsia.validate.logs/LogSinkPuppet.EmitLog}
@@ -105,7 +105,14 @@ Returns an error if record contains unsupported type</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PuppetInfo.pid">
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PuppetInfo.tag">
+            <td><code>tag</code></td>
+            <td>
+                <code>string?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="PuppetInfo.pid">
             <td><code>pid</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#koid'>koid</a></code>
@@ -123,7 +130,7 @@ Returns an error if record contains unsupported type</p>
 </table>
 
 ### RecordSpec {#RecordSpec}
-*Defined in [fuchsia.validate.logs/sink-puppet.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/diagnostics/validator/logs/sink/fidl/sink-puppet.test.fidl;l=19)*
+*Defined in [fuchsia.validate.logs/sink-puppet.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/diagnostics/validator/logs/sink/fidl/sink-puppet.test.fidl;l=20)*
 
 
 
