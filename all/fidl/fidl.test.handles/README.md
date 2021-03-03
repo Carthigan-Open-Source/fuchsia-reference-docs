@@ -5,6 +5,25 @@
 
 ## **PROTOCOLS**
 
+## Foo {#Foo}
+*Defined in [fidl.test.handles/fidl_test_handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/lib/fidl/cpp/test/fidl_test_handles.test.fidl;l=7)*
+
+
+### Bar {#fidl.test.handles/Foo.Bar}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>h</code></td>
+            <td>
+                <code>handle&lt;handle&gt;</code>
+            </td>
+        </tr></table>
+
+
+
 ## SomeProtocol {#SomeProtocol}
 *Defined in [fidl.test.handles/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/fidl/fidlc/testdata/handles.test.fidl;l=47)*
 
