@@ -411,20 +411,83 @@ items to yield.</p>
 
 
 
+## **ENUMS**
 
+### EntryState {#EntryState}
+Type: <code>uint8</code>
 
-## **TABLES**
+*Defined in [fuchsia.net.neighbor/entry-state.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.neighbor/entry-state.fidl;l=18)*
 
-### DelayState {#DelayState}
-
-
-*Defined in [fuchsia.net.neighbor/entry-state.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.neighbor/entry-state.fidl;l=78)*
-
+<p>Neighbor table entry state.</p>
+<p>Modeled after RFC 4861 section 7.3.2. Descriptions are kept
+implementation-independent by using a set of generic terminology.</p>
+<p>,------------------------------------------------------------------.
+| Generic Term              | ARP Term    | NDP Term               |
+|---------------------------+-------------+------------------------|
+| Reachability Probe        | ARP Request | Neighbor Solicitation  |
+| Reachability Confirmation | ARP Reply   | Neighbor Advertisement |
+`---------------------------+-------------+------------------------'</p>
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    </table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="EntryState.INCOMPLETE">
+            <td><code>INCOMPLETE</code></td>
+            <td><code>1</code></td>
+            <td><p>Reachability is in the process of being confirmed for a newly created,
+non-static entry.</p>
+</td>
+        </tr><tr id="EntryState.REACHABLE">
+            <td><code>REACHABLE</code></td>
+            <td><code>2</code></td>
+            <td><p>Positive reachability has been confirmed; the path to the neighbor is
+functioning properly.</p>
+</td>
+        </tr><tr id="EntryState.STALE">
+            <td><code>STALE</code></td>
+            <td><code>3</code></td>
+            <td><p>Reachability is considered unknown.</p>
+<p>Occurs in one of two ways:</p>
+<ol>
+<li>Too much time has elapsed since the last positive reachability
+confirmation was received.</li>
+<li>Received a reachability confirmation from a neighbor with a
+different MAC address than the one cached.</li>
+</ol>
+</td>
+        </tr><tr id="EntryState.DELAY">
+            <td><code>DELAY</code></td>
+            <td><code>4</code></td>
+            <td><p>A packet was recently sent while reachability was considered unknown.</p>
+<p>This state is an optimization that gives non-Neighbor-Discovery related
+protocols time to confirm reachability after the last confirmation of
+reachability has expired due to lack of recent traffic.</p>
+</td>
+        </tr><tr id="EntryState.PROBE">
+            <td><code>PROBE</code></td>
+            <td><code>5</code></td>
+            <td><p>A reachability confirmation is actively sought by periodically
+retransmitting reachability probes until a reachability confirmation is
+received, or until the maximum number of probes has been sent.</p>
+</td>
+        </tr><tr id="EntryState.STATIC">
+            <td><code>STATIC</code></td>
+            <td><code>6</code></td>
+            <td><p>Static entries are explicitly added with <a class='link' href='#Controller.AddEntry'>Controller.AddEntry</a>. They
+do not expire and are not deleted until explicitly removed with
+<a class='link' href='#Controller.RemoveEntry'>Controller.RemoveEntry</a>.</p>
+</td>
+        </tr><tr id="EntryState.UNREACHABLE">
+            <td><code>UNREACHABLE</code></td>
+            <td><code>7</code></td>
+            <td><p>Negative reachability has been confirmed; the path to the neighbor may
+not be functioning properly. A reachability confirmation was not received
+after transmitting the maximum number of reachability probes.</p>
+</td>
+        </tr></table>
+
+
+
+## **TABLES**
 
 ### Entry {#Entry}
 
@@ -496,74 +559,6 @@ Absent for dynamic entries in <a class='link' href='#EntryState.incomplete'>Entr
 *Defined in [fuchsia.net.neighbor/entry-iterator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.neighbor/entry-iterator.fidl;l=8)*
 
 <p>Options for modifying the behavior of an <a class='link' href='#EntryIterator'>EntryIterator</a>.</p>
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    </table>
-
-### IncompleteState {#IncompleteState}
-
-
-*Defined in [fuchsia.net.neighbor/entry-state.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.neighbor/entry-state.fidl;l=61)*
-
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    </table>
-
-### ProbeState {#ProbeState}
-
-
-*Defined in [fuchsia.net.neighbor/entry-state.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.neighbor/entry-state.fidl;l=81)*
-
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    </table>
-
-### ReachableState {#ReachableState}
-
-
-*Defined in [fuchsia.net.neighbor/entry-state.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.neighbor/entry-state.fidl;l=64)*
-
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr id="ReachableState.expires_at">
-            <td>1</td>
-            <td><code>expires_at</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
-            </td>
-            <td><p>When reachability expires and the entry should be considered stale; when
-to transition from <code>reachable</code> to <code>stale</code> <a class='link' href='#EntryState'>EntryState</a>.</p>
-<p>This is not the only way to transition into <a class='link' href='#EntryState.stale'>EntryState.stale</a>. The
-entry will transition into <code>stale</code> before this time when an unsolicited
-reachability confirmation is received with a different MAC address than
-the one cached.</p>
-</td>
-        </tr></table>
-
-### StaleState {#StaleState}
-
-
-*Defined in [fuchsia.net.neighbor/entry-state.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.neighbor/entry-state.fidl;l=75)*
-
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    </table>
-
-### StaticState {#StaticState}
-
-
-*Defined in [fuchsia.net.neighbor/entry-state.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.neighbor/entry-state.fidl;l=84)*
-
 
 
 <table>
@@ -718,17 +713,6 @@ determines its link-layer address has changed.</p>
 </td>
         </tr></table>
 
-### UnreachableState {#UnreachableState}
-
-
-*Defined in [fuchsia.net.neighbor/entry-state.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.neighbor/entry-state.fidl;l=87)*
-
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    </table>
-
 
 
 ## **UNIONS**
@@ -850,89 +834,6 @@ occurred.</p>
                 <code><a class='link' href='#Entry'>Entry</a></code>
             </td>
             <td><p>Event indicating an entry has been removed from the neighbor table.</p>
-</td>
-        </tr></table>
-
-### EntryState {#EntryState}
-*Defined in [fuchsia.net.neighbor/entry-state.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.neighbor/entry-state.fidl;l=20)*
-
-<p>Neighbor table entry state.</p>
-<p>Modeled after RFC 4861 section 7.3.2. Descriptions are kept
-implementation-independent by using a set of generic terminology.</p>
-<p>,------------------------------------------------------------------.
-| Generic Term              | ARP Term    | NDP Term               |
-|---------------------------+-------------+------------------------|
-| Reachability Probe        | ARP Request | Neighbor Solicitation  |
-| Reachability Confirmation | ARP Reply   | Neighbor Advertisement |
-`---------------------------+-------------+------------------------'</p>
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="EntryState.incomplete">
-            <td><code>incomplete</code></td>
-            <td>
-                <code><a class='link' href='#IncompleteState'>IncompleteState</a></code>
-            </td>
-            <td><p>Reachability is in the process of being confirmed for a newly created,
-non-static entry.</p>
-</td>
-        </tr><tr id="EntryState.reachable">
-            <td><code>reachable</code></td>
-            <td>
-                <code><a class='link' href='#ReachableState'>ReachableState</a></code>
-            </td>
-            <td><p>Positive reachability has been confirmed; the path to the neighbor is
-functioning properly.</p>
-</td>
-        </tr><tr id="EntryState.stale">
-            <td><code>stale</code></td>
-            <td>
-                <code><a class='link' href='#StaleState'>StaleState</a></code>
-            </td>
-            <td><p>Reachability is considered unknown.</p>
-<p>Occurs in one of two ways:</p>
-<ol>
-<li>Too much time has elapsed since the last positive reachability
-confirmation was received.</li>
-<li>Received a reachability confirmation from a neighbor with a
-different MAC address than the one cached.</li>
-</ol>
-</td>
-        </tr><tr id="EntryState.delay">
-            <td><code>delay</code></td>
-            <td>
-                <code><a class='link' href='#DelayState'>DelayState</a></code>
-            </td>
-            <td><p>A packet was recently sent while reachability was considered unknown.</p>
-<p>This state is an optimization that gives non-Neighbor-Discovery related
-protocols time to confirm reachability after the last confirmation of
-reachability has expired due to lack of recent traffic.</p>
-</td>
-        </tr><tr id="EntryState.probe">
-            <td><code>probe</code></td>
-            <td>
-                <code><a class='link' href='#ProbeState'>ProbeState</a></code>
-            </td>
-            <td><p>A reachability confirmation is actively sought by periodically
-retransmitting reachability probes until a reachability confirmation is
-received, or until the maximum number of probes has been sent.</p>
-</td>
-        </tr><tr id="EntryState.static">
-            <td><code>static</code></td>
-            <td>
-                <code><a class='link' href='#StaticState'>StaticState</a></code>
-            </td>
-            <td><p>Static entries are explicitly added with <a class='link' href='#Controller.AddEntry'>Controller.AddEntry</a>. They
-do not expire and are not deleted until explicitly removed with
-<a class='link' href='#Controller.RemoveEntry'>Controller.RemoveEntry</a>.</p>
-</td>
-        </tr><tr id="EntryState.unreachable">
-            <td><code>unreachable</code></td>
-            <td>
-                <code><a class='link' href='#UnreachableState'>UnreachableState</a></code>
-            </td>
-            <td><p>Negative reachability has been confirmed; the path to the neighbor may
-not be functioning properly. A reachability confirmation was not received
-after transmitting the maximum number of reachability probes.</p>
 </td>
         </tr></table>
 
