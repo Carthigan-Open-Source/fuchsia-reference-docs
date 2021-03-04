@@ -281,7 +281,7 @@ timing of the reboot, behaving as if the update attempt was not given a
 ### FetchFailureReason {#FetchFailureReason}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.update.installer/progress.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/sys/pkg/fidl/fuchsia.update.installer/progress.fidl;l=231)*
+*Defined in [fuchsia.update.installer/progress.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/sys/pkg/fidl/fuchsia.update.installer/progress.fidl;l=236)*
 
 <p>The set of values provided when an installation attempt fails on <a class='link' href='#State.fetch'>State.fetch</a>.</p>
 
@@ -340,6 +340,13 @@ Type: <code>uint32</code>
             <td><code>1</code></td>
             <td><p>The prepare failed because the system does not have enough space to fetch
 the update package.</p>
+</td>
+        </tr><tr id="PrepareFailureReason.UNSUPPORTED_DOWNGRADE">
+            <td><code>UNSUPPORTED_DOWNGRADE</code></td>
+            <td><code>2</code></td>
+            <td><p>The prepare failed because the system cannot downgrade across a version boundary. Not all
+unsupported downgrades will fail with this error -- just the ones the system can detect. For
+more context, see <a href="/docs/contribute/governance/rfcs/0071_ota_backstop.md">RFC-0071</a>.</p>
 </td>
         </tr></table>
 
