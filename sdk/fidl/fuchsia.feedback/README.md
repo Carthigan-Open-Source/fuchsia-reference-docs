@@ -377,7 +377,7 @@ Attachments are larger objects, e.g., log files. They may be binary or text data
 </table>
 
 ### Screenshot {#Screenshot}
-*Defined in [fuchsia.feedback/data_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.feedback/data_provider.fidl;l=76)*
+*Defined in [fuchsia.feedback/data_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.feedback/data_provider.fidl;l=83)*
 
 <p>An encoded image of the screen.</p>
 
@@ -407,7 +407,7 @@ Attachments are larger objects, e.g., log files. They may be binary or text data
 ### ImageEncoding {#ImageEncoding}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.feedback/data_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.feedback/data_provider.fidl;l=71)*
+*Defined in [fuchsia.feedback/data_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.feedback/data_provider.fidl;l=78)*
 
 <p>The encoding used for the image.</p>
 <p>Today, only PNG is supported, but in the future the screenshot could be
@@ -771,6 +771,16 @@ collection. It enables clients to get a partial yet valid snapshot under a certa
 which is by construction higher than <code>collection_timeout_per_data</code>, as clients can control
 the total time by using a timeout on the call to GetSnapshot() on their side.</p>
 </td>
+        </tr><tr id="GetSnapshotParameters.response_channel">
+            <td>2</td>
+            <td><code>response_channel</code></td>
+            <td>
+                <code>handle&lt;channel&gt;</code>
+            </td>
+            <td><p>If set, the snapshot archive will be sent as a |fuchsia.io.File| over this channel instead
+of being set in the |archive| field in the |Snapshot| response. This is typically useful if
+the client is on the host and does not support VMOs.</p>
+</td>
         </tr></table>
 
 ### LastReboot {#LastReboot}
@@ -875,7 +885,7 @@ always have a value this field is provided.</p>
 ### Snapshot {#Snapshot}
 
 
-*Defined in [fuchsia.feedback/data_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.feedback/data_provider.fidl;l=52)*
+*Defined in [fuchsia.feedback/data_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.feedback/data_provider.fidl;l=57)*
 
 <p>Represents a snapshot.</p>
 <p>Clients typically upload the data straight to servers. So the data comes in the form of
@@ -894,6 +904,7 @@ arbitrary key-value pairs that clients can directly forward to the servers.</p>
 <p>The ZIP archive contains several files corresponding to the various data it collected from
 the platform. There is typically one file for all the annotations (device uptime, build
 version, etc.) and one file per attachment (logs, Inspect data, etc.).</p>
+<p>Not set if |response_channel| was set in the request.</p>
 </td>
         </tr><tr id="Snapshot.annotations">
             <td>2</td>
