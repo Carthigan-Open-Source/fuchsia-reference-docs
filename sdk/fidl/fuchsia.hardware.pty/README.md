@@ -425,7 +425,7 @@ Otherwise the status code from <code>device_add</code> is passed on.</p>
         </tr><tr>
             <td><code>client</code></td>
             <td>
-                <code>handle&lt;channel&gt;</code>
+                <code>request&lt;<a class='link' href='#Device'>Device</a>&gt;</code>
             </td>
         </tr></table>
 
