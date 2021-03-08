@@ -1,34 +1,15 @@
 [TOC]
 
-# llcpptest.handles.test
+# llcpptest.handleraii.test
 
 
 ## **PROTOCOLS**
 
 ## HandleProvider {#HandleProvider}
-*Defined in [llcpptest.handles.test/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/handles.test.fidl;l=57)*
+*Defined in [llcpptest.handleraii.test/handle_raii.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/integration/handle_raii.test.fidl;l=57)*
 
 
-### GetArrayOfArrayOfArrayOfHandle {#llcpptest.handles.test/HandleProvider.GetArrayOfArrayOfArrayOfHandle}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>value</code></td>
-            <td>
-                <code>[4]</code>
-            </td>
-        </tr></table>
-
-### GetArrayOfArrayOfArrayOfHandleStruct {#llcpptest.handles.test/HandleProvider.GetArrayOfArrayOfArrayOfHandleStruct}
+### GetArrayOfArrayOfArrayOfHandle {#llcpptest.handleraii.test/HandleProvider.GetArrayOfArrayOfArrayOfHandle}
 
 
 #### Request
@@ -47,7 +28,26 @@
             </td>
         </tr></table>
 
-### GetArrayOfArrayOfHandle {#llcpptest.handles.test/HandleProvider.GetArrayOfArrayOfHandle}
+### GetArrayOfArrayOfArrayOfHandleStruct {#llcpptest.handleraii.test/HandleProvider.GetArrayOfArrayOfArrayOfHandleStruct}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>value</code></td>
+            <td>
+                <code>[4]</code>
+            </td>
+        </tr></table>
+
+### GetArrayOfArrayOfHandle {#llcpptest.handleraii.test/HandleProvider.GetArrayOfArrayOfHandle}
 
 
 #### Request
@@ -66,7 +66,7 @@
             </td>
         </tr></table>
 
-### GetArrayOfArrayOfHandleStruct {#llcpptest.handles.test/HandleProvider.GetArrayOfArrayOfHandleStruct}
+### GetArrayOfArrayOfHandleStruct {#llcpptest.handleraii.test/HandleProvider.GetArrayOfArrayOfHandleStruct}
 
 
 #### Request
@@ -85,7 +85,7 @@
             </td>
         </tr></table>
 
-### GetArrayOfHandle {#llcpptest.handles.test/HandleProvider.GetArrayOfHandle}
+### GetArrayOfHandle {#llcpptest.handleraii.test/HandleProvider.GetArrayOfHandle}
 
 
 #### Request
@@ -104,7 +104,7 @@
             </td>
         </tr></table>
 
-### GetArrayOfHandleStruct {#llcpptest.handles.test/HandleProvider.GetArrayOfHandleStruct}
+### GetArrayOfHandleStruct {#llcpptest.handleraii.test/HandleProvider.GetArrayOfHandleStruct}
 
 
 #### Request
@@ -123,7 +123,7 @@
             </td>
         </tr></table>
 
-### GetArrayStruct {#llcpptest.handles.test/HandleProvider.GetArrayStruct}
+### GetArrayStruct {#llcpptest.handleraii.test/HandleProvider.GetArrayStruct}
 
 
 #### Request
@@ -142,7 +142,7 @@
             </td>
         </tr></table>
 
-### GetHandle {#llcpptest.handles.test/HandleProvider.GetHandle}
+### GetHandle {#llcpptest.handleraii.test/HandleProvider.GetHandle}
 
 
 #### Request
@@ -161,7 +161,7 @@
             </td>
         </tr></table>
 
-### GetHandleStruct {#llcpptest.handles.test/HandleProvider.GetHandleStruct}
+### GetHandleStruct {#llcpptest.handleraii.test/HandleProvider.GetHandleStruct}
 
 
 #### Request
@@ -180,7 +180,7 @@
             </td>
         </tr></table>
 
-### GetHandleStructOptionalStruct {#llcpptest.handles.test/HandleProvider.GetHandleStructOptionalStruct}
+### GetHandleStructOptionalStruct {#llcpptest.handleraii.test/HandleProvider.GetHandleStructOptionalStruct}
 
 
 #### Request
@@ -204,7 +204,7 @@
             </td>
         </tr></table>
 
-### GetHandleStructStruct {#llcpptest.handles.test/HandleProvider.GetHandleStructStruct}
+### GetHandleStructStruct {#llcpptest.handleraii.test/HandleProvider.GetHandleStructStruct}
 
 
 #### Request
@@ -223,7 +223,7 @@
             </td>
         </tr></table>
 
-### GetHandleTable {#llcpptest.handles.test/HandleProvider.GetHandleTable}
+### GetHandleTable {#llcpptest.handleraii.test/HandleProvider.GetHandleTable}
 
 
 #### Request
@@ -247,7 +247,7 @@
             </td>
         </tr></table>
 
-### GetHandleTableStruct {#llcpptest.handles.test/HandleProvider.GetHandleTableStruct}
+### GetHandleTableStruct {#llcpptest.handleraii.test/HandleProvider.GetHandleTableStruct}
 
 
 #### Request
@@ -271,7 +271,7 @@
             </td>
         </tr></table>
 
-### GetHandleUnion {#llcpptest.handles.test/HandleProvider.GetHandleUnion}
+### GetHandleUnion {#llcpptest.handleraii.test/HandleProvider.GetHandleUnion}
 
 
 #### Request
@@ -295,7 +295,7 @@
             </td>
         </tr></table>
 
-### GetHandleUnionOptionalStruct {#llcpptest.handles.test/HandleProvider.GetHandleUnionOptionalStruct}
+### GetHandleUnionOptionalStruct {#llcpptest.handleraii.test/HandleProvider.GetHandleUnionOptionalStruct}
 
 
 #### Request
@@ -324,7 +324,7 @@
             </td>
         </tr></table>
 
-### GetHandleUnionStruct {#llcpptest.handles.test/HandleProvider.GetHandleUnionStruct}
+### GetHandleUnionStruct {#llcpptest.handleraii.test/HandleProvider.GetHandleUnionStruct}
 
 
 #### Request
@@ -348,7 +348,7 @@
             </td>
         </tr></table>
 
-### GetMixed1 {#llcpptest.handles.test/HandleProvider.GetMixed1}
+### GetMixed1 {#llcpptest.handleraii.test/HandleProvider.GetMixed1}
 
 
 #### Request
@@ -372,7 +372,7 @@
             </td>
         </tr></table>
 
-### GetMixed2 {#llcpptest.handles.test/HandleProvider.GetMixed2}
+### GetMixed2 {#llcpptest.handleraii.test/HandleProvider.GetMixed2}
 
 
 #### Request
@@ -396,7 +396,7 @@
             </td>
         </tr></table>
 
-### GetMultiArgs {#llcpptest.handles.test/HandleProvider.GetMultiArgs}
+### GetMultiArgs {#llcpptest.handleraii.test/HandleProvider.GetMultiArgs}
 
 
 #### Request
@@ -425,7 +425,7 @@
             </td>
         </tr></table>
 
-### GetMultiFieldStruct {#llcpptest.handles.test/HandleProvider.GetMultiFieldStruct}
+### GetMultiFieldStruct {#llcpptest.handleraii.test/HandleProvider.GetMultiFieldStruct}
 
 
 #### Request
@@ -444,7 +444,7 @@
             </td>
         </tr></table>
 
-### GetOptionalHandleStruct {#llcpptest.handles.test/HandleProvider.GetOptionalHandleStruct}
+### GetOptionalHandleStruct {#llcpptest.handleraii.test/HandleProvider.GetOptionalHandleStruct}
 
 
 #### Request
@@ -468,7 +468,7 @@
             </td>
         </tr></table>
 
-### GetOptionalHandleTableStruct {#llcpptest.handles.test/HandleProvider.GetOptionalHandleTableStruct}
+### GetOptionalHandleTableStruct {#llcpptest.handleraii.test/HandleProvider.GetOptionalHandleTableStruct}
 
 
 #### Request
@@ -497,7 +497,7 @@
             </td>
         </tr></table>
 
-### GetOptionalHandleUnion {#llcpptest.handles.test/HandleProvider.GetOptionalHandleUnion}
+### GetOptionalHandleUnion {#llcpptest.handleraii.test/HandleProvider.GetOptionalHandleUnion}
 
 
 #### Request
@@ -521,7 +521,7 @@
             </td>
         </tr></table>
 
-### GetOptionalHandleUnionStruct {#llcpptest.handles.test/HandleProvider.GetOptionalHandleUnionStruct}
+### GetOptionalHandleUnionStruct {#llcpptest.handleraii.test/HandleProvider.GetOptionalHandleUnionStruct}
 
 
 #### Request
@@ -550,7 +550,7 @@
             </td>
         </tr></table>
 
-### GetVectorOfHandle {#llcpptest.handles.test/HandleProvider.GetVectorOfHandle}
+### GetVectorOfHandle {#llcpptest.handleraii.test/HandleProvider.GetVectorOfHandle}
 
 
 #### Request
@@ -574,7 +574,7 @@
             </td>
         </tr></table>
 
-### GetVectorOfHandleStruct {#llcpptest.handles.test/HandleProvider.GetVectorOfHandleStruct}
+### GetVectorOfHandleStruct {#llcpptest.handleraii.test/HandleProvider.GetVectorOfHandleStruct}
 
 
 #### Request
@@ -598,7 +598,7 @@
             </td>
         </tr></table>
 
-### GetVectorOfVectorOfHandle {#llcpptest.handles.test/HandleProvider.GetVectorOfVectorOfHandle}
+### GetVectorOfVectorOfHandle {#llcpptest.handleraii.test/HandleProvider.GetVectorOfVectorOfHandle}
 
 
 #### Request
@@ -627,7 +627,7 @@
             </td>
         </tr></table>
 
-### GetVectorOfVectorOfHandleStruct {#llcpptest.handles.test/HandleProvider.GetVectorOfVectorOfHandleStruct}
+### GetVectorOfVectorOfHandleStruct {#llcpptest.handleraii.test/HandleProvider.GetVectorOfVectorOfHandleStruct}
 
 
 #### Request
@@ -656,7 +656,7 @@
             </td>
         </tr></table>
 
-### GetVectorOfVectorOfVectorOfHandle {#llcpptest.handles.test/HandleProvider.GetVectorOfVectorOfVectorOfHandle}
+### GetVectorOfVectorOfVectorOfHandle {#llcpptest.handleraii.test/HandleProvider.GetVectorOfVectorOfVectorOfHandle}
 
 
 #### Request
@@ -690,7 +690,7 @@
             </td>
         </tr></table>
 
-### GetVectorOfVectorOfVectorOfHandleStruct {#llcpptest.handles.test/HandleProvider.GetVectorOfVectorOfVectorOfHandleStruct}
+### GetVectorOfVectorOfVectorOfHandleStruct {#llcpptest.handleraii.test/HandleProvider.GetVectorOfVectorOfVectorOfHandleStruct}
 
 
 #### Request
@@ -724,7 +724,7 @@
             </td>
         </tr></table>
 
-### GetVectorStruct {#llcpptest.handles.test/HandleProvider.GetVectorStruct}
+### GetVectorStruct {#llcpptest.handleraii.test/HandleProvider.GetVectorStruct}
 
 
 #### Request
@@ -753,7 +753,7 @@
 ## **STRUCTS**
 
 ### ArrayStruct {#ArrayStruct}
-*Defined in [llcpptest.handles.test/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/handles.test.fidl;l=31)*
+*Defined in [llcpptest.handleraii.test/handle_raii.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/integration/handle_raii.test.fidl;l=31)*
 
 
 
@@ -769,7 +769,7 @@
 </table>
 
 ### HandleStruct {#HandleStruct}
-*Defined in [llcpptest.handles.test/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/handles.test.fidl;l=9)*
+*Defined in [llcpptest.handleraii.test/handle_raii.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/integration/handle_raii.test.fidl;l=9)*
 
 
 
@@ -785,7 +785,7 @@
 </table>
 
 ### HandleStructOptionalStruct {#HandleStructOptionalStruct}
-*Defined in [llcpptest.handles.test/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/handles.test.fidl;l=23)*
+*Defined in [llcpptest.handleraii.test/handle_raii.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/integration/handle_raii.test.fidl;l=23)*
 
 
 
@@ -801,7 +801,7 @@
 </table>
 
 ### HandleStructStruct {#HandleStructStruct}
-*Defined in [llcpptest.handles.test/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/handles.test.fidl;l=13)*
+*Defined in [llcpptest.handleraii.test/handle_raii.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/integration/handle_raii.test.fidl;l=13)*
 
 
 
@@ -817,7 +817,7 @@
 </table>
 
 ### HandleTableStruct {#HandleTableStruct}
-*Defined in [llcpptest.handles.test/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/handles.test.fidl;l=53)*
+*Defined in [llcpptest.handleraii.test/handle_raii.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/integration/handle_raii.test.fidl;l=53)*
 
 
 
@@ -833,7 +833,7 @@
 </table>
 
 ### HandleUnionOptionalStruct {#HandleUnionOptionalStruct}
-*Defined in [llcpptest.handles.test/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/handles.test.fidl;l=44)*
+*Defined in [llcpptest.handleraii.test/handle_raii.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/integration/handle_raii.test.fidl;l=44)*
 
 
 
@@ -849,7 +849,7 @@
 </table>
 
 ### HandleUnionStruct {#HandleUnionStruct}
-*Defined in [llcpptest.handles.test/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/handles.test.fidl;l=40)*
+*Defined in [llcpptest.handleraii.test/handle_raii.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/integration/handle_raii.test.fidl;l=40)*
 
 
 
@@ -865,7 +865,7 @@
 </table>
 
 ### MultiFieldStruct {#MultiFieldStruct}
-*Defined in [llcpptest.handles.test/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/handles.test.fidl;l=17)*
+*Defined in [llcpptest.handleraii.test/handle_raii.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/integration/handle_raii.test.fidl;l=17)*
 
 
 
@@ -895,7 +895,7 @@
 </table>
 
 ### VectorStruct {#VectorStruct}
-*Defined in [llcpptest.handles.test/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/handles.test.fidl;l=27)*
+*Defined in [llcpptest.handleraii.test/handle_raii.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/integration/handle_raii.test.fidl;l=27)*
 
 
 
@@ -919,7 +919,7 @@
 ### HandleTable {#HandleTable}
 
 
-*Defined in [llcpptest.handles.test/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/handles.test.fidl;l=48)*
+*Defined in [llcpptest.handleraii.test/handle_raii.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/integration/handle_raii.test.fidl;l=48)*
 
 
 
@@ -946,7 +946,7 @@
 ## **UNIONS**
 
 ### HandleUnion {#HandleUnion}
-*Defined in [llcpptest.handles.test/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/handles.test.fidl;l=35)*
+*Defined in [llcpptest.handleraii.test/handle_raii.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/integration/handle_raii.test.fidl;l=35)*
 
 
 <table>

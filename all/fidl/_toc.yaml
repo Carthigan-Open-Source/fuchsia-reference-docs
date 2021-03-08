@@ -809,6 +809,8 @@ toc:
     path: /reference/fidl/fuchsia.fs
   - title: fuchsia.fshost
     path: /reference/fidl/fuchsia.fshost
+  - title: fuchsia.fuzzer
+    path: /reference/fidl/fuchsia.fuzzer
   - title: fuchsia.gpu.magma
     path: /reference/fidl/fuchsia.gpu.magma
   - title: fuchsia.hardware.acpi
@@ -1367,10 +1369,8 @@ toc:
     path: /reference/fidl/fuchsia.zircon.benchmarks
   - title: llcpptest.flexible.test
     path: /reference/fidl/llcpptest.flexible.test
-  - title: llcpptest.handlerights.test
-    path: /reference/fidl/llcpptest.handlerights.test
-  - title: llcpptest.handles.test
-    path: /reference/fidl/llcpptest.handles.test
+  - title: llcpptest.handleraii.test
+    path: /reference/fidl/llcpptest.handleraii.test
   - title: llcpptest.protocol.test
     path: /reference/fidl/llcpptest.protocol.test
   - title: llcpptest.transitional.test

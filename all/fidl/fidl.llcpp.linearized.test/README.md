@@ -8,7 +8,7 @@
 ## **STRUCTS**
 
 ### FullyLinearizedStruct {#FullyLinearizedStruct}
-*Defined in [fidl.llcpp.linearized.test/linearized.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/linearized.test.fidl;l=15)*
+*Defined in [fidl.llcpp.linearized.test/linearized.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/message_container/linearized.test.fidl;l=15)*
 
 
 
@@ -24,7 +24,7 @@
 </table>
 
 ### InnerStruct {#InnerStruct}
-*Defined in [fidl.llcpp.linearized.test/linearized.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/linearized.test.fidl;l=11)*
+*Defined in [fidl.llcpp.linearized.test/linearized.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/message_container/linearized.test.fidl;l=11)*
 
 
 
@@ -40,7 +40,7 @@
 </table>
 
 ### NoOpLinearizedStruct {#NoOpLinearizedStruct}
-*Defined in [fidl.llcpp.linearized.test/linearized.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/linearized.test.fidl;l=7)*
+*Defined in [fidl.llcpp.linearized.test/linearized.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/message_container/linearized.test.fidl;l=7)*
 
 
 

@@ -1629,6 +1629,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.fuzzer/index">fuchsia.fuzzer</a></td>
+    <td> A library of cross-process fuzzing protocols.</td>
+</tr>
+<tr>
     <td><a href="fuchsia.gpu.magma/index">fuchsia.gpu.magma</a></td>
     <td></td>
 </tr>
@@ -2768,11 +2772,7 @@
     <td></td>
 </tr>
 <tr>
-    <td><a href="llcpptest.handlerights.test/index">llcpptest.handlerights.test</a></td>
-    <td></td>
-</tr>
-<tr>
-    <td><a href="llcpptest.handles.test/index">llcpptest.handles.test</a></td>
+    <td><a href="llcpptest.handleraii.test/index">llcpptest.handleraii.test</a></td>
     <td></td>
 </tr>
 <tr>
