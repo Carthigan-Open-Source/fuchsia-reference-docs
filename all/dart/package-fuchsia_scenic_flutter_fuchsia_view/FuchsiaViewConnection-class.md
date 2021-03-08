@@ -70,11 +70,6 @@ _@visibleForTesting, read-only_
 A representation of the runtime type of the object.   
 _read-only, inherited_
 
-##### [startupContext](../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewConnection/startupContext.md) &#8594; [StartupContext](../package-fuchsia_services_services/StartupContext-class.md)
-
-Returns the <a href="../package-fuchsia_services_services/StartupContext-class.md">StartupContext</a> used to connect to required services.   
-_@visibleForTesting, read-only_
-
 ##### [usePointerInjection](../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewConnection/usePointerInjection.md) &#8594; bool
 
 Set to true if pointer injection into child views should be enabled.

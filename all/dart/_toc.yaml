@@ -2065,6 +2065,13 @@ toc:
 - heading: fuchsia_logger
 - title: logger
   path: /reference/dart/package-fuchsia_logger_logger/package-fuchsia_logger_logger-library.md
+  section:
+  - heading: Functions
+  - title: setupLogger
+    path: /reference/dart/package-fuchsia_logger_logger/setupLogger.md
+  - heading: Top-level Properties
+  - title: log
+    path: /reference/dart/package-fuchsia_logger_logger/log.md
 - heading: fuchsia_modular
 - title: agent
   path: /reference/dart/package-fuchsia_modular_agent/package-fuchsia_modular_agent-library.md
@@ -2123,13 +2130,6 @@ toc:
       path: /reference/dart/package-fuchsia_modular_lifecycle/Lifecycle/runtimeType.md
 - title: logger
   path: /reference/dart/package-fuchsia_modular_logger/package-fuchsia_modular_logger-library.md
-  section:
-  - heading: Functions
-  - title: setupLogger
-    path: /reference/dart/package-fuchsia_logger_logger/setupLogger.md
-  - heading: Top-level Properties
-  - title: log
-    path: /reference/dart/package-fuchsia_logger_logger/log.md
 - title: module
   path: /reference/dart/package-fuchsia_modular_module/package-fuchsia_modular_module-library.md
   section:
@@ -2205,6 +2205,26 @@ toc:
   path: /reference/dart/package-fuchsia_scenic_views/package-fuchsia_scenic_views-library.md
   section:
   - heading: Classes
+  - title: ScenicContext
+    path: /reference/dart/package-fuchsia_scenic_views/ScenicContext-class.md
+    section:
+    - heading: Constructors
+    - title: ScenicContext
+      path: /reference/dart/package-fuchsia_scenic_views/ScenicContext/ScenicContext.md
+    - heading: Methods
+    - title: hostViewRef
+      path: /reference/dart/package-fuchsia_scenic_views/ScenicContext/hostViewRef.md
+    - title: noSuchMethod
+      path: /reference/dart/package-fuchsia_scenic_views/ScenicContext/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/package-fuchsia_scenic_views/ScenicContext/operator_equals.md
+    - title: toString
+      path: /reference/dart/package-fuchsia_scenic_views/ScenicContext/toString.md
+    - heading: Properties
+    - title: hashCode
+      path: /reference/dart/package-fuchsia_scenic_views/ScenicContext/hashCode.md
+    - title: runtimeType
+      path: /reference/dart/package-fuchsia_scenic_views/ScenicContext/runtimeType.md
   - title: ViewTokenPair
     path: /reference/dart/package-fuchsia_scenic_views/ViewTokenPair-class.md
     section:
@@ -2355,8 +2375,6 @@ toc:
     - heading: Properties
     - title: pointerInjector
       path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewConnection/pointerInjector.md
-    - title: startupContext
-      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewConnection/startupContext.md
     - title: usePointerInjection
       path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewConnection/usePointerInjection.md
     - title: viewHolderToken
