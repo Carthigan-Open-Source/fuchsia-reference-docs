@@ -860,6 +860,14 @@ Type: <code>uint32</code>
             <td><code>TARGET_MATCH_FAILED</code></td>
             <td><code>3</code></td>
             <td></td>
+        </tr><tr id="DiagnosticsStreamError.NO_MATCHING_TARGETS">
+            <td><code>NO_MATCHING_TARGETS</code></td>
+            <td><code>4</code></td>
+            <td></td>
+        </tr><tr id="DiagnosticsStreamError.NO_STREAM_FOR_TARGET">
+            <td><code>NO_STREAM_FOR_TARGET</code></td>
+            <td><code>5</code></td>
+            <td></td>
         </tr></table>
 
 ### FastbootError {#FastbootError}
@@ -976,7 +984,7 @@ Type: <code>uint32</code>
 ### DaemonDiagnosticsStreamParameters {#DaemonDiagnosticsStreamParameters}
 
 
-*Defined in [fuchsia.developer.bridge/diagnostics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/diagnostics.fidl;l=24)*
+*Defined in [fuchsia.developer.bridge/diagnostics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/diagnostics.fidl;l=31)*
 
 
 
