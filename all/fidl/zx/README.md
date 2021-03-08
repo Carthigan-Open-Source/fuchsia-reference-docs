@@ -262,6 +262,16 @@ Type: <code>uint32</code>
                 <td><code>uint64</code></td>
             <td></td>
         </tr>
+    <tr id="DEFAULT_CHANNEL_RIGHTS">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:zircon/vdso/rights.fidl;l=39">DEFAULT_CHANNEL_RIGHTS</a></td>
+            
+            <td></td>
+        </tr>
+    <tr id="DEFAULT_EVENT_RIGHTS">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:zircon/vdso/rights.fidl;l=40">DEFAULT_EVENT_RIGHTS</a></td>
+            
+            <td></td>
+        </tr>
     <tr id="MAX_CPUS">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:zircon/vdso/zx_common.fidl;l=58">MAX_CPUS</a></td>
             <td>
@@ -276,6 +286,26 @@ Type: <code>uint32</code>
                     <code>32</code>
                 </td>
                 <td><code>uint64</code></td>
+            <td></td>
+        </tr>
+    <tr id="RIGHTS_BASIC">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:zircon/vdso/rights.fidl;l=34">RIGHTS_BASIC</a></td>
+            
+            <td></td>
+        </tr>
+    <tr id="RIGHTS_IO">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:zircon/vdso/rights.fidl;l=35">RIGHTS_IO</a></td>
+            
+            <td></td>
+        </tr>
+    <tr id="RIGHTS_POLICY">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:zircon/vdso/rights.fidl;l=37">RIGHTS_POLICY</a></td>
+            
+            <td></td>
+        </tr>
+    <tr id="RIGHTS_PROPERTY">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:zircon/vdso/rights.fidl;l=36">RIGHTS_PROPERTY</a></td>
+            
             <td></td>
         </tr>
     
