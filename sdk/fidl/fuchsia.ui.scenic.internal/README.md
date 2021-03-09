@@ -85,7 +85,7 @@ returned ContentLinkStatus.</p>
         </tr></table>
 
 ## Flatland {#Flatland}
-*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl;l=191)*
+*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl;l=195)*
 
 <p>Each Flatland instance contains a Graph, which consists of a set of objects, and the
 relationships between those objects. The client can specify a subset of those objects
@@ -275,8 +275,8 @@ information from their parent before calling Present(), if they wish.</p>
 
 ### OnFramePresented {#fuchsia.ui.scenic.internal/Flatland.OnFramePresented}
 
-<p>This event is fired whenever a set of one or more Present()s are presented simultaneously,
-and are therefore no longer in flight.
+<p>This event is fired whenever a set of one or more <a class='link' href='#Present'>Present</a>s are
+presented simultaneously, and are therefore no longer in flight.
 TODO(fxbug.dev/63305): remove <code>num_presents_allowed</code> from this event.</p>
 
 
@@ -291,11 +291,18 @@ TODO(fxbug.dev/63305): remove <code>num_presents_allowed</code> from this event.
             </td>
         </tr></table>
 
-### OnPresentTokensReturned {#fuchsia.ui.scenic.internal/Flatland.OnPresentTokensReturned}
+### OnPresentProcessed {#fuchsia.ui.scenic.internal/Flatland.OnPresentProcessed}
 
-<p>Clients may use the timing of this event to begin their rendering work.</p>
-<p>This event is fired to give the client additional present tokens, indicating that the
-client can call Present() additional times.</p>
+<p>This event is fired when clients should expect minimal resource
+contention. Clients may use the timing of this event to begin their
+rendering work, using the information returned to inform their
+scheduling decsisions.</p>
+<ul>
+<li>response <code>present_tokens</code> the number of present tokens returned to the
+client so that the client can call <a class='link' href='#Present'>Present</a> further times.</li>
+<li>response <code>future_presentation_infos</code> information about future
+presentation and latch times.</li>
+</ul>
 
 
 
@@ -307,31 +314,39 @@ client can call Present() additional times.</p>
             <td>
                 <code>uint32</code>
             </td>
+        </tr><tr>
+            <td><code>future_presentation_infos</code></td>
+            <td>
+                <code><a class='link' href='#FuturePresentationInfos'>FuturePresentationInfos</a></code>
+            </td>
         </tr></table>
 
 ### Present {#fuchsia.ui.scenic.internal/Flatland.Present}
 
 <p>Complete execution of all feed-forward operations.</p>
-<p>If executing an operation produces an error (e.g., CreateTransform(0)), Present() will
-return an error. Operations that produce errors are ignored. Future operations are still
-executed.</p>
-<p>The client may only call Present() when they have a non-zero number of &quot;present tokens&quot;,
-which are tracked by the server. The server may increment the counter when it fires the
-OnPresentTokensReturned() event, which informs the client when it receives additional
-tokens. Each Present() call uses one &quot;present token&quot; and decrements the server count by
-one. If the client calls Present() when no tokens remain, it will return
+<p>If executing an operation produces an error (e.g., CreateTransform(0)),
+<a class='link' href='#Present'>Present</a>() will; return an error. Operations that produce errors are
+ignored. Future operations are still executed.</p>
+<p>The client may only call <a class='link' href='#Present'>Present</a> when they have a non-zero number
+of &quot;present tokens&quot;, which are tracked by the server. The server may
+increment the counter when it fires the <a class='link' href='#OnPresentProcessed'>OnPresentProcessed</a> event, which
+informs the client when it receives additional tokens. Each <a class='link' href='#Present'>Present</a>
+call uses one &quot;present token&quot; and decrements the server count by one. If
+the client calls <a class='link' href='#Present'>Present</a> when no tokens remain, it will return
 <code>NO_PRESENTS_REMAINING</code>.</p>
-<p>The client should assume that prior to receiving any OnPresentTokensReturned() events, they
-have one present token.</p>
-<p>Every Present() call results in one OnPresentTokensReturned() event, and one
-OnFramePresented() event, typically in that order.</p>
-<p>When the commands flushed by Present() make it to display, an <code>OnFramePresented</code>
-event is fired. This event includes information pertaining to all Present()s that had content
-that were part of that frame.</p>
-<p>See <code>PresentArgs</code> documentation above for more detailed information on what arguments are
-passed in and their role.</p>
-<p>TODO(fxbug.dev/36166): Present should stop execution, and kill the channel, when irrecoverable
-errors are detected.</p>
+<p>The client should assume that prior to receiving any <a class='link' href='#OnPresentProcessed'>OnPresentProcessed</a>
+events, they have one present token.</p>
+<p>Every <a class='link' href='#Present'>Present</a> call results in one <a class='link' href='#OnPresentProcessed'>OnPresentProcessed</a> event, and one
+<a class='link' href='#OnFramePresented'>OnFramePresented</a> event, typically in that order.</p>
+<p>When the commands flushed by <a class='link' href='#Present'>Present</a> make it to display, an
+<a class='link' href='#OnFramePresented'>OnFramePresented</a> event is fired. This event includes information
+pertaining to all <a class='link' href='#Present'>Present</a>s that had content that were part of that
+frame.</p>
+<p>See <a class='link' href='#PresentArgs'>PresentArgs</a> documentation above for
+more detailed information on what arguments are passed in and their
+role.</p>
+<p>TODO(fxbug.dev/36166): <a class='link' href='#Present'>Present</a> should stop execution, and kill the
+channel, when irrecoverable errors are detected.</p>
 
 #### Request
 <table>
@@ -806,7 +821,7 @@ collection.</p>
 </table>
 
 ### Flatland_Present_Response {#Flatland_Present_Response}
-*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl;l=220)*
+*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl;l=227)*
 
 
 
@@ -1156,7 +1171,7 @@ to be shown for at least one vsync interval.</p>
         </tr></table>
 
 ### Flatland_Present_Result {#Flatland_Present_Result}
-*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl;l=220)*
+*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl;l=227)*
 
 
 <table>
@@ -1203,6 +1218,13 @@ to be shown for at least one vsync interval.</p>
                 <code>uint64</code></td>
             <td><p>A user-defined identifier for a particular piece of Content. See Content creation functions
 (e.g. CreateLink(), CreateImage()) for more information.</p>
+</td>
+        </tr><tr id="FuturePresentationInfos">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl;l=181">FuturePresentationInfos</a></td>
+            <td>
+                <code>vector</code>[<code>8</code>]</td>
+            <td><p>A user-defined identifier for future presentation info. A maximum of 8
+future presentation counts is enough for the current usage of these APIs.</p>
 </td>
         </tr><tr id="TransformId">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl;l=125">TransformId</a></td>
