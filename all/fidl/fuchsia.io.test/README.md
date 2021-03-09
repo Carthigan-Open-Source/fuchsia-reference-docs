@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Io1Harness {#Io1Harness}
-*Defined in [fuchsia.io.test/io.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.io.test/io.test.fidl;l=104)*
+*Defined in [fuchsia.io.test/io.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.io.test/io.test.fidl;l=93)*
 
 
 ### GetConfig {#fuchsia.io.test/Io1Harness.GetConfig}
@@ -34,7 +34,8 @@
 <p>Serves a directory with the given contents.</p>
 <p><code>root</code> describes the initial layout of the filesystem that will be
 used for the test case. The root directory that is served (returned via
-<code>directory_request</code>) will have the equivalent contents.</p>
+<code>directory_request</code>) will have the equivalent contents, served with the
+given <code>flags</code>.</p>
 
 #### Request
 <table>
@@ -43,6 +44,11 @@ used for the test case. The root directory that is served (returned via
             <td><code>root</code></td>
             <td>
                 <code><a class='link' href='#Directory'>Directory</a></code>
+            </td>
+        </tr><tr>
+            <td><code>flags</code></td>
+            <td>
+                <code>uint32</code>
             </td>
         </tr><tr>
             <td><code>directory_request</code></td>
@@ -136,7 +142,7 @@ then delete this method.</p>
 
 
 ## Io2Harness {#Io2Harness}
-*Defined in [fuchsia.io.test/io.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.io.test/io.test.fidl;l=154)*
+*Defined in [fuchsia.io.test/io.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.io.test/io.test.fidl;l=145)*
 
 <p>Stub harness api for the io2.fidl protocol.
 TODO(fxbug.dev/46082): Add separate io2 test harness api once we come up with a
@@ -199,16 +205,8 @@ and directory entires should be read-only.</p>
             </td>
             <td><p>Name not required for root directory.</p>
 </td>
-        </tr><tr id="Directory.flags">
-            <td>2</td>
-            <td><code>flags</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>fuchsia.io OPEN_RIGHT_* flags for the directory.</p>
-</td>
         </tr><tr id="Directory.entries">
-            <td>3</td>
+            <td>2</td>
             <td><code>entries</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#DirectoryEntry'>DirectoryEntry</a>&gt;</code>
@@ -220,7 +218,7 @@ and directory entires should be read-only.</p>
 ### File {#File}
 
 
-*Defined in [fuchsia.io.test/io.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.io.test/io.test.fidl;l=79)*
+*Defined in [fuchsia.io.test/io.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.io.test/io.test.fidl;l=76)*
 
 
 
@@ -233,16 +231,8 @@ and directory entires should be read-only.</p>
                 <code>string</code>
             </td>
             <td></td>
-        </tr><tr id="File.flags">
-            <td>2</td>
-            <td><code>flags</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>fuchsia.io OPEN_RIGHT_* flags for the file.</p>
-</td>
         </tr><tr id="File.contents">
-            <td>3</td>
+            <td>2</td>
             <td><code>contents</code></td>
             <td>
                 <code>vector&lt;uint8&gt;</code>
@@ -355,7 +345,7 @@ support mutation.</p>
 ### VmoFile {#VmoFile}
 
 
-*Defined in [fuchsia.io.test/io.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.io.test/io.test.fidl;l=88)*
+*Defined in [fuchsia.io.test/io.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.io.test/io.test.fidl;l=81)*
 
 
 
@@ -368,16 +358,8 @@ support mutation.</p>
                 <code>string</code>
             </td>
             <td></td>
-        </tr><tr id="VmoFile.flags">
-            <td>2</td>
-            <td><code>flags</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>fuchsia.io OPEN_RIGHT_* flags for the VMO file.</p>
-</td>
         </tr><tr id="VmoFile.buffer">
-            <td>3</td>
+            <td>2</td>
             <td><code>buffer</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Range'>Range</a></code>
@@ -390,7 +372,7 @@ support mutation.</p>
 ## **UNIONS**
 
 ### DirectoryEntry {#DirectoryEntry}
-*Defined in [fuchsia.io.test/io.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.io.test/io.test.fidl;l=97)*
+*Defined in [fuchsia.io.test/io.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.io.test/io.test.fidl;l=86)*
 
 
 <table>
