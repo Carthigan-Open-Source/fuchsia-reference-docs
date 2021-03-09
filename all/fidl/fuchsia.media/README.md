@@ -456,7 +456,8 @@ and TRANSFER rights, and will refer to a zx::clock that is MONOTONIC and CONTINU
 which was just created and has not yet had its stream type explicitly
 set, this will retrieve the stream type -- at the time the AudioCapturer
 was created -- of the source (input or looped-back output) to which the
-AudioCapturer is bound.</p>
+AudioCapturer is bound. Even if this matches the client's desired format,
+<code>SetPcmStreamType</code> must still be called.</p>
 
 #### Request
 <table>
@@ -543,8 +544,8 @@ invoked, otherwise the service will will close the connection.</p>
 
 <p>Sets the stream type of the stream to be delivered.  Causes the source
 material to be reformatted/resampled if needed in order to produce the
-requested stream type. Note that the stream type may not be changed
-after the payload buffer has been established.</p>
+requested stream type. Must be called before the payload buffer is
+established.</p>
 
 #### Request
 <table>
