@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## ComponentController {#ComponentController}
-*Defined in [fuchsia.component.runner/component_runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.component.runner/component_runner.fidl;l=145)*
+*Defined in [fuchsia.component.runner/component_runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.component.runner/component_runner.fidl;l=146)*
 
 <p>A protocol for binding and controlling the lifetime of a component instance
 started using <code>ComponentRunner.Start()</code>. The component manager is the
@@ -78,6 +78,26 @@ guaranteed.</p>
 
 
 
+### OnPublishDiagnostics {#fuchsia.component.runner/ComponentController.OnPublishDiagnostics}
+
+<p>Event for runners to publish diagnostics to the platform.</p>
+<p>This event signals to the platform that the runner for this
+component is publishing diagnostics about the runtime of the
+component. The component manager may optionally expose this data
+to clients.</p>
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.diagnostics.types/'>fuchsia.diagnostics.types</a>/<a class='link' href='../fuchsia.diagnostics.types/#ComponentDiagnostics'>ComponentDiagnostics</a></code>
+            </td>
+        </tr></table>
+
 ### Stop {#fuchsia.component.runner/ComponentController.Stop}
 
 <p>Request to stop the component instance.</p>
@@ -94,7 +114,7 @@ Stopped and the component's namespace will be torn down.</p>
 
 
 ## ComponentRunner {#ComponentRunner}
-*Defined in [fuchsia.component.runner/component_runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.component.runner/component_runner.fidl;l=22)*
+*Defined in [fuchsia.component.runner/component_runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.component.runner/component_runner.fidl;l=23)*
 
 <p>A protocol used for running components.</p>
 <p>This protocol is implemented by components which provide a runtime
@@ -142,7 +162,7 @@ resources are cleaned up.</p>
 ### ComponentNamespaceEntry {#ComponentNamespaceEntry}
 
 
-*Defined in [fuchsia.component.runner/component_runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.component.runner/component_runner.fidl;l=41)*
+*Defined in [fuchsia.component.runner/component_runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.component.runner/component_runner.fidl;l=42)*
 
 <p>A single component namespace entry, which describes a namespace mount point
 (<code>path</code>) and the directory backing it (<code>directory</code>). This type is usually
@@ -173,7 +193,7 @@ leading slash. For example: &quot;/pkg&quot;, &quot;/svc&quot;, or &quot;/config
 ### ComponentStartInfo {#ComponentStartInfo}
 
 
-*Defined in [fuchsia.component.runner/component_runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.component.runner/component_runner.fidl;l=51)*
+*Defined in [fuchsia.component.runner/component_runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.component.runner/component_runner.fidl;l=52)*
 
 <p>Parameters for starting a new component instance.</p>
 
@@ -253,7 +273,7 @@ the component.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_NAMESPACE_COUNT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.component.runner/component_runner.fidl;l=12">MAX_NAMESPACE_COUNT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.component.runner/component_runner.fidl;l=13">MAX_NAMESPACE_COUNT</a></td>
             <td>
                     <code>32</code>
                 </td>
