@@ -245,6 +245,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.diagnostics.types/index">fuchsia.diagnostics.types</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.driver.framework/index">fuchsia.driver.framework</a></td>
     <td></td>
 </tr>
