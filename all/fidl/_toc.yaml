@@ -957,6 +957,8 @@ toc:
     path: /reference/fidl/fuchsia.input.injection
   - title: fuchsia.input.report
     path: /reference/fidl/fuchsia.input.report
+  - title: fuchsia.input.virtualkeyboard
+    path: /reference/fidl/fuchsia.input.virtualkeyboard
   - title: fuchsia.inspect
     path: /reference/fidl/fuchsia.inspect
   - title: fuchsia.inspect.deprecated
@@ -995,6 +997,8 @@ toc:
     path: /reference/fidl/fuchsia.logger
   - title: fuchsia.lowpan
     path: /reference/fidl/fuchsia.lowpan
+  - title: fuchsia.lowpan.bootstrap
+    path: /reference/fidl/fuchsia.lowpan.bootstrap
   - title: fuchsia.lowpan.device
     path: /reference/fidl/fuchsia.lowpan.device
   - title: fuchsia.lowpan.spinel

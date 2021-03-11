@@ -1934,6 +1934,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.input.virtualkeyboard/index">fuchsia.input.virtualkeyboard</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.inspect/index">fuchsia.inspect</a></td>
     <td></td>
 </tr>
@@ -2013,6 +2017,10 @@
 </tr>
 <tr>
     <td><a href="fuchsia.lowpan/index">fuchsia.lowpan</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.lowpan.bootstrap/index">fuchsia.lowpan.bootstrap</a></td>
     <td></td>
 </tr>
 <tr>
