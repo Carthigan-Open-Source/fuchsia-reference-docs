@@ -504,6 +504,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.input.virtualkeyboard/index">fuchsia.input.virtualkeyboard</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.inspect/index">fuchsia.inspect</a></td>
     <td></td>
 </tr>
