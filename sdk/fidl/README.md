@@ -574,6 +574,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.lowpan.bootstrap/index">fuchsia.lowpan.bootstrap</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.lowpan.device/index">fuchsia.lowpan.device</a></td>
     <td></td>
 </tr>
