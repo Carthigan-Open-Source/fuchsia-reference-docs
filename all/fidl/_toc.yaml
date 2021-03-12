@@ -153,6 +153,10 @@ toc:
     path: /reference/fidl/componentmanager.test
   - title: conformance
     path: /reference/fidl/conformance
+  - title: ddk.hw.physiter
+    path: /reference/fidl/ddk.hw.physiter
+  - title: ddk.hw.wlan.ieee80211
+    path: /reference/fidl/ddk.hw.wlan.ieee80211
   - title: dependent
     path: /reference/fidl/dependent
   - title: exampleusing
@@ -827,6 +831,8 @@ toc:
     path: /reference/fidl/fuchsia.hardware.ax88179
   - title: fuchsia.hardware.backlight
     path: /reference/fidl/fuchsia.hardware.backlight
+  - title: fuchsia.hardware.badblock
+    path: /reference/fidl/fuchsia.hardware.badblock
   - title: fuchsia.hardware.block
     path: /reference/fidl/fuchsia.hardware.block
   - title: fuchsia.hardware.block.encrypted
@@ -839,10 +845,26 @@ toc:
     path: /reference/fidl/fuchsia.hardware.block.volume
   - title: fuchsia.hardware.bluetooth
     path: /reference/fidl/fuchsia.hardware.bluetooth
+  - title: fuchsia.hardware.bt.gattsvc
+    path: /reference/fidl/fuchsia.hardware.bt.gattsvc
+  - title: fuchsia.hardware.bt.hci
+    path: /reference/fidl/fuchsia.hardware.bt.hci
+  - title: fuchsia.hardware.bt.vendor
+    path: /reference/fidl/fuchsia.hardware.bt.vendor
   - title: fuchsia.hardware.btitest
     path: /reference/fidl/fuchsia.hardware.btitest
+  - title: fuchsia.hardware.buttons
+    path: /reference/fidl/fuchsia.hardware.buttons
   - title: fuchsia.hardware.camera
     path: /reference/fidl/fuchsia.hardware.camera
+  - title: fuchsia.hardware.camera.sensor
+    path: /reference/fidl/fuchsia.hardware.camera.sensor
+  - title: fuchsia.hardware.camerahwaccel
+    path: /reference/fidl/fuchsia.hardware.camerahwaccel
+  - title: fuchsia.hardware.clock
+    path: /reference/fidl/fuchsia.hardware.clock
+  - title: fuchsia.hardware.clockimpl
+    path: /reference/fidl/fuchsia.hardware.clockimpl
   - title: fuchsia.hardware.cpu.ctrl
     path: /reference/fidl/fuchsia.hardware.cpu.ctrl
   - title: fuchsia.hardware.cpu.insntrace
@@ -851,66 +873,128 @@ toc:
     path: /reference/fidl/fuchsia.hardware.display
   - title: fuchsia.hardware.display.capture
     path: /reference/fidl/fuchsia.hardware.display.capture
+  - title: fuchsia.hardware.display.clamprgb
+    path: /reference/fidl/fuchsia.hardware.display.clamprgb
+  - title: fuchsia.hardware.dotmatrixdisplay
+    path: /reference/fidl/fuchsia.hardware.dotmatrixdisplay
   - title: fuchsia.hardware.dsi
     path: /reference/fidl/fuchsia.hardware.dsi
+  - title: fuchsia.hardware.dsiimpl
+    path: /reference/fidl/fuchsia.hardware.dsiimpl
   - title: fuchsia.hardware.ethernet
     path: /reference/fidl/fuchsia.hardware.ethernet
+  - title: fuchsia.hardware.ethernet.board
+    path: /reference/fidl/fuchsia.hardware.ethernet.board
+  - title: fuchsia.hardware.ethernet.mac
+    path: /reference/fidl/fuchsia.hardware.ethernet.mac
   - title: fuchsia.hardware.ethertap
     path: /reference/fidl/fuchsia.hardware.ethertap
   - title: fuchsia.hardware.ftdi
     path: /reference/fidl/fuchsia.hardware.ftdi
   - title: fuchsia.hardware.goldfish
     path: /reference/fidl/fuchsia.hardware.goldfish
+  - title: fuchsia.hardware.goldfish.addressspace
+    path: /reference/fidl/fuchsia.hardware.goldfish.addressspace
   - title: fuchsia.hardware.goldfish.control
     path: /reference/fidl/fuchsia.hardware.goldfish.control
+  - title: fuchsia.hardware.goldfish.pipe
+    path: /reference/fidl/fuchsia.hardware.goldfish.pipe
+  - title: fuchsia.hardware.goldfish.sync
+    path: /reference/fidl/fuchsia.hardware.goldfish.sync
   - title: fuchsia.hardware.gpio
     path: /reference/fidl/fuchsia.hardware.gpio
+  - title: fuchsia.hardware.gpioimpl
+    path: /reference/fidl/fuchsia.hardware.gpioimpl
   - title: fuchsia.hardware.gpu.amlogic
     path: /reference/fidl/fuchsia.hardware.gpu.amlogic
+  - title: fuchsia.hardware.gpu.mali
+    path: /reference/fidl/fuchsia.hardware.gpu.mali
+  - title: fuchsia.hardware.hiddevice
+    path: /reference/fidl/fuchsia.hardware.hiddevice
   - title: fuchsia.hardware.i2c
     path: /reference/fidl/fuchsia.hardware.i2c
+  - title: fuchsia.hardware.i2cimpl
+    path: /reference/fidl/fuchsia.hardware.i2cimpl
   - title: fuchsia.hardware.input
     path: /reference/fidl/fuchsia.hardware.input
+  - title: fuchsia.hardware.intelgpucore
+    path: /reference/fidl/fuchsia.hardware.intelgpucore
+  - title: fuchsia.hardware.intelhda.codec
+    path: /reference/fidl/fuchsia.hardware.intelhda.codec
   - title: fuchsia.hardware.light
     path: /reference/fidl/fuchsia.hardware.light
+  - title: fuchsia.hardware.mailbox
+    path: /reference/fidl/fuchsia.hardware.mailbox
   - title: fuchsia.hardware.mediacodec
     path: /reference/fidl/fuchsia.hardware.mediacodec
   - title: fuchsia.hardware.midi
     path: /reference/fidl/fuchsia.hardware.midi
+  - title: fuchsia.hardware.mipicsi
+    path: /reference/fidl/fuchsia.hardware.mipicsi
   - title: fuchsia.hardware.nand
     path: /reference/fidl/fuchsia.hardware.nand
+  - title: fuchsia.hardware.nandinfo
+    path: /reference/fidl/fuchsia.hardware.nandinfo
   - title: fuchsia.hardware.network
     path: /reference/fidl/fuchsia.hardware.network
+  - title: fuchsia.hardware.network.device
+    path: /reference/fidl/fuchsia.hardware.network.device
+  - title: fuchsia.hardware.network.mac
+    path: /reference/fidl/fuchsia.hardware.network.mac
   - title: fuchsia.hardware.pci
     path: /reference/fidl/fuchsia.hardware.pci
+  - title: fuchsia.hardware.platform.bus
+    path: /reference/fidl/fuchsia.hardware.platform.bus
+  - title: fuchsia.hardware.platform.device
+    path: /reference/fidl/fuchsia.hardware.platform.device
   - title: fuchsia.hardware.power
     path: /reference/fidl/fuchsia.hardware.power
   - title: fuchsia.hardware.power.sensor
     path: /reference/fidl/fuchsia.hardware.power.sensor
   - title: fuchsia.hardware.power.statecontrol
     path: /reference/fidl/fuchsia.hardware.power.statecontrol
+  - title: fuchsia.hardware.powerimpl
+    path: /reference/fidl/fuchsia.hardware.powerimpl
   - title: fuchsia.hardware.pty
     path: /reference/fidl/fuchsia.hardware.pty
+  - title: fuchsia.hardware.pwm
+    path: /reference/fidl/fuchsia.hardware.pwm
   - title: fuchsia.hardware.ram.metrics
     path: /reference/fidl/fuchsia.hardware.ram.metrics
+  - title: fuchsia.hardware.rawnand
+    path: /reference/fidl/fuchsia.hardware.rawnand
   - title: fuchsia.hardware.registers
     path: /reference/fidl/fuchsia.hardware.registers
   - title: fuchsia.hardware.rpmb
     path: /reference/fidl/fuchsia.hardware.rpmb
   - title: fuchsia.hardware.rtc
     path: /reference/fidl/fuchsia.hardware.rtc
+  - title: fuchsia.hardware.scpi
+    path: /reference/fidl/fuchsia.hardware.scpi
+  - title: fuchsia.hardware.sdhci
+    path: /reference/fidl/fuchsia.hardware.sdhci
   - title: fuchsia.hardware.sdio
     path: /reference/fidl/fuchsia.hardware.sdio
+  - title: fuchsia.hardware.sdmmc
+    path: /reference/fidl/fuchsia.hardware.sdmmc
   - title: fuchsia.hardware.securemem
     path: /reference/fidl/fuchsia.hardware.securemem
   - title: fuchsia.hardware.serial
     path: /reference/fidl/fuchsia.hardware.serial
+  - title: fuchsia.hardware.shareddma
+    path: /reference/fidl/fuchsia.hardware.shareddma
   - title: fuchsia.hardware.sharedmemory
     path: /reference/fidl/fuchsia.hardware.sharedmemory
   - title: fuchsia.hardware.skipblock
     path: /reference/fidl/fuchsia.hardware.skipblock
   - title: fuchsia.hardware.spi
     path: /reference/fidl/fuchsia.hardware.spi
+  - title: fuchsia.hardware.spiimpl
+    path: /reference/fidl/fuchsia.hardware.spiimpl
+  - title: fuchsia.hardware.syscalls.pci
+    path: /reference/fidl/fuchsia.hardware.syscalls.pci
+  - title: fuchsia.hardware.sysmem
+    path: /reference/fidl/fuchsia.hardware.sysmem
   - title: fuchsia.hardware.tee
     path: /reference/fidl/fuchsia.hardware.tee
   - title: fuchsia.hardware.telephony.transport
@@ -925,18 +1009,30 @@ toc:
     path: /reference/fidl/fuchsia.hardware.usb.device
   - title: fuchsia.hardware.usb.hcitest
     path: /reference/fidl/fuchsia.hardware.usb.hcitest
+  - title: fuchsia.hardware.usb.hub
+    path: /reference/fidl/fuchsia.hardware.usb.hub
+  - title: fuchsia.hardware.usb.hubdescriptor
+    path: /reference/fidl/fuchsia.hardware.usb.hubdescriptor
+  - title: fuchsia.hardware.usb.modeswitch
+    path: /reference/fidl/fuchsia.hardware.usb.modeswitch
   - title: fuchsia.hardware.usb.peripheral
     path: /reference/fidl/fuchsia.hardware.usb.peripheral
   - title: fuchsia.hardware.usb.peripheral.block
     path: /reference/fidl/fuchsia.hardware.usb.peripheral.block
+  - title: fuchsia.hardware.usb.phy
+    path: /reference/fidl/fuchsia.hardware.usb.phy
   - title: fuchsia.hardware.usb.virtual.bus
     path: /reference/fidl/fuchsia.hardware.usb.virtual.bus
   - title: fuchsia.hardware.usb.virtualbustest
     path: /reference/fidl/fuchsia.hardware.usb.virtualbustest
   - title: fuchsia.hardware.virtioconsole
     path: /reference/fidl/fuchsia.hardware.virtioconsole
+  - title: fuchsia.hardware.vreg
+    path: /reference/fidl/fuchsia.hardware.vreg
   - title: fuchsia.hardware.vsock
     path: /reference/fidl/fuchsia.hardware.vsock
+  - title: fuchsia.hardware.wlanphy
+    path: /reference/fidl/fuchsia.hardware.wlanphy
   - title: fuchsia.hwinfo
     path: /reference/fidl/fuchsia.hwinfo
   - title: fuchsia.identity.account

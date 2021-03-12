@@ -308,6 +308,15 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="ddk.hw.physiter/index">ddk.hw.physiter</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="ddk.hw.wlan.ieee80211/index">ddk.hw.wlan.ieee80211</a></td>
+    <td> This header contains structs and enums derived from the IEEE 802.11
+ specification, in particular IEEE Std 802.11-2016. Accordingly:</td>
+</tr>
+<tr>
     <td><a href="dependent/index">dependent</a></td>
     <td></td>
 </tr>
@@ -1665,6 +1674,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.hardware.badblock/index">fuchsia.hardware.badblock</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.hardware.block/index">fuchsia.hardware.block</a></td>
     <td></td>
 </tr>
@@ -1689,11 +1702,43 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.hardware.bt.gattsvc/index">fuchsia.hardware.bt.gattsvc</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.hardware.bt.hci/index">fuchsia.hardware.bt.hci</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.hardware.bt.vendor/index">fuchsia.hardware.bt.vendor</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.hardware.btitest/index">fuchsia.hardware.btitest</a></td>
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.hardware.buttons/index">fuchsia.hardware.buttons</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.hardware.camera/index">fuchsia.hardware.camera</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.hardware.camera.sensor/index">fuchsia.hardware.camera.sensor</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.hardware.camerahwaccel/index">fuchsia.hardware.camerahwaccel</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.hardware.clock/index">fuchsia.hardware.clock</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.hardware.clockimpl/index">fuchsia.hardware.clockimpl</a></td>
     <td></td>
 </tr>
 <tr>
@@ -1713,11 +1758,31 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.hardware.display.clamprgb/index">fuchsia.hardware.display.clamprgb</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.hardware.dotmatrixdisplay/index">fuchsia.hardware.dotmatrixdisplay</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.hardware.dsi/index">fuchsia.hardware.dsi</a></td>
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.hardware.dsiimpl/index">fuchsia.hardware.dsiimpl</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.hardware.ethernet/index">fuchsia.hardware.ethernet</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.hardware.ethernet.board/index">fuchsia.hardware.ethernet.board</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.hardware.ethernet.mac/index">fuchsia.hardware.ethernet.mac</a></td>
     <td></td>
 </tr>
 <tr>
@@ -1733,7 +1798,19 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.hardware.goldfish.addressspace/index">fuchsia.hardware.goldfish.addressspace</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.hardware.goldfish.control/index">fuchsia.hardware.goldfish.control</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.hardware.goldfish.pipe/index">fuchsia.hardware.goldfish.pipe</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.hardware.goldfish.sync/index">fuchsia.hardware.goldfish.sync</a></td>
     <td></td>
 </tr>
 <tr>
@@ -1741,7 +1818,19 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.hardware.gpioimpl/index">fuchsia.hardware.gpioimpl</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.hardware.gpu.amlogic/index">fuchsia.hardware.gpu.amlogic</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.hardware.gpu.mali/index">fuchsia.hardware.gpu.mali</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.hardware.hiddevice/index">fuchsia.hardware.hiddevice</a></td>
     <td></td>
 </tr>
 <tr>
@@ -1749,11 +1838,27 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.hardware.i2cimpl/index">fuchsia.hardware.i2cimpl</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.hardware.input/index">fuchsia.hardware.input</a></td>
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.hardware.intelgpucore/index">fuchsia.hardware.intelgpucore</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.hardware.intelhda.codec/index">fuchsia.hardware.intelhda.codec</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.hardware.light/index">fuchsia.hardware.light</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.hardware.mailbox/index">fuchsia.hardware.mailbox</a></td>
     <td></td>
 </tr>
 <tr>
@@ -1765,7 +1870,17 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.hardware.mipicsi/index">fuchsia.hardware.mipicsi</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.hardware.nand/index">fuchsia.hardware.nand</a></td>
+    <td> NandOperation's are submitted for processing via the queue() method of the
+ Nand Protocol. Once submitted, the contents of the NandOperation may be modified
+ while it's being processed.</td>
+</tr>
+<tr>
+    <td><a href="fuchsia.hardware.nandinfo/index">fuchsia.hardware.nandinfo</a></td>
     <td></td>
 </tr>
 <tr>
@@ -1773,7 +1888,23 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.hardware.network.device/index">fuchsia.hardware.network.device</a></td>
+    <td> Generic Network Device interface.</td>
+</tr>
+<tr>
+    <td><a href="fuchsia.hardware.network.mac/index">fuchsia.hardware.network.mac</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.hardware.pci/index">fuchsia.hardware.pci</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.hardware.platform.bus/index">fuchsia.hardware.platform.bus</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.hardware.platform.device/index">fuchsia.hardware.platform.device</a></td>
     <td></td>
 </tr>
 <tr>
@@ -1789,6 +1920,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.hardware.powerimpl/index">fuchsia.hardware.powerimpl</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.hardware.pty/index">fuchsia.hardware.pty</a></td>
     <td> A PTY (pseudoterminal) emulates terminal devices, with a "server" side
  (which represents the keyboard+monitor side of the terminal and is obtained
@@ -1796,7 +1931,15 @@
  by calling `OpenClient`.</td>
 </tr>
 <tr>
+    <td><a href="fuchsia.hardware.pwm/index">fuchsia.hardware.pwm</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.hardware.ram.metrics/index">fuchsia.hardware.ram.metrics</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.hardware.rawnand/index">fuchsia.hardware.rawnand</a></td>
     <td></td>
 </tr>
 <tr>
@@ -1812,7 +1955,19 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.hardware.scpi/index">fuchsia.hardware.scpi</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.hardware.sdhci/index">fuchsia.hardware.sdhci</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.hardware.sdio/index">fuchsia.hardware.sdio</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.hardware.sdmmc/index">fuchsia.hardware.sdmmc</a></td>
     <td></td>
 </tr>
 <tr>
@@ -1821,6 +1976,10 @@
 </tr>
 <tr>
     <td><a href="fuchsia.hardware.serial/index">fuchsia.hardware.serial</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.hardware.shareddma/index">fuchsia.hardware.shareddma</a></td>
     <td></td>
 </tr>
 <tr>
@@ -1833,6 +1992,18 @@
 </tr>
 <tr>
     <td><a href="fuchsia.hardware.spi/index">fuchsia.hardware.spi</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.hardware.spiimpl/index">fuchsia.hardware.spiimpl</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.hardware.syscalls.pci/index">fuchsia.hardware.syscalls.pci</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.hardware.sysmem/index">fuchsia.hardware.sysmem</a></td>
     <td></td>
 </tr>
 <tr>
@@ -1864,11 +2035,27 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.hardware.usb.hub/index">fuchsia.hardware.usb.hub</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.hardware.usb.hubdescriptor/index">fuchsia.hardware.usb.hubdescriptor</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.hardware.usb.modeswitch/index">fuchsia.hardware.usb.modeswitch</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.hardware.usb.peripheral/index">fuchsia.hardware.usb.peripheral</a></td>
     <td></td>
 </tr>
 <tr>
     <td><a href="fuchsia.hardware.usb.peripheral.block/index">fuchsia.hardware.usb.peripheral.block</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.hardware.usb.phy/index">fuchsia.hardware.usb.phy</a></td>
     <td></td>
 </tr>
 <tr>
@@ -1884,7 +2071,15 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.hardware.vreg/index">fuchsia.hardware.vreg</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.hardware.vsock/index">fuchsia.hardware.vsock</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.hardware.wlanphy/index">fuchsia.hardware.wlanphy</a></td>
     <td></td>
 </tr>
 <tr>

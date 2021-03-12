@@ -50,7 +50,187 @@ versions of the protocol.</p>
 
 ## **STRUCTS**
 
+### ColorVal {#ColorVal}
+*Defined in [fuchsia.hardware.camera/camera.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.camera/camera.banjo;l=15)*
 
+<p>Encodes R, Gr, B, Gb pixel values.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ColorVal.red">
+            <td><code>red</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="ColorVal.green_r">
+            <td><code>green_r</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="ColorVal.blue">
+            <td><code>blue</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="ColorVal.green_b">
+            <td><code>green_b</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Dimensions {#Dimensions}
+*Defined in [fuchsia.hardware.camera/camera.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.camera/camera.banjo;l=32)*
+
+<p>Encodes a pair of width and height values.
+For example, for use as a representation of frame resolution
+where |x| is width and |y| is height.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Dimensions.x">
+            <td><code>x</code></td>
+            <td>
+                <code>float32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="Dimensions.y">
+            <td><code>y</code></td>
+            <td>
+                <code>float32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### FrameRate {#FrameRate}
+*Defined in [fuchsia.hardware.camera/camera.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.camera/camera.banjo;l=24)*
+
+<p>Encodes frame rate as separate a separate numerator and denominator.
+Decoded via frames_per_sec_numerator / frames_per_sec_denominator.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FrameRate.frames_per_sec_numerator">
+            <td><code>frames_per_sec_numerator</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="FrameRate.frames_per_sec_denominator">
+            <td><code>frames_per_sec_denominator</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### MinMaxConstraints {#MinMaxConstraints}
+*Defined in [fuchsia.hardware.camera/camera.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.camera/camera.banjo;l=39)*
+
+<p>Encodes a pair of minimum and maximum values.
+For example, for use as sensor constraints for exposure settings.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="MinMaxConstraints.min">
+            <td><code>min</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="MinMaxConstraints.max">
+            <td><code>max</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Rect {#Rect}
+*Defined in [fuchsia.hardware.camera/camera.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.camera/camera.banjo;l=45)*
+
+<p>Encodes information to represent a rectangle on a grid.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Rect.x">
+            <td><code>x</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="Rect.y">
+            <td><code>y</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="Rect.width">
+            <td><code>width</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="Rect.height">
+            <td><code>height</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+
+
+## **ENUMS**
+
+### BayerPattern {#BayerPattern}
+Type: <code>uint8</code>
+
+*Defined in [fuchsia.hardware.camera/camera.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.camera/camera.banjo;l=7)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="BayerPattern.RGGB">
+            <td><code>RGGB</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr><tr id="BayerPattern.GRBG">
+            <td><code>GRBG</code></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr><tr id="BayerPattern.GBRG">
+            <td><code>GBRG</code></td>
+            <td><code>3</code></td>
+            <td></td>
+        </tr><tr id="BayerPattern.BGGR">
+            <td><code>BGGR</code></td>
+            <td><code>4</code></td>
+            <td></td>
+        </tr></table>
 
 
 

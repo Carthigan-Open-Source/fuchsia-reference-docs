@@ -5,6 +5,65 @@
 
 ## **PROTOCOLS**
 
+## BlockPartition {#BlockPartition}
+*Defined in [fuchsia.hardware.block.partition/partition.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.block.partition/partition.banjo;l=29)*
+
+
+### GetGuid {#fuchsia.hardware.block.partition/BlockPartition.GetGuid}
+
+<p>Get a GUID of the partition (if one exists).</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>guid_type</code></td>
+            <td>
+                <code><a class='link' href='#GUIDType'>GUIDType</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr><tr>
+            <td><code>guid</code></td>
+            <td>
+                <code><a class='link' href='#GUID'>GUID</a></code>
+            </td>
+        </tr></table>
+
+### GetName {#fuchsia.hardware.block.partition/BlockPartition.GetName}
+
+<p>Get the name of the partition (if one exists).</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr><tr>
+            <td><code>name</code></td>
+            <td>
+                <code>string[128]?</code>
+            </td>
+        </tr></table>
+
 ## Partition {#Partition}
 *Defined in [fuchsia.hardware.block.partition/partition.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.block.partition/partition.fidl;l=22)*
 
@@ -254,6 +313,44 @@ this is going to move into the device FIDL API.</p>
 ## **STRUCTS**
 
 ### GUID {#GUID}
+*Defined in [fuchsia.hardware.block.partition/partition.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.block.partition/partition.banjo;l=16)*
+
+<p>A Globally Unique Identifier (GUID) used to distinguish partitions.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="GUID.data1">
+            <td><code>data1</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="GUID.data2">
+            <td><code>data2</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="GUID.data3">
+            <td><code>data3</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="GUID.data4">
+            <td><code>data4</code></td>
+            <td>
+                <code>uint8[8]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### GUID {#GUID}
 *Defined in [fuchsia.hardware.block.partition/partition.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.block.partition/partition.fidl;l=15)*
 
 <p>A Globally Unique IDentifier, which may be utilized to identify
@@ -273,6 +370,26 @@ a partition.</p>
 
 
 
+## **ENUMS**
+
+### GUIDType {#GUIDType}
+Type: <code>uint8</code>
+
+*Defined in [fuchsia.hardware.block.partition/partition.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.block.partition/partition.banjo;l=23)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="GUIDType.TYPE">
+            <td><code>TYPE</code></td>
+            <td><code>0</code></td>
+            <td></td>
+        </tr><tr id="GUIDType.INSTANCE">
+            <td><code>INSTANCE</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr></table>
+
 
 
 
@@ -285,12 +402,30 @@ a partition.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="GUID_LENGTH">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.block.partition/partition.banjo;l=10">GUID_LENGTH</a></td>
+            <td>
+                    <code>16</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><p>The length of a GUID, in bytes.</p>
+</td>
+        </tr>
+    <tr id="GUID_LENGTH">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.block.partition/partition.fidl;l=9">GUID_LENGTH</a></td>
             <td>
                     <code>16</code>
                 </td>
                 <td><code>uint32</code></td>
             <td></td>
+        </tr>
+    <tr id="MAX_PARTITION_NAME_LENGTH">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.block.partition/partition.banjo;l=13">MAX_PARTITION_NAME_LENGTH</a></td>
+            <td>
+                    <code>128</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><p>The maximum length of a partition entry name, in bytes.</p>
+</td>
         </tr>
     <tr id="NAME_LENGTH">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.block.partition/partition.fidl;l=10">NAME_LENGTH</a></td>

@@ -350,9 +350,368 @@ obtained and an io buffer vmo has been registered.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
+## EthernetIfc {#EthernetIfc}
+*Defined in [fuchsia.hardware.ethernet/ethernet.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.ethernet/ethernet.banjo;l=56)*
+
+
+### Recv {#fuchsia.hardware.ethernet/EthernetIfc.Recv}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>data</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;</code>
+            </td>
+        </tr><tr>
+            <td><code>flags</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+### Status {#fuchsia.hardware.ethernet/EthernetIfc.Status}
+
+<p>Value with bits set from the |ETHERNET_STATUS_*| flags</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+## EthernetImpl {#EthernetImpl}
+*Defined in [fuchsia.hardware.ethernet/ethernet.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.ethernet/ethernet.banjo;l=98)*
+
+<p>The ethernet midlayer will never call ethermac_protocol
+methods from multiple threads simultaneously, but it
+can call send() methods at the same time as non-send
+methods.</p>
+
+### GetBti {#fuchsia.hardware.ethernet/EthernetImpl.GetBti}
+
+<p>Get the BTI handle (needed to pin DMA memory) for this device.
+This method is only valid on devices that advertise ETHERNET_FEATURE_DMA
+The caller takes ownership of the BTI handle.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>bti</code></td>
+            <td>
+                <code>handle&lt;bti&gt;</code>
+            </td>
+        </tr></table>
+
+### Query {#fuchsia.hardware.ethernet/EthernetImpl.Query}
+
+<p>Obtain information about the ethermac device and supported features
+Safe to call at any time.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>options</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>s</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr><tr>
+            <td><code>info</code></td>
+            <td>
+                <code><a class='link' href='#EthernetInfo'>EthernetInfo</a></code>
+            </td>
+        </tr></table>
+
+### QueueTx {#fuchsia.hardware.ethernet/EthernetImpl.QueueTx}
+
+<p>Request transmission of the packet in netbuf. The driver takes ownership of the netbuf and
+must call the completion callback passed in to return it once the enqueue is complete.
+The callback may be used to return the packet before transmission itself completes, and may
+called from within the queue_tx() implementation itself.</p>
+<p>|QueueTx| may be called at any time after start() is called including from multiple threads
+simultaneously.</p>
+<p>Return status indicates queue state:
+ZX_OK: Packet has been enqueued.
+Other: Packet could not be enqueued.
+Upon a return of ZX_OK, the packet has been enqueued, but no information is returned as to
+the completion state of the transmission itself.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>options</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr><tr>
+            <td><code>netbuf</code></td>
+            <td>
+                <code><a class='link' href='#EthernetNetbuf'>EthernetNetbuf</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr><tr>
+            <td><code>netbuf</code></td>
+            <td>
+                <code><a class='link' href='#EthernetNetbuf'>EthernetNetbuf</a></code>
+            </td>
+        </tr></table>
+
+### SetParam {#fuchsia.hardware.ethernet/EthernetImpl.SetParam}
+
+<p>Request a settings change for the driver. Return status indicates disposition:
+ZX_OK: Request has been handled.
+ZX_ERR_NOT_SUPPORTED: Driver does not support this setting.
+Other: Error trying to support this request.</p>
+<p>|value| and |data| usage are defined for each |param|; see comments above.</p>
+<p>set_param() may be called at any time after start() is called including from multiple threads
+simultaneously.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>param</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr><tr>
+            <td><code>value</code></td>
+            <td>
+                <code>int32</code>
+            </td>
+        </tr><tr>
+            <td><code>data</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>s</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr></table>
+
+### Start {#fuchsia.hardware.ethernet/EthernetImpl.Start}
+
+<p>Start ethermac running with ifc_virt
+Callbacks on ifc may be invoked from now until stop() is called</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>ifc</code></td>
+            <td>
+                <code><a class='link' href='#EthernetIfc'>EthernetIfc</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>s</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr></table>
+
+### Stop {#fuchsia.hardware.ethernet/EthernetImpl.Stop}
+
+<p>Shut down a running ethermac
+Safe to call if the ethermac is already stopped.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
 
 
 ## **STRUCTS**
+
+### EthDevMetadata {#EthDevMetadata}
+*Defined in [fuchsia.hardware.ethernet/ethernet.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.ethernet/ethernet.banjo;l=64)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="EthDevMetadata.vid">
+            <td><code>vid</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="EthDevMetadata.pid">
+            <td><code>pid</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="EthDevMetadata.did">
+            <td><code>did</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### EthernetInfo {#EthernetInfo}
+*Defined in [fuchsia.hardware.ethernet/ethernet.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.ethernet/ethernet.banjo;l=35)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="EthernetInfo.features">
+            <td><code>features</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="EthernetInfo.mtu">
+            <td><code>mtu</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="EthernetInfo.mac">
+            <td><code>mac</code></td>
+            <td>
+                <code>uint8[6]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="EthernetInfo.reserved0">
+            <td><code>reserved0</code></td>
+            <td>
+                <code>uint8[2]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="EthernetInfo.netbuf_size">
+            <td><code>netbuf_size</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="EthernetInfo.reserved1">
+            <td><code>reserved1</code></td>
+            <td>
+                <code>uint32[2]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### EthernetNetbuf {#EthernetNetbuf}
+*Defined in [fuchsia.hardware.ethernet/ethernet.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.ethernet/ethernet.banjo;l=46)*
+
+<p>Note that this struct may have a private section encoded after it. Allocator much call parent
+device's |Query| to get the correct size.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="EthernetNetbuf.data">
+            <td><code>data</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;</code>
+            </td>
+            <td><p>Provided by the generic ethernet driver.</p>
+</td>
+            <td>No default</td>
+        </tr><tr id="EthernetNetbuf.phys">
+            <td><code>phys</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#paddr'>paddr</a></code>
+            </td>
+            <td><p>Only used if ETHERNET_FEATURE_DMA is available.</p>
+</td>
+            <td>No default</td>
+        </tr><tr id="EthernetNetbuf.reserved">
+            <td><code>reserved</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="EthernetNetbuf.flags">
+            <td><code>flags</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
 
 ### Fifos {#Fifos}
 *Defined in [fuchsia.hardware.ethernet/ethernet.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.ethernet/ethernet.fidl;l=29)*
@@ -439,6 +798,37 @@ obtained and an io buffer vmo has been registered.</p>
 
 
 
+## **ENUMS**
+
+### EthernetFeature {#EthernetFeature}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.hardware.ethernet/ethernet.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.ethernet/ethernet.banjo;l=27)*
+
+<p>The ethernet interface supports both synchronous and asynchronous transmissions using the
+proto-&gt;queue_tx() and ifc-&gt;complete_tx() methods.</p>
+<p>Receive operations are supported with the ifc-&gt;recv() interface.</p>
+<p>The FEATURE_WLAN flag indicates a device that supports wlan operations.</p>
+<p>The FEATURE_SYNTH flag indicates a device that is not backed by hardware.</p>
+<p>The FEATURE_DMA flag indicates that the device can copy the buffer data using DMA and will ensure
+that physical addresses are provided in netbufs.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="EthernetFeature.WLAN">
+            <td><code>WLAN</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr><tr id="EthernetFeature.SYNTH">
+            <td><code>SYNTH</code></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr><tr id="EthernetFeature.DMA">
+            <td><code>DMA</code></td>
+            <td><code>4</code></td>
+            <td></td>
+        </tr></table>
+
 
 
 
@@ -489,7 +879,105 @@ Type: <code>uint32</code>
 ## **CONSTANTS**
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_CLIENT_NAME_LEN">
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="ETHERNET_MULTICAST_FILTER_OVERFLOW">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.ethernet/ethernet.banjo;l=84">ETHERNET_MULTICAST_FILTER_OVERFLOW</a></td>
+            <td>
+                    <code>-1</code>
+                </td>
+                <td><code>int32</code></td>
+            <td></td>
+        </tr>
+    <tr id="ETHERNET_SETPARAM_DUMP_REGS">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.ethernet/ethernet.banjo;l=91">ETHERNET_SETPARAM_DUMP_REGS</a></td>
+            <td>
+                    <code>4</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="ETHERNET_SETPARAM_MULTICAST_FILTER">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.ethernet/ethernet.banjo;l=89">ETHERNET_SETPARAM_MULTICAST_FILTER</a></td>
+            <td>
+                    <code>3</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><p>|value| is number of addresses, or ETHERNET_MULTICAST_FILTER_OVERFLOW for &quot;too many to count.&quot;
+|data| is |value|*6 bytes of MAC addresses. Caller retains ownership.
+If |value| is _OVERFLOW, |data| is ignored.</p>
+</td>
+        </tr>
+    <tr id="ETHERNET_SETPARAM_MULTICAST_PROMISC">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.ethernet/ethernet.banjo;l=82">ETHERNET_SETPARAM_MULTICAST_PROMISC</a></td>
+            <td>
+                    <code>2</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><p>|value| is bool. |data| is unused.</p>
+</td>
+        </tr>
+    <tr id="ETHERNET_SETPARAM_PROMISC">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.ethernet/ethernet.banjo;l=79">ETHERNET_SETPARAM_PROMISC</a></td>
+            <td>
+                    <code>1</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><p>SETPARAM_ values identify the parameter to set. Each call to set_param()
+takes an int32_t |value| and uint8_t* |data| which have meaning specific to
+the parameter being set.</p>
+<p>|value| is bool. |data| is unused.</p>
+</td>
+        </tr>
+    <tr id="ETHERNET_STATUS_ONLINE">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.ethernet/ethernet.banjo;l=33">ETHERNET_STATUS_ONLINE</a></td>
+            <td>
+                    <code>1</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="ETHERNET_TX_OPT_MORE">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.ethernet/ethernet.banjo;l=72">ETHERNET_TX_OPT_MORE</a></td>
+            <td>
+                    <code>1</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><p>Indicates that additional data is available to be sent after this call finishes. Allows an ethernet
+driver to batch tx to hardware if possible.</p>
+</td>
+        </tr>
+    <tr id="ETH_FRAME_MAX_HDR_SIZE">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.ethernet/ethernet.banjo;l=11">ETH_FRAME_MAX_HDR_SIZE</a></td>
+            <td>
+                    <code>18</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="ETH_FRAME_MAX_SIZE">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.ethernet/ethernet.banjo;l=12">ETH_FRAME_MAX_SIZE</a></td>
+            <td>
+                    <code>1518</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="ETH_MAC_SIZE">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.ethernet/ethernet.banjo;l=9">ETH_MAC_SIZE</a></td>
+            <td>
+                    <code>6</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="ETH_MTU_SIZE">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.ethernet/ethernet.banjo;l=10">ETH_MTU_SIZE</a></td>
+            <td>
+                    <code>1500</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="MAX_CLIENT_NAME_LEN">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.ethernet/ethernet.fidl;l=49">MAX_CLIENT_NAME_LEN</a></td>
             <td>
                     <code>15</code>

@@ -6,6 +6,31 @@
 ## **PROTOCOLS**
 
 ## Rpmb {#Rpmb}
+*Defined in [fuchsia.hardware.rpmb/rpmb.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.rpmb/rpmb.banjo;l=9)*
+
+
+### ConnectServer {#fuchsia.hardware.rpmb/Rpmb.ConnectServer}
+
+<p>Tells the RPMB driver to start listening for fuchsia.hardware.rpmb messages on server.
+See sdk/fidl/fuchsia.hardware.rpmb/rpmb.fidl.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>server</code></td>
+            <td>
+                <code>handle&lt;channel&gt;</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+## Rpmb {#Rpmb}
 *Defined in [fuchsia.hardware.rpmb/rpmb.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.rpmb/rpmb.fidl;l=48)*
 
 
