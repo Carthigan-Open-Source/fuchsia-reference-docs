@@ -13,8 +13,8 @@ dynamic hostViewRef
 
 ```dart
 static ViewRef hostViewRef() => ViewRef(
-    reference: EventPair((_raw ??= StartupContext.fromStartupInfo().viewRef)
-        ?.duplicate(ZX.RIGHT_SAME_RIGHTS)));
+    reference: EventPair((_raw ??= MxStartupInfo.takeViewRef())
+        .duplicate(ZX.RIGHT_SAME_RIGHTS)));
 ```
 
 

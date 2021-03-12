@@ -2065,13 +2065,6 @@ toc:
 - heading: fuchsia_logger
 - title: logger
   path: /reference/dart/package-fuchsia_logger_logger/package-fuchsia_logger_logger-library.md
-  section:
-  - heading: Functions
-  - title: setupLogger
-    path: /reference/dart/package-fuchsia_logger_logger/setupLogger.md
-  - heading: Top-level Properties
-  - title: log
-    path: /reference/dart/package-fuchsia_logger_logger/log.md
 - heading: fuchsia_modular
 - title: agent
   path: /reference/dart/package-fuchsia_modular_agent/package-fuchsia_modular_agent-library.md
@@ -2130,6 +2123,13 @@ toc:
       path: /reference/dart/package-fuchsia_modular_lifecycle/Lifecycle/runtimeType.md
 - title: logger
   path: /reference/dart/package-fuchsia_modular_logger/package-fuchsia_modular_logger-library.md
+  section:
+  - heading: Functions
+  - title: setupLogger
+    path: /reference/dart/package-fuchsia_logger_logger/setupLogger.md
+  - heading: Top-level Properties
+  - title: log
+    path: /reference/dart/package-fuchsia_logger_logger/log.md
 - title: module
   path: /reference/dart/package-fuchsia_modular_module/package-fuchsia_modular_module-library.md
   section:
@@ -2463,8 +2463,6 @@ toc:
       path: /reference/dart/package-fuchsia_services_services/ComponentContext/runtimeType.md
     - title: svc
       path: /reference/dart/package-fuchsia_services_services/ComponentContext/svc.md
-    - title: viewRef
-      path: /reference/dart/package-fuchsia_services_services/ComponentContext/viewRef.md
   - title: Incoming
     path: /reference/dart/package-fuchsia_services_services/Incoming-class.md
     section:
@@ -2603,8 +2601,6 @@ toc:
       path: /reference/dart/package-fuchsia_services_services/StartupContext/outgoing.md
     - title: runtimeType
       path: /reference/dart/package-fuchsia_services_services/StartupContext/runtimeType.md
-    - title: viewRef
-      path: /reference/dart/package-fuchsia_services_services/StartupContext/viewRef.md
 - heading: fuchsia_vfs
 - title: vfs
   path: /reference/dart/package-fuchsia_vfs_vfs/package-fuchsia_vfs_vfs-library.md
