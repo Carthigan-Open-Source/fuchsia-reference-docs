@@ -5,6 +5,40 @@
 
 ## **PROTOCOLS**
 
+## Dsi {#Dsi}
+*Defined in [fuchsia.hardware.dsi/dsi.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.dsi/dsi.banjo;l=9)*
+
+
+### Connect {#fuchsia.hardware.dsi/Dsi.Connect}
+
+<p>This function takes the server end of a FIDL connection that will serve
+fuchsia.hardware.dsi.</p>
+<p>This is meant to be used by the display driver. This connection will stay
+open and valid throughout the lifecycle of the display driver.</p>
+<p>The protocol only accepts one client at a time.
+Returns ZX_OK upon successful connection.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>server</code></td>
+            <td>
+                <code>handle&lt;channel&gt;</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr></table>
+
 ## DsiBase {#DsiBase}
 *Defined in [fuchsia.hardware.dsi/dsi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.dsi/dsi.fidl;l=78)*
 

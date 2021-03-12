@@ -5,6 +5,137 @@
 
 ## **PROTOCOLS**
 
+## BlockVolume {#BlockVolume}
+*Defined in [fuchsia.hardware.block.volume/volume.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.block.volume/volume.banjo;l=38)*
+
+
+### Destroy {#fuchsia.hardware.block.volume/BlockVolume.Destroy}
+
+<p>Destroys the current partition, removing it from the Volume Manager, and
+freeing all underlying storage.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr></table>
+
+### Extend {#fuchsia.hardware.block.volume/BlockVolume.Extend}
+
+<p>Attempts to extend a virtual partition.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>extent</code></td>
+            <td>
+                <code><a class='link' href='#SliceExtent'>SliceExtent</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr></table>
+
+### Query {#fuchsia.hardware.block.volume/BlockVolume.Query}
+
+<p>Acquire slice size information about the parent volume.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr><tr>
+            <td><code>info</code></td>
+            <td>
+                <code><a class='link' href='#ParentVolumeInfo'>ParentVolumeInfo</a></code>
+            </td>
+        </tr></table>
+
+### QuerySlices {#fuchsia.hardware.block.volume/BlockVolume.QuerySlices}
+
+<p>Returns the number of contiguous slices from a collection
+of start offsets.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>start</code></td>
+            <td>
+                <code>vector&lt;uint64&gt;[16]</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr><tr>
+            <td><code>responses</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#SliceRegion'>SliceRegion</a>&gt;[16]</code>
+            </td>
+        </tr></table>
+
+### Shrink {#fuchsia.hardware.block.volume/BlockVolume.Shrink}
+
+<p>Shrinks a virtual Partition.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>extent</code></td>
+            <td>
+                <code><a class='link' href='#SliceExtent'>SliceExtent</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr></table>
+
 ## Volume {#Volume}
 *Defined in [fuchsia.hardware.block.volume/volume.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.block.volume/volume.fidl;l=125)*
 
@@ -613,6 +744,98 @@ future.</p>
 
 ## **STRUCTS**
 
+### ParentVolumeInfo {#ParentVolumeInfo}
+*Defined in [fuchsia.hardware.block.volume/volume.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.block.volume/volume.banjo;l=10)*
+
+<p>Information about the parent device of the current volume.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ParentVolumeInfo.slice_size">
+            <td><code>slice_size</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>The size of a single slice, in bytes.</p>
+</td>
+            <td>No default</td>
+        </tr><tr id="ParentVolumeInfo.virtual_slice_count">
+            <td><code>virtual_slice_count</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>The number of addressable slices within a volume.</p>
+</td>
+            <td>No default</td>
+        </tr><tr id="ParentVolumeInfo.physical_slice_count_total">
+            <td><code>physical_slice_count_total</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>The total number of slices which are allocatable.</p>
+</td>
+            <td>No default</td>
+        </tr><tr id="ParentVolumeInfo.physical_slice_count_used">
+            <td><code>physical_slice_count_used</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>The total number of slices which are allocated.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### SliceExtent {#SliceExtent}
+*Defined in [fuchsia.hardware.block.volume/volume.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.block.volume/volume.banjo;l=22)*
+
+<p>Describes an region within a Volume. Both units are in &quot;slices&quot;.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SliceExtent.offset">
+            <td><code>offset</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="SliceExtent.length">
+            <td><code>length</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### SliceRegion {#SliceRegion}
+*Defined in [fuchsia.hardware.block.volume/volume.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.block.volume/volume.banjo;l=30)*
+
+<p>Information about an extent of virtual slices.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SliceRegion.allocated">
+            <td><code>allocated</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>True if the virtual slices are allocated, false otherwise.</p>
+</td>
+            <td>No default</td>
+        </tr><tr id="SliceRegion.count">
+            <td><code>count</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>The number of contiguous virtual slices.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### VolumeInfo {#VolumeInfo}
 *Defined in [fuchsia.hardware.block.volume/volume.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.block.volume/volume.fidl;l=12)*
 
@@ -747,6 +970,14 @@ starting offset, starting from the &quot;index zero&quot; slice.</p>
             <td><p>Indicates that the partition should be created as inactive, implying that it
 will be destroyed on reboot (unless activated by a call to &quot;Activate&quot;).</p>
 </td>
+        </tr>
+    <tr id="MAX_SLICE_QUERY_REQUESTS">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.block.volume/volume.banjo;l=27">MAX_SLICE_QUERY_REQUESTS</a></td>
+            <td>
+                    <code>16</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
         </tr>
     <tr id="MAX_SLICE_REQUESTS">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.block.volume/volume.fidl;l=108">MAX_SLICE_REQUESTS</a></td>

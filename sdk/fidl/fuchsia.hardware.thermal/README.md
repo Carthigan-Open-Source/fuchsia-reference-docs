@@ -307,6 +307,38 @@ device will notify on an event.</p>
             </td>
         </tr></table>
 
+## Thermal {#Thermal}
+*Defined in [fuchsia.hardware.thermal/thermal.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.thermal/thermal.banjo;l=12)*
+
+<p>This is somewhat of a dummy protocol that's only useful for
+connecting to the thermal driver's FIDL interface via Banjo.</p>
+
+### Connect {#fuchsia.hardware.thermal/Thermal.Connect}
+
+<p>Pass a channel handle to the thermal driver to connect to its
+FIDL interface.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>chan</code></td>
+            <td>
+                <code>handle&lt;channel&gt;</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr></table>
+
 
 
 ## **STRUCTS**

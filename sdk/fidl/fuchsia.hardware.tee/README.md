@@ -55,9 +55,91 @@ channel end to a <code>Provider</code> server that supports the driver on any RP
 
 
 
+## Tee {#Tee}
+*Defined in [fuchsia.hardware.tee/tee.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.tee/tee.banjo;l=17)*
+
+
+### ConnectToApplication {#fuchsia.hardware.tee/Tee.ConnectToApplication}
+
+<p>Takes the server end of a FIDL connection that'll serve fuchsia.tee.Application for the
+given application_uuid.</p>
+<p>If the connection fails, |s| will be a failing status and tee_app_request and
+service_provider (if valid) will both be closed.</p>
+<p>The service_provider can be ZX_HANDLE_INVALID if the connection won't be used for any
+requests that'll result in filesystem requests from the TEE.  If not ZX_HANDLE_INVALID, the
+service provider will be used in serving filesystem requests from the TEE.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>application_uuid</code></td>
+            <td>
+                <code><a class='link' href='#Uuid'>Uuid</a></code>
+            </td>
+        </tr><tr>
+            <td><code>tee_app_request</code></td>
+            <td>
+                <code>handle&lt;channel&gt;</code>
+            </td>
+        </tr><tr>
+            <td><code>service_provider</code></td>
+            <td>
+                <code>handle&lt;channel&gt;</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>s</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr></table>
+
 
 
 ## **STRUCTS**
+
+### Uuid {#Uuid}
+*Defined in [fuchsia.hardware.tee/tee.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.tee/tee.banjo;l=9)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Uuid.time_low">
+            <td><code>time_low</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="Uuid.time_mid">
+            <td><code>time_mid</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="Uuid.time_hi_and_version">
+            <td><code>time_hi_and_version</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="Uuid.clock_seq_and_node">
+            <td><code>clock_seq_and_node</code></td>
+            <td>
+                <code>uint8[8]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
 
 
 
