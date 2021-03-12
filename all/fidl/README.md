@@ -1649,6 +1649,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.hardware.amlogiccanvas/index">fuchsia.hardware.amlogiccanvas</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.hardware.audio/index">fuchsia.hardware.audio</a></td>
     <td></td>
 </tr>
@@ -1705,6 +1709,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.hardware.display.capture/index">fuchsia.hardware.display.capture</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.hardware.dsi/index">fuchsia.hardware.dsi</a></td>
     <td></td>
 </tr>
@@ -1722,6 +1730,10 @@
 </tr>
 <tr>
     <td><a href="fuchsia.hardware.goldfish/index">fuchsia.hardware.goldfish</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.hardware.goldfish.control/index">fuchsia.hardware.goldfish.control</a></td>
     <td></td>
 </tr>
 <tr>
