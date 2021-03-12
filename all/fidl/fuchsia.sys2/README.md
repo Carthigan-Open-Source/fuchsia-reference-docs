@@ -75,7 +75,7 @@ no more children.</p>
         </tr></table>
 
 ## ComponentResolver {#ComponentResolver}
-*Defined in [fuchsia.sys2/component_resolver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sys2/runtime/component_resolver.fidl;l=22)*
+*Defined in [fuchsia.sys2/component_resolver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sys2/runtime/component_resolver.fidl;l=20)*
 
 <p>An interface for resolving a URL to a component.</p>
 <p>This interface is implemented by components that provide support
@@ -91,15 +91,9 @@ interface.</p>
 
 <p>Resolves a component with the given URL.</p>
 <p><code>component_url</code> is the unescaped URL of the component to resolve.</p>
-<p>If successful, returns <code>ZX_OK</code> and information about the component
+<p>If successful, returns information about the component
 that was resolved.</p>
-<p>On failure, returns null <code>info</code> and...</p>
-<ul>
-<li><code>ZX_ERR_INVALID_ARGS</code>: The component's URL was malformed.</li>
-<li><code>ZX_ERR_NOT_FOUND</code>: The component does not exist.</li>
-<li><code>ZX_ERR_UNAVAILABLE</code>: The resolver was unable to retrieve or parse
-the component's resources.</li>
-</ul>
+<p>On failure, returns a <code>ResolverError</code> error.</p>
 
 #### Request
 <table>
@@ -116,14 +110,9 @@ the component's resources.</li>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>status</code></td>
+            <td><code>result</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr><tr>
-            <td><code>component</code></td>
-            <td>
-                <code><a class='link' href='#Component'>Component</a></code>
+                <code><a class='link' href='#ComponentResolver_Resolve_Result'>ComponentResolver_Resolve_Result</a></code>
             </td>
         </tr></table>
 
@@ -796,6 +785,22 @@ a component declaration. Optional.</p>
         </tr>
 </table>
 
+### ComponentResolver_Resolve_Response {#ComponentResolver_Resolve_Response}
+*Defined in [fuchsia.sys2/component_resolver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sys2/runtime/component_resolver.fidl;l=30)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ComponentResolver_Resolve_Response.component">
+            <td><code>component</code></td>
+            <td>
+                <code><a class='link' href='#Component'>Component</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### DebugRef {#DebugRef}
 *Defined in [fuchsia.sys2/relative_refs.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sys2/decls/relative_refs.fidl;l=30)*
 
@@ -1182,6 +1187,57 @@ This event must occur before Destroyed.</p>
             <td><code>10</code></td>
             <td><p>If requested, this event is dispatched on subscription and indicates
 that the instance has already started and is still running.</p>
+</td>
+        </tr></table>
+
+### ResolverError {#ResolverError}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.sys2/component_resolver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sys2/runtime/component_resolver.fidl;l=35)*
+
+<p>The possible error conditions returned by ComponentResolver.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ResolverError.INTERNAL">
+            <td><code>INTERNAL</code></td>
+            <td><code>1</code></td>
+            <td><p>An unexpected error occurred.</p>
+</td>
+        </tr><tr id="ResolverError.IO">
+            <td><code>IO</code></td>
+            <td><code>2</code></td>
+            <td><p>A general IO error occurred.</p>
+</td>
+        </tr><tr id="ResolverError.INVALID_ARGS">
+            <td><code>INVALID_ARGS</code></td>
+            <td><code>3</code></td>
+            <td><p>The component URL was malformed.</p>
+</td>
+        </tr><tr id="ResolverError.NOT_SUPPORTED">
+            <td><code>NOT_SUPPORTED</code></td>
+            <td><code>4</code></td>
+            <td><p>The repository specified in the URL is unsupported.</p>
+</td>
+        </tr><tr id="ResolverError.MANIFEST_NOT_FOUND">
+            <td><code>MANIFEST_NOT_FOUND</code></td>
+            <td><code>5</code></td>
+            <td><p>The component manifest was not found.</p>
+</td>
+        </tr><tr id="ResolverError.PACKAGE_NOT_FOUND">
+            <td><code>PACKAGE_NOT_FOUND</code></td>
+            <td><code>6</code></td>
+            <td><p>The component's package was not found.</p>
+</td>
+        </tr><tr id="ResolverError.NO_SPACE">
+            <td><code>NO_SPACE</code></td>
+            <td><code>7</code></td>
+            <td><p>Insufficient space on device to store component's package.</p>
+</td>
+        </tr><tr id="ResolverError.RESOURCE_UNAVAILABLE">
+            <td><code>RESOURCE_UNAVAILABLE</code></td>
+            <td><code>8</code></td>
+            <td><p>The component is temporarily unavailable.</p>
 </td>
         </tr></table>
 
@@ -3459,6 +3515,25 @@ realm.</p>
             </td>
             <td><p>The capability is provided by realm above the root, which is component manager itself.</p>
 </td>
+        </tr></table>
+
+### ComponentResolver_Resolve_Result {#ComponentResolver_Resolve_Result}
+*Defined in [fuchsia.sys2/component_resolver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sys2/runtime/component_resolver.fidl;l=30)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="ComponentResolver_Resolve_Result.response">
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#ComponentResolver_Resolve_Response'>ComponentResolver_Resolve_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr id="ComponentResolver_Resolve_Result.err">
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#ResolverError'>ResolverError</a></code>
+            </td>
+            <td></td>
         </tr></table>
 
 ### DebugRegistration {#DebugRegistration}
