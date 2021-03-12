@@ -279,7 +279,7 @@ want to skip 30 seconds each step change.</p>
 ### CheckedState {#CheckedState}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.accessibility.semantics/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.accessibility.semantics/node.fidl;l=202)*
+*Defined in [fuchsia.accessibility.semantics/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.accessibility.semantics/node.fidl;l=206)*
 
 <p>Represents the state of a UI checkbox.</p>
 
@@ -491,7 +491,7 @@ the html tag <th>.</p>
 ### ToggledState {#ToggledState}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.accessibility.semantics/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.accessibility.semantics/node.fidl;l=214)*
+*Defined in [fuchsia.accessibility.semantics/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.accessibility.semantics/node.fidl;l=218)*
 
 <p>Represents the state of a UI toggle switch.</p>
 
@@ -640,6 +640,15 @@ level 1 to 6 in html or markdown.</p>
             </td>
             <td><p>The origin of the label of this element.</p>
 </td>
+        </tr><tr id="Attributes.is_keyboard_key">
+            <td>11</td>
+            <td><code>is_keyboard_key</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Whether the element is part of a virtual keyboard. For example, a key
+on an onscreen keyboard.</p>
+</td>
         </tr></table>
 
 ### Hit {#Hit}
@@ -676,7 +685,7 @@ node_id will not be filled when there is no hit.</p>
 ### Node {#Node}
 
 
-*Defined in [fuchsia.accessibility.semantics/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.accessibility.semantics/node.fidl;l=269)*
+*Defined in [fuchsia.accessibility.semantics/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.accessibility.semantics/node.fidl;l=273)*
 
 <p>The Node represents a semantic element on an interface. This may
 be a button, a text field, a checkbox or any element that has a relevant
@@ -849,7 +858,7 @@ name attribute are part of the same set.</p>
 ### States {#States}
 
 
-*Defined in [fuchsia.accessibility.semantics/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.accessibility.semantics/node.fidl;l=226)*
+*Defined in [fuchsia.accessibility.semantics/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.accessibility.semantics/node.fidl;l=230)*
 
 <p>A state is a dynamic property of an element that may change in response to
 user action or automated processes. Thus, they are different from attributes
