@@ -32,7 +32,6 @@ factory ComponentContext.create() {
   return _componentContext = ComponentContext(
     svc: context.incoming,
     outgoing: context.outgoing,
-    viewRef: context.viewRef,
   );
 }
 ```

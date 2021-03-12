@@ -12,7 +12,7 @@ with the framework.</p>
 
 ## Constructors
 
-[StartupContext](../package-fuchsia_services_services/StartupContext/StartupContext.md) ({required [Incoming](../package-fuchsia_services_services/Incoming-class.md) incoming, required [Outgoing](../package-fuchsia_services_services/Outgoing-class.md) outgoing, [Handle](../zircon/Handle-class.md)? viewRef})
+[StartupContext](../package-fuchsia_services_services/StartupContext/StartupContext.md) ({required [Incoming](../package-fuchsia_services_services/Incoming-class.md) incoming, required [Outgoing](../package-fuchsia_services_services/Outgoing-class.md) outgoing})
 
    
  
@@ -44,11 +44,6 @@ _final_
 
 A representation of the runtime type of the object.   
 _read-only, inherited_
-
-##### [viewRef](../package-fuchsia_services_services/StartupContext/viewRef.md) &#8594; [Handle](../zircon/Handle-class.md)?
-
-Handle of the <code>ViewRef</code> of this component. [...](../package-fuchsia_services_services/StartupContext/viewRef.md)  
-_final_
 
 
 ## Methods

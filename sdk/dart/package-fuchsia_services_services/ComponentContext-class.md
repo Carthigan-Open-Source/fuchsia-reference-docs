@@ -12,7 +12,7 @@ with the framework.</p>
 
 ## Constructors
 
-[ComponentContext](../package-fuchsia_services_services/ComponentContext/ComponentContext.md) ({required [Incoming](../package-fuchsia_services_services/Incoming-class.md) svc, required [Outgoing](../package-fuchsia_services_services/Outgoing-class.md) outgoing, [Handle](../zircon/Handle-class.md)? viewRef})
+[ComponentContext](../package-fuchsia_services_services/ComponentContext/ComponentContext.md) ({required [Incoming](../package-fuchsia_services_services/Incoming-class.md) svc, required [Outgoing](../package-fuchsia_services_services/Outgoing-class.md) outgoing})
 
    
  
@@ -51,11 +51,6 @@ _read-only, inherited_
 ##### [svc](../package-fuchsia_services_services/ComponentContext/svc.md) &#8594; [Incoming](../package-fuchsia_services_services/Incoming-class.md)
 
 Services that are available to this component. [...](../package-fuchsia_services_services/ComponentContext/svc.md)  
-_final_
-
-##### [viewRef](../package-fuchsia_services_services/ComponentContext/viewRef.md) &#8594; [Handle](../zircon/Handle-class.md)?
-
-Handle of the <code>ViewRef</code> of this component. [...](../package-fuchsia_services_services/ComponentContext/viewRef.md)  
 _final_
 
 
