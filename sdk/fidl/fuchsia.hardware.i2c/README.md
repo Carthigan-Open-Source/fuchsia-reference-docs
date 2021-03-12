@@ -90,6 +90,100 @@ read.</p>
             </td>
         </tr></table>
 
+## I2c {#I2c}
+*Defined in [fuchsia.hardware.i2c/i2c.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.i2c/i2c.banjo;l=21)*
+
+
+### GetInterrupt {#fuchsia.hardware.i2c/I2c.GetInterrupt}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>flags</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>s</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr><tr>
+            <td><code>irq</code></td>
+            <td>
+                <code>handle&lt;interrupt&gt;</code>
+            </td>
+        </tr></table>
+
+### GetMaxTransferSize {#fuchsia.hardware.i2c/I2c.GetMaxTransferSize}
+
+<p>Returns the maximum transfer size for read and write operations on the channel.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>s</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr><tr>
+            <td><code>size</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr></table>
+
+### Transact {#fuchsia.hardware.i2c/I2c.Transact}
+
+<p>Writes and reads data on an i2c channel. Up to I2C_MAX_RW_OPS operations can be passed in
+with a maximum of I2C_MAX_TOTAL_TRANSFER total bytes transfered.
+For write ops, i2c_op_t.data points to data to write.  The data to write does not need to be
+kept alive after this call.  For read ops, i2c_op_t.data is ignored.  Any combination of
+reads and writes can be specified.  At least the last op must have the stop flag set.
+The results of the operations are returned asynchronously via the transact_cb.
+The cookie parameter can be used to pass your own private data to the transact_cb callback.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>op</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#I2cOp'>I2cOp</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr><tr>
+            <td><code>op</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#I2cOp'>I2cOp</a>&gt;</code>
+            </td>
+        </tr></table>
+
 
 
 ## **STRUCTS**
@@ -104,6 +198,37 @@ read.</p>
             <td><code>read_segments_data</code></td>
             <td>
                 <code>vector&lt;vector&lt;uint8&gt;&gt;[8]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### I2cOp {#I2cOp}
+*Defined in [fuchsia.hardware.i2c/i2c.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.i2c/i2c.banjo;l=14)*
+
+<p>See <code>Transact</code> below for usage.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="I2cOp.data">
+            <td><code>data</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="I2cOp.is_read">
+            <td><code>is_read</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="I2cOp.stop">
+            <td><code>stop</code></td>
+            <td>
+                <code>bool</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -197,7 +322,31 @@ Type: <code>uint32</code>
 ## **CONSTANTS**
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_COUNT_SEGMENTS">
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="I2C_10_BIT_ADDR_MASK">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.i2c/i2c.banjo;l=9">I2C_10_BIT_ADDR_MASK</a></td>
+            <td>
+                    <code>61440</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="I2C_MAX_RW_OPS">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.i2c/i2c.banjo;l=10">I2C_MAX_RW_OPS</a></td>
+            <td>
+                    <code>8</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="I2C_MAX_TOTAL_TRANSFER">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.i2c/i2c.banjo;l=11">I2C_MAX_TOTAL_TRANSFER</a></td>
+            <td>
+                    <code>4096</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="MAX_COUNT_SEGMENTS">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.i2c/i2c.fidl;l=10">MAX_COUNT_SEGMENTS</a></td>
             <td>
                     <code>8</code>

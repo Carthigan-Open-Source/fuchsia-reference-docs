@@ -155,6 +155,8 @@ toc:
     path: /reference/fidl/fuchsia.hardware.acpi
   - title: fuchsia.hardware.adc
     path: /reference/fidl/fuchsia.hardware.adc
+  - title: fuchsia.hardware.amlogiccanvas
+    path: /reference/fidl/fuchsia.hardware.amlogiccanvas
   - title: fuchsia.hardware.audio
     path: /reference/fidl/fuchsia.hardware.audio
   - title: fuchsia.hardware.backlight
@@ -179,6 +181,8 @@ toc:
     path: /reference/fidl/fuchsia.hardware.cpu.insntrace
   - title: fuchsia.hardware.display
     path: /reference/fidl/fuchsia.hardware.display
+  - title: fuchsia.hardware.display.capture
+    path: /reference/fidl/fuchsia.hardware.display.capture
   - title: fuchsia.hardware.dsi
     path: /reference/fidl/fuchsia.hardware.dsi
   - title: fuchsia.hardware.ethernet
@@ -187,6 +191,8 @@ toc:
     path: /reference/fidl/fuchsia.hardware.ftdi
   - title: fuchsia.hardware.goldfish
     path: /reference/fidl/fuchsia.hardware.goldfish
+  - title: fuchsia.hardware.goldfish.control
+    path: /reference/fidl/fuchsia.hardware.goldfish.control
   - title: fuchsia.hardware.gpio
     path: /reference/fidl/fuchsia.hardware.gpio
   - title: fuchsia.hardware.i2c
