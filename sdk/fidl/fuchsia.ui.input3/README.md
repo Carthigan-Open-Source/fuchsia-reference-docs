@@ -143,6 +143,36 @@ Client should not handle this as a key release.</p>
 </td>
         </tr></table>
 
+### NonPrintableKey {#NonPrintableKey}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.ui.input3/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.input3/events.fidl;l=33)*
+
+<p>NonPrintableKey represents the meaning of a non-symbolic key on a keyboard.</p>
+<p>The definition of each key is derived from W3C named values of a key attribute:
+https://www.w3.org/TR/uievents-key/#named-key-attribute-values</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="NonPrintableKey.ENTER">
+            <td><code>ENTER</code></td>
+            <td><code>49</code></td>
+            <td><p>The Enter or ↵ key, to activate current selection or accept current input.
+This key value is also used for the Return (Macintosh numpad) key.</p>
+</td>
+        </tr><tr id="NonPrintableKey.TAB">
+            <td><code>TAB</code></td>
+            <td><code>50</code></td>
+            <td><p>The Horizontal Tabulation Tab key.</p>
+</td>
+        </tr><tr id="NonPrintableKey.BACKSPACE">
+            <td><code>BACKSPACE</code></td>
+            <td><code>65</code></td>
+            <td><p>Delete the character immediately preceding the cursor (i.e. the
+character to the left for LTR languages).</p>
+</td>
+        </tr></table>
+
 
 
 ## **TABLES**
@@ -150,9 +180,10 @@ Client should not handle this as a key release.</p>
 ### KeyEvent {#KeyEvent}
 
 
-*Defined in [fuchsia.ui.input3/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.input3/events.fidl;l=30)*
+*Defined in [fuchsia.ui.input3/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.input3/events.fidl;l=65)*
 
-<p>Keyboard event is generated to reflect key input.</p>
+<p>A Keyboard event generated to reflect key input. <code>timestamp</code> and <code>type</code> are required.
+At least one of <code>key</code> and <code>key_meaning</code>  must be set for a valid event. </p>
 
 
 <table>
@@ -179,7 +210,9 @@ Client should not handle this as a key release.</p>
             <td>
                 <code><a class='link' href='../fuchsia.input/'>fuchsia.input</a>/<a class='link' href='../fuchsia.input/#Key'>Key</a></code>
             </td>
-            <td><p>Identifies the key ignoring modifiers, layout, prior key events, etc.</p>
+            <td><p>Identifies the key ignoring modifiers, layout, prior key events, etc. This is called
+the &quot;physical key&quot; on some platforms. In cases where the key event did not originate
+from a physical keyboard (e.g. onscreen keyboard) this field may be empty.</p>
 </td>
         </tr><tr id="KeyEvent.modifiers">
             <td>4</td>
@@ -205,9 +238,43 @@ Event sequence is as follows:</p>
 <li>type: Released, key: A, modifiers: None</li>
 </ol>
 </td>
+        </tr><tr id="KeyEvent.key_meaning">
+            <td>5</td>
+            <td><code>key_meaning</code></td>
+            <td>
+                <code><a class='link' href='#KeyMeaning'>KeyMeaning</a></code>
+            </td>
+            <td><p>Meaning of the key.</p>
+</td>
         </tr></table>
 
 
+
+## **UNIONS**
+
+### KeyMeaning {#KeyMeaning}
+*Defined in [fuchsia.ui.input3/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.input3/events.fidl;l=55)*
+
+<p>The meaning of the key press. This is typically the Unicode codepoint inserted
+by this event, or an enum representing a key that corresponds to whitespace or
+is otherwise unprintable.</p>
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="KeyMeaning.codepoint">
+            <td><code>codepoint</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The Unicode codepoint representing character typed, if any.</p>
+</td>
+        </tr><tr id="KeyMeaning.non_printable_key">
+            <td><code>non_printable_key</code></td>
+            <td>
+                <code><a class='link' href='#NonPrintableKey'>NonPrintableKey</a></code>
+            </td>
+            <td><p>The meaning of the key for key events with no corresponding symbol.</p>
+</td>
+        </tr></table>
 
 
 
