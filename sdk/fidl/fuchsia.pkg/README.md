@@ -80,8 +80,6 @@ becomes available and allows non-component packages and easier directory routing
 local system.</p>
 <ul>
 <li>request <code>package_url</code> the package URL of a font package.</li>
-<li>request <code>update_policy</code> the freshness and caching policies to be used when the
-<code>FontResolver</code> is fetching packages.</li>
 <li>request <code>directory_request</code> a request for a directory that will be resolved when the
 package has been successfully cached. The directory should contain a single file,
 corresponding to the asset filename. The client should retain the directory handle
@@ -108,11 +106,6 @@ not known to be a font package.</li>
             <td><code>package_url</code></td>
             <td>
                 <code>string</code>
-            </td>
-        </tr><tr>
-            <td><code>update_policy</code></td>
-            <td>
-                <code><a class='link' href='#UpdatePolicy'>UpdatePolicy</a></code>
             </td>
         </tr><tr>
             <td><code>directory_request</code></td>
@@ -625,13 +618,11 @@ while handling the request</li>
 
 ### Resolve {#fuchsia.pkg/PackageResolver.Resolve}
 
-<p>Populates or updates the cache of a package with the given selectors as specified by the
-update policy.</p>
+<p>Populates or updates the cache of a package with the given selectors.</p>
 <p>Ensures that a package is on the local filesystem.</p>
 <ul>
 <li>request <code>package_url</code> the package URL for a package (TODO: link to docs).</li>
 <li>request <code>selectors</code> the package selectors (TODO: link to docs).</li>
-<li>request <code>update_policy</code> the policy to use when fetching packages.</li>
 <li>request <code>dir</code> a request for a directory that will be resolved when the package has
 been successfully cached.</li>
 </ul>
@@ -663,11 +654,6 @@ handling the request</li>
             <td><code>selectors</code></td>
             <td>
                 <code>vector&lt;string&gt;</code>
-            </td>
-        </tr><tr>
-            <td><code>update_policy</code></td>
-            <td>
-                <code><a class='link' href='#UpdatePolicy'>UpdatePolicy</a></code>
             </td>
         </tr><tr>
             <td><code>dir</code></td>
@@ -1040,7 +1026,7 @@ artifact's length in bytes.</p>
 </table>
 
 ### FontResolver_Resolve_Response {#FontResolver_Resolve_Response}
-*Defined in [fuchsia.pkg/font_resolver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.pkg/font_resolver.fidl;l=43)*
+*Defined in [fuchsia.pkg/font_resolver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.pkg/font_resolver.fidl;l=40)*
 
 
 
@@ -1150,7 +1136,7 @@ artifact's length in bytes.</p>
 </table>
 
 ### PackageResolver_GetHash_Response {#PackageResolver_GetHash_Response}
-*Defined in [fuchsia.pkg/resolver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.pkg/resolver.fidl;l=55)*
+*Defined in [fuchsia.pkg/resolver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.pkg/resolver.fidl;l=52)*
 
 
 
@@ -1166,7 +1152,7 @@ artifact's length in bytes.</p>
 </table>
 
 ### PackageResolver_Resolve_Response {#PackageResolver_Resolve_Response}
-*Defined in [fuchsia.pkg/resolver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.pkg/resolver.fidl;l=42)*
+*Defined in [fuchsia.pkg/resolver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.pkg/resolver.fidl;l=39)*
 
 
 
@@ -1242,32 +1228,6 @@ https://fuchsia.dev/fuchsia-src/concepts/packages/package_url#repository_identit
                 <code>string[2048]</code>
             </td>
             <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### UpdatePolicy {#UpdatePolicy}
-*Defined in [fuchsia.pkg/resolver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.pkg/resolver.fidl;l=59)*
-
-<p>The policy to use when resolving packages.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="UpdatePolicy.fetch_if_absent">
-            <td><code>fetch_if_absent</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td><p>Whether the resolver should fetch the package if it is not present on the local system.</p>
-</td>
-            <td>No default</td>
-        </tr><tr id="UpdatePolicy.allow_old_versions">
-            <td><code>allow_old_versions</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td><p>Whether the resolver should allow old versions of the package to be used.</p>
-</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1525,7 +1485,7 @@ value is EPHEMERAL.</p>
 ## **UNIONS**
 
 ### FontResolver_Resolve_Result {#FontResolver_Resolve_Result}
-*Defined in [fuchsia.pkg/font_resolver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.pkg/font_resolver.fidl;l=43)*
+*Defined in [fuchsia.pkg/font_resolver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.pkg/font_resolver.fidl;l=40)*
 
 
 <table>
@@ -1677,7 +1637,7 @@ value is EPHEMERAL.</p>
         </tr></table>
 
 ### PackageResolver_GetHash_Result {#PackageResolver_GetHash_Result}
-*Defined in [fuchsia.pkg/resolver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.pkg/resolver.fidl;l=55)*
+*Defined in [fuchsia.pkg/resolver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.pkg/resolver.fidl;l=52)*
 
 
 <table>
@@ -1696,7 +1656,7 @@ value is EPHEMERAL.</p>
         </tr></table>
 
 ### PackageResolver_Resolve_Result {#PackageResolver_Resolve_Result}
-*Defined in [fuchsia.pkg/resolver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.pkg/resolver.fidl;l=42)*
+*Defined in [fuchsia.pkg/resolver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.pkg/resolver.fidl;l=39)*
 
 
 <table>
