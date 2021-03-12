@@ -188,7 +188,7 @@ zx_object_get_info() ZX_INFO_HANDLE_BASIC related_koid.</p>
         </tr></table>
 
 ## BufferCollection {#BufferCollection}
-*Defined in [fuchsia.sysmem/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/collection.fidl;l=174)*
+*Defined in [fuchsia.sysmem/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/collection.fidl;l=217)*
 
 <p>BufferCollection is a connection directly from a participant to sysmem re.
 a logical BufferCollection; typically the logical BufferCollection is shared
@@ -230,6 +230,68 @@ constraints.</p>
             <td><code>buffer_index</code></td>
             <td>
                 <code>uint64</code>
+            </td>
+        </tr></table>
+
+
+
+### AttachToken {#fuchsia.sysmem/BufferCollection.AttachToken}
+
+<p>Create a new token, for trying to add a new participant to an existing
+collection, if the existing collection's buffer counts, constraints,
+and participants allow.</p>
+<p>This can be useful in replacing a failed participant, and/or in
+adding/re-adding a participant after buffers have already been
+allocated.</p>
+<p>Failure of an attached token / collection does not propagate to the
+parent of the attached token.  Failure does propagate from a normal
+child of a dispensable token to the dispensable token.  Failure
+of a child is blocked from reaching its parent if the child is attached,
+or if the child is dispensable and the failure occurred after logical
+allocation.</p>
+<p>An initiator may in some scenarios choose to initially use a dispensable
+token for a given instance of a participant, and then later if the first
+instance of that participant fails, a new second instance of that
+participant my be given a token created with AttachToken().</p>
+<p>From the point of view of the client end of the BufferCollectionToken
+channel, the token acts like any other token.  The client can
+Duplicate() the token as needed, and can send the token to a different
+process.  The token should be converted to a BufferCollection channel
+as normal by calling BindSharedCollection().  SetConstraints() should
+be called on that BufferCollection channel.</p>
+<p>A success result from WaitForBuffersAllocated() means the new
+participant's constraints were satisfiable using the already-existing
+buffer collection, the already-established BufferCollectionInfo
+including image format constraints, and the already-existing other
+participants and their buffer counts.  A failure result means the new
+participant's constraints cannot be satisfied using the existing
+buffer collection and its already-logically-allocated participants.
+Creating a new collection instead may allow all participant's
+constraints to be satisfied, assuming SetDispensable() is used in place
+of AttachToken(), or a normal token is used.</p>
+<p>A token created with AttachToken() performs constraints aggregation with
+all constraints currently in effect on the buffer collection, plus the
+attached token under consideration plus child tokens under the attached
+token which are not themselves an attached token or under such a token.</p>
+<p>Allocation of buffer_count to min_buffer_count_for_camping etc is
+first-come first-served, but a child can't logically allocate before
+all its parents have sent SetConstraints().</p>
+<p>See also SetDispensable(), which in contrast to AttachToken(), has the
+created token + children participate in constraints aggregation along
+with its parent.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>rights_attenuation_mask</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr><tr>
+            <td><code>token_request</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#BufferCollectionToken'>BufferCollectionToken</a>&gt;</code>
             </td>
         </tr></table>
 
@@ -609,7 +671,7 @@ instead.</p>
         </tr></table>
 
 ## BufferCollectionEvents {#BufferCollectionEvents}
-*Defined in [fuchsia.sysmem/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/collection.fidl;l=373)*
+*Defined in [fuchsia.sysmem/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/collection.fidl;l=470)*
 
 <p>This interface intentionally doesn't include any event for
 OnOldBufferClosed(), because such an event could arrive at a participant too
@@ -846,6 +908,49 @@ unspecified which deadline will take effect.</p>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
             </td>
         </tr></table>
+
+
+
+### SetDispensable {#fuchsia.sysmem/BufferCollectionToken.SetDispensable}
+
+<p>A dispensable token can fail after buffers are logically allocated
+without causing failure of its parent (if any).</p>
+<p>The dispensable token participates in constraints aggregation along with
+its parent before logical buffer allocation.  If the dispensable token
+fails before buffers are logically allocated, the failure propagates to
+the dispensable token's parent.</p>
+<p>After buffers are logically allocated, failure of the dispensable token
+(or any child of the dispensable token) does not propagate to the
+dispensable token's parent.  Failure does propagate from a normal
+child of a dispensable token to the dispensable token.  Failure
+of a child is blocked from reaching its parent if the child is attached,
+or if the child is dispensable and the failure occurred after logical
+allocation.</p>
+<p>A dispensable token can be used in cases where a participant needs to
+provide constraints, but after buffers are allocated, the participant
+can fail without causing buffer collection failure from the parent's
+point of view.</p>
+<p>In contrast, AttachToken() can be used to create a token which does not
+participate in constraints aggregation with its parent, and whose
+failure at any time does not propagate to its parent, and whose delay
+providing constraints does not prevent the parent from completing its
+buffer allocation.</p>
+<p>An initiator may in some scenarios choose to initially use a dispensable
+token for a given instance of a participant, and then later if the first
+instance of that participant fails, a new second instance of that
+participant my be given a token created with AttachToken().</p>
+<p>If a client uses this message, the client should not rely on the
+client's own BufferCollectionToken or BufferCollection channel to close
+from the server end due to abrubt failure of any BufferCollectionToken
+or BufferCollection that the client has SetDispensable() and given out
+to another process.  For this reason, the client should take extra care
+to notice failure of that other process via other means.</p>
+<p>SetDispensable() on an already-dispensable token is idempotent.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
 
 
 
