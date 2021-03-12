@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## QuickUi {#QuickUi}
-*Defined in [fuchsia.ui.remotewidgets/quickui.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.remotewidgets/quickui.fidl;l=128)*
+*Defined in [fuchsia.ui.remotewidgets/quickui.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.remotewidgets/quickui.fidl;l=130)*
 
 <p>Defines a protocol for a component to provide specs for building UI for
 quick settings or notifications, independent of any platform.</p>
@@ -119,30 +119,6 @@ this value was part of previous [Spec] and identifies the part of
             <td><code>values</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#TextValue'>TextValue</a>&gt;[256]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### Group {#Group}
-*Defined in [fuchsia.ui.remotewidgets/quickui.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.remotewidgets/quickui.fidl;l=110)*
-
-<p>Represents a group of [Value]s with a title.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Group.title">
-            <td><code>title</code></td>
-            <td>
-                <code>string[128]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr id="Group.values">
-            <td><code>values</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#Value'>Value</a>&gt;[16]</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -297,30 +273,6 @@ this value was part of previous [Spec] and identifies the part of
         </tr>
 </table>
 
-### Spec {#Spec}
-*Defined in [fuchsia.ui.remotewidgets/quickui.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.remotewidgets/quickui.fidl;l=118)*
-
-<p>Describes a specification of quick UI.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Spec.title">
-            <td><code>title</code></td>
-            <td>
-                <code>string[128]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr id="Spec.groups">
-            <td><code>groups</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#Group'>Group</a>&gt;[8]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### TextValue {#TextValue}
 *Defined in [fuchsia.ui.remotewidgets/quickui.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.remotewidgets/quickui.fidl;l=40)*
 
@@ -386,6 +338,67 @@ consider the associated list item as selected.</p>
         </tr></table>
 
 
+
+## **TABLES**
+
+### Group {#Group}
+
+
+*Defined in [fuchsia.ui.remotewidgets/quickui.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.remotewidgets/quickui.fidl;l=110)*
+
+<p>Represents a group of [Value]s with a title.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="Group.title">
+            <td>1</td>
+            <td><code>title</code></td>
+            <td>
+                <code>string[128]</code>
+            </td>
+            <td></td>
+        </tr><tr id="Group.icon">
+            <td>2</td>
+            <td><code>icon</code></td>
+            <td>
+                <code><a class='link' href='#IconValue'>IconValue</a></code>
+            </td>
+            <td></td>
+        </tr><tr id="Group.values">
+            <td>3</td>
+            <td><code>values</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#Value'>Value</a>&gt;[16]</code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### Spec {#Spec}
+
+
+*Defined in [fuchsia.ui.remotewidgets/quickui.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.remotewidgets/quickui.fidl;l=120)*
+
+<p>Describes a specification of quick UI.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="Spec.title">
+            <td>1</td>
+            <td><code>title</code></td>
+            <td>
+                <code>string[128]</code>
+            </td>
+            <td></td>
+        </tr><tr id="Spec.groups">
+            <td>2</td>
+            <td><code>groups</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#Group'>Group</a>&gt;[8]</code>
+            </td>
+            <td></td>
+        </tr></table>
 
 
 
