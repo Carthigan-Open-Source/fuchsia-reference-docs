@@ -82,6 +82,7 @@ indicate an error.</p>
 
 ### GetPeripheral {#fuchsia.bluetooth.le/Central.GetPeripheral}
 
+<p><strong>This method is not implemented by the Fuchsia core stack- TODO(fxbug.dev/1424)</strong></p>
 <p>Returns information about a single peripheral that is known to the system from previous scan,
 connection, and/or bonding procedures based on its unique identifier. Returns null if
 <code>identifier</code> is not recognized.</p>
@@ -109,6 +110,7 @@ connection, and/or bonding procedures based on its unique identifier. Returns nu
 
 ### GetPeripherals {#fuchsia.bluetooth.le/Central.GetPeripherals}
 
+<p><strong>This method is not implemented by the Fuchsia core stack- TODO(fxbug.dev/1424)</strong></p>
 <p>Returns the list of peripherals that are known to the system from previous scan, connection,
 and/or bonding procedures. The results can be filtered based on service UUIDs that are known to
 be present on the peripheral.</p>
