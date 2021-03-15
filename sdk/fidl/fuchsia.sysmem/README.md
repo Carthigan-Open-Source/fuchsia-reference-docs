@@ -193,7 +193,7 @@ zx_object_get_info() ZX_INFO_HANDLE_BASIC related_koid.</p>
 <p>BufferCollection is a connection directly from a participant to sysmem re.
 a logical BufferCollection; typically the logical BufferCollection is shared
 with other participants.  In other words, an instance of the BufferCollection
-interface is a view of a &quot;LogicalBufferCollection&quot;.</p>
+interface is a view of a &quot;logical buffer collection&quot;.</p>
 <p>This connection exists to facilitate async indication of when the logical
 BufferCollection has been populated with buffers.</p>
 <p>Also, the channel's closure by the server is an indication to the client
@@ -230,6 +230,80 @@ constraints.</p>
             <td><code>buffer_index</code></td>
             <td>
                 <code>uint64</code>
+            </td>
+        </tr></table>
+
+
+
+### AttachLifetimeTracking {#fuchsia.sysmem/BufferCollection.AttachLifetimeTracking}
+
+<p>AttachLifetimeTracking:</p>
+<p>AttachLifetimeTracking() is intended to allow a client to wait until an
+old logical buffer collection is fully or mostly deallocated before
+attempting allocation of a new logical buffer collection.</p>
+<p>Attach an eventpair endpoint to the logical buffer collection, so that
+the server_end will be closed when the number of buffers allocated
+drops to 'buffers_remaining'.  The server_end won't close until after
+logical allocation has completed.</p>
+<p>If logical allocation fails, such as for an attached sub-tree (using
+AttachToken()), the server_end will close during that failure regardless
+of the number of buffers potenitally allocated in the overall logical
+buffer collection.</p>
+<p>Multiple eventpair endpoints can be attached, with an enforced limit of
+SYSMEM_LIFETIME_TRACKING_EVENTPAIR_PER_BUFFER_COLLECTION_CHANNEL_MAX.</p>
+<p>The lifetime signalled by this event includes asynchronous cleanup of
+allocated buffers, and this asynchronous cleanup cannot occur until all
+holders of VMO handles to the buffers have closed those VMO handles.
+Therefore clients should take care not to become blocked forever waiting
+for ZX_EVENTPAIR_PEER_CLOSED to be signalled, especially if any of the
+participants using the logical buffer collection are less trusted or
+less reliable.</p>
+<p>The buffers_remaining parameter allows waiting for all but
+buffers_remaining buffers to be fully deallocated.  This can be useful
+in situations where a known number of buffers are intentionally not
+closed so that the data can continue to be used, such as for keeping the
+last available video picture displayed in the UI even if the video
+stream was using protected output buffers.  It's outside the scope of
+the BufferCollection interface (at least for now) to determine how many
+buffers may be held without closing, but it'll typically be in the range
+0-2.</p>
+<p>This mechanism is meant to be compatible with other protocols providing
+a similar AttachLifetimeTracking() mechanism, in that duplicates of the
+same event can be sent to more than one AttachLifetimeTracking(), and
+the ZX_EVENTPAIR_PEER_CLOSED will be signalled when all the lifetime
+over conditions are met (all holders of duplicates have closed their
+handle(s)).</p>
+<p>A maximum of
+SYSMEM_LIFETIME_TRACKING_EVENTPAIR_PER_BUFFER_COLLECTION_CHANNEL_MAX
+AttachLifetimeTracking() messages are allowed per BufferCollection
+channel.</p>
+<p>There is no way to cancel an attach.  Closing the client end of the
+eventpair doesn't subtract from the number of pending attach(es).</p>
+<p>Closing the client's end doesn't result in any action by the server.
+If the server listens to events from the client end at all, it is for
+debug logging only.</p>
+<p>The server intentionally doesn't &quot;trust&quot; any bits signalled by the
+client.  This mechanism intentionally uses only ZX_EVENTPAIR_PEER_CLOSED
+which can't be triggered early, and is only triggered when all handles
+to server_end are closed.  No meaning is associated with any of the
+other signal bits, and clients should functionally ignore any other
+signal bits on either end of the eventpair or its peer.</p>
+<p>The server_end may lack ZX_RIGHT_SIGNAL or ZX_RIGHT_SIGNAL_PEER, but
+must have ZX_RIGHT_DUPLICATE (and must have ZX_RIGHT_TRANSFER to
+transfer without causing CodecFactory channel failure).</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>server_end</code></td>
+            <td>
+                <code>handle&lt;eventpair&gt;</code>
+            </td>
+        </tr><tr>
+            <td><code>buffers_remaining</code></td>
+            <td>
+                <code>uint32</code>
             </td>
         </tr></table>
 
@@ -355,12 +429,12 @@ OnAllocateSingleBufferDone() message regarding this buffer_index.</p>
 ### Close {#fuchsia.sysmem/BufferCollection.Close}
 
 <p>The server handles unexpected failure of a BufferCollection by failing
-the whole LogicalBufferCollection.  Partly this is to expedite closing
+the whole logical buffer collection.  Partly this is to expedite closing
 VMO handles.  If a participant would like to cleanly close a
-BufferCollection view without causing LogicalBufferCollection failure,
+BufferCollection view without causing logical buffer collection failure,
 the participant can send Close() before closing the client end of the
 BufferCollection channel.  If this is the last BufferCollection view, the
-LogicalBufferCollection will still go away.</p>
+logical buffer collection will still go away.</p>
 
 #### Request
 <table>
@@ -678,7 +752,7 @@ instead.</p>
         </tr></table>
 
 ## BufferCollectionEvents {#BufferCollectionEvents}
-*Defined in [fuchsia.sysmem/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/collection.fidl;l=481)*
+*Defined in [fuchsia.sysmem/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/collection.fidl;l=551)*
 
 <p>This interface intentionally doesn't include any event for
 OnOldBufferClosed(), because such an event could arrive at a participant too
@@ -789,9 +863,9 @@ dying mid-create.</p>
 <p>Normally a participant will convert the token into a BufferCollection
 view, but a particpant is also free to Close() the token (and then close
 the channel immediately or shortly later in response to server closing
-its end), which avoids causing LogicalBufferCollection failure.
+its end), which avoids causing logical buffer collection failure.
 Normally an unexpected token channel close will cause
-LogicalBufferCollection failure.</p>
+logical buffer collection failure.</p>
 
 #### Request
 <table>
