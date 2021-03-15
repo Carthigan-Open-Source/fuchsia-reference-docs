@@ -1112,7 +1112,7 @@ Type: <code>uint32</code>
 ### BondingData {#BondingData}
 
 
-*Defined in [fuchsia.bluetooth.sys/identity.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth.sys/identity.fidl;l=157)*
+*Defined in [fuchsia.bluetooth.sys/identity.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth.sys/identity.fidl;l=90)*
 
 <p>Represents the bonding data for a single peer.</p>
 
@@ -1143,28 +1143,20 @@ Type: <code>uint32</code>
             </td>
             <td><p>The name of the peer, if known.</p>
 </td>
-        </tr><tr id="BondingData.le">
+        </tr><tr id="BondingData.">
             <td>4</td>
-            <td><code>le</code></td>
+            <td><code></code></td>
             <td>
-                <code><a class='link' href='#LeData'>LeData</a></code>
+                <code></code>
             </td>
-            <td><p>Bonding data that is present when this peer is paired on the LE transport.</p>
-<p>This field is processed by the Bluetooth stack on inbound BondingData, but not present on
-outbound BondingData, where <code>le_bond</code> is used instead. Should only be present if <code>le_bond</code>
-and <code>bredr_bond</code> are absent.</p>
-</td>
-        </tr><tr id="BondingData.bredr">
+            <td></td>
+        </tr><tr id="BondingData.">
             <td>5</td>
-            <td><code>bredr</code></td>
+            <td><code></code></td>
             <td>
-                <code><a class='link' href='#BredrData'>BredrData</a></code>
+                <code></code>
             </td>
-            <td><p>Bonding data that is present when this peer is paired on the BR/EDR transport.</p>
-<p>This field is processed by the Bluetooth stack on inbound BondingData, but not present on
-outbound BondingData, where <code>bredr_bond</code> is used instead. Should only be present if
-<code>le_bond</code> and <code>bredr_bond</code> are absent.</p>
-</td>
+            <td></td>
         </tr><tr id="BondingData.address">
             <td>6</td>
             <td><code>address</code></td>
@@ -1194,7 +1186,7 @@ outbound BondingData, where <code>bredr_bond</code> is used instead. Should only
 ### BredrBondData {#BredrBondData}
 
 
-*Defined in [fuchsia.bluetooth.sys/identity.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth.sys/identity.fidl;l=142)*
+*Defined in [fuchsia.bluetooth.sys/identity.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth.sys/identity.fidl;l=75)*
 
 
 
@@ -1229,56 +1221,10 @@ stronger.</p>
 </td>
         </tr></table>
 
-### BredrData {#BredrData}
-
-
-*Defined in [fuchsia.bluetooth.sys/identity.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth.sys/identity.fidl;l=96)*
-
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr id="BredrData.address">
-            <td>1</td>
-            <td><code>address</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Address'>Address</a></code>
-            </td>
-            <td><p>The public device address of the peer.</p>
-</td>
-        </tr><tr id="BredrData.role_preference">
-            <td>2</td>
-            <td><code>role_preference</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#ConnectionRole'>ConnectionRole</a></code>
-            </td>
-            <td><p>The peer's preferred piconet role. This is determined by role switch procedures. Paging and
-connecting from a peer does not automatically set this flag. If absent, the peer has not
-expressed a preference.</p>
-</td>
-        </tr><tr id="BredrData.services">
-            <td>3</td>
-            <td><code>services</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Uuid'>Uuid</a>&gt;[65535]</code>
-            </td>
-            <td><p>Known service UUIDs obtained from EIR data or SDP.</p>
-</td>
-        </tr><tr id="BredrData.link_key">
-            <td>4</td>
-            <td><code>link_key</code></td>
-            <td>
-                <code><a class='link' href='#PeerKey'>PeerKey</a></code>
-            </td>
-            <td><p>The semi-permanent BR/EDR key. Present if link was paired with Secure
-Simple Pairing or stronger.</p>
-</td>
-        </tr></table>
-
 ### HostData {#HostData}
 
 
-*Defined in [fuchsia.bluetooth.sys/identity.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth.sys/identity.fidl;l=194)*
+*Defined in [fuchsia.bluetooth.sys/identity.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth.sys/identity.fidl;l=114)*
 
 <p>Represents persistent local host data.</p>
 
@@ -1377,7 +1323,7 @@ LE physical channels.</p>
 ### Identity {#Identity}
 
 
-*Defined in [fuchsia.bluetooth.sys/identity.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth.sys/identity.fidl;l=216)*
+*Defined in [fuchsia.bluetooth.sys/identity.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth.sys/identity.fidl;l=136)*
 
 <p>Represents the persistent configuration of a single host-subsystem instance. This is used for
 identity presentation (inquiry, inquiry response, and advertisement) and for bonding secrets
@@ -1410,7 +1356,7 @@ is consistent with that distributed to its bonded peers.</p>
 ### LeBondData {#LeBondData}
 
 
-*Defined in [fuchsia.bluetooth.sys/identity.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth.sys/identity.fidl;l=114)*
+*Defined in [fuchsia.bluetooth.sys/identity.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth.sys/identity.fidl;l=47)*
 
 
 
@@ -1469,99 +1415,6 @@ to the key distributed by the peer. In Secure Connections pairing there is only 
 <p>In legacy pairing (<code>local_ltk.security.secure_connections</code> is false), this key corresponds
 to the key distributed by the local device. In Secure Connections pairing there is only one
 LTK and <code>local_ltk</code> is the same as <code>peer_ltk</code>.</p>
-</td>
-        </tr></table>
-
-### LeData {#LeData}
-
-
-*Defined in [fuchsia.bluetooth.sys/identity.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth.sys/identity.fidl;l=48)*
-
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr id="LeData.address">
-            <td>1</td>
-            <td><code>address</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Address'>Address</a></code>
-            </td>
-            <td><p>The identity address of the peer.</p>
-</td>
-        </tr><tr id="LeData.connection_parameters">
-            <td>2</td>
-            <td><code>connection_parameters</code></td>
-            <td>
-                <code><a class='link' href='#LeConnectionParameters'>LeConnectionParameters</a></code>
-            </td>
-            <td><p>The peer's preferred connection parameters, if known.</p>
-</td>
-        </tr><tr id="LeData.services">
-            <td>3</td>
-            <td><code>services</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Uuid'>Uuid</a>&gt;[65535]</code>
-            </td>
-            <td><p>Known GATT service UUIDs.</p>
-</td>
-        </tr><tr id="LeData.ltk">
-            <td>4</td>
-            <td><code>ltk</code></td>
-            <td>
-                <code><a class='link' href='#Ltk'>Ltk</a></code>
-            </td>
-            <td><p>The LE long-term key. Present if the link was encrypted. This field is superseded by the
-<code>peer_ltk</code> and <code>local_ltk</code> fields. It is invalid for the <code>ltk</code> field to be present
-simultaneously with the <code>peer_ltk</code> and <code>local_ltk</code> fields. In particular:</p>
-<ul>
-<li>LeData generated and notified by the Bluetooth system no longer populates this field.</li>
-<li>LeData supplied by a client of the Bluetooth system (e.g.
-<a class='link' href='#Bootstrap'>Bootstrap</a>) can continue to use this field but is encouraged to
-migrate to the new fields.</li>
-</ul>
-</td>
-        </tr><tr id="LeData.irk">
-            <td>5</td>
-            <td><code>irk</code></td>
-            <td>
-                <code><a class='link' href='#PeerKey'>PeerKey</a></code>
-            </td>
-            <td><p>Identity Resolving RemoteKey used to generate and resolve random addresses.</p>
-</td>
-        </tr><tr id="LeData.csrk">
-            <td>6</td>
-            <td><code>csrk</code></td>
-            <td>
-                <code><a class='link' href='#PeerKey'>PeerKey</a></code>
-            </td>
-            <td><p>Connection Signature Resolving RemoteKey used for data signing without encryption.</p>
-</td>
-        </tr><tr id="LeData.peer_ltk">
-            <td>7</td>
-            <td><code>peer_ltk</code></td>
-            <td>
-                <code><a class='link' href='#Ltk'>Ltk</a></code>
-            </td>
-            <td><p>LE long-term key used to encrypt a connection when the peer is in the LE
-Peripheral role.</p>
-<p>In legacy pairing (<code>peer_ltk.security.secure_connections</code> is false),
-this key corresponds to the key distributed by the peer. In Secure
-Connections pairing there is only one LTK and <code>peer_ltk</code> is the same as
-<code>local_ltk</code>.</p>
-</td>
-        </tr><tr id="LeData.local_ltk">
-            <td>8</td>
-            <td><code>local_ltk</code></td>
-            <td>
-                <code><a class='link' href='#Ltk'>Ltk</a></code>
-            </td>
-            <td><p>LE long-term key used to encrypt a connection when the peer is in the LE
-Central role.</p>
-<p>In legacy pairing (<code>local_ltk.security.secure_connections</code> is false),
-this key corresponds to the key distributed by the local device. In Secure
-Connections pairing there is only one LTK and <code>local_ltk</code> is the same as
-<code>peer_ltk</code>.</p>
 </td>
         </tr></table>
 
