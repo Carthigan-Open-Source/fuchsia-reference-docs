@@ -1339,8 +1339,6 @@ toc:
     path: /reference/fidl/fuchsia.thermal
   - title: fuchsia.thermal.test
     path: /reference/fidl/fuchsia.thermal.test
-  - title: fuchsia.thread
-    path: /reference/fidl/fuchsia.thread
   - title: fuchsia.time
     path: /reference/fidl/fuchsia.time
   - title: fuchsia.time.external

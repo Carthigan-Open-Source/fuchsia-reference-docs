@@ -188,12 +188,12 @@ zx_object_get_info() ZX_INFO_HANDLE_BASIC related_koid.</p>
         </tr></table>
 
 ## BufferCollection {#BufferCollection}
-*Defined in [fuchsia.sysmem/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/collection.fidl;l=174)*
+*Defined in [fuchsia.sysmem/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/collection.fidl;l=222)*
 
 <p>BufferCollection is a connection directly from a participant to sysmem re.
 a logical BufferCollection; typically the logical BufferCollection is shared
 with other participants.  In other words, an instance of the BufferCollection
-interface is a view of a &quot;LogicalBufferCollection&quot;.</p>
+interface is a view of a &quot;logical buffer collection&quot;.</p>
 <p>This connection exists to facilitate async indication of when the logical
 BufferCollection has been populated with buffers.</p>
 <p>Also, the channel's closure by the server is an indication to the client
@@ -230,6 +230,149 @@ constraints.</p>
             <td><code>buffer_index</code></td>
             <td>
                 <code>uint64</code>
+            </td>
+        </tr></table>
+
+
+
+### AttachLifetimeTracking {#fuchsia.sysmem/BufferCollection.AttachLifetimeTracking}
+
+<p>AttachLifetimeTracking:</p>
+<p>AttachLifetimeTracking() is intended to allow a client to wait until an
+old logical buffer collection is fully or mostly deallocated before
+attempting allocation of a new logical buffer collection.</p>
+<p>Attach an eventpair endpoint to the logical buffer collection, so that
+the server_end will be closed when the number of buffers allocated
+drops to 'buffers_remaining'.  The server_end won't close until after
+logical allocation has completed.</p>
+<p>If logical allocation fails, such as for an attached sub-tree (using
+AttachToken()), the server_end will close during that failure regardless
+of the number of buffers potenitally allocated in the overall logical
+buffer collection.</p>
+<p>Multiple eventpair endpoints can be attached, with an enforced limit of
+SYSMEM_LIFETIME_TRACKING_EVENTPAIR_PER_BUFFER_COLLECTION_CHANNEL_MAX.</p>
+<p>The lifetime signalled by this event includes asynchronous cleanup of
+allocated buffers, and this asynchronous cleanup cannot occur until all
+holders of VMO handles to the buffers have closed those VMO handles.
+Therefore clients should take care not to become blocked forever waiting
+for ZX_EVENTPAIR_PEER_CLOSED to be signalled, especially if any of the
+participants using the logical buffer collection are less trusted or
+less reliable.</p>
+<p>The buffers_remaining parameter allows waiting for all but
+buffers_remaining buffers to be fully deallocated.  This can be useful
+in situations where a known number of buffers are intentionally not
+closed so that the data can continue to be used, such as for keeping the
+last available video picture displayed in the UI even if the video
+stream was using protected output buffers.  It's outside the scope of
+the BufferCollection interface (at least for now) to determine how many
+buffers may be held without closing, but it'll typically be in the range
+0-2.</p>
+<p>This mechanism is meant to be compatible with other protocols providing
+a similar AttachLifetimeTracking() mechanism, in that duplicates of the
+same event can be sent to more than one AttachLifetimeTracking(), and
+the ZX_EVENTPAIR_PEER_CLOSED will be signalled when all the lifetime
+over conditions are met (all holders of duplicates have closed their
+handle(s)).</p>
+<p>A maximum of
+SYSMEM_LIFETIME_TRACKING_EVENTPAIR_PER_BUFFER_COLLECTION_CHANNEL_MAX
+AttachLifetimeTracking() messages are allowed per BufferCollection
+channel.</p>
+<p>There is no way to cancel an attach.  Closing the client end of the
+eventpair doesn't subtract from the number of pending attach(es).</p>
+<p>Closing the client's end doesn't result in any action by the server.
+If the server listens to events from the client end at all, it is for
+debug logging only.</p>
+<p>The server intentionally doesn't &quot;trust&quot; any bits signalled by the
+client.  This mechanism intentionally uses only ZX_EVENTPAIR_PEER_CLOSED
+which can't be triggered early, and is only triggered when all handles
+to server_end are closed.  No meaning is associated with any of the
+other signal bits, and clients should functionally ignore any other
+signal bits on either end of the eventpair or its peer.</p>
+<p>The server_end may lack ZX_RIGHT_SIGNAL or ZX_RIGHT_SIGNAL_PEER, but
+must have ZX_RIGHT_DUPLICATE (and must have ZX_RIGHT_TRANSFER to
+transfer without causing CodecFactory channel failure).</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>server_end</code></td>
+            <td>
+                <code>handle&lt;eventpair&gt;</code>
+            </td>
+        </tr><tr>
+            <td><code>buffers_remaining</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr></table>
+
+
+
+### AttachToken {#fuchsia.sysmem/BufferCollection.AttachToken}
+
+<p>Create a new token, for trying to add a new participant to an existing
+collection, if the existing collection's buffer counts, constraints,
+and participants allow.</p>
+<p>This can be useful in replacing a failed participant, and/or in
+adding/re-adding a participant after buffers have already been
+allocated.</p>
+<p>Failure of an attached token / collection does not propagate to the
+parent of the attached token.  Failure does propagate from a normal
+child of a dispensable token to the dispensable token.  Failure
+of a child is blocked from reaching its parent if the child is attached,
+or if the child is dispensable and the failure occurred after logical
+allocation.</p>
+<p>An initiator may in some scenarios choose to initially use a dispensable
+token for a given instance of a participant, and then later if the first
+instance of that participant fails, a new second instance of that
+participant my be given a token created with AttachToken().</p>
+<p>From the point of view of the client end of the BufferCollectionToken
+channel, the token acts like any other token.  The client can
+Duplicate() the token as needed, and can send the token to a different
+process.  The token should be converted to a BufferCollection channel
+as normal by calling BindSharedCollection().  SetConstraints() should
+be called on that BufferCollection channel.</p>
+<p>A success result from WaitForBuffersAllocated() means the new
+participant's constraints were satisfiable using the already-existing
+buffer collection, the already-established BufferCollectionInfo
+including image format constraints, and the already-existing other
+participants and their buffer counts.  A failure result means the new
+participant's constraints cannot be satisfied using the existing
+buffer collection and its already-logically-allocated participants.
+Creating a new collection instead may allow all participant's
+constraints to be satisfied, assuming SetDispensable() is used in place
+of AttachToken(), or a normal token is used.</p>
+<p>A token created with AttachToken() performs constraints aggregation with
+all constraints currently in effect on the buffer collection, plus the
+attached token under consideration plus child tokens under the attached
+token which are not themselves an attached token or under such a token.</p>
+<p>Allocation of buffer_count to min_buffer_count_for_camping etc is
+first-come first-served, but a child can't logically allocate before
+all its parents have sent SetConstraints().</p>
+<p>See also SetDispensable(), which in contrast to AttachToken(), has the
+created token + children participate in constraints aggregation along
+with its parent.</p>
+<p>These values for rights_attenuation_mask result in no attenuation (note
+that 0 is not on this list; 0 will output an ERROR to the system log
+to help diagnose the bug in client code):</p>
+<ul>
+<li>ZX_RIGHT_SAME_RIGHTS (preferred)</li>
+<li>0xFFFFFFFF (this is reasonable when an attenuation mask is computed)</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>rights_attenuation_mask</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr><tr>
+            <td><code>token_request</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#BufferCollectionToken'>BufferCollectionToken</a>&gt;</code>
             </td>
         </tr></table>
 
@@ -286,12 +429,12 @@ OnAllocateSingleBufferDone() message regarding this buffer_index.</p>
 ### Close {#fuchsia.sysmem/BufferCollection.Close}
 
 <p>The server handles unexpected failure of a BufferCollection by failing
-the whole LogicalBufferCollection.  Partly this is to expedite closing
+the whole logical buffer collection.  Partly this is to expedite closing
 VMO handles.  If a participant would like to cleanly close a
-BufferCollection view without causing LogicalBufferCollection failure,
+BufferCollection view without causing logical buffer collection failure,
 the participant can send Close() before closing the client end of the
 BufferCollection channel.  If this is the last BufferCollection view, the
-LogicalBufferCollection will still go away.</p>
+logical buffer collection will still go away.</p>
 
 #### Request
 <table>
@@ -609,7 +752,7 @@ instead.</p>
         </tr></table>
 
 ## BufferCollectionEvents {#BufferCollectionEvents}
-*Defined in [fuchsia.sysmem/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/collection.fidl;l=373)*
+*Defined in [fuchsia.sysmem/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/collection.fidl;l=551)*
 
 <p>This interface intentionally doesn't include any event for
 OnOldBufferClosed(), because such an event could arrive at a participant too
@@ -720,9 +863,9 @@ dying mid-create.</p>
 <p>Normally a participant will convert the token into a BufferCollection
 view, but a particpant is also free to Close() the token (and then close
 the channel immediately or shortly later in response to server closing
-its end), which avoids causing LogicalBufferCollection failure.
+its end), which avoids causing logical buffer collection failure.
 Normally an unexpected token channel close will cause
-LogicalBufferCollection failure.</p>
+logical buffer collection failure.</p>
 
 #### Request
 <table>
@@ -786,6 +929,12 @@ channel.  If a client is using FIDL C generated code and doesn't want to
 block waiting for a response message, the other option is to notice
 arrival of the BufferCollectionEvents::OnBufferCollectionCreated() event
 after turning in this token for a BufferCollection.</p>
+<p>These values for rights_attenuation_mask result in no attenuation:</p>
+<ul>
+<li>ZX_RIGHT_SAME_RIGHTS (preferred)</li>
+<li>0xFFFFFFFF (this is reasonable when an attenuation mask is computed)</li>
+<li>0 (deprecated - do not use 0 - an ERROR will go to the log)</li>
+</ul>
 
 #### Request
 <table>
@@ -846,6 +995,49 @@ unspecified which deadline will take effect.</p>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
             </td>
         </tr></table>
+
+
+
+### SetDispensable {#fuchsia.sysmem/BufferCollectionToken.SetDispensable}
+
+<p>A dispensable token can fail after buffers are logically allocated
+without causing failure of its parent (if any).</p>
+<p>The dispensable token participates in constraints aggregation along with
+its parent before logical buffer allocation.  If the dispensable token
+fails before buffers are logically allocated, the failure propagates to
+the dispensable token's parent.</p>
+<p>After buffers are logically allocated, failure of the dispensable token
+(or any child of the dispensable token) does not propagate to the
+dispensable token's parent.  Failure does propagate from a normal
+child of a dispensable token to the dispensable token.  Failure
+of a child is blocked from reaching its parent if the child is attached,
+or if the child is dispensable and the failure occurred after logical
+allocation.</p>
+<p>A dispensable token can be used in cases where a participant needs to
+provide constraints, but after buffers are allocated, the participant
+can fail without causing buffer collection failure from the parent's
+point of view.</p>
+<p>In contrast, AttachToken() can be used to create a token which does not
+participate in constraints aggregation with its parent, and whose
+failure at any time does not propagate to its parent, and whose delay
+providing constraints does not prevent the parent from completing its
+buffer allocation.</p>
+<p>An initiator may in some scenarios choose to initially use a dispensable
+token for a given instance of a participant, and then later if the first
+instance of that participant fails, a new second instance of that
+participant my be given a token created with AttachToken().</p>
+<p>If a client uses this message, the client should not rely on the
+client's own BufferCollectionToken or BufferCollection channel to close
+from the server end due to abrubt failure of any BufferCollectionToken
+or BufferCollection that the client has SetDispensable() and given out
+to another process.  For this reason, the client should take extra care
+to notice failure of that other process via other means.</p>
+<p>SetDispensable() on an already-dispensable token is idempotent.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
 
 
 
