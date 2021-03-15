@@ -53,6 +53,13 @@ implementation at run time. [...](../package-fuchsia_modular_agent/Agent/exposeS
 Invoked when a non-existent method or property is accessed. [...](../package-fuchsia_modular_agent/Agent/noSuchMethod.md)  
 _inherited_
 
+##### [serve](../package-fuchsia_modular_agent/Agent/serve.md)([Outgoing](../package-fuchsia_services_services/Outgoing-class.md) outgoing) void
+
+Exposes the Agent's <code>fidl.Agent</code> instance to the Outgoing directory. In
+other words, advertises this as an <code>fidl.Agent</code> to the rest of the system
+via <a href="../package-fuchsia_services_services/Outgoing-class.md">Outgoing</a>. [...](../package-fuchsia_modular_agent/Agent/serve.md)  
+
+
 ##### [toString](../package-fuchsia_modular_agent/Agent/toString.md)() String
 
 Returns a string representation of this object.   

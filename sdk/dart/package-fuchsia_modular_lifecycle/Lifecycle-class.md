@@ -11,7 +11,7 @@ system.</p>
 
 [Lifecycle](../package-fuchsia_modular_lifecycle/Lifecycle/Lifecycle.md) ()
 
-Initializes the shared <a href="../package-fuchsia_modular_lifecycle/Lifecycle-class.md">Lifecycle</a> instance   
+Obtains an instance of the shared <a href="../package-fuchsia_modular_lifecycle/Lifecycle-class.md">Lifecycle</a> instance.   
  _factory_
 
 
@@ -54,6 +54,14 @@ _inherited_
 The equality operator. [...](../package-fuchsia_modular_lifecycle/Lifecycle/operator_equals.md)  
 _inherited_
 
+
+
+## Static Methods
+
+##### [enableLifecycleEvents](../package-fuchsia_modular_lifecycle/Lifecycle/enableLifecycleEvents.md)([Outgoing](../package-fuchsia_services_services/Outgoing-class.md) outgoing) void
+
+Initializes the shared <a href="../package-fuchsia_modular_lifecycle/Lifecycle-class.md">Lifecycle</a> instance. This is required before
+Lifecycle can be constructed.   
 
 
 

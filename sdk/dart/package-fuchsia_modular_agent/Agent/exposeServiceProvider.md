@@ -25,7 +25,11 @@ import 'package:fuchsia_modular/agent.dart';
 import 'src/foo_service_impl.dart';
 
 void main(List&lt;String&gt; args) {
-  Agent().exposeServiceProvider(getService, fidl.FooServiceData());
+  final context = ComponentContext.create();
+  Agent()
+      ..exposeServiceProvider(getService, fidl.FooServiceData())
+      ..serve(context.outgoing);
+  context.outgoing.serveFromStartupInfo();
 }
 
 FutureOr&lt;FooServiceImpl&gt; getService() {
