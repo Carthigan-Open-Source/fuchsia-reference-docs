@@ -334,7 +334,7 @@ control.</p>
         </tr></table>
 
 ## Dai {#Dai}
-*Defined in [fuchsia.hardware.audio/dai.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.audio/dai.fidl;l=21)*
+*Defined in [fuchsia.hardware.audio/dai.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.audio/dai.fidl;l=25)*
 
 <p>For an overview see
 <a href="//docs/concepts/drivers/driver_interfaces/audio_dai.md">Digital Audio Interface</a></p>
@@ -393,9 +393,9 @@ the parameters in SupportedFormats may be supported.</p>
             </td>
         </tr></table>
 
-### GetInfo {#fuchsia.hardware.audio/Dai.GetInfo}
+### GetProperties {#fuchsia.hardware.audio/Dai.GetProperties}
 
-<p>Retrieves textual information about the DAI.</p>
+<p>Retrieves top level static properties.</p>
 
 #### Request
 <table>
@@ -407,9 +407,9 @@ the parameters in SupportedFormats may be supported.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>info</code></td>
+            <td><code>properties</code></td>
             <td>
-                <code><a class='link' href='#DaiInfo'>DaiInfo</a></code>
+                <code><a class='link' href='#DaiProperties'>DaiProperties</a></code>
             </td>
         </tr></table>
 
@@ -454,6 +454,28 @@ protocol channel and retry.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
+
+## DaiConnect {#DaiConnect}
+*Defined in [fuchsia.hardware.audio/dai_connect.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.audio/dai_connect.fidl;l=9)*
+
+<p>For an overview of the DAI protocols see
+<a href="//docs/concepts/drivers/driver_architectures/audio_drivers/audio_dai.md">Digital Audio Interface</a></p>
+
+### Connect {#fuchsia.hardware.audio/DaiConnect.Connect}
+
+<p>This connects to a DAI protocol server.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>dai_protocol</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#Dai'>Dai</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
 
 ## Device {#Device}
 *Defined in [fuchsia.hardware.audio/audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.audio/audio.fidl;l=9)*
@@ -919,31 +941,6 @@ For example, for I2S with 32 bits slots set to 32, for TDM usually set to 1.</p>
         </tr>
 </table>
 
-### DaiInfo {#DaiInfo}
-*Defined in [fuchsia.hardware.audio/dai.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.audio/dai.fidl;l=12)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DaiInfo.manufacturer">
-            <td><code>manufacturer</code></td>
-            <td>
-                <code>string[256]</code>
-            </td>
-            <td><p>Name of the DAI interface provider manufacturer.</p>
-</td>
-            <td>No default</td>
-        </tr><tr id="DaiInfo.product_name">
-            <td><code>product_name</code></td>
-            <td>
-                <code>string[256]</code>
-            </td>
-            <td><p>Product name of the DAI interface provider.</p>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### DaiSupportedFormats {#DaiSupportedFormats}
 *Defined in [fuchsia.hardware.audio/dai_format.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.audio/dai_format.fidl;l=100)*
 
@@ -1009,7 +1006,7 @@ For more detailed information see
 </table>
 
 ### Dai_GetDaiFormats_Response {#Dai_GetDaiFormats_Response}
-*Defined in [fuchsia.hardware.audio/dai.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.audio/dai.fidl;l=37)*
+*Defined in [fuchsia.hardware.audio/dai.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.audio/dai.fidl;l=41)*
 
 
 
@@ -1025,7 +1022,7 @@ For more detailed information see
 </table>
 
 ### Dai_GetRingBufferFormats_Response {#Dai_GetRingBufferFormats_Response}
-*Defined in [fuchsia.hardware.audio/dai.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.audio/dai.fidl;l=44)*
+*Defined in [fuchsia.hardware.audio/dai.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.audio/dai.fidl;l=48)*
 
 
 
@@ -1380,6 +1377,41 @@ Type: <code>uint8</code>
 
 
 ## **TABLES**
+
+### DaiProperties {#DaiProperties}
+
+
+*Defined in [fuchsia.hardware.audio/dai.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.audio/dai.fidl;l=12)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="DaiProperties.is_input">
+            <td>1</td>
+            <td><code>is_input</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Dai type is input or output. Required.</p>
+</td>
+        </tr><tr id="DaiProperties.manufacturer">
+            <td>2</td>
+            <td><code>manufacturer</code></td>
+            <td>
+                <code>string[256]</code>
+            </td>
+            <td><p>Name of the DAI interface provider manufacturer.</p>
+</td>
+        </tr><tr id="DaiProperties.product_name">
+            <td>3</td>
+            <td><code>product_name</code></td>
+            <td>
+                <code>string[256]</code>
+            </td>
+            <td><p>Product name of the DAI interface provider.</p>
+</td>
+        </tr></table>
 
 ### Format {#Format}
 
@@ -1767,7 +1799,7 @@ system wide entity. Must be included.</p>
         </tr></table>
 
 ### Dai_GetDaiFormats_Result {#Dai_GetDaiFormats_Result}
-*Defined in [fuchsia.hardware.audio/dai.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.audio/dai.fidl;l=37)*
+*Defined in [fuchsia.hardware.audio/dai.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.audio/dai.fidl;l=41)*
 
 
 <table>
@@ -1786,7 +1818,7 @@ system wide entity. Must be included.</p>
         </tr></table>
 
 ### Dai_GetRingBufferFormats_Result {#Dai_GetRingBufferFormats_Result}
-*Defined in [fuchsia.hardware.audio/dai.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.audio/dai.fidl;l=44)*
+*Defined in [fuchsia.hardware.audio/dai.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.audio/dai.fidl;l=48)*
 
 
 <table>
