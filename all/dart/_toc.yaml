@@ -2085,6 +2085,8 @@ toc:
       path: /reference/dart/package-fuchsia_modular_agent/Agent/noSuchMethod.md
     - title: operator ==
       path: /reference/dart/package-fuchsia_modular_agent/Agent/operator_equals.md
+    - title: serve
+      path: /reference/dart/package-fuchsia_modular_agent/Agent/serve.md
     - title: toString
       path: /reference/dart/package-fuchsia_modular_agent/Agent/toString.md
     - heading: Properties
@@ -2110,6 +2112,8 @@ toc:
     - heading: Methods
     - title: addTerminateListener
       path: /reference/dart/package-fuchsia_modular_lifecycle/Lifecycle/addTerminateListener.md
+    - title: enableLifecycleEvents
+      path: /reference/dart/package-fuchsia_modular_lifecycle/Lifecycle/enableLifecycleEvents.md
     - title: noSuchMethod
       path: /reference/dart/package-fuchsia_modular_lifecycle/Lifecycle/noSuchMethod.md
     - title: operator ==
@@ -2447,6 +2451,8 @@ toc:
       path: /reference/dart/package-fuchsia_services_services/ComponentContext/ComponentContext.create.md
     - title: ComponentContext.createAndServe
       path: /reference/dart/package-fuchsia_services_services/ComponentContext/ComponentContext.createAndServe.md
+    - title: ComponentContext.from
+      path: /reference/dart/package-fuchsia_services_services/ComponentContext/ComponentContext.from.md
     - heading: Methods
     - title: noSuchMethod
       path: /reference/dart/package-fuchsia_services_services/ComponentContext/noSuchMethod.md

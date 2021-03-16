@@ -30,6 +30,11 @@ method is useful for simple programs who do not have to do any complicated
 setup. [...](../package-fuchsia_services_services/ComponentContext/ComponentContext.createAndServe.md)  
  _factory_
 
+[ComponentContext.from](../package-fuchsia_services_services/ComponentContext/ComponentContext.from.md) (dynamic startupInfo)
+
+Creates a component context from <code>fidl_sys.StartupInfo</code>. [...](../package-fuchsia_services_services/ComponentContext/ComponentContext.from.md)  
+ _factory_
+
 
 ## Properties
 
