@@ -128,7 +128,7 @@
 
 
 ## Calculator {#Calculator}
-*Defined in [fuchsia.examples.docs/language_reference.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:examples/fidl/fuchsia.examples.docs/language_reference.test.fidl;l=285)*
+*Defined in [fuchsia.examples.docs/language_reference.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:examples/fidl/fuchsia.examples.docs/language_reference.test.fidl;l=293)*
 
 
 ### Add {#fuchsia.examples.docs/Calculator.Add}
@@ -367,7 +367,7 @@
 
 
 ## Clock {#Clock}
-*Defined in [fuchsia.examples.docs/language_reference.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:examples/fidl/fuchsia.examples.docs/language_reference.test.fidl;l=241)*
+*Defined in [fuchsia.examples.docs/language_reference.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:examples/fidl/fuchsia.examples.docs/language_reference.test.fidl;l=249)*
 
 
 ### CurrentTimeZone {#fuchsia.examples.docs/Clock.CurrentTimeZone}
@@ -503,7 +503,7 @@
         </tr></table>
 
 ## Drawer {#Drawer}
-*Defined in [fuchsia.examples.docs/language_reference.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:examples/fidl/fuchsia.examples.docs/language_reference.test.fidl;l=216)*
+*Defined in [fuchsia.examples.docs/language_reference.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:examples/fidl/fuchsia.examples.docs/language_reference.test.fidl;l=222)*
 
 
 ### Circle {#fuchsia.examples.docs/Drawer.Circle}
@@ -703,7 +703,7 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
         </tr></table>
 
 ## FontController {#FontController}
-*Defined in [fuchsia.examples.docs/language_reference.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:examples/fidl/fuchsia.examples.docs/language_reference.test.fidl;l=229)*
+*Defined in [fuchsia.examples.docs/language_reference.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:examples/fidl/fuchsia.examples.docs/language_reference.test.fidl;l=235)*
 
 
 ### Bold {#fuchsia.examples.docs/FontController.Bold}
@@ -1031,7 +1031,7 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 
 
 ## Horologist {#Horologist}
-*Defined in [fuchsia.examples.docs/language_reference.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:examples/fidl/fuchsia.examples.docs/language_reference.test.fidl;l=248)*
+*Defined in [fuchsia.examples.docs/language_reference.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:examples/fidl/fuchsia.examples.docs/language_reference.test.fidl;l=256)*
 
 
 ### SetCurrentTimeZone {#fuchsia.examples.docs/Horologist.SetCurrentTimeZone}
@@ -1177,11 +1177,11 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 
 
 ## RealCalculator {#RealCalculator}
-*Defined in [fuchsia.examples.docs/language_reference.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:examples/fidl/fuchsia.examples.docs/language_reference.test.fidl;l=192)*
+*Defined in [fuchsia.examples.docs/language_reference.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:examples/fidl/fuchsia.examples.docs/language_reference.test.fidl;l=196)*
 
 
 ## SceneryController {#SceneryController}
-*Defined in [fuchsia.examples.docs/language_reference.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:examples/fidl/fuchsia.examples.docs/language_reference.test.fidl;l=209)*
+*Defined in [fuchsia.examples.docs/language_reference.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:examples/fidl/fuchsia.examples.docs/language_reference.test.fidl;l=215)*
 
 
 ### SetBackground {#fuchsia.examples.docs/SceneryController.SetBackground}
@@ -1331,7 +1331,7 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 
 
 ## SystemClock {#SystemClock}
-*Defined in [fuchsia.examples.docs/language_reference.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:examples/fidl/fuchsia.examples.docs/language_reference.test.fidl;l=255)*
+*Defined in [fuchsia.examples.docs/language_reference.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:examples/fidl/fuchsia.examples.docs/language_reference.test.fidl;l=263)*
 
 
 ### CurrentTimeZone {#fuchsia.examples.docs/SystemClock.CurrentTimeZone}
@@ -1584,7 +1584,7 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
         </tr></table>
 
 ## Writer {#Writer}
-*Defined in [fuchsia.examples.docs/language_reference.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:examples/fidl/fuchsia.examples.docs/language_reference.test.fidl;l=222)*
+*Defined in [fuchsia.examples.docs/language_reference.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:examples/fidl/fuchsia.examples.docs/language_reference.test.fidl;l=228)*
 
 
 ### SetBackground {#fuchsia.examples.docs/Writer.SetBackground}
@@ -1679,7 +1679,7 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 </table>
 
 ### Calculator_Divide_Response {#Calculator_Divide_Response}
-*Defined in [fuchsia.examples.docs/language_reference.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:examples/fidl/fuchsia.examples.docs/language_reference.test.fidl;l=288)*
+*Defined in [fuchsia.examples.docs/language_reference.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:examples/fidl/fuchsia.examples.docs/language_reference.test.fidl;l=296)*
 
 
 
@@ -1947,7 +1947,7 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 </table>
 
 ### InlineObject {#InlineObject}
-*Defined in [fuchsia.examples.docs/language_reference.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:examples/fidl/fuchsia.examples.docs/language_reference.test.fidl;l=295)*
+*Defined in [fuchsia.examples.docs/language_reference.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:examples/fidl/fuchsia.examples.docs/language_reference.test.fidl;l=303)*
 
 
 
@@ -2034,7 +2034,7 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 </table>
 
 ### Message {#Message}
-*Defined in [fuchsia.examples.docs/language_reference.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:examples/fidl/fuchsia.examples.docs/language_reference.test.fidl;l=267)*
+*Defined in [fuchsia.examples.docs/language_reference.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:examples/fidl/fuchsia.examples.docs/language_reference.test.fidl;l=275)*
 
 
 
@@ -2145,7 +2145,7 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 </table>
 
 ### OutOfLineStructAtLevel1 {#OutOfLineStructAtLevel1}
-*Defined in [fuchsia.examples.docs/language_reference.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:examples/fidl/fuchsia.examples.docs/language_reference.test.fidl;l=301)*
+*Defined in [fuchsia.examples.docs/language_reference.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:examples/fidl/fuchsia.examples.docs/language_reference.test.fidl;l=309)*
 
 
 
@@ -2260,7 +2260,7 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 </table>
 
 ### RawBytes {#RawBytes}
-*Defined in [fuchsia.examples.docs/language_reference.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:examples/fidl/fuchsia.examples.docs/language_reference.test.fidl;l=274)*
+*Defined in [fuchsia.examples.docs/language_reference.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:examples/fidl/fuchsia.examples.docs/language_reference.test.fidl;l=282)*
 
 
 
@@ -2283,7 +2283,7 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 </table>
 
 ### Record {#Record}
-*Defined in [fuchsia.examples.docs/language_reference.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:examples/fidl/fuchsia.examples.docs/language_reference.test.fidl;l=195)*
+*Defined in [fuchsia.examples.docs/language_reference.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:examples/fidl/fuchsia.examples.docs/language_reference.test.fidl;l=201)*
 
 
 
@@ -2361,7 +2361,7 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 </table>
 
 ### Right {#Right}
-*Defined in [fuchsia.examples.docs/language_reference.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:examples/fidl/fuchsia.examples.docs/language_reference.test.fidl;l=177)*
+*Defined in [fuchsia.examples.docs/language_reference.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:examples/fidl/fuchsia.examples.docs/language_reference.test.fidl;l=179)*
 
 
 
@@ -2446,7 +2446,7 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 </table>
 
 ### Time {#Time}
-*Defined in [fuchsia.examples.docs/language_reference.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:examples/fidl/fuchsia.examples.docs/language_reference.test.fidl;l=239)*
+*Defined in [fuchsia.examples.docs/language_reference.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:examples/fidl/fuchsia.examples.docs/language_reference.test.fidl;l=245)*
 
 
 
@@ -2619,7 +2619,7 @@ Type: <code>uint8</code>
 ### DivisionError {#DivisionError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.examples.docs/language_reference.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:examples/fidl/fuchsia.examples.docs/language_reference.test.fidl;l=281)*
+*Defined in [fuchsia.examples.docs/language_reference.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:examples/fidl/fuchsia.examples.docs/language_reference.test.fidl;l=289)*
 
 
 
@@ -2788,7 +2788,7 @@ Type: <code>uint32</code>
 ### TableInlineAtLevel0 {#TableInlineAtLevel0}
 
 
-*Defined in [fuchsia.examples.docs/language_reference.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:examples/fidl/fuchsia.examples.docs/language_reference.test.fidl;l=305)*
+*Defined in [fuchsia.examples.docs/language_reference.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:examples/fidl/fuchsia.examples.docs/language_reference.test.fidl;l=313)*
 
 
 
@@ -2840,7 +2840,7 @@ Type: <code>uint32</code>
 ## **UNIONS**
 
 ### Calculator_Divide_Result {#Calculator_Divide_Result}
-*Defined in [fuchsia.examples.docs/language_reference.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:examples/fidl/fuchsia.examples.docs/language_reference.test.fidl;l=288)*
+*Defined in [fuchsia.examples.docs/language_reference.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:examples/fidl/fuchsia.examples.docs/language_reference.test.fidl;l=296)*
 
 
 <table>
@@ -2878,7 +2878,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Either {#Either}
-*Defined in [fuchsia.examples.docs/language_reference.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:examples/fidl/fuchsia.examples.docs/language_reference.test.fidl;l=179)*
+*Defined in [fuchsia.examples.docs/language_reference.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:examples/fidl/fuchsia.examples.docs/language_reference.test.fidl;l=183)*
 
 
 <table>
@@ -2916,7 +2916,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### FlexibleEither {#FlexibleEither}
-*Defined in [fuchsia.examples.docs/language_reference.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:examples/fidl/fuchsia.examples.docs/language_reference.test.fidl;l=186)*
+*Defined in [fuchsia.examples.docs/language_reference.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:examples/fidl/fuchsia.examples.docs/language_reference.test.fidl;l=190)*
 
 
 <table>
@@ -3223,12 +3223,12 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Chapters">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:examples/fidl/fuchsia.examples.docs/language_reference.test.fidl;l=263">Chapters</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:examples/fidl/fuchsia.examples.docs/language_reference.test.fidl;l=271">Chapters</a></td>
             <td>
                 <code>vector</code>[<code>5</code>]</td>
             <td></td>
         </tr><tr id="StoryID">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:examples/fidl/fuchsia.examples.docs/language_reference.test.fidl;l=262">StoryID</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:examples/fidl/fuchsia.examples.docs/language_reference.test.fidl;l=270">StoryID</a></td>
             <td>
                 <code>string</code>[<code><a class='link' href='#MAX'>MAX</a></code>]</td>
             <td></td>

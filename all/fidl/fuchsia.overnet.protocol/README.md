@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Diagnostic {#Diagnostic}
-*Defined in [fuchsia.overnet.protocol/diagnostic.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/diagnostic.fidl;l=168)*
+*Defined in [fuchsia.overnet.protocol/diagnostic.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/diagnostic.fidl;l=170)*
 
 <p>Diagnostic information exported by Overnet peers.
 This interface is additionally exported to the Overnet mesh.</p>
@@ -478,6 +478,11 @@ Type: <code>uint32</code>
             <td><code>3</code></td>
             <td><p>The <code>hoist</code> Rust crate embedding Overnet.</p>
 </td>
+        </tr><tr id="Implementation.UNKNOWN">
+            <td><code>UNKNOWN</code></td>
+            <td><code>4</code></td>
+            <td><p>The <code>unknown</code> value reported when otherwise unconfigured.</p>
+</td>
         </tr></table>
 
 ### OperatingSystem {#OperatingSystem}
@@ -720,7 +725,7 @@ by the sender.</p>
 ### NodeDescription {#NodeDescription}
 
 
-*Defined in [fuchsia.overnet.protocol/diagnostic.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/diagnostic.fidl;l=129)*
+*Defined in [fuchsia.overnet.protocol/diagnostic.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/diagnostic.fidl;l=131)*
 
 <p>Diagnostic data on a single node.</p>
 
@@ -949,7 +954,7 @@ Currently used: 'fuchsia', 'linux', 'mac'</p>
 ### ProbeResult {#ProbeResult}
 
 
-*Defined in [fuchsia.overnet.protocol/diagnostic.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/diagnostic.fidl;l=142)*
+*Defined in [fuchsia.overnet.protocol/diagnostic.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/diagnostic.fidl;l=144)*
 
 <p>Composition of results from Diagnostic/Probe.</p>
 
@@ -1318,7 +1323,7 @@ over its wire format. Transfer rights are always assumed present.</p>
 ### ProbeSelector {#ProbeSelector}
 Type: <code>uint64</code>
 
-*Defined in [fuchsia.overnet.protocol/diagnostic.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/diagnostic.fidl;l=154)*
+*Defined in [fuchsia.overnet.protocol/diagnostic.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/diagnostic.fidl;l=156)*
 
 <p>Selector bits for what to probe during Diagnostic/Probe.</p>
 

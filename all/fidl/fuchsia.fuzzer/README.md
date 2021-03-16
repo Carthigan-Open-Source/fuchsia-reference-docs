@@ -23,95 +23,6 @@ the interactions between those parts to happen over FIDL interfaces.</p>
 
 ## **PROTOCOLS**
 
-## Coverage {#Coverage}
-*Defined in [fuchsia.fuzzer/fuzzer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fuzzing/fidl/fuzzer.fidl;l=71)*
-
-<p>Aggregated sanitizer coverage data proxied from other processes.</p>
-<p>For cross-process fuzzing. the code under test needs to proxy its code coverage data back to
-fuzzing engine. The Coverage protocol describes this action, with the code under test as the
-client and the fuzzing engine as the server. There are two types of methods:</p>
-<ol>
-<li>Some coverage, such as inline 8-bit counters and PC tables, is written to specific memory
-locations. This data is forwarded to engine by setting up shared buffers. These methods
-correspond to the LLVM compiler_rt <code>__sanitizer_cov_*_init</code> functions supported by
-libFuzzer.</li>
-<li>Other coverage is associated with specific machine instructions being called, e.g. CMP
-instructions. Rather than provide each traced instruction to the engine in a separate FIDL
-call, a shared buffer is set up and the instructions are batched. The traced instructions
-correspond to the LLVM compiler_rt <code>__sanitizer_cov_trace_*</code> functions.</li>
-</ol>
-
-### AddInline8BitCounters {#fuchsia.fuzzer/Coverage.AddInline8BitCounters}
-
-<p>Registers the provided VMO to be used for inline 8-bit edge counters.</p>
-<p>This should be called for each element in a process's DSO map, i.e. for the process itself
-and any shared objects it loads. On error, the fuzzing engine will close the channel with an
-epitaph.</p>
-<p>See https://clang.llvm.org/docs/SanitizerCoverage.html#inline-8bit-counters</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>inline_8bit_counters</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-### AddPcTable {#fuchsia.fuzzer/Coverage.AddPcTable}
-
-<p>Registers the provided VMO to be used for a table of instrumented PCs.</p>
-<p>This should be called for each element in a process's DSO map, i.e. for the process itself
-and any shared objects it loads. On error, the fuzzing engine will close the channel with an
-epitaph.</p>
-<p>See https://clang.llvm.org/docs/SanitizerCoverage.html#pc-table</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>pcs</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-### AddTraces {#fuchsia.fuzzer/Coverage.AddTraces}
-
-<p>Registers the provided VMO to be used as a circular buffer of traced instructions.</p>
-<p>This should be called once per client. Subsequent calls will replace the previous VMO.
-On error, the fuzzing engine will close the channel with an epitaph.</p>
-<p>See https://clang.llvm.org/docs/SanitizerCoverage.html#tracing-data-flow</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>instruction_traces</code></td>
-            <td>
-                <code>handle&lt;vmo&gt;</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
 ## DataProvider {#DataProvider}
 *Defined in [fuchsia.fuzzer/fuzzer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fuzzing/fidl/fuzzer.fidl;l=112)*
 
@@ -163,7 +74,7 @@ consumer. The labels are typically provided as command-line arguments to the eng
 *Defined in [fuchsia.fuzzer/fuzzer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fuzzing/fidl/fuzzer.fidl;l=45)*
 
 <p>Fuzzing engine interface to FIDL framework</p>
-<p>When started, the fuzzing engine provides the |Coverage| and |DataProvider| interfaces, and
+<p>When started, the fuzzing engine provides the |Proxy| and |DataProvider| interfaces, and
 invokes the |LlvmFuzzer| interface to set up and begin fuzzing. This interface allows the
 framework to provide the overall fuzzer configuration and wait for the engine to exit.</p>
 
@@ -280,6 +191,95 @@ error. The C ABI has reserved non-zero return values for future use.</p>
                 <code>int32</code>
             </td>
         </tr></table>
+
+## Proxy {#Proxy}
+*Defined in [fuchsia.fuzzer/fuzzer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fuzzing/fidl/fuzzer.fidl;l=71)*
+
+<p>Aggregated sanitizer coverage data proxied from other processes.</p>
+<p>For cross-process fuzzing, the code under test needs to copy its code coverage data back to
+fuzzing engine. The Proxy protocol describes this action, with the code under test as the
+client and the fuzzing engine as the server. There are two types of methods:</p>
+<ol>
+<li>Some coverage, such as inline 8-bit counters and PC tables, is written to specific memory
+locations. This data is forwarded to engine by setting up shared buffers. These methods
+correspond to the LLVM compiler_rt <code>__sanitizer_cov_*_init</code> functions supported by
+libFuzzer.</li>
+<li>Other coverage is associated with specific machine instructions being called, e.g. CMP
+instructions. Rather than provide each traced instruction to the engine in a separate FIDL
+call, a shared buffer is set up and the instructions are batched. The traced instructions
+correspond to the LLVM compiler_rt <code>__sanitizer_cov_trace_*</code> functions.</li>
+</ol>
+
+### AddInline8BitCounters {#fuchsia.fuzzer/Proxy.AddInline8BitCounters}
+
+<p>Registers the provided VMO to be used for inline 8-bit edge counters.</p>
+<p>This should be called for each element in a process's DSO map, i.e. for the process itself
+and any shared objects it loads. On error, the fuzzing engine will close the channel with an
+epitaph.</p>
+<p>See https://clang.llvm.org/docs/SanitizerCoverage.html#inline-8bit-counters</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>inline_8bit_counters</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+### AddPcTable {#fuchsia.fuzzer/Proxy.AddPcTable}
+
+<p>Registers the provided VMO to be used for a table of instrumented PCs.</p>
+<p>This should be called for each element in a process's DSO map, i.e. for the process itself
+and any shared objects it loads. On error, the fuzzing engine will close the channel with an
+epitaph.</p>
+<p>See https://clang.llvm.org/docs/SanitizerCoverage.html#pc-table</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>pcs</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+### AddTraces {#fuchsia.fuzzer/Proxy.AddTraces}
+
+<p>Registers the provided VMO to be used as a circular buffer of traced instructions.</p>
+<p>This should be called once per client. Subsequent calls will replace the previous VMO.
+On error, the fuzzing engine will close the channel with an epitaph.</p>
+<p>See https://clang.llvm.org/docs/SanitizerCoverage.html#tracing-data-flow</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>instruction_traces</code></td>
+            <td>
+                <code>handle&lt;vmo&gt;</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
 
 
 

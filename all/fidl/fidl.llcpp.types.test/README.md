@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Baz {#Baz}
-*Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=83)*
+*Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=85)*
 
 
 ### Foo {#fidl.llcpp.types.test/Baz.Foo}
@@ -34,7 +34,7 @@
         </tr></table>
 
 ## MsgWrapper {#MsgWrapper}
-*Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=129)*
+*Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=131)*
 
 <p>Certain traits are only implemented for top level (i.e. request/response struct)
 types, since LLCPP only calls encode/decode on those top level types.
@@ -127,7 +127,7 @@ do:</li>
         </tr></table>
 
 ## TestInterface {#TestInterface}
-*Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=70)*
+*Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=72)*
 
 
 ### TestMethod {#fidl.llcpp.types.test/TestInterface.TestMethod}
@@ -159,7 +159,7 @@ do:</li>
 ## **STRUCTS**
 
 ### CopyableStruct {#CopyableStruct}
-*Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=7)*
+*Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=9)*
 
 
 
@@ -175,7 +175,7 @@ do:</li>
 </table>
 
 ### EmptyStruct {#EmptyStruct}
-*Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=106)*
+*Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=108)*
 
 
 
@@ -184,7 +184,7 @@ do:</li>
 </table>
 
 ### FooRequest {#FooRequest}
-*Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=75)*
+*Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=77)*
 
 <p>Verifies that method argument types don't conflict with user-defined types.</p>
 
@@ -201,7 +201,7 @@ do:</li>
 </table>
 
 ### FooResponse {#FooResponse}
-*Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=79)*
+*Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=81)*
 
 
 
@@ -217,7 +217,7 @@ do:</li>
 </table>
 
 ### MoveOnlyStruct {#MoveOnlyStruct}
-*Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=11)*
+*Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=13)*
 
 
 
@@ -233,7 +233,7 @@ do:</li>
 </table>
 
 ### TestStrictXUnionInStruct {#TestStrictXUnionInStruct}
-*Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=33)*
+*Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=35)*
 
 
 
@@ -255,7 +255,7 @@ do:</li>
 ### FlexibleEnum {#FlexibleEnum}
 Type: <code>uint32</code>
 
-*Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=99)*
+*Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=101)*
 
 
 
@@ -281,7 +281,7 @@ Type: <code>uint32</code>
 ### StrictEnum {#StrictEnum}
 Type: <code>uint32</code>
 
-*Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=93)*
+*Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=95)*
 
 
 
@@ -307,7 +307,7 @@ Type: <code>uint32</code>
 ### SampleEmptyTable {#SampleEmptyTable}
 
 
-*Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=67)*
+*Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=69)*
 
 <p>Verifies that an empty table compiles.</p>
 
@@ -319,7 +319,7 @@ Type: <code>uint32</code>
 ### SampleTable {#SampleTable}
 
 
-*Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=60)*
+*Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=62)*
 
 <p>Verifies that user code can build and access tables.</p>
 
@@ -352,7 +352,7 @@ Type: <code>uint32</code>
 ### TableWithSubTables {#TableWithSubTables}
 
 
-*Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=87)*
+*Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=89)*
 
 
 
@@ -384,7 +384,7 @@ Type: <code>uint32</code>
 ### TestResourceTable {#TestResourceTable}
 
 
-*Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=113)*
+*Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=115)*
 
 
 
@@ -402,7 +402,7 @@ Type: <code>uint32</code>
 ### TestTable {#TestTable}
 
 
-*Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=109)*
+*Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=111)*
 
 
 
@@ -422,7 +422,7 @@ Type: <code>uint32</code>
 ## **UNIONS**
 
 ### TestNonResourceXUnion {#TestNonResourceXUnion}
-*Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=37)*
+*Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=39)*
 
 
 <table>
@@ -435,7 +435,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### TestStrictXUnion {#TestStrictXUnion}
-*Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=28)*
+*Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=30)*
 
 
 <table>
@@ -454,7 +454,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### TestUnion {#TestUnion}
-*Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=16)*
+*Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=18)*
 
 <p>Verifies that user code can manipulate these union payloads.</p>
 
@@ -480,7 +480,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### TestXUnion {#TestXUnion}
-*Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=22)*
+*Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=24)*
 
 
 <table>
@@ -511,7 +511,7 @@ Type: <code>uint32</code>
 ### FlexibleBits {#FlexibleBits}
 Type: <code>uint8</code>
 
-*Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=53)*
+*Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=55)*
 
 <p>The members should be kept in sync with those in <a class='link' href='#StrictBits'>StrictBits</a>, as we have
 tests parameterized on both bits types.</p>
@@ -535,7 +535,7 @@ tests parameterized on both bits types.</p>
 ### StrictBits {#StrictBits}
 Type: <code>uint8</code>
 
-*Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=45)*
+*Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=47)*
 
 <p>Verifies that user code can manipulate these bits.</p>
 <p>We use a uint8 since most bitwise operations will cast their operands to

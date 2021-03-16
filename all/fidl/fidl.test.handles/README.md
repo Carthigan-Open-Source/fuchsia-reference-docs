@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Foo {#Foo}
-*Defined in [fidl.test.handles/fidl_test_handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/lib/fidl/cpp/test/fidl_test_handles.test.fidl;l=7)*
+*Defined in [fidl.test.handles/fidl_test_handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/lib/fidl/cpp/test/fidl_test_handles.test.fidl;l=9)*
 
 
 ### Bar {#fidl.test.handles/Foo.Bar}
