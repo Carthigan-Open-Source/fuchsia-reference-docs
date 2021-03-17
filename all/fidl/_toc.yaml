@@ -57,6 +57,12 @@ toc:
     path: /reference/fidl/banjo.examples.order3
   - title: banjo.examples.order4
     path: /reference/fidl/banjo.examples.order4
+  - title: banjo.examples.order5
+    path: /reference/fidl/banjo.examples.order5
+  - title: banjo.examples.order6
+    path: /reference/fidl/banjo.examples.order6
+  - title: banjo.examples.order7
+    path: /reference/fidl/banjo.examples.order7
   - title: banjo.examples.passcallback
     path: /reference/fidl/banjo.examples.passcallback
   - title: banjo.examples.point
@@ -1243,6 +1249,8 @@ toc:
     path: /reference/fidl/fuchsia.router.config
   - title: fuchsia.samplertestcontroller
     path: /reference/fidl/fuchsia.samplertestcontroller
+  - title: fuchsia.scenic.allocation
+    path: /reference/fidl/fuchsia.scenic.allocation
   - title: fuchsia.scenic.scheduling
     path: /reference/fidl/fuchsia.scenic.scheduling
   - title: fuchsia.scenic.snapshot

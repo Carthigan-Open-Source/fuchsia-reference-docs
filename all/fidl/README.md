@@ -116,6 +116,18 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="banjo.examples.order5/index">banjo.examples.order5</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="banjo.examples.order6/index">banjo.examples.order6</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="banjo.examples.order7/index">banjo.examples.order7</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="banjo.examples.passcallback/index">banjo.examples.passcallback</a></td>
     <td></td>
 </tr>
@@ -2519,6 +2531,10 @@
 </tr>
 <tr>
     <td><a href="fuchsia.samplertestcontroller/index">fuchsia.samplertestcontroller</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.scenic.allocation/index">fuchsia.scenic.allocation</a></td>
     <td></td>
 </tr>
 <tr>

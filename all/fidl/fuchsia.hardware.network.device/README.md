@@ -426,7 +426,8 @@ union is defined by the value in <code>info_type</code>.</p>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td><p>Type of data in <code>info</code>, as defined in <a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.network</a>/<a class='link' href='../fuchsia.hardware.network/#InfoType'>InfoType</a>.</p>
+</td>
             <td>No default</td>
         </tr><tr id="BufferMetadata.flags">
             <td><code>flags</code></td>

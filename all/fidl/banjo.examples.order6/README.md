@@ -1,0 +1,89 @@
+[TOC]
+
+# banjo.examples.order6
+
+
+
+
+## **STRUCTS**
+
+### Bar {#Bar}
+*Defined in [banjo.examples.order6/order6.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/order6.test.fidl;l=16)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Bar.two">
+            <td><code>two</code></td>
+            <td>
+                <code><a class='link' href='../banjo.examples.order7/'>banjo.examples.order7</a>/<a class='link' href='../banjo.examples.order7/#Two'>Two</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="Bar.value">
+            <td><code>value</code></td>
+            <td>
+                <code>int32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+
+
+## **ENUMS**
+
+### Random {#Random}
+Type: <code>int8</code>
+
+*Defined in [banjo.examples.order6/order6.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/order6.test.fidl;l=21)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Random.ONE">
+            <td><code>ONE</code></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr><tr id="Random.TWO">
+            <td><code>TWO</code></td>
+            <td><code>7</code></td>
+            <td></td>
+        </tr><tr id="Random.THREE">
+            <td><code>THREE</code></td>
+            <td><code>3</code></td>
+            <td></td>
+        </tr></table>
+
+
+
+
+
+## **UNIONS**
+
+### Foo {#Foo}
+*Defined in [banjo.examples.order6/order6.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/order6.test.fidl;l=11)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Foo.code">
+            <td><code>code</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+        </tr><tr id="Foo.one">
+            <td><code>one</code></td>
+            <td>
+                <code><a class='link' href='../banjo.examples.order7/'>banjo.examples.order7</a>/<a class='link' href='../banjo.examples.order7/#One'>One</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+
+
+
+
+
+
