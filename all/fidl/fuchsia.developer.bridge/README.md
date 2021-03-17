@@ -997,6 +997,13 @@ Type: <code>uint32</code>
                 <code><a class='link' href='#StreamMode'>StreamMode</a></code>
             </td>
             <td></td>
+        </tr><tr id="DaemonDiagnosticsStreamParameters.min_target_timestamp_nanos">
+            <td>2</td>
+            <td><code>min_target_timestamp_nanos</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
         </tr></table>
 
 ### Target {#Target}
