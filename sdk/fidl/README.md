@@ -1020,6 +1020,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.scenic.allocation/index">fuchsia.scenic.allocation</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.scenic.scheduling/index">fuchsia.scenic.scheduling</a></td>
     <td></td>
 </tr>
