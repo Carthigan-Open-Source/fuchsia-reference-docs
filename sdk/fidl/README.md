@@ -506,6 +506,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.hardware.iommu/index">fuchsia.hardware.iommu</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.hardware.light/index">fuchsia.hardware.light</a></td>
     <td></td>
 </tr>
@@ -656,6 +660,10 @@
 </tr>
 <tr>
     <td><a href="fuchsia.hardware.temperature/index">fuchsia.hardware.temperature</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.hardware.test/index">fuchsia.hardware.test</a></td>
     <td></td>
 </tr>
 <tr>

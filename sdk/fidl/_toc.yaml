@@ -249,6 +249,8 @@ toc:
     path: /reference/fidl/fuchsia.hardware.intelgpucore
   - title: fuchsia.hardware.intelhda.codec
     path: /reference/fidl/fuchsia.hardware.intelhda.codec
+  - title: fuchsia.hardware.iommu
+    path: /reference/fidl/fuchsia.hardware.iommu
   - title: fuchsia.hardware.light
     path: /reference/fidl/fuchsia.hardware.light
   - title: fuchsia.hardware.mailbox
@@ -323,6 +325,8 @@ toc:
     path: /reference/fidl/fuchsia.hardware.telephony.transport
   - title: fuchsia.hardware.temperature
     path: /reference/fidl/fuchsia.hardware.temperature
+  - title: fuchsia.hardware.test
+    path: /reference/fidl/fuchsia.hardware.test
   - title: fuchsia.hardware.thermal
     path: /reference/fidl/fuchsia.hardware.thermal
   - title: fuchsia.hardware.usb.device

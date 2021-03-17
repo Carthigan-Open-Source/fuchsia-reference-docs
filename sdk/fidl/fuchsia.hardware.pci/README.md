@@ -47,6 +47,571 @@
             </td>
         </tr></table>
 
+## Pci {#Pci}
+*Defined in [fuchsia.hardware.pci/pci.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.pci/pci.banjo;l=119)*
+
+<p>fxbug.dev/33713: Remove the zx_pcie types and implement them here</p>
+
+### AckInterrupt {#fuchsia.hardware.pci/Pci.AckInterrupt}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>s</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr></table>
+
+### ConfigRead16 {#fuchsia.hardware.pci/Pci.ConfigRead16}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>offset</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>s</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr><tr>
+            <td><code>value</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+        </tr></table>
+
+### ConfigRead32 {#fuchsia.hardware.pci/Pci.ConfigRead32}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>offset</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>s</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr><tr>
+            <td><code>value</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr></table>
+
+### ConfigRead8 {#fuchsia.hardware.pci/Pci.ConfigRead8}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>offset</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>s</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr><tr>
+            <td><code>value</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+        </tr></table>
+
+### ConfigWrite16 {#fuchsia.hardware.pci/Pci.ConfigWrite16}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>offset</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+        </tr><tr>
+            <td><code>value</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>s</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr></table>
+
+### ConfigWrite32 {#fuchsia.hardware.pci/Pci.ConfigWrite32}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>offset</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+        </tr><tr>
+            <td><code>value</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>s</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr></table>
+
+### ConfigWrite8 {#fuchsia.hardware.pci/Pci.ConfigWrite8}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>offset</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+        </tr><tr>
+            <td><code>value</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>s</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr></table>
+
+### ConfigureIrqMode {#fuchsia.hardware.pci/Pci.ConfigureIrqMode}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>requested_irq_count</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>s</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr><tr>
+            <td><code>mode</code></td>
+            <td>
+                <code><a class='link' href='#PciIrqMode'>PciIrqMode</a></code>
+            </td>
+        </tr></table>
+
+### EnableBusMaster {#fuchsia.hardware.pci/Pci.EnableBusMaster}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>enable</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>s</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr></table>
+
+### GetBar {#fuchsia.hardware.pci/Pci.GetBar}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>bar_id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>s</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr><tr>
+            <td><code>res</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.hardware.syscalls.pci/'>fuchsia.hardware.syscalls.pci</a>/<a class='link' href='../fuchsia.hardware.syscalls.pci/#PciBar'>PciBar</a></code>
+            </td>
+        </tr></table>
+
+### GetBti {#fuchsia.hardware.pci/Pci.GetBti}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>index</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>s</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr><tr>
+            <td><code>bti</code></td>
+            <td>
+                <code>handle&lt;bti&gt;</code>
+            </td>
+        </tr></table>
+
+### GetDeviceInfo {#fuchsia.hardware.pci/Pci.GetDeviceInfo}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>s</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr><tr>
+            <td><code>info</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.hardware.syscalls.pci/'>fuchsia.hardware.syscalls.pci</a>/<a class='link' href='../fuchsia.hardware.syscalls.pci/#PcieDeviceInfo'>PcieDeviceInfo</a></code>
+            </td>
+        </tr></table>
+
+### GetFirstCapability {#fuchsia.hardware.pci/Pci.GetFirstCapability}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>id</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>s</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr><tr>
+            <td><code>offset</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+        </tr></table>
+
+### GetFirstExtendedCapability {#fuchsia.hardware.pci/Pci.GetFirstExtendedCapability}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>id</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>s</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr><tr>
+            <td><code>offset</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+        </tr></table>
+
+### GetNextCapability {#fuchsia.hardware.pci/Pci.GetNextCapability}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>id</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+        </tr><tr>
+            <td><code>offset</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>s</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr><tr>
+            <td><code>offset</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+        </tr></table>
+
+### GetNextExtendedCapability {#fuchsia.hardware.pci/Pci.GetNextExtendedCapability}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>id</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+        </tr><tr>
+            <td><code>offset</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>s</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr><tr>
+            <td><code>offset</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+        </tr></table>
+
+### MapInterrupt {#fuchsia.hardware.pci/Pci.MapInterrupt}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>which_irq</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>s</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr><tr>
+            <td><code>handle</code></td>
+            <td>
+                <code>handle&lt;interrupt&gt;</code>
+            </td>
+        </tr></table>
+
+### QueryIrqMode {#fuchsia.hardware.pci/Pci.QueryIrqMode}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>mode</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.hardware.syscalls.pci/'>fuchsia.hardware.syscalls.pci</a>/<a class='link' href='../fuchsia.hardware.syscalls.pci/#PciIrqMode'>PciIrqMode</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>s</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr><tr>
+            <td><code>max_irqs</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr></table>
+
+### ResetDevice {#fuchsia.hardware.pci/Pci.ResetDevice}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>s</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr></table>
+
+### SetIrqMode {#fuchsia.hardware.pci/Pci.SetIrqMode}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>mode</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.hardware.syscalls.pci/'>fuchsia.hardware.syscalls.pci</a>/<a class='link' href='../fuchsia.hardware.syscalls.pci/#PciIrqMode'>PciIrqMode</a></code>
+            </td>
+        </tr><tr>
+            <td><code>requested_irq_count</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>s</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr></table>
+
 
 
 ## **STRUCTS**
@@ -237,6 +802,424 @@
 </table>
 
 
+
+## **ENUMS**
+
+### PciCapId {#PciCapId}
+Type: <code>uint8</code>
+
+*Defined in [fuchsia.hardware.pci/pci.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.pci/pci.banjo;l=35)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="PciCapId.NULL">
+            <td><code>NULL</code></td>
+            <td><code>0</code></td>
+            <td></td>
+        </tr><tr id="PciCapId.PCI_PWR_MGMT">
+            <td><code>PCI_PWR_MGMT</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr><tr id="PciCapId.AGP">
+            <td><code>AGP</code></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr><tr id="PciCapId.VITAL_PRODUCT_DATA">
+            <td><code>VITAL_PRODUCT_DATA</code></td>
+            <td><code>3</code></td>
+            <td></td>
+        </tr><tr id="PciCapId.SLOT_IDENTIFICATION">
+            <td><code>SLOT_IDENTIFICATION</code></td>
+            <td><code>4</code></td>
+            <td></td>
+        </tr><tr id="PciCapId.MSI">
+            <td><code>MSI</code></td>
+            <td><code>5</code></td>
+            <td></td>
+        </tr><tr id="PciCapId.COMPACT_PCI_HOTSWAP">
+            <td><code>COMPACT_PCI_HOTSWAP</code></td>
+            <td><code>6</code></td>
+            <td></td>
+        </tr><tr id="PciCapId.PCIX">
+            <td><code>PCIX</code></td>
+            <td><code>7</code></td>
+            <td></td>
+        </tr><tr id="PciCapId.HYPERTRANSPORT">
+            <td><code>HYPERTRANSPORT</code></td>
+            <td><code>8</code></td>
+            <td></td>
+        </tr><tr id="PciCapId.VENDOR">
+            <td><code>VENDOR</code></td>
+            <td><code>9</code></td>
+            <td></td>
+        </tr><tr id="PciCapId.DEBUG_PORT">
+            <td><code>DEBUG_PORT</code></td>
+            <td><code>10</code></td>
+            <td></td>
+        </tr><tr id="PciCapId.COMPACT_PCI_CRC">
+            <td><code>COMPACT_PCI_CRC</code></td>
+            <td><code>11</code></td>
+            <td></td>
+        </tr><tr id="PciCapId.PCI_HOT_PLUG">
+            <td><code>PCI_HOT_PLUG</code></td>
+            <td><code>12</code></td>
+            <td></td>
+        </tr><tr id="PciCapId.PCI_BRIDGE_SUBSYSTEM_VID">
+            <td><code>PCI_BRIDGE_SUBSYSTEM_VID</code></td>
+            <td><code>13</code></td>
+            <td></td>
+        </tr><tr id="PciCapId.AGP8X">
+            <td><code>AGP8X</code></td>
+            <td><code>14</code></td>
+            <td></td>
+        </tr><tr id="PciCapId.SECURE_DEVICE">
+            <td><code>SECURE_DEVICE</code></td>
+            <td><code>15</code></td>
+            <td></td>
+        </tr><tr id="PciCapId.PCI_EXPRESS">
+            <td><code>PCI_EXPRESS</code></td>
+            <td><code>16</code></td>
+            <td></td>
+        </tr><tr id="PciCapId.MSIX">
+            <td><code>MSIX</code></td>
+            <td><code>17</code></td>
+            <td></td>
+        </tr><tr id="PciCapId.SATA_DATA_NDX_CFG">
+            <td><code>SATA_DATA_NDX_CFG</code></td>
+            <td><code>18</code></td>
+            <td></td>
+        </tr><tr id="PciCapId.ADVANCED_FEATURES">
+            <td><code>ADVANCED_FEATURES</code></td>
+            <td><code>19</code></td>
+            <td></td>
+        </tr><tr id="PciCapId.ENHANCED_ALLOCATION">
+            <td><code>ENHANCED_ALLOCATION</code></td>
+            <td><code>20</code></td>
+            <td></td>
+        </tr><tr id="PciCapId.FLATTENING_PORTAL_BRIDGE">
+            <td><code>FLATTENING_PORTAL_BRIDGE</code></td>
+            <td><code>21</code></td>
+            <td></td>
+        </tr></table>
+
+### PciCfg {#PciCfg}
+Type: <code>uint16</code>
+
+*Defined in [fuchsia.hardware.pci/pci.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.pci/pci.banjo;l=10)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="PciCfg.VENDOR_ID">
+            <td><code>VENDOR_ID</code></td>
+            <td><code>0</code></td>
+            <td></td>
+        </tr><tr id="PciCfg.DEVICE_ID">
+            <td><code>DEVICE_ID</code></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr><tr id="PciCfg.COMMAND">
+            <td><code>COMMAND</code></td>
+            <td><code>4</code></td>
+            <td></td>
+        </tr><tr id="PciCfg.STATUS">
+            <td><code>STATUS</code></td>
+            <td><code>6</code></td>
+            <td></td>
+        </tr><tr id="PciCfg.REVISION_ID">
+            <td><code>REVISION_ID</code></td>
+            <td><code>8</code></td>
+            <td></td>
+        </tr><tr id="PciCfg.CLASS_CODE_INTR">
+            <td><code>CLASS_CODE_INTR</code></td>
+            <td><code>9</code></td>
+            <td></td>
+        </tr><tr id="PciCfg.CLASS_CODE_SUB">
+            <td><code>CLASS_CODE_SUB</code></td>
+            <td><code>10</code></td>
+            <td></td>
+        </tr><tr id="PciCfg.CLASS_CODE_BASE">
+            <td><code>CLASS_CODE_BASE</code></td>
+            <td><code>11</code></td>
+            <td></td>
+        </tr><tr id="PciCfg.CACHE_LINE_SIZE">
+            <td><code>CACHE_LINE_SIZE</code></td>
+            <td><code>12</code></td>
+            <td></td>
+        </tr><tr id="PciCfg.LATENCY_TIMER">
+            <td><code>LATENCY_TIMER</code></td>
+            <td><code>13</code></td>
+            <td></td>
+        </tr><tr id="PciCfg.HEADER_TYPE">
+            <td><code>HEADER_TYPE</code></td>
+            <td><code>14</code></td>
+            <td></td>
+        </tr><tr id="PciCfg.BIST">
+            <td><code>BIST</code></td>
+            <td><code>15</code></td>
+            <td></td>
+        </tr><tr id="PciCfg.BASE_ADDRESSES">
+            <td><code>BASE_ADDRESSES</code></td>
+            <td><code>16</code></td>
+            <td></td>
+        </tr><tr id="PciCfg.CARDBUS_CIS_PTR">
+            <td><code>CARDBUS_CIS_PTR</code></td>
+            <td><code>40</code></td>
+            <td></td>
+        </tr><tr id="PciCfg.SUBSYSTEM_VENDOR_ID">
+            <td><code>SUBSYSTEM_VENDOR_ID</code></td>
+            <td><code>44</code></td>
+            <td></td>
+        </tr><tr id="PciCfg.SUBSYSTEM_ID">
+            <td><code>SUBSYSTEM_ID</code></td>
+            <td><code>46</code></td>
+            <td></td>
+        </tr><tr id="PciCfg.EXP_ROM_ADDRESS">
+            <td><code>EXP_ROM_ADDRESS</code></td>
+            <td><code>48</code></td>
+            <td></td>
+        </tr><tr id="PciCfg.CAPABILITIES_PTR">
+            <td><code>CAPABILITIES_PTR</code></td>
+            <td><code>52</code></td>
+            <td></td>
+        </tr><tr id="PciCfg.INTERRUPT_LINE">
+            <td><code>INTERRUPT_LINE</code></td>
+            <td><code>60</code></td>
+            <td></td>
+        </tr><tr id="PciCfg.INTERRUPT_PIN">
+            <td><code>INTERRUPT_PIN</code></td>
+            <td><code>61</code></td>
+            <td></td>
+        </tr><tr id="PciCfg.MIN_GRANT">
+            <td><code>MIN_GRANT</code></td>
+            <td><code>62</code></td>
+            <td></td>
+        </tr><tr id="PciCfg.MAX_LATENCY">
+            <td><code>MAX_LATENCY</code></td>
+            <td><code>63</code></td>
+            <td></td>
+        </tr></table>
+
+### PciExtCapId {#PciExtCapId}
+Type: <code>uint16</code>
+
+*Defined in [fuchsia.hardware.pci/pci.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.pci/pci.banjo;l=60)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="PciExtCapId.NULL">
+            <td><code>NULL</code></td>
+            <td><code>0</code></td>
+            <td></td>
+        </tr><tr id="PciExtCapId.ADVANCED_ERROR_REPORTING">
+            <td><code>ADVANCED_ERROR_REPORTING</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr><tr id="PciExtCapId.VIRTUAL_CHANNEL_NO_MFVC">
+            <td><code>VIRTUAL_CHANNEL_NO_MFVC</code></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr><tr id="PciExtCapId.DEVICE_SERIAL_NUMBER">
+            <td><code>DEVICE_SERIAL_NUMBER</code></td>
+            <td><code>3</code></td>
+            <td></td>
+        </tr><tr id="PciExtCapId.POWER_BUDGETING">
+            <td><code>POWER_BUDGETING</code></td>
+            <td><code>4</code></td>
+            <td></td>
+        </tr><tr id="PciExtCapId.ROOT_COMPLEX_LINK_DECLARATION">
+            <td><code>ROOT_COMPLEX_LINK_DECLARATION</code></td>
+            <td><code>5</code></td>
+            <td></td>
+        </tr><tr id="PciExtCapId.ROOT_COMPLEX_INTERNAL_LINK_CONTROL">
+            <td><code>ROOT_COMPLEX_INTERNAL_LINK_CONTROL</code></td>
+            <td><code>6</code></td>
+            <td></td>
+        </tr><tr id="PciExtCapId.ROOT_COMPLEX_EVENT_COLLECTOR_ENDPOINT_ASSOCIATION">
+            <td><code>ROOT_COMPLEX_EVENT_COLLECTOR_ENDPOINT_ASSOCIATION</code></td>
+            <td><code>7</code></td>
+            <td></td>
+        </tr><tr id="PciExtCapId.MULTI_FUNCTION_VIRTUAL_CHANNEL">
+            <td><code>MULTI_FUNCTION_VIRTUAL_CHANNEL</code></td>
+            <td><code>8</code></td>
+            <td></td>
+        </tr><tr id="PciExtCapId.VIRTUAL_CHANNEL">
+            <td><code>VIRTUAL_CHANNEL</code></td>
+            <td><code>9</code></td>
+            <td></td>
+        </tr><tr id="PciExtCapId.RCRB">
+            <td><code>RCRB</code></td>
+            <td><code>10</code></td>
+            <td></td>
+        </tr><tr id="PciExtCapId.VENDOR">
+            <td><code>VENDOR</code></td>
+            <td><code>11</code></td>
+            <td></td>
+        </tr><tr id="PciExtCapId.CAC">
+            <td><code>CAC</code></td>
+            <td><code>12</code></td>
+            <td></td>
+        </tr><tr id="PciExtCapId.ACS">
+            <td><code>ACS</code></td>
+            <td><code>13</code></td>
+            <td></td>
+        </tr><tr id="PciExtCapId.ARI">
+            <td><code>ARI</code></td>
+            <td><code>14</code></td>
+            <td></td>
+        </tr><tr id="PciExtCapId.ATS">
+            <td><code>ATS</code></td>
+            <td><code>15</code></td>
+            <td></td>
+        </tr><tr id="PciExtCapId.SR_IOV">
+            <td><code>SR_IOV</code></td>
+            <td><code>16</code></td>
+            <td></td>
+        </tr><tr id="PciExtCapId.MR_IOV">
+            <td><code>MR_IOV</code></td>
+            <td><code>17</code></td>
+            <td></td>
+        </tr><tr id="PciExtCapId.MULTICAST">
+            <td><code>MULTICAST</code></td>
+            <td><code>18</code></td>
+            <td></td>
+        </tr><tr id="PciExtCapId.PRI">
+            <td><code>PRI</code></td>
+            <td><code>19</code></td>
+            <td></td>
+        </tr><tr id="PciExtCapId.ENHANCED_ALLOCATION">
+            <td><code>ENHANCED_ALLOCATION</code></td>
+            <td><code>20</code></td>
+            <td></td>
+        </tr><tr id="PciExtCapId.RESIZABLE_BAR">
+            <td><code>RESIZABLE_BAR</code></td>
+            <td><code>21</code></td>
+            <td></td>
+        </tr><tr id="PciExtCapId.DYNAMIC_POWER_ALLOCATION">
+            <td><code>DYNAMIC_POWER_ALLOCATION</code></td>
+            <td><code>22</code></td>
+            <td></td>
+        </tr><tr id="PciExtCapId.TPH">
+            <td><code>TPH</code></td>
+            <td><code>23</code></td>
+            <td></td>
+        </tr><tr id="PciExtCapId.LATENCY_TOLERANCE_REPORTING">
+            <td><code>LATENCY_TOLERANCE_REPORTING</code></td>
+            <td><code>24</code></td>
+            <td></td>
+        </tr><tr id="PciExtCapId.SECONDARY_PCI_EXPRESS">
+            <td><code>SECONDARY_PCI_EXPRESS</code></td>
+            <td><code>25</code></td>
+            <td></td>
+        </tr><tr id="PciExtCapId.PMUX">
+            <td><code>PMUX</code></td>
+            <td><code>26</code></td>
+            <td></td>
+        </tr><tr id="PciExtCapId.PASID">
+            <td><code>PASID</code></td>
+            <td><code>27</code></td>
+            <td></td>
+        </tr><tr id="PciExtCapId.LNR">
+            <td><code>LNR</code></td>
+            <td><code>28</code></td>
+            <td></td>
+        </tr><tr id="PciExtCapId.DPC">
+            <td><code>DPC</code></td>
+            <td><code>29</code></td>
+            <td></td>
+        </tr><tr id="PciExtCapId.L1PM_SUBSTATES">
+            <td><code>L1PM_SUBSTATES</code></td>
+            <td><code>30</code></td>
+            <td></td>
+        </tr><tr id="PciExtCapId.PRECISION_TIME_MEASUREMENT">
+            <td><code>PRECISION_TIME_MEASUREMENT</code></td>
+            <td><code>31</code></td>
+            <td></td>
+        </tr><tr id="PciExtCapId.MPCIE">
+            <td><code>MPCIE</code></td>
+            <td><code>32</code></td>
+            <td></td>
+        </tr><tr id="PciExtCapId.FRS_QUEUEING">
+            <td><code>FRS_QUEUEING</code></td>
+            <td><code>33</code></td>
+            <td></td>
+        </tr><tr id="PciExtCapId.READINESS_TIME_REPORTING">
+            <td><code>READINESS_TIME_REPORTING</code></td>
+            <td><code>34</code></td>
+            <td></td>
+        </tr><tr id="PciExtCapId.DESIGNATED_VENDOR">
+            <td><code>DESIGNATED_VENDOR</code></td>
+            <td><code>35</code></td>
+            <td></td>
+        </tr><tr id="PciExtCapId.VF_RESIZABLE_BAR">
+            <td><code>VF_RESIZABLE_BAR</code></td>
+            <td><code>36</code></td>
+            <td></td>
+        </tr><tr id="PciExtCapId.DATA_LINK_FEATURE">
+            <td><code>DATA_LINK_FEATURE</code></td>
+            <td><code>37</code></td>
+            <td></td>
+        </tr><tr id="PciExtCapId.PHYSICAL_LAYER_16">
+            <td><code>PHYSICAL_LAYER_16</code></td>
+            <td><code>38</code></td>
+            <td></td>
+        </tr><tr id="PciExtCapId.LANE_MARGINING_AT_RECEIVER">
+            <td><code>LANE_MARGINING_AT_RECEIVER</code></td>
+            <td><code>39</code></td>
+            <td></td>
+        </tr><tr id="PciExtCapId.HIERARCHY_ID">
+            <td><code>HIERARCHY_ID</code></td>
+            <td><code>40</code></td>
+            <td></td>
+        </tr><tr id="PciExtCapId.NATIVE_PCIE_ENCLOSURE">
+            <td><code>NATIVE_PCIE_ENCLOSURE</code></td>
+            <td><code>41</code></td>
+            <td></td>
+        </tr><tr id="PciExtCapId.PHYSICAL_LAYER_32">
+            <td><code>PHYSICAL_LAYER_32</code></td>
+            <td><code>42</code></td>
+            <td></td>
+        </tr><tr id="PciExtCapId.ALTERNATE_PROTOCOL">
+            <td><code>ALTERNATE_PROTOCOL</code></td>
+            <td><code>43</code></td>
+            <td></td>
+        </tr><tr id="PciExtCapId.SYSTEM_FIRMWARE_INTERMEDIARY">
+            <td><code>SYSTEM_FIRMWARE_INTERMEDIARY</code></td>
+            <td><code>44</code></td>
+            <td></td>
+        </tr></table>
+
+### PciIrqMode {#PciIrqMode}
+Type: <code>uint8</code>
+
+*Defined in [fuchsia.hardware.pci/pci.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.pci/pci.banjo;l=108)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="PciIrqMode.DISABLED">
+            <td><code>DISABLED</code></td>
+            <td><code>0</code></td>
+            <td></td>
+        </tr><tr id="PciIrqMode.LEGACY">
+            <td><code>LEGACY</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr><tr id="PciIrqMode.MSI">
+            <td><code>MSI</code></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr><tr id="PciIrqMode.MSI_X">
+            <td><code>MSI_X</code></td>
+            <td><code>3</code></td>
+            <td></td>
+        </tr><tr id="PciIrqMode.COUNT">
+            <td><code>COUNT</code></td>
+            <td><code>4</code></td>
+            <td></td>
+        </tr></table>
 
 
 
