@@ -11,6 +11,12 @@
 <p>Controller for a detect instance. A no-op protocol to work around limitations of eager
 components.</p>
 
+## ElephantController {#ElephantController}
+*Defined in [fuchsia.diagnostics.internal/elephant_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/diagnostics/control/elephant_controller.fidl;l=10)*
+
+<p>Controller for a detect instance. A no-op protocol to work around limitations of eager
+components.</p>
+
 ## LogStatsController {#LogStatsController}
 *Defined in [fuchsia.diagnostics.internal/log_stats_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/diagnostics/control/log_stats_controller.fidl;l=10)*
 
