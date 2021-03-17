@@ -927,6 +927,8 @@ toc:
     path: /reference/fidl/fuchsia.hardware.intelgpucore
   - title: fuchsia.hardware.intelhda.codec
     path: /reference/fidl/fuchsia.hardware.intelhda.codec
+  - title: fuchsia.hardware.iommu
+    path: /reference/fidl/fuchsia.hardware.iommu
   - title: fuchsia.hardware.light
     path: /reference/fidl/fuchsia.hardware.light
   - title: fuchsia.hardware.mailbox

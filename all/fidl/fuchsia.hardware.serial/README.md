@@ -172,6 +172,94 @@ New drivers should implement this instead of the Device interface above.</p>
 
 
 
+## Serial {#Serial}
+*Defined in [fuchsia.hardware.serial/serial.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.serial/serial.banjo;l=51)*
+
+<p>High level serial protocol for use by client drivers.
+When used with the platform device protocol, &quot;port&quot; will be relative to
+the list of serial ports assigned to your device rather than the global
+list of serial ports.</p>
+
+### Config {#fuchsia.hardware.serial/Serial.Config}
+
+<p>Configures the given serial port.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>baud_rate</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr><tr>
+            <td><code>flags</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>s</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr></table>
+
+### GetInfo {#fuchsia.hardware.serial/Serial.GetInfo}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>s</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr><tr>
+            <td><code>info</code></td>
+            <td>
+                <code><a class='link' href='#SerialPortInfo'>SerialPortInfo</a></code>
+            </td>
+        </tr></table>
+
+### OpenSocket {#fuchsia.hardware.serial/Serial.OpenSocket}
+
+<p>Returns a socket that can be used for reading and writing data
+from the given serial port.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>s</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr><tr>
+            <td><code>handle</code></td>
+            <td>
+                <code>handle&lt;socket&gt;</code>
+            </td>
+        </tr></table>
+
 
 
 ## **STRUCTS**
@@ -243,6 +331,39 @@ New drivers should implement this instead of the Device interface above.</p>
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### SerialPortInfo {#SerialPortInfo}
+*Defined in [fuchsia.hardware.serial/serial.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.serial/serial.banjo;l=37)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SerialPortInfo.serial_class">
+            <td><code>serial_class</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Values from the FIDL enum fuchsia.hardware.serial.Class</p>
+</td>
+            <td>No default</td>
+        </tr><tr id="SerialPortInfo.serial_vid">
+            <td><code>serial_vid</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Vendor and product ID of hardware attached to this serial port,
+or zero if not applicable.</p>
+</td>
+            <td>No default</td>
+        </tr><tr id="SerialPortInfo.serial_pid">
+            <td><code>serial_pid</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
 </table>
 
 
@@ -415,6 +536,140 @@ Type: <code>uint8</code>
 
 
 
+
+## **CONSTANTS**
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="SERIAL_DATA_BITS_5">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.serial/serial.banjo;l=12">SERIAL_DATA_BITS_5</a></td>
+            <td>
+                    <code>0</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="SERIAL_DATA_BITS_6">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.serial/serial.banjo;l=13">SERIAL_DATA_BITS_6</a></td>
+            <td>
+                    <code>1</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="SERIAL_DATA_BITS_7">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.serial/serial.banjo;l=14">SERIAL_DATA_BITS_7</a></td>
+            <td>
+                    <code>2</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="SERIAL_DATA_BITS_8">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.serial/serial.banjo;l=15">SERIAL_DATA_BITS_8</a></td>
+            <td>
+                    <code>3</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="SERIAL_DATA_BITS_MASK">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.serial/serial.banjo;l=16">SERIAL_DATA_BITS_MASK</a></td>
+            <td>
+                    <code>3</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="SERIAL_FLOW_CTRL_CTS_RTS">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.serial/serial.banjo;l=31">SERIAL_FLOW_CTRL_CTS_RTS</a></td>
+            <td>
+                    <code>32</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="SERIAL_FLOW_CTRL_MASK">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.serial/serial.banjo;l=32">SERIAL_FLOW_CTRL_MASK</a></td>
+            <td>
+                    <code>32</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="SERIAL_FLOW_CTRL_NONE">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.serial/serial.banjo;l=30">SERIAL_FLOW_CTRL_NONE</a></td>
+            <td>
+                    <code>0</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="SERIAL_PARITY_EVEN">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.serial/serial.banjo;l=25">SERIAL_PARITY_EVEN</a></td>
+            <td>
+                    <code>8</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="SERIAL_PARITY_MASK">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.serial/serial.banjo;l=27">SERIAL_PARITY_MASK</a></td>
+            <td>
+                    <code>24</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="SERIAL_PARITY_NONE">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.serial/serial.banjo;l=24">SERIAL_PARITY_NONE</a></td>
+            <td>
+                    <code>0</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="SERIAL_PARITY_ODD">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.serial/serial.banjo;l=26">SERIAL_PARITY_ODD</a></td>
+            <td>
+                    <code>16</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="SERIAL_SET_BAUD_RATE_ONLY">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.serial/serial.banjo;l=35">SERIAL_SET_BAUD_RATE_ONLY</a></td>
+            <td>
+                    <code>2147483648</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="SERIAL_STOP_BITS_1">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.serial/serial.banjo;l=19">SERIAL_STOP_BITS_1</a></td>
+            <td>
+                    <code>0</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="SERIAL_STOP_BITS_2">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.serial/serial.banjo;l=20">SERIAL_STOP_BITS_2</a></td>
+            <td>
+                    <code>4</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="SERIAL_STOP_BITS_MASK">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.serial/serial.banjo;l=21">SERIAL_STOP_BITS_MASK</a></td>
+            <td>
+                    <code>4</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    
+</table>
 
 
 
