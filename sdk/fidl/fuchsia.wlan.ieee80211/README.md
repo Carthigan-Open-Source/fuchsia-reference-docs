@@ -19,11 +19,14 @@ IEEE Std 802.11-2016, 9.4.1.7, Table 9-45</p>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ReasonCode.UNSPECIFIED_REASON">
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ReasonCode.RESERVED_0">
+            <td><code>RESERVED_0</code></td>
+            <td><code>0</code></td>
+            <td></td>
+        </tr><tr id="ReasonCode.UNSPECIFIED_REASON">
             <td><code>UNSPECIFIED_REASON</code></td>
             <td><code>1</code></td>
-            <td><p>0 reserved.</p>
-</td>
+            <td></td>
         </tr><tr id="ReasonCode.INVALID_AUTHENTICATION">
             <td><code>INVALID_AUTHENTICATION</code></td>
             <td><code>2</code></td>
@@ -268,12 +271,20 @@ IEEE Std 802.11-2016, 9.4.1.7, Table 9-45</p>
             <td><code>MESH_CHANNEL_SWITCH_UNSPECIFIED</code></td>
             <td><code>66</code></td>
             <td></td>
+        </tr><tr id="ReasonCode.RESERVED_67_TO_127">
+            <td><code>RESERVED_67_TO_127</code></td>
+            <td><code>67</code></td>
+            <td></td>
         </tr><tr id="ReasonCode.MLME_LINK_FAILED">
             <td><code>MLME_LINK_FAILED</code></td>
             <td><code>128</code></td>
             <td><p>Use reserved value 128 to indicate when MLME lost the link. This is usually
 caused by loss of signal with the AP.</p>
 </td>
+        </tr><tr id="ReasonCode.RESERVED_129_TO_65535">
+            <td><code>RESERVED_129_TO_65535</code></td>
+            <td><code>129</code></td>
+            <td></td>
         </tr></table>
 
 ### StatusCode {#StatusCode}
