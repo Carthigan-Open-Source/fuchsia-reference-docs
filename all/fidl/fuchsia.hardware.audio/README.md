@@ -304,7 +304,7 @@ from what was most recently reported.</p>
         </tr></table>
 
 ## Dai {#Dai}
-*Defined in [fuchsia.hardware.audio/audio.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.audio/audio.banjo;l=15)*
+*Defined in [fuchsia.hardware.audio/audio.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.audio/audio.banjo;l=16)*
 
 
 ### Connect {#fuchsia.hardware.audio/Dai.Connect}

@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## InOutProtocol {#InOutProtocol}
-*Defined in [banjo.examples.references/references.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/references.test.fidl;l=23)*
+*Defined in [banjo.examples.references/references.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/references.test.fidl;l=24)*
 
 
 ### DoSomeDefaultThing {#banjo.examples.references/InOutProtocol.DoSomeDefaultThing}

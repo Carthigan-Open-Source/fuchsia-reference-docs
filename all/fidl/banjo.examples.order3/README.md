@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Bar {#Bar}
-*Defined in [banjo.examples.order3/order3.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/order3.test.fidl;l=11)*
+*Defined in [banjo.examples.order3/order3.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/order3.test.fidl;l=12)*
 
 
 ### World {#banjo.examples.order3/Bar.World}

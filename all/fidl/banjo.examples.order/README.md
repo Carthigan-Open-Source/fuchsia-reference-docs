@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## IiInterface {#IiInterface}
-*Defined in [banjo.examples.order/order.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/order.test.fidl;l=25)*
+*Defined in [banjo.examples.order/order.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/order.test.fidl;l=26)*
 
 
 ### DoSomething {#banjo.examples.order/IiInterface.DoSomething}
