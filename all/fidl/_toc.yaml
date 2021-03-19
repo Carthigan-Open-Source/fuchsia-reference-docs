@@ -1191,6 +1191,8 @@ toc:
     path: /reference/fidl/fuchsia.net.stack
   - title: fuchsia.net.tun
     path: /reference/fidl/fuchsia.net.tun
+  - title: fuchsia.netemul
+    path: /reference/fidl/fuchsia.netemul
   - title: fuchsia.netemul.devmgr
     path: /reference/fidl/fuchsia.netemul.devmgr
   - title: fuchsia.netemul.environment
@@ -1207,6 +1209,8 @@ toc:
     path: /reference/fidl/fuchsia.netemul.sandbox
   - title: fuchsia.netemul.sync
     path: /reference/fidl/fuchsia.netemul.sync
+  - title: fuchsia.netemul.test
+    path: /reference/fidl/fuchsia.netemul.test
   - title: fuchsia.netstack
     path: /reference/fidl/fuchsia.netstack
   - title: fuchsia.openthread.devmgr
@@ -1243,6 +1247,8 @@ toc:
     path: /reference/fidl/fuchsia.process
   - title: fuchsia.process.lifecycle
     path: /reference/fidl/fuchsia.process.lifecycle
+  - title: fuchsia.realm.builder
+    path: /reference/fidl/fuchsia.realm.builder
   - title: fuchsia.recovery
     path: /reference/fidl/fuchsia.recovery
   - title: fuchsia.recovery.policy

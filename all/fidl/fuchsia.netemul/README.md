@@ -1,0 +1,460 @@
+[TOC]
+
+# fuchsia.netemul
+
+
+## **PROTOCOLS**
+
+## ManagedRealm {#ManagedRealm}
+*Defined in [fuchsia.netemul/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/connectivity/network/testing/netemul-v2/fidl/realm.fidl;l=92)*
+
+<p><code>ManagedRealm</code> is a netemul-managed realm.</p>
+<p>A <code>ManagedRealm</code> is hermetic with respect to capabilities except for</p>
+<ul>
+<li>netemul-defined services to allow networking and synchronization</li>
+<li>logging</li>
+</ul>
+<p><code>ManagedRealm</code> also provides a <code>devfs</code> instance: a directory standing for a
+virtual device filesystem that can be controlled through the <a class='link' href='#AddDevice'>AddDevice</a>
+and <a class='link' href='#RemoveDevice'>RemoveDevice</a> methods.</p>
+<p>The lifetime of a <code>ManagedRealm</code> and all its children are tied to its
+channel. Upon closure, all children of the realm will be destroyed.</p>
+
+### AddDevice {#fuchsia.netemul/ManagedRealm.AddDevice}
+
+<p>Mounts new virtual device <code>device</code> on netemul's <code>devfs</code> instance within
+this realm.</p>
+<p>This <code>devfs</code> instance is available to components that have the
+<a class='link' href='#Capability.netemul_devfs'>Capability.netemul_devfs</a> capability.</p>
+<ul>
+<li>request <code>path</code> relative path from <code>devfs</code> root to the virtual device
+to be added to the realm.</li>
+<li>request <code>device</code> virtual device server.</li>
+</ul>
+<ul>
+<li>error <code>ZX_ERR_ALREADY_EXISTS</code> if <code>device.path</code> is already in use.</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>path</code></td>
+            <td>
+                <code>string</code>
+            </td>
+        </tr><tr>
+            <td><code>device</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.netemul.network/'>fuchsia.netemul.network</a>/<a class='link' href='../fuchsia.netemul.network/#DeviceProxy'>DeviceProxy</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#ManagedRealm_AddDevice_Result'>ManagedRealm_AddDevice_Result</a></code>
+            </td>
+        </tr></table>
+
+### ConnectToService {#fuchsia.netemul/ManagedRealm.ConnectToService}
+
+<p>Connects to a service named <code>service_name</code> provided by a child in this
+realm.</p>
+<p>If <code>child_name</code> is not provided, connects to the first child offering
+<code>service_name</code>.</p>
+<ul>
+<li>request <code>service_name</code> the name of the service to connect to.</li>
+<li>request <code>child_name</code> the name of the child component that is exposing
+the requested service.</li>
+<li>request <code>req</code> a channel to be bound to an implementation of the
+service.</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>service_name</code></td>
+            <td>
+                <code>string[1024]</code>
+            </td>
+        </tr><tr>
+            <td><code>child_name</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
+            </td>
+        </tr><tr>
+            <td><code>req</code></td>
+            <td>
+                <code>handle&lt;channel&gt;</code>
+            </td>
+        </tr></table>
+
+
+
+### RemoveDevice {#fuchsia.netemul/ManagedRealm.RemoveDevice}
+
+<p>Removes virtual device mounted at <code>path</code>.</p>
+<ul>
+<li>request <code>path</code> the path to virtual device to be removed from the
+realm, relative to <code>devfs</code> root.</li>
+</ul>
+<ul>
+<li>error <code>ZX_ERR_NOT_FOUND</code> if <code>path</code> is not currently bound to a device.</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>path</code></td>
+            <td>
+                <code>string</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#ManagedRealm_RemoveDevice_Result'>ManagedRealm_RemoveDevice_Result</a></code>
+            </td>
+        </tr></table>
+
+## Sandbox {#Sandbox}
+*Defined in [fuchsia.netemul/sandbox.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/connectivity/network/testing/netemul-v2/fidl/sandbox.fidl;l=22)*
+
+<p><code>Sandbox</code> is a hermetic container for network emulation testing.</p>
+<p>Every connection to <code>Sandbox</code> represents a self-contained context where
+<a class='link' href='#ManagedRealm'>ManagedRealm</a>s can be created. The
+<a class='link' href='../fuchsia.netemul.network/'>fuchsia.netemul.network</a>/<a class='link' href='../fuchsia.netemul.network/#NetworkContext'>NetworkContext</a> and
+<a class='link' href='../fuchsia.netemul.sync/'>fuchsia.netemul.sync</a>/<a class='link' href='../fuchsia.netemul.sync/#SyncManager'>SyncManager</a> instances offered by it are the same
+that are exposed to any <code>ManagedRealm</code>s created by the <code>Sandbox</code>.</p>
+<p>The lifetime of the created realms (and the context services) is bound to
+the connection to the <code>Sandbox</code> service. If the channel is closed, all the
+realms and the components created within them will be terminated.</p>
+
+### CreateRealm {#fuchsia.netemul/Sandbox.CreateRealm}
+
+<p>Creates a new realm configured by <code>options</code>.</p>
+<ul>
+<li>request <code>realm</code> request handle to the newly created managed realm.</li>
+<li>request <code>options</code> configures the setup and child components of
+<code>realm</code>. If <code>options</code> is invalid, <code>realm</code> will be closed.</li>
+</ul>
+<p>Errors are presented as an epitaph on the <code>realm</code> channel.</p>
+<ul>
+<li>error <code>ZX_ERR_INVALID_ARGS</code> if <code>options</code> was invalid.</li>
+<li>error <code>ZX_ERR_INTERNAL</code> for internal errors, including failures to
+build the requested component topology.</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>realm</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#ManagedRealm'>ManagedRealm</a>&gt;</code>
+            </td>
+        </tr><tr>
+            <td><code>options</code></td>
+            <td>
+                <code><a class='link' href='#RealmOptions'>RealmOptions</a></code>
+            </td>
+        </tr></table>
+
+
+
+### GetNetworkContext {#fuchsia.netemul/Sandbox.GetNetworkContext}
+
+<p>Gets this sandbox's network context.</p>
+<ul>
+<li>request <code>network_context</code> request handle to the network context.</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>network_context</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='../fuchsia.netemul.network/'>fuchsia.netemul.network</a>/<a class='link' href='../fuchsia.netemul.network/#NetworkContext'>NetworkContext</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
+
+### GetSyncManager {#fuchsia.netemul/Sandbox.GetSyncManager}
+
+<p>Gets this sandbox's synchronization manager.</p>
+<ul>
+<li>request <code>sync_manager</code> request handle to the synchronization manager.</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>sync_manager</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='../fuchsia.netemul.sync/'>fuchsia.netemul.sync</a>/<a class='link' href='../fuchsia.netemul.sync/#SyncManager'>SyncManager</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
+
+
+
+## **STRUCTS**
+
+### ChildDep {#ChildDep}
+*Defined in [fuchsia.netemul/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/connectivity/network/testing/netemul-v2/fidl/realm.fidl;l=18)*
+
+<p>A dependency of one child component on a capability exposed by another in
+the same realm.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### Empty {#Empty}
+*Defined in [fuchsia.netemul/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/connectivity/network/testing/netemul-v2/fidl/realm.fidl;l=12)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### ManagedRealm_AddDevice_Response {#ManagedRealm_AddDevice_Response}
+*Defined in [fuchsia.netemul/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/connectivity/network/testing/netemul-v2/fidl/realm.fidl;l=115)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### ManagedRealm_RemoveDevice_Response {#ManagedRealm_RemoveDevice_Response}
+*Defined in [fuchsia.netemul/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/connectivity/network/testing/netemul-v2/fidl/realm.fidl;l=121)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+
+
+
+
+## **TABLES**
+
+### ChildDef {#ChildDef}
+
+
+*Defined in [fuchsia.netemul/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/connectivity/network/testing/netemul-v2/fidl/realm.fidl;l=55)*
+
+<p>The definition of a child component to be added to a <a class='link' href='#ManagedRealm'>ManagedRealm</a>.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="ChildDef.url">
+            <td>1</td>
+            <td><code>url</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.url/'>fuchsia.url</a>/<a class='link' href='../fuchsia.url/#Url'>Url</a></code>
+            </td>
+            <td><p>The component URL of this child. Required.</p>
+</td>
+        </tr><tr id="ChildDef.name">
+            <td>2</td>
+            <td><code>name</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
+            </td>
+            <td><p>The name of this child local to its parent topology. Required.</p>
+</td>
+        </tr><tr id="ChildDef.exposes">
+            <td>3</td>
+            <td><code>exposes</code></td>
+            <td>
+                <code>vector&lt;string&gt;</code>
+            </td>
+            <td><p>Services that this child exposes to the realm. Defaults to empty.</p>
+</td>
+        </tr><tr id="ChildDef.uses">
+            <td>4</td>
+            <td><code>uses</code></td>
+            <td>
+                <code><a class='link' href='#ChildUses'>ChildUses</a></code>
+            </td>
+            <td><p>Services that this child uses. Defaults to
+<a class='link' href='#ChildUses.all'>ChildUses.all</a>.</p>
+</td>
+        </tr></table>
+
+### RealmOptions {#RealmOptions}
+
+
+*Defined in [fuchsia.netemul/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/connectivity/network/testing/netemul-v2/fidl/realm.fidl;l=68)*
+
+<p>Options used to create a <a class='link' href='#ManagedRealm'>ManagedRealm</a>.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="RealmOptions.name">
+            <td>1</td>
+            <td><code>name</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td><p>Realm name. Defaults to a randomly-generated name.</p>
+<p>The realm name is used for attribution and debugging purposes. It is
+used to decorate logs that come from its constituent child components.</p>
+</td>
+        </tr><tr id="RealmOptions.children">
+            <td>2</td>
+            <td><code>children</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#ChildDef'>ChildDef</a>&gt;</code>
+            </td>
+            <td><p>Child components to dynamically create in this realm. Defaults to empty.</p>
+<p>If empty, no additional services will be registered.</p>
+</td>
+        </tr></table>
+
+
+
+## **UNIONS**
+
+### Capability {#Capability}
+*Defined in [fuchsia.netemul/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/connectivity/network/testing/netemul-v2/fidl/realm.fidl;l=22)*
+
+<p>A capability to be offered to a child component in a <a class='link' href='#ManagedRealm'>ManagedRealm</a>.</p>
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Capability.netemul_devfs">
+            <td><code>netemul_devfs</code></td>
+            <td>
+                <code><a class='link' href='#Empty'>Empty</a></code>
+            </td>
+            <td><p>The <code>devfs</code> instance offered by netemul, where virtual devices are
+mounted.</p>
+</td>
+        </tr><tr id="Capability.netemul_network_sync">
+            <td><code>netemul_network_sync</code></td>
+            <td>
+                <code><a class='link' href='#Empty'>Empty</a></code>
+            </td>
+            <td><p>The synchronization manager offered by netemul, shared between all the
+managed realms in a given sandbox.</p>
+</td>
+        </tr><tr id="Capability.netemul_network_ctx">
+            <td><code>netemul_network_ctx</code></td>
+            <td>
+                <code><a class='link' href='#Empty'>Empty</a></code>
+            </td>
+            <td><p>The network context offered by netemul, shared between all the managed
+realms in a given sandbox.</p>
+</td>
+        </tr><tr id="Capability.log_sink">
+            <td><code>log_sink</code></td>
+            <td>
+                <code><a class='link' href='#Empty'>Empty</a></code>
+            </td>
+            <td><p>The <a class='link' href='../fuchsia.logger/'>fuchsia.logger</a>/<a class='link' href='../fuchsia.logger/#LogSink'>LogSink</a> offered by netemul.</p>
+<p>Decorates logs produced by components in the managed realm and forwards
+them to syslog.</p>
+</td>
+        </tr><tr id="Capability.child_dep">
+            <td><code>child_dep</code></td>
+            <td>
+                <code><a class='link' href='#ChildDep'>ChildDep</a></code>
+            </td>
+            <td><p>A dependency on a capability exposed by another child component in the
+same test realm.</p>
+</td>
+        </tr></table>
+
+### ChildUses {#ChildUses}
+*Defined in [fuchsia.netemul/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/connectivity/network/testing/netemul-v2/fidl/realm.fidl;l=43)*
+
+<p>The capabilities used by a child component in a <a class='link' href='#ManagedRealm'>ManagedRealm</a>.</p>
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="ChildUses.all">
+            <td><code>all</code></td>
+            <td>
+                <code><a class='link' href='#Empty'>Empty</a></code>
+            </td>
+            <td><p>The child will be offered all the capabilities available in the realm,
+including all built-in capabilities offered by netemul as well as all
+capabilities offered by other child components in the same realm.</p>
+</td>
+        </tr><tr id="ChildUses.capabilities">
+            <td><code>capabilities</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#Capability'>Capability</a>&gt;</code>
+            </td>
+            <td><p>The child will be offered each of the specified capabilities.</p>
+<p><code>capabilities</code> must be unique.</p>
+</td>
+        </tr></table>
+
+### ManagedRealm_AddDevice_Result {#ManagedRealm_AddDevice_Result}
+*Defined in [fuchsia.netemul/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/connectivity/network/testing/netemul-v2/fidl/realm.fidl;l=115)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="ManagedRealm_AddDevice_Result.response">
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#ManagedRealm_AddDevice_Response'>ManagedRealm_AddDevice_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr id="ManagedRealm_AddDevice_Result.err">
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### ManagedRealm_RemoveDevice_Result {#ManagedRealm_RemoveDevice_Result}
+*Defined in [fuchsia.netemul/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/connectivity/network/testing/netemul-v2/fidl/realm.fidl;l=121)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="ManagedRealm_RemoveDevice_Result.response">
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#ManagedRealm_RemoveDevice_Response'>ManagedRealm_RemoveDevice_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr id="ManagedRealm_RemoveDevice_Result.err">
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+
+
+
+
+
+

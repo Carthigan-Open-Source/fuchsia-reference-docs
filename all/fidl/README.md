@@ -2418,6 +2418,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.netemul/index">fuchsia.netemul</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.netemul.devmgr/index">fuchsia.netemul.devmgr</a></td>
     <td></td>
 </tr>
@@ -2447,6 +2451,10 @@
 </tr>
 <tr>
     <td><a href="fuchsia.netemul.sync/index">fuchsia.netemul.sync</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.netemul.test/index">fuchsia.netemul.test</a></td>
     <td></td>
 </tr>
 <tr>
@@ -2519,6 +2527,10 @@
 </tr>
 <tr>
     <td><a href="fuchsia.process.lifecycle/index">fuchsia.process.lifecycle</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.realm.builder/index">fuchsia.realm.builder</a></td>
     <td></td>
 </tr>
 <tr>
