@@ -353,6 +353,14 @@ all its parents have sent SetConstraints().</p>
 <p>See also SetDispensable(), which in contrast to AttachToken(), has the
 created token + children participate in constraints aggregation along
 with its parent.</p>
+<p>The newly created token needs to be Sync()ed to sysmem before the new
+token can be passed to BindSharedCollection().  The Sync() of the new
+token can be accomplished with BufferCollection.Sync() on this
+BufferCollection.  Alternately BufferCollectionToken.Sync() on the new
+token also works.  A BufferCollectionToken.Sync() can be started after
+any BufferCollectionToken.Duplicate() messages have been sent via the
+newly created token, to also sync those additional tokens to sysmem
+using a single round-trip.</p>
 <p>These values for rights_attenuation_mask result in no attenuation (note
 that 0 is not on this list; 0 will output an ERROR to the system log
 to help diagnose the bug in client code):</p>
@@ -752,7 +760,7 @@ instead.</p>
         </tr></table>
 
 ## BufferCollectionEvents {#BufferCollectionEvents}
-*Defined in [fuchsia.sysmem/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/collection.fidl;l=551)*
+*Defined in [fuchsia.sysmem/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/collection.fidl;l=560)*
 
 <p>This interface intentionally doesn't include any event for
 OnOldBufferClosed(), because such an event could arrive at a participant too
