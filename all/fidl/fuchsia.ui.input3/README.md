@@ -5,6 +5,64 @@
 
 ## **PROTOCOLS**
 
+## KeyEventInjector {#KeyEventInjector}
+*Defined in [fuchsia.ui.input3/keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.input3/keyboard.fidl;l=59)*
+
+<p>Provides the ability to inject <code>KeyEvent</code>s into the keyboard subsystem.</p>
+<h1>Roles</h1>
+<p>This protocol will typically be:</p>
+<ul>
+<li>Implemented by platform components which process and deliver keyboard
+events.</li>
+<li>Consumed by components which originiate keyboard events. E.g.
+an on-screen keyboard, or the Session Framework Input Pipeline.</li>
+</ul>
+<h1>Related protocols</h1>
+<p>This protocol should be using in preference to legacy protocols which provide
+similar functionality. Specifically, this means this protocol should be preferred
+over</p>
+<ul>
+<li><code>fuchsia.ui.input.ImeService</code> which provides <code>InjectInput()</code>, <code>DispatchKey()</code>,
+and <code>DispatchKey3()</code></li>
+<li><code>fuchsia.ui.input.InputMethodEditor</code>, which provides <code>InjectInput()</code> and
+<code>DispatchKey3()</code></li>
+</ul>
+<h1>Notes</h1>
+<p>Products should take care to limit access to this protocol, as events injected
+with this protocol are indistinguishable from those coming from physical devices.</p>
+
+### Inject {#fuchsia.ui.input3/KeyEventInjector.Inject}
+
+<p>Inject an event into the keyboard subsystem.</p>
+<h1>Returns</h1>
+<ul>
+<li><code>HANDLED</code> if the keyboard subsystem delivered the event to a consumer,
+and the consumer reported that it <code>HANDLED</code> the event</li>
+<li><code>NOT_HANDLED</code> if the keyboard subsystem did not deliever the event to
+any consumers, or no consumer reported that it <code>HANDLED</code> the event.</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>key_event</code></td>
+            <td>
+                <code><a class='link' href='#KeyEvent'>KeyEvent</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='#KeyEventStatus'>KeyEventStatus</a></code>
+            </td>
+        </tr></table>
+
 ## Keyboard {#Keyboard}
 *Defined in [fuchsia.ui.input3/keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.input3/keyboard.fidl;l=12)*
 
@@ -90,7 +148,7 @@ Returning <code>HANDLED</code> will stop event propagation to other clients and 
 ### KeyEventStatus {#KeyEventStatus}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.input3/keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.input3/keyboard.fidl;l=38)*
+*Defined in [fuchsia.ui.input3/keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.input3/keyboard.fidl;l=71)*
 
 <p>Return type for clients key events listener.</p>
 

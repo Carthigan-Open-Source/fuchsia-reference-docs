@@ -148,7 +148,7 @@
     </table>
 
 ## ImeVisibilityService {#ImeVisibilityService}
-*Defined in [fuchsia.ui.input/ime_service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.input/ime_service.fidl;l=39)*
+*Defined in [fuchsia.ui.input/ime_service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.input/ime_service.fidl;l=42)*
 
 <p>Onscreen keyboard containers connect to this to know when a keyboard
 should be shown or hidden.</p>
