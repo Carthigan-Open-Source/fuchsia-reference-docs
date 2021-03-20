@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Acpi {#Acpi}
-*Defined in [fuchsia.hardware.acpi/acpi.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.acpi/acpi.banjo;l=18)*
+*Defined in [fuchsia.hardware.acpi/acpi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.acpi/acpi.fidl;l=18)*
 
 
 ### ConnectSysmem {#fuchsia.hardware.acpi/Acpi.ConnectSysmem}
@@ -251,7 +251,7 @@ which instance of the named table to return. A value of |n| returns the
         </tr></table>
 
 ## AcpiDevice {#AcpiDevice}
-*Defined in [fuchsia.hardware.acpi/acpi.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.acpi/acpi.banjo;l=31)*
+*Defined in [fuchsia.hardware.acpi/acpi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.acpi/acpi.fidl;l=31)*
 
 <p>A generic ACPI device. This will allow devices to query information directly
 from ACPI, removing the need for them to be implemented directly in the
@@ -279,7 +279,7 @@ clearer.</p>
 ## **STRUCTS**
 
 ### AcpiMmio {#AcpiMmio}
-*Defined in [fuchsia.hardware.acpi/acpi.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.acpi/acpi.banjo;l=9)*
+*Defined in [fuchsia.hardware.acpi/acpi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.acpi/acpi.fidl;l=9)*
 
 
 
