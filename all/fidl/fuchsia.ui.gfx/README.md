@@ -3564,7 +3564,7 @@ this event will be delivered immediately when the View attempts to connect.</p>
                 <code><a class='link' href='#BoundingBox'>BoundingBox</a></code>
             </td>
             <td><p>The View's bounding box extents can be defined as:
-{ bounding_box.min + inset_from_min, bounding_box.max - inset_from_max }
+{ bounding_box.min, bounding_box.max }
 Content contained within the View is clipped to this bounding box.</p>
 </td>
             <td>No default</td>
@@ -3575,6 +3575,12 @@ Content contained within the View is clipped to this bounding box.</p>
             </td>
             <td><p><code>insets_from_min</code> and <code>insets_from_max</code> specify the distances between the
 view's bounding box and that of its parent.</p>
+<p>These properties are not strictly enforced by Scenic, but only used
+as hints for clients and other components that receives ViewProperties:</p>
+<p>View clients can assume that anything drawn outside of
+{ bounding_box.min + inset_from_min, bounding_box.max - inset_from_max }
+may be obscured by an ancestor view. The reason for obscuring, and the rules
+surrounding it, is specific to each product.</p>
 </td>
             <td>No default</td>
         </tr><tr id="ViewProperties.inset_from_max">
@@ -3633,7 +3639,7 @@ the View's properties.</p>
 </table>
 
 ### ViewState {#ViewState}
-*Defined in [fuchsia.ui.gfx/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.gfx/types.fidl;l=247)*
+*Defined in [fuchsia.ui.gfx/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.gfx/types.fidl;l=255)*
 
 <p>Represents the state of a View in Scenic.</p>
 
