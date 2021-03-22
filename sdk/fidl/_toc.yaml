@@ -595,6 +595,8 @@ toc:
     path: /reference/fidl/fuchsia.ui.input3
   - title: fuchsia.ui.lifecycle
     path: /reference/fidl/fuchsia.ui.lifecycle
+  - title: fuchsia.ui.pointer
+    path: /reference/fidl/fuchsia.ui.pointer
   - title: fuchsia.ui.pointerinjector
     path: /reference/fidl/fuchsia.ui.pointerinjector
   - title: fuchsia.ui.policy

@@ -1217,6 +1217,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.ui.pointer/index">fuchsia.ui.pointer</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.ui.pointerinjector/index">fuchsia.ui.pointerinjector</a></td>
     <td></td>
 </tr>
