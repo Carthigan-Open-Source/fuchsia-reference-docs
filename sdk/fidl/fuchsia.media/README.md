@@ -3255,7 +3255,7 @@ via <code>OnPacketProduced</code>.</p>
 
 
 ## UsageGainListener {#UsageGainListener}
-*Defined in [fuchsia.media/usage_reporter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.media/usage_reporter.fidl;l=75)*
+*Defined in [fuchsia.media/usage_reporter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.media/usage_reporter.fidl;l=80)*
 
 <p>A protocol for watching changes to usage gain settings.</p>
 <p>The channel will close when the device is not present.</p>
@@ -3266,6 +3266,7 @@ via <code>OnPacketProduced</code>.</p>
 the usage gain setting changes.</p>
 <p>Clients must respond to acknowledge the event. Clients that do not acknowledge their
 events will eventually be disconnected.</p>
+<p>Note: This API does not have mute reporting implemented; <code>muted</code> is always false.</p>
 
 #### Request
 <table>
@@ -3298,7 +3299,8 @@ events will eventually be disconnected.</p>
 <p>Connects a listener to a stream of usage gain setting changes
 for <code>usage</code> on the device identified by <code>device_token</code>. Usage
 Gain is not set directly by any client; it is a translation of
-the usage volume setting for each device.</p>
+the usage volume setting for each device, summed with active
+muting/ducking gain adjustments.</p>
 <p>Devices may map the same volume level to different dbfs, so
 a <code>device_unique_id</code> is needed to indentify the device.</p>
 <p><code>AudioDeviceEnumerator</code> provides programmatic access to devices
