@@ -1153,10 +1153,6 @@
  protocols such as NTP.</td>
 </tr>
 <tr>
-    <td><a href="fuchsia.topology.builder/index">fuchsia.topology.builder</a></td>
-    <td></td>
-</tr>
-<tr>
     <td><a href="fuchsia.tracing.controller/index">fuchsia.tracing.controller</a></td>
     <td></td>
 </tr>
