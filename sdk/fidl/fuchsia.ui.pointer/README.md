@@ -5,7 +5,7 @@
 
 ## **PROTOCOLS**
 
-## MouseEventSource {#MouseEventSource}
+## MouseSource {#MouseSource}
 *Defined in [fuchsia.ui.pointer/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.pointer/mouse.fidl;l=26)*
 
 <p>A method for a client to receive mouse pointer events.</p>
@@ -21,7 +21,7 @@ mouse movement will be observed at a constant scale, even under effects such
 as magnification or panning. However, other effects, such as enlargening the
 view's clip bounds, may trigger a change in the viewport extents.</p>
 
-### Watch {#fuchsia.ui.pointer/MouseEventSource.Watch}
+### Watch {#fuchsia.ui.pointer/MouseSource.Watch}
 
 <p>A method for a client to receive mouse pointer events.</p>
 <p>This call is formulated as a &quot;hanging get&quot; pattern: the client asks for
@@ -59,7 +59,7 @@ parameters apply to successive |MousePointerSample|s until the next
             </td>
         </tr></table>
 
-## TouchEventSource {#TouchEventSource}
+## TouchSource {#TouchSource}
 *Defined in [fuchsia.ui.pointer/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.pointer/touch.fidl;l=26)*
 
 <p>A method for a client to receive touch pointer events and respond in a
@@ -76,7 +76,7 @@ swipe will be observed at a constant scale, even under effects such as
 magnification or panning. However, other effects, such as enlargening the
 view's clip bounds, may trigger a change in the viewport extents.</p>
 
-### UpdateResponse {#fuchsia.ui.pointer/TouchEventSource.UpdateResponse}
+### UpdateResponse {#fuchsia.ui.pointer/TouchSource.UpdateResponse}
 
 <p>The gesture protocol allows a client to enact a &quot;hold&quot; on an event
 stream, to prevent resolution of event stream ownership, even after the
@@ -111,7 +111,7 @@ the prior response is expected to be a &quot;hold&quot; response.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### Watch {#fuchsia.ui.pointer/TouchEventSource.Watch}
+### Watch {#fuchsia.ui.pointer/TouchSource.Watch}
 
 <p>A method for a client to receive touch pointer events.</p>
 <p>This call is formulated as a &quot;hanging get&quot; pattern: the client asks for
