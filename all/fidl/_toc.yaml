@@ -1361,8 +1361,6 @@ toc:
     path: /reference/fidl/fuchsia.time
   - title: fuchsia.time.external
     path: /reference/fidl/fuchsia.time.external
-  - title: fuchsia.topology.builder
-    path: /reference/fidl/fuchsia.topology.builder
   - title: fuchsia.tracing.controller
     path: /reference/fidl/fuchsia.tracing.controller
   - title: fuchsia.tracing.kernel
@@ -1397,6 +1395,8 @@ toc:
     path: /reference/fidl/fuchsia.ui.input3
   - title: fuchsia.ui.lifecycle
     path: /reference/fidl/fuchsia.ui.lifecycle
+  - title: fuchsia.ui.pointer
+    path: /reference/fidl/fuchsia.ui.pointer
   - title: fuchsia.ui.pointerinjector
     path: /reference/fidl/fuchsia.ui.pointerinjector
   - title: fuchsia.ui.policy
