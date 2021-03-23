@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Scenic {#Scenic}
-*Defined in [fuchsia.ui.scenic/scenic.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.scenic/scenic.fidl;l=22)*
+*Defined in [fuchsia.ui.scenic/scenic.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.scenic/scenic.fidl;l=50)*
 
 
 ### CreateSession {#fuchsia.ui.scenic/Scenic.CreateSession}
@@ -59,6 +59,33 @@ for authority by <code>view_focuser</code> must come from <code>session</code>.<
         </tr></table>
 
 
+
+### CreateSessionT {#fuchsia.ui.scenic/Scenic.CreateSessionT}
+
+<p>Create a new Session, which is the primary way to interact with Scenic.</p>
+<p>In this variant, the caller may submit a combination of protocols
+that make sense for it. The Session protocol is the only required
+protocol. The SessionEndpoints table may be extended with more protocol
+fields, but these extensions should retain ABI and API compatibility
+with existing (pre-compiled) clients.</p>
+<p>The response acknowledges the request to create a Session, but actual
+creation may happen later.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>endpoints</code></td>
+            <td>
+                <code><a class='link' href='#SessionEndpoints'>SessionEndpoints</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
 
 ### GetDisplayInfo {#fuchsia.ui.scenic/Scenic.GetDisplayInfo}
 
@@ -461,7 +488,7 @@ Use <code>SetEventMaskCmd</code> to enable event delivery for a resource.</p>
 ## **STRUCTS**
 
 ### ScreenshotData {#ScreenshotData}
-*Defined in [fuchsia.ui.scenic/scenic.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.scenic/scenic.fidl;l=16)*
+*Defined in [fuchsia.ui.scenic/scenic.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.scenic/scenic.fidl;l=17)*
 
 <p>Scenic.TakeScreenshot() returns a raw BGRA formatted image in
 sRGB color space and with a non-linear transfer function in this
@@ -558,6 +585,72 @@ least one future time.</p>
 </td>
         </tr></table>
 
+### SessionEndpoints {#SessionEndpoints}
+
+
+*Defined in [fuchsia.ui.scenic/scenic.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.scenic/scenic.fidl;l=23)*
+
+<p>The protocol endpoints used in creating a Scenic Session.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="SessionEndpoints.session">
+            <td>1</td>
+            <td><code>session</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#Session'>Session</a>&gt;</code>
+            </td>
+            <td><p>Enqueue commands and present content.
+Required.</p>
+</td>
+        </tr><tr id="SessionEndpoints.session_listener">
+            <td>2</td>
+            <td><code>session_listener</code></td>
+            <td>
+                <code><a class='link' href='#SessionListener'>SessionListener</a></code>
+            </td>
+            <td><p>Receive session-related events.
+Optional.</p>
+</td>
+        </tr><tr id="SessionEndpoints.view_focuser">
+            <td>3</td>
+            <td><code>view_focuser</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='../fuchsia.ui.views/'>fuchsia.ui.views</a>/<a class='link' href='../fuchsia.ui.views/#Focuser'>Focuser</a>&gt;</code>
+            </td>
+            <td><p>Change view focus, within the session view's subtree.
+Optional.</p>
+</td>
+        </tr><tr id="SessionEndpoints.view_ref_focused">
+            <td>4</td>
+            <td><code>view_ref_focused</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='../fuchsia.ui.views/'>fuchsia.ui.views</a>/<a class='link' href='../fuchsia.ui.views/#ViewRefFocused'>ViewRefFocused</a>&gt;</code>
+            </td>
+            <td><p>Learn when this session view receives or loses view focus.
+Optional.</p>
+</td>
+        </tr><tr id="SessionEndpoints.touch_source">
+            <td>5</td>
+            <td><code>touch_source</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='../fuchsia.ui.pointer/'>fuchsia.ui.pointer</a>/<a class='link' href='../fuchsia.ui.pointer/#TouchSource'>TouchSource</a>&gt;</code>
+            </td>
+            <td><p>Ask for touch events and negotiate for gesture ownership.
+Optional.</p>
+</td>
+        </tr><tr id="SessionEndpoints.mouse_source">
+            <td>6</td>
+            <td><code>mouse_source</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='../fuchsia.ui.pointer/'>fuchsia.ui.pointer</a>/<a class='link' href='../fuchsia.ui.pointer/#MouseSource'>MouseSource</a>&gt;</code>
+            </td>
+            <td><p>Ask for mouse events.
+Optional.</p>
+</td>
+        </tr></table>
+
 
 
 ## **UNIONS**
@@ -626,7 +719,7 @@ least one future time.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="displayNotOwnedSignal">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.scenic/scenic.fidl;l=52">displayNotOwnedSignal</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.scenic/scenic.fidl;l=93">displayNotOwnedSignal</a></td>
             <td>
                     <code>16777216</code>
                 </td>
@@ -634,7 +727,7 @@ least one future time.</p>
             <td></td>
         </tr>
     <tr id="displayOwnedSignal">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.scenic/scenic.fidl;l=51">displayOwnedSignal</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.scenic/scenic.fidl;l=92">displayOwnedSignal</a></td>
             <td>
                     <code>33554432</code>
                 </td>
