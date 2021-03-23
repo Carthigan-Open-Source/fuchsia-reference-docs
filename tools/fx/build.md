@@ -9,9 +9,10 @@ Command | Description
 [cmc](cmd/cmc.md) | Component manifest compiler
 [fargo](cmd/fargo.md) | Fargo is a prototype Fuchsia-specific wrapper around Cargo
 [fetch-build-artifacts](cmd/fetch-build-artifacts.md) | TODO(fxbug.dev/60881): under construction.
-[gen](cmd/gen.md) | run `gn gen` against the Zircon and Fuchsia build directories.
+[gen](cmd/gen.md) | run `gn gen` against the Fuchsia build directories.
 [get-build-dir](cmd/get-build-dir.md) | print the current fuchsia build directory
 [gn](cmd/gn.md) | meta-build system that generates build files for Ninja
+[go](cmd/go.md) | Manage Go source code
 [goma_auth](cmd/goma_auth.md) | set up authentication for the Goma distributed compilation client
 [goma_ctl](cmd/goma_ctl.md) | control the local Goma distributed compilation client
 [jq5](cmd/jq5.md) | JQ for JSON5

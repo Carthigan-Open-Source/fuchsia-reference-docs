@@ -12,8 +12,10 @@ Narrow your search to specific file types:
   c, cpp: C/C++ source and header files
   rs, rust: Rust source files
   py, python: Python source files
+  go: Go source files
   dart: Dart source files
   fidl: FIDL source files
+  service, config: Services configuration files
   cm, manifest: Component manifest files
   gn, build: GN build files
   md, doc: Documentation source files
