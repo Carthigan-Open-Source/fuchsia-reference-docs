@@ -32,6 +32,25 @@
 *Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl;l=24)*
 
 
+### AddId {#fuchsia.developer.remotecontrol/RemoteControl.AddId}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>id</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
 ### Connect {#fuchsia.developer.remotecontrol/RemoteControl.Connect}
 
 
@@ -346,7 +365,7 @@ Type: <code>uint32</code>
 ### IdentifyHostError {#IdentifyHostError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.developer.remotecontrol/host-identification.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.remotecontrol/host-identification.fidl;l=19)*
+*Defined in [fuchsia.developer.remotecontrol/host-identification.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.remotecontrol/host-identification.fidl;l=20)*
 
 
 
@@ -512,6 +531,13 @@ Type: <code>uint32</code>
             <td><code>serial_number</code></td>
             <td>
                 <code>string[255]</code>
+            </td>
+            <td></td>
+        </tr><tr id="IdentifyHostResponse.ids">
+            <td>5</td>
+            <td><code>ids</code></td>
+            <td>
+                <code>vector&lt;uint64&gt;</code>
             </td>
             <td></td>
         </tr></table>
