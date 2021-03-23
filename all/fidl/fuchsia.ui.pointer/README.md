@@ -62,41 +62,42 @@ parameters apply to successive |MousePointerSample|s until the next
 ## TouchSource {#TouchSource}
 *Defined in [fuchsia.ui.pointer/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.pointer/touch.fidl;l=26)*
 
-<p>A method for a client to receive touch pointer events and respond in a
-global gesture disambiguation protocol.</p>
-<p>The position of a pointer event is defined in the context of a viewport,
+<p>A method for a client to receive touch events and respond in a global
+gesture disambiguation protocol.</p>
+<p>The position of a touch event is defined in the context of a viewport,
 situated in the view. The dimensions of the view and viewport, and their
 spatial relationship (defined with a transform matrix), are supplied
 synchronously in a |ViewParameter| table. A view may retrieve a pointer's
 position in its local coordinate system by applying the viewport-to-view
 transform matrix.</p>
 <p>The viewport is embedded in an independent and stable coordinate system,
-suitable for interpreting pointer events in a scale-independent manner; a
+suitable for interpreting touch events in a scale-independent manner; a
 swipe will be observed at a constant scale, even under effects such as
 magnification or panning. However, other effects, such as enlargening the
 view's clip bounds, may trigger a change in the viewport extents.</p>
 
 ### UpdateResponse {#fuchsia.ui.pointer/TouchSource.UpdateResponse}
 
-<p>The gesture protocol allows a client to enact a &quot;hold&quot; on an event
-stream, to prevent resolution of event stream ownership, even after the
-stream has finished. This method updates the client's &quot;hold&quot; by
-replacing it with a response that allows ownership resolution to
-proceed.</p>
+<p>The gesture protocol allows a client to enact a &quot;hold&quot; on an open
+interaction of touch events; it prevents resolution of interaction
+ownership, even after the interaction closes. This method updates the
+client's previous &quot;hold&quot; by replacing it with a response that allows
+ownership resolution to proceed.</p>
+<p>See |EventPhase| for how a stream is structured into interactions.</p>
 <p>Flow control. The caller is allowed at most one |UpdateResponse| call
-per event stream, after the event stream has finished. It is a logical
+per interaction, and it must be on a closed interaction. It is a logical
 error to call |UpdateResponse| when a normal response is possible with
 the |Watch| call.</p>
 <p>Validity. This TouchResponse must not be another &quot;hold&quot; response, and
-the prior response is expected to be a &quot;hold&quot; response.</p>
+the overwritten response is expected to be a &quot;hold&quot; response.</p>
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>stream</code></td>
+            <td><code>interaction</code></td>
             <td>
-                <code><a class='link' href='#TouchEventStreamId'>TouchEventStreamId</a></code>
+                <code><a class='link' href='#TouchInteractionId'>TouchInteractionId</a></code>
             </td>
         </tr><tr>
             <td><code>response</code></td>
@@ -134,7 +135,7 @@ interpreted as the pairwise response to the event in the previous
 |events| vector; the vector lengths must match.</p>
 <p>Initial response. The first call to |Watch| must be an empty vector.</p>
 <p>Event times. The timestamps on each event in the event vector are <em>not</em>
-guaranteed monotonic; pointer events from different devices may be
+guaranteed monotonic; touch events from different devices may be
 injected into Scenic at different times. Generally, events from a single
 device are expected to have monotonically increasing timestamps.</p>
 <p>View parameters. Occasionally, changes in view or viewport require
@@ -170,13 +171,14 @@ unfortunately does not admit an idiomatic matching of response to event.</p>
 ## **STRUCTS**
 
 ### MouseEventStreamInfo {#MouseEventStreamInfo}
-*Defined in [fuchsia.ui.pointer/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.pointer/mouse.fidl;l=136)*
+*Defined in [fuchsia.ui.pointer/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.pointer/mouse.fidl;l=138)*
 
 <p>The status of a mouse event stream, sent from server to client.</p>
-<p>Invariant: a client's mouse events are bracketed by ENTERED / EXITED.
-(This information is provided separately from the EventPhase state machine,
-because it's a property of the event stream interacting with the scene,
-instead of a property of the mouse device.)</p>
+<p>Invariant: a client's mouse events are bracketed by
+<a class='link' href='#MouseViewStatus.ENTERED'>MouseViewStatus.ENTERED</a> and <a class='link' href='#MouseViewStatus.EXITED'>MouseViewStatus.EXITED</a>.</p>
+<p>This information is provided separately from the EventPhase state machine,
+because it is a property of the event stream interacting with the scene,
+instead of a property of the mouse device.</p>
 
 
 <table>
@@ -234,65 +236,67 @@ coordinates.</li>
         </tr>
 </table>
 
-### TouchEventStreamId {#TouchEventStreamId}
-*Defined in [fuchsia.ui.pointer/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.pointer/touch.fidl;l=123)*
+### TouchInteractionId {#TouchInteractionId}
+*Defined in [fuchsia.ui.pointer/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.pointer/touch.fidl;l=128)*
 
-<p>A unique identifier for a pointer event stream.</p>
+<p>A unique identifier for a &quot;interaction&quot; of touch events.
+See |EventPhase| for how a stream is structured into interactions.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TouchEventStreamId.device_id">
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TouchInteractionId.device_id">
             <td><code>device_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td><p>An identifier for the pointer device that issues pointer event streams.
+            <td><p>An identifier for the pointer device that issues touch event streams.
 A device may own multiple pointers, each with its own |pointer_id|.</p>
 </td>
             <td>No default</td>
-        </tr><tr id="TouchEventStreamId.pointer_id">
+        </tr><tr id="TouchInteractionId.pointer_id">
             <td><code>pointer_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td><p>An identifier of the pointer that issued this event. It is unique only
 to a specific |device_id|. Each (device_id, pointer_id) pair issues at
-most one pointer event stream at a time.</p>
+most one open interaction at a time.</p>
 </td>
             <td>No default</td>
-        </tr><tr id="TouchEventStreamId.stream_id">
+        </tr><tr id="TouchInteractionId.stream_id">
             <td><code>stream_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td><p>An identifier of the pointer event stream. It is unique only to a
-specific (device_id, pointer_id) pair.</p>
+            <td><p>An identifier of the interaction. It is unique only to a specific
+(device_id, pointer_id) pair.</p>
 </td>
             <td>No default</td>
         </tr>
 </table>
 
-### TouchEventStreamInfo {#TouchEventStreamInfo}
-*Defined in [fuchsia.ui.pointer/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.pointer/touch.fidl;l=152)*
+### TouchInteractionResult {#TouchInteractionResult}
+*Defined in [fuchsia.ui.pointer/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.pointer/touch.fidl;l=158)*
 
-<p>The status of a pointer event stream, sent from server to client.</p>
+<p>The result of gesture disambiguation for a interaction of touch events, sent
+from server to client.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TouchEventStreamInfo.stream">
-            <td><code>stream</code></td>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="TouchInteractionResult.interaction">
+            <td><code>interaction</code></td>
             <td>
-                <code><a class='link' href='#TouchEventStreamId'>TouchEventStreamId</a></code>
+                <code><a class='link' href='#TouchInteractionId'>TouchInteractionId</a></code>
             </td>
-            <td><p>The unique stream identifier that this pointer sample belongs to.</p>
+            <td><p>The interaction that this pointer sample belongs to.</p>
 </td>
             <td>No default</td>
-        </tr><tr id="TouchEventStreamInfo.status">
+        </tr><tr id="TouchInteractionResult.status">
             <td><code>status</code></td>
             <td>
-                <code><a class='link' href='#TouchEventStreamStatus'>TouchEventStreamStatus</a></code>
+                <code><a class='link' href='#TouchInteractionStatus'>TouchInteractionStatus</a></code>
             </td>
-            <td><p>The pointer event stream's disposition, sent from server to client.</p>
+            <td><p>The interaction's disposition, sent from server to client.</p>
 </td>
             <td>No default</td>
         </tr>
@@ -354,12 +358,33 @@ coordinate system to its position in the view's coordinate system.</p>
 ### EventPhase {#EventPhase}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.pointer/state.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.pointer/state.fidl;l=11)*
+*Defined in [fuchsia.ui.pointer/state.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.pointer/state.fidl;l=37)*
 
-<p>The possible states of a pointer event stream's state machine.
-A pointer event stream follows these state machines:
-ADD - CHANGE* - REMOVE
-ADD - CHANGE* - CANCEL</p>
+<p>The possible states of a pointer event. These phases of events in a stream
+follow a state machine that starts with the <code>ADD</code> phase, followed by zero or
+more <code>CHANGE</code> phases, and finally terminates with <code>REMOVE</code> or <code>CANCEL</code>
+phase.</p>
+<pre><code>ADD ---&gt; CHANGE* -+-&gt; REMOVE
+                  |
+                  +-&gt; CANCEL
+</code></pre>
+<p>A finite sequence of pointer events that follows this state machine,
+starting from the initial state, is called an <strong>interaction</strong>. A closed (or
+past) interaction is one where it has reached the terminal state; an open
+(or current) interaction is one where it has not.</p>
+<p>For a given device pointer, a stream of events is observed as a succession
+of zero or more closed interactions (the past history of user engagement),
+followed by at most one open interaction (the current user engagement).</p>
+<p>When we need to group pointer events by their interaction, an event carries
+an <strong>interaction id</strong> that is unique in that pointer stream. This common
+reference makes it possible to operate on a closed interaction, as well as
+an open interaction.</p>
+<p>For example, touch events are typically observed as a succession of
+interactions, as fingers engage and disengage with the display. In contrast,
+mouse events are typically observed as just one open interaction: the stream
+starts with the <code>ADD</code> event (when it is connected), and movements are
+represented as <code>CHANGE</code> events. As a result, in the context of mouse, we
+talk about a stream or interaction interchangeably.</p>
 
 
 <table>
@@ -381,14 +406,14 @@ ADD - CHANGE* - CANCEL</p>
         </tr><tr id="EventPhase.CANCEL">
             <td><code>CANCEL</code></td>
             <td><code>4</code></td>
-            <td><p>The event stream is no longer available.</p>
+            <td><p>The pointer is no longer available.</p>
 </td>
         </tr></table>
 
 ### MouseViewStatus {#MouseViewStatus}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.pointer/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.pointer/mouse.fidl;l=145)*
+*Defined in [fuchsia.ui.pointer/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.pointer/mouse.fidl;l=147)*
 
 <p>A description of mouse event stream's relationship to this view.</p>
 
@@ -397,46 +422,45 @@ Type: <code>uint32</code>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="MouseViewStatus.ENTERED">
             <td><code>ENTERED</code></td>
             <td><code>1</code></td>
-            <td><p>The mouse event stream is directed towards this view.</p>
+            <td><p>The stream is directed towards this view.</p>
 </td>
         </tr><tr id="MouseViewStatus.EXITED">
             <td><code>EXITED</code></td>
             <td><code>2</code></td>
-            <td><p>The mouse event stream is directed away from this view.</p>
+            <td><p>The stream is directed away from this view.</p>
 </td>
         </tr></table>
 
-### TouchEventStreamStatus {#TouchEventStreamStatus}
+### TouchInteractionStatus {#TouchInteractionStatus}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.pointer/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.pointer/touch.fidl;l=161)*
+*Defined in [fuchsia.ui.pointer/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.pointer/touch.fidl;l=167)*
 
-<p>A description of the touch event stream's relationship to this client.</p>
+<p>A description of the interaction's relationship to this client.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="TouchEventStreamStatus.DENIED">
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="TouchInteractionStatus.DENIED">
             <td><code>DENIED</code></td>
             <td><code>1</code></td>
-            <td><p>The client has been denied ownership of the event stream.</p>
+            <td><p>The client has been denied ownership of the interaction.</p>
 </td>
-        </tr><tr id="TouchEventStreamStatus.GRANTED">
+        </tr><tr id="TouchInteractionStatus.GRANTED">
             <td><code>GRANTED</code></td>
             <td><code>2</code></td>
-            <td><p>The client has been granted ownership of the event stream.</p>
+            <td><p>The client has been granted ownership of the interaction.</p>
 </td>
         </tr></table>
 
 ### TouchResponseType {#TouchResponseType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.pointer/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.pointer/touch.fidl;l=190)*
+*Defined in [fuchsia.ui.pointer/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.pointer/touch.fidl;l=195)*
 
-<p>The possible event stream dispositions that a client can respond with to a
+<p>The possible interaction dispositions that a client can respond with to a
 given |TouchPointerSample|. Used as part of a gesture disambiguation scheme.</p>
-<p>The responses revolve around the idea of an ownership claim on a pointer event
-stream (i.e., current and future events of that event stream). Clients may
-assert a claim of ownership on the current event stream, but only one
+<p>The responses are based on the idea of an ownership claim on a interaction.
+Clients may assert a claim of ownership on an open interaction, but only one
 client's claim is granted by the server; other clients' claims are denied.</p>
 
 
@@ -444,75 +468,75 @@ client's claim is granted by the server; other clients' claims are denied.</p>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="TouchResponseType.NO">
             <td><code>NO</code></td>
             <td><code>1</code></td>
-            <td><p>The client has no further interest in this event stream; it declines
-ownership of the event stream. The client will stop receiving events
-from the pointer event stream.</p>
+            <td><p>The client has no further interest in this interaction; it declines
+ownership of the interaction. The client will stop receiving events for
+this interaction.</p>
 </td>
         </tr><tr id="TouchResponseType.MAYBE">
             <td><code>MAYBE</code></td>
             <td><code>2</code></td>
-            <td><p>The client is interested in this event stream, but needs to see more
-events to decide; the client has not yet claimed ownership of the event
-stream.</p>
+            <td><p>The client is interested in this interaction, but needs to see more
+events to decide; the client has not yet claimed ownership of this
+interaction.</p>
 </td>
-        </tr><tr id="TouchResponseType.MAYBE_PRIORITY">
-            <td><code>MAYBE_PRIORITY</code></td>
+        </tr><tr id="TouchResponseType.MAYBE_PRIORITIZE">
+            <td><code>MAYBE_PRIORITIZE</code></td>
             <td><code>3</code></td>
-            <td><p>The client is interested in this event stream, but needs to see more
-events to decide; the client has not yet claimed ownership of the event
-stream. During ownership resolution, it exerts its priority over
+            <td><p>The client is interested in this interaction, but needs to see more
+events to decide; the client has not yet claimed ownership of the
+interaction. During ownership resolution, it exerts its priority over
 lower-priority &quot;maybe&quot; claims, but always loses to a &quot;yes&quot; claim.</p>
 </td>
         </tr><tr id="TouchResponseType.MAYBE_SUPPRESS">
             <td><code>MAYBE_SUPPRESS</code></td>
             <td><code>4</code></td>
-            <td><p>The client is interested in this event stream, but needs to see more
-events to decide; the client has not yet claimed ownership of the event
-stream. Moreover, it suppresses lower-priority claims that try to
-resolve stream ownership.</p>
+            <td><p>The client is interested in this interaction, but needs to see more
+events to decide; the client has not yet claimed ownership of the
+interaction. Moreover, it suppresses lower-priority claims that try to
+resolve interaction ownership.</p>
 </td>
-        </tr><tr id="TouchResponseType.MAYBE_PRIORITY_SUPPRESS">
-            <td><code>MAYBE_PRIORITY_SUPPRESS</code></td>
+        </tr><tr id="TouchResponseType.MAYBE_PRIORITIZE_SUPPRESS">
+            <td><code>MAYBE_PRIORITIZE_SUPPRESS</code></td>
             <td><code>5</code></td>
-            <td><p>The client is interested in this event stream, but needs to see more
-events to decide; the client has not yet claimed ownership of the event
-stream. Moreover, it suppresses lower-priority claims that try to
-resolve stream ownership. During ownership resolution, it exerts its
-priority over lower-priority &quot;maybe&quot; claims, but always loses to a &quot;yes&quot;
-claim.</p>
+            <td><p>The client is interested in this interaction, but needs to see more
+events to decide; the client has not yet claimed ownership of the
+interaction. Moreover, it suppresses lower-priority claims that try to
+resolve interaction ownership. During ownership resolution, it exerts
+its priority over lower-priority &quot;maybe&quot; claims, but always loses to a
+&quot;yes&quot; claim.</p>
 </td>
         </tr><tr id="TouchResponseType.HOLD">
             <td><code>HOLD</code></td>
             <td><code>6</code></td>
-            <td><p>The client is interested in this event stream, but needs to see a
-subsequent event stream to decide; the client has not yet claimed
-ownership of the event stream. It prevents ownership resolution when the
-stream ends.</p>
+            <td><p>The client is interested in this interaction, but needs to see a
+subsequent interaction to decide; the client has not yet claimed
+ownership of this interaction. It prevents ownership resolution when the
+interaction closes.</p>
 </td>
         </tr><tr id="TouchResponseType.HOLD_SUPPRESS">
             <td><code>HOLD_SUPPRESS</code></td>
             <td><code>7</code></td>
-            <td><p>The client is interested in this event stream, but needs to see a
-subsequent event stream to decide; the client has not yet claimed
-ownership of the event stream. It prevents ownership resolution when the
-stream ends. Moreover, it suppresses lower-priority claims that try to
-resolve stream ownership.</p>
+            <td><p>The client is interested in this interaction, but needs to see a
+subsequent interaction to decide; the client has not yet claimed
+ownership of this interaction. It prevents ownership resolution when the
+interaction closes. Moreover, it suppresses lower-priority claims that
+try to resolve interaction ownership.</p>
 </td>
         </tr><tr id="TouchResponseType.YES">
             <td><code>YES</code></td>
             <td><code>8</code></td>
-            <td><p>The client wishes exclusive access to the remaining events in this event
-stream; it claims ownership of the event stream (but that claim may or
-may not be granted). During ownership resolution, it yields its priority
-to lower-priority &quot;yes&quot; claims.</p>
+            <td><p>The client wishes exclusive access to the remaining events in this
+interaction; it claims ownership of this interaction (but that claim may
+be granted or denied). During ownership resolution, it yields its
+priority to lower-priority &quot;yes&quot; claims.</p>
 </td>
-        </tr><tr id="TouchResponseType.YES_PRIORITY">
-            <td><code>YES_PRIORITY</code></td>
+        </tr><tr id="TouchResponseType.YES_PRIORITIZE">
+            <td><code>YES_PRIORITIZE</code></td>
             <td><code>9</code></td>
-            <td><p>The client wishes exclusive access to the remaining events in this event
-stream; it claims ownership of the event stream (but that claim may or
-may not be granted). During ownership resolution, it exerts its priority
-over lower-priority &quot;yes&quot; claims.</p>
+            <td><p>The client wishes exclusive access to the remaining events in this
+interaction; it claims ownership of this interaction (but that claim may
+be granted or denied). During ownership resolution, it exerts its
+priority over lower-priority &quot;yes&quot; claims.</p>
 </td>
         </tr></table>
 
@@ -711,7 +735,7 @@ Required.</p>
 ### TouchDeviceInfo {#TouchDeviceInfo}
 
 
-*Defined in [fuchsia.ui.pointer/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.pointer/touch.fidl;l=115)*
+*Defined in [fuchsia.ui.pointer/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.pointer/touch.fidl;l=118)*
 
 <p>Information about a device that issues touch event streams.</p>
 
@@ -725,7 +749,8 @@ Required.</p>
                 <code>uint32</code>
             </td>
             <td><p>An identifier for the touch device that issues touch event streams.
-A device may own multiple pointers, each with its own pointer id.
+A device may own multiple pointers, each with its own pointer id and its
+own touch event stream.
 Required.</p>
 </td>
         </tr></table>
@@ -733,7 +758,7 @@ Required.</p>
 ### TouchEvent {#TouchEvent}
 
 
-*Defined in [fuchsia.ui.pointer/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.pointer/touch.fidl;l=85)*
+*Defined in [fuchsia.ui.pointer/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.pointer/touch.fidl;l=87)*
 
 <p>The self-sufficient, self-consistent collection of pointer-related data,
 sent from server to client.</p>
@@ -758,7 +783,7 @@ Required.</p>
             </td>
             <td><p>The parameters of the associated view and viewport, sufficient to
 correctly interpret the position, orientation, magnitude, and
-inter-event distance of pointer events dispatched to a view.</p>
+inter-event distance of touch events dispatched to a view.</p>
 <ul>
 <li>It is issued on connection and on change.</li>
 </ul>
@@ -781,20 +806,21 @@ the capabilities and usage intent of the device.</p>
             <td>
                 <code><a class='link' href='#TouchPointerSample'>TouchPointerSample</a></code>
             </td>
-            <td><p>A description of each sampled data point in a pointer event stream.</p>
+            <td><p>A description of each sampled data point in an interaction of touch
+events.</p>
 <ul>
-<li>It is issued on every sample in the pointer event stream.</li>
+<li>It is issued on every sample in the interaction.</li>
 </ul>
 </td>
-        </tr><tr id="TouchEvent.stream_info">
+        </tr><tr id="TouchEvent.interaction_result">
             <td>5</td>
-            <td><code>stream_info</code></td>
+            <td><code>interaction_result</code></td>
             <td>
-                <code><a class='link' href='#TouchEventStreamInfo'>TouchEventStreamInfo</a></code>
+                <code><a class='link' href='#TouchInteractionResult'>TouchInteractionResult</a></code>
             </td>
-            <td><p>The result of gesture disambiguation for a pointer event stream.</p>
+            <td><p>The result of gesture disambiguation for a interaction of touch events.</p>
 <ul>
-<li>It is issued once per pointer event stream.</li>
+<li>It is issued once per interaction.</li>
 </ul>
 </td>
         </tr><tr id="TouchEvent.trace_flow_id">
@@ -811,21 +837,21 @@ component boundaries or abstraction layers.</p>
 ### TouchPointerSample {#TouchPointerSample}
 
 
-*Defined in [fuchsia.ui.pointer/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.pointer/touch.fidl;l=140)*
+*Defined in [fuchsia.ui.pointer/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.pointer/touch.fidl;l=145)*
 
-<p>A description of each sampled data point in a pointer event stream.
+<p>A description of each sampled data point in a touch event stream.
 All fields are required.</p>
 
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr id="TouchPointerSample.stream">
+    <tr id="TouchPointerSample.interaction">
             <td>1</td>
-            <td><code>stream</code></td>
+            <td><code>interaction</code></td>
             <td>
-                <code><a class='link' href='#TouchEventStreamId'>TouchEventStreamId</a></code>
+                <code><a class='link' href='#TouchInteractionId'>TouchInteractionId</a></code>
             </td>
-            <td><p>The unique stream identifier that this pointer sample belongs to.</p>
+            <td><p>The interaction that this pointer sample belongs to.</p>
 </td>
         </tr><tr id="TouchPointerSample.phase">
             <td>2</td>
@@ -833,7 +859,7 @@ All fields are required.</p>
             <td>
                 <code><a class='link' href='#EventPhase'>EventPhase</a></code>
             </td>
-            <td><p>The state of this event in the pointer event stream's state machine.</p>
+            <td><p>The state of this event in the interaction's state machine.</p>
 </td>
         </tr><tr id="TouchPointerSample.position_in_viewport">
             <td>3</td>
@@ -848,11 +874,11 @@ All fields are required.</p>
 ### TouchResponse {#TouchResponse}
 
 
-*Defined in [fuchsia.ui.pointer/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.pointer/touch.fidl;l=173)*
+*Defined in [fuchsia.ui.pointer/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.pointer/touch.fidl;l=179)*
 
 <p>A feedback event per |Event|, sent from client to server.</p>
-<p>Only |TouchPointerSample| requires a |TouchResponseType|; for other events, an empty
-|Response| table is sent to the server.</p>
+<p>Only |TouchPointerSample| requires a |TouchResponseType|; for other events,
+the server expects an empty |TouchResponse| table.</p>
 
 
 <table>
@@ -863,7 +889,7 @@ All fields are required.</p>
             <td>
                 <code><a class='link' href='#TouchResponseType'>TouchResponseType</a></code>
             </td>
-            <td><p>The event stream disposition that a client responds with for a given
+            <td><p>The interaction disposition that a client responds with for a given
 |TouchPointerSample|.</p>
 </td>
         </tr><tr id="TouchResponse.trace_flow_id">
