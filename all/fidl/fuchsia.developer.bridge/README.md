@@ -780,7 +780,7 @@ bootloader.</p>
 </table>
 
 ### TargetIp {#TargetIp}
-*Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=9)*
+*Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=10)*
 
 
 
@@ -803,7 +803,7 @@ bootloader.</p>
 </table>
 
 ### TargetIpPort {#TargetIpPort}
-*Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=14)*
+*Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=15)*
 
 
 
@@ -948,7 +948,7 @@ Type: <code>uint32</code>
 ### RemoteControlState {#RemoteControlState}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=37)*
+*Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=38)*
 
 <p>Current known state of the remote control</p>
 
@@ -997,7 +997,7 @@ Type: <code>uint32</code>
 ### TargetState {#TargetState}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=27)*
+*Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=28)*
 
 
 
@@ -1011,7 +1011,7 @@ Type: <code>uint32</code>
 ### TargetType {#TargetType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=32)*
+*Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=33)*
 
 
 
@@ -1054,7 +1054,7 @@ Type: <code>uint32</code>
 ### Target {#Target}
 
 
-*Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=43)*
+*Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=44)*
 
 
 
@@ -1100,6 +1100,20 @@ Type: <code>uint32</code>
             <td><code>target_state</code></td>
             <td>
                 <code><a class='link' href='#TargetState'>TargetState</a></code>
+            </td>
+            <td></td>
+        </tr><tr id="Target.product_config">
+            <td>7</td>
+            <td><code>product_config</code></td>
+            <td>
+                <code>string[100]</code>
+            </td>
+            <td></td>
+        </tr><tr id="Target.board_config">
+            <td>8</td>
+            <td><code>board_config</code></td>
+            <td>
+                <code>string[100]</code>
             </td>
             <td></td>
         </tr></table>
@@ -1407,7 +1421,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### TargetAddrInfo {#TargetAddrInfo}
-*Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=21)*
+*Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=22)*
 
 
 <table>

@@ -365,7 +365,7 @@ Type: <code>uint32</code>
 ### IdentifyHostError {#IdentifyHostError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.developer.remotecontrol/host-identification.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.remotecontrol/host-identification.fidl;l=20)*
+*Defined in [fuchsia.developer.remotecontrol/host-identification.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.remotecontrol/host-identification.fidl;l=26)*
 
 
 
@@ -377,6 +377,10 @@ Type: <code>uint32</code>
         </tr><tr id="IdentifyHostError.GET_DEVICE_NAME_FAILED">
             <td><code>GET_DEVICE_NAME_FAILED</code></td>
             <td><code>2</code></td>
+            <td></td>
+        </tr><tr id="IdentifyHostError.PROXY_CONNECTION_FAILED">
+            <td><code>PROXY_CONNECTION_FAILED</code></td>
+            <td><code>3</code></td>
             <td></td>
         </tr></table>
 
@@ -499,7 +503,7 @@ Type: <code>uint32</code>
 ### IdentifyHostResponse {#IdentifyHostResponse}
 
 
-*Defined in [fuchsia.developer.remotecontrol/host-identification.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.remotecontrol/host-identification.fidl;l=11)*
+*Defined in [fuchsia.developer.remotecontrol/host-identification.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.remotecontrol/host-identification.fidl;l=12)*
 
 
 
@@ -538,6 +542,20 @@ Type: <code>uint32</code>
             <td><code>ids</code></td>
             <td>
                 <code>vector&lt;uint64&gt;</code>
+            </td>
+            <td></td>
+        </tr><tr id="IdentifyHostResponse.product_config">
+            <td>6</td>
+            <td><code>product_config</code></td>
+            <td>
+                <code>string[100]</code>
+            </td>
+            <td></td>
+        </tr><tr id="IdentifyHostResponse.board_config">
+            <td>7</td>
+            <td><code>board_config</code></td>
+            <td>
+                <code>string[100]</code>
             </td>
             <td></td>
         </tr></table>
