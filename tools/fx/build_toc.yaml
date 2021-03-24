@@ -19,6 +19,8 @@ toc:
   path: /reference/tools/fx/cmd/get-build-dir.md
 - title: "gn"
   path: /reference/tools/fx/cmd/gn.md
+- title: "go"
+  path: /reference/tools/fx/cmd/go.md
 - title: "goma_auth"
   path: /reference/tools/fx/cmd/goma_auth.md
 - title: "goma_ctl"

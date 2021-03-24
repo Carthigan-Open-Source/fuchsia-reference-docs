@@ -7,6 +7,7 @@ Command | Description
 [flash-remote](cmd/flash-remote.md) | Remotely build, fetch and flash
 [jq](cmd/jq.md) | jq is a utility for manipulating JSON on the command-line.
 [list-usb-disks](cmd/list-usb-disks.md) | list attached usb disks
+[merge-package-config](cmd/merge-package-config.md) | 
 [metrics](cmd/metrics.md) | manage collection of metrics in fx tools
 [multi](cmd/multi.md) | Run an `fx` command across multiple build directories.
 [netboot-remote](cmd/netboot-remote.md) | Remotely build, fetch and netboot
@@ -36,6 +37,7 @@ Command | Description
 [rustdoc](cmd/rustdoc.md) | Runs a Rust helper script inside the fx environment
 [rustfmt](cmd/rustfmt.md) | Runs a Rust helper script inside the fx environment
 [set-relay](cmd/set-relay.md) | Actuates the state of an external relay by writing a single byte to \|tty\|.
+[setup-go](cmd/setup-go.md) | Set up the checkout for Go development.
 [setup-usb-ethernet](cmd/setup-usb-ethernet.md) | Setup udev rules for USB CDC ethernet
 [smoke-test](cmd/smoke-test.md) | Runs a Python helper script inside the fx environment
 [wipe-partition-tables](cmd/wipe-partition-tables.md) | run bootserver for wiping partition tables

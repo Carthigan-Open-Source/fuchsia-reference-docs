@@ -11,7 +11,7 @@ usage: fx qemu [--no-build] [-z <zbi_image>] [--archive <tgt>]
      --no-build       do not attempt to build the fvm and the default zbi images.
                       A custom zbi image passed by a '-z' flag is never built.
      --archive <tgt>  Don't actually run QEMU.  Instead, create a compressed tarball archive
-                      named "<tgt>.tbz" which contains all of the images needed to run QEMU.
+                      named "<tgt>.tgz" which contains all of the images needed to run QEMU.
 
 When generating an archive, either two or three files are typically included in the
 archive.  They are:

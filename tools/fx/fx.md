@@ -38,8 +38,8 @@ Global fx options: fx [OPTION]  ...
       ffx_discovery
             (default=enabled, current=enabled)
             Device discovery based on ffx instead of device-finder.
-      fint_set
-            (default=disabled, current=disabled)
+      legacy_set
+            (default=enabled, current=enabled)
             Use 'fint' in 'fx set' for a build process more similar to infra.
       legacy_fastboot
             (default=enabled, current=enabled)

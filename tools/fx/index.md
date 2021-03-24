@@ -34,12 +34,13 @@ Command | Category | Description
 [fetch-build-artifacts](cmd/fetch-build-artifacts.md) | [Build](build) | TODO(fxbug.dev/60881): under construction.
 [flash](cmd/flash.md) | [Device management](device_management) | flash and, optionally, pave a connected device
 [flash-remote](cmd/flash-remote.md) | [Other](other) | Remotely build, fetch and flash
-[gen](cmd/gen.md) | [Build](build) | run `gn gen` against the Zircon and Fuchsia build directories.
+[gen](cmd/gen.md) | [Build](build) | run `gn gen` against the Fuchsia build directories.
 [get-build-artifacts](cmd/get-build-artifacts.md) | [Internal api](internal_api) | DEPRECATED! Renamed to `list-build-artifacts`
 [get-build-dir](cmd/get-build-dir.md) | [Build](build) | print the current fuchsia build directory
 [get-device](cmd/get-device.md) | [Device discovery](device_discovery) | print the current selected device name
 [get-device-addr](cmd/get-device-addr.md) | [Device discovery](device_discovery) | print the Fuchsia address of the current selected device
 [gn](cmd/gn.md) | [Build](build) | meta-build system that generates build files for Ninja
+[go](cmd/go.md) | [Build](build) | Manage Go source code
 [goma_auth](cmd/goma_auth.md) | [Build](build) | set up authentication for the Goma distributed compilation client
 [goma_ctl](cmd/goma_ctl.md) | [Build](build) | control the local Goma distributed compilation client
 [helpdoc](cmd/helpdoc.md) | [Documentation](documentation) | create markdown docs for fx subcommands
@@ -56,6 +57,7 @@ Command | Category | Description
 [list-products](cmd/list-products.md) | [Build](build) | list products available for building
 [list-usb-disks](cmd/list-usb-disks.md) | [Other](other) | list attached usb disks
 [log](cmd/log.md) | [Run, inspect and debug](run_inspect_and_debug) | listen for logs from the on-device log\_listener
+[merge-package-config](cmd/merge-package-config.md) | [Other](other) | 
 [metrics](cmd/metrics.md) | [Other](other) | manage collection of metrics in fx tools
 [mkzedboot](cmd/mkzedboot.md) | [Software delivery](software_delivery) | make a zedboot USB key
 [mkzedboot-remote](cmd/mkzedboot-remote.md) | [Software delivery](software_delivery) | make a zedboot USB key
@@ -179,6 +181,7 @@ Command | Category | Description
 [scrutiny](cmd/scrutiny.md) | [Run, inspect and debug](run_inspect_and_debug) | An extensible security auditing framework and toolkit for Fuchsia.
 [set-petal](cmd/set-petal.md) | [Source tree](source_tree) | configure jiri to manage a specific petal
 [set-relay](cmd/set-relay.md) | [Other](other) | Actuates the state of an external relay by writing a single byte to \|tty\|.
+[setup-go](cmd/setup-go.md) | [Other](other) | Set up the checkout for Go development.
 [setup-usb-ethernet](cmd/setup-usb-ethernet.md) | [Other](other) | Setup udev rules for USB CDC ethernet
 [show-package](cmd/show-package.md) | [Software delivery](software_delivery) | lists package contents
 [smoke-test](cmd/smoke-test.md) | [Other](other) | Runs a Python helper script inside the fx environment
