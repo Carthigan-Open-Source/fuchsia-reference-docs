@@ -578,7 +578,8 @@ occur.</p>
 
 <p>Updates information about the node.
 <code>flags</code> may be any of <code>NODE_ATTRIBUTE_FLAG_*</code>.</p>
-<p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>.</p>
+<p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>, otherwise returns
+<code>ZX_ERR_BAD_HANDLE</code>.</p>
 
 #### Request
 <table>

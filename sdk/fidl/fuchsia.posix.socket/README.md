@@ -351,7 +351,8 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 <p>Updates information about the node.
 <code>flags</code> may be any of <code>NODE_ATTRIBUTE_FLAG_*</code>.</p>
-<p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>.</p>
+<p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>, otherwise returns
+<code>ZX_ERR_BAD_HANDLE</code>.</p>
 
 #### Request
 <table>
@@ -857,7 +858,8 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 <p>Updates information about the node.
 <code>flags</code> may be any of <code>NODE_ATTRIBUTE_FLAG_*</code>.</p>
-<p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>.</p>
+<p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>, otherwise returns
+<code>ZX_ERR_BAD_HANDLE</code>.</p>
 
 #### Request
 <table>
@@ -1525,7 +1527,8 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 <p>Updates information about the node.
 <code>flags</code> may be any of <code>NODE_ATTRIBUTE_FLAG_*</code>.</p>
-<p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>.</p>
+<p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>, otherwise returns
+<code>ZX_ERR_BAD_HANDLE</code>.</p>
 
 #### Request
 <table>
