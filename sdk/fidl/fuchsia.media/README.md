@@ -4514,7 +4514,7 @@ Type: <code>uint32</code>
 ### AudioOutputRoutingPolicy {#AudioOutputRoutingPolicy}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.media/audio_core.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.media/audio_core.fidl;l=189)*
+*Defined in [fuchsia.media/audio_core.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.media/audio_core.fidl;l=190)*
 
 
 
