@@ -76,7 +76,8 @@ to acquire the given type of lock.</li>
 <p>All other flags are ignored.</p>
 <p>The <code>OPEN_RIGHT_*</code> bits in <code>flags</code> request corresponding rights over the resulting
 cloned object.
-The cloned object must have rights less than or equal to the original object.
+The cloned object must have rights less than or equal to the original object, otherwise
+returns <code>ZX_ERR_ACCESS_DENIED</code>.
 Alternatively, pass <code>CLONE_FLAG_SAME_RIGHTS</code> to inherit the rights on the source connection.
 It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
 <code>CLONE_FLAG_SAME_RIGHTS</code>.</p>
@@ -577,7 +578,8 @@ occur.</p>
 
 <p>Updates information about the node.
 <code>flags</code> may be any of <code>NODE_ATTRIBUTE_FLAG_*</code>.</p>
-<p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>.</p>
+<p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>, otherwise returns
+<code>ZX_ERR_BAD_HANDLE</code>.</p>
 
 #### Request
 <table>

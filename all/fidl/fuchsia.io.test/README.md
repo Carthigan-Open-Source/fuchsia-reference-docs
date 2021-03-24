@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Io1Harness {#Io1Harness}
-*Defined in [fuchsia.io.test/io.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.io.test/io.test.fidl;l=93)*
+*Defined in [fuchsia.io.test/io.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.io.test/io.test.fidl;l=96)*
 
 
 ### GetConfig {#fuchsia.io.test/Io1Harness.GetConfig}
@@ -142,7 +142,7 @@ then delete this method.</p>
 
 
 ## Io2Harness {#Io2Harness}
-*Defined in [fuchsia.io.test/io.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.io.test/io.test.fidl;l=145)*
+*Defined in [fuchsia.io.test/io.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.io.test/io.test.fidl;l=148)*
 
 <p>Stub harness api for the io2.fidl protocol.
 TODO(fxbug.dev/46082): Add separate io2 test harness api once we come up with a
@@ -191,7 +191,7 @@ and directory entires should be read-only.</p>
 ### Directory {#Directory}
 
 
-*Defined in [fuchsia.io.test/io.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.io.test/io.test.fidl;l=68)*
+*Defined in [fuchsia.io.test/io.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.io.test/io.test.fidl;l=71)*
 
 
 
@@ -218,7 +218,7 @@ and directory entires should be read-only.</p>
 ### File {#File}
 
 
-*Defined in [fuchsia.io.test/io.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.io.test/io.test.fidl;l=76)*
+*Defined in [fuchsia.io.test/io.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.io.test/io.test.fidl;l=79)*
 
 
 
@@ -340,12 +340,20 @@ support mutation.</p>
             </td>
             <td><p>The Link and Unlink methods are not supported.</p>
 </td>
+        </tr><tr id="Io1Config.no_set_attr">
+            <td>10</td>
+            <td><code>no_set_attr</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>The SetAttr method is not supported.</p>
+</td>
         </tr></table>
 
 ### VmoFile {#VmoFile}
 
 
-*Defined in [fuchsia.io.test/io.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.io.test/io.test.fidl;l=81)*
+*Defined in [fuchsia.io.test/io.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.io.test/io.test.fidl;l=84)*
 
 
 
@@ -372,7 +380,7 @@ support mutation.</p>
 ## **UNIONS**
 
 ### DirectoryEntry {#DirectoryEntry}
-*Defined in [fuchsia.io.test/io.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.io.test/io.test.fidl;l=86)*
+*Defined in [fuchsia.io.test/io.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.io.test/io.test.fidl;l=89)*
 
 
 <table>

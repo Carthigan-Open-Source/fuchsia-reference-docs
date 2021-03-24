@@ -97,6 +97,30 @@ service.</li>
 
 
 
+### GetMoniker {#fuchsia.netemul/ManagedRealm.GetMoniker}
+
+<p>Returns the relative moniker of the root of the managed realm.</p>
+<ul>
+<li>response <code>moniker</code> the relative moniker of the root of the generated
+topology that contains this realm's child components.</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>moniker</code></td>
+            <td>
+                <code>string[4096]</code>
+            </td>
+        </tr></table>
+
 ### RemoveDevice {#fuchsia.netemul/ManagedRealm.RemoveDevice}
 
 <p>Removes virtual device mounted at <code>path</code>.</p>
@@ -237,7 +261,7 @@ the same realm.</p>
 </table>
 
 ### ManagedRealm_AddDevice_Response {#ManagedRealm_AddDevice_Response}
-*Defined in [fuchsia.netemul/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/connectivity/network/testing/netemul-v2/fidl/realm.fidl;l=115)*
+*Defined in [fuchsia.netemul/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/connectivity/network/testing/netemul-v2/fidl/realm.fidl;l=120)*
 
 
 
@@ -246,7 +270,7 @@ the same realm.</p>
 </table>
 
 ### ManagedRealm_RemoveDevice_Response {#ManagedRealm_RemoveDevice_Response}
-*Defined in [fuchsia.netemul/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/connectivity/network/testing/netemul-v2/fidl/realm.fidl;l=121)*
+*Defined in [fuchsia.netemul/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/connectivity/network/testing/netemul-v2/fidl/realm.fidl;l=126)*
 
 
 
@@ -284,7 +308,7 @@ the same realm.</p>
             <td>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
             </td>
-            <td><p>The name of this child local to its parent topology. Required.</p>
+            <td><p>The name of this child local to its containing realm. Required.</p>
 </td>
         </tr><tr id="ChildDef.exposes">
             <td>3</td>
@@ -321,7 +345,7 @@ the same realm.</p>
             <td>
                 <code>string</code>
             </td>
-            <td><p>Realm name. Defaults to a randomly-generated name.</p>
+            <td><p>Realm name. Defaults to an automatically-generated name.</p>
 <p>The realm name is used for attribution and debugging purposes. It is
 used to decorate logs that come from its constituent child components.</p>
 </td>
@@ -415,7 +439,7 @@ capabilities offered by other child components in the same realm.</p>
         </tr></table>
 
 ### ManagedRealm_AddDevice_Result {#ManagedRealm_AddDevice_Result}
-*Defined in [fuchsia.netemul/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/connectivity/network/testing/netemul-v2/fidl/realm.fidl;l=115)*
+*Defined in [fuchsia.netemul/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/connectivity/network/testing/netemul-v2/fidl/realm.fidl;l=120)*
 
 
 <table>
@@ -434,7 +458,7 @@ capabilities offered by other child components in the same realm.</p>
         </tr></table>
 
 ### ManagedRealm_RemoveDevice_Result {#ManagedRealm_RemoveDevice_Result}
-*Defined in [fuchsia.netemul/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/connectivity/network/testing/netemul-v2/fidl/realm.fidl;l=121)*
+*Defined in [fuchsia.netemul/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/connectivity/network/testing/netemul-v2/fidl/realm.fidl;l=126)*
 
 
 <table>

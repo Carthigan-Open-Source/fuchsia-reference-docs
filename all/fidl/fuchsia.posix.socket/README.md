@@ -56,7 +56,8 @@ and clients that couple directly to this protocol will make those changes more d
 <p>All other flags are ignored.</p>
 <p>The <code>OPEN_RIGHT_*</code> bits in <code>flags</code> request corresponding rights over the resulting
 cloned object.
-The cloned object must have rights less than or equal to the original object.
+The cloned object must have rights less than or equal to the original object, otherwise
+returns <code>ZX_ERR_ACCESS_DENIED</code>.
 Alternatively, pass <code>CLONE_FLAG_SAME_RIGHTS</code> to inherit the rights on the source connection.
 It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
 <code>CLONE_FLAG_SAME_RIGHTS</code>.</p>
@@ -350,7 +351,8 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 <p>Updates information about the node.
 <code>flags</code> may be any of <code>NODE_ATTRIBUTE_FLAG_*</code>.</p>
-<p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>.</p>
+<p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>, otherwise returns
+<code>ZX_ERR_BAD_HANDLE</code>.</p>
 
 #### Request
 <table>
@@ -481,7 +483,8 @@ additional information about the state of the socket such as readiness or shutdo
 <p>All other flags are ignored.</p>
 <p>The <code>OPEN_RIGHT_*</code> bits in <code>flags</code> request corresponding rights over the resulting
 cloned object.
-The cloned object must have rights less than or equal to the original object.
+The cloned object must have rights less than or equal to the original object, otherwise
+returns <code>ZX_ERR_ACCESS_DENIED</code>.
 Alternatively, pass <code>CLONE_FLAG_SAME_RIGHTS</code> to inherit the rights on the source connection.
 It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
 <code>CLONE_FLAG_SAME_RIGHTS</code>.</p>
@@ -855,7 +858,8 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 <p>Updates information about the node.
 <code>flags</code> may be any of <code>NODE_ATTRIBUTE_FLAG_*</code>.</p>
-<p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>.</p>
+<p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>, otherwise returns
+<code>ZX_ERR_BAD_HANDLE</code>.</p>
 
 #### Request
 <table>
@@ -1202,7 +1206,8 @@ listening socket.</p>
 <p>All other flags are ignored.</p>
 <p>The <code>OPEN_RIGHT_*</code> bits in <code>flags</code> request corresponding rights over the resulting
 cloned object.
-The cloned object must have rights less than or equal to the original object.
+The cloned object must have rights less than or equal to the original object, otherwise
+returns <code>ZX_ERR_ACCESS_DENIED</code>.
 Alternatively, pass <code>CLONE_FLAG_SAME_RIGHTS</code> to inherit the rights on the source connection.
 It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
 <code>CLONE_FLAG_SAME_RIGHTS</code>.</p>
@@ -1522,7 +1527,8 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 <p>Updates information about the node.
 <code>flags</code> may be any of <code>NODE_ATTRIBUTE_FLAG_*</code>.</p>
-<p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>.</p>
+<p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>, otherwise returns
+<code>ZX_ERR_BAD_HANDLE</code>.</p>
 
 #### Request
 <table>
