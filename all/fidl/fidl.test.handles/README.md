@@ -25,7 +25,7 @@
 
 
 ## SomeProtocol {#SomeProtocol}
-*Defined in [fidl.test.handles/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/fidl/fidlc/testdata/handles.test.fidl;l=47)*
+*Defined in [fidl.test.handles/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/fidl/fidlc/testdata/handles.test.fidl;l=48)*
 
 
 
@@ -33,7 +33,7 @@
 ## **STRUCTS**
 
 ### Handles {#Handles}
-*Defined in [fidl.test.handles/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/fidl/fidlc/testdata/handles.test.fidl;l=54)*
+*Defined in [fidl.test.handles/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/fidl/fidlc/testdata/handles.test.fidl;l=55)*
 
 
 
@@ -420,17 +420,17 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="aliased_plain_handle">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/fidl/fidlc/testdata/handles.test.fidl;l=50">aliased_plain_handle</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/fidl/fidlc/testdata/handles.test.fidl;l=51">aliased_plain_handle</a></td>
             <td>
                 <code>handle</code></td>
             <td></td>
         </tr><tr id="aliased_rights_handle">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/fidl/fidlc/testdata/handles.test.fidl;l=52">aliased_rights_handle</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/fidl/fidlc/testdata/handles.test.fidl;l=53">aliased_rights_handle</a></td>
             <td>
                 <code>handle</code></td>
             <td></td>
         </tr><tr id="aliased_subtype_handle">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/fidl/fidlc/testdata/handles.test.fidl;l=51">aliased_subtype_handle</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/fidl/fidlc/testdata/handles.test.fidl;l=52">aliased_subtype_handle</a></td>
             <td>
                 <code>handle</code></td>
             <td></td>

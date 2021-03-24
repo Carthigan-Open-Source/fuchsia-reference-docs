@@ -8,7 +8,7 @@
 ## **STRUCTS**
 
 ### ArrayOfHandles {#ArrayOfHandles}
-*Defined in [conformance/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/conformance_suite/handles.test.fidl;l=19)*
+*Defined in [conformance/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/conformance_suite/handles.test.fidl;l=17)*
 
 
 
@@ -24,7 +24,7 @@
 </table>
 
 ### ArrayOfOptionalHandles {#ArrayOfOptionalHandles}
-*Defined in [conformance/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/conformance_suite/handles.test.fidl;l=23)*
+*Defined in [conformance/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/conformance_suite/handles.test.fidl;l=21)*
 
 
 
@@ -40,7 +40,7 @@
 </table>
 
 ### ArrayOfVectorOfEventInStructWithReducedRights {#ArrayOfVectorOfEventInStructWithReducedRights}
-*Defined in [conformance/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/conformance_suite/handles.test.fidl;l=72)*
+*Defined in [conformance/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/conformance_suite/handles.test.fidl;l=82)*
 
 
 
@@ -56,7 +56,7 @@
 </table>
 
 ### ArrayOfVectorOfEventInTableWithReducedRightsStruct {#ArrayOfVectorOfEventInTableWithReducedRightsStruct}
-*Defined in [conformance/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/conformance_suite/handles.test.fidl;l=84)*
+*Defined in [conformance/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/conformance_suite/handles.test.fidl;l=94)*
 
 
 
@@ -72,7 +72,7 @@
 </table>
 
 ### ArrayOfVectorOfEventInUnionWithReducedRightsStruct {#ArrayOfVectorOfEventInUnionWithReducedRightsStruct}
-*Defined in [conformance/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/conformance_suite/handles.test.fidl;l=100)*
+*Defined in [conformance/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/conformance_suite/handles.test.fidl;l=110)*
 
 
 
@@ -212,7 +212,7 @@
 </table>
 
 ### EventWithDefaultRights {#EventWithDefaultRights}
-*Defined in [conformance/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/conformance_suite/handles.test.fidl;l=64)*
+*Defined in [conformance/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/conformance_suite/handles.test.fidl;l=74)*
 
 
 
@@ -228,7 +228,7 @@
 </table>
 
 ### EventWithReducedRights {#EventWithReducedRights}
-*Defined in [conformance/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/conformance_suite/handles.test.fidl;l=68)*
+*Defined in [conformance/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/conformance_suite/handles.test.fidl;l=78)*
 
 
 
@@ -1012,7 +1012,7 @@
 </table>
 
 ### MultipleHandleSubtypes {#MultipleHandleSubtypes}
-*Defined in [conformance/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/conformance_suite/handles.test.fidl;l=50)*
+*Defined in [conformance/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/conformance_suite/handles.test.fidl;l=60)*
 
 
 
@@ -2863,7 +2863,7 @@
 </table>
 
 ### ReservedFieldTableStruct {#ReservedFieldTableStruct}
-*Defined in [conformance/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/conformance_suite/handles.test.fidl;l=60)*
+*Defined in [conformance/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/conformance_suite/handles.test.fidl;l=70)*
 
 
 
@@ -3372,7 +3372,7 @@
 </table>
 
 ### SingleHandle {#SingleHandle}
-*Defined in [conformance/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/conformance_suite/handles.test.fidl;l=11)*
+*Defined in [conformance/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/conformance_suite/handles.test.fidl;l=9)*
 
 
 
@@ -3388,7 +3388,7 @@
 </table>
 
 ### SingleOptionalHandle {#SingleOptionalHandle}
-*Defined in [conformance/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/conformance_suite/handles.test.fidl;l=15)*
+*Defined in [conformance/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/conformance_suite/handles.test.fidl;l=13)*
 
 
 
@@ -4871,7 +4871,7 @@
 </table>
 
 ### VectorOfArrayOfEventInStructWithReducedRights {#VectorOfArrayOfEventInStructWithReducedRights}
-*Defined in [conformance/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/conformance_suite/handles.test.fidl;l=76)*
+*Defined in [conformance/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/conformance_suite/handles.test.fidl;l=86)*
 
 
 
@@ -4887,7 +4887,7 @@
 </table>
 
 ### VectorOfArrayOfEventInTableWithReducedRightsStruct {#VectorOfArrayOfEventInTableWithReducedRightsStruct}
-*Defined in [conformance/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/conformance_suite/handles.test.fidl;l=92)*
+*Defined in [conformance/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/conformance_suite/handles.test.fidl;l=102)*
 
 
 
@@ -4903,7 +4903,7 @@
 </table>
 
 ### VectorOfArrayOfEventInUnionWithReducedRightsStruct {#VectorOfArrayOfEventInUnionWithReducedRightsStruct}
-*Defined in [conformance/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/conformance_suite/handles.test.fidl;l=108)*
+*Defined in [conformance/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/conformance_suite/handles.test.fidl;l=118)*
 
 
 
@@ -4919,7 +4919,7 @@
 </table>
 
 ### VectorOfHandles {#VectorOfHandles}
-*Defined in [conformance/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/conformance_suite/handles.test.fidl;l=27)*
+*Defined in [conformance/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/conformance_suite/handles.test.fidl;l=25)*
 
 
 
@@ -4935,7 +4935,7 @@
 </table>
 
 ### VectorOfOptionalHandles {#VectorOfOptionalHandles}
-*Defined in [conformance/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/conformance_suite/handles.test.fidl;l=31)*
+*Defined in [conformance/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/conformance_suite/handles.test.fidl;l=29)*
 
 
 
@@ -5319,7 +5319,7 @@ Type: <code>uint8</code>
 ### obj_type {#obj_type}
 Type: <code>uint32</code>
 
-*Defined in [conformance/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/conformance_suite/handles.test.fidl;l=38)*
+*Defined in [conformance/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/conformance_suite/handles.test.fidl;l=36)*
 
 
 
@@ -5345,7 +5345,7 @@ Type: <code>uint32</code>
 ### ArrayOfVectorOfEventInTableWithReducedRights {#ArrayOfVectorOfEventInTableWithReducedRights}
 
 
-*Defined in [conformance/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/conformance_suite/handles.test.fidl;l=80)*
+*Defined in [conformance/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/conformance_suite/handles.test.fidl;l=90)*
 
 
 
@@ -5612,7 +5612,7 @@ Type: <code>uint32</code>
 ### ReservedFieldTable {#ReservedFieldTable}
 
 
-*Defined in [conformance/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/conformance_suite/handles.test.fidl;l=56)*
+*Defined in [conformance/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/conformance_suite/handles.test.fidl;l=66)*
 
 
 
@@ -6146,7 +6146,7 @@ Type: <code>uint32</code>
 ### VectorOfArrayOfEventInTableWithReducedRights {#VectorOfArrayOfEventInTableWithReducedRights}
 
 
-*Defined in [conformance/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/conformance_suite/handles.test.fidl;l=88)*
+*Defined in [conformance/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/conformance_suite/handles.test.fidl;l=98)*
 
 
 
@@ -6198,7 +6198,7 @@ Type: <code>uint32</code>
 ## **UNIONS**
 
 ### ArrayOfVectorOfEventInUnionWithReducedRights {#ArrayOfVectorOfEventInUnionWithReducedRights}
-*Defined in [conformance/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/conformance_suite/handles.test.fidl;l=96)*
+*Defined in [conformance/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/conformance_suite/handles.test.fidl;l=106)*
 
 
 <table>
@@ -6950,7 +6950,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### VectorOfArrayOfEventInUnionWithReducedRights {#VectorOfArrayOfEventInUnionWithReducedRights}
-*Defined in [conformance/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/conformance_suite/handles.test.fidl;l=104)*
+*Defined in [conformance/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/conformance_suite/handles.test.fidl;l=114)*
 
 
 <table>
@@ -7256,7 +7256,53 @@ Type: <code>uint8</code>
             <td></td>
         </tr></table>
 
+### rights {#rights}
+Type: <code>uint32</code>
 
+*Defined in [conformance/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/conformance_suite/handles.test.fidl;l=42)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="rights.DUPLICATE">
+            <td>DUPLICATE</td>
+            <td>1</td>
+            <td></td>
+        </tr><tr id="rights.TRANSFER">
+            <td>TRANSFER</td>
+            <td>2</td>
+            <td></td>
+        </tr><tr id="rights.WAIT">
+            <td>WAIT</td>
+            <td>16384</td>
+            <td></td>
+        </tr><tr id="rights.INSPECT">
+            <td>INSPECT</td>
+            <td>32768</td>
+            <td></td>
+        </tr><tr id="rights.SIGNAL">
+            <td>SIGNAL</td>
+            <td>4096</td>
+            <td></td>
+        </tr></table>
+
+
+
+## **CONSTANTS**
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="DEFAULT_EVENT_RIGHTS">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/conformance_suite/handles.test.fidl;l=51">DEFAULT_EVENT_RIGHTS</a></td>
+            
+            <td></td>
+        </tr>
+    <tr id="RIGHTS_BASIC">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/conformance_suite/handles.test.fidl;l=50">RIGHTS_BASIC</a></td>
+            
+            <td></td>
+        </tr>
+    
+</table>
 
 
 
