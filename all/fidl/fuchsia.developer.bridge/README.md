@@ -1116,6 +1116,13 @@ Type: <code>uint32</code>
                 <code>string[100]</code>
             </td>
             <td></td>
+        </tr><tr id="Target.serial_number">
+            <td>9</td>
+            <td><code>serial_number</code></td>
+            <td>
+                <code>string[256]</code>
+            </td>
+            <td></td>
         </tr></table>
 
 ### VersionInfo {#VersionInfo}

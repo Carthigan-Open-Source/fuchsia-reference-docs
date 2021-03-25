@@ -1309,8 +1309,6 @@ toc:
     path: /reference/fidl/fuchsia.sysmem2
   - title: fuchsia.systemmetrics.test
     path: /reference/fidl/fuchsia.systemmetrics.test
-  - title: fuchsia.systemmonitor
-    path: /reference/fidl/fuchsia.systemmonitor
   - title: fuchsia.tee
     path: /reference/fidl/fuchsia.tee
   - title: fuchsia.tee.manager

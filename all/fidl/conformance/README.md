@@ -244,7 +244,7 @@
 </table>
 
 ### FidlvizDemo {#FidlvizDemo}
-*Defined in [conformance/mix_and_match.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/conformance_suite/mix_and_match.test.fidl;l=106)*
+*Defined in [conformance/mix_and_match.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/conformance_suite/mix_and_match.test.fidl;l=107)*
 
 
 
@@ -470,7 +470,7 @@
 </table>
 
 ### FidlvizStruct1 {#FidlvizStruct1}
-*Defined in [conformance/mix_and_match.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/conformance_suite/mix_and_match.test.fidl;l=150)*
+*Defined in [conformance/mix_and_match.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/conformance_suite/mix_and_match.test.fidl;l=151)*
 
 
 
@@ -479,7 +479,7 @@
 </table>
 
 ### FidlvizStruct2 {#FidlvizStruct2}
-*Defined in [conformance/mix_and_match.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/conformance_suite/mix_and_match.test.fidl;l=153)*
+*Defined in [conformance/mix_and_match.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/conformance_suite/mix_and_match.test.fidl;l=154)*
 
 
 
@@ -5017,7 +5017,7 @@ Type: <code>uint8</code>
 ### FidlvizEnum {#FidlvizEnum}
 Type: <code>uint8</code>
 
-*Defined in [conformance/mix_and_match.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/conformance_suite/mix_and_match.test.fidl;l=146)*
+*Defined in [conformance/mix_and_match.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/conformance_suite/mix_and_match.test.fidl;l=147)*
 
 
 
@@ -5420,7 +5420,7 @@ Type: <code>uint32</code>
 ### FidlvizTable {#FidlvizTable}
 
 
-*Defined in [conformance/mix_and_match.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/conformance_suite/mix_and_match.test.fidl;l=157)*
+*Defined in [conformance/mix_and_match.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/conformance_suite/mix_and_match.test.fidl;l=158)*
 
 
 
@@ -6268,7 +6268,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### FidlvizUnion {#FidlvizUnion}
-*Defined in [conformance/mix_and_match.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/conformance_suite/mix_and_match.test.fidl;l=163)*
+*Defined in [conformance/mix_and_match.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/conformance_suite/mix_and_match.test.fidl;l=164)*
 
 
 <table>
@@ -7093,7 +7093,7 @@ Type: <code>uint8</code>
 ### FidlvizBits {#FidlvizBits}
 Type: <code>uint8</code>
 
-*Defined in [conformance/mix_and_match.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/conformance_suite/mix_and_match.test.fidl;l=140)*
+*Defined in [conformance/mix_and_match.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/conformance_suite/mix_and_match.test.fidl;l=141)*
 
 
 
