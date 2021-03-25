@@ -2630,6 +2630,24 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
+### FileType {#FileType}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.examples.docs/api_rubric.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:examples/fidl/fuchsia.examples.docs/api_rubric.test.fidl;l=295)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="FileType.UNKNOWN">
+            <td><code>UNKNOWN</code></td>
+            <td><code>0</code></td>
+            <td></td>
+        </tr><tr id="FileType.GIF">
+            <td><code>GIF</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr></table>
+
 ### MyErrorCode {#MyErrorCode}
 Type: <code>uint32</code>
 
