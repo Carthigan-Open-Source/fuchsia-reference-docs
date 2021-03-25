@@ -1063,7 +1063,7 @@ driver and device have agreed upon.</p>
     </table>
 
 ## VirtioWayland {#VirtioWayland}
-*Defined in [fuchsia.virtualization.hardware/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.virtualization.hardware/device.fidl;l=172)*
+*Defined in [fuchsia.virtualization.hardware/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.virtualization.hardware/device.fidl;l=184)*
 
 
 ### ConfigureQueue {#fuchsia.virtualization.hardware/VirtioWayland.ConfigureQueue}
@@ -1190,19 +1190,48 @@ driver and device have agreed upon.</p>
     </table>
 
 ## VirtioWaylandImporter {#VirtioWaylandImporter}
-*Defined in [fuchsia.virtualization.hardware/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.virtualization.hardware/device.fidl;l=166)*
+*Defined in [fuchsia.virtualization.hardware/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.virtualization.hardware/device.fidl;l=178)*
 
 
-### Import {#fuchsia.virtualization.hardware/VirtioWaylandImporter.Import}
+### ExportImage {#fuchsia.virtualization.hardware/VirtioWaylandImporter.ExportImage}
 
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>vmo</code></td>
+            <td><code>vfd_id</code></td>
             <td>
-                <code>handle&lt;vmo&gt;</code>
+                <code>uint32</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr><tr>
+            <td><code>image</code></td>
+            <td>
+                <code><a class='link' href='#VirtioImage'>VirtioImage</a>?</code>
+            </td>
+        </tr></table>
+
+### ImportImage {#fuchsia.virtualization.hardware/VirtioWaylandImporter.ImportImage}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>image</code></td>
+            <td>
+                <code><a class='link' href='#VirtioImage'>VirtioImage</a></code>
             </td>
         </tr></table>
 
@@ -1294,6 +1323,33 @@ documented by the EVENT_* constants above.</p>
         </tr>
 </table>
 
+### VirtioImage {#VirtioImage}
+*Defined in [fuchsia.virtualization.hardware/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.virtualization.hardware/device.fidl;l=170)*
+
+<p>VirtioImages are shared with VirtioMagma, enabling guest clients to allocate
+GBM and Vulkan compatible images and share them with Sommelier as dma-bufs.
+An image corresponds to a single buffer collection, and also contains some
+opaque image info needed by VirtioMagma.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="VirtioImage.vmo">
+            <td><code>vmo</code></td>
+            <td>
+                <code>handle&lt;vmo&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="VirtioImage.info">
+            <td><code>info</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;[128]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 
 
 
@@ -1334,13 +1390,22 @@ documented by the EVENT_* constants above.</p>
             <td><p>Set a flag to inspect queues on the next interrupt.</p>
 </td>
         </tr>
-    <tr id="kVirtioWaylandInvalidVfdId">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.virtualization.hardware/device.fidl;l=163">kVirtioWaylandInvalidVfdId</a></td>
+    <tr id="VIRTIO_WAYLAND_INVALID_VFD_ID">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.virtualization.hardware/device.fidl;l=175">VIRTIO_WAYLAND_INVALID_VFD_ID</a></td>
             <td>
                     <code>0</code>
                 </td>
                 <td><code>uint32</code></td>
             <td></td>
+        </tr>
+    <tr id="VIRTIO_WAYLAND_MAX_IMAGE_INFO_SIZE">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.virtualization.hardware/device.fidl;l=164">VIRTIO_WAYLAND_MAX_IMAGE_INFO_SIZE</a></td>
+            <td>
+                    <code>128</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><p>Sufficient to contain the opaque image info.</p>
+</td>
         </tr>
     
 </table>
