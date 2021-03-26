@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## KeyboardListener {#KeyboardListener}
-*Defined in [fuchsia.virtualization.hardware/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.virtualization.hardware/device.fidl;l=101)*
+*Defined in [fuchsia.virtualization.hardware/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.virtualization.hardware/device.fidl;l=103)*
 
 <p>Provides a way for VirtioInput to listen to keyboard events.</p>
 
@@ -27,7 +27,7 @@
 
 
 ## PointerListener {#PointerListener}
-*Defined in [fuchsia.virtualization.hardware/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.virtualization.hardware/device.fidl;l=108)*
+*Defined in [fuchsia.virtualization.hardware/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.virtualization.hardware/device.fidl;l=110)*
 
 <p>Provides a way for VirtioInput to listen to pointer events.</p>
 
@@ -64,7 +64,7 @@
 
 
 ## VirtioBalloon {#VirtioBalloon}
-*Defined in [fuchsia.virtualization.hardware/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.virtualization.hardware/device.fidl;l=69)*
+*Defined in [fuchsia.virtualization.hardware/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.virtualization.hardware/device.fidl;l=71)*
 
 
 ### ConfigureQueue {#fuchsia.virtualization.hardware/VirtioBalloon.ConfigureQueue}
@@ -191,7 +191,7 @@ driver and device have agreed upon.</p>
     </table>
 
 ## VirtioBlock {#VirtioBlock}
-*Defined in [fuchsia.virtualization.hardware/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.virtualization.hardware/device.fidl;l=81)*
+*Defined in [fuchsia.virtualization.hardware/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.virtualization.hardware/device.fidl;l=83)*
 
 
 ### ConfigureQueue {#fuchsia.virtualization.hardware/VirtioBlock.ConfigureQueue}
@@ -318,7 +318,7 @@ driver and device have agreed upon.</p>
         </tr></table>
 
 ## VirtioConsole {#VirtioConsole}
-*Defined in [fuchsia.virtualization.hardware/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.virtualization.hardware/device.fidl;l=92)*
+*Defined in [fuchsia.virtualization.hardware/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.virtualization.hardware/device.fidl;l=94)*
 
 
 ### ConfigureQueue {#fuchsia.virtualization.hardware/VirtioConsole.ConfigureQueue}
@@ -425,7 +425,7 @@ driver and device have agreed upon.</p>
     </table>
 
 ## VirtioDevice {#VirtioDevice}
-*Defined in [fuchsia.virtualization.hardware/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.virtualization.hardware/device.fidl;l=54)*
+*Defined in [fuchsia.virtualization.hardware/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.virtualization.hardware/device.fidl;l=56)*
 
 
 ### ConfigureQueue {#fuchsia.virtualization.hardware/VirtioDevice.ConfigureQueue}
@@ -507,7 +507,7 @@ driver and device have agreed upon.</p>
     </table>
 
 ## VirtioGpu {#VirtioGpu}
-*Defined in [fuchsia.virtualization.hardware/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.virtualization.hardware/device.fidl;l=117)*
+*Defined in [fuchsia.virtualization.hardware/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.virtualization.hardware/device.fidl;l=119)*
 
 
 ### ConfigureQueue {#fuchsia.virtualization.hardware/VirtioGpu.ConfigureQueue}
@@ -630,7 +630,7 @@ driver and device have agreed upon.</p>
     </table>
 
 ## VirtioInput {#VirtioInput}
-*Defined in [fuchsia.virtualization.hardware/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.virtualization.hardware/device.fidl;l=129)*
+*Defined in [fuchsia.virtualization.hardware/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.virtualization.hardware/device.fidl;l=131)*
 
 
 ### ConfigureQueue {#fuchsia.virtualization.hardware/VirtioInput.ConfigureQueue}
@@ -732,7 +732,7 @@ driver and device have agreed upon.</p>
     </table>
 
 ## VirtioMagma {#VirtioMagma}
-*Defined in [fuchsia.virtualization.hardware/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.virtualization.hardware/device.fidl;l=137)*
+*Defined in [fuchsia.virtualization.hardware/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.virtualization.hardware/device.fidl;l=139)*
 
 
 ### ConfigureQueue {#fuchsia.virtualization.hardware/VirtioMagma.ConfigureQueue}
@@ -849,7 +849,7 @@ driver and device have agreed upon.</p>
         </tr></table>
 
 ## VirtioNet {#VirtioNet}
-*Defined in [fuchsia.virtualization.hardware/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.virtualization.hardware/device.fidl;l=147)*
+*Defined in [fuchsia.virtualization.hardware/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.virtualization.hardware/device.fidl;l=149)*
 
 
 ### ConfigureQueue {#fuchsia.virtualization.hardware/VirtioNet.ConfigureQueue}
@@ -961,7 +961,7 @@ driver and device have agreed upon.</p>
     </table>
 
 ## VirtioRng {#VirtioRng}
-*Defined in [fuchsia.virtualization.hardware/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.virtualization.hardware/device.fidl;l=156)*
+*Defined in [fuchsia.virtualization.hardware/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.virtualization.hardware/device.fidl;l=158)*
 
 
 ### ConfigureQueue {#fuchsia.virtualization.hardware/VirtioRng.ConfigureQueue}
@@ -1063,7 +1063,7 @@ driver and device have agreed upon.</p>
     </table>
 
 ## VirtioWayland {#VirtioWayland}
-*Defined in [fuchsia.virtualization.hardware/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.virtualization.hardware/device.fidl;l=184)*
+*Defined in [fuchsia.virtualization.hardware/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.virtualization.hardware/device.fidl;l=186)*
 
 
 ### ConfigureQueue {#fuchsia.virtualization.hardware/VirtioWayland.ConfigureQueue}
@@ -1181,6 +1181,16 @@ driver and device have agreed upon.</p>
             <td>
                 <code><a class='link' href='../fuchsia.virtualization/'>fuchsia.virtualization</a>/<a class='link' href='../fuchsia.virtualization/#WaylandDispatcher'>WaylandDispatcher</a></code>
             </td>
+        </tr><tr>
+            <td><code>sysmem_allocator</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.sysmem/'>fuchsia.sysmem</a>/<a class='link' href='../fuchsia.sysmem/#Allocator'>Allocator</a></code>
+            </td>
+        </tr><tr>
+            <td><code>scenic_allocator</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.scenic.allocation/'>fuchsia.scenic.allocation</a>/<a class='link' href='../fuchsia.scenic.allocation/#Allocator'>Allocator</a></code>
+            </td>
         </tr></table>
 
 
@@ -1190,7 +1200,7 @@ driver and device have agreed upon.</p>
     </table>
 
 ## VirtioWaylandImporter {#VirtioWaylandImporter}
-*Defined in [fuchsia.virtualization.hardware/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.virtualization.hardware/device.fidl;l=178)*
+*Defined in [fuchsia.virtualization.hardware/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.virtualization.hardware/device.fidl;l=180)*
 
 
 ### ExportImage {#fuchsia.virtualization.hardware/VirtioWaylandImporter.ExportImage}
@@ -1251,7 +1261,7 @@ driver and device have agreed upon.</p>
 ## **STRUCTS**
 
 ### StartInfo {#StartInfo}
-*Defined in [fuchsia.virtualization.hardware/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.virtualization.hardware/device.fidl;l=34)*
+*Defined in [fuchsia.virtualization.hardware/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.virtualization.hardware/device.fidl;l=36)*
 
 <p>Contains the basic information required to start execution of a device.</p>
 
@@ -1298,7 +1308,7 @@ documented by the EVENT_* constants above.</p>
 </table>
 
 ### Trap {#Trap}
-*Defined in [fuchsia.virtualization.hardware/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.virtualization.hardware/device.fidl;l=25)*
+*Defined in [fuchsia.virtualization.hardware/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.virtualization.hardware/device.fidl;l=27)*
 
 <p>Contains the details of a device trap.</p>
 
@@ -1324,7 +1334,7 @@ documented by the EVENT_* constants above.</p>
 </table>
 
 ### VirtioImage {#VirtioImage}
-*Defined in [fuchsia.virtualization.hardware/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.virtualization.hardware/device.fidl;l=170)*
+*Defined in [fuchsia.virtualization.hardware/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.virtualization.hardware/device.fidl;l=172)*
 
 <p>VirtioImages are shared with VirtioMagma, enabling guest clients to allocate
 GBM and Vulkan compatible images and share them with Sommelier as dma-bufs.
@@ -1364,7 +1374,7 @@ opaque image info needed by VirtioMagma.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="EVENT_SET_CONFIG">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.virtualization.hardware/device.fidl;l=20">EVENT_SET_CONFIG</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.virtualization.hardware/device.fidl;l=22">EVENT_SET_CONFIG</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -1373,7 +1383,7 @@ opaque image info needed by VirtioMagma.</p>
 </td>
         </tr>
     <tr id="EVENT_SET_INTERRUPT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.virtualization.hardware/device.fidl;l=22">EVENT_SET_INTERRUPT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.virtualization.hardware/device.fidl;l=24">EVENT_SET_INTERRUPT</a></td>
             <td>
                     <code>2</code>
                 </td>
@@ -1382,7 +1392,7 @@ opaque image info needed by VirtioMagma.</p>
 </td>
         </tr>
     <tr id="EVENT_SET_QUEUE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.virtualization.hardware/device.fidl;l=18">EVENT_SET_QUEUE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.virtualization.hardware/device.fidl;l=20">EVENT_SET_QUEUE</a></td>
             <td>
                     <code>0</code>
                 </td>
@@ -1391,7 +1401,7 @@ opaque image info needed by VirtioMagma.</p>
 </td>
         </tr>
     <tr id="VIRTIO_WAYLAND_INVALID_VFD_ID">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.virtualization.hardware/device.fidl;l=175">VIRTIO_WAYLAND_INVALID_VFD_ID</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.virtualization.hardware/device.fidl;l=177">VIRTIO_WAYLAND_INVALID_VFD_ID</a></td>
             <td>
                     <code>0</code>
                 </td>
@@ -1399,7 +1409,7 @@ opaque image info needed by VirtioMagma.</p>
             <td></td>
         </tr>
     <tr id="VIRTIO_WAYLAND_MAX_IMAGE_INFO_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.virtualization.hardware/device.fidl;l=164">VIRTIO_WAYLAND_MAX_IMAGE_INFO_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.virtualization.hardware/device.fidl;l=166">VIRTIO_WAYLAND_MAX_IMAGE_INFO_SIZE</a></td>
             <td>
                     <code>128</code>
                 </td>
