@@ -19,7 +19,7 @@ later in <a class='link' href='../fuchsia.ui.scenic.internal/'>fuchsia.ui.scenic
 example, by passing a <a class='link' href='#BufferCollectionImportToken'>BufferCollectionImportToken</a> containing the matching peer of
 <a class='link' href='#BufferCollectionExportToken'>BufferCollectionExportToken</a>, they can create image resources via
 <a class='link' href='../fuchsia.ui.scenic.internal/'>fuchsia.ui.scenic.internal</a>/<a class='link' href='../fuchsia.ui.scenic.internal/#Flatland.CreateImage'>Flatland.CreateImage</a>. Clients should wait for the response
-before using <code>export_token</code>.</p>
+before using <code>import_token</code>.</p>
 <p>Flatland participates in the allocation of buffers by setting constraints on the
 BufferCollection referenced by <code>buffer_collection_token</code>. It will not block on buffers
 being allocated until the client creates content using the BufferCollection.</p>
@@ -116,7 +116,7 @@ Type: <code>uint32</code>
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="RegisterBufferCollectionError.BAD_OPERATION">
             <td><code>BAD_OPERATION</code></td>
-            <td><code>0</code></td>
+            <td><code>1</code></td>
             <td></td>
         </tr></table>
 
