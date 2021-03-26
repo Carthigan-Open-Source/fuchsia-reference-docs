@@ -1123,6 +1123,16 @@ Type: <code>uint32</code>
                 <code>string[256]</code>
             </td>
             <td></td>
+        </tr><tr id="Target.ssh_address">
+            <td>10</td>
+            <td><code>ssh_address</code></td>
+            <td>
+                <code><a class='link' href='#TargetAddrInfo'>TargetAddrInfo</a></code>
+            </td>
+            <td><p>ssh_address is the preferred address to use to connect to the
+device over SSH, and will include a port number if a custom SSH
+port number has been set.</p>
+</td>
         </tr></table>
 
 ### VersionInfo {#VersionInfo}
