@@ -794,6 +794,342 @@
         </tr>
 </table>
 
+### GoldenBitsStruct {#GoldenBitsStruct}
+*Defined in [conformance/golden.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/conformance_suite/golden.test.fidl;l=49)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="GoldenBitsStruct.v">
+            <td><code>v</code></td>
+            <td>
+                <code><a class='link' href='#GoldenBits'>GoldenBits</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### GoldenBoolStruct {#GoldenBoolStruct}
+*Defined in [conformance/golden.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/conformance_suite/golden.test.fidl;l=9)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="GoldenBoolStruct.v">
+            <td><code>v</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### GoldenByteArrayStruct {#GoldenByteArrayStruct}
+*Defined in [conformance/golden.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/conformance_suite/golden.test.fidl;l=73)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="GoldenByteArrayStruct.v">
+            <td><code>v</code></td>
+            <td>
+                <code>uint8[4]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### GoldenByteVectorStruct {#GoldenByteVectorStruct}
+*Defined in [conformance/golden.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/conformance_suite/golden.test.fidl;l=81)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="GoldenByteVectorStruct.v">
+            <td><code>v</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### GoldenDoubleStruct {#GoldenDoubleStruct}
+*Defined in [conformance/golden.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/conformance_suite/golden.test.fidl;l=25)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="GoldenDoubleStruct.v">
+            <td><code>v</code></td>
+            <td>
+                <code>float64</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### GoldenEnumStruct {#GoldenEnumStruct}
+*Defined in [conformance/golden.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/conformance_suite/golden.test.fidl;l=41)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="GoldenEnumStruct.v">
+            <td><code>v</code></td>
+            <td>
+                <code><a class='link' href='#GoldenEnum'>GoldenEnum</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### GoldenFloatStruct {#GoldenFloatStruct}
+*Defined in [conformance/golden.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/conformance_suite/golden.test.fidl;l=21)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="GoldenFloatStruct.v">
+            <td><code>v</code></td>
+            <td>
+                <code>float32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### GoldenHandleBasicRightsStruct {#GoldenHandleBasicRightsStruct}
+*Defined in [conformance/golden.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/conformance_suite/golden.test.fidl;l=97)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="GoldenHandleBasicRightsStruct.v">
+            <td><code>v</code></td>
+            <td>
+                <code>handle&lt;event&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### GoldenIntStruct {#GoldenIntStruct}
+*Defined in [conformance/golden.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/conformance_suite/golden.test.fidl;l=13)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="GoldenIntStruct.v">
+            <td><code>v</code></td>
+            <td>
+                <code>int16</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### GoldenNullableByteVectorStruct {#GoldenNullableByteVectorStruct}
+*Defined in [conformance/golden.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/conformance_suite/golden.test.fidl;l=85)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="GoldenNullableByteVectorStruct.v">
+            <td><code>v</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### GoldenNullableHandleStruct {#GoldenNullableHandleStruct}
+*Defined in [conformance/golden.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/conformance_suite/golden.test.fidl;l=101)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="GoldenNullableHandleStruct.v">
+            <td><code>v</code></td>
+            <td>
+                <code>handle&lt;handle&gt;?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### GoldenNullableStringStruct {#GoldenNullableStringStruct}
+*Defined in [conformance/golden.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/conformance_suite/golden.test.fidl;l=33)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="GoldenNullableStringStruct.v">
+            <td><code>v</code></td>
+            <td>
+                <code>string?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### GoldenNullableStruct {#GoldenNullableStruct}
+*Defined in [conformance/golden.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/conformance_suite/golden.test.fidl;l=93)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="GoldenNullableStruct.v">
+            <td><code>v</code></td>
+            <td>
+                <code><a class='link' href='#GoldenBoolStruct'>GoldenBoolStruct</a>?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### GoldenNullableUnionStruct {#GoldenNullableUnionStruct}
+*Defined in [conformance/golden.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/conformance_suite/golden.test.fidl;l=69)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="GoldenNullableUnionStruct.v">
+            <td><code>v</code></td>
+            <td>
+                <code><a class='link' href='#GoldenUnion'>GoldenUnion</a>?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### GoldenStringStruct {#GoldenStringStruct}
+*Defined in [conformance/golden.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/conformance_suite/golden.test.fidl;l=29)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="GoldenStringStruct.v">
+            <td><code>v</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### GoldenStringWithMaxSize2 {#GoldenStringWithMaxSize2}
+*Defined in [conformance/golden.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/conformance_suite/golden.test.fidl;l=105)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="GoldenStringWithMaxSize2.s">
+            <td><code>s</code></td>
+            <td>
+                <code>string[2]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### GoldenStructArrayStruct {#GoldenStructArrayStruct}
+*Defined in [conformance/golden.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/conformance_suite/golden.test.fidl;l=77)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="GoldenStructArrayStruct.v">
+            <td><code>v</code></td>
+            <td>
+                <code>[2]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### GoldenStructVectorStruct {#GoldenStructVectorStruct}
+*Defined in [conformance/golden.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/conformance_suite/golden.test.fidl;l=89)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="GoldenStructVectorStruct.v">
+            <td><code>v</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#GoldenIntStruct'>GoldenIntStruct</a>&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### GoldenTableStruct {#GoldenTableStruct}
+*Defined in [conformance/golden.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/conformance_suite/golden.test.fidl;l=57)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="GoldenTableStruct.v">
+            <td><code>v</code></td>
+            <td>
+                <code><a class='link' href='#GoldenTable'>GoldenTable</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### GoldenUintStruct {#GoldenUintStruct}
+*Defined in [conformance/golden.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/conformance_suite/golden.test.fidl;l=17)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="GoldenUintStruct.v">
+            <td><code>v</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### GoldenUnionStruct {#GoldenUnionStruct}
+*Defined in [conformance/golden.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/conformance_suite/golden.test.fidl;l=65)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="GoldenUnionStruct.v">
+            <td><code>v</code></td>
+            <td>
+                <code><a class='link' href='#GoldenUnion'>GoldenUnion</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### Int64Struct {#Int64Struct}
 *Defined in [conformance/mix_and_match.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/conformance_suite/mix_and_match.test.fidl;l=51)*
 
@@ -5172,6 +5508,20 @@ Type: <code>uint8</code>
             <td></td>
         </tr></table>
 
+### GoldenEnum {#GoldenEnum}
+Type: <code>uint16</code>
+
+*Defined in [conformance/golden.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/conformance_suite/golden.test.fidl;l=37)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="GoldenEnum.A">
+            <td><code>A</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr></table>
+
 ### StrictEnumInt16 {#StrictEnumInt16}
 Type: <code>int16</code>
 
@@ -5445,6 +5795,24 @@ Type: <code>uint32</code>
             <td><code>f3</code></td>
             <td>
                 <code>bool</code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### GoldenTable {#GoldenTable}
+
+
+*Defined in [conformance/golden.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/conformance_suite/golden.test.fidl;l=53)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="GoldenTable.v">
+            <td>1</td>
+            <td><code>v</code></td>
+            <td>
+                <code>int16</code>
             </td>
             <td></td>
         </tr></table>
@@ -6316,6 +6684,19 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
+### GoldenUnion {#GoldenUnion}
+*Defined in [conformance/golden.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/conformance_suite/golden.test.fidl;l=61)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="GoldenUnion.v">
+            <td><code>v</code></td>
+            <td>
+                <code>int16</code>
+            </td>
+            <td></td>
+        </tr></table>
+
 ### IpAddressConfig {#IpAddressConfig}
 *Defined in [conformance/mix_and_match.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/conformance_suite/mix_and_match.test.fidl;l=19)*
 
@@ -7181,6 +7562,20 @@ Type: <code>uint8</code>
         </tr><tr id="FlexibleBitsUint8.B">
             <td>B</td>
             <td>2</td>
+            <td></td>
+        </tr></table>
+
+### GoldenBits {#GoldenBits}
+Type: <code>uint16</code>
+
+*Defined in [conformance/golden.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/conformance_suite/golden.test.fidl;l=45)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="GoldenBits.A">
+            <td>A</td>
+            <td>1</td>
             <td></td>
         </tr></table>
 
