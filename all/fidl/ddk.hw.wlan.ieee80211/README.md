@@ -385,12 +385,23 @@ IEEE Std 802.11-2016, 9.4.1.7, Table 9-45</p>
             <td><code>MESH_CHANNEL_SWITCH_UNSPECIFIED</code></td>
             <td><code>66</code></td>
             <td></td>
+        </tr><tr id="ReasonCode.MLME_LINK_FAILED">
+            <td><code>MLME_LINK_FAILED</code></td>
+            <td><code>128</code></td>
+            <td><h2>Reserved values we will use for our own purposes.</h2>
+<p>MLME lost the link, usually caused by loss of signal with the AP.</p>
+</td>
+        </tr><tr id="ReasonCode.FW_RX_STALLED">
+            <td><code>FW_RX_STALLED</code></td>
+            <td><code>129</code></td>
+            <td><p>Driver detected a lack of rx frames.</p>
+</td>
         </tr></table>
 
 ### StatusCode {#StatusCode}
 Type: <code>uint16</code>
 
-*Defined in [ddk.hw.wlan.ieee80211/ieee80211.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/ddk.hw.wlan.ieee80211/ieee80211.banjo;l=131)*
+*Defined in [ddk.hw.wlan.ieee80211/ieee80211.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/ddk.hw.wlan.ieee80211/ieee80211.banjo;l=138)*
 
 <p>802.11 status codes.  These values are common throughout the standard.
 IEEE Std 802.11-2016, 9.4.1.9, Table 9-46</p>

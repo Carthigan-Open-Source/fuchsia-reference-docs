@@ -278,12 +278,17 @@ IEEE Std 802.11-2016, 9.4.1.7, Table 9-45</p>
         </tr><tr id="ReasonCode.MLME_LINK_FAILED">
             <td><code>MLME_LINK_FAILED</code></td>
             <td><code>128</code></td>
-            <td><p>Use reserved value 128 to indicate when MLME lost the link. This is usually
-caused by loss of signal with the AP.</p>
+            <td><h2>Reserved values we will use for our own purposes.</h2>
+<p>MLME lost the link, usually caused by loss of signal with the AP.</p>
 </td>
-        </tr><tr id="ReasonCode.RESERVED_129_TO_65535">
-            <td><code>RESERVED_129_TO_65535</code></td>
+        </tr><tr id="ReasonCode.FW_RX_STALLED">
+            <td><code>FW_RX_STALLED</code></td>
             <td><code>129</code></td>
+            <td><p>Driver detected a lack of rx frames.</p>
+</td>
+        </tr><tr id="ReasonCode.RESERVED_130_TO_65535">
+            <td><code>RESERVED_130_TO_65535</code></td>
+            <td><code>130</code></td>
             <td></td>
         </tr></table>
 
