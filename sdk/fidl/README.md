@@ -45,6 +45,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.accessibility.virtualkeyboard/index">fuchsia.accessibility.virtualkeyboard</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.appmgr/index">fuchsia.appmgr</a></td>
     <td></td>
 </tr>
