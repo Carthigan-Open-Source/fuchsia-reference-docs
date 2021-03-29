@@ -25,6 +25,7 @@ Command | Description
 [component-surveyor](cmd/component-surveyor.md) | produce a dump of v1 components in CSV form.
 [exec-host-tests](cmd/exec-host-tests.md) | 
 [extract-zbi](cmd/extract-zbi.md) | 
+[ffx](cmd/ffx.md) | execute ffx - future fx
 [fidltags](cmd/fidltags.md) | generate tags for .fidl files
 [gce](cmd/gce.md) | Google Compute Engine commands
 [gen-cargo](cmd/gen-cargo.md) | Runs a Rust helper script inside the fx environment

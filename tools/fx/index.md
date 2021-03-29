@@ -141,6 +141,7 @@ Command | Category | Description
 [exec-host-tests](cmd/exec-host-tests.md) | [Other](other) | 
 [extract_pprof](cmd/extract_pprof.md) | [Run, inspect and debug](run_inspect_and_debug) | Extract pprof data from inspect.json
 [extract-zbi](cmd/extract-zbi.md) | [Other](other) | 
+[ffx](cmd/ffx.md) | [Other](other) | execute ffx - future fx
 [fidlcat](cmd/fidlcat.md) | [Run, inspect and debug](run_inspect_and_debug) | run fidlcat on given target.
 [fidldoc](cmd/fidldoc.md) | [Documentation](documentation) | generate documentation for FIDL
 [fidltags](cmd/fidltags.md) | [Other](other) | generate tags for .fidl files

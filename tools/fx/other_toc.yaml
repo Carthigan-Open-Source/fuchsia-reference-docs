@@ -45,6 +45,8 @@ toc:
   path: /reference/tools/fx/cmd/exec-host-tests.md
 - title: "extract-zbi"
   path: /reference/tools/fx/cmd/extract-zbi.md
+- title: "ffx"
+  path: /reference/tools/fx/cmd/ffx.md
 - title: "fidltags"
   path: /reference/tools/fx/cmd/fidltags.md
 - title: "gce"

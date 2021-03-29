@@ -17,7 +17,7 @@ fx regen-goldens fidlc -o  # regen fidlc goldens, printing verbose output
 
 Supported tools:
   fidlc, fidldoc, fidlgen_dart, fidlgen_go, fidlgen_hlcpp, fidlgen_libfuzzer,
-  fidlgen_llcpp, fidlgen_rust, fidlgen_syzkaller
+  fidlgen_llcpp, fidlgen_rust, fidlgen_syzkaller, gidl_llcpp
 ```
 
 [regen-goldens source code](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/devshell/contrib/regen-goldens)
