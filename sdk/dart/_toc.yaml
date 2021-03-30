@@ -2451,8 +2451,6 @@ toc:
       path: /reference/dart/package-fuchsia_services_services/ComponentContext/ComponentContext.create.md
     - title: ComponentContext.createAndServe
       path: /reference/dart/package-fuchsia_services_services/ComponentContext/ComponentContext.createAndServe.md
-    - title: ComponentContext.from
-      path: /reference/dart/package-fuchsia_services_services/ComponentContext/ComponentContext.from.md
     - heading: Methods
     - title: noSuchMethod
       path: /reference/dart/package-fuchsia_services_services/ComponentContext/noSuchMethod.md
@@ -2583,30 +2581,6 @@ toc:
       path: /reference/dart/package-fuchsia_services_services/ServiceProviderImpl/hashCode.md
     - title: runtimeType
       path: /reference/dart/package-fuchsia_services_services/ServiceProviderImpl/runtimeType.md
-  - title: StartupContext
-    path: /reference/dart/package-fuchsia_services_services/StartupContext-class.md
-    section:
-    - heading: Constructors
-    - title: StartupContext
-      path: /reference/dart/package-fuchsia_services_services/StartupContext/StartupContext.md
-    - title: StartupContext.fromStartupInfo
-      path: /reference/dart/package-fuchsia_services_services/StartupContext/StartupContext.fromStartupInfo.md
-    - heading: Methods
-    - title: noSuchMethod
-      path: /reference/dart/package-fuchsia_services_services/StartupContext/noSuchMethod.md
-    - title: operator ==
-      path: /reference/dart/package-fuchsia_services_services/StartupContext/operator_equals.md
-    - title: toString
-      path: /reference/dart/package-fuchsia_services_services/StartupContext/toString.md
-    - heading: Properties
-    - title: hashCode
-      path: /reference/dart/package-fuchsia_services_services/StartupContext/hashCode.md
-    - title: incoming
-      path: /reference/dart/package-fuchsia_services_services/StartupContext/incoming.md
-    - title: outgoing
-      path: /reference/dart/package-fuchsia_services_services/StartupContext/outgoing.md
-    - title: runtimeType
-      path: /reference/dart/package-fuchsia_services_services/StartupContext/runtimeType.md
 - heading: fuchsia_vfs
 - title: vfs
   path: /reference/dart/package-fuchsia_vfs_vfs/package-fuchsia_vfs_vfs-library.md

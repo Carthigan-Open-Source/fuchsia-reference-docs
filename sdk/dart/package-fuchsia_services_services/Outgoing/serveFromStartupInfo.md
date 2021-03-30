@@ -16,12 +16,12 @@ only be called once.</p>
 
 ```dart
 void serveFromStartupInfo() {
-  if (_isServingStartupInfo) {
-    throw Exception(
-        'Attempted to call Outgoing.serveFromStartupInfo after serving. Ensure that Outgoing.serveFromStartupInfo is not called multiple times.');
+  _ensureNotClosed();
+  // No-op on non-fuchsia platforms to allow for host side tests.
+  if (Platform.isFuchsia) {
+    final outgoingServicesHandle = MxStartupInfo.takeOutgoingServices();
+    serve(InterfaceRequest<Node>(Channel(outgoingServicesHandle)));
   }
-  // No-op for now since StartupContext is already serving /out.
-  _isServingStartupInfo = true;
 }
 ```
 
