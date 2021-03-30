@@ -24,14 +24,13 @@ serve after they have finished adding all their public services.</p>
 
 ```dart
 factory ComponentContext.create() {
-  final context = StartupContext.fromStartupInfo();
   if (_componentContext != null) {
     throw Exception(
         'Attempted to construct ComponentContext multiple times. Ensure that the existing ComponentContext is reused instead of constructing multiple instances.');
   }
   return _componentContext = ComponentContext(
-    svc: context.incoming,
-    outgoing: context.outgoing,
+    svc: Platform.isFuchsia ? Incoming.fromSvcPath() : Incoming(),
+    outgoing: Outgoing(),
   );
 }
 ```

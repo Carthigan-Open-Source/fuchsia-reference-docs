@@ -24,10 +24,6 @@ and control purposes
 The <a href="../package-fuchsia_services_services/ServiceProviderImpl-class.md">ServiceProviderImpl</a> is a concrete implementation of the
 <code>fidl.ServiceProvider</code> interface. 
 
-##### [StartupContext](../package-fuchsia_services_services/StartupContext-class.md)
-
-Context information that this component received at startup. [...](../package-fuchsia_services_services/StartupContext-class.md)
-
 
 
 

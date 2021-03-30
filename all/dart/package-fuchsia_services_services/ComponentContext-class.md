@@ -14,7 +14,9 @@ with the framework.</p>
 
 [ComponentContext](../package-fuchsia_services_services/ComponentContext/ComponentContext.md) ({required [Incoming](../package-fuchsia_services_services/Incoming-class.md) svc, required [Outgoing](../package-fuchsia_services_services/Outgoing-class.md) outgoing})
 
-   
+This constructor is used by the modular test harness, but should not be
+used elsewhere. <a href="../package-fuchsia_services_services/ComponentContext/ComponentContext.create.md">ComponentContext.create()</a> and
+<a href="../package-fuchsia_services_services/ComponentContext/ComponentContext.createAndServe.md">ComponentContext.createAndServe()</a> should typically be used instead.   
  
 
 [ComponentContext.create](../package-fuchsia_services_services/ComponentContext/ComponentContext.create.md) ()
@@ -28,11 +30,6 @@ serve after they have finished adding all their public services. [...](../packag
 Creates a ComponentContext and immediately serves the outgoing. This
 method is useful for simple programs who do not have to do any complicated
 setup. [...](../package-fuchsia_services_services/ComponentContext/ComponentContext.createAndServe.md)  
- _factory_
-
-[ComponentContext.from](../package-fuchsia_services_services/ComponentContext/ComponentContext.from.md) (dynamic startupInfo)
-
-Creates a component context from <code>fidl_sys.StartupInfo</code>. [...](../package-fuchsia_services_services/ComponentContext/ComponentContext.from.md)  
  _factory_
 
 
