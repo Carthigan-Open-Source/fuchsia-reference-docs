@@ -637,6 +637,8 @@ toc:
     path: /reference/fidl/fuchsia.accessibility.semantics
   - title: fuchsia.accessibility.tts
     path: /reference/fidl/fuchsia.accessibility.tts
+  - title: fuchsia.accessibility.virtualkeyboard
+    path: /reference/fidl/fuchsia.accessibility.virtualkeyboard
   - title: fuchsia.appmgr
     path: /reference/fidl/fuchsia.appmgr
   - title: fuchsia.auth
