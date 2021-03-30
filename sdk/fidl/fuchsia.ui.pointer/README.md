@@ -171,7 +171,7 @@ unfortunately does not admit an idiomatic matching of response to event.</p>
 ## **STRUCTS**
 
 ### MouseEventStreamInfo {#MouseEventStreamInfo}
-*Defined in [fuchsia.ui.pointer/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.pointer/mouse.fidl;l=138)*
+*Defined in [fuchsia.ui.pointer/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.pointer/mouse.fidl;l=139)*
 
 <p>The status of a mouse event stream, sent from server to client.</p>
 <p>Invariant: a client's mouse events are bracketed by
@@ -413,7 +413,7 @@ talk about a stream or interaction interchangeably.</p>
 ### MouseViewStatus {#MouseViewStatus}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.pointer/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.pointer/mouse.fidl;l=147)*
+*Defined in [fuchsia.ui.pointer/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.pointer/mouse.fidl;l=148)*
 
 <p>A description of mouse event stream's relationship to this view.</p>
 
@@ -547,7 +547,7 @@ priority over lower-priority &quot;yes&quot; claims.</p>
 ### MouseDeviceInfo {#MouseDeviceInfo}
 
 
-*Defined in [fuchsia.ui.pointer/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.pointer/mouse.fidl;l=91)*
+*Defined in [fuchsia.ui.pointer/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.pointer/mouse.fidl;l=92)*
 
 <p>Information about a device that issues a mouse event stream.</p>
 
@@ -641,11 +641,12 @@ the capabilities and usage intent of the device.</p>
                 <code><a class='link' href='#MousePointerSample'>MousePointerSample</a></code>
             </td>
             <td><p>A description of each sampled data point in a mouse event stream.</p>
-<p>Issuance policy. The stream can be &quot;latched&quot; to at most one client,
-where the stream is dispatched fully and solely to that client,
-regardless of view boundary, until unlatched. When &quot;unlatched&quot;, the
-stream is dispatched in fragments to the visible client that each mouse
-event &quot;hovers&quot; over.</p>
+<p>Issuance policy. There are two dispatch modes, &quot;hover&quot; and &quot;latched&quot;.
+Hover mode is default, and the stream is dispatched in fragments to the
+visible client that each mouse event hovers above. Latched mode directs
+the stream to a single client (regardless of view boundary) until
+unlatched. Latched mode is typically toggled when the user presses the
+primary mouse button, but is ultimately a product-specific policy.</p>
 </td>
         </tr><tr id="MouseEvent.stream_info">
             <td>5</td>
@@ -653,9 +654,9 @@ event &quot;hovers&quot; over.</p>
             <td>
                 <code><a class='link' href='#MouseEventStreamInfo'>MouseEventStreamInfo</a></code>
             </td>
-            <td><p>The signal for view entry/exit on unlatched mouse events (&quot;hover&quot;).</p>
+            <td><p>The signal for view entry/exit in hover mode.</p>
 <ul>
-<li>It is issued on unlatched entry into a view, and unlatched exit from a view.</li>
+<li>It is issued on hover entry into a view, and hover exit from a view.</li>
 </ul>
 </td>
         </tr><tr id="MouseEvent.trace_flow_id">
@@ -672,7 +673,7 @@ component boundaries or abstraction layers.</p>
 ### MousePointerSample {#MousePointerSample}
 
 
-*Defined in [fuchsia.ui.pointer/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.pointer/mouse.fidl;l=107)*
+*Defined in [fuchsia.ui.pointer/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.pointer/mouse.fidl;l=108)*
 
 <p>A description of each sampled data point in a mouse event stream.</p>
 
