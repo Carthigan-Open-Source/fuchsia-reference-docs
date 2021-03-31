@@ -27,12 +27,17 @@
    
 
 
-##### fidlInvaliNumBytesInEnvelope const [FidlErrorCode](../package-fidl_fidl/FidlErrorCode-class.md)
+##### fidlInvalidNumBytesInEnvelope const [FidlErrorCode](../package-fidl_fidl/FidlErrorCode-class.md)
 
    
 
 
-##### fidlInvaliNumHandlesInEnvelope const [FidlErrorCode](../package-fidl_fidl/FidlErrorCode-class.md)
+##### fidlInvalidNumHandlesInEnvelope const [FidlErrorCode](../package-fidl_fidl/FidlErrorCode-class.md)
+
+   
+
+
+##### fidlInvalidPresenceIndicator const [FidlErrorCode](../package-fidl_fidl/FidlErrorCode-class.md)
 
    
 

@@ -22,9 +22,11 @@ T decode(Decoder decoder, int offset, int depth) {
     case kAllocPresent:
       break; // good
     case kAllocAbsent:
-      throw FidlError('Unexpected null reference');
+      throw FidlError('Unexpected null reference',
+          FidlErrorCode.fidlNonNullableTypeWithNullValue);
     default:
-      throw FidlError('Bad reference encoding');
+      throw FidlError('Bad reference encoding',
+          FidlErrorCode.fidlInvalidPresenceIndicator);
   }
 
   // Early exit on empty table.
