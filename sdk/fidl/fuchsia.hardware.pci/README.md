@@ -48,7 +48,7 @@
         </tr></table>
 
 ## Pci {#Pci}
-*Defined in [fuchsia.hardware.pci/pci.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.pci/pci.banjo;l=119)*
+*Defined in [fuchsia.hardware.pci/pci.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.pci/pci.banjo;l=120)*
 
 <p>fxbug.dev/33713: Remove the zx_pcie types and implement them here</p>
 
@@ -1207,17 +1207,21 @@ Type: <code>uint8</code>
             <td><code>LEGACY</code></td>
             <td><code>1</code></td>
             <td></td>
+        </tr><tr id="PciIrqMode.LEGACY_NOACK">
+            <td><code>LEGACY_NOACK</code></td>
+            <td><code>2</code></td>
+            <td></td>
         </tr><tr id="PciIrqMode.MSI">
             <td><code>MSI</code></td>
-            <td><code>2</code></td>
+            <td><code>3</code></td>
             <td></td>
         </tr><tr id="PciIrqMode.MSI_X">
             <td><code>MSI_X</code></td>
-            <td><code>3</code></td>
+            <td><code>4</code></td>
             <td></td>
         </tr><tr id="PciIrqMode.COUNT">
             <td><code>COUNT</code></td>
-            <td><code>4</code></td>
+            <td><code>5</code></td>
             <td></td>
         </tr></table>
 
