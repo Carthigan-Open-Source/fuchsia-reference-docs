@@ -13,21 +13,42 @@
 ### AddInotifyFilter {#fuchsia.io/Directory.AddInotifyFilter}
 
 <p>Adds a new inotify filter for an object relative to this directory object.</p>
-<p><code>filters</code> is a mask of different inotify events that need to be watched by the server
-for a specific file/directory.
-<code>path</code> may contain multiple segments, separated by &quot;/&quot; characters,
+<ul>
+<li>
+<p>'filters` is a mask of different inotify events that need to be watched by the server
+for a specific file/directory.</p>
+</li>
+<li>
+<p><code>path</code> may contain multiple segments, separated by &quot;/&quot; characters,
 and should never be empty; i.e., &quot;&quot; is an invalid path. Paths should not contain
-a leading &quot;/&quot;.
-<code>watch_descriptor</code> is client assigned value to identify a filter.
+a leading &quot;/&quot;.</p>
+</li>
+</ul>
+<p>+<code>watch_descriptor</code> is client assigned value to identify a filter.
 Server shouldn't trust the client-assigned watch_descriptor. They should just send it
 back to the client in the socket.
 This value is not used by server, but it is returned back as part of InotifyEvent,
-to help the client correlate filters with events on these filters.
-<code>socket</code> is shared between different filter objects i.e every new filter will
-have a different server end of the socket and there will be a single client end per inotify
-instance on inotify init.
-The controller is per entry in the vnode so that we can remove the specific inotify filter
-when the controller is closed. We send error back through |controller| as an event.</p>
+to help the client correlate filters with events on these filters.</p>
+<ul>
+<li>
+<p><code>socket</code> is shared between different filter objects i.e every new filter will
+have a different server end of the socket and there will be a single client end per
+inotify instance on inotify init.</p>
+</li>
+<li>
+<p><code>controller</code> is the server end of a channel and is per filter in the vnode so that
+we can remove the specific inotify filter when the controller is closed by the server
+or the client.
+|controller| helps to implement the &quot;removeWatch&quot; functionality of inotify.
+Additionally we send error back through |controller| as an event.</p>
+<p>Errors are presented as an epitaph on the <code>controller</code> channel.</p>
+</li>
+</ul>
+<ul>
+<li>error <code>ZX_ERR_ACCESS_DENIED</code> if the requested rights exceeds
+what is allowed.</li>
+<li>error <code>ZX_ERR_BAD_PATH</code> if <code>path</code> is invalid.</li>
+</ul>
 
 #### Request
 <table>
@@ -40,7 +61,7 @@ when the controller is closed. We send error back through |controller| as an eve
         </tr><tr>
             <td><code>path</code></td>
             <td>
-                <code>string[4096]</code>
+                <code><a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#Path'>Path</a></code>
             </td>
         </tr><tr>
             <td><code>watch_descriptor</code></td>
@@ -627,7 +648,7 @@ Options must be zero; it is reserved.</p>
         </tr></table>
 
 ## DirectoryAdmin {#DirectoryAdmin}
-*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.io/io.fidl;l=663)*
+*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.io/io.fidl;l=675)*
 
 <p>DirectoryAdmin defines a directory which is capable of handling
 administrator tasks within the filesystem.</p>
@@ -635,21 +656,42 @@ administrator tasks within the filesystem.</p>
 ### AddInotifyFilter {#fuchsia.io/DirectoryAdmin.AddInotifyFilter}
 
 <p>Adds a new inotify filter for an object relative to this directory object.</p>
-<p><code>filters</code> is a mask of different inotify events that need to be watched by the server
-for a specific file/directory.
-<code>path</code> may contain multiple segments, separated by &quot;/&quot; characters,
+<ul>
+<li>
+<p>'filters` is a mask of different inotify events that need to be watched by the server
+for a specific file/directory.</p>
+</li>
+<li>
+<p><code>path</code> may contain multiple segments, separated by &quot;/&quot; characters,
 and should never be empty; i.e., &quot;&quot; is an invalid path. Paths should not contain
-a leading &quot;/&quot;.
-<code>watch_descriptor</code> is client assigned value to identify a filter.
+a leading &quot;/&quot;.</p>
+</li>
+</ul>
+<p>+<code>watch_descriptor</code> is client assigned value to identify a filter.
 Server shouldn't trust the client-assigned watch_descriptor. They should just send it
 back to the client in the socket.
 This value is not used by server, but it is returned back as part of InotifyEvent,
-to help the client correlate filters with events on these filters.
-<code>socket</code> is shared between different filter objects i.e every new filter will
-have a different server end of the socket and there will be a single client end per inotify
-instance on inotify init.
-The controller is per entry in the vnode so that we can remove the specific inotify filter
-when the controller is closed. We send error back through |controller| as an event.</p>
+to help the client correlate filters with events on these filters.</p>
+<ul>
+<li>
+<p><code>socket</code> is shared between different filter objects i.e every new filter will
+have a different server end of the socket and there will be a single client end per
+inotify instance on inotify init.</p>
+</li>
+<li>
+<p><code>controller</code> is the server end of a channel and is per filter in the vnode so that
+we can remove the specific inotify filter when the controller is closed by the server
+or the client.
+|controller| helps to implement the &quot;removeWatch&quot; functionality of inotify.
+Additionally we send error back through |controller| as an event.</p>
+<p>Errors are presented as an epitaph on the <code>controller</code> channel.</p>
+</li>
+</ul>
+<ul>
+<li>error <code>ZX_ERR_ACCESS_DENIED</code> if the requested rights exceeds
+what is allowed.</li>
+<li>error <code>ZX_ERR_BAD_PATH</code> if <code>path</code> is invalid.</li>
+</ul>
 
 #### Request
 <table>
@@ -662,7 +704,7 @@ when the controller is closed. We send error back through |controller| as an eve
         </tr><tr>
             <td><code>path</code></td>
             <td>
-                <code>string[4096]</code>
+                <code><a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#Path'>Path</a></code>
             </td>
         </tr><tr>
             <td><code>watch_descriptor</code></td>
@@ -2357,7 +2399,7 @@ connection that does not have the capability to read.</p>
 </table>
 
 ### FilesystemInfo {#FilesystemInfo}
-*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.io/io.fidl;l=633)*
+*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.io/io.fidl;l=645)*
 
 
 
@@ -2920,7 +2962,7 @@ This capacity is currently set somewhat arbitrarily.</p>
 </td>
         </tr>
     <tr id="MAX_FS_NAME_BUFFER">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.io/io.fidl;l=631">MAX_FS_NAME_BUFFER</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.io/io.fidl;l=643">MAX_FS_NAME_BUFFER</a></td>
             <td>
                     <code>32</code>
                 </td>
@@ -3000,7 +3042,7 @@ for a node type is to take 'mode', bitwise AND it with the
             <td></td>
         </tr>
     <tr id="MOUNT_CREATE_FLAG_REPLACE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.io/io.fidl;l=629">MOUNT_CREATE_FLAG_REPLACE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.io/io.fidl;l=641">MOUNT_CREATE_FLAG_REPLACE</a></td>
             <td>
                     <code>1</code>
                 </td>
