@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Connector {#Connector}
-*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl;l=633)*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl;l=635)*
 
 <p>This protocol is used to connect to the interface's underlying MLME.</p>
 
@@ -26,7 +26,7 @@
 
 
 ## MLME {#MLME}
-*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl;l=510)*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl;l=512)*
 
 
 ### AssociateConf {#fuchsia.wlan.mlme/MLME.AssociateConf}
@@ -869,7 +869,7 @@
 ## **STRUCTS**
 
 ### AssociateConfirm {#AssociateConfirm}
-*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl;l=227)*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl;l=229)*
 
 
 
@@ -927,7 +927,7 @@
 </table>
 
 ### AssociateIndication {#AssociateIndication}
-*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl;l=245)*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl;l=247)*
 
 
 
@@ -978,7 +978,7 @@
 </table>
 
 ### AssociateRequest {#AssociateRequest}
-*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl;l=198)*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl;l=200)*
 
 
 
@@ -1050,7 +1050,7 @@
 </table>
 
 ### AssociateResponse {#AssociateResponse}
-*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl;l=259)*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl;l=261)*
 
 
 
@@ -1094,7 +1094,7 @@
 </table>
 
 ### AuthenticateConfirm {#AuthenticateConfirm}
-*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl;l=145)*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl;l=147)*
 
 
 
@@ -1124,7 +1124,7 @@
 </table>
 
 ### AuthenticateIndication {#AuthenticateIndication}
-*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl;l=155)*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl;l=157)*
 
 
 
@@ -1147,7 +1147,7 @@
 </table>
 
 ### AuthenticateRequest {#AuthenticateRequest}
-*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl;l=123)*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl;l=125)*
 
 
 
@@ -1184,7 +1184,7 @@
 </table>
 
 ### AuthenticateResponse {#AuthenticateResponse}
-*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl;l=164)*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl;l=166)*
 
 
 
@@ -1297,7 +1297,7 @@
 </table>
 
 ### Country {#Country}
-*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl;l=317)*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl;l=319)*
 
 
 
@@ -1320,7 +1320,7 @@
 </table>
 
 ### DeauthenticateConfirm {#DeauthenticateConfirm}
-*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl;l=181)*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl;l=183)*
 
 
 
@@ -1336,7 +1336,7 @@
 </table>
 
 ### DeauthenticateIndication {#DeauthenticateIndication}
-*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl;l=187)*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl;l=189)*
 
 
 
@@ -1368,7 +1368,7 @@ and is false if it's initiated remotely (e.g. due to deauth frame)</p>
 </table>
 
 ### DeauthenticateRequest {#DeauthenticateRequest}
-*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl;l=173)*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl;l=175)*
 
 
 
@@ -1391,7 +1391,7 @@ and is false if it's initiated remotely (e.g. due to deauth frame)</p>
 </table>
 
 ### DeleteKeyDescriptor {#DeleteKeyDescriptor}
-*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl;l=426)*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl;l=428)*
 
 
 
@@ -1421,7 +1421,7 @@ and is false if it's initiated remotely (e.g. due to deauth frame)</p>
 </table>
 
 ### DeleteKeysRequest {#DeleteKeysRequest}
-*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl;l=432)*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl;l=434)*
 
 
 
@@ -1481,7 +1481,7 @@ and is false if it's initiated remotely (e.g. due to deauth frame)</p>
 </table>
 
 ### DisassociateConfirm {#DisassociateConfirm}
-*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl;l=286)*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl;l=288)*
 
 
 
@@ -1497,7 +1497,7 @@ and is false if it's initiated remotely (e.g. due to deauth frame)</p>
 </table>
 
 ### DisassociateIndication {#DisassociateIndication}
-*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl;l=292)*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl;l=294)*
 
 
 
@@ -1529,7 +1529,7 @@ and is false if it's initiated remotely (e.g. due to disassoc frame)</p>
 </table>
 
 ### DisassociateRequest {#DisassociateRequest}
-*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl;l=278)*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl;l=280)*
 
 
 
@@ -1552,7 +1552,7 @@ and is false if it's initiated remotely (e.g. due to disassoc frame)</p>
 </table>
 
 ### EapolConfirm {#EapolConfirm}
-*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl;l=452)*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl;l=454)*
 
 
 
@@ -1608,7 +1608,7 @@ if multiple EAPoL handshakes are ongoing.</p>
 </table>
 
 ### EapolRequest {#EapolRequest}
-*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl;l=438)*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl;l=440)*
 
 
 
@@ -1638,7 +1638,7 @@ if multiple EAPoL handshakes are ongoing.</p>
 </table>
 
 ### GetMeshPathTableRequest {#GetMeshPathTableRequest}
-*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl;l=504)*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl;l=506)*
 
 
 
@@ -1654,7 +1654,7 @@ if multiple EAPoL handshakes are ongoing.</p>
 </table>
 
 ### JoinConfirm {#JoinConfirm}
-*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl;l=109)*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl;l=111)*
 
 
 
@@ -1670,7 +1670,7 @@ if multiple EAPoL handshakes are ongoing.</p>
 </table>
 
 ### JoinRequest {#JoinRequest}
-*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl;l=83)*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl;l=85)*
 
 
 
@@ -1721,7 +1721,7 @@ if multiple EAPoL handshakes are ongoing.</p>
 </table>
 
 ### MeshConfiguration {#MeshConfiguration}
-*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl;l=461)*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl;l=463)*
 
 
 
@@ -1779,7 +1779,7 @@ if multiple EAPoL handshakes are ongoing.</p>
 </table>
 
 ### MeshPeeringCommon {#MeshPeeringCommon}
-*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl;l=472)*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl;l=474)*
 
 
 
@@ -1858,7 +1858,7 @@ if multiple EAPoL handshakes are ongoing.</p>
 </table>
 
 ### MeshPeeringConfirmAction {#MeshPeeringConfirmAction}
-*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl;l=491)*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl;l=493)*
 
 
 
@@ -1888,7 +1888,7 @@ if multiple EAPoL handshakes are ongoing.</p>
 </table>
 
 ### MeshPeeringOpenAction {#MeshPeeringOpenAction}
-*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl;l=486)*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl;l=488)*
 
 
 
@@ -1904,7 +1904,7 @@ if multiple EAPoL handshakes are ongoing.</p>
 </table>
 
 ### MeshPeeringParams {#MeshPeeringParams}
-*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl;l=497)*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl;l=499)*
 
 
 
@@ -2057,7 +2057,7 @@ if multiple EAPoL handshakes are ongoing.</p>
 </table>
 
 ### ResetRequest {#ResetRequest}
-*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl;l=303)*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl;l=305)*
 
 
 
@@ -2156,7 +2156,7 @@ if multiple EAPoL handshakes are ongoing.</p>
 </table>
 
 ### ScanEnd {#ScanEnd}
-*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl;l=76)*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl;l=78)*
 
 
 
@@ -2179,7 +2179,7 @@ if multiple EAPoL handshakes are ongoing.</p>
 </table>
 
 ### ScanRequest {#ScanRequest}
-*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl;l=25)*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl;l=27)*
 
 
 
@@ -2250,7 +2250,7 @@ if multiple EAPoL handshakes are ongoing.</p>
         </tr><tr id="ScanRequest.ssid_list">
             <td><code>ssid_list</code></td>
             <td>
-                <code>vector&lt;vector&lt;uint8&gt;&gt;?</code>
+                <code>vector&lt;vector&lt;uint8&gt;&gt;[32]?</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -2258,7 +2258,7 @@ if multiple EAPoL handshakes are ongoing.</p>
 </table>
 
 ### ScanResult {#ScanResult}
-*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl;l=71)*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl;l=73)*
 
 
 
@@ -2304,7 +2304,7 @@ if multiple EAPoL handshakes are ongoing.</p>
 </table>
 
 ### SetKeyDescriptor {#SetKeyDescriptor}
-*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl;l=409)*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl;l=411)*
 
 
 
@@ -2362,7 +2362,7 @@ if multiple EAPoL handshakes are ongoing.</p>
 </table>
 
 ### SetKeysRequest {#SetKeysRequest}
-*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl;l=420)*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl;l=422)*
 
 
 
@@ -2440,7 +2440,7 @@ if multiple EAPoL handshakes are ongoing.</p>
 </table>
 
 ### StartConfirm {#StartConfirm}
-*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl;l=380)*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl;l=382)*
 
 
 
@@ -2456,7 +2456,7 @@ if multiple EAPoL handshakes are ongoing.</p>
 </table>
 
 ### StartRequest {#StartRequest}
-*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl;l=325)*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl;l=327)*
 
 
 
@@ -2565,7 +2565,7 @@ if multiple EAPoL handshakes are ongoing.</p>
 </table>
 
 ### StopConfirm {#StopConfirm}
-*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl;l=396)*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl;l=398)*
 
 
 
@@ -2581,7 +2581,7 @@ if multiple EAPoL handshakes are ongoing.</p>
 </table>
 
 ### StopRequest {#StopRequest}
-*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl;l=386)*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl;l=388)*
 
 
 
@@ -2597,7 +2597,7 @@ if multiple EAPoL handshakes are ongoing.</p>
 </table>
 
 ### WmmParameter {#WmmParameter}
-*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl;l=59)*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl;l=61)*
 
 
 
@@ -2619,7 +2619,7 @@ if multiple EAPoL handshakes are ongoing.</p>
 ### AssociateResultCode {#AssociateResultCode}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl;l=215)*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl;l=217)*
 
 
 
@@ -2665,7 +2665,7 @@ Type: <code>uint32</code>
 ### AuthenticateResultCode {#AuthenticateResultCode}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl;l=136)*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl;l=138)*
 
 
 
@@ -2699,7 +2699,7 @@ Type: <code>uint32</code>
 ### AuthenticationTypes {#AuthenticationTypes}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl;l=115)*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl;l=117)*
 
 
 
@@ -2743,7 +2743,7 @@ Type: <code>uint32</code>
 ### EapolResultCode {#EapolResultCode}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl;l=446)*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl;l=448)*
 
 
 
@@ -2761,7 +2761,7 @@ Type: <code>uint32</code>
 ### JoinResultCode {#JoinResultCode}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl;l=103)*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl;l=105)*
 
 
 
@@ -2779,7 +2779,7 @@ Type: <code>uint32</code>
 ### KeyType {#KeyType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl;l=402)*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl;l=404)*
 
 
 
@@ -2827,7 +2827,7 @@ Type: <code>uint32</code>
 ### ScanResultCode {#ScanResultCode}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl;l=63)*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl;l=65)*
 
 
 
@@ -2875,7 +2875,7 @@ Type: <code>uint32</code>
 ### StartResultCode {#StartResultCode}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl;l=372)*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl;l=374)*
 
 
 
@@ -2905,7 +2905,7 @@ Type: <code>uint32</code>
 ### StopResultCode {#StopResultCode}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl;l=390)*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl;l=392)*
 
 
 
@@ -3007,8 +3007,16 @@ See IEEE Std 802.11-2016, 9.2.4.1.3, for value of each management frame subtype<
 ## **CONSTANTS**
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="WMM_PARAM_LEN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl;l=52">WMM_PARAM_LEN</a></td>
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_SSIDS_PER_SCAN_REQUEST">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl;l=25">MAX_SSIDS_PER_SCAN_REQUEST</a></td>
+            <td>
+                    <code>32</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="WMM_PARAM_LEN">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl;l=54">WMM_PARAM_LEN</a></td>
             <td>
                     <code>18</code>
                 </td>
@@ -3019,7 +3027,7 @@ and only includes the QoS Info, reserved, and AC parameters fields.</p>
 </td>
         </tr>
     <tr id="countryEnvironAll">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl;l=311">countryEnvironAll</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl;l=313">countryEnvironAll</a></td>
             <td>
                     <code>32</code>
                 </td>
@@ -3027,7 +3035,7 @@ and only includes the QoS Info, reserved, and AC parameters fields.</p>
             <td></td>
         </tr>
     <tr id="countryEnvironIndoor">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl;l=313">countryEnvironIndoor</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl;l=315">countryEnvironIndoor</a></td>
             <td>
                     <code>73</code>
                 </td>
@@ -3035,7 +3043,7 @@ and only includes the QoS Info, reserved, and AC parameters fields.</p>
             <td></td>
         </tr>
     <tr id="countryEnvironNonCountry">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl;l=314">countryEnvironNonCountry</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl;l=316">countryEnvironNonCountry</a></td>
             <td>
                     <code>88</code>
                 </td>
@@ -3043,7 +3051,7 @@ and only includes the QoS Info, reserved, and AC parameters fields.</p>
             <td></td>
         </tr>
     <tr id="countryEnvironOutdoor">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl;l=312">countryEnvironOutdoor</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl;l=314">countryEnvironOutdoor</a></td>
             <td>
                     <code>79</code>
                 </td>
@@ -3059,7 +3067,7 @@ and only includes the QoS Info, reserved, and AC parameters fields.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="QosInfo">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl;l=57">QosInfo</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl;l=59">QosInfo</a></td>
             <td>
                 <code>uint8</code></td>
             <td><p>WFA WMM v1.2, 2.2.1</p>
