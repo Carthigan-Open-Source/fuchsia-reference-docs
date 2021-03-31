@@ -520,7 +520,7 @@ after all scan results have been retrieved.</p>
 </table>
 
 ### Empty {#Empty}
-*Defined in [fuchsia.wlan.policy/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.policy/types.fidl;l=66)*
+*Defined in [fuchsia.wlan.policy/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.policy/types.fidl;l=68)*
 
 <p>Empty struct used in place of optional values.</p>
 
@@ -530,7 +530,7 @@ after all scan results have been retrieved.</p>
 </table>
 
 ### NetworkIdentifier {#NetworkIdentifier}
-*Defined in [fuchsia.wlan.policy/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.policy/types.fidl;l=23)*
+*Defined in [fuchsia.wlan.policy/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.policy/types.fidl;l=25)*
 
 <p>Primary means of distinguishing between available networks - the combination of
 the (mostly) human recognizable name and the security type.  The security type is used
@@ -718,7 +718,7 @@ intentionally sparse and will be expanded as use cases develop.</p>
 ### OperatingBand {#OperatingBand}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.wlan.policy/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.policy/types.fidl;l=53)*
+*Defined in [fuchsia.wlan.policy/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.policy/types.fidl;l=55)*
 
 <p>Operating band for wlan control request and status updates.</p>
 
@@ -794,7 +794,7 @@ higher priority operations or conflicting requests.</p>
 ### SecurityType {#SecurityType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.wlan.policy/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.policy/types.fidl;l=12)*
+*Defined in [fuchsia.wlan.policy/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.policy/types.fidl;l=14)*
 
 <p>High level protection type for the network.  This does not convey all details needed
 for the mechanism of the connection, but is primarily used to map the target network
@@ -1006,7 +1006,7 @@ connected clients.</p>
 ### NetworkConfig {#NetworkConfig}
 
 
-*Defined in [fuchsia.wlan.policy/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.policy/types.fidl;l=32)*
+*Defined in [fuchsia.wlan.policy/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.policy/types.fidl;l=34)*
 
 <p>Network information used to establish a connection.</p>
 
@@ -1149,7 +1149,7 @@ individual APs.</p>
         </tr></table>
 
 ### Credential {#Credential}
-*Defined in [fuchsia.wlan.policy/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.policy/types.fidl;l=41)*
+*Defined in [fuchsia.wlan.policy/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.policy/types.fidl;l=43)*
 
 <p>Information used to verify access to a target network.</p>
 

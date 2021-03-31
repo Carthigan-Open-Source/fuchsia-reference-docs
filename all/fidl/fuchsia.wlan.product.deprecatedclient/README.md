@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## DeprecatedClient {#DeprecatedClient}
-*Defined in [fuchsia.wlan.product.deprecatedclient/wlan_deprecated_client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.product.deprecatedclient/wlan_deprecated_client.fidl;l=33)*
+*Defined in [fuchsia.wlan.product.deprecatedclient/wlan_deprecated_client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.product.deprecatedclient/wlan_deprecated_client.fidl;l=32)*
 
 <p>Allows legacy interactions with a WLAN client interface.</p>
 
@@ -35,7 +35,7 @@
 ## **STRUCTS**
 
 ### Ap {#Ap}
-*Defined in [fuchsia.wlan.product.deprecatedclient/wlan_deprecated_client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.product.deprecatedclient/wlan_deprecated_client.fidl;l=19)*
+*Defined in [fuchsia.wlan.product.deprecatedclient/wlan_deprecated_client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.product.deprecatedclient/wlan_deprecated_client.fidl;l=18)*
 
 <p>Encapsulates information associated with the access point to which a WLAN client is associated.</p>
 
@@ -59,7 +59,7 @@
 </table>
 
 ### WlanStatus {#WlanStatus}
-*Defined in [fuchsia.wlan.product.deprecatedclient/wlan_deprecated_client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.product.deprecatedclient/wlan_deprecated_client.fidl;l=25)*
+*Defined in [fuchsia.wlan.product.deprecatedclient/wlan_deprecated_client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.product.deprecatedclient/wlan_deprecated_client.fidl;l=24)*
 
 <p>Represents the current state of a WLAN client interface.</p>
 
@@ -89,7 +89,7 @@
 ### State {#State}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.wlan.product.deprecatedclient/wlan_deprecated_client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.product.deprecatedclient/wlan_deprecated_client.fidl;l=11)*
+*Defined in [fuchsia.wlan.product.deprecatedclient/wlan_deprecated_client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.product.deprecatedclient/wlan_deprecated_client.fidl;l=10)*
 
 <p>Represents the current association state of a client interface if one exists.</p>
 
@@ -120,21 +120,6 @@ Type: <code>uint32</code>
 
 
 
-
-## **CONSTANTS**
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_SSID_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.product.deprecatedclient/wlan_deprecated_client.fidl;l=8">MAX_SSID_LENGTH</a></td>
-            <td>
-                    <code>32</code>
-                </td>
-                <td><code>uint8</code></td>
-            <td><p>Maximum allowed SSID length</p>
-</td>
-        </tr>
-    
-</table>
 
 
 

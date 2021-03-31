@@ -701,5 +701,34 @@ Name below is as listed in the 802.11 Assigned Numbers Authority database.</p>
 
 
 
+## **CONSTANTS**
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_MESH_ID_BYTE_LEN">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.ieee80211/constants.fidl;l=16">MAX_MESH_ID_BYTE_LEN</a></td>
+            <td>
+                    <code>32</code>
+                </td>
+                <td><code>uint8</code></td>
+            <td><p>IEEE Std 802.11-2016, 9.4.2.99</p>
+</td>
+        </tr>
+    <tr id="MAX_SSID_BYTE_LEN">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.ieee80211/constants.fidl;l=13">MAX_SSID_BYTE_LEN</a></td>
+            <td>
+                    <code>32</code>
+                </td>
+                <td><code>uint8</code></td>
+            <td><p>IEEE Std 802.11-2016, 9.4.2.2
+The maximum length of an SSID is 32 bytes, even when the SSID should be
+interpreted using UTF-8 encoding (see Table 9-135). While every length in
+the 802.11 standard is byte oriented, the word BYTE is included in the
+name of this constant to emphasize the importance that it not be applied
+to the length of a UTF-8 encoded string.</p>
+</td>
+        </tr>
+    
+</table>
+
 
 
