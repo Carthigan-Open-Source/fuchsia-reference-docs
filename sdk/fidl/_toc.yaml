@@ -643,8 +643,6 @@ toc:
     path: /reference/fidl/fuchsia.weave
   - title: fuchsia.web
     path: /reference/fidl/fuchsia.web
-  - title: fuchsia.wlan.ap.policy
-    path: /reference/fidl/fuchsia.wlan.ap.policy
   - title: fuchsia.wlan.common
     path: /reference/fidl/fuchsia.wlan.common
   - title: fuchsia.wlan.device
