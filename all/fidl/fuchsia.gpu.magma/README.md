@@ -1132,13 +1132,13 @@ the GPU being in protected mode for part of the time.</p>
                 <td><code>uint64</code></td>
             <td></td>
         </tr>
-    <tr id="kReceiveBufferSize">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=83">kReceiveBufferSize</a></td>
+    <tr id="MAX_IMMEDIATE_COMMANDS_DATA_SIZE">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=83">MAX_IMMEDIATE_COMMANDS_DATA_SIZE</a></td>
             <td>
                     <code>2048</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td><p>Primary declarations.</p>
+            <td><p>The batch size used to send multiple immediate commands in a single message.</p>
 </td>
         </tr>
     
