@@ -815,6 +815,8 @@ toc:
     path: /reference/fidl/fuchsia.feedback
   - title: fuchsia.feedback.testing
     path: /reference/fidl/fuchsia.feedback.testing
+  - title: fuchsia.fibonacci
+    path: /reference/fidl/fuchsia.fibonacci
   - title: fuchsia.fonts
     path: /reference/fidl/fuchsia.fonts
   - title: fuchsia.fonts.experimental
@@ -1271,6 +1273,8 @@ toc:
     path: /reference/fidl/fuchsia.scheduler
   - title: fuchsia.security.codelabsmartdoor
     path: /reference/fidl/fuchsia.security.codelabsmartdoor
+  - title: fuchsia.services.examples
+    path: /reference/fidl/fuchsia.services.examples
   - title: fuchsia.session
     path: /reference/fidl/fuchsia.session
   - title: fuchsia.session.examples
