@@ -6,9 +6,76 @@
 ## **PROTOCOLS**
 
 ## Client {#Client}
-*Defined in [fuchsia.net.dhcpv6/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.dhcpv6/client.fidl;l=87)*
+*Defined in [fuchsia.net.dhcpv6/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.dhcpv6/client.fidl;l=139)*
 
 <p>Provides methods to watch for discovered network configurations.</p>
+<p>The lifetime of the the client is tied to the channel; closing the channel
+will result in shutting down the client.</p>
+
+### Shutdown {#fuchsia.net.dhcpv6/Client.Shutdown}
+
+<p>Shuts down the <code>Client</code>.</p>
+<p>Blocks until any held addresses are gracefully released, as described
+in
+<a href="https://tools.ietf.org/html/rfc8415#section-18.2.7">RFC 8415, Section 18.2.7</a>.</p>
+<p>The channel is closed after shutdown, regardless of whether an error is
+returned.</p>
+<ul>
+<li>error a <code>zx.status</code> if any of the addresses were not gracefully
+released, e.g. the client times out waiting for Reply to Release,
+or the interface is down and sending Release fails.</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Client_Shutdown_Result'>Client_Shutdown_Result</a></code>
+            </td>
+        </tr></table>
+
+### WatchAddress {#fuchsia.net.dhcpv6/Client.WatchAddress}
+
+<p>Returns an address and its parameters.</p>
+<p>Yields a value for every address acquired by the client.</p>
+<p><a class='link' href='../fuchsia.net.interfaces.admin/'>fuchsia.net.interfaces.admin</a>/<a class='link' href='../fuchsia.net.interfaces.admin/#AddressParameters.address_state_provider'>AddressParameters.address_state_provider</a>
+is closed if the address becomes invalid (its valid lifetime expires
+and Renew and Rebind fail).</p>
+<p>It is invalid to call <code>WatchAssignmentState</code> while a previous call is
+still pending. Doing so will cause the channel to be closed.</p>
+<ul>
+<li>response <code>address</code> the assigned address.</li>
+<li>response <code>address_parameters</code> the parameters of the address.</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>address</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#Subnet'>Subnet</a></code>
+            </td>
+        </tr><tr>
+            <td><code>address_parameters</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.net.interfaces.admin/'>fuchsia.net.interfaces.admin</a>/<a class='link' href='../fuchsia.net.interfaces.admin/#AddressParameters'>AddressParameters</a></code>
+            </td>
+        </tr></table>
 
 ### WatchServers {#fuchsia.net.dhcpv6/Client.WatchServers}
 
@@ -41,7 +108,7 @@ cause the <code>DnsServerWatcher</code> channel to be closed.</p>
         </tr></table>
 
 ## ClientProvider {#ClientProvider}
-*Defined in [fuchsia.net.dhcpv6/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.dhcpv6/client.fidl;l=76)*
+*Defined in [fuchsia.net.dhcpv6/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.dhcpv6/client.fidl;l=125)*
 
 <p>Provides a method to create new clients.</p>
 
@@ -76,36 +143,153 @@ with an epitaph explaining the reason.</li>
 
 ## **STRUCTS**
 
+### Client_Shutdown_Response {#Client_Shutdown_Response}
+*Defined in [fuchsia.net.dhcpv6/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.dhcpv6/client.fidl;l=171)*
 
-
-## **ENUMS**
-
-### RequestableOptionCode {#RequestableOptionCode}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.net.dhcpv6/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.dhcpv6/client.fidl;l=19)*
-
-<p>Supported DHCPv6 option codes that can be included in the client's
-<a href="https://tools.ietf.org/html/rfc8415#section-21.7">Option Request Option</a>.</p>
-<p>See the full list of option codes
-<a href="https://www.iana.org/assignments/dhcpv6-parameters/dhcpv6-parameters.xhtml#dhcpv6-parameters-2">here</a>.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="RequestableOptionCode.DNS_SERVERS">
-            <td><code>DNS_SERVERS</code></td>
-            <td><code>23</code></td>
-            <td></td>
-        </tr></table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+
 
 
 
 ## **TABLES**
 
+### AddressAssignmentConfig {#AddressAssignmentConfig}
+
+
+*Defined in [fuchsia.net.dhcpv6/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.dhcpv6/client.fidl;l=41)*
+
+<p>Configuration for negotiating addresses.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="AddressAssignmentConfig.non_temporary_address_config">
+            <td>1</td>
+            <td><code>non_temporary_address_config</code></td>
+            <td>
+                <code><a class='link' href='#AddressConfig'>AddressConfig</a></code>
+            </td>
+            <td><p>Non-temporary address configuration.</p>
+<p>Configures the client to negotiate non-temporary addresses (IA_NA), as
+defined in
+<a href="https://tools.ietf.org/html/rfc8415#section-6.2">RFC 8415, section 6.2</a>.</p>
+<p>It not set, interpreted as an empty <code>AddressConfig</code> (no non-temporary
+addresses will be negotiated).</p>
+</td>
+        </tr></table>
+
+### AddressConfig {#AddressConfig}
+
+
+*Defined in [fuchsia.net.dhcpv6/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.dhcpv6/client.fidl;l=17)*
+
+<p>Configuration for an address type.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="AddressConfig.address_count">
+            <td>1</td>
+            <td><code>address_count</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+            <td><p>Number of addresses.</p>
+<p>If not set, interpreted as 0 (no addresses will be requested).</p>
+</td>
+        </tr><tr id="AddressConfig.preferred_addresses">
+            <td>2</td>
+            <td><code>preferred_addresses</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#Ipv6Address'>Ipv6Address</a>&gt;</code>
+            </td>
+            <td><p>Preferred addresses.</p>
+<p>Used for requesting specific addresses from DHCPv6 servers. The
+addresses are used as hints by DHCPv6 servers, but may be ignored. If
+the DHCPv6 server does not assign the preferred addresses and responds
+with different addresses instead, the DHCPv6 client's behaviour is to
+accept the assigned addresses.</p>
+<p>If the size of <code>preferred_addresses</code> is greater than <code>address_count</code>,
+the client will pick from <code>preferred_addresses</code> until <code>address_count</code>
+addresses are assigned to it.</p>
+<p>Optional field. If not set, or if <code>preferred_addresses</code> is empty, no
+address hints are provided.</p>
+</td>
+        </tr></table>
+
+### ClientConfig {#ClientConfig}
+
+
+*Defined in [fuchsia.net.dhcpv6/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.dhcpv6/client.fidl;l=73)*
+
+<p>Configuration for starting the DHCPv6 client.</p>
+<p>If the configuration requests both addresses and other configuration
+parameters, all information is requested in the same message exchange,
+running in stateful mode. If only configuration parameters are requested
+(no addresses), the client runs in stateless mode, as described in
+<a href="https://tools.ietf.org/html/rfc8415#section-6.1">RFC 8415, Section 6.1</a>.</p>
+<p>If the configuration does not request any information (neither addresses
+nor other configuration information), the <a class='link' href='#Client'>Client</a>
+creation will fail.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="ClientConfig.address_assignment_config">
+            <td>1</td>
+            <td><code>address_assignment_config</code></td>
+            <td>
+                <code><a class='link' href='#AddressAssignmentConfig'>AddressAssignmentConfig</a></code>
+            </td>
+            <td><p>Configuration for negotiating addresses.</p>
+<p>If set, the client runs in stateful mode, as described in
+<a href="https://tools.ietf.org/html/rfc8415#section-6.2">RFC 8415, Section 6.2</a>.</p>
+<p>If not set, interpreted as an empty <code>AddressAssignmentConfig</code> (no
+addresses will be negotiated).</p>
+</td>
+        </tr><tr id="ClientConfig.information_config">
+            <td>2</td>
+            <td><code>information_config</code></td>
+            <td>
+                <code><a class='link' href='#InformationConfig'>InformationConfig</a></code>
+            </td>
+            <td><p>Configuration for requesting configuration information.</p>
+<p>If not set, interpreted as an empty <code>InformationConfig</code> (no
+configuration information will be requested).</p>
+</td>
+        </tr></table>
+
+### InformationConfig {#InformationConfig}
+
+
+*Defined in [fuchsia.net.dhcpv6/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.dhcpv6/client.fidl;l=54)*
+
+<p>Configuration for requesting configuration information.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="InformationConfig.dns_servers">
+            <td>1</td>
+            <td><code>dns_servers</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Request a list of available DNS servers
+<a href="https://tools.ietf.org/html/rfc3646">RFC 3646</a>.</p>
+<p>If not set, interpreted as false;</p>
+</td>
+        </tr></table>
+
 ### NewClientParams {#NewClientParams}
 
 
-*Defined in [fuchsia.net.dhcpv6/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.dhcpv6/client.fidl;l=43)*
+*Defined in [fuchsia.net.dhcpv6/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.dhcpv6/client.fidl;l=91)*
 
 <p>Parameters for calling <a class='link' href='#ClientProvider.NewClient'>ClientProvider.NewClient</a>.</p>
 
@@ -140,64 +324,41 @@ ID).</li>
 <p>Client creation will fail if it fails to bind a socket to this address.</p>
 <p>Required.</p>
 </td>
-        </tr><tr id="NewClientParams.models">
+        </tr><tr id="NewClientParams.config">
             <td>3</td>
-            <td><code>models</code></td>
+            <td><code>config</code></td>
             <td>
-                <code><a class='link' href='#OperationalModels'>OperationalModels</a></code>
+                <code><a class='link' href='#ClientConfig'>ClientConfig</a></code>
             </td>
-            <td><p>The <a class='link' href='#OperationalModels'>OperationalModels</a> the client will start in.</p>
-<p>Client creation will fail if <code>models</code> is empty or unsupported.</p>
+            <td><p>The <a class='link' href='#ClientConfig'>ClientConfig</a> the client starts with.</p>
+<p>Client creation will fail if <code>config</code> is not requesting any
+information.</p>
 <p>Required.</p>
 </td>
         </tr></table>
 
-### OperationalModels {#OperationalModels}
 
 
-*Defined in [fuchsia.net.dhcpv6/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.dhcpv6/client.fidl;l=38)*
+## **UNIONS**
 
-<p>Operational models for a client.</p>
-<p>The client will run all the provided models in parallel.</p>
-<p>See the full list of operational models in
-<a href="https://tools.ietf.org/html/rfc8415#section-6">RFC 8415, Section 6</a>.</p>
+### Client_Shutdown_Result {#Client_Shutdown_Result}
+*Defined in [fuchsia.net.dhcpv6/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.dhcpv6/client.fidl;l=171)*
 
 
 <table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr id="OperationalModels.stateless">
-            <td>1</td>
-            <td><code>stateless</code></td>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Client_Shutdown_Result.response">
+            <td><code>response</code></td>
             <td>
-                <code><a class='link' href='#Stateless'>Stateless</a></code>
+                <code><a class='link' href='#Client_Shutdown_Response'>Client_Shutdown_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr id="Client_Shutdown_Result.err">
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
             <td></td>
         </tr></table>
-
-### Stateless {#Stateless}
-
-
-*Defined in [fuchsia.net.dhcpv6/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.dhcpv6/client.fidl;l=26)*
-
-<p>A DHCPv6 operational model where the client only sends information
-requests and handles corresponding replies, as defined in
-<a href="https://tools.ietf.org/html/rfc8415#section-6.1">RFC 8415, Section 6.1</a>.</p>
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr id="Stateless.options_to_request">
-            <td>1</td>
-            <td><code>options_to_request</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#RequestableOptionCode'>RequestableOptionCode</a>&gt;[1]</code>
-            </td>
-            <td><p>A list of option codes to include in
-<a href="https://tools.ietf.org/html/rfc8415#section-21.7">Option Request Option</a>.</p>
-</td>
-        </tr></table>
-
-
 
 
 
@@ -207,7 +368,7 @@ requests and handles corresponding replies, as defined in
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="DEFAULT_CLIENT_PORT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.dhcpv6/client.fidl;l=12">DEFAULT_CLIENT_PORT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.dhcpv6/client.fidl;l=14">DEFAULT_CLIENT_PORT</a></td>
             <td>
                     <code>546</code>
                 </td>
