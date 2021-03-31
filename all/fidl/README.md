@@ -2989,10 +2989,6 @@
     <td></td>
 </tr>
 <tr>
-    <td><a href="fuchsia.wlan.ap.policy/index">fuchsia.wlan.ap.policy</a></td>
-    <td></td>
-</tr>
-<tr>
     <td><a href="fuchsia.wlan.common/index">fuchsia.wlan.common</a></td>
     <td></td>
 </tr>
