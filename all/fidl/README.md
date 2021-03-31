@@ -1642,10 +1642,6 @@
     <td></td>
 </tr>
 <tr>
-    <td><a href="fuchsia.fibonacci/index">fuchsia.fibonacci</a></td>
-    <td></td>
-</tr>
-<tr>
     <td><a href="fuchsia.fonts/index">fuchsia.fonts</a></td>
     <td></td>
 </tr>
@@ -2579,10 +2575,6 @@
 </tr>
 <tr>
     <td><a href="fuchsia.security.codelabsmartdoor/index">fuchsia.security.codelabsmartdoor</a></td>
-    <td></td>
-</tr>
-<tr>
-    <td><a href="fuchsia.services.examples/index">fuchsia.services.examples</a></td>
     <td></td>
 </tr>
 <tr>
