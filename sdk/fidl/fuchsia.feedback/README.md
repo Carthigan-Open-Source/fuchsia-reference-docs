@@ -509,6 +509,11 @@ See <a class='link' href='#fuchsia.recovery.FactoryReset'>fuchsia.recovery.Facto
             <td><code>16</code></td>
             <td><p>The device rebooted because a critical component managed by sysmgr has failed.</p>
 </td>
+        </tr><tr id="RebootReason.ZBI_SWAP">
+            <td><code>ZBI_SWAP</code></td>
+            <td><code>18</code></td>
+            <td><p>The device rebooted to apply the swap of Zircon boot images.</p>
+</td>
         </tr></table>
 
 
