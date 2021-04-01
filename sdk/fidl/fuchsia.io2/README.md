@@ -328,9 +328,7 @@ inotify instance on inotify init.</p>
 <li>
 <p><code>controller</code> is the server end of a channel and is per filter in the vnode so that
 we can remove the specific inotify filter when the controller is closed by the server
-or the client.
-|controller| helps to implement the &quot;removeWatch&quot; functionality of inotify.
-Additionally we send error back through |controller| as an event.</p>
+or the client.</p>
 <p>Errors are presented as an epitaph on the <code>controller</code> channel.</p>
 </li>
 </ul>
@@ -344,14 +342,14 @@ what is allowed.</li>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>filters</code></td>
-            <td>
-                <code><a class='link' href='#InotifyWatchMask'>InotifyWatchMask</a></code>
-            </td>
-        </tr><tr>
             <td><code>path</code></td>
             <td>
                 <code><a class='link' href='#Path'>Path</a></code>
+            </td>
+        </tr><tr>
+            <td><code>filters</code></td>
+            <td>
+                <code><a class='link' href='#InotifyWatchMask'>InotifyWatchMask</a></code>
             </td>
         </tr><tr>
             <td><code>watch_descriptor</code></td>
@@ -362,11 +360,6 @@ what is allowed.</li>
             <td><code>socket</code></td>
             <td>
                 <code>handle&lt;socket&gt;</code>
-            </td>
-        </tr><tr>
-            <td><code>controller</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='#Inotifier'>Inotifier</a>&gt;</code>
             </td>
         </tr></table>
 
@@ -2276,7 +2269,7 @@ not extend beyond the beginning of the file.</p>
 </table>
 
 ### Directory_Link_Response {#Directory_Link_Response}
-*Defined in [fuchsia.io2/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.io2/directory.fidl;l=149)*
+*Defined in [fuchsia.io2/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.io2/directory.fidl;l=147)*
 
 
 
@@ -2285,7 +2278,7 @@ not extend beyond the beginning of the file.</p>
 </table>
 
 ### Directory_Rename_Response {#Directory_Rename_Response}
-*Defined in [fuchsia.io2/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.io2/directory.fidl;l=129)*
+*Defined in [fuchsia.io2/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.io2/directory.fidl;l=127)*
 
 
 
@@ -2294,7 +2287,7 @@ not extend beyond the beginning of the file.</p>
 </table>
 
 ### Directory_Unlink_Response {#Directory_Unlink_Response}
-*Defined in [fuchsia.io2/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.io2/directory.fidl;l=104)*
+*Defined in [fuchsia.io2/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.io2/directory.fidl;l=102)*
 
 
 
@@ -2736,7 +2729,7 @@ that occured on server side, to be notified to clients. See InotifyEvent.</p>
 ### OpenMode {#OpenMode}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.io2/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.io2/directory.fidl;l=164)*
+*Defined in [fuchsia.io2/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.io2/directory.fidl;l=162)*
 
 <p>Options related to node creation during <a class='link' href='#Directory.Open'>Directory.Open</a>.</p>
 
@@ -3157,7 +3150,7 @@ This <code>id</code> should be unique among all entries of a directory.</p>
 ### DirectoryInfo {#DirectoryInfo}
 
 
-*Defined in [fuchsia.io2/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.io2/directory.fidl;l=187)*
+*Defined in [fuchsia.io2/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.io2/directory.fidl;l=185)*
 
 <p>Auxiliary data for the directory representation of a node.
 The selection of this variant in <a class='link' href='#Representation'>Representation</a> implies that the
@@ -3508,7 +3501,7 @@ directory.</p>
         </tr></table>
 
 ### Directory_Link_Result {#Directory_Link_Result}
-*Defined in [fuchsia.io2/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.io2/directory.fidl;l=149)*
+*Defined in [fuchsia.io2/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.io2/directory.fidl;l=147)*
 
 
 <table>
@@ -3527,7 +3520,7 @@ directory.</p>
         </tr></table>
 
 ### Directory_Rename_Result {#Directory_Rename_Result}
-*Defined in [fuchsia.io2/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.io2/directory.fidl;l=129)*
+*Defined in [fuchsia.io2/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.io2/directory.fidl;l=127)*
 
 
 <table>
@@ -3546,7 +3539,7 @@ directory.</p>
         </tr></table>
 
 ### Directory_Unlink_Result {#Directory_Unlink_Result}
-*Defined in [fuchsia.io2/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.io2/directory.fidl;l=104)*
+*Defined in [fuchsia.io2/directory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.io2/directory.fidl;l=102)*
 
 
 <table>

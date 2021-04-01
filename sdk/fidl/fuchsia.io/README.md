@@ -30,38 +30,23 @@ back to the client in the socket.
 This value is not used by server, but it is returned back as part of InotifyEvent,
 to help the client correlate filters with events on these filters.</p>
 <ul>
-<li>
-<p><code>socket</code> is shared between different filter objects i.e every new filter will
+<li><code>socket</code> is shared between different filter objects i.e every new filter will
 have a different server end of the socket and there will be a single client end per
-inotify instance on inotify init.</p>
-</li>
-<li>
-<p><code>controller</code> is the server end of a channel and is per filter in the vnode so that
-we can remove the specific inotify filter when the controller is closed by the server
-or the client.
-|controller| helps to implement the &quot;removeWatch&quot; functionality of inotify.
-Additionally we send error back through |controller| as an event.</p>
-<p>Errors are presented as an epitaph on the <code>controller</code> channel.</p>
-</li>
-</ul>
-<ul>
-<li>error <code>ZX_ERR_ACCESS_DENIED</code> if the requested rights exceeds
-what is allowed.</li>
-<li>error <code>ZX_ERR_BAD_PATH</code> if <code>path</code> is invalid.</li>
+inotify instance on inotify init.</li>
 </ul>
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>filters</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#InotifyWatchMask'>InotifyWatchMask</a></code>
-            </td>
-        </tr><tr>
             <td><code>path</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#Path'>Path</a></code>
+            </td>
+        </tr><tr>
+            <td><code>filters</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#InotifyWatchMask'>InotifyWatchMask</a></code>
             </td>
         </tr><tr>
             <td><code>watch_descriptor</code></td>
@@ -72,11 +57,6 @@ what is allowed.</li>
             <td><code>socket</code></td>
             <td>
                 <code>handle&lt;socket&gt;</code>
-            </td>
-        </tr><tr>
-            <td><code>controller</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#Inotifier'>Inotifier</a>&gt;</code>
             </td>
         </tr></table>
 
@@ -648,7 +628,7 @@ Options must be zero; it is reserved.</p>
         </tr></table>
 
 ## DirectoryAdmin {#DirectoryAdmin}
-*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.io/io.fidl;l=675)*
+*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.io/io.fidl;l=664)*
 
 <p>DirectoryAdmin defines a directory which is capable of handling
 administrator tasks within the filesystem.</p>
@@ -673,38 +653,23 @@ back to the client in the socket.
 This value is not used by server, but it is returned back as part of InotifyEvent,
 to help the client correlate filters with events on these filters.</p>
 <ul>
-<li>
-<p><code>socket</code> is shared between different filter objects i.e every new filter will
+<li><code>socket</code> is shared between different filter objects i.e every new filter will
 have a different server end of the socket and there will be a single client end per
-inotify instance on inotify init.</p>
-</li>
-<li>
-<p><code>controller</code> is the server end of a channel and is per filter in the vnode so that
-we can remove the specific inotify filter when the controller is closed by the server
-or the client.
-|controller| helps to implement the &quot;removeWatch&quot; functionality of inotify.
-Additionally we send error back through |controller| as an event.</p>
-<p>Errors are presented as an epitaph on the <code>controller</code> channel.</p>
-</li>
-</ul>
-<ul>
-<li>error <code>ZX_ERR_ACCESS_DENIED</code> if the requested rights exceeds
-what is allowed.</li>
-<li>error <code>ZX_ERR_BAD_PATH</code> if <code>path</code> is invalid.</li>
+inotify instance on inotify init.</li>
 </ul>
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>filters</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#InotifyWatchMask'>InotifyWatchMask</a></code>
-            </td>
-        </tr><tr>
             <td><code>path</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#Path'>Path</a></code>
+            </td>
+        </tr><tr>
+            <td><code>filters</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#InotifyWatchMask'>InotifyWatchMask</a></code>
             </td>
         </tr><tr>
             <td><code>watch_descriptor</code></td>
@@ -715,11 +680,6 @@ what is allowed.</li>
             <td><code>socket</code></td>
             <td>
                 <code>handle&lt;socket&gt;</code>
-            </td>
-        </tr><tr>
-            <td><code>controller</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#Inotifier'>Inotifier</a>&gt;</code>
             </td>
         </tr></table>
 
@@ -2399,7 +2359,7 @@ connection that does not have the capability to read.</p>
 </table>
 
 ### FilesystemInfo {#FilesystemInfo}
-*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.io/io.fidl;l=645)*
+*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.io/io.fidl;l=634)*
 
 
 
@@ -2962,7 +2922,7 @@ This capacity is currently set somewhat arbitrarily.</p>
 </td>
         </tr>
     <tr id="MAX_FS_NAME_BUFFER">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.io/io.fidl;l=643">MAX_FS_NAME_BUFFER</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.io/io.fidl;l=632">MAX_FS_NAME_BUFFER</a></td>
             <td>
                     <code>32</code>
                 </td>
@@ -3042,7 +3002,7 @@ for a node type is to take 'mode', bitwise AND it with the
             <td></td>
         </tr>
     <tr id="MOUNT_CREATE_FLAG_REPLACE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.io/io.fidl;l=641">MOUNT_CREATE_FLAG_REPLACE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.io/io.fidl;l=630">MOUNT_CREATE_FLAG_REPLACE</a></td>
             <td>
                     <code>1</code>
                 </td>
