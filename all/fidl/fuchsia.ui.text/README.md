@@ -5,6 +5,193 @@
 
 ## **PROTOCOLS**
 
+## EditableTextField {#EditableTextField}
+*Defined in [fuchsia.ui.text/text_field.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.text/text_field.fidl;l=45)*
+
+<p>Editing capabilities of the <code>TextField</code>.
+This protocol should not be used directly by clients, <code>TextField</code> should be used instead.
+Assumptions:</p>
+<ul>
+<li>no support for conflict resolution</li>
+</ul>
+
+### Replace {#fuchsia.ui.text/EditableTextField.Replace}
+
+<p>Replaces text in the range with <code>new_text</code>.
+Can be used to replace, insert, or delete text.
+It's the caller's responsibility to make sure <code>new_text</code> isn't too long for a FIDL
+message; if it is, the client should break up the string into separate <code>Replace</code> calls.
+As a result of calling this method text field content is updated as well as
+<code>TextFieldState.revision</code>, which in turn will notify listeners via response to
+<code>ReadableTextField.WatchState()</code></p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>range</code></td>
+            <td>
+                <code><a class='link' href='#Range'>Range</a></code>
+            </td>
+        </tr><tr>
+            <td><code>new_text</code></td>
+            <td>
+                <code>string</code>
+            </td>
+        </tr></table>
+
+
+
+## ReadableTextField {#ReadableTextField}
+*Defined in [fuchsia.ui.text/text_field.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.text/text_field.fidl;l=58)*
+
+<p>Text retrieving and state monitoring capabilities of the <code>TextField</code>.
+This protocol should not be used directly by clients, <code>TextField</code> should be used instead.</p>
+
+### GetContents {#fuchsia.ui.text/ReadableTextField.GetContents}
+
+<p>Returns a string of unicode code points between two positions.
+It's the caller's responsibility to make sure that text isn't too long for a FIDL
+message; if it is, the client should break up the string into separate <code>GetContents</code>
+calls.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>revision</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr><tr>
+            <td><code>range</code></td>
+            <td>
+                <code><a class='link' href='#Range'>Range</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#ReadableTextField_GetContents_Result'>ReadableTextField_GetContents_Result</a></code>
+            </td>
+        </tr></table>
+
+### WatchState {#fuchsia.ui.text/ReadableTextField.WatchState}
+
+<p>Returns current state of the <code>TextField</code>. First call to this method will be
+responded immediately. Responses to subsequent requests are responded as <code>revision</code>
+number of <code>TextInputState</code> changes.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>state</code></td>
+            <td>
+                <code><a class='link' href='#TextFieldState'>TextFieldState</a></code>
+            </td>
+        </tr></table>
+
+## TextField {#TextField}
+*Defined in [fuchsia.ui.text/text_field.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.text/text_field.fidl;l=74)*
+
+<p>Represents a text field or other kind of editing interface that can receive and present
+text input.
+Clients should be only using <code>TextField</code>.</p>
+
+### GetContents {#fuchsia.ui.text/TextField.GetContents}
+
+<p>Returns a string of unicode code points between two positions.
+It's the caller's responsibility to make sure that text isn't too long for a FIDL
+message; if it is, the client should break up the string into separate <code>GetContents</code>
+calls.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>revision</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr><tr>
+            <td><code>range</code></td>
+            <td>
+                <code><a class='link' href='#Range'>Range</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#ReadableTextField_GetContents_Result'>ReadableTextField_GetContents_Result</a></code>
+            </td>
+        </tr></table>
+
+### Replace {#fuchsia.ui.text/TextField.Replace}
+
+<p>Replaces text in the range with <code>new_text</code>.
+Can be used to replace, insert, or delete text.
+It's the caller's responsibility to make sure <code>new_text</code> isn't too long for a FIDL
+message; if it is, the client should break up the string into separate <code>Replace</code> calls.
+As a result of calling this method text field content is updated as well as
+<code>TextFieldState.revision</code>, which in turn will notify listeners via response to
+<code>ReadableTextField.WatchState()</code></p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>range</code></td>
+            <td>
+                <code><a class='link' href='#Range'>Range</a></code>
+            </td>
+        </tr><tr>
+            <td><code>new_text</code></td>
+            <td>
+                <code>string</code>
+            </td>
+        </tr></table>
+
+
+
+### WatchState {#fuchsia.ui.text/TextField.WatchState}
+
+<p>Returns current state of the <code>TextField</code>. First call to this method will be
+responded immediately. Responses to subsequent requests are responded as <code>revision</code>
+number of <code>TextInputState</code> changes.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>state</code></td>
+            <td>
+                <code><a class='link' href='#TextFieldState'>TextFieldState</a></code>
+            </td>
+        </tr></table>
+
 ## TextFieldLegacy {#TextFieldLegacy}
 *Defined in [fuchsia.ui.text/text_field_legacy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.text/text_field_legacy.fidl;l=80)*
 
@@ -305,6 +492,35 @@ see TextState's comments.</p>
 
 
 
+## TextInputContext {#TextInputContext}
+*Defined in [fuchsia.ui.text/text_input_context.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.text/text_input_context.fidl;l=10)*
+
+<p>Allows clients to receive a <code>TextField</code> interface for the currently focused text field.</p>
+
+### WatchFocusedTextField {#fuchsia.ui.text/TextInputContext.WatchFocusedTextField}
+
+<p>Get current focused text field.
+Server will not respond until a text field is focused. Server also responds when
+a new text field is focused. It also responds to newly connected clients, if
+there is a focused text field.
+When the text field loses focus, the <code>TextField</code> handle will be closed.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>text_field</code></td>
+            <td>
+                <code><a class='link' href='#TextField'>TextField</a></code>
+            </td>
+        </tr></table>
+
 ## TextInputContextLegacy {#TextInputContextLegacy}
 *Defined in [fuchsia.ui.text/text_manager_legacy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.text/text_manager_legacy.fidl;l=15)*
 
@@ -382,15 +598,62 @@ as the routing for keyboard events and keymaps evolves.</p>
             </td>
         </tr></table>
 
+## TextInputContextManager {#TextInputContextManager}
+*Defined in [fuchsia.ui.text/text_input_context.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.text/text_input_context.fidl;l=22)*
+
+<p>Allows clients to manage currently focused <code>TextField</code> interface.
+When the focused text field changes, <code>TextInputContext</code> clients receive a notification.</p>
+
+### CreateNewFocusedTextField {#fuchsia.ui.text/TextInputContextManager.CreateNewFocusedTextField}
+
+<p>Create a new focused <code>TextField</code> handle and binds the <code>TextField</code> to the channel
+provided, following the recommended pattern for request pipelining.
+After that, a handle to the same <code>TextField</code> will be dispatched as a response to
+other callers of <code>TextInputContext.WatchFocusedTextField</code>. Any previously focused
+fields are disconnected.
+Client must call <code>SetView</code> in order to receive responses on this method.
+Server will not respond until the client is focused.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>text_field</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#TextField'>TextField</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
+
+### SetView {#fuchsia.ui.text/TextInputContextManager.SetView}
+
+<p>Reports client's <code>ViewRef</code> to the protocol provider.
+Server ensures the client is focused prior to handling other methods defined in
+this protocol.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>view_ref</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.ui.views/'>fuchsia.ui.views</a>/<a class='link' href='../fuchsia.ui.views/#ViewRef'>ViewRef</a></code>
+            </td>
+        </tr></table>
+
+
+
 
 
 ## **STRUCTS**
 
 ### Position {#Position}
-*Defined in [fuchsia.ui.text/primitives.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.text/primitives.fidl;l=18)*
+*Defined in [fuchsia.ui.text/primitives.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.text/primitives.fidl;l=19)*
 
-<p>Indicates a character position in a text field, either between two grapheme clusters
-or at the very edge of the document.</p>
+<p>Indicates a character position in a text field, either between two unicode code points
+or at the very edge of the document. This is an opaque identifier generated and
+maintained by the TextField.</p>
 <p>Any valid Position is a place a typing caret could appear, and vice-versa.
 Instead of using absolute character indexes, each Position has a
 TextField-assigned ID; it's the TextField's responsibility to keep a mapping
@@ -412,9 +675,9 @@ revisions.</p>
 </table>
 
 ### Range {#Range}
-*Defined in [fuchsia.ui.text/primitives.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.text/primitives.fidl;l=50)*
+*Defined in [fuchsia.ui.text/primitives.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.text/primitives.fidl;l=27)*
 
-<p>A range is the grapheme clusters between <code>start</code> and <code>end</code>. When sending
+<p>A range is the unicode code points between <code>start</code> and <code>end</code>. When sending
 ranges to clients, TextField must ensure <code>start</code> is always upstream of
 <code>end</code>. However, when receiving ranges from clients, it should accept
 <code>start</code> and <code>end</code> in any order.</p>
@@ -438,14 +701,30 @@ ranges to clients, TextField must ensure <code>start</code> is always upstream o
         </tr>
 </table>
 
+### ReadableTextField_GetContents_Response {#ReadableTextField_GetContents_Response}
+*Defined in [fuchsia.ui.text/text_field.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.text/text_field.fidl;l=63)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ReadableTextField_GetContents_Response.contents">
+            <td><code>contents</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### Selection {#Selection}
-*Defined in [fuchsia.ui.text/primitives.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.text/primitives.fidl;l=31)*
+*Defined in [fuchsia.ui.text/primitives.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.text/primitives.fidl;l=61)*
 
 <p>A selection is the current range of the text that is selected by the user,
-or the current position of the blinking input caret.</p>
+or the current position of the input caret.</p>
 <p>A zero-length selection is a caret. Affinity only has an effect on carets.</p>
 <p>Even in mixed RTL and LTR text situations, a selection is still just the
-string-wise slice between <code>focus</code> and <code>anchor</code> - graphical representations
+string-wise slice between <code>focus</code> and <code>anchor</code> — graphical representations
 of selections flip directions when crossing the RTL/LTR boundary, but no
 special code is needed to handle crossing the boundary in the model.</p>
 
@@ -482,7 +761,7 @@ special code is needed to handle crossing the boundary in the model.</p>
 ### Affinity {#Affinity}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.text/primitives.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.text/primitives.fidl;l=61)*
+*Defined in [fuchsia.ui.text/primitives.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.text/primitives.fidl;l=47)*
 
 <p>Whether a Position is visually upstream or downstream when ambiguous.</p>
 <p>For example, when a position exists at a soft line break, a single offset has
@@ -500,6 +779,27 @@ cases. (Something similar happens with between runs of bidirectional text.)</p>
             <td><code>DOWNSTREAM</code></td>
             <td><code>1</code></td>
             <td></td>
+        </tr></table>
+
+### Error {#Error}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.ui.text/text_field.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.text/text_field.fidl;l=33)*
+
+<p>Indicates errors that can occur with various TextField methods.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Error.BAD_REVISION">
+            <td><code>BAD_REVISION</code></td>
+            <td><code>1</code></td>
+            <td><p>Indicates the revision number used is no longer valid.</p>
+</td>
+        </tr><tr id="Error.INVALID_RANGE">
+            <td><code>INVALID_RANGE</code></td>
+            <td><code>2</code></td>
+            <td><p>Indicates the range is not valid.</p>
+</td>
         </tr></table>
 
 ### ErrorLegacy {#ErrorLegacy}
@@ -547,7 +847,7 @@ two position is unknowably large.</p>
 ### SelectionAnchor {#SelectionAnchor}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.text/primitives.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.text/primitives.fidl;l=41)*
+*Defined in [fuchsia.ui.text/primitives.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.text/primitives.fidl;l=36)*
 
 <p>Selection anchor states which edge of the selection is the anchor, and which
 is the focus. While holding down shift and using the arrow keys, or while
@@ -569,6 +869,53 @@ place, and the focus is the edge that moves around.</p>
 
 
 ## **TABLES**
+
+### TextFieldState {#TextFieldState}
+
+
+*Defined in [fuchsia.ui.text/text_field.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.text/text_field.fidl;l=16)*
+
+<p>Current state of the <code>TextField</code>.
+Lists current revision number for the content. Any time the revision number is
+incremented, all these Positions become invalid, and a new <code>TextFieldState</code>
+should be obtained using <code>TextField.WatchState</code>.</p>
+<p>Assumptions:</p>
+<ul>
+<li>No cursor support</li>
+<li>No selection support</li>
+<li>No composition/dead key support</li>
+</ul>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="TextFieldState.revision">
+            <td>1</td>
+            <td><code>revision</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>Revision is an opaque identifier of the state. It should not be a subject of assumptions
+or manipulations for the client. Client's responsibility is to ensure the revision is
+up to date using <code>ReadableTextField.WatchState()</code> prior to modifying text contents in
+the field.
+Revision is incremented any time anything about the state is changed.
+Examples:</p>
+<ul>
+<li>content in the text field is changed
+Required.</li>
+</ul>
+</td>
+        </tr><tr id="TextFieldState.document">
+            <td>2</td>
+            <td><code>document</code></td>
+            <td>
+                <code><a class='link' href='#Range'>Range</a></code>
+            </td>
+            <td><p>The start and end of the entire text field.
+Required.</p>
+</td>
+        </tr></table>
 
 ### TextFieldStateLegacy {#TextFieldStateLegacy}
 
@@ -644,6 +991,27 @@ if the selection is changed, or if anything else about the state is changed.</p>
         </tr></table>
 
 
+
+## **UNIONS**
+
+### ReadableTextField_GetContents_Result {#ReadableTextField_GetContents_Result}
+*Defined in [fuchsia.ui.text/text_field.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.text/text_field.fidl;l=63)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="ReadableTextField_GetContents_Result.response">
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#ReadableTextField_GetContents_Response'>ReadableTextField_GetContents_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr id="ReadableTextField_GetContents_Result.err">
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#Error'>Error</a></code>
+            </td>
+            <td></td>
+        </tr></table>
 
 
 
