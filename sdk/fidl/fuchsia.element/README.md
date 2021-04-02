@@ -191,7 +191,9 @@ to <code>PresentView</code>, the view may be dismissed at any time with no signa
 with an epitaph, <code>ViewControllerEpitaph</code>. See <a class='link' href='#ViewController'>ViewController</a>.</p>
 <ul>
 <li><code>view_spec</code> describes the view to present</li>
-<li><code>view_controller</code> an optional request for a controller for the view</li>
+<li><code>annotation_controller</code> a handle to make changes to the respective element's
+annotations</li>
+<li><code>view_controller_request</code> an optional request for a controller for the view</li>
 </ul>
 <ul>
 <li>error <code>PresentViewError.INVALID_ARGS</code> if <code>spec.view_holder_token</code> or
@@ -208,7 +210,12 @@ with an epitaph, <code>ViewControllerEpitaph</code>. See <a class='link' href='#
                 <code><a class='link' href='#ViewSpec'>ViewSpec</a></code>
             </td>
         </tr><tr>
-            <td><code>view_controller</code></td>
+            <td><code>annotation_controller</code></td>
+            <td>
+                <code><a class='link' href='#AnnotationController'>AnnotationController</a>?</code>
+            </td>
+        </tr><tr>
+            <td><code>view_controller_request</code></td>
             <td>
                 <code>request&lt;<a class='link' href='#ViewController'>ViewController</a>&gt;?</code>
             </td>
@@ -312,7 +319,7 @@ if <code>spec.additional_services</code>:
         </tr></table>
 
 ## ViewController {#ViewController}
-*Defined in [fuchsia.element/graphical_presenter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.element/graphical_presenter.fidl;l=93)*
+*Defined in [fuchsia.element/graphical_presenter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.element/graphical_presenter.fidl;l=96)*
 
 <p>An interface that gives clients of <code>GraphicalPresenter</code> control over a view
 that was presented.</p>
@@ -344,29 +351,6 @@ instance serving the view can be terminated.</p>
 
 
 
-### GetAnnotations {#fuchsia.element/ViewController.GetAnnotations}
-
-<p>Returns the current <code>Annotations</code> for the element.</p>
-<ul>
-<li>error <code>GetAnnotationsError</code> if the annotations could not be returned.</li>
-</ul>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#AnnotationController_GetAnnotations_Result'>AnnotationController_GetAnnotations_Result</a></code>
-            </td>
-        </tr></table>
-
 ### OnPresented {#fuchsia.element/ViewController.OnPresented}
 
 <p>Informs the view controller that the view was presented successfully.</p>
@@ -377,55 +361,6 @@ instance serving the view can be terminated.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
-
-### UpdateAnnotations {#fuchsia.element/ViewController.UpdateAnnotations}
-
-<p>Adds, updates, and removes annotations.</p>
-<p>The server is expected to adhere to the following conventions:</p>
-<ul>
-<li>If a key in <code>annotations_to_set</code> is new, a new annotation is added</li>
-<li>If a key in <code>annotations_to_set</code> already exists, the annotation value is updated</li>
-<li>If a key in <code>annotations_to_delete</code> does not exist, it is ignored</li>
-</ul>
-<p>Annotations with the same key cannot be set and deleted in the same operation.</p>
-<p>If the operation results in an error, the annotations remain unchanged,
-and will not be partially updated.</p>
-<ul>
-<li>error <code>UpdateAnnotationsError.INVALID_ARGS</code> if the same key exists in
-both <code>annotations_to_set</code> and <code>annotations_to_delete</code>.</li>
-<li>error <code>UpdateAnnotationsError.INVALID_ARGS</code> if a key in <code>annotations_to_set</code> or
-<code>annotations_to_delete</code> has an empty namespace.</li>
-<li>error <code>UpdateAnnotationsError.INVALID_ARGS</code> if an <code>AnnotationValue.buffer</code> in
-<code>annotations_to_set</code> could not be read.</li>
-<li>error <code>UpdateAnnotationsError.TOO_MANY_ANNOTATIONS</code> if the operation results
-in more than <code>MAX_ANNOTATIONS_PER_ELEMENT</code> annotations existing.</li>
-</ul>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>annotations_to_set</code></td>
-            <td>
-                <code><a class='link' href='#Annotations'>Annotations</a></code>
-            </td>
-        </tr><tr>
-            <td><code>annotations_to_delete</code></td>
-            <td>
-                <code><a class='link' href='#AnnotationKeys'>AnnotationKeys</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#AnnotationController_UpdateAnnotations_Result'>AnnotationController_UpdateAnnotations_Result</a></code>
-            </td>
-        </tr></table>
 
 
 
@@ -522,7 +457,7 @@ within <code>namespace</code>.</p>
 </table>
 
 ### GraphicalPresenter_PresentView_Response {#GraphicalPresenter_PresentView_Response}
-*Defined in [fuchsia.element/graphical_presenter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.element/graphical_presenter.fidl;l=43)*
+*Defined in [fuchsia.element/graphical_presenter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.element/graphical_presenter.fidl;l=46)*
 
 
 
@@ -562,7 +497,7 @@ Type: <code>uint32</code>
 ### PresentViewError {#PresentViewError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.element/graphical_presenter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.element/graphical_presenter.fidl;l=47)*
+*Defined in [fuchsia.element/graphical_presenter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.element/graphical_presenter.fidl;l=50)*
 
 <p>An error returned when <code>GraphicalPresenter</code> fails to present a view.</p>
 
@@ -661,7 +596,7 @@ as a result of updating the annotations.</p>
 ### ViewSpec {#ViewSpec}
 
 
-*Defined in [fuchsia.element/graphical_presenter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.element/graphical_presenter.fidl;l=53)*
+*Defined in [fuchsia.element/graphical_presenter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.element/graphical_presenter.fidl;l=56)*
 
 <p>A description of a view that can be presented by a <code>GraphicalPresenter</code>.</p>
 
@@ -766,7 +701,7 @@ an annotation, the presenter can expect that annotation to be passed back in
         </tr></table>
 
 ### GraphicalPresenter_PresentView_Result {#GraphicalPresenter_PresentView_Result}
-*Defined in [fuchsia.element/graphical_presenter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.element/graphical_presenter.fidl;l=43)*
+*Defined in [fuchsia.element/graphical_presenter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.element/graphical_presenter.fidl;l=46)*
 
 
 <table>
@@ -855,7 +790,7 @@ an annotation, the presenter can expect that annotation to be passed back in
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.element/annotations.fidl;l=61">Annotations</a></td>
             <td>
                 <code>vector</code>[<code><a class='link' href='#MAX_ANNOTATIONS_PER_ELEMENT'>MAX_ANNOTATIONS_PER_ELEMENT</a></code>]</td>
-            <td><p>A list of annotations on an element or its graphical view.</p>
+            <td><p>A list of annotations on an element.</p>
 </td>
         </tr></table>
 
