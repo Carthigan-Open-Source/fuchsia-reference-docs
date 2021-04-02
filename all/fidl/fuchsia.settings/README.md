@@ -1260,7 +1260,7 @@ Type: <code>uint32</code>
 ### LowLightMode {#LowLightMode}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.settings/display.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.settings/display.fidl;l=80)*
+*Defined in [fuchsia.settings/display.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.settings/display.fidl;l=87)*
 
 
 
@@ -1313,7 +1313,7 @@ Type: <code>uint32</code>
 ### ThemeType {#ThemeType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.settings/display.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.settings/display.fidl;l=93)*
+*Defined in [fuchsia.settings/display.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.settings/display.fidl;l=100)*
 
 
 
@@ -1626,13 +1626,16 @@ is currently running. Read-only field, cannot be set by client.</p>
 ### DisplaySettings {#DisplaySettings}
 
 
-*Defined in [fuchsia.settings/display.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.settings/display.fidl;l=50)*
+*Defined in [fuchsia.settings/display.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.settings/display.fidl;l=55)*
 
 <p>DisplaySettings are used to determine the output state of the display.
 The display can be toggled between two modes, auto-brightness on and
-auto-brightness off. When auto-brightness is off the display brightness is set
-manually by setting brightness_value. The value can be set at any time to
-persist settings for the off auto-brightness mode.</p>
+auto-brightness off.</p>
+<p>Adjusted_auto_brightness is used to set a specific brightness level for the
+current lighting conditions. Auto-brightness will continue to make the
+screen darker and brighter as the surrounding light changes.</p>
+<p>Brightness_value is used in manual mode to set a specific brightness level
+for the screen. This level will be maintained while in manual mode.</p>
 
 
 <table>
@@ -1651,7 +1654,7 @@ persist settings for the off auto-brightness mode.</p>
             <td>
                 <code>float32</code>
             </td>
-            <td><p>Manually set brightness value [0.0 - 1.0]</p>
+            <td><p>Manual brightness value [0.0 - 1.0]</p>
 </td>
         </tr><tr id="DisplaySettings.">
             <td>3</td>
@@ -1683,6 +1686,14 @@ persist settings for the off auto-brightness mode.</p>
                 <code><a class='link' href='#Theme'>Theme</a></code>
             </td>
             <td><p>Theme to be used for the device's user interface.</p>
+</td>
+        </tr><tr id="DisplaySettings.adjusted_auto_brightness">
+            <td>7</td>
+            <td><code>adjusted_auto_brightness</code></td>
+            <td>
+                <code>float32</code>
+            </td>
+            <td><p>Brightness value to adjust auto-brightness to [0.0 - 1.0].</p>
 </td>
         </tr></table>
 
@@ -1967,7 +1978,7 @@ visible until the light group is back on.</p>
 ### LightSensorData {#LightSensorData}
 
 
-*Defined in [fuchsia.settings/display.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.settings/display.fidl;l=64)*
+*Defined in [fuchsia.settings/display.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.settings/display.fidl;l=71)*
 
 
 
@@ -2124,7 +2135,7 @@ over during setup.</p>
 ### Theme {#Theme}
 
 
-*Defined in [fuchsia.settings/display.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.settings/display.fidl;l=72)*
+*Defined in [fuchsia.settings/display.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.settings/display.fidl;l=79)*
 
 
 
@@ -2485,7 +2496,7 @@ Type: <code>uint32</code>
 ### ThemeMode {#ThemeMode}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.settings/display.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.settings/display.fidl;l=110)*
+*Defined in [fuchsia.settings/display.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.settings/display.fidl;l=117)*
 
 
 
