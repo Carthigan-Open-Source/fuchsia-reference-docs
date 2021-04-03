@@ -351,9 +351,10 @@ and register themselves with the <code>InputDeviceRegistry</code>.</p>
 
 
 ## PointerCaptureListener {#PointerCaptureListener}
-*Defined in [fuchsia.ui.input/pointer_capture.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.input/pointer_capture.fidl;l=10)*
+*Defined in [fuchsia.ui.input/pointer_capture.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.input/pointer_capture.fidl;l=11)*
 
-<p>A method of obtaining global pointer events, regardless of view focus.</p>
+<p>A method of obtaining global pointer events, regardless of view focus.
+DEPRECATED: Do not add new uses of this protocol.</p>
 
 ### OnPointerEvent {#fuchsia.ui.input/PointerCaptureListener.OnPointerEvent}
 
@@ -375,10 +376,11 @@ and register themselves with the <code>InputDeviceRegistry</code>.</p>
     </table>
 
 ## PointerCaptureListenerRegistry {#PointerCaptureListenerRegistry}
-*Defined in [fuchsia.ui.input/pointer_capture.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.input/pointer_capture.fidl;l=17)*
+*Defined in [fuchsia.ui.input/pointer_capture.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.input/pointer_capture.fidl;l=19)*
 
 <p>Injects a listener protocol, along with a ViewRef that defines the coordinate space of the
-captured pointer events.</p>
+captured pointer events.
+DEPRECATED: Do not add new uses of this protocol.</p>
 
 ### RegisterListener {#fuchsia.ui.input/PointerCaptureListenerRegistry.RegisterListener}
 
