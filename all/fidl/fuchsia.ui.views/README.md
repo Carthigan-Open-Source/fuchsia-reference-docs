@@ -227,7 +227,7 @@ fire immediately.</li>
 <li>If |view_ref| is invalid, or becomes invalid (perhaps because the view
 was destroyed), the |Watch| call returns with an error.  The error is
 not guaranteed to be immediate, but a ViewRef holder can itself
-determine ViewRef validity by listening for ZX_ERR_PEER_CLOSED.</li>
+determine ViewRef validity by listening for ZX_EVENTPAIR_PEER_CLOSED.</li>
 </ul>
 <p>Flow control: The caller is allowed multiple |Watch| calls on multiple
 ViewRefs. There is at most one response per call back to the client.</p>
@@ -330,7 +330,7 @@ Scenic signals to all FocusChain holders that the ViewRef is now invalid.</p>
 ViewRef, a ViewRefControl's handle is unique. Scenic uses this property
 when it ties a ViewRefControl to a View, arranged to share fate.  When a
 View is destroyed, the associated destruction of its ViewRefControl
-triggers an automatic <code>ZX_ERR_PEER_CLOSED</code> signal sent to all ViewRef
+triggers an automatic <code>ZX_EVENTPAIR_PEER_CLOSED</code> signal sent to all ViewRef
 holders; hence ViewRef holders may track View lifetime.</p>
 <p>As part of View creation, the client creates a linked
 ViewRef/ViewRefControl pair and hands the pair to Scenic (ViewRef is
