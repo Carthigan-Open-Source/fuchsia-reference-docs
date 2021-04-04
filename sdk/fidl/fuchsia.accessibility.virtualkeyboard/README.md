@@ -75,11 +75,11 @@ methods on the provided <code>request&lt;Listener&gt;</code>.</li>
 <li>The implementer may limit the number of simultaneous registrations
 allowed (e.g. only allowing a single registration at a time).</li>
 <li>The implementer should monitor the provided <code>ViewRef</code> for a
-<code>ZX_ERR_PEER_CLOSED</code> signal (see documentation for
+<code>ZX_EVENTPAIR_PEER_CLOSED</code> signal (see documentation for
 <code>fuchsia.ui.views.ViewRefControl</code>).</li>
 <li>If the request would exceed the simultaneous registration limit,
-or when the <code>ViewRef</code> receives <code>ZX_ERR_PEER_CLOSED</code>, the implementer
-should dispose of <code>listener</code>.</li>
+or when the <code>ViewRef</code> receives <code>ZX_EVENTPAIR_PEER_CLOSED</code>, the
+implementer should dispose of <code>listener</code>.</li>
 </ul>
 
 #### Request
