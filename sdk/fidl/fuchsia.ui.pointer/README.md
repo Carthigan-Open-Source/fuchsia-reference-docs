@@ -83,7 +83,8 @@ interaction of touch events; it prevents resolution of interaction
 ownership, even after the interaction closes. This method updates the
 client's previous &quot;hold&quot; by replacing it with a response that allows
 ownership resolution to proceed.</p>
-<p>See |EventPhase| for how a stream is structured into interactions.</p>
+<p>See |TouchInteractionId| for how a stream is structured into
+interactions.</p>
 <p>Flow control. The caller is allowed at most one |UpdateResponse| call
 per interaction, and it must be on a closed interaction. It is a logical
 error to call |UpdateResponse| when a normal response is possible with
@@ -237,10 +238,24 @@ coordinates.</li>
 </table>
 
 ### TouchInteractionId {#TouchInteractionId}
-*Defined in [fuchsia.ui.pointer/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.pointer/touch.fidl;l=128)*
+*Defined in [fuchsia.ui.pointer/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.pointer/touch.fidl;l=147)*
 
-<p>A unique identifier for a &quot;interaction&quot; of touch events.
-See |EventPhase| for how a stream is structured into interactions.</p>
+<p>A unique identifier for a &quot;interaction&quot; of touch events in an event stream.
+Touch events are observed as a succession of interactions, as fingers engage
+and disengage with the display.</p>
+<p>A finite sequence of pointer events that follows the <code>EventPhase</code> state
+machine, starting from the initial state ADD, is called an <strong>interaction</strong>.
+A closed (or past) interaction is one where it has reached the terminal
+state (REMOVE or CANCEL); an open (or current) interaction is one where it
+has not.</p>
+<p>For a given device pointer, a stream of events is observed as a succession
+of zero or more closed interactions (the past history of user engagement),
+followed by at most one open interaction (the current user engagement).</p>
+<p>Because we need to group pointer events by their interaction, touch event
+carries an <strong>interaction id</strong> that is unique in that pointer stream. This
+common reference makes it possible to operate on a closed interaction, as
+well as an open interaction.</p>
+<p>Also see <code>EventPhase</code> for a discussion on event streams by mice.</p>
 
 
 <table>
@@ -263,8 +278,8 @@ to a specific |device_id|. Each (device_id, pointer_id) pair issues at
 most one open interaction at a time.</p>
 </td>
             <td>No default</td>
-        </tr><tr id="TouchInteractionId.stream_id">
-            <td><code>stream_id</code></td>
+        </tr><tr id="TouchInteractionId.interaction_id">
+            <td><code>interaction_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
@@ -276,7 +291,7 @@ most one open interaction at a time.</p>
 </table>
 
 ### TouchInteractionResult {#TouchInteractionResult}
-*Defined in [fuchsia.ui.pointer/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.pointer/touch.fidl;l=158)*
+*Defined in [fuchsia.ui.pointer/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.pointer/touch.fidl;l=177)*
 
 <p>The result of gesture disambiguation for a interaction of touch events, sent
 from server to client.</p>
@@ -434,7 +449,7 @@ Type: <code>uint32</code>
 ### TouchInteractionStatus {#TouchInteractionStatus}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.pointer/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.pointer/touch.fidl;l=167)*
+*Defined in [fuchsia.ui.pointer/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.pointer/touch.fidl;l=186)*
 
 <p>A description of the interaction's relationship to this client.</p>
 
@@ -455,7 +470,7 @@ Type: <code>uint32</code>
 ### TouchResponseType {#TouchResponseType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.pointer/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.pointer/touch.fidl;l=195)*
+*Defined in [fuchsia.ui.pointer/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.pointer/touch.fidl;l=214)*
 
 <p>The possible interaction dispositions that a client can respond with to a
 given |TouchPointerSample|. Used as part of a gesture disambiguation scheme.</p>
@@ -736,7 +751,7 @@ Required.</p>
 ### TouchDeviceInfo {#TouchDeviceInfo}
 
 
-*Defined in [fuchsia.ui.pointer/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.pointer/touch.fidl;l=118)*
+*Defined in [fuchsia.ui.pointer/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.pointer/touch.fidl;l=119)*
 
 <p>Information about a device that issues touch event streams.</p>
 
@@ -759,7 +774,7 @@ Required.</p>
 ### TouchEvent {#TouchEvent}
 
 
-*Defined in [fuchsia.ui.pointer/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.pointer/touch.fidl;l=87)*
+*Defined in [fuchsia.ui.pointer/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.pointer/touch.fidl;l=88)*
 
 <p>The self-sufficient, self-consistent collection of pointer-related data,
 sent from server to client.</p>
@@ -838,7 +853,7 @@ component boundaries or abstraction layers.</p>
 ### TouchPointerSample {#TouchPointerSample}
 
 
-*Defined in [fuchsia.ui.pointer/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.pointer/touch.fidl;l=145)*
+*Defined in [fuchsia.ui.pointer/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.pointer/touch.fidl;l=164)*
 
 <p>A description of each sampled data point in a touch event stream.
 All fields are required.</p>
@@ -875,7 +890,7 @@ All fields are required.</p>
 ### TouchResponse {#TouchResponse}
 
 
-*Defined in [fuchsia.ui.pointer/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.pointer/touch.fidl;l=179)*
+*Defined in [fuchsia.ui.pointer/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.pointer/touch.fidl;l=198)*
 
 <p>A feedback event per |Event|, sent from client to server.</p>
 <p>Only |TouchPointerSample| requires a |TouchResponseType|; for other events,
