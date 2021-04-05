@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## ImeService {#ImeService}
-*Defined in [fuchsia.ui.input/ime_service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.input/ime_service.fidl;l=13)*
+*Defined in [fuchsia.ui.input/ime_service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.input/ime_service.fidl;l=12)*
 
 <p>The service provided by an IME</p>
 
@@ -128,27 +128,8 @@
 
 
 
-### ViewFocusChanged {#fuchsia.ui.input/ImeService.ViewFocusChanged}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>view_ref</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.ui.views/'>fuchsia.ui.views</a>/<a class='link' href='../fuchsia.ui.views/#ViewRef'>ViewRef</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
 ## ImeVisibilityService {#ImeVisibilityService}
-*Defined in [fuchsia.ui.input/ime_service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.input/ime_service.fidl;l=44)*
+*Defined in [fuchsia.ui.input/ime_service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.input/ime_service.fidl;l=38)*
 
 <p>Onscreen keyboard containers connect to this to know when a keyboard
 should be shown or hidden.</p>
