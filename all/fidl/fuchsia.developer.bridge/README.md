@@ -953,7 +953,7 @@ Type: <code>uint32</code>
 ### RemoteControlState {#RemoteControlState}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=38)*
+*Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=41)*
 
 <p>Current known state of the remote control</p>
 
@@ -1011,12 +1011,24 @@ Type: <code>uint32</code>
             <td><code>UNKNOWN</code></td>
             <td><code>1</code></td>
             <td></td>
+        </tr><tr id="TargetState.DISCONNECTED">
+            <td><code>DISCONNECTED</code></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr><tr id="TargetState.PRODUCT">
+            <td><code>PRODUCT</code></td>
+            <td><code>3</code></td>
+            <td></td>
+        </tr><tr id="TargetState.FASTBOOT">
+            <td><code>FASTBOOT</code></td>
+            <td><code>4</code></td>
+            <td></td>
         </tr></table>
 
 ### TargetType {#TargetType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=33)*
+*Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=36)*
 
 
 
@@ -1059,7 +1071,7 @@ Type: <code>uint32</code>
 ### Target {#Target}
 
 
-*Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=44)*
+*Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=47)*
 
 
 
