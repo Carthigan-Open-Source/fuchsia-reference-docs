@@ -158,7 +158,7 @@ order of preference.</p>
 
 
 ## PerformanceCounterAccess {#PerformanceCounterAccess}
-*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=245)*
+*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=247)*
 
 <p>This protocol is implemented by ZX_PROTOCOL_GPU_PERFORMANCE_COUNTERS devices.</p>
 
@@ -184,7 +184,7 @@ Primary.EnablePerformanceCounterAccess.</p>
         </tr></table>
 
 ## PerformanceCounterEvents {#PerformanceCounterEvents}
-*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=251)*
+*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=253)*
 
 
 ### OnPerformanceCounterReadCompleted {#fuchsia.gpu.magma/PerformanceCounterEvents.OnPerformanceCounterReadCompleted}
@@ -225,8 +225,10 @@ when the reads are completed.</p>
         </tr></table>
 
 ## Primary {#Primary}
-*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=116)*
+*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=118)*
 
+<p>If a system driver error occurs, the connection will be closed and a Status sent via epitaph.
+If negative, the Epitaph represents a Zircon error.</p>
 
 ### AccessPerformanceCounters {#fuchsia.gpu.magma/Primary.AccessPerformanceCounters}
 
@@ -524,7 +526,7 @@ been enabled using AccessPerformanceCounters before calling this method.</p>
 
 ### GetError {#fuchsia.gpu.magma/Primary.GetError}
 
-<p>Retrieve the current magma error status.</p>
+<p>Deprecated: Retrieve the current magma error status.</p>
 
 #### Request
 <table>
