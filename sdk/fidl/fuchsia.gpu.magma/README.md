@@ -158,7 +158,7 @@ order of preference.</p>
 
 
 ## PerformanceCounterAccess {#PerformanceCounterAccess}
-*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=247)*
+*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=251)*
 
 <p>This protocol is implemented by ZX_PROTOCOL_GPU_PERFORMANCE_COUNTERS devices.</p>
 
@@ -184,7 +184,7 @@ Primary.EnablePerformanceCounterAccess.</p>
         </tr></table>
 
 ## PerformanceCounterEvents {#PerformanceCounterEvents}
-*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=253)*
+*Defined in [fuchsia.gpu.magma/magma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.gpu.magma/magma.fidl;l=257)*
 
 
 ### OnPerformanceCounterReadCompleted {#fuchsia.gpu.magma/PerformanceCounterEvents.OnPerformanceCounterReadCompleted}
@@ -760,6 +760,21 @@ AccessPerformanceCounters before calling this method.</p>
         </tr></table>
 
 
+
+### Sync {#fuchsia.gpu.magma/Primary.Sync}
+
+<p>Incurs a round-trip to the system driver, used to ensure all previous messages are seen.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
 
 ### UnmapBufferGpu {#fuchsia.gpu.magma/Primary.UnmapBufferGpu}
 
