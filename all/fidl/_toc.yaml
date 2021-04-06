@@ -1399,6 +1399,8 @@ toc:
     path: /reference/fidl/fuchsia.ui.input2
   - title: fuchsia.ui.input3
     path: /reference/fidl/fuchsia.ui.input3
+  - title: fuchsia.ui.keyboard.focus
+    path: /reference/fidl/fuchsia.ui.keyboard.focus
   - title: fuchsia.ui.lifecycle
     path: /reference/fidl/fuchsia.ui.lifecycle
   - title: fuchsia.ui.pointer

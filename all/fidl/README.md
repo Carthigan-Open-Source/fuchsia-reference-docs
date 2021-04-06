@@ -2835,6 +2835,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.ui.keyboard.focus/index">fuchsia.ui.keyboard.focus</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.ui.lifecycle/index">fuchsia.ui.lifecycle</a></td>
     <td></td>
 </tr>
