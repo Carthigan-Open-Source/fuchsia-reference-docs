@@ -808,7 +808,7 @@ perhaps due to hardware limitations.</p>
 
 ### OnBuffersAllocated {#fuchsia.sysmem/BufferCollectionEvents.OnBuffersAllocated}
 
-<p>This event inidicates that buffer allocation is over, whether succesful
+<p>This event indicates that buffer allocation is over, whether successful
 or failed.</p>
 <p>This event will eventually be sent by the server (unless the
 BufferCollection channel closes first).</p>
@@ -1036,7 +1036,7 @@ instance of that participant fails, a new second instance of that
 participant my be given a token created with AttachToken().</p>
 <p>If a client uses this message, the client should not rely on the
 client's own BufferCollectionToken or BufferCollection channel to close
-from the server end due to abrubt failure of any BufferCollectionToken
+from the server end due to abrupt failure of any BufferCollectionToken
 or BufferCollection that the client has SetDispensable() and given out
 to another process.  For this reason, the client should take extra care
 to notice failure of that other process via other means.</p>
@@ -1085,7 +1085,7 @@ been turned in via BindSharedCollection(), or noticing arrival of
 BufferCollectionEvents::OnDuplicatedTokensKnownByServer().</p>
 <p>Calling BufferCollectionToken.Sync() on a token that isn't/wasn't a
 valid sysmem token risks the Sync() hanging forever.  See
-ValidateBufferCollectionToken() for one way to mitigate the possiblity
+ValidateBufferCollectionToken() for one way to mitigate the possibility
 of a hostile/fake BufferCollectionToken at the cost of one round trip.</p>
 <p>Another way to mitigate is to avoid calling Sync() on the token, and
 instead later deal with potential failure of BufferCollection.Sync() if
@@ -1125,7 +1125,7 @@ the driver without needing a round-trip open and without managing the channel
 as a file descriptor.</p>
 <p>A secondary current reason tracked by fxbug.dev/32924 is that the current devhost
 dispatching code doesn't permit async processing of requests, which we want
-for proper functionining of at least the BufferCollection interface since
+for proper functioning of at least the BufferCollection interface since
 that interface has requests that don't complete until the devhost has
 constraints from other participants.</p>
 
@@ -2348,7 +2348,7 @@ Parametric pixel formats may require additional properties.</p>
                 <code>bool</code>
             </td>
             <td><p>This bool effectively makes format_modifier optional, to satisfy
-'ForDeprecatedCBindings', to satisify &quot;FIDL Simple C Bindings&quot;.</p>
+'ForDeprecatedCBindings', to satisfy &quot;FIDL Simple C Bindings&quot;.</p>
 </td>
             <td>No default</td>
         </tr><tr id="PixelFormat.format_modifier">
