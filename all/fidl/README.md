@@ -2666,6 +2666,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.systemmonitor/index">fuchsia.systemmonitor</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.tee/index">fuchsia.tee</a></td>
     <td></td>
 </tr>
