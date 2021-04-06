@@ -127,10 +127,10 @@ FormattedDataHierarchies.</li>
 </table>
 
 ### PropertySelector {#PropertySelector}
-*Defined in [fuchsia.diagnostics/selector.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.diagnostics/selector.fidl;l=82)*
+*Defined in [fuchsia.diagnostics/selector.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.diagnostics/selector.fidl;l=96)*
 
 <p>A selector defining a set of nodes to match, and on those matched nodes a set of named
-propperties to match.</p>
+properties to match.</p>
 
 
 <table>
@@ -167,7 +167,7 @@ on any node matched by node_path.</p>
 </table>
 
 ### SubtreeSelector {#SubtreeSelector}
-*Defined in [fuchsia.diagnostics/selector.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.diagnostics/selector.fidl;l=64)*
+*Defined in [fuchsia.diagnostics/selector.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.diagnostics/selector.fidl;l=78)*
 
 <p>A selector defining a set of nodes to match, for which the entire subtree including
 those nodes are selected.</p>
@@ -341,15 +341,24 @@ the stream, newly arrived data is buffered.</p>
 ### ComponentSelector {#ComponentSelector}
 
 
-*Defined in [fuchsia.diagnostics/selector.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.diagnostics/selector.fidl;l=51)*
+*Defined in [fuchsia.diagnostics/selector.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.diagnostics/selector.fidl;l=65)*
 
 <p>Specifies a pattern of component relative monikers which
 identify components being selected for.</p>
 <p>Component selectors support wildcarding, which will glob a single &quot;level&quot; of a
 component moniker. eg:
-hub/*/echo.cmx
-will match all echo.cmx instances running only in realms directly under hub, but none
+core/*/echo
+will match all echo instances running only in realms directly under core, but none
 nested further.</p>
+<p>Component selectors also support a recursive wildcard, which will glob multiple
+&quot;levels&quot; of a component moniker. eg:
+core/**
+will match all component instances running under core/ and all descendants of it.
+Note that the wildcard does not select core itself. Clients that wish to choose a
+subtree including the root should pass two selectors, eg:
+core
+core/**
+The recursive wildcard is only allowed as the final segment of the selector.</p>
 
 
 <table>
@@ -434,7 +443,7 @@ NOTE: OPTIONAL</p>
 ### Selector {#Selector}
 
 
-*Defined in [fuchsia.diagnostics/selector.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.diagnostics/selector.fidl;l=130)*
+*Defined in [fuchsia.diagnostics/selector.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.diagnostics/selector.fidl;l=144)*
 
 <p>Structured selector containing all required information for pattern-matching onto
 string-named properties owned by nodes in a data hierarchy, where data hierarchies belong
@@ -676,6 +685,9 @@ eg: a* will match any string that starts with &quot;a&quot;.
 eg: a<em>b will match any string that starts with a and ends with b.
 eg: a</em>b*c will match any string that starts with a and ends with c, with <code>b</code>
 in the middle.</p>
+<p>In addition, the &quot;**&quot; literal is treated as a special sequence that may match
+multiple levels in a component selector only. See |ComponentSelector| for
+details.</p>
 </td>
         </tr><tr id="StringSelector.exact_match">
             <td><code>exact_match</code></td>
@@ -688,7 +700,7 @@ characters are treated as special, or carry special syntax.</p>
         </tr></table>
 
 ### TreeSelector {#TreeSelector}
-*Defined in [fuchsia.diagnostics/selector.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.diagnostics/selector.fidl;l=107)*
+*Defined in [fuchsia.diagnostics/selector.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.diagnostics/selector.fidl;l=121)*
 
 <p>TreeSelector represents a selection request on a hierarchy of named nodes, with
 named properties on those nodes.</p>
