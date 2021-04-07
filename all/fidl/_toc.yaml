@@ -1343,6 +1343,8 @@ toc:
     path: /reference/fidl/fuchsia.test.manager
   - title: fuchsia.test.pwrbtn
     path: /reference/fidl/fuchsia.test.pwrbtn
+  - title: fuchsia.test.services
+    path: /reference/fidl/fuchsia.test.services
   - title: fuchsia.test.ui
     path: /reference/fidl/fuchsia.test.ui
   - title: fuchsia.test.workscheduler
