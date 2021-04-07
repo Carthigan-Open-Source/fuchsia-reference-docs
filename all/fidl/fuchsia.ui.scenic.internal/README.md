@@ -493,6 +493,34 @@ its Content size to its logical_size.</p>
 
 
 
+### SetOpacity {#fuchsia.ui.scenic.internal/Flatland.SetOpacity}
+
+<p>Sets an opacity in linear space to be applied to a transform and its descendents,
+which include other transforms and content. This is meant to support &quot;group opacity&quot;,
+which allows multiple images to be rendered as a unit with the same opacity value
+applied over the whole.</p>
+<p>TODO (fxbug.dev/44255): The implementation for group opacity is not complete, so at
+the moment |SetOpacity| is only valid when called on a leaf transform. Flatland will
+report an error if the opacity is changed to be anything other than 1.0 on a non-leaf
+node, or if a child is added to an existing leaf node with an opacity value &lt; 1.0.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>transform_id</code></td>
+            <td>
+                <code><a class='link' href='#TransformId'>TransformId</a></code>
+            </td>
+        </tr><tr>
+            <td><code>val</code></td>
+            <td>
+                <code>float32</code>
+            </td>
+        </tr></table>
+
+
+
 ### SetOrientation {#fuchsia.ui.scenic.internal/Flatland.SetOrientation}
 
 <p>Sets the orientation on a Transform. The order of geometric attribute application is
