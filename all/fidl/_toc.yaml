@@ -155,6 +155,8 @@ toc:
     path: /reference/fidl/bindingstest
   - title: bottom
     path: /reference/fidl/bottom
+  - title: builtin
+    path: /reference/fidl/builtin
   - title: componentmanager.test
     path: /reference/fidl/componentmanager.test
   - title: conformance

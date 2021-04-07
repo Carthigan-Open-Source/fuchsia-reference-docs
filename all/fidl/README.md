@@ -312,6 +312,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="builtin/index">builtin</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="componentmanager.test/index">componentmanager.test</a></td>
     <td></td>
 </tr>
