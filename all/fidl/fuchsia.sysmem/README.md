@@ -524,12 +524,7 @@ which case buffer[0].vmo will not be set.</p>
 ### SetConstraints {#fuchsia.sysmem/BufferCollection.SetConstraints}
 
 <p>Provide BufferCollectionConstraints to the logical BufferCollection.</p>
-<p>Participants with read but not write can only call SetConstraints() once.</p>
-<p>Participants with write can call SetConstraints() more than once.  The
-initial buffer allocation will use the constraints in the first call to
-SetConstraints().  Among other things, this allows a decoder to attempt
-to allocate a new buffer that's larger to hold an output frame that's
-larger.</p>
+<p>A participant may only call SetConstraints() once.</p>
 <p>Sometimes the initiator is a participant only in the sense of wanting to
 keep an eye on success/failure to populate with buffers, and zx.status on
 failure.  In that case, <code>has_constraints</code> can be false, and <code>constraints</code>
@@ -760,7 +755,7 @@ instead.</p>
         </tr></table>
 
 ## BufferCollectionEvents {#BufferCollectionEvents}
-*Defined in [fuchsia.sysmem/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/collection.fidl;l=560)*
+*Defined in [fuchsia.sysmem/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem/collection.fidl;l=554)*
 
 <p>This interface intentionally doesn't include any event for
 OnOldBufferClosed(), because such an event could arrive at a participant too

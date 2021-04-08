@@ -3113,10 +3113,6 @@
     <td></td>
 </tr>
 <tr>
-    <td><a href="test.dart.fidl.json/index">test.dart.fidl.json</a></td>
-    <td></td>
-</tr>
-<tr>
     <td><a href="test.fidl.connector/index">test.fidl.connector</a></td>
     <td></td>
 </tr>
@@ -3130,10 +3126,6 @@
 </tr>
 <tr>
     <td><a href="test.fidlcodec.sys/index">test.fidlcodec.sys</a></td>
-    <td></td>
-</tr>
-<tr>
-    <td><a href="test.fuchsia.service.foo/index">test.fuchsia.service.foo</a></td>
     <td></td>
 </tr>
 <tr>
@@ -3159,10 +3151,6 @@
 </tr>
 <tr>
     <td><a href="test.modular.agent/index">test.modular.agent</a></td>
-    <td></td>
-</tr>
-<tr>
-    <td><a href="test.modular.dart/index">test.modular.dart</a></td>
     <td></td>
 </tr>
 <tr>

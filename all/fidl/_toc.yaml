@@ -1521,8 +1521,6 @@ toc:
     path: /reference/fidl/test.component.mockrunner
   - title: test.componentmanager.stresstests
     path: /reference/fidl/test.componentmanager.stresstests
-  - title: test.dart.fidl.json
-    path: /reference/fidl/test.dart.fidl.json
   - title: test.fidl.connector
     path: /reference/fidl/test.fidl.connector
   - title: test.fidlcodec.composedinto
@@ -1531,8 +1529,6 @@ toc:
     path: /reference/fidl/test.fidlcodec.examples
   - title: test.fidlcodec.sys
     path: /reference/fidl/test.fidlcodec.sys
-  - title: test.fuchsia.service.foo
-    path: /reference/fidl/test.fuchsia.service.foo
   - title: test.inspect.validate
     path: /reference/fidl/test.inspect.validate
   - title: test.log.stdio
@@ -1543,8 +1539,6 @@ toc:
     path: /reference/fidl/test.mixer
   - title: test.modular.agent
     path: /reference/fidl/test.modular.agent
-  - title: test.modular.dart
-    path: /reference/fidl/test.modular.dart
   - title: test.peridot.lib.fidl.appclient
     path: /reference/fidl/test.peridot.lib.fidl.appclient
   - title: test.peridot.lib.fidl.jsonxdr

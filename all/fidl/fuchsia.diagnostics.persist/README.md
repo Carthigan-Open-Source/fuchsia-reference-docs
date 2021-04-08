@@ -6,15 +6,16 @@
 ## **PROTOCOLS**
 
 ## DataPersistence {#DataPersistence}
-*Defined in [fuchsia.diagnostics.persist/persist.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/diagnostics/elephant/fidl/persist.fidl;l=26)*
+*Defined in [fuchsia.diagnostics.persist/persist.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/diagnostics/persistence/fidl/persist.fidl;l=26)*
 
 <p>Stores limited amounts of Inspect-formatted data till the next boot and publishes it in
-the &quot;elephant&quot; component's inspect tree.</p>
+the &quot;diagnostics-persistence&quot; component's inspect tree.</p>
 
 ### Persist {#fuchsia.diagnostics.persist/DataPersistence.Persist}
 
-<p>Schedule the persistence the selected data associated with this tag in Elephant's config files.
-Fetching the selected data may be delayed, if there is other work in a given service's queue.</p>
+<p>Schedule the persistence the selected data associated with this
+tag in diagnostics-persistence config files.  Fetching the selected
+data may be delayed if there is other work in a given service's queue.</p>
 
 #### Request
 <table>
@@ -48,7 +49,7 @@ Fetching the selected data may be delayed, if there is other work in a given ser
 ### PersistResult {#PersistResult}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.diagnostics.persist/persist.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/diagnostics/elephant/fidl/persist.fidl;l=9)*
+*Defined in [fuchsia.diagnostics.persist/persist.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/diagnostics/persistence/fidl/persist.fidl;l=9)*
 
 
 
@@ -83,7 +84,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_NAME_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:src/diagnostics/elephant/fidl/persist.fidl;l=7">MAX_NAME_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:src/diagnostics/persistence/fidl/persist.fidl;l=7">MAX_NAME_SIZE</a></td>
             <td>
                     <code>100</code>
                 </td>
