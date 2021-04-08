@@ -175,6 +175,36 @@ attriburted to the wrong product, leading to potentially incorrect crash data.</
 <p>Provides data useful to attach to feedback reports, e.g., a crash report filed by the system, a
 user feedback report filed by a user or a bug report filed by a developer.</p>
 
+### GetAnnotations {#fuchsia.feedback/DataProvider.GetAnnotations}
+
+<p>Returns a set of annotations about the device's state.</p>
+<p><code>annotations</code> may be empty if there was an issue collecting them.</p>
+<p>These are the same annotations as provided through GetSnapshot() - some clients only want
+the annotations while others want both the annotations and the snapshot and generating the
+snapshot can take significantly more time than collecting the annotations, e.g., logs are
+only part of the snapshot and not part of the annotations and can take some time.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>params</code></td>
+            <td>
+                <code><a class='link' href='#GetAnnotationsParameters'>GetAnnotationsParameters</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>annotations</code></td>
+            <td>
+                <code><a class='link' href='#Annotations'>Annotations</a></code>
+            </td>
+        </tr></table>
+
 ### GetScreenshot {#fuchsia.feedback/DataProvider.GetScreenshot}
 
 <p>Returns an image of the current view encoded in the provided <code>encoding</code>.</p>
@@ -377,7 +407,7 @@ Attachments are larger objects, e.g., log files. They may be binary or text data
 </table>
 
 ### Screenshot {#Screenshot}
-*Defined in [fuchsia.feedback/data_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.feedback/data_provider.fidl;l=83)*
+*Defined in [fuchsia.feedback/data_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.feedback/data_provider.fidl;l=113)*
 
 <p>An encoded image of the screen.</p>
 
@@ -407,7 +437,7 @@ Attachments are larger objects, e.g., log files. They may be binary or text data
 ### ImageEncoding {#ImageEncoding}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.feedback/data_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.feedback/data_provider.fidl;l=78)*
+*Defined in [fuchsia.feedback/data_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.feedback/data_provider.fidl;l=108)*
 
 <p>The encoding used for the image.</p>
 <p>Today, only PNG is supported, but in the future the screenshot could be
@@ -519,6 +549,28 @@ See <a class='link' href='#fuchsia.recovery.FactoryReset'>fuchsia.recovery.Facto
 
 
 ## **TABLES**
+
+### Annotations {#Annotations}
+
+
+*Defined in [fuchsia.feedback/data_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.feedback/data_provider.fidl;l=78)*
+
+<p>Annotations about the device's state.</p>
+<p>Clients typically upload the data straight to servers. So the data comes in the form of
+arbitrary key-value pairs that clients can directly forward to the servers.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="Annotations.annotations">
+            <td>1</td>
+            <td><code>annotations</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#Annotation'>Annotation</a>&gt;[64]</code>
+            </td>
+            <td><p>A vector of key-value string pairs. Keys are guaranteed to be unique.</p>
+</td>
+        </tr></table>
 
 ### ComponentData {#ComponentData}
 
@@ -751,10 +803,34 @@ ZX_ERR_INVALID_ARGS epitaph.</p>
 </td>
         </tr></table>
 
+### GetAnnotationsParameters {#GetAnnotationsParameters}
+
+
+*Defined in [fuchsia.feedback/data_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.feedback/data_provider.fidl;l=44)*
+
+<p>Parameters for the DataProvider::GetAnnotations() method.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="GetAnnotationsParameters.collection_timeout_per_annotation">
+            <td>1</td>
+            <td><code>collection_timeout_per_annotation</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
+            </td>
+            <td><p>Annotations are collected in parallel from various places in the platform, each with a
+timeout.</p>
+<p><code>collection_timeout_per_annotation</code> allows clients to control how much time is given to
+each annotation collection. It enables clients to get a partial set of annotations under a
+certain time.</p>
+</td>
+        </tr></table>
+
 ### GetSnapshotParameters {#GetSnapshotParameters}
 
 
-*Defined in [fuchsia.feedback/data_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.feedback/data_provider.fidl;l=34)*
+*Defined in [fuchsia.feedback/data_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.feedback/data_provider.fidl;l=55)*
 
 <p>Parameters for the DataProvider::GetSnapshot() method.</p>
 
@@ -890,9 +966,9 @@ always have a value this field is provided.</p>
 ### Snapshot {#Snapshot}
 
 
-*Defined in [fuchsia.feedback/data_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.feedback/data_provider.fidl;l=57)*
+*Defined in [fuchsia.feedback/data_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.feedback/data_provider.fidl;l=87)*
 
-<p>Represents a snapshot.</p>
+<p>Snapshot about the device's state.</p>
 <p>Clients typically upload the data straight to servers. So the data comes in the form of
 arbitrary key-value pairs that clients can directly forward to the servers.</p>
 
@@ -1041,7 +1117,7 @@ attachments for a given type of crashes, e.g., a <code>RuntimeCrashReport</code>
             <td></td>
         </tr>
     <tr id="MAX_NUM_ANNOTATIONS_PROVIDED">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.feedback/data_provider.fidl;l=31">MAX_NUM_ANNOTATIONS_PROVIDED</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.feedback/data_provider.fidl;l=41">MAX_NUM_ANNOTATIONS_PROVIDED</a></td>
             <td>
                     <code>64</code>
                 </td>
