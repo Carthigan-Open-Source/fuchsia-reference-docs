@@ -5,8 +5,32 @@
 
 ## **PROTOCOLS**
 
+## Debugger {#Debugger}
+*Defined in [fuchsia.memory/monitor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.memory/monitor.fidl;l=55)*
+
+<p>Interface used to debug the singleton memory_monitor instance.</p>
+
+### SignalMemoryPressure {#fuchsia.memory/Debugger.SignalMemoryPressure}
+
+<p>Signals registered watchers of the fuchsia.memorypressure service with
+the specified memory pressure level. Intended for debugging only. Does
+not affect the real memory pressure level on the system, or trigger any
+kernel memory reclamation tasks.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>level</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.memorypressure/'>fuchsia.memorypressure</a>/<a class='link' href='../fuchsia.memorypressure/#Level'>Level</a></code>
+            </td>
+        </tr></table>
+
+
+
 ## Monitor {#Monitor}
-*Defined in [fuchsia.memory/monitor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.memory/monitor.fidl;l=8)*
+*Defined in [fuchsia.memory/monitor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.memory/monitor.fidl;l=10)*
 
 <p>Interface used to register for memory notifications.</p>
 
@@ -26,7 +50,7 @@
 
 
 ## Watcher {#Watcher}
-*Defined in [fuchsia.memory/monitor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.memory/monitor.fidl;l=47)*
+*Defined in [fuchsia.memory/monitor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.memory/monitor.fidl;l=49)*
 
 <p>A watcher for memory changes</p>
 
@@ -50,7 +74,7 @@
 ## **STRUCTS**
 
 ### Stats {#Stats}
-*Defined in [fuchsia.memory/monitor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.memory/monitor.fidl;l=12)*
+*Defined in [fuchsia.memory/monitor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.memory/monitor.fidl;l=14)*
 
 
 
