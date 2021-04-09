@@ -120,7 +120,8 @@ operations to different coordinated clients.</p>
 ### SetCurrentConfiguration {#fuchsia.camera3/Device.SetCurrentConfiguration}
 
 <p>Sets the configuration using the provided index. Calling this method disconnects any
-existing Stream clients associated with this camera.</p>
+existing Stream clients associated with this camera. An epitaph of ZX_OK
+will be sent for any connected Stream clients on closing.</p>
 
 #### Request
 <table>
@@ -533,7 +534,7 @@ the new resolution.</p>
 ## **STRUCTS**
 
 ### Configuration {#Configuration}
-*Defined in [fuchsia.camera3/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.camera3/device.fidl;l=63)*
+*Defined in [fuchsia.camera3/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.camera3/device.fidl;l=64)*
 
 <p>Describes a distinct configuration for the camera.</p>
 
@@ -721,7 +722,7 @@ illustrating the orientation of the stream's encoded data.</p>
 ### Configuration2 {#Configuration2}
 
 
-*Defined in [fuchsia.camera3/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.camera3/device.fidl;l=69)*
+*Defined in [fuchsia.camera3/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.camera3/device.fidl;l=70)*
 
 <p>Describes a distinct configuration for the camera.</p>
 
