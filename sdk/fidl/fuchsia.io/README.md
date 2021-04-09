@@ -61,6 +61,10 @@ inotify instance on inotify init.</li>
         </tr></table>
 
 
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
 
 ### Clone {#fuchsia.io/Directory.Clone}
 
@@ -684,6 +688,10 @@ inotify instance on inotify init.</li>
         </tr></table>
 
 
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
 
 ### Clone {#fuchsia.io/DirectoryAdmin.Clone}
 
