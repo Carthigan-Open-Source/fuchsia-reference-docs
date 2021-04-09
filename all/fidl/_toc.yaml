@@ -1293,6 +1293,8 @@ toc:
     path: /reference/fidl/fuchsia.shell
   - title: fuchsia.space
     path: /reference/fidl/fuchsia.space
+  - title: fuchsia.starnix.developer
+    path: /reference/fidl/fuchsia.starnix.developer
   - title: fuchsia.stash
     path: /reference/fidl/fuchsia.stash
   - title: fuchsia.storage.ext4

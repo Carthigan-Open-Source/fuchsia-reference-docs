@@ -2622,6 +2622,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.starnix.developer/index">fuchsia.starnix.developer</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.stash/index">fuchsia.stash</a></td>
     <td></td>
 </tr>
