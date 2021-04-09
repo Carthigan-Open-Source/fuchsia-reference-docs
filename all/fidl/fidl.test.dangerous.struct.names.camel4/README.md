@@ -83,309 +83,316 @@
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr id="DangerousMembers.Decoder">
-            <td><code>Decoder</code></td>
+        </tr><tr id="DangerousMembers.Decodable">
+            <td><code>Decodable</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr id="DangerousMembers.Delete">
-            <td><code>Delete</code></td>
+        </tr><tr id="DangerousMembers.Deferred">
+            <td><code>Deferred</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr id="DangerousMembers.DynamicCast">
-            <td><code>DynamicCast</code></td>
+        </tr><tr id="DangerousMembers.Dynamic">
+            <td><code>Dynamic</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr id="DangerousMembers.Enum">
-            <td><code>Enum</code></td>
+        </tr><tr id="DangerousMembers.Encoder">
+            <td><code>Encoder</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr id="DangerousMembers.Export">
-            <td><code>Export</code></td>
+        </tr><tr id="DangerousMembers.Err">
+            <td><code>Err</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr id="DangerousMembers.Factory">
-            <td><code>Factory</code></td>
+        </tr><tr id="DangerousMembers.Extern">
+            <td><code>Extern</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr id="DangerousMembers.FidlType">
-            <td><code>FidlType</code></td>
+        </tr><tr id="DangerousMembers.False">
+            <td><code>False</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr id="DangerousMembers.Fn">
-            <td><code>Fn</code></td>
+        </tr><tr id="DangerousMembers.Finally">
+            <td><code>Finally</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr id="DangerousMembers.Future">
-            <td><code>Future</code></td>
+        </tr><tr id="DangerousMembers.Friend">
+            <td><code>Friend</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr id="DangerousMembers.Goto">
-            <td><code>Goto</code></td>
+        </tr><tr id="DangerousMembers.Get">
+            <td><code>Get</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr id="DangerousMembers.Impl">
-            <td><code>Impl</code></td>
+        </tr><tr id="DangerousMembers.HashCode">
+            <td><code>HashCode</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr id="DangerousMembers.Index">
-            <td><code>Index</code></td>
+        </tr><tr id="DangerousMembers.Import">
+            <td><code>Import</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr id="DangerousMembers.Int32">
-            <td><code>Int32</code></td>
+        </tr><tr id="DangerousMembers.Int">
+            <td><code>Int</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr id="DangerousMembers.InternalTag">
-            <td><code>InternalTag</code></td>
+        </tr><tr id="DangerousMembers.Int8">
+            <td><code>Int8</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr id="DangerousMembers.Library">
-            <td><code>Library</code></td>
+        </tr><tr id="DangerousMembers.Let">
+            <td><code>Let</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr id="DangerousMembers.Macro">
-            <td><code>Macro</code></td>
+        </tr><tr id="DangerousMembers.Long">
+            <td><code>Long</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr id="DangerousMembers.Mod">
-            <td><code>Mod</code></td>
+        </tr><tr id="DangerousMembers.Match">
+            <td><code>Match</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr id="DangerousMembers.Mutable">
-            <td><code>Mutable</code></td>
+        </tr><tr id="DangerousMembers.Move">
+            <td><code>Move</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr id="DangerousMembers.NoSuchMethod">
-            <td><code>NoSuchMethod</code></td>
+        </tr><tr id="DangerousMembers.Never">
+            <td><code>Never</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr id="DangerousMembers.NotEq">
-            <td><code>NotEq</code></td>
+        </tr><tr id="DangerousMembers.None">
+            <td><code>None</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr id="DangerousMembers.Object">
-            <td><code>Object</code></td>
+        </tr><tr id="DangerousMembers.Nullptr">
+            <td><code>Nullptr</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr id="DangerousMembers.OnOpen">
-            <td><code>OnOpen</code></td>
+        </tr><tr id="DangerousMembers.Offsetof">
+            <td><code>Offsetof</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr id="DangerousMembers.OrEq">
-            <td><code>OrEq</code></td>
+        </tr><tr id="DangerousMembers.Option">
+            <td><code>Option</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr id="DangerousMembers.Priv">
-            <td><code>Priv</code></td>
+        </tr><tr id="DangerousMembers.Package">
+            <td><code>Package</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr id="DangerousMembers.Proxy">
-            <td><code>Proxy</code></td>
+        </tr><tr id="DangerousMembers.Proc">
+            <td><code>Proc</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr id="DangerousMembers.Range">
-            <td><code>Range</code></td>
+        </tr><tr id="DangerousMembers.Public">
+            <td><code>Public</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr id="DangerousMembers.Requires">
-            <td><code>Requires</code></td>
+        </tr><tr id="DangerousMembers.Register">
+            <td><code>Register</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr id="DangerousMembers.Rhs">
-            <td><code>Rhs</code></td>
+        </tr><tr id="DangerousMembers.Rethrow">
+            <td><code>Rethrow</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr id="DangerousMembers.Self">
-            <td><code>Self</code></td>
+        </tr><tr id="DangerousMembers.RuntimeType">
+            <td><code>RuntimeType</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr id="DangerousMembers.Short">
-            <td><code>Short</code></td>
+        </tr><tr id="DangerousMembers.Set">
+            <td><code>Set</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr id="DangerousMembers.Static">
-            <td><code>Static</code></td>
+        </tr><tr id="DangerousMembers.Sizeof">
+            <td><code>Sizeof</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr id="DangerousMembers.String">
-            <td><code>String</code></td>
+        </tr><tr id="DangerousMembers.StaticCast">
+            <td><code>StaticCast</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr id="DangerousMembers.Switch">
-            <td><code>Switch</code></td>
+        </tr><tr id="DangerousMembers.Stub">
+            <td><code>Stub</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr id="DangerousMembers.ThreadLocal">
-            <td><code>ThreadLocal</code></td>
+        </tr><tr id="DangerousMembers.Template">
+            <td><code>Template</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr id="DangerousMembers.True">
-            <td><code>True</code></td>
+        </tr><tr id="DangerousMembers.ToString">
+            <td><code>ToString</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr id="DangerousMembers.Typeid">
-            <td><code>Typeid</code></td>
+        </tr><tr id="DangerousMembers.Type">
+            <td><code>Type</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr id="DangerousMembers.Uint32">
-            <td><code>Uint32</code></td>
+        </tr><tr id="DangerousMembers.Typeof">
+            <td><code>Typeof</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr id="DangerousMembers.Unknown">
-            <td><code>Unknown</code></td>
+        </tr><tr id="DangerousMembers.Uint8">
+            <td><code>Uint8</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr id="DangerousMembers.Unsigned">
-            <td><code>Unsigned</code></td>
+        </tr><tr id="DangerousMembers.UnknownData">
+            <td><code>UnknownData</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr id="DangerousMembers.Value">
-            <td><code>Value</code></td>
+        </tr><tr id="DangerousMembers.Use">
+            <td><code>Use</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr id="DangerousMembers.Var">
-            <td><code>Var</code></td>
+        </tr><tr id="DangerousMembers.ValueUnion">
+            <td><code>ValueUnion</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr id="DangerousMembers.Volatile">
-            <td><code>Volatile</code></td>
+        </tr><tr id="DangerousMembers.Virtual">
+            <td><code>Virtual</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr id="DangerousMembers.While">
-            <td><code>While</code></td>
+        </tr><tr id="DangerousMembers.Where">
+            <td><code>Where</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr id="DangerousMembers.Xunion">
-            <td><code>Xunion</code></td>
+        </tr><tr id="DangerousMembers.Xor">
+            <td><code>Xor</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="DangerousMembers.Zx">
+            <td><code>Zx</code></td>
             <td>
                 <code>uint32</code>
             </td>

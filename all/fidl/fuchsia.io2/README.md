@@ -364,6 +364,10 @@ what is allowed.</li>
         </tr></table>
 
 
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
 
 ### Close {#fuchsia.io2/Directory.Close}
 

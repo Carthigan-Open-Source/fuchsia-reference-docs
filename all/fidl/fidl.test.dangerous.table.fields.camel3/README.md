@@ -97,303 +97,310 @@
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr id="DangerousMembers.Deferred">
+        </tr><tr id="DangerousMembers.Defer">
             <td>12</td>
-            <td><code>Deferred</code></td>
+            <td><code>Defer</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr id="DangerousMembers.Dynamic">
+        </tr><tr id="DangerousMembers.Double">
             <td>13</td>
-            <td><code>Dynamic</code></td>
+            <td><code>Double</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr id="DangerousMembers.EnsureValuesInstantiated">
+        </tr><tr id="DangerousMembers.Encodable">
             <td>14</td>
-            <td><code>EnsureValuesInstantiated</code></td>
+            <td><code>Encodable</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr id="DangerousMembers.Explicit">
+        </tr><tr id="DangerousMembers.Empty">
             <td>15</td>
-            <td><code>Explicit</code></td>
+            <td><code>Empty</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr id="DangerousMembers.External">
+        </tr><tr id="DangerousMembers.Extends">
             <td>16</td>
-            <td><code>External</code></td>
+            <td><code>Extends</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr id="DangerousMembers.Fidl">
+        </tr><tr id="DangerousMembers.Fallthrough">
             <td>17</td>
-            <td><code>Fidl</code></td>
+            <td><code>Fallthrough</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr id="DangerousMembers.Float">
+        </tr><tr id="DangerousMembers.Final">
             <td>18</td>
-            <td><code>Float</code></td>
+            <td><code>Final</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr id="DangerousMembers.Func">
+        </tr><tr id="DangerousMembers.For">
             <td>19</td>
-            <td><code>Func</code></td>
+            <td><code>For</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr id="DangerousMembers.Go">
+        </tr><tr id="DangerousMembers.Futures">
             <td>20</td>
-            <td><code>Go</code></td>
+            <td><code>Futures</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr id="DangerousMembers.If">
+        </tr><tr id="DangerousMembers.HasInvalidTag">
             <td>21</td>
-            <td><code>If</code></td>
+            <td><code>HasInvalidTag</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr id="DangerousMembers.In">
+        </tr><tr id="DangerousMembers.Implements">
             <td>22</td>
-            <td><code>In</code></td>
+            <td><code>Implements</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr id="DangerousMembers.Int16">
+        </tr><tr id="DangerousMembers.Inline">
             <td>23</td>
-            <td><code>Int16</code></td>
+            <td><code>Inline</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr id="DangerousMembers.Interface">
+        </tr><tr id="DangerousMembers.Int64">
             <td>24</td>
-            <td><code>Interface</code></td>
+            <td><code>Int64</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr id="DangerousMembers.Lhs">
+        </tr><tr id="DangerousMembers.Is">
             <td>25</td>
-            <td><code>Lhs</code></td>
+            <td><code>Is</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr id="DangerousMembers.Loop">
+        </tr><tr id="DangerousMembers.List">
             <td>26</td>
-            <td><code>Loop</code></td>
+            <td><code>List</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr id="DangerousMembers.Mixin">
+        </tr><tr id="DangerousMembers.Map">
             <td>27</td>
-            <td><code>Mixin</code></td>
+            <td><code>Map</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr id="DangerousMembers.Mut">
+        </tr><tr id="DangerousMembers.Module">
             <td>28</td>
-            <td><code>Mut</code></td>
+            <td><code>Module</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr id="DangerousMembers.New">
+        </tr><tr id="DangerousMembers.Namespace">
             <td>29</td>
-            <td><code>New</code></td>
+            <td><code>Namespace</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr id="DangerousMembers.Not">
+        </tr><tr id="DangerousMembers.Noexcept">
             <td>30</td>
-            <td><code>Not</code></td>
+            <td><code>Noexcept</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr id="DangerousMembers.Num">
+        </tr><tr id="DangerousMembers.Null">
             <td>31</td>
-            <td><code>Num</code></td>
+            <td><code>Null</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr id="DangerousMembers.Ok">
+        </tr><tr id="DangerousMembers.Offset">
             <td>32</td>
-            <td><code>Ok</code></td>
+            <td><code>Offset</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr id="DangerousMembers.Or">
+        </tr><tr id="DangerousMembers.Operator">
             <td>33</td>
-            <td><code>Or</code></td>
+            <td><code>Operator</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr id="DangerousMembers.Part">
+        </tr><tr id="DangerousMembers.Override">
             <td>34</td>
-            <td><code>Part</code></td>
+            <td><code>Override</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr id="DangerousMembers.Protected">
+        </tr><tr id="DangerousMembers.Private">
             <td>35</td>
-            <td><code>Protected</code></td>
+            <td><code>Private</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr id="DangerousMembers.Pure">
+        </tr><tr id="DangerousMembers.Pub">
             <td>36</td>
-            <td><code>Pure</code></td>
+            <td><code>Pub</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr id="DangerousMembers.ReinterpretCast">
+        </tr><tr id="DangerousMembers.Ref">
             <td>37</td>
-            <td><code>ReinterpretCast</code></td>
+            <td><code>Ref</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr id="DangerousMembers.Return">
+        </tr><tr id="DangerousMembers.Result">
             <td>38</td>
-            <td><code>Return</code></td>
+            <td><code>Result</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr id="DangerousMembers.Select">
+        </tr><tr id="DangerousMembers.Rune">
             <td>39</td>
-            <td><code>Select</code></td>
+            <td><code>Rune</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr id="DangerousMembers.SetController">
+        </tr><tr id="DangerousMembers.Send">
             <td>40</td>
-            <td><code>SetController</code></td>
+            <td><code>Send</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr id="DangerousMembers.Some">
+        </tr><tr id="DangerousMembers.Signed">
             <td>41</td>
-            <td><code>Some</code></td>
+            <td><code>Signed</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr id="DangerousMembers.Stream">
+        </tr><tr id="DangerousMembers.StaticAssert">
             <td>42</td>
-            <td><code>Stream</code></td>
+            <td><code>StaticAssert</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr id="DangerousMembers.Super">
+        </tr><tr id="DangerousMembers.Struct">
             <td>43</td>
-            <td><code>Super</code></td>
+            <td><code>Struct</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr id="DangerousMembers.This">
+        </tr><tr id="DangerousMembers.Synchronized">
             <td>44</td>
-            <td><code>This</code></td>
+            <td><code>Synchronized</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr id="DangerousMembers.Trait">
+        </tr><tr id="DangerousMembers.Throw">
             <td>45</td>
-            <td><code>Trait</code></td>
+            <td><code>Throw</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr id="DangerousMembers.Typedef">
+        </tr><tr id="DangerousMembers.Try">
             <td>46</td>
-            <td><code>Typedef</code></td>
+            <td><code>Try</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr id="DangerousMembers.Uint16">
+        </tr><tr id="DangerousMembers.Typename">
             <td>47</td>
-            <td><code>Uint16</code></td>
+            <td><code>Typename</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr id="DangerousMembers.Union">
+        </tr><tr id="DangerousMembers.Uint64">
             <td>48</td>
-            <td><code>Union</code></td>
+            <td><code>Uint64</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr id="DangerousMembers.Unsafe">
+        </tr><tr id="DangerousMembers.UnknownBytes">
             <td>49</td>
-            <td><code>Unsafe</code></td>
+            <td><code>UnknownBytes</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr id="DangerousMembers.Using">
+        </tr><tr id="DangerousMembers.Unsized">
             <td>50</td>
-            <td><code>Using</code></td>
+            <td><code>Unsized</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr id="DangerousMembers.ValuesMap">
+        </tr><tr id="DangerousMembers.ValueOf">
             <td>51</td>
-            <td><code>ValuesMap</code></td>
+            <td><code>ValueOf</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr id="DangerousMembers.Void">
+        </tr><tr id="DangerousMembers.Vec">
             <td>52</td>
-            <td><code>Void</code></td>
+            <td><code>Vec</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr id="DangerousMembers.Which">
+        </tr><tr id="DangerousMembers.WcharT">
             <td>53</td>
-            <td><code>Which</code></td>
+            <td><code>WcharT</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr id="DangerousMembers.XorEq">
+        </tr><tr id="DangerousMembers.With">
             <td>54</td>
-            <td><code>XorEq</code></td>
+            <td><code>With</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+        </tr><tr id="DangerousMembers.Yield">
+            <td>55</td>
+            <td><code>Yield</code></td>
             <td>
                 <code>uint32</code>
             </td>

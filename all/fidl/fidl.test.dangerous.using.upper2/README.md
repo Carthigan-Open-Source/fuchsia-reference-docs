@@ -75,223 +75,223 @@
             <td>
                 <code>string</code></td>
             <td></td>
-        </tr><tr id="DEFER">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.using.upper2.test.fidl;l=17">DEFER</a></td>
+        </tr><tr id="DEFAULT">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.using.upper2.test.fidl;l=17">DEFAULT</a></td>
             <td>
                 <code>string</code></td>
             <td></td>
-        </tr><tr id="DOUBLE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.using.upper2.test.fidl;l=18">DOUBLE</a></td>
+        </tr><tr id="DO">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.using.upper2.test.fidl;l=18">DO</a></td>
             <td>
                 <code>string</code></td>
             <td></td>
-        </tr><tr id="ENCODER">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.using.upper2.test.fidl;l=19">ENCODER</a></td>
+        </tr><tr id="ELSE">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.using.upper2.test.fidl;l=19">ELSE</a></td>
             <td>
                 <code>string</code></td>
             <td></td>
-        </tr><tr id="ERR">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.using.upper2.test.fidl;l=20">ERR</a></td>
+        </tr><tr id="ENUM">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.using.upper2.test.fidl;l=20">ENUM</a></td>
             <td>
                 <code>string</code></td>
             <td></td>
-        </tr><tr id="EXTERN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.using.upper2.test.fidl;l=21">EXTERN</a></td>
+        </tr><tr id="EXPORT">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.using.upper2.test.fidl;l=21">EXPORT</a></td>
             <td>
                 <code>string</code></td>
             <td></td>
-        </tr><tr id="FALSE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.using.upper2.test.fidl;l=22">FALSE</a></td>
+        </tr><tr id="FACTORY">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.using.upper2.test.fidl;l=22">FACTORY</a></td>
             <td>
                 <code>string</code></td>
             <td></td>
-        </tr><tr id="FINALLY">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.using.upper2.test.fidl;l=23">FINALLY</a></td>
+        </tr><tr id="FIDL_TYPE">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.using.upper2.test.fidl;l=23">FIDL_TYPE</a></td>
             <td>
                 <code>string</code></td>
             <td></td>
-        </tr><tr id="FRIEND">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.using.upper2.test.fidl;l=24">FRIEND</a></td>
+        </tr><tr id="FN">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.using.upper2.test.fidl;l=24">FN</a></td>
             <td>
                 <code>string</code></td>
             <td></td>
-        </tr><tr id="GET">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.using.upper2.test.fidl;l=25">GET</a></td>
+        </tr><tr id="FUTURE">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.using.upper2.test.fidl;l=25">FUTURE</a></td>
             <td>
                 <code>string</code></td>
             <td></td>
-        </tr><tr id="HASH_CODE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.using.upper2.test.fidl;l=26">HASH_CODE</a></td>
+        </tr><tr id="GOTO">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.using.upper2.test.fidl;l=26">GOTO</a></td>
             <td>
                 <code>string</code></td>
             <td></td>
-        </tr><tr id="IMPORT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.using.upper2.test.fidl;l=27">IMPORT</a></td>
+        </tr><tr id="IMPL">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.using.upper2.test.fidl;l=27">IMPL</a></td>
             <td>
                 <code>string</code></td>
             <td></td>
-        </tr><tr id="INT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.using.upper2.test.fidl;l=28">INT</a></td>
+        </tr><tr id="INDEX">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.using.upper2.test.fidl;l=28">INDEX</a></td>
             <td>
                 <code>string</code></td>
             <td></td>
-        </tr><tr id="INT8">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.using.upper2.test.fidl;l=29">INT8</a></td>
+        </tr><tr id="INT32">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.using.upper2.test.fidl;l=29">INT32</a></td>
             <td>
                 <code>string</code></td>
             <td></td>
-        </tr><tr id="LET">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.using.upper2.test.fidl;l=30">LET</a></td>
+        </tr><tr id="INTERNAL_TAG">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.using.upper2.test.fidl;l=30">INTERNAL_TAG</a></td>
             <td>
                 <code>string</code></td>
             <td></td>
-        </tr><tr id="LONG">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.using.upper2.test.fidl;l=31">LONG</a></td>
+        </tr><tr id="LIBRARY">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.using.upper2.test.fidl;l=31">LIBRARY</a></td>
             <td>
                 <code>string</code></td>
             <td></td>
-        </tr><tr id="MATCH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.using.upper2.test.fidl;l=32">MATCH</a></td>
+        </tr><tr id="MACRO">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.using.upper2.test.fidl;l=32">MACRO</a></td>
             <td>
                 <code>string</code></td>
             <td></td>
-        </tr><tr id="MOVE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.using.upper2.test.fidl;l=33">MOVE</a></td>
+        </tr><tr id="MOD">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.using.upper2.test.fidl;l=33">MOD</a></td>
             <td>
                 <code>string</code></td>
             <td></td>
-        </tr><tr id="NEVER">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.using.upper2.test.fidl;l=34">NEVER</a></td>
+        </tr><tr id="MUTABLE">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.using.upper2.test.fidl;l=34">MUTABLE</a></td>
             <td>
                 <code>string</code></td>
             <td></td>
-        </tr><tr id="NONE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.using.upper2.test.fidl;l=35">NONE</a></td>
+        </tr><tr id="NOT_EQ">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.using.upper2.test.fidl;l=36">NOT_EQ</a></td>
             <td>
                 <code>string</code></td>
             <td></td>
-        </tr><tr id="NULLPTR">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.using.upper2.test.fidl;l=36">NULLPTR</a></td>
+        </tr><tr id="NO_SUCH_METHOD">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.using.upper2.test.fidl;l=35">NO_SUCH_METHOD</a></td>
             <td>
                 <code>string</code></td>
             <td></td>
-        </tr><tr id="OFFSETOF">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.using.upper2.test.fidl;l=37">OFFSETOF</a></td>
+        </tr><tr id="OBJECT">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.using.upper2.test.fidl;l=37">OBJECT</a></td>
             <td>
                 <code>string</code></td>
             <td></td>
-        </tr><tr id="OPTION">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.using.upper2.test.fidl;l=38">OPTION</a></td>
+        </tr><tr id="ON_OPEN">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.using.upper2.test.fidl;l=38">ON_OPEN</a></td>
             <td>
                 <code>string</code></td>
             <td></td>
-        </tr><tr id="PACKAGE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.using.upper2.test.fidl;l=39">PACKAGE</a></td>
+        </tr><tr id="OR_EQ">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.using.upper2.test.fidl;l=39">OR_EQ</a></td>
             <td>
                 <code>string</code></td>
             <td></td>
-        </tr><tr id="PROC">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.using.upper2.test.fidl;l=40">PROC</a></td>
+        </tr><tr id="PRIV">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.using.upper2.test.fidl;l=40">PRIV</a></td>
             <td>
                 <code>string</code></td>
             <td></td>
-        </tr><tr id="PUBLIC">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.using.upper2.test.fidl;l=41">PUBLIC</a></td>
+        </tr><tr id="PROXY">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.using.upper2.test.fidl;l=41">PROXY</a></td>
             <td>
                 <code>string</code></td>
             <td></td>
-        </tr><tr id="REGISTER">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.using.upper2.test.fidl;l=42">REGISTER</a></td>
+        </tr><tr id="RANGE">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.using.upper2.test.fidl;l=42">RANGE</a></td>
             <td>
                 <code>string</code></td>
             <td></td>
-        </tr><tr id="RETHROW">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.using.upper2.test.fidl;l=43">RETHROW</a></td>
+        </tr><tr id="REQUIRES">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.using.upper2.test.fidl;l=43">REQUIRES</a></td>
             <td>
                 <code>string</code></td>
             <td></td>
-        </tr><tr id="RUNTIME_TYPE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.using.upper2.test.fidl;l=44">RUNTIME_TYPE</a></td>
+        </tr><tr id="RHS">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.using.upper2.test.fidl;l=44">RHS</a></td>
             <td>
                 <code>string</code></td>
             <td></td>
-        </tr><tr id="SET">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.using.upper2.test.fidl;l=45">SET</a></td>
+        </tr><tr id="SELF">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.using.upper2.test.fidl;l=45">SELF</a></td>
             <td>
                 <code>string</code></td>
             <td></td>
-        </tr><tr id="SIZEOF">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.using.upper2.test.fidl;l=46">SIZEOF</a></td>
+        </tr><tr id="SHORT">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.using.upper2.test.fidl;l=46">SHORT</a></td>
             <td>
                 <code>string</code></td>
             <td></td>
-        </tr><tr id="STATIC_CAST">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.using.upper2.test.fidl;l=47">STATIC_CAST</a></td>
+        </tr><tr id="STATIC">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.using.upper2.test.fidl;l=47">STATIC</a></td>
             <td>
                 <code>string</code></td>
             <td></td>
-        </tr><tr id="STUB">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.using.upper2.test.fidl;l=48">STUB</a></td>
+        </tr><tr id="STRING">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.using.upper2.test.fidl;l=48">STRING</a></td>
             <td>
                 <code>string</code></td>
             <td></td>
-        </tr><tr id="TEMPLATE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.using.upper2.test.fidl;l=49">TEMPLATE</a></td>
+        </tr><tr id="SWITCH">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.using.upper2.test.fidl;l=49">SWITCH</a></td>
             <td>
                 <code>string</code></td>
             <td></td>
-        </tr><tr id="TO_STRING">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.using.upper2.test.fidl;l=50">TO_STRING</a></td>
+        </tr><tr id="THREAD_LOCAL">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.using.upper2.test.fidl;l=50">THREAD_LOCAL</a></td>
             <td>
                 <code>string</code></td>
             <td></td>
-        </tr><tr id="TYPE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.using.upper2.test.fidl;l=51">TYPE</a></td>
+        </tr><tr id="TRUE">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.using.upper2.test.fidl;l=51">TRUE</a></td>
             <td>
                 <code>string</code></td>
             <td></td>
-        </tr><tr id="TYPEOF">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.using.upper2.test.fidl;l=52">TYPEOF</a></td>
+        </tr><tr id="TYPEID">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.using.upper2.test.fidl;l=52">TYPEID</a></td>
             <td>
                 <code>string</code></td>
             <td></td>
-        </tr><tr id="UINT8">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.using.upper2.test.fidl;l=53">UINT8</a></td>
+        </tr><tr id="UINT32">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.using.upper2.test.fidl;l=53">UINT32</a></td>
             <td>
                 <code>string</code></td>
             <td></td>
-        </tr><tr id="UNKNOWN_DATA">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.using.upper2.test.fidl;l=55">UNKNOWN_DATA</a></td>
+        </tr><tr id="UNKNOWN">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.using.upper2.test.fidl;l=54">UNKNOWN</a></td>
             <td>
                 <code>string</code></td>
             <td></td>
-        </tr><tr id="USE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.using.upper2.test.fidl;l=56">USE</a></td>
+        </tr><tr id="UNSIGNED">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.using.upper2.test.fidl;l=55">UNSIGNED</a></td>
             <td>
                 <code>string</code></td>
             <td></td>
-        </tr><tr id="VALUE_UNION">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.using.upper2.test.fidl;l=57">VALUE_UNION</a></td>
+        </tr><tr id="VALUE">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.using.upper2.test.fidl;l=56">VALUE</a></td>
             <td>
                 <code>string</code></td>
             <td></td>
-        </tr><tr id="VIRTUAL">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.using.upper2.test.fidl;l=58">VIRTUAL</a></td>
+        </tr><tr id="VAR">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.using.upper2.test.fidl;l=57">VAR</a></td>
             <td>
                 <code>string</code></td>
             <td></td>
-        </tr><tr id="WHERE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.using.upper2.test.fidl;l=59">WHERE</a></td>
+        </tr><tr id="VOLATILE">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.using.upper2.test.fidl;l=58">VOLATILE</a></td>
             <td>
                 <code>string</code></td>
             <td></td>
-        </tr><tr id="XOR">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.using.upper2.test.fidl;l=60">XOR</a></td>
+        </tr><tr id="WHILE">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.using.upper2.test.fidl;l=59">WHILE</a></td>
             <td>
                 <code>string</code></td>
             <td></td>
-        </tr><tr id="ZX">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.using.upper2.test.fidl;l=61">ZX</a></td>
+        </tr><tr id="XUNION">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.using.upper2.test.fidl;l=60">XUNION</a></td>
             <td>
                 <code>string</code></td>
             <td></td>

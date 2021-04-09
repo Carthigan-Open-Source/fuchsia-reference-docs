@@ -97,310 +97,310 @@
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr id="DangerousMembers.defer">
+        </tr><tr id="DangerousMembers.default">
             <td>12</td>
-            <td><code>defer</code></td>
+            <td><code>default</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr id="DangerousMembers.double">
+        </tr><tr id="DangerousMembers.do">
             <td>13</td>
-            <td><code>double</code></td>
+            <td><code>do</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr id="DangerousMembers.encoder">
+        </tr><tr id="DangerousMembers.else">
             <td>14</td>
-            <td><code>encoder</code></td>
+            <td><code>else</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr id="DangerousMembers.err">
+        </tr><tr id="DangerousMembers.enum">
             <td>15</td>
-            <td><code>err</code></td>
+            <td><code>enum</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr id="DangerousMembers.extern">
+        </tr><tr id="DangerousMembers.export">
             <td>16</td>
-            <td><code>extern</code></td>
+            <td><code>export</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr id="DangerousMembers.false">
+        </tr><tr id="DangerousMembers.factory">
             <td>17</td>
-            <td><code>false</code></td>
+            <td><code>factory</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr id="DangerousMembers.finally">
+        </tr><tr id="DangerousMembers.fidl_type">
             <td>18</td>
-            <td><code>finally</code></td>
+            <td><code>fidl_type</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr id="DangerousMembers.friend">
+        </tr><tr id="DangerousMembers.fn">
             <td>19</td>
-            <td><code>friend</code></td>
+            <td><code>fn</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr id="DangerousMembers.get">
+        </tr><tr id="DangerousMembers.future">
             <td>20</td>
-            <td><code>get</code></td>
+            <td><code>future</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr id="DangerousMembers.hash_code">
+        </tr><tr id="DangerousMembers.goto">
             <td>21</td>
-            <td><code>hash_code</code></td>
+            <td><code>goto</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr id="DangerousMembers.import">
+        </tr><tr id="DangerousMembers.impl">
             <td>22</td>
-            <td><code>import</code></td>
+            <td><code>impl</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr id="DangerousMembers.int">
+        </tr><tr id="DangerousMembers.index">
             <td>23</td>
-            <td><code>int</code></td>
+            <td><code>index</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr id="DangerousMembers.int8">
+        </tr><tr id="DangerousMembers.int32">
             <td>24</td>
-            <td><code>int8</code></td>
+            <td><code>int32</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr id="DangerousMembers.let">
+        </tr><tr id="DangerousMembers.internal_tag">
             <td>25</td>
-            <td><code>let</code></td>
+            <td><code>internal_tag</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr id="DangerousMembers.long">
+        </tr><tr id="DangerousMembers.library">
             <td>26</td>
-            <td><code>long</code></td>
+            <td><code>library</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr id="DangerousMembers.match">
+        </tr><tr id="DangerousMembers.macro">
             <td>27</td>
-            <td><code>match</code></td>
+            <td><code>macro</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr id="DangerousMembers.move">
+        </tr><tr id="DangerousMembers.mod">
             <td>28</td>
-            <td><code>move</code></td>
+            <td><code>mod</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr id="DangerousMembers.never">
+        </tr><tr id="DangerousMembers.mutable">
             <td>29</td>
-            <td><code>never</code></td>
+            <td><code>mutable</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr id="DangerousMembers.none">
+        </tr><tr id="DangerousMembers.no_such_method">
             <td>30</td>
-            <td><code>none</code></td>
+            <td><code>no_such_method</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr id="DangerousMembers.nullptr">
+        </tr><tr id="DangerousMembers.not_eq">
             <td>31</td>
-            <td><code>nullptr</code></td>
+            <td><code>not_eq</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr id="DangerousMembers.offsetof">
+        </tr><tr id="DangerousMembers.object">
             <td>32</td>
-            <td><code>offsetof</code></td>
+            <td><code>object</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr id="DangerousMembers.option">
+        </tr><tr id="DangerousMembers.on_open">
             <td>33</td>
-            <td><code>option</code></td>
+            <td><code>on_open</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr id="DangerousMembers.package">
+        </tr><tr id="DangerousMembers.or_eq">
             <td>34</td>
-            <td><code>package</code></td>
+            <td><code>or_eq</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr id="DangerousMembers.proc">
+        </tr><tr id="DangerousMembers.priv">
             <td>35</td>
-            <td><code>proc</code></td>
+            <td><code>priv</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr id="DangerousMembers.public">
+        </tr><tr id="DangerousMembers.proxy">
             <td>36</td>
-            <td><code>public</code></td>
+            <td><code>proxy</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr id="DangerousMembers.register">
+        </tr><tr id="DangerousMembers.range">
             <td>37</td>
-            <td><code>register</code></td>
+            <td><code>range</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr id="DangerousMembers.rethrow">
+        </tr><tr id="DangerousMembers.requires">
             <td>38</td>
-            <td><code>rethrow</code></td>
+            <td><code>requires</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr id="DangerousMembers.runtime_type">
+        </tr><tr id="DangerousMembers.rhs">
             <td>39</td>
-            <td><code>runtime_type</code></td>
+            <td><code>rhs</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr id="DangerousMembers.set">
+        </tr><tr id="DangerousMembers.self">
             <td>40</td>
-            <td><code>set</code></td>
+            <td><code>self</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr id="DangerousMembers.sizeof">
+        </tr><tr id="DangerousMembers.short">
             <td>41</td>
-            <td><code>sizeof</code></td>
+            <td><code>short</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr id="DangerousMembers.static_cast">
+        </tr><tr id="DangerousMembers.static">
             <td>42</td>
-            <td><code>static_cast</code></td>
+            <td><code>static</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr id="DangerousMembers.stub">
+        </tr><tr id="DangerousMembers.string">
             <td>43</td>
-            <td><code>stub</code></td>
+            <td><code>string</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr id="DangerousMembers.template">
+        </tr><tr id="DangerousMembers.switch">
             <td>44</td>
-            <td><code>template</code></td>
+            <td><code>switch</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr id="DangerousMembers.to_string">
+        </tr><tr id="DangerousMembers.thread_local">
             <td>45</td>
-            <td><code>to_string</code></td>
+            <td><code>thread_local</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr id="DangerousMembers.type">
+        </tr><tr id="DangerousMembers.true">
             <td>46</td>
-            <td><code>type</code></td>
+            <td><code>true</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr id="DangerousMembers.typeof">
+        </tr><tr id="DangerousMembers.typeid">
             <td>47</td>
-            <td><code>typeof</code></td>
+            <td><code>typeid</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr id="DangerousMembers.uint8">
+        </tr><tr id="DangerousMembers.uint32">
             <td>48</td>
-            <td><code>uint8</code></td>
+            <td><code>uint32</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr id="DangerousMembers.unknown_data">
+        </tr><tr id="DangerousMembers.unknown">
             <td>49</td>
-            <td><code>unknown_data</code></td>
+            <td><code>unknown</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr id="DangerousMembers.use">
+        </tr><tr id="DangerousMembers.unsigned">
             <td>50</td>
-            <td><code>use</code></td>
+            <td><code>unsigned</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr id="DangerousMembers.value_union">
+        </tr><tr id="DangerousMembers.value">
             <td>51</td>
-            <td><code>value_union</code></td>
+            <td><code>value</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr id="DangerousMembers.virtual">
+        </tr><tr id="DangerousMembers.var">
             <td>52</td>
-            <td><code>virtual</code></td>
+            <td><code>var</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr id="DangerousMembers.where">
+        </tr><tr id="DangerousMembers.volatile">
             <td>53</td>
-            <td><code>where</code></td>
+            <td><code>volatile</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr id="DangerousMembers.xor">
+        </tr><tr id="DangerousMembers.while">
             <td>54</td>
-            <td><code>xor</code></td>
+            <td><code>while</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-        </tr><tr id="DangerousMembers.zx">
+        </tr><tr id="DangerousMembers.xunion">
             <td>55</td>
-            <td><code>zx</code></td>
+            <td><code>xunion</code></td>
             <td>
                 <code>uint32</code>
             </td>

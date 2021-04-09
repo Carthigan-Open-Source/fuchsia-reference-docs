@@ -163,7 +163,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### DEFAULT {#DEFAULT}
+### DECODER {#DECODER}
 Type: <code>uint32</code>
 
 *Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=17)*
@@ -171,13 +171,13 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="DEFAULT.MEMBER">
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="DECODER.MEMBER">
             <td><code>MEMBER</code></td>
             <td><code>1</code></td>
             <td></td>
         </tr></table>
 
-### DO {#DO}
+### DELETE {#DELETE}
 Type: <code>uint32</code>
 
 *Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=18)*
@@ -185,7 +185,21 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="DO.MEMBER">
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="DELETE.MEMBER">
+            <td><code>MEMBER</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr></table>
+
+### DYNAMIC_CAST {#DYNAMIC_CAST}
+Type: <code>uint32</code>
+
+*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=19)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="DYNAMIC_CAST.MEMBER">
             <td><code>MEMBER</code></td>
             <td><code>1</code></td>
             <td></td>
@@ -194,7 +208,7 @@ Type: <code>uint32</code>
 ### DangerousMembers {#DangerousMembers}
 Type: <code>uint32</code>
 
-*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=62)*
+*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=61)*
 
 
 
@@ -243,199 +257,185 @@ Type: <code>uint32</code>
             <td><code>COVARIANT</code></td>
             <td><code>10</code></td>
             <td></td>
-        </tr><tr id="DangerousMembers.DEFAULT">
-            <td><code>DEFAULT</code></td>
+        </tr><tr id="DangerousMembers.DECODER">
+            <td><code>DECODER</code></td>
             <td><code>11</code></td>
             <td></td>
-        </tr><tr id="DangerousMembers.DO">
-            <td><code>DO</code></td>
+        </tr><tr id="DangerousMembers.DELETE">
+            <td><code>DELETE</code></td>
             <td><code>12</code></td>
             <td></td>
-        </tr><tr id="DangerousMembers.ELSE">
-            <td><code>ELSE</code></td>
+        </tr><tr id="DangerousMembers.DYNAMIC_CAST">
+            <td><code>DYNAMIC_CAST</code></td>
             <td><code>13</code></td>
             <td></td>
-        </tr><tr id="DangerousMembers.EMPTY">
-            <td><code>EMPTY</code></td>
+        </tr><tr id="DangerousMembers.ENSURE_VALUES_INSTANTIATED">
+            <td><code>ENSURE_VALUES_INSTANTIATED</code></td>
             <td><code>14</code></td>
             <td></td>
-        </tr><tr id="DangerousMembers.EXTENDS">
-            <td><code>EXTENDS</code></td>
+        </tr><tr id="DangerousMembers.EXPLICIT">
+            <td><code>EXPLICIT</code></td>
             <td><code>15</code></td>
             <td></td>
-        </tr><tr id="DangerousMembers.FALLTHROUGH">
-            <td><code>FALLTHROUGH</code></td>
+        </tr><tr id="DangerousMembers.EXTERNAL">
+            <td><code>EXTERNAL</code></td>
             <td><code>16</code></td>
             <td></td>
-        </tr><tr id="DangerousMembers.FINAL">
-            <td><code>FINAL</code></td>
+        </tr><tr id="DangerousMembers.FIDL">
+            <td><code>FIDL</code></td>
             <td><code>17</code></td>
             <td></td>
-        </tr><tr id="DangerousMembers.FOR">
-            <td><code>FOR</code></td>
+        </tr><tr id="DangerousMembers.FLOAT">
+            <td><code>FLOAT</code></td>
             <td><code>18</code></td>
             <td></td>
-        </tr><tr id="DangerousMembers.FUTURES">
-            <td><code>FUTURES</code></td>
+        </tr><tr id="DangerousMembers.FUNC">
+            <td><code>FUNC</code></td>
             <td><code>19</code></td>
             <td></td>
-        </tr><tr id="DangerousMembers.HAS_INVALID_TAG">
-            <td><code>HAS_INVALID_TAG</code></td>
+        </tr><tr id="DangerousMembers.GO">
+            <td><code>GO</code></td>
             <td><code>20</code></td>
             <td></td>
-        </tr><tr id="DangerousMembers.IMPLEMENTS">
-            <td><code>IMPLEMENTS</code></td>
+        </tr><tr id="DangerousMembers.IF">
+            <td><code>IF</code></td>
             <td><code>21</code></td>
             <td></td>
-        </tr><tr id="DangerousMembers.INLINE">
-            <td><code>INLINE</code></td>
+        </tr><tr id="DangerousMembers.IN">
+            <td><code>IN</code></td>
             <td><code>22</code></td>
             <td></td>
-        </tr><tr id="DangerousMembers.INT64">
-            <td><code>INT64</code></td>
+        </tr><tr id="DangerousMembers.INT16">
+            <td><code>INT16</code></td>
             <td><code>23</code></td>
             <td></td>
-        </tr><tr id="DangerousMembers.IS">
-            <td><code>IS</code></td>
+        </tr><tr id="DangerousMembers.INTERFACE">
+            <td><code>INTERFACE</code></td>
             <td><code>24</code></td>
             <td></td>
-        </tr><tr id="DangerousMembers.LIST">
-            <td><code>LIST</code></td>
+        </tr><tr id="DangerousMembers.LHS">
+            <td><code>LHS</code></td>
             <td><code>25</code></td>
             <td></td>
-        </tr><tr id="DangerousMembers.MAP">
-            <td><code>MAP</code></td>
+        </tr><tr id="DangerousMembers.LOOP">
+            <td><code>LOOP</code></td>
             <td><code>26</code></td>
             <td></td>
-        </tr><tr id="DangerousMembers.MODULE">
-            <td><code>MODULE</code></td>
+        </tr><tr id="DangerousMembers.MIXIN">
+            <td><code>MIXIN</code></td>
             <td><code>27</code></td>
             <td></td>
-        </tr><tr id="DangerousMembers.NAMESPACE">
-            <td><code>NAMESPACE</code></td>
+        </tr><tr id="DangerousMembers.MUT">
+            <td><code>MUT</code></td>
             <td><code>28</code></td>
             <td></td>
-        </tr><tr id="DangerousMembers.NOEXCEPT">
-            <td><code>NOEXCEPT</code></td>
+        </tr><tr id="DangerousMembers.NEW">
+            <td><code>NEW</code></td>
             <td><code>29</code></td>
             <td></td>
-        </tr><tr id="DangerousMembers.NULL">
-            <td><code>NULL</code></td>
+        </tr><tr id="DangerousMembers.NOT">
+            <td><code>NOT</code></td>
             <td><code>30</code></td>
             <td></td>
-        </tr><tr id="DangerousMembers.OFFSET">
-            <td><code>OFFSET</code></td>
+        </tr><tr id="DangerousMembers.NUM">
+            <td><code>NUM</code></td>
             <td><code>31</code></td>
             <td></td>
-        </tr><tr id="DangerousMembers.OPERATOR">
-            <td><code>OPERATOR</code></td>
+        </tr><tr id="DangerousMembers.OK">
+            <td><code>OK</code></td>
             <td><code>32</code></td>
             <td></td>
-        </tr><tr id="DangerousMembers.OVERRIDE">
-            <td><code>OVERRIDE</code></td>
+        </tr><tr id="DangerousMembers.OR">
+            <td><code>OR</code></td>
             <td><code>33</code></td>
             <td></td>
-        </tr><tr id="DangerousMembers.PRIVATE">
-            <td><code>PRIVATE</code></td>
+        </tr><tr id="DangerousMembers.PART">
+            <td><code>PART</code></td>
             <td><code>34</code></td>
             <td></td>
-        </tr><tr id="DangerousMembers.PUB">
-            <td><code>PUB</code></td>
+        </tr><tr id="DangerousMembers.PROTECTED">
+            <td><code>PROTECTED</code></td>
             <td><code>35</code></td>
             <td></td>
-        </tr><tr id="DangerousMembers.REF">
-            <td><code>REF</code></td>
+        </tr><tr id="DangerousMembers.PURE">
+            <td><code>PURE</code></td>
             <td><code>36</code></td>
             <td></td>
-        </tr><tr id="DangerousMembers.RESULT">
-            <td><code>RESULT</code></td>
+        </tr><tr id="DangerousMembers.REINTERPRET_CAST">
+            <td><code>REINTERPRET_CAST</code></td>
             <td><code>37</code></td>
             <td></td>
-        </tr><tr id="DangerousMembers.RUNE">
-            <td><code>RUNE</code></td>
+        </tr><tr id="DangerousMembers.RETURN">
+            <td><code>RETURN</code></td>
             <td><code>38</code></td>
             <td></td>
-        </tr><tr id="DangerousMembers.SEND">
-            <td><code>SEND</code></td>
+        </tr><tr id="DangerousMembers.SELECT">
+            <td><code>SELECT</code></td>
             <td><code>39</code></td>
             <td></td>
-        </tr><tr id="DangerousMembers.SIGNED">
-            <td><code>SIGNED</code></td>
+        </tr><tr id="DangerousMembers.SET_CONTROLLER">
+            <td><code>SET_CONTROLLER</code></td>
             <td><code>40</code></td>
             <td></td>
-        </tr><tr id="DangerousMembers.STATIC_ASSERT">
-            <td><code>STATIC_ASSERT</code></td>
+        </tr><tr id="DangerousMembers.SOME">
+            <td><code>SOME</code></td>
             <td><code>41</code></td>
             <td></td>
-        </tr><tr id="DangerousMembers.STRUCT">
-            <td><code>STRUCT</code></td>
+        </tr><tr id="DangerousMembers.STREAM">
+            <td><code>STREAM</code></td>
             <td><code>42</code></td>
             <td></td>
-        </tr><tr id="DangerousMembers.SYNCHRONIZED">
-            <td><code>SYNCHRONIZED</code></td>
+        </tr><tr id="DangerousMembers.SUPER">
+            <td><code>SUPER</code></td>
             <td><code>43</code></td>
             <td></td>
-        </tr><tr id="DangerousMembers.THROW">
-            <td><code>THROW</code></td>
+        </tr><tr id="DangerousMembers.THIS">
+            <td><code>THIS</code></td>
             <td><code>44</code></td>
             <td></td>
-        </tr><tr id="DangerousMembers.TRY">
-            <td><code>TRY</code></td>
+        </tr><tr id="DangerousMembers.TRAIT">
+            <td><code>TRAIT</code></td>
             <td><code>45</code></td>
             <td></td>
-        </tr><tr id="DangerousMembers.TYPENAME">
-            <td><code>TYPENAME</code></td>
+        </tr><tr id="DangerousMembers.TYPEDEF">
+            <td><code>TYPEDEF</code></td>
             <td><code>46</code></td>
             <td></td>
-        </tr><tr id="DangerousMembers.UINT64">
-            <td><code>UINT64</code></td>
+        </tr><tr id="DangerousMembers.UINT16">
+            <td><code>UINT16</code></td>
             <td><code>47</code></td>
             <td></td>
-        </tr><tr id="DangerousMembers.UNKNOWN_BYTES">
-            <td><code>UNKNOWN_BYTES</code></td>
+        </tr><tr id="DangerousMembers.UNION">
+            <td><code>UNION</code></td>
             <td><code>48</code></td>
             <td></td>
-        </tr><tr id="DangerousMembers.UNSIZED">
-            <td><code>UNSIZED</code></td>
+        </tr><tr id="DangerousMembers.UNSAFE">
+            <td><code>UNSAFE</code></td>
             <td><code>49</code></td>
             <td></td>
-        </tr><tr id="DangerousMembers.VALUE_OF">
-            <td><code>VALUE_OF</code></td>
+        </tr><tr id="DangerousMembers.USING">
+            <td><code>USING</code></td>
             <td><code>50</code></td>
             <td></td>
-        </tr><tr id="DangerousMembers.VEC">
-            <td><code>VEC</code></td>
+        </tr><tr id="DangerousMembers.VALUES_MAP">
+            <td><code>VALUES_MAP</code></td>
             <td><code>51</code></td>
             <td></td>
-        </tr><tr id="DangerousMembers.WCHAR_T">
-            <td><code>WCHAR_T</code></td>
+        </tr><tr id="DangerousMembers.VOID">
+            <td><code>VOID</code></td>
             <td><code>52</code></td>
             <td></td>
-        </tr><tr id="DangerousMembers.WITH">
-            <td><code>WITH</code></td>
+        </tr><tr id="DangerousMembers.WHICH">
+            <td><code>WHICH</code></td>
             <td><code>53</code></td>
             <td></td>
-        </tr><tr id="DangerousMembers.YIELD">
-            <td><code>YIELD</code></td>
+        </tr><tr id="DangerousMembers.XOR_EQ">
+            <td><code>XOR_EQ</code></td>
             <td><code>54</code></td>
             <td></td>
         </tr></table>
 
-### ELSE {#ELSE}
-Type: <code>uint32</code>
-
-*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=19)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ELSE.MEMBER">
-            <td><code>MEMBER</code></td>
-            <td><code>1</code></td>
-            <td></td>
-        </tr></table>
-
-### EMPTY {#EMPTY}
+### ENSURE_VALUES_INSTANTIATED {#ENSURE_VALUES_INSTANTIATED}
 Type: <code>uint32</code>
 
 *Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=20)*
@@ -443,13 +443,13 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="EMPTY.MEMBER">
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ENSURE_VALUES_INSTANTIATED.MEMBER">
             <td><code>MEMBER</code></td>
             <td><code>1</code></td>
             <td></td>
         </tr></table>
 
-### EXTENDS {#EXTENDS}
+### EXPLICIT {#EXPLICIT}
 Type: <code>uint32</code>
 
 *Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=21)*
@@ -457,13 +457,13 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="EXTENDS.MEMBER">
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="EXPLICIT.MEMBER">
             <td><code>MEMBER</code></td>
             <td><code>1</code></td>
             <td></td>
         </tr></table>
 
-### FALLTHROUGH {#FALLTHROUGH}
+### EXTERNAL {#EXTERNAL}
 Type: <code>uint32</code>
 
 *Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=22)*
@@ -471,13 +471,13 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="FALLTHROUGH.MEMBER">
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="EXTERNAL.MEMBER">
             <td><code>MEMBER</code></td>
             <td><code>1</code></td>
             <td></td>
         </tr></table>
 
-### FINAL {#FINAL}
+### FIDL {#FIDL}
 Type: <code>uint32</code>
 
 *Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=23)*
@@ -485,13 +485,13 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="FINAL.MEMBER">
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="FIDL.MEMBER">
             <td><code>MEMBER</code></td>
             <td><code>1</code></td>
             <td></td>
         </tr></table>
 
-### FOR {#FOR}
+### FLOAT {#FLOAT}
 Type: <code>uint32</code>
 
 *Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=24)*
@@ -499,13 +499,13 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="FOR.MEMBER">
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="FLOAT.MEMBER">
             <td><code>MEMBER</code></td>
             <td><code>1</code></td>
             <td></td>
         </tr></table>
 
-### FUTURES {#FUTURES}
+### FUNC {#FUNC}
 Type: <code>uint32</code>
 
 *Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=25)*
@@ -513,13 +513,13 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="FUTURES.MEMBER">
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="FUNC.MEMBER">
             <td><code>MEMBER</code></td>
             <td><code>1</code></td>
             <td></td>
         </tr></table>
 
-### HAS_INVALID_TAG {#HAS_INVALID_TAG}
+### GO {#GO}
 Type: <code>uint32</code>
 
 *Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=26)*
@@ -527,13 +527,13 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="HAS_INVALID_TAG.MEMBER">
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="GO.MEMBER">
             <td><code>MEMBER</code></td>
             <td><code>1</code></td>
             <td></td>
         </tr></table>
 
-### IMPLEMENTS {#IMPLEMENTS}
+### IF {#IF}
 Type: <code>uint32</code>
 
 *Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=27)*
@@ -541,13 +541,13 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="IMPLEMENTS.MEMBER">
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="IF.MEMBER">
             <td><code>MEMBER</code></td>
             <td><code>1</code></td>
             <td></td>
         </tr></table>
 
-### INLINE {#INLINE}
+### IN {#IN}
 Type: <code>uint32</code>
 
 *Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=28)*
@@ -555,13 +555,13 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="INLINE.MEMBER">
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="IN.MEMBER">
             <td><code>MEMBER</code></td>
             <td><code>1</code></td>
             <td></td>
         </tr></table>
 
-### INT64 {#INT64}
+### INT16 {#INT16}
 Type: <code>uint32</code>
 
 *Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=29)*
@@ -569,13 +569,13 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="INT64.MEMBER">
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="INT16.MEMBER">
             <td><code>MEMBER</code></td>
             <td><code>1</code></td>
             <td></td>
         </tr></table>
 
-### IS {#IS}
+### INTERFACE {#INTERFACE}
 Type: <code>uint32</code>
 
 *Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=30)*
@@ -583,13 +583,13 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="IS.MEMBER">
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="INTERFACE.MEMBER">
             <td><code>MEMBER</code></td>
             <td><code>1</code></td>
             <td></td>
         </tr></table>
 
-### LIST {#LIST}
+### LHS {#LHS}
 Type: <code>uint32</code>
 
 *Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=31)*
@@ -597,13 +597,13 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="LIST.MEMBER">
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="LHS.MEMBER">
             <td><code>MEMBER</code></td>
             <td><code>1</code></td>
             <td></td>
         </tr></table>
 
-### MAP {#MAP}
+### LOOP {#LOOP}
 Type: <code>uint32</code>
 
 *Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=32)*
@@ -611,13 +611,13 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="MAP.MEMBER">
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="LOOP.MEMBER">
             <td><code>MEMBER</code></td>
             <td><code>1</code></td>
             <td></td>
         </tr></table>
 
-### MODULE {#MODULE}
+### MIXIN {#MIXIN}
 Type: <code>uint32</code>
 
 *Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=33)*
@@ -625,13 +625,13 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="MODULE.MEMBER">
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="MIXIN.MEMBER">
             <td><code>MEMBER</code></td>
             <td><code>1</code></td>
             <td></td>
         </tr></table>
 
-### NAMESPACE {#NAMESPACE}
+### MUT {#MUT}
 Type: <code>uint32</code>
 
 *Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=34)*
@@ -639,13 +639,13 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="NAMESPACE.MEMBER">
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="MUT.MEMBER">
             <td><code>MEMBER</code></td>
             <td><code>1</code></td>
             <td></td>
         </tr></table>
 
-### NOEXCEPT {#NOEXCEPT}
+### NEW {#NEW}
 Type: <code>uint32</code>
 
 *Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=35)*
@@ -653,13 +653,13 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="NOEXCEPT.MEMBER">
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="NEW.MEMBER">
             <td><code>MEMBER</code></td>
             <td><code>1</code></td>
             <td></td>
         </tr></table>
 
-### NULL {#NULL}
+### NOT {#NOT}
 Type: <code>uint32</code>
 
 *Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=36)*
@@ -667,13 +667,27 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="NULL.MEMBER">
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="NOT.MEMBER">
             <td><code>MEMBER</code></td>
             <td><code>1</code></td>
             <td></td>
         </tr></table>
 
-### OFFSET {#OFFSET}
+### NUM {#NUM}
+Type: <code>uint32</code>
+
+*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=37)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="NUM.MEMBER">
+            <td><code>MEMBER</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr></table>
+
+### OK {#OK}
 Type: <code>uint32</code>
 
 *Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=38)*
@@ -681,13 +695,13 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="OFFSET.MEMBER">
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="OK.MEMBER">
             <td><code>MEMBER</code></td>
             <td><code>1</code></td>
             <td></td>
         </tr></table>
 
-### OPERATOR {#OPERATOR}
+### OR {#OR}
 Type: <code>uint32</code>
 
 *Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=39)*
@@ -695,13 +709,13 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="OPERATOR.MEMBER">
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="OR.MEMBER">
             <td><code>MEMBER</code></td>
             <td><code>1</code></td>
             <td></td>
         </tr></table>
 
-### OVERRIDE {#OVERRIDE}
+### PART {#PART}
 Type: <code>uint32</code>
 
 *Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=40)*
@@ -709,13 +723,13 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="OVERRIDE.MEMBER">
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="PART.MEMBER">
             <td><code>MEMBER</code></td>
             <td><code>1</code></td>
             <td></td>
         </tr></table>
 
-### PRIVATE {#PRIVATE}
+### PROTECTED {#PROTECTED}
 Type: <code>uint32</code>
 
 *Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=41)*
@@ -723,13 +737,13 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="PRIVATE.MEMBER">
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="PROTECTED.MEMBER">
             <td><code>MEMBER</code></td>
             <td><code>1</code></td>
             <td></td>
         </tr></table>
 
-### PUB {#PUB}
+### PURE {#PURE}
 Type: <code>uint32</code>
 
 *Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=42)*
@@ -737,13 +751,13 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="PUB.MEMBER">
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="PURE.MEMBER">
             <td><code>MEMBER</code></td>
             <td><code>1</code></td>
             <td></td>
         </tr></table>
 
-### REF {#REF}
+### REINTERPRET_CAST {#REINTERPRET_CAST}
 Type: <code>uint32</code>
 
 *Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=43)*
@@ -751,13 +765,13 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="REF.MEMBER">
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="REINTERPRET_CAST.MEMBER">
             <td><code>MEMBER</code></td>
             <td><code>1</code></td>
             <td></td>
         </tr></table>
 
-### RESULT {#RESULT}
+### RETURN {#RETURN}
 Type: <code>uint32</code>
 
 *Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=44)*
@@ -765,13 +779,13 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="RESULT.MEMBER">
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="RETURN.MEMBER">
             <td><code>MEMBER</code></td>
             <td><code>1</code></td>
             <td></td>
         </tr></table>
 
-### RUNE {#RUNE}
+### SELECT {#SELECT}
 Type: <code>uint32</code>
 
 *Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=45)*
@@ -779,13 +793,13 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="RUNE.MEMBER">
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="SELECT.MEMBER">
             <td><code>MEMBER</code></td>
             <td><code>1</code></td>
             <td></td>
         </tr></table>
 
-### SEND {#SEND}
+### SET_CONTROLLER {#SET_CONTROLLER}
 Type: <code>uint32</code>
 
 *Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=46)*
@@ -793,13 +807,13 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="SEND.MEMBER">
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="SET_CONTROLLER.MEMBER">
             <td><code>MEMBER</code></td>
             <td><code>1</code></td>
             <td></td>
         </tr></table>
 
-### SIGNED {#SIGNED}
+### SOME {#SOME}
 Type: <code>uint32</code>
 
 *Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=47)*
@@ -807,13 +821,13 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="SIGNED.MEMBER">
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="SOME.MEMBER">
             <td><code>MEMBER</code></td>
             <td><code>1</code></td>
             <td></td>
         </tr></table>
 
-### STATIC_ASSERT {#STATIC_ASSERT}
+### STREAM {#STREAM}
 Type: <code>uint32</code>
 
 *Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=48)*
@@ -821,13 +835,13 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="STATIC_ASSERT.MEMBER">
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="STREAM.MEMBER">
             <td><code>MEMBER</code></td>
             <td><code>1</code></td>
             <td></td>
         </tr></table>
 
-### STRUCT {#STRUCT}
+### SUPER {#SUPER}
 Type: <code>uint32</code>
 
 *Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=49)*
@@ -835,13 +849,13 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="STRUCT.MEMBER">
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="SUPER.MEMBER">
             <td><code>MEMBER</code></td>
             <td><code>1</code></td>
             <td></td>
         </tr></table>
 
-### SYNCHRONIZED {#SYNCHRONIZED}
+### THIS {#THIS}
 Type: <code>uint32</code>
 
 *Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=50)*
@@ -849,13 +863,13 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="SYNCHRONIZED.MEMBER">
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="THIS.MEMBER">
             <td><code>MEMBER</code></td>
             <td><code>1</code></td>
             <td></td>
         </tr></table>
 
-### THROW {#THROW}
+### TRAIT {#TRAIT}
 Type: <code>uint32</code>
 
 *Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=51)*
@@ -863,13 +877,13 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="THROW.MEMBER">
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="TRAIT.MEMBER">
             <td><code>MEMBER</code></td>
             <td><code>1</code></td>
             <td></td>
         </tr></table>
 
-### TRY {#TRY}
+### TYPEDEF {#TYPEDEF}
 Type: <code>uint32</code>
 
 *Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=52)*
@@ -877,13 +891,13 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="TRY.MEMBER">
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="TYPEDEF.MEMBER">
             <td><code>MEMBER</code></td>
             <td><code>1</code></td>
             <td></td>
         </tr></table>
 
-### TYPENAME {#TYPENAME}
+### UINT16 {#UINT16}
 Type: <code>uint32</code>
 
 *Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=53)*
@@ -891,13 +905,13 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="TYPENAME.MEMBER">
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="UINT16.MEMBER">
             <td><code>MEMBER</code></td>
             <td><code>1</code></td>
             <td></td>
         </tr></table>
 
-### UINT64 {#UINT64}
+### UNION {#UNION}
 Type: <code>uint32</code>
 
 *Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=54)*
@@ -905,13 +919,13 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="UINT64.MEMBER">
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="UNION.MEMBER">
             <td><code>MEMBER</code></td>
             <td><code>1</code></td>
             <td></td>
         </tr></table>
 
-### UNKNOWN_BYTES {#UNKNOWN_BYTES}
+### UNSAFE {#UNSAFE}
 Type: <code>uint32</code>
 
 *Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=55)*
@@ -919,13 +933,13 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="UNKNOWN_BYTES.MEMBER">
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="UNSAFE.MEMBER">
             <td><code>MEMBER</code></td>
             <td><code>1</code></td>
             <td></td>
         </tr></table>
 
-### UNSIZED {#UNSIZED}
+### USING {#USING}
 Type: <code>uint32</code>
 
 *Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=56)*
@@ -933,13 +947,13 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="UNSIZED.MEMBER">
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="USING.MEMBER">
             <td><code>MEMBER</code></td>
             <td><code>1</code></td>
             <td></td>
         </tr></table>
 
-### VALUE_OF {#VALUE_OF}
+### VALUES_MAP {#VALUES_MAP}
 Type: <code>uint32</code>
 
 *Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=57)*
@@ -947,13 +961,13 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="VALUE_OF.MEMBER">
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="VALUES_MAP.MEMBER">
             <td><code>MEMBER</code></td>
             <td><code>1</code></td>
             <td></td>
         </tr></table>
 
-### VEC {#VEC}
+### VOID {#VOID}
 Type: <code>uint32</code>
 
 *Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=58)*
@@ -961,13 +975,13 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="VEC.MEMBER">
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="VOID.MEMBER">
             <td><code>MEMBER</code></td>
             <td><code>1</code></td>
             <td></td>
         </tr></table>
 
-### WCHAR_T {#WCHAR_T}
+### WHICH {#WHICH}
 Type: <code>uint32</code>
 
 *Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=59)*
@@ -975,13 +989,13 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="WCHAR_T.MEMBER">
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="WHICH.MEMBER">
             <td><code>MEMBER</code></td>
             <td><code>1</code></td>
             <td></td>
         </tr></table>
 
-### WITH {#WITH}
+### XOR_EQ {#XOR_EQ}
 Type: <code>uint32</code>
 
 *Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=60)*
@@ -989,21 +1003,7 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="WITH.MEMBER">
-            <td><code>MEMBER</code></td>
-            <td><code>1</code></td>
-            <td></td>
-        </tr></table>
-
-### YIELD {#YIELD}
-Type: <code>uint32</code>
-
-*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=61)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="YIELD.MEMBER">
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="XOR_EQ.MEMBER">
             <td><code>MEMBER</code></td>
             <td><code>1</code></td>
             <td></td>

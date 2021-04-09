@@ -159,11 +159,11 @@
 
 
 
-## DEFERRED {#DEFERRED}
+## DEFER {#DEFER}
 *Defined in [fidl.test.dangerous.protocol.names.upper3/fidl.test.dangerous.protocol.names.upper3.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.upper3.test.fidl;l=17)*
 
 
-### JustOneMethod {#fidl.test.dangerous.protocol.names.upper3/DEFERRED.JustOneMethod}
+### JustOneMethod {#fidl.test.dangerous.protocol.names.upper3/DEFER.JustOneMethod}
 
 
 #### Request
@@ -173,11 +173,11 @@
 
 
 
-## DYNAMIC {#DYNAMIC}
+## DOUBLE {#DOUBLE}
 *Defined in [fidl.test.dangerous.protocol.names.upper3/fidl.test.dangerous.protocol.names.upper3.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.upper3.test.fidl;l=18)*
 
 
-### JustOneMethod {#fidl.test.dangerous.protocol.names.upper3/DYNAMIC.JustOneMethod}
+### JustOneMethod {#fidl.test.dangerous.protocol.names.upper3/DOUBLE.JustOneMethod}
 
 
 #### Request
@@ -187,25 +187,11 @@
 
 
 
-## ENSURE_VALUES_INSTANTIATED {#ENSURE_VALUES_INSTANTIATED}
-*Defined in [fidl.test.dangerous.protocol.names.upper3/fidl.test.dangerous.protocol.names.upper3.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.upper3.test.fidl;l=19)*
-
-
-### JustOneMethod {#fidl.test.dangerous.protocol.names.upper3/ENSURE_VALUES_INSTANTIATED.JustOneMethod}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-
-## EXPLICIT {#EXPLICIT}
+## EMPTY {#EMPTY}
 *Defined in [fidl.test.dangerous.protocol.names.upper3/fidl.test.dangerous.protocol.names.upper3.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.upper3.test.fidl;l=20)*
 
 
-### JustOneMethod {#fidl.test.dangerous.protocol.names.upper3/EXPLICIT.JustOneMethod}
+### JustOneMethod {#fidl.test.dangerous.protocol.names.upper3/EMPTY.JustOneMethod}
 
 
 #### Request
@@ -215,11 +201,25 @@
 
 
 
-## EXTERNAL {#EXTERNAL}
+## ENCODABLE {#ENCODABLE}
+*Defined in [fidl.test.dangerous.protocol.names.upper3/fidl.test.dangerous.protocol.names.upper3.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.upper3.test.fidl;l=19)*
+
+
+### JustOneMethod {#fidl.test.dangerous.protocol.names.upper3/ENCODABLE.JustOneMethod}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+
+## EXTENDS {#EXTENDS}
 *Defined in [fidl.test.dangerous.protocol.names.upper3/fidl.test.dangerous.protocol.names.upper3.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.upper3.test.fidl;l=21)*
 
 
-### JustOneMethod {#fidl.test.dangerous.protocol.names.upper3/EXTERNAL.JustOneMethod}
+### JustOneMethod {#fidl.test.dangerous.protocol.names.upper3/EXTENDS.JustOneMethod}
 
 
 #### Request
@@ -229,11 +229,11 @@
 
 
 
-## FIDL {#FIDL}
+## FALLTHROUGH {#FALLTHROUGH}
 *Defined in [fidl.test.dangerous.protocol.names.upper3/fidl.test.dangerous.protocol.names.upper3.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.upper3.test.fidl;l=22)*
 
 
-### JustOneMethod {#fidl.test.dangerous.protocol.names.upper3/FIDL.JustOneMethod}
+### JustOneMethod {#fidl.test.dangerous.protocol.names.upper3/FALLTHROUGH.JustOneMethod}
 
 
 #### Request
@@ -243,11 +243,11 @@
 
 
 
-## FLOAT {#FLOAT}
+## FINAL {#FINAL}
 *Defined in [fidl.test.dangerous.protocol.names.upper3/fidl.test.dangerous.protocol.names.upper3.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.upper3.test.fidl;l=23)*
 
 
-### JustOneMethod {#fidl.test.dangerous.protocol.names.upper3/FLOAT.JustOneMethod}
+### JustOneMethod {#fidl.test.dangerous.protocol.names.upper3/FINAL.JustOneMethod}
 
 
 #### Request
@@ -257,11 +257,11 @@
 
 
 
-## FUNC {#FUNC}
+## FOR {#FOR}
 *Defined in [fidl.test.dangerous.protocol.names.upper3/fidl.test.dangerous.protocol.names.upper3.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.upper3.test.fidl;l=24)*
 
 
-### JustOneMethod {#fidl.test.dangerous.protocol.names.upper3/FUNC.JustOneMethod}
+### JustOneMethod {#fidl.test.dangerous.protocol.names.upper3/FOR.JustOneMethod}
 
 
 #### Request
@@ -271,11 +271,11 @@
 
 
 
-## GO {#GO}
+## FUTURES {#FUTURES}
 *Defined in [fidl.test.dangerous.protocol.names.upper3/fidl.test.dangerous.protocol.names.upper3.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.upper3.test.fidl;l=25)*
 
 
-### JustOneMethod {#fidl.test.dangerous.protocol.names.upper3/GO.JustOneMethod}
+### JustOneMethod {#fidl.test.dangerous.protocol.names.upper3/FUTURES.JustOneMethod}
 
 
 #### Request
@@ -285,11 +285,11 @@
 
 
 
-## IF {#IF}
+## HAS_INVALID_TAG {#HAS_INVALID_TAG}
 *Defined in [fidl.test.dangerous.protocol.names.upper3/fidl.test.dangerous.protocol.names.upper3.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.upper3.test.fidl;l=26)*
 
 
-### JustOneMethod {#fidl.test.dangerous.protocol.names.upper3/IF.JustOneMethod}
+### JustOneMethod {#fidl.test.dangerous.protocol.names.upper3/HAS_INVALID_TAG.JustOneMethod}
 
 
 #### Request
@@ -299,11 +299,11 @@
 
 
 
-## IN {#IN}
+## IMPLEMENTS {#IMPLEMENTS}
 *Defined in [fidl.test.dangerous.protocol.names.upper3/fidl.test.dangerous.protocol.names.upper3.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.upper3.test.fidl;l=27)*
 
 
-### JustOneMethod {#fidl.test.dangerous.protocol.names.upper3/IN.JustOneMethod}
+### JustOneMethod {#fidl.test.dangerous.protocol.names.upper3/IMPLEMENTS.JustOneMethod}
 
 
 #### Request
@@ -313,11 +313,11 @@
 
 
 
-## INT16 {#INT16}
+## INLINE {#INLINE}
 *Defined in [fidl.test.dangerous.protocol.names.upper3/fidl.test.dangerous.protocol.names.upper3.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.upper3.test.fidl;l=28)*
 
 
-### JustOneMethod {#fidl.test.dangerous.protocol.names.upper3/INT16.JustOneMethod}
+### JustOneMethod {#fidl.test.dangerous.protocol.names.upper3/INLINE.JustOneMethod}
 
 
 #### Request
@@ -327,11 +327,11 @@
 
 
 
-## INTERFACE {#INTERFACE}
+## INT64 {#INT64}
 *Defined in [fidl.test.dangerous.protocol.names.upper3/fidl.test.dangerous.protocol.names.upper3.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.upper3.test.fidl;l=29)*
 
 
-### JustOneMethod {#fidl.test.dangerous.protocol.names.upper3/INTERFACE.JustOneMethod}
+### JustOneMethod {#fidl.test.dangerous.protocol.names.upper3/INT64.JustOneMethod}
 
 
 #### Request
@@ -341,11 +341,11 @@
 
 
 
-## LHS {#LHS}
+## IS {#IS}
 *Defined in [fidl.test.dangerous.protocol.names.upper3/fidl.test.dangerous.protocol.names.upper3.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.upper3.test.fidl;l=30)*
 
 
-### JustOneMethod {#fidl.test.dangerous.protocol.names.upper3/LHS.JustOneMethod}
+### JustOneMethod {#fidl.test.dangerous.protocol.names.upper3/IS.JustOneMethod}
 
 
 #### Request
@@ -355,11 +355,11 @@
 
 
 
-## LOOP {#LOOP}
+## LIST {#LIST}
 *Defined in [fidl.test.dangerous.protocol.names.upper3/fidl.test.dangerous.protocol.names.upper3.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.upper3.test.fidl;l=31)*
 
 
-### JustOneMethod {#fidl.test.dangerous.protocol.names.upper3/LOOP.JustOneMethod}
+### JustOneMethod {#fidl.test.dangerous.protocol.names.upper3/LIST.JustOneMethod}
 
 
 #### Request
@@ -369,11 +369,11 @@
 
 
 
-## MIXIN {#MIXIN}
+## MAP {#MAP}
 *Defined in [fidl.test.dangerous.protocol.names.upper3/fidl.test.dangerous.protocol.names.upper3.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.upper3.test.fidl;l=32)*
 
 
-### JustOneMethod {#fidl.test.dangerous.protocol.names.upper3/MIXIN.JustOneMethod}
+### JustOneMethod {#fidl.test.dangerous.protocol.names.upper3/MAP.JustOneMethod}
 
 
 #### Request
@@ -383,11 +383,11 @@
 
 
 
-## MUT {#MUT}
+## MODULE {#MODULE}
 *Defined in [fidl.test.dangerous.protocol.names.upper3/fidl.test.dangerous.protocol.names.upper3.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.upper3.test.fidl;l=33)*
 
 
-### JustOneMethod {#fidl.test.dangerous.protocol.names.upper3/MUT.JustOneMethod}
+### JustOneMethod {#fidl.test.dangerous.protocol.names.upper3/MODULE.JustOneMethod}
 
 
 #### Request
@@ -397,11 +397,11 @@
 
 
 
-## NEW {#NEW}
+## NAMESPACE {#NAMESPACE}
 *Defined in [fidl.test.dangerous.protocol.names.upper3/fidl.test.dangerous.protocol.names.upper3.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.upper3.test.fidl;l=34)*
 
 
-### JustOneMethod {#fidl.test.dangerous.protocol.names.upper3/NEW.JustOneMethod}
+### JustOneMethod {#fidl.test.dangerous.protocol.names.upper3/NAMESPACE.JustOneMethod}
 
 
 #### Request
@@ -411,11 +411,11 @@
 
 
 
-## NOT {#NOT}
+## NOEXCEPT {#NOEXCEPT}
 *Defined in [fidl.test.dangerous.protocol.names.upper3/fidl.test.dangerous.protocol.names.upper3.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.upper3.test.fidl;l=35)*
 
 
-### JustOneMethod {#fidl.test.dangerous.protocol.names.upper3/NOT.JustOneMethod}
+### JustOneMethod {#fidl.test.dangerous.protocol.names.upper3/NOEXCEPT.JustOneMethod}
 
 
 #### Request
@@ -425,11 +425,11 @@
 
 
 
-## NUM {#NUM}
+## NULL {#NULL}
 *Defined in [fidl.test.dangerous.protocol.names.upper3/fidl.test.dangerous.protocol.names.upper3.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.upper3.test.fidl;l=36)*
 
 
-### JustOneMethod {#fidl.test.dangerous.protocol.names.upper3/NUM.JustOneMethod}
+### JustOneMethod {#fidl.test.dangerous.protocol.names.upper3/NULL.JustOneMethod}
 
 
 #### Request
@@ -439,25 +439,11 @@
 
 
 
-## OK {#OK}
-*Defined in [fidl.test.dangerous.protocol.names.upper3/fidl.test.dangerous.protocol.names.upper3.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.upper3.test.fidl;l=37)*
-
-
-### JustOneMethod {#fidl.test.dangerous.protocol.names.upper3/OK.JustOneMethod}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-
-## OR {#OR}
+## OFFSET {#OFFSET}
 *Defined in [fidl.test.dangerous.protocol.names.upper3/fidl.test.dangerous.protocol.names.upper3.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.upper3.test.fidl;l=38)*
 
 
-### JustOneMethod {#fidl.test.dangerous.protocol.names.upper3/OR.JustOneMethod}
+### JustOneMethod {#fidl.test.dangerous.protocol.names.upper3/OFFSET.JustOneMethod}
 
 
 #### Request
@@ -467,11 +453,11 @@
 
 
 
-## PART {#PART}
+## OPERATOR {#OPERATOR}
 *Defined in [fidl.test.dangerous.protocol.names.upper3/fidl.test.dangerous.protocol.names.upper3.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.upper3.test.fidl;l=39)*
 
 
-### JustOneMethod {#fidl.test.dangerous.protocol.names.upper3/PART.JustOneMethod}
+### JustOneMethod {#fidl.test.dangerous.protocol.names.upper3/OPERATOR.JustOneMethod}
 
 
 #### Request
@@ -481,11 +467,11 @@
 
 
 
-## PROTECTED {#PROTECTED}
+## OVERRIDE {#OVERRIDE}
 *Defined in [fidl.test.dangerous.protocol.names.upper3/fidl.test.dangerous.protocol.names.upper3.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.upper3.test.fidl;l=40)*
 
 
-### JustOneMethod {#fidl.test.dangerous.protocol.names.upper3/PROTECTED.JustOneMethod}
+### JustOneMethod {#fidl.test.dangerous.protocol.names.upper3/OVERRIDE.JustOneMethod}
 
 
 #### Request
@@ -495,11 +481,11 @@
 
 
 
-## PURE {#PURE}
+## PRIVATE {#PRIVATE}
 *Defined in [fidl.test.dangerous.protocol.names.upper3/fidl.test.dangerous.protocol.names.upper3.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.upper3.test.fidl;l=41)*
 
 
-### JustOneMethod {#fidl.test.dangerous.protocol.names.upper3/PURE.JustOneMethod}
+### JustOneMethod {#fidl.test.dangerous.protocol.names.upper3/PRIVATE.JustOneMethod}
 
 
 #### Request
@@ -509,11 +495,11 @@
 
 
 
-## REINTERPRET_CAST {#REINTERPRET_CAST}
+## PUB {#PUB}
 *Defined in [fidl.test.dangerous.protocol.names.upper3/fidl.test.dangerous.protocol.names.upper3.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.upper3.test.fidl;l=42)*
 
 
-### JustOneMethod {#fidl.test.dangerous.protocol.names.upper3/REINTERPRET_CAST.JustOneMethod}
+### JustOneMethod {#fidl.test.dangerous.protocol.names.upper3/PUB.JustOneMethod}
 
 
 #### Request
@@ -523,11 +509,11 @@
 
 
 
-## RETURN {#RETURN}
+## REF {#REF}
 *Defined in [fidl.test.dangerous.protocol.names.upper3/fidl.test.dangerous.protocol.names.upper3.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.upper3.test.fidl;l=43)*
 
 
-### JustOneMethod {#fidl.test.dangerous.protocol.names.upper3/RETURN.JustOneMethod}
+### JustOneMethod {#fidl.test.dangerous.protocol.names.upper3/REF.JustOneMethod}
 
 
 #### Request
@@ -537,11 +523,11 @@
 
 
 
-## SELECT {#SELECT}
+## RESULT {#RESULT}
 *Defined in [fidl.test.dangerous.protocol.names.upper3/fidl.test.dangerous.protocol.names.upper3.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.upper3.test.fidl;l=44)*
 
 
-### JustOneMethod {#fidl.test.dangerous.protocol.names.upper3/SELECT.JustOneMethod}
+### JustOneMethod {#fidl.test.dangerous.protocol.names.upper3/RESULT.JustOneMethod}
 
 
 #### Request
@@ -551,11 +537,11 @@
 
 
 
-## SET_CONTROLLER {#SET_CONTROLLER}
+## RUNE {#RUNE}
 *Defined in [fidl.test.dangerous.protocol.names.upper3/fidl.test.dangerous.protocol.names.upper3.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.upper3.test.fidl;l=45)*
 
 
-### JustOneMethod {#fidl.test.dangerous.protocol.names.upper3/SET_CONTROLLER.JustOneMethod}
+### JustOneMethod {#fidl.test.dangerous.protocol.names.upper3/RUNE.JustOneMethod}
 
 
 #### Request
@@ -565,11 +551,11 @@
 
 
 
-## SOME {#SOME}
+## SEND {#SEND}
 *Defined in [fidl.test.dangerous.protocol.names.upper3/fidl.test.dangerous.protocol.names.upper3.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.upper3.test.fidl;l=46)*
 
 
-### JustOneMethod {#fidl.test.dangerous.protocol.names.upper3/SOME.JustOneMethod}
+### JustOneMethod {#fidl.test.dangerous.protocol.names.upper3/SEND.JustOneMethod}
 
 
 #### Request
@@ -579,11 +565,11 @@
 
 
 
-## STREAM {#STREAM}
+## SIGNED {#SIGNED}
 *Defined in [fidl.test.dangerous.protocol.names.upper3/fidl.test.dangerous.protocol.names.upper3.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.upper3.test.fidl;l=47)*
 
 
-### JustOneMethod {#fidl.test.dangerous.protocol.names.upper3/STREAM.JustOneMethod}
+### JustOneMethod {#fidl.test.dangerous.protocol.names.upper3/SIGNED.JustOneMethod}
 
 
 #### Request
@@ -593,11 +579,11 @@
 
 
 
-## SUPER {#SUPER}
+## STATIC_ASSERT {#STATIC_ASSERT}
 *Defined in [fidl.test.dangerous.protocol.names.upper3/fidl.test.dangerous.protocol.names.upper3.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.upper3.test.fidl;l=48)*
 
 
-### JustOneMethod {#fidl.test.dangerous.protocol.names.upper3/SUPER.JustOneMethod}
+### JustOneMethod {#fidl.test.dangerous.protocol.names.upper3/STATIC_ASSERT.JustOneMethod}
 
 
 #### Request
@@ -607,11 +593,11 @@
 
 
 
-## THIS {#THIS}
+## STRUCT {#STRUCT}
 *Defined in [fidl.test.dangerous.protocol.names.upper3/fidl.test.dangerous.protocol.names.upper3.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.upper3.test.fidl;l=49)*
 
 
-### JustOneMethod {#fidl.test.dangerous.protocol.names.upper3/THIS.JustOneMethod}
+### JustOneMethod {#fidl.test.dangerous.protocol.names.upper3/STRUCT.JustOneMethod}
 
 
 #### Request
@@ -621,11 +607,11 @@
 
 
 
-## TRAIT {#TRAIT}
+## SYNCHRONIZED {#SYNCHRONIZED}
 *Defined in [fidl.test.dangerous.protocol.names.upper3/fidl.test.dangerous.protocol.names.upper3.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.upper3.test.fidl;l=50)*
 
 
-### JustOneMethod {#fidl.test.dangerous.protocol.names.upper3/TRAIT.JustOneMethod}
+### JustOneMethod {#fidl.test.dangerous.protocol.names.upper3/SYNCHRONIZED.JustOneMethod}
 
 
 #### Request
@@ -635,11 +621,11 @@
 
 
 
-## TYPEDEF {#TYPEDEF}
+## THROW {#THROW}
 *Defined in [fidl.test.dangerous.protocol.names.upper3/fidl.test.dangerous.protocol.names.upper3.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.upper3.test.fidl;l=51)*
 
 
-### JustOneMethod {#fidl.test.dangerous.protocol.names.upper3/TYPEDEF.JustOneMethod}
+### JustOneMethod {#fidl.test.dangerous.protocol.names.upper3/THROW.JustOneMethod}
 
 
 #### Request
@@ -649,11 +635,11 @@
 
 
 
-## UINT16 {#UINT16}
+## TRY {#TRY}
 *Defined in [fidl.test.dangerous.protocol.names.upper3/fidl.test.dangerous.protocol.names.upper3.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.upper3.test.fidl;l=52)*
 
 
-### JustOneMethod {#fidl.test.dangerous.protocol.names.upper3/UINT16.JustOneMethod}
+### JustOneMethod {#fidl.test.dangerous.protocol.names.upper3/TRY.JustOneMethod}
 
 
 #### Request
@@ -663,11 +649,11 @@
 
 
 
-## UNION {#UNION}
+## TYPENAME {#TYPENAME}
 *Defined in [fidl.test.dangerous.protocol.names.upper3/fidl.test.dangerous.protocol.names.upper3.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.upper3.test.fidl;l=53)*
 
 
-### JustOneMethod {#fidl.test.dangerous.protocol.names.upper3/UNION.JustOneMethod}
+### JustOneMethod {#fidl.test.dangerous.protocol.names.upper3/TYPENAME.JustOneMethod}
 
 
 #### Request
@@ -677,11 +663,11 @@
 
 
 
-## UNSAFE {#UNSAFE}
+## UINT64 {#UINT64}
 *Defined in [fidl.test.dangerous.protocol.names.upper3/fidl.test.dangerous.protocol.names.upper3.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.upper3.test.fidl;l=54)*
 
 
-### JustOneMethod {#fidl.test.dangerous.protocol.names.upper3/UNSAFE.JustOneMethod}
+### JustOneMethod {#fidl.test.dangerous.protocol.names.upper3/UINT64.JustOneMethod}
 
 
 #### Request
@@ -691,11 +677,11 @@
 
 
 
-## USING {#USING}
+## UNKNOWN_BYTES {#UNKNOWN_BYTES}
 *Defined in [fidl.test.dangerous.protocol.names.upper3/fidl.test.dangerous.protocol.names.upper3.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.upper3.test.fidl;l=55)*
 
 
-### JustOneMethod {#fidl.test.dangerous.protocol.names.upper3/USING.JustOneMethod}
+### JustOneMethod {#fidl.test.dangerous.protocol.names.upper3/UNKNOWN_BYTES.JustOneMethod}
 
 
 #### Request
@@ -705,11 +691,11 @@
 
 
 
-## VALUES_MAP {#VALUES_MAP}
+## UNSIZED {#UNSIZED}
 *Defined in [fidl.test.dangerous.protocol.names.upper3/fidl.test.dangerous.protocol.names.upper3.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.upper3.test.fidl;l=56)*
 
 
-### JustOneMethod {#fidl.test.dangerous.protocol.names.upper3/VALUES_MAP.JustOneMethod}
+### JustOneMethod {#fidl.test.dangerous.protocol.names.upper3/UNSIZED.JustOneMethod}
 
 
 #### Request
@@ -719,11 +705,11 @@
 
 
 
-## VOID {#VOID}
+## VALUE_OF {#VALUE_OF}
 *Defined in [fidl.test.dangerous.protocol.names.upper3/fidl.test.dangerous.protocol.names.upper3.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.upper3.test.fidl;l=57)*
 
 
-### JustOneMethod {#fidl.test.dangerous.protocol.names.upper3/VOID.JustOneMethod}
+### JustOneMethod {#fidl.test.dangerous.protocol.names.upper3/VALUE_OF.JustOneMethod}
 
 
 #### Request
@@ -733,11 +719,11 @@
 
 
 
-## WHICH {#WHICH}
+## VEC {#VEC}
 *Defined in [fidl.test.dangerous.protocol.names.upper3/fidl.test.dangerous.protocol.names.upper3.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.upper3.test.fidl;l=58)*
 
 
-### JustOneMethod {#fidl.test.dangerous.protocol.names.upper3/WHICH.JustOneMethod}
+### JustOneMethod {#fidl.test.dangerous.protocol.names.upper3/VEC.JustOneMethod}
 
 
 #### Request
@@ -747,11 +733,39 @@
 
 
 
-## XOR_EQ {#XOR_EQ}
+## WCHAR_T {#WCHAR_T}
 *Defined in [fidl.test.dangerous.protocol.names.upper3/fidl.test.dangerous.protocol.names.upper3.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.upper3.test.fidl;l=59)*
 
 
-### JustOneMethod {#fidl.test.dangerous.protocol.names.upper3/XOR_EQ.JustOneMethod}
+### JustOneMethod {#fidl.test.dangerous.protocol.names.upper3/WCHAR_T.JustOneMethod}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+
+## WITH {#WITH}
+*Defined in [fidl.test.dangerous.protocol.names.upper3/fidl.test.dangerous.protocol.names.upper3.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.upper3.test.fidl;l=60)*
+
+
+### JustOneMethod {#fidl.test.dangerous.protocol.names.upper3/WITH.JustOneMethod}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+
+## YIELD {#YIELD}
+*Defined in [fidl.test.dangerous.protocol.names.upper3/fidl.test.dangerous.protocol.names.upper3.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.protocol.names.upper3.test.fidl;l=61)*
+
+
+### JustOneMethod {#fidl.test.dangerous.protocol.names.upper3/YIELD.JustOneMethod}
 
 
 #### Request
