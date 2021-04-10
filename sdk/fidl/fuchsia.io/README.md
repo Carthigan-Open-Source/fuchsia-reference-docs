@@ -583,6 +583,57 @@ allow writable access.
             </td>
         </tr></table>
 
+### Unlink2 {#fuchsia.io/Directory.Unlink2}
+
+<p>Removes a child node from the this directory's list of entries.</p>
+<p>Note: this does not guarantee that the underlying object is destroyed.
+Although the link will be removed from the containing directory,
+objects with multiple references (such as files which are still open)
+will not actually be destroyed until all references are closed.</p>
+<ul>
+<li><code>path</code> identifies the node to be detached.
+If <code>path</code> contains multiple segments, then the directory is traversed,
+one segment at a time, relative to the directory represented by this
+connection.</li>
+</ul>
+<ul>
+<li>error <code>ZX_ERR_ACCESS_DENIED</code> if the connection does not have
+<a class='link' href='#Rights.WRITE_BYTES'>Rights.WRITE_BYTES</a>.</li>
+<li>error <code>ZX_ERR_NOT_SUPPORTED</code> if the underlying filesystem does not
+support writing.</li>
+<li>error <code>ZX_ERR_BAD_PATH</code> if <code>path</code> is invalid.</li>
+<li>error <code>ZX_ERR_NOT_EMPTY</code> if <code>path</code> refers to a non-empty directory.</li>
+<li>error <code>ZX_ERR_UNAVAILABLE</code> if <code>path</code> refers to a mount point,
+containing a remote channel.</li>
+</ul>
+<p>Other errors may be returned for filesystem-specific reasons.</p>
+<p>This method requires the following rights:</p>
+<ul>
+<li><a class='link' href='#Rights.ENUMERATE'>Rights.ENUMERATE</a></li>
+<li><a class='link' href='#Rights.MODIFY_DIRECTORY'>Rights.MODIFY_DIRECTORY</a></li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>path</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#Path'>Path</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Directory_Unlink2_Result'>Directory_Unlink2_Result</a></code>
+            </td>
+        </tr></table>
+
 ### Watch {#fuchsia.io/Directory.Watch}
 
 <p>Watches a directory, receiving events of added messages on the
@@ -632,7 +683,7 @@ Options must be zero; it is reserved.</p>
         </tr></table>
 
 ## DirectoryAdmin {#DirectoryAdmin}
-*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.io/io.fidl;l=664)*
+*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.io/io.fidl;l=694)*
 
 <p>DirectoryAdmin defines a directory which is capable of handling
 administrator tasks within the filesystem.</p>
@@ -1321,6 +1372,57 @@ allow writable access.
             <td><code>s</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr></table>
+
+### Unlink2 {#fuchsia.io/DirectoryAdmin.Unlink2}
+
+<p>Removes a child node from the this directory's list of entries.</p>
+<p>Note: this does not guarantee that the underlying object is destroyed.
+Although the link will be removed from the containing directory,
+objects with multiple references (such as files which are still open)
+will not actually be destroyed until all references are closed.</p>
+<ul>
+<li><code>path</code> identifies the node to be detached.
+If <code>path</code> contains multiple segments, then the directory is traversed,
+one segment at a time, relative to the directory represented by this
+connection.</li>
+</ul>
+<ul>
+<li>error <code>ZX_ERR_ACCESS_DENIED</code> if the connection does not have
+<a class='link' href='#Rights.WRITE_BYTES'>Rights.WRITE_BYTES</a>.</li>
+<li>error <code>ZX_ERR_NOT_SUPPORTED</code> if the underlying filesystem does not
+support writing.</li>
+<li>error <code>ZX_ERR_BAD_PATH</code> if <code>path</code> is invalid.</li>
+<li>error <code>ZX_ERR_NOT_EMPTY</code> if <code>path</code> refers to a non-empty directory.</li>
+<li>error <code>ZX_ERR_UNAVAILABLE</code> if <code>path</code> refers to a mount point,
+containing a remote channel.</li>
+</ul>
+<p>Other errors may be returned for filesystem-specific reasons.</p>
+<p>This method requires the following rights:</p>
+<ul>
+<li><a class='link' href='#Rights.ENUMERATE'>Rights.ENUMERATE</a></li>
+<li><a class='link' href='#Rights.MODIFY_DIRECTORY'>Rights.MODIFY_DIRECTORY</a></li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>path</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#Path'>Path</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Directory_Unlink2_Result'>Directory_Unlink2_Result</a></code>
             </td>
         </tr></table>
 
@@ -2335,6 +2437,15 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
+### Directory_Unlink2_Response {#Directory_Unlink2_Response}
+*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.io/io.fidl;l=571)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
 ### FileObject {#FileObject}
 *Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.io/io.fidl;l=39)*
 
@@ -2367,7 +2478,7 @@ connection that does not have the capability to read.</p>
 </table>
 
 ### FilesystemInfo {#FilesystemInfo}
-*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.io/io.fidl;l=634)*
+*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.io/io.fidl;l=664)*
 
 
 
@@ -2695,6 +2806,25 @@ Type: <code>uint32</code>
 
 ## **UNIONS**
 
+### Directory_Unlink2_Result {#Directory_Unlink2_Result}
+*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.io/io.fidl;l=571)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Directory_Unlink2_Result.response">
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Directory_Unlink2_Response'>Directory_Unlink2_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr id="Directory_Unlink2_Result.err">
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
 ### NodeInfo {#NodeInfo}
 *Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.io/io.fidl;l=15)*
 
@@ -2930,7 +3060,7 @@ This capacity is currently set somewhat arbitrarily.</p>
 </td>
         </tr>
     <tr id="MAX_FS_NAME_BUFFER">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.io/io.fidl;l=632">MAX_FS_NAME_BUFFER</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.io/io.fidl;l=662">MAX_FS_NAME_BUFFER</a></td>
             <td>
                     <code>32</code>
                 </td>
@@ -3010,7 +3140,7 @@ for a node type is to take 'mode', bitwise AND it with the
             <td></td>
         </tr>
     <tr id="MOUNT_CREATE_FLAG_REPLACE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.io/io.fidl;l=630">MOUNT_CREATE_FLAG_REPLACE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.io/io.fidl;l=660">MOUNT_CREATE_FLAG_REPLACE</a></td>
             <td>
                     <code>1</code>
                 </td>
