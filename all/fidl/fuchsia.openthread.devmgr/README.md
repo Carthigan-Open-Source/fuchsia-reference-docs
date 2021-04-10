@@ -586,6 +586,57 @@ allow writable access.
             </td>
         </tr></table>
 
+### Unlink2 {#fuchsia.openthread.devmgr/IsolatedDevmgr.Unlink2}
+
+<p>Removes a child node from the this directory's list of entries.</p>
+<p>Note: this does not guarantee that the underlying object is destroyed.
+Although the link will be removed from the containing directory,
+objects with multiple references (such as files which are still open)
+will not actually be destroyed until all references are closed.</p>
+<ul>
+<li><code>path</code> identifies the node to be detached.
+If <code>path</code> contains multiple segments, then the directory is traversed,
+one segment at a time, relative to the directory represented by this
+connection.</li>
+</ul>
+<ul>
+<li>error <code>ZX_ERR_ACCESS_DENIED</code> if the connection does not have
+<a class='link' href='#Rights.WRITE_BYTES'>Rights.WRITE_BYTES</a>.</li>
+<li>error <code>ZX_ERR_NOT_SUPPORTED</code> if the underlying filesystem does not
+support writing.</li>
+<li>error <code>ZX_ERR_BAD_PATH</code> if <code>path</code> is invalid.</li>
+<li>error <code>ZX_ERR_NOT_EMPTY</code> if <code>path</code> refers to a non-empty directory.</li>
+<li>error <code>ZX_ERR_UNAVAILABLE</code> if <code>path</code> refers to a mount point,
+containing a remote channel.</li>
+</ul>
+<p>Other errors may be returned for filesystem-specific reasons.</p>
+<p>This method requires the following rights:</p>
+<ul>
+<li><a class='link' href='#Rights.ENUMERATE'>Rights.ENUMERATE</a></li>
+<li><a class='link' href='#Rights.MODIFY_DIRECTORY'>Rights.MODIFY_DIRECTORY</a></li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>path</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#Path'>Path</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory_Unlink2_Result'>Directory_Unlink2_Result</a></code>
+            </td>
+        </tr></table>
+
 ### Watch {#fuchsia.openthread.devmgr/IsolatedDevmgr.Watch}
 
 <p>Watches a directory, receiving events of added messages on the
