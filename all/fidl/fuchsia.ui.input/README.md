@@ -6,9 +6,33 @@
 ## **PROTOCOLS**
 
 ## ImeService {#ImeService}
-*Defined in [fuchsia.ui.input/ime_service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.input/ime_service.fidl;l=9)*
+*Defined in [fuchsia.ui.input/ime_service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.input/ime_service.fidl;l=11)*
 
 <p>The service provided by an IME</p>
+
+### DispatchKey {#fuchsia.ui.input/ImeService.DispatchKey}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>event</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.ui.input2/'>fuchsia.ui.input2</a>/<a class='link' href='../fuchsia.ui.input2/#KeyEvent'>KeyEvent</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>handled</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+        </tr></table>
 
 ### GetInputMethodEditor {#fuchsia.ui.input/ImeService.GetInputMethodEditor}
 
@@ -66,7 +90,7 @@
 
 
 ## ImeVisibilityService {#ImeVisibilityService}
-*Defined in [fuchsia.ui.input/ime_service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.input/ime_service.fidl;l=22)*
+*Defined in [fuchsia.ui.input/ime_service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.input/ime_service.fidl;l=29)*
 
 <p>Onscreen keyboard containers connect to this to know when a keyboard
 should be shown or hidden.</p>
