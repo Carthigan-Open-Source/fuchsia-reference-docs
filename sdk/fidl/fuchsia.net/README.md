@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## NameLookup {#NameLookup}
-*Defined in [fuchsia.net/namelookup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net/namelookup.fidl;l=79)*
+*Defined in [fuchsia.net/namelookup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net/namelookup.fidl;l=81)*
 
 
 ### LookupHostname {#fuchsia.net/NameLookup.LookupHostname}
@@ -254,7 +254,7 @@ interface identifier.</p>
 </table>
 
 ### NameLookup_LookupHostname_Response {#NameLookup_LookupHostname_Response}
-*Defined in [fuchsia.net/namelookup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net/namelookup.fidl;l=90)*
+*Defined in [fuchsia.net/namelookup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net/namelookup.fidl;l=92)*
 
 
 
@@ -270,7 +270,7 @@ interface identifier.</p>
 </table>
 
 ### NameLookup_LookupIp2_Response {#NameLookup_LookupIp2_Response}
-*Defined in [fuchsia.net/namelookup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net/namelookup.fidl;l=88)*
+*Defined in [fuchsia.net/namelookup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net/namelookup.fidl;l=90)*
 
 
 
@@ -286,7 +286,7 @@ interface identifier.</p>
 </table>
 
 ### NameLookup_LookupIp_Response {#NameLookup_LookupIp_Response}
-*Defined in [fuchsia.net/namelookup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net/namelookup.fidl;l=84)*
+*Defined in [fuchsia.net/namelookup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net/namelookup.fidl;l=86)*
 
 
 
@@ -475,7 +475,7 @@ destination address first.</p>
         </tr></table>
 
 ### NameLookup_LookupHostname_Result {#NameLookup_LookupHostname_Result}
-*Defined in [fuchsia.net/namelookup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net/namelookup.fidl;l=90)*
+*Defined in [fuchsia.net/namelookup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net/namelookup.fidl;l=92)*
 
 
 <table>
@@ -494,7 +494,7 @@ destination address first.</p>
         </tr></table>
 
 ### NameLookup_LookupIp2_Result {#NameLookup_LookupIp2_Result}
-*Defined in [fuchsia.net/namelookup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net/namelookup.fidl;l=88)*
+*Defined in [fuchsia.net/namelookup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net/namelookup.fidl;l=90)*
 
 
 <table>
@@ -513,7 +513,7 @@ destination address first.</p>
         </tr></table>
 
 ### NameLookup_LookupIp_Result {#NameLookup_LookupIp_Result}
-*Defined in [fuchsia.net/namelookup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net/namelookup.fidl;l=84)*
+*Defined in [fuchsia.net/namelookup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net/namelookup.fidl;l=86)*
 
 
 <table>
