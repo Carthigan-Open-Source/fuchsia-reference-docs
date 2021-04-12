@@ -921,6 +921,8 @@ toc:
     path: /reference/fidl/fuchsia.hardware.gpu.amlogic
   - title: fuchsia.hardware.gpu.mali
     path: /reference/fidl/fuchsia.hardware.gpu.mali
+  - title: fuchsia.hardware.hdmi
+    path: /reference/fidl/fuchsia.hardware.hdmi
   - title: fuchsia.hardware.hiddevice
     path: /reference/fidl/fuchsia.hardware.hiddevice
   - title: fuchsia.hardware.i2c

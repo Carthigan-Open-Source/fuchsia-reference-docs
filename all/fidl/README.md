@@ -1854,6 +1854,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.hardware.hdmi/index">fuchsia.hardware.hdmi</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.hardware.hiddevice/index">fuchsia.hardware.hiddevice</a></td>
     <td></td>
 </tr>
