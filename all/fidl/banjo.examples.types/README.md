@@ -385,7 +385,7 @@
                 <code>string</code>
             </td>
             <td></td>
-            <td>hello-_/.,'()&amp;*0123456789</td>
+            <td>hello-_/.,&#x27;()&amp;*0123456789</td>
         </tr>
 </table>
 

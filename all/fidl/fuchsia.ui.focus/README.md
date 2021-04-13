@@ -6,12 +6,15 @@
 ## **PROTOCOLS**
 
 ## FocusChainListener {#FocusChainListener}
-*Defined in [fuchsia.ui.focus/focus_chain.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.focus/focus_chain.fidl;l=28)*
+*Defined in [fuchsia.ui.focus/focus_chain.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.focus/focus_chain.fidl;l=39)*
 
 <p>A FocusChainListener receives an updated FocusChain when focus changes.</p>
 
 ### OnFocusChange {#fuchsia.ui.focus/FocusChainListener.OnFocusChange}
 
+<p>Sent when a focus change occurs.  Since <code>focus_chain</code> may contain an
+empty update, every handler MUST respond to the message even
+if its contents are not immediately useful.</p>
 
 #### Request
 <table>
@@ -30,7 +33,7 @@
     </table>
 
 ## FocusChainListenerRegistry {#FocusChainListenerRegistry}
-*Defined in [fuchsia.ui.focus/focus_chain.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.focus/focus_chain.fidl;l=34)*
+*Defined in [fuchsia.ui.focus/focus_chain.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.focus/focus_chain.fidl;l=48)*
 
 <p>A FocusChainListenerRegistry allows listening to FocusChain updates.</p>
 
@@ -62,17 +65,9 @@
 ### FocusChain {#FocusChain}
 
 
-*Defined in [fuchsia.ui.focus/focus_chain.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.focus/focus_chain.fidl;l=23)*
+*Defined in [fuchsia.ui.focus/focus_chain.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.focus/focus_chain.fidl;l=13)*
 
 <p>A FocusChain tracks the status of the View hierarchy as View focus changes.</p>
-<p>Description. The <code>focus_chain</code> is a vector of ViewRefs in order of
-dominance in the View hierarchy; each pair of elements represents a
-parent-child relationship.  The root View is always present and occupies
-slot 0.  The newly-focused View receives a fuchsia.ui.input.FocusEvent and
-occupies the final slot in the vector.  If a View gets destroyed, a
-FocusChain holder that listens will receive a <code>ZX_EVENTPAIR_PEER_CLOSED</code>
-signal on the corresponding ViewRef.</p>
-<p>Invalidation. A FocusChain is invalid if one if its ViewRefs is invalid.</p>
 <p>Reception. Only certain components may receive a FocusChain, as it
 captures global information about the scene graph.</p>
 
@@ -85,7 +80,23 @@ captures global information about the scene graph.</p>
             <td>
                 <code>vector&lt;<a class='link' href='../fuchsia.ui.views/'>fuchsia.ui.views</a>/<a class='link' href='../fuchsia.ui.views/#ViewRef'>ViewRef</a>&gt;</code>
             </td>
-            <td></td>
+            <td><p>The <code>focus_chain</code> is reported in order of dominance in the View
+hierarchy; each adjacent pair of elements represents a
+parent-child relationship.</p>
+<p>The <code>focus_chain</code> MAY be unset when <code>FocusChain</code> message is received, if
+the message is sent very early in the scene setup, before the first
+view is available.</p>
+<p>When <code>focus_chain</code> is set, however, the root View is always present
+and occupies slot 0 in the <code>focus_chain</code>.  The newly-focused View
+receives a <code>fuchsia.ui.input.FocusEvent</code> and occupies the final slot
+in the vector.</p>
+<p>If a View gets destroyed, a <code>FocusChain</code> holder that listens will
+receive a <code>ZX_EVENTPAIR_PEER_CLOSED</code> signal on the corresponding
+<code>ViewRef</code>.</p>
+<h2>Invalidation.</h2>
+<p>A FocusChain is invalid if any one if its ViewRefs is
+invalid.</p>
+</td>
         </tr></table>
 
 

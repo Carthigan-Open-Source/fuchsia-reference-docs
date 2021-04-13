@@ -6,8 +6,27 @@
 ## **PROTOCOLS**
 
 ## Manager {#Manager}
-*Defined in [fuchsia.starnix.developer/developer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.starnix.developer/developer.fidl;l=20)*
+*Defined in [fuchsia.starnix.developer/developer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.starnix.developer/developer.fidl;l=21)*
 
+
+### Start {#fuchsia.starnix.developer/Manager.Start}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>url</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.url/'>fuchsia.url</a>/<a class='link' href='../fuchsia.url/#Url'>Url</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
 
 ### StartShell {#fuchsia.starnix.developer/Manager.StartShell}
 
@@ -30,7 +49,7 @@
 
 
 ## ShellController {#ShellController}
-*Defined in [fuchsia.starnix.developer/developer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.starnix.developer/developer.fidl;l=15)*
+*Defined in [fuchsia.starnix.developer/developer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.starnix.developer/developer.fidl;l=16)*
 
 
 ### OnTerminated {#fuchsia.starnix.developer/ShellController.OnTerminated}
@@ -61,7 +80,7 @@
 ### ShellParams {#ShellParams}
 
 
-*Defined in [fuchsia.starnix.developer/developer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.starnix.developer/developer.fidl;l=9)*
+*Defined in [fuchsia.starnix.developer/developer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.starnix.developer/developer.fidl;l=10)*
 
 
 
