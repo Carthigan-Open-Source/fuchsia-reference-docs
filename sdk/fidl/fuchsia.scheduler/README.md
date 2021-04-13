@@ -12,6 +12,8 @@
 ### GetCpuAffinityProfile {#fuchsia.scheduler/ProfileProvider.GetCpuAffinityProfile}
 
 <p>Obtain a handle for a profile that sets CPU affinity.</p>
+<p>TODO(fxbug.dev/40858): This API will be deprecated and removed in the future, use
+SetProfileByRole instead.</p>
 
 #### Request
 <table>
@@ -42,6 +44,8 @@
 ### GetDeadlineProfile {#fuchsia.scheduler/ProfileProvider.GetDeadlineProfile}
 
 <p>Obtain a deadline profile handle.</p>
+<p>TODO(fxbug.dev/40858): This API will be deprecated and removed in the future, use
+SetProfileByRole instead.</p>
 
 #### Request
 <table>
@@ -87,6 +91,8 @@
 ### GetProfile {#fuchsia.scheduler/ProfileProvider.GetProfile}
 
 <p>Obtain a profile handle.</p>
+<p>TODO(fxbug.dev/40858): This API will be deprecated and removed in the future, use
+SetProfileByRole instead.</p>
 
 #### Request
 <table>
@@ -116,6 +122,38 @@
             <td><code>profile</code></td>
             <td>
                 <code>handle&lt;profile&gt;?</code>
+            </td>
+        </tr></table>
+
+### SetProfileByRole {#fuchsia.scheduler/ProfileProvider.SetProfileByRole}
+
+<p>Sets the given thread's profile based on the requested role. The exact
+parameters of the profile are system dependent and may vary based on
+device-specific tuning and/or runtime system goals.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>thread</code></td>
+            <td>
+                <code>handle&lt;thread&gt;</code>
+            </td>
+        </tr><tr>
+            <td><code>role</code></td>
+            <td>
+                <code>string[2048]</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
         </tr></table>
 
