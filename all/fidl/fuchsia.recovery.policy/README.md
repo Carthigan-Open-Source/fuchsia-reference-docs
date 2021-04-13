@@ -32,6 +32,32 @@ factory reset is allowed by default.</p>
 
 
 
+## FactoryReset {#FactoryReset}
+*Defined in [fuchsia.recovery.policy/factoryreset.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.recovery.policy/factoryreset.fidl;l=9)*
+
+<p>A protocol for determining whether factory reset can be triggered.</p>
+
+### GetEnabled {#fuchsia.recovery.policy/FactoryReset.GetEnabled}
+
+<p>A hanging-get style api that returns whether local factory reset is
+enabled.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>fdr_enabled</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+        </tr></table>
+
 
 
 ## **STRUCTS**
