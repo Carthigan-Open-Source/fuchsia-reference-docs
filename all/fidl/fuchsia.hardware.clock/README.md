@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Clock {#Clock}
-*Defined in [fuchsia.hardware.clock/clock.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.clock/clock.banjo;l=10)*
+*Defined in [fuchsia.hardware.clock/clock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.clock/clock.fidl;l=10)*
 
 
 ### Disable {#fuchsia.hardware.clock/Clock.Disable}
