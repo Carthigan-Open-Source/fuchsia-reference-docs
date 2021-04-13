@@ -2348,8 +2348,8 @@ toc:
     - title: FuchsiaView
       path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaView/FuchsiaView.md
     - heading: Methods
-    - title: build
-      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaView/build.md
+    - title: createState
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaView/createState.md
     - title: noSuchMethod
       path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaView/noSuchMethod.md
     - title: operator ==
@@ -2367,6 +2367,8 @@ toc:
       path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaView/hitTestable.md
     - title: runtimeType
       path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaView/runtimeType.md
+    - title: viewInsets
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaView/viewInsets.md
   - title: FuchsiaViewConnection
     path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewConnection-class.md
     section:
@@ -2410,7 +2412,11 @@ toc:
       path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/requestFocus.md
     - title: toString
       path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/toString.md
+    - title: update
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/update.md
     - heading: Properties
+    - title: connected
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/connected.md
     - title: hashCode
       path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/hashCode.md
     - title: onPointerEvent
@@ -2429,6 +2435,8 @@ toc:
       path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/viewId.md
     - title: viewport
       path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/viewport.md
+    - title: whenConnected
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/whenConnected.md
   - heading: Typedefs
   - title: FuchsiaPointerEventsCallback
     path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaPointerEventsCallback.md

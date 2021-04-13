@@ -25,6 +25,11 @@ Constructor.
 
 ## Properties
 
+##### [connected](../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/connected.md) &#8594; bool
+
+Returns true when platform view is connected.   
+_read-only_
+
 ##### [hashCode](../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/hashCode.md) &#8594; int
 
 The hash code for this object. [...](../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/hashCode.md)  
@@ -70,6 +75,11 @@ _final_
 Returns the viewport rect of the child view in parent's coordinates. [...](../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/viewport.md)  
 _read-only_
 
+##### [whenConnected](../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/whenConnected.md) &#8594; Future
+
+The future that completes when the platform view is connected.   
+_read-only_
+
 
 ## Methods
 
@@ -78,7 +88,7 @@ _read-only_
    
 
 
-##### [connect](../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/connect.md)({bool hitTestable: true, bool focusable: true}) Future&lt;void>
+##### [connect](../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/connect.md)({bool hitTestable: true, bool focusable: true, dynamic viewInsets: Rect.zero}) Future&lt;void>
 
 Connects to the platform view given it's <a href="../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/viewId.md">viewId</a>. [...](../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/connect.md)  
 
@@ -113,6 +123,11 @@ this connection.
 
 Returns a string representation of this object.   
 _inherited_
+
+##### [update](../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/update.md)({bool focusable: true, bool hitTestable: true, dynamic viewInsets: Rect.zero}) Future&lt;void>
+
+Updates properties on the platform view given it's <a href="../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/viewId.md">viewId</a>. [...](../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/update.md)  
+
 
 
 ## Operators
