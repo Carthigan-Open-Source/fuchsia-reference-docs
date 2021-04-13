@@ -1063,7 +1063,7 @@ driver and device have agreed upon.</p>
     </table>
 
 ## VirtioWayland {#VirtioWayland}
-*Defined in [fuchsia.virtualization.hardware/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.virtualization.hardware/device.fidl;l=186)*
+*Defined in [fuchsia.virtualization.hardware/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.virtualization.hardware/device.fidl;l=187)*
 
 
 ### ConfigureQueue {#fuchsia.virtualization.hardware/VirtioWayland.ConfigureQueue}
@@ -1200,7 +1200,7 @@ driver and device have agreed upon.</p>
     </table>
 
 ## VirtioWaylandImporter {#VirtioWaylandImporter}
-*Defined in [fuchsia.virtualization.hardware/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.virtualization.hardware/device.fidl;l=180)*
+*Defined in [fuchsia.virtualization.hardware/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.virtualization.hardware/device.fidl;l=181)*
 
 
 ### ExportImage {#fuchsia.virtualization.hardware/VirtioWaylandImporter.ExportImage}
@@ -1350,6 +1350,13 @@ opaque image info needed by VirtioMagma.</p>
             </td>
             <td></td>
             <td>No default</td>
+        </tr><tr id="VirtioImage.token">
+            <td><code>token</code></td>
+            <td>
+                <code>handle&lt;eventpair&gt;?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
         </tr><tr id="VirtioImage.info">
             <td><code>info</code></td>
             <td>
@@ -1401,7 +1408,7 @@ opaque image info needed by VirtioMagma.</p>
 </td>
         </tr>
     <tr id="VIRTIO_WAYLAND_INVALID_VFD_ID">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.virtualization.hardware/device.fidl;l=177">VIRTIO_WAYLAND_INVALID_VFD_ID</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.virtualization.hardware/device.fidl;l=178">VIRTIO_WAYLAND_INVALID_VFD_ID</a></td>
             <td>
                     <code>0</code>
                 </td>
