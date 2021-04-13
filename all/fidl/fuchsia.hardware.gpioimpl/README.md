@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## GpioImpl {#GpioImpl}
-*Defined in [fuchsia.hardware.gpioimpl/gpio-impl.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.gpioimpl/gpio-impl.banjo;l=11)*
+*Defined in [fuchsia.hardware.gpioimpl/gpio-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.gpioimpl/gpio-impl.fidl;l=11)*
 
 
 ### ConfigIn {#fuchsia.hardware.gpioimpl/GpioImpl.ConfigIn}

@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Gpio {#Gpio}
-*Defined in [fuchsia.hardware.gpio/gpio.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.gpio/gpio.banjo;l=22)*
+*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.gpio/gpio.fidl;l=22)*
 
 
 ### ConfigIn {#fuchsia.hardware.gpio/Gpio.ConfigIn}
@@ -463,7 +463,7 @@ Type: <code>uint32</code>
 ### GpioPolarity {#GpioPolarity}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.gpio/gpio.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.gpio/gpio.banjo;l=16)*
+*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.gpio/gpio.fidl;l=16)*
 
 <p>Values for <code>SetPolarity</code>.</p>
 
@@ -588,7 +588,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="GPIO_NO_PULL">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.gpio/gpio.banjo;l=12">GPIO_NO_PULL</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.gpio/gpio.fidl;l=12">GPIO_NO_PULL</a></td>
             <td>
                     <code>2</code>
                 </td>
@@ -596,7 +596,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
     <tr id="GPIO_PULL_DOWN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.gpio/gpio.banjo;l=10">GPIO_PULL_DOWN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.gpio/gpio.fidl;l=10">GPIO_PULL_DOWN</a></td>
             <td>
                     <code>0</code>
                 </td>
@@ -605,7 +605,7 @@ Type: <code>uint32</code>
 </td>
         </tr>
     <tr id="GPIO_PULL_MASK">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.gpio/gpio.banjo;l=13">GPIO_PULL_MASK</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.gpio/gpio.fidl;l=13">GPIO_PULL_MASK</a></td>
             <td>
                     <code>3</code>
                 </td>
@@ -613,7 +613,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
     <tr id="GPIO_PULL_UP">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.gpio/gpio.banjo;l=11">GPIO_PULL_UP</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.gpio/gpio.fidl;l=11">GPIO_PULL_UP</a></td>
             <td>
                     <code>1</code>
                 </td>
