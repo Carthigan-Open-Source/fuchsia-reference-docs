@@ -5,7 +5,7 @@
 
 
 Future&lt;void> connect
-({bool hitTestable: true, bool focusable: true})
+({bool hitTestable: true, bool focusable: true, dynamic viewInsets: Rect.zero})
 
 
 <p>Connects to the platform view given it's <a href="../../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/viewId.md">viewId</a>.</p>
@@ -15,18 +15,22 @@ and should not be called directly.</p>
 ## Implementation
 
 ```dart
-Future<void> connect({bool hitTestable = true, bool focusable = true}) async {
-  if (_connected) return;
+Future<void> connect({
+  bool hitTestable = true,
+  bool focusable = true,
+  Rect viewInsets = Rect.zero,
+}) async {
+  if (_whenConnected.isCompleted) return;
 
   // Setup callbacks for receiving view events.
   platformViewChannel.setMethodCallHandler((call) async {
     switch (call.method) {
       case 'View.viewConnected':
-        _connected = true;
+        _whenConnected.complete();
         onViewConnected?.call(this);
         break;
       case 'View.viewDisconnected':
-        _connected = false;
+        _whenConnected = Completer();
         onViewDisconnected?.call(this);
         break;
       case 'View.viewStateChanged':
@@ -42,6 +46,12 @@ Future<void> connect({bool hitTestable = true, bool focusable = true}) async {
     'viewId': viewId,
     'hitTestable': hitTestable,
     'focusable': focusable,
+    'viewInsetsLTRB': <double>[
+      viewInsets.left,
+      viewInsets.top,
+      viewInsets.right,
+      viewInsets.bottom
+    ],
   };
   return platformViewChannel.invokeMethod('View.create', args);
 }
