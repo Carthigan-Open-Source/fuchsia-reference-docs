@@ -225,6 +225,8 @@ toc:
     path: /reference/fidl/fuchsia.hardware.ethernet.mac
   - title: fuchsia.hardware.ftdi
     path: /reference/fidl/fuchsia.hardware.ftdi
+  - title: fuchsia.hardware.ge2d
+    path: /reference/fidl/fuchsia.hardware.ge2d
   - title: fuchsia.hardware.goldfish
     path: /reference/fidl/fuchsia.hardware.goldfish
   - title: fuchsia.hardware.goldfish.addressspace
