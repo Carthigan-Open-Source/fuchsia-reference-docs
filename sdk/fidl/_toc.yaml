@@ -257,6 +257,8 @@ toc:
     path: /reference/fidl/fuchsia.hardware.intelhda.codec
   - title: fuchsia.hardware.iommu
     path: /reference/fidl/fuchsia.hardware.iommu
+  - title: fuchsia.hardware.isp
+    path: /reference/fidl/fuchsia.hardware.isp
   - title: fuchsia.hardware.light
     path: /reference/fidl/fuchsia.hardware.light
   - title: fuchsia.hardware.mailbox

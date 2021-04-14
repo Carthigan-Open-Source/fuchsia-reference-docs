@@ -522,6 +522,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.hardware.isp/index">fuchsia.hardware.isp</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.hardware.light/index">fuchsia.hardware.light</a></td>
     <td></td>
 </tr>
