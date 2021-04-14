@@ -17,6 +17,8 @@ toc:
     path: /reference/fidl/banjo.examples.buffer
   - title: banjo.examples.callback
     path: /reference/fidl/banjo.examples.callback
+  - title: banjo.examples.callback2
+    path: /reference/fidl/banjo.examples.callback2
   - title: banjo.examples.constants
     path: /reference/fidl/banjo.examples.constants
   - title: banjo.examples.empty
@@ -903,6 +905,8 @@ toc:
     path: /reference/fidl/fuchsia.hardware.ethertap
   - title: fuchsia.hardware.ftdi
     path: /reference/fidl/fuchsia.hardware.ftdi
+  - title: fuchsia.hardware.ge2d
+    path: /reference/fidl/fuchsia.hardware.ge2d
   - title: fuchsia.hardware.goldfish
     path: /reference/fidl/fuchsia.hardware.goldfish
   - title: fuchsia.hardware.goldfish.addressspace
@@ -937,6 +941,8 @@ toc:
     path: /reference/fidl/fuchsia.hardware.intelhda.codec
   - title: fuchsia.hardware.iommu
     path: /reference/fidl/fuchsia.hardware.iommu
+  - title: fuchsia.hardware.isp
+    path: /reference/fidl/fuchsia.hardware.isp
   - title: fuchsia.hardware.light
     path: /reference/fidl/fuchsia.hardware.light
   - title: fuchsia.hardware.mailbox

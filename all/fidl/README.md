@@ -36,6 +36,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="banjo.examples.callback2/index">banjo.examples.callback2</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="banjo.examples.constants/index">banjo.examples.constants</a></td>
     <td></td>
 </tr>
@@ -1818,6 +1822,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.hardware.ge2d/index">fuchsia.hardware.ge2d</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.hardware.goldfish/index">fuchsia.hardware.goldfish</a></td>
     <td></td>
 </tr>
@@ -1883,6 +1891,10 @@
 </tr>
 <tr>
     <td><a href="fuchsia.hardware.iommu/index">fuchsia.hardware.iommu</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.hardware.isp/index">fuchsia.hardware.isp</a></td>
     <td></td>
 </tr>
 <tr>
