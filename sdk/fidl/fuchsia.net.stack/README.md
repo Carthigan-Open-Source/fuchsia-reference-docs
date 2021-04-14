@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Log {#Log}
-*Defined in [fuchsia.net.stack/stack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.stack/stack.fidl;l=231)*
+*Defined in [fuchsia.net.stack/stack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.stack/stack.fidl;l=233)*
 
 
 ### SetLogLevel {#fuchsia.net.stack/Log.SetLogLevel}
@@ -91,8 +91,9 @@ by the stack for use in subsequent calls.</p>
 
 ### AddForwardingEntry {#fuchsia.net.stack/Stack.AddForwardingEntry}
 
-<p>Add a new entry to the forwarding table. If the table already contains an entry with the same
-subnet, an error is returned. The entry may be deleted using DelForwardingEntry first.</p>
+<p>Add a new entry to the forwarding table.</p>
+<p>If the table already contains an entry with the same subnet and destination, an already
+exists error is returned.</p>
 
 #### Request
 <table>
@@ -681,7 +682,7 @@ and destruction of the interface, or in accessing the interface using netdump.</
 </table>
 
 ### Log_SetLogLevel_Response {#Log_SetLogLevel_Response}
-*Defined in [fuchsia.net.stack/stack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.stack/stack.fidl;l=235)*
+*Defined in [fuchsia.net.stack/stack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.stack/stack.fidl;l=237)*
 
 
 
@@ -706,7 +707,7 @@ and destruction of the interface, or in accessing the interface using netdump.</
 </table>
 
 ### Stack_AddForwardingEntry_Response {#Stack_AddForwardingEntry_Response}
-*Defined in [fuchsia.net.stack/stack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.stack/stack.fidl;l=202)*
+*Defined in [fuchsia.net.stack/stack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.stack/stack.fidl;l=204)*
 
 
 
@@ -749,7 +750,7 @@ and destruction of the interface, or in accessing the interface using netdump.</
 </table>
 
 ### Stack_DelForwardingEntry_Response {#Stack_DelForwardingEntry_Response}
-*Defined in [fuchsia.net.stack/stack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.stack/stack.fidl;l=207)*
+*Defined in [fuchsia.net.stack/stack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.stack/stack.fidl;l=209)*
 
 
 
@@ -776,7 +777,7 @@ and destruction of the interface, or in accessing the interface using netdump.</
 </table>
 
 ### Stack_DisablePacketFilter_Response {#Stack_DisablePacketFilter_Response}
-*Defined in [fuchsia.net.stack/stack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.stack/stack.fidl;l=213)*
+*Defined in [fuchsia.net.stack/stack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.stack/stack.fidl;l=215)*
 
 
 
@@ -794,7 +795,7 @@ and destruction of the interface, or in accessing the interface using netdump.</
 </table>
 
 ### Stack_EnablePacketFilter_Response {#Stack_EnablePacketFilter_Response}
-*Defined in [fuchsia.net.stack/stack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.stack/stack.fidl;l=210)*
+*Defined in [fuchsia.net.stack/stack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.stack/stack.fidl;l=212)*
 
 
 
@@ -1042,7 +1043,7 @@ of the next hop in the route.</p>
         </tr></table>
 
 ### Log_SetLogLevel_Result {#Log_SetLogLevel_Result}
-*Defined in [fuchsia.net.stack/stack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.stack/stack.fidl;l=235)*
+*Defined in [fuchsia.net.stack/stack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.stack/stack.fidl;l=237)*
 
 
 <table>
@@ -1080,7 +1081,7 @@ of the next hop in the route.</p>
         </tr></table>
 
 ### Stack_AddForwardingEntry_Result {#Stack_AddForwardingEntry_Result}
-*Defined in [fuchsia.net.stack/stack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.stack/stack.fidl;l=202)*
+*Defined in [fuchsia.net.stack/stack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.stack/stack.fidl;l=204)*
 
 
 <table>
@@ -1156,7 +1157,7 @@ of the next hop in the route.</p>
         </tr></table>
 
 ### Stack_DelForwardingEntry_Result {#Stack_DelForwardingEntry_Result}
-*Defined in [fuchsia.net.stack/stack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.stack/stack.fidl;l=207)*
+*Defined in [fuchsia.net.stack/stack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.stack/stack.fidl;l=209)*
 
 
 <table>
@@ -1213,7 +1214,7 @@ of the next hop in the route.</p>
         </tr></table>
 
 ### Stack_DisablePacketFilter_Result {#Stack_DisablePacketFilter_Result}
-*Defined in [fuchsia.net.stack/stack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.stack/stack.fidl;l=213)*
+*Defined in [fuchsia.net.stack/stack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.stack/stack.fidl;l=215)*
 
 
 <table>
@@ -1251,7 +1252,7 @@ of the next hop in the route.</p>
         </tr></table>
 
 ### Stack_EnablePacketFilter_Result {#Stack_EnablePacketFilter_Result}
-*Defined in [fuchsia.net.stack/stack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.stack/stack.fidl;l=210)*
+*Defined in [fuchsia.net.stack/stack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.stack/stack.fidl;l=212)*
 
 
 <table>
