@@ -458,6 +458,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.hardware.gdc/index">fuchsia.hardware.gdc</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.hardware.ge2d/index">fuchsia.hardware.ge2d</a></td>
     <td></td>
 </tr>
