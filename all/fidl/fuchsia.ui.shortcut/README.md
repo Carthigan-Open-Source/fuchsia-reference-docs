@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Listener {#Listener}
-*Defined in [fuchsia.ui.shortcut/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.shortcut/registry.fidl;l=95)*
+*Defined in [fuchsia.ui.shortcut/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.shortcut/registry.fidl;l=91)*
 
 <p>Client should implement this protocol to get notified of shortcut activation.
 Only focused ViewRefs will be notified of matching shortcut activations.
@@ -37,7 +37,7 @@ For the full disambiguation procedure, see package-level documentation.</p>
         </tr></table>
 
 ## Manager {#Manager}
-*Defined in [fuchsia.ui.shortcut/manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.shortcut/manager.fidl;l=17)*
+*Defined in [fuchsia.ui.shortcut/manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.shortcut/manager.fidl;l=16)*
 
 <p>Shortcuts manager handles keyboard events, detects shortcut activations,
 notifies clients.</p>
@@ -89,35 +89,8 @@ Returns true if shortcut was matched and client handled it, false otherwise.</p>
             </td>
         </tr></table>
 
-### HandleKeyEvent {#fuchsia.ui.shortcut/Manager.HandleKeyEvent}
-
-<p>Detect shortcuts and notify clients of activations.
-Returns true if shortcut was matched and client handled it, false otherwise.
-@deprecated</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>event</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.ui.input2/'>fuchsia.ui.input2</a>/<a class='link' href='../fuchsia.ui.input2/#KeyEvent'>KeyEvent</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>was_handled</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-        </tr></table>
-
 ## Registry {#Registry}
-*Defined in [fuchsia.ui.shortcut/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.shortcut/registry.fidl;l=20)*
+*Defined in [fuchsia.ui.shortcut/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.shortcut/registry.fidl;l=19)*
 
 <p>Components may request this service from their namespace to
 register and be notified of shortcuts.
@@ -177,7 +150,7 @@ For the full disambiguation procedure, see package-level documentation.</p>
 ### Trigger {#Trigger}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.shortcut/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.shortcut/registry.fidl;l=80)*
+*Defined in [fuchsia.ui.shortcut/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.shortcut/registry.fidl;l=76)*
 
 <p>Shortcut activation variations.
 Enumerates keyboard interaction options for shortcuts' activations.</p>
@@ -203,7 +176,7 @@ Enumerates keyboard interaction options for shortcuts' activations.</p>
 ### Shortcut {#Shortcut}
 
 
-*Defined in [fuchsia.ui.shortcut/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.shortcut/registry.fidl;l=31)*
+*Defined in [fuchsia.ui.shortcut/registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.shortcut/registry.fidl;l=30)*
 
 <p>Shortcut descriptor.</p>
 
@@ -218,25 +191,20 @@ Enumerates keyboard interaction options for shortcuts' activations.</p>
             </td>
             <td><p>Client-generated identifier, to distinguish activated shortcuts.</p>
 </td>
-        </tr><tr id="Shortcut.modifiers">
+        </tr><tr id="Shortcut.">
             <td>2</td>
-            <td><code>modifiers</code></td>
+            <td><code></code></td>
             <td>
-                <code><a class='link' href='../fuchsia.ui.input2/'>fuchsia.ui.input2</a>/<a class='link' href='../fuchsia.ui.input2/#Modifiers'>Modifiers</a></code>
+                <code></code>
             </td>
-            <td><p>Modifier keys to be enabled for the shortcut activation.
-@deprecated</p>
-</td>
-        </tr><tr id="Shortcut.key">
+            <td></td>
+        </tr><tr id="Shortcut.">
             <td>3</td>
-            <td><code>key</code></td>
+            <td><code></code></td>
             <td>
-                <code><a class='link' href='../fuchsia.ui.input2/'>fuchsia.ui.input2</a>/<a class='link' href='../fuchsia.ui.input2/#Key'>Key</a></code>
+                <code></code>
             </td>
-            <td><p>Optional: Key to be pressed to activate the shortcut.
-If not set, shortcut is interpreted as a modifiers-only shortcut.
-@deprecated</p>
-</td>
+            <td></td>
         </tr><tr id="Shortcut.use_priority">
             <td>4</td>
             <td><code>use_priority</code></td>
@@ -300,7 +268,7 @@ Shortcut is activated on Tab key press if Left Alt and Left Shift are held down.
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_REQUIRED_KEYS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.shortcut/registry.fidl;l=14">MAX_REQUIRED_KEYS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.shortcut/registry.fidl;l=13">MAX_REQUIRED_KEYS</a></td>
             <td>
                     <code>2</code>
                 </td>

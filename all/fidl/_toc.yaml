@@ -1403,8 +1403,6 @@ toc:
     path: /reference/fidl/fuchsia.ui.input
   - title: fuchsia.ui.input.accessibility
     path: /reference/fidl/fuchsia.ui.input.accessibility
-  - title: fuchsia.ui.input2
-    path: /reference/fidl/fuchsia.ui.input2
   - title: fuchsia.ui.input3
     path: /reference/fidl/fuchsia.ui.input3
   - title: fuchsia.ui.keyboard.focus
