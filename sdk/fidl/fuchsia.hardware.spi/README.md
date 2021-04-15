@@ -242,7 +242,7 @@ should assume that the driver will map and/or pin the VMO using these rights.</p
         </tr></table>
 
 ## Spi {#Spi}
-*Defined in [fuchsia.hardware.spi/spi.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.spi/spi.banjo;l=10)*
+*Defined in [fuchsia.hardware.spi/spi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.spi/spi.fidl;l=10)*
 
 
 ### ConnectServer {#fuchsia.hardware.spi/Spi.ConnectServer}
