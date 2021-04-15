@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## AmlogicCanvas {#AmlogicCanvas}
-*Defined in [fuchsia.hardware.amlogiccanvas/amlogic-canvas.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.amlogiccanvas/amlogic-canvas.banjo;l=24)*
+*Defined in [fuchsia.hardware.amlogiccanvas/amlogic-canvas.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.amlogiccanvas/amlogic-canvas.fidl;l=24)*
 
 
 ### Config {#fuchsia.hardware.amlogiccanvas/AmlogicCanvas.Config}
@@ -80,7 +80,7 @@ Adds a framebuffer to the canvas lookup table.</p>
 ## **STRUCTS**
 
 ### CanvasInfo {#CanvasInfo}
-*Defined in [fuchsia.hardware.amlogiccanvas/amlogic-canvas.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.amlogiccanvas/amlogic-canvas.banjo;l=14)*
+*Defined in [fuchsia.hardware.amlogiccanvas/amlogic-canvas.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.amlogiccanvas/amlogic-canvas.fidl;l=14)*
 
 
 
@@ -137,7 +137,7 @@ Adds a framebuffer to the canvas lookup table.</p>
 ### CanvasFlags {#CanvasFlags}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.amlogiccanvas/amlogic-canvas.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.amlogiccanvas/amlogic-canvas.banjo;l=9)*
+*Defined in [fuchsia.hardware.amlogiccanvas/amlogic-canvas.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.amlogiccanvas/amlogic-canvas.fidl;l=9)*
 
 
 
