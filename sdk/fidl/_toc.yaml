@@ -167,6 +167,8 @@ toc:
     path: /reference/fidl/fuchsia.hardware.amlogiccanvas
   - title: fuchsia.hardware.audio
     path: /reference/fidl/fuchsia.hardware.audio
+  - title: fuchsia.hardware.audiotypes
+    path: /reference/fidl/fuchsia.hardware.audiotypes
   - title: fuchsia.hardware.backlight
     path: /reference/fidl/fuchsia.hardware.backlight
   - title: fuchsia.hardware.badblock
@@ -211,6 +213,8 @@ toc:
     path: /reference/fidl/fuchsia.hardware.display.capture
   - title: fuchsia.hardware.display.clamprgb
     path: /reference/fidl/fuchsia.hardware.display.clamprgb
+  - title: fuchsia.hardware.display.controller
+    path: /reference/fidl/fuchsia.hardware.display.controller
   - title: fuchsia.hardware.dotmatrixdisplay
     path: /reference/fidl/fuchsia.hardware.dotmatrixdisplay
   - title: fuchsia.hardware.dsi
