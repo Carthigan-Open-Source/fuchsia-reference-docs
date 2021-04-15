@@ -324,8 +324,9 @@ Masks off addr.PrefixLen bits from addr.Addr to set the subnet.</p>
 
 ### StartRouteTableTransaction {#fuchsia.netstack/Netstack.StartRouteTableTransaction}
 
-<p>Begin a route transaction for atomically getting and setting the route
-table.  Returns true if a transaction can be started.</p>
+<p>Begin a route transaction to synchronize updates to the route table.</p>
+<p>Returns <code>ZX_OK</code> if a transaction can be started; <code>ZX_ERR_SHOULD_WAIT</code> if a transaction is
+currently in progress.</p>
 
 #### Request
 <table>
@@ -349,7 +350,7 @@ table.  Returns true if a transaction can be started.</p>
         </tr></table>
 
 ## RouteTableTransaction {#RouteTableTransaction}
-*Defined in [fuchsia.netstack/netstack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.netstack/netstack.fidl;l=181)*
+*Defined in [fuchsia.netstack/netstack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.netstack/netstack.fidl;l=183)*
 
 
 ### AddRoute {#fuchsia.netstack/RouteTableTransaction.AddRoute}

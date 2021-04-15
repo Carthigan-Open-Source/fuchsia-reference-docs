@@ -183,6 +183,8 @@ toc:
     path: /reference/fidl/fidl.rust.test.compilation
   - title: fidl.rust.test.compilation.compose
     path: /reference/fidl/fidl.rust.test.compilation.compose
+  - title: fidl.rust.test.external
+    path: /reference/fidl/fidl.rust.test.external
   - title: fidl.service.test
     path: /reference/fidl/fidl.service.test
   - title: fidl.test.arrays
@@ -905,6 +907,8 @@ toc:
     path: /reference/fidl/fuchsia.hardware.ethertap
   - title: fuchsia.hardware.ftdi
     path: /reference/fidl/fuchsia.hardware.ftdi
+  - title: fuchsia.hardware.gdc
+    path: /reference/fidl/fuchsia.hardware.gdc
   - title: fuchsia.hardware.ge2d
     path: /reference/fidl/fuchsia.hardware.ge2d
   - title: fuchsia.hardware.goldfish

@@ -369,6 +369,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fidl.rust.test.external/index">fidl.rust.test.external</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fidl.service.test/index">fidl.service.test</a></td>
     <td></td>
 </tr>
@@ -1819,6 +1823,10 @@
 </tr>
 <tr>
     <td><a href="fuchsia.hardware.ftdi/index">fuchsia.hardware.ftdi</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.hardware.gdc/index">fuchsia.hardware.gdc</a></td>
     <td></td>
 </tr>
 <tr>
