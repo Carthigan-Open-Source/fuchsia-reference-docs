@@ -3451,7 +3451,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr></table>
 
 ## Provider {#Provider}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=493)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=496)*
 
 <p>Provider implements the POSIX sockets API.</p>
 
@@ -6861,7 +6861,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 </table>
 
 ### Provider_DatagramSocket_Response {#Provider_DatagramSocket_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=497)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=500)*
 
 
 
@@ -6877,7 +6877,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 </table>
 
 ### Provider_InterfaceIndexToName_Response {#Provider_InterfaceIndexToName_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=501)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=504)*
 
 
 
@@ -6893,7 +6893,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 </table>
 
 ### Provider_InterfaceNameToFlags_Response {#Provider_InterfaceNameToFlags_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=507)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=510)*
 
 
 
@@ -6909,7 +6909,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 </table>
 
 ### Provider_InterfaceNameToIndex_Response {#Provider_InterfaceNameToIndex_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=504)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=507)*
 
 
 
@@ -6925,7 +6925,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 </table>
 
 ### Provider_StreamSocket_Response {#Provider_StreamSocket_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=495)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=498)*
 
 
 
@@ -7343,7 +7343,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 ### DatagramSocketProtocol {#DatagramSocketProtocol}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=442)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=445)*
 
 <p>Protocols supported by <a class='link' href='#DatagramSocket'>DatagramSocket</a>.</p>
 <p><code>DatagramSocketProtocol</code> enumerates the protocols supported by the network stack over datagram
@@ -7371,7 +7371,7 @@ sockets.</p>
 ### Domain {#Domain}
 Type: <code>int16</code>
 
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=428)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=431)*
 
 <p>A socket's domain.</p>
 <p>Determines the addressing domain for a socket.</p>
@@ -7393,7 +7393,7 @@ Type: <code>int16</code>
 ### StreamSocketProtocol {#StreamSocketProtocol}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=461)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=464)*
 
 <p>Protocols supported by <a class='link' href='#StreamSocket'>StreamSocket</a>.</p>
 <p><code>StreamSocketProtocol</code> enumerates the protocols supported by the network stack over stream
@@ -7436,7 +7436,7 @@ Type: <code>uint32</code>
 ### InterfaceAddresses {#InterfaceAddresses}
 
 
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=407)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=410)*
 
 <p>Holds information about an interface and its addresses.</p>
 
@@ -7523,16 +7523,37 @@ operation.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr id="TcpInfo.rtt_usec">
+    <tr id="TcpInfo.rto_usec">
             <td>1</td>
+            <td><code>rto_usec</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+        </tr><tr id="TcpInfo.rtt_usec">
+            <td>2</td>
             <td><code>rtt_usec</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
         </tr><tr id="TcpInfo.rtt_var_usec">
-            <td>2</td>
+            <td>3</td>
             <td><code>rtt_var_usec</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+        </tr><tr id="TcpInfo.snd_ssthresh">
+            <td>4</td>
+            <td><code>snd_ssthresh</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+        </tr><tr id="TcpInfo.snd_cwnd">
+            <td>5</td>
+            <td><code>snd_cwnd</code></td>
             <td>
                 <code>uint32</code>
             </td>
@@ -8819,7 +8840,7 @@ operation.</p>
         </tr></table>
 
 ### Provider_DatagramSocket_Result {#Provider_DatagramSocket_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=497)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=500)*
 
 
 <table>
@@ -8838,7 +8859,7 @@ operation.</p>
         </tr></table>
 
 ### Provider_InterfaceIndexToName_Result {#Provider_InterfaceIndexToName_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=501)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=504)*
 
 
 <table>
@@ -8857,7 +8878,7 @@ operation.</p>
         </tr></table>
 
 ### Provider_InterfaceNameToFlags_Result {#Provider_InterfaceNameToFlags_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=507)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=510)*
 
 
 <table>
@@ -8876,7 +8897,7 @@ operation.</p>
         </tr></table>
 
 ### Provider_InterfaceNameToIndex_Result {#Provider_InterfaceNameToIndex_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=504)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=507)*
 
 
 <table>
@@ -8895,7 +8916,7 @@ operation.</p>
         </tr></table>
 
 ### Provider_StreamSocket_Result {#Provider_StreamSocket_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=495)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=498)*
 
 
 <table>
@@ -9490,7 +9511,7 @@ operation.</p>
 ### InterfaceFlags {#InterfaceFlags}
 Type: <code>uint16</code>
 
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=472)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=475)*
 
 <p>Bits representing the interface flags as returned by the SIOCGIFFLAGS ioctl
 operation. These bitmasks are intended to track the C API definition. For
