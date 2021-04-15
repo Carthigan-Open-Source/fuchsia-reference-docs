@@ -1618,6 +1618,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.examples.services/index">fuchsia.examples.services</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.examples.shadertoy/index">fuchsia.examples.shadertoy</a></td>
     <td></td>
 </tr>
@@ -1695,6 +1699,10 @@
 </tr>
 <tr>
     <td><a href="fuchsia.hardware.audio/index">fuchsia.hardware.audio</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.hardware.audiotypes/index">fuchsia.hardware.audiotypes</a></td>
     <td></td>
 </tr>
 <tr>
@@ -1791,6 +1799,10 @@
 </tr>
 <tr>
     <td><a href="fuchsia.hardware.display.clamprgb/index">fuchsia.hardware.display.clamprgb</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.hardware.display.controller/index">fuchsia.hardware.display.controller</a></td>
     <td></td>
 </tr>
 <tr>

@@ -803,6 +803,8 @@ toc:
     path: /reference/fidl/fuchsia.examples.intl.manager
   - title: fuchsia.examples.intl.wisdom
     path: /reference/fidl/fuchsia.examples.intl.wisdom
+  - title: fuchsia.examples.services
+    path: /reference/fidl/fuchsia.examples.services
   - title: fuchsia.examples.shadertoy
     path: /reference/fidl/fuchsia.examples.shadertoy
   - title: fuchsia.exception
@@ -843,6 +845,8 @@ toc:
     path: /reference/fidl/fuchsia.hardware.amlogiccanvas
   - title: fuchsia.hardware.audio
     path: /reference/fidl/fuchsia.hardware.audio
+  - title: fuchsia.hardware.audiotypes
+    path: /reference/fidl/fuchsia.hardware.audiotypes
   - title: fuchsia.hardware.ax88179
     path: /reference/fidl/fuchsia.hardware.ax88179
   - title: fuchsia.hardware.backlight
@@ -891,6 +895,8 @@ toc:
     path: /reference/fidl/fuchsia.hardware.display.capture
   - title: fuchsia.hardware.display.clamprgb
     path: /reference/fidl/fuchsia.hardware.display.clamprgb
+  - title: fuchsia.hardware.display.controller
+    path: /reference/fidl/fuchsia.hardware.display.controller
   - title: fuchsia.hardware.dotmatrixdisplay
     path: /reference/fidl/fuchsia.hardware.dotmatrixdisplay
   - title: fuchsia.hardware.dsi
