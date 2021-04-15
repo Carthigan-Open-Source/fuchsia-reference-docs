@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Sysmem {#Sysmem}
-*Defined in [fuchsia.hardware.sysmem/sysmem.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.sysmem/sysmem.banjo;l=10)*
+*Defined in [fuchsia.hardware.sysmem/sysmem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.sysmem/sysmem.fidl;l=10)*
 
 
 ### Connect {#fuchsia.hardware.sysmem/Sysmem.Connect}

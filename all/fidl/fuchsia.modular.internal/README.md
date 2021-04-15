@@ -57,7 +57,7 @@ current session.</p>
 
 
 ## SessionContext {#SessionContext}
-*Defined in [fuchsia.modular.internal/sessionmgr.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.modular.internal/sessionmgr.fidl;l=31)*
+*Defined in [fuchsia.modular.internal/sessionmgr.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.modular.internal/sessionmgr.fidl;l=33)*
 
 <p>This interface is provided by basemgr to <code>Sessionmgr</code>.</p>
 
@@ -136,6 +136,16 @@ tries to access won't be available.</p>
             <td><code>view_token</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.ui.views/'>fuchsia.ui.views</a>/<a class='link' href='../fuchsia.ui.views/#ViewToken'>ViewToken</a></code>
+            </td>
+        </tr><tr>
+            <td><code>control_ref</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.ui.views/'>fuchsia.ui.views</a>/<a class='link' href='../fuchsia.ui.views/#ViewRefControl'>ViewRefControl</a></code>
+            </td>
+        </tr><tr>
+            <td><code>view_ref</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.ui.views/'>fuchsia.ui.views</a>/<a class='link' href='../fuchsia.ui.views/#ViewRef'>ViewRef</a></code>
             </td>
         </tr></table>
 

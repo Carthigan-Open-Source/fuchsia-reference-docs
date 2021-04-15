@@ -1163,6 +1163,8 @@ toc:
     path: /reference/fidl/fuchsia.memorypressure
   - title: fuchsia.metrics
     path: /reference/fidl/fuchsia.metrics
+  - title: fuchsia.metrics.test
+    path: /reference/fidl/fuchsia.metrics.test
   - title: fuchsia.migration
     path: /reference/fidl/fuchsia.migration
   - title: fuchsia.minfs
