@@ -11,11 +11,12 @@ Command | Description
 [fetch-build-artifacts](cmd/fetch-build-artifacts.md) | TODO(fxbug.dev/60881): under construction.
 [gen](cmd/gen.md) | run `gn gen` against the Fuchsia build directories.
 [get-build-dir](cmd/get-build-dir.md) | print the current fuchsia build directory
+[get-src-dir](cmd/get-src-dir.md) | print the Fuchsia source directory (checkout root, aka "//")
 [gn](cmd/gn.md) | meta-build system that generates build files for Ninja
 [go](cmd/go.md) | Manage Go source code
 [goma_auth](cmd/goma_auth.md) | set up authentication for the Goma distributed compilation client
 [goma_ctl](cmd/goma_ctl.md) | control the local Goma distributed compilation client
-[jq5](cmd/jq5.md) | JQ for JSON5
+[jq5](cmd/jq5.md) | Extends the functionality of jq to json5 objects.
 [list-boards](cmd/list-boards.md) | list boards available for building
 [list-packages](cmd/list-packages.md) | list packages are built
 [list-products](cmd/list-products.md) | list products available for building

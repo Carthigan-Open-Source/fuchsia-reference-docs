@@ -16,4 +16,5 @@ Command | Description
 [rustfmt](cmd/rustfmt.md) | format Rust code
 [set-petal](cmd/set-petal.md) | configure jiri to manage a specific petal
 [sync-from-stem](cmd/sync-from-stem.md) | sync integration and deps to a state matching fuchsia.git state
+[update-rust-3p-owners](cmd/update-rust-3p-owners.md) | updates OWNERS files for Rust third\_party dependencies
 [update-rustc-third-party](cmd/update-rustc-third-party.md) | updates rustc\_library and rustc\_binary third\_party dependencies

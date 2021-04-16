@@ -21,7 +21,6 @@ Command | Description
 [vdl](cmd/vdl.md) | 
 [vendor](cmd/vendor.md) | forward commands to vendor/\*/scripts/devshell
 [bisect-rustc](cmd/bisect-rustc.md) | 
-[bt-snoop-from-snapshot](cmd/bt-snoop-from-snapshot.md) | extract a snoop log from a snapshot as pcap formatted data
 [component-surveyor](cmd/component-surveyor.md) | produce a dump of v1 components in CSV form.
 [exec-host-tests](cmd/exec-host-tests.md) | 
 [extract-zbi](cmd/extract-zbi.md) | 

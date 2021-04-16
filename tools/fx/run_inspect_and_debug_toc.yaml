@@ -33,6 +33,8 @@ toc:
   path: /reference/tools/fx/cmd/binutils.md
 - title: "blobstats"
   path: /reference/tools/fx/cmd/blobstats.md
+- title: "bt-snoop-from-snapshot"
+  path: /reference/tools/fx/cmd/bt-snoop-from-snapshot.md
 - title: "codesize"
   path: /reference/tools/fx/cmd/codesize.md
 - title: "component-graph"

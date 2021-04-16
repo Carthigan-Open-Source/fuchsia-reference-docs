@@ -37,8 +37,6 @@ toc:
   path: /reference/tools/fx/cmd/vendor.md
 - title: "bisect-rustc"
   path: /reference/tools/fx/cmd/bisect-rustc.md
-- title: "bt-snoop-from-snapshot"
-  path: /reference/tools/fx/cmd/bt-snoop-from-snapshot.md
 - title: "component-surveyor"
   path: /reference/tools/fx/cmd/component-surveyor.md
 - title: "exec-host-tests"

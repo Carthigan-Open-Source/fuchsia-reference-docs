@@ -39,6 +39,7 @@ Command | Category | Description
 [get-build-dir](cmd/get-build-dir.md) | [Build](build) | print the current fuchsia build directory
 [get-device](cmd/get-device.md) | [Device discovery](device_discovery) | print the current selected device name
 [get-device-addr](cmd/get-device-addr.md) | [Device discovery](device_discovery) | print the Fuchsia address of the current selected device
+[get-src-dir](cmd/get-src-dir.md) | [Build](build) | print the Fuchsia source directory (checkout root, aka "//")
 [gn](cmd/gn.md) | [Build](build) | meta-build system that generates build files for Ninja
 [go](cmd/go.md) | [Build](build) | Manage Go source code
 [goma_auth](cmd/goma_auth.md) | [Build](build) | set up authentication for the Goma distributed compilation client
@@ -47,7 +48,7 @@ Command | Category | Description
 [host-tool](cmd/host-tool.md) | [Run, inspect and debug](run_inspect_and_debug) | run a host tool produced by the build
 [is-package-server-running](cmd/is-package-server-running.md) | [Software delivery](software_delivery) | check if the package server is running
 [jiri](cmd/jiri.md) | [Source tree](source_tree) | multi-purpose tool for multi-repo development.
-[jq5](cmd/jq5.md) | [Build](build) | JQ for JSON5
+[jq5](cmd/jq5.md) | [Build](build) | Extends the functionality of jq to json5 objects.
 [jq](cmd/jq.md) | [Other](other) | jq is a utility for manipulating JSON on the command-line.
 [klog](cmd/klog.md) | [Run, inspect and debug](run_inspect_and_debug) | listen for kernel logs
 [list-boards](cmd/list-boards.md) | [Build](build) | list boards available for building
@@ -123,7 +124,7 @@ Command | Category | Description
 [binutils](cmd/binutils.md) | [Run, inspect and debug](run_inspect_and_debug) | Provides a shortcut to the prebuilt LLVM binutils tools
 [bisect-rustc](cmd/bisect-rustc.md) | [Other](other) | 
 [blobstats](cmd/blobstats.md) | [Run, inspect and debug](run_inspect_and_debug) | compute some blobfs statistics from the build
-[bt-snoop-from-snapshot](cmd/bt-snoop-from-snapshot.md) | [Other](other) | extract a snoop log from a snapshot as pcap formatted data
+[bt-snoop-from-snapshot](cmd/bt-snoop-from-snapshot.md) | [Run, inspect and debug](run_inspect_and_debug) | extract a snoop log from a snapshot as pcap formatted data
 [check-deps](cmd/check-deps.md) | [Build](build) | checks dependency graph in areas
 [check-licenses](cmd/check-licenses.md) | [Documentation](documentation) | analyze the license state of a given package or directory
 [clang-tidy](cmd/clang-tidy.md) | [Source tree](source_tree) | runs clang-tidy on specified files
@@ -194,6 +195,7 @@ Command | Category | Description
 [traceutil](cmd/traceutil.md) | [Run, inspect and debug](run_inspect_and_debug) | Fuchsia tracing utility
 [triage](cmd/triage.md) | [Run, inspect and debug](run_inspect_and_debug) | generate a report of error conditions
 [unarchive-package](cmd/unarchive-package.md) | [Software delivery](software_delivery) | unarchive a Fuchsia package archive in FAR format
+[update-rust-3p-owners](cmd/update-rust-3p-owners.md) | [Source tree](source_tree) | updates OWNERS files for Rust third\_party dependencies
 [update-rustc-third-party](cmd/update-rustc-third-party.md) | [Source tree](source_tree) | updates rustc\_library and rustc\_binary third\_party dependencies
 [wipe-partition-tables](cmd/wipe-partition-tables.md) | [Other](other) | run bootserver for wiping partition tables
 [zedmon](cmd/zedmon.md) | [Other](other) | run zedmon client
