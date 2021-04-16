@@ -337,6 +337,10 @@
  specification, in particular IEEE Std 802.11-2016. Accordingly:</td>
 </tr>
 <tr>
+    <td><a href="ddk.hw.wlan.wlaninfo/index">ddk.hw.wlan.wlaninfo</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="dependent/index">dependent</a></td>
     <td></td>
 </tr>
@@ -1886,6 +1890,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.hardware.hidbus/index">fuchsia.hardware.hidbus</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.hardware.hiddevice/index">fuchsia.hardware.hiddevice</a></td>
     <td></td>
 </tr>
@@ -1961,6 +1969,10 @@
 </tr>
 <tr>
     <td><a href="fuchsia.hardware.pci/index">fuchsia.hardware.pci</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.hardware.pciroot/index">fuchsia.hardware.pciroot</a></td>
     <td></td>
 </tr>
 <tr>
@@ -2040,6 +2052,14 @@
 </tr>
 <tr>
     <td><a href="fuchsia.hardware.serial/index">fuchsia.hardware.serial</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.hardware.serialimpl/index">fuchsia.hardware.serialimpl</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.hardware.serialimpl.async/index">fuchsia.hardware.serialimpl.async</a></td>
     <td></td>
 </tr>
 <tr>
@@ -2143,7 +2163,23 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.hardware.wlan.info/index">fuchsia.hardware.wlan.info</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.hardware.wlan.mac/index">fuchsia.hardware.wlan.mac</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.hardware.wlanif/index">fuchsia.hardware.wlanif</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.hardware.wlanphy/index">fuchsia.hardware.wlanphy</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.hardware.wlanphyimpl/index">fuchsia.hardware.wlanphyimpl</a></td>
     <td></td>
 </tr>
 <tr>

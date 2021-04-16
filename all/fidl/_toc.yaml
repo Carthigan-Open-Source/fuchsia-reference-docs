@@ -167,6 +167,8 @@ toc:
     path: /reference/fidl/ddk.hw.physiter
   - title: ddk.hw.wlan.ieee80211
     path: /reference/fidl/ddk.hw.wlan.ieee80211
+  - title: ddk.hw.wlan.wlaninfo
+    path: /reference/fidl/ddk.hw.wlan.wlaninfo
   - title: dependent
     path: /reference/fidl/dependent
   - title: exampleusing
@@ -937,6 +939,8 @@ toc:
     path: /reference/fidl/fuchsia.hardware.gpu.mali
   - title: fuchsia.hardware.hdmi
     path: /reference/fidl/fuchsia.hardware.hdmi
+  - title: fuchsia.hardware.hidbus
+    path: /reference/fidl/fuchsia.hardware.hidbus
   - title: fuchsia.hardware.hiddevice
     path: /reference/fidl/fuchsia.hardware.hiddevice
   - title: fuchsia.hardware.i2c
@@ -975,6 +979,8 @@ toc:
     path: /reference/fidl/fuchsia.hardware.network.mac
   - title: fuchsia.hardware.pci
     path: /reference/fidl/fuchsia.hardware.pci
+  - title: fuchsia.hardware.pciroot
+    path: /reference/fidl/fuchsia.hardware.pciroot
   - title: fuchsia.hardware.platform.bus
     path: /reference/fidl/fuchsia.hardware.platform.bus
   - title: fuchsia.hardware.platform.device
@@ -1013,6 +1019,10 @@ toc:
     path: /reference/fidl/fuchsia.hardware.securemem
   - title: fuchsia.hardware.serial
     path: /reference/fidl/fuchsia.hardware.serial
+  - title: fuchsia.hardware.serialimpl
+    path: /reference/fidl/fuchsia.hardware.serialimpl
+  - title: fuchsia.hardware.serialimpl.async
+    path: /reference/fidl/fuchsia.hardware.serialimpl.async
   - title: fuchsia.hardware.shareddma
     path: /reference/fidl/fuchsia.hardware.shareddma
   - title: fuchsia.hardware.sharedmemory
@@ -1063,8 +1073,16 @@ toc:
     path: /reference/fidl/fuchsia.hardware.vreg
   - title: fuchsia.hardware.vsock
     path: /reference/fidl/fuchsia.hardware.vsock
+  - title: fuchsia.hardware.wlan.info
+    path: /reference/fidl/fuchsia.hardware.wlan.info
+  - title: fuchsia.hardware.wlan.mac
+    path: /reference/fidl/fuchsia.hardware.wlan.mac
+  - title: fuchsia.hardware.wlanif
+    path: /reference/fidl/fuchsia.hardware.wlanif
   - title: fuchsia.hardware.wlanphy
     path: /reference/fidl/fuchsia.hardware.wlanphy
+  - title: fuchsia.hardware.wlanphyimpl
+    path: /reference/fidl/fuchsia.hardware.wlanphyimpl
   - title: fuchsia.hwinfo
     path: /reference/fidl/fuchsia.hwinfo
   - title: fuchsia.identity.account
