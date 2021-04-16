@@ -253,6 +253,8 @@ toc:
     path: /reference/fidl/fuchsia.hardware.gpu.mali
   - title: fuchsia.hardware.hdmi
     path: /reference/fidl/fuchsia.hardware.hdmi
+  - title: fuchsia.hardware.hidbus
+    path: /reference/fidl/fuchsia.hardware.hidbus
   - title: fuchsia.hardware.hiddevice
     path: /reference/fidl/fuchsia.hardware.hiddevice
   - title: fuchsia.hardware.i2c
@@ -323,6 +325,10 @@ toc:
     path: /reference/fidl/fuchsia.hardware.sdmmc
   - title: fuchsia.hardware.serial
     path: /reference/fidl/fuchsia.hardware.serial
+  - title: fuchsia.hardware.serialimpl
+    path: /reference/fidl/fuchsia.hardware.serialimpl
+  - title: fuchsia.hardware.serialimpl.async
+    path: /reference/fidl/fuchsia.hardware.serialimpl.async
   - title: fuchsia.hardware.shareddma
     path: /reference/fidl/fuchsia.hardware.shareddma
   - title: fuchsia.hardware.sharedmemory
@@ -363,6 +369,12 @@ toc:
     path: /reference/fidl/fuchsia.hardware.virtioconsole
   - title: fuchsia.hardware.vreg
     path: /reference/fidl/fuchsia.hardware.vreg
+  - title: fuchsia.hardware.wlan.info
+    path: /reference/fidl/fuchsia.hardware.wlan.info
+  - title: fuchsia.hardware.wlan.mac
+    path: /reference/fidl/fuchsia.hardware.wlan.mac
+  - title: fuchsia.hardware.wlanif
+    path: /reference/fidl/fuchsia.hardware.wlanif
   - title: fuchsia.hardware.wlanphy
     path: /reference/fidl/fuchsia.hardware.wlanphy
   - title: fuchsia.hardware.wlanphyimpl

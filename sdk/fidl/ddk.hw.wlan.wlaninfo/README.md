@@ -120,18 +120,18 @@ list as Fuchsia evolves.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="WlanInfoBand.two_ghz">
-            <td><code>two_ghz</code></td>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="WlanInfoBand.TWO_GHZ">
+            <td><code>TWO_GHZ</code></td>
             <td><code>0</code></td>
             <td><p>Channel starting frequency: 2.407 GHz.</p>
 </td>
-        </tr><tr id="WlanInfoBand.five_ghz">
-            <td><code>five_ghz</code></td>
+        </tr><tr id="WlanInfoBand.FIVE_GHZ">
+            <td><code>FIVE_GHZ</code></td>
             <td><code>1</code></td>
             <td><p>Channel starting frequency: 5.000 GHz.</p>
 </td>
-        </tr><tr id="WlanInfoBand.count">
-            <td><code>count</code></td>
+        </tr><tr id="WlanInfoBand.COUNT">
+            <td><code>COUNT</code></td>
             <td><code>2</code></td>
             <td><p>The number of defined bands.</p>
 </td>
@@ -145,52 +145,52 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="WlanInfoDriverFeature.scan_offload">
-            <td><code>scan_offload</code></td>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="WlanInfoDriverFeature.SCAN_OFFLOAD">
+            <td><code>SCAN_OFFLOAD</code></td>
             <td><code>1</code></td>
             <td><p>Device or driver implements scanning.</p>
 </td>
-        </tr><tr id="WlanInfoDriverFeature.rate_selection">
-            <td><code>rate_selection</code></td>
+        </tr><tr id="WlanInfoDriverFeature.RATE_SELECTION">
+            <td><code>RATE_SELECTION</code></td>
             <td><code>2</code></td>
             <td><p>Device or driver implements rate selection.</p>
 </td>
-        </tr><tr id="WlanInfoDriverFeature.synth">
-            <td><code>synth</code></td>
+        </tr><tr id="WlanInfoDriverFeature.SYNTH">
+            <td><code>SYNTH</code></td>
             <td><code>4</code></td>
             <td><p>Device is not a physical device.</p>
 </td>
-        </tr><tr id="WlanInfoDriverFeature.tx_status_report">
-            <td><code>tx_status_report</code></td>
+        </tr><tr id="WlanInfoDriverFeature.TX_STATUS_REPORT">
+            <td><code>TX_STATUS_REPORT</code></td>
             <td><code>8</code></td>
             <td><p>Driver supports transmission reports, and will use the
 wlanmac_ifc.report_tx_status() callback to report the status of each queued
 transmission.</p>
 </td>
-        </tr><tr id="WlanInfoDriverFeature.dfs">
-            <td><code>dfs</code></td>
+        </tr><tr id="WlanInfoDriverFeature.DFS">
+            <td><code>DFS</code></td>
             <td><code>16</code></td>
             <td><p>Set this flag to indicate whether SME should trust this device or driver to
 handle DFS channels correctly in an active scan (e.g. it makes sure DFS
 channel is safe to transmit before doing so).</p>
 </td>
-        </tr><tr id="WlanInfoDriverFeature.probe_resp_offload">
-            <td><code>probe_resp_offload</code></td>
+        </tr><tr id="WlanInfoDriverFeature.PROBE_RESP_OFFLOAD">
+            <td><code>PROBE_RESP_OFFLOAD</code></td>
             <td><code>32</code></td>
             <td><p>Driver responds to probe requests in hardware.</p>
 </td>
-        </tr><tr id="WlanInfoDriverFeature.sae_sme_auth">
-            <td><code>sae_sme_auth</code></td>
+        </tr><tr id="WlanInfoDriverFeature.SAE_SME_AUTH">
+            <td><code>SAE_SME_AUTH</code></td>
             <td><code>64</code></td>
             <td><p>Driver supports running the SAE handshake in SME.</p>
 </td>
-        </tr><tr id="WlanInfoDriverFeature.sae_driver_auth">
-            <td><code>sae_driver_auth</code></td>
+        </tr><tr id="WlanInfoDriverFeature.SAE_DRIVER_AUTH">
+            <td><code>SAE_DRIVER_AUTH</code></td>
             <td><code>128</code></td>
             <td><p>Driver implements the SAE handshake.</p>
 </td>
-        </tr><tr id="WlanInfoDriverFeature.mfp">
-            <td><code>mfp</code></td>
+        </tr><tr id="WlanInfoDriverFeature.MFP">
+            <td><code>MFP</code></td>
             <td><code>256</code></td>
             <td><p>Driver supports management frame protection and IGTK installation.</p>
 </td>
@@ -205,32 +205,32 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="WlanInfoHardwareCapability.short_preamble">
-            <td><code>short_preamble</code></td>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="WlanInfoHardwareCapability.SHORT_PREAMBLE">
+            <td><code>SHORT_PREAMBLE</code></td>
             <td><code>32</code></td>
             <td><p>Short packet preamble.</p>
 </td>
-        </tr><tr id="WlanInfoHardwareCapability.spectrum_mgmt">
-            <td><code>spectrum_mgmt</code></td>
+        </tr><tr id="WlanInfoHardwareCapability.SPECTRUM_MGMT">
+            <td><code>SPECTRUM_MGMT</code></td>
             <td><code>256</code></td>
             <td><p>Spectrum management.</p>
 </td>
-        </tr><tr id="WlanInfoHardwareCapability.qos">
-            <td><code>qos</code></td>
+        </tr><tr id="WlanInfoHardwareCapability.QOS">
+            <td><code>QOS</code></td>
             <td><code>512</code></td>
             <td></td>
-        </tr><tr id="WlanInfoHardwareCapability.short_slot_time">
-            <td><code>short_slot_time</code></td>
+        </tr><tr id="WlanInfoHardwareCapability.SHORT_SLOT_TIME">
+            <td><code>SHORT_SLOT_TIME</code></td>
             <td><code>1024</code></td>
             <td><p>Short slot times after packet collision.</p>
 </td>
-        </tr><tr id="WlanInfoHardwareCapability.radio_msmt">
-            <td><code>radio_msmt</code></td>
+        </tr><tr id="WlanInfoHardwareCapability.RADIO_MSMT">
+            <td><code>RADIO_MSMT</code></td>
             <td><code>4096</code></td>
             <td><p>Radio measurement.</p>
 </td>
-        </tr><tr id="WlanInfoHardwareCapability.simultaneous_client_ap">
-            <td><code>simultaneous_client_ap</code></td>
+        </tr><tr id="WlanInfoHardwareCapability.SIMULTANEOUS_CLIENT_AP">
+            <td><code>SIMULTANEOUS_CLIENT_AP</code></td>
             <td><code>65536</code></td>
             <td></td>
         </tr></table>
@@ -244,18 +244,18 @@ Type: <code>uint8</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="WlanInfoMacRole.client">
-            <td><code>client</code></td>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="WlanInfoMacRole.CLIENT">
+            <td><code>CLIENT</code></td>
             <td><code>1</code></td>
             <td><p>Device operating as a non-AP station (i.e., a client of an AP).</p>
 </td>
-        </tr><tr id="WlanInfoMacRole.ap">
-            <td><code>ap</code></td>
+        </tr><tr id="WlanInfoMacRole.AP">
+            <td><code>AP</code></td>
             <td><code>2</code></td>
             <td><p>Device operating as an access point.</p>
 </td>
-        </tr><tr id="WlanInfoMacRole.mesh">
-            <td><code>mesh</code></td>
+        </tr><tr id="WlanInfoMacRole.MESH">
+            <td><code>MESH</code></td>
             <td><code>4</code></td>
             <td><p>Device operating as a mesh node.</p>
 </td>
@@ -269,33 +269,33 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="WlanInfoPhyType.dsss">
-            <td><code>dsss</code></td>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="WlanInfoPhyType.DSSS">
+            <td><code>DSSS</code></td>
             <td><code>1</code></td>
             <td><p>IEEE 802.11 for 1, 2 Mbps.</p>
 </td>
-        </tr><tr id="WlanInfoPhyType.cck">
-            <td><code>cck</code></td>
+        </tr><tr id="WlanInfoPhyType.CCK">
+            <td><code>CCK</code></td>
             <td><code>2</code></td>
             <td><p>IEEE 802.11 for 5.5, 11 Mbps. ERP-CCK.</p>
 </td>
-        </tr><tr id="WlanInfoPhyType.erp">
-            <td><code>erp</code></td>
+        </tr><tr id="WlanInfoPhyType.ERP">
+            <td><code>ERP</code></td>
             <td><code>4</code></td>
             <td><p>IEEE 802.11g, 1, 2, 5,5, 11, 12, 24 Mbps + [6, 54] Mbps.</p>
 </td>
-        </tr><tr id="WlanInfoPhyType.ht">
-            <td><code>ht</code></td>
+        </tr><tr id="WlanInfoPhyType.HT">
+            <td><code>HT</code></td>
             <td><code>8</code></td>
             <td><p>IEEE 802.11n.</p>
 </td>
-        </tr><tr id="WlanInfoPhyType.vht">
-            <td><code>vht</code></td>
+        </tr><tr id="WlanInfoPhyType.VHT">
+            <td><code>VHT</code></td>
             <td><code>16</code></td>
             <td><p>IEEE 802.11ac.</p>
 </td>
-        </tr><tr id="WlanInfoPhyType.hew">
-            <td><code>hew</code></td>
+        </tr><tr id="WlanInfoPhyType.HEW">
+            <td><code>HEW</code></td>
             <td><code>32</code></td>
             <td><p>IEEE 802.11ax.</p>
 </td>
