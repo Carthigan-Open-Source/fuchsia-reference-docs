@@ -17,6 +17,10 @@
  specification, in particular IEEE Std 802.11-2016. Accordingly:</td>
 </tr>
 <tr>
+    <td><a href="ddk.hw.wlan.wlaninfo/index">ddk.hw.wlan.wlaninfo</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fidl.examples.echo/index">fidl.examples.echo</a></td>
     <td></td>
 </tr>
@@ -736,6 +740,10 @@
 </tr>
 <tr>
     <td><a href="fuchsia.hardware.wlanphy/index">fuchsia.hardware.wlanphy</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.hardware.wlanphyimpl/index">fuchsia.hardware.wlanphyimpl</a></td>
     <td></td>
 </tr>
 <tr>
