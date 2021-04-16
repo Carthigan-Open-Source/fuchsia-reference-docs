@@ -291,6 +291,8 @@ toc:
     path: /reference/fidl/fuchsia.hardware.network.mac
   - title: fuchsia.hardware.pci
     path: /reference/fidl/fuchsia.hardware.pci
+  - title: fuchsia.hardware.pciroot
+    path: /reference/fidl/fuchsia.hardware.pciroot
   - title: fuchsia.hardware.platform.bus
     path: /reference/fidl/fuchsia.hardware.platform.bus
   - title: fuchsia.hardware.platform.device

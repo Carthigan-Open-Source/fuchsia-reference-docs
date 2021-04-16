@@ -592,6 +592,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.hardware.pciroot/index">fuchsia.hardware.pciroot</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.hardware.platform.bus/index">fuchsia.hardware.platform.bus</a></td>
     <td></td>
 </tr>
