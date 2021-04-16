@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## FrameworkIntermediary {#FrameworkIntermediary}
-*Defined in [fuchsia.realm.builder/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/sys/lib/fuchsia-component-test/fidl/realm_builder.fidl;l=30)*
+*Defined in [fuchsia.realm.builder/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fuchsia-component-test/fidl/realm_builder.fidl;l=30)*
 
 <p>The protocol used to coordinate state between the realm builder library and
 the framework intermediary child component. This is necessary because the
@@ -109,7 +109,7 @@ over the same channel that the mock was registered on.</p>
 ## **STRUCTS**
 
 ### FrameworkIntermediary_RegisterDecl_Response {#FrameworkIntermediary_RegisterDecl_Response}
-*Defined in [fuchsia.realm.builder/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/sys/lib/fuchsia-component-test/fidl/realm_builder.fidl;l=34)*
+*Defined in [fuchsia.realm.builder/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fuchsia-component-test/fidl/realm_builder.fidl;l=34)*
 
 
 
@@ -133,7 +133,7 @@ over the same channel that the mock was registered on.</p>
 ### MockComponentStartInfo {#MockComponentStartInfo}
 
 
-*Defined in [fuchsia.realm.builder/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/sys/lib/fuchsia-component-test/fidl/realm_builder.fidl;l=17)*
+*Defined in [fuchsia.realm.builder/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fuchsia-component-test/fidl/realm_builder.fidl;l=17)*
 
 <p>The handles a mock component uses to consume capabilities from and provide
 capabilities to the framework.</p>
@@ -162,7 +162,7 @@ capabilities to the framework.</p>
 ## **UNIONS**
 
 ### FrameworkIntermediary_RegisterDecl_Result {#FrameworkIntermediary_RegisterDecl_Result}
-*Defined in [fuchsia.realm.builder/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/sys/lib/fuchsia-component-test/fidl/realm_builder.fidl;l=34)*
+*Defined in [fuchsia.realm.builder/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fuchsia-component-test/fidl/realm_builder.fidl;l=34)*
 
 
 <table>
@@ -188,7 +188,7 @@ capabilities to the framework.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_MOCK_ID_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:src/sys/lib/fuchsia-component-test/fidl/realm_builder.fidl;l=13">MAX_MOCK_ID_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fuchsia-component-test/fidl/realm_builder.fidl;l=13">MAX_MOCK_ID_LENGTH</a></td>
             <td>
                     <code>1000</code>
                 </td>
