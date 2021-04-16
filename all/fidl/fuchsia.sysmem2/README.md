@@ -183,7 +183,7 @@ data from the Inaccessible buffers to buffers that are visible to the CPU.</p>
 ### ColorSpaceType {#ColorSpaceType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.sysmem2/image_formats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem2/image_formats.fidl;l=147)*
+*Defined in [fuchsia.sysmem2/image_formats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem2/image_formats.fidl;l=157)*
 
 <p>This list has a separate entry for each variant of a color space standard.</p>
 <p>For this reason, should we ever add support for the RGB variant of 709, for
@@ -406,6 +406,20 @@ Compatible with VK_FORMAT_R8_UNORM.</p>
             <td><code>114</code></td>
             <td><p>16bpp RG, 1 plane. 8 bits R, 8 bits G.
 Compatible with VK_FORMAT_R8G8_UNORM.</p>
+</td>
+        </tr><tr id="PixelFormatType.A2R10G10B10">
+            <td><code>A2R10G10B10</code></td>
+            <td><code>115</code></td>
+            <td><p>32bpp RGBA, 1 plane. 2 bits A, 10 bits R/G/B.
+Compatible with VK_FORMAT_A2R10G10B10_UNORM_PACK32.
+Compatible with ZX_PIXEL_FORMAT_ARGB_2_10_10_10.</p>
+</td>
+        </tr><tr id="PixelFormatType.A2B10G10R10">
+            <td><code>A2B10G10R10</code></td>
+            <td><code>116</code></td>
+            <td><p>32bpp BGRA, 1 plane. 2 bits A, 10 bits R/G/B.
+Compatible with VK_FORMAT_A2B10G10R10_UNORM_PACK32.
+Compatible with ZX_PIXEL_FORMAT_ABGR_2_10_10_10.</p>
 </td>
         </tr></table>
 
@@ -842,7 +856,7 @@ in the CoherencyDomain enum.</p>
 ### ColorSpace {#ColorSpace}
 
 
-*Defined in [fuchsia.sysmem2/image_formats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem2/image_formats.fidl;l=117)*
+*Defined in [fuchsia.sysmem2/image_formats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sysmem2/image_formats.fidl;l=127)*
 
 <p>Describes how the pixels within an image are meant to be presented.
 Simple color spaces need only a type.
