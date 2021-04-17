@@ -182,23 +182,6 @@ error if the creation fails.</p>
             </td>
         </tr></table>
 
-### OnInterfacesChanged {#fuchsia.netstack/Netstack.OnInterfacesChanged}
-
-<p>Emitted when an interface is added or removed, or when an interface's properties changed.</p>
-<p>Synthetically emitted when the protocol request is bound.</p>
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>interfaces</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#NetInterface'>NetInterface</a>&gt;</code>
-            </td>
-        </tr></table>
-
 ### RemoveInterfaceAddress {#fuchsia.netstack/Netstack.RemoveInterfaceAddress}
 
 <p>Removes the address for the interface with the given nicid.
@@ -350,7 +333,7 @@ currently in progress.</p>
         </tr></table>
 
 ## RouteTableTransaction {#RouteTableTransaction}
-*Defined in [fuchsia.netstack/netstack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.netstack/netstack.fidl;l=183)*
+*Defined in [fuchsia.netstack/netstack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.netstack/netstack.fidl;l=177)*
 
 
 ### AddRoute {#fuchsia.netstack/RouteTableTransaction.AddRoute}

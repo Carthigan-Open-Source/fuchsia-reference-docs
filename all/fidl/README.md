@@ -1686,6 +1686,10 @@
     <td> A library of cross-process fuzzing protocols.</td>
 </tr>
 <tr>
+    <td><a href="fuchsia.game.tennis/index">fuchsia.game.tennis</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.gpu.magma/index">fuchsia.gpu.magma</a></td>
     <td></td>
 </tr>
