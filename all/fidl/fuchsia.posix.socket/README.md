@@ -3451,7 +3451,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr></table>
 
 ## Provider {#Provider}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=496)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=556)*
 
 <p>Provider implements the POSIX sockets API.</p>
 
@@ -6861,7 +6861,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 </table>
 
 ### Provider_DatagramSocket_Response {#Provider_DatagramSocket_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=500)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=560)*
 
 
 
@@ -6877,7 +6877,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 </table>
 
 ### Provider_InterfaceIndexToName_Response {#Provider_InterfaceIndexToName_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=504)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=564)*
 
 
 
@@ -6893,7 +6893,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 </table>
 
 ### Provider_InterfaceNameToFlags_Response {#Provider_InterfaceNameToFlags_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=510)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=570)*
 
 
 
@@ -6909,7 +6909,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 </table>
 
 ### Provider_InterfaceNameToIndex_Response {#Provider_InterfaceNameToIndex_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=507)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=567)*
 
 
 
@@ -6925,7 +6925,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 </table>
 
 ### Provider_StreamSocket_Response {#Provider_StreamSocket_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=498)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=558)*
 
 
 
@@ -7343,7 +7343,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 ### DatagramSocketProtocol {#DatagramSocketProtocol}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=445)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=505)*
 
 <p>Protocols supported by <a class='link' href='#DatagramSocket'>DatagramSocket</a>.</p>
 <p><code>DatagramSocketProtocol</code> enumerates the protocols supported by the network stack over datagram
@@ -7371,7 +7371,7 @@ sockets.</p>
 ### Domain {#Domain}
 Type: <code>int16</code>
 
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=431)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=491)*
 
 <p>A socket's domain.</p>
 <p>Determines the addressing domain for a socket.</p>
@@ -7393,7 +7393,7 @@ Type: <code>int16</code>
 ### StreamSocketProtocol {#StreamSocketProtocol}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=464)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=524)*
 
 <p>Protocols supported by <a class='link' href='#StreamSocket'>StreamSocket</a>.</p>
 <p><code>StreamSocketProtocol</code> enumerates the protocols supported by the network stack over stream
@@ -7429,6 +7429,37 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
+### TcpCongestionControlState {#TcpCongestionControlState}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=401)*
+
+<p>TCP congestion control state machine state.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="TcpCongestionControlState.OPEN">
+            <td><code>OPEN</code></td>
+            <td><code>0</code></td>
+            <td></td>
+        </tr><tr id="TcpCongestionControlState.DISORDER">
+            <td><code>DISORDER</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr><tr id="TcpCongestionControlState.CONGESTION_WINDOW_REDUCED">
+            <td><code>CONGESTION_WINDOW_REDUCED</code></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr><tr id="TcpCongestionControlState.RECOVERY">
+            <td><code>RECOVERY</code></td>
+            <td><code>3</code></td>
+            <td></td>
+        </tr><tr id="TcpCongestionControlState.LOSS">
+            <td><code>LOSS</code></td>
+            <td><code>4</code></td>
+            <td></td>
+        </tr></table>
+
 
 
 ## **TABLES**
@@ -7436,7 +7467,7 @@ Type: <code>uint32</code>
 ### InterfaceAddresses {#InterfaceAddresses}
 
 
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=410)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=470)*
 
 <p>Holds information about an interface and its addresses.</p>
 
@@ -7516,46 +7547,403 @@ operation.</p>
 ### TcpInfo {#TcpInfo}
 
 
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=401)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=410)*
 
-<p>TCP protocol information.</p>
+<p>TCP protocol state.</p>
 
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr id="TcpInfo.rto_usec">
+    <tr id="TcpInfo.">
             <td>1</td>
+            <td><code></code></td>
+            <td>
+                <code></code>
+            </td>
+            <td></td>
+        </tr><tr id="TcpInfo.ca_state">
+            <td>2</td>
+            <td><code>ca_state</code></td>
+            <td>
+                <code><a class='link' href='#TcpCongestionControlState'>TcpCongestionControlState</a></code>
+            </td>
+            <td></td>
+        </tr><tr id="TcpInfo.">
+            <td>3</td>
+            <td><code></code></td>
+            <td>
+                <code></code>
+            </td>
+            <td></td>
+        </tr><tr id="TcpInfo.">
+            <td>4</td>
+            <td><code></code></td>
+            <td>
+                <code></code>
+            </td>
+            <td></td>
+        </tr><tr id="TcpInfo.">
+            <td>5</td>
+            <td><code></code></td>
+            <td>
+                <code></code>
+            </td>
+            <td></td>
+        </tr><tr id="TcpInfo.">
+            <td>6</td>
+            <td><code></code></td>
+            <td>
+                <code></code>
+            </td>
+            <td></td>
+        </tr><tr id="TcpInfo.">
+            <td>7</td>
+            <td><code></code></td>
+            <td>
+                <code></code>
+            </td>
+            <td></td>
+        </tr><tr id="TcpInfo.">
+            <td>8</td>
+            <td><code></code></td>
+            <td>
+                <code></code>
+            </td>
+            <td></td>
+        </tr><tr id="TcpInfo.">
+            <td>9</td>
+            <td><code></code></td>
+            <td>
+                <code></code>
+            </td>
+            <td></td>
+        </tr><tr id="TcpInfo.">
+            <td>10</td>
+            <td><code></code></td>
+            <td>
+                <code></code>
+            </td>
+            <td></td>
+        </tr><tr id="TcpInfo.rto_usec">
+            <td>11</td>
             <td><code>rto_usec</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
+        </tr><tr id="TcpInfo.">
+            <td>12</td>
+            <td><code></code></td>
+            <td>
+                <code></code>
+            </td>
+            <td></td>
+        </tr><tr id="TcpInfo.">
+            <td>13</td>
+            <td><code></code></td>
+            <td>
+                <code></code>
+            </td>
+            <td></td>
+        </tr><tr id="TcpInfo.">
+            <td>14</td>
+            <td><code></code></td>
+            <td>
+                <code></code>
+            </td>
+            <td></td>
+        </tr><tr id="TcpInfo.">
+            <td>15</td>
+            <td><code></code></td>
+            <td>
+                <code></code>
+            </td>
+            <td></td>
+        </tr><tr id="TcpInfo.">
+            <td>16</td>
+            <td><code></code></td>
+            <td>
+                <code></code>
+            </td>
+            <td></td>
+        </tr><tr id="TcpInfo.">
+            <td>17</td>
+            <td><code></code></td>
+            <td>
+                <code></code>
+            </td>
+            <td></td>
+        </tr><tr id="TcpInfo.">
+            <td>18</td>
+            <td><code></code></td>
+            <td>
+                <code></code>
+            </td>
+            <td></td>
+        </tr><tr id="TcpInfo.">
+            <td>19</td>
+            <td><code></code></td>
+            <td>
+                <code></code>
+            </td>
+            <td></td>
+        </tr><tr id="TcpInfo.">
+            <td>20</td>
+            <td><code></code></td>
+            <td>
+                <code></code>
+            </td>
+            <td></td>
+        </tr><tr id="TcpInfo.">
+            <td>21</td>
+            <td><code></code></td>
+            <td>
+                <code></code>
+            </td>
+            <td></td>
+        </tr><tr id="TcpInfo.">
+            <td>22</td>
+            <td><code></code></td>
+            <td>
+                <code></code>
+            </td>
+            <td></td>
+        </tr><tr id="TcpInfo.">
+            <td>23</td>
+            <td><code></code></td>
+            <td>
+                <code></code>
+            </td>
+            <td></td>
+        </tr><tr id="TcpInfo.">
+            <td>24</td>
+            <td><code></code></td>
+            <td>
+                <code></code>
+            </td>
+            <td></td>
+        </tr><tr id="TcpInfo.">
+            <td>25</td>
+            <td><code></code></td>
+            <td>
+                <code></code>
+            </td>
+            <td></td>
         </tr><tr id="TcpInfo.rtt_usec">
-            <td>2</td>
+            <td>26</td>
             <td><code>rtt_usec</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
         </tr><tr id="TcpInfo.rtt_var_usec">
-            <td>3</td>
+            <td>27</td>
             <td><code>rtt_var_usec</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
         </tr><tr id="TcpInfo.snd_ssthresh">
-            <td>4</td>
+            <td>28</td>
             <td><code>snd_ssthresh</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
         </tr><tr id="TcpInfo.snd_cwnd">
-            <td>5</td>
+            <td>29</td>
             <td><code>snd_cwnd</code></td>
             <td>
                 <code>uint32</code>
+            </td>
+            <td></td>
+        </tr><tr id="TcpInfo.">
+            <td>30</td>
+            <td><code></code></td>
+            <td>
+                <code></code>
+            </td>
+            <td></td>
+        </tr><tr id="TcpInfo.">
+            <td>31</td>
+            <td><code></code></td>
+            <td>
+                <code></code>
+            </td>
+            <td></td>
+        </tr><tr id="TcpInfo.">
+            <td>32</td>
+            <td><code></code></td>
+            <td>
+                <code></code>
+            </td>
+            <td></td>
+        </tr><tr id="TcpInfo.">
+            <td>33</td>
+            <td><code></code></td>
+            <td>
+                <code></code>
+            </td>
+            <td></td>
+        </tr><tr id="TcpInfo.">
+            <td>34</td>
+            <td><code></code></td>
+            <td>
+                <code></code>
+            </td>
+            <td></td>
+        </tr><tr id="TcpInfo.">
+            <td>35</td>
+            <td><code></code></td>
+            <td>
+                <code></code>
+            </td>
+            <td></td>
+        </tr><tr id="TcpInfo.">
+            <td>36</td>
+            <td><code></code></td>
+            <td>
+                <code></code>
+            </td>
+            <td></td>
+        </tr><tr id="TcpInfo.">
+            <td>37</td>
+            <td><code></code></td>
+            <td>
+                <code></code>
+            </td>
+            <td></td>
+        </tr><tr id="TcpInfo.">
+            <td>38</td>
+            <td><code></code></td>
+            <td>
+                <code></code>
+            </td>
+            <td></td>
+        </tr><tr id="TcpInfo.">
+            <td>39</td>
+            <td><code></code></td>
+            <td>
+                <code></code>
+            </td>
+            <td></td>
+        </tr><tr id="TcpInfo.">
+            <td>40</td>
+            <td><code></code></td>
+            <td>
+                <code></code>
+            </td>
+            <td></td>
+        </tr><tr id="TcpInfo.">
+            <td>41</td>
+            <td><code></code></td>
+            <td>
+                <code></code>
+            </td>
+            <td></td>
+        </tr><tr id="TcpInfo.">
+            <td>42</td>
+            <td><code></code></td>
+            <td>
+                <code></code>
+            </td>
+            <td></td>
+        </tr><tr id="TcpInfo.">
+            <td>43</td>
+            <td><code></code></td>
+            <td>
+                <code></code>
+            </td>
+            <td></td>
+        </tr><tr id="TcpInfo.">
+            <td>44</td>
+            <td><code></code></td>
+            <td>
+                <code></code>
+            </td>
+            <td></td>
+        </tr><tr id="TcpInfo.">
+            <td>45</td>
+            <td><code></code></td>
+            <td>
+                <code></code>
+            </td>
+            <td></td>
+        </tr><tr id="TcpInfo.">
+            <td>46</td>
+            <td><code></code></td>
+            <td>
+                <code></code>
+            </td>
+            <td></td>
+        </tr><tr id="TcpInfo.">
+            <td>47</td>
+            <td><code></code></td>
+            <td>
+                <code></code>
+            </td>
+            <td></td>
+        </tr><tr id="TcpInfo.">
+            <td>48</td>
+            <td><code></code></td>
+            <td>
+                <code></code>
+            </td>
+            <td></td>
+        </tr><tr id="TcpInfo.">
+            <td>49</td>
+            <td><code></code></td>
+            <td>
+                <code></code>
+            </td>
+            <td></td>
+        </tr><tr id="TcpInfo.">
+            <td>50</td>
+            <td><code></code></td>
+            <td>
+                <code></code>
+            </td>
+            <td></td>
+        </tr><tr id="TcpInfo.">
+            <td>51</td>
+            <td><code></code></td>
+            <td>
+                <code></code>
+            </td>
+            <td></td>
+        </tr><tr id="TcpInfo.">
+            <td>52</td>
+            <td><code></code></td>
+            <td>
+                <code></code>
+            </td>
+            <td></td>
+        </tr><tr id="TcpInfo.">
+            <td>53</td>
+            <td><code></code></td>
+            <td>
+                <code></code>
+            </td>
+            <td></td>
+        </tr><tr id="TcpInfo.reorder_seen">
+            <td>54</td>
+            <td><code>reorder_seen</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td></td>
+        </tr><tr id="TcpInfo.">
+            <td>55</td>
+            <td><code></code></td>
+            <td>
+                <code></code>
+            </td>
+            <td></td>
+        </tr><tr id="TcpInfo.">
+            <td>56</td>
+            <td><code></code></td>
+            <td>
+                <code></code>
             </td>
             <td></td>
         </tr></table>
@@ -8840,7 +9228,7 @@ operation.</p>
         </tr></table>
 
 ### Provider_DatagramSocket_Result {#Provider_DatagramSocket_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=500)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=560)*
 
 
 <table>
@@ -8859,7 +9247,7 @@ operation.</p>
         </tr></table>
 
 ### Provider_InterfaceIndexToName_Result {#Provider_InterfaceIndexToName_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=504)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=564)*
 
 
 <table>
@@ -8878,7 +9266,7 @@ operation.</p>
         </tr></table>
 
 ### Provider_InterfaceNameToFlags_Result {#Provider_InterfaceNameToFlags_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=510)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=570)*
 
 
 <table>
@@ -8897,7 +9285,7 @@ operation.</p>
         </tr></table>
 
 ### Provider_InterfaceNameToIndex_Result {#Provider_InterfaceNameToIndex_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=507)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=567)*
 
 
 <table>
@@ -8916,7 +9304,7 @@ operation.</p>
         </tr></table>
 
 ### Provider_StreamSocket_Result {#Provider_StreamSocket_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=498)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=558)*
 
 
 <table>
@@ -9511,7 +9899,7 @@ operation.</p>
 ### InterfaceFlags {#InterfaceFlags}
 Type: <code>uint16</code>
 
-*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=475)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.posix.socket/socket.fidl;l=535)*
 
 <p>Bits representing the interface flags as returned by the SIOCGIFFLAGS ioctl
 operation. These bitmasks are intended to track the C API definition. For
