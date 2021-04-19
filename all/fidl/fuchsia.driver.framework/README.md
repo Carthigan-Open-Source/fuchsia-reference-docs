@@ -11,8 +11,8 @@
 <p>Protocol through which a driver's lifecycle can be managed.</p>
 <p>Closing the protocol's channel is used to signal:</p>
 <ol>
-<li>To the driver manager that the driver has stopped.</li>
-<li>To the driver that it should stop.</li>
+<li>To the driver runner that the driver has stopped.</li>
+<li>To the driver host that the driver should stop.</li>
 </ol>
 
 ## DriverHost {#DriverHost}

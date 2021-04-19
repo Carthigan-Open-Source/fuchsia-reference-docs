@@ -355,252 +355,252 @@
             <td>20</td>
             <td><code>f19</code></td>
             <td>
-                <code><a class='link' href='#Future'>Future</a></code>
+                <code><a class='link' href='#Func'>Func</a></code>
             </td>
             <td></td>
         </tr><tr id="DangerousMembers.f20">
             <td>21</td>
             <td><code>f20</code></td>
             <td>
-                <code><a class='link' href='#Goto'>Goto</a></code>
+                <code><a class='link' href='#Go'>Go</a></code>
             </td>
             <td></td>
         </tr><tr id="DangerousMembers.f21">
             <td>22</td>
             <td><code>f21</code></td>
             <td>
-                <code><a class='link' href='#Impl'>Impl</a></code>
+                <code><a class='link' href='#If'>If</a></code>
             </td>
             <td></td>
         </tr><tr id="DangerousMembers.f22">
             <td>23</td>
             <td><code>f22</code></td>
             <td>
-                <code><a class='link' href='#Index'>Index</a></code>
+                <code><a class='link' href='#In'>In</a></code>
             </td>
             <td></td>
         </tr><tr id="DangerousMembers.f23">
             <td>24</td>
             <td><code>f23</code></td>
             <td>
-                <code><a class='link' href='#Int32'>Int32</a></code>
+                <code><a class='link' href='#Int16'>Int16</a></code>
             </td>
             <td></td>
         </tr><tr id="DangerousMembers.f24">
             <td>25</td>
             <td><code>f24</code></td>
             <td>
-                <code><a class='link' href='#InternalTag'>InternalTag</a></code>
+                <code><a class='link' href='#Interface'>Interface</a></code>
             </td>
             <td></td>
         </tr><tr id="DangerousMembers.f25">
             <td>26</td>
             <td><code>f25</code></td>
             <td>
-                <code><a class='link' href='#Library'>Library</a></code>
+                <code><a class='link' href='#Lhs'>Lhs</a></code>
             </td>
             <td></td>
         </tr><tr id="DangerousMembers.f26">
             <td>27</td>
             <td><code>f26</code></td>
             <td>
-                <code><a class='link' href='#Macro'>Macro</a></code>
+                <code><a class='link' href='#Loop'>Loop</a></code>
             </td>
             <td></td>
         </tr><tr id="DangerousMembers.f27">
             <td>28</td>
             <td><code>f27</code></td>
             <td>
-                <code><a class='link' href='#Mod'>Mod</a></code>
+                <code><a class='link' href='#Mixin'>Mixin</a></code>
             </td>
             <td></td>
         </tr><tr id="DangerousMembers.f28">
             <td>29</td>
             <td><code>f28</code></td>
             <td>
-                <code><a class='link' href='#Mutable'>Mutable</a></code>
+                <code><a class='link' href='#Mut'>Mut</a></code>
             </td>
             <td></td>
         </tr><tr id="DangerousMembers.f29">
             <td>30</td>
             <td><code>f29</code></td>
             <td>
-                <code><a class='link' href='#NoSuchMethod'>NoSuchMethod</a></code>
+                <code><a class='link' href='#New'>New</a></code>
             </td>
             <td></td>
         </tr><tr id="DangerousMembers.f30">
             <td>31</td>
             <td><code>f30</code></td>
             <td>
-                <code><a class='link' href='#NotEq'>NotEq</a></code>
+                <code><a class='link' href='#Not'>Not</a></code>
             </td>
             <td></td>
         </tr><tr id="DangerousMembers.f31">
             <td>32</td>
             <td><code>f31</code></td>
             <td>
-                <code><a class='link' href='#Object'>Object</a></code>
+                <code><a class='link' href='#Num'>Num</a></code>
             </td>
             <td></td>
         </tr><tr id="DangerousMembers.f32">
             <td>33</td>
             <td><code>f32</code></td>
             <td>
-                <code><a class='link' href='#OnOpen'>OnOpen</a></code>
+                <code><a class='link' href='#Ok'>Ok</a></code>
             </td>
             <td></td>
         </tr><tr id="DangerousMembers.f33">
             <td>34</td>
             <td><code>f33</code></td>
             <td>
-                <code><a class='link' href='#OrEq'>OrEq</a></code>
+                <code><a class='link' href='#Or'>Or</a></code>
             </td>
             <td></td>
         </tr><tr id="DangerousMembers.f34">
             <td>35</td>
             <td><code>f34</code></td>
             <td>
-                <code><a class='link' href='#Priv'>Priv</a></code>
+                <code><a class='link' href='#Part'>Part</a></code>
             </td>
             <td></td>
         </tr><tr id="DangerousMembers.f35">
             <td>36</td>
             <td><code>f35</code></td>
             <td>
-                <code><a class='link' href='#Proxy'>Proxy</a></code>
+                <code><a class='link' href='#Protected'>Protected</a></code>
             </td>
             <td></td>
         </tr><tr id="DangerousMembers.f36">
             <td>37</td>
             <td><code>f36</code></td>
             <td>
-                <code><a class='link' href='#Range'>Range</a></code>
+                <code><a class='link' href='#Pure'>Pure</a></code>
             </td>
             <td></td>
         </tr><tr id="DangerousMembers.f37">
             <td>38</td>
             <td><code>f37</code></td>
             <td>
-                <code><a class='link' href='#Requires'>Requires</a></code>
+                <code><a class='link' href='#ReinterpretCast'>ReinterpretCast</a></code>
             </td>
             <td></td>
         </tr><tr id="DangerousMembers.f38">
             <td>39</td>
             <td><code>f38</code></td>
             <td>
-                <code><a class='link' href='#Rhs'>Rhs</a></code>
+                <code><a class='link' href='#Return'>Return</a></code>
             </td>
             <td></td>
         </tr><tr id="DangerousMembers.f39">
             <td>40</td>
             <td><code>f39</code></td>
             <td>
-                <code><a class='link' href='#Self'>Self</a></code>
+                <code><a class='link' href='#Select'>Select</a></code>
             </td>
             <td></td>
         </tr><tr id="DangerousMembers.f40">
             <td>41</td>
             <td><code>f40</code></td>
             <td>
-                <code><a class='link' href='#Short'>Short</a></code>
+                <code><a class='link' href='#SetController'>SetController</a></code>
             </td>
             <td></td>
         </tr><tr id="DangerousMembers.f41">
             <td>42</td>
             <td><code>f41</code></td>
             <td>
-                <code><a class='link' href='#Static'>Static</a></code>
+                <code><a class='link' href='#Some'>Some</a></code>
             </td>
             <td></td>
         </tr><tr id="DangerousMembers.f42">
             <td>43</td>
             <td><code>f42</code></td>
             <td>
-                <code><a class='link' href='#String'>String</a></code>
+                <code><a class='link' href='#Stream'>Stream</a></code>
             </td>
             <td></td>
         </tr><tr id="DangerousMembers.f43">
             <td>44</td>
             <td><code>f43</code></td>
             <td>
-                <code><a class='link' href='#Switch'>Switch</a></code>
+                <code><a class='link' href='#Super'>Super</a></code>
             </td>
             <td></td>
         </tr><tr id="DangerousMembers.f44">
             <td>45</td>
             <td><code>f44</code></td>
             <td>
-                <code><a class='link' href='#ThreadLocal'>ThreadLocal</a></code>
+                <code><a class='link' href='#This'>This</a></code>
             </td>
             <td></td>
         </tr><tr id="DangerousMembers.f45">
             <td>46</td>
             <td><code>f45</code></td>
             <td>
-                <code><a class='link' href='#True'>True</a></code>
+                <code><a class='link' href='#Trait'>Trait</a></code>
             </td>
             <td></td>
         </tr><tr id="DangerousMembers.f46">
             <td>47</td>
             <td><code>f46</code></td>
             <td>
-                <code><a class='link' href='#Typeid'>Typeid</a></code>
+                <code><a class='link' href='#Typedef'>Typedef</a></code>
             </td>
             <td></td>
         </tr><tr id="DangerousMembers.f47">
             <td>48</td>
             <td><code>f47</code></td>
             <td>
-                <code><a class='link' href='#Uint32'>Uint32</a></code>
+                <code><a class='link' href='#Uint16'>Uint16</a></code>
             </td>
             <td></td>
         </tr><tr id="DangerousMembers.f48">
             <td>49</td>
             <td><code>f48</code></td>
             <td>
-                <code><a class='link' href='#Unknown'>Unknown</a></code>
+                <code><a class='link' href='#Union'>Union</a></code>
             </td>
             <td></td>
         </tr><tr id="DangerousMembers.f49">
             <td>50</td>
             <td><code>f49</code></td>
             <td>
-                <code><a class='link' href='#Unsigned'>Unsigned</a></code>
+                <code><a class='link' href='#Unsafe'>Unsafe</a></code>
             </td>
             <td></td>
         </tr><tr id="DangerousMembers.f50">
             <td>51</td>
             <td><code>f50</code></td>
             <td>
-                <code><a class='link' href='#Value'>Value</a></code>
+                <code><a class='link' href='#Using'>Using</a></code>
             </td>
             <td></td>
         </tr><tr id="DangerousMembers.f51">
             <td>52</td>
             <td><code>f51</code></td>
             <td>
-                <code><a class='link' href='#Var'>Var</a></code>
+                <code><a class='link' href='#ValuesMap'>ValuesMap</a></code>
             </td>
             <td></td>
         </tr><tr id="DangerousMembers.f52">
             <td>53</td>
             <td><code>f52</code></td>
             <td>
-                <code><a class='link' href='#Volatile'>Volatile</a></code>
+                <code><a class='link' href='#Void'>Void</a></code>
             </td>
             <td></td>
         </tr><tr id="DangerousMembers.f53">
             <td>54</td>
             <td><code>f53</code></td>
             <td>
-                <code><a class='link' href='#While'>While</a></code>
+                <code><a class='link' href='#Which'>Which</a></code>
             </td>
             <td></td>
         </tr><tr id="DangerousMembers.f54">
             <td>55</td>
             <td><code>f54</code></td>
             <td>
-                <code><a class='link' href='#Xunion'>Xunion</a></code>
+                <code><a class='link' href='#XorEq'>XorEq</a></code>
             </td>
             <td></td>
         </tr></table>
@@ -749,7 +749,7 @@
             <td></td>
         </tr></table>
 
-### Future {#Future}
+### Func {#Func}
 
 
 *Defined in [fidl.test.dangerous.table.names.camel2/fidl.test.dangerous.table.names.camel2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.table.names.camel2.test.fidl;l=26)*
@@ -758,7 +758,7 @@
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr id="Future.member">
+    <tr id="Func.member">
             <td>1</td>
             <td><code>member</code></td>
             <td>
@@ -767,7 +767,7 @@
             <td></td>
         </tr></table>
 
-### Goto {#Goto}
+### Go {#Go}
 
 
 *Defined in [fidl.test.dangerous.table.names.camel2/fidl.test.dangerous.table.names.camel2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.table.names.camel2.test.fidl;l=27)*
@@ -776,7 +776,7 @@
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr id="Goto.member">
+    <tr id="Go.member">
             <td>1</td>
             <td><code>member</code></td>
             <td>
@@ -785,7 +785,7 @@
             <td></td>
         </tr></table>
 
-### Impl {#Impl}
+### If {#If}
 
 
 *Defined in [fidl.test.dangerous.table.names.camel2/fidl.test.dangerous.table.names.camel2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.table.names.camel2.test.fidl;l=28)*
@@ -794,7 +794,7 @@
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr id="Impl.member">
+    <tr id="If.member">
             <td>1</td>
             <td><code>member</code></td>
             <td>
@@ -803,7 +803,7 @@
             <td></td>
         </tr></table>
 
-### Index {#Index}
+### In {#In}
 
 
 *Defined in [fidl.test.dangerous.table.names.camel2/fidl.test.dangerous.table.names.camel2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.table.names.camel2.test.fidl;l=29)*
@@ -812,7 +812,7 @@
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr id="Index.member">
+    <tr id="In.member">
             <td>1</td>
             <td><code>member</code></td>
             <td>
@@ -821,7 +821,7 @@
             <td></td>
         </tr></table>
 
-### Int32 {#Int32}
+### Int16 {#Int16}
 
 
 *Defined in [fidl.test.dangerous.table.names.camel2/fidl.test.dangerous.table.names.camel2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.table.names.camel2.test.fidl;l=30)*
@@ -830,7 +830,7 @@
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr id="Int32.member">
+    <tr id="Int16.member">
             <td>1</td>
             <td><code>member</code></td>
             <td>
@@ -839,7 +839,7 @@
             <td></td>
         </tr></table>
 
-### InternalTag {#InternalTag}
+### Interface {#Interface}
 
 
 *Defined in [fidl.test.dangerous.table.names.camel2/fidl.test.dangerous.table.names.camel2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.table.names.camel2.test.fidl;l=31)*
@@ -848,7 +848,7 @@
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr id="InternalTag.member">
+    <tr id="Interface.member">
             <td>1</td>
             <td><code>member</code></td>
             <td>
@@ -857,7 +857,7 @@
             <td></td>
         </tr></table>
 
-### Library {#Library}
+### Lhs {#Lhs}
 
 
 *Defined in [fidl.test.dangerous.table.names.camel2/fidl.test.dangerous.table.names.camel2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.table.names.camel2.test.fidl;l=32)*
@@ -866,7 +866,7 @@
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr id="Library.member">
+    <tr id="Lhs.member">
             <td>1</td>
             <td><code>member</code></td>
             <td>
@@ -875,7 +875,7 @@
             <td></td>
         </tr></table>
 
-### Macro {#Macro}
+### Loop {#Loop}
 
 
 *Defined in [fidl.test.dangerous.table.names.camel2/fidl.test.dangerous.table.names.camel2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.table.names.camel2.test.fidl;l=33)*
@@ -884,7 +884,7 @@
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr id="Macro.member">
+    <tr id="Loop.member">
             <td>1</td>
             <td><code>member</code></td>
             <td>
@@ -893,7 +893,7 @@
             <td></td>
         </tr></table>
 
-### Mod {#Mod}
+### Mixin {#Mixin}
 
 
 *Defined in [fidl.test.dangerous.table.names.camel2/fidl.test.dangerous.table.names.camel2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.table.names.camel2.test.fidl;l=34)*
@@ -902,7 +902,7 @@
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr id="Mod.member">
+    <tr id="Mixin.member">
             <td>1</td>
             <td><code>member</code></td>
             <td>
@@ -911,7 +911,7 @@
             <td></td>
         </tr></table>
 
-### Mutable {#Mutable}
+### Mut {#Mut}
 
 
 *Defined in [fidl.test.dangerous.table.names.camel2/fidl.test.dangerous.table.names.camel2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.table.names.camel2.test.fidl;l=35)*
@@ -920,7 +920,7 @@
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr id="Mutable.member">
+    <tr id="Mut.member">
             <td>1</td>
             <td><code>member</code></td>
             <td>
@@ -929,7 +929,7 @@
             <td></td>
         </tr></table>
 
-### NoSuchMethod {#NoSuchMethod}
+### New {#New}
 
 
 *Defined in [fidl.test.dangerous.table.names.camel2/fidl.test.dangerous.table.names.camel2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.table.names.camel2.test.fidl;l=36)*
@@ -938,7 +938,7 @@
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr id="NoSuchMethod.member">
+    <tr id="New.member">
             <td>1</td>
             <td><code>member</code></td>
             <td>
@@ -947,7 +947,7 @@
             <td></td>
         </tr></table>
 
-### NotEq {#NotEq}
+### Not {#Not}
 
 
 *Defined in [fidl.test.dangerous.table.names.camel2/fidl.test.dangerous.table.names.camel2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.table.names.camel2.test.fidl;l=37)*
@@ -956,7 +956,7 @@
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr id="NotEq.member">
+    <tr id="Not.member">
             <td>1</td>
             <td><code>member</code></td>
             <td>
@@ -965,7 +965,7 @@
             <td></td>
         </tr></table>
 
-### Object {#Object}
+### Num {#Num}
 
 
 *Defined in [fidl.test.dangerous.table.names.camel2/fidl.test.dangerous.table.names.camel2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.table.names.camel2.test.fidl;l=38)*
@@ -974,7 +974,7 @@
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr id="Object.member">
+    <tr id="Num.member">
             <td>1</td>
             <td><code>member</code></td>
             <td>
@@ -983,7 +983,7 @@
             <td></td>
         </tr></table>
 
-### OnOpen {#OnOpen}
+### Ok {#Ok}
 
 
 *Defined in [fidl.test.dangerous.table.names.camel2/fidl.test.dangerous.table.names.camel2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.table.names.camel2.test.fidl;l=39)*
@@ -992,7 +992,7 @@
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr id="OnOpen.member">
+    <tr id="Ok.member">
             <td>1</td>
             <td><code>member</code></td>
             <td>
@@ -1001,7 +1001,7 @@
             <td></td>
         </tr></table>
 
-### OrEq {#OrEq}
+### Or {#Or}
 
 
 *Defined in [fidl.test.dangerous.table.names.camel2/fidl.test.dangerous.table.names.camel2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.table.names.camel2.test.fidl;l=40)*
@@ -1010,7 +1010,7 @@
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr id="OrEq.member">
+    <tr id="Or.member">
             <td>1</td>
             <td><code>member</code></td>
             <td>
@@ -1019,7 +1019,7 @@
             <td></td>
         </tr></table>
 
-### Priv {#Priv}
+### Part {#Part}
 
 
 *Defined in [fidl.test.dangerous.table.names.camel2/fidl.test.dangerous.table.names.camel2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.table.names.camel2.test.fidl;l=41)*
@@ -1028,7 +1028,7 @@
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr id="Priv.member">
+    <tr id="Part.member">
             <td>1</td>
             <td><code>member</code></td>
             <td>
@@ -1037,7 +1037,7 @@
             <td></td>
         </tr></table>
 
-### Proxy {#Proxy}
+### Protected {#Protected}
 
 
 *Defined in [fidl.test.dangerous.table.names.camel2/fidl.test.dangerous.table.names.camel2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.table.names.camel2.test.fidl;l=42)*
@@ -1046,7 +1046,7 @@
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr id="Proxy.member">
+    <tr id="Protected.member">
             <td>1</td>
             <td><code>member</code></td>
             <td>
@@ -1055,7 +1055,7 @@
             <td></td>
         </tr></table>
 
-### Range {#Range}
+### Pure {#Pure}
 
 
 *Defined in [fidl.test.dangerous.table.names.camel2/fidl.test.dangerous.table.names.camel2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.table.names.camel2.test.fidl;l=43)*
@@ -1064,7 +1064,7 @@
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr id="Range.member">
+    <tr id="Pure.member">
             <td>1</td>
             <td><code>member</code></td>
             <td>
@@ -1073,7 +1073,7 @@
             <td></td>
         </tr></table>
 
-### Requires {#Requires}
+### ReinterpretCast {#ReinterpretCast}
 
 
 *Defined in [fidl.test.dangerous.table.names.camel2/fidl.test.dangerous.table.names.camel2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.table.names.camel2.test.fidl;l=44)*
@@ -1082,7 +1082,7 @@
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr id="Requires.member">
+    <tr id="ReinterpretCast.member">
             <td>1</td>
             <td><code>member</code></td>
             <td>
@@ -1091,7 +1091,7 @@
             <td></td>
         </tr></table>
 
-### Rhs {#Rhs}
+### Return {#Return}
 
 
 *Defined in [fidl.test.dangerous.table.names.camel2/fidl.test.dangerous.table.names.camel2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.table.names.camel2.test.fidl;l=45)*
@@ -1100,7 +1100,7 @@
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr id="Rhs.member">
+    <tr id="Return.member">
             <td>1</td>
             <td><code>member</code></td>
             <td>
@@ -1109,7 +1109,7 @@
             <td></td>
         </tr></table>
 
-### Self {#Self}
+### Select {#Select}
 
 
 *Defined in [fidl.test.dangerous.table.names.camel2/fidl.test.dangerous.table.names.camel2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.table.names.camel2.test.fidl;l=46)*
@@ -1118,7 +1118,7 @@
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr id="Self.member">
+    <tr id="Select.member">
             <td>1</td>
             <td><code>member</code></td>
             <td>
@@ -1127,7 +1127,7 @@
             <td></td>
         </tr></table>
 
-### Short {#Short}
+### SetController {#SetController}
 
 
 *Defined in [fidl.test.dangerous.table.names.camel2/fidl.test.dangerous.table.names.camel2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.table.names.camel2.test.fidl;l=47)*
@@ -1136,7 +1136,7 @@
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr id="Short.member">
+    <tr id="SetController.member">
             <td>1</td>
             <td><code>member</code></td>
             <td>
@@ -1145,7 +1145,7 @@
             <td></td>
         </tr></table>
 
-### Static {#Static}
+### Some {#Some}
 
 
 *Defined in [fidl.test.dangerous.table.names.camel2/fidl.test.dangerous.table.names.camel2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.table.names.camel2.test.fidl;l=48)*
@@ -1154,7 +1154,7 @@
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr id="Static.member">
+    <tr id="Some.member">
             <td>1</td>
             <td><code>member</code></td>
             <td>
@@ -1163,7 +1163,7 @@
             <td></td>
         </tr></table>
 
-### String {#String}
+### Stream {#Stream}
 
 
 *Defined in [fidl.test.dangerous.table.names.camel2/fidl.test.dangerous.table.names.camel2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.table.names.camel2.test.fidl;l=49)*
@@ -1172,7 +1172,7 @@
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr id="String.member">
+    <tr id="Stream.member">
             <td>1</td>
             <td><code>member</code></td>
             <td>
@@ -1181,7 +1181,7 @@
             <td></td>
         </tr></table>
 
-### Switch {#Switch}
+### Super {#Super}
 
 
 *Defined in [fidl.test.dangerous.table.names.camel2/fidl.test.dangerous.table.names.camel2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.table.names.camel2.test.fidl;l=50)*
@@ -1190,7 +1190,7 @@
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr id="Switch.member">
+    <tr id="Super.member">
             <td>1</td>
             <td><code>member</code></td>
             <td>
@@ -1199,7 +1199,7 @@
             <td></td>
         </tr></table>
 
-### ThreadLocal {#ThreadLocal}
+### This {#This}
 
 
 *Defined in [fidl.test.dangerous.table.names.camel2/fidl.test.dangerous.table.names.camel2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.table.names.camel2.test.fidl;l=51)*
@@ -1208,7 +1208,7 @@
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr id="ThreadLocal.member">
+    <tr id="This.member">
             <td>1</td>
             <td><code>member</code></td>
             <td>
@@ -1217,7 +1217,7 @@
             <td></td>
         </tr></table>
 
-### True {#True}
+### Trait {#Trait}
 
 
 *Defined in [fidl.test.dangerous.table.names.camel2/fidl.test.dangerous.table.names.camel2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.table.names.camel2.test.fidl;l=52)*
@@ -1226,7 +1226,7 @@
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr id="True.member">
+    <tr id="Trait.member">
             <td>1</td>
             <td><code>member</code></td>
             <td>
@@ -1235,7 +1235,7 @@
             <td></td>
         </tr></table>
 
-### Typeid {#Typeid}
+### Typedef {#Typedef}
 
 
 *Defined in [fidl.test.dangerous.table.names.camel2/fidl.test.dangerous.table.names.camel2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.table.names.camel2.test.fidl;l=53)*
@@ -1244,7 +1244,7 @@
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr id="Typeid.member">
+    <tr id="Typedef.member">
             <td>1</td>
             <td><code>member</code></td>
             <td>
@@ -1253,7 +1253,7 @@
             <td></td>
         </tr></table>
 
-### Uint32 {#Uint32}
+### Uint16 {#Uint16}
 
 
 *Defined in [fidl.test.dangerous.table.names.camel2/fidl.test.dangerous.table.names.camel2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.table.names.camel2.test.fidl;l=54)*
@@ -1262,7 +1262,7 @@
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr id="Uint32.member">
+    <tr id="Uint16.member">
             <td>1</td>
             <td><code>member</code></td>
             <td>
@@ -1271,7 +1271,7 @@
             <td></td>
         </tr></table>
 
-### Unknown {#Unknown}
+### Union {#Union}
 
 
 *Defined in [fidl.test.dangerous.table.names.camel2/fidl.test.dangerous.table.names.camel2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.table.names.camel2.test.fidl;l=55)*
@@ -1280,7 +1280,7 @@
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr id="Unknown.member">
+    <tr id="Union.member">
             <td>1</td>
             <td><code>member</code></td>
             <td>
@@ -1289,7 +1289,7 @@
             <td></td>
         </tr></table>
 
-### Unsigned {#Unsigned}
+### Unsafe {#Unsafe}
 
 
 *Defined in [fidl.test.dangerous.table.names.camel2/fidl.test.dangerous.table.names.camel2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.table.names.camel2.test.fidl;l=56)*
@@ -1298,7 +1298,7 @@
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr id="Unsigned.member">
+    <tr id="Unsafe.member">
             <td>1</td>
             <td><code>member</code></td>
             <td>
@@ -1307,7 +1307,7 @@
             <td></td>
         </tr></table>
 
-### Value {#Value}
+### Using {#Using}
 
 
 *Defined in [fidl.test.dangerous.table.names.camel2/fidl.test.dangerous.table.names.camel2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.table.names.camel2.test.fidl;l=57)*
@@ -1316,7 +1316,7 @@
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr id="Value.member">
+    <tr id="Using.member">
             <td>1</td>
             <td><code>member</code></td>
             <td>
@@ -1325,7 +1325,7 @@
             <td></td>
         </tr></table>
 
-### Var {#Var}
+### ValuesMap {#ValuesMap}
 
 
 *Defined in [fidl.test.dangerous.table.names.camel2/fidl.test.dangerous.table.names.camel2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.table.names.camel2.test.fidl;l=58)*
@@ -1334,7 +1334,7 @@
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr id="Var.member">
+    <tr id="ValuesMap.member">
             <td>1</td>
             <td><code>member</code></td>
             <td>
@@ -1343,7 +1343,7 @@
             <td></td>
         </tr></table>
 
-### Volatile {#Volatile}
+### Void {#Void}
 
 
 *Defined in [fidl.test.dangerous.table.names.camel2/fidl.test.dangerous.table.names.camel2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.table.names.camel2.test.fidl;l=59)*
@@ -1352,7 +1352,7 @@
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr id="Volatile.member">
+    <tr id="Void.member">
             <td>1</td>
             <td><code>member</code></td>
             <td>
@@ -1361,7 +1361,7 @@
             <td></td>
         </tr></table>
 
-### While {#While}
+### Which {#Which}
 
 
 *Defined in [fidl.test.dangerous.table.names.camel2/fidl.test.dangerous.table.names.camel2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.table.names.camel2.test.fidl;l=60)*
@@ -1370,7 +1370,7 @@
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr id="While.member">
+    <tr id="Which.member">
             <td>1</td>
             <td><code>member</code></td>
             <td>
@@ -1379,7 +1379,7 @@
             <td></td>
         </tr></table>
 
-### Xunion {#Xunion}
+### XorEq {#XorEq}
 
 
 *Defined in [fidl.test.dangerous.table.names.camel2/fidl.test.dangerous.table.names.camel2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.table.names.camel2.test.fidl;l=61)*
@@ -1388,7 +1388,7 @@
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr id="Xunion.member">
+    <tr id="XorEq.member">
             <td>1</td>
             <td><code>member</code></td>
             <td>

@@ -199,7 +199,7 @@
 
 
 
-### Func {#fidl.test.dangerous.method.names.camel1/DangerousMethods.Func}
+### Friend {#fidl.test.dangerous.method.names.camel1/DangerousMethods.Friend}
 
 
 #### Request
@@ -209,7 +209,7 @@
 
 
 
-### Go {#fidl.test.dangerous.method.names.camel1/DangerousMethods.Go}
+### Get {#fidl.test.dangerous.method.names.camel1/DangerousMethods.Get}
 
 
 #### Request
@@ -219,7 +219,7 @@
 
 
 
-### If {#fidl.test.dangerous.method.names.camel1/DangerousMethods.If}
+### HashCode {#fidl.test.dangerous.method.names.camel1/DangerousMethods.HashCode}
 
 
 #### Request
@@ -229,7 +229,7 @@
 
 
 
-### In {#fidl.test.dangerous.method.names.camel1/DangerousMethods.In}
+### Import {#fidl.test.dangerous.method.names.camel1/DangerousMethods.Import}
 
 
 #### Request
@@ -239,7 +239,7 @@
 
 
 
-### Int16 {#fidl.test.dangerous.method.names.camel1/DangerousMethods.Int16}
+### Int {#fidl.test.dangerous.method.names.camel1/DangerousMethods.Int}
 
 
 #### Request
@@ -249,7 +249,7 @@
 
 
 
-### Interface {#fidl.test.dangerous.method.names.camel1/DangerousMethods.Interface}
+### Int8 {#fidl.test.dangerous.method.names.camel1/DangerousMethods.Int8}
 
 
 #### Request
@@ -259,7 +259,7 @@
 
 
 
-### Lhs {#fidl.test.dangerous.method.names.camel1/DangerousMethods.Lhs}
+### Let {#fidl.test.dangerous.method.names.camel1/DangerousMethods.Let}
 
 
 #### Request
@@ -269,7 +269,7 @@
 
 
 
-### Loop {#fidl.test.dangerous.method.names.camel1/DangerousMethods.Loop}
+### Long {#fidl.test.dangerous.method.names.camel1/DangerousMethods.Long}
 
 
 #### Request
@@ -279,7 +279,7 @@
 
 
 
-### Mixin {#fidl.test.dangerous.method.names.camel1/DangerousMethods.Mixin}
+### Match {#fidl.test.dangerous.method.names.camel1/DangerousMethods.Match}
 
 
 #### Request
@@ -289,7 +289,7 @@
 
 
 
-### Mut {#fidl.test.dangerous.method.names.camel1/DangerousMethods.Mut}
+### Move {#fidl.test.dangerous.method.names.camel1/DangerousMethods.Move}
 
 
 #### Request
@@ -299,7 +299,7 @@
 
 
 
-### New {#fidl.test.dangerous.method.names.camel1/DangerousMethods.New}
+### Never {#fidl.test.dangerous.method.names.camel1/DangerousMethods.Never}
 
 
 #### Request
@@ -309,7 +309,7 @@
 
 
 
-### Not {#fidl.test.dangerous.method.names.camel1/DangerousMethods.Not}
+### None {#fidl.test.dangerous.method.names.camel1/DangerousMethods.None}
 
 
 #### Request
@@ -319,7 +319,7 @@
 
 
 
-### Num {#fidl.test.dangerous.method.names.camel1/DangerousMethods.Num}
+### Nullptr {#fidl.test.dangerous.method.names.camel1/DangerousMethods.Nullptr}
 
 
 #### Request
@@ -329,7 +329,7 @@
 
 
 
-### Ok {#fidl.test.dangerous.method.names.camel1/DangerousMethods.Ok}
+### Offsetof {#fidl.test.dangerous.method.names.camel1/DangerousMethods.Offsetof}
 
 
 #### Request
@@ -339,7 +339,7 @@
 
 
 
-### Or {#fidl.test.dangerous.method.names.camel1/DangerousMethods.Or}
+### Option {#fidl.test.dangerous.method.names.camel1/DangerousMethods.Option}
 
 
 #### Request
@@ -349,7 +349,7 @@
 
 
 
-### Part {#fidl.test.dangerous.method.names.camel1/DangerousMethods.Part}
+### Package {#fidl.test.dangerous.method.names.camel1/DangerousMethods.Package}
 
 
 #### Request
@@ -359,7 +359,7 @@
 
 
 
-### Protected {#fidl.test.dangerous.method.names.camel1/DangerousMethods.Protected}
+### Proc {#fidl.test.dangerous.method.names.camel1/DangerousMethods.Proc}
 
 
 #### Request
@@ -369,7 +369,7 @@
 
 
 
-### Pure {#fidl.test.dangerous.method.names.camel1/DangerousMethods.Pure}
+### Public {#fidl.test.dangerous.method.names.camel1/DangerousMethods.Public}
 
 
 #### Request
@@ -379,7 +379,7 @@
 
 
 
-### ReinterpretCast {#fidl.test.dangerous.method.names.camel1/DangerousMethods.ReinterpretCast}
+### Register {#fidl.test.dangerous.method.names.camel1/DangerousMethods.Register}
 
 
 #### Request
@@ -389,7 +389,7 @@
 
 
 
-### Return {#fidl.test.dangerous.method.names.camel1/DangerousMethods.Return}
+### Rethrow {#fidl.test.dangerous.method.names.camel1/DangerousMethods.Rethrow}
 
 
 #### Request
@@ -399,7 +399,7 @@
 
 
 
-### Select {#fidl.test.dangerous.method.names.camel1/DangerousMethods.Select}
+### RuntimeType {#fidl.test.dangerous.method.names.camel1/DangerousMethods.RuntimeType}
 
 
 #### Request
@@ -409,7 +409,7 @@
 
 
 
-### SetController {#fidl.test.dangerous.method.names.camel1/DangerousMethods.SetController}
+### Set {#fidl.test.dangerous.method.names.camel1/DangerousMethods.Set}
 
 
 #### Request
@@ -419,7 +419,7 @@
 
 
 
-### Some {#fidl.test.dangerous.method.names.camel1/DangerousMethods.Some}
+### Sizeof {#fidl.test.dangerous.method.names.camel1/DangerousMethods.Sizeof}
 
 
 #### Request
@@ -429,7 +429,7 @@
 
 
 
-### Stream {#fidl.test.dangerous.method.names.camel1/DangerousMethods.Stream}
+### StaticCast {#fidl.test.dangerous.method.names.camel1/DangerousMethods.StaticCast}
 
 
 #### Request
@@ -439,7 +439,7 @@
 
 
 
-### Super {#fidl.test.dangerous.method.names.camel1/DangerousMethods.Super}
+### Stub {#fidl.test.dangerous.method.names.camel1/DangerousMethods.Stub}
 
 
 #### Request
@@ -449,7 +449,7 @@
 
 
 
-### This {#fidl.test.dangerous.method.names.camel1/DangerousMethods.This}
+### Template {#fidl.test.dangerous.method.names.camel1/DangerousMethods.Template}
 
 
 #### Request
@@ -459,7 +459,7 @@
 
 
 
-### Trait {#fidl.test.dangerous.method.names.camel1/DangerousMethods.Trait}
+### ToString {#fidl.test.dangerous.method.names.camel1/DangerousMethods.ToString}
 
 
 #### Request
@@ -469,7 +469,7 @@
 
 
 
-### Typedef {#fidl.test.dangerous.method.names.camel1/DangerousMethods.Typedef}
+### Type {#fidl.test.dangerous.method.names.camel1/DangerousMethods.Type}
 
 
 #### Request
@@ -479,7 +479,7 @@
 
 
 
-### Uint16 {#fidl.test.dangerous.method.names.camel1/DangerousMethods.Uint16}
+### Typeof {#fidl.test.dangerous.method.names.camel1/DangerousMethods.Typeof}
 
 
 #### Request
@@ -489,7 +489,7 @@
 
 
 
-### Union {#fidl.test.dangerous.method.names.camel1/DangerousMethods.Union}
+### Uint8 {#fidl.test.dangerous.method.names.camel1/DangerousMethods.Uint8}
 
 
 #### Request
@@ -499,7 +499,7 @@
 
 
 
-### Unsafe {#fidl.test.dangerous.method.names.camel1/DangerousMethods.Unsafe}
+### UnknownData {#fidl.test.dangerous.method.names.camel1/DangerousMethods.UnknownData}
 
 
 #### Request
@@ -509,7 +509,7 @@
 
 
 
-### Using {#fidl.test.dangerous.method.names.camel1/DangerousMethods.Using}
+### Use {#fidl.test.dangerous.method.names.camel1/DangerousMethods.Use}
 
 
 #### Request
@@ -519,7 +519,7 @@
 
 
 
-### ValuesMap {#fidl.test.dangerous.method.names.camel1/DangerousMethods.ValuesMap}
+### ValueUnion {#fidl.test.dangerous.method.names.camel1/DangerousMethods.ValueUnion}
 
 
 #### Request
@@ -529,7 +529,7 @@
 
 
 
-### Void {#fidl.test.dangerous.method.names.camel1/DangerousMethods.Void}
+### Virtual {#fidl.test.dangerous.method.names.camel1/DangerousMethods.Virtual}
 
 
 #### Request
@@ -539,7 +539,7 @@
 
 
 
-### Which {#fidl.test.dangerous.method.names.camel1/DangerousMethods.Which}
+### Where {#fidl.test.dangerous.method.names.camel1/DangerousMethods.Where}
 
 
 #### Request
@@ -549,7 +549,17 @@
 
 
 
-### XorEq {#fidl.test.dangerous.method.names.camel1/DangerousMethods.XorEq}
+### Xor {#fidl.test.dangerous.method.names.camel1/DangerousMethods.Xor}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+
+### Zx {#fidl.test.dangerous.method.names.camel1/DangerousMethods.Zx}
 
 
 #### Request
