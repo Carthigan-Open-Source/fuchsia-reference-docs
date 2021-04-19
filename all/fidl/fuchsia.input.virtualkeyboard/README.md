@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Controller {#Controller}
-*Defined in [fuchsia.input.virtualkeyboard/virtual_keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.input.virtualkeyboard/virtual_keyboard.fidl;l=98)*
+*Defined in [fuchsia.input.virtualkeyboard/virtual_keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.input.virtualkeyboard/virtual_keyboard.fidl;l=113)*
 
 <p>Provides the ability to control a virtual keyboard.</p>
 <h1>Abstract model</h1>
@@ -23,11 +23,16 @@ will automatically dismiss the virtual keyboard.</p>
 <li>Consumed by application runtimes. For example, Flutter, Chromium.</li>
 </ul>
 <h1>Related protocols</h1>
-<p>This protocol does not provide access to the output of the virtual
-keyboard. For that, see one of the following protocols:</p>
+<ul>
+<li>This protocol does not provide access to the output of the virtual
+keyboard. For that, see one of the following protocols:
 <ul>
 <li><code>fuchsia.ui.input3.Keyboard</code> (for keystrokes)</li>
 <li><code>fuchsia.ui.input.InputMethodEditor</code> (for text editing)</li>
+</ul>
+</li>
+<li>This protocol is tended for the consumer/user of a virtual keyboard.
+The implementer/owner of the keyboard should use <code>Manager</code> below.</li>
 </ul>
 <h1>Note for implementers</h1>
 <p>Calls to this protocol's methods would, ideally, only be allowed when the
@@ -156,7 +161,7 @@ does not guarantee that the keyboard is visible on screen)</li>
         </tr></table>
 
 ## ControllerCreator {#ControllerCreator}
-*Defined in [fuchsia.input.virtualkeyboard/virtual_keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.input.virtualkeyboard/virtual_keyboard.fidl;l=42)*
+*Defined in [fuchsia.input.virtualkeyboard/virtual_keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.input.virtualkeyboard/virtual_keyboard.fidl;l=55)*
 
 <p>Provides the ability to acquire a <code>Controller</code>.</p>
 <p>This protocol exists to bind <code>Controller</code>s to <code>View</code>s (via <code>ViewRef</code>s).
@@ -212,6 +217,79 @@ connection, without affecting their Controller(s).</p>
 
 
 
+## Manager {#Manager}
+*Defined in [fuchsia.input.virtualkeyboard/virtual_keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.input.virtualkeyboard/virtual_keyboard.fidl;l=177)*
+
+<p>Enables the virtual keyboard UI to synchronize state with the platform.</p>
+<h1>Roles</h1>
+<p>This protocol will typically be:</p>
+<ul>
+<li>Implemented by platform components which control UI policy.
+For example, Root Presenter, or the Workstation Session.</li>
+<li>Consumed by components which provide a GUI affordance for text input.</li>
+</ul>
+
+### Notify {#fuchsia.input.virtualkeyboard/Manager.Notify}
+
+<p>Informs the callee that the visibility of the virtual keyboard has
+changed, and what triggered the change.</p>
+<p>The caller <em>should</em> wait for a result before invoking invoking this
+method again, to avoid overloading the callee.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>is_visible</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+        </tr><tr>
+            <td><code>reason</code></td>
+            <td>
+                <code><a class='link' href='#VisibilityChangeReason'>VisibilityChangeReason</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+### WatchTypeAndVisibility {#fuchsia.input.virtualkeyboard/Manager.WatchTypeAndVisibility}
+
+<p>Waits for a change in intended <code>text_type</code> or visibility, then
+reports the new value. In response to a status change, the caller
+should set the requested type and visibility, then call <code>Notify</code>
+to inform the platform of the change.</p>
+<p>The first call immediately returns the currently intended
+<code>text_type</code> and visibility.</p>
+<p>In the event that <code>text_type</code> is not supported, the caller should
+implement a fallback that provides as many of the necessary keys
+as possible.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>text_type</code></td>
+            <td>
+                <code><a class='link' href='#TextType'>TextType</a></code>
+            </td>
+        </tr><tr>
+            <td><code>is_visible</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+        </tr></table>
+
 
 
 ## **STRUCTS**
@@ -247,6 +325,31 @@ flexibility in what can be input.</p>
             <td><code>2</code></td>
             <td><p>The text is likely to include both numeric characters,
 and punctuation used with phone numbers (e.g. '*', '#'}).</p>
+</td>
+        </tr></table>
+
+### VisibilityChangeReason {#VisibilityChangeReason}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.input.virtualkeyboard/virtual_keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.input.virtualkeyboard/virtual_keyboard.fidl;l=27)*
+
+<p>Describes reasons that the virtual keyboard might be added to, or
+removed from, the interface rendered to the user.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="VisibilityChangeReason.PROGRAMMATIC">
+            <td><code>PROGRAMMATIC</code></td>
+            <td><code>1</code></td>
+            <td><p>Visibility changed due to a programmatic request. E.g., the GUI
+component's call to <code>WatchTypeAndVisibility()</code> returned a new
+value for <code>is_visible</code>.</p>
+</td>
+        </tr><tr id="VisibilityChangeReason.USER_INTERACTION">
+            <td><code>USER_INTERACTION</code></td>
+            <td><code>2</code></td>
+            <td><p>Visibility changed due to the user's interaction with the GUI
+compoment. E.g., the user tapped the dismiss button.</p>
 </td>
         </tr></table>
 
