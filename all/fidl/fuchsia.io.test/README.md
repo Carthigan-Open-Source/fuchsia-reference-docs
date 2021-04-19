@@ -103,46 +103,8 @@ GetDirectory and then delete this method.</p>
 
 
 
-### GetDirectoryWithVmoFile {#fuchsia.io.test/Io1Harness.GetDirectoryWithVmoFile}
-
-<p>Serves a directory with a single vmofile inside.</p>
-<ul>
-<li><code>name</code> the name of the vmofile in the root directory.</li>
-<li><code>flags</code> the flags the served directory connection has.</li>
-<li><code>directory_request</code> the server end of the root directory connection.</li>
-</ul>
-<p>TODO(fxbug.dev/33880): Add suppport for VMO files to GetDirectory and
-then delete this method.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>file</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Range'>Range</a></code>
-            </td>
-        </tr><tr>
-            <td><code>name</code></td>
-            <td>
-                <code>string</code>
-            </td>
-        </tr><tr>
-            <td><code>flags</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-        </tr><tr>
-            <td><code>directory_request</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a>&gt;</code>
-            </td>
-        </tr></table>
-
-
-
 ## Io2Harness {#Io2Harness}
-*Defined in [fuchsia.io.test/io.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.io.test/io.test.fidl;l=148)*
+*Defined in [fuchsia.io.test/io.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.io.test/io.test.fidl;l=135)*
 
 <p>Stub harness api for the io2.fidl protocol.
 TODO(fxbug.dev/46082): Add separate io2 test harness api once we come up with a
