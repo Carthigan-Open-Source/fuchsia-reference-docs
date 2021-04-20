@@ -35,6 +35,11 @@ Constructor.
 Returns true when platform view is connected.   
 _read-only, inherited_
 
+##### [fuchsiaViewsService](../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/fuchsiaViewsService.md) &#8594; [FuchsiaViewsService](../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewsService-class.md)
+
+Returns the <a href="../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewsService-class.md">FuchsiaViewsService</a> used to communicated with the embedder.   
+_@visibleForTesting, read-only, inherited_
+
 ##### [hashCode](../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/hashCode.md) &#8594; int
 
 The hash code for this object. [...](../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/hashCode.md)  
@@ -59,11 +64,6 @@ _final, inherited_
 
 Callback when the child view's state changes.   
 _final, inherited_
-
-##### [platformViewChannel](../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/platformViewChannel.md) &#8594; dynamic
-
-The <code>MethodChannel</code> used to communicate with Flutter Embedder.   
-_@visibleForTesting, read-only, inherited_
 
 ##### [pointerInjector](../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewConnection/pointerInjector.md) &#8594; PointerInjector
 
@@ -114,7 +114,7 @@ _read-only, inherited_
    
 _inherited_
 
-##### [connect](../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/connect.md)({bool hitTestable: true, bool focusable: true, dynamic viewInsets: Rect.zero}) Future&lt;void>
+##### [connect](../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/connect.md)({bool hitTestable: true, bool focusable: true, dynamic viewOcclusionHint: Rect.zero}) Future&lt;void>
 
 Connects to the platform view given it's <a href="../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/viewId.md">viewId</a>. [...](../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/connect.md)  
 _inherited_
@@ -150,7 +150,7 @@ _override_
 Returns a string representation of this object.   
 _inherited_
 
-##### [update](../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/update.md)({bool focusable: true, bool hitTestable: true, dynamic viewInsets: Rect.zero}) Future&lt;void>
+##### [update](../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/update.md)({bool focusable: true, bool hitTestable: true, dynamic viewOcclusionHint: Rect.zero}) Future&lt;void>
 
 Updates properties on the platform view given it's <a href="../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/viewId.md">viewId</a>. [...](../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/update.md)  
 _inherited_

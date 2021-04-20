@@ -8,7 +8,7 @@
 
 ## Constructors
 
-[FuchsiaView](../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaView/FuchsiaView.md) ({required [FuchsiaViewController](../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController-class.md) controller, bool hitTestable: true, bool focusable: true, dynamic viewInsets: Rect.zero})
+[FuchsiaView](../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaView/FuchsiaView.md) ({required [FuchsiaViewController](../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController-class.md) controller, bool hitTestable: true, bool focusable: true, dynamic viewOcclusionHint: Rect.zero})
 
 Creates a widget that is replaced by content from another process.   
  
@@ -41,9 +41,9 @@ _final_
 A representation of the runtime type of the object.   
 _read-only, inherited_
 
-##### [viewInsets](../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaView/viewInsets.md) &#8594; dynamic
+##### [viewOcclusionHint](../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaView/viewOcclusionHint.md) &#8594; dynamic
 
-View insets passed to the child view. [...](../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaView/viewInsets.md)  
+View occlusion hint passed to the child view. [...](../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaView/viewOcclusionHint.md)  
 _final_
 
 

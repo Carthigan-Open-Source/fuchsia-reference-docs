@@ -19,6 +19,11 @@ Defines a thin wrapper around <a href="../package-fuchsia_scenic_flutter_fuchsia
 A connection to a fuchsia view.  It can be used to construct a <a href="../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaView-class.md">FuchsiaView</a>
 widget that will display the view's contents on their own layer. 
 
+##### [FuchsiaViewsService](../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewsService-class.md)
+
+Defines a singleton <code>PlatformViewChannel</code> used to create and control
+Fuchsia specific platform views. 
+
 
 
 

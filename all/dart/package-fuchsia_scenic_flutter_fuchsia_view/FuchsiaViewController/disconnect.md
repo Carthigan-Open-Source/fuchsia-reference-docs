@@ -18,10 +18,8 @@ are closed by first exiting their component, in which case the callback
 
 ```dart
 Future<void> disconnect() async {
-  final Map<String, dynamic> args = <String, dynamic>{
-    'viewId': viewId,
-  };
-  await platformViewChannel.invokeMethod('View.dispose', args);
+  fuchsiaViewsService.deregister(viewId);
+  await fuchsiaViewsService.destroyView(viewId);
   onViewDisconnected?.call(this);
 }
 ```
