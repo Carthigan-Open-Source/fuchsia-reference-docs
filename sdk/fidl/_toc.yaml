@@ -607,6 +607,8 @@ toc:
     path: /reference/fidl/fuchsia.tracing.kernel
   - title: fuchsia.tracing.provider
     path: /reference/fidl/fuchsia.tracing.provider
+  - title: fuchsia.ui.accessibility.view
+    path: /reference/fidl/fuchsia.ui.accessibility.view
   - title: fuchsia.ui.activity
     path: /reference/fidl/fuchsia.ui.activity
   - title: fuchsia.ui.activity.control
