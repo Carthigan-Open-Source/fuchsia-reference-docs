@@ -5,7 +5,7 @@
 
 
 Future&lt;void> connect
-({bool hitTestable: true, bool focusable: true, dynamic viewInsets: Rect.zero})
+({bool hitTestable: true, bool focusable: true, dynamic viewOcclusionHint: Rect.zero})
 
 
 <p>Connects to the platform view given it's <a href="../../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/viewId.md">viewId</a>.</p>
@@ -18,12 +18,12 @@ and should not be called directly.</p>
 Future<void> connect({
   bool hitTestable = true,
   bool focusable = true,
-  Rect viewInsets = Rect.zero,
+  Rect viewOcclusionHint = Rect.zero,
 }) async {
   if (_whenConnected.isCompleted) return;
 
   // Setup callbacks for receiving view events.
-  platformViewChannel.setMethodCallHandler((call) async {
+  fuchsiaViewsService.register(viewId, (call) async {
     switch (call.method) {
       case 'View.viewConnected':
         _whenConnected.complete();
@@ -42,18 +42,12 @@ Future<void> connect({
   });
 
   // Now send a create message to the platform view.
-  final Map<String, dynamic> args = <String, dynamic>{
-    'viewId': viewId,
-    'hitTestable': hitTestable,
-    'focusable': focusable,
-    'viewInsetsLTRB': <double>[
-      viewInsets.left,
-      viewInsets.top,
-      viewInsets.right,
-      viewInsets.bottom
-    ],
-  };
-  return platformViewChannel.invokeMethod('View.create', args);
+  return fuchsiaViewsService.createView(
+    viewId,
+    hitTestable: hitTestable,
+    focusable: focusable,
+    viewOcclusionHint: viewOcclusionHint,
+  );
 }
 ```
 
