@@ -559,6 +559,8 @@ toc:
     path: /reference/fidl/fidl.test.example.codingtables
   - title: fidl.test.example.codingtablesdeps
     path: /reference/fidl/fidl.test.example.codingtablesdeps
+  - title: fidl.test.experimentalmaybefromtypealias
+    path: /reference/fidl/fidl.test.experimentalmaybefromtypealias
   - title: fidl.test.foreigntypeinresponseusedthroughcompose
     path: /reference/fidl/fidl.test.foreigntypeinresponseusedthroughcompose
   - title: fidl.test.frobinator
@@ -1421,6 +1423,8 @@ toc:
     path: /reference/fidl/fuchsia.tracing.provider
   - title: fuchsia.tts
     path: /reference/fidl/fuchsia.tts
+  - title: fuchsia.ui.accessibility.view
+    path: /reference/fidl/fuchsia.ui.accessibility.view
   - title: fuchsia.ui.activity
     path: /reference/fidl/fuchsia.ui.activity
   - title: fuchsia.ui.activity.control
@@ -1547,6 +1551,8 @@ toc:
     path: /reference/fidl/llcpptest.flexible.test
   - title: llcpptest.handleraii.test
     path: /reference/fidl/llcpptest.handleraii.test
+  - title: llcpptest.handlerights.test
+    path: /reference/fidl/llcpptest.handlerights.test
   - title: llcpptest.protocol.test
     path: /reference/fidl/llcpptest.protocol.test
   - title: llcpptest.transitional.test

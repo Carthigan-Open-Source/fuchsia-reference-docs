@@ -1124,6 +1124,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fidl.test.experimentalmaybefromtypealias/index">fidl.test.experimentalmaybefromtypealias</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fidl.test.foreigntypeinresponseusedthroughcompose/index">fidl.test.foreigntypeinresponseusedthroughcompose</a></td>
     <td></td>
 </tr>
@@ -2879,6 +2883,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.ui.accessibility.view/index">fuchsia.ui.accessibility.view</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.ui.activity/index">fuchsia.ui.activity</a></td>
     <td></td>
 </tr>
@@ -3162,6 +3170,10 @@
 </tr>
 <tr>
     <td><a href="llcpptest.handleraii.test/index">llcpptest.handleraii.test</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="llcpptest.handlerights.test/index">llcpptest.handlerights.test</a></td>
     <td></td>
 </tr>
 <tr>
