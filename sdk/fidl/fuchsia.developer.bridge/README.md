@@ -439,6 +439,30 @@ eventually support multi-target log streaming.</li>
             </td>
         </tr></table>
 
+### GetVar {#fuchsia.developer.bridge/Fastboot.GetVar}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>name</code></td>
+            <td>
+                <code>string[64]</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Fastboot_GetVar_Result'>Fastboot_GetVar_Result</a></code>
+            </td>
+        </tr></table>
+
 ### Oem {#fuchsia.developer.bridge/Fastboot.Oem}
 
 
@@ -708,7 +732,7 @@ bootloader.</p>
 </table>
 
 ### Fastboot_ContinueBoot_Response {#Fastboot_ContinueBoot_Response}
-*Defined in [fuchsia.developer.bridge/fastboot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/fastboot.fidl;l=37)*
+*Defined in [fuchsia.developer.bridge/fastboot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/fastboot.fidl;l=38)*
 
 
 
@@ -717,42 +741,6 @@ bootloader.</p>
 </table>
 
 ### Fastboot_Erase_Response {#Fastboot_Erase_Response}
-*Defined in [fuchsia.developer.bridge/fastboot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/fastboot.fidl;l=34)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### Fastboot_Flash_Response {#Fastboot_Flash_Response}
-*Defined in [fuchsia.developer.bridge/fastboot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/fastboot.fidl;l=33)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### Fastboot_Oem_Response {#Fastboot_Oem_Response}
-*Defined in [fuchsia.developer.bridge/fastboot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/fastboot.fidl;l=40)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### Fastboot_RebootBootloader_Response {#Fastboot_RebootBootloader_Response}
-*Defined in [fuchsia.developer.bridge/fastboot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/fastboot.fidl;l=36)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### Fastboot_Reboot_Response {#Fastboot_Reboot_Response}
 *Defined in [fuchsia.developer.bridge/fastboot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/fastboot.fidl;l=35)*
 
 
@@ -761,8 +749,60 @@ bootloader.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
+### Fastboot_Flash_Response {#Fastboot_Flash_Response}
+*Defined in [fuchsia.developer.bridge/fastboot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/fastboot.fidl;l=34)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### Fastboot_GetVar_Response {#Fastboot_GetVar_Response}
+*Defined in [fuchsia.developer.bridge/fastboot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/fastboot.fidl;l=33)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Fastboot_GetVar_Response.value">
+            <td><code>value</code></td>
+            <td>
+                <code>string[64]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Fastboot_Oem_Response {#Fastboot_Oem_Response}
+*Defined in [fuchsia.developer.bridge/fastboot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/fastboot.fidl;l=41)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### Fastboot_RebootBootloader_Response {#Fastboot_RebootBootloader_Response}
+*Defined in [fuchsia.developer.bridge/fastboot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/fastboot.fidl;l=37)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### Fastboot_Reboot_Response {#Fastboot_Reboot_Response}
+*Defined in [fuchsia.developer.bridge/fastboot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/fastboot.fidl;l=36)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
 ### Fastboot_SetActive_Response {#Fastboot_SetActive_Response}
-*Defined in [fuchsia.developer.bridge/fastboot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/fastboot.fidl;l=39)*
+*Defined in [fuchsia.developer.bridge/fastboot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/fastboot.fidl;l=40)*
 
 
 
@@ -771,7 +811,7 @@ bootloader.</p>
 </table>
 
 ### Fastboot_Stage_Response {#Fastboot_Stage_Response}
-*Defined in [fuchsia.developer.bridge/fastboot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/fastboot.fidl;l=38)*
+*Defined in [fuchsia.developer.bridge/fastboot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/fastboot.fidl;l=39)*
 
 
 
@@ -1303,7 +1343,7 @@ port number has been set.</p>
         </tr></table>
 
 ### Fastboot_ContinueBoot_Result {#Fastboot_ContinueBoot_Result}
-*Defined in [fuchsia.developer.bridge/fastboot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/fastboot.fidl;l=37)*
+*Defined in [fuchsia.developer.bridge/fastboot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/fastboot.fidl;l=38)*
 
 
 <table>
@@ -1322,7 +1362,7 @@ port number has been set.</p>
         </tr></table>
 
 ### Fastboot_Erase_Result {#Fastboot_Erase_Result}
-*Defined in [fuchsia.developer.bridge/fastboot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/fastboot.fidl;l=34)*
+*Defined in [fuchsia.developer.bridge/fastboot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/fastboot.fidl;l=35)*
 
 
 <table>
@@ -1341,7 +1381,7 @@ port number has been set.</p>
         </tr></table>
 
 ### Fastboot_Flash_Result {#Fastboot_Flash_Result}
-*Defined in [fuchsia.developer.bridge/fastboot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/fastboot.fidl;l=33)*
+*Defined in [fuchsia.developer.bridge/fastboot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/fastboot.fidl;l=34)*
 
 
 <table>
@@ -1359,8 +1399,27 @@ port number has been set.</p>
             <td></td>
         </tr></table>
 
+### Fastboot_GetVar_Result {#Fastboot_GetVar_Result}
+*Defined in [fuchsia.developer.bridge/fastboot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/fastboot.fidl;l=33)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Fastboot_GetVar_Result.response">
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Fastboot_GetVar_Response'>Fastboot_GetVar_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr id="Fastboot_GetVar_Result.err">
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#FastbootError'>FastbootError</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
 ### Fastboot_Oem_Result {#Fastboot_Oem_Result}
-*Defined in [fuchsia.developer.bridge/fastboot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/fastboot.fidl;l=40)*
+*Defined in [fuchsia.developer.bridge/fastboot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/fastboot.fidl;l=41)*
 
 
 <table>
@@ -1379,7 +1438,7 @@ port number has been set.</p>
         </tr></table>
 
 ### Fastboot_RebootBootloader_Result {#Fastboot_RebootBootloader_Result}
-*Defined in [fuchsia.developer.bridge/fastboot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/fastboot.fidl;l=36)*
+*Defined in [fuchsia.developer.bridge/fastboot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/fastboot.fidl;l=37)*
 
 
 <table>
@@ -1398,7 +1457,7 @@ port number has been set.</p>
         </tr></table>
 
 ### Fastboot_Reboot_Result {#Fastboot_Reboot_Result}
-*Defined in [fuchsia.developer.bridge/fastboot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/fastboot.fidl;l=35)*
+*Defined in [fuchsia.developer.bridge/fastboot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/fastboot.fidl;l=36)*
 
 
 <table>
@@ -1417,7 +1476,7 @@ port number has been set.</p>
         </tr></table>
 
 ### Fastboot_SetActive_Result {#Fastboot_SetActive_Result}
-*Defined in [fuchsia.developer.bridge/fastboot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/fastboot.fidl;l=39)*
+*Defined in [fuchsia.developer.bridge/fastboot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/fastboot.fidl;l=40)*
 
 
 <table>
@@ -1436,7 +1495,7 @@ port number has been set.</p>
         </tr></table>
 
 ### Fastboot_Stage_Result {#Fastboot_Stage_Result}
-*Defined in [fuchsia.developer.bridge/fastboot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/fastboot.fidl;l=38)*
+*Defined in [fuchsia.developer.bridge/fastboot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/fastboot.fidl;l=39)*
 
 
 <table>
