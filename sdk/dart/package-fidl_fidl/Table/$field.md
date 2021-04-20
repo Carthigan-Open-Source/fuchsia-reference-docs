@@ -12,7 +12,7 @@ dynamic $field
 ## Implementation
 
 ```dart
-dynamic? $field(int index);
+dynamic $field(int index);
 ```
 
 
