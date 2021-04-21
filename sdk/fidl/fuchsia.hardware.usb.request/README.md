@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## UsbRequestCompleteCallback {#UsbRequestCompleteCallback}
-*Defined in [fuchsia.hardware.usb.request/usb-request.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.usb.request/usb-request.banjo;l=93)*
+*Defined in [fuchsia.hardware.usb.request/usb-request.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.usb.request/usb-request.fidl;l=93)*
 
 
 ### Callback {#fuchsia.hardware.usb.request/UsbRequestCompleteCallback.Callback}
@@ -33,7 +33,7 @@
 ## **STRUCTS**
 
 ### UsbHeader {#UsbHeader}
-*Defined in [fuchsia.hardware.usb.request/usb-request.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.usb.request/usb-request.banjo;l=12)*
+*Defined in [fuchsia.hardware.usb.request/usb-request.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.usb.request/usb-request.fidl;l=12)*
 
 <p>Should be set by the requestor.</p>
 
@@ -82,7 +82,7 @@
 </table>
 
 ### UsbRequest {#UsbRequest}
-*Defined in [fuchsia.hardware.usb.request/usb-request.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.usb.request/usb-request.banjo;l=39)*
+*Defined in [fuchsia.hardware.usb.request/usb-request.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.usb.request/usb-request.fidl;l=39)*
 
 
 
@@ -227,7 +227,7 @@ hardware.</p>
 </table>
 
 ### UsbResponse {#UsbResponse}
-*Defined in [fuchsia.hardware.usb.request/usb-request.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.usb.request/usb-request.banjo;l=26)*
+*Defined in [fuchsia.hardware.usb.request/usb-request.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.usb.request/usb-request.fidl;l=26)*
 
 <p>Response data.
 (Filled in by processor before |UsbRequestComplete()| is called)</p>
