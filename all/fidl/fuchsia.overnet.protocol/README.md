@@ -1023,6 +1023,27 @@ Currently used: 'fuchsia', 'linux', 'mac'</p>
 </td>
         </tr></table>
 
+### SignalUpdate {#SignalUpdate}
+
+
+*Defined in [fuchsia.overnet.protocol/zircon_proxy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/zircon_proxy.fidl;l=86)*
+
+<p>Signal state updates.
+Transported as a side channel for each handle type, these propagate some signal bits.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="SignalUpdate.assert_signals">
+            <td>1</td>
+            <td><code>assert_signals</code></td>
+            <td>
+                <code><a class='link' href='#Signals'>Signals</a></code>
+            </td>
+            <td><p>Update some signals</p>
+</td>
+        </tr></table>
+
 
 
 ## **UNIONS**
@@ -1349,6 +1370,51 @@ Type: <code>uint64</code>
             <td>8</td>
             <td><p>Request ProbeResult.connecting_link_count is present in the result</p>
 </td>
+        </tr></table>
+
+### Signals {#Signals}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.overnet.protocol/zircon_proxy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/zircon_proxy.fidl;l=73)*
+
+<p>Signals that can be propagated.
+These are deliberately chosen to be different bits than defined in Zircon, to force mapping code
+to exist, and minimize the chance that Zircon ABI accidentally becomes Overnet protocol.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Signals.USER_0">
+            <td>USER_0</td>
+            <td>1</td>
+            <td></td>
+        </tr><tr id="Signals.USER_1">
+            <td>USER_1</td>
+            <td>2</td>
+            <td></td>
+        </tr><tr id="Signals.USER_2">
+            <td>USER_2</td>
+            <td>4</td>
+            <td></td>
+        </tr><tr id="Signals.USER_3">
+            <td>USER_3</td>
+            <td>8</td>
+            <td></td>
+        </tr><tr id="Signals.USER_4">
+            <td>USER_4</td>
+            <td>16</td>
+            <td></td>
+        </tr><tr id="Signals.USER_5">
+            <td>USER_5</td>
+            <td>32</td>
+            <td></td>
+        </tr><tr id="Signals.USER_6">
+            <td>USER_6</td>
+            <td>64</td>
+            <td></td>
+        </tr><tr id="Signals.USER_7">
+            <td>USER_7</td>
+            <td>128</td>
+            <td></td>
         </tr></table>
 
 ### SocketRights {#SocketRights}
