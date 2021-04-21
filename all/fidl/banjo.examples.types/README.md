@@ -43,7 +43,7 @@
 ## **STRUCTS**
 
 ### arrays {#arrays}
-*Defined in [banjo.examples.types/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/types.test.fidl;l=58)*
+*Defined in [banjo.examples.types/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/types.test.fidl;l=73)*
 
 
 
@@ -304,7 +304,7 @@
 </table>
 
 ### default_values {#default_values}
-*Defined in [banjo.examples.types/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/types.test.fidl;l=42)*
+*Defined in [banjo.examples.types/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/types.test.fidl;l=57)*
 
 
 
@@ -390,7 +390,7 @@
 </table>
 
 ### handles {#handles}
-*Defined in [banjo.examples.types/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/types.test.fidl;l=234)*
+*Defined in [banjo.examples.types/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/types.test.fidl;l=249)*
 
 
 
@@ -816,7 +816,7 @@
 </table>
 
 ### strings {#strings}
-*Defined in [banjo.examples.types/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/types.test.fidl;l=284)*
+*Defined in [banjo.examples.types/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/types.test.fidl;l=299)*
 
 
 
@@ -867,7 +867,7 @@
 </table>
 
 ### structs {#structs}
-*Defined in [banjo.examples.types/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/types.test.fidl;l=329)*
+*Defined in [banjo.examples.types/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/types.test.fidl;l=344)*
 
 
 
@@ -906,7 +906,7 @@
 </table>
 
 ### unions {#unions}
-*Defined in [banjo.examples.types/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/types.test.fidl;l=334)*
+*Defined in [banjo.examples.types/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/types.test.fidl;l=349)*
 
 
 
@@ -929,7 +929,7 @@
 </table>
 
 ### vectors {#vectors}
-*Defined in [banjo.examples.types/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/types.test.fidl;l=101)*
+*Defined in [banjo.examples.types/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/types.test.fidl;l=116)*
 
 
 
@@ -1777,6 +1777,99 @@
         </tr>
 </table>
 
+### zx_types {#zx_types}
+*Defined in [banjo.examples.types/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/types.test.fidl;l=42)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="zx_types.status">
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="zx_types.time">
+            <td><code>time</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="zx_types.duration">
+            <td><code>duration</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="zx_types.ticks">
+            <td><code>ticks</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#ticks'>ticks</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="zx_types.koid">
+            <td><code>koid</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#koid'>koid</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="zx_types.vaddr">
+            <td><code>vaddr</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#vaddr'>vaddr</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="zx_types.paddr">
+            <td><code>paddr</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#paddr'>paddr</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="zx_types.paddr32">
+            <td><code>paddr32</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#paddr32'>paddr32</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="zx_types.gpaddr">
+            <td><code>gpaddr</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#gpaddr'>gpaddr</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="zx_types.offset">
+            <td><code>offset</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#off'>off</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="zx_types.procarg">
+            <td><code>procarg</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#procarg'>procarg</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="zx_types.signals">
+            <td><code>signals</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#signals'>signals</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 
 
 ## **ENUMS**
@@ -1784,7 +1877,7 @@
 ### default_enum {#default_enum}
 Type: <code>uint32</code>
 
-*Defined in [banjo.examples.types/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/types.test.fidl;l=293)*
+*Defined in [banjo.examples.types/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/types.test.fidl;l=308)*
 
 
 
@@ -1798,7 +1891,7 @@ Type: <code>uint32</code>
 ### i16_enum {#i16_enum}
 Type: <code>int16</code>
 
-*Defined in [banjo.examples.types/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/types.test.fidl;l=301)*
+*Defined in [banjo.examples.types/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/types.test.fidl;l=316)*
 
 
 
@@ -1812,7 +1905,7 @@ Type: <code>int16</code>
 ### i32_enum {#i32_enum}
 Type: <code>int32</code>
 
-*Defined in [banjo.examples.types/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/types.test.fidl;l=305)*
+*Defined in [banjo.examples.types/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/types.test.fidl;l=320)*
 
 
 
@@ -1826,7 +1919,7 @@ Type: <code>int32</code>
 ### i64_enum {#i64_enum}
 Type: <code>int64</code>
 
-*Defined in [banjo.examples.types/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/types.test.fidl;l=309)*
+*Defined in [banjo.examples.types/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/types.test.fidl;l=324)*
 
 
 
@@ -1840,7 +1933,7 @@ Type: <code>int64</code>
 ### i8_enum {#i8_enum}
 Type: <code>int8</code>
 
-*Defined in [banjo.examples.types/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/types.test.fidl;l=297)*
+*Defined in [banjo.examples.types/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/types.test.fidl;l=312)*
 
 
 
@@ -1854,7 +1947,7 @@ Type: <code>int8</code>
 ### u16_enum {#u16_enum}
 Type: <code>uint16</code>
 
-*Defined in [banjo.examples.types/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/types.test.fidl;l=317)*
+*Defined in [banjo.examples.types/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/types.test.fidl;l=332)*
 
 
 
@@ -1868,7 +1961,7 @@ Type: <code>uint16</code>
 ### u32_enum {#u32_enum}
 Type: <code>uint32</code>
 
-*Defined in [banjo.examples.types/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/types.test.fidl;l=321)*
+*Defined in [banjo.examples.types/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/types.test.fidl;l=336)*
 
 
 
@@ -1882,7 +1975,7 @@ Type: <code>uint32</code>
 ### u64_enum {#u64_enum}
 Type: <code>uint64</code>
 
-*Defined in [banjo.examples.types/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/types.test.fidl;l=325)*
+*Defined in [banjo.examples.types/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/types.test.fidl;l=340)*
 
 
 
@@ -1896,7 +1989,7 @@ Type: <code>uint64</code>
 ### u8_enum {#u8_enum}
 Type: <code>uint8</code>
 
-*Defined in [banjo.examples.types/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/types.test.fidl;l=313)*
+*Defined in [banjo.examples.types/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/types.test.fidl;l=328)*
 
 
 
@@ -1927,7 +2020,7 @@ Type: <code>uint8</code>
         </tr></table>
 
 ### union_types {#union_types}
-*Defined in [banjo.examples.types/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/types.test.fidl;l=339)*
+*Defined in [banjo.examples.types/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/types.test.fidl;l=354)*
 
 
 <table>
@@ -2097,7 +2190,7 @@ Type: <code>uint8</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="arrays_size">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/types.test.fidl;l=56">arrays_size</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/types.test.fidl;l=71">arrays_size</a></td>
             <td>
                     <code>32</code>
                 </td>
@@ -2105,7 +2198,7 @@ Type: <code>uint8</code>
             <td></td>
         </tr>
     <tr id="strings_size">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/types.test.fidl;l=282">strings_size</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/types.test.fidl;l=297">strings_size</a></td>
             <td>
                     <code>32</code>
                 </td>
@@ -2113,7 +2206,7 @@ Type: <code>uint8</code>
             <td></td>
         </tr>
     <tr id="vectors_size">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/types.test.fidl;l=99">vectors_size</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/types.test.fidl;l=114">vectors_size</a></td>
             <td>
                     <code>32</code>
                 </td>

@@ -1521,6 +1521,8 @@ and TRANSFER rights, and will refer to a zx::clock that is MONOTONIC and CONTINU
 <p>Immediately put the AudioRenderer into the paused state and then report
 the relationship between the media and reference timelines which was
 established (if requested).</p>
+<p>If the AudioRenderer is already in the paused state when this called,
+the previously-established timeline values are returned (if requested).</p>
 
 #### Request
 <table>

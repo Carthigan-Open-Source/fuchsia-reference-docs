@@ -1051,8 +1051,22 @@ toc:
     path: /reference/fidl/fuchsia.hardware.test
   - title: fuchsia.hardware.thermal
     path: /reference/fidl/fuchsia.hardware.thermal
+  - title: fuchsia.hardware.usb
+    path: /reference/fidl/fuchsia.hardware.usb
+  - title: fuchsia.hardware.usb.bus
+    path: /reference/fidl/fuchsia.hardware.usb.bus
+  - title: fuchsia.hardware.usb.composite
+    path: /reference/fidl/fuchsia.hardware.usb.composite
+  - title: fuchsia.hardware.usb.dci
+    path: /reference/fidl/fuchsia.hardware.usb.dci
+  - title: fuchsia.hardware.usb.descriptor
+    path: /reference/fidl/fuchsia.hardware.usb.descriptor
   - title: fuchsia.hardware.usb.device
     path: /reference/fidl/fuchsia.hardware.usb.device
+  - title: fuchsia.hardware.usb.function
+    path: /reference/fidl/fuchsia.hardware.usb.function
+  - title: fuchsia.hardware.usb.hci
+    path: /reference/fidl/fuchsia.hardware.usb.hci
   - title: fuchsia.hardware.usb.hcitest
     path: /reference/fidl/fuchsia.hardware.usb.hcitest
   - title: fuchsia.hardware.usb.hub
@@ -1067,6 +1081,8 @@ toc:
     path: /reference/fidl/fuchsia.hardware.usb.peripheral.block
   - title: fuchsia.hardware.usb.phy
     path: /reference/fidl/fuchsia.hardware.usb.phy
+  - title: fuchsia.hardware.usb.request
+    path: /reference/fidl/fuchsia.hardware.usb.request
   - title: fuchsia.hardware.usb.virtual.bus
     path: /reference/fidl/fuchsia.hardware.usb.virtual.bus
   - title: fuchsia.hardware.usb.virtualbustest
