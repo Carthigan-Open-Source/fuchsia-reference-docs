@@ -621,8 +621,11 @@ while handling the request</li>
 <p>Populates or updates the cache of a package with the given selectors.</p>
 <p>Ensures that a package is on the local filesystem.</p>
 <ul>
-<li>request <code>package_url</code> the package URL for a package (TODO: link to docs).</li>
-<li>request <code>selectors</code> the package selectors (TODO: link to docs).</li>
+<li>request <code>package_url</code> the package URL for a package. The following link describes
+the format, resource paths are not allowed:
+https://fuchsia.dev/fuchsia-src/concepts/packages/package_url.</li>
+<li>request <code>selectors</code> the package selectors. This feature is unimplemented and the
+parameter will be ignored.</li>
 <li>request <code>dir</code> a request for a directory that will be resolved when the package has
 been successfully cached.</li>
 </ul>
@@ -1136,7 +1139,7 @@ artifact's length in bytes.</p>
 </table>
 
 ### PackageResolver_GetHash_Response {#PackageResolver_GetHash_Response}
-*Defined in [fuchsia.pkg/resolver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.pkg/resolver.fidl;l=52)*
+*Defined in [fuchsia.pkg/resolver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.pkg/resolver.fidl;l=55)*
 
 
 
@@ -1152,7 +1155,7 @@ artifact's length in bytes.</p>
 </table>
 
 ### PackageResolver_Resolve_Response {#PackageResolver_Resolve_Response}
-*Defined in [fuchsia.pkg/resolver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.pkg/resolver.fidl;l=39)*
+*Defined in [fuchsia.pkg/resolver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.pkg/resolver.fidl;l=42)*
 
 
 
@@ -1637,7 +1640,7 @@ value is EPHEMERAL.</p>
         </tr></table>
 
 ### PackageResolver_GetHash_Result {#PackageResolver_GetHash_Result}
-*Defined in [fuchsia.pkg/resolver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.pkg/resolver.fidl;l=52)*
+*Defined in [fuchsia.pkg/resolver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.pkg/resolver.fidl;l=55)*
 
 
 <table>
@@ -1656,7 +1659,7 @@ value is EPHEMERAL.</p>
         </tr></table>
 
 ### PackageResolver_Resolve_Result {#PackageResolver_Resolve_Result}
-*Defined in [fuchsia.pkg/resolver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.pkg/resolver.fidl;l=39)*
+*Defined in [fuchsia.pkg/resolver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.pkg/resolver.fidl;l=42)*
 
 
 <table>
