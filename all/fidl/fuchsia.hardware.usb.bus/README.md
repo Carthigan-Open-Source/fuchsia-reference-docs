@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## UsbBus {#UsbBus}
-*Defined in [fuchsia.hardware.usb.bus/usb-bus.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.usb.bus/usb-bus.banjo;l=16)*
+*Defined in [fuchsia.hardware.usb.bus/usb-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.usb.bus/usb-bus.fidl;l=16)*
 
 
 ### ConfigureHub {#fuchsia.hardware.usb.bus/UsbBus.ConfigureHub}
@@ -145,7 +145,7 @@
         </tr></table>
 
 ## UsbBusInterface {#UsbBusInterface}
-*Defined in [fuchsia.hardware.usb.bus/usb-bus.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.usb.bus/usb-bus.banjo;l=31)*
+*Defined in [fuchsia.hardware.usb.bus/usb-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.usb.bus/usb-bus.fidl;l=31)*
 
 <p>Interface for use by the HCI controller to use to notify when devices are added and removed.</p>
 
@@ -289,7 +289,7 @@
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="UsbSpeed">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.usb.bus/usb-bus.banjo;l=11">UsbSpeed</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.usb.bus/usb-bus.fidl;l=11">UsbSpeed</a></td>
             <td>
                 <code>uint32</code></td>
             <td></td>

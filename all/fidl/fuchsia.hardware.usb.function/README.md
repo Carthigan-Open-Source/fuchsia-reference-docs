@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## UsbFunction {#UsbFunction}
-*Defined in [fuchsia.hardware.usb.function/usb-function.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.usb.function/usb-function.banjo;l=12)*
+*Defined in [fuchsia.hardware.usb.function/usb-function.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.usb.function/usb-function.fidl;l=12)*
 
 
 ### AllocEp {#fuchsia.hardware.usb.function/UsbFunction.AllocEp}
@@ -296,7 +296,7 @@ HCI driver.</p>
         </tr></table>
 
 ## UsbFunctionInterface {#UsbFunctionInterface}
-*Defined in [fuchsia.hardware.usb.function/usb-function.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.usb.function/usb-function.banjo;l=52)*
+*Defined in [fuchsia.hardware.usb.function/usb-function.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.usb.function/usb-function.fidl;l=52)*
 
 <p>Interface implemented by the USB function driver.</p>
 

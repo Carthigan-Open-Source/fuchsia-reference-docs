@@ -8,104 +8,104 @@
 ## **STRUCTS**
 
 ### UsbDeviceDescriptor {#UsbDeviceDescriptor}
-*Defined in [fuchsia.hardware.usb.descriptor/usb.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.usb.descriptor/usb.banjo;l=26)*
+*Defined in [fuchsia.hardware.usb.descriptor/usb.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.usb.descriptor/usb.fidl;l=26)*
 
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="UsbDeviceDescriptor.bLength">
-            <td><code>bLength</code></td>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="UsbDeviceDescriptor.b_length">
+            <td><code>b_length</code></td>
             <td>
                 <code>uint8</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr id="UsbDeviceDescriptor.bDescriptorType">
-            <td><code>bDescriptorType</code></td>
+        </tr><tr id="UsbDeviceDescriptor.b_descriptor_type">
+            <td><code>b_descriptor_type</code></td>
             <td>
                 <code>uint8</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr id="UsbDeviceDescriptor.bcdUsb">
-            <td><code>bcdUsb</code></td>
+        </tr><tr id="UsbDeviceDescriptor.bcd_usb">
+            <td><code>bcd_usb</code></td>
             <td>
                 <code>uint16</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr id="UsbDeviceDescriptor.bDeviceClass">
-            <td><code>bDeviceClass</code></td>
+        </tr><tr id="UsbDeviceDescriptor.b_device_class">
+            <td><code>b_device_class</code></td>
             <td>
                 <code>uint8</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr id="UsbDeviceDescriptor.bDeviceSubClass">
-            <td><code>bDeviceSubClass</code></td>
+        </tr><tr id="UsbDeviceDescriptor.b_device_sub_class">
+            <td><code>b_device_sub_class</code></td>
             <td>
                 <code>uint8</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr id="UsbDeviceDescriptor.bDeviceProtocol">
-            <td><code>bDeviceProtocol</code></td>
+        </tr><tr id="UsbDeviceDescriptor.b_device_protocol">
+            <td><code>b_device_protocol</code></td>
             <td>
                 <code>uint8</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr id="UsbDeviceDescriptor.bMaxPacketSize0">
-            <td><code>bMaxPacketSize0</code></td>
+        </tr><tr id="UsbDeviceDescriptor.b_max_packet_size0">
+            <td><code>b_max_packet_size0</code></td>
             <td>
                 <code>uint8</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr id="UsbDeviceDescriptor.idVendor">
-            <td><code>idVendor</code></td>
+        </tr><tr id="UsbDeviceDescriptor.id_vendor">
+            <td><code>id_vendor</code></td>
             <td>
                 <code>uint16</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr id="UsbDeviceDescriptor.idProduct">
-            <td><code>idProduct</code></td>
+        </tr><tr id="UsbDeviceDescriptor.id_product">
+            <td><code>id_product</code></td>
             <td>
                 <code>uint16</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr id="UsbDeviceDescriptor.bcdDevice">
-            <td><code>bcdDevice</code></td>
+        </tr><tr id="UsbDeviceDescriptor.bcd_device">
+            <td><code>bcd_device</code></td>
             <td>
                 <code>uint16</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr id="UsbDeviceDescriptor.iManufacturer">
-            <td><code>iManufacturer</code></td>
+        </tr><tr id="UsbDeviceDescriptor.i_manufacturer">
+            <td><code>i_manufacturer</code></td>
             <td>
                 <code>uint8</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr id="UsbDeviceDescriptor.iProduct">
-            <td><code>iProduct</code></td>
+        </tr><tr id="UsbDeviceDescriptor.i_product">
+            <td><code>i_product</code></td>
             <td>
                 <code>uint8</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr id="UsbDeviceDescriptor.iSerialNumber">
-            <td><code>iSerialNumber</code></td>
+        </tr><tr id="UsbDeviceDescriptor.i_serial_number">
+            <td><code>i_serial_number</code></td>
             <td>
                 <code>uint8</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr id="UsbDeviceDescriptor.bNumConfigurations">
-            <td><code>bNumConfigurations</code></td>
+        </tr><tr id="UsbDeviceDescriptor.b_num_configurations">
+            <td><code>b_num_configurations</code></td>
             <td>
                 <code>uint8</code>
             </td>
@@ -115,48 +115,48 @@
 </table>
 
 ### UsbEndpointDescriptor {#UsbEndpointDescriptor}
-*Defined in [fuchsia.hardware.usb.descriptor/usb.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.usb.descriptor/usb.banjo;l=53)*
+*Defined in [fuchsia.hardware.usb.descriptor/usb.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.usb.descriptor/usb.fidl;l=53)*
 
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="UsbEndpointDescriptor.bLength">
-            <td><code>bLength</code></td>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="UsbEndpointDescriptor.b_length">
+            <td><code>b_length</code></td>
             <td>
                 <code>uint8</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr id="UsbEndpointDescriptor.bDescriptorType">
-            <td><code>bDescriptorType</code></td>
+        </tr><tr id="UsbEndpointDescriptor.b_descriptor_type">
+            <td><code>b_descriptor_type</code></td>
             <td>
                 <code>uint8</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr id="UsbEndpointDescriptor.bEndpointAddress">
-            <td><code>bEndpointAddress</code></td>
+        </tr><tr id="UsbEndpointDescriptor.b_endpoint_address">
+            <td><code>b_endpoint_address</code></td>
             <td>
                 <code>uint8</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr id="UsbEndpointDescriptor.bmAttributes">
-            <td><code>bmAttributes</code></td>
+        </tr><tr id="UsbEndpointDescriptor.bm_attributes">
+            <td><code>bm_attributes</code></td>
             <td>
                 <code>uint8</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr id="UsbEndpointDescriptor.wMaxPacketSize">
-            <td><code>wMaxPacketSize</code></td>
+        </tr><tr id="UsbEndpointDescriptor.w_max_packet_size">
+            <td><code>w_max_packet_size</code></td>
             <td>
                 <code>uint16</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr id="UsbEndpointDescriptor.bInterval">
-            <td><code>bInterval</code></td>
+        </tr><tr id="UsbEndpointDescriptor.b_interval">
+            <td><code>b_interval</code></td>
             <td>
                 <code>uint8</code>
             </td>
@@ -166,69 +166,69 @@
 </table>
 
 ### UsbInterfaceDescriptor {#UsbInterfaceDescriptor}
-*Defined in [fuchsia.hardware.usb.descriptor/usb.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.usb.descriptor/usb.banjo;l=63)*
+*Defined in [fuchsia.hardware.usb.descriptor/usb.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.usb.descriptor/usb.fidl;l=63)*
 
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="UsbInterfaceDescriptor.bLength">
-            <td><code>bLength</code></td>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="UsbInterfaceDescriptor.b_length">
+            <td><code>b_length</code></td>
             <td>
                 <code>uint8</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr id="UsbInterfaceDescriptor.bDescriptorType">
-            <td><code>bDescriptorType</code></td>
+        </tr><tr id="UsbInterfaceDescriptor.b_descriptor_type">
+            <td><code>b_descriptor_type</code></td>
             <td>
                 <code>uint8</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr id="UsbInterfaceDescriptor.bInterfaceNumber">
-            <td><code>bInterfaceNumber</code></td>
+        </tr><tr id="UsbInterfaceDescriptor.b_interface_number">
+            <td><code>b_interface_number</code></td>
             <td>
                 <code>uint8</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr id="UsbInterfaceDescriptor.bAlternateSetting">
-            <td><code>bAlternateSetting</code></td>
+        </tr><tr id="UsbInterfaceDescriptor.b_alternate_setting">
+            <td><code>b_alternate_setting</code></td>
             <td>
                 <code>uint8</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr id="UsbInterfaceDescriptor.bNumEndpoints">
-            <td><code>bNumEndpoints</code></td>
+        </tr><tr id="UsbInterfaceDescriptor.b_num_endpoints">
+            <td><code>b_num_endpoints</code></td>
             <td>
                 <code>uint8</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr id="UsbInterfaceDescriptor.bInterfaceClass">
-            <td><code>bInterfaceClass</code></td>
+        </tr><tr id="UsbInterfaceDescriptor.b_interface_class">
+            <td><code>b_interface_class</code></td>
             <td>
                 <code>uint8</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr id="UsbInterfaceDescriptor.bInterfaceSubClass">
-            <td><code>bInterfaceSubClass</code></td>
+        </tr><tr id="UsbInterfaceDescriptor.b_interface_sub_class">
+            <td><code>b_interface_sub_class</code></td>
             <td>
                 <code>uint8</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr id="UsbInterfaceDescriptor.bInterfaceProtocol">
-            <td><code>bInterfaceProtocol</code></td>
+        </tr><tr id="UsbInterfaceDescriptor.b_interface_protocol">
+            <td><code>b_interface_protocol</code></td>
             <td>
                 <code>uint8</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr id="UsbInterfaceDescriptor.iInterface">
-            <td><code>iInterface</code></td>
+        </tr><tr id="UsbInterfaceDescriptor.i_interface">
+            <td><code>i_interface</code></td>
             <td>
                 <code>uint8</code>
             </td>
@@ -238,41 +238,41 @@
 </table>
 
 ### UsbSetup {#UsbSetup}
-*Defined in [fuchsia.hardware.usb.descriptor/usb.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.usb.descriptor/usb.banjo;l=17)*
+*Defined in [fuchsia.hardware.usb.descriptor/usb.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.usb.descriptor/usb.fidl;l=17)*
 
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="UsbSetup.bmRequestType">
-            <td><code>bmRequestType</code></td>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="UsbSetup.bm_request_type">
+            <td><code>bm_request_type</code></td>
             <td>
                 <code>uint8</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr id="UsbSetup.bRequest">
-            <td><code>bRequest</code></td>
+        </tr><tr id="UsbSetup.b_request">
+            <td><code>b_request</code></td>
             <td>
                 <code>uint8</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr id="UsbSetup.wValue">
-            <td><code>wValue</code></td>
+        </tr><tr id="UsbSetup.w_value">
+            <td><code>w_value</code></td>
             <td>
                 <code>uint16</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr id="UsbSetup.wIndex">
-            <td><code>wIndex</code></td>
+        </tr><tr id="UsbSetup.w_index">
+            <td><code>w_index</code></td>
             <td>
                 <code>uint16</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr id="UsbSetup.wLength">
-            <td><code>wLength</code></td>
+        </tr><tr id="UsbSetup.w_length">
+            <td><code>w_length</code></td>
             <td>
                 <code>uint16</code>
             </td>
@@ -282,41 +282,41 @@
 </table>
 
 ### UsbSsEpCompDescriptor {#UsbSsEpCompDescriptor}
-*Defined in [fuchsia.hardware.usb.descriptor/usb.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.usb.descriptor/usb.banjo;l=44)*
+*Defined in [fuchsia.hardware.usb.descriptor/usb.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.usb.descriptor/usb.fidl;l=44)*
 
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="UsbSsEpCompDescriptor.bLength">
-            <td><code>bLength</code></td>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="UsbSsEpCompDescriptor.b_length">
+            <td><code>b_length</code></td>
             <td>
                 <code>uint8</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr id="UsbSsEpCompDescriptor.bDescriptorType">
-            <td><code>bDescriptorType</code></td>
+        </tr><tr id="UsbSsEpCompDescriptor.b_descriptor_type">
+            <td><code>b_descriptor_type</code></td>
             <td>
                 <code>uint8</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr id="UsbSsEpCompDescriptor.bMaxBurst">
-            <td><code>bMaxBurst</code></td>
+        </tr><tr id="UsbSsEpCompDescriptor.b_max_burst">
+            <td><code>b_max_burst</code></td>
             <td>
                 <code>uint8</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr id="UsbSsEpCompDescriptor.bmAttributes">
-            <td><code>bmAttributes</code></td>
+        </tr><tr id="UsbSsEpCompDescriptor.bm_attributes">
+            <td><code>bm_attributes</code></td>
             <td>
                 <code>uint8</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr id="UsbSsEpCompDescriptor.wBytesPerInterval">
-            <td><code>wBytesPerInterval</code></td>
+        </tr><tr id="UsbSsEpCompDescriptor.w_bytes_per_interval">
+            <td><code>w_bytes_per_interval</code></td>
             <td>
                 <code>uint16</code>
             </td>
@@ -332,29 +332,29 @@
 ### UsbSpeed {#UsbSpeed}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.usb.descriptor/usb.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.usb.descriptor/usb.banjo;l=8)*
+*Defined in [fuchsia.hardware.usb.descriptor/usb.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.usb.descriptor/usb.fidl;l=8)*
 
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="UsbSpeed.undefined">
-            <td><code>undefined</code></td>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="UsbSpeed.UNDEFINED">
+            <td><code>UNDEFINED</code></td>
             <td><code>0</code></td>
             <td></td>
-        </tr><tr id="UsbSpeed.full">
-            <td><code>full</code></td>
+        </tr><tr id="UsbSpeed.FULL">
+            <td><code>FULL</code></td>
             <td><code>1</code></td>
             <td></td>
-        </tr><tr id="UsbSpeed.low">
-            <td><code>low</code></td>
+        </tr><tr id="UsbSpeed.LOW">
+            <td><code>LOW</code></td>
             <td><code>2</code></td>
             <td></td>
-        </tr><tr id="UsbSpeed.high">
-            <td><code>high</code></td>
+        </tr><tr id="UsbSpeed.HIGH">
+            <td><code>HIGH</code></td>
             <td><code>3</code></td>
             <td></td>
-        </tr><tr id="UsbSpeed.super">
-            <td><code>super</code></td>
+        </tr><tr id="UsbSpeed.SUPER">
+            <td><code>SUPER</code></td>
             <td><code>4</code></td>
             <td></td>
         </tr></table>

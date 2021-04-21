@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## UsbModeSwitch {#UsbModeSwitch}
-*Defined in [fuchsia.hardware.usb.modeswitch/usb-mode-switch.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.usb.modeswitch/usb-mode-switch.banjo;l=18)*
+*Defined in [fuchsia.hardware.usb.modeswitch/usb-mode-switch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.usb.modeswitch/usb-mode-switch.fidl;l=18)*
 
 
 ### SetMode {#fuchsia.hardware.usb.modeswitch/UsbModeSwitch.SetMode}
@@ -45,7 +45,7 @@
 ### UsbMode {#UsbMode}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.usb.modeswitch/usb-mode-switch.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.usb.modeswitch/usb-mode-switch.banjo;l=10)*
+*Defined in [fuchsia.hardware.usb.modeswitch/usb-mode-switch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.usb.modeswitch/usb-mode-switch.fidl;l=10)*
 
 <p>Values for <code>SetMode</code>.</p>
 

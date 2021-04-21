@@ -8,7 +8,7 @@
 ## **STRUCTS**
 
 ### SgEntry {#SgEntry}
-*Defined in [ddk.hw.physiter/phys-iter.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/ddk.hw.physiter/phys-iter.banjo;l=7)*
+*Defined in [ddk.hw.physiter/phys-iter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/ddk.hw.physiter/phys-iter.fidl;l=7)*
 
 
 

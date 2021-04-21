@@ -36,7 +36,7 @@ Returns an error if record contains unsupported type</p>
         </tr></table>
 
 ## LogSinkPuppet {#LogSinkPuppet}
-*Defined in [fuchsia.validate.logs/sink-puppet.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/diagnostics/validator/logs/sink/fidl/sink-puppet.test.fidl;l=27)*
+*Defined in [fuchsia.validate.logs/sink-puppet.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/diagnostics/validator/logs/sink/fidl/sink-puppet.test.fidl;l=40)*
 
 
 ### EmitLog {#fuchsia.validate.logs/LogSinkPuppet.EmitLog}
@@ -50,6 +50,26 @@ Returns an error if record contains unsupported type</p>
             <td><code>spec</code></td>
             <td>
                 <code><a class='link' href='#RecordSpec'>RecordSpec</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+### EmitPrintfLog {#fuchsia.validate.logs/LogSinkPuppet.EmitPrintfLog}
+
+<p>Logs a printf record.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>spec</code></td>
+            <td>
+                <code><a class='link' href='#PrintfRecordSpec'>PrintfRecordSpec</a></code>
             </td>
         </tr></table>
 
@@ -99,6 +119,36 @@ Returns an error if record contains unsupported type</p>
         </tr>
 </table>
 
+### PrintfRecordSpec {#PrintfRecordSpec}
+*Defined in [fuchsia.validate.logs/sink-puppet.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/diagnostics/validator/logs/sink/fidl/sink-puppet.test.fidl;l=33)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PrintfRecordSpec.record">
+            <td><code>record</code></td>
+            <td>
+                <code><a class='link' href='#RecordSpec'>RecordSpec</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="PrintfRecordSpec.printf_arguments">
+            <td><code>printf_arguments</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#PrintfValue'>PrintfValue</a>&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="PrintfRecordSpec.msg">
+            <td><code>msg</code></td>
+            <td>
+                <code>string[256]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### PuppetInfo {#PuppetInfo}
 *Defined in [fuchsia.validate.logs/sink-puppet.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/diagnostics/validator/logs/sink/fidl/sink-puppet.test.fidl;l=14)*
 
@@ -130,7 +180,7 @@ Returns an error if record contains unsupported type</p>
 </table>
 
 ### RecordSpec {#RecordSpec}
-*Defined in [fuchsia.validate.logs/sink-puppet.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/diagnostics/validator/logs/sink/fidl/sink-puppet.test.fidl;l=20)*
+*Defined in [fuchsia.validate.logs/sink-puppet.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/diagnostics/validator/logs/sink/fidl/sink-puppet.test.fidl;l=27)*
 
 
 
@@ -198,6 +248,37 @@ Type: <code>uint32</code>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#PuppetError'>PuppetError</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### PrintfValue {#PrintfValue}
+*Defined in [fuchsia.validate.logs/sink-puppet.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/diagnostics/validator/logs/sink/fidl/sink-puppet.test.fidl;l=20)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="PrintfValue.unsigned_integer_value">
+            <td><code>unsigned_integer_value</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+        </tr><tr id="PrintfValue.string_value">
+            <td><code>string_value</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td></td>
+        </tr><tr id="PrintfValue.float_value">
+            <td><code>float_value</code></td>
+            <td>
+                <code>float64</code>
+            </td>
+            <td></td>
+        </tr><tr id="PrintfValue.integer_value">
+            <td><code>integer_value</code></td>
+            <td>
+                <code>int64</code>
             </td>
             <td></td>
         </tr></table>
