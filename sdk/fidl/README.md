@@ -723,7 +723,35 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.hardware.usb/index">fuchsia.hardware.usb</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.hardware.usb.bus/index">fuchsia.hardware.usb.bus</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.hardware.usb.composite/index">fuchsia.hardware.usb.composite</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.hardware.usb.dci/index">fuchsia.hardware.usb.dci</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.hardware.usb.descriptor/index">fuchsia.hardware.usb.descriptor</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.hardware.usb.device/index">fuchsia.hardware.usb.device</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.hardware.usb.function/index">fuchsia.hardware.usb.function</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.hardware.usb.hci/index">fuchsia.hardware.usb.hci</a></td>
     <td></td>
 </tr>
 <tr>
@@ -744,6 +772,10 @@
 </tr>
 <tr>
     <td><a href="fuchsia.hardware.usb.phy/index">fuchsia.hardware.usb.phy</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.hardware.usb.request/index">fuchsia.hardware.usb.request</a></td>
     <td></td>
 </tr>
 <tr>
