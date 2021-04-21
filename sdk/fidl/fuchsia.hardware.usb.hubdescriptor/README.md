@@ -13,15 +13,15 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Usb2Payload.DeviceRemovable">
-            <td><code>DeviceRemovable</code></td>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Usb2Payload.device_removable">
+            <td><code>device_removable</code></td>
             <td>
                 <code>uint8[4]</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr id="Usb2Payload.PortPwrCtrlMask">
-            <td><code>PortPwrCtrlMask</code></td>
+        </tr><tr id="Usb2Payload.port_pwr_ctrl_mask">
+            <td><code>port_pwr_ctrl_mask</code></td>
             <td>
                 <code>uint8[4]</code>
             </td>
@@ -36,22 +36,22 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Usb3Payload.bHubHdrDecLat">
-            <td><code>bHubHdrDecLat</code></td>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Usb3Payload.b_hub_hdr_dec_lat">
+            <td><code>b_hub_hdr_dec_lat</code></td>
             <td>
                 <code>uint8</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr id="Usb3Payload.wHubDelay">
-            <td><code>wHubDelay</code></td>
+        </tr><tr id="Usb3Payload.w_hub_delay">
+            <td><code>w_hub_delay</code></td>
             <td>
                 <code>uint16</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr id="Usb3Payload.DeviceRemovable">
-            <td><code>DeviceRemovable</code></td>
+        </tr><tr id="Usb3Payload.device_removable">
+            <td><code>device_removable</code></td>
             <td>
                 <code>uint16</code>
             </td>
@@ -66,43 +66,43 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="UsbHubDescriptor.bDescLength">
-            <td><code>bDescLength</code></td>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="UsbHubDescriptor.b_desc_length">
+            <td><code>b_desc_length</code></td>
             <td>
                 <code>uint8</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr id="UsbHubDescriptor.bDescriptorType">
-            <td><code>bDescriptorType</code></td>
+        </tr><tr id="UsbHubDescriptor.b_descriptor_type">
+            <td><code>b_descriptor_type</code></td>
             <td>
                 <code>uint8</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr id="UsbHubDescriptor.bNbrPorts">
-            <td><code>bNbrPorts</code></td>
+        </tr><tr id="UsbHubDescriptor.b_nbr_ports">
+            <td><code>b_nbr_ports</code></td>
             <td>
                 <code>uint8</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr id="UsbHubDescriptor.wHubCharacteristics">
-            <td><code>wHubCharacteristics</code></td>
+        </tr><tr id="UsbHubDescriptor.w_hub_characteristics">
+            <td><code>w_hub_characteristics</code></td>
             <td>
                 <code>uint16</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr id="UsbHubDescriptor.bPowerOn2PwrGood">
-            <td><code>bPowerOn2PwrGood</code></td>
+        </tr><tr id="UsbHubDescriptor.b_power_on2_pwr_good">
+            <td><code>b_power_on2_pwr_good</code></td>
             <td>
                 <code>uint8</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr id="UsbHubDescriptor.bHubContrCurrent">
-            <td><code>bHubContrCurrent</code></td>
+        </tr><tr id="UsbHubDescriptor.b_hub_contr_current">
+            <td><code>b_hub_contr_current</code></td>
             <td>
                 <code>uint8</code>
             </td>
@@ -124,15 +124,15 @@
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="UsbPortStatus.wPortStatus">
-            <td><code>wPortStatus</code></td>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="UsbPortStatus.w_port_status">
+            <td><code>w_port_status</code></td>
             <td>
                 <code>uint16</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr id="UsbPortStatus.wPortChange">
-            <td><code>wPortChange</code></td>
+        </tr><tr id="UsbPortStatus.w_port_change">
+            <td><code>w_port_change</code></td>
             <td>
                 <code>uint16</code>
             </td>
