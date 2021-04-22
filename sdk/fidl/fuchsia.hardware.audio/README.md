@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Codec {#Codec}
-*Defined in [fuchsia.hardware.audio/audio.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.audio/audio.banjo;l=9)*
+*Defined in [fuchsia.hardware.audio/audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.audio/audio.fidl;l=9)*
 
 
 ### Connect {#fuchsia.hardware.audio/Codec.Connect}
@@ -304,7 +304,7 @@ from what was most recently reported.</p>
         </tr></table>
 
 ## Dai {#Dai}
-*Defined in [fuchsia.hardware.audio/audio.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.audio/audio.banjo;l=16)*
+*Defined in [fuchsia.hardware.audio/audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.audio/audio.fidl;l=16)*
 
 
 ### Connect {#fuchsia.hardware.audio/Dai.Connect}
