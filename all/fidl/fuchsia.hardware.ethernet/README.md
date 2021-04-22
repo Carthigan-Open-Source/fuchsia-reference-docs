@@ -351,7 +351,7 @@ obtained and an io buffer vmo has been registered.</p>
     </table>
 
 ## EthernetIfc {#EthernetIfc}
-*Defined in [fuchsia.hardware.ethernet/ethernet.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.ethernet/ethernet.banjo;l=56)*
+*Defined in [fuchsia.hardware.ethernet/ethernet.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.ethernet/ethernet.fidl;l=56)*
 
 
 ### Recv {#fuchsia.hardware.ethernet/EthernetIfc.Recv}
@@ -399,7 +399,7 @@ obtained and an io buffer vmo has been registered.</p>
     </table>
 
 ## EthernetImpl {#EthernetImpl}
-*Defined in [fuchsia.hardware.ethernet/ethernet.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.ethernet/ethernet.banjo;l=98)*
+*Defined in [fuchsia.hardware.ethernet/ethernet.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.ethernet/ethernet.fidl;l=97)*
 
 <p>The ethernet midlayer will never call ethermac_protocol
 methods from multiple threads simultaneously, but it
@@ -592,7 +592,7 @@ Safe to call if the ethermac is already stopped.</p>
 ## **STRUCTS**
 
 ### EthDevMetadata {#EthDevMetadata}
-*Defined in [fuchsia.hardware.ethernet/ethernet.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.ethernet/ethernet.banjo;l=64)*
+*Defined in [fuchsia.hardware.ethernet/ethernet.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.ethernet/ethernet.fidl;l=63)*
 
 
 
@@ -622,7 +622,7 @@ Safe to call if the ethermac is already stopped.</p>
 </table>
 
 ### EthernetInfo {#EthernetInfo}
-*Defined in [fuchsia.hardware.ethernet/ethernet.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.ethernet/ethernet.banjo;l=35)*
+*Defined in [fuchsia.hardware.ethernet/ethernet.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.ethernet/ethernet.fidl;l=35)*
 
 
 
@@ -673,7 +673,7 @@ Safe to call if the ethermac is already stopped.</p>
 </table>
 
 ### EthernetNetbuf {#EthernetNetbuf}
-*Defined in [fuchsia.hardware.ethernet/ethernet.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.ethernet/ethernet.banjo;l=46)*
+*Defined in [fuchsia.hardware.ethernet/ethernet.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.ethernet/ethernet.fidl;l=46)*
 
 <p>Note that this struct may have a private section encoded after it. Allocator much call parent
 device's |Query| to get the correct size.</p>
@@ -803,7 +803,7 @@ device's |Query| to get the correct size.</p>
 ### EthernetFeature {#EthernetFeature}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.ethernet/ethernet.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.ethernet/ethernet.banjo;l=27)*
+*Defined in [fuchsia.hardware.ethernet/ethernet.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.ethernet/ethernet.fidl;l=27)*
 
 <p>The ethernet interface supports both synchronous and asynchronous transmissions using the
 proto-&gt;queue_tx() and ifc-&gt;complete_tx() methods.</p>
@@ -880,7 +880,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="ETHERNET_MULTICAST_FILTER_OVERFLOW">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.ethernet/ethernet.banjo;l=84">ETHERNET_MULTICAST_FILTER_OVERFLOW</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.ethernet/ethernet.fidl;l=83">ETHERNET_MULTICAST_FILTER_OVERFLOW</a></td>
             <td>
                     <code>-1</code>
                 </td>
@@ -888,7 +888,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
     <tr id="ETHERNET_SETPARAM_DUMP_REGS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.ethernet/ethernet.banjo;l=91">ETHERNET_SETPARAM_DUMP_REGS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.ethernet/ethernet.fidl;l=90">ETHERNET_SETPARAM_DUMP_REGS</a></td>
             <td>
                     <code>4</code>
                 </td>
@@ -896,7 +896,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
     <tr id="ETHERNET_SETPARAM_MULTICAST_FILTER">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.ethernet/ethernet.banjo;l=89">ETHERNET_SETPARAM_MULTICAST_FILTER</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.ethernet/ethernet.fidl;l=88">ETHERNET_SETPARAM_MULTICAST_FILTER</a></td>
             <td>
                     <code>3</code>
                 </td>
@@ -907,7 +907,7 @@ If |value| is _OVERFLOW, |data| is ignored.</p>
 </td>
         </tr>
     <tr id="ETHERNET_SETPARAM_MULTICAST_PROMISC">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.ethernet/ethernet.banjo;l=82">ETHERNET_SETPARAM_MULTICAST_PROMISC</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.ethernet/ethernet.fidl;l=81">ETHERNET_SETPARAM_MULTICAST_PROMISC</a></td>
             <td>
                     <code>2</code>
                 </td>
@@ -916,7 +916,7 @@ If |value| is _OVERFLOW, |data| is ignored.</p>
 </td>
         </tr>
     <tr id="ETHERNET_SETPARAM_PROMISC">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.ethernet/ethernet.banjo;l=79">ETHERNET_SETPARAM_PROMISC</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.ethernet/ethernet.fidl;l=78">ETHERNET_SETPARAM_PROMISC</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -928,7 +928,7 @@ the parameter being set.</p>
 </td>
         </tr>
     <tr id="ETHERNET_STATUS_ONLINE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.ethernet/ethernet.banjo;l=33">ETHERNET_STATUS_ONLINE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.ethernet/ethernet.fidl;l=33">ETHERNET_STATUS_ONLINE</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -936,7 +936,7 @@ the parameter being set.</p>
             <td></td>
         </tr>
     <tr id="ETHERNET_TX_OPT_MORE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.ethernet/ethernet.banjo;l=72">ETHERNET_TX_OPT_MORE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.ethernet/ethernet.fidl;l=71">ETHERNET_TX_OPT_MORE</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -946,7 +946,7 @@ driver to batch tx to hardware if possible.</p>
 </td>
         </tr>
     <tr id="ETH_FRAME_MAX_HDR_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.ethernet/ethernet.banjo;l=11">ETH_FRAME_MAX_HDR_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.ethernet/ethernet.fidl;l=11">ETH_FRAME_MAX_HDR_SIZE</a></td>
             <td>
                     <code>18</code>
                 </td>
@@ -954,7 +954,7 @@ driver to batch tx to hardware if possible.</p>
             <td></td>
         </tr>
     <tr id="ETH_FRAME_MAX_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.ethernet/ethernet.banjo;l=12">ETH_FRAME_MAX_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.ethernet/ethernet.fidl;l=12">ETH_FRAME_MAX_SIZE</a></td>
             <td>
                     <code>1518</code>
                 </td>
@@ -962,7 +962,7 @@ driver to batch tx to hardware if possible.</p>
             <td></td>
         </tr>
     <tr id="ETH_MAC_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.ethernet/ethernet.banjo;l=9">ETH_MAC_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.ethernet/ethernet.fidl;l=9">ETH_MAC_SIZE</a></td>
             <td>
                     <code>6</code>
                 </td>
@@ -970,7 +970,7 @@ driver to batch tx to hardware if possible.</p>
             <td></td>
         </tr>
     <tr id="ETH_MTU_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.ethernet/ethernet.banjo;l=10">ETH_MTU_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.ethernet/ethernet.fidl;l=10">ETH_MTU_SIZE</a></td>
             <td>
                     <code>1500</code>
                 </td>
