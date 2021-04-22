@@ -354,10 +354,6 @@
     <td></td>
 </tr>
 <tr>
-    <td><a href="fuchsia.hardware.badblock/index">fuchsia.hardware.badblock</a></td>
-    <td></td>
-</tr>
-<tr>
     <td><a href="fuchsia.hardware.block/index">fuchsia.hardware.block</a></td>
     <td></td>
 </tr>

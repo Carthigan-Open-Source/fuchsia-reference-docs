@@ -173,8 +173,6 @@ toc:
     path: /reference/fidl/fuchsia.hardware.audiotypes
   - title: fuchsia.hardware.backlight
     path: /reference/fidl/fuchsia.hardware.backlight
-  - title: fuchsia.hardware.badblock
-    path: /reference/fidl/fuchsia.hardware.badblock
   - title: fuchsia.hardware.block
     path: /reference/fidl/fuchsia.hardware.block
   - title: fuchsia.hardware.block.encrypted
