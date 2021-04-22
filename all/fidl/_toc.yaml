@@ -1561,8 +1561,6 @@ toc:
     path: /reference/fidl/fuchsia.wlan.tap
   - title: fuchsia.zircon.benchmarks
     path: /reference/fidl/fuchsia.zircon.benchmarks
-  - title: llcpptest.dispatcher.handle.ownership.test
-    path: /reference/fidl/llcpptest.dispatcher.handle.ownership.test
   - title: llcpptest.flexible.test
     path: /reference/fidl/llcpptest.flexible.test
   - title: llcpptest.handleraii.test
