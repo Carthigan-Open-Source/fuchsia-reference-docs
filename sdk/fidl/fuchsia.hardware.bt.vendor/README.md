@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## BtVendor {#BtVendor}
-*Defined in [fuchsia.hardware.bt.vendor/bt-vendor.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.bt.vendor/bt-vendor.banjo;l=50)*
+*Defined in [fuchsia.hardware.bt.vendor/bt-vendor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.bt.vendor/bt-vendor.fidl;l=50)*
 
 <p>The BtVendor protocol may be implemented by vendor drivers to support feature interrogation
 and vendor command encoding.</p>
@@ -74,7 +74,7 @@ Returns an error status if the command is not supported or the paramaters are in
 ## **STRUCTS**
 
 ### BtVendorSetAclPriorityParams {#BtVendorSetAclPriorityParams}
-*Defined in [fuchsia.hardware.bt.vendor/bt-vendor.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.bt.vendor/bt-vendor.banjo;l=29)*
+*Defined in [fuchsia.hardware.bt.vendor/bt-vendor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.bt.vendor/bt-vendor.fidl;l=29)*
 
 
 
@@ -112,7 +112,7 @@ vendors. Ignored when priority is normal.</p>
 ### BtVendorAclDirection {#BtVendorAclDirection}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.bt.vendor/bt-vendor.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.bt.vendor/bt-vendor.banjo;l=24)*
+*Defined in [fuchsia.hardware.bt.vendor/bt-vendor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.bt.vendor/bt-vendor.fidl;l=24)*
 
 
 
@@ -130,7 +130,7 @@ Type: <code>uint8</code>
 ### BtVendorAclPriority {#BtVendorAclPriority}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.bt.vendor/bt-vendor.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.bt.vendor/bt-vendor.banjo;l=19)*
+*Defined in [fuchsia.hardware.bt.vendor/bt-vendor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.bt.vendor/bt-vendor.fidl;l=19)*
 
 
 
@@ -148,7 +148,7 @@ Type: <code>uint8</code>
 ### BtVendorCommand {#BtVendorCommand}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.bt.vendor/bt-vendor.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.bt.vendor/bt-vendor.banjo;l=41)*
+*Defined in [fuchsia.hardware.bt.vendor/bt-vendor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.bt.vendor/bt-vendor.fidl;l=41)*
 
 
 
@@ -164,7 +164,7 @@ Parameters: <code>BtVendorSetAclPriorityParams</code></p>
 ### BtVendorFeatures {#BtVendorFeatures}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.bt.vendor/bt-vendor.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.bt.vendor/bt-vendor.banjo;l=14)*
+*Defined in [fuchsia.hardware.bt.vendor/bt-vendor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.bt.vendor/bt-vendor.fidl;l=14)*
 
 <p>Bitmask of features supported by the vendor.</p>
 
@@ -183,7 +183,7 @@ Type: <code>uint32</code>
 ## **UNIONS**
 
 ### BtVendorParams {#BtVendorParams}
-*Defined in [fuchsia.hardware.bt.vendor/bt-vendor.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.bt.vendor/bt-vendor.banjo;l=37)*
+*Defined in [fuchsia.hardware.bt.vendor/bt-vendor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.bt.vendor/bt-vendor.fidl;l=37)*
 
 
 <table>
@@ -203,7 +203,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="BT_VENDOR_MAX_COMMAND_BUFFER_LEN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.bt.vendor/bt-vendor.banjo;l=11">BT_VENDOR_MAX_COMMAND_BUFFER_LEN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.bt.vendor/bt-vendor.fidl;l=11">BT_VENDOR_MAX_COMMAND_BUFFER_LEN</a></td>
             <td>
                     <code>16</code>
                 </td>
