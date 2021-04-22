@@ -1364,6 +1364,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.bluetooth.hfp.test/index">fuchsia.bluetooth.hfp.test</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.bluetooth.host/index">fuchsia.bluetooth.host</a></td>
     <td></td>
 </tr>

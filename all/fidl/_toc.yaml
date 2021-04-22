@@ -679,6 +679,8 @@ toc:
     path: /reference/fidl/fuchsia.bluetooth.gatt
   - title: fuchsia.bluetooth.hfp
     path: /reference/fidl/fuchsia.bluetooth.hfp
+  - title: fuchsia.bluetooth.hfp.test
+    path: /reference/fidl/fuchsia.bluetooth.hfp.test
   - title: fuchsia.bluetooth.host
     path: /reference/fidl/fuchsia.bluetooth.host
   - title: fuchsia.bluetooth.le
