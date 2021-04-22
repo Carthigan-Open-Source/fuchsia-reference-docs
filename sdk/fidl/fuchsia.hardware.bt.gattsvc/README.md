@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## BtGattNotificationValue {#BtGattNotificationValue}
-*Defined in [fuchsia.hardware.bt.gattsvc/bt-gatt-svc.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.bt.gattsvc/bt-gatt-svc.banjo;l=87)*
+*Defined in [fuchsia.hardware.bt.gattsvc/bt-gatt-svc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.bt.gattsvc/bt-gatt-svc.fidl;l=87)*
 
 <p>Value change notification callback of the |EnableNotifications| function.</p>
 
@@ -35,7 +35,7 @@
     </table>
 
 ## BtGattSvc {#BtGattSvc}
-*Defined in [fuchsia.hardware.bt.gattsvc/bt-gatt-svc.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.bt.gattsvc/bt-gatt-svc.banjo;l=92)*
+*Defined in [fuchsia.hardware.bt.gattsvc/bt-gatt-svc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.bt.gattsvc/bt-gatt-svc.fidl;l=92)*
 
 
 ### Connect {#fuchsia.hardware.bt.gattsvc/BtGattSvc.Connect}
@@ -241,7 +241,7 @@ if required by the mtu size.</p>
 ## **STRUCTS**
 
 ### BtGattChr {#BtGattChr}
-*Defined in [fuchsia.hardware.bt.gattsvc/bt-gatt-svc.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.bt.gattsvc/bt-gatt-svc.banjo;l=70)*
+*Defined in [fuchsia.hardware.bt.gattsvc/bt-gatt-svc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.bt.gattsvc/bt-gatt-svc.fidl;l=70)*
 
 <p>Represents a GATT characteristic.</p>
 
@@ -290,7 +290,7 @@ present.</p>
 </table>
 
 ### BtGattDescriptor {#BtGattDescriptor}
-*Defined in [fuchsia.hardware.bt.gattsvc/bt-gatt-svc.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.bt.gattsvc/bt-gatt-svc.banjo;l=64)*
+*Defined in [fuchsia.hardware.bt.gattsvc/bt-gatt-svc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.bt.gattsvc/bt-gatt-svc.fidl;l=64)*
 
 <p>Represents a GATT characteristic descriptor.</p>
 
@@ -314,7 +314,7 @@ present.</p>
 </table>
 
 ### BtGattStatus {#BtGattStatus}
-*Defined in [fuchsia.hardware.bt.gattsvc/bt-gatt-svc.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.bt.gattsvc/bt-gatt-svc.banjo;l=38)*
+*Defined in [fuchsia.hardware.bt.gattsvc/bt-gatt-svc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.bt.gattsvc/bt-gatt-svc.fidl;l=38)*
 
 <p>Represents the status of a GATT operation.</p>
 
@@ -340,7 +340,7 @@ present.</p>
 </table>
 
 ### BtGattUuid {#BtGattUuid}
-*Defined in [fuchsia.hardware.bt.gattsvc/bt-gatt-svc.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.bt.gattsvc/bt-gatt-svc.banjo;l=11)*
+*Defined in [fuchsia.hardware.bt.gattsvc/bt-gatt-svc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.bt.gattsvc/bt-gatt-svc.fidl;l=11)*
 
 
 
@@ -362,7 +362,7 @@ present.</p>
 ### BtGattChrExtProp {#BtGattChrExtProp}
 Type: <code>uint16</code>
 
-*Defined in [fuchsia.hardware.bt.gattsvc/bt-gatt-svc.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.bt.gattsvc/bt-gatt-svc.banjo;l=58)*
+*Defined in [fuchsia.hardware.bt.gattsvc/bt-gatt-svc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.bt.gattsvc/bt-gatt-svc.fidl;l=58)*
 
 
 
@@ -380,7 +380,7 @@ Type: <code>uint16</code>
 ### BtGattChrPropr {#BtGattChrPropr}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.bt.gattsvc/bt-gatt-svc.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.bt.gattsvc/bt-gatt-svc.banjo;l=47)*
+*Defined in [fuchsia.hardware.bt.gattsvc/bt-gatt-svc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.bt.gattsvc/bt-gatt-svc.fidl;l=47)*
 
 <p>Possible values for the characteristic properties bitfield.</p>
 
@@ -423,7 +423,7 @@ Type: <code>uint8</code>
 ### BtGattErr {#BtGattErr}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.bt.gattsvc/bt-gatt-svc.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.bt.gattsvc/bt-gatt-svc.banjo;l=16)*
+*Defined in [fuchsia.hardware.bt.gattsvc/bt-gatt-svc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.bt.gattsvc/bt-gatt-svc.fidl;l=16)*
 
 <p>ATT protocol error codes.</p>
 
@@ -517,7 +517,7 @@ Type: <code>uint8</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="BtGattId">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.bt.gattsvc/bt-gatt-svc.banjo;l=9">BtGattId</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.bt.gattsvc/bt-gatt-svc.fidl;l=9">BtGattId</a></td>
             <td>
                 <code>uint64</code></td>
             <td></td>
