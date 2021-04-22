@@ -103,7 +103,7 @@ for existing sockets are learned, or indeed as connected networks change.</p>
 </table>
 
 ### ChannelHandle {#ChannelHandle}
-*Defined in [fuchsia.overnet.protocol/zircon_proxy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/zircon_proxy.fidl;l=27)*
+*Defined in [fuchsia.overnet.protocol/zircon_proxy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/zircon_proxy.fidl;l=29)*
 
 <p>A proxied channel.</p>
 
@@ -179,6 +179,34 @@ advertised service <code>service_name</code>.</p>
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### EventPairHandle {#EventPairHandle}
+*Defined in [fuchsia.overnet.protocol/zircon_proxy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/zircon_proxy.fidl;l=57)*
+
+<p>A proxied eventpair.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="EventPairHandle.rights">
+            <td><code>rights</code></td>
+            <td>
+                <code><a class='link' href='#EventPairRights'>EventPairRights</a></code>
+            </td>
+            <td><p>The handle rights that are given to this handle.</p>
+</td>
+            <td>No default</td>
+        </tr><tr id="EventPairHandle.stream_ref">
+            <td><code>stream_ref</code></td>
+            <td>
+                <code><a class='link' href='#StreamRef'>StreamRef</a></code>
+            </td>
+            <td><p>The Overnet proxy stream that was created to carry this eventpair.
+No payloads will be sent over this stream, however transport and signal control messages
+will be per the normal StreamControl/SignalUpdate protocols used for all handle types.</p>
+</td>
+            <td>No default</td>
+        </tr>
 </table>
 
 ### LinkControlMessage {#LinkControlMessage}
@@ -302,7 +330,7 @@ labelled <code>transfer_key</code>.</p>
 </table>
 
 ### SocketHandle {#SocketHandle}
-*Defined in [fuchsia.overnet.protocol/zircon_proxy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/zircon_proxy.fidl;l=44)*
+*Defined in [fuchsia.overnet.protocol/zircon_proxy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/zircon_proxy.fidl;l=46)*
 
 <p>A proxied socket.</p>
 
@@ -514,7 +542,7 @@ Type: <code>uint32</code>
 ### SocketType {#SocketType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.overnet.protocol/zircon_proxy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/zircon_proxy.fidl;l=36)*
+*Defined in [fuchsia.overnet.protocol/zircon_proxy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/zircon_proxy.fidl;l=38)*
 
 <p>The type of socket being communicated via <a class='link' href='#SocketHandle'>SocketHandle</a>.</p>
 
@@ -1026,7 +1054,7 @@ Currently used: 'fuchsia', 'linux', 'mac'</p>
 ### SignalUpdate {#SignalUpdate}
 
 
-*Defined in [fuchsia.overnet.protocol/zircon_proxy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/zircon_proxy.fidl;l=86)*
+*Defined in [fuchsia.overnet.protocol/zircon_proxy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/zircon_proxy.fidl;l=105)*
 
 <p>Signal state updates.
 Transported as a side channel for each handle type, these propagate some signal bits.</p>
@@ -1314,6 +1342,13 @@ Not all Zircon types are supported.</p>
             </td>
             <td><p>A proxied socket.</p>
 </td>
+        </tr><tr id="ZirconHandle.event_pair">
+            <td><code>event_pair</code></td>
+            <td>
+                <code><a class='link' href='#EventPairHandle'>EventPairHandle</a></code>
+            </td>
+            <td><p>A proxied eventpair.</p>
+</td>
         </tr></table>
 
 
@@ -1323,7 +1358,7 @@ Not all Zircon types are supported.</p>
 ### ChannelRights {#ChannelRights}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.overnet.protocol/zircon_proxy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/zircon_proxy.fidl;l=57)*
+*Defined in [fuchsia.overnet.protocol/zircon_proxy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/zircon_proxy.fidl;l=69)*
 
 <p>Channel rights.
 Overnet treats rights as per-object type, to reduce the space of things that can be communicated
@@ -1338,6 +1373,23 @@ over its wire format. Transfer rights are always assumed present.</p>
         </tr><tr id="ChannelRights.WRITE">
             <td>WRITE</td>
             <td>2</td>
+            <td></td>
+        </tr></table>
+
+### EventPairRights {#EventPairRights}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.overnet.protocol/zircon_proxy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/zircon_proxy.fidl;l=85)*
+
+<p>EventPair rights.
+Overnet treats rights as per-object type, to reduce the space of things that can be communicated
+over its wire format. Transfer rights are always assumed present.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="EventPairRights.DO_NOT_USE">
+            <td>DO_NOT_USE</td>
+            <td>2147483648</td>
             <td></td>
         </tr></table>
 
@@ -1375,7 +1427,7 @@ Type: <code>uint64</code>
 ### Signals {#Signals}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.overnet.protocol/zircon_proxy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/zircon_proxy.fidl;l=73)*
+*Defined in [fuchsia.overnet.protocol/zircon_proxy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/zircon_proxy.fidl;l=92)*
 
 <p>Signals that can be propagated.
 These are deliberately chosen to be different bits than defined in Zircon, to force mapping code
@@ -1420,7 +1472,7 @@ to exist, and minimize the chance that Zircon ABI accidentally becomes Overnet p
 ### SocketRights {#SocketRights}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.overnet.protocol/zircon_proxy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/zircon_proxy.fidl;l=65)*
+*Defined in [fuchsia.overnet.protocol/zircon_proxy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.overnet.protocol/zircon_proxy.fidl;l=77)*
 
 <p>Socket rights.
 Overnet treats rights as per-object type, to reduce the space of things that can be communicated
