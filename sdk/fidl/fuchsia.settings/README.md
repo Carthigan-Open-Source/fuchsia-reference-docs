@@ -1002,7 +1002,7 @@ calculates and changes the volume. The volume is not stored for this source.</p>
 ### CaptionFontFamily {#CaptionFontFamily}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.settings/accessibility.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.settings/accessibility.fidl;l=100)*
+*Defined in [fuchsia.settings/accessibility.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.settings/accessibility.fidl;l=109)*
 
 <p>Font family groups for closed captions, specified by 47 CFR §79.102(k).</p>
 
@@ -1112,7 +1112,7 @@ Type: <code>uint32</code>
 ### EdgeStyle {#EdgeStyle}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.settings/accessibility.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.settings/accessibility.fidl;l=112)*
+*Defined in [fuchsia.settings/accessibility.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.settings/accessibility.fidl;l=121)*
 
 <p>Edge style for fonts as specified in 47 CFR §79.103(c)(7)</p>
 
@@ -1488,7 +1488,7 @@ one AudioStreamSettings for each fuchsia.media.AudioRenderUsage.</p>
 ### CaptionFontStyle {#CaptionFontStyle}
 
 
-*Defined in [fuchsia.settings/accessibility.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.settings/accessibility.fidl;l=87)*
+*Defined in [fuchsia.settings/accessibility.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.settings/accessibility.fidl;l=93)*
 
 <p>Font, size, and color of closed captions text.</p>
 
@@ -1510,6 +1510,8 @@ one AudioStreamSettings for each fuchsia.media.AudioRenderUsage.</p>
             </td>
             <td><p>47 CFR §79.103(c)(2) requires at least 3-bit RGB for user override of
 closed-captions color.</p>
+<p>Each color channel should be a finite number otherwise will cause
+SetAccessibilityInfo to fail with INVALID_VALUE.</p>
 </td>
         </tr><tr id="CaptionFontStyle.relative_size">
             <td>3</td>
@@ -1519,7 +1521,7 @@ closed-captions color.</p>
             </td>
             <td><p>Size of closed captions text relative to the default captions size. A
 range of [0.5, 2] is guaranteed to be supported (as 47 CFR §79.103(c)(4)
-establishes).</p>
+establishes). Size should be a finite number.</p>
 </td>
         </tr><tr id="CaptionFontStyle.char_edge_style">
             <td>4</td>
@@ -1571,6 +1573,8 @@ establishes).</p>
                 <code><a class='link' href='../fuchsia.ui.types/'>fuchsia.ui.types</a>/<a class='link' href='../fuchsia.ui.types/#ColorRgba'>ColorRgba</a></code>
             </td>
             <td><p>Border color used around the closed captions window.</p>
+<p>Each color channel should be a finite number otherwise will cause
+SetAccessibilityInfo to fail with INVALID_VALUE.</p>
 </td>
         </tr><tr id="CaptionsSettings.background_color">
             <td>5</td>
@@ -1579,6 +1583,8 @@ establishes).</p>
                 <code><a class='link' href='../fuchsia.ui.types/'>fuchsia.ui.types</a>/<a class='link' href='../fuchsia.ui.types/#ColorRgba'>ColorRgba</a></code>
             </td>
             <td><p>Background color of the closed captions window.</p>
+<p>Each color channel should be a finite number otherwise will cause
+SetAccessibilityInfo to fail with INVALID_VALUE.</p>
 </td>
         </tr></table>
 
