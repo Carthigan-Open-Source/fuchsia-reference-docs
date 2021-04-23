@@ -63,11 +63,6 @@ _inherited_
    
 
 
-##### [clockGet](../zircon/System/clockGet.md)(int clockId) int
-
-   
-
-
 ##### [clockGetMonotonic](../zircon/System/clockGetMonotonic.md)() int
 
    
