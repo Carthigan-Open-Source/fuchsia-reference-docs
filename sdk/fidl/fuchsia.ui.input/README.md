@@ -501,7 +501,7 @@ DEPRECATED: Do not add new uses of this protocol.</p>
                 <code>uint64</code>
             </td>
             <td><p>Time the event was delivered. The time is in nanoseconds and corresponds
-to the uptime of the machine.</p>
+to the monotonic time as determined by the zx_clock_get_monotonic syscall.</p>
 </td>
             <td>No default</td>
         </tr><tr id="FocusEvent.focused">
@@ -618,7 +618,7 @@ available.</p>
                 <code>uint64</code>
             </td>
             <td><p>Time the event was delivered. The time is in nanoseconds and corresponds
-to the uptime of the machine.</p>
+to the monotonic time as determined by the zx_clock_get_monotonic syscall.</p>
 </td>
             <td>No default</td>
         </tr><tr id="KeyboardEvent.device_id">
@@ -856,7 +856,7 @@ ADD (-&gt; HOVER) -&gt; DOWN -&gt; MOVE -&gt; UP (-&gt; HOVER) -&gt; REMOVE</p>
                 <code>uint64</code>
             </td>
             <td><p>Time the event was delivered. The time is in nanoseconds and corresponds
-to the uptime of the machine.</p>
+to the monotonic time as determined by the zx_clock_get_monotonic syscall.</p>
 </td>
             <td>No default</td>
         </tr><tr id="PointerEvent.device_id">
