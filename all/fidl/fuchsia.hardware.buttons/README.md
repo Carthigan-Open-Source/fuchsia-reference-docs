@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Buttons {#Buttons}
-*Defined in [fuchsia.hardware.buttons/buttons.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.buttons/buttons.banjo;l=10)*
+*Defined in [fuchsia.hardware.buttons/buttons.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.buttons/buttons.fidl;l=10)*
 
 
 ### GetChannel {#fuchsia.hardware.buttons/Buttons.GetChannel}

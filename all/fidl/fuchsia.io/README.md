@@ -591,20 +591,16 @@ Although the link will be removed from the containing directory,
 objects with multiple references (such as files which are still open)
 will not actually be destroyed until all references are closed.</p>
 <ul>
-<li><code>path</code> identifies the node to be detached.
-If <code>path</code> contains multiple segments, then the directory is traversed,
-one segment at a time, relative to the directory represented by this
-connection.</li>
-</ul>
-<ul>
 <li>error <code>ZX_ERR_ACCESS_DENIED</code> if the connection does not have
 <a class='link' href='#Rights.WRITE_BYTES'>Rights.WRITE_BYTES</a>.</li>
 <li>error <code>ZX_ERR_NOT_SUPPORTED</code> if the underlying filesystem does not
 support writing.</li>
-<li>error <code>ZX_ERR_BAD_PATH</code> if <code>path</code> is invalid.</li>
-<li>error <code>ZX_ERR_NOT_EMPTY</code> if <code>path</code> refers to a non-empty directory.</li>
-<li>error <code>ZX_ERR_UNAVAILABLE</code> if <code>path</code> refers to a mount point,
+<li>error <code>ZX_ERR_BAD_PATH</code> if <code>name</code> is invalid.</li>
+<li>error <code>ZX_ERR_NOT_EMPTY</code> if <code>name</code> refers to a non-empty directory.</li>
+<li>error <code>ZX_ERR_UNAVAILABLE</code> if <code>name</code> refers to a mount point,
 containing a remote channel.</li>
+<li>error <code>ZX_ERR_NOT_DIR</code> if the options requested a directory but something other than a
+directory was found.</li>
 </ul>
 <p>Other errors may be returned for filesystem-specific reasons.</p>
 <p>This method requires the following rights:</p>
@@ -617,9 +613,14 @@ containing a remote channel.</li>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>path</code></td>
+            <td><code>name</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#Path'>Path</a></code>
+                <code><a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#Name'>Name</a></code>
+            </td>
+        </tr><tr>
+            <td><code>options</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#UnlinkOptions'>UnlinkOptions</a></code>
             </td>
         </tr></table>
 
@@ -683,7 +684,7 @@ Options must be zero; it is reserved.</p>
         </tr></table>
 
 ## DirectoryAdmin {#DirectoryAdmin}
-*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.io/io.fidl;l=694)*
+*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.io/io.fidl;l=691)*
 
 <p>DirectoryAdmin defines a directory which is capable of handling
 administrator tasks within the filesystem.</p>
@@ -1383,20 +1384,16 @@ Although the link will be removed from the containing directory,
 objects with multiple references (such as files which are still open)
 will not actually be destroyed until all references are closed.</p>
 <ul>
-<li><code>path</code> identifies the node to be detached.
-If <code>path</code> contains multiple segments, then the directory is traversed,
-one segment at a time, relative to the directory represented by this
-connection.</li>
-</ul>
-<ul>
 <li>error <code>ZX_ERR_ACCESS_DENIED</code> if the connection does not have
 <a class='link' href='#Rights.WRITE_BYTES'>Rights.WRITE_BYTES</a>.</li>
 <li>error <code>ZX_ERR_NOT_SUPPORTED</code> if the underlying filesystem does not
 support writing.</li>
-<li>error <code>ZX_ERR_BAD_PATH</code> if <code>path</code> is invalid.</li>
-<li>error <code>ZX_ERR_NOT_EMPTY</code> if <code>path</code> refers to a non-empty directory.</li>
-<li>error <code>ZX_ERR_UNAVAILABLE</code> if <code>path</code> refers to a mount point,
+<li>error <code>ZX_ERR_BAD_PATH</code> if <code>name</code> is invalid.</li>
+<li>error <code>ZX_ERR_NOT_EMPTY</code> if <code>name</code> refers to a non-empty directory.</li>
+<li>error <code>ZX_ERR_UNAVAILABLE</code> if <code>name</code> refers to a mount point,
 containing a remote channel.</li>
+<li>error <code>ZX_ERR_NOT_DIR</code> if the options requested a directory but something other than a
+directory was found.</li>
 </ul>
 <p>Other errors may be returned for filesystem-specific reasons.</p>
 <p>This method requires the following rights:</p>
@@ -1409,9 +1406,14 @@ containing a remote channel.</li>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>path</code></td>
+            <td><code>name</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#Path'>Path</a></code>
+                <code><a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#Name'>Name</a></code>
+            </td>
+        </tr><tr>
+            <td><code>options</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#UnlinkOptions'>UnlinkOptions</a></code>
             </td>
         </tr></table>
 
@@ -2438,7 +2440,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 </table>
 
 ### Directory_Unlink2_Response {#Directory_Unlink2_Response}
-*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.io/io.fidl;l=571)*
+*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.io/io.fidl;l=568)*
 
 
 
@@ -2478,7 +2480,7 @@ connection that does not have the capability to read.</p>
 </table>
 
 ### FilesystemInfo {#FilesystemInfo}
-*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.io/io.fidl;l=664)*
+*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.io/io.fidl;l=661)*
 
 
 
@@ -2807,7 +2809,7 @@ Type: <code>uint32</code>
 ## **UNIONS**
 
 ### Directory_Unlink2_Result {#Directory_Unlink2_Result}
-*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.io/io.fidl;l=571)*
+*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.io/io.fidl;l=568)*
 
 
 <table>
@@ -3060,7 +3062,7 @@ This capacity is currently set somewhat arbitrarily.</p>
 </td>
         </tr>
     <tr id="MAX_FS_NAME_BUFFER">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.io/io.fidl;l=662">MAX_FS_NAME_BUFFER</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.io/io.fidl;l=659">MAX_FS_NAME_BUFFER</a></td>
             <td>
                     <code>32</code>
                 </td>
@@ -3140,7 +3142,7 @@ for a node type is to take 'mode', bitwise AND it with the
             <td></td>
         </tr>
     <tr id="MOUNT_CREATE_FLAG_REPLACE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.io/io.fidl;l=660">MOUNT_CREATE_FLAG_REPLACE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.io/io.fidl;l=657">MOUNT_CREATE_FLAG_REPLACE</a></td>
             <td>
                     <code>1</code>
                 </td>
