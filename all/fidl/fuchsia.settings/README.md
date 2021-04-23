@@ -1405,7 +1405,7 @@ that explains what is happening visually while there is no dialogue.</p>
 ### AudioInput {#AudioInput}
 
 
-*Defined in [fuchsia.settings/audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.settings/audio.fidl;l=70)*
+*Defined in [fuchsia.settings/audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.settings/audio.fidl;l=71)*
 
 
 
@@ -1424,7 +1424,7 @@ that explains what is happening visually while there is no dialogue.</p>
 ### AudioSettings {#AudioSettings}
 
 
-*Defined in [fuchsia.settings/audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.settings/audio.fidl;l=61)*
+*Defined in [fuchsia.settings/audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.settings/audio.fidl;l=62)*
 
 
 
@@ -1452,7 +1452,7 @@ one AudioStreamSettings for each fuchsia.media.AudioRenderUsage.</p>
 ### AudioStreamSettings {#AudioStreamSettings}
 
 
-*Defined in [fuchsia.settings/audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.settings/audio.fidl;l=49)*
+*Defined in [fuchsia.settings/audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.settings/audio.fidl;l=50)*
 
 
 
@@ -2179,7 +2179,8 @@ over during setup.</p>
                 <code>float32</code>
             </td>
             <td><p>The volume level ranged [0.0, 1.0]. The level maps to a dbfs value from a volume
-curve in the setting service.</p>
+curve in the setting service. Not a number (NaN), infinity or negative infinity
+will cause SetVolume to fail with INVALID_VALUE.</p>
 </td>
         </tr><tr id="Volume.muted">
             <td>2</td>

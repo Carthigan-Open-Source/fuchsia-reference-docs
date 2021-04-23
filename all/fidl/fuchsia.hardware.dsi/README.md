@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Dsi {#Dsi}
-*Defined in [fuchsia.hardware.dsi/dsi.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.dsi/dsi.banjo;l=9)*
+*Defined in [fuchsia.hardware.dsi/dsi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.dsi/dsi.fidl;l=9)*
 
 
 ### Connect {#fuchsia.hardware.dsi/Dsi.Connect}

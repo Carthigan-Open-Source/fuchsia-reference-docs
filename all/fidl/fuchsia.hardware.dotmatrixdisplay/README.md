@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## DotmatrixDisplay {#DotmatrixDisplay}
-*Defined in [fuchsia.hardware.dotmatrixdisplay/dotmatrixdisplay.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.dotmatrixdisplay/dotmatrixdisplay.banjo;l=41)*
+*Defined in [fuchsia.hardware.dotmatrixdisplay/dotmatrixdisplay.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.dotmatrixdisplay/dotmatrixdisplay.fidl;l=41)*
 
 <p>Protocol for Dotmatrix display drivers. A Dotmatrix display is any
 externally connected display that is written to pixel by pixel. These are
@@ -65,7 +65,7 @@ HDMI or DP display.</p>
 ## **STRUCTS**
 
 ### DotmatrixDisplayConfig {#DotmatrixDisplayConfig}
-*Defined in [fuchsia.hardware.dotmatrixdisplay/dotmatrixdisplay.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.dotmatrixdisplay/dotmatrixdisplay.banjo;l=25)*
+*Defined in [fuchsia.hardware.dotmatrixdisplay/dotmatrixdisplay.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.dotmatrixdisplay/dotmatrixdisplay.fidl;l=25)*
 
 
 
@@ -110,7 +110,7 @@ HDMI or DP display.</p>
 ### PixelFormat {#PixelFormat}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.dotmatrixdisplay/dotmatrixdisplay.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.dotmatrixdisplay/dotmatrixdisplay.banjo;l=10)*
+*Defined in [fuchsia.hardware.dotmatrixdisplay/dotmatrixdisplay.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.dotmatrixdisplay/dotmatrixdisplay.fidl;l=10)*
 
 <p>This describes the format for each pixel in the screen.</p>
 
@@ -126,7 +126,7 @@ Type: <code>uint32</code>
 ### ScreenLayout {#ScreenLayout}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.dotmatrixdisplay/dotmatrixdisplay.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.dotmatrixdisplay/dotmatrixdisplay.banjo;l=16)*
+*Defined in [fuchsia.hardware.dotmatrixdisplay/dotmatrixdisplay.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.dotmatrixdisplay/dotmatrixdisplay.fidl;l=16)*
 
 <p>Describes the layout of the pixels within the screen vector.</p>
 

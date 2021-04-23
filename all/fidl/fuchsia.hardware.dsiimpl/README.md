@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## DsiImpl {#DsiImpl}
-*Defined in [fuchsia.hardware.dsiimpl/dsiimpl.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.dsiimpl/dsiimpl.banjo;l=82)*
+*Defined in [fuchsia.hardware.dsiimpl/dsiimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.dsiimpl/dsiimpl.fidl;l=82)*
 
 
 ### Config {#fuchsia.hardware.dsiimpl/DsiImpl.Config}
@@ -354,7 +354,7 @@ protocol or to write to registers that don't really belong in the DSI IP block.<
 ## **STRUCTS**
 
 ### DesignwareConfig {#DesignwareConfig}
-*Defined in [fuchsia.hardware.dsiimpl/dsiimpl.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.dsiimpl/dsiimpl.banjo;l=49)*
+*Defined in [fuchsia.hardware.dsiimpl/dsiimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.dsiimpl/dsiimpl.fidl;l=49)*
 
 <p>This structure contains designware specific data</p>
 
@@ -413,7 +413,7 @@ protocol or to write to registers that don't really belong in the DSI IP block.<
 </table>
 
 ### DisplaySetting {#DisplaySetting}
-*Defined in [fuchsia.hardware.dsiimpl/dsiimpl.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.dsiimpl/dsiimpl.banjo;l=31)*
+*Defined in [fuchsia.hardware.dsiimpl/dsiimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.dsiimpl/dsiimpl.fidl;l=31)*
 
 <p>This structure is populated based on hardware/lcd type. Its values come from vendor.
 This table is the top level structure used to populated all DSI configuration registers</p>
@@ -522,7 +522,7 @@ This table is the top level structure used to populated all DSI configuration re
 </table>
 
 ### DsiConfig {#DsiConfig}
-*Defined in [fuchsia.hardware.dsiimpl/dsiimpl.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.dsiimpl/dsiimpl.banjo;l=60)*
+*Defined in [fuchsia.hardware.dsiimpl/dsiimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.dsiimpl/dsiimpl.fidl;l=60)*
 
 <p>This structure contains information that the DSI block needs from the MIPI D-PHY</p>
 
@@ -560,7 +560,7 @@ This table is the top level structure used to populated all DSI configuration re
 </table>
 
 ### MipiDsiCmd {#MipiDsiCmd}
-*Defined in [fuchsia.hardware.dsiimpl/dsiimpl.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.dsiimpl/dsiimpl.banjo;l=68)*
+*Defined in [fuchsia.hardware.dsiimpl/dsiimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.dsiimpl/dsiimpl.fidl;l=68)*
 
 <p>This is the generic MIPI-DSI command structure</p>
 
@@ -611,7 +611,7 @@ This table is the top level structure used to populated all DSI configuration re
 ### ColorCode {#ColorCode}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.dsiimpl/dsiimpl.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.dsiimpl/dsiimpl.banjo;l=22)*
+*Defined in [fuchsia.hardware.dsiimpl/dsiimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.dsiimpl/dsiimpl.fidl;l=22)*
 
 
 
@@ -637,7 +637,7 @@ Type: <code>uint8</code>
 ### DsiMode {#DsiMode}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.dsiimpl/dsiimpl.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.dsiimpl/dsiimpl.banjo;l=9)*
+*Defined in [fuchsia.hardware.dsiimpl/dsiimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.dsiimpl/dsiimpl.fidl;l=9)*
 
 <p>This enum is used to configure DSI interface in either Video or Command mode</p>
 
@@ -656,7 +656,7 @@ Type: <code>uint8</code>
 ### VideoMode {#VideoMode}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.dsiimpl/dsiimpl.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.dsiimpl/dsiimpl.banjo;l=15)*
+*Defined in [fuchsia.hardware.dsiimpl/dsiimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.dsiimpl/dsiimpl.fidl;l=15)*
 
 
 
