@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## GoldfishSync {#GoldfishSync}
-*Defined in [fuchsia.hardware.goldfish.sync/goldfish-sync.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.goldfish.sync/goldfish-sync.banjo;l=10)*
+*Defined in [fuchsia.hardware.goldfish.sync/goldfish-sync.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.goldfish.sync/goldfish-sync.fidl;l=10)*
 
 
 ### CreateTimeline {#fuchsia.hardware.goldfish.sync/GoldfishSync.CreateTimeline}
