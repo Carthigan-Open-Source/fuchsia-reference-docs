@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## HidDevice {#HidDevice}
-*Defined in [fuchsia.hardware.hiddevice/hiddevice.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.hiddevice/hiddevice.banjo;l=33)*
+*Defined in [fuchsia.hardware.hiddevice/hiddevice.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.hiddevice/hiddevice.fidl;l=33)*
 
 
 ### GetDescriptor {#fuchsia.hardware.hiddevice/HidDevice.GetDescriptor}
@@ -163,7 +163,7 @@ report is an error.</p>
 
 
 ## HidReportListener {#HidReportListener}
-*Defined in [fuchsia.hardware.hiddevice/hiddevice.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.hiddevice/hiddevice.banjo;l=20)*
+*Defined in [fuchsia.hardware.hiddevice/hiddevice.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.hiddevice/hiddevice.fidl;l=20)*
 
 
 ### ReceiveReport {#fuchsia.hardware.hiddevice/HidReportListener.ReceiveReport}
@@ -193,7 +193,7 @@ from the computer's monotonic clock.</p>
 ## **STRUCTS**
 
 ### HidDeviceInfo {#HidDeviceInfo}
-*Defined in [fuchsia.hardware.hiddevice/hiddevice.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.hiddevice/hiddevice.banjo;l=26)*
+*Defined in [fuchsia.hardware.hiddevice/hiddevice.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.hiddevice/hiddevice.fidl;l=26)*
 
 
 
@@ -229,7 +229,7 @@ from the computer's monotonic clock.</p>
 ### HidReportType {#HidReportType}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.hiddevice/hiddevice.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.hiddevice/hiddevice.banjo;l=9)*
+*Defined in [fuchsia.hardware.hiddevice/hiddevice.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.hiddevice/hiddevice.fidl;l=9)*
 
 
 
@@ -260,7 +260,7 @@ Type: <code>uint8</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="HID_MAX_DESC_LEN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.hiddevice/hiddevice.banjo;l=15">HID_MAX_DESC_LEN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.hiddevice/hiddevice.fidl;l=15">HID_MAX_DESC_LEN</a></td>
             <td>
                     <code>8192</code>
                 </td>
@@ -268,7 +268,7 @@ Type: <code>uint8</code>
             <td></td>
         </tr>
     <tr id="HID_MAX_REPORT_IDS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.hiddevice/hiddevice.banjo;l=17">HID_MAX_REPORT_IDS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.hiddevice/hiddevice.fidl;l=17">HID_MAX_REPORT_IDS</a></td>
             <td>
                     <code>256</code>
                 </td>
@@ -276,7 +276,7 @@ Type: <code>uint8</code>
             <td></td>
         </tr>
     <tr id="HID_MAX_REPORT_LEN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.hiddevice/hiddevice.banjo;l=16">HID_MAX_REPORT_LEN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.hiddevice/hiddevice.fidl;l=16">HID_MAX_REPORT_LEN</a></td>
             <td>
                     <code>8192</code>
                 </td>
