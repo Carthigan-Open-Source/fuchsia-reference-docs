@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## GoldfishPipe {#GoldfishPipe}
-*Defined in [fuchsia.hardware.goldfish.pipe/goldfish-pipe.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.goldfish.pipe/goldfish-pipe.banjo;l=67)*
+*Defined in [fuchsia.hardware.goldfish.pipe/goldfish-pipe.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.goldfish.pipe/goldfish-pipe.fidl;l=67)*
 
 <p>This interface can be used to establish a goldfish pipe connection. The
 client is responsible for managing the command structure associated with
@@ -218,7 +218,7 @@ Otherwise returns <code>ZX_OK</code>.</p>
 ## **STRUCTS**
 
 ### PipeCmdBuffer {#PipeCmdBuffer}
-*Defined in [fuchsia.hardware.goldfish.pipe/goldfish-pipe.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.goldfish.pipe/goldfish-pipe.banjo;l=53)*
+*Defined in [fuchsia.hardware.goldfish.pipe/goldfish-pipe.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.goldfish.pipe/goldfish-pipe.fidl;l=53)*
 
 <p>Pipe command structure used for all commands.
 Note: This structure is known to both the virtual device and driver.</p>
@@ -264,7 +264,7 @@ Note: This structure is known to both the virtual device and driver.</p>
 </table>
 
 ### PipeCmdReadWriteParams {#PipeCmdReadWriteParams}
-*Defined in [fuchsia.hardware.goldfish.pipe/goldfish-pipe.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.goldfish.pipe/goldfish-pipe.banjo;l=42)*
+*Defined in [fuchsia.hardware.goldfish.pipe/goldfish-pipe.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.goldfish.pipe/goldfish-pipe.fidl;l=42)*
 
 <p>Additional command parameters used for read/write commands.
 Note: This structure is known to both the virtual device and driver.</p>
@@ -316,7 +316,7 @@ Note: This structure is known to both the virtual device and driver.</p>
 ### PipeCmdCode {#PipeCmdCode}
 Type: <code>int32</code>
 
-*Defined in [fuchsia.hardware.goldfish.pipe/goldfish-pipe.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.goldfish.pipe/goldfish-pipe.banjo;l=13)*
+*Defined in [fuchsia.hardware.goldfish.pipe/goldfish-pipe.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.goldfish.pipe/goldfish-pipe.fidl;l=13)*
 
 <p>Codes for supported pipe commands.</p>
 
@@ -359,7 +359,7 @@ Type: <code>int32</code>
 ### PipeError {#PipeError}
 Type: <code>int32</code>
 
-*Defined in [fuchsia.hardware.goldfish.pipe/goldfish-pipe.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.goldfish.pipe/goldfish-pipe.banjo;l=32)*
+*Defined in [fuchsia.hardware.goldfish.pipe/goldfish-pipe.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.goldfish.pipe/goldfish-pipe.fidl;l=32)*
 
 <p>Pipe command errors. 0 is success.</p>
 
@@ -386,7 +386,7 @@ Type: <code>int32</code>
 ### PipeWakeFlag {#PipeWakeFlag}
 Type: <code>int32</code>
 
-*Defined in [fuchsia.hardware.goldfish.pipe/goldfish-pipe.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.goldfish.pipe/goldfish-pipe.banjo;l=25)*
+*Defined in [fuchsia.hardware.goldfish.pipe/goldfish-pipe.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.goldfish.pipe/goldfish-pipe.fidl;l=25)*
 
 <p>Pipe device wake flags.</p>
 
@@ -418,7 +418,7 @@ Type: <code>int32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_BUFFERS_PER_COMMAND">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.goldfish.pipe/goldfish-pipe.banjo;l=10">MAX_BUFFERS_PER_COMMAND</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.goldfish.pipe/goldfish-pipe.fidl;l=10">MAX_BUFFERS_PER_COMMAND</a></td>
             <td>
                     <code>336</code>
                 </td>
