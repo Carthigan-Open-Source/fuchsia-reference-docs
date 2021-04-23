@@ -138,7 +138,7 @@ screen coordinates as well as some metadata about the event type.</p>
                 <code>uint64</code>
             </td>
             <td><p>Time the event was delivered. The time is in nanoseconds and corresponds
-to the uptime of the machine.</p>
+to the monotonic time as determined by the zx_clock_get_monotonic syscall.</p>
 </td>
         </tr><tr id="PointerEvent.device_id">
             <td>2</td>
