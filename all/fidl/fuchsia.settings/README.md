@@ -552,7 +552,7 @@ will be closed.</p>
         </tr></table>
 
 ## Light {#Light}
-*Defined in [fuchsia.settings/light.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.settings/light.fidl;l=82)*
+*Defined in [fuchsia.settings/light.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.settings/light.fidl;l=84)*
 
 
 ### SetLightGroupValues {#fuchsia.settings/Light.SetLightGroupValues}
@@ -928,7 +928,7 @@ will be closed.</p>
 </table>
 
 ### Light_SetLightGroupValues_Response {#Light_SetLightGroupValues_Response}
-*Defined in [fuchsia.settings/light.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.settings/light.fidl;l=107)*
+*Defined in [fuchsia.settings/light.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.settings/light.fidl;l=109)*
 
 
 
@@ -1203,7 +1203,7 @@ maximum number that the hour indicator will ever show.</p>
 ### LightError {#LightError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.settings/light.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.settings/light.fidl;l=66)*
+*Defined in [fuchsia.settings/light.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.settings/light.fidl;l=68)*
 
 
 
@@ -1935,7 +1935,7 @@ software state of an InputDevice.</p>
 ### LightGroup {#LightGroup}
 
 
-*Defined in [fuchsia.settings/light.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.settings/light.fidl;l=48)*
+*Defined in [fuchsia.settings/light.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.settings/light.fidl;l=50)*
 
 <p>Information about a controllable light group. A group may have one or more
 lights.</p>
@@ -2369,7 +2369,9 @@ depending on the light's LightType.</p>
                 <code>float64</code>
             </td>
             <td><p>Lights with LightType.BRIGHTNESS will have this value, a floating point
-value 0.0 to 1.0 inclusive, where 0.0 means the light is off.</p>
+value 0.0 to 1.0 inclusive, where 0.0 means the light is off. Not a
+number (NaN), infinity or negative infinity will cause SetLightGroup to
+fail with INVALID_VALUE.</p>
 </td>
         </tr><tr id="LightValue.color">
             <td><code>color</code></td>
@@ -2384,7 +2386,7 @@ INVALID_VALUE.</p>
         </tr></table>
 
 ### Light_SetLightGroupValues_Result {#Light_SetLightGroupValues_Result}
-*Defined in [fuchsia.settings/light.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.settings/light.fidl;l=107)*
+*Defined in [fuchsia.settings/light.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.settings/light.fidl;l=109)*
 
 
 <table>

@@ -378,16 +378,16 @@ used to decorate logs that come from its constituent child components.</p>
             <td><p>The <code>devfs</code> instance offered by netemul, where virtual devices are
 mounted.</p>
 </td>
-        </tr><tr id="Capability.netemul_network_sync">
-            <td><code>netemul_network_sync</code></td>
+        </tr><tr id="Capability.netemul_sync_manager">
+            <td><code>netemul_sync_manager</code></td>
             <td>
                 <code><a class='link' href='#Empty'>Empty</a></code>
             </td>
             <td><p>The synchronization manager offered by netemul, shared between all the
 managed realms in a given sandbox.</p>
 </td>
-        </tr><tr id="Capability.netemul_network_ctx">
-            <td><code>netemul_network_ctx</code></td>
+        </tr><tr id="Capability.netemul_network_context">
+            <td><code>netemul_network_context</code></td>
             <td>
                 <code><a class='link' href='#Empty'>Empty</a></code>
             </td>
