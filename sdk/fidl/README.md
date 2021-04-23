@@ -438,10 +438,6 @@
     <td></td>
 </tr>
 <tr>
-    <td><a href="fuchsia.hardware.dotmatrixdisplay/index">fuchsia.hardware.dotmatrixdisplay</a></td>
-    <td></td>
-</tr>
-<tr>
     <td><a href="fuchsia.hardware.dsi/index">fuchsia.hardware.dsi</a></td>
     <td></td>
 </tr>
