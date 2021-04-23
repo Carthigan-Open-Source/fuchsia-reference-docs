@@ -5,9 +5,8 @@ For help with specific subcommands, see [Overview page](index.md).
 ```none
 usage: fx [--dir BUILD_DIR] [-d DEVICE_NAME] [-i] [-x] COMMAND [...]
 
-Run Fuchsia development commands. Must be run either from a directory
-that is contained in a Platform Source Tree or with the FUCHSIA_DIR
-environment variable set to the root of a Platform Source Tree.
+Run Fuchsia development commands. Must be run from a directory
+that is contained in a Platform Source Tree.
 
 fx help flags: fx help [OPTION]
   --no-contrib      Hide contrib commands (see //tools/devshell/README.md)
@@ -42,7 +41,7 @@ Global fx options: fx [OPTION]  ...
             (default=enabled, current=enabled)
             Use 'fint' in 'fx set' for a build process more similar to infra.
       legacy_fastboot
-            (default=enabled, current=enabled)
+            (default=disabled, current=enabled)
             Device provisioning based on legacy fastboot instead of ffx.
 ```
 
