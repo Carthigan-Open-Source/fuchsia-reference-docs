@@ -91,7 +91,7 @@ read.</p>
         </tr></table>
 
 ## I2c {#I2c}
-*Defined in [fuchsia.hardware.i2c/i2c.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.i2c/i2c.banjo;l=21)*
+*Defined in [fuchsia.hardware.i2c/i2c.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.i2c/i2c.fidl;l=21)*
 
 
 ### GetInterrupt {#fuchsia.hardware.i2c/I2c.GetInterrupt}
@@ -205,7 +205,7 @@ The cookie parameter can be used to pass your own private data to the transact_c
 </table>
 
 ### I2cOp {#I2cOp}
-*Defined in [fuchsia.hardware.i2c/i2c.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.i2c/i2c.banjo;l=14)*
+*Defined in [fuchsia.hardware.i2c/i2c.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.i2c/i2c.fidl;l=14)*
 
 <p>See <code>Transact</code> below for usage.</p>
 
@@ -323,7 +323,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="I2C_10_BIT_ADDR_MASK">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.i2c/i2c.banjo;l=9">I2C_10_BIT_ADDR_MASK</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.i2c/i2c.fidl;l=9">I2C_10_BIT_ADDR_MASK</a></td>
             <td>
                     <code>61440</code>
                 </td>
@@ -331,7 +331,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
     <tr id="I2C_MAX_RW_OPS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.i2c/i2c.banjo;l=10">I2C_MAX_RW_OPS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.i2c/i2c.fidl;l=10">I2C_MAX_RW_OPS</a></td>
             <td>
                     <code>8</code>
                 </td>
@@ -339,7 +339,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
     <tr id="I2C_MAX_TOTAL_TRANSFER">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.i2c/i2c.banjo;l=11">I2C_MAX_TOTAL_TRANSFER</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.i2c/i2c.fidl;l=11">I2C_MAX_TOTAL_TRANSFER</a></td>
             <td>
                     <code>4096</code>
                 </td>
