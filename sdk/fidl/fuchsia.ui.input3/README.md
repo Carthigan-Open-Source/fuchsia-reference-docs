@@ -238,10 +238,10 @@ character to the left for LTR languages).</p>
 ### KeyEvent {#KeyEvent}
 
 
-*Defined in [fuchsia.ui.input3/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.input3/events.fidl;l=65)*
+*Defined in [fuchsia.ui.input3/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.input3/events.fidl;l=68)*
 
 <p>A Keyboard event generated to reflect key input. <code>timestamp</code> and <code>type</code> are required.
-At least one of <code>key</code> and <code>key_meaning</code>  must be set for a valid event. </p>
+At least one of <code>key</code> and <code>key_meaning</code>  must be set for a valid event.</p>
 
 
 <table>
@@ -324,6 +324,11 @@ is otherwise unprintable.</p>
                 <code>uint32</code>
             </td>
             <td><p>The Unicode codepoint representing character typed, if any.</p>
+<ul>
+<li>In Dart and Go, this corresponds to a <code>rune</code>.</li>
+<li>In Rust, this corresponds to a <code>char</code>.</li>
+<li>In C and C++, this corresponds to ICU's UChar32.</li>
+</ul>
 </td>
         </tr><tr id="KeyMeaning.non_printable_key">
             <td><code>non_printable_key</code></td>
