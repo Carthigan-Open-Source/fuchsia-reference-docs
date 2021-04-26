@@ -5,11 +5,11 @@
 
 ## **PROTOCOLS**
 
-## DmaNotify {#DmaNotify}
-*Defined in [fuchsia.hardware.shareddma/shareddma.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.shareddma/shareddma.banjo;l=19)*
+## DmaNotifyCallback {#DmaNotifyCallback}
+*Defined in [fuchsia.hardware.shareddma/shareddma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.shareddma/shareddma.fidl;l=19)*
 
 
-### Callback {#fuchsia.hardware.shareddma/DmaNotify.Callback}
+### Callback {#fuchsia.hardware.shareddma/DmaNotifyCallback.Callback}
 
 
 #### Request
@@ -29,7 +29,7 @@
     </table>
 
 ## SharedDma {#SharedDma}
-*Defined in [fuchsia.hardware.shareddma/shareddma.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.shareddma/shareddma.banjo;l=24)*
+*Defined in [fuchsia.hardware.shareddma/shareddma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.shareddma/shareddma.fidl;l=24)*
 
 
 ### GetBufferPosition {#fuchsia.hardware.shareddma/SharedDma.GetBufferPosition}
@@ -144,7 +144,7 @@ managed within the shared DMA driver.</p>
         </tr><tr>
             <td><code>cb</code></td>
             <td>
-                <code><a class='link' href='#DmaNotify'>DmaNotify</a></code>
+                <code><a class='link' href='#DmaNotifyCallback'>DmaNotifyCallback</a></code>
             </td>
         </tr></table>
 
@@ -202,7 +202,7 @@ managed within the shared DMA driver.</p>
 ### DmaState {#DmaState}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.shareddma/shareddma.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.shareddma/shareddma.banjo;l=13)*
+*Defined in [fuchsia.hardware.shareddma/shareddma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.shareddma/shareddma.fidl;l=13)*
 
 
 
@@ -220,7 +220,7 @@ Type: <code>uint32</code>
 ### DmaType {#DmaType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.shareddma/shareddma.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.shareddma/shareddma.banjo;l=8)*
+*Defined in [fuchsia.hardware.shareddma/shareddma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.shareddma/shareddma.fidl;l=8)*
 
 
 
