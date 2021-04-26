@@ -546,10 +546,6 @@
     <td></td>
 </tr>
 <tr>
-    <td><a href="fuchsia.hardware.mailbox/index">fuchsia.hardware.mailbox</a></td>
-    <td></td>
-</tr>
-<tr>
     <td><a href="fuchsia.hardware.midi/index">fuchsia.hardware.midi</a></td>
     <td></td>
 </tr>

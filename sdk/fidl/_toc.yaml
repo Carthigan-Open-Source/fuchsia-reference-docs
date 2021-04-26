@@ -269,8 +269,6 @@ toc:
     path: /reference/fidl/fuchsia.hardware.isp
   - title: fuchsia.hardware.light
     path: /reference/fidl/fuchsia.hardware.light
-  - title: fuchsia.hardware.mailbox
-    path: /reference/fidl/fuchsia.hardware.mailbox
   - title: fuchsia.hardware.midi
     path: /reference/fidl/fuchsia.hardware.midi
   - title: fuchsia.hardware.mipicsi
