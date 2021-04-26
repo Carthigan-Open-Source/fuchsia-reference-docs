@@ -965,8 +965,6 @@ toc:
     path: /reference/fidl/fuchsia.hardware.isp
   - title: fuchsia.hardware.light
     path: /reference/fidl/fuchsia.hardware.light
-  - title: fuchsia.hardware.mailbox
-    path: /reference/fidl/fuchsia.hardware.mailbox
   - title: fuchsia.hardware.mediacodec
     path: /reference/fidl/fuchsia.hardware.mediacodec
   - title: fuchsia.hardware.midi
@@ -1281,6 +1279,8 @@ toc:
     path: /reference/fidl/fuchsia.openthread.devmgr
   - title: fuchsia.overnet
     path: /reference/fidl/fuchsia.overnet
+  - title: fuchsia.overnet.eventpairexample
+    path: /reference/fidl/fuchsia.overnet.eventpairexample
   - title: fuchsia.overnet.examples.interfacepassing
     path: /reference/fidl/fuchsia.overnet.examples.interfacepassing
   - title: fuchsia.overnet.protocol

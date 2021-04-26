@@ -1942,10 +1942,6 @@
     <td></td>
 </tr>
 <tr>
-    <td><a href="fuchsia.hardware.mailbox/index">fuchsia.hardware.mailbox</a></td>
-    <td></td>
-</tr>
-<tr>
     <td><a href="fuchsia.hardware.mediacodec/index">fuchsia.hardware.mediacodec</a></td>
     <td></td>
 </tr>
@@ -2595,6 +2591,10 @@
 </tr>
 <tr>
     <td><a href="fuchsia.overnet/index">fuchsia.overnet</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.overnet.eventpairexample/index">fuchsia.overnet.eventpairexample</a></td>
     <td></td>
 </tr>
 <tr>
