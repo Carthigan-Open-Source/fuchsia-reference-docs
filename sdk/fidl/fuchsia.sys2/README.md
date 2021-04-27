@@ -1082,12 +1082,18 @@ Type: <code>uint32</code>
             <td><code>1</code></td>
             <td><p>A strong dependency which may be required by components that use it.</p>
 </td>
+        </tr><tr id="DependencyType.WEAK">
+            <td><code>WEAK</code></td>
+            <td><code>2</code></td>
+            <td><p>A weak dependency which is allowed to form a cycle. Components that use
+a weak dependency must support the dependency being unavailable at
+arbitrary times.</p>
+</td>
         </tr><tr id="DependencyType.WEAK_FOR_MIGRATION">
             <td><code>WEAK_FOR_MIGRATION</code></td>
-            <td><code>2</code></td>
-            <td><p>A weak dependency specifically used to mark cyclic dependencies of
-migrated components. Components that use a weak dependency must support
-the dependency being unavailable at arbitrary times.</p>
+            <td><code>3</code></td>
+            <td><p>A weak dependency specifically used to mark cyclic dependencies from
+migrated v1 components.</p>
 </td>
         </tr></table>
 
@@ -2380,7 +2386,7 @@ framework.</p>
 ### OfferDirectoryDecl {#OfferDirectoryDecl}
 
 
-*Defined in [fuchsia.sys2/offer_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sys2/decls/offer_decl.fidl;l=84)*
+*Defined in [fuchsia.sys2/offer_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sys2/decls/offer_decl.fidl;l=87)*
 
 <p>Declares a directory offered by a component to one of its children, which
 may have been offered by the component's containing realm, the component
@@ -2455,7 +2461,7 @@ point.</p>
 ### OfferEventDecl {#OfferEventDecl}
 
 
-*Defined in [fuchsia.sys2/offer_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sys2/decls/offer_decl.fidl;l=169)*
+*Defined in [fuchsia.sys2/offer_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sys2/decls/offer_decl.fidl;l=172)*
 
 <p>Declares an event offered by a component.</p>
 
@@ -2516,7 +2522,7 @@ for some events.</p>
 ### OfferProtocolDecl {#OfferProtocolDecl}
 
 
-*Defined in [fuchsia.sys2/offer_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sys2/decls/offer_decl.fidl;l=61)*
+*Defined in [fuchsia.sys2/offer_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sys2/decls/offer_decl.fidl;l=64)*
 
 <p>Declares a protocol offered by a component to one of its children,
 which may have been offered by the component's containing realm, the
@@ -2575,7 +2581,7 @@ point.</p>
 ### OfferResolverDecl {#OfferResolverDecl}
 
 
-*Defined in [fuchsia.sys2/offer_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sys2/decls/offer_decl.fidl;l=152)*
+*Defined in [fuchsia.sys2/offer_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sys2/decls/offer_decl.fidl;l=155)*
 
 <p>Declares a resolver capability offered by a component to one of its children, which
 may have been offered by the component's containing realm, the component itself,
@@ -2623,7 +2629,7 @@ or one of its other children.</p>
 ### OfferRunnerDecl {#OfferRunnerDecl}
 
 
-*Defined in [fuchsia.sys2/offer_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sys2/decls/offer_decl.fidl;l=133)*
+*Defined in [fuchsia.sys2/offer_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sys2/decls/offer_decl.fidl;l=136)*
 
 <p>Declares a runner offered by a component to one of its children, which may
 have been offered by the component's containing realm, the component itself,
@@ -2671,7 +2677,7 @@ or one of its other children.</p>
 ### OfferServiceDecl {#OfferServiceDecl}
 
 
-*Defined in [fuchsia.sys2/offer_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sys2/decls/offer_decl.fidl;l=40)*
+*Defined in [fuchsia.sys2/offer_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sys2/decls/offer_decl.fidl;l=43)*
 
 <p>Declares a service offered by a component to one of its children, which may
 have been offered by the component's containing realm, the component itself,
@@ -2720,7 +2726,7 @@ https://fuchsia.dev/fuchsia-src/glossary#service</p>
 ### OfferStorageDecl {#OfferStorageDecl}
 
 
-*Defined in [fuchsia.sys2/offer_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sys2/decls/offer_decl.fidl;l=115)*
+*Defined in [fuchsia.sys2/offer_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sys2/decls/offer_decl.fidl;l=118)*
 
 <p>Declares a storage capability offered by a component to one of its children,
 such as meta storage offered by the component's containing realm or cache
