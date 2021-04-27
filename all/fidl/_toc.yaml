@@ -1099,6 +1099,8 @@ toc:
     path: /reference/fidl/fuchsia.hardware.wlan.mac
   - title: fuchsia.hardware.wlanif
     path: /reference/fidl/fuchsia.hardware.wlanif
+  - title: fuchsia.hardware.wlanphy
+    path: /reference/fidl/fuchsia.hardware.wlanphy
   - title: fuchsia.hardware.wlanphyimpl
     path: /reference/fidl/fuchsia.hardware.wlanphyimpl
   - title: fuchsia.hwinfo
