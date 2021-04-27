@@ -56,7 +56,7 @@ channel end to a <code>Provider</code> server that supports the driver on any RP
 
 
 ## Tee {#Tee}
-*Defined in [fuchsia.hardware.tee/tee.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.tee/tee.banjo;l=17)*
+*Defined in [fuchsia.hardware.tee/tee.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.tee/tee.fidl;l=17)*
 
 
 ### ConnectToApplication {#fuchsia.hardware.tee/Tee.ConnectToApplication}
@@ -105,7 +105,7 @@ service provider will be used in serving filesystem requests from the TEE.</p>
 ## **STRUCTS**
 
 ### Uuid {#Uuid}
-*Defined in [fuchsia.hardware.tee/tee.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.tee/tee.banjo;l=9)*
+*Defined in [fuchsia.hardware.tee/tee.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.tee/tee.fidl;l=9)*
 
 
 
