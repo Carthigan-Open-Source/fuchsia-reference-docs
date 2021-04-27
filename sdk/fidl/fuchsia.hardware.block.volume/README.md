@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## BlockVolume {#BlockVolume}
-*Defined in [fuchsia.hardware.block.volume/volume.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.block.volume/volume.banjo;l=38)*
+*Defined in [fuchsia.hardware.block.volume/volume.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.block.volume/volume.fidl;l=38)*
 
 
 ### Destroy {#fuchsia.hardware.block.volume/BlockVolume.Destroy}
@@ -745,7 +745,7 @@ future.</p>
 ## **STRUCTS**
 
 ### ParentVolumeInfo {#ParentVolumeInfo}
-*Defined in [fuchsia.hardware.block.volume/volume.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.block.volume/volume.banjo;l=10)*
+*Defined in [fuchsia.hardware.block.volume/volume.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.block.volume/volume.fidl;l=10)*
 
 <p>Information about the parent device of the current volume.</p>
 
@@ -787,7 +787,7 @@ future.</p>
 </table>
 
 ### SliceExtent {#SliceExtent}
-*Defined in [fuchsia.hardware.block.volume/volume.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.block.volume/volume.banjo;l=22)*
+*Defined in [fuchsia.hardware.block.volume/volume.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.block.volume/volume.fidl;l=22)*
 
 <p>Describes an region within a Volume. Both units are in &quot;slices&quot;.</p>
 
@@ -811,7 +811,7 @@ future.</p>
 </table>
 
 ### SliceRegion {#SliceRegion}
-*Defined in [fuchsia.hardware.block.volume/volume.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.block.volume/volume.banjo;l=30)*
+*Defined in [fuchsia.hardware.block.volume/volume.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.block.volume/volume.fidl;l=30)*
 
 <p>Information about an extent of virtual slices.</p>
 
@@ -972,7 +972,7 @@ will be destroyed on reboot (unless activated by a call to &quot;Activate&quot;)
 </td>
         </tr>
     <tr id="MAX_SLICE_QUERY_REQUESTS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.block.volume/volume.banjo;l=27">MAX_SLICE_QUERY_REQUESTS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.block.volume/volume.fidl;l=27">MAX_SLICE_QUERY_REQUESTS</a></td>
             <td>
                     <code>16</code>
                 </td>
