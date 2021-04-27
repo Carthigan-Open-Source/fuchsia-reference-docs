@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Power {#Power}
-*Defined in [fuchsia.hardware.power/power.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.power/power.banjo;l=15)*
+*Defined in [fuchsia.hardware.power/power.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.power/power.fidl;l=15)*
 
 
 ### GetCurrentVoltage {#fuchsia.hardware.power/Power.GetCurrentVoltage}
@@ -475,7 +475,7 @@ Type: <code>uint32</code>
 ### PowerDomainStatus {#PowerDomainStatus}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.power/power.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.power/power.banjo;l=9)*
+*Defined in [fuchsia.hardware.power/power.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.power/power.fidl;l=9)*
 
 
 

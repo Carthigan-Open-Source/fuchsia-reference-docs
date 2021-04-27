@@ -16,7 +16,7 @@ fail, and corrected_bit_flips will be undefined.</p>
 ## **PROTOCOLS**
 
 ## Nand {#Nand}
-*Defined in [fuchsia.hardware.nand/nand.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.nand/nand.banjo;l=108)*
+*Defined in [fuchsia.hardware.nand/nand.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.nand/nand.fidl;l=108)*
 
 
 ### GetFactoryBadBlockList {#fuchsia.hardware.nand/Nand.GetFactoryBadBlockList}
@@ -231,7 +231,7 @@ topological name, just the last component).</p>
 </table>
 
 ### NandErase {#NandErase}
-*Defined in [fuchsia.hardware.nand/nand.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.nand/nand.banjo;l=85)*
+*Defined in [fuchsia.hardware.nand/nand.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.nand/nand.fidl;l=85)*
 
 
 
@@ -264,7 +264,7 @@ topological name, just the last component).</p>
 </table>
 
 ### NandReadWrite {#NandReadWrite}
-*Defined in [fuchsia.hardware.nand/nand.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.nand/nand.banjo;l=55)*
+*Defined in [fuchsia.hardware.nand/nand.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.nand/nand.fidl;l=55)*
 
 <p>A single operation can read or write an arbitrary number of pages,
 including out of band (OOB) data for each page. If either regular
@@ -561,7 +561,7 @@ Type: <code>uint32</code>
 ### NandOp {#NandOp}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.nand/nand.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.nand/nand.banjo;l=24)*
+*Defined in [fuchsia.hardware.nand/nand.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.nand/nand.fidl;l=24)*
 
 <p>NOTE: The protocol can be extended with barriers to support controllers that
 may issue multiple simultaneous request to the IO chips.</p>
@@ -589,7 +589,7 @@ may issue multiple simultaneous request to the IO chips.</p>
 ## **UNIONS**
 
 ### NandOperation {#NandOperation}
-*Defined in [fuchsia.hardware.nand/nand.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.nand/nand.banjo;l=96)*
+*Defined in [fuchsia.hardware.nand/nand.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.nand/nand.fidl;l=96)*
 
 
 <table>
