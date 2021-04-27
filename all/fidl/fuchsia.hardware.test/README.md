@@ -29,7 +29,7 @@
         </tr></table>
 
 ## Test {#Test}
-*Defined in [fuchsia.hardware.test/test.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.test/test.banjo;l=21)*
+*Defined in [fuchsia.hardware.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.test/test.fidl;l=21)*
 
 
 ### Destroy {#fuchsia.hardware.test/Test.Destroy}
@@ -142,7 +142,7 @@
     <tr>
             <td><code>func</code></td>
             <td>
-                <code><a class='link' href='#TestFunc'>TestFunc</a></code>
+                <code><a class='link' href='#TestFuncCallback'>TestFuncCallback</a></code>
             </td>
         </tr></table>
 
@@ -152,11 +152,11 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-## TestFunc {#TestFunc}
-*Defined in [fuchsia.hardware.test/test.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.test/test.banjo;l=16)*
+## TestFuncCallback {#TestFuncCallback}
+*Defined in [fuchsia.hardware.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.test/test.fidl;l=16)*
 
 
-### Callback {#fuchsia.hardware.test/TestFunc.Callback}
+### Callback {#fuchsia.hardware.test/TestFuncCallback.Callback}
 
 
 #### Request
@@ -185,7 +185,7 @@
 ## **STRUCTS**
 
 ### TestReport {#TestReport}
-*Defined in [fuchsia.hardware.test/test.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.test/test.banjo;l=9)*
+*Defined in [fuchsia.hardware.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.test/test.fidl;l=9)*
 
 
 

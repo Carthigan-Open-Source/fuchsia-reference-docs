@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Vreg {#Vreg}
-*Defined in [fuchsia.hardware.vreg/vreg.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.vreg/vreg.banjo;l=28)*
+*Defined in [fuchsia.hardware.vreg/vreg.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.vreg/vreg.fidl;l=28)*
 
 
 ### GetRegulatorParams {#fuchsia.hardware.vreg/Vreg.GetRegulatorParams}
@@ -76,7 +76,7 @@
 ## **STRUCTS**
 
 ### VregParams {#VregParams}
-*Defined in [fuchsia.hardware.vreg/vreg.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.vreg/vreg.banjo;l=16)*
+*Defined in [fuchsia.hardware.vreg/vreg.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.vreg/vreg.fidl;l=16)*
 
 
 

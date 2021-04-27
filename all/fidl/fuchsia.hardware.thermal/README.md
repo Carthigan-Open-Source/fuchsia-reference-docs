@@ -308,7 +308,7 @@ device will notify on an event.</p>
         </tr></table>
 
 ## Thermal {#Thermal}
-*Defined in [fuchsia.hardware.thermal/thermal.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.thermal/thermal.banjo;l=12)*
+*Defined in [fuchsia.hardware.thermal/thermal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.thermal/thermal.fidl;l=12)*
 
 <p>This is somewhat of a dummy protocol that's only useful for
 connecting to the thermal driver's FIDL interface via Banjo.</p>
