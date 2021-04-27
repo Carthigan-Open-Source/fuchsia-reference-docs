@@ -1312,6 +1312,31 @@ started by binding to it.</p>
 </td>
         </tr></table>
 
+### StorageId {#StorageId}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.sys2/capability_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sys2/decls/capability_decl.fidl;l=83)*
+
+<p>Declares which identifier to use to key a component's isolated storage directory.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="StorageId.STATIC_INSTANCE_ID">
+            <td><code>STATIC_INSTANCE_ID</code></td>
+            <td><code>1</code></td>
+            <td><p>Isolated storage directories are keyed using a component's instance ID specified in the
+component ID index. Components which are not listed in the index cannot use or open this
+storage capability.</p>
+</td>
+        </tr><tr id="StorageId.STATIC_INSTANCE_ID_OR_MONIKER">
+            <td><code>STATIC_INSTANCE_ID_OR_MONIKER</code></td>
+            <td><code>2</code></td>
+            <td><p>Isolated storage directories are keyed using a component's instance ID if one is specified
+in the component ID index. Otherwise, a component's relative moniker from the storage
+capability is used to key its isolated storage directory.</p>
+</td>
+        </tr></table>
+
 
 
 ## **TABLES**
@@ -2894,7 +2919,7 @@ https://fuchsia.dev/fuchsia-src/glossary#protocol</p>
 ### ResolverDecl {#ResolverDecl}
 
 
-*Defined in [fuchsia.sys2/capability_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sys2/decls/capability_decl.fidl;l=89)*
+*Defined in [fuchsia.sys2/capability_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sys2/decls/capability_decl.fidl;l=106)*
 
 <p>Declares a resolver which is responsible for resolving component URLs to actual components.
 See <code>fuchsia.sys2.ComponentResolver</code> for the protocol resolvers are expected to implement.</p>
@@ -2964,7 +2989,7 @@ lowercase ASCII letters, digits, <code>+</code>, <code>-</code>, and <code>.</co
 ### RunnerDecl {#RunnerDecl}
 
 
-*Defined in [fuchsia.sys2/capability_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sys2/decls/capability_decl.fidl;l=78)*
+*Defined in [fuchsia.sys2/capability_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sys2/decls/capability_decl.fidl;l=95)*
 
 <p>Declares a runner capability backed by a service.</p>
 
@@ -3201,6 +3226,16 @@ storage.</p>
                 <code>string[1024]</code>
             </td>
             <td><p>The subdirectory of the source directory that will back the storage</p>
+</td>
+        </tr><tr id="StorageDecl.storage_id">
+            <td>5</td>
+            <td><code>storage_id</code></td>
+            <td>
+                <code><a class='link' href='#StorageId'>StorageId</a></code>
+            </td>
+            <td><p>This enum determines how to key a component's isolated storage directory.
+Each option corresponds to a different key'ing strategy.
+This field is required.</p>
 </td>
         </tr></table>
 
