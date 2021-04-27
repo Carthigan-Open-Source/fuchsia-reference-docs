@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Pwm {#Pwm}
-*Defined in [fuchsia.hardware.pwm/pwm.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.pwm/pwm.banjo;l=37)*
+*Defined in [fuchsia.hardware.pwm/pwm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.pwm/pwm.fidl;l=37)*
 
 
 ### Disable {#fuchsia.hardware.pwm/Pwm.Disable}
@@ -106,7 +106,7 @@
         </tr></table>
 
 ## PwmImpl {#PwmImpl}
-*Defined in [fuchsia.hardware.pwm/pwm.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.pwm/pwm.banjo;l=58)*
+*Defined in [fuchsia.hardware.pwm/pwm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.pwm/pwm.fidl;l=58)*
 
 
 ### Disable {#fuchsia.hardware.pwm/PwmImpl.Disable}
@@ -234,7 +234,7 @@
 ## **STRUCTS**
 
 ### PwmConfig {#PwmConfig}
-*Defined in [fuchsia.hardware.pwm/pwm.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.pwm/pwm.banjo;l=9)*
+*Defined in [fuchsia.hardware.pwm/pwm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.pwm/pwm.fidl;l=9)*
 
 
 
@@ -266,8 +266,7 @@
             <td>
                 <code>vector&lt;uint8&gt;</code>
             </td>
-            <td><p>TODO(fxbug.dev/41256): Vendor extensions
-mode_config should be mode specific parameters. The first parameter should always be mode.
+            <td><p>mode_config should be mode specific parameters. The first parameter should always be mode.
 For example, a PWM supporting regular mode and 2 timer mode should have:
 struct mode_config_regular {};</p>
 <p>struct mode_config_two_timer {

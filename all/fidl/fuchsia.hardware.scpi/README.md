@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Scpi {#Scpi}
-*Defined in [fuchsia.hardware.scpi/scpi.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.scpi/scpi.banjo;l=28)*
+*Defined in [fuchsia.hardware.scpi/scpi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.scpi/scpi.fidl;l=28)*
 
 
 ### GetDvfsIdx {#fuchsia.hardware.scpi/Scpi.GetDvfsIdx}
@@ -159,7 +159,7 @@
 ## **STRUCTS**
 
 ### ScpiOpp {#ScpiOpp}
-*Defined in [fuchsia.hardware.scpi/scpi.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.scpi/scpi.banjo;l=18)*
+*Defined in [fuchsia.hardware.scpi/scpi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.scpi/scpi.fidl;l=18)*
 
 
 
@@ -192,7 +192,7 @@
 </table>
 
 ### ScpiOppEntry {#ScpiOppEntry}
-*Defined in [fuchsia.hardware.scpi/scpi.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.scpi/scpi.banjo;l=11)*
+*Defined in [fuchsia.hardware.scpi/scpi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.scpi/scpi.fidl;l=11)*
 
 
 
@@ -230,7 +230,7 @@
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_DVFS_OPPS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.scpi/scpi.banjo;l=9">MAX_DVFS_OPPS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.scpi/scpi.fidl;l=9">MAX_DVFS_OPPS</a></td>
             <td>
                     <code>16</code>
                 </td>

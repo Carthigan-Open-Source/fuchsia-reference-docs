@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Rpmb {#Rpmb}
-*Defined in [fuchsia.hardware.rpmb/rpmb.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.rpmb/rpmb.banjo;l=10)*
+*Defined in [fuchsia.hardware.rpmb/rpmb.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.rpmb/rpmb.fidl;l=10)*
 
 
 ### ConnectServer {#fuchsia.hardware.rpmb/Rpmb.ConnectServer}

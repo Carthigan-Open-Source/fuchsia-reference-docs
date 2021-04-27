@@ -69,6 +69,51 @@ inotify instance on inotify init.</li>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
+### AdvisoryLock {#fuchsia.wlan.devmgr/IsolatedDevmgr.AdvisoryLock}
+
+<p>Acquires an advisory lock on the underlying file.</p>
+<p>The lock lasts until either this connection is closed or
+this method is called with |AdvisoryLockType.UNLOCK| to release the lock
+explicitly.</p>
+<p>Advisory locks are purely advisory. They do not prevent actual read or
+write operations from occurring on the file, either through this
+connection or through other connections.</p>
+<p>This method requires the following rights:</p>
+<ul>
+<li><a class='link' href='#Rights.READ_BYTES'>Rights.READ_BYTES</a> if <code>request.type</code> is <a class='link' href='#AdvisoryLockType.READ'>AdvisoryLockType.READ</a>.</li>
+<li><a class='link' href='#Rights.WRITE_BYTES'>Rights.WRITE_BYTES</a> if <code>request.type</code> is
+<a class='link' href='#AdvisoryLockType.WRITE'>AdvisoryLockType.WRITE</a>.</li>
+</ul>
+<h1>Errors</h1>
+<ul>
+<li><code>ZX_ERR_BAD_STATE</code> The specified type of lock cannot be acquired. For
+example, another connection might hold a conflicting lock type.</li>
+<li><code>ZX_ERR_NOT_SUPPORTED</code> This file does not support advisory locking.</li>
+<li><code>ZX_ERR_ACCESS_DENIED</code> This connection does not have sufficient rights
+to acquire the given type of lock.</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>request</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#AdvisoryLockRequest'>AdvisoryLockRequest</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#AdvisoryLocking_AdvisoryLock_Result'>AdvisoryLocking_AdvisoryLock_Result</a></code>
+            </td>
+        </tr></table>
+
 ### Clone {#fuchsia.wlan.devmgr/IsolatedDevmgr.Clone}
 
 <p>Create another connection to the same remote object.</p>

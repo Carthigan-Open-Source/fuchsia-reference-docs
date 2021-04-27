@@ -66,6 +66,51 @@ inotify instance on inotify init.</li>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
+### AdvisoryLock {#fuchsia.io/Directory.AdvisoryLock}
+
+<p>Acquires an advisory lock on the underlying file.</p>
+<p>The lock lasts until either this connection is closed or
+this method is called with |AdvisoryLockType.UNLOCK| to release the lock
+explicitly.</p>
+<p>Advisory locks are purely advisory. They do not prevent actual read or
+write operations from occurring on the file, either through this
+connection or through other connections.</p>
+<p>This method requires the following rights:</p>
+<ul>
+<li><a class='link' href='#Rights.READ_BYTES'>Rights.READ_BYTES</a> if <code>request.type</code> is <a class='link' href='#AdvisoryLockType.READ'>AdvisoryLockType.READ</a>.</li>
+<li><a class='link' href='#Rights.WRITE_BYTES'>Rights.WRITE_BYTES</a> if <code>request.type</code> is
+<a class='link' href='#AdvisoryLockType.WRITE'>AdvisoryLockType.WRITE</a>.</li>
+</ul>
+<h1>Errors</h1>
+<ul>
+<li><code>ZX_ERR_BAD_STATE</code> The specified type of lock cannot be acquired. For
+example, another connection might hold a conflicting lock type.</li>
+<li><code>ZX_ERR_NOT_SUPPORTED</code> This file does not support advisory locking.</li>
+<li><code>ZX_ERR_ACCESS_DENIED</code> This connection does not have sufficient rights
+to acquire the given type of lock.</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>request</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#AdvisoryLockRequest'>AdvisoryLockRequest</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#AdvisoryLocking_AdvisoryLock_Result'>AdvisoryLocking_AdvisoryLock_Result</a></code>
+            </td>
+        </tr></table>
+
 ### Clone {#fuchsia.io/Directory.Clone}
 
 <p>Create another connection to the same remote object.</p>
@@ -684,7 +729,7 @@ Options must be zero; it is reserved.</p>
         </tr></table>
 
 ## DirectoryAdmin {#DirectoryAdmin}
-*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.io/io.fidl;l=691)*
+*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.io/io.fidl;l=692)*
 
 <p>DirectoryAdmin defines a directory which is capable of handling
 administrator tasks within the filesystem.</p>
@@ -744,6 +789,51 @@ inotify instance on inotify init.</li>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
+
+### AdvisoryLock {#fuchsia.io/DirectoryAdmin.AdvisoryLock}
+
+<p>Acquires an advisory lock on the underlying file.</p>
+<p>The lock lasts until either this connection is closed or
+this method is called with |AdvisoryLockType.UNLOCK| to release the lock
+explicitly.</p>
+<p>Advisory locks are purely advisory. They do not prevent actual read or
+write operations from occurring on the file, either through this
+connection or through other connections.</p>
+<p>This method requires the following rights:</p>
+<ul>
+<li><a class='link' href='#Rights.READ_BYTES'>Rights.READ_BYTES</a> if <code>request.type</code> is <a class='link' href='#AdvisoryLockType.READ'>AdvisoryLockType.READ</a>.</li>
+<li><a class='link' href='#Rights.WRITE_BYTES'>Rights.WRITE_BYTES</a> if <code>request.type</code> is
+<a class='link' href='#AdvisoryLockType.WRITE'>AdvisoryLockType.WRITE</a>.</li>
+</ul>
+<h1>Errors</h1>
+<ul>
+<li><code>ZX_ERR_BAD_STATE</code> The specified type of lock cannot be acquired. For
+example, another connection might hold a conflicting lock type.</li>
+<li><code>ZX_ERR_NOT_SUPPORTED</code> This file does not support advisory locking.</li>
+<li><code>ZX_ERR_ACCESS_DENIED</code> This connection does not have sufficient rights
+to acquire the given type of lock.</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>request</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#AdvisoryLockRequest'>AdvisoryLockRequest</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#AdvisoryLocking_AdvisoryLock_Result'>AdvisoryLocking_AdvisoryLock_Result</a></code>
+            </td>
+        </tr></table>
 
 ### Clone {#fuchsia.io/DirectoryAdmin.Clone}
 
@@ -2440,7 +2530,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 </table>
 
 ### Directory_Unlink2_Response {#Directory_Unlink2_Response}
-*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.io/io.fidl;l=568)*
+*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.io/io.fidl;l=569)*
 
 
 
@@ -2480,7 +2570,7 @@ connection that does not have the capability to read.</p>
 </table>
 
 ### FilesystemInfo {#FilesystemInfo}
-*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.io/io.fidl;l=661)*
+*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.io/io.fidl;l=662)*
 
 
 
@@ -2809,7 +2899,7 @@ Type: <code>uint32</code>
 ## **UNIONS**
 
 ### Directory_Unlink2_Result {#Directory_Unlink2_Result}
-*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.io/io.fidl;l=568)*
+*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.io/io.fidl;l=569)*
 
 
 <table>
@@ -3062,7 +3152,7 @@ This capacity is currently set somewhat arbitrarily.</p>
 </td>
         </tr>
     <tr id="MAX_FS_NAME_BUFFER">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.io/io.fidl;l=659">MAX_FS_NAME_BUFFER</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.io/io.fidl;l=660">MAX_FS_NAME_BUFFER</a></td>
             <td>
                     <code>32</code>
                 </td>
@@ -3142,7 +3232,7 @@ for a node type is to take 'mode', bitwise AND it with the
             <td></td>
         </tr>
     <tr id="MOUNT_CREATE_FLAG_REPLACE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.io/io.fidl;l=657">MOUNT_CREATE_FLAG_REPLACE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.io/io.fidl;l=658">MOUNT_CREATE_FLAG_REPLACE</a></td>
             <td>
                     <code>1</code>
                 </td>

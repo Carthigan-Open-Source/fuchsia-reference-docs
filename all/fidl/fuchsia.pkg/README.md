@@ -569,7 +569,7 @@ this returns an empty vector.</p>
         </tr></table>
 
 ## PackageResolver {#PackageResolver}
-*Defined in [fuchsia.pkg/resolver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.pkg/resolver.fidl;l=15)*
+*Defined in [fuchsia.pkg/resolver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.pkg/resolver.fidl;l=46)*
 
 <p>This resolves packages from a repository.</p>
 <p>This is intended to be implemented by package resolver components, and used by
@@ -1139,7 +1139,7 @@ artifact's length in bytes.</p>
 </table>
 
 ### PackageResolver_GetHash_Response {#PackageResolver_GetHash_Response}
-*Defined in [fuchsia.pkg/resolver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.pkg/resolver.fidl;l=55)*
+*Defined in [fuchsia.pkg/resolver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.pkg/resolver.fidl;l=86)*
 
 
 
@@ -1155,7 +1155,7 @@ artifact's length in bytes.</p>
 </table>
 
 ### PackageResolver_Resolve_Response {#PackageResolver_Resolve_Response}
-*Defined in [fuchsia.pkg/resolver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.pkg/resolver.fidl;l=42)*
+*Defined in [fuchsia.pkg/resolver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.pkg/resolver.fidl;l=73)*
 
 
 
@@ -1340,6 +1340,62 @@ when the process or device is restarted. The default type.</p>
             <td><code>2</code></td>
             <td><p>Persistent, where the repository metadata is written to mutable storage
 and is available after a reboot.</p>
+</td>
+        </tr></table>
+
+### ResolveError {#ResolveError}
+Type: <code>int32</code>
+
+*Defined in [fuchsia.pkg/resolver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.pkg/resolver.fidl;l=12)*
+
+<p>Error codes for PackageResolver operations.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ResolveError.INTERNAL">
+            <td><code>INTERNAL</code></td>
+            <td><code>1</code></td>
+            <td><p>The resolver encountered an otherwise unspecified error while handling the request.</p>
+</td>
+        </tr><tr id="ResolveError.ACCESS_DENIED">
+            <td><code>ACCESS_DENIED</code></td>
+            <td><code>2</code></td>
+            <td><p>The resolver does not have permission to fetch a package blob.</p>
+</td>
+        </tr><tr id="ResolveError.IO">
+            <td><code>IO</code></td>
+            <td><code>3</code></td>
+            <td><p>Some unspecified error during I/O.</p>
+</td>
+        </tr><tr id="ResolveError.BLOB_NOT_FOUND">
+            <td><code>BLOB_NOT_FOUND</code></td>
+            <td><code>4</code></td>
+            <td><p>The package blob does not exist.</p>
+</td>
+        </tr><tr id="ResolveError.PACKAGE_NOT_FOUND">
+            <td><code>PACKAGE_NOT_FOUND</code></td>
+            <td><code>5</code></td>
+            <td><p>The package does not exist.</p>
+</td>
+        </tr><tr id="ResolveError.REPO_NOT_FOUND">
+            <td><code>REPO_NOT_FOUND</code></td>
+            <td><code>6</code></td>
+            <td><p>The resolver does not know about the repo.</p>
+</td>
+        </tr><tr id="ResolveError.NO_SPACE">
+            <td><code>NO_SPACE</code></td>
+            <td><code>7</code></td>
+            <td><p>There is no space available to store the package or metadata.</p>
+</td>
+        </tr><tr id="ResolveError.UNAVAILABLE_BLOB">
+            <td><code>UNAVAILABLE_BLOB</code></td>
+            <td><code>8</code></td>
+            <td><p>The resolver is currently unable to fetch a package blob.</p>
+</td>
+        </tr><tr id="ResolveError.UNAVAILABLE_REPO_METADATA">
+            <td><code>UNAVAILABLE_REPO_METADATA</code></td>
+            <td><code>9</code></td>
+            <td><p>The resolver is currently unable to fetch a repository's metadata.</p>
 </td>
         </tr></table>
 
@@ -1640,7 +1696,7 @@ value is EPHEMERAL.</p>
         </tr></table>
 
 ### PackageResolver_GetHash_Result {#PackageResolver_GetHash_Result}
-*Defined in [fuchsia.pkg/resolver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.pkg/resolver.fidl;l=55)*
+*Defined in [fuchsia.pkg/resolver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.pkg/resolver.fidl;l=86)*
 
 
 <table>
@@ -1659,7 +1715,7 @@ value is EPHEMERAL.</p>
         </tr></table>
 
 ### PackageResolver_Resolve_Result {#PackageResolver_Resolve_Result}
-*Defined in [fuchsia.pkg/resolver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.pkg/resolver.fidl;l=42)*
+*Defined in [fuchsia.pkg/resolver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.pkg/resolver.fidl;l=73)*
 
 
 <table>
