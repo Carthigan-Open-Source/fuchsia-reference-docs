@@ -1415,6 +1415,8 @@ toc:
     path: /reference/fidl/fuchsia.testing.appmgr
   - title: fuchsia.testing.chrealm
     path: /reference/fidl/fuchsia.testing.chrealm
+  - title: fuchsia.testing.deadline
+    path: /reference/fidl/fuchsia.testing.deadline
   - title: fuchsia.testing.modular
     path: /reference/fidl/fuchsia.testing.modular
   - title: fuchsia.testing.proxy

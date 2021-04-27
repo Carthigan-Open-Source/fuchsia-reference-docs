@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## FakeClock {#FakeClock}
-*Defined in [fuchsia.testing/fake_clock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fake-clock/fidl/fake_clock.fidl;l=10)*
+*Defined in [fuchsia.testing/fake_clock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fake-clock/fidl/fake_clock.fidl;l=11)*
 
 <p>Allows access to fake clocks managed by <code>FakeClockControl</code>.</p>
 
@@ -31,6 +31,41 @@ originally registered event through its kernel object identifier.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
+
+### CreateNamedDeadline {#fuchsia.testing/FakeClock.CreateNamedDeadline}
+
+<p>Calculate and set a deadline associated with an id.
+The returned <code>deadline</code> is calculated as <code>duration</code> after the current fake time.
+FakeClock emits two events: A <code>SET</code> event immediately, and an <code>EXPIRED</code> event when the
+deadline expires. A test using <code>FakeClockControl</code> may reference events related to the
+deadline using a matching <code>id</code>. See <code>FakeClockControl.SetStopPoint</code> for information on how a
+test can wait for a deadline event.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>id</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.testing.deadline/'>fuchsia.testing.deadline</a>/<a class='link' href='../fuchsia.testing.deadline/#DeadlineId'>DeadlineId</a></code>
+            </td>
+        </tr><tr>
+            <td><code>duration</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>deadline</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
+            </td>
+        </tr></table>
 
 ### Get {#fuchsia.testing/FakeClock.Get}
 
@@ -105,7 +140,7 @@ originally registered event through its kernel object identifier.</p>
     </table>
 
 ## FakeClockControl {#FakeClockControl}
-*Defined in [fuchsia.testing/fake_clock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fake-clock/fidl/fake_clock.fidl;l=57)*
+*Defined in [fuchsia.testing/fake_clock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fake-clock/fidl/fake_clock.fidl;l=74)*
 
 <p>Provides control over fake clocks.</p>
 <p><code>FakeClockControl</code> provides complete control of the fake clocks that it provides, and serves
@@ -115,6 +150,54 @@ calling <code>SetIncrements</code> with a <code>real</code> duration of 1ms and 
 well).</p>
 <p>The initial time value for every fake clock is read from the corresponding real clock at start
 up.</p>
+
+### AddStopPoint {#fuchsia.testing/FakeClockControl.AddStopPoint}
+
+<p>Registers interest in a deadline event.
+<code>deadline_id</code> and <code>event_type</code> identify the named deadline and the event associated with
+the deadline. When the event occurs, FakeClock will signal <code>EVENTPAIR_SIGNALED</code> on
+<code>on_stop</code>. If time is free-running, the clock is stopped. Closing the eventpair cancels
+interest in the deadline. If the eventpair is closed when a deadline is reached, time is
+not stopped. Note that only events that occur after <code>AddStopPoint</code> is called are matched.
+In addition, the <code>EXPIRED</code> event is always reported, even if the component that created the
+deadline does not act on the deadline expiration.</p>
+<p>The intended use is to set a stop point using <code>AddStopPoint</code>, resume running time with
+<code>ResumeWithIncrements</code>, then wait for the stop point to occur using the <code>on_stop</code>
+eventpair.
+Setting a stop point is only allowed while time is stopped. If time is free running when
+this method is invoked <code>ZX_ERR_ACCESS_DENIED</code> is returned. If a stop point is already
+registered for the same event, <code>ZX_ALREADY_BOUND</code> is returned.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>deadline_id</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.testing.deadline/'>fuchsia.testing.deadline</a>/<a class='link' href='../fuchsia.testing.deadline/#DeadlineId'>DeadlineId</a></code>
+            </td>
+        </tr><tr>
+            <td><code>event_type</code></td>
+            <td>
+                <code><a class='link' href='#DeadlineEventType'>DeadlineEventType</a></code>
+            </td>
+        </tr><tr>
+            <td><code>on_stop</code></td>
+            <td>
+                <code>handle&lt;eventpair&gt;</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#FakeClockControl_AddStopPoint_Result'>FakeClockControl_AddStopPoint_Result</a></code>
+            </td>
+        </tr></table>
 
 ### Advance {#fuchsia.testing/FakeClockControl.Advance}
 
@@ -195,8 +278,17 @@ badly formed RandomRange).</p>
 
 ## **STRUCTS**
 
+### FakeClockControl_AddStopPoint_Response {#FakeClockControl_AddStopPoint_Response}
+*Defined in [fuchsia.testing/fake_clock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fake-clock/fidl/fake_clock.fidl;l=102)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
 ### FakeClockControl_Advance_Response {#FakeClockControl_Advance_Response}
-*Defined in [fuchsia.testing/fake_clock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fake-clock/fidl/fake_clock.fidl;l=61)*
+*Defined in [fuchsia.testing/fake_clock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fake-clock/fidl/fake_clock.fidl;l=78)*
 
 
 
@@ -205,7 +297,7 @@ badly formed RandomRange).</p>
 </table>
 
 ### FakeClockControl_ResumeWithIncrements_Response {#FakeClockControl_ResumeWithIncrements_Response}
-*Defined in [fuchsia.testing/fake_clock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fake-clock/fidl/fake_clock.fidl;l=66)*
+*Defined in [fuchsia.testing/fake_clock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fake-clock/fidl/fake_clock.fidl;l=83)*
 
 
 
@@ -214,7 +306,7 @@ badly formed RandomRange).</p>
 </table>
 
 ### RandomRange {#RandomRange}
-*Defined in [fuchsia.testing/fake_clock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fake-clock/fidl/fake_clock.fidl;l=30)*
+*Defined in [fuchsia.testing/fake_clock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fake-clock/fidl/fake_clock.fidl;l=47)*
 
 <p>A fake clock increment in a uniform random range.</p>
 
@@ -241,14 +333,56 @@ badly formed RandomRange).</p>
 
 
 
+## **ENUMS**
+
+### DeadlineEventType {#DeadlineEventType}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.testing/fake_clock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fake-clock/fidl/fake_clock.fidl;l=39)*
+
+<p>The type of event related to a deadline.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="DeadlineEventType.SET">
+            <td><code>SET</code></td>
+            <td><code>1</code></td>
+            <td><p>The deadline was set.</p>
+</td>
+        </tr><tr id="DeadlineEventType.EXPIRED">
+            <td><code>EXPIRED</code></td>
+            <td><code>2</code></td>
+            <td><p>The deadline has been reached.</p>
+</td>
+        </tr></table>
+
 
 
 
 
 ## **UNIONS**
 
+### FakeClockControl_AddStopPoint_Result {#FakeClockControl_AddStopPoint_Result}
+*Defined in [fuchsia.testing/fake_clock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fake-clock/fidl/fake_clock.fidl;l=102)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="FakeClockControl_AddStopPoint_Result.response">
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#FakeClockControl_AddStopPoint_Response'>FakeClockControl_AddStopPoint_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr id="FakeClockControl_AddStopPoint_Result.err">
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
 ### FakeClockControl_Advance_Result {#FakeClockControl_Advance_Result}
-*Defined in [fuchsia.testing/fake_clock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fake-clock/fidl/fake_clock.fidl;l=61)*
+*Defined in [fuchsia.testing/fake_clock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fake-clock/fidl/fake_clock.fidl;l=78)*
 
 
 <table>
@@ -267,7 +401,7 @@ badly formed RandomRange).</p>
         </tr></table>
 
 ### FakeClockControl_ResumeWithIncrements_Result {#FakeClockControl_ResumeWithIncrements_Result}
-*Defined in [fuchsia.testing/fake_clock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fake-clock/fidl/fake_clock.fidl;l=66)*
+*Defined in [fuchsia.testing/fake_clock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fake-clock/fidl/fake_clock.fidl;l=83)*
 
 
 <table>
@@ -286,7 +420,7 @@ badly formed RandomRange).</p>
         </tr></table>
 
 ### Increment {#Increment}
-*Defined in [fuchsia.testing/fake_clock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fake-clock/fidl/fake_clock.fidl;l=38)*
+*Defined in [fuchsia.testing/fake_clock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fake-clock/fidl/fake_clock.fidl;l=55)*
 
 <p>A fake clock increment step.</p>
 

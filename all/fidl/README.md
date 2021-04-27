@@ -2866,6 +2866,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.testing.deadline/index">fuchsia.testing.deadline</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.testing.modular/index">fuchsia.testing.modular</a></td>
     <td></td>
 </tr>

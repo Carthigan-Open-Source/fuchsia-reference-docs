@@ -30,9 +30,29 @@
             </td>
         </tr></table>
 
+### WaitFor {#fuchsia.fakeclock.test/Example.WaitFor}
+
+<p>Wait for <code>duration</code> time, then return.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>duration</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
 ### WaitUntil {#fuchsia.fakeclock.test/Example.WaitUntil}
 
-<p>Wait until the given timeout, then return.</p>
+<p>Wait until the given absolute time, then return.</p>
 
 #### Request
 <table>
