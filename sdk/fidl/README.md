@@ -619,10 +619,6 @@
     <td></td>
 </tr>
 <tr>
-    <td><a href="fuchsia.hardware.rawnand/index">fuchsia.hardware.rawnand</a></td>
-    <td></td>
-</tr>
-<tr>
     <td><a href="fuchsia.hardware.registers/index">fuchsia.hardware.registers</a></td>
     <td></td>
 </tr>
