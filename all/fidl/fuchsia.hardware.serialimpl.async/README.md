@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## SerialImplAsync {#SerialImplAsync}
-*Defined in [fuchsia.hardware.serialimpl.async/serial-impl-async.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.serialimpl.async/serial-impl-async.banjo;l=16)*
+*Defined in [fuchsia.hardware.serialimpl.async/serial-impl-async.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.serialimpl.async/serial-impl-async.fidl;l=16)*
 
 
 ### CancelAll {#fuchsia.hardware.serialimpl.async/SerialImplAsync.CancelAll}
@@ -170,7 +170,7 @@ ZX_ERR_NOT_SUPPORTED will be returned if a write is already pending.</p>
 ### SerialState {#SerialState}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.serialimpl.async/serial-impl-async.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.serialimpl.async/serial-impl-async.banjo;l=10)*
+*Defined in [fuchsia.hardware.serialimpl.async/serial-impl-async.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.serialimpl.async/serial-impl-async.fidl;l=10)*
 
 
 

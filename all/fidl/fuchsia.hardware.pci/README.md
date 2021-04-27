@@ -48,7 +48,7 @@
         </tr></table>
 
 ## Pci {#Pci}
-*Defined in [fuchsia.hardware.pci/pci.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.pci/pci.banjo;l=120)*
+*Defined in [fuchsia.hardware.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.pci/pci.fidl;l=119)*
 
 <p>fxbug.dev/33713: Remove the zx_pcie types and implement them here</p>
 
@@ -808,7 +808,7 @@
 ### PciCapId {#PciCapId}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.pci/pci.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.pci/pci.banjo;l=35)*
+*Defined in [fuchsia.hardware.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.pci/pci.fidl;l=35)*
 
 
 
@@ -906,7 +906,7 @@ Type: <code>uint8</code>
 ### PciCfg {#PciCfg}
 Type: <code>uint16</code>
 
-*Defined in [fuchsia.hardware.pci/pci.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.pci/pci.banjo;l=10)*
+*Defined in [fuchsia.hardware.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.pci/pci.fidl;l=10)*
 
 
 
@@ -1004,7 +1004,7 @@ Type: <code>uint16</code>
 ### PciExtCapId {#PciExtCapId}
 Type: <code>uint16</code>
 
-*Defined in [fuchsia.hardware.pci/pci.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.pci/pci.banjo;l=60)*
+*Defined in [fuchsia.hardware.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.pci/pci.fidl;l=60)*
 
 
 
@@ -1194,7 +1194,7 @@ Type: <code>uint16</code>
 ### PciIrqMode {#PciIrqMode}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.pci/pci.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.pci/pci.banjo;l=108)*
+*Defined in [fuchsia.hardware.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.pci/pci.fidl;l=108)*
 
 
 

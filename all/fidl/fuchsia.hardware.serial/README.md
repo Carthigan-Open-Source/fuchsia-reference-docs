@@ -173,7 +173,7 @@ New drivers should implement this instead of the Device interface above.</p>
 
 
 ## Serial {#Serial}
-*Defined in [fuchsia.hardware.serial/serial.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.serial/serial.banjo;l=51)*
+*Defined in [fuchsia.hardware.serial/serial.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.serial/serial.fidl;l=51)*
 
 <p>High level serial protocol for use by client drivers.
 When used with the platform device protocol, &quot;port&quot; will be relative to
@@ -334,7 +334,7 @@ from the given serial port.</p>
 </table>
 
 ### SerialPortInfo {#SerialPortInfo}
-*Defined in [fuchsia.hardware.serial/serial.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.serial/serial.banjo;l=37)*
+*Defined in [fuchsia.hardware.serial/serial.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.serial/serial.fidl;l=37)*
 
 
 
@@ -541,7 +541,7 @@ Type: <code>uint8</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="SERIAL_DATA_BITS_5">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.serial/serial.banjo;l=12">SERIAL_DATA_BITS_5</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.serial/serial.fidl;l=12">SERIAL_DATA_BITS_5</a></td>
             <td>
                     <code>0</code>
                 </td>
@@ -549,7 +549,7 @@ Type: <code>uint8</code>
             <td></td>
         </tr>
     <tr id="SERIAL_DATA_BITS_6">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.serial/serial.banjo;l=13">SERIAL_DATA_BITS_6</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.serial/serial.fidl;l=13">SERIAL_DATA_BITS_6</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -557,7 +557,7 @@ Type: <code>uint8</code>
             <td></td>
         </tr>
     <tr id="SERIAL_DATA_BITS_7">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.serial/serial.banjo;l=14">SERIAL_DATA_BITS_7</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.serial/serial.fidl;l=14">SERIAL_DATA_BITS_7</a></td>
             <td>
                     <code>2</code>
                 </td>
@@ -565,7 +565,7 @@ Type: <code>uint8</code>
             <td></td>
         </tr>
     <tr id="SERIAL_DATA_BITS_8">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.serial/serial.banjo;l=15">SERIAL_DATA_BITS_8</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.serial/serial.fidl;l=15">SERIAL_DATA_BITS_8</a></td>
             <td>
                     <code>3</code>
                 </td>
@@ -573,7 +573,7 @@ Type: <code>uint8</code>
             <td></td>
         </tr>
     <tr id="SERIAL_DATA_BITS_MASK">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.serial/serial.banjo;l=16">SERIAL_DATA_BITS_MASK</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.serial/serial.fidl;l=16">SERIAL_DATA_BITS_MASK</a></td>
             <td>
                     <code>3</code>
                 </td>
@@ -581,7 +581,7 @@ Type: <code>uint8</code>
             <td></td>
         </tr>
     <tr id="SERIAL_FLOW_CTRL_CTS_RTS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.serial/serial.banjo;l=31">SERIAL_FLOW_CTRL_CTS_RTS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.serial/serial.fidl;l=31">SERIAL_FLOW_CTRL_CTS_RTS</a></td>
             <td>
                     <code>32</code>
                 </td>
@@ -589,7 +589,7 @@ Type: <code>uint8</code>
             <td></td>
         </tr>
     <tr id="SERIAL_FLOW_CTRL_MASK">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.serial/serial.banjo;l=32">SERIAL_FLOW_CTRL_MASK</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.serial/serial.fidl;l=32">SERIAL_FLOW_CTRL_MASK</a></td>
             <td>
                     <code>32</code>
                 </td>
@@ -597,7 +597,7 @@ Type: <code>uint8</code>
             <td></td>
         </tr>
     <tr id="SERIAL_FLOW_CTRL_NONE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.serial/serial.banjo;l=30">SERIAL_FLOW_CTRL_NONE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.serial/serial.fidl;l=30">SERIAL_FLOW_CTRL_NONE</a></td>
             <td>
                     <code>0</code>
                 </td>
@@ -605,7 +605,7 @@ Type: <code>uint8</code>
             <td></td>
         </tr>
     <tr id="SERIAL_PARITY_EVEN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.serial/serial.banjo;l=25">SERIAL_PARITY_EVEN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.serial/serial.fidl;l=25">SERIAL_PARITY_EVEN</a></td>
             <td>
                     <code>8</code>
                 </td>
@@ -613,7 +613,7 @@ Type: <code>uint8</code>
             <td></td>
         </tr>
     <tr id="SERIAL_PARITY_MASK">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.serial/serial.banjo;l=27">SERIAL_PARITY_MASK</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.serial/serial.fidl;l=27">SERIAL_PARITY_MASK</a></td>
             <td>
                     <code>24</code>
                 </td>
@@ -621,7 +621,7 @@ Type: <code>uint8</code>
             <td></td>
         </tr>
     <tr id="SERIAL_PARITY_NONE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.serial/serial.banjo;l=24">SERIAL_PARITY_NONE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.serial/serial.fidl;l=24">SERIAL_PARITY_NONE</a></td>
             <td>
                     <code>0</code>
                 </td>
@@ -629,7 +629,7 @@ Type: <code>uint8</code>
             <td></td>
         </tr>
     <tr id="SERIAL_PARITY_ODD">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.serial/serial.banjo;l=26">SERIAL_PARITY_ODD</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.serial/serial.fidl;l=26">SERIAL_PARITY_ODD</a></td>
             <td>
                     <code>16</code>
                 </td>
@@ -637,7 +637,7 @@ Type: <code>uint8</code>
             <td></td>
         </tr>
     <tr id="SERIAL_SET_BAUD_RATE_ONLY">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.serial/serial.banjo;l=35">SERIAL_SET_BAUD_RATE_ONLY</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.serial/serial.fidl;l=35">SERIAL_SET_BAUD_RATE_ONLY</a></td>
             <td>
                     <code>2147483648</code>
                 </td>
@@ -645,7 +645,7 @@ Type: <code>uint8</code>
             <td></td>
         </tr>
     <tr id="SERIAL_STOP_BITS_1">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.serial/serial.banjo;l=19">SERIAL_STOP_BITS_1</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.serial/serial.fidl;l=19">SERIAL_STOP_BITS_1</a></td>
             <td>
                     <code>0</code>
                 </td>
@@ -653,7 +653,7 @@ Type: <code>uint8</code>
             <td></td>
         </tr>
     <tr id="SERIAL_STOP_BITS_2">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.serial/serial.banjo;l=20">SERIAL_STOP_BITS_2</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.serial/serial.fidl;l=20">SERIAL_STOP_BITS_2</a></td>
             <td>
                     <code>4</code>
                 </td>
@@ -661,7 +661,7 @@ Type: <code>uint8</code>
             <td></td>
         </tr>
     <tr id="SERIAL_STOP_BITS_MASK">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.serial/serial.banjo;l=21">SERIAL_STOP_BITS_MASK</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.serial/serial.fidl;l=21">SERIAL_STOP_BITS_MASK</a></td>
             <td>
                     <code>4</code>
                 </td>

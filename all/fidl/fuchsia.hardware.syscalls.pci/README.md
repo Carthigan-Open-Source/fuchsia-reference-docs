@@ -8,7 +8,7 @@
 ## **STRUCTS**
 
 ### PciBar {#PciBar}
-*Defined in [fuchsia.hardware.syscalls.pci/pci.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.syscalls.pci/pci.banjo;l=40)*
+*Defined in [fuchsia.hardware.syscalls.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.syscalls.pci/pci.fidl;l=40)*
 
 
 
@@ -45,7 +45,7 @@
 </table>
 
 ### PcieDeviceInfo {#PcieDeviceInfo}
-*Defined in [fuchsia.hardware.syscalls.pci/pci.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.syscalls.pci/pci.banjo;l=11)*
+*Defined in [fuchsia.hardware.syscalls.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.syscalls.pci/pci.fidl;l=11)*
 
 
 
@@ -130,7 +130,7 @@
 ### PciIrqMode {#PciIrqMode}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.syscalls.pci/pci.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.syscalls.pci/pci.banjo;l=27)*
+*Defined in [fuchsia.hardware.syscalls.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.syscalls.pci/pci.fidl;l=27)*
 
 
 
@@ -164,7 +164,7 @@ Type: <code>uint8</code>
 ## **UNIONS**
 
 ### PciField {#PciField}
-*Defined in [fuchsia.hardware.syscalls.pci/pci.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.syscalls.pci/pci.banjo;l=35)*
+*Defined in [fuchsia.hardware.syscalls.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.syscalls.pci/pci.fidl;l=35)*
 
 
 <table>

@@ -8,7 +8,7 @@
 ## **STRUCTS**
 
 ### AudioTypesAudioStreamFormatRange {#AudioTypesAudioStreamFormatRange}
-*Defined in [fuchsia.hardware.audiotypes/audio.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.audiotypes/audio.banjo;l=24)*
+*Defined in [fuchsia.hardware.audiotypes/audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.audiotypes/audio.fidl;l=24)*
 
 
 
@@ -65,7 +65,7 @@
 ### AudioTypesAudioSampleFormat {#AudioTypesAudioSampleFormat}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.audiotypes/audio.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.audiotypes/audio.banjo;l=7)*
+*Defined in [fuchsia.hardware.audiotypes/audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.audiotypes/audio.fidl;l=7)*
 
 
 

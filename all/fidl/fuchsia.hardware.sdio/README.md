@@ -306,7 +306,7 @@ Aborts an I/O operation occurring on the specified function.</p>
         </tr></table>
 
 ## Sdio {#Sdio}
-*Defined in [fuchsia.hardware.sdio/sdio.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.sdio/sdio.banjo;l=80)*
+*Defined in [fuchsia.hardware.sdio/sdio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.sdio/sdio.fidl;l=80)*
 
 
 ### DisableFn {#fuchsia.hardware.sdio/Sdio.DisableFn}
@@ -972,7 +972,7 @@ TODO(fxbug.dev/64166): Remove this when the SDIO issues have been investigated.<
 </table>
 
 ### SdioDeviceHwInfo {#SdioDeviceHwInfo}
-*Defined in [fuchsia.hardware.sdio/sdio.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.sdio/sdio.banjo;l=43)*
+*Defined in [fuchsia.hardware.sdio/sdio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.sdio/sdio.fidl;l=43)*
 
 
 
@@ -1054,7 +1054,7 @@ TODO(fxbug.dev/64166): Remove this when the SDIO issues have been investigated.<
 </table>
 
 ### SdioFuncHwInfo {#SdioFuncHwInfo}
-*Defined in [fuchsia.hardware.sdio/sdio.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.sdio/sdio.banjo;l=15)*
+*Defined in [fuchsia.hardware.sdio/sdio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.sdio/sdio.fidl;l=15)*
 
 
 
@@ -1128,7 +1128,7 @@ TODO(fxbug.dev/64166): Remove this when the SDIO issues have been investigated.<
 </table>
 
 ### SdioHwInfo {#SdioHwInfo}
-*Defined in [fuchsia.hardware.sdio/sdio.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.sdio/sdio.banjo;l=51)*
+*Defined in [fuchsia.hardware.sdio/sdio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.sdio/sdio.fidl;l=51)*
 
 
 
@@ -1158,7 +1158,7 @@ TODO(fxbug.dev/64166): Remove this when the SDIO issues have been investigated.<
 </table>
 
 ### SdioRwTxn {#SdioRwTxn}
-*Defined in [fuchsia.hardware.sdio/sdio.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.sdio/sdio.banjo;l=65)*
+*Defined in [fuchsia.hardware.sdio/sdio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.sdio/sdio.fidl;l=65)*
 
 
 
@@ -1294,7 +1294,7 @@ TODO(fxbug.dev/64166): Remove this when the SDIO issues have been investigated.<
 </table>
 
 ### SdioRwTxnNew {#SdioRwTxnNew}
-*Defined in [fuchsia.hardware.sdio/sdio.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.sdio/sdio.banjo;l=57)*
+*Defined in [fuchsia.hardware.sdio/sdio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.sdio/sdio.fidl;l=57)*
 
 
 
@@ -1334,79 +1334,79 @@ TODO(fxbug.dev/64166): Remove this when the SDIO issues have been investigated.<
 
 ## **ENUMS**
 
-### SDIO_CARD {#SDIO_CARD}
+### SdioCard {#SdioCard}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.sdio/sdio.banjo](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.sdio/sdio.banjo;l=23)*
+*Defined in [fuchsia.hardware.sdio/sdio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.sdio/sdio.fidl;l=23)*
 
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="SDIO_CARD.MULTI_BLOCK">
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="SdioCard.MULTI_BLOCK">
             <td><code>MULTI_BLOCK</code></td>
             <td><code>1</code></td>
             <td></td>
-        </tr><tr id="SDIO_CARD.SRW">
+        </tr><tr id="SdioCard.SRW">
             <td><code>SRW</code></td>
             <td><code>2</code></td>
             <td></td>
-        </tr><tr id="SDIO_CARD.DIRECT_COMMAND">
+        </tr><tr id="SdioCard.DIRECT_COMMAND">
             <td><code>DIRECT_COMMAND</code></td>
             <td><code>4</code></td>
             <td></td>
-        </tr><tr id="SDIO_CARD.SUSPEND_RESUME">
+        </tr><tr id="SdioCard.SUSPEND_RESUME">
             <td><code>SUSPEND_RESUME</code></td>
             <td><code>8</code></td>
             <td></td>
-        </tr><tr id="SDIO_CARD.LOW_SPEED">
+        </tr><tr id="SdioCard.LOW_SPEED">
             <td><code>LOW_SPEED</code></td>
             <td><code>16</code></td>
             <td></td>
-        </tr><tr id="SDIO_CARD.HIGH_SPEED">
+        </tr><tr id="SdioCard.HIGH_SPEED">
             <td><code>HIGH_SPEED</code></td>
             <td><code>32</code></td>
             <td></td>
-        </tr><tr id="SDIO_CARD.HIGH_POWER">
+        </tr><tr id="SdioCard.HIGH_POWER">
             <td><code>HIGH_POWER</code></td>
             <td><code>64</code></td>
             <td></td>
-        </tr><tr id="SDIO_CARD.FOUR_BIT_BUS">
+        </tr><tr id="SdioCard.FOUR_BIT_BUS">
             <td><code>FOUR_BIT_BUS</code></td>
             <td><code>128</code></td>
             <td></td>
-        </tr><tr id="SDIO_CARD.HS_SDR12">
+        </tr><tr id="SdioCard.HS_SDR12">
             <td><code>HS_SDR12</code></td>
             <td><code>256</code></td>
             <td></td>
-        </tr><tr id="SDIO_CARD.HS_SDR25">
+        </tr><tr id="SdioCard.HS_SDR25">
             <td><code>HS_SDR25</code></td>
             <td><code>512</code></td>
             <td></td>
-        </tr><tr id="SDIO_CARD.UHS_SDR50">
+        </tr><tr id="SdioCard.UHS_SDR50">
             <td><code>UHS_SDR50</code></td>
             <td><code>1024</code></td>
             <td></td>
-        </tr><tr id="SDIO_CARD.UHS_SDR104">
+        </tr><tr id="SdioCard.UHS_SDR104">
             <td><code>UHS_SDR104</code></td>
             <td><code>2048</code></td>
             <td></td>
-        </tr><tr id="SDIO_CARD.UHS_DDR50">
+        </tr><tr id="SdioCard.UHS_DDR50">
             <td><code>UHS_DDR50</code></td>
             <td><code>4096</code></td>
             <td></td>
-        </tr><tr id="SDIO_CARD.TYPE_A">
+        </tr><tr id="SdioCard.TYPE_A">
             <td><code>TYPE_A</code></td>
             <td><code>8192</code></td>
             <td></td>
-        </tr><tr id="SDIO_CARD.TYPE_B">
+        </tr><tr id="SdioCard.TYPE_B">
             <td><code>TYPE_B</code></td>
             <td><code>16384</code></td>
             <td></td>
-        </tr><tr id="SDIO_CARD.TYPE_C">
+        </tr><tr id="SdioCard.TYPE_C">
             <td><code>TYPE_C</code></td>
             <td><code>32768</code></td>
             <td></td>
-        </tr><tr id="SDIO_CARD.TYPE_D">
+        </tr><tr id="SdioCard.TYPE_D">
             <td><code>TYPE_D</code></td>
             <td><code>65536</code></td>
             <td></td>
@@ -1760,7 +1760,7 @@ Type: <code>uint32</code>
 </td>
         </tr>
     <tr id="SDIO_FN_1">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.sdio/sdio.banjo;l=10">SDIO_FN_1</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.sdio/sdio.fidl;l=10">SDIO_FN_1</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -1768,7 +1768,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
     <tr id="SDIO_FN_2">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.sdio/sdio.banjo;l=11">SDIO_FN_2</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.sdio/sdio.fidl;l=11">SDIO_FN_2</a></td>
             <td>
                     <code>2</code>
                 </td>
@@ -1776,7 +1776,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
     <tr id="SDIO_MAX_FUNCS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.sdio/sdio.banjo;l=13">SDIO_MAX_FUNCS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.sdio/sdio.fidl;l=13">SDIO_MAX_FUNCS</a></td>
             <td>
                     <code>8</code>
                 </td>
