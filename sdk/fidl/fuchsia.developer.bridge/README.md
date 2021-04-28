@@ -79,7 +79,7 @@
 <p>Gets a fastboot proxy for the given target.
 The target param expects an exact match with a target's
 nodename.</p>
-<p>If the target nodename is not included, this will return the remote
+<p>If the target nodename is not included, this will return the fastboot
 control instance for the target iff there is only one target in the
 cache, else will return an error. If there are no targets in the cache,
 will wait until the client chooses to time out.</p>
@@ -205,6 +205,42 @@ running the function to completion.</li>
             <td><code>result</code></td>
             <td>
                 <code><a class='link' href='#Daemon_GetSshAddress_Result'>Daemon_GetSshAddress_Result</a></code>
+            </td>
+        </tr></table>
+
+### GetTarget {#fuchsia.developer.bridge/Daemon.GetTarget}
+
+<p>Gets a target proxy for the given target.
+The target param expects an exact match with a target's
+nodename.</p>
+<p>If the target nodename is not included, this will return the target
+control instance for the target iff there is only one target in the
+cache, else will return an error. If there are no targets in the cache,
+will wait until the client chooses to time out.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>target</code></td>
+            <td>
+                <code>string[255]?</code>
+            </td>
+        </tr><tr>
+            <td><code>target_controller</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#TargetControl'>TargetControl</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Daemon_GetTarget_Result'>Daemon_GetTarget_Result</a></code>
             </td>
         </tr></table>
 
@@ -599,6 +635,34 @@ bootloader.</p>
 
 
 
+## TargetControl {#TargetControl}
+*Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=85)*
+
+
+### Reboot {#fuchsia.developer.bridge/TargetControl.Reboot}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>state</code></td>
+            <td>
+                <code><a class='link' href='#TargetRebootState'>TargetRebootState</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#TargetControl_Reboot_Result'>TargetControl_Reboot_Result</a></code>
+            </td>
+        </tr></table>
+
 ## UploadProgressListener {#UploadProgressListener}
 *Defined in [fuchsia.developer.bridge/fastboot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/fastboot.fidl;l=18)*
 
@@ -704,6 +768,15 @@ bootloader.</p>
             <td></td>
             <td>No default</td>
         </tr>
+</table>
+
+### Daemon_GetTarget_Response {#Daemon_GetTarget_Response}
+*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=129)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
 ### Daemon_RemoveTarget_Response {#Daemon_RemoveTarget_Response}
@@ -812,6 +885,15 @@ bootloader.</p>
 
 ### Fastboot_Stage_Response {#Fastboot_Stage_Response}
 *Defined in [fuchsia.developer.bridge/fastboot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/fastboot.fidl;l=39)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### TargetControl_Reboot_Response {#TargetControl_Reboot_Response}
+*Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=86)*
 
 
 
@@ -1036,6 +1118,58 @@ Type: <code>uint32</code>
         </tr><tr id="StreamMode.SUBSCRIBE">
             <td><code>SUBSCRIBE</code></td>
             <td><code>4</code></td>
+            <td></td>
+        </tr></table>
+
+### TargetRebootError {#TargetRebootError}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=67)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="TargetRebootError.UNKNOWN">
+            <td><code>UNKNOWN</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr><tr id="TargetRebootError.FASTBOOT_TO_RECOVERY">
+            <td><code>FASTBOOT_TO_RECOVERY</code></td>
+            <td><code>2</code></td>
+            <td><p>Cannot reboot from fastboot to recovery.</p>
+</td>
+        </tr><tr id="TargetRebootError.TARGET_COMMUNICATION">
+            <td><code>TARGET_COMMUNICATION</code></td>
+            <td><code>3</code></td>
+            <td><p>There was an Overnet communication issue with the target.</p>
+</td>
+        </tr><tr id="TargetRebootError.FASTBOOT_COMMUNICATION">
+            <td><code>FASTBOOT_COMMUNICATION</code></td>
+            <td><code>4</code></td>
+            <td><p>There was a Fastboot protocol communication issue with the
+target.</p>
+</td>
+        </tr></table>
+
+### TargetRebootState {#TargetRebootState}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=78)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="TargetRebootState.PRODUCT">
+            <td><code>PRODUCT</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr><tr id="TargetRebootState.BOOTLOADER">
+            <td><code>BOOTLOADER</code></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr><tr id="TargetRebootState.RECOVERY">
+            <td><code>RECOVERY</code></td>
+            <td><code>3</code></td>
             <td></td>
         </tr></table>
 
@@ -1304,6 +1438,25 @@ port number has been set.</p>
             <td></td>
         </tr></table>
 
+### Daemon_GetTarget_Result {#Daemon_GetTarget_Result}
+*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=129)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Daemon_GetTarget_Result.response">
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Daemon_GetTarget_Response'>Daemon_GetTarget_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr id="Daemon_GetTarget_Result.err">
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#DaemonError'>DaemonError</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
 ### Daemon_RemoveTarget_Result {#Daemon_RemoveTarget_Result}
 *Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=99)*
 
@@ -1528,6 +1681,25 @@ port number has been set.</p>
             <td><code>ip_port</code></td>
             <td>
                 <code><a class='link' href='#TargetIpPort'>TargetIpPort</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### TargetControl_Reboot_Result {#TargetControl_Reboot_Result}
+*Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=86)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="TargetControl_Reboot_Result.response">
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#TargetControl_Reboot_Response'>TargetControl_Reboot_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr id="TargetControl_Reboot_Result.err">
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#TargetRebootError'>TargetRebootError</a></code>
             </td>
             <td></td>
         </tr></table>
