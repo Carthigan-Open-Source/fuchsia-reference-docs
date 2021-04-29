@@ -6,7 +6,45 @@
 ## **PROTOCOLS**
 
 ## Empty {#Empty}
+*Defined in [llcpptest.protocol.test/protocol.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/integration/protocol.test.fidl;l=56)*
+
+
+## EnumMethods {#EnumMethods}
 *Defined in [llcpptest.protocol.test/protocol.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/llcpp/tests/integration/protocol.test.fidl;l=51)*
+
+
+### GetEnum {#llcpptest.protocol.test/EnumMethods.GetEnum}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>e</code></td>
+            <td>
+                <code><a class='link' href='#MyError'>MyError</a></code>
+            </td>
+        </tr></table>
+
+### SendEnum {#llcpptest.protocol.test/EnumMethods.SendEnum}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>e</code></td>
+            <td>
+                <code><a class='link' href='#MyError'>MyError</a></code>
+            </td>
+        </tr></table>
+
 
 
 ## ErrorMethods {#ErrorMethods}

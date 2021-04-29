@@ -1024,6 +1024,102 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fidl.test.dangerous.union.names.camel1/index">fidl.test.dangerous.union.names.camel1</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.union.names.camel2/index">fidl.test.dangerous.union.names.camel2</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.union.names.camel3/index">fidl.test.dangerous.union.names.camel3</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.union.names.camel4/index">fidl.test.dangerous.union.names.camel4</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.union.names.lower1/index">fidl.test.dangerous.union.names.lower1</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.union.names.lower2/index">fidl.test.dangerous.union.names.lower2</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.union.names.lower3/index">fidl.test.dangerous.union.names.lower3</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.union.names.lower4/index">fidl.test.dangerous.union.names.lower4</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.union.names.upper1/index">fidl.test.dangerous.union.names.upper1</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.union.names.upper2/index">fidl.test.dangerous.union.names.upper2</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.union.names.upper3/index">fidl.test.dangerous.union.names.upper3</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.union.names.upper4/index">fidl.test.dangerous.union.names.upper4</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.union.types.camel1/index">fidl.test.dangerous.union.types.camel1</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.union.types.camel2/index">fidl.test.dangerous.union.types.camel2</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.union.types.camel3/index">fidl.test.dangerous.union.types.camel3</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.union.types.camel4/index">fidl.test.dangerous.union.types.camel4</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.union.types.lower1/index">fidl.test.dangerous.union.types.lower1</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.union.types.lower2/index">fidl.test.dangerous.union.types.lower2</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.union.types.lower3/index">fidl.test.dangerous.union.types.lower3</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.union.types.lower4/index">fidl.test.dangerous.union.types.lower4</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.union.types.upper1/index">fidl.test.dangerous.union.types.upper1</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.union.types.upper2/index">fidl.test.dangerous.union.types.upper2</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.union.types.upper3/index">fidl.test.dangerous.union.types.upper3</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.dangerous.union.types.upper4/index">fidl.test.dangerous.union.types.upper4</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fidl.test.dangerous.using.camel1/index">fidl.test.dangerous.using.camel1</a></td>
     <td></td>
 </tr>
