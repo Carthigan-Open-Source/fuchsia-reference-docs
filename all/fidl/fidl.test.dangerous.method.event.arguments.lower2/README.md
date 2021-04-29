@@ -48,7 +48,7 @@
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>crate</code></td>
+            <td><code>covariant</code></td>
             <td>
                 <code><a class='link' href='#argtype'>argtype</a></code>
             </td>
@@ -63,7 +63,7 @@
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>default</code></td>
+            <td><code>decoder</code></td>
             <td>
                 <code><a class='link' href='#argtype'>argtype</a></code>
             </td>
@@ -78,7 +78,7 @@
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>do</code></td>
+            <td><code>delete</code></td>
             <td>
                 <code><a class='link' href='#argtype'>argtype</a></code>
             </td>
@@ -93,7 +93,7 @@
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>else</code></td>
+            <td><code>dynamic_cast</code></td>
             <td>
                 <code><a class='link' href='#argtype'>argtype</a></code>
             </td>
@@ -108,7 +108,7 @@
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>enum</code></td>
+            <td><code>ensure_values_instantiated</code></td>
             <td>
                 <code><a class='link' href='#argtype'>argtype</a></code>
             </td>
@@ -123,7 +123,7 @@
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>export</code></td>
+            <td><code>explicit</code></td>
             <td>
                 <code><a class='link' href='#argtype'>argtype</a></code>
             </td>
@@ -138,7 +138,7 @@
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>factory</code></td>
+            <td><code>external</code></td>
             <td>
                 <code><a class='link' href='#argtype'>argtype</a></code>
             </td>
@@ -153,7 +153,7 @@
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>fidl_type</code></td>
+            <td><code>fidl</code></td>
             <td>
                 <code><a class='link' href='#argtype'>argtype</a></code>
             </td>
@@ -168,7 +168,7 @@
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>fn</code></td>
+            <td><code>float</code></td>
             <td>
                 <code><a class='link' href='#argtype'>argtype</a></code>
             </td>
@@ -183,7 +183,7 @@
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>func</code></td>
+            <td><code>friend</code></td>
             <td>
                 <code><a class='link' href='#argtype'>argtype</a></code>
             </td>
@@ -213,7 +213,7 @@
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>go</code></td>
+            <td><code>get</code></td>
             <td>
                 <code><a class='link' href='#argtype'>argtype</a></code>
             </td>
@@ -228,7 +228,7 @@
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>if</code></td>
+            <td><code>hash_code</code></td>
             <td>
                 <code><a class='link' href='#argtype'>argtype</a></code>
             </td>
@@ -243,7 +243,7 @@
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>in</code></td>
+            <td><code>import</code></td>
             <td>
                 <code><a class='link' href='#argtype'>argtype</a></code>
             </td>
@@ -258,7 +258,7 @@
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>int16</code></td>
+            <td><code>int</code></td>
             <td>
                 <code><a class='link' href='#argtype'>argtype</a></code>
             </td>
@@ -273,7 +273,7 @@
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>interface</code></td>
+            <td><code>int8</code></td>
             <td>
                 <code><a class='link' href='#argtype'>argtype</a></code>
             </td>
@@ -288,7 +288,7 @@
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>lhs</code></td>
+            <td><code>let</code></td>
             <td>
                 <code><a class='link' href='#argtype'>argtype</a></code>
             </td>
@@ -303,7 +303,7 @@
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>loop</code></td>
+            <td><code>long</code></td>
             <td>
                 <code><a class='link' href='#argtype'>argtype</a></code>
             </td>
@@ -318,7 +318,7 @@
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>mixin</code></td>
+            <td><code>match</code></td>
             <td>
                 <code><a class='link' href='#argtype'>argtype</a></code>
             </td>
@@ -333,7 +333,7 @@
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>mut</code></td>
+            <td><code>move</code></td>
             <td>
                 <code><a class='link' href='#argtype'>argtype</a></code>
             </td>
@@ -348,7 +348,7 @@
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>new</code></td>
+            <td><code>never</code></td>
             <td>
                 <code><a class='link' href='#argtype'>argtype</a></code>
             </td>
@@ -378,7 +378,7 @@
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>not</code></td>
+            <td><code>none</code></td>
             <td>
                 <code><a class='link' href='#argtype'>argtype</a></code>
             </td>
@@ -393,7 +393,7 @@
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>num</code></td>
+            <td><code>nullptr</code></td>
             <td>
                 <code><a class='link' href='#argtype'>argtype</a></code>
             </td>
@@ -408,7 +408,7 @@
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>ok</code></td>
+            <td><code>offsetof</code></td>
             <td>
                 <code><a class='link' href='#argtype'>argtype</a></code>
             </td>
@@ -423,7 +423,7 @@
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>or</code></td>
+            <td><code>option</code></td>
             <td>
                 <code><a class='link' href='#argtype'>argtype</a></code>
             </td>
@@ -438,7 +438,7 @@
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>part</code></td>
+            <td><code>package</code></td>
             <td>
                 <code><a class='link' href='#argtype'>argtype</a></code>
             </td>
@@ -453,7 +453,7 @@
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>protected</code></td>
+            <td><code>proc</code></td>
             <td>
                 <code><a class='link' href='#argtype'>argtype</a></code>
             </td>
@@ -468,7 +468,7 @@
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>pure</code></td>
+            <td><code>public</code></td>
             <td>
                 <code><a class='link' href='#argtype'>argtype</a></code>
             </td>
@@ -483,7 +483,7 @@
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>reinterpret_cast</code></td>
+            <td><code>register</code></td>
             <td>
                 <code><a class='link' href='#argtype'>argtype</a></code>
             </td>
@@ -498,7 +498,7 @@
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>return</code></td>
+            <td><code>rethrow</code></td>
             <td>
                 <code><a class='link' href='#argtype'>argtype</a></code>
             </td>
@@ -513,7 +513,7 @@
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>select</code></td>
+            <td><code>runtime_type</code></td>
             <td>
                 <code><a class='link' href='#argtype'>argtype</a></code>
             </td>
@@ -543,7 +543,7 @@
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>set_controller</code></td>
+            <td><code>set</code></td>
             <td>
                 <code><a class='link' href='#argtype'>argtype</a></code>
             </td>
@@ -558,7 +558,7 @@
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>some</code></td>
+            <td><code>sizeof</code></td>
             <td>
                 <code><a class='link' href='#argtype'>argtype</a></code>
             </td>
@@ -573,7 +573,7 @@
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>stream</code></td>
+            <td><code>static_cast</code></td>
             <td>
                 <code><a class='link' href='#argtype'>argtype</a></code>
             </td>
@@ -588,7 +588,7 @@
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>super</code></td>
+            <td><code>stub</code></td>
             <td>
                 <code><a class='link' href='#argtype'>argtype</a></code>
             </td>
@@ -603,7 +603,7 @@
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>this</code></td>
+            <td><code>template</code></td>
             <td>
                 <code><a class='link' href='#argtype'>argtype</a></code>
             </td>
@@ -618,7 +618,7 @@
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>trait</code></td>
+            <td><code>to_string</code></td>
             <td>
                 <code><a class='link' href='#argtype'>argtype</a></code>
             </td>
@@ -633,7 +633,7 @@
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>typedef</code></td>
+            <td><code>type</code></td>
             <td>
                 <code><a class='link' href='#argtype'>argtype</a></code>
             </td>
@@ -648,7 +648,7 @@
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>uint16</code></td>
+            <td><code>typeof</code></td>
             <td>
                 <code><a class='link' href='#argtype'>argtype</a></code>
             </td>
@@ -663,7 +663,7 @@
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>union</code></td>
+            <td><code>uint8</code></td>
             <td>
                 <code><a class='link' href='#argtype'>argtype</a></code>
             </td>
@@ -678,7 +678,7 @@
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>unsafe</code></td>
+            <td><code>unknown_data</code></td>
             <td>
                 <code><a class='link' href='#argtype'>argtype</a></code>
             </td>
@@ -708,7 +708,7 @@
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>using</code></td>
+            <td><code>use</code></td>
             <td>
                 <code><a class='link' href='#argtype'>argtype</a></code>
             </td>
@@ -723,7 +723,7 @@
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>values_map</code></td>
+            <td><code>value_union</code></td>
             <td>
                 <code><a class='link' href='#argtype'>argtype</a></code>
             </td>
@@ -738,7 +738,7 @@
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>void</code></td>
+            <td><code>virtual</code></td>
             <td>
                 <code><a class='link' href='#argtype'>argtype</a></code>
             </td>
@@ -753,7 +753,7 @@
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>which</code></td>
+            <td><code>where</code></td>
             <td>
                 <code><a class='link' href='#argtype'>argtype</a></code>
             </td>
@@ -768,7 +768,22 @@
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>xor_eq</code></td>
+            <td><code>xor</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Event55 {#fidl.test.dangerous.method.event.arguments.lower2/DangerousResponseArguments.Event55}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>zx</code></td>
             <td>
                 <code><a class='link' href='#argtype'>argtype</a></code>
             </td>
@@ -798,7 +813,7 @@
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>co_await</code></td>
+            <td><code>clone</code></td>
             <td>
                 <code><a class='link' href='#argtype'>argtype</a></code>
             </td>
@@ -813,7 +828,7 @@
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>compl</code></td>
+            <td><code>coding_traits</code></td>
             <td>
                 <code><a class='link' href='#argtype'>argtype</a></code>
             </td>
@@ -828,7 +843,7 @@
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>constexpr</code></td>
+            <td><code>const_cast</code></td>
             <td>
                 <code><a class='link' href='#argtype'>argtype</a></code>
             </td>

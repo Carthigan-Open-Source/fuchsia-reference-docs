@@ -79,7 +79,7 @@
 
 
 
-### CONST {#fidl.test.dangerous.method.names.upper4/DangerousMethods.CONST}
+### CONCEPT {#fidl.test.dangerous.method.names.upper4/DangerousMethods.CONCEPT}
 
 
 #### Request
@@ -89,7 +89,7 @@
 
 
 
-### CONTROLLER {#fidl.test.dangerous.method.names.upper4/DangerousMethods.CONTROLLER}
+### CONTINUE {#fidl.test.dangerous.method.names.upper4/DangerousMethods.CONTINUE}
 
 
 #### Request
@@ -99,7 +99,7 @@
 
 
 
-### CO_YIELD {#fidl.test.dangerous.method.names.upper4/DangerousMethods.CO_YIELD}
+### CO_RETURN {#fidl.test.dangerous.method.names.upper4/DangerousMethods.CO_RETURN}
 
 
 #### Request
@@ -109,7 +109,7 @@
 
 
 
-### DECODABLE {#fidl.test.dangerous.method.names.upper4/DangerousMethods.DECODABLE}
+### DECLTYPE {#fidl.test.dangerous.method.names.upper4/DangerousMethods.DECLTYPE}
 
 
 #### Request
@@ -119,7 +119,7 @@
 
 
 
-### DEFERRED {#fidl.test.dangerous.method.names.upper4/DangerousMethods.DEFERRED}
+### DEFER {#fidl.test.dangerous.method.names.upper4/DangerousMethods.DEFER}
 
 
 #### Request
@@ -129,7 +129,7 @@
 
 
 
-### DYNAMIC {#fidl.test.dangerous.method.names.upper4/DangerousMethods.DYNAMIC}
+### DOUBLE {#fidl.test.dangerous.method.names.upper4/DangerousMethods.DOUBLE}
 
 
 #### Request
@@ -139,7 +139,7 @@
 
 
 
-### ENCODER {#fidl.test.dangerous.method.names.upper4/DangerousMethods.ENCODER}
+### EMPTY {#fidl.test.dangerous.method.names.upper4/DangerousMethods.EMPTY}
 
 
 #### Request
@@ -149,7 +149,7 @@
 
 
 
-### ERR {#fidl.test.dangerous.method.names.upper4/DangerousMethods.ERR}
+### ENCODABLE {#fidl.test.dangerous.method.names.upper4/DangerousMethods.ENCODABLE}
 
 
 #### Request
@@ -159,7 +159,7 @@
 
 
 
-### EXTERN {#fidl.test.dangerous.method.names.upper4/DangerousMethods.EXTERN}
+### EXTENDS {#fidl.test.dangerous.method.names.upper4/DangerousMethods.EXTENDS}
 
 
 #### Request
@@ -169,7 +169,7 @@
 
 
 
-### FALSE {#fidl.test.dangerous.method.names.upper4/DangerousMethods.FALSE}
+### FALLTHROUGH {#fidl.test.dangerous.method.names.upper4/DangerousMethods.FALLTHROUGH}
 
 
 #### Request
@@ -179,7 +179,7 @@
 
 
 
-### FINALLY {#fidl.test.dangerous.method.names.upper4/DangerousMethods.FINALLY}
+### FINAL {#fidl.test.dangerous.method.names.upper4/DangerousMethods.FINAL}
 
 
 #### Request
@@ -189,7 +189,7 @@
 
 
 
-### FRAME {#fidl.test.dangerous.method.names.upper4/DangerousMethods.FRAME}
+### FOR {#fidl.test.dangerous.method.names.upper4/DangerousMethods.FOR}
 
 
 #### Request
@@ -199,7 +199,7 @@
 
 
 
-### FUTURES {#fidl.test.dangerous.method.names.upper4/DangerousMethods.FUTURES}
+### FUTURE {#fidl.test.dangerous.method.names.upper4/DangerousMethods.FUTURE}
 
 
 #### Request
@@ -209,7 +209,7 @@
 
 
 
-### HAS_INVALID_TAG {#fidl.test.dangerous.method.names.upper4/DangerousMethods.HAS_INVALID_TAG}
+### GOTO {#fidl.test.dangerous.method.names.upper4/DangerousMethods.GOTO}
 
 
 #### Request
@@ -219,7 +219,7 @@
 
 
 
-### IMPLEMENTS {#fidl.test.dangerous.method.names.upper4/DangerousMethods.IMPLEMENTS}
+### IMPL {#fidl.test.dangerous.method.names.upper4/DangerousMethods.IMPL}
 
 
 #### Request
@@ -229,7 +229,7 @@
 
 
 
-### INLINE {#fidl.test.dangerous.method.names.upper4/DangerousMethods.INLINE}
+### INDEX {#fidl.test.dangerous.method.names.upper4/DangerousMethods.INDEX}
 
 
 #### Request
@@ -239,7 +239,7 @@
 
 
 
-### INT64 {#fidl.test.dangerous.method.names.upper4/DangerousMethods.INT64}
+### INT32 {#fidl.test.dangerous.method.names.upper4/DangerousMethods.INT32}
 
 
 #### Request
@@ -249,7 +249,7 @@
 
 
 
-### IS {#fidl.test.dangerous.method.names.upper4/DangerousMethods.IS}
+### INTERNAL_TAG {#fidl.test.dangerous.method.names.upper4/DangerousMethods.INTERNAL_TAG}
 
 
 #### Request
@@ -259,7 +259,7 @@
 
 
 
-### LIST {#fidl.test.dangerous.method.names.upper4/DangerousMethods.LIST}
+### LIBRARY {#fidl.test.dangerous.method.names.upper4/DangerousMethods.LIBRARY}
 
 
 #### Request
@@ -269,7 +269,7 @@
 
 
 
-### MAP {#fidl.test.dangerous.method.names.upper4/DangerousMethods.MAP}
+### MACRO {#fidl.test.dangerous.method.names.upper4/DangerousMethods.MACRO}
 
 
 #### Request
@@ -279,7 +279,7 @@
 
 
 
-### MODULE {#fidl.test.dangerous.method.names.upper4/DangerousMethods.MODULE}
+### MOD {#fidl.test.dangerous.method.names.upper4/DangerousMethods.MOD}
 
 
 #### Request
@@ -289,7 +289,7 @@
 
 
 
-### NAMESPACE {#fidl.test.dangerous.method.names.upper4/DangerousMethods.NAMESPACE}
+### MUTABLE {#fidl.test.dangerous.method.names.upper4/DangerousMethods.MUTABLE}
 
 
 #### Request
@@ -299,7 +299,7 @@
 
 
 
-### NOEXCEPT {#fidl.test.dangerous.method.names.upper4/DangerousMethods.NOEXCEPT}
+### NOT_EQ {#fidl.test.dangerous.method.names.upper4/DangerousMethods.NOT_EQ}
 
 
 #### Request
@@ -309,7 +309,7 @@
 
 
 
-### NULL {#fidl.test.dangerous.method.names.upper4/DangerousMethods.NULL}
+### NO_SUCH_METHOD {#fidl.test.dangerous.method.names.upper4/DangerousMethods.NO_SUCH_METHOD}
 
 
 #### Request
@@ -319,7 +319,7 @@
 
 
 
-### OFFSET {#fidl.test.dangerous.method.names.upper4/DangerousMethods.OFFSET}
+### OBJECT {#fidl.test.dangerous.method.names.upper4/DangerousMethods.OBJECT}
 
 
 #### Request
@@ -329,7 +329,7 @@
 
 
 
-### OPERATOR {#fidl.test.dangerous.method.names.upper4/DangerousMethods.OPERATOR}
+### ON_OPEN {#fidl.test.dangerous.method.names.upper4/DangerousMethods.ON_OPEN}
 
 
 #### Request
@@ -339,7 +339,7 @@
 
 
 
-### OVERRIDE {#fidl.test.dangerous.method.names.upper4/DangerousMethods.OVERRIDE}
+### OR_EQ {#fidl.test.dangerous.method.names.upper4/DangerousMethods.OR_EQ}
 
 
 #### Request
@@ -349,7 +349,7 @@
 
 
 
-### PRIVATE {#fidl.test.dangerous.method.names.upper4/DangerousMethods.PRIVATE}
+### PRIV {#fidl.test.dangerous.method.names.upper4/DangerousMethods.PRIV}
 
 
 #### Request
@@ -359,7 +359,7 @@
 
 
 
-### PUB {#fidl.test.dangerous.method.names.upper4/DangerousMethods.PUB}
+### PROXY {#fidl.test.dangerous.method.names.upper4/DangerousMethods.PROXY}
 
 
 #### Request
@@ -369,7 +369,7 @@
 
 
 
-### REF {#fidl.test.dangerous.method.names.upper4/DangerousMethods.REF}
+### RANGE {#fidl.test.dangerous.method.names.upper4/DangerousMethods.RANGE}
 
 
 #### Request
@@ -379,7 +379,7 @@
 
 
 
-### RESULT {#fidl.test.dangerous.method.names.upper4/DangerousMethods.RESULT}
+### REQUIRES {#fidl.test.dangerous.method.names.upper4/DangerousMethods.REQUIRES}
 
 
 #### Request
@@ -389,7 +389,7 @@
 
 
 
-### RUNE {#fidl.test.dangerous.method.names.upper4/DangerousMethods.RUNE}
+### RHS {#fidl.test.dangerous.method.names.upper4/DangerousMethods.RHS}
 
 
 #### Request
@@ -399,7 +399,7 @@
 
 
 
-### SEND {#fidl.test.dangerous.method.names.upper4/DangerousMethods.SEND}
+### SELF {#fidl.test.dangerous.method.names.upper4/DangerousMethods.SELF}
 
 
 #### Request
@@ -409,7 +409,7 @@
 
 
 
-### SIGNED {#fidl.test.dangerous.method.names.upper4/DangerousMethods.SIGNED}
+### SHORT {#fidl.test.dangerous.method.names.upper4/DangerousMethods.SHORT}
 
 
 #### Request
@@ -419,7 +419,7 @@
 
 
 
-### STATIC_ASSERT {#fidl.test.dangerous.method.names.upper4/DangerousMethods.STATIC_ASSERT}
+### STATIC {#fidl.test.dangerous.method.names.upper4/DangerousMethods.STATIC}
 
 
 #### Request
@@ -429,7 +429,7 @@
 
 
 
-### STRUCT {#fidl.test.dangerous.method.names.upper4/DangerousMethods.STRUCT}
+### STRING {#fidl.test.dangerous.method.names.upper4/DangerousMethods.STRING}
 
 
 #### Request
@@ -439,7 +439,7 @@
 
 
 
-### SYNCHRONIZED {#fidl.test.dangerous.method.names.upper4/DangerousMethods.SYNCHRONIZED}
+### SWITCH {#fidl.test.dangerous.method.names.upper4/DangerousMethods.SWITCH}
 
 
 #### Request
@@ -449,7 +449,7 @@
 
 
 
-### THROW {#fidl.test.dangerous.method.names.upper4/DangerousMethods.THROW}
+### THREAD_LOCAL {#fidl.test.dangerous.method.names.upper4/DangerousMethods.THREAD_LOCAL}
 
 
 #### Request
@@ -459,7 +459,7 @@
 
 
 
-### TRY {#fidl.test.dangerous.method.names.upper4/DangerousMethods.TRY}
+### TRUE {#fidl.test.dangerous.method.names.upper4/DangerousMethods.TRUE}
 
 
 #### Request
@@ -469,7 +469,7 @@
 
 
 
-### TYPENAME {#fidl.test.dangerous.method.names.upper4/DangerousMethods.TYPENAME}
+### TYPEID {#fidl.test.dangerous.method.names.upper4/DangerousMethods.TYPEID}
 
 
 #### Request
@@ -479,7 +479,7 @@
 
 
 
-### UINT64 {#fidl.test.dangerous.method.names.upper4/DangerousMethods.UINT64}
+### UINT32 {#fidl.test.dangerous.method.names.upper4/DangerousMethods.UINT32}
 
 
 #### Request
@@ -489,7 +489,7 @@
 
 
 
-### UNKNOWN_BYTES {#fidl.test.dangerous.method.names.upper4/DangerousMethods.UNKNOWN_BYTES}
+### UNKNOWN {#fidl.test.dangerous.method.names.upper4/DangerousMethods.UNKNOWN}
 
 
 #### Request
@@ -499,7 +499,7 @@
 
 
 
-### UNSIZED {#fidl.test.dangerous.method.names.upper4/DangerousMethods.UNSIZED}
+### UNSIGNED {#fidl.test.dangerous.method.names.upper4/DangerousMethods.UNSIGNED}
 
 
 #### Request
@@ -509,7 +509,7 @@
 
 
 
-### VALUE_OF {#fidl.test.dangerous.method.names.upper4/DangerousMethods.VALUE_OF}
+### VALUE {#fidl.test.dangerous.method.names.upper4/DangerousMethods.VALUE}
 
 
 #### Request
@@ -519,7 +519,7 @@
 
 
 
-### VEC {#fidl.test.dangerous.method.names.upper4/DangerousMethods.VEC}
+### VAR {#fidl.test.dangerous.method.names.upper4/DangerousMethods.VAR}
 
 
 #### Request
@@ -529,7 +529,7 @@
 
 
 
-### WCHAR_T {#fidl.test.dangerous.method.names.upper4/DangerousMethods.WCHAR_T}
+### VOLATILE {#fidl.test.dangerous.method.names.upper4/DangerousMethods.VOLATILE}
 
 
 #### Request
@@ -539,7 +539,7 @@
 
 
 
-### WITH {#fidl.test.dangerous.method.names.upper4/DangerousMethods.WITH}
+### WHILE {#fidl.test.dangerous.method.names.upper4/DangerousMethods.WHILE}
 
 
 #### Request
@@ -549,7 +549,7 @@
 
 
 
-### YIELD {#fidl.test.dangerous.method.names.upper4/DangerousMethods.YIELD}
+### XUNION {#fidl.test.dangerous.method.names.upper4/DangerousMethods.XUNION}
 
 
 #### Request
