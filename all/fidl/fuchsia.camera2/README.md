@@ -218,6 +218,30 @@ will not produce frames until the camera is unmuted.
 
 
 
+### GetBuffers {#fuchsia.camera2/Stream.GetBuffers}
+
+<p>Returns a token to the buffers that are being used to output frames on the stream. The
+token is <code>dispensable</code> which means it doesn't have to be turned in to sysmem for allocation
+to complete. This also means that any SetConstraints call on the returned token can't
+conflict with the constraints in the <code>StreamConfig</code>, otherwise attempts to wait for buffers
+on the token will fail.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>token</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.sysmem/'>fuchsia.sysmem</a>/<a class='link' href='../fuchsia.sysmem/#BufferCollectionToken'>BufferCollectionToken</a></code>
+            </td>
+        </tr></table>
+
 ### GetImageFormats {#fuchsia.camera2/Stream.GetImageFormats}
 
 <p>Get the image formats that this stream supports.</p>
