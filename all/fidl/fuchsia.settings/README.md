@@ -1260,7 +1260,7 @@ Type: <code>uint32</code>
 ### LowLightMode {#LowLightMode}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.settings/display.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.settings/display.fidl;l=87)*
+*Defined in [fuchsia.settings/display.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.settings/display.fidl;l=88)*
 
 
 
@@ -1313,7 +1313,7 @@ Type: <code>uint32</code>
 ### ThemeType {#ThemeType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.settings/display.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.settings/display.fidl;l=100)*
+*Defined in [fuchsia.settings/display.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.settings/display.fidl;l=101)*
 
 
 
@@ -1652,7 +1652,7 @@ for the screen. This level will be maintained while in manual mode.</p>
             <td>
                 <code>bool</code>
             </td>
-            <td><p>Auto brightness enabled</p>
+            <td><p>Auto brightness enabled.</p>
 </td>
         </tr><tr id="DisplaySettings.brightness_value">
             <td>2</td>
@@ -1660,7 +1660,8 @@ for the screen. This level will be maintained while in manual mode.</p>
             <td>
                 <code>float32</code>
             </td>
-            <td><p>Manual brightness value [0.0 - 1.0]</p>
+            <td><p>Manually set brightness value [0.0 - 1.0]. Not a number, infinity or
+negative infinity will cause SetDisplayInfo to fail with INVALID_VALUE.</p>
 </td>
         </tr><tr id="DisplaySettings.">
             <td>3</td>
@@ -1984,7 +1985,7 @@ visible until the light group is back on.</p>
 ### LightSensorData {#LightSensorData}
 
 
-*Defined in [fuchsia.settings/display.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.settings/display.fidl;l=71)*
+*Defined in [fuchsia.settings/display.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.settings/display.fidl;l=72)*
 
 
 
@@ -2141,7 +2142,7 @@ over during setup.</p>
 ### Theme {#Theme}
 
 
-*Defined in [fuchsia.settings/display.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.settings/display.fidl;l=79)*
+*Defined in [fuchsia.settings/display.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.settings/display.fidl;l=80)*
 
 
 
@@ -2505,7 +2506,7 @@ Type: <code>uint32</code>
 ### ThemeMode {#ThemeMode}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.settings/display.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.settings/display.fidl;l=117)*
+*Defined in [fuchsia.settings/display.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.settings/display.fidl;l=118)*
 
 
 

@@ -5254,6 +5254,22 @@
         </tr>
 </table>
 
+### VectorOfEnumStruct {#VectorOfEnumStruct}
+*Defined in [conformance/enums_strict.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/conformance_suite/enums_strict.test.fidl;l=79)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="VectorOfEnumStruct.v">
+            <td><code>v</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#StrictEnumInt16'>StrictEnumInt16</a>&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### VectorOfHandles {#VectorOfHandles}
 *Defined in [conformance/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/conformance_suite/handles.test.fidl;l=25)*
 
