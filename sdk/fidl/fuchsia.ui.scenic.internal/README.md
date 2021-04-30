@@ -841,7 +841,7 @@ Type: <code>uint32</code>
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ContentLinkStatus.CONTENT_HAS_PRESENTED">
             <td><code>CONTENT_HAS_PRESENTED</code></td>
-            <td><code>0</code></td>
+            <td><code>1</code></td>
             <td><p>The underlying Graph has connected its Link, called Present(), and the acquisition fences
 of the Present() call have all be reached, indicating that it has some content ready to be
 displayed.</p>
@@ -858,11 +858,11 @@ Type: <code>uint32</code>
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Error.BAD_OPERATION">
             <td><code>BAD_OPERATION</code></td>
-            <td><code>0</code></td>
+            <td><code>1</code></td>
             <td></td>
         </tr><tr id="Error.NO_PRESENTS_REMAINING">
             <td><code>NO_PRESENTS_REMAINING</code></td>
-            <td><code>1</code></td>
+            <td><code>2</code></td>
             <td></td>
         </tr></table>
 
@@ -879,11 +879,11 @@ a display, some pieces of information (such as pixel scale) may be unavailable.<
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="GraphLinkStatus.CONNECTED_TO_DISPLAY">
             <td><code>CONNECTED_TO_DISPLAY</code></td>
-            <td><code>0</code></td>
+            <td><code>1</code></td>
             <td></td>
         </tr><tr id="GraphLinkStatus.DISCONNECTED_FROM_DISPLAY">
             <td><code>DISCONNECTED_FROM_DISPLAY</code></td>
-            <td><code>1</code></td>
+            <td><code>2</code></td>
             <td></td>
         </tr></table>
 
@@ -897,19 +897,19 @@ Type: <code>uint32</code>
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Orientation.CCW_0_DEGREES">
             <td><code>CCW_0_DEGREES</code></td>
-            <td><code>0</code></td>
+            <td><code>1</code></td>
             <td></td>
         </tr><tr id="Orientation.CCW_90_DEGREES">
             <td><code>CCW_90_DEGREES</code></td>
-            <td><code>1</code></td>
+            <td><code>2</code></td>
             <td></td>
         </tr><tr id="Orientation.CCW_180_DEGREES">
             <td><code>CCW_180_DEGREES</code></td>
-            <td><code>2</code></td>
+            <td><code>3</code></td>
             <td></td>
         </tr><tr id="Orientation.CCW_270_DEGREES">
             <td><code>CCW_270_DEGREES</code></td>
-            <td><code>3</code></td>
+            <td><code>4</code></td>
             <td></td>
         </tr></table>
 
