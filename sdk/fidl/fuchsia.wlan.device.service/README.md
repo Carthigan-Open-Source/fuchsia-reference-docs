@@ -5,6 +5,217 @@
 
 ## **PROTOCOLS**
 
+## DeviceMonitor {#DeviceMonitor}
+*Defined in [fuchsia.wlan.device.service/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.device.service/service.fidl;l=116)*
+
+
+### ClearCountry {#fuchsia.wlan.device.service/DeviceMonitor.ClearCountry}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>req</code></td>
+            <td>
+                <code><a class='link' href='#ClearCountryRequest'>ClearCountryRequest</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code>int32</code>
+            </td>
+        </tr></table>
+
+### CreateIface {#fuchsia.wlan.device.service/DeviceMonitor.CreateIface}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>req</code></td>
+            <td>
+                <code><a class='link' href='#CreateIfaceRequest'>CreateIfaceRequest</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code>int32</code>
+            </td>
+        </tr><tr>
+            <td><code>resp</code></td>
+            <td>
+                <code><a class='link' href='#CreateIfaceResponse'>CreateIfaceResponse</a>?</code>
+            </td>
+        </tr></table>
+
+### DestroyIface {#fuchsia.wlan.device.service/DeviceMonitor.DestroyIface}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>req</code></td>
+            <td>
+                <code><a class='link' href='#DestroyIfaceRequest'>DestroyIfaceRequest</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code>int32</code>
+            </td>
+        </tr></table>
+
+### GetCountry {#fuchsia.wlan.device.service/DeviceMonitor.GetCountry}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>phy_id</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#DeviceMonitor_GetCountry_Result'>DeviceMonitor_GetCountry_Result</a></code>
+            </td>
+        </tr></table>
+
+### GetDevPath {#fuchsia.wlan.device.service/DeviceMonitor.GetDevPath}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>phy_id</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>dev_path</code></td>
+            <td>
+                <code>string?</code>
+            </td>
+        </tr></table>
+
+### GetSupportedMacRoles {#fuchsia.wlan.device.service/DeviceMonitor.GetSupportedMacRoles}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>phy_id</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>supported_mac_roles</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='../fuchsia.wlan.device/'>fuchsia.wlan.device</a>/<a class='link' href='../fuchsia.wlan.device/#MacRole'>MacRole</a>&gt;[8]?</code>
+            </td>
+        </tr></table>
+
+### ListPhys {#fuchsia.wlan.device.service/DeviceMonitor.ListPhys}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>phy_list</code></td>
+            <td>
+                <code>vector&lt;uint16&gt;</code>
+            </td>
+        </tr></table>
+
+### SetCountry {#fuchsia.wlan.device.service/DeviceMonitor.SetCountry}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>req</code></td>
+            <td>
+                <code><a class='link' href='#SetCountryRequest'>SetCountryRequest</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code>int32</code>
+            </td>
+        </tr></table>
+
+### WatchDevices {#fuchsia.wlan.device.service/DeviceMonitor.WatchDevices}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>watcher</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#DeviceWatcher'>DeviceWatcher</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
+
 ## DeviceService {#DeviceService}
 *Defined in [fuchsia.wlan.device.service/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.device.service/service.fidl;l=88)*
 
@@ -570,6 +781,22 @@
         </tr>
 </table>
 
+### DeviceMonitor_GetCountry_Response {#DeviceMonitor_GetCountry_Response}
+*Defined in [fuchsia.wlan.device.service/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.device.service/service.fidl;l=123)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DeviceMonitor_GetCountry_Response.resp">
+            <td><code>resp</code></td>
+            <td>
+                <code><a class='link' href='#GetCountryResponse'>GetCountryResponse</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### DeviceService_GetCountry_Response {#DeviceService_GetCountry_Response}
 *Defined in [fuchsia.wlan.device.service/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.device.service/service.fidl;l=110)*
 
@@ -792,6 +1019,25 @@
 
 
 ## **UNIONS**
+
+### DeviceMonitor_GetCountry_Result {#DeviceMonitor_GetCountry_Result}
+*Defined in [fuchsia.wlan.device.service/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.device.service/service.fidl;l=123)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="DeviceMonitor_GetCountry_Result.response">
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#DeviceMonitor_GetCountry_Response'>DeviceMonitor_GetCountry_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr id="DeviceMonitor_GetCountry_Result.err">
+            <td><code>err</code></td>
+            <td>
+                <code>int32</code>
+            </td>
+            <td></td>
+        </tr></table>
 
 ### DeviceService_GetCountry_Result {#DeviceService_GetCountry_Result}
 *Defined in [fuchsia.wlan.device.service/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.device.service/service.fidl;l=110)*
