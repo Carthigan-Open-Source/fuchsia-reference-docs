@@ -446,6 +446,9 @@ exceeds the provided resolution.</p>
 <p>Returns when the server or any buffer negotiation participant (including the current client)
 requires buffer renegotiation, and the current client is registered as a participant. Frame
 callbacks received after receiving this callback apply to the newly negotiated collection.</p>
+<p>Because the camera can output directly to these collections, each client should support
+reading from a |fuchsia.sysmem.CoherencyDomain| of RAM, and set |ram_domain_supported| in
+their |fuchsia.sysmem.BufferMemoryConstraints|.</p>
 
 #### Request
 <table>
@@ -552,7 +555,7 @@ the new resolution.</p>
 </table>
 
 ### FrameInfo {#FrameInfo}
-*Defined in [fuchsia.camera3/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.camera3/stream.fidl;l=89)*
+*Defined in [fuchsia.camera3/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.camera3/stream.fidl;l=93)*
 
 <p>Metadata concerning a given frame.</p>
 
@@ -598,7 +601,7 @@ populating the buffer.</p>
 </table>
 
 ### FrameRate {#FrameRate}
-*Defined in [fuchsia.camera3/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.camera3/stream.fidl;l=132)*
+*Defined in [fuchsia.camera3/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.camera3/stream.fidl;l=136)*
 
 <p>The frequency at which a Stream produces frames. The value is <code>numerator</code> / <code>denominator</code>, with
 units of frames-per-second (Hz). The representation is not necessarily an irreducible fraction.</p>
@@ -625,7 +628,7 @@ units of frames-per-second (Hz). The representation is not necessarily an irredu
 </table>
 
 ### StreamProperties {#StreamProperties}
-*Defined in [fuchsia.camera3/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.camera3/stream.fidl;l=141)*
+*Defined in [fuchsia.camera3/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.camera3/stream.fidl;l=145)*
 
 <p>Describes the properties of a given stream.</p>
 
@@ -665,7 +668,7 @@ units of frames-per-second (Hz). The representation is not necessarily an irredu
 ### Orientation {#Orientation}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.camera3/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.camera3/stream.fidl;l=173)*
+*Defined in [fuchsia.camera3/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.camera3/stream.fidl;l=177)*
 
 <p>Describes the intended orientation of a given stream relative to its encoded data. For clarity,
 the documentation for each enum value is accompanied by an orientation of the chiral '⮬' symbol
@@ -742,7 +745,7 @@ illustrating the orientation of the stream's encoded data.</p>
 ### FrameInfo2 {#FrameInfo2}
 
 
-*Defined in [fuchsia.camera3/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.camera3/stream.fidl;l=108)*
+*Defined in [fuchsia.camera3/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.camera3/stream.fidl;l=112)*
 
 <p>Metadata concerning a given frame.</p>
 
@@ -799,7 +802,7 @@ populating the original buffer used to derive the contents of this buffer.</p>
 ### StreamProperties2 {#StreamProperties2}
 
 
-*Defined in [fuchsia.camera3/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.camera3/stream.fidl;l=153)*
+*Defined in [fuchsia.camera3/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.camera3/stream.fidl;l=157)*
 
 <p>Describes the properties of a given stream.</p>
 

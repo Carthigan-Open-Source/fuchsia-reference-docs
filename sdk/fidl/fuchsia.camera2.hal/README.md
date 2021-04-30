@@ -17,7 +17,6 @@ and setting up a stream.</p>
 <p>Set a particular configuration and create the requested stream.
 <code>config_index</code> : Configuration index from the vector which needs to be applied.
 <code>stream_index</code> : Stream index from the vector of streams provided within a config.
-<code>buffer_collection</code> : Buffer collections for the stream.
 <code>stream</code> : Stream channel for the stream requested
 <code>image_format_index</code> : Image format index which needs to be set up upon creation.
 If there is already an active configuration which is different than the one
@@ -43,11 +42,6 @@ the HAL will just be creating this new stream while the other stream still exist
             <td><code>image_format_index</code></td>
             <td>
                 <code>uint32</code>
-            </td>
-        </tr><tr>
-            <td><code>buffer_collection</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.sysmem/'>fuchsia.sysmem</a>/<a class='link' href='../fuchsia.sysmem/#BufferCollectionInfo_2'>BufferCollectionInfo_2</a></code>
             </td>
         </tr><tr>
             <td><code>stream</code></td>
