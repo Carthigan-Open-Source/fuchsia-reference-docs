@@ -2246,7 +2246,7 @@ invoked, otherwise the service will will close the connection.</p>
 
 
 ## StreamProcessor {#StreamProcessor}
-*Defined in [fuchsia.media/stream_processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.media/stream_processor.fidl;l=860)*
+*Defined in [fuchsia.media/stream_processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.media/stream_processor.fidl;l=508)*
 
 <p>Overview of operation:</p>
 <ol>
@@ -5345,7 +5345,7 @@ a system output.</p>
 ### Packet {#Packet}
 
 
-*Defined in [fuchsia.media/stream_processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.media/stream_processor.fidl;l=654)*
+*Defined in [fuchsia.media/stream_processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.media/stream_processor.fidl;l=302)*
 
 <p>A Packet represents a chunk of input or output data to or from a stream
 processor.</p>
@@ -5522,7 +5522,7 @@ true, indicates the packet is part of a key frame.</p>
 ### PacketHeader {#PacketHeader}
 
 
-*Defined in [fuchsia.media/stream_processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.media/stream_processor.fidl;l=601)*
+*Defined in [fuchsia.media/stream_processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.media/stream_processor.fidl;l=249)*
 
 <p>PacketHeader</p>
 <p>When referring to a free packet, we use PacketHeader alone instead of
@@ -5542,7 +5542,7 @@ offset or length etc.</p>
             <td><p>This is which buffer configuration lifetime this header is referring to.</p>
 <p>A packet_index is only really meaningful with respect to a particular
 buffer_lifetime_ordinal.</p>
-<p>See StreamBufferSettings.buffer_lifetime_ordinal.</p>
+<p>See StreamBufferPartialSettings.buffer_lifetime_ordinal.</p>
 <p>For QueueInputPacket(), a server receiving a buffer_lifetime_ordinal that
 isn't the current input buffer_lifetime_ordinal will close the channel.</p>
 <p>For OnFreeInputPacket() and RecycleOutputPacket(), the receiver (client
@@ -5575,25 +5575,16 @@ behavior.</p>
 ### StreamBufferConstraints {#StreamBufferConstraints}
 
 
-*Defined in [fuchsia.media/stream_processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.media/stream_processor.fidl;l=35)*
+*Defined in [fuchsia.media/stream_processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.media/stream_processor.fidl;l=21)*
 
-<p>This struct helps ensure that packet count and buffer space are sufficient
-to avoid major problems.  For example, a video decoder needs sufficient
-video frame buffers to hold all potential reference frames concurrently +
-one more video buffer to decode into.  Else, the whole video decode pipe can
-easily deadlock.</p>
-<p>The secondary purpose of this struct is to help ensure that packet count and
-buffer space are sufficient to achieve reasonably performant operation.</p>
+<p>This struct conveys the buffer_constraints_version_ordinal.</p>
+<p>Historically this table conveyed more fields than it currently does, but
+those fields are all deprecated in favor of using sysmem instead.</p>
 <p>There are separate instances of this struct for stream input and stream
 output.</p>
 <p>Notes about fields:</p>
 <p>For uncompressed video, separate and complete frames in their
 separate buffers (buffer-per-packet mode) are always a requirement.</p>
-<p>per_packet_buffer_bytes.*: These per-packet buffer bytes constraints apply to
-both buffer-per-packet mode and single-buffer mode (see <code>single_buffer_mode</code>).
-If buffer-per-packet mode, the constraints apply to each buffer separately.
-If single-buffer mode, the constraints need to be multiplied by the number
-of packets to determine the constraints on the single buffer.</p>
 
 
 <table>
@@ -5618,215 +5609,97 @@ are allowed (in contrast to the stream_lifetime_ordinal, neither the
 client nor server ever has a reason to consider the latest version to be
 stale, so there would be no benefit to disallowing even values).</p>
 </td>
-        </tr><tr id="StreamBufferConstraints.default_settings">
-            <td>2</td>
-            <td><code>default_settings</code></td>
-            <td>
-                <code><a class='link' href='#StreamBufferSettings'>StreamBufferSettings</a></code>
-            </td>
-            <td><p>To be deprecated.  Ignore in client code.</p>
-<p>These settings are &quot;default&quot; settings, not &quot;recommended&quot; settings.</p>
-<p>These &quot;default&quot; settings can be passed to SetInputBufferSettings() /
-SetOutputBufferSettings() as-is without modification, but a client doing
-that must still obey the semantics of packet_count_for_client, despite
-the stream processor server not having any way to really know the proper
-setting for that field.</p>
-<p>For StreamBufferConstraints fields whose names end in &quot;recommended&quot;, the
-default_settings will have the corresponding setting field set to that
-recommended value.</p>
-<p>The stream processor promises that these default settings as-is (except
-for buffer_lifetime_ordinal) are guaranteed to satisfy the constraints
-indicated by the other fields of StreamBufferConstraints.  While
-client-side checking that these settings are within the constraints is
-likely unnecessary in the client, the client should still check that
-these values are within client-side reasonable-ness bounds before using
-these values, to avoid letting a stream processor server cause problems
-for the client.</p>
-<p>This structure will always have <code>single_buffer_mode</code> false.  See
-<code>single_buffer_mode_allowed</code> for whether <code>single_buffer_mode</code> true is
-allowed.</p>
-<p>The client must set the buffer_lifetime_ordinal field to a proper value
-before sending back to the server.  The 0 initially in this field will
-be rejected by the server if sent back as-is.  See comments on
-StreamBufferSettings.buffer_lifetime_ordinal.</p>
-</td>
-        </tr><tr id="StreamBufferConstraints.per_packet_buffer_bytes_min">
-            <td>3</td>
-            <td><code>per_packet_buffer_bytes_min</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>To be deprecated.  Ignore in client code.</p>
-<p>If a client is using buffer per packet mode, each buffer must be at least
-this large.  If a client is using single-buffer mode, the one buffer must
-be at least per_packet_buffer_bytes_min * packet_count_for_server_min in
-size.</p>
-</td>
-        </tr><tr id="StreamBufferConstraints.per_packet_buffer_bytes_recommended">
-            <td>4</td>
-            <td><code>per_packet_buffer_bytes_recommended</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>To be deprecated.  Ignore in client code.</p>
-<p>Must be &gt;= per_packet_buffer_bytes_min.  Delivering more than
-this per input packet might not perform any better, and in fact might
-perform worse.</p>
-</td>
-        </tr><tr id="StreamBufferConstraints.per_packet_buffer_bytes_max">
-            <td>5</td>
-            <td><code>per_packet_buffer_bytes_max</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>To be deprecated.  Ignore in client code.</p>
-<p>Must be &gt;= per_packet_buffer_bytes_recommended.  Can be 0xFFFFFFFF if
-there is no explicitly-enforced limit.</p>
-</td>
-        </tr><tr id="StreamBufferConstraints.packet_count_for_server_min">
-            <td>6</td>
-            <td><code>packet_count_for_server_min</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>To be deprecated.  Ignore in client code.</p>
-<p>Minimum number of packet_count_for_server.</p>
-<p>Re. input and output:</p>
-<p>This is a strict min for packet_count_for_server, but a client can use
-more packets overall if the client wants to, by using a larger value for
-packet_count_for_server and/or using a non-zero packets_for_client.  A
-good reason to do the former would be if the client might occasionally
-deliver a few not-very-full buffers - or to have a few
-extra packets within which to satisfy stream_input_bytes_min.  A good
-reason to do the latter would be if a client needs to hold onto some
-packets for any extra duration.</p>
-<p>If a client specifies a larger packet_count_for_server value than
-packet_count_for_server_min, a server is permitted (but not encouraged)
-to not make progress until packet_count_for_server are with the server,
-not merely packet_count_for_server_min.</p>
-<p>For decoder input and audio encoder input: The
-packet_count_for_server_min may or may not contain enough data to allow
-the stream processor to make progress without copying into an internal
-side buffer.  If there isn't enough data delivered in
-packet_count_for_server_min packets to permit progress, the stream
-processor must copy into its own side buffer internally to make
-progress.</p>
-<p>If a client intends to use extra packets for client-side purposes, the
-client should specify the extra packets in packets_for_client instead of
-packet_count_for_server, but packet_count_for_server must still be &gt;=
-packet_count_for_server_min.</p>
-</td>
-        </tr><tr id="StreamBufferConstraints.packet_count_for_server_recommended">
-            <td>7</td>
-            <td><code>packet_count_for_server_recommended</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>To be deprecated.  Ignore in client code.</p>
-<p>This must be at least packet_count_for_server_min and at most
-packet_count_for_server_recommended_max.</p>
-<p>This value is likely to be used as-is by most clients, so if having one
-additional packet is a big performance win in a large percentage of
-scenarios, it can be good for the server to include that additional
-packet in this value.</p>
-</td>
-        </tr><tr id="StreamBufferConstraints.packet_count_for_server_recommended_max">
-            <td>8</td>
-            <td><code>packet_count_for_server_recommended_max</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>To be deprecated.  Ignore in client code.</p>
-<p>This can be the same as packet_count_for_server_max or can be lower.
-Values above this value and &lt;= packet_count_for_server_max are not
-recommended by the stream processor, but should still work given
-sufficient resources available to both the client and the stream
-processor.</p>
-</td>
-        </tr><tr id="StreamBufferConstraints.packet_count_for_server_max">
-            <td>9</td>
-            <td><code>packet_count_for_server_max</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>To be deprecated.  Ignore in client code.</p>
-<p>This can be 0xFFFFFFFF if there's no stream processor-enforced max, but
-stream processors are encouraged to set a large but still
-plausibly-workable max, and clients are encouraged to request a number
-of packets that isn't excessively large for the client's scenario.</p>
-</td>
-        </tr><tr id="StreamBufferConstraints.packet_count_for_client_min">
-            <td>10</td>
-            <td><code>packet_count_for_client_min</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>To be deprecated.  Ignore in client code.</p>
-<p>Normally this would be an implicit 0, but for now we have a min so we can
-force the total number of packets to be a specific number that we know
-works for the moment.</p>
-</td>
-        </tr><tr id="StreamBufferConstraints.packet_count_for_client_max">
-            <td>11</td>
-            <td><code>packet_count_for_client_max</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>To be deprecated.  Ignore in client code.</p>
-<p>The client must set packet_count_for_client to be &lt;=
-packet_count_for_client_max.</p>
-<p>This value must be at least 1.  This can be 0xFFFFFFFF if there's no
-stream-processor-enforced max.  Clients are encouraged to request a
-number of packets that isn't excessively large for the client's
-scenario.</p>
-</td>
         </tr><tr id="StreamBufferConstraints.single_buffer_mode_allowed">
             <td>12</td>
             <td><code>single_buffer_mode_allowed</code></td>
             <td>
                 <code>bool</code>
             </td>
-            <td><p>May be deprecated.  Ignore in client code.  Any new use of
-single_buffer_mode should consult with OWNERS first.</p>
-<p><code>single_buffer_mode_allowed</code> false allows a stream processor that's not
-required to support single-buffer mode for a given input or output the
-ability to decline to support single-buffer mode on that input/output.</p>
-<p>All encoder output, regardless of audio or video: server support for
-single-buffer mode is optional.</p>
-<p>Audio decoder output: server support for single-buffer mode is required.</p>
-<p>Video decoder output: There is little reason for a video decoder to
-support single-buffer mode on output.  Nearly all video decoders will set
-this to false for their output.</p>
-<p>All decoder inputs: Servers must support single-buffer mode on input.
-The client is responsible for managing the input buffer space such that
-filling an input packet doesn't over-write any portion of an input
-packet already in flight to the stream processor.</p>
-<p>Encoder inputs: Server support for single-buffer mode on encoder input is
-optional.  This is more often useful for audio than for video.</p>
-<p>Support for buffer-per-packet mode is always required on both input and
-output, regardless of stream processor type.</p>
-</td>
+            <td></td>
+        </tr><tr id="StreamBufferConstraints.default_settings">
+            <td>2</td>
+            <td><code>default_settings</code></td>
+            <td>
+                <code><a class='link' href='#StreamBufferSettings'>StreamBufferSettings</a></code>
+            </td>
+            <td></td>
+        </tr><tr id="StreamBufferConstraints.per_packet_buffer_bytes_min">
+            <td>3</td>
+            <td><code>per_packet_buffer_bytes_min</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+        </tr><tr id="StreamBufferConstraints.per_packet_buffer_bytes_recommended">
+            <td>4</td>
+            <td><code>per_packet_buffer_bytes_recommended</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+        </tr><tr id="StreamBufferConstraints.per_packet_buffer_bytes_max">
+            <td>5</td>
+            <td><code>per_packet_buffer_bytes_max</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+        </tr><tr id="StreamBufferConstraints.packet_count_for_server_min">
+            <td>6</td>
+            <td><code>packet_count_for_server_min</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+        </tr><tr id="StreamBufferConstraints.packet_count_for_server_recommended">
+            <td>7</td>
+            <td><code>packet_count_for_server_recommended</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+        </tr><tr id="StreamBufferConstraints.packet_count_for_server_recommended_max">
+            <td>8</td>
+            <td><code>packet_count_for_server_recommended_max</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+        </tr><tr id="StreamBufferConstraints.packet_count_for_server_max">
+            <td>9</td>
+            <td><code>packet_count_for_server_max</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+        </tr><tr id="StreamBufferConstraints.packet_count_for_client_min">
+            <td>10</td>
+            <td><code>packet_count_for_client_min</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+        </tr><tr id="StreamBufferConstraints.packet_count_for_client_max">
+            <td>11</td>
+            <td><code>packet_count_for_client_max</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
         </tr><tr id="StreamBufferConstraints.is_physically_contiguous_required">
             <td>13</td>
             <td><code>is_physically_contiguous_required</code></td>
             <td>
                 <code>bool</code>
             </td>
-            <td><p>To be deprecated.  Ignore in client code.</p>
-<p>If true, the buffers need to be physically contiguous pages, such as those
-allocated using zx_vmo_create_contiguous().</p>
-</td>
+            <td></td>
         </tr></table>
 
 ### StreamBufferPartialSettings {#StreamBufferPartialSettings}
 
 
-*Defined in [fuchsia.media/stream_processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.media/stream_processor.fidl;l=508)*
+*Defined in [fuchsia.media/stream_processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.media/stream_processor.fidl;l=196)*
 
-<p>This struct is used instead of StreamBufferSettings when sysmem is used to
-allocate buffers.  The settings in StreamBufferSettings that are missing from
-StreamBufferPartialSettings can be conveyed from the client directly to
-sysmem.</p>
 
 
 <table>
@@ -5863,56 +5736,6 @@ sufficiently caught up before the server will generate any more output.</p>
 <p>When there is no active stream, a client is permitted to re-configure
 buffers again using the same buffer_constraints_version_ordinal.</p>
 </td>
-        </tr><tr id="StreamBufferPartialSettings.single_buffer_mode">
-            <td>3</td>
-            <td><code>single_buffer_mode</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td><p>To be deprecated.  Ignore in client code (leave un-set).  Any new use
-of single_buffer_mode true should consult with ONWERS first.</p>
-<p>If true, there is only one buffer, but still typically more than one
-packet.  If false, the # of packets == the number of buffers.</p>
-<p>While it's possible to set up <code>single_buffer_mode</code> false with each buffer
-referring to the same underlying VMO, <code>single_buffer_mode</code> true is more
-efficient for that case since only one mapping is created.</p>
-<p>This setting is specified by the client, and influences the constraints
-delivered from the StreamProcessor to sysmem (whether there's more than
-one buffer allocated overall or not).  For <code>single_buffer_mode</code> true, the
-StreamProcessor is the one to ask sysmem for a buffer - the client should
-refrain from doing so or the StreamProcessor will just fail when more
-than one buffer gets allocated by sysmem.</p>
-</td>
-        </tr><tr id="StreamBufferPartialSettings.packet_count_for_server">
-            <td>4</td>
-            <td><code>packet_count_for_server</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>To be deprecated.  Ignore in client code (leave un-set).</p>
-<p>When <code>single_buffer_mode</code> is false:</p>
-<p>The actual packet count will be
-max(packet_count_for_server + packet_count_for_client, sysmem_buffers).
-The sysmem_buffers is BufferCollectionInfo.buffer_count from sysmem if
-using sysmem, or 0 if not using sysmem.</p>
-<p>When <code>single_buffer_mode</code> is true:</p>
-<p>The actual packet count is packet_count_for_server +
-packet_count_for_client.</p>
-<p>If not using sysmem, or if using <code>single_buffer_mode</code>, these fields must be
-set and consistent with correpsonding fields in StreamBufferConstraints.</p>
-<p>If <code>single_buffer_mode</code> false and using sysmem, these fields can both be
-non-set, or can both be set and consistent with correpsonding fields in
-StreamBufferConstraints.  If not set, the value used for the fields in
-the &quot;max&quot; expression above is 0, so buffer_count.</p>
-</td>
-        </tr><tr id="StreamBufferPartialSettings.packet_count_for_client">
-            <td>5</td>
-            <td><code>packet_count_for_client</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>To be deprecated.  Ignore in client code (leave un-set).</p>
-</td>
         </tr><tr id="StreamBufferPartialSettings.sysmem_token">
             <td>6</td>
             <td><code>sysmem_token</code></td>
@@ -5926,25 +5749,36 @@ buffers allocated by sysmem.</p>
 BufferCollectionToken.Sync(), BufferCollection.Sync(), or
 BufferCollectionEvents.OnDuplicatedTokensKnownByServer()).</p>
 </td>
+        </tr><tr id="StreamBufferPartialSettings.single_buffer_mode">
+            <td>3</td>
+            <td><code>single_buffer_mode</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td></td>
+        </tr><tr id="StreamBufferPartialSettings.packet_count_for_server">
+            <td>4</td>
+            <td><code>packet_count_for_server</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+        </tr><tr id="StreamBufferPartialSettings.packet_count_for_client">
+            <td>5</td>
+            <td><code>packet_count_for_client</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
         </tr></table>
 
 ### StreamBufferSettings {#StreamBufferSettings}
 
 
-*Defined in [fuchsia.media/stream_processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.media/stream_processor.fidl;l=406)*
+*Defined in [fuchsia.media/stream_processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.media/stream_processor.fidl;l=1088)*
 
-<p>To be deprecated.  Do not use in client code.</p>
-<p>See relevant corresponding constraints in StreamBufferConstraints.  The
-settings must satisfy the constraints.</p>
-<p>The client informs the stream processor of these settings and then
-separately informs the stream processor of each buffer.</p>
-<p>The total packet count is split into two pieces to disambiguate how many
-packets are allocated for the client to hold onto for whatever reason,
-vs. how many packets are allocated for the server to hold onto for
-whatever reason.</p>
-<p>Extra packets to provide slack for performance reasons can be in either
-category, but typically packet_count_for_server_recommended will already
-include any performance-relevant slack for the server's benefit.</p>
+<p>Deprecated.  Use SetStreamBufferPartialSettings() and
+StreamBufferPartialSettings instead.</p>
 
 
 <table>
@@ -5955,113 +5789,48 @@ include any performance-relevant slack for the server's benefit.</p>
             <td>
                 <code>uint64</code>
             </td>
-            <td><p>The containing message starts a new buffer_lifetime_ordinal.</p>
-<p>There is a separate buffer_lifetime_ordinal for input vs. output.</p>
-<p>Re-use of the same value is not allowed.  Values must be odd.  Values
-must only increase (increasing by more than 2 is permitted).</p>
-<p>A buffer_lifetime_ordinal lifetime starts at SetInputBufferSettings() or
-SetOutputBufferSettings(), and ends at the earlier of
-CloseCurrentStream() with release_input_buffers/release_output_buffers
-set or SetOutputBufferSettings() with new buffer_lifetime_ordinal in the
-case of mid-stream output config change.</p>
-</td>
+            <td></td>
         </tr><tr id="StreamBufferSettings.buffer_constraints_version_ordinal">
             <td>2</td>
             <td><code>buffer_constraints_version_ordinal</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td><p>This value indicates which version of constraints the client is/was aware
-of so far.</p>
-<p>For input, this must always be 0 because constraints don't change for
-input (settings can change, but there's no settings vs current
-constraints synchronization issue on input).</p>
-<p>For output, this allows the server to know when the client is
-sufficiently caught up before the server will generate any more output.</p>
-<p>When there is no active stream, a client is permitted to re-configure
-buffers again using the same buffer_constraints_version_ordinal.</p>
-</td>
+            <td></td>
         </tr><tr id="StreamBufferSettings.packet_count_for_server">
             <td>3</td>
             <td><code>packet_count_for_server</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td><p>How many packets the client is allocating for the stream processor
-server's use. This must be &gt;=
-StreamBufferConstraints.packet_count_for_server_min.  If constraints
-change such that this would no longer be true, the server will send an
-OnOutputConstraints() event.</p>
-<p>The stream processor server is allowed to demand that all of
-packet_count_for_server become free before making further progress, even
-if packet_count_for_server is &gt; packet_count_for_server_min.</p>
-<p>A reasonable value for this is
-StreamBufferConstraints.packet_count_for_server_recommended.</p>
-</td>
+            <td></td>
         </tr><tr id="StreamBufferSettings.packet_count_for_client">
             <td>4</td>
             <td><code>packet_count_for_client</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td><p>This must be at least 1.  The server will close the channel if this is 0.</p>
-<p>How many packets the client is allocating for the client's use.  The
-client may hold onto this many packets for arbitrarily-long duration
-without handing these packets to the stream processor, and despite doing
-so, the stream processor will continue to make progress and function
-normally without getting stuck.  The client holding onto additional
-packets transiently is ok, but the client needs to hand those additional
-packets back to the stream processor eventually if the client wants the
-stream processor to make further progress.</p>
-<p>In addition to this value needing to include at least as many packets as
-the client ever intends to concurrently camp on indefinitely, any extra
-slack to benefit client-side performance should also be included here.</p>
-<p>A typical value for this could be at least 2, but it depends strongly on
-client implementation and overall client buffering goals.  It is up to
-the client to determine how many packets are needed in this category by
-any parts of the overall system that will be holding onto packets for
-any reason.  Those parts of the system should have a documented and
-possibly queryable defined value to help determine this number.  Setting
-this value lower than it actually needs to be can result in the stream
-processor not making progress as it sits waiting for packets, with the
-client unable to recycle any more packets to the stream processor.  That
-situation can be difficult to diagnose, while excessively-large values
-here are wasteful, so care is warranted to set this value properly.</p>
-</td>
+            <td></td>
         </tr><tr id="StreamBufferSettings.per_packet_buffer_bytes">
             <td>5</td>
             <td><code>per_packet_buffer_bytes</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td><p>In buffer-per-packet mode, we require that each buffer have usable bytes
-equal to per_packet_buffer_bytes.  Use of differently-sized low-level
-buffers is possible, but the size of the portion used via the
-StreamProcessor interface per StreamBuffer must be the same for all the
-buffers.</p>
-<p>In single-buffer mode, we require the portion of the low-level buffer
-used via the StreamProcessor interface to be size
-(packet_count_for_server + packet_count_for_client) *
-per_packet_buffer_bytes.</p>
-</td>
+            <td></td>
         </tr><tr id="StreamBufferSettings.single_buffer_mode">
             <td>6</td>
             <td><code>single_buffer_mode</code></td>
             <td>
                 <code>bool</code>
             </td>
-            <td><p>If true there is only one buffer, with index 0, which all packets
-must explicitly refer to with buffer_index == 0.</p>
-<p>While it's possible to set up <code>single_buffer_mode</code> false with each buffer
-referring to the same underlying VMO, <code>single_buffer_mode</code> true is more
-efficient for that case since only one mapping is created.</p>
-</td>
+            <td></td>
         </tr></table>
 
 ### StreamOutputConstraints {#StreamOutputConstraints}
 
 
-*Defined in [fuchsia.media/stream_processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.media/stream_processor.fidl;l=227)*
+*Defined in [fuchsia.media/stream_processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.media/stream_processor.fidl;l=72)*
 
 <p>The stream-processor-controlled output configuration, including both
 StreamBufferConstraints for the output and FormatDetails for the output.</p>
@@ -6131,7 +5900,7 @@ deliver more output data until after output buffers have been configured
 ### StreamOutputFormat {#StreamOutputFormat}
 
 
-*Defined in [fuchsia.media/stream_processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.media/stream_processor.fidl;l=275)*
+*Defined in [fuchsia.media/stream_processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.media/stream_processor.fidl;l=120)*
 
 
 
@@ -7070,64 +6839,6 @@ identify packets that contain key frames.</p>
             <td><code>fuchsia.media.vp9</code></td>
                     <td><code>String</code></td>
             <td></td>
-        </tr>
-    <tr id="kDefaultInputIsSingleBufferMode">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.media/stream_processor.fidl;l=387">kDefaultInputIsSingleBufferMode</a></td>
-            <td>
-                    <code>false</code>
-                </td>
-                <td><code>bool</code></td>
-            <td><p>For input, this is the default on a fairly arbitrary basis.</p>
-</td>
-        </tr>
-    <tr id="kDefaultInputPacketCountForClient">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.media/stream_processor.fidl;l=378">kDefaultInputPacketCountForClient</a></td>
-            <td>
-                    <code>2</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td><p>Default values for input and output
-StreamBufferConstraints.default_settings.packet_count_for_server.</p>
-<p>These are defined as &quot;const&quot; in FIDL to avoid all server implementations
-needing to separately define their own values, and these should be
-reasonable as default values, but strictly speaking this is not intended to
-promise that this value won't change from build to build.  If a client cares
-about a specific number, the client should separately define what that
-number is and ensure that StreamBufferSettings.packet_count_for_client is
-at least large enough.</p>
-<p>In contrast to packet_count_for_client, the packet_count_for_server is much
-more stream-processor-specific, so this file has no numbers for that - each
-stream processor will set those as appropriate for the specific stream
-processor.</p>
-<p>These are not &quot;recommended&quot; values, only &quot;default&quot; values, in the sense that
-the stream processor doesn't really know what the correct setting for these
-values is for a given client, and if the default is not appropriate for a
-client, large problems could result such as deadlock.  See the comments on
-packet_count_for_client.</p>
-<p>Despite these defaults, every client should ideally care about the
-packet_count_for_client setting and should ensure that the setting is at
-least large enough to cover the number of packets the client might ever need
-to camp on for any non-transient duration concurrently.  The defaults are
-only intended to be plausible for some clients, not all clients.</p>
-<p>One for the client to be filling and one in transit.</p>
-</td>
-        </tr>
-    <tr id="kDefaultOutputIsSingleBufferMode">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.media/stream_processor.fidl;l=388">kDefaultOutputIsSingleBufferMode</a></td>
-            <td>
-                    <code>false</code>
-                </td>
-                <td><code>bool</code></td>
-            <td></td>
-        </tr>
-    <tr id="kDefaultOutputPacketCountForClient">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.media/stream_processor.fidl;l=380">kDefaultOutputPacketCountForClient</a></td>
-            <td>
-                    <code>2</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td><p>One for the client to be rendering, and one in transit.</p>
-</td>
         </tr>
     <tr id="kMaxOobBytesSize">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.media/stream_common.fidl;l=463">kMaxOobBytesSize</a></td>
