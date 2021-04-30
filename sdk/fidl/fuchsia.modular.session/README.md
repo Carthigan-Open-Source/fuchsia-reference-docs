@@ -166,7 +166,7 @@ session shell, story shell, and agents.</p>
             <td><p>When set to true, the base shell is kept alive after a log in. This is
 used for testing because current integration tests expect base shell
 to always be running.
-Default: false</p>
+Optional, if absent presumed to be false.</p>
 </td>
         </tr></table>
 
@@ -303,7 +303,7 @@ to launch sessionmgr with a particular configuration.</p>
                 <code><a class='link' href='../fuchsia.ui.policy/'>fuchsia.ui.policy</a>/<a class='link' href='../fuchsia.ui.policy/#DisplayUsage'>DisplayUsage</a></code>
             </td>
             <td><p>The display usage policy for this session shell.</p>
-<p>Optional: defaults to DisplayUsage::kUnknown.</p>
+<p>Optional, if absent presumed to be <a class='link' href='../fuchsia.ui.policy/'>fuchsia.ui.policy</a>/<a class='link' href='../fuchsia.ui.policy/#DisplayUsage.UNKNOWN'>DisplayUsage.UNKNOWN</a>.</p>
 </td>
         </tr><tr id="SessionShellConfig.screen_height">
             <td>3</td>
@@ -312,7 +312,7 @@ to launch sessionmgr with a particular configuration.</p>
                 <code>float32</code>
             </td>
             <td><p>The screen height in millimeters for the session shell's display.</p>
-<p>Optional: defaults to full screen.</p>
+<p>Optional, if absent presumed to be full screen.</p>
 </td>
         </tr><tr id="SessionShellConfig.screen_width">
             <td>4</td>
@@ -321,7 +321,7 @@ to launch sessionmgr with a particular configuration.</p>
                 <code>float32</code>
             </td>
             <td><p>The screen width in millimeters for the session shell's display.</p>
-<p>Optional: defaults to full screen.</p>
+<p>Optional, if absent presumed to be full screen.</p>
 </td>
         </tr></table>
 

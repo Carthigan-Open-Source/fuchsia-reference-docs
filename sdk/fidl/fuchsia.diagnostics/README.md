@@ -397,7 +397,7 @@ e.g. for filtering messages or controlling their generation.</p>
             </td>
             <td><p>Minimum desired severity. Components should include records at or
 above this severity.</p>
-<p>The default is <code>INFO</code>.</p>
+<p>If not present, interpreted as Severity.INFO.</p>
 </td>
         </tr></table>
 

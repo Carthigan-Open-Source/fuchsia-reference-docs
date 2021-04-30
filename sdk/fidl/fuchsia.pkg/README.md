@@ -713,7 +713,7 @@ is running.</p>
     </table>
 
 ## RepositoryIterator {#RepositoryIterator}
-*Defined in [fuchsia.pkg/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.pkg/repo.fidl;l=148)*
+*Defined in [fuchsia.pkg/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.pkg/repo.fidl;l=149)*
 
 <p>The iterator over all the repositories defined in a <code>PackageResolver</code>.</p>
 
@@ -1323,7 +1323,7 @@ Type: <code>uint32</code>
 ### RepositoryStorageType {#RepositoryStorageType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.pkg/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.pkg/repo.fidl;l=122)*
+*Defined in [fuchsia.pkg/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.pkg/repo.fidl;l=123)*
 
 <p>Where the repository storage is written to.</p>
 
@@ -1406,7 +1406,7 @@ Type: <code>int32</code>
 ### MirrorConfig {#MirrorConfig}
 
 
-*Defined in [fuchsia.pkg/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.pkg/repo.fidl;l=133)*
+*Defined in [fuchsia.pkg/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.pkg/repo.fidl;l=134)*
 
 <p>The configuration necessary to connect to a mirror.</p>
 
@@ -1499,7 +1499,8 @@ metadata. Required.</p>
             <td>
                 <code>uint32</code>
             </td>
-            <td><p>The initial trusted root metadata version. Optional, defaulting to 1.</p>
+            <td><p>The initial trusted root metadata version. Optional, if absent presumed
+to be 1.</p>
 <p>This value describes the initial root metadata version the resolver will
 fetch to initialize trust, once it's signatures has been verified by the
 <code>root_keys</code>. It will then walk the chain of N+1, N+2, and etc to the
@@ -1517,7 +1518,7 @@ being used to compromise resolvers during the trust initialization.</p>
             </td>
             <td><p>The number of <code>root_keys</code> that need to have signed the root metadata for it
 to be considered trusted. This value must be greater than or equal to 1.
-Optional, defaulting to 1.</p>
+Optional, if absent presumed to be 1.</p>
 </td>
         </tr><tr id="RepositoryConfig.use_local_mirror">
             <td>7</td>
@@ -1734,7 +1735,7 @@ value is EPHEMERAL.</p>
         </tr></table>
 
 ### RepositoryKeyConfig {#RepositoryKeyConfig}
-*Defined in [fuchsia.pkg/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.pkg/repo.fidl;l=116)*
+*Defined in [fuchsia.pkg/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.pkg/repo.fidl;l=117)*
 
 <p>The keys used by the repository to authenticate its packages.</p>
 <p>The only supported algorithm at the moment is ed25519.</p>

@@ -5055,7 +5055,7 @@ a decryptor.</li>
 ### FormatDetails {#FormatDetails}
 
 
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.media/stream_common.fidl;l=660)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.media/stream_common.fidl;l=661)*
 
 <p>FormatDetails</p>
 <p>This describes/details the format on input or output of a StreamProcessor
@@ -5145,8 +5145,8 @@ needed or known to be acceptable to the client.</p>
             <td>
                 <code>uint32</code>
             </td>
-            <td><p>Target bits per second for encoded stream. Defaults to 200,000 if
-omitted.</p>
+            <td><p>Target bits per second for encoded stream.
+If omitted, interpreted as 200,000.</p>
 </td>
         </tr><tr id="H264EncoderSettings.frame_rate">
             <td>2</td>
@@ -5154,7 +5154,8 @@ omitted.</p>
             <td>
                 <code>uint32</code>
             </td>
-            <td><p>Target frames per second for encoded stream. Defaults to 30 if omitted.</p>
+            <td><p>Target frames per second for encoded stream.
+If omitted, interpreted as 30.</p>
 </td>
         </tr><tr id="H264EncoderSettings.gop_size">
             <td>3</td>
@@ -5162,9 +5163,9 @@ omitted.</p>
             <td>
                 <code>uint32</code>
             </td>
-            <td><p>Number of pictures per keyframe. Defaults to 8 if omitted. Setting to 0
-will disable key frame encoding, except for if force_key_frame is set to
-true.</p>
+            <td><p>Number of pictures per keyframe.  Setting to 0 will disable key frame
+encoding, except for if force_key_frame is set to true.
+If omitted, interpreted as 8.</p>
 </td>
         </tr><tr id="H264EncoderSettings.variable_frame_rate">
             <td>4</td>
@@ -5173,7 +5174,7 @@ true.</p>
                 <code>bool</code>
             </td>
             <td><p>Whether to enable frame rate adjustments in order to meet target bitrate.
-False if omitted.</p>
+If omitted, interpreted as false.</p>
 </td>
         </tr><tr id="H264EncoderSettings.min_frame_rate">
             <td>5</td>
@@ -5181,8 +5182,8 @@ False if omitted.</p>
             <td>
                 <code>uint32</code>
             </td>
-            <td><p>Lowest frame rate allowed if <code>variable_frame_rate</code> is enabled. Defaults
-to 10 if omitted.</p>
+            <td><p>Lowest frame rate allowed if <code>variable_frame_rate</code> is enabled. If
+omitted, interpreted as 10.</p>
 </td>
         </tr><tr id="H264EncoderSettings.force_key_frame">
             <td>6</td>
@@ -5190,8 +5191,8 @@ to 10 if omitted.</p>
             <td>
                 <code>bool</code>
             </td>
-            <td><p>If true, next frame encoded will be a key frame. If omitted, defaults to
-false.</p>
+            <td><p>If true, next frame encoded will be a key frame. If omitted, interpreted
+as false.</p>
 </td>
         </tr><tr id="H264EncoderSettings.quantization_params">
             <td>7</td>
@@ -5275,7 +5276,7 @@ the requested bitrate.</p>
 ### HevcEncoderSettings {#HevcEncoderSettings}
 
 
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.media/stream_common.fidl;l=616)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.media/stream_common.fidl;l=617)*
 
 <p>Settings for HEVC/H265 Encoders.</p>
 
@@ -6206,7 +6207,7 @@ mute the volume of all streams with this usage.</p>
         </tr></table>
 
 ### EncoderSettings {#EncoderSettings}
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.media/stream_common.fidl;l=628)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.media/stream_common.fidl;l=629)*
 
 <p>Settings for encoders that tell them how to encode raw
 formats.</p>
