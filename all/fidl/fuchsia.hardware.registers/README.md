@@ -454,7 +454,7 @@ Should be aligned to 4 for 32-bit registers, 8 for 64-bit registers, etc.</p>
             <td><p>Overlap check.
 If true, checks this mask for overlapping bits defined for all registers.
 If false, doesn't check.
-If in doubt, default to true. If not set, defaults to true.</p>
+If absent, interpreted as true.</p>
 </td>
         </tr></table>
 

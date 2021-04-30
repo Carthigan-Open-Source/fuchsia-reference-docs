@@ -1436,7 +1436,7 @@ fields of this table are optional and pairing can still succeed if none of them 
                 <code><a class='link' href='#PairingSecurityLevel'>PairingSecurityLevel</a></code>
             </td>
             <td><p>Only relevant for LE. If present, determines the Security Manager security level to pair
-with. If not present, defaults to PairingSecurityLevel.AUTHENTICATED.</p>
+with. If not present, interpreted as PairingSecurityLevel.AUTHENTICATED.</p>
 </td>
         </tr><tr id="PairingOptions.bondable_mode">
             <td>2</td>
@@ -1445,7 +1445,7 @@ with. If not present, defaults to PairingSecurityLevel.AUTHENTICATED.</p>
                 <code><a class='link' href='#BondableMode'>BondableMode</a></code>
             </td>
             <td><p>If transport is LOW_ENERGY or DUAL_MODE, whether the device should form a bond or not during
-pairing. If not present, the pairing will default to bondable mode.</p>
+pairing. If not present, interpreted as bondable mode.</p>
 <p>If transport is CLASSIC, this option must be absent or otherwise the value BONDABLE.
 NON_BONDABLE mode is not currently supported for the CLASSIC transport</p>
 </td>
@@ -1458,7 +1458,7 @@ NON_BONDABLE mode is not currently supported for the CLASSIC transport</p>
             <td><p>If transport is LOW_ENERGY, indicate a desire to pair over the LE transport.
 If transport is CLASSIC, indicate a desire to pair over the Br/Edr transport.
 If transport is DUAL_MODE, indicate a desire to pair over both transports.
-If absent, shall be interpreted as DUAL_MODE</p>
+If not present, interpreted as TechnologyType.DUAL_MODE</p>
 </td>
         </tr></table>
 

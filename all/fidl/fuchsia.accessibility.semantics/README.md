@@ -776,7 +776,7 @@ the x, y, and z components</p>
                 <code>uint32</code>
             </td>
             <td><p>Node ID of the ancestor of this node that is used as the target of |transform|.
-If not present, this defaults to this node's parent.</p>
+If not present, this is interpreted as this node's parent.</p>
 </td>
         </tr></table>
 

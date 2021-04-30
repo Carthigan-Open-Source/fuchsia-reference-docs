@@ -303,7 +303,7 @@ are set.</p>
                 <code><a class='link' href='../fuchsia.fonts/'>fuchsia.fonts</a>/<a class='link' href='../fuchsia.fonts/#FamilyName'>FamilyName</a></code>
             </td>
             <td><p>The name or alias of a font family. By default, families whose name
-exactly matches<code>family</code>. For substring matching, set the request's
+exactly matches <code>family</code>. For substring matching, set the request's
 <code>MATCH_FAMILY_NAME_SUBSTRING</code> flag.</p>
 </td>
         </tr><tr id="ListTypefacesRequest.slant">

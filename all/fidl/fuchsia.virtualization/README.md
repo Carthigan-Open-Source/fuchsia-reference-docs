@@ -1097,7 +1097,7 @@ command-line.</p>
             <td>
                 <code>bool</code>
             </td>
-            <td><p>Whether to add a default network device (default).</p>
+            <td><p>Whether to add a default network device (assumed if absent).</p>
 </td>
         </tr><tr id="GuestConfig.virtio_balloon">
             <td>15</td>
@@ -1105,7 +1105,7 @@ command-line.</p>
             <td>
                 <code>bool</code>
             </td>
-            <td><p>Enable virtio-balloon (default).</p>
+            <td><p>Enable virtio-balloon (assumed if absent).</p>
 </td>
         </tr><tr id="GuestConfig.virtio_console">
             <td>16</td>
@@ -1113,7 +1113,7 @@ command-line.</p>
             <td>
                 <code>bool</code>
             </td>
-            <td><p>Enable virtio-console (default).</p>
+            <td><p>Enable virtio-console (assumed if absent).</p>
 </td>
         </tr><tr id="GuestConfig.virtio_gpu">
             <td>17</td>
@@ -1121,7 +1121,7 @@ command-line.</p>
             <td>
                 <code>bool</code>
             </td>
-            <td><p>Enable virtio-gpu (default).</p>
+            <td><p>Enable virtio-gpu (assumed if absent).</p>
 </td>
         </tr><tr id="GuestConfig.virtio_rng">
             <td>18</td>
@@ -1129,7 +1129,7 @@ command-line.</p>
             <td>
                 <code>bool</code>
             </td>
-            <td><p>Enable virtio-rng (default).</p>
+            <td><p>Enable virtio-rng (assumed if absent).</p>
 </td>
         </tr><tr id="GuestConfig.virtio_vsock">
             <td>19</td>
@@ -1137,7 +1137,7 @@ command-line.</p>
             <td>
                 <code>bool</code>
             </td>
-            <td><p>Enable virtio-vsock (default).</p>
+            <td><p>Enable virtio-vsock (assumed if absent).</p>
 </td>
         </tr></table>
 

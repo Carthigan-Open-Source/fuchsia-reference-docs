@@ -1509,7 +1509,7 @@ fields of this table are optional and pairing can still succeed if none of them 
                 <code><a class='link' href='#PairingSecurityLevel'>PairingSecurityLevel</a></code>
             </td>
             <td><p>Only relevant for LE. If present, determines the Security Manager security level to pair
-with. If not present, defaults to PairingSecurityLevel.AUTHENTICATED.</p>
+with. If not present, interpreted as PairingSecurityLevel.AUTHENTICATED.</p>
 </td>
         </tr><tr id="PairingOptions.non_bondable">
             <td>2</td>
