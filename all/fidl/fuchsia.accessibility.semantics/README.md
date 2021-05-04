@@ -685,7 +685,7 @@ node_id will not be filled when there is no hit.</p>
 ### Node {#Node}
 
 
-*Defined in [fuchsia.accessibility.semantics/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.accessibility.semantics/node.fidl;l=273)*
+*Defined in [fuchsia.accessibility.semantics/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.accessibility.semantics/node.fidl;l=278)*
 
 <p>The Node represents a semantic element on an interface. This may
 be a button, a text field, a checkbox or any element that has a relevant
@@ -943,7 +943,17 @@ and is mutually exclusive with CheckedState.</p>
                 <code>bool</code>
             </td>
             <td><p>Whether this element is focusable in the UI. Note that this is not the
-a11y focus, but the application focus.</p>
+a11y focus, but the input focus.</p>
+</td>
+        </tr><tr id="States.has_input_focus">
+            <td>10</td>
+            <td><code>has_input_focus</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Whether this element has the input focus. This corresponds to the
+system focus. Only one element can have this value set. The behavior is
+undetermined if more than one node sets this value to 'true'.</p>
 </td>
         </tr></table>
 
