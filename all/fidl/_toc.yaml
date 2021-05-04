@@ -1049,6 +1049,8 @@ toc:
     path: /reference/fidl/fuchsia.hardware.pty
   - title: fuchsia.hardware.pwm
     path: /reference/fidl/fuchsia.hardware.pwm
+  - title: fuchsia.hardware.radar
+    path: /reference/fidl/fuchsia.hardware.radar
   - title: fuchsia.hardware.ram.metrics
     path: /reference/fidl/fuchsia.hardware.ram.metrics
   - title: fuchsia.hardware.rawnand
@@ -1641,6 +1643,8 @@ toc:
     path: /reference/fidl/test.componentmanager.stresstests
   - title: test.fidl.connector
     path: /reference/fidl/test.fidl.connector
+  - title: test.fidl.pkg
+    path: /reference/fidl/test.fidl.pkg
   - title: test.fidlcodec.composedinto
     path: /reference/fidl/test.fidlcodec.composedinto
   - title: test.fidlcodec.examples

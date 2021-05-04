@@ -2115,6 +2115,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.hardware.radar/index">fuchsia.hardware.radar</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.hardware.ram.metrics/index">fuchsia.hardware.ram.metrics</a></td>
     <td></td>
 </tr>
@@ -3350,6 +3354,10 @@
 </tr>
 <tr>
     <td><a href="test.fidl.connector/index">test.fidl.connector</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="test.fidl.pkg/index">test.fidl.pkg</a></td>
     <td></td>
 </tr>
 <tr>

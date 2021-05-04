@@ -231,6 +231,96 @@ to handle the request before sending more events.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
+## LifecycleController {#LifecycleController}
+*Defined in [fuchsia.sys2/lifecycle_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sys2/lifecycle_controller.fidl;l=12)*
+
+<p>A protocol exposed in a component's hub to allow component tools
+to resolve, bind, stop component manifests.</p>
+
+### Bind {#fuchsia.sys2/LifecycleController.Bind}
+
+<p>Binds to the component designated by the provided relative moniker
+relative to the component to which the protocol is scoped.</p>
+<p>The function returns once the component is successfully bound, or the
+operation fails.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>moniker</code></td>
+            <td>
+                <code>string[4096]</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#LifecycleController_Bind_Result'>LifecycleController_Bind_Result</a></code>
+            </td>
+        </tr></table>
+
+### Resolve {#fuchsia.sys2/LifecycleController.Resolve}
+
+<p>Resolves the component designated by the provided relative moniker
+relative to the component to which the protocol is scoped.</p>
+<p>The function returns once the component successfully resolves, or the
+operation fails.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>moniker</code></td>
+            <td>
+                <code>string[4096]</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#LifecycleController_Resolve_Result'>LifecycleController_Resolve_Result</a></code>
+            </td>
+        </tr></table>
+
+### Stop {#fuchsia.sys2/LifecycleController.Stop}
+
+<p>Stops the component designated by the provided relative moniker
+relative to the component to which the protocol is scoped.</p>
+<p>The function returns once the component successfully stops, or the
+operation fails.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>moniker</code></td>
+            <td>
+                <code>string[4096]</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#LifecycleController_Stop_Result'>LifecycleController_Stop_Result</a></code>
+            </td>
+        </tr></table>
+
 ## Realm {#Realm}
 *Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sys2/realm.fidl;l=16)*
 
@@ -409,39 +499,6 @@ return <code>ACCESS_DENIED</code> or component manager may close <code>iter</cod
             <td><code>result</code></td>
             <td>
                 <code><a class='link' href='#Realm_ListChildren_Result'>Realm_ListChildren_Result</a></code>
-            </td>
-        </tr></table>
-
-## ResolveComponent {#ResolveComponent}
-*Defined in [fuchsia.sys2/resolve_component.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sys2/resolve_component.fidl;l=12)*
-
-<p>An interface implemented by ComponentManager and exposed in the Hub to
-allow component tools to resolve component manifests.</p>
-
-### Resolve {#fuchsia.sys2/ResolveComponent.Resolve}
-
-<p>Resolves the component associated with the provided relative moniker.
-The function returns once the component successfully resolves and the Hub
-is updated, or the operation fails.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>moniker</code></td>
-            <td>
-                <code>string[4096]</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#ResolveComponent_Resolve_Result'>ResolveComponent_Resolve_Result</a></code>
             </td>
         </tr></table>
 
@@ -903,6 +960,33 @@ a component declaration. Optional.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
+### LifecycleController_Bind_Response {#LifecycleController_Bind_Response}
+*Defined in [fuchsia.sys2/lifecycle_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sys2/lifecycle_controller.fidl;l=25)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### LifecycleController_Resolve_Response {#LifecycleController_Resolve_Response}
+*Defined in [fuchsia.sys2/lifecycle_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sys2/lifecycle_controller.fidl;l=18)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### LifecycleController_Stop_Response {#LifecycleController_Stop_Response}
+*Defined in [fuchsia.sys2/lifecycle_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sys2/lifecycle_controller.fidl;l=32)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
 ### Object {#Object}
 *Defined in [fuchsia.sys2/object.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sys2/decls/object.fidl;l=25)*
 
@@ -960,15 +1044,6 @@ Keys must be unique and sorted in lexicographically increasing order.</p>
 
 ### Realm_ListChildren_Response {#Realm_ListChildren_Response}
 *Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sys2/realm.fidl;l=87)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### ResolveComponent_Resolve_Response {#ResolveComponent_Resolve_Response}
-*Defined in [fuchsia.sys2/resolve_component.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sys2/resolve_component.fidl;l=16)*
 
 
 
@@ -3890,6 +3965,63 @@ For example, a legacy service exposed by the component at runtime.</p>
             <td></td>
         </tr></table>
 
+### LifecycleController_Bind_Result {#LifecycleController_Bind_Result}
+*Defined in [fuchsia.sys2/lifecycle_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sys2/lifecycle_controller.fidl;l=25)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="LifecycleController_Bind_Result.response">
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#LifecycleController_Bind_Response'>LifecycleController_Bind_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr id="LifecycleController_Bind_Result.err">
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#Error'>Error</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### LifecycleController_Resolve_Result {#LifecycleController_Resolve_Result}
+*Defined in [fuchsia.sys2/lifecycle_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sys2/lifecycle_controller.fidl;l=18)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="LifecycleController_Resolve_Result.response">
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#LifecycleController_Resolve_Response'>LifecycleController_Resolve_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr id="LifecycleController_Resolve_Result.err">
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#Error'>Error</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### LifecycleController_Stop_Result {#LifecycleController_Stop_Result}
+*Defined in [fuchsia.sys2/lifecycle_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sys2/lifecycle_controller.fidl;l=32)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="LifecycleController_Stop_Result.response">
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#LifecycleController_Stop_Response'>LifecycleController_Stop_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr id="LifecycleController_Stop_Result.err">
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#Error'>Error</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
 ### OfferDecl {#OfferDecl}
 *Defined in [fuchsia.sys2/offer_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sys2/decls/offer_decl.fidl;l=14)*
 
@@ -4065,25 +4197,6 @@ component.</p>
             <td><code>debug</code></td>
             <td>
                 <code><a class='link' href='#DebugRef'>DebugRef</a></code>
-            </td>
-            <td></td>
-        </tr></table>
-
-### ResolveComponent_Resolve_Result {#ResolveComponent_Resolve_Result}
-*Defined in [fuchsia.sys2/resolve_component.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.sys2/resolve_component.fidl;l=16)*
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="ResolveComponent_Resolve_Result.response">
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#ResolveComponent_Resolve_Response'>ResolveComponent_Resolve_Response</a></code>
-            </td>
-            <td></td>
-        </tr><tr id="ResolveComponent_Resolve_Result.err">
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#Error'>Error</a></code>
             </td>
             <td></td>
         </tr></table>
