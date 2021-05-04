@@ -8,7 +8,7 @@
 ## **STRUCTS**
 
 ### PciBar {#PciBar}
-*Defined in [fuchsia.hardware.syscalls.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.syscalls.pci/pci.fidl;l=40)*
+*Defined in [fuchsia.hardware.syscalls.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.syscalls.pci/pci.fidl;l=35)*
 
 
 
@@ -34,10 +34,17 @@
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr id="PciBar.u">
-            <td><code>u</code></td>
+        </tr><tr id="PciBar.address">
+            <td><code>address</code></td>
             <td>
-                <code><a class='link' href='#PciField'>PciField</a></code>
+                <code>uint64</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="PciBar.handle">
+            <td><code>handle</code></td>
+            <td>
+                <code>handle&lt;vmo&gt;</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -160,27 +167,6 @@ Type: <code>uint8</code>
 
 
 
-
-## **UNIONS**
-
-### PciField {#PciField}
-*Defined in [fuchsia.hardware.syscalls.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.syscalls.pci/pci.fidl;l=35)*
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="PciField.addr">
-            <td><code>addr</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td></td>
-        </tr><tr id="PciField.handle">
-            <td><code>handle</code></td>
-            <td>
-                <code>handle&lt;vmo&gt;</code>
-            </td>
-            <td></td>
-        </tr></table>
 
 
 
