@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## IhdaCodec {#IhdaCodec}
-*Defined in [fuchsia.hardware.intelhda.codec/intel-hda-codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.intelhda.codec/intel-hda-codec.fidl;l=10)*
+*Defined in [fuchsia.hardware.intelhda.codec/intel-hda-codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.intelhda.codec/intel-hda-codec.fidl;l=10)*
 
 
 ### GetDriverChannel {#fuchsia.hardware.intelhda.codec/IhdaCodec.GetDriverChannel}

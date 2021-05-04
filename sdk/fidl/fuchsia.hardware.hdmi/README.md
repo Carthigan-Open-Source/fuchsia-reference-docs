@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Hdmi {#Hdmi}
-*Defined in [fuchsia.hardware.hdmi/hdmi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.hdmi/hdmi.fidl;l=9)*
+*Defined in [fuchsia.hardware.hdmi/hdmi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.hdmi/hdmi.fidl;l=9)*
 
 
 ### Connect {#fuchsia.hardware.hdmi/Hdmi.Connect}

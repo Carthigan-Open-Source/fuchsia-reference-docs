@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## BlobfsVerifier {#BlobfsVerifier}
-*Defined in [fuchsia.update.verify/verify.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/sys/pkg/fidl/fuchsia.update.verify/verify.fidl;l=27)*
+*Defined in [fuchsia.update.verify/verify.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/pkg/fidl/fuchsia.update.verify/verify.fidl;l=27)*
 
 <p>An update verifier to determine if Blobfs is working as expected.</p>
 
@@ -44,7 +44,7 @@ If the verification fails, the <a class='link' href='#Verifier'>Verifier</a> sho
         </tr></table>
 
 ## Verifier {#Verifier}
-*Defined in [fuchsia.update.verify/verify.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/sys/pkg/fidl/fuchsia.update.verify/verify.fidl;l=14)*
+*Defined in [fuchsia.update.verify/verify.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/pkg/fidl/fuchsia.update.verify/verify.fidl;l=14)*
 
 <p>An abstract representation of an update verifier, to be used when
 verifying if an update should be committed. This is abstracted into a
@@ -90,7 +90,7 @@ If the verification fails, the <a class='link' href='#Verifier'>Verifier</a> sho
 ## **STRUCTS**
 
 ### Verifier_Verify_Response {#Verifier_Verify_Response}
-*Defined in [fuchsia.update.verify/verify.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/sys/pkg/fidl/fuchsia.update.verify/verify.fidl;l=22)*
+*Defined in [fuchsia.update.verify/verify.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/pkg/fidl/fuchsia.update.verify/verify.fidl;l=22)*
 
 
 
@@ -105,7 +105,7 @@ If the verification fails, the <a class='link' href='#Verifier'>Verifier</a> sho
 ### VerifyError {#VerifyError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.update.verify/verify.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/sys/pkg/fidl/fuchsia.update.verify/verify.fidl;l=36)*
+*Defined in [fuchsia.update.verify/verify.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/pkg/fidl/fuchsia.update.verify/verify.fidl;l=36)*
 
 <p>A problem occured when doing an update verification.</p>
 
@@ -124,7 +124,7 @@ Type: <code>uint32</code>
 ### VerifyOptions {#VerifyOptions}
 
 
-*Defined in [fuchsia.update.verify/verify.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/sys/pkg/fidl/fuchsia.update.verify/verify.fidl;l=32)*
+*Defined in [fuchsia.update.verify/verify.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/pkg/fidl/fuchsia.update.verify/verify.fidl;l=32)*
 
 <p>A configuration for an update verification.</p>
 
@@ -138,7 +138,7 @@ Type: <code>uint32</code>
 ## **UNIONS**
 
 ### Verifier_Verify_Result {#Verifier_Verify_Result}
-*Defined in [fuchsia.update.verify/verify.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/sys/pkg/fidl/fuchsia.update.verify/verify.fidl;l=22)*
+*Defined in [fuchsia.update.verify/verify.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/pkg/fidl/fuchsia.update.verify/verify.fidl;l=22)*
 
 
 <table>

@@ -8,7 +8,7 @@
 ## **STRUCTS**
 
 ### BssDescription {#BssDescription}
-*Defined in [fuchsia.wlan.internal/wlan_internal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.internal/wlan_internal.fidl;l=58)*
+*Defined in [fuchsia.wlan.internal/wlan_internal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.internal/wlan_internal.fidl;l=58)*
 
 
 
@@ -88,7 +88,7 @@
 </table>
 
 ### HtCapabilities {#HtCapabilities}
-*Defined in [fuchsia.wlan.internal/wlan_internal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.internal/wlan_internal.fidl;l=38)*
+*Defined in [fuchsia.wlan.internal/wlan_internal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.internal/wlan_internal.fidl;l=38)*
 
 
 
@@ -104,7 +104,7 @@
 </table>
 
 ### HtOperation {#HtOperation}
-*Defined in [fuchsia.wlan.internal/wlan_internal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.internal/wlan_internal.fidl;l=43)*
+*Defined in [fuchsia.wlan.internal/wlan_internal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.internal/wlan_internal.fidl;l=43)*
 
 
 
@@ -120,7 +120,7 @@
 </table>
 
 ### VhtCapabilities {#VhtCapabilities}
-*Defined in [fuchsia.wlan.internal/wlan_internal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.internal/wlan_internal.fidl;l=48)*
+*Defined in [fuchsia.wlan.internal/wlan_internal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.internal/wlan_internal.fidl;l=48)*
 
 
 
@@ -136,7 +136,7 @@
 </table>
 
 ### VhtOperation {#VhtOperation}
-*Defined in [fuchsia.wlan.internal/wlan_internal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.internal/wlan_internal.fidl;l=53)*
+*Defined in [fuchsia.wlan.internal/wlan_internal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.internal/wlan_internal.fidl;l=53)*
 
 
 
@@ -152,7 +152,7 @@
 </table>
 
 ### WmmAcParams {#WmmAcParams}
-*Defined in [fuchsia.wlan.internal/wlan_internal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.internal/wlan_internal.fidl;l=90)*
+*Defined in [fuchsia.wlan.internal/wlan_internal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.internal/wlan_internal.fidl;l=90)*
 
 <p>WFA WMM v1.2, 2.2.2</p>
 
@@ -206,7 +206,7 @@ is different for each standard (e.g. 9 microseconds, 13 microseconds, etc.)</p>
 </table>
 
 ### WmmStatusResponse {#WmmStatusResponse}
-*Defined in [fuchsia.wlan.internal/wlan_internal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.internal/wlan_internal.fidl;l=81)*
+*Defined in [fuchsia.wlan.internal/wlan_internal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.internal/wlan_internal.fidl;l=81)*
 
 
 
@@ -256,7 +256,7 @@ is different for each standard (e.g. 9 microseconds, 13 microseconds, etc.)</p>
 ### BssTypes {#BssTypes}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.wlan.internal/wlan_internal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.internal/wlan_internal.fidl;l=9)*
+*Defined in [fuchsia.wlan.internal/wlan_internal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.internal/wlan_internal.fidl;l=9)*
 
 
 
@@ -295,7 +295,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="HT_CAP_LEN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.internal/wlan_internal.fidl;l=22">HT_CAP_LEN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.internal/wlan_internal.fidl;l=22">HT_CAP_LEN</a></td>
             <td>
                     <code>26</code>
                 </td>
@@ -303,7 +303,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
     <tr id="HT_OP_LEN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.internal/wlan_internal.fidl;l=24">HT_OP_LEN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.internal/wlan_internal.fidl;l=24">HT_OP_LEN</a></td>
             <td>
                     <code>22</code>
                 </td>
@@ -311,7 +311,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
     <tr id="RATES_MAX_LEN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.internal/wlan_internal.fidl;l=35">RATES_MAX_LEN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.internal/wlan_internal.fidl;l=35">RATES_MAX_LEN</a></td>
             <td>
                     <code>22</code>
                 </td>
@@ -319,7 +319,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
     <tr id="VHT_CAP_LEN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.internal/wlan_internal.fidl;l=26">VHT_CAP_LEN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.internal/wlan_internal.fidl;l=26">VHT_CAP_LEN</a></td>
             <td>
                     <code>12</code>
                 </td>
@@ -327,7 +327,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
     <tr id="VHT_OP_LEN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.internal/wlan_internal.fidl;l=28">VHT_OP_LEN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.internal/wlan_internal.fidl;l=28">VHT_OP_LEN</a></td>
             <td>
                     <code>5</code>
                 </td>
@@ -343,7 +343,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="CapabilityInfo">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wlan.internal/wlan_internal.fidl;l=19">CapabilityInfo</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.internal/wlan_internal.fidl;l=19">CapabilityInfo</a></td>
             <td>
                 <code>uint16</code></td>
             <td></td>

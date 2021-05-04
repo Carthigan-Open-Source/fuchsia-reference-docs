@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## CredentialsProducer {#CredentialsProducer}
-*Defined in [fuchsia.auth.oldtokens/credentials_producer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.auth.oldtokens/credentials_producer.fidl;l=25)*
+*Defined in [fuchsia.auth.oldtokens/credentials_producer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.auth.oldtokens/credentials_producer.fidl;l=25)*
 
 <p>Clients can connect to this protocol to subscribe to changes in the set of
 users linked to this device, as well as the OAuth2 access token associated
@@ -52,7 +52,7 @@ only returns when there's an update to report.</p>
 ### Credential {#Credential}
 
 
-*Defined in [fuchsia.auth.oldtokens/credentials_producer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.auth.oldtokens/credentials_producer.fidl;l=9)*
+*Defined in [fuchsia.auth.oldtokens/credentials_producer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.auth.oldtokens/credentials_producer.fidl;l=9)*
 
 <p>The id of a user linked to this device, alongside the current access token
 to make requests on the user's behalf.</p>

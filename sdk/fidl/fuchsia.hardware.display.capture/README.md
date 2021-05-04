@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## DisplayCaptureImpl {#DisplayCaptureImpl}
-*Defined in [fuchsia.hardware.display.capture/display-capture.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.display.capture/display-capture.fidl;l=17)*
+*Defined in [fuchsia.hardware.display.capture/display-capture.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.display.capture/display-capture.fidl;l=17)*
 
 
 ### ImportImageForCapture {#fuchsia.hardware.display.capture/DisplayCaptureImpl.ImportImageForCapture}
@@ -148,7 +148,7 @@ image is being displayed.</p>
         </tr></table>
 
 ## DisplayCaptureInterface {#DisplayCaptureInterface}
-*Defined in [fuchsia.hardware.display.capture/display-capture.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.display.capture/display-capture.fidl;l=12)*
+*Defined in [fuchsia.hardware.display.capture/display-capture.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.display.capture/display-capture.fidl;l=12)*
 
 
 ### OnCaptureComplete {#fuchsia.hardware.display.capture/DisplayCaptureInterface.OnCaptureComplete}
@@ -185,7 +185,7 @@ image is being displayed.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ZxUnownedHandle">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.display.capture/display-capture.fidl;l=9">ZxUnownedHandle</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.display.capture/display-capture.fidl;l=9">ZxUnownedHandle</a></td>
             <td>
                 <code>uint32</code></td>
             <td></td>

@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## WlanphyImpl {#WlanphyImpl}
-*Defined in [fuchsia.hardware.wlanphyimpl/wlanphy-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.wlanphyimpl/wlanphy-impl.fidl;l=46)*
+*Defined in [fuchsia.hardware.wlanphyimpl/wlanphy-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanphyimpl/wlanphy-impl.fidl;l=46)*
 
 
 ### ClearCountry {#fuchsia.hardware.wlanphyimpl/WlanphyImpl.ClearCountry}
@@ -168,7 +168,7 @@ country directly from the firmware, where possible.</p>
 ## **STRUCTS**
 
 ### WlanphyImplCreateIfaceReq {#WlanphyImplCreateIfaceReq}
-*Defined in [fuchsia.hardware.wlanphyimpl/wlanphy-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.wlanphyimpl/wlanphy-impl.fidl;l=12)*
+*Defined in [fuchsia.hardware.wlanphyimpl/wlanphy-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanphyimpl/wlanphy-impl.fidl;l=12)*
 
 <p>Parameters to create an interface.</p>
 
@@ -211,7 +211,7 @@ but an interface is instantiated with a single role.</p>
 </table>
 
 ### WlanphyImplInfo {#WlanphyImplInfo}
-*Defined in [fuchsia.hardware.wlanphyimpl/wlanphy-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.wlanphyimpl/wlanphy-impl.fidl;l=28)*
+*Defined in [fuchsia.hardware.wlanphyimpl/wlanphy-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanphyimpl/wlanphy-impl.fidl;l=28)*
 
 <p>Info about this WLAN PHY.</p>
 
@@ -238,7 +238,7 @@ value.</p>
 ## **UNIONS**
 
 ### WlanphyCountry {#WlanphyCountry}
-*Defined in [fuchsia.hardware.wlanphyimpl/wlanphy-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.wlanphyimpl/wlanphy-impl.fidl;l=37)*
+*Defined in [fuchsia.hardware.wlanphyimpl/wlanphy-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanphyimpl/wlanphy-impl.fidl;l=37)*
 
 
 <table>
@@ -267,7 +267,7 @@ requires more than two octets.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="WLANPHY_ALPHA2_LEN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.wlanphyimpl/wlanphy-impl.fidl;l=34">WLANPHY_ALPHA2_LEN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanphyimpl/wlanphy-impl.fidl;l=34">WLANPHY_ALPHA2_LEN</a></td>
             <td>
                     <code>2</code>
                 </td>

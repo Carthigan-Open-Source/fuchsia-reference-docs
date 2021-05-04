@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## EffectsController {#EffectsController}
-*Defined in [fuchsia.media.audio/effects_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.media.audio/effects_controller.fidl;l=15)*
+*Defined in [fuchsia.media.audio/effects_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.audio/effects_controller.fidl;l=15)*
 
 
 ### UpdateEffect {#fuchsia.media.audio/EffectsController.UpdateEffect}
@@ -53,7 +53,7 @@ could be located.</p>
         </tr></table>
 
 ## GainControl {#GainControl}
-*Defined in [fuchsia.media.audio/gain_control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.media.audio/gain_control.fidl;l=17)*
+*Defined in [fuchsia.media.audio/gain_control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.audio/gain_control.fidl;l=17)*
 
 <p>Enables control and monitoring of audio gain. This interface is typically
 a tear-off of other interfaces. For example, <code>fuchsia.media.audio.Renderer</code>
@@ -171,7 +171,7 @@ they both affect the scaling that is applied.</p>
 
 
 ## VolumeControl {#VolumeControl}
-*Defined in [fuchsia.media.audio/volume_control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.media.audio/volume_control.fidl;l=14)*
+*Defined in [fuchsia.media.audio/volume_control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.audio/volume_control.fidl;l=14)*
 
 <p>A protocol for controlling volume.</p>
 
@@ -238,7 +238,7 @@ the value is clamped before application.</p>
 ## **STRUCTS**
 
 ### EffectsController_UpdateEffect_Response {#EffectsController_UpdateEffect_Response}
-*Defined in [fuchsia.media.audio/effects_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.media.audio/effects_controller.fidl;l=34)*
+*Defined in [fuchsia.media.audio/effects_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.audio/effects_controller.fidl;l=34)*
 
 
 
@@ -253,7 +253,7 @@ the value is clamped before application.</p>
 ### RampType {#RampType}
 Type: <code>uint16</code>
 
-*Defined in [fuchsia.media.audio/gain_control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.media.audio/gain_control.fidl;l=83)*
+*Defined in [fuchsia.media.audio/gain_control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.audio/gain_control.fidl;l=83)*
 
 <p>Enumerates gain control ramp types.</p>
 
@@ -269,7 +269,7 @@ Type: <code>uint16</code>
 ### UpdateEffectError {#UpdateEffectError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.media.audio/effects_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.media.audio/effects_controller.fidl;l=7)*
+*Defined in [fuchsia.media.audio/effects_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.audio/effects_controller.fidl;l=7)*
 
 
 
@@ -291,7 +291,7 @@ Type: <code>uint32</code>
 ## **UNIONS**
 
 ### EffectsController_UpdateEffect_Result {#EffectsController_UpdateEffect_Result}
-*Defined in [fuchsia.media.audio/effects_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.media.audio/effects_controller.fidl;l=34)*
+*Defined in [fuchsia.media.audio/effects_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.audio/effects_controller.fidl;l=34)*
 
 
 <table>
@@ -317,7 +317,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_EFFECT_NAME_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.media.audio/effects_controller.fidl;l=12">MAX_EFFECT_NAME_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.audio/effects_controller.fidl;l=12">MAX_EFFECT_NAME_LENGTH</a></td>
             <td>
                     <code>128</code>
                 </td>
@@ -325,7 +325,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
     <tr id="MAX_GAIN_DB">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.media.audio/gain_control.fidl;l=80">MAX_GAIN_DB</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.audio/gain_control.fidl;l=80">MAX_GAIN_DB</a></td>
             <td>
                     <code>24</code>
                 </td>
@@ -334,7 +334,7 @@ Type: <code>uint32</code>
 </td>
         </tr>
     <tr id="MAX_VOLUME">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.media.audio/volume_control.fidl;l=8">MAX_VOLUME</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.audio/volume_control.fidl;l=8">MAX_VOLUME</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -343,7 +343,7 @@ Type: <code>uint32</code>
 </td>
         </tr>
     <tr id="MIN_VOLUME">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.media.audio/volume_control.fidl;l=11">MIN_VOLUME</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.audio/volume_control.fidl;l=11">MIN_VOLUME</a></td>
             <td>
                     <code>0</code>
                 </td>
@@ -352,7 +352,7 @@ Type: <code>uint32</code>
 </td>
         </tr>
     <tr id="MUTED_GAIN_DB">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.media.audio/gain_control.fidl;l=77">MUTED_GAIN_DB</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.audio/gain_control.fidl;l=77">MUTED_GAIN_DB</a></td>
             <td>
                     <code>-160</code>
                 </td>

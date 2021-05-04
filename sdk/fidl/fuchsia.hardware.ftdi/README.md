@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Device {#Device}
-*Defined in [fuchsia.hardware.ftdi/ftdi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.ftdi/ftdi.fidl;l=28)*
+*Defined in [fuchsia.hardware.ftdi/ftdi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ftdi/ftdi.fidl;l=28)*
 
 
 ### CreateI2C {#fuchsia.hardware.ftdi/Device.CreateI2C}
@@ -36,7 +36,7 @@ with <code>device</code> attached to it.</p>
 ## **STRUCTS**
 
 ### I2cBusLayout {#I2cBusLayout}
-*Defined in [fuchsia.hardware.ftdi/ftdi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.ftdi/ftdi.fidl;l=19)*
+*Defined in [fuchsia.hardware.ftdi/ftdi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ftdi/ftdi.fidl;l=19)*
 
 <p>This represents the data necessary for the FTDI device
 to create an I2C bus.</p>
@@ -71,7 +71,7 @@ tied together on the board with a jumper wire.</p>
 </table>
 
 ### I2cDevice {#I2cDevice}
-*Defined in [fuchsia.hardware.ftdi/ftdi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.ftdi/ftdi.fidl;l=10)*
+*Defined in [fuchsia.hardware.ftdi/ftdi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ftdi/ftdi.fidl;l=10)*
 
 <p>Each one of these represents an I2cDevice that will exist
 on the newly created bus. The I2C bus will try and bind

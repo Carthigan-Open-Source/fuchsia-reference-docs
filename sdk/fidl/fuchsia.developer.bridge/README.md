@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Daemon {#Daemon}
-*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=33)*
+*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=33)*
 
 
 ### AddTarget {#fuchsia.developer.bridge/Daemon.AddTarget}
@@ -395,7 +395,7 @@ eventually support multi-target log streaming.</li>
         </tr></table>
 
 ## Fastboot {#Fastboot}
-*Defined in [fuchsia.developer.bridge/fastboot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/fastboot.fidl;l=32)*
+*Defined in [fuchsia.developer.bridge/fastboot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/fastboot.fidl;l=32)*
 
 
 ### ContinueBoot {#fuchsia.developer.bridge/Fastboot.ContinueBoot}
@@ -620,7 +620,7 @@ eventually support multi-target log streaming.</li>
         </tr></table>
 
 ## RebootListener {#RebootListener}
-*Defined in [fuchsia.developer.bridge/fastboot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/fastboot.fidl;l=27)*
+*Defined in [fuchsia.developer.bridge/fastboot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/fastboot.fidl;l=27)*
 
 <p>Callback event listener for when the device reboots to the
 bootloader.</p>
@@ -636,7 +636,7 @@ bootloader.</p>
 
 
 ## TargetControl {#TargetControl}
-*Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=85)*
+*Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=85)*
 
 
 ### Reboot {#fuchsia.developer.bridge/TargetControl.Reboot}
@@ -664,7 +664,7 @@ bootloader.</p>
         </tr></table>
 
 ## UploadProgressListener {#UploadProgressListener}
-*Defined in [fuchsia.developer.bridge/fastboot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/fastboot.fidl;l=18)*
+*Defined in [fuchsia.developer.bridge/fastboot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/fastboot.fidl;l=18)*
 
 <p>Callback event listener for upload progress.</p>
 
@@ -728,7 +728,7 @@ bootloader.</p>
 ## **STRUCTS**
 
 ### Daemon_AddTarget_Response {#Daemon_AddTarget_Response}
-*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=94)*
+*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=94)*
 
 
 
@@ -737,7 +737,7 @@ bootloader.</p>
 </table>
 
 ### Daemon_GetFastboot_Response {#Daemon_GetFastboot_Response}
-*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=72)*
+*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=72)*
 
 
 
@@ -746,7 +746,7 @@ bootloader.</p>
 </table>
 
 ### Daemon_GetRemoteControl_Response {#Daemon_GetRemoteControl_Response}
-*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=60)*
+*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=60)*
 
 
 
@@ -755,7 +755,7 @@ bootloader.</p>
 </table>
 
 ### Daemon_GetSshAddress_Response {#Daemon_GetSshAddress_Response}
-*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=88)*
+*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=88)*
 
 
 
@@ -771,7 +771,7 @@ bootloader.</p>
 </table>
 
 ### Daemon_GetTarget_Response {#Daemon_GetTarget_Response}
-*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=129)*
+*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=129)*
 
 
 
@@ -780,7 +780,7 @@ bootloader.</p>
 </table>
 
 ### Daemon_RemoveTarget_Response {#Daemon_RemoveTarget_Response}
-*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=99)*
+*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=99)*
 
 
 
@@ -796,7 +796,7 @@ bootloader.</p>
 </table>
 
 ### Daemon_StreamDiagnostics_Response {#Daemon_StreamDiagnostics_Response}
-*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=117)*
+*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=117)*
 
 
 
@@ -805,7 +805,7 @@ bootloader.</p>
 </table>
 
 ### Fastboot_ContinueBoot_Response {#Fastboot_ContinueBoot_Response}
-*Defined in [fuchsia.developer.bridge/fastboot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/fastboot.fidl;l=38)*
+*Defined in [fuchsia.developer.bridge/fastboot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/fastboot.fidl;l=38)*
 
 
 
@@ -814,7 +814,7 @@ bootloader.</p>
 </table>
 
 ### Fastboot_Erase_Response {#Fastboot_Erase_Response}
-*Defined in [fuchsia.developer.bridge/fastboot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/fastboot.fidl;l=35)*
+*Defined in [fuchsia.developer.bridge/fastboot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/fastboot.fidl;l=35)*
 
 
 
@@ -823,7 +823,7 @@ bootloader.</p>
 </table>
 
 ### Fastboot_Flash_Response {#Fastboot_Flash_Response}
-*Defined in [fuchsia.developer.bridge/fastboot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/fastboot.fidl;l=34)*
+*Defined in [fuchsia.developer.bridge/fastboot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/fastboot.fidl;l=34)*
 
 
 
@@ -832,7 +832,7 @@ bootloader.</p>
 </table>
 
 ### Fastboot_GetVar_Response {#Fastboot_GetVar_Response}
-*Defined in [fuchsia.developer.bridge/fastboot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/fastboot.fidl;l=33)*
+*Defined in [fuchsia.developer.bridge/fastboot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/fastboot.fidl;l=33)*
 
 
 
@@ -848,7 +848,7 @@ bootloader.</p>
 </table>
 
 ### Fastboot_Oem_Response {#Fastboot_Oem_Response}
-*Defined in [fuchsia.developer.bridge/fastboot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/fastboot.fidl;l=41)*
+*Defined in [fuchsia.developer.bridge/fastboot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/fastboot.fidl;l=41)*
 
 
 
@@ -857,7 +857,7 @@ bootloader.</p>
 </table>
 
 ### Fastboot_RebootBootloader_Response {#Fastboot_RebootBootloader_Response}
-*Defined in [fuchsia.developer.bridge/fastboot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/fastboot.fidl;l=37)*
+*Defined in [fuchsia.developer.bridge/fastboot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/fastboot.fidl;l=37)*
 
 
 
@@ -866,7 +866,7 @@ bootloader.</p>
 </table>
 
 ### Fastboot_Reboot_Response {#Fastboot_Reboot_Response}
-*Defined in [fuchsia.developer.bridge/fastboot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/fastboot.fidl;l=36)*
+*Defined in [fuchsia.developer.bridge/fastboot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/fastboot.fidl;l=36)*
 
 
 
@@ -875,7 +875,7 @@ bootloader.</p>
 </table>
 
 ### Fastboot_SetActive_Response {#Fastboot_SetActive_Response}
-*Defined in [fuchsia.developer.bridge/fastboot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/fastboot.fidl;l=40)*
+*Defined in [fuchsia.developer.bridge/fastboot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/fastboot.fidl;l=40)*
 
 
 
@@ -884,7 +884,7 @@ bootloader.</p>
 </table>
 
 ### Fastboot_Stage_Response {#Fastboot_Stage_Response}
-*Defined in [fuchsia.developer.bridge/fastboot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/fastboot.fidl;l=39)*
+*Defined in [fuchsia.developer.bridge/fastboot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/fastboot.fidl;l=39)*
 
 
 
@@ -893,7 +893,7 @@ bootloader.</p>
 </table>
 
 ### TargetControl_Reboot_Response {#TargetControl_Reboot_Response}
-*Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=86)*
+*Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=86)*
 
 
 
@@ -902,7 +902,7 @@ bootloader.</p>
 </table>
 
 ### TargetIp {#TargetIp}
-*Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=10)*
+*Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=10)*
 
 
 
@@ -925,7 +925,7 @@ bootloader.</p>
 </table>
 
 ### TargetIpPort {#TargetIpPort}
-*Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=15)*
+*Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=15)*
 
 
 
@@ -961,7 +961,7 @@ bootloader.</p>
 ### DaemonError {#DaemonError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=10)*
+*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=10)*
 
 
 
@@ -1015,7 +1015,7 @@ of the query.</p>
 ### DiagnosticsStreamError {#DiagnosticsStreamError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.developer.bridge/diagnostics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/diagnostics.fidl;l=14)*
+*Defined in [fuchsia.developer.bridge/diagnostics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/diagnostics.fidl;l=14)*
 
 
 
@@ -1045,7 +1045,7 @@ Type: <code>uint32</code>
 ### FastbootError {#FastbootError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.developer.bridge/fastboot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/fastboot.fidl;l=7)*
+*Defined in [fuchsia.developer.bridge/fastboot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/fastboot.fidl;l=7)*
 
 
 
@@ -1075,7 +1075,7 @@ Type: <code>uint32</code>
 ### RemoteControlState {#RemoteControlState}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=41)*
+*Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=41)*
 
 <p>Current known state of the remote control</p>
 
@@ -1098,7 +1098,7 @@ Type: <code>uint32</code>
 ### StreamMode {#StreamMode}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.developer.bridge/diagnostics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/diagnostics.fidl;l=7)*
+*Defined in [fuchsia.developer.bridge/diagnostics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/diagnostics.fidl;l=7)*
 
 
 
@@ -1124,7 +1124,7 @@ Type: <code>uint32</code>
 ### TargetRebootError {#TargetRebootError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=67)*
+*Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=67)*
 
 
 
@@ -1154,7 +1154,7 @@ target.</p>
 ### TargetRebootState {#TargetRebootState}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=78)*
+*Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=78)*
 
 
 
@@ -1176,7 +1176,7 @@ Type: <code>uint32</code>
 ### TargetState {#TargetState}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=28)*
+*Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=28)*
 
 
 
@@ -1202,7 +1202,7 @@ Type: <code>uint32</code>
 ### TargetType {#TargetType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=36)*
+*Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=36)*
 
 
 
@@ -1220,7 +1220,7 @@ Type: <code>uint32</code>
 ### DaemonDiagnosticsStreamParameters {#DaemonDiagnosticsStreamParameters}
 
 
-*Defined in [fuchsia.developer.bridge/diagnostics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/diagnostics.fidl;l=31)*
+*Defined in [fuchsia.developer.bridge/diagnostics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/diagnostics.fidl;l=31)*
 
 
 
@@ -1245,7 +1245,7 @@ Type: <code>uint32</code>
 ### Target {#Target}
 
 
-*Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=47)*
+*Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=47)*
 
 
 
@@ -1329,7 +1329,7 @@ port number has been set.</p>
 ### VersionInfo {#VersionInfo}
 
 
-*Defined in [fuchsia.developer.bridge/version.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/version.fidl;l=10)*
+*Defined in [fuchsia.developer.bridge/version.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/version.fidl;l=10)*
 
 
 
@@ -1363,7 +1363,7 @@ port number has been set.</p>
 ## **UNIONS**
 
 ### Daemon_AddTarget_Result {#Daemon_AddTarget_Result}
-*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=94)*
+*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=94)*
 
 
 <table>
@@ -1382,7 +1382,7 @@ port number has been set.</p>
         </tr></table>
 
 ### Daemon_GetFastboot_Result {#Daemon_GetFastboot_Result}
-*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=72)*
+*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=72)*
 
 
 <table>
@@ -1401,7 +1401,7 @@ port number has been set.</p>
         </tr></table>
 
 ### Daemon_GetRemoteControl_Result {#Daemon_GetRemoteControl_Result}
-*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=60)*
+*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=60)*
 
 
 <table>
@@ -1420,7 +1420,7 @@ port number has been set.</p>
         </tr></table>
 
 ### Daemon_GetSshAddress_Result {#Daemon_GetSshAddress_Result}
-*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=88)*
+*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=88)*
 
 
 <table>
@@ -1439,7 +1439,7 @@ port number has been set.</p>
         </tr></table>
 
 ### Daemon_GetTarget_Result {#Daemon_GetTarget_Result}
-*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=129)*
+*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=129)*
 
 
 <table>
@@ -1458,7 +1458,7 @@ port number has been set.</p>
         </tr></table>
 
 ### Daemon_RemoveTarget_Result {#Daemon_RemoveTarget_Result}
-*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=99)*
+*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=99)*
 
 
 <table>
@@ -1477,7 +1477,7 @@ port number has been set.</p>
         </tr></table>
 
 ### Daemon_StreamDiagnostics_Result {#Daemon_StreamDiagnostics_Result}
-*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=117)*
+*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=117)*
 
 
 <table>
@@ -1496,7 +1496,7 @@ port number has been set.</p>
         </tr></table>
 
 ### Fastboot_ContinueBoot_Result {#Fastboot_ContinueBoot_Result}
-*Defined in [fuchsia.developer.bridge/fastboot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/fastboot.fidl;l=38)*
+*Defined in [fuchsia.developer.bridge/fastboot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/fastboot.fidl;l=38)*
 
 
 <table>
@@ -1515,7 +1515,7 @@ port number has been set.</p>
         </tr></table>
 
 ### Fastboot_Erase_Result {#Fastboot_Erase_Result}
-*Defined in [fuchsia.developer.bridge/fastboot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/fastboot.fidl;l=35)*
+*Defined in [fuchsia.developer.bridge/fastboot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/fastboot.fidl;l=35)*
 
 
 <table>
@@ -1534,7 +1534,7 @@ port number has been set.</p>
         </tr></table>
 
 ### Fastboot_Flash_Result {#Fastboot_Flash_Result}
-*Defined in [fuchsia.developer.bridge/fastboot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/fastboot.fidl;l=34)*
+*Defined in [fuchsia.developer.bridge/fastboot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/fastboot.fidl;l=34)*
 
 
 <table>
@@ -1553,7 +1553,7 @@ port number has been set.</p>
         </tr></table>
 
 ### Fastboot_GetVar_Result {#Fastboot_GetVar_Result}
-*Defined in [fuchsia.developer.bridge/fastboot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/fastboot.fidl;l=33)*
+*Defined in [fuchsia.developer.bridge/fastboot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/fastboot.fidl;l=33)*
 
 
 <table>
@@ -1572,7 +1572,7 @@ port number has been set.</p>
         </tr></table>
 
 ### Fastboot_Oem_Result {#Fastboot_Oem_Result}
-*Defined in [fuchsia.developer.bridge/fastboot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/fastboot.fidl;l=41)*
+*Defined in [fuchsia.developer.bridge/fastboot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/fastboot.fidl;l=41)*
 
 
 <table>
@@ -1591,7 +1591,7 @@ port number has been set.</p>
         </tr></table>
 
 ### Fastboot_RebootBootloader_Result {#Fastboot_RebootBootloader_Result}
-*Defined in [fuchsia.developer.bridge/fastboot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/fastboot.fidl;l=37)*
+*Defined in [fuchsia.developer.bridge/fastboot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/fastboot.fidl;l=37)*
 
 
 <table>
@@ -1610,7 +1610,7 @@ port number has been set.</p>
         </tr></table>
 
 ### Fastboot_Reboot_Result {#Fastboot_Reboot_Result}
-*Defined in [fuchsia.developer.bridge/fastboot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/fastboot.fidl;l=36)*
+*Defined in [fuchsia.developer.bridge/fastboot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/fastboot.fidl;l=36)*
 
 
 <table>
@@ -1629,7 +1629,7 @@ port number has been set.</p>
         </tr></table>
 
 ### Fastboot_SetActive_Result {#Fastboot_SetActive_Result}
-*Defined in [fuchsia.developer.bridge/fastboot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/fastboot.fidl;l=40)*
+*Defined in [fuchsia.developer.bridge/fastboot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/fastboot.fidl;l=40)*
 
 
 <table>
@@ -1648,7 +1648,7 @@ port number has been set.</p>
         </tr></table>
 
 ### Fastboot_Stage_Result {#Fastboot_Stage_Result}
-*Defined in [fuchsia.developer.bridge/fastboot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/fastboot.fidl;l=39)*
+*Defined in [fuchsia.developer.bridge/fastboot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/fastboot.fidl;l=39)*
 
 
 <table>
@@ -1667,7 +1667,7 @@ port number has been set.</p>
         </tr></table>
 
 ### TargetAddrInfo {#TargetAddrInfo}
-*Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=22)*
+*Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=22)*
 
 
 <table>
@@ -1686,7 +1686,7 @@ port number has been set.</p>
         </tr></table>
 
 ### TargetControl_Reboot_Result {#TargetControl_Reboot_Result}
-*Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=86)*
+*Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=86)*
 
 
 <table>
@@ -1712,7 +1712,7 @@ port number has been set.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_BUILD_VERSION_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/version.fidl;l=8">MAX_BUILD_VERSION_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/version.fidl;l=8">MAX_BUILD_VERSION_LENGTH</a></td>
             <td>
                     <code>100</code>
                 </td>
@@ -1720,7 +1720,7 @@ port number has been set.</p>
             <td></td>
         </tr>
     <tr id="MAX_GIT_COMMIT_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.developer.bridge/version.fidl;l=7">MAX_GIT_COMMIT_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/version.fidl;l=7">MAX_GIT_COMMIT_LENGTH</a></td>
             <td>
                     <code>40</code>
                 </td>

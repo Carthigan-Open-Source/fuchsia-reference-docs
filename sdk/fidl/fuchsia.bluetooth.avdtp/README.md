@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## PeerController {#PeerController}
-*Defined in [fuchsia.bluetooth.avdtp/avdtp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth.avdtp/avdtp.fidl;l=34)*
+*Defined in [fuchsia.bluetooth.avdtp/avdtp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avdtp/avdtp.fidl;l=34)*
 
 <p>PeerController is an indirect control protocol used for driving the AVDTP library.
 This protocol provides the client with an interface for initiating AVDTP commands
@@ -254,7 +254,7 @@ This command will not resume nor reconfigure the stream.</p>
         </tr></table>
 
 ## PeerManager {#PeerManager}
-*Defined in [fuchsia.bluetooth.avdtp/avdtp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth.avdtp/avdtp.fidl;l=11)*
+*Defined in [fuchsia.bluetooth.avdtp/avdtp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avdtp/avdtp.fidl;l=11)*
 
 <p>Control service for an AVDTP Peer.</p>
 
@@ -323,7 +323,7 @@ Returns the <a class='link' href='#fuchsia.bluetooth..PeerId'>fuchsia.bluetooth.
 ## **STRUCTS**
 
 ### PeerController_AbortStream_Response {#PeerController_AbortStream_Response}
-*Defined in [fuchsia.bluetooth.avdtp/avdtp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth.avdtp/avdtp.fidl;l=62)*
+*Defined in [fuchsia.bluetooth.avdtp/avdtp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avdtp/avdtp.fidl;l=62)*
 
 
 
@@ -332,7 +332,7 @@ Returns the <a class='link' href='#fuchsia.bluetooth..PeerId'>fuchsia.bluetooth.
 </table>
 
 ### PeerController_EstablishStream_Response {#PeerController_EstablishStream_Response}
-*Defined in [fuchsia.bluetooth.avdtp/avdtp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth.avdtp/avdtp.fidl;l=54)*
+*Defined in [fuchsia.bluetooth.avdtp/avdtp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avdtp/avdtp.fidl;l=54)*
 
 
 
@@ -341,7 +341,7 @@ Returns the <a class='link' href='#fuchsia.bluetooth..PeerId'>fuchsia.bluetooth.
 </table>
 
 ### PeerController_GetAllCapabilities_Response {#PeerController_GetAllCapabilities_Response}
-*Defined in [fuchsia.bluetooth.avdtp/avdtp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth.avdtp/avdtp.fidl;l=79)*
+*Defined in [fuchsia.bluetooth.avdtp/avdtp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avdtp/avdtp.fidl;l=79)*
 
 
 
@@ -350,7 +350,7 @@ Returns the <a class='link' href='#fuchsia.bluetooth..PeerId'>fuchsia.bluetooth.
 </table>
 
 ### PeerController_GetCapabilities_Response {#PeerController_GetCapabilities_Response}
-*Defined in [fuchsia.bluetooth.avdtp/avdtp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth.avdtp/avdtp.fidl;l=75)*
+*Defined in [fuchsia.bluetooth.avdtp/avdtp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avdtp/avdtp.fidl;l=75)*
 
 
 
@@ -359,7 +359,7 @@ Returns the <a class='link' href='#fuchsia.bluetooth..PeerId'>fuchsia.bluetooth.
 </table>
 
 ### PeerController_GetConfiguration_Response {#PeerController_GetConfiguration_Response}
-*Defined in [fuchsia.bluetooth.avdtp/avdtp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth.avdtp/avdtp.fidl;l=42)*
+*Defined in [fuchsia.bluetooth.avdtp/avdtp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avdtp/avdtp.fidl;l=42)*
 
 
 
@@ -368,7 +368,7 @@ Returns the <a class='link' href='#fuchsia.bluetooth..PeerId'>fuchsia.bluetooth.
 </table>
 
 ### PeerController_ReconfigureStream_Response {#PeerController_ReconfigureStream_Response}
-*Defined in [fuchsia.bluetooth.avdtp/avdtp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth.avdtp/avdtp.fidl;l=71)*
+*Defined in [fuchsia.bluetooth.avdtp/avdtp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avdtp/avdtp.fidl;l=71)*
 
 
 
@@ -377,7 +377,7 @@ Returns the <a class='link' href='#fuchsia.bluetooth..PeerId'>fuchsia.bluetooth.
 </table>
 
 ### PeerController_ReleaseStream_Response {#PeerController_ReleaseStream_Response}
-*Defined in [fuchsia.bluetooth.avdtp/avdtp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth.avdtp/avdtp.fidl;l=58)*
+*Defined in [fuchsia.bluetooth.avdtp/avdtp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avdtp/avdtp.fidl;l=58)*
 
 
 
@@ -386,7 +386,7 @@ Returns the <a class='link' href='#fuchsia.bluetooth..PeerId'>fuchsia.bluetooth.
 </table>
 
 ### PeerController_SetConfiguration_Response {#PeerController_SetConfiguration_Response}
-*Defined in [fuchsia.bluetooth.avdtp/avdtp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth.avdtp/avdtp.fidl;l=38)*
+*Defined in [fuchsia.bluetooth.avdtp/avdtp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avdtp/avdtp.fidl;l=38)*
 
 
 
@@ -395,7 +395,7 @@ Returns the <a class='link' href='#fuchsia.bluetooth..PeerId'>fuchsia.bluetooth.
 </table>
 
 ### PeerController_StartStream_Response {#PeerController_StartStream_Response}
-*Defined in [fuchsia.bluetooth.avdtp/avdtp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth.avdtp/avdtp.fidl;l=66)*
+*Defined in [fuchsia.bluetooth.avdtp/avdtp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avdtp/avdtp.fidl;l=66)*
 
 
 
@@ -404,7 +404,7 @@ Returns the <a class='link' href='#fuchsia.bluetooth..PeerId'>fuchsia.bluetooth.
 </table>
 
 ### PeerController_SuspendAndReconfigure_Response {#PeerController_SuspendAndReconfigure_Response}
-*Defined in [fuchsia.bluetooth.avdtp/avdtp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth.avdtp/avdtp.fidl;l=51)*
+*Defined in [fuchsia.bluetooth.avdtp/avdtp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avdtp/avdtp.fidl;l=51)*
 
 
 
@@ -413,7 +413,7 @@ Returns the <a class='link' href='#fuchsia.bluetooth..PeerId'>fuchsia.bluetooth.
 </table>
 
 ### PeerController_SuspendStream_Response {#PeerController_SuspendStream_Response}
-*Defined in [fuchsia.bluetooth.avdtp/avdtp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth.avdtp/avdtp.fidl;l=46)*
+*Defined in [fuchsia.bluetooth.avdtp/avdtp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avdtp/avdtp.fidl;l=46)*
 
 
 
@@ -428,7 +428,7 @@ Returns the <a class='link' href='#fuchsia.bluetooth..PeerId'>fuchsia.bluetooth.
 ### PeerError {#PeerError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.bluetooth.avdtp/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth.avdtp/types.fidl;l=12)*
+*Defined in [fuchsia.bluetooth.avdtp/types.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avdtp/types.fidl;l=12)*
 
 <p>Represents the return status of a <a class='link' href='#fuchsia.bluetooth.avdtp.Peer'>fuchsia.bluetooth.avdtp.Peer</a> method</p>
 
@@ -453,7 +453,7 @@ Type: <code>uint32</code>
 ## **UNIONS**
 
 ### PeerController_AbortStream_Result {#PeerController_AbortStream_Result}
-*Defined in [fuchsia.bluetooth.avdtp/avdtp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth.avdtp/avdtp.fidl;l=62)*
+*Defined in [fuchsia.bluetooth.avdtp/avdtp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avdtp/avdtp.fidl;l=62)*
 
 
 <table>
@@ -472,7 +472,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### PeerController_EstablishStream_Result {#PeerController_EstablishStream_Result}
-*Defined in [fuchsia.bluetooth.avdtp/avdtp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth.avdtp/avdtp.fidl;l=54)*
+*Defined in [fuchsia.bluetooth.avdtp/avdtp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avdtp/avdtp.fidl;l=54)*
 
 
 <table>
@@ -491,7 +491,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### PeerController_GetAllCapabilities_Result {#PeerController_GetAllCapabilities_Result}
-*Defined in [fuchsia.bluetooth.avdtp/avdtp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth.avdtp/avdtp.fidl;l=79)*
+*Defined in [fuchsia.bluetooth.avdtp/avdtp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avdtp/avdtp.fidl;l=79)*
 
 
 <table>
@@ -510,7 +510,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### PeerController_GetCapabilities_Result {#PeerController_GetCapabilities_Result}
-*Defined in [fuchsia.bluetooth.avdtp/avdtp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth.avdtp/avdtp.fidl;l=75)*
+*Defined in [fuchsia.bluetooth.avdtp/avdtp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avdtp/avdtp.fidl;l=75)*
 
 
 <table>
@@ -529,7 +529,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### PeerController_GetConfiguration_Result {#PeerController_GetConfiguration_Result}
-*Defined in [fuchsia.bluetooth.avdtp/avdtp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth.avdtp/avdtp.fidl;l=42)*
+*Defined in [fuchsia.bluetooth.avdtp/avdtp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avdtp/avdtp.fidl;l=42)*
 
 
 <table>
@@ -548,7 +548,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### PeerController_ReconfigureStream_Result {#PeerController_ReconfigureStream_Result}
-*Defined in [fuchsia.bluetooth.avdtp/avdtp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth.avdtp/avdtp.fidl;l=71)*
+*Defined in [fuchsia.bluetooth.avdtp/avdtp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avdtp/avdtp.fidl;l=71)*
 
 
 <table>
@@ -567,7 +567,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### PeerController_ReleaseStream_Result {#PeerController_ReleaseStream_Result}
-*Defined in [fuchsia.bluetooth.avdtp/avdtp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth.avdtp/avdtp.fidl;l=58)*
+*Defined in [fuchsia.bluetooth.avdtp/avdtp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avdtp/avdtp.fidl;l=58)*
 
 
 <table>
@@ -586,7 +586,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### PeerController_SetConfiguration_Result {#PeerController_SetConfiguration_Result}
-*Defined in [fuchsia.bluetooth.avdtp/avdtp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth.avdtp/avdtp.fidl;l=38)*
+*Defined in [fuchsia.bluetooth.avdtp/avdtp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avdtp/avdtp.fidl;l=38)*
 
 
 <table>
@@ -605,7 +605,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### PeerController_StartStream_Result {#PeerController_StartStream_Result}
-*Defined in [fuchsia.bluetooth.avdtp/avdtp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth.avdtp/avdtp.fidl;l=66)*
+*Defined in [fuchsia.bluetooth.avdtp/avdtp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avdtp/avdtp.fidl;l=66)*
 
 
 <table>
@@ -624,7 +624,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### PeerController_SuspendAndReconfigure_Result {#PeerController_SuspendAndReconfigure_Result}
-*Defined in [fuchsia.bluetooth.avdtp/avdtp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth.avdtp/avdtp.fidl;l=51)*
+*Defined in [fuchsia.bluetooth.avdtp/avdtp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avdtp/avdtp.fidl;l=51)*
 
 
 <table>
@@ -643,7 +643,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### PeerController_SuspendStream_Result {#PeerController_SuspendStream_Result}
-*Defined in [fuchsia.bluetooth.avdtp/avdtp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth.avdtp/avdtp.fidl;l=46)*
+*Defined in [fuchsia.bluetooth.avdtp/avdtp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avdtp/avdtp.fidl;l=46)*
 
 
 <table>
@@ -669,7 +669,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_PICONET_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth.avdtp/types.fidl;l=9">MAX_PICONET_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avdtp/types.fidl;l=9">MAX_PICONET_SIZE</a></td>
             <td>
                     <code>8</code>
                 </td>

@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Sdhci {#Sdhci}
-*Defined in [fuchsia.hardware.sdhci/sdhci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.sdhci/sdhci.fidl;l=38)*
+*Defined in [fuchsia.hardware.sdhci/sdhci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.sdhci/sdhci.fidl;l=38)*
 
 
 ### GetBaseClock {#fuchsia.hardware.sdhci/Sdhci.GetBaseClock}
@@ -164,7 +164,7 @@ receives ownership of the handle.</p>
 ### SdhciQuirk {#SdhciQuirk}
 Type: <code>uint64</code>
 
-*Defined in [fuchsia.hardware.sdhci/sdhci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.sdhci/sdhci.fidl;l=9)*
+*Defined in [fuchsia.hardware.sdhci/sdhci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.sdhci/sdhci.fidl;l=9)*
 
 
 

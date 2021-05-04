@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## HciEmulator {#HciEmulator}
-*Defined in [fuchsia.bluetooth.test/hci_emulator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth.test/hci_emulator.fidl;l=141)*
+*Defined in [fuchsia.bluetooth.test/hci_emulator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.test/hci_emulator.fidl;l=141)*
 
 <p>Protocol used to emulate a Bluetooth controller that supports the standard Bluetooth HCI.</p>
 
@@ -190,7 +190,7 @@ already pending.
         </tr></table>
 
 ## Peer {#Peer}
-*Defined in [fuchsia.bluetooth.test/hci_emulator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth.test/hci_emulator.fidl;l=116)*
+*Defined in [fuchsia.bluetooth.test/hci_emulator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.test/hci_emulator.fidl;l=116)*
 
 <p>Protocol used to drive the state of a fake peer device.</p>
 
@@ -274,7 +274,7 @@ a response as soon as there is a change to the connection state.</p>
 ## **STRUCTS**
 
 ### AclBufferSettings {#AclBufferSettings}
-*Defined in [fuchsia.bluetooth.test/hci_emulator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth.test/hci_emulator.fidl;l=38)*
+*Defined in [fuchsia.bluetooth.test/hci_emulator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.test/hci_emulator.fidl;l=38)*
 
 <p>The HCI ACL data flow-control parameters.</p>
 
@@ -300,7 +300,7 @@ a response as soon as there is a change to the connection state.</p>
 </table>
 
 ### AdvertisingData {#AdvertisingData}
-*Defined in [fuchsia.bluetooth.test/hci_emulator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth.test/hci_emulator.fidl;l=69)*
+*Defined in [fuchsia.bluetooth.test/hci_emulator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.test/hci_emulator.fidl;l=69)*
 
 
 
@@ -316,7 +316,7 @@ a response as soon as there is a change to the connection state.</p>
 </table>
 
 ### HciEmulator_AddBredrPeer_Response {#HciEmulator_AddBredrPeer_Response}
-*Defined in [fuchsia.bluetooth.test/hci_emulator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth.test/hci_emulator.fidl;l=173)*
+*Defined in [fuchsia.bluetooth.test/hci_emulator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.test/hci_emulator.fidl;l=173)*
 
 
 
@@ -325,7 +325,7 @@ a response as soon as there is a change to the connection state.</p>
 </table>
 
 ### HciEmulator_AddLowEnergyPeer_Response {#HciEmulator_AddLowEnergyPeer_Response}
-*Defined in [fuchsia.bluetooth.test/hci_emulator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth.test/hci_emulator.fidl;l=159)*
+*Defined in [fuchsia.bluetooth.test/hci_emulator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.test/hci_emulator.fidl;l=159)*
 
 
 
@@ -334,7 +334,7 @@ a response as soon as there is a change to the connection state.</p>
 </table>
 
 ### HciEmulator_Publish_Response {#HciEmulator_Publish_Response}
-*Defined in [fuchsia.bluetooth.test/hci_emulator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth.test/hci_emulator.fidl;l=145)*
+*Defined in [fuchsia.bluetooth.test/hci_emulator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.test/hci_emulator.fidl;l=145)*
 
 
 
@@ -349,7 +349,7 @@ a response as soon as there is a change to the connection state.</p>
 ### ConnectionState {#ConnectionState}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.bluetooth.test/hci_emulator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth.test/hci_emulator.fidl;l=110)*
+*Defined in [fuchsia.bluetooth.test/hci_emulator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.test/hci_emulator.fidl;l=110)*
 
 
 
@@ -367,7 +367,7 @@ Type: <code>uint32</code>
 ### EmulatorError {#EmulatorError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.bluetooth.test/hci_emulator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth.test/hci_emulator.fidl;l=11)*
+*Defined in [fuchsia.bluetooth.test/hci_emulator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.test/hci_emulator.fidl;l=11)*
 
 <p>Error codes that can be generated for emulator-wide configurations.</p>
 
@@ -386,7 +386,7 @@ Type: <code>uint32</code>
 ### EmulatorPeerError {#EmulatorPeerError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.bluetooth.test/hci_emulator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth.test/hci_emulator.fidl;l=17)*
+*Defined in [fuchsia.bluetooth.test/hci_emulator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.test/hci_emulator.fidl;l=17)*
 
 <p>Error codes that are generated for functions that manipulate fake peers.</p>
 
@@ -409,7 +409,7 @@ Type: <code>uint32</code>
 ### HciConfig {#HciConfig}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.bluetooth.test/hci_emulator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth.test/hci_emulator.fidl;l=29)*
+*Defined in [fuchsia.bluetooth.test/hci_emulator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.test/hci_emulator.fidl;l=29)*
 
 <p>Pre-set HCI configurations.</p>
 
@@ -430,7 +430,7 @@ Type: <code>uint32</code>
 ### HciError {#HciError}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.bluetooth.test/hci_errors.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth.test/hci_errors.fidl;l=9)*
+*Defined in [fuchsia.bluetooth.test/hci_errors.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.test/hci_errors.fidl;l=9)*
 
 <p>Defines the list of HCI protocol error codes that a Bluetooth controller can report. These
 values are taken from Bluetooth Core Specification v5.1, Vol 2, Part D.</p>
@@ -718,7 +718,7 @@ values are taken from Bluetooth Core Specification v5.1, Vol 2, Part D.</p>
 ### LegacyAdvertisingType {#LegacyAdvertisingType}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.bluetooth.test/controller_states.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth.test/controller_states.fidl;l=31)*
+*Defined in [fuchsia.bluetooth.test/controller_states.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.test/controller_states.fidl;l=31)*
 
 <p>LE legacy advertising types from Bluetooth Core Specification 5.1 Vol 2, Part E, Section 7.8.5.</p>
 
@@ -758,7 +758,7 @@ Type: <code>uint8</code>
 ### BredrPeerParameters {#BredrPeerParameters}
 
 
-*Defined in [fuchsia.bluetooth.test/hci_emulator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth.test/hci_emulator.fidl;l=95)*
+*Defined in [fuchsia.bluetooth.test/hci_emulator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.test/hci_emulator.fidl;l=95)*
 
 <p>Parameters used to emulate a peer's behavior over the BR/EDR transport.</p>
 
@@ -802,7 +802,7 @@ connection requests if not connectable.</p>
 ### ControllerParameters {#ControllerParameters}
 
 
-*Defined in [fuchsia.bluetooth.test/controller_states.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth.test/controller_states.fidl;l=20)*
+*Defined in [fuchsia.bluetooth.test/controller_states.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.test/controller_states.fidl;l=20)*
 
 <p>Contains Bluetooth controller &amp; baseband parameters that are writable by the host but don't
 fall under a particular procedural category (as are those defined below).</p>
@@ -833,7 +833,7 @@ via GATT.</p>
 ### EmulatorSettings {#EmulatorSettings}
 
 
-*Defined in [fuchsia.bluetooth.test/hci_emulator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth.test/hci_emulator.fidl;l=47)*
+*Defined in [fuchsia.bluetooth.test/hci_emulator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.test/hci_emulator.fidl;l=47)*
 
 <p>Controller settings used by the emulator.</p>
 
@@ -890,7 +890,7 @@ total_num_data_packets: 5</p>
 ### LeScanState {#LeScanState}
 
 
-*Defined in [fuchsia.bluetooth.test/controller_states.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth.test/controller_states.fidl;l=73)*
+*Defined in [fuchsia.bluetooth.test/controller_states.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.test/controller_states.fidl;l=73)*
 
 <p>Represents the LE scan state. The fields are present if scan parameters have been
 configured.</p>
@@ -952,7 +952,7 @@ ms).</p>
 ### LegacyAdvertisingState {#LegacyAdvertisingState}
 
 
-*Defined in [fuchsia.bluetooth.test/controller_states.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth.test/controller_states.fidl;l=49)*
+*Defined in [fuchsia.bluetooth.test/controller_states.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.test/controller_states.fidl;l=49)*
 
 <p>Controller parameters for legacy advertising.</p>
 
@@ -1021,7 +1021,7 @@ This field is always present.</p>
 ### LowEnergyPeerParameters {#LowEnergyPeerParameters}
 
 
-*Defined in [fuchsia.bluetooth.test/hci_emulator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth.test/hci_emulator.fidl;l=74)*
+*Defined in [fuchsia.bluetooth.test/hci_emulator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.test/hci_emulator.fidl;l=74)*
 
 <p>Parameters used to emulate a peer's behavior over the Low Energy transport.</p>
 
@@ -1070,7 +1070,7 @@ advertising packets and scan response events.</p>
 ## **UNIONS**
 
 ### HciEmulator_AddBredrPeer_Result {#HciEmulator_AddBredrPeer_Result}
-*Defined in [fuchsia.bluetooth.test/hci_emulator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth.test/hci_emulator.fidl;l=173)*
+*Defined in [fuchsia.bluetooth.test/hci_emulator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.test/hci_emulator.fidl;l=173)*
 
 
 <table>
@@ -1089,7 +1089,7 @@ advertising packets and scan response events.</p>
         </tr></table>
 
 ### HciEmulator_AddLowEnergyPeer_Result {#HciEmulator_AddLowEnergyPeer_Result}
-*Defined in [fuchsia.bluetooth.test/hci_emulator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth.test/hci_emulator.fidl;l=159)*
+*Defined in [fuchsia.bluetooth.test/hci_emulator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.test/hci_emulator.fidl;l=159)*
 
 
 <table>
@@ -1108,7 +1108,7 @@ advertising packets and scan response events.</p>
         </tr></table>
 
 ### HciEmulator_Publish_Result {#HciEmulator_Publish_Result}
-*Defined in [fuchsia.bluetooth.test/hci_emulator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth.test/hci_emulator.fidl;l=145)*
+*Defined in [fuchsia.bluetooth.test/hci_emulator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.test/hci_emulator.fidl;l=145)*
 
 
 <table>
@@ -1134,7 +1134,7 @@ advertising packets and scan response events.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_EXTENDED_ADVERTISING_DATA_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth.test/controller_states.fidl;l=16">MAX_EXTENDED_ADVERTISING_DATA_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.test/controller_states.fidl;l=16">MAX_EXTENDED_ADVERTISING_DATA_LENGTH</a></td>
             <td>
                     <code>251</code>
                 </td>
@@ -1142,7 +1142,7 @@ advertising packets and scan response events.</p>
             <td></td>
         </tr>
     <tr id="MAX_LEGACY_ADVERTISING_DATA_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth.test/controller_states.fidl;l=15">MAX_LEGACY_ADVERTISING_DATA_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.test/controller_states.fidl;l=15">MAX_LEGACY_ADVERTISING_DATA_LENGTH</a></td>
             <td>
                     <code>31</code>
                 </td>
@@ -1152,7 +1152,7 @@ advertising packets and scan response events.</p>
 </td>
         </tr>
     <tr id="MAX_LOCAL_NAME_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth.test/controller_states.fidl;l=11">MAX_LOCAL_NAME_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.test/controller_states.fidl;l=11">MAX_LOCAL_NAME_LENGTH</a></td>
             <td>
                     <code>248</code>
                 </td>
@@ -1162,7 +1162,7 @@ advertising packets and scan response events.</p>
 </td>
         </tr>
     <tr id="MAX_PEER_SERVICES">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth.test/hci_emulator.fidl;l=92">MAX_PEER_SERVICES</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.test/hci_emulator.fidl;l=92">MAX_PEER_SERVICES</a></td>
             <td>
                     <code>32</code>
                 </td>

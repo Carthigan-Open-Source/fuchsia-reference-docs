@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Listener {#Listener}
-*Defined in [fuchsia.accessibility.virtualkeyboard/virtual_keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.accessibility.virtualkeyboard/virtual_keyboard.fidl;l=59)*
+*Defined in [fuchsia.accessibility.virtualkeyboard/virtual_keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.virtualkeyboard/virtual_keyboard.fidl;l=59)*
 
 <p>Provides the ability to inform an interested party (&quot;listener&quot;) of changes
 in virtual keyboard state (e.g. visibility).</p>
@@ -45,7 +45,7 @@ before calling again, to avoid queueing large numbers of updates.</p>
     </table>
 
 ## Registry {#Registry}
-*Defined in [fuchsia.accessibility.virtualkeyboard/virtual_keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.accessibility.virtualkeyboard/virtual_keyboard.fidl;l=21)*
+*Defined in [fuchsia.accessibility.virtualkeyboard/virtual_keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.virtualkeyboard/virtual_keyboard.fidl;l=21)*
 
 <p>Provides the ability to register a virtual keyboard.</p>
 <p>This protocol exists to bind <code>Listener</code>s to <code>View</code>s (via <code>ViewRef</code>s).

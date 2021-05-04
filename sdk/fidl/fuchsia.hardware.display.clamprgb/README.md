@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## DisplayClampRgbImpl {#DisplayClampRgbImpl}
-*Defined in [fuchsia.hardware.display.clamprgb/display-clamprgb.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.display.clamprgb/display-clamprgb.fidl;l=14)*
+*Defined in [fuchsia.hardware.display.clamprgb/display-clamprgb.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.display.clamprgb/display-clamprgb.fidl;l=14)*
 
 <p>This is an experimental API meant to address a hardware issue where RGB channels need to get
 clamped in order to reduce backlight bleeding. This API is not guaranteed to be stable

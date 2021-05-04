@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## GetIterator {#GetIterator}
-*Defined in [fuchsia.stash/stash.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.stash/stash.fidl;l=61)*
+*Defined in [fuchsia.stash/stash.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.stash/stash.fidl;l=61)*
 
 <p>The iterator returned when a series of keys are being read. Returns an
 empty vector when there are no more remaining KeyValues.</p>
@@ -31,7 +31,7 @@ empty vector when there are no more remaining KeyValues.</p>
         </tr></table>
 
 ## ListIterator {#ListIterator}
-*Defined in [fuchsia.stash/stash.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.stash/stash.fidl;l=55)*
+*Defined in [fuchsia.stash/stash.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.stash/stash.fidl;l=55)*
 
 <p>The iterator returned when a series of keys are being listed. Returns an
 empty vector when there are no more remaining ListItems.</p>
@@ -56,7 +56,7 @@ empty vector when there are no more remaining ListItems.</p>
         </tr></table>
 
 ## SecureStore {#SecureStore}
-*Defined in [fuchsia.stash/stash.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.stash/stash.fidl;l=123)*
+*Defined in [fuchsia.stash/stash.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.stash/stash.fidl;l=123)*
 
 <p>Interface used to interact with a given client's key/value store. The bytes
 type is disabled in this store.</p>
@@ -103,7 +103,7 @@ be able to access its own store.</p>
 
 
 ## Store {#Store}
-*Defined in [fuchsia.stash/stash.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.stash/stash.fidl;l=101)*
+*Defined in [fuchsia.stash/stash.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.stash/stash.fidl;l=101)*
 
 <p>Interface used to interact with a given client's key/value store</p>
 
@@ -149,7 +149,7 @@ be able to access its own store.</p>
 
 
 ## Store2 {#Store2}
-*Defined in [fuchsia.stash/stash.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.stash/stash.fidl;l=116)*
+*Defined in [fuchsia.stash/stash.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.stash/stash.fidl;l=116)*
 
 <p>A copy of |Store| in all but name. Behaves identically to |Store|.
 See: fxbug.dev/48802</p>
@@ -196,7 +196,7 @@ be able to access its own store.</p>
 
 
 ## StoreAccessor {#StoreAccessor}
-*Defined in [fuchsia.stash/stash.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.stash/stash.fidl;l=66)*
+*Defined in [fuchsia.stash/stash.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.stash/stash.fidl;l=66)*
 
 <p>The interface returned when a new accessor is created.</p>
 
@@ -363,7 +363,7 @@ must be called for this change to take effect.</p>
 ## **STRUCTS**
 
 ### KeyValue {#KeyValue}
-*Defined in [fuchsia.stash/stash.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.stash/stash.fidl;l=29)*
+*Defined in [fuchsia.stash/stash.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.stash/stash.fidl;l=29)*
 
 <p>KeyValue is used when a series of keys are being read, or the default state
 for the store is being set.</p>
@@ -388,7 +388,7 @@ for the store is being set.</p>
 </table>
 
 ### ListItem {#ListItem}
-*Defined in [fuchsia.stash/stash.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.stash/stash.fidl;l=22)*
+*Defined in [fuchsia.stash/stash.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.stash/stash.fidl;l=22)*
 
 <p>ListItem is returned when a series of keys are being listed.</p>
 
@@ -412,7 +412,7 @@ for the store is being set.</p>
 </table>
 
 ### StoreAccessor_Flush_Response {#StoreAccessor_Flush_Response}
-*Defined in [fuchsia.stash/stash.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.stash/stash.fidl;l=96)*
+*Defined in [fuchsia.stash/stash.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.stash/stash.fidl;l=96)*
 
 
 
@@ -427,7 +427,7 @@ for the store is being set.</p>
 ### FlushError {#FlushError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.stash/stash.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.stash/stash.fidl;l=45)*
+*Defined in [fuchsia.stash/stash.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.stash/stash.fidl;l=45)*
 
 
 
@@ -445,7 +445,7 @@ Type: <code>uint32</code>
 ### ValueType {#ValueType}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.stash/stash.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.stash/stash.fidl;l=13)*
+*Defined in [fuchsia.stash/stash.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.stash/stash.fidl;l=13)*
 
 <p>ValueType encodes a type for a field in the store</p>
 
@@ -480,7 +480,7 @@ Type: <code>uint8</code>
 ## **UNIONS**
 
 ### StoreAccessor_Flush_Result {#StoreAccessor_Flush_Result}
-*Defined in [fuchsia.stash/stash.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.stash/stash.fidl;l=96)*
+*Defined in [fuchsia.stash/stash.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.stash/stash.fidl;l=96)*
 
 
 <table>
@@ -499,7 +499,7 @@ Type: <code>uint8</code>
         </tr></table>
 
 ### Value {#Value}
-*Defined in [fuchsia.stash/stash.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.stash/stash.fidl;l=35)*
+*Defined in [fuchsia.stash/stash.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.stash/stash.fidl;l=35)*
 
 <p>Value holds a value for a given key.</p>
 
@@ -544,7 +544,7 @@ Type: <code>uint8</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_KEY_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.stash/stash.fidl;l=10">MAX_KEY_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.stash/stash.fidl;l=10">MAX_KEY_SIZE</a></td>
             <td>
                     <code>256</code>
                 </td>
@@ -552,7 +552,7 @@ Type: <code>uint8</code>
             <td></td>
         </tr>
     <tr id="MAX_STRING_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.stash/stash.fidl;l=9">MAX_STRING_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.stash/stash.fidl;l=9">MAX_STRING_SIZE</a></td>
             <td>
                     <code>12000</code>
                 </td>

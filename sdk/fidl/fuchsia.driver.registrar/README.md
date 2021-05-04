@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## DriverRegistrar {#DriverRegistrar}
-*Defined in [fuchsia.driver.registrar/driver-registrar.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.driver.registrar/driver-registrar.fidl;l=12)*
+*Defined in [fuchsia.driver.registrar/driver-registrar.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.registrar/driver-registrar.fidl;l=12)*
 
 <p>Protocol for registering additional driver packages with the driver manager.</p>
 
@@ -56,7 +56,7 @@ know about the repo.</li>
 ## **STRUCTS**
 
 ### DriverRegistrar_Register_Response {#DriverRegistrar_Register_Response}
-*Defined in [fuchsia.driver.registrar/driver-registrar.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.driver.registrar/driver-registrar.fidl;l=25)*
+*Defined in [fuchsia.driver.registrar/driver-registrar.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.registrar/driver-registrar.fidl;l=25)*
 
 
 
@@ -73,7 +73,7 @@ know about the repo.</li>
 ## **UNIONS**
 
 ### DriverRegistrar_Register_Result {#DriverRegistrar_Register_Result}
-*Defined in [fuchsia.driver.registrar/driver-registrar.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.driver.registrar/driver-registrar.fidl;l=25)*
+*Defined in [fuchsia.driver.registrar/driver-registrar.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.registrar/driver-registrar.fidl;l=25)*
 
 
 <table>

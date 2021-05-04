@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Provider {#Provider}
-*Defined in [fuchsia.castsysteminfo/cast_system_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.castsysteminfo/cast_system_info.fidl;l=32)*
+*Defined in [fuchsia.castsysteminfo/cast_system_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.castsysteminfo/cast_system_info.fidl;l=32)*
 
 <p>Exposes Cast system info, as modeled in the SystemInfo table.</p>
 
@@ -36,7 +36,7 @@ available at startup.</p>
 ## **STRUCTS**
 
 ### Provider_GetSystemInfo_Response {#Provider_GetSystemInfo_Response}
-*Defined in [fuchsia.castsysteminfo/cast_system_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.castsysteminfo/cast_system_info.fidl;l=35)*
+*Defined in [fuchsia.castsysteminfo/cast_system_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.castsysteminfo/cast_system_info.fidl;l=35)*
 
 
 
@@ -58,7 +58,7 @@ available at startup.</p>
 ### ErrorCode {#ErrorCode}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.castsysteminfo/cast_system_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.castsysteminfo/cast_system_info.fidl;l=8)*
+*Defined in [fuchsia.castsysteminfo/cast_system_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.castsysteminfo/cast_system_info.fidl;l=8)*
 
 <p>Error codes for the GetSystemInfo operation.</p>
 
@@ -83,7 +83,7 @@ Type: <code>uint32</code>
 ### SystemInfo {#SystemInfo}
 
 
-*Defined in [fuchsia.castsysteminfo/cast_system_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.castsysteminfo/cast_system_info.fidl;l=20)*
+*Defined in [fuchsia.castsysteminfo/cast_system_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.castsysteminfo/cast_system_info.fidl;l=20)*
 
 <p>Cast-related device settings</p>
 <p>This table may be extended to include additional cast-specific information.
@@ -119,7 +119,7 @@ the command is accepted and consumed by the device.</p>
 ## **UNIONS**
 
 ### Provider_GetSystemInfo_Result {#Provider_GetSystemInfo_Result}
-*Defined in [fuchsia.castsysteminfo/cast_system_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.castsysteminfo/cast_system_info.fidl;l=35)*
+*Defined in [fuchsia.castsysteminfo/cast_system_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.castsysteminfo/cast_system_info.fidl;l=35)*
 
 
 <table>

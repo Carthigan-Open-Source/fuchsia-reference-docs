@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Allocator {#Allocator}
-*Defined in [fuchsia.scenic.allocation/allocator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.scenic.allocation/allocator.fidl;l=27)*
+*Defined in [fuchsia.scenic.allocation/allocator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.scenic.allocation/allocator.fidl;l=27)*
 
 
 ### RegisterBufferCollection {#fuchsia.scenic.allocation/Allocator.RegisterBufferCollection}
@@ -59,7 +59,7 @@ are released.</p>
 ## **STRUCTS**
 
 ### Allocator_RegisterBufferCollection_Response {#Allocator_RegisterBufferCollection_Response}
-*Defined in [fuchsia.scenic.allocation/allocator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.scenic.allocation/allocator.fidl;l=49)*
+*Defined in [fuchsia.scenic.allocation/allocator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.scenic.allocation/allocator.fidl;l=49)*
 
 
 
@@ -68,7 +68,7 @@ are released.</p>
 </table>
 
 ### BufferCollectionExportToken {#BufferCollectionExportToken}
-*Defined in [fuchsia.scenic.allocation/allocator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.scenic.allocation/allocator.fidl;l=16)*
+*Defined in [fuchsia.scenic.allocation/allocator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.scenic.allocation/allocator.fidl;l=16)*
 
 <p>A typed wrapper for an eventpair, representing the registry endpoint of a buffer collection.</p>
 
@@ -85,7 +85,7 @@ are released.</p>
 </table>
 
 ### BufferCollectionImportToken {#BufferCollectionImportToken}
-*Defined in [fuchsia.scenic.allocation/allocator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.scenic.allocation/allocator.fidl;l=22)*
+*Defined in [fuchsia.scenic.allocation/allocator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.scenic.allocation/allocator.fidl;l=22)*
 
 <p>A typed wrapper for an eventpair, representing the Image import endpoint of a buffer
 collection.</p>
@@ -109,7 +109,7 @@ collection.</p>
 ### RegisterBufferCollectionError {#RegisterBufferCollectionError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.scenic.allocation/allocator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.scenic.allocation/allocator.fidl;l=11)*
+*Defined in [fuchsia.scenic.allocation/allocator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.scenic.allocation/allocator.fidl;l=11)*
 
 
 
@@ -127,7 +127,7 @@ Type: <code>uint32</code>
 ## **UNIONS**
 
 ### Allocator_RegisterBufferCollection_Result {#Allocator_RegisterBufferCollection_Result}
-*Defined in [fuchsia.scenic.allocation/allocator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.scenic.allocation/allocator.fidl;l=49)*
+*Defined in [fuchsia.scenic.allocation/allocator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.scenic.allocation/allocator.fidl;l=49)*
 
 
 <table>

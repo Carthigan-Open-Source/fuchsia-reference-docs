@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Device {#Device}
-*Defined in [fuchsia.hardware.camera/camera.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.camera/camera.fidl;l=10)*
+*Defined in [fuchsia.hardware.camera/camera.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.camera/camera.fidl;l=10)*
 
 
 ### GetChannel {#fuchsia.hardware.camera/Device.GetChannel}
@@ -51,7 +51,7 @@ versions of the protocol.</p>
 ## **STRUCTS**
 
 ### ColorVal {#ColorVal}
-*Defined in [fuchsia.hardware.camera/camera.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.camera/camera.fidl;l=15)*
+*Defined in [fuchsia.hardware.camera/camera.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.camera/camera.fidl;l=15)*
 
 <p>Encodes R, Gr, B, Gb pixel values.</p>
 
@@ -89,7 +89,7 @@ versions of the protocol.</p>
 </table>
 
 ### Dimensions {#Dimensions}
-*Defined in [fuchsia.hardware.camera/camera.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.camera/camera.fidl;l=32)*
+*Defined in [fuchsia.hardware.camera/camera.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.camera/camera.fidl;l=32)*
 
 <p>Encodes a pair of width and height values.
 For example, for use as a representation of frame resolution
@@ -115,7 +115,7 @@ where |x| is width and |y| is height.</p>
 </table>
 
 ### FrameRate {#FrameRate}
-*Defined in [fuchsia.hardware.camera/camera.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.camera/camera.fidl;l=24)*
+*Defined in [fuchsia.hardware.camera/camera.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.camera/camera.fidl;l=24)*
 
 <p>Encodes frame rate as separate a separate numerator and denominator.
 Decoded via frames_per_sec_numerator / frames_per_sec_denominator.</p>
@@ -140,7 +140,7 @@ Decoded via frames_per_sec_numerator / frames_per_sec_denominator.</p>
 </table>
 
 ### MinMaxConstraints {#MinMaxConstraints}
-*Defined in [fuchsia.hardware.camera/camera.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.camera/camera.fidl;l=39)*
+*Defined in [fuchsia.hardware.camera/camera.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.camera/camera.fidl;l=39)*
 
 <p>Encodes a pair of minimum and maximum values.
 For example, for use as sensor constraints for exposure settings.</p>
@@ -165,7 +165,7 @@ For example, for use as sensor constraints for exposure settings.</p>
 </table>
 
 ### Rect {#Rect}
-*Defined in [fuchsia.hardware.camera/camera.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.camera/camera.fidl;l=45)*
+*Defined in [fuchsia.hardware.camera/camera.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.camera/camera.fidl;l=45)*
 
 <p>Encodes information to represent a rectangle on a grid.</p>
 
@@ -209,7 +209,7 @@ For example, for use as sensor constraints for exposure settings.</p>
 ### BayerPattern {#BayerPattern}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.camera/camera.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.camera/camera.fidl;l=7)*
+*Defined in [fuchsia.hardware.camera/camera.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.camera/camera.fidl;l=7)*
 
 
 

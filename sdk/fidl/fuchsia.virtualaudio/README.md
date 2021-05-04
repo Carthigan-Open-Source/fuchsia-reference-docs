@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Configuration {#Configuration}
-*Defined in [fuchsia.virtualaudio/virtual_audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.virtualaudio/virtual_audio.fidl;l=209)*
+*Defined in [fuchsia.virtualaudio/virtual_audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.virtualaudio/virtual_audio.fidl;l=209)*
 
 <p>This protocol is conceptually a base protocol to Device. It exposes the
 methods used to specify the properties of a virtual audio device (its
@@ -386,7 +386,7 @@ returned in an <code>AudioDeviceInfo</code> struct by <code>GetDevices()</code> 
 
 
 ## Control {#Control}
-*Defined in [fuchsia.virtualaudio/virtual_audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.virtualaudio/virtual_audio.fidl;l=34)*
+*Defined in [fuchsia.virtualaudio/virtual_audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.virtualaudio/virtual_audio.fidl;l=34)*
 
 <p>This protocol provides the caller a high-level ON/OFF switch for overall
 virtual audio functionality at the system level. When virtualaudio is
@@ -458,7 +458,7 @@ other asynchronous in-flight virtualaudio FIDL operations.</p>
         </tr></table>
 
 ## Device {#Device}
-*Defined in [fuchsia.virtualaudio/virtual_audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.virtualaudio/virtual_audio.fidl;l=98)*
+*Defined in [fuchsia.virtualaudio/virtual_audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.virtualaudio/virtual_audio.fidl;l=98)*
 
 <p>This protocol represents the base functionality of active Input and Output
 audio devices -- methods that are common to both protocols. This protocol,
@@ -1223,7 +1223,7 @@ returned in an <code>AudioDeviceInfo</code> struct by <code>GetDevices()</code> 
 
 
 ## Forwarder {#Forwarder}
-*Defined in [fuchsia.virtualaudio/virtual_audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.virtualaudio/virtual_audio.fidl;l=19)*
+*Defined in [fuchsia.virtualaudio/virtual_audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.virtualaudio/virtual_audio.fidl;l=19)*
 
 <p>Using this Simple Layout (C-bound) protocol, an intermediary (such as the
 virtual audio service) forwards FIDL protocol requests to the virtual audio
@@ -1276,7 +1276,7 @@ with this driver -- specifically the Control, Input and Output protocols.</p>
 
 
 ## Input {#Input}
-*Defined in [fuchsia.virtualaudio/virtual_audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.virtualaudio/virtual_audio.fidl;l=68)*
+*Defined in [fuchsia.virtualaudio/virtual_audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.virtualaudio/virtual_audio.fidl;l=68)*
 
 <p>This protocol represents an active virtual audio input device. It inherits
 the parent protocols Device and Configuration. This protocol, as well as the
@@ -2041,7 +2041,7 @@ returned in an <code>AudioDeviceInfo</code> struct by <code>GetDevices()</code> 
 
 
 ## Output {#Output}
-*Defined in [fuchsia.virtualaudio/virtual_audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.virtualaudio/virtual_audio.fidl;l=87)*
+*Defined in [fuchsia.virtualaudio/virtual_audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.virtualaudio/virtual_audio.fidl;l=87)*
 
 <p>This protocol represents an active virtual audio output device. It inherits
 the parent protocols Device and Configuration. This protocol, as well as the
@@ -2823,7 +2823,7 @@ returned in an <code>AudioDeviceInfo</code> struct by <code>GetDevices()</code> 
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_UI_STRING_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.virtualaudio/virtual_audio.fidl;l=9">MAX_UI_STRING_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.virtualaudio/virtual_audio.fidl;l=9">MAX_UI_STRING_SIZE</a></td>
             <td>
                     <code>256</code>
                 </td>

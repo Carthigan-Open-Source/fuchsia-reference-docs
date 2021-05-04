@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## DeviceConnector {#DeviceConnector}
-*Defined in [fuchsia.hardware.tee/device_connector.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.tee/device_connector.fidl;l=11)*
+*Defined in [fuchsia.hardware.tee/device_connector.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.tee/device_connector.fidl;l=11)*
 
 <p>Protocol used by the TEE Manager to proxy requests for TEE access to the driver.</p>
 
@@ -56,7 +56,7 @@ channel end to a <code>Provider</code> server that supports the driver on any RP
 
 
 ## Tee {#Tee}
-*Defined in [fuchsia.hardware.tee/tee.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.tee/tee.fidl;l=17)*
+*Defined in [fuchsia.hardware.tee/tee.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.tee/tee.fidl;l=17)*
 
 
 ### ConnectToApplication {#fuchsia.hardware.tee/Tee.ConnectToApplication}
@@ -105,7 +105,7 @@ service provider will be used in serving filesystem requests from the TEE.</p>
 ## **STRUCTS**
 
 ### Uuid {#Uuid}
-*Defined in [fuchsia.hardware.tee/tee.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.tee/tee.fidl;l=9)*
+*Defined in [fuchsia.hardware.tee/tee.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.tee/tee.fidl;l=9)*
 
 
 

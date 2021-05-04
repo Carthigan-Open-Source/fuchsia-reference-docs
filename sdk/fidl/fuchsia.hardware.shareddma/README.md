@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## DmaNotifyCallback {#DmaNotifyCallback}
-*Defined in [fuchsia.hardware.shareddma/shareddma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.shareddma/shareddma.fidl;l=19)*
+*Defined in [fuchsia.hardware.shareddma/shareddma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.shareddma/shareddma.fidl;l=19)*
 
 
 ### Callback {#fuchsia.hardware.shareddma/DmaNotifyCallback.Callback}
@@ -29,7 +29,7 @@
     </table>
 
 ## SharedDma {#SharedDma}
-*Defined in [fuchsia.hardware.shareddma/shareddma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.shareddma/shareddma.fidl;l=24)*
+*Defined in [fuchsia.hardware.shareddma/shareddma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.shareddma/shareddma.fidl;l=24)*
 
 
 ### GetBufferPosition {#fuchsia.hardware.shareddma/SharedDma.GetBufferPosition}
@@ -202,7 +202,7 @@ managed within the shared DMA driver.</p>
 ### DmaState {#DmaState}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.shareddma/shareddma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.shareddma/shareddma.fidl;l=13)*
+*Defined in [fuchsia.hardware.shareddma/shareddma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.shareddma/shareddma.fidl;l=13)*
 
 
 
@@ -220,7 +220,7 @@ Type: <code>uint32</code>
 ### DmaType {#DmaType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.shareddma/shareddma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.shareddma/shareddma.fidl;l=8)*
+*Defined in [fuchsia.hardware.shareddma/shareddma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.shareddma/shareddma.fidl;l=8)*
 
 
 

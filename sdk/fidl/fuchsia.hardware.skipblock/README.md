@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## SkipBlock {#SkipBlock}
-*Defined in [fuchsia.hardware.skipblock/skip-block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.skipblock/skip-block.fidl;l=78)*
+*Defined in [fuchsia.hardware.skipblock/skip-block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.skipblock/skip-block.fidl;l=78)*
 
 <p>SkipBlock is a layer on top of a raw NAND device that skips bad blocks, but provides no
 higher-level processing like wear leveling.</p>
@@ -182,7 +182,7 @@ range using either WriteBytes or Write method.</p>
 ## **STRUCTS**
 
 ### PartitionInfo {#PartitionInfo}
-*Defined in [fuchsia.hardware.skipblock/skip-block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.skipblock/skip-block.fidl;l=13)*
+*Defined in [fuchsia.hardware.skipblock/skip-block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.skipblock/skip-block.fidl;l=13)*
 
 
 
@@ -215,7 +215,7 @@ range using either WriteBytes or Write method.</p>
 </table>
 
 ### ReadWriteOperation {#ReadWriteOperation}
-*Defined in [fuchsia.hardware.skipblock/skip-block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.skipblock/skip-block.fidl;l=23)*
+*Defined in [fuchsia.hardware.skipblock/skip-block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.skipblock/skip-block.fidl;l=23)*
 
 
 
@@ -256,7 +256,7 @@ range using either WriteBytes or Write method.</p>
 </table>
 
 ### WriteBytesOperation {#WriteBytesOperation}
-*Defined in [fuchsia.hardware.skipblock/skip-block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.skipblock/skip-block.fidl;l=56)*
+*Defined in [fuchsia.hardware.skipblock/skip-block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.skipblock/skip-block.fidl;l=56)*
 
 
 
@@ -313,7 +313,7 @@ Must be flash page aligned.</p>
 ### WriteBytesMode {#WriteBytesMode}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.skipblock/skip-block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.skipblock/skip-block.fidl;l=34)*
+*Defined in [fuchsia.hardware.skipblock/skip-block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.skipblock/skip-block.fidl;l=34)*
 
 
 
@@ -358,7 +358,7 @@ for write in the future.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="GUID_LEN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.skipblock/skip-block.fidl;l=10">GUID_LEN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.skipblock/skip-block.fidl;l=10">GUID_LEN</a></td>
             <td>
                     <code>16</code>
                 </td>

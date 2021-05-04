@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## ProfileProvider {#ProfileProvider}
-*Defined in [fuchsia.scheduler/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.scheduler/profile.fidl;l=16)*
+*Defined in [fuchsia.scheduler/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.scheduler/profile.fidl;l=16)*
 
 
 ### GetCpuAffinityProfile {#fuchsia.scheduler/ProfileProvider.GetCpuAffinityProfile}
@@ -162,7 +162,7 @@ device-specific tuning and/or runtime system goals.</p>
 ## **STRUCTS**
 
 ### CpuSet {#CpuSet}
-*Defined in [fuchsia.scheduler/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.scheduler/profile.fidl;l=11)*
+*Defined in [fuchsia.scheduler/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.scheduler/profile.fidl;l=11)*
 
 
 

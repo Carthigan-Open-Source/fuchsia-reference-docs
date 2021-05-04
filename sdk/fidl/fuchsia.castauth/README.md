@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## CastKeySigner {#CastKeySigner}
-*Defined in [fuchsia.castauth/cast_auth.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.castauth/cast_auth.fidl;l=26)*
+*Defined in [fuchsia.castauth/cast_auth.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.castauth/cast_auth.fidl;l=26)*
 
 <p>This FIDL interface is used to sign with hardware Cast key.
 It is intended for short-term use only and will not be supported on all
@@ -68,7 +68,7 @@ succeeds. The signature algorithm is RSA-2048-PKCS1.</p>
 ## **STRUCTS**
 
 ### CastKeySigner_GetCertificateChain_Response {#CastKeySigner_GetCertificateChain_Response}
-*Defined in [fuchsia.castauth/cast_auth.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.castauth/cast_auth.fidl;l=39)*
+*Defined in [fuchsia.castauth/cast_auth.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.castauth/cast_auth.fidl;l=39)*
 
 
 
@@ -84,7 +84,7 @@ succeeds. The signature algorithm is RSA-2048-PKCS1.</p>
 </table>
 
 ### CastKeySigner_SignHash_Response {#CastKeySigner_SignHash_Response}
-*Defined in [fuchsia.castauth/cast_auth.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.castauth/cast_auth.fidl;l=32)*
+*Defined in [fuchsia.castauth/cast_auth.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.castauth/cast_auth.fidl;l=32)*
 
 
 
@@ -106,7 +106,7 @@ succeeds. The signature algorithm is RSA-2048-PKCS1.</p>
 ### ErrorCode {#ErrorCode}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.castauth/cast_auth.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.castauth/cast_auth.fidl;l=15)*
+*Defined in [fuchsia.castauth/cast_auth.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.castauth/cast_auth.fidl;l=15)*
 
 <p>Error codes for CastKeySigner operations.</p>
 
@@ -131,7 +131,7 @@ Type: <code>uint32</code>
 ## **UNIONS**
 
 ### Asn1EncodedHash {#Asn1EncodedHash}
-*Defined in [fuchsia.castauth/cast_auth.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.castauth/cast_auth.fidl;l=9)*
+*Defined in [fuchsia.castauth/cast_auth.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.castauth/cast_auth.fidl;l=9)*
 
 <p>Input hash to be signed by Cast key.
 It must be ASN1-encoded SHA1 or SHA256 hash, with sizes 35 or 51 bytes.</p>
@@ -152,7 +152,7 @@ It must be ASN1-encoded SHA1 or SHA256 hash, with sizes 35 or 51 bytes.</p>
         </tr></table>
 
 ### CastKeySigner_GetCertificateChain_Result {#CastKeySigner_GetCertificateChain_Result}
-*Defined in [fuchsia.castauth/cast_auth.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.castauth/cast_auth.fidl;l=39)*
+*Defined in [fuchsia.castauth/cast_auth.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.castauth/cast_auth.fidl;l=39)*
 
 
 <table>
@@ -171,7 +171,7 @@ It must be ASN1-encoded SHA1 or SHA256 hash, with sizes 35 or 51 bytes.</p>
         </tr></table>
 
 ### CastKeySigner_SignHash_Result {#CastKeySigner_SignHash_Result}
-*Defined in [fuchsia.castauth/cast_auth.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.castauth/cast_auth.fidl;l=32)*
+*Defined in [fuchsia.castauth/cast_auth.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.castauth/cast_auth.fidl;l=32)*
 
 
 <table>

@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## BlockPartition {#BlockPartition}
-*Defined in [fuchsia.hardware.block.partition/partition.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.block.partition/partition.fidl;l=29)*
+*Defined in [fuchsia.hardware.block.partition/partition.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.block.partition/partition.fidl;l=29)*
 
 
 ### GetGuid {#fuchsia.hardware.block.partition/BlockPartition.GetGuid}
@@ -65,7 +65,7 @@
         </tr></table>
 
 ## Partition {#Partition}
-*Defined in [fuchsia.hardware.block.partition/partition.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.block.partition/partition.fidl;l=22)*
+*Defined in [fuchsia.hardware.block.partition/partition.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.block.partition/partition.fidl;l=22)*
 
 <p>Partition describes a region of one or more block devices, labelled
 with distinguishing identifiers.</p>
@@ -313,7 +313,7 @@ this is going to move into the device FIDL API.</p>
 ## **STRUCTS**
 
 ### GUID {#GUID}
-*Defined in [fuchsia.hardware.block.partition/partition.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.block.partition/partition.fidl;l=16)*
+*Defined in [fuchsia.hardware.block.partition/partition.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.block.partition/partition.fidl;l=16)*
 
 <p>A Globally Unique Identifier (GUID) used to distinguish partitions.</p>
 
@@ -351,7 +351,7 @@ this is going to move into the device FIDL API.</p>
 </table>
 
 ### GUID {#GUID}
-*Defined in [fuchsia.hardware.block.partition/partition.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.block.partition/partition.fidl;l=15)*
+*Defined in [fuchsia.hardware.block.partition/partition.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.block.partition/partition.fidl;l=15)*
 
 <p>A Globally Unique IDentifier, which may be utilized to identify
 a partition.</p>
@@ -375,7 +375,7 @@ a partition.</p>
 ### GUIDType {#GUIDType}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.block.partition/partition.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.block.partition/partition.fidl;l=23)*
+*Defined in [fuchsia.hardware.block.partition/partition.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.block.partition/partition.fidl;l=23)*
 
 
 
@@ -402,7 +402,7 @@ Type: <code>uint8</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="GUID_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.block.partition/partition.fidl;l=10">GUID_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.block.partition/partition.fidl;l=10">GUID_LENGTH</a></td>
             <td>
                     <code>16</code>
                 </td>
@@ -411,7 +411,7 @@ Type: <code>uint8</code>
 </td>
         </tr>
     <tr id="GUID_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.block.partition/partition.fidl;l=9">GUID_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.block.partition/partition.fidl;l=9">GUID_LENGTH</a></td>
             <td>
                     <code>16</code>
                 </td>
@@ -419,7 +419,7 @@ Type: <code>uint8</code>
             <td></td>
         </tr>
     <tr id="MAX_PARTITION_NAME_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.block.partition/partition.fidl;l=13">MAX_PARTITION_NAME_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.block.partition/partition.fidl;l=13">MAX_PARTITION_NAME_LENGTH</a></td>
             <td>
                     <code>128</code>
                 </td>
@@ -428,7 +428,7 @@ Type: <code>uint8</code>
 </td>
         </tr>
     <tr id="NAME_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.block.partition/partition.fidl;l=10">NAME_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.block.partition/partition.fidl;l=10">NAME_LENGTH</a></td>
             <td>
                     <code>128</code>
                 </td>

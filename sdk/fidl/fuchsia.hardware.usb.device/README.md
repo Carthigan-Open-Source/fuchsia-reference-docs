@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Device {#Device}
-*Defined in [fuchsia.hardware.usb.device/usb-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.usb.device/usb-device.fidl;l=19)*
+*Defined in [fuchsia.hardware.usb.device/usb-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.device/usb-device.fidl;l=19)*
 
 
 ### GetConfiguration {#fuchsia.hardware.usb.device/Device.GetConfiguration}
@@ -297,7 +297,7 @@ language ID table.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="DEVICE_DESC_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.usb.device/usb-device.fidl;l=10">DEVICE_DESC_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.device/usb-device.fidl;l=10">DEVICE_DESC_SIZE</a></td>
             <td>
                     <code>18</code>
                 </td>
@@ -306,7 +306,7 @@ language ID table.</p>
 </td>
         </tr>
     <tr id="MAX_CONFIG_DESC_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.usb.device/usb-device.fidl;l=13">MAX_CONFIG_DESC_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.device/usb-device.fidl;l=13">MAX_CONFIG_DESC_SIZE</a></td>
             <td>
                     <code>65536</code>
                 </td>
@@ -315,7 +315,7 @@ language ID table.</p>
 </td>
         </tr>
     <tr id="MAX_STRING_DESC_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.usb.device/usb-device.fidl;l=16">MAX_STRING_DESC_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.device/usb-device.fidl;l=16">MAX_STRING_DESC_SIZE</a></td>
             <td>
                     <code>384</code>
                 </td>

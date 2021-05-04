@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Ge2d {#Ge2d}
-*Defined in [fuchsia.hardware.ge2d/ge2d.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.ge2d/ge2d.fidl;l=40)*
+*Defined in [fuchsia.hardware.ge2d/ge2d.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.ge2d/ge2d.fidl;l=40)*
 
 
 ### InitTaskInPlaceWaterMark {#fuchsia.hardware.ge2d/Ge2d.InitTaskInPlaceWaterMark}
@@ -353,7 +353,7 @@
 ## **STRUCTS**
 
 ### ResizeInfo {#ResizeInfo}
-*Defined in [fuchsia.hardware.ge2d/ge2d.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.ge2d/ge2d.fidl;l=19)*
+*Defined in [fuchsia.hardware.ge2d/ge2d.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.ge2d/ge2d.fidl;l=19)*
 
 
 
@@ -376,7 +376,7 @@
 </table>
 
 ### WaterMarkInfo {#WaterMarkInfo}
-*Defined in [fuchsia.hardware.ge2d/ge2d.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.ge2d/ge2d.fidl;l=26)*
+*Defined in [fuchsia.hardware.ge2d/ge2d.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.ge2d/ge2d.fidl;l=26)*
 
 
 
@@ -426,7 +426,7 @@
 ### Ge2dRotation {#Ge2dRotation}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.ge2d/ge2d.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.ge2d/ge2d.fidl;l=11)*
+*Defined in [fuchsia.hardware.ge2d/ge2d.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.ge2d/ge2d.fidl;l=11)*
 
 
 

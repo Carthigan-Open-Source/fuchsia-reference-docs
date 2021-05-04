@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## HwAccelFrameCallback {#HwAccelFrameCallback}
-*Defined in [fuchsia.hardware.camerahwaccel/camerahwaccel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.camerahwaccel/camerahwaccel.fidl;l=36)*
+*Defined in [fuchsia.hardware.camerahwaccel/camerahwaccel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.camerahwaccel/camerahwaccel.fidl;l=36)*
 
 
 ### FrameReady {#fuchsia.hardware.camerahwaccel/HwAccelFrameCallback.FrameReady}
@@ -25,7 +25,7 @@
 
 
 ## HwAccelRemoveTaskCallback {#HwAccelRemoveTaskCallback}
-*Defined in [fuchsia.hardware.camerahwaccel/camerahwaccel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.camerahwaccel/camerahwaccel.fidl;l=52)*
+*Defined in [fuchsia.hardware.camerahwaccel/camerahwaccel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.camerahwaccel/camerahwaccel.fidl;l=52)*
 
 
 ### TaskRemoved {#fuchsia.hardware.camerahwaccel/HwAccelRemoveTaskCallback.TaskRemoved}
@@ -44,7 +44,7 @@
 
 
 ## HwAccelResChangeCallback {#HwAccelResChangeCallback}
-*Defined in [fuchsia.hardware.camerahwaccel/camerahwaccel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.camerahwaccel/camerahwaccel.fidl;l=45)*
+*Defined in [fuchsia.hardware.camerahwaccel/camerahwaccel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.camerahwaccel/camerahwaccel.fidl;l=45)*
 
 
 ### FrameResolutionChanged {#fuchsia.hardware.camerahwaccel/HwAccelResChangeCallback.FrameResolutionChanged}
@@ -67,7 +67,7 @@
 ## **STRUCTS**
 
 ### FrameAvailableInfo {#FrameAvailableInfo}
-*Defined in [fuchsia.hardware.camerahwaccel/camerahwaccel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.camerahwaccel/camerahwaccel.fidl;l=29)*
+*Defined in [fuchsia.hardware.camerahwaccel/camerahwaccel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.camerahwaccel/camerahwaccel.fidl;l=29)*
 
 
 
@@ -97,7 +97,7 @@
 </table>
 
 ### FrameMetadata {#FrameMetadata}
-*Defined in [fuchsia.hardware.camerahwaccel/camerahwaccel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.camerahwaccel/camerahwaccel.fidl;l=18)*
+*Defined in [fuchsia.hardware.camerahwaccel/camerahwaccel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.camerahwaccel/camerahwaccel.fidl;l=18)*
 
 
 
@@ -140,7 +140,7 @@
 ### FrameStatus {#FrameStatus}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.camerahwaccel/camerahwaccel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.camerahwaccel/camerahwaccel.fidl;l=7)*
+*Defined in [fuchsia.hardware.camerahwaccel/camerahwaccel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.camerahwaccel/camerahwaccel.fidl;l=7)*
 
 
 
@@ -162,7 +162,7 @@ Type: <code>uint8</code>
 ### TaskRemoveStatus {#TaskRemoveStatus}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.camerahwaccel/camerahwaccel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.camerahwaccel/camerahwaccel.fidl;l=13)*
+*Defined in [fuchsia.hardware.camerahwaccel/camerahwaccel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.camerahwaccel/camerahwaccel.fidl;l=13)*
 
 
 

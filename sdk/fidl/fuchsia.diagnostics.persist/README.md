@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## DataPersistence {#DataPersistence}
-*Defined in [fuchsia.diagnostics.persist/persist.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/diagnostics/persistence/fidl/persist.fidl;l=26)*
+*Defined in [fuchsia.diagnostics.persist/persist.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/diagnostics/persistence/fidl/persist.fidl;l=26)*
 
 <p>Stores limited amounts of Inspect-formatted data till the next boot and publishes it in
 the &quot;diagnostics-persistence&quot; component's inspect tree.</p>
@@ -49,7 +49,7 @@ data may be delayed if there is other work in a given service's queue.</p>
 ### PersistResult {#PersistResult}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.diagnostics.persist/persist.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/diagnostics/persistence/fidl/persist.fidl;l=9)*
+*Defined in [fuchsia.diagnostics.persist/persist.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/diagnostics/persistence/fidl/persist.fidl;l=9)*
 
 
 
@@ -84,7 +84,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_NAME_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:src/diagnostics/persistence/fidl/persist.fidl;l=7">MAX_NAME_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/diagnostics/persistence/fidl/persist.fidl;l=7">MAX_NAME_SIZE</a></td>
             <td>
                     <code>100</code>
                 </td>

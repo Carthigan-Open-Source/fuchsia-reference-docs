@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## CameraSensor2 {#CameraSensor2}
-*Defined in [fuchsia.hardware.camera.sensor/camera-sensor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.camera.sensor/camera-sensor.fidl;l=110)*
+*Defined in [fuchsia.hardware.camera.sensor/camera-sensor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.camera.sensor/camera-sensor.fidl;l=110)*
 
 <p>Exposes a product-agnostic interface to the camera's sensor.
 Allows clients to get and set sensor constraints, sensor mode,
@@ -645,7 +645,7 @@ It is safe to call this if streaming is already stopped.</p>
 ## **STRUCTS**
 
 ### FrameRateInfo {#FrameRateInfo}
-*Defined in [fuchsia.hardware.camera.sensor/camera-sensor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.camera.sensor/camera-sensor.fidl;l=88)*
+*Defined in [fuchsia.hardware.camera.sensor/camera-sensor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.camera.sensor/camera-sensor.fidl;l=88)*
 
 <p>This structure maps the sensor's frame rates to coarse max integration time.</p>
 
@@ -669,7 +669,7 @@ It is safe to call this if streaming is already stopped.</p>
 </table>
 
 ### OperatingMode {#OperatingMode}
-*Defined in [fuchsia.hardware.camera.sensor/camera-sensor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.camera.sensor/camera-sensor.fidl;l=57)*
+*Defined in [fuchsia.hardware.camera.sensor/camera-sensor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.camera.sensor/camera-sensor.fidl;l=57)*
 
 <p>A sensor can support several different predefined modes.
 This structure keeps all necessary information about a mode.</p>
@@ -785,7 +785,7 @@ operations carried out on frame data.</p>
 </table>
 
 ### ReadoutConfig {#ReadoutConfig}
-*Defined in [fuchsia.hardware.camera.sensor/camera-sensor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.camera.sensor/camera-sensor.fidl;l=45)*
+*Defined in [fuchsia.hardware.camera.sensor/camera-sensor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.camera.sensor/camera-sensor.fidl;l=45)*
 
 
 
@@ -818,7 +818,7 @@ operations carried out on frame data.</p>
 </table>
 
 ### SamplingParams {#SamplingParams}
-*Defined in [fuchsia.hardware.camera.sensor/camera-sensor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.camera.sensor/camera-sensor.fidl;l=39)*
+*Defined in [fuchsia.hardware.camera.sensor/camera-sensor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.camera.sensor/camera-sensor.fidl;l=39)*
 
 
 
@@ -854,7 +854,7 @@ operations carried out on frame data.</p>
 ### BinningMode {#BinningMode}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.camera.sensor/camera-sensor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.camera.sensor/camera-sensor.fidl;l=33)*
+*Defined in [fuchsia.hardware.camera.sensor/camera-sensor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.camera.sensor/camera-sensor.fidl;l=33)*
 
 
 
@@ -876,7 +876,7 @@ Type: <code>uint8</code>
 ### DynamicRangeMode {#DynamicRangeMode}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.camera.sensor/camera-sensor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.camera.sensor/camera-sensor.fidl;l=28)*
+*Defined in [fuchsia.hardware.camera.sensor/camera-sensor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.camera.sensor/camera-sensor.fidl;l=28)*
 
 
 
@@ -894,7 +894,7 @@ Type: <code>uint8</code>
 ### PixelType {#PixelType}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.camera.sensor/camera-sensor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.camera.sensor/camera-sensor.fidl;l=22)*
+*Defined in [fuchsia.hardware.camera.sensor/camera-sensor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.camera.sensor/camera-sensor.fidl;l=22)*
 
 
 
@@ -920,7 +920,7 @@ Type: <code>uint8</code>
 ## **UNIONS**
 
 ### ExtensionValueDataType {#ExtensionValueDataType}
-*Defined in [fuchsia.hardware.camera.sensor/camera-sensor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.camera.sensor/camera-sensor.fidl;l=13)*
+*Defined in [fuchsia.hardware.camera.sensor/camera-sensor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.camera.sensor/camera-sensor.fidl;l=13)*
 
 <p>A type used to distinguish extension parameters.</p>
 
@@ -971,7 +971,7 @@ Type: <code>uint8</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="EXTENSION_VALUE_ARRAY_LEN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.camera.sensor/camera-sensor.fidl;l=10">EXTENSION_VALUE_ARRAY_LEN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.camera.sensor/camera-sensor.fidl;l=10">EXTENSION_VALUE_ARRAY_LEN</a></td>
             <td>
                     <code>32</code>
                 </td>

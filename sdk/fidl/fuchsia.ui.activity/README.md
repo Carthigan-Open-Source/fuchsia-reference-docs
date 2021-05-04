@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Listener {#Listener}
-*Defined in [fuchsia.ui.activity/provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.activity/provider.fidl;l=23)*
+*Defined in [fuchsia.ui.activity/provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.activity/provider.fidl;l=23)*
 
 <p>The Listener protocol subscribes to changes in the system's activity
 state. Clients which care about the activity state of the system are
@@ -40,7 +40,7 @@ not receive new state until this acknowledgement is done.</p>
     </table>
 
 ## Provider {#Provider}
-*Defined in [fuchsia.ui.activity/provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.activity/provider.fidl;l=12)*
+*Defined in [fuchsia.ui.activity/provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.activity/provider.fidl;l=12)*
 
 <p>The Provider protocol offers a subscription interface through
 which clients can watch for changes in the system's activity state.</p>
@@ -65,7 +65,7 @@ whenever the system's state changes.</p>
 
 
 ## Tracker {#Tracker}
-*Defined in [fuchsia.ui.activity/tracker.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.activity/tracker.fidl;l=14)*
+*Defined in [fuchsia.ui.activity/tracker.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.activity/tracker.fidl;l=14)*
 
 <p>The Tracker protocol collects evidence of user activity and uses this
 evidence to set the system's activity state.</p>
@@ -167,7 +167,7 @@ passed to EndOngoingActivity.
 ### State {#State}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.activity/state.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.activity/state.fidl;l=8)*
+*Defined in [fuchsia.ui.activity/state.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.activity/state.fidl;l=8)*
 
 <p>State is an enumeration of the activity states the system may be in.</p>
 
@@ -202,7 +202,7 @@ detail of the Activity Service, but a typical value is 15 minutes.</p>
 ### GenericActivity {#GenericActivity}
 
 
-*Defined in [fuchsia.ui.activity/activity.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.activity/activity.fidl;l=21)*
+*Defined in [fuchsia.ui.activity/activity.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.activity/activity.fidl;l=21)*
 
 <p>GenericActivity is a user or system activity of unspecified type, e.g.
 a keyboard press or an alarm going off.</p>
@@ -226,7 +226,7 @@ e.g. &quot;cursor&quot;, &quot;key&quot;, &quot;video&quot;</p>
 ## **UNIONS**
 
 ### DiscreteActivity {#DiscreteActivity}
-*Defined in [fuchsia.ui.activity/activity.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.activity/activity.fidl;l=8)*
+*Defined in [fuchsia.ui.activity/activity.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.activity/activity.fidl;l=8)*
 
 <p>DiscreteActivity is an activity which occurs at a point in time.</p>
 
@@ -241,7 +241,7 @@ e.g. &quot;cursor&quot;, &quot;key&quot;, &quot;video&quot;</p>
         </tr></table>
 
 ### OngoingActivity {#OngoingActivity}
-*Defined in [fuchsia.ui.activity/activity.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.activity/activity.fidl;l=14)*
+*Defined in [fuchsia.ui.activity/activity.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.activity/activity.fidl;l=14)*
 
 <p>OngoingActivity is an activity which has a definite start and end time.</p>
 
@@ -265,7 +265,7 @@ e.g. &quot;cursor&quot;, &quot;key&quot;, &quot;video&quot;</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="OngoingActivityId">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.activity/tracker.fidl;l=9">OngoingActivityId</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.activity/tracker.fidl;l=9">OngoingActivityId</a></td>
             <td>
                 <code>uint32</code></td>
             <td></td>

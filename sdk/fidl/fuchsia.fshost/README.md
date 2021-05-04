@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Admin {#Admin}
-*Defined in [fuchsia.fshost/fshost.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.fshost/fshost.fidl;l=25)*
+*Defined in [fuchsia.fshost/fshost.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fshost/fshost.fidl;l=25)*
 
 <p>Manages fshost lifecycle</p>
 
@@ -28,7 +28,7 @@ exits immediately after writing the response to this function.</p>
     </table>
 
 ## BlockWatcher {#BlockWatcher}
-*Defined in [fuchsia.fshost/fshost.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.fshost/fshost.fidl;l=11)*
+*Defined in [fuchsia.fshost/fshost.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fshost/fshost.fidl;l=11)*
 
 <p>Manages the block watcher.</p>
 

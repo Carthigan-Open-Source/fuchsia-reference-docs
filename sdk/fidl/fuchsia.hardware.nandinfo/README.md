@@ -8,7 +8,7 @@
 ## **STRUCTS**
 
 ### NandInfo {#NandInfo}
-*Defined in [fuchsia.hardware.nandinfo/nand_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.nandinfo/nand_info.fidl;l=18)*
+*Defined in [fuchsia.hardware.nandinfo/nand_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.nandinfo/nand_info.fidl;l=18)*
 
 
 
@@ -72,7 +72,7 @@
 ### NandClass {#NandClass}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.nandinfo/nand_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.nandinfo/nand_info.fidl;l=10)*
+*Defined in [fuchsia.hardware.nandinfo/nand_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.nandinfo/nand_info.fidl;l=10)*
 
 
 
@@ -111,7 +111,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="NAND_GUID_LEN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.nandinfo/nand_info.fidl;l=8">NAND_GUID_LEN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.nandinfo/nand_info.fidl;l=8">NAND_GUID_LEN</a></td>
             <td>
                     <code>16</code>
                 </td>

@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## PDev {#PDev}
-*Defined in [fuchsia.hardware.platform.device/platform-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.platform.device/platform-device.fidl;l=43)*
+*Defined in [fuchsia.hardware.platform.device/platform-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.platform.device/platform-device.fidl;l=43)*
 
 
 ### GetBoardInfo {#fuchsia.hardware.platform.device/PDev.GetBoardInfo}
@@ -183,7 +183,7 @@
 ## **STRUCTS**
 
 ### PdevBoardInfo {#PdevBoardInfo}
-*Defined in [fuchsia.hardware.platform.device/platform-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.platform.device/platform-device.fidl;l=22)*
+*Defined in [fuchsia.hardware.platform.device/platform-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.platform.device/platform-device.fidl;l=22)*
 
 
 
@@ -225,7 +225,7 @@
 </table>
 
 ### PdevDeviceInfo {#PdevDeviceInfo}
-*Defined in [fuchsia.hardware.platform.device/platform-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.platform.device/platform-device.fidl;l=9)*
+*Defined in [fuchsia.hardware.platform.device/platform-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.platform.device/platform-device.fidl;l=9)*
 
 
 
@@ -304,7 +304,7 @@
 </table>
 
 ### PdevMmio {#PdevMmio}
-*Defined in [fuchsia.hardware.platform.device/platform-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.platform.device/platform-device.fidl;l=34)*
+*Defined in [fuchsia.hardware.platform.device/platform-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.platform.device/platform-device.fidl;l=34)*
 
 
 
