@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## TestComposeInterface {#TestComposeInterface}
-*Defined in [fidl.rust.test.compilation.compose/compilation_compose.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/rust/compilation_tests/compilation_compose.test.fidl;l=9)*
+*Defined in [fidl.rust.test.compilation.compose/compilation_compose.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/rust/compilation_tests/compilation_compose.test.fidl;l=9)*
 
 
 ### TestErrorMethod {#fidl.rust.test.compilation.compose/TestComposeInterface.TestErrorMethod}
@@ -204,7 +204,7 @@
 ## **STRUCTS**
 
 ### Result {#Result}
-*Defined in [fidl.rust.test.compilation.compose/compilation_compose.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/rust/compilation_tests/compilation_compose.test.fidl;l=17)*
+*Defined in [fidl.rust.test.compilation.compose/compilation_compose.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/rust/compilation_tests/compilation_compose.test.fidl;l=17)*
 
 <p>Same type name as the one we have a dep on.</p>
 

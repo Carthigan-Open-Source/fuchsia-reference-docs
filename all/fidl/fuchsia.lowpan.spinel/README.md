@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Device {#Device}
-*Defined in [fuchsia.lowpan.spinel/spinel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.lowpan.spinel/spinel.fidl;l=81)*
+*Defined in [fuchsia.lowpan.spinel/spinel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.spinel/spinel.fidl;l=81)*
 
 
 ### Close {#fuchsia.lowpan.spinel/Device.Close}
@@ -227,7 +227,7 @@ the frame to be dropped and <code>-&gt;OnError()</code> to emit <code>Error::CLO
 
 
 ## DeviceSetup {#DeviceSetup}
-*Defined in [fuchsia.lowpan.spinel/spinel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.lowpan.spinel/spinel.fidl;l=76)*
+*Defined in [fuchsia.lowpan.spinel/spinel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.spinel/spinel.fidl;l=76)*
 
 
 ### SetChannel {#fuchsia.lowpan.spinel/DeviceSetup.SetChannel}
@@ -259,7 +259,7 @@ the frame to be dropped and <code>-&gt;OnError()</code> to emit <code>Error::CLO
 ## **STRUCTS**
 
 ### DeviceSetup_SetChannel_Response {#DeviceSetup_SetChannel_Response}
-*Defined in [fuchsia.lowpan.spinel/spinel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.lowpan.spinel/spinel.fidl;l=77)*
+*Defined in [fuchsia.lowpan.spinel/spinel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.spinel/spinel.fidl;l=77)*
 
 
 
@@ -268,7 +268,7 @@ the frame to be dropped and <code>-&gt;OnError()</code> to emit <code>Error::CLO
 </table>
 
 ### Device_Close_Response {#Device_Close_Response}
-*Defined in [fuchsia.lowpan.spinel/spinel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.lowpan.spinel/spinel.fidl;l=119)*
+*Defined in [fuchsia.lowpan.spinel/spinel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.spinel/spinel.fidl;l=119)*
 
 
 
@@ -277,7 +277,7 @@ the frame to be dropped and <code>-&gt;OnError()</code> to emit <code>Error::CLO
 </table>
 
 ### Device_Open_Response {#Device_Open_Response}
-*Defined in [fuchsia.lowpan.spinel/spinel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.lowpan.spinel/spinel.fidl;l=98)*
+*Defined in [fuchsia.lowpan.spinel/spinel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.spinel/spinel.fidl;l=98)*
 
 
 
@@ -292,7 +292,7 @@ the frame to be dropped and <code>-&gt;OnError()</code> to emit <code>Error::CLO
 ### Error {#Error}
 Type: <code>int32</code>
 
-*Defined in [fuchsia.lowpan.spinel/spinel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.lowpan.spinel/spinel.fidl;l=10)*
+*Defined in [fuchsia.lowpan.spinel/spinel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.spinel/spinel.fidl;l=10)*
 
 
 
@@ -366,7 +366,7 @@ presenting a UI message indicating a malfunction) and stop.</p>
 ## **UNIONS**
 
 ### DeviceSetup_SetChannel_Result {#DeviceSetup_SetChannel_Result}
-*Defined in [fuchsia.lowpan.spinel/spinel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.lowpan.spinel/spinel.fidl;l=77)*
+*Defined in [fuchsia.lowpan.spinel/spinel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.spinel/spinel.fidl;l=77)*
 
 
 <table>
@@ -385,7 +385,7 @@ presenting a UI message indicating a malfunction) and stop.</p>
         </tr></table>
 
 ### Device_Close_Result {#Device_Close_Result}
-*Defined in [fuchsia.lowpan.spinel/spinel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.lowpan.spinel/spinel.fidl;l=119)*
+*Defined in [fuchsia.lowpan.spinel/spinel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.spinel/spinel.fidl;l=119)*
 
 
 <table>
@@ -404,7 +404,7 @@ presenting a UI message indicating a malfunction) and stop.</p>
         </tr></table>
 
 ### Device_Open_Result {#Device_Open_Result}
-*Defined in [fuchsia.lowpan.spinel/spinel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.lowpan.spinel/spinel.fidl;l=98)*
+*Defined in [fuchsia.lowpan.spinel/spinel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.spinel/spinel.fidl;l=98)*
 
 
 <table>
@@ -430,7 +430,7 @@ presenting a UI message indicating a malfunction) and stop.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_FRAME_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.lowpan.spinel/spinel.fidl;l=8">MAX_FRAME_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.spinel/spinel.fidl;l=8">MAX_FRAME_SIZE</a></td>
             <td>
                     <code>4096</code>
                 </td>

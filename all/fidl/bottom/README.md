@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Bottom {#Bottom}
-*Defined in [bottom/bottom.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/fidl/fidlc/testdata/transitive_dependencies_compose/bottom.test.fidl;l=7)*
+*Defined in [bottom/bottom.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/transitive_dependencies_compose/bottom.test.fidl;l=7)*
 
 
 ### GetFoo {#bottom/Bottom.GetFoo}
@@ -33,7 +33,7 @@
 ## **STRUCTS**
 
 ### Foo {#Foo}
-*Defined in [bottom/bottom.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/fidl/fidlc/testdata/foreign_type_in_response_used_through_compose/bottom.test.fidl;l=3)*
+*Defined in [bottom/bottom.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/foreign_type_in_response_used_through_compose/bottom.test.fidl;l=3)*
 
 
 
@@ -49,7 +49,7 @@
 </table>
 
 ### Foo {#Foo}
-*Defined in [bottom/bottom.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/fidl/fidlc/testdata/transitive_dependencies/bottom.test.fidl;l=3)*
+*Defined in [bottom/bottom.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/transitive_dependencies/bottom.test.fidl;l=3)*
 
 
 
@@ -65,7 +65,7 @@
 </table>
 
 ### Foo {#Foo}
-*Defined in [bottom/bottom.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/fidl/fidlc/testdata/transitive_dependencies_compose/bottom.test.fidl;l=3)*
+*Defined in [bottom/bottom.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/transitive_dependencies_compose/bottom.test.fidl;l=3)*
 
 
 

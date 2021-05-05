@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Engine {#Engine}
-*Defined in [fuchsia.accessibility.tts/tts.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.accessibility.tts/tts.fidl;l=43)*
+*Defined in [fuchsia.accessibility.tts/tts.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.tts/tts.fidl;l=43)*
 
 <p>An interface to produce speech output.
 Assistive technology use an Engine to start producing speech output and
@@ -76,7 +76,7 @@ are all finished playing.</p>
         </tr></table>
 
 ## EngineRegistry {#EngineRegistry}
-*Defined in [fuchsia.accessibility.tts/tts_registration.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.accessibility.tts/tts_registration.fidl;l=9)*
+*Defined in [fuchsia.accessibility.tts/tts_registration.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.tts/tts_registration.fidl;l=9)*
 
 <p>An interface for TTS Engines provide speech output.</p>
 
@@ -112,7 +112,7 @@ already registered.</p>
         </tr></table>
 
 ## TtsManager {#TtsManager}
-*Defined in [fuchsia.accessibility.tts/tts_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.accessibility.tts/tts_manager.fidl;l=12)*
+*Defined in [fuchsia.accessibility.tts/tts_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.tts/tts_manager.fidl;l=12)*
 
 <p>An interface to manage TTS for assistive technology.</p>
 <p>The TTS Manager offers assistive technology a way to open a TTS engine to
@@ -150,7 +150,7 @@ engine at a time. If already in use, BUSY error is returned.</p>
 ## **STRUCTS**
 
 ### EngineRegistry_RegisterEngine_Response {#EngineRegistry_RegisterEngine_Response}
-*Defined in [fuchsia.accessibility.tts/tts_registration.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.accessibility.tts/tts_registration.fidl;l=17)*
+*Defined in [fuchsia.accessibility.tts/tts_registration.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.tts/tts_registration.fidl;l=17)*
 
 
 
@@ -159,7 +159,7 @@ engine at a time. If already in use, BUSY error is returned.</p>
 </table>
 
 ### Engine_Enqueue_Response {#Engine_Enqueue_Response}
-*Defined in [fuchsia.accessibility.tts/tts.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.accessibility.tts/tts.fidl;l=46)*
+*Defined in [fuchsia.accessibility.tts/tts.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.tts/tts.fidl;l=46)*
 
 
 
@@ -168,7 +168,7 @@ engine at a time. If already in use, BUSY error is returned.</p>
 </table>
 
 ### Engine_Speak_Response {#Engine_Speak_Response}
-*Defined in [fuchsia.accessibility.tts/tts.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.accessibility.tts/tts.fidl;l=50)*
+*Defined in [fuchsia.accessibility.tts/tts.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.tts/tts.fidl;l=50)*
 
 
 
@@ -177,7 +177,7 @@ engine at a time. If already in use, BUSY error is returned.</p>
 </table>
 
 ### TtsManager_OpenEngine_Response {#TtsManager_OpenEngine_Response}
-*Defined in [fuchsia.accessibility.tts/tts_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.accessibility.tts/tts_manager.fidl;l=16)*
+*Defined in [fuchsia.accessibility.tts/tts_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.tts/tts_manager.fidl;l=16)*
 
 
 
@@ -192,7 +192,7 @@ engine at a time. If already in use, BUSY error is returned.</p>
 ### Error {#Error}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.accessibility.tts/tts.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.accessibility.tts/tts.fidl;l=10)*
+*Defined in [fuchsia.accessibility.tts/tts.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.tts/tts.fidl;l=10)*
 
 <p>Error codes for TTS operations.</p>
 
@@ -227,7 +227,7 @@ Type: <code>uint32</code>
 ### Utterance {#Utterance}
 
 
-*Defined in [fuchsia.accessibility.tts/tts.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.accessibility.tts/tts.fidl;l=29)*
+*Defined in [fuchsia.accessibility.tts/tts.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.tts/tts.fidl;l=29)*
 
 <p>An utterance holds information about its message and how it should be spoken.</p>
 
@@ -257,7 +257,7 @@ splitting when necessary into several utterances.</p>
 ### VoiceParameters {#VoiceParameters}
 
 
-*Defined in [fuchsia.accessibility.tts/tts.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.accessibility.tts/tts.fidl;l=23)*
+*Defined in [fuchsia.accessibility.tts/tts.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.tts/tts.fidl;l=23)*
 
 <p>Parameters of a voice.
 TODO(fxbug.dev/16795): Add extra voice parameters such as speech rate and  pitch.</p>
@@ -280,7 +280,7 @@ TODO(fxbug.dev/16795): Add extra voice parameters such as speech rate and  pitch
 ## **UNIONS**
 
 ### EngineRegistry_RegisterEngine_Result {#EngineRegistry_RegisterEngine_Result}
-*Defined in [fuchsia.accessibility.tts/tts_registration.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.accessibility.tts/tts_registration.fidl;l=17)*
+*Defined in [fuchsia.accessibility.tts/tts_registration.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.tts/tts_registration.fidl;l=17)*
 
 
 <table>
@@ -299,7 +299,7 @@ TODO(fxbug.dev/16795): Add extra voice parameters such as speech rate and  pitch
         </tr></table>
 
 ### Engine_Enqueue_Result {#Engine_Enqueue_Result}
-*Defined in [fuchsia.accessibility.tts/tts.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.accessibility.tts/tts.fidl;l=46)*
+*Defined in [fuchsia.accessibility.tts/tts.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.tts/tts.fidl;l=46)*
 
 
 <table>
@@ -318,7 +318,7 @@ TODO(fxbug.dev/16795): Add extra voice parameters such as speech rate and  pitch
         </tr></table>
 
 ### Engine_Speak_Result {#Engine_Speak_Result}
-*Defined in [fuchsia.accessibility.tts/tts.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.accessibility.tts/tts.fidl;l=50)*
+*Defined in [fuchsia.accessibility.tts/tts.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.tts/tts.fidl;l=50)*
 
 
 <table>
@@ -337,7 +337,7 @@ TODO(fxbug.dev/16795): Add extra voice parameters such as speech rate and  pitch
         </tr></table>
 
 ### TtsManager_OpenEngine_Result {#TtsManager_OpenEngine_Result}
-*Defined in [fuchsia.accessibility.tts/tts_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.accessibility.tts/tts_manager.fidl;l=16)*
+*Defined in [fuchsia.accessibility.tts/tts_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.tts/tts_manager.fidl;l=16)*
 
 
 <table>

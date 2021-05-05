@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Gdc {#Gdc}
-*Defined in [fuchsia.hardware.gdc/gdc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.gdc/gdc.fidl;l=16)*
+*Defined in [fuchsia.hardware.gdc/gdc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.gdc/gdc.fidl;l=16)*
 
 
 ### InitTask {#fuchsia.hardware.gdc/Gdc.InitTask}
@@ -181,7 +181,7 @@
 ## **STRUCTS**
 
 ### GdcConfigInfo {#GdcConfigInfo}
-*Defined in [fuchsia.hardware.gdc/gdc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.gdc/gdc.fidl;l=10)*
+*Defined in [fuchsia.hardware.gdc/gdc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.gdc/gdc.fidl;l=10)*
 
 
 

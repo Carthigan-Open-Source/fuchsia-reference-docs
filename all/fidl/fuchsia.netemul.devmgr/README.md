@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## IsolatedDevmgr {#IsolatedDevmgr}
-*Defined in [fuchsia.netemul.devmgr/devmgr.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/connectivity/network/testing/netemul/lib/fidl/devmgr.fidl;l=16)*
+*Defined in [fuchsia.netemul.devmgr/devmgr.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul/lib/fidl/devmgr.fidl;l=16)*
 
 <p>Provides an isolated devfs.</p>
 <p>IsolatedDevmgr is a wrapper around a fuchsia.io.Directory node that is provided by

@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Echo {#Echo}
-*Defined in [fidl.service.test/test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:zircon/system/utest/service/test.test.fidl;l=7)*
+*Defined in [fidl.service.test/test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:zircon/system/utest/service/test.test.fidl;l=7)*
 
 
 ### EchoString {#fidl.service.test/Echo.EchoString}

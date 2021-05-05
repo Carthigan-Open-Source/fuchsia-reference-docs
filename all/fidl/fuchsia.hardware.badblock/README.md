@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## BadBlock {#BadBlock}
-*Defined in [fuchsia.hardware.badblock/bad-block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.badblock/bad-block.fidl;l=10)*
+*Defined in [fuchsia.hardware.badblock/bad-block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.badblock/bad-block.fidl;l=10)*
 
 
 ### GetBadBlockList {#fuchsia.hardware.badblock/BadBlock.GetBadBlockList}

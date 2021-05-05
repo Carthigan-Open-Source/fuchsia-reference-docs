@@ -8,7 +8,7 @@
 ## **STRUCTS**
 
 ### DangerousMembers {#DangerousMembers}
-*Defined in [fidl.test.dangerous.struct.names.upper3/fidl.test.dangerous.struct.names.upper3.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.names.upper3.test.fidl;l=6)*
+*Defined in [fidl.test.dangerous.struct.names.upper3/fidl.test.dangerous.struct.names.upper3.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.names.upper3.test.fidl;l=6)*
 
 
 

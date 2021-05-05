@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Pinger {#Pinger}
-*Defined in [test.modular.agent/agent.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/lib/modular/cpp/agent.test.fidl;l=8)*
+*Defined in [test.modular.agent/agent.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/lib/modular/cpp/agent.test.fidl;l=8)*
 
 
 ### Ping {#test.modular.agent/Pinger.Ping}

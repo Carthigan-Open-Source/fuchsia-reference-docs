@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## HttpService {#HttpService}
-*Defined in [fuchsia.net.oldhttp/http_service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.oldhttp/http_service.fidl;l=8)*
+*Defined in [fuchsia.net.oldhttp/http_service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.oldhttp/http_service.fidl;l=8)*
 
 
 ### CreateURLLoader {#fuchsia.net.oldhttp/HttpService.CreateURLLoader}
@@ -25,7 +25,7 @@
 
 
 ## URLLoader {#URLLoader}
-*Defined in [fuchsia.net.oldhttp/url_loader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.oldhttp/url_loader.fidl;l=21)*
+*Defined in [fuchsia.net.oldhttp/url_loader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.oldhttp/url_loader.fidl;l=21)*
 
 
 ### FollowRedirect {#fuchsia.net.oldhttp/URLLoader.FollowRedirect}
@@ -102,7 +102,7 @@ redirected, or has a response body to be consumed.</p>
 ## **STRUCTS**
 
 ### HttpError {#HttpError}
-*Defined in [fuchsia.net.oldhttp/http_error.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.oldhttp/http_error.fidl;l=7)*
+*Defined in [fuchsia.net.oldhttp/http_error.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.oldhttp/http_error.fidl;l=7)*
 
 
 
@@ -125,7 +125,7 @@ redirected, or has a response body to be consumed.</p>
 </table>
 
 ### HttpHeader {#HttpHeader}
-*Defined in [fuchsia.net.oldhttp/http_header.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.oldhttp/http_header.fidl;l=7)*
+*Defined in [fuchsia.net.oldhttp/http_header.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.oldhttp/http_header.fidl;l=7)*
 
 
 
@@ -148,7 +148,7 @@ redirected, or has a response body to be consumed.</p>
 </table>
 
 ### URLLoaderStatus {#URLLoaderStatus}
-*Defined in [fuchsia.net.oldhttp/url_loader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.oldhttp/url_loader.fidl;l=7)*
+*Defined in [fuchsia.net.oldhttp/url_loader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.oldhttp/url_loader.fidl;l=7)*
 
 
 
@@ -176,7 +176,7 @@ body stream.</p>
 </table>
 
 ### URLRequest {#URLRequest}
-*Defined in [fuchsia.net.oldhttp/url_request.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.oldhttp/url_request.fidl;l=35)*
+*Defined in [fuchsia.net.oldhttp/url_request.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.oldhttp/url_request.fidl;l=35)*
 
 
 
@@ -254,7 +254,7 @@ when a redirect is encounterd, FollowRedirect must be called to proceed.</p>
 </table>
 
 ### URLResponse {#URLResponse}
-*Defined in [fuchsia.net.oldhttp/url_response.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.oldhttp/url_response.fidl;l=7)*
+*Defined in [fuchsia.net.oldhttp/url_response.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.oldhttp/url_response.fidl;l=7)*
 
 
 
@@ -357,7 +357,7 @@ follow this redirect.</p>
 ### CacheMode {#CacheMode}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.net.oldhttp/url_request.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.oldhttp/url_request.fidl;l=8)*
+*Defined in [fuchsia.net.oldhttp/url_request.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.oldhttp/url_request.fidl;l=8)*
 
 <p>Specify the cache behavior of the request.</p>
 
@@ -387,7 +387,7 @@ from the cache (or some equivalent local store).</p>
 ### ResponseBodyMode {#ResponseBodyMode}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.net.oldhttp/url_request.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.oldhttp/url_request.fidl;l=24)*
+*Defined in [fuchsia.net.oldhttp/url_request.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.oldhttp/url_request.fidl;l=24)*
 
 <p>Specify the mechanism used to return the response body.</p>
 
@@ -419,7 +419,7 @@ response body.</p>
 ## **UNIONS**
 
 ### URLBody {#URLBody}
-*Defined in [fuchsia.net.oldhttp/url_body.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.oldhttp/url_body.fidl;l=10)*
+*Defined in [fuchsia.net.oldhttp/url_body.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.oldhttp/url_body.fidl;l=10)*
 
 
 <table>

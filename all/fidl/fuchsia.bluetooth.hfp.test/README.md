@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## HfpTest {#HfpTest}
-*Defined in [fuchsia.bluetooth.hfp.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.bluetooth.hfp.test/test.fidl;l=9)*
+*Defined in [fuchsia.bluetooth.hfp.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.hfp.test/test.fidl;l=9)*
 
 <p>Provides additional methods not in <code>Hfp</code> that are strictly for testing.</p>
 

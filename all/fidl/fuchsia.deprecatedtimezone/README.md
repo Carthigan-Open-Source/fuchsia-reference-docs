@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Timezone {#Timezone}
-*Defined in [fuchsia.deprecatedtimezone/deprecated_time_zone.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.deprecatedtimezone/deprecated_time_zone.fidl;l=18)*
+*Defined in [fuchsia.deprecatedtimezone/deprecated_time_zone.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.deprecatedtimezone/deprecated_time_zone.fidl;l=18)*
 
 
 ### GetTimezoneId {#fuchsia.deprecatedtimezone/Timezone.GetTimezoneId}
@@ -103,7 +103,7 @@ non-zero DST offset when appropriate.</p>
 
 
 ## TimezoneWatcher {#TimezoneWatcher}
-*Defined in [fuchsia.deprecatedtimezone/deprecated_time_zone.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.deprecatedtimezone/deprecated_time_zone.fidl;l=35)*
+*Defined in [fuchsia.deprecatedtimezone/deprecated_time_zone.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.deprecatedtimezone/deprecated_time_zone.fidl;l=35)*
 
 
 ### OnTimezoneOffsetChange {#fuchsia.deprecatedtimezone/TimezoneWatcher.OnTimezoneOffsetChange}

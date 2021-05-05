@@ -6,11 +6,11 @@
 ## **PROTOCOLS**
 
 ## EmptyProtocol {#EmptyProtocol}
-*Defined in [fidl.test.frobinator/frobinator.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/lib/fidl/cpp/test/frobinator.test.fidl;l=9)*
+*Defined in [fidl.test.frobinator/frobinator.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/lib/fidl/cpp/test/frobinator.test.fidl;l=9)*
 
 
 ## Frobinator {#Frobinator}
-*Defined in [fidl.test.frobinator/frobinator.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/lib/fidl/cpp/test/frobinator.test.fidl;l=12)*
+*Defined in [fidl.test.frobinator/frobinator.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/lib/fidl/cpp/test/frobinator.test.fidl;l=12)*
 
 
 ### Fail {#fidl.test.frobinator/Frobinator.Fail}
@@ -174,7 +174,7 @@
 ## **STRUCTS**
 
 ### Frobinator_FailHard_Response {#Frobinator_FailHard_Response}
-*Defined in [fidl.test.frobinator/frobinator.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/lib/fidl/cpp/test/frobinator.test.fidl;l=17)*
+*Defined in [fidl.test.frobinator/frobinator.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/lib/fidl/cpp/test/frobinator.test.fidl;l=17)*
 
 
 
@@ -190,7 +190,7 @@
 </table>
 
 ### Frobinator_FailHardest_Response {#Frobinator_FailHardest_Response}
-*Defined in [fidl.test.frobinator/frobinator.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/lib/fidl/cpp/test/frobinator.test.fidl;l=18)*
+*Defined in [fidl.test.frobinator/frobinator.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/lib/fidl/cpp/test/frobinator.test.fidl;l=18)*
 
 
 
@@ -213,7 +213,7 @@
 </table>
 
 ### Frobinator_Fail_Response {#Frobinator_Fail_Response}
-*Defined in [fidl.test.frobinator/frobinator.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/lib/fidl/cpp/test/frobinator.test.fidl;l=16)*
+*Defined in [fidl.test.frobinator/frobinator.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/lib/fidl/cpp/test/frobinator.test.fidl;l=16)*
 
 
 
@@ -230,7 +230,7 @@
 ## **UNIONS**
 
 ### Frobinator_FailHard_Result {#Frobinator_FailHard_Result}
-*Defined in [fidl.test.frobinator/frobinator.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/lib/fidl/cpp/test/frobinator.test.fidl;l=17)*
+*Defined in [fidl.test.frobinator/frobinator.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/lib/fidl/cpp/test/frobinator.test.fidl;l=17)*
 
 
 <table>
@@ -249,7 +249,7 @@
         </tr></table>
 
 ### Frobinator_FailHardest_Result {#Frobinator_FailHardest_Result}
-*Defined in [fidl.test.frobinator/frobinator.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/lib/fidl/cpp/test/frobinator.test.fidl;l=18)*
+*Defined in [fidl.test.frobinator/frobinator.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/lib/fidl/cpp/test/frobinator.test.fidl;l=18)*
 
 
 <table>
@@ -268,7 +268,7 @@
         </tr></table>
 
 ### Frobinator_Fail_Result {#Frobinator_Fail_Result}
-*Defined in [fidl.test.frobinator/frobinator.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/lib/fidl/cpp/test/frobinator.test.fidl;l=16)*
+*Defined in [fidl.test.frobinator/frobinator.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/lib/fidl/cpp/test/frobinator.test.fidl;l=16)*
 
 
 <table>

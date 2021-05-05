@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Lifecycle {#Lifecycle}
-*Defined in [fuchsia.process.lifecycle/lifecycle.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.process.lifecycle/lifecycle.fidl;l=7)*
+*Defined in [fuchsia.process.lifecycle/lifecycle.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.process.lifecycle/lifecycle.fidl;l=7)*
 
 
 ### Stop {#fuchsia.process.lifecycle/Lifecycle.Stop}

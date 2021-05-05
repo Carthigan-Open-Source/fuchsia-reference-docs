@@ -14,7 +14,7 @@
 ## **UNIONS**
 
 ### FormerlyWithoutOrdinal {#FormerlyWithoutOrdinal}
-*Defined in [banjo.examples.union/union.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/union.test.fidl;l=7)*
+*Defined in [banjo.examples.union/union.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/union.test.fidl;l=7)*
 
 
 <table>
@@ -39,7 +39,7 @@
         </tr></table>
 
 ### WithOrdinal {#WithOrdinal}
-*Defined in [banjo.examples.union/union.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/union.test.fidl;l=13)*
+*Defined in [banjo.examples.union/union.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/union.test.fidl;l=13)*
 
 
 <table>

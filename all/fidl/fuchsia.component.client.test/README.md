@@ -6,17 +6,17 @@
 ## **PROTOCOLS**
 
 ## EmptyProtocol {#EmptyProtocol}
-*Defined in [fuchsia.component.client.test/client.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fuchsia-component/tests/client.test.fidl;l=23)*
+*Defined in [fuchsia.component.client.test/client.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuchsia-component/tests/client.test.fidl;l=23)*
 
 <p>An empty protocol.</p>
 
 ## EmptyProtocol {#EmptyProtocol}
-*Defined in [fuchsia.component.client.test/client.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fuchsia-component-test/tests/client.test.fidl;l=23)*
+*Defined in [fuchsia.component.client.test/client.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuchsia-component-test/tests/client.test.fidl;l=23)*
 
 <p>An empty protocol.</p>
 
 ## ServiceA {#ServiceA}
-*Defined in [fuchsia.component.client.test/client.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fuchsia-component/tests/client.test.fidl;l=9)*
+*Defined in [fuchsia.component.client.test/client.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuchsia-component/tests/client.test.fidl;l=9)*
 
 <p>A discoverable service.</p>
 
@@ -36,7 +36,7 @@
     </table>
 
 ## ServiceA {#ServiceA}
-*Defined in [fuchsia.component.client.test/client.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fuchsia-component-test/tests/client.test.fidl;l=9)*
+*Defined in [fuchsia.component.client.test/client.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuchsia-component-test/tests/client.test.fidl;l=9)*
 
 <p>A discoverable service.</p>
 
@@ -56,7 +56,7 @@
     </table>
 
 ## ServiceB {#ServiceB}
-*Defined in [fuchsia.component.client.test/client.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fuchsia-component/tests/client.test.fidl;l=16)*
+*Defined in [fuchsia.component.client.test/client.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuchsia-component/tests/client.test.fidl;l=16)*
 
 <p>Yet another discoverable service.</p>
 
@@ -76,7 +76,7 @@
     </table>
 
 ## ServiceB {#ServiceB}
-*Defined in [fuchsia.component.client.test/client.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fuchsia-component-test/tests/client.test.fidl;l=16)*
+*Defined in [fuchsia.component.client.test/client.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuchsia-component-test/tests/client.test.fidl;l=16)*
 
 <p>Yet another discoverable service.</p>
 

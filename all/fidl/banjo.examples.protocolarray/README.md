@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Array {#Array}
-*Defined in [banjo.examples.protocolarray/protocolarray.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/protocolarray.test.fidl;l=13)*
+*Defined in [banjo.examples.protocolarray/protocolarray.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/protocolarray.test.fidl;l=13)*
 
 
 ### Bool {#banjo.examples.protocolarray/Array.Bool}
@@ -298,7 +298,7 @@
         </tr></table>
 
 ## Array2 {#Array2}
-*Defined in [banjo.examples.protocolarray/protocolarray.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/protocolarray.test.fidl;l=31)*
+*Defined in [banjo.examples.protocolarray/protocolarray.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/protocolarray.test.fidl;l=31)*
 
 
 ### Bool {#banjo.examples.protocolarray/Array2.Bool}
@@ -590,7 +590,7 @@
         </tr></table>
 
 ## ArrayofArrays {#ArrayofArrays}
-*Defined in [banjo.examples.protocolarray/protocolarray.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/protocolarray.test.fidl;l=47)*
+*Defined in [banjo.examples.protocolarray/protocolarray.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/protocolarray.test.fidl;l=47)*
 
 
 ### Bool {#banjo.examples.protocolarray/ArrayofArrays.Bool}
@@ -899,7 +899,7 @@
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="array_size">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/protocolarray.test.fidl;l=28">array_size</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/protocolarray.test.fidl;l=28">array_size</a></td>
             <td>
                     <code>32</code>
                 </td>

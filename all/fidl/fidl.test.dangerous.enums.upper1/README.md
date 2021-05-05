@@ -12,7 +12,7 @@
 ### ABSTRACT {#ABSTRACT}
 Type: <code>uint32</code>
 
-*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=6)*
+*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=6)*
 
 
 
@@ -26,7 +26,7 @@ Type: <code>uint32</code>
 ### AND_EQ {#AND_EQ}
 Type: <code>uint32</code>
 
-*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=7)*
+*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=7)*
 
 
 
@@ -40,7 +40,7 @@ Type: <code>uint32</code>
 ### ASYNC {#ASYNC}
 Type: <code>uint32</code>
 
-*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=8)*
+*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=8)*
 
 
 
@@ -54,7 +54,7 @@ Type: <code>uint32</code>
 ### AUTO {#AUTO}
 Type: <code>uint32</code>
 
-*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=9)*
+*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=9)*
 
 
 
@@ -68,7 +68,7 @@ Type: <code>uint32</code>
 ### BITOR {#BITOR}
 Type: <code>uint32</code>
 
-*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=10)*
+*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=10)*
 
 
 
@@ -82,7 +82,7 @@ Type: <code>uint32</code>
 ### BYTE {#BYTE}
 Type: <code>uint32</code>
 
-*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=11)*
+*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=11)*
 
 
 
@@ -96,7 +96,7 @@ Type: <code>uint32</code>
 ### CHAN {#CHAN}
 Type: <code>uint32</code>
 
-*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=12)*
+*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=12)*
 
 
 
@@ -110,7 +110,7 @@ Type: <code>uint32</code>
 ### CLASS {#CLASS}
 Type: <code>uint32</code>
 
-*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=13)*
+*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=13)*
 
 
 
@@ -124,7 +124,7 @@ Type: <code>uint32</code>
 ### CONST {#CONST}
 Type: <code>uint32</code>
 
-*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=15)*
+*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=15)*
 
 
 
@@ -138,7 +138,7 @@ Type: <code>uint32</code>
 ### CONTROLLER {#CONTROLLER}
 Type: <code>uint32</code>
 
-*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=16)*
+*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=16)*
 
 
 
@@ -152,7 +152,7 @@ Type: <code>uint32</code>
 ### CO_YIELD {#CO_YIELD}
 Type: <code>uint32</code>
 
-*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=14)*
+*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=14)*
 
 
 
@@ -166,7 +166,7 @@ Type: <code>uint32</code>
 ### DECODABLE {#DECODABLE}
 Type: <code>uint32</code>
 
-*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=17)*
+*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=17)*
 
 
 
@@ -180,7 +180,7 @@ Type: <code>uint32</code>
 ### DEFERRED {#DEFERRED}
 Type: <code>uint32</code>
 
-*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=18)*
+*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=18)*
 
 
 
@@ -194,7 +194,7 @@ Type: <code>uint32</code>
 ### DYNAMIC {#DYNAMIC}
 Type: <code>uint32</code>
 
-*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=19)*
+*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=19)*
 
 
 
@@ -208,7 +208,7 @@ Type: <code>uint32</code>
 ### DangerousMembers {#DangerousMembers}
 Type: <code>uint32</code>
 
-*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=63)*
+*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=63)*
 
 
 
@@ -442,7 +442,7 @@ Type: <code>uint32</code>
 ### ENCODER {#ENCODER}
 Type: <code>uint32</code>
 
-*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=20)*
+*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=20)*
 
 
 
@@ -456,7 +456,7 @@ Type: <code>uint32</code>
 ### ERR {#ERR}
 Type: <code>uint32</code>
 
-*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=21)*
+*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=21)*
 
 
 
@@ -470,7 +470,7 @@ Type: <code>uint32</code>
 ### EXTERN {#EXTERN}
 Type: <code>uint32</code>
 
-*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=22)*
+*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=22)*
 
 
 
@@ -484,7 +484,7 @@ Type: <code>uint32</code>
 ### FALSE {#FALSE}
 Type: <code>uint32</code>
 
-*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=23)*
+*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=23)*
 
 
 
@@ -498,7 +498,7 @@ Type: <code>uint32</code>
 ### FINALLY {#FINALLY}
 Type: <code>uint32</code>
 
-*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=24)*
+*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=24)*
 
 
 
@@ -512,7 +512,7 @@ Type: <code>uint32</code>
 ### FRAME {#FRAME}
 Type: <code>uint32</code>
 
-*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=25)*
+*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=25)*
 
 
 
@@ -526,7 +526,7 @@ Type: <code>uint32</code>
 ### FUTURES {#FUTURES}
 Type: <code>uint32</code>
 
-*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=26)*
+*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=26)*
 
 
 
@@ -540,7 +540,7 @@ Type: <code>uint32</code>
 ### HAS_INVALID_TAG {#HAS_INVALID_TAG}
 Type: <code>uint32</code>
 
-*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=27)*
+*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=27)*
 
 
 
@@ -554,7 +554,7 @@ Type: <code>uint32</code>
 ### IMPLEMENTS {#IMPLEMENTS}
 Type: <code>uint32</code>
 
-*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=28)*
+*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=28)*
 
 
 
@@ -568,7 +568,7 @@ Type: <code>uint32</code>
 ### INLINE {#INLINE}
 Type: <code>uint32</code>
 
-*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=29)*
+*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=29)*
 
 
 
@@ -582,7 +582,7 @@ Type: <code>uint32</code>
 ### INT64 {#INT64}
 Type: <code>uint32</code>
 
-*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=30)*
+*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=30)*
 
 
 
@@ -596,7 +596,7 @@ Type: <code>uint32</code>
 ### IS {#IS}
 Type: <code>uint32</code>
 
-*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=31)*
+*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=31)*
 
 
 
@@ -610,7 +610,7 @@ Type: <code>uint32</code>
 ### LIST {#LIST}
 Type: <code>uint32</code>
 
-*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=32)*
+*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=32)*
 
 
 
@@ -624,7 +624,7 @@ Type: <code>uint32</code>
 ### MAP {#MAP}
 Type: <code>uint32</code>
 
-*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=33)*
+*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=33)*
 
 
 
@@ -638,7 +638,7 @@ Type: <code>uint32</code>
 ### MODULE {#MODULE}
 Type: <code>uint32</code>
 
-*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=34)*
+*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=34)*
 
 
 
@@ -652,7 +652,7 @@ Type: <code>uint32</code>
 ### NAMESPACE {#NAMESPACE}
 Type: <code>uint32</code>
 
-*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=35)*
+*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=35)*
 
 
 
@@ -666,7 +666,7 @@ Type: <code>uint32</code>
 ### NOEXCEPT {#NOEXCEPT}
 Type: <code>uint32</code>
 
-*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=36)*
+*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=36)*
 
 
 
@@ -680,7 +680,7 @@ Type: <code>uint32</code>
 ### NULL {#NULL}
 Type: <code>uint32</code>
 
-*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=37)*
+*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=37)*
 
 
 
@@ -694,7 +694,7 @@ Type: <code>uint32</code>
 ### OFFSET {#OFFSET}
 Type: <code>uint32</code>
 
-*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=39)*
+*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=39)*
 
 
 
@@ -708,7 +708,7 @@ Type: <code>uint32</code>
 ### OPERATOR {#OPERATOR}
 Type: <code>uint32</code>
 
-*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=40)*
+*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=40)*
 
 
 
@@ -722,7 +722,7 @@ Type: <code>uint32</code>
 ### OVERRIDE {#OVERRIDE}
 Type: <code>uint32</code>
 
-*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=41)*
+*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=41)*
 
 
 
@@ -736,7 +736,7 @@ Type: <code>uint32</code>
 ### PRIVATE {#PRIVATE}
 Type: <code>uint32</code>
 
-*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=42)*
+*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=42)*
 
 
 
@@ -750,7 +750,7 @@ Type: <code>uint32</code>
 ### PUB {#PUB}
 Type: <code>uint32</code>
 
-*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=43)*
+*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=43)*
 
 
 
@@ -764,7 +764,7 @@ Type: <code>uint32</code>
 ### REF {#REF}
 Type: <code>uint32</code>
 
-*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=44)*
+*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=44)*
 
 
 
@@ -778,7 +778,7 @@ Type: <code>uint32</code>
 ### RESULT {#RESULT}
 Type: <code>uint32</code>
 
-*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=45)*
+*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=45)*
 
 
 
@@ -792,7 +792,7 @@ Type: <code>uint32</code>
 ### RUNE {#RUNE}
 Type: <code>uint32</code>
 
-*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=46)*
+*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=46)*
 
 
 
@@ -806,7 +806,7 @@ Type: <code>uint32</code>
 ### SEND {#SEND}
 Type: <code>uint32</code>
 
-*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=47)*
+*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=47)*
 
 
 
@@ -820,7 +820,7 @@ Type: <code>uint32</code>
 ### SIGNED {#SIGNED}
 Type: <code>uint32</code>
 
-*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=48)*
+*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=48)*
 
 
 
@@ -834,7 +834,7 @@ Type: <code>uint32</code>
 ### STATIC_ASSERT {#STATIC_ASSERT}
 Type: <code>uint32</code>
 
-*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=49)*
+*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=49)*
 
 
 
@@ -848,7 +848,7 @@ Type: <code>uint32</code>
 ### STRUCT {#STRUCT}
 Type: <code>uint32</code>
 
-*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=50)*
+*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=50)*
 
 
 
@@ -862,7 +862,7 @@ Type: <code>uint32</code>
 ### SYNCHRONIZED {#SYNCHRONIZED}
 Type: <code>uint32</code>
 
-*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=51)*
+*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=51)*
 
 
 
@@ -876,7 +876,7 @@ Type: <code>uint32</code>
 ### THROW {#THROW}
 Type: <code>uint32</code>
 
-*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=52)*
+*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=52)*
 
 
 
@@ -890,7 +890,7 @@ Type: <code>uint32</code>
 ### TRY {#TRY}
 Type: <code>uint32</code>
 
-*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=53)*
+*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=53)*
 
 
 
@@ -904,7 +904,7 @@ Type: <code>uint32</code>
 ### TYPENAME {#TYPENAME}
 Type: <code>uint32</code>
 
-*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=54)*
+*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=54)*
 
 
 
@@ -918,7 +918,7 @@ Type: <code>uint32</code>
 ### UINT64 {#UINT64}
 Type: <code>uint32</code>
 
-*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=55)*
+*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=55)*
 
 
 
@@ -932,7 +932,7 @@ Type: <code>uint32</code>
 ### UNKNOWN_BYTES {#UNKNOWN_BYTES}
 Type: <code>uint32</code>
 
-*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=56)*
+*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=56)*
 
 
 
@@ -946,7 +946,7 @@ Type: <code>uint32</code>
 ### UNSIZED {#UNSIZED}
 Type: <code>uint32</code>
 
-*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=57)*
+*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=57)*
 
 
 
@@ -960,7 +960,7 @@ Type: <code>uint32</code>
 ### VALUE_OF {#VALUE_OF}
 Type: <code>uint32</code>
 
-*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=58)*
+*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=58)*
 
 
 
@@ -974,7 +974,7 @@ Type: <code>uint32</code>
 ### VEC {#VEC}
 Type: <code>uint32</code>
 
-*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=59)*
+*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=59)*
 
 
 
@@ -988,7 +988,7 @@ Type: <code>uint32</code>
 ### WCHAR_T {#WCHAR_T}
 Type: <code>uint32</code>
 
-*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=60)*
+*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=60)*
 
 
 
@@ -1002,7 +1002,7 @@ Type: <code>uint32</code>
 ### WITH {#WITH}
 Type: <code>uint32</code>
 
-*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=61)*
+*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=61)*
 
 
 
@@ -1016,7 +1016,7 @@ Type: <code>uint32</code>
 ### YIELD {#YIELD}
 Type: <code>uint32</code>
 
-*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=62)*
+*Defined in [fidl.test.dangerous.enums.upper1/fidl.test.dangerous.enums.upper1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.enums.upper1.test.fidl;l=62)*
 
 
 

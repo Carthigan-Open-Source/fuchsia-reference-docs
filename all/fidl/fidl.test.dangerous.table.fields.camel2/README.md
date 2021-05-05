@@ -14,7 +14,7 @@
 ### DangerousMembers {#DangerousMembers}
 
 
-*Defined in [fidl.test.dangerous.table.fields.camel2/fidl.test.dangerous.table.fields.camel2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.table.fields.camel2.test.fidl;l=6)*
+*Defined in [fidl.test.dangerous.table.fields.camel2/fidl.test.dangerous.table.fields.camel2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.table.fields.camel2.test.fidl;l=6)*
 
 
 

@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## MacAddr {#MacAddr}
-*Defined in [fuchsia.hardware.network.mac/network-mac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.network.mac/network-mac.fidl;l=41)*
+*Defined in [fuchsia.hardware.network.mac/network-mac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.network.mac/network-mac.fidl;l=41)*
 
 
 ### GetAddress {#fuchsia.hardware.network.mac/MacAddr.GetAddress}
@@ -83,7 +83,7 @@ is always guaranteed to be at most <code>multicast_filter_count</code> entries.<
 ## **STRUCTS**
 
 ### Features {#Features}
-*Defined in [fuchsia.hardware.network.mac/network-mac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.network.mac/network-mac.fidl;l=29)*
+*Defined in [fuchsia.hardware.network.mac/network-mac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.network.mac/network-mac.fidl;l=29)*
 
 <p>Device features reported by <a class='link' href='#MacAddr.GetFeatures'>MacAddr.GetFeatures</a>.</p>
 
@@ -119,7 +119,7 @@ must set 0 if multicast filtering is not supported. Values will always be satura
 ### Mode {#Mode}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.network.mac/network-mac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.network.mac/network-mac.fidl;l=18)*
+*Defined in [fuchsia.hardware.network.mac/network-mac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.network.mac/network-mac.fidl;l=18)*
 
 <p>Device MAC filtering modes supported.</p>
 
@@ -155,7 +155,7 @@ that are part of the multicast address filter list.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAC_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.network.mac/network-mac.fidl;l=8">MAC_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.network.mac/network-mac.fidl;l=8">MAC_SIZE</a></td>
             <td>
                     <code>6</code>
                 </td>
@@ -164,7 +164,7 @@ that are part of the multicast address filter list.</p>
 </td>
         </tr>
     <tr id="MAX_MAC_FILTER">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.network.mac/network-mac.fidl;l=15">MAX_MAC_FILTER</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.network.mac/network-mac.fidl;l=15">MAX_MAC_FILTER</a></td>
             <td>
                     <code>64</code>
                 </td>

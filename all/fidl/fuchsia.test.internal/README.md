@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Info {#Info}
-*Defined in [fuchsia.test.internal/introspection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.test.internal/introspection.fidl;l=13)*
+*Defined in [fuchsia.test.internal/introspection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.internal/introspection.fidl;l=13)*
 
 <p>Introspection API to get information about a test.</p>
 
@@ -47,7 +47,7 @@ doesn't pertain to a test realm.</p>
 ## **STRUCTS**
 
 ### Info_GetTestUrl_Response {#Info_GetTestUrl_Response}
-*Defined in [fuchsia.test.internal/introspection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.test.internal/introspection.fidl;l=22)*
+*Defined in [fuchsia.test.internal/introspection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.internal/introspection.fidl;l=22)*
 
 
 
@@ -71,7 +71,7 @@ doesn't pertain to a test realm.</p>
 ## **UNIONS**
 
 ### Info_GetTestUrl_Result {#Info_GetTestUrl_Result}
-*Defined in [fuchsia.test.internal/introspection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.test.internal/introspection.fidl;l=22)*
+*Defined in [fuchsia.test.internal/introspection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.internal/introspection.fidl;l=22)*
 
 
 <table>

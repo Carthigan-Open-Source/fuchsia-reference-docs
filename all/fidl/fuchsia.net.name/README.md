@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## DnsServerWatcher {#DnsServerWatcher}
-*Defined in [fuchsia.net.name/server_watcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.name/server_watcher.fidl;l=8)*
+*Defined in [fuchsia.net.name/server_watcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.name/server_watcher.fidl;l=8)*
 
 <p>Provides a hanging get interface to watch for DNS servers configuration.</p>
 
@@ -41,7 +41,7 @@ cause the <code>DnsServerWatcher</code> channel to be closed.</p>
         </tr></table>
 
 ## LookupAdmin {#LookupAdmin}
-*Defined in [fuchsia.net.name/lookup_admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.name/lookup_admin.fidl;l=12)*
+*Defined in [fuchsia.net.name/lookup_admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.name/lookup_admin.fidl;l=12)*
 
 <p>Provides administration controls over name resolution settings.</p>
 
@@ -108,7 +108,7 @@ conditions above.</li>
 ## **STRUCTS**
 
 ### LookupAdmin_SetDnsServers_Response {#LookupAdmin_SetDnsServers_Response}
-*Defined in [fuchsia.net.name/lookup_admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.name/lookup_admin.fidl;l=21)*
+*Defined in [fuchsia.net.name/lookup_admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.name/lookup_admin.fidl;l=21)*
 
 
 
@@ -125,7 +125,7 @@ conditions above.</li>
 ### DhcpDnsServerSource {#DhcpDnsServerSource}
 
 
-*Defined in [fuchsia.net.name/dns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.name/dns.fidl;l=14)*
+*Defined in [fuchsia.net.name/dns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.name/dns.fidl;l=14)*
 
 <p>Extra information about DNS servers discovered through DHCPv4.</p>
 
@@ -145,7 +145,7 @@ conditions above.</li>
 ### Dhcpv6DnsServerSource {#Dhcpv6DnsServerSource}
 
 
-*Defined in [fuchsia.net.name/dns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.name/dns.fidl;l=26)*
+*Defined in [fuchsia.net.name/dns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.name/dns.fidl;l=26)*
 
 <p>Extra information about DNS servers discovered through DHCPv6.</p>
 
@@ -165,7 +165,7 @@ conditions above.</li>
 ### DnsServer {#DnsServer}
 
 
-*Defined in [fuchsia.net.name/dns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.name/dns.fidl;l=45)*
+*Defined in [fuchsia.net.name/dns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.name/dns.fidl;l=45)*
 
 <p>A DNS server configuration.</p>
 
@@ -194,7 +194,7 @@ conditions above.</li>
 ### NdpDnsServerSource {#NdpDnsServerSource}
 
 
-*Defined in [fuchsia.net.name/dns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.name/dns.fidl;l=20)*
+*Defined in [fuchsia.net.name/dns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.name/dns.fidl;l=20)*
 
 <p>Extra information about DNS servers discovered through NDP.</p>
 
@@ -214,7 +214,7 @@ conditions above.</li>
 ### StaticDnsServerSource {#StaticDnsServerSource}
 
 
-*Defined in [fuchsia.net.name/dns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.name/dns.fidl;l=10)*
+*Defined in [fuchsia.net.name/dns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.name/dns.fidl;l=10)*
 
 <p>Extra information about statically set DNS servers.</p>
 
@@ -228,7 +228,7 @@ conditions above.</li>
 ## **UNIONS**
 
 ### DnsServerSource {#DnsServerSource}
-*Defined in [fuchsia.net.name/dns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.name/dns.fidl;l=32)*
+*Defined in [fuchsia.net.name/dns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.name/dns.fidl;l=32)*
 
 <p>The configuration source for a <a class='link' href='#DnsServer'>DnsServer</a>.</p>
 
@@ -265,7 +265,7 @@ conditions above.</li>
         </tr></table>
 
 ### LookupAdmin_SetDnsServers_Result {#LookupAdmin_SetDnsServers_Result}
-*Defined in [fuchsia.net.name/lookup_admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.name/lookup_admin.fidl;l=21)*
+*Defined in [fuchsia.net.name/lookup_admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.name/lookup_admin.fidl;l=21)*
 
 
 <table>

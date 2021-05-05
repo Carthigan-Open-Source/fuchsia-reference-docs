@@ -14,7 +14,7 @@ directly.</p>
 ## **PROTOCOLS**
 
 ## Oauth {#Oauth}
-*Defined in [fuchsia.identity.external/auth_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.external/auth_provider.fidl;l=36)*
+*Defined in [fuchsia.identity.external/auth_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.external/auth_provider.fidl;l=36)*
 
 <p>A protocol to request the creation, exchange, and revokation of Oauth 2.0
 tokens.</p>
@@ -123,7 +123,7 @@ available the fields in access_token will be unpopulated).</p>
         </tr></table>
 
 ## OauthOpenIdConnect {#OauthOpenIdConnect}
-*Defined in [fuchsia.identity.external/auth_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.external/auth_provider.fidl;l=85)*
+*Defined in [fuchsia.identity.external/auth_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.external/auth_provider.fidl;l=85)*
 
 <p>A protocol to perform exchanges between Oauth 2.0 and OpenID Connect tokens.</p>
 
@@ -178,7 +178,7 @@ available the fields in access_token will be unpopulated).</p>
         </tr></table>
 
 ## OpenIdConnect {#OpenIdConnect}
-*Defined in [fuchsia.identity.external/auth_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.external/auth_provider.fidl;l=60)*
+*Defined in [fuchsia.identity.external/auth_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.external/auth_provider.fidl;l=60)*
 
 <p>A protocol to request the creation, exchange, and revokation of OpenID
 Connect tokens.</p>
@@ -213,7 +213,7 @@ Connect tokens.</p>
 ## **STRUCTS**
 
 ### OauthOpenIdConnect_GetIdTokenFromRefreshToken_Response {#OauthOpenIdConnect_GetIdTokenFromRefreshToken_Response}
-*Defined in [fuchsia.identity.external/auth_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.external/auth_provider.fidl;l=88)*
+*Defined in [fuchsia.identity.external/auth_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.external/auth_provider.fidl;l=88)*
 
 
 
@@ -229,7 +229,7 @@ Connect tokens.</p>
 </table>
 
 ### OauthOpenIdConnect_GetUserInfoFromAccessToken_Response {#OauthOpenIdConnect_GetUserInfoFromAccessToken_Response}
-*Defined in [fuchsia.identity.external/auth_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.external/auth_provider.fidl;l=92)*
+*Defined in [fuchsia.identity.external/auth_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.external/auth_provider.fidl;l=92)*
 
 
 
@@ -245,7 +245,7 @@ Connect tokens.</p>
 </table>
 
 ### Oauth_CreateRefreshToken_Response {#Oauth_CreateRefreshToken_Response}
-*Defined in [fuchsia.identity.external/auth_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.external/auth_provider.fidl;l=41)*
+*Defined in [fuchsia.identity.external/auth_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.external/auth_provider.fidl;l=41)*
 
 
 
@@ -268,7 +268,7 @@ Connect tokens.</p>
 </table>
 
 ### Oauth_GetAccessTokenFromRefreshToken_Response {#Oauth_GetAccessTokenFromRefreshToken_Response}
-*Defined in [fuchsia.identity.external/auth_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.external/auth_provider.fidl;l=48)*
+*Defined in [fuchsia.identity.external/auth_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.external/auth_provider.fidl;l=48)*
 
 
 
@@ -284,7 +284,7 @@ Connect tokens.</p>
 </table>
 
 ### Oauth_RevokeAccessToken_Response {#Oauth_RevokeAccessToken_Response}
-*Defined in [fuchsia.identity.external/auth_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.external/auth_provider.fidl;l=54)*
+*Defined in [fuchsia.identity.external/auth_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.external/auth_provider.fidl;l=54)*
 
 
 
@@ -293,7 +293,7 @@ Connect tokens.</p>
 </table>
 
 ### Oauth_RevokeRefreshToken_Response {#Oauth_RevokeRefreshToken_Response}
-*Defined in [fuchsia.identity.external/auth_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.external/auth_provider.fidl;l=51)*
+*Defined in [fuchsia.identity.external/auth_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.external/auth_provider.fidl;l=51)*
 
 
 
@@ -302,7 +302,7 @@ Connect tokens.</p>
 </table>
 
 ### OpenIdConnect_RevokeIdToken_Response {#OpenIdConnect_RevokeIdToken_Response}
-*Defined in [fuchsia.identity.external/auth_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.external/auth_provider.fidl;l=62)*
+*Defined in [fuchsia.identity.external/auth_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.external/auth_provider.fidl;l=62)*
 
 
 
@@ -317,7 +317,7 @@ Connect tokens.</p>
 ### Error {#Error}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.identity.external/common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.external/common.fidl;l=8)*
+*Defined in [fuchsia.identity.external/common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.external/common.fidl;l=8)*
 
 <p>Specifies the reason that a fuchsia.identity.external method failed.</p>
 
@@ -400,7 +400,7 @@ not sufficiently powerful to complete the requested exchange.</p>
 ### OauthAccessTokenFromOauthRefreshTokenRequest {#OauthAccessTokenFromOauthRefreshTokenRequest}
 
 
-*Defined in [fuchsia.identity.external/auth_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.external/auth_provider.fidl;l=22)*
+*Defined in [fuchsia.identity.external/auth_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.external/auth_provider.fidl;l=22)*
 
 <p>The request format used to exchange an OAuth 2.0 Refresh Token for an
 Access Token.</p>
@@ -439,7 +439,7 @@ default set of scopes defined by the implementation will be used.</p>
 ### OauthRefreshTokenRequest {#OauthRefreshTokenRequest}
 
 
-*Defined in [fuchsia.identity.external/auth_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.external/auth_provider.fidl;l=11)*
+*Defined in [fuchsia.identity.external/auth_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.external/auth_provider.fidl;l=11)*
 
 <p>The request format used to create a new OAuth 2.0 Refresh Token.</p>
 
@@ -469,7 +469,7 @@ authenticate. This field is required.</p>
 ### OpenIdTokenFromOauthRefreshTokenRequest {#OpenIdTokenFromOauthRefreshTokenRequest}
 
 
-*Defined in [fuchsia.identity.external/auth_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.external/auth_provider.fidl;l=67)*
+*Defined in [fuchsia.identity.external/auth_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.external/auth_provider.fidl;l=67)*
 
 <p>The request format used to exchange an OAuth 2.0 Refresh Token for an
 OpenID Connect ID token.</p>
@@ -500,7 +500,7 @@ will be used.</p>
 ### OpenIdUserInfoFromOauthAccessTokenRequest {#OpenIdUserInfoFromOauthAccessTokenRequest}
 
 
-*Defined in [fuchsia.identity.external/auth_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.external/auth_provider.fidl;l=78)*
+*Defined in [fuchsia.identity.external/auth_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.external/auth_provider.fidl;l=78)*
 
 <p>The request format used to exchange an OAuth 2.0 Access Token for a User
 Info response as defined by OpenID Connect.</p>
@@ -523,7 +523,7 @@ Info response as defined by OpenID Connect.</p>
 ## **UNIONS**
 
 ### OauthOpenIdConnect_GetIdTokenFromRefreshToken_Result {#OauthOpenIdConnect_GetIdTokenFromRefreshToken_Result}
-*Defined in [fuchsia.identity.external/auth_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.external/auth_provider.fidl;l=88)*
+*Defined in [fuchsia.identity.external/auth_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.external/auth_provider.fidl;l=88)*
 
 
 <table>
@@ -542,7 +542,7 @@ Info response as defined by OpenID Connect.</p>
         </tr></table>
 
 ### OauthOpenIdConnect_GetUserInfoFromAccessToken_Result {#OauthOpenIdConnect_GetUserInfoFromAccessToken_Result}
-*Defined in [fuchsia.identity.external/auth_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.external/auth_provider.fidl;l=92)*
+*Defined in [fuchsia.identity.external/auth_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.external/auth_provider.fidl;l=92)*
 
 
 <table>
@@ -561,7 +561,7 @@ Info response as defined by OpenID Connect.</p>
         </tr></table>
 
 ### Oauth_CreateRefreshToken_Result {#Oauth_CreateRefreshToken_Result}
-*Defined in [fuchsia.identity.external/auth_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.external/auth_provider.fidl;l=41)*
+*Defined in [fuchsia.identity.external/auth_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.external/auth_provider.fidl;l=41)*
 
 
 <table>
@@ -580,7 +580,7 @@ Info response as defined by OpenID Connect.</p>
         </tr></table>
 
 ### Oauth_GetAccessTokenFromRefreshToken_Result {#Oauth_GetAccessTokenFromRefreshToken_Result}
-*Defined in [fuchsia.identity.external/auth_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.external/auth_provider.fidl;l=48)*
+*Defined in [fuchsia.identity.external/auth_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.external/auth_provider.fidl;l=48)*
 
 
 <table>
@@ -599,7 +599,7 @@ Info response as defined by OpenID Connect.</p>
         </tr></table>
 
 ### Oauth_RevokeAccessToken_Result {#Oauth_RevokeAccessToken_Result}
-*Defined in [fuchsia.identity.external/auth_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.external/auth_provider.fidl;l=54)*
+*Defined in [fuchsia.identity.external/auth_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.external/auth_provider.fidl;l=54)*
 
 
 <table>
@@ -618,7 +618,7 @@ Info response as defined by OpenID Connect.</p>
         </tr></table>
 
 ### Oauth_RevokeRefreshToken_Result {#Oauth_RevokeRefreshToken_Result}
-*Defined in [fuchsia.identity.external/auth_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.external/auth_provider.fidl;l=51)*
+*Defined in [fuchsia.identity.external/auth_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.external/auth_provider.fidl;l=51)*
 
 
 <table>
@@ -637,7 +637,7 @@ Info response as defined by OpenID Connect.</p>
         </tr></table>
 
 ### OpenIdConnect_RevokeIdToken_Result {#OpenIdConnect_RevokeIdToken_Result}
-*Defined in [fuchsia.identity.external/auth_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.identity.external/auth_provider.fidl;l=62)*
+*Defined in [fuchsia.identity.external/auth_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.identity.external/auth_provider.fidl;l=62)*
 
 
 <table>

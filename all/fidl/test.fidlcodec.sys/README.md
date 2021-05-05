@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## ComponentController {#ComponentController}
-*Defined in [test.fidlcodec.sys/sys.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl_codec/testdata/sys.test.fidl;l=57)*
+*Defined in [test.fidlcodec.sys/sys.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl_codec/testdata/sys.test.fidl;l=57)*
 
 
 ### Detach {#test.fidlcodec.sys/ComponentController.Detach}
@@ -60,7 +60,7 @@
         </tr></table>
 
 ## Environment {#Environment}
-*Defined in [test.fidlcodec.sys/sys.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl_codec/testdata/sys.test.fidl;l=139)*
+*Defined in [test.fidlcodec.sys/sys.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl_codec/testdata/sys.test.fidl;l=139)*
 
 
 ### CreateNestedEnvironment {#test.fidlcodec.sys/Environment.CreateNestedEnvironment}
@@ -144,7 +144,7 @@
 
 
 ## EnvironmentController {#EnvironmentController}
-*Defined in [test.fidlcodec.sys/sys.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl_codec/testdata/sys.test.fidl;l=96)*
+*Defined in [test.fidlcodec.sys/sys.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl_codec/testdata/sys.test.fidl;l=96)*
 
 
 ### Detach {#test.fidlcodec.sys/EnvironmentController.Detach}
@@ -182,7 +182,7 @@
     </table>
 
 ## JobProvider {#JobProvider}
-*Defined in [test.fidlcodec.sys/sys.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl_codec/testdata/sys.test.fidl;l=200)*
+*Defined in [test.fidlcodec.sys/sys.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl_codec/testdata/sys.test.fidl;l=200)*
 
 
 ### GetJob {#test.fidlcodec.sys/JobProvider.GetJob}
@@ -205,7 +205,7 @@
         </tr></table>
 
 ## Launcher {#Launcher}
-*Defined in [test.fidlcodec.sys/sys.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl_codec/testdata/sys.test.fidl;l=276)*
+*Defined in [test.fidlcodec.sys/sys.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl_codec/testdata/sys.test.fidl;l=276)*
 
 
 ### CreateComponent {#test.fidlcodec.sys/Launcher.CreateComponent}
@@ -229,7 +229,7 @@
 
 
 ## Loader {#Loader}
-*Defined in [test.fidlcodec.sys/sys.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl_codec/testdata/sys.test.fidl;l=293)*
+*Defined in [test.fidlcodec.sys/sys.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl_codec/testdata/sys.test.fidl;l=293)*
 
 
 ### LoadUrl {#test.fidlcodec.sys/Loader.LoadUrl}
@@ -257,7 +257,7 @@
         </tr></table>
 
 ## Provider {#Provider}
-*Defined in [test.fidlcodec.sys/sys.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl_codec/testdata/sys.test.fidl;l=377)*
+*Defined in [test.fidlcodec.sys/sys.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl_codec/testdata/sys.test.fidl;l=377)*
 
 
 ### ConnectToService {#test.fidlcodec.sys/Provider.ConnectToService}
@@ -281,7 +281,7 @@
 
 
 ## Runner {#Runner}
-*Defined in [test.fidlcodec.sys/sys.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl_codec/testdata/sys.test.fidl;l=354)*
+*Defined in [test.fidlcodec.sys/sys.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl_codec/testdata/sys.test.fidl;l=354)*
 
 
 ### StartComponent {#test.fidlcodec.sys/Runner.StartComponent}
@@ -314,7 +314,7 @@
 ## **STRUCTS**
 
 ### Buffer {#Buffer}
-*Defined in [test.fidlcodec.sys/sys.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl_codec/testdata/sys.test.fidl;l=19)*
+*Defined in [test.fidlcodec.sys/sys.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl_codec/testdata/sys.test.fidl;l=19)*
 
 <p>A Buffer for data whose size is not necessarily a multiple of the page
 size.</p>
@@ -346,7 +346,7 @@ than the physical size of the vmo.</p>
 </table>
 
 ### EnvironmentOptions {#EnvironmentOptions}
-*Defined in [test.fidlcodec.sys/sys.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl_codec/testdata/sys.test.fidl;l=117)*
+*Defined in [test.fidlcodec.sys/sys.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl_codec/testdata/sys.test.fidl;l=117)*
 
 
 
@@ -383,7 +383,7 @@ than the physical size of the vmo.</p>
 </table>
 
 ### FileDescriptor {#FileDescriptor}
-*Defined in [test.fidlcodec.sys/sys.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl_codec/testdata/sys.test.fidl;l=207)*
+*Defined in [test.fidlcodec.sys/sys.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl_codec/testdata/sys.test.fidl;l=207)*
 
 
 
@@ -434,7 +434,7 @@ than the physical size of the vmo.</p>
 </table>
 
 ### FlatNamespace {#FlatNamespace}
-*Defined in [test.fidlcodec.sys/sys.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl_codec/testdata/sys.test.fidl;l=186)*
+*Defined in [test.fidlcodec.sys/sys.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl_codec/testdata/sys.test.fidl;l=186)*
 
 
 
@@ -457,7 +457,7 @@ than the physical size of the vmo.</p>
 </table>
 
 ### LaunchInfo {#LaunchInfo}
-*Defined in [test.fidlcodec.sys/sys.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl_codec/testdata/sys.test.fidl;l=221)*
+*Defined in [test.fidlcodec.sys/sys.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl_codec/testdata/sys.test.fidl;l=221)*
 
 
 
@@ -515,7 +515,7 @@ than the physical size of the vmo.</p>
 </table>
 
 ### Package {#Package}
-*Defined in [test.fidlcodec.sys/sys.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl_codec/testdata/sys.test.fidl;l=332)*
+*Defined in [test.fidlcodec.sys/sys.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl_codec/testdata/sys.test.fidl;l=332)*
 
 
 
@@ -545,7 +545,7 @@ than the physical size of the vmo.</p>
 </table>
 
 ### ProgramMetadata {#ProgramMetadata}
-*Defined in [test.fidlcodec.sys/sys.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl_codec/testdata/sys.test.fidl;l=318)*
+*Defined in [test.fidlcodec.sys/sys.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl_codec/testdata/sys.test.fidl;l=318)*
 
 
 
@@ -568,7 +568,7 @@ than the physical size of the vmo.</p>
 </table>
 
 ### ServiceList {#ServiceList}
-*Defined in [test.fidlcodec.sys/sys.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl_codec/testdata/sys.test.fidl;l=259)*
+*Defined in [test.fidlcodec.sys/sys.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl_codec/testdata/sys.test.fidl;l=259)*
 
 
 
@@ -598,7 +598,7 @@ than the physical size of the vmo.</p>
 </table>
 
 ### StartupInfo {#StartupInfo}
-*Defined in [test.fidlcodec.sys/sys.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl_codec/testdata/sys.test.fidl;l=302)*
+*Defined in [test.fidlcodec.sys/sys.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl_codec/testdata/sys.test.fidl;l=302)*
 
 
 
@@ -634,7 +634,7 @@ than the physical size of the vmo.</p>
 ### TerminationReason {#TerminationReason}
 Type: <code>uint32</code>
 
-*Defined in [test.fidlcodec.sys/sys.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl_codec/testdata/sys.test.fidl;l=28)*
+*Defined in [test.fidlcodec.sys/sys.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl_codec/testdata/sys.test.fidl;l=28)*
 
 
 
@@ -689,7 +689,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="LABEL_MAX_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl_codec/testdata/sys.test.fidl;l=115">LABEL_MAX_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl_codec/testdata/sys.test.fidl;l=115">LABEL_MAX_LENGTH</a></td>
             <td>
                     <code>32</code>
                 </td>

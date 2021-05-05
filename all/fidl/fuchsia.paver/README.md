@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## BootManager {#BootManager}
-*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.paver/paver.fidl;l=215)*
+*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.paver/paver.fidl;l=215)*
 
 <p>Protocol for managing boot configurations.</p>
 <p>All functions will first check the A/B/R metadata and reset it to
@@ -213,7 +213,7 @@ error during health check. This method would be then called on the new configura
         </tr></table>
 
 ## DataSink {#DataSink}
-*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.paver/paver.fidl;l=126)*
+*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.paver/paver.fidl;l=126)*
 
 <p>Protocol for reading and writing boot partitions.</p>
 <p>A note on DataSink.Flush() (and BootManager.Flush() coming after):</p>
@@ -479,7 +479,7 @@ configurations.</p>
         </tr></table>
 
 ## DynamicDataSink {#DynamicDataSink}
-*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.paver/paver.fidl;l=196)*
+*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.paver/paver.fidl;l=196)*
 
 <p>Specialized DataSink with dynamic partition tables.</p>
 
@@ -775,7 +775,7 @@ configurations.</p>
         </tr></table>
 
 ## Paver {#Paver}
-*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.paver/paver.fidl;l=81)*
+*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.paver/paver.fidl;l=81)*
 
 
 ### FindBootManager {#fuchsia.paver/Paver.FindBootManager}
@@ -856,7 +856,7 @@ partitions within this block device.</p>
 
 
 ## PayloadStream {#PayloadStream}
-*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.paver/paver.fidl;l=69)*
+*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.paver/paver.fidl;l=69)*
 
 <p>Protocol for streaming the FVM payload.</p>
 
@@ -908,7 +908,7 @@ Any subsequent calls will return ZX_ERR_ALREADY_BOUND.</p>
         </tr></table>
 
 ## Sysconfig {#Sysconfig}
-*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.paver/paver.fidl;l=285)*
+*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.paver/paver.fidl;l=285)*
 
 <p>Protocol that provides access to sysconfig-data sub-partition in sysconfig partition.
 The main user of the protocol are pkg-solver and system update-checker, which need to
@@ -1024,7 +1024,7 @@ read/write sysconfig-data channel.</p>
 ## **STRUCTS**
 
 ### BootManager_QueryActiveConfiguration_Response {#BootManager_QueryActiveConfiguration_Response}
-*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.paver/paver.fidl;l=227)*
+*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.paver/paver.fidl;l=227)*
 
 
 
@@ -1040,7 +1040,7 @@ read/write sysconfig-data channel.</p>
 </table>
 
 ### BootManager_QueryConfigurationStatus_Response {#BootManager_QueryConfigurationStatus_Response}
-*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.paver/paver.fidl;l=233)*
+*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.paver/paver.fidl;l=233)*
 
 
 
@@ -1056,7 +1056,7 @@ read/write sysconfig-data channel.</p>
 </table>
 
 ### BootManager_QueryCurrentConfiguration_Response {#BootManager_QueryCurrentConfiguration_Response}
-*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.paver/paver.fidl;l=220)*
+*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.paver/paver.fidl;l=220)*
 
 
 
@@ -1072,7 +1072,7 @@ read/write sysconfig-data channel.</p>
 </table>
 
 ### DataSink_ReadAsset_Response {#DataSink_ReadAsset_Response}
-*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.paver/paver.fidl;l=130)*
+*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.paver/paver.fidl;l=130)*
 
 
 
@@ -1088,7 +1088,7 @@ read/write sysconfig-data channel.</p>
 </table>
 
 ### DataSink_WipeVolume_Response {#DataSink_WipeVolume_Response}
-*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.paver/paver.fidl;l=189)*
+*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.paver/paver.fidl;l=189)*
 
 
 
@@ -1104,7 +1104,7 @@ read/write sysconfig-data channel.</p>
 </table>
 
 ### ReadInfo {#ReadInfo}
-*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.paver/paver.fidl;l=39)*
+*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.paver/paver.fidl;l=39)*
 
 
 
@@ -1129,7 +1129,7 @@ read/write sysconfig-data channel.</p>
 </table>
 
 ### Sysconfig_GetPartitionSize_Response {#Sysconfig_GetPartitionSize_Response}
-*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.paver/paver.fidl;l=293)*
+*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.paver/paver.fidl;l=293)*
 
 
 
@@ -1145,7 +1145,7 @@ read/write sysconfig-data channel.</p>
 </table>
 
 ### Sysconfig_Read_Response {#Sysconfig_Read_Response}
-*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.paver/paver.fidl;l=287)*
+*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.paver/paver.fidl;l=287)*
 
 
 
@@ -1167,7 +1167,7 @@ read/write sysconfig-data channel.</p>
 ### Asset {#Asset}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.paver/paver.fidl;l=22)*
+*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.paver/paver.fidl;l=22)*
 
 <p>Describes assets which may be updated. Each asset has 3 versions, each tied to a particular
 configuration.</p>
@@ -1189,7 +1189,7 @@ configuration.</p>
 ### Configuration {#Configuration}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.paver/paver.fidl;l=14)*
+*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.paver/paver.fidl;l=14)*
 
 <p>Describes the version of an asset.</p>
 
@@ -1212,7 +1212,7 @@ Type: <code>uint32</code>
 ### ConfigurationStatus {#ConfigurationStatus}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.paver/paver.fidl;l=30)*
+*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.paver/paver.fidl;l=30)*
 
 <p>Set of states configuration may be in.</p>
 
@@ -1242,7 +1242,7 @@ Type: <code>uint32</code>
 ## **UNIONS**
 
 ### BootManager_QueryActiveConfiguration_Result {#BootManager_QueryActiveConfiguration_Result}
-*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.paver/paver.fidl;l=227)*
+*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.paver/paver.fidl;l=227)*
 
 
 <table>
@@ -1261,7 +1261,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### BootManager_QueryConfigurationStatus_Result {#BootManager_QueryConfigurationStatus_Result}
-*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.paver/paver.fidl;l=233)*
+*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.paver/paver.fidl;l=233)*
 
 
 <table>
@@ -1280,7 +1280,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### BootManager_QueryCurrentConfiguration_Result {#BootManager_QueryCurrentConfiguration_Result}
-*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.paver/paver.fidl;l=220)*
+*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.paver/paver.fidl;l=220)*
 
 
 <table>
@@ -1299,7 +1299,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### DataSink_ReadAsset_Result {#DataSink_ReadAsset_Result}
-*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.paver/paver.fidl;l=130)*
+*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.paver/paver.fidl;l=130)*
 
 
 <table>
@@ -1318,7 +1318,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### DataSink_WipeVolume_Result {#DataSink_WipeVolume_Result}
-*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.paver/paver.fidl;l=189)*
+*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.paver/paver.fidl;l=189)*
 
 
 <table>
@@ -1337,7 +1337,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### ReadResult {#ReadResult}
-*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.paver/paver.fidl;l=46)*
+*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.paver/paver.fidl;l=46)*
 
 
 <table>
@@ -1365,7 +1365,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Sysconfig_GetPartitionSize_Result {#Sysconfig_GetPartitionSize_Result}
-*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.paver/paver.fidl;l=293)*
+*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.paver/paver.fidl;l=293)*
 
 
 <table>
@@ -1384,7 +1384,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Sysconfig_Read_Result {#Sysconfig_Read_Result}
-*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.paver/paver.fidl;l=287)*
+*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.paver/paver.fidl;l=287)*
 
 
 <table>
@@ -1403,7 +1403,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### WriteFirmwareResult {#WriteFirmwareResult}
-*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.paver/paver.fidl;l=55)*
+*Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.paver/paver.fidl;l=55)*
 
 
 <table>

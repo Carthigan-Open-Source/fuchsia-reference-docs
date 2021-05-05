@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## LifecycleController {#LifecycleController}
-*Defined in [fuchsia.ui.lifecycle/lifecycle_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.lifecycle/lifecycle_controller.fidl;l=9)*
+*Defined in [fuchsia.ui.lifecycle/lifecycle_controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.lifecycle/lifecycle_controller.fidl;l=9)*
 
 <p>An interface implemented by system UI components that wish to terminate gracefully.</p>
 

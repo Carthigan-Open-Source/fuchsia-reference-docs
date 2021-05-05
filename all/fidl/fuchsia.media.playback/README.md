@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## ElementarySource {#ElementarySource}
-*Defined in [fuchsia.media.playback/source_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.media.playback/source_manager.fidl;l=53)*
+*Defined in [fuchsia.media.playback/source_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.playback/source_manager.fidl;l=53)*
 
 <p><code>Source</code> variant for providing elementary streams directly to the player.</p>
 
@@ -83,7 +83,7 @@ closing the <code>SimpleStreamSink</code>. <code>ticks_per_second_numerator</cod
         </tr></table>
 
 ## Player {#Player}
-*Defined in [fuchsia.media.playback/player.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.media.playback/player.fidl;l=15)*
+*Defined in [fuchsia.media.playback/player.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.playback/player.fidl;l=15)*
 
 <p>Plays media.</p>
 
@@ -370,7 +370,7 @@ transition.</p>
 
 
 ## SeekingReader {#SeekingReader}
-*Defined in [fuchsia.media.playback/seeking_reader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.media.playback/seeking_reader.fidl;l=11)*
+*Defined in [fuchsia.media.playback/seeking_reader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.playback/seeking_reader.fidl;l=11)*
 
 
 ### Describe {#fuchsia.media.playback/SeekingReader.Describe}
@@ -432,7 +432,7 @@ transition.</p>
         </tr></table>
 
 ## Source {#Source}
-*Defined in [fuchsia.media.playback/source_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.media.playback/source_manager.fidl;l=46)*
+*Defined in [fuchsia.media.playback/source_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.playback/source_manager.fidl;l=46)*
 
 <p>A source of content that may be used by a player.</p>
 
@@ -452,7 +452,7 @@ transition.</p>
         </tr></table>
 
 ## SourceManager {#SourceManager}
-*Defined in [fuchsia.media.playback/source_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.media.playback/source_manager.fidl;l=11)*
+*Defined in [fuchsia.media.playback/source_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.playback/source_manager.fidl;l=11)*
 
 <p>Manages sources on behalf of a Player.</p>
 
@@ -606,7 +606,7 @@ transition.</p>
 ## **STRUCTS**
 
 ### PlayerStatus {#PlayerStatus}
-*Defined in [fuchsia.media.playback/player.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.media.playback/player.fidl;l=51)*
+*Defined in [fuchsia.media.playback/player.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.playback/player.fidl;l=51)*
 
 <p>Player status information.</p>
 
@@ -737,7 +737,7 @@ null if the timeline function is currently undefined.</p>
 </table>
 
 ### Problem {#Problem}
-*Defined in [fuchsia.media.playback/problem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.media.playback/problem.fidl;l=17)*
+*Defined in [fuchsia.media.playback/problem.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.playback/problem.fidl;l=17)*
 
 <p>Models a problem preventing intended operation.</p>
 <p>A <code>Problem</code> is generally surfaced as part of a component's status, probably
@@ -771,7 +771,7 @@ general means of dismissing a problem.</p>
 </table>
 
 ### SourceStatus {#SourceStatus}
-*Defined in [fuchsia.media.playback/source_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.media.playback/source_manager.fidl;l=89)*
+*Defined in [fuchsia.media.playback/source_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.playback/source_manager.fidl;l=89)*
 
 <p>Source status information.</p>
 
@@ -860,43 +860,43 @@ indicates that the source is functioning as intended.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="PROBLEM_ASSET_NOT_FOUND">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.media.playback/problem.fidl;l=27">PROBLEM_ASSET_NOT_FOUND</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.playback/problem.fidl;l=27">PROBLEM_ASSET_NOT_FOUND</a></td>
             <td><code>fuchsia.media.playback.AssetNotFound</code></td>
                     <td><code>String</code></td>
             <td></td>
         </tr>
     <tr id="PROBLEM_AUDIO_ENCODING_NOT_SUPPORTED">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.media.playback/problem.fidl;l=31">PROBLEM_AUDIO_ENCODING_NOT_SUPPORTED</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.playback/problem.fidl;l=31">PROBLEM_AUDIO_ENCODING_NOT_SUPPORTED</a></td>
             <td><code>fuchsia.media.playback.AudioEncodingNotSupported</code></td>
                     <td><code>String</code></td>
             <td></td>
         </tr>
     <tr id="PROBLEM_CONNECTION_FAILED">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.media.playback/problem.fidl;l=35">PROBLEM_CONNECTION_FAILED</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.playback/problem.fidl;l=35">PROBLEM_CONNECTION_FAILED</a></td>
             <td><code>fuchsia.media.playback.ConnectionFailed</code></td>
                     <td><code>String</code></td>
             <td></td>
         </tr>
     <tr id="PROBLEM_CONTAINER_NOT_SUPPORTED">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.media.playback/problem.fidl;l=29">PROBLEM_CONTAINER_NOT_SUPPORTED</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.playback/problem.fidl;l=29">PROBLEM_CONTAINER_NOT_SUPPORTED</a></td>
             <td><code>fuchsia.media.playback.ContainerNotSupported</code></td>
                     <td><code>String</code></td>
             <td></td>
         </tr>
     <tr id="PROBLEM_INTERNAL">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.media.playback/problem.fidl;l=25">PROBLEM_INTERNAL</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.playback/problem.fidl;l=25">PROBLEM_INTERNAL</a></td>
             <td><code>fuchsia.media.playback.Internal</code></td>
                     <td><code>String</code></td>
             <td></td>
         </tr>
     <tr id="PROBLEM_VIDEO_ENCODING_NOT_SUPPORTED">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.media.playback/problem.fidl;l=33">PROBLEM_VIDEO_ENCODING_NOT_SUPPORTED</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.playback/problem.fidl;l=33">PROBLEM_VIDEO_ENCODING_NOT_SUPPORTED</a></td>
             <td><code>fuchsia.media.playback.VideoEncodingNotSupported</code></td>
                     <td><code>String</code></td>
             <td></td>
         </tr>
     <tr id="UNKNOWN_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.media.playback/seeking_reader.fidl;l=25">UNKNOWN_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.playback/seeking_reader.fidl;l=25">UNKNOWN_SIZE</a></td>
             <td>
                     <code>18446744073709551615</code>
                 </td>

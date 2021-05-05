@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Counter {#Counter}
-*Defined in [fuchsia.netemul.example/counter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/connectivity/network/testing/netemul/runner/test/inheritance/counter.fidl;l=9)*
+*Defined in [fuchsia.netemul.example/counter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul/runner/test/inheritance/counter.fidl;l=9)*
 
 <p>Sample interface that keeps a stateful integer counter starting at zero</p>
 

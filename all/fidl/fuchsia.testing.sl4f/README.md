@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## FacadeIterator {#FacadeIterator}
-*Defined in [fuchsia.testing.sl4f/sl4f.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.testing.sl4f/sl4f.fidl;l=11)*
+*Defined in [fuchsia.testing.sl4f/sl4f.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.testing.sl4f/sl4f.fidl;l=11)*
 
 <p>Implemented by a backend component hosting one or more facades. Used to acquire the list of
 facades hosted by a <code>FacadeProvider</code> instance.</p>
@@ -31,7 +31,7 @@ facades hosted by a <code>FacadeProvider</code> instance.</p>
         </tr></table>
 
 ## FacadeProvider {#FacadeProvider}
-*Defined in [fuchsia.testing.sl4f/sl4f.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.testing.sl4f/sl4f.fidl;l=20)*
+*Defined in [fuchsia.testing.sl4f/sl4f.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.testing.sl4f/sl4f.fidl;l=20)*
 
 <p>Implemented by a backend component hosting one or more facades. A facade must only be hosted by
 a signel <code>FacadeProvider</code> instance.

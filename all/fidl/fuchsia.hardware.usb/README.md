@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Usb {#Usb}
-*Defined in [fuchsia.hardware.usb/usb.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.usb/usb.fidl;l=12)*
+*Defined in [fuchsia.hardware.usb/usb.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.usb/usb.fidl;l=12)*
 
 
 ### CancelAll {#fuchsia.hardware.usb/Usb.CancelAll}

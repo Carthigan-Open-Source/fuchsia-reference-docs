@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## MindReader {#MindReader}
-*Defined in [fuchsia.services.examples/mind_reader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:examples/dart/fuchsia_services/mind_reader/fidl/mind_reader.fidl;l=8)*
+*Defined in [fuchsia.services.examples/mind_reader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/dart/fuchsia_services/mind_reader/fidl/mind_reader.fidl;l=8)*
 
 
 ### ReadMind {#fuchsia.services.examples/MindReader.ReadMind}
@@ -31,7 +31,7 @@ what the calling process is thinking.</p>
         </tr></table>
 
 ## ThoughtLeaker {#ThoughtLeaker}
-*Defined in [fuchsia.services.examples/mind_reader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:examples/dart/fuchsia_services/mind_reader/fidl/mind_reader.fidl;l=15)*
+*Defined in [fuchsia.services.examples/mind_reader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/dart/fuchsia_services/mind_reader/fidl/mind_reader.fidl;l=15)*
 
 
 ### CurrentThought {#fuchsia.services.examples/ThoughtLeaker.CurrentThought}

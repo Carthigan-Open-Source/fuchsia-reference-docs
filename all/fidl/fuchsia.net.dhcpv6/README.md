@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Client {#Client}
-*Defined in [fuchsia.net.dhcpv6/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.dhcpv6/client.fidl;l=139)*
+*Defined in [fuchsia.net.dhcpv6/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcpv6/client.fidl;l=139)*
 
 <p>Provides methods to watch for discovered network configurations.</p>
 <p>The lifetime of the the client is tied to the channel; closing the channel
@@ -108,7 +108,7 @@ cause the <code>DnsServerWatcher</code> channel to be closed.</p>
         </tr></table>
 
 ## ClientProvider {#ClientProvider}
-*Defined in [fuchsia.net.dhcpv6/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.dhcpv6/client.fidl;l=125)*
+*Defined in [fuchsia.net.dhcpv6/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcpv6/client.fidl;l=125)*
 
 <p>Provides a method to create new clients.</p>
 
@@ -144,7 +144,7 @@ with an epitaph explaining the reason.</li>
 ## **STRUCTS**
 
 ### Client_Shutdown_Response {#Client_Shutdown_Response}
-*Defined in [fuchsia.net.dhcpv6/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.dhcpv6/client.fidl;l=171)*
+*Defined in [fuchsia.net.dhcpv6/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcpv6/client.fidl;l=171)*
 
 
 
@@ -161,7 +161,7 @@ with an epitaph explaining the reason.</li>
 ### AddressAssignmentConfig {#AddressAssignmentConfig}
 
 
-*Defined in [fuchsia.net.dhcpv6/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.dhcpv6/client.fidl;l=41)*
+*Defined in [fuchsia.net.dhcpv6/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcpv6/client.fidl;l=41)*
 
 <p>Configuration for negotiating addresses.</p>
 
@@ -186,7 +186,7 @@ addresses will be negotiated).</p>
 ### AddressConfig {#AddressConfig}
 
 
-*Defined in [fuchsia.net.dhcpv6/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.dhcpv6/client.fidl;l=17)*
+*Defined in [fuchsia.net.dhcpv6/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcpv6/client.fidl;l=17)*
 
 <p>Configuration for an address type.</p>
 
@@ -225,7 +225,7 @@ address hints are provided.</p>
 ### ClientConfig {#ClientConfig}
 
 
-*Defined in [fuchsia.net.dhcpv6/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.dhcpv6/client.fidl;l=73)*
+*Defined in [fuchsia.net.dhcpv6/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcpv6/client.fidl;l=73)*
 
 <p>Configuration for starting the DHCPv6 client.</p>
 <p>If the configuration requests both addresses and other configuration
@@ -267,7 +267,7 @@ configuration information will be requested).</p>
 ### InformationConfig {#InformationConfig}
 
 
-*Defined in [fuchsia.net.dhcpv6/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.dhcpv6/client.fidl;l=54)*
+*Defined in [fuchsia.net.dhcpv6/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcpv6/client.fidl;l=54)*
 
 <p>Configuration for requesting configuration information.</p>
 
@@ -289,7 +289,7 @@ configuration information will be requested).</p>
 ### NewClientParams {#NewClientParams}
 
 
-*Defined in [fuchsia.net.dhcpv6/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.dhcpv6/client.fidl;l=91)*
+*Defined in [fuchsia.net.dhcpv6/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcpv6/client.fidl;l=91)*
 
 <p>Parameters for calling <a class='link' href='#ClientProvider.NewClient'>ClientProvider.NewClient</a>.</p>
 
@@ -342,7 +342,7 @@ information.</p>
 ## **UNIONS**
 
 ### Client_Shutdown_Result {#Client_Shutdown_Result}
-*Defined in [fuchsia.net.dhcpv6/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.dhcpv6/client.fidl;l=171)*
+*Defined in [fuchsia.net.dhcpv6/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcpv6/client.fidl;l=171)*
 
 
 <table>
@@ -368,7 +368,7 @@ information.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="DEFAULT_CLIENT_PORT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.dhcpv6/client.fidl;l=14">DEFAULT_CLIENT_PORT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcpv6/client.fidl;l=14">DEFAULT_CLIENT_PORT</a></td>
             <td>
                     <code>546</code>
                 </td>
@@ -378,7 +378,7 @@ Section 7.2</a>.</p>
 </td>
         </tr>
     <tr id="RELAY_AGENT_AND_SERVER_LINK_LOCAL_MULTICAST_ADDRESS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.dhcpv6/server.fidl;l=11">RELAY_AGENT_AND_SERVER_LINK_LOCAL_MULTICAST_ADDRESS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcpv6/server.fidl;l=11">RELAY_AGENT_AND_SERVER_LINK_LOCAL_MULTICAST_ADDRESS</a></td>
             <td><code>ff02::1:2</code></td>
                     <td><code>String</code></td>
             <td><p>The link-local multicast address used by a client to communicate with
@@ -388,7 +388,7 @@ All servers and relay agents are members of this multicast group.</p>
 </td>
         </tr>
     <tr id="RELAY_AGENT_AND_SERVER_PORT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.dhcpv6/server.fidl;l=15">RELAY_AGENT_AND_SERVER_PORT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcpv6/server.fidl;l=15">RELAY_AGENT_AND_SERVER_PORT</a></td>
             <td>
                     <code>547</code>
                 </td>

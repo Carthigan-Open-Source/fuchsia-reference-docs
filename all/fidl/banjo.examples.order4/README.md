@@ -8,7 +8,7 @@
 ## **STRUCTS**
 
 ### One {#One}
-*Defined in [banjo.examples.order4/order4.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/order4.test.fidl;l=9)*
+*Defined in [banjo.examples.order4/order4.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/order4.test.fidl;l=9)*
 
 
 
@@ -24,7 +24,7 @@
 </table>
 
 ### Two {#Two}
-*Defined in [banjo.examples.order4/order4.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/order4.test.fidl;l=13)*
+*Defined in [banjo.examples.order4/order4.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/order4.test.fidl;l=13)*
 
 
 

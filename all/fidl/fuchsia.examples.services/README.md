@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## ReadOnlyAccount {#ReadOnlyAccount}
-*Defined in [fuchsia.examples.services/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:examples/components/services/test.fidl;l=14)*
+*Defined in [fuchsia.examples.services/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/components/services/test.fidl;l=14)*
 
 <p>Provides read-only access to a bank account.</p>
 
@@ -51,7 +51,7 @@
         </tr></table>
 
 ## ReadWriteAccount {#ReadWriteAccount}
-*Defined in [fuchsia.examples.services/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:examples/components/services/test.fidl;l=23)*
+*Defined in [fuchsia.examples.services/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/components/services/test.fidl;l=23)*
 
 <p>Provides read-write access to a bank account.</p>
 

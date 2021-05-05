@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## FakeCrashReporterQuerier {#FakeCrashReporterQuerier}
-*Defined in [fuchsia.feedback.testing/query.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/developer/forensics/testing/fakes/query.test.fidl;l=10)*
+*Defined in [fuchsia.feedback.testing/query.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/developer/forensics/testing/fakes/query.test.fidl;l=10)*
 
 <p>FakeCrashReporterQuerier provides a way to query a fake crash reporter component to ensure that
 crash reports are being filed as expected.</p>

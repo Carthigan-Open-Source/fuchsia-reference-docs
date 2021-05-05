@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Registry {#Registry}
-*Defined in [fuchsia.ui.accessibility.view/accessibility_view_registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.accessibility.view/accessibility_view_registry.fidl;l=12)*
+*Defined in [fuchsia.ui.accessibility.view/accessibility_view_registry.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.accessibility.view/accessibility_view_registry.fidl;l=12)*
 
 <p>Registry allows a privileged client to create an accessibility ViewHolder
 as a child of the root view in the scene graph.</p>

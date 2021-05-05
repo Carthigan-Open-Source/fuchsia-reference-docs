@@ -8,7 +8,7 @@
 ## **STRUCTS**
 
 ### membertype {#membertype}
-*Defined in [fidl.test.dangerous.union.names.lower2/fidl.test.dangerous.union.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.lower2.test.fidl;l=6)*
+*Defined in [fidl.test.dangerous.union.names.lower2/fidl.test.dangerous.union.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.lower2.test.fidl;l=6)*
 
 
 
@@ -25,7 +25,7 @@
 ## **UNIONS**
 
 ### DangerousMembers {#DangerousMembers}
-*Defined in [fidl.test.dangerous.union.names.lower2/fidl.test.dangerous.union.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.lower2.test.fidl;l=63)*
+*Defined in [fidl.test.dangerous.union.names.lower2/fidl.test.dangerous.union.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.lower2.test.fidl;l=63)*
 
 
 <table>
@@ -368,7 +368,7 @@
         </tr></table>
 
 ### alignas {#alignas}
-*Defined in [fidl.test.dangerous.union.names.lower2/fidl.test.dangerous.union.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.lower2.test.fidl;l=7)*
+*Defined in [fidl.test.dangerous.union.names.lower2/fidl.test.dangerous.union.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.lower2.test.fidl;l=7)*
 
 
 <table>
@@ -381,7 +381,7 @@
         </tr></table>
 
 ### as {#as}
-*Defined in [fidl.test.dangerous.union.names.lower2/fidl.test.dangerous.union.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.lower2.test.fidl;l=8)*
+*Defined in [fidl.test.dangerous.union.names.lower2/fidl.test.dangerous.union.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.lower2.test.fidl;l=8)*
 
 
 <table>
@@ -394,7 +394,7 @@
         </tr></table>
 
 ### atomic_cancel {#atomic_cancel}
-*Defined in [fidl.test.dangerous.union.names.lower2/fidl.test.dangerous.union.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.lower2.test.fidl;l=9)*
+*Defined in [fidl.test.dangerous.union.names.lower2/fidl.test.dangerous.union.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.lower2.test.fidl;l=9)*
 
 
 <table>
@@ -407,7 +407,7 @@
         </tr></table>
 
 ### await {#await}
-*Defined in [fidl.test.dangerous.union.names.lower2/fidl.test.dangerous.union.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.lower2.test.fidl;l=10)*
+*Defined in [fidl.test.dangerous.union.names.lower2/fidl.test.dangerous.union.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.lower2.test.fidl;l=10)*
 
 
 <table>
@@ -420,7 +420,7 @@
         </tr></table>
 
 ### bool {#bool}
-*Defined in [fidl.test.dangerous.union.names.lower2/fidl.test.dangerous.union.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.lower2.test.fidl;l=11)*
+*Defined in [fidl.test.dangerous.union.names.lower2/fidl.test.dangerous.union.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.lower2.test.fidl;l=11)*
 
 
 <table>
@@ -433,7 +433,7 @@
         </tr></table>
 
 ### bytes {#bytes}
-*Defined in [fidl.test.dangerous.union.names.lower2/fidl.test.dangerous.union.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.lower2.test.fidl;l=12)*
+*Defined in [fidl.test.dangerous.union.names.lower2/fidl.test.dangerous.union.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.lower2.test.fidl;l=12)*
 
 
 <table>
@@ -446,7 +446,7 @@
         </tr></table>
 
 ### char {#char}
-*Defined in [fidl.test.dangerous.union.names.lower2/fidl.test.dangerous.union.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.lower2.test.fidl;l=13)*
+*Defined in [fidl.test.dangerous.union.names.lower2/fidl.test.dangerous.union.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.lower2.test.fidl;l=13)*
 
 
 <table>
@@ -459,7 +459,7 @@
         </tr></table>
 
 ### clone {#clone}
-*Defined in [fidl.test.dangerous.union.names.lower2/fidl.test.dangerous.union.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.lower2.test.fidl;l=14)*
+*Defined in [fidl.test.dangerous.union.names.lower2/fidl.test.dangerous.union.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.lower2.test.fidl;l=14)*
 
 
 <table>
@@ -472,7 +472,7 @@
         </tr></table>
 
 ### coding_traits {#coding_traits}
-*Defined in [fidl.test.dangerous.union.names.lower2/fidl.test.dangerous.union.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.lower2.test.fidl;l=15)*
+*Defined in [fidl.test.dangerous.union.names.lower2/fidl.test.dangerous.union.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.lower2.test.fidl;l=15)*
 
 
 <table>
@@ -485,7 +485,7 @@
         </tr></table>
 
 ### const_cast {#const_cast}
-*Defined in [fidl.test.dangerous.union.names.lower2/fidl.test.dangerous.union.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.lower2.test.fidl;l=16)*
+*Defined in [fidl.test.dangerous.union.names.lower2/fidl.test.dangerous.union.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.lower2.test.fidl;l=16)*
 
 
 <table>
@@ -498,7 +498,7 @@
         </tr></table>
 
 ### covariant {#covariant}
-*Defined in [fidl.test.dangerous.union.names.lower2/fidl.test.dangerous.union.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.lower2.test.fidl;l=17)*
+*Defined in [fidl.test.dangerous.union.names.lower2/fidl.test.dangerous.union.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.lower2.test.fidl;l=17)*
 
 
 <table>
@@ -511,7 +511,7 @@
         </tr></table>
 
 ### decoder {#decoder}
-*Defined in [fidl.test.dangerous.union.names.lower2/fidl.test.dangerous.union.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.lower2.test.fidl;l=18)*
+*Defined in [fidl.test.dangerous.union.names.lower2/fidl.test.dangerous.union.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.lower2.test.fidl;l=18)*
 
 
 <table>
@@ -524,7 +524,7 @@
         </tr></table>
 
 ### delete {#delete}
-*Defined in [fidl.test.dangerous.union.names.lower2/fidl.test.dangerous.union.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.lower2.test.fidl;l=19)*
+*Defined in [fidl.test.dangerous.union.names.lower2/fidl.test.dangerous.union.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.lower2.test.fidl;l=19)*
 
 
 <table>
@@ -537,7 +537,7 @@
         </tr></table>
 
 ### dynamic_cast {#dynamic_cast}
-*Defined in [fidl.test.dangerous.union.names.lower2/fidl.test.dangerous.union.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.lower2.test.fidl;l=20)*
+*Defined in [fidl.test.dangerous.union.names.lower2/fidl.test.dangerous.union.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.lower2.test.fidl;l=20)*
 
 
 <table>
@@ -550,7 +550,7 @@
         </tr></table>
 
 ### ensure_values_instantiated {#ensure_values_instantiated}
-*Defined in [fidl.test.dangerous.union.names.lower2/fidl.test.dangerous.union.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.lower2.test.fidl;l=21)*
+*Defined in [fidl.test.dangerous.union.names.lower2/fidl.test.dangerous.union.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.lower2.test.fidl;l=21)*
 
 
 <table>
@@ -563,7 +563,7 @@
         </tr></table>
 
 ### explicit {#explicit}
-*Defined in [fidl.test.dangerous.union.names.lower2/fidl.test.dangerous.union.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.lower2.test.fidl;l=22)*
+*Defined in [fidl.test.dangerous.union.names.lower2/fidl.test.dangerous.union.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.lower2.test.fidl;l=22)*
 
 
 <table>
@@ -576,7 +576,7 @@
         </tr></table>
 
 ### external {#external}
-*Defined in [fidl.test.dangerous.union.names.lower2/fidl.test.dangerous.union.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.lower2.test.fidl;l=23)*
+*Defined in [fidl.test.dangerous.union.names.lower2/fidl.test.dangerous.union.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.lower2.test.fidl;l=23)*
 
 
 <table>
@@ -589,7 +589,7 @@
         </tr></table>
 
 ### fidl {#fidl}
-*Defined in [fidl.test.dangerous.union.names.lower2/fidl.test.dangerous.union.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.lower2.test.fidl;l=24)*
+*Defined in [fidl.test.dangerous.union.names.lower2/fidl.test.dangerous.union.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.lower2.test.fidl;l=24)*
 
 
 <table>
@@ -602,7 +602,7 @@
         </tr></table>
 
 ### float {#float}
-*Defined in [fidl.test.dangerous.union.names.lower2/fidl.test.dangerous.union.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.lower2.test.fidl;l=25)*
+*Defined in [fidl.test.dangerous.union.names.lower2/fidl.test.dangerous.union.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.lower2.test.fidl;l=25)*
 
 
 <table>
@@ -615,7 +615,7 @@
         </tr></table>
 
 ### friend {#friend}
-*Defined in [fidl.test.dangerous.union.names.lower2/fidl.test.dangerous.union.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.lower2.test.fidl;l=26)*
+*Defined in [fidl.test.dangerous.union.names.lower2/fidl.test.dangerous.union.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.lower2.test.fidl;l=26)*
 
 
 <table>
@@ -628,7 +628,7 @@
         </tr></table>
 
 ### get {#get}
-*Defined in [fidl.test.dangerous.union.names.lower2/fidl.test.dangerous.union.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.lower2.test.fidl;l=27)*
+*Defined in [fidl.test.dangerous.union.names.lower2/fidl.test.dangerous.union.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.lower2.test.fidl;l=27)*
 
 
 <table>
@@ -641,7 +641,7 @@
         </tr></table>
 
 ### hash_code {#hash_code}
-*Defined in [fidl.test.dangerous.union.names.lower2/fidl.test.dangerous.union.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.lower2.test.fidl;l=28)*
+*Defined in [fidl.test.dangerous.union.names.lower2/fidl.test.dangerous.union.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.lower2.test.fidl;l=28)*
 
 
 <table>
@@ -654,7 +654,7 @@
         </tr></table>
 
 ### import {#import}
-*Defined in [fidl.test.dangerous.union.names.lower2/fidl.test.dangerous.union.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.lower2.test.fidl;l=29)*
+*Defined in [fidl.test.dangerous.union.names.lower2/fidl.test.dangerous.union.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.lower2.test.fidl;l=29)*
 
 
 <table>
@@ -667,7 +667,7 @@
         </tr></table>
 
 ### int {#int}
-*Defined in [fidl.test.dangerous.union.names.lower2/fidl.test.dangerous.union.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.lower2.test.fidl;l=30)*
+*Defined in [fidl.test.dangerous.union.names.lower2/fidl.test.dangerous.union.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.lower2.test.fidl;l=30)*
 
 
 <table>
@@ -680,7 +680,7 @@
         </tr></table>
 
 ### int8 {#int8}
-*Defined in [fidl.test.dangerous.union.names.lower2/fidl.test.dangerous.union.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.lower2.test.fidl;l=31)*
+*Defined in [fidl.test.dangerous.union.names.lower2/fidl.test.dangerous.union.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.lower2.test.fidl;l=31)*
 
 
 <table>
@@ -693,7 +693,7 @@
         </tr></table>
 
 ### let {#let}
-*Defined in [fidl.test.dangerous.union.names.lower2/fidl.test.dangerous.union.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.lower2.test.fidl;l=32)*
+*Defined in [fidl.test.dangerous.union.names.lower2/fidl.test.dangerous.union.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.lower2.test.fidl;l=32)*
 
 
 <table>
@@ -706,7 +706,7 @@
         </tr></table>
 
 ### long {#long}
-*Defined in [fidl.test.dangerous.union.names.lower2/fidl.test.dangerous.union.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.lower2.test.fidl;l=33)*
+*Defined in [fidl.test.dangerous.union.names.lower2/fidl.test.dangerous.union.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.lower2.test.fidl;l=33)*
 
 
 <table>
@@ -719,7 +719,7 @@
         </tr></table>
 
 ### match {#match}
-*Defined in [fidl.test.dangerous.union.names.lower2/fidl.test.dangerous.union.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.lower2.test.fidl;l=34)*
+*Defined in [fidl.test.dangerous.union.names.lower2/fidl.test.dangerous.union.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.lower2.test.fidl;l=34)*
 
 
 <table>
@@ -732,7 +732,7 @@
         </tr></table>
 
 ### move {#move}
-*Defined in [fidl.test.dangerous.union.names.lower2/fidl.test.dangerous.union.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.lower2.test.fidl;l=35)*
+*Defined in [fidl.test.dangerous.union.names.lower2/fidl.test.dangerous.union.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.lower2.test.fidl;l=35)*
 
 
 <table>
@@ -745,7 +745,7 @@
         </tr></table>
 
 ### never {#never}
-*Defined in [fidl.test.dangerous.union.names.lower2/fidl.test.dangerous.union.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.lower2.test.fidl;l=36)*
+*Defined in [fidl.test.dangerous.union.names.lower2/fidl.test.dangerous.union.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.lower2.test.fidl;l=36)*
 
 
 <table>
@@ -758,7 +758,7 @@
         </tr></table>
 
 ### none {#none}
-*Defined in [fidl.test.dangerous.union.names.lower2/fidl.test.dangerous.union.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.lower2.test.fidl;l=37)*
+*Defined in [fidl.test.dangerous.union.names.lower2/fidl.test.dangerous.union.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.lower2.test.fidl;l=37)*
 
 
 <table>
@@ -771,7 +771,7 @@
         </tr></table>
 
 ### nullptr {#nullptr}
-*Defined in [fidl.test.dangerous.union.names.lower2/fidl.test.dangerous.union.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.lower2.test.fidl;l=38)*
+*Defined in [fidl.test.dangerous.union.names.lower2/fidl.test.dangerous.union.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.lower2.test.fidl;l=38)*
 
 
 <table>
@@ -784,7 +784,7 @@
         </tr></table>
 
 ### offsetof {#offsetof}
-*Defined in [fidl.test.dangerous.union.names.lower2/fidl.test.dangerous.union.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.lower2.test.fidl;l=39)*
+*Defined in [fidl.test.dangerous.union.names.lower2/fidl.test.dangerous.union.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.lower2.test.fidl;l=39)*
 
 
 <table>
@@ -797,7 +797,7 @@
         </tr></table>
 
 ### option {#option}
-*Defined in [fidl.test.dangerous.union.names.lower2/fidl.test.dangerous.union.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.lower2.test.fidl;l=40)*
+*Defined in [fidl.test.dangerous.union.names.lower2/fidl.test.dangerous.union.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.lower2.test.fidl;l=40)*
 
 
 <table>
@@ -810,7 +810,7 @@
         </tr></table>
 
 ### package {#package}
-*Defined in [fidl.test.dangerous.union.names.lower2/fidl.test.dangerous.union.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.lower2.test.fidl;l=41)*
+*Defined in [fidl.test.dangerous.union.names.lower2/fidl.test.dangerous.union.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.lower2.test.fidl;l=41)*
 
 
 <table>
@@ -823,7 +823,7 @@
         </tr></table>
 
 ### proc {#proc}
-*Defined in [fidl.test.dangerous.union.names.lower2/fidl.test.dangerous.union.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.lower2.test.fidl;l=42)*
+*Defined in [fidl.test.dangerous.union.names.lower2/fidl.test.dangerous.union.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.lower2.test.fidl;l=42)*
 
 
 <table>
@@ -836,7 +836,7 @@
         </tr></table>
 
 ### public {#public}
-*Defined in [fidl.test.dangerous.union.names.lower2/fidl.test.dangerous.union.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.lower2.test.fidl;l=43)*
+*Defined in [fidl.test.dangerous.union.names.lower2/fidl.test.dangerous.union.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.lower2.test.fidl;l=43)*
 
 
 <table>
@@ -849,7 +849,7 @@
         </tr></table>
 
 ### register {#register}
-*Defined in [fidl.test.dangerous.union.names.lower2/fidl.test.dangerous.union.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.lower2.test.fidl;l=44)*
+*Defined in [fidl.test.dangerous.union.names.lower2/fidl.test.dangerous.union.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.lower2.test.fidl;l=44)*
 
 
 <table>
@@ -862,7 +862,7 @@
         </tr></table>
 
 ### rethrow {#rethrow}
-*Defined in [fidl.test.dangerous.union.names.lower2/fidl.test.dangerous.union.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.lower2.test.fidl;l=45)*
+*Defined in [fidl.test.dangerous.union.names.lower2/fidl.test.dangerous.union.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.lower2.test.fidl;l=45)*
 
 
 <table>
@@ -875,7 +875,7 @@
         </tr></table>
 
 ### runtime_type {#runtime_type}
-*Defined in [fidl.test.dangerous.union.names.lower2/fidl.test.dangerous.union.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.lower2.test.fidl;l=46)*
+*Defined in [fidl.test.dangerous.union.names.lower2/fidl.test.dangerous.union.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.lower2.test.fidl;l=46)*
 
 
 <table>
@@ -888,7 +888,7 @@
         </tr></table>
 
 ### set {#set}
-*Defined in [fidl.test.dangerous.union.names.lower2/fidl.test.dangerous.union.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.lower2.test.fidl;l=47)*
+*Defined in [fidl.test.dangerous.union.names.lower2/fidl.test.dangerous.union.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.lower2.test.fidl;l=47)*
 
 
 <table>
@@ -901,7 +901,7 @@
         </tr></table>
 
 ### sizeof {#sizeof}
-*Defined in [fidl.test.dangerous.union.names.lower2/fidl.test.dangerous.union.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.lower2.test.fidl;l=48)*
+*Defined in [fidl.test.dangerous.union.names.lower2/fidl.test.dangerous.union.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.lower2.test.fidl;l=48)*
 
 
 <table>
@@ -914,7 +914,7 @@
         </tr></table>
 
 ### static_cast {#static_cast}
-*Defined in [fidl.test.dangerous.union.names.lower2/fidl.test.dangerous.union.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.lower2.test.fidl;l=49)*
+*Defined in [fidl.test.dangerous.union.names.lower2/fidl.test.dangerous.union.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.lower2.test.fidl;l=49)*
 
 
 <table>
@@ -927,7 +927,7 @@
         </tr></table>
 
 ### stub {#stub}
-*Defined in [fidl.test.dangerous.union.names.lower2/fidl.test.dangerous.union.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.lower2.test.fidl;l=50)*
+*Defined in [fidl.test.dangerous.union.names.lower2/fidl.test.dangerous.union.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.lower2.test.fidl;l=50)*
 
 
 <table>
@@ -940,7 +940,7 @@
         </tr></table>
 
 ### template {#template}
-*Defined in [fidl.test.dangerous.union.names.lower2/fidl.test.dangerous.union.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.lower2.test.fidl;l=51)*
+*Defined in [fidl.test.dangerous.union.names.lower2/fidl.test.dangerous.union.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.lower2.test.fidl;l=51)*
 
 
 <table>
@@ -953,7 +953,7 @@
         </tr></table>
 
 ### to_string {#to_string}
-*Defined in [fidl.test.dangerous.union.names.lower2/fidl.test.dangerous.union.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.lower2.test.fidl;l=52)*
+*Defined in [fidl.test.dangerous.union.names.lower2/fidl.test.dangerous.union.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.lower2.test.fidl;l=52)*
 
 
 <table>
@@ -966,7 +966,7 @@
         </tr></table>
 
 ### type {#type}
-*Defined in [fidl.test.dangerous.union.names.lower2/fidl.test.dangerous.union.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.lower2.test.fidl;l=53)*
+*Defined in [fidl.test.dangerous.union.names.lower2/fidl.test.dangerous.union.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.lower2.test.fidl;l=53)*
 
 
 <table>
@@ -979,7 +979,7 @@
         </tr></table>
 
 ### typeof {#typeof}
-*Defined in [fidl.test.dangerous.union.names.lower2/fidl.test.dangerous.union.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.lower2.test.fidl;l=54)*
+*Defined in [fidl.test.dangerous.union.names.lower2/fidl.test.dangerous.union.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.lower2.test.fidl;l=54)*
 
 
 <table>
@@ -992,7 +992,7 @@
         </tr></table>
 
 ### uint8 {#uint8}
-*Defined in [fidl.test.dangerous.union.names.lower2/fidl.test.dangerous.union.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.lower2.test.fidl;l=55)*
+*Defined in [fidl.test.dangerous.union.names.lower2/fidl.test.dangerous.union.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.lower2.test.fidl;l=55)*
 
 
 <table>
@@ -1005,7 +1005,7 @@
         </tr></table>
 
 ### unknown_data {#unknown_data}
-*Defined in [fidl.test.dangerous.union.names.lower2/fidl.test.dangerous.union.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.lower2.test.fidl;l=56)*
+*Defined in [fidl.test.dangerous.union.names.lower2/fidl.test.dangerous.union.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.lower2.test.fidl;l=56)*
 
 
 <table>
@@ -1018,7 +1018,7 @@
         </tr></table>
 
 ### use {#use}
-*Defined in [fidl.test.dangerous.union.names.lower2/fidl.test.dangerous.union.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.lower2.test.fidl;l=57)*
+*Defined in [fidl.test.dangerous.union.names.lower2/fidl.test.dangerous.union.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.lower2.test.fidl;l=57)*
 
 
 <table>
@@ -1031,7 +1031,7 @@
         </tr></table>
 
 ### value_union {#value_union}
-*Defined in [fidl.test.dangerous.union.names.lower2/fidl.test.dangerous.union.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.lower2.test.fidl;l=58)*
+*Defined in [fidl.test.dangerous.union.names.lower2/fidl.test.dangerous.union.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.lower2.test.fidl;l=58)*
 
 
 <table>
@@ -1044,7 +1044,7 @@
         </tr></table>
 
 ### virtual {#virtual}
-*Defined in [fidl.test.dangerous.union.names.lower2/fidl.test.dangerous.union.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.lower2.test.fidl;l=59)*
+*Defined in [fidl.test.dangerous.union.names.lower2/fidl.test.dangerous.union.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.lower2.test.fidl;l=59)*
 
 
 <table>
@@ -1057,7 +1057,7 @@
         </tr></table>
 
 ### where {#where}
-*Defined in [fidl.test.dangerous.union.names.lower2/fidl.test.dangerous.union.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.lower2.test.fidl;l=60)*
+*Defined in [fidl.test.dangerous.union.names.lower2/fidl.test.dangerous.union.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.lower2.test.fidl;l=60)*
 
 
 <table>
@@ -1070,7 +1070,7 @@
         </tr></table>
 
 ### xor {#xor}
-*Defined in [fidl.test.dangerous.union.names.lower2/fidl.test.dangerous.union.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.lower2.test.fidl;l=61)*
+*Defined in [fidl.test.dangerous.union.names.lower2/fidl.test.dangerous.union.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.lower2.test.fidl;l=61)*
 
 
 <table>
@@ -1083,7 +1083,7 @@
         </tr></table>
 
 ### zx {#zx}
-*Defined in [fidl.test.dangerous.union.names.lower2/fidl.test.dangerous.union.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.lower2.test.fidl;l=62)*
+*Defined in [fidl.test.dangerous.union.names.lower2/fidl.test.dangerous.union.names.lower2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.union.names.lower2.test.fidl;l=62)*
 
 
 <table>

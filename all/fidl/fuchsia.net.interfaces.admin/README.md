@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## AddressStateProvider {#AddressStateProvider}
-*Defined in [fuchsia.net.interfaces.admin/address.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.interfaces.admin/address.fidl;l=101)*
+*Defined in [fuchsia.net.interfaces.admin/address.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces.admin/address.fidl;l=101)*
 
 <p>Offers state information about an IP address.</p>
 <p>Closing the channel will cause the IP address to be removed from the
@@ -95,7 +95,7 @@ still pending. Doing so will cause the channel to be closed.</p>
 ## **STRUCTS**
 
 ### Empty {#Empty}
-*Defined in [fuchsia.net.interfaces.admin/address.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.interfaces.admin/address.fidl;l=9)*
+*Defined in [fuchsia.net.interfaces.admin/address.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces.admin/address.fidl;l=9)*
 
 
 
@@ -110,7 +110,7 @@ still pending. Doing so will cause the channel to be closed.</p>
 ### AddressAssignmentState {#AddressAssignmentState}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.net.interfaces.admin/address.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.interfaces.admin/address.fidl;l=66)*
+*Defined in [fuchsia.net.interfaces.admin/address.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces.admin/address.fidl;l=66)*
 
 <p>Assignment state of an IP address.</p>
 
@@ -141,7 +141,7 @@ is offline.</p>
 ### AddressRemovalReason {#AddressRemovalReason}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.net.interfaces.admin/address.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.interfaces.admin/address.fidl;l=84)*
+*Defined in [fuchsia.net.interfaces.admin/address.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces.admin/address.fidl;l=84)*
 
 <p>Reasons from IP address removal.</p>
 
@@ -172,7 +172,7 @@ Type: <code>uint32</code>
 ### AddressParameters {#AddressParameters}
 
 
-*Defined in [fuchsia.net.interfaces.admin/address.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.interfaces.admin/address.fidl;l=137)*
+*Defined in [fuchsia.net.interfaces.admin/address.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces.admin/address.fidl;l=137)*
 
 <p>Address assignment parameters.</p>
 
@@ -222,7 +222,7 @@ detailed in
 ### AddressProperties {#AddressProperties}
 
 
-*Defined in [fuchsia.net.interfaces.admin/address.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.interfaces.admin/address.fidl;l=42)*
+*Defined in [fuchsia.net.interfaces.admin/address.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces.admin/address.fidl;l=42)*
 
 <p>Properties of an IP address.</p>
 
@@ -262,7 +262,7 @@ not expire.</p>
 ## **UNIONS**
 
 ### PreferredLifetimeInfo {#PreferredLifetimeInfo}
-*Defined in [fuchsia.net.interfaces.admin/address.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.net.interfaces.admin/address.fidl;l=13)*
+*Defined in [fuchsia.net.interfaces.admin/address.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces.admin/address.fidl;l=13)*
 
 <p>Information about the preferred lifetime of an IP address.</p>
 

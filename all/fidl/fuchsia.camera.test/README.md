@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## DeviceWatcherTester {#DeviceWatcherTester}
-*Defined in [fuchsia.camera.test/device_watcher_tester.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/camera/bin/device_watcher/device_watcher_tester.test.fidl;l=12)*
+*Defined in [fuchsia.camera.test/device_watcher_tester.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/camera/bin/device_watcher/device_watcher_tester.test.fidl;l=12)*
 
 <p>This interface provides manipulation methods for a standard DeviceWatcher. This is intended for
 test purposes only.</p>

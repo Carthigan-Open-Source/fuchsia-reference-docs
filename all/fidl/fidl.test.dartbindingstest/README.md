@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## SimpleServer {#SimpleServer}
-*Defined in [fidl.test.dartbindingstest/bindings_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/dart_bindings_test/fidl/bindings_test.test.fidl;l=155)*
+*Defined in [fidl.test.dartbindingstest/bindings_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/dart_bindings_test/fidl/bindings_test.test.fidl;l=155)*
 
 
 ### Ping {#fidl.test.dartbindingstest/SimpleServer.Ping}
@@ -24,7 +24,7 @@
     </table>
 
 ## TestServer {#TestServer}
-*Defined in [fidl.test.dartbindingstest/bindings_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/dart_bindings_test/fidl/bindings_test.test.fidl;l=65)*
+*Defined in [fidl.test.dartbindingstest/bindings_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/dart_bindings_test/fidl/bindings_test.test.fidl;l=65)*
 
 
 ### CloseConnection {#fidl.test.dartbindingstest/TestServer.CloseConnection}
@@ -774,7 +774,7 @@
 ## **STRUCTS**
 
 ### EmptyStruct {#EmptyStruct}
-*Defined in [fidl.test.dartbindingstest/conformance.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/dart_bindings_test/fidl/conformance.test.fidl;l=7)*
+*Defined in [fidl.test.dartbindingstest/conformance.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/dart_bindings_test/fidl/conformance.test.fidl;l=7)*
 
 
 
@@ -783,7 +783,7 @@
 </table>
 
 ### ExampleStruct {#ExampleStruct}
-*Defined in [fidl.test.dartbindingstest/bindings_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/dart_bindings_test/fidl/bindings_test.test.fidl;l=27)*
+*Defined in [fidl.test.dartbindingstest/bindings_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/dart_bindings_test/fidl/bindings_test.test.fidl;l=27)*
 
 
 
@@ -813,7 +813,7 @@
 </table>
 
 ### HandleStruct {#HandleStruct}
-*Defined in [fidl.test.dartbindingstest/bindings_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/dart_bindings_test/fidl/bindings_test.test.fidl;l=9)*
+*Defined in [fidl.test.dartbindingstest/bindings_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/dart_bindings_test/fidl/bindings_test.test.fidl;l=9)*
 
 
 
@@ -843,7 +843,7 @@
 </table>
 
 ### Int64Struct {#Int64Struct}
-*Defined in [fidl.test.dartbindingstest/conformance.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/dart_bindings_test/fidl/conformance.test.fidl;l=45)*
+*Defined in [fidl.test.dartbindingstest/conformance.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/dart_bindings_test/fidl/conformance.test.fidl;l=45)*
 
 
 
@@ -859,7 +859,7 @@
 </table>
 
 ### NoHandleStruct {#NoHandleStruct}
-*Defined in [fidl.test.dartbindingstest/bindings_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/dart_bindings_test/fidl/bindings_test.test.fidl;l=15)*
+*Defined in [fidl.test.dartbindingstest/bindings_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/dart_bindings_test/fidl/bindings_test.test.fidl;l=15)*
 
 
 
@@ -889,7 +889,7 @@
 </table>
 
 ### NumberHandleNumber {#NumberHandleNumber}
-*Defined in [fidl.test.dartbindingstest/bindings_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/dart_bindings_test/fidl/bindings_test.test.fidl;l=21)*
+*Defined in [fidl.test.dartbindingstest/bindings_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/dart_bindings_test/fidl/bindings_test.test.fidl;l=21)*
 
 
 
@@ -919,7 +919,7 @@
 </table>
 
 ### TestEmptyStructSandwich {#TestEmptyStructSandwich}
-*Defined in [fidl.test.dartbindingstest/conformance.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/dart_bindings_test/fidl/conformance.test.fidl;l=10)*
+*Defined in [fidl.test.dartbindingstest/conformance.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/dart_bindings_test/fidl/conformance.test.fidl;l=10)*
 
 
 
@@ -949,7 +949,7 @@
 </table>
 
 ### TestInlineXUnionInStruct {#TestInlineXUnionInStruct}
-*Defined in [fidl.test.dartbindingstest/conformance.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/dart_bindings_test/fidl/conformance.test.fidl;l=55)*
+*Defined in [fidl.test.dartbindingstest/conformance.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/dart_bindings_test/fidl/conformance.test.fidl;l=55)*
 
 
 
@@ -979,7 +979,7 @@
 </table>
 
 ### TestOptionalXUnionInStruct {#TestOptionalXUnionInStruct}
-*Defined in [fidl.test.dartbindingstest/conformance.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/dart_bindings_test/fidl/conformance.test.fidl;l=61)*
+*Defined in [fidl.test.dartbindingstest/conformance.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/dart_bindings_test/fidl/conformance.test.fidl;l=61)*
 
 
 
@@ -1009,7 +1009,7 @@
 </table>
 
 ### TestServer_ReplyWithErrorEnumMore_Response {#TestServer_ReplyWithErrorEnumMore_Response}
-*Defined in [fidl.test.dartbindingstest/bindings_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/dart_bindings_test/fidl/bindings_test.test.fidl;l=110)*
+*Defined in [fidl.test.dartbindingstest/bindings_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/dart_bindings_test/fidl/bindings_test.test.fidl;l=110)*
 
 
 
@@ -1032,7 +1032,7 @@
 </table>
 
 ### TestServer_ReplyWithErrorEnumOne_Response {#TestServer_ReplyWithErrorEnumOne_Response}
-*Defined in [fidl.test.dartbindingstest/bindings_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/dart_bindings_test/fidl/bindings_test.test.fidl;l=109)*
+*Defined in [fidl.test.dartbindingstest/bindings_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/dart_bindings_test/fidl/bindings_test.test.fidl;l=109)*
 
 
 
@@ -1048,7 +1048,7 @@
 </table>
 
 ### TestServer_ReplyWithErrorEnumZero_Response {#TestServer_ReplyWithErrorEnumZero_Response}
-*Defined in [fidl.test.dartbindingstest/bindings_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/dart_bindings_test/fidl/bindings_test.test.fidl;l=108)*
+*Defined in [fidl.test.dartbindingstest/bindings_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/dart_bindings_test/fidl/bindings_test.test.fidl;l=108)*
 
 
 
@@ -1057,7 +1057,7 @@
 </table>
 
 ### TestServer_ReplyWithErrorMore_Response {#TestServer_ReplyWithErrorMore_Response}
-*Defined in [fidl.test.dartbindingstest/bindings_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/dart_bindings_test/fidl/bindings_test.test.fidl;l=106)*
+*Defined in [fidl.test.dartbindingstest/bindings_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/dart_bindings_test/fidl/bindings_test.test.fidl;l=106)*
 
 
 
@@ -1080,7 +1080,7 @@
 </table>
 
 ### TestServer_ReplyWithErrorOne_Response {#TestServer_ReplyWithErrorOne_Response}
-*Defined in [fidl.test.dartbindingstest/bindings_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/dart_bindings_test/fidl/bindings_test.test.fidl;l=105)*
+*Defined in [fidl.test.dartbindingstest/bindings_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/dart_bindings_test/fidl/bindings_test.test.fidl;l=105)*
 
 
 
@@ -1096,7 +1096,7 @@
 </table>
 
 ### TestServer_ReplyWithErrorZero_Response {#TestServer_ReplyWithErrorZero_Response}
-*Defined in [fidl.test.dartbindingstest/bindings_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/dart_bindings_test/fidl/bindings_test.test.fidl;l=104)*
+*Defined in [fidl.test.dartbindingstest/bindings_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/dart_bindings_test/fidl/bindings_test.test.fidl;l=104)*
 
 
 
@@ -1105,7 +1105,7 @@
 </table>
 
 ### TestSimpleTable {#TestSimpleTable}
-*Defined in [fidl.test.dartbindingstest/conformance.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/dart_bindings_test/fidl/conformance.test.fidl;l=24)*
+*Defined in [fidl.test.dartbindingstest/conformance.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/dart_bindings_test/fidl/conformance.test.fidl;l=24)*
 
 
 
@@ -1121,7 +1121,7 @@
 </table>
 
 ### TestString3 {#TestString3}
-*Defined in [fidl.test.dartbindingstest/conformance.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/dart_bindings_test/fidl/conformance.test.fidl;l=77)*
+*Defined in [fidl.test.dartbindingstest/conformance.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/dart_bindings_test/fidl/conformance.test.fidl;l=77)*
 
 
 
@@ -1144,7 +1144,7 @@
 </table>
 
 ### TestStringWithBound {#TestStringWithBound}
-*Defined in [fidl.test.dartbindingstest/conformance.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/dart_bindings_test/fidl/conformance.test.fidl;l=82)*
+*Defined in [fidl.test.dartbindingstest/conformance.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/dart_bindings_test/fidl/conformance.test.fidl;l=82)*
 
 
 
@@ -1160,7 +1160,7 @@
 </table>
 
 ### TestTableWithStringAndVector {#TestTableWithStringAndVector}
-*Defined in [fidl.test.dartbindingstest/conformance.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/dart_bindings_test/fidl/conformance.test.fidl;l=34)*
+*Defined in [fidl.test.dartbindingstest/conformance.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/dart_bindings_test/fidl/conformance.test.fidl;l=34)*
 
 
 
@@ -1176,7 +1176,7 @@
 </table>
 
 ### TestXUnionInTable {#TestXUnionInTable}
-*Defined in [fidl.test.dartbindingstest/conformance.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/dart_bindings_test/fidl/conformance.test.fidl;l=73)*
+*Defined in [fidl.test.dartbindingstest/conformance.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/dart_bindings_test/fidl/conformance.test.fidl;l=73)*
 
 
 
@@ -1198,7 +1198,7 @@
 ### EnumOne {#EnumOne}
 Type: <code>uint32</code>
 
-*Defined in [fidl.test.dartbindingstest/bindings_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/dart_bindings_test/fidl/bindings_test.test.fidl;l=118)*
+*Defined in [fidl.test.dartbindingstest/bindings_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/dart_bindings_test/fidl/bindings_test.test.fidl;l=118)*
 
 
 
@@ -1220,7 +1220,7 @@ Type: <code>uint32</code>
 ### EnumTwo {#EnumTwo}
 Type: <code>uint32</code>
 
-*Defined in [fidl.test.dartbindingstest/bindings_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/dart_bindings_test/fidl/bindings_test.test.fidl;l=124)*
+*Defined in [fidl.test.dartbindingstest/bindings_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/dart_bindings_test/fidl/bindings_test.test.fidl;l=124)*
 
 
 
@@ -1242,7 +1242,7 @@ Type: <code>uint32</code>
 ### FlexibleEnumFour {#FlexibleEnumFour}
 Type: <code>int32</code>
 
-*Defined in [fidl.test.dartbindingstest/bindings_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/dart_bindings_test/fidl/bindings_test.test.fidl;l=136)*
+*Defined in [fidl.test.dartbindingstest/bindings_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/dart_bindings_test/fidl/bindings_test.test.fidl;l=136)*
 
 
 
@@ -1268,7 +1268,7 @@ Type: <code>int32</code>
 ### FlexibleEnumThree {#FlexibleEnumThree}
 Type: <code>uint64</code>
 
-*Defined in [fidl.test.dartbindingstest/bindings_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/dart_bindings_test/fidl/bindings_test.test.fidl;l=130)*
+*Defined in [fidl.test.dartbindingstest/bindings_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/dart_bindings_test/fidl/bindings_test.test.fidl;l=130)*
 
 
 
@@ -1294,7 +1294,7 @@ Type: <code>uint64</code>
 ### ExampleTable {#ExampleTable}
 
 
-*Defined in [fidl.test.dartbindingstest/bindings_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/dart_bindings_test/fidl/bindings_test.test.fidl;l=33)*
+*Defined in [fidl.test.dartbindingstest/bindings_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/dart_bindings_test/fidl/bindings_test.test.fidl;l=33)*
 
 
 
@@ -1326,7 +1326,7 @@ Type: <code>uint64</code>
 ### SimpleTable {#SimpleTable}
 
 
-*Defined in [fidl.test.dartbindingstest/conformance.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/dart_bindings_test/fidl/conformance.test.fidl;l=16)*
+*Defined in [fidl.test.dartbindingstest/conformance.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/dart_bindings_test/fidl/conformance.test.fidl;l=16)*
 
 
 
@@ -1372,7 +1372,7 @@ Type: <code>uint64</code>
 ### TableWithStringAndVector {#TableWithStringAndVector}
 
 
-*Defined in [fidl.test.dartbindingstest/conformance.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/dart_bindings_test/fidl/conformance.test.fidl;l=28)*
+*Defined in [fidl.test.dartbindingstest/conformance.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/dart_bindings_test/fidl/conformance.test.fidl;l=28)*
 
 
 
@@ -1404,7 +1404,7 @@ Type: <code>uint64</code>
 ### XUnionInTable {#XUnionInTable}
 
 
-*Defined in [fidl.test.dartbindingstest/conformance.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/dart_bindings_test/fidl/conformance.test.fidl;l=67)*
+*Defined in [fidl.test.dartbindingstest/conformance.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/dart_bindings_test/fidl/conformance.test.fidl;l=67)*
 
 
 
@@ -1438,7 +1438,7 @@ Type: <code>uint64</code>
 ## **UNIONS**
 
 ### ExampleStrictXunion {#ExampleStrictXunion}
-*Defined in [fidl.test.dartbindingstest/bindings_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/dart_bindings_test/fidl/bindings_test.test.fidl;l=46)*
+*Defined in [fidl.test.dartbindingstest/bindings_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/dart_bindings_test/fidl/bindings_test.test.fidl;l=46)*
 
 
 <table>
@@ -1469,7 +1469,7 @@ Type: <code>uint64</code>
         </tr></table>
 
 ### ExampleXunion {#ExampleXunion}
-*Defined in [fidl.test.dartbindingstest/bindings_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/dart_bindings_test/fidl/bindings_test.test.fidl;l=39)*
+*Defined in [fidl.test.dartbindingstest/bindings_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/dart_bindings_test/fidl/bindings_test.test.fidl;l=39)*
 
 
 <table>
@@ -1500,7 +1500,7 @@ Type: <code>uint64</code>
         </tr></table>
 
 ### SampleXUnion {#SampleXUnion}
-*Defined in [fidl.test.dartbindingstest/conformance.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/dart_bindings_test/fidl/conformance.test.fidl;l=49)*
+*Defined in [fidl.test.dartbindingstest/conformance.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/dart_bindings_test/fidl/conformance.test.fidl;l=49)*
 
 
 <table>
@@ -1525,7 +1525,7 @@ Type: <code>uint64</code>
         </tr></table>
 
 ### SimpleUnion {#SimpleUnion}
-*Defined in [fidl.test.dartbindingstest/conformance.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/dart_bindings_test/fidl/conformance.test.fidl;l=38)*
+*Defined in [fidl.test.dartbindingstest/conformance.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/dart_bindings_test/fidl/conformance.test.fidl;l=38)*
 
 
 <table>
@@ -1556,7 +1556,7 @@ Type: <code>uint64</code>
         </tr></table>
 
 ### TestServer_ReplyWithErrorEnumMore_Result {#TestServer_ReplyWithErrorEnumMore_Result}
-*Defined in [fidl.test.dartbindingstest/bindings_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/dart_bindings_test/fidl/bindings_test.test.fidl;l=110)*
+*Defined in [fidl.test.dartbindingstest/bindings_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/dart_bindings_test/fidl/bindings_test.test.fidl;l=110)*
 
 
 <table>
@@ -1575,7 +1575,7 @@ Type: <code>uint64</code>
         </tr></table>
 
 ### TestServer_ReplyWithErrorEnumOne_Result {#TestServer_ReplyWithErrorEnumOne_Result}
-*Defined in [fidl.test.dartbindingstest/bindings_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/dart_bindings_test/fidl/bindings_test.test.fidl;l=109)*
+*Defined in [fidl.test.dartbindingstest/bindings_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/dart_bindings_test/fidl/bindings_test.test.fidl;l=109)*
 
 
 <table>
@@ -1594,7 +1594,7 @@ Type: <code>uint64</code>
         </tr></table>
 
 ### TestServer_ReplyWithErrorEnumZero_Result {#TestServer_ReplyWithErrorEnumZero_Result}
-*Defined in [fidl.test.dartbindingstest/bindings_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/dart_bindings_test/fidl/bindings_test.test.fidl;l=108)*
+*Defined in [fidl.test.dartbindingstest/bindings_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/dart_bindings_test/fidl/bindings_test.test.fidl;l=108)*
 
 
 <table>
@@ -1613,7 +1613,7 @@ Type: <code>uint64</code>
         </tr></table>
 
 ### TestServer_ReplyWithErrorMore_Result {#TestServer_ReplyWithErrorMore_Result}
-*Defined in [fidl.test.dartbindingstest/bindings_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/dart_bindings_test/fidl/bindings_test.test.fidl;l=106)*
+*Defined in [fidl.test.dartbindingstest/bindings_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/dart_bindings_test/fidl/bindings_test.test.fidl;l=106)*
 
 
 <table>
@@ -1632,7 +1632,7 @@ Type: <code>uint64</code>
         </tr></table>
 
 ### TestServer_ReplyWithErrorOne_Result {#TestServer_ReplyWithErrorOne_Result}
-*Defined in [fidl.test.dartbindingstest/bindings_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/dart_bindings_test/fidl/bindings_test.test.fidl;l=105)*
+*Defined in [fidl.test.dartbindingstest/bindings_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/dart_bindings_test/fidl/bindings_test.test.fidl;l=105)*
 
 
 <table>
@@ -1651,7 +1651,7 @@ Type: <code>uint64</code>
         </tr></table>
 
 ### TestServer_ReplyWithErrorZero_Result {#TestServer_ReplyWithErrorZero_Result}
-*Defined in [fidl.test.dartbindingstest/bindings_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/dart_bindings_test/fidl/bindings_test.test.fidl;l=104)*
+*Defined in [fidl.test.dartbindingstest/bindings_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/dart_bindings_test/fidl/bindings_test.test.fidl;l=104)*
 
 
 <table>
@@ -1670,7 +1670,7 @@ Type: <code>uint64</code>
         </tr></table>
 
 ### UnionOne {#UnionOne}
-*Defined in [fidl.test.dartbindingstest/bindings_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/dart_bindings_test/fidl/bindings_test.test.fidl;l=143)*
+*Defined in [fidl.test.dartbindingstest/bindings_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/dart_bindings_test/fidl/bindings_test.test.fidl;l=143)*
 
 
 <table>
@@ -1695,7 +1695,7 @@ Type: <code>uint64</code>
         </tr></table>
 
 ### UnionTwo {#UnionTwo}
-*Defined in [fidl.test.dartbindingstest/bindings_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/dart_bindings_test/fidl/bindings_test.test.fidl;l=149)*
+*Defined in [fidl.test.dartbindingstest/bindings_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/dart_bindings_test/fidl/bindings_test.test.fidl;l=149)*
 
 
 <table>
@@ -1726,7 +1726,7 @@ Type: <code>uint64</code>
 ### ExampleBits {#ExampleBits}
 Type: <code>uint32</code>
 
-*Defined in [fidl.test.dartbindingstest/bindings_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/dart_bindings_test/fidl/bindings_test.test.fidl;l=53)*
+*Defined in [fidl.test.dartbindingstest/bindings_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/dart_bindings_test/fidl/bindings_test.test.fidl;l=53)*
 
 
 
@@ -1748,7 +1748,7 @@ Type: <code>uint32</code>
 ### FlexibleBits {#FlexibleBits}
 Type: <code>uint32</code>
 
-*Defined in [fidl.test.dartbindingstest/bindings_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/dart_bindings_test/fidl/bindings_test.test.fidl;l=59)*
+*Defined in [fidl.test.dartbindingstest/bindings_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/dart_bindings_test/fidl/bindings_test.test.fidl;l=59)*
 
 
 

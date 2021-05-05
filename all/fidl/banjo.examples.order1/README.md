@@ -12,7 +12,7 @@
 ### EchoMe {#EchoMe}
 Type: <code>uint32</code>
 
-*Defined in [banjo.examples.order1/order1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/order1.test.fidl;l=7)*
+*Defined in [banjo.examples.order1/order1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/order1.test.fidl;l=7)*
 
 
 
@@ -39,7 +39,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="favorite_echo">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/order1.test.fidl;l=12">favorite_echo</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/order1.test.fidl;l=12">favorite_echo</a></td>
             
             <td></td>
         </tr>

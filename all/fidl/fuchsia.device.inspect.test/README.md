@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## TestInspect {#TestInspect}
-*Defined in [fuchsia.device.inspect.test/inspect.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tests/driver-inspect-test/inspect.test.fidl;l=9)*
+*Defined in [fuchsia.device.inspect.test/inspect.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/driver-inspect-test/inspect.test.fidl;l=9)*
 
 
 ### ModifyInspect {#fuchsia.device.inspect.test/TestInspect.ModifyInspect}
@@ -34,7 +34,7 @@
 ## **STRUCTS**
 
 ### TestInspect_ModifyInspect_Response {#TestInspect_ModifyInspect_Response}
-*Defined in [fuchsia.device.inspect.test/inspect.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tests/driver-inspect-test/inspect.test.fidl;l=11)*
+*Defined in [fuchsia.device.inspect.test/inspect.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/driver-inspect-test/inspect.test.fidl;l=11)*
 
 
 
@@ -51,7 +51,7 @@
 ## **UNIONS**
 
 ### TestInspect_ModifyInspect_Result {#TestInspect_ModifyInspect_Result}
-*Defined in [fuchsia.device.inspect.test/inspect.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tests/driver-inspect-test/inspect.test.fidl;l=11)*
+*Defined in [fuchsia.device.inspect.test/inspect.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/driver-inspect-test/inspect.test.fidl;l=11)*
 
 
 <table>

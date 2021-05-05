@@ -14,7 +14,7 @@
 ### Profile {#Profile}
 
 
-*Defined in [fidl.test.tablememberremove/step_00_before.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/source_compatibility/table-member-remove/fidl/step_00_before.test.fidl;l=11)*
+*Defined in [fidl.test.tablememberremove/step_00_before.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/source_compatibility/table-member-remove/fidl/step_00_before.test.fidl;l=11)*
 
 
 
@@ -46,7 +46,7 @@
 ### Profile {#Profile}
 
 
-*Defined in [fidl.test.tablememberremove/step_02_after.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/source_compatibility/table-member-remove/fidl/step_02_after.test.fidl;l=11)*
+*Defined in [fidl.test.tablememberremove/step_02_after.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/source_compatibility/table-member-remove/fidl/step_02_after.test.fidl;l=11)*
 
 
 
@@ -80,22 +80,22 @@
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="TemperatureUnit">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/source_compatibility/table-member-remove/fidl/step_00_before.test.fidl;l=8">TemperatureUnit</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/source_compatibility/table-member-remove/fidl/step_00_before.test.fidl;l=8">TemperatureUnit</a></td>
             <td>
                 <code>string</code>[<code>50</code>]</td>
             <td></td>
         </tr><tr id="TemperatureUnit">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/source_compatibility/table-member-remove/fidl/step_02_after.test.fidl;l=8">TemperatureUnit</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/source_compatibility/table-member-remove/fidl/step_02_after.test.fidl;l=8">TemperatureUnit</a></td>
             <td>
                 <code>string</code>[<code>50</code>]</td>
             <td></td>
         </tr><tr id="Timezone">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/source_compatibility/table-member-remove/fidl/step_00_before.test.fidl;l=7">Timezone</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/source_compatibility/table-member-remove/fidl/step_00_before.test.fidl;l=7">Timezone</a></td>
             <td>
                 <code>string</code>[<code>50</code>]</td>
             <td></td>
         </tr><tr id="Timezone">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:src/tests/fidl/source_compatibility/table-member-remove/fidl/step_02_after.test.fidl;l=7">Timezone</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/source_compatibility/table-member-remove/fidl/step_02_after.test.fidl;l=7">Timezone</a></td>
             <td>
                 <code>string</code>[<code>50</code>]</td>
             <td></td>

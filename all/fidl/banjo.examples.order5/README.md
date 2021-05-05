@@ -8,7 +8,7 @@
 ## **STRUCTS**
 
 ### BlablaSomethingRequest {#BlablaSomethingRequest}
-*Defined in [banjo.examples.order5/order5.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/order5.test.fidl;l=11)*
+*Defined in [banjo.examples.order5/order5.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/order5.test.fidl;l=11)*
 
 
 
@@ -31,7 +31,7 @@
 </table>
 
 ### BlablaSomethingResponse {#BlablaSomethingResponse}
-*Defined in [banjo.examples.order5/order5.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/order5.test.fidl;l=16)*
+*Defined in [banjo.examples.order5/order5.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/order5.test.fidl;l=16)*
 
 
 
@@ -76,7 +76,7 @@
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="GreatType">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/order5.test.fidl;l=9">GreatType</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/order5.test.fidl;l=9">GreatType</a></td>
             <td>
                 <code>uint16</code></td>
             <td></td>

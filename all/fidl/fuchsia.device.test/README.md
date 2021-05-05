@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Device {#Device}
-*Defined in [fuchsia.device.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.device.test/test.fidl;l=33)*
+*Defined in [fuchsia.device.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.test/test.fidl;l=33)*
 
 <p>Interface for controlling a device created via RootDevice.CreateDevice</p>
 
@@ -81,7 +81,7 @@ the socket set by SetOutputSocket().</p>
 
 
 ## RootDevice {#RootDevice}
-*Defined in [fuchsia.device.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.device.test/test.fidl;l=54)*
+*Defined in [fuchsia.device.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.test/test.fidl;l=54)*
 
 <p>Interface for creating devices within a devhost.</p>
 
@@ -124,7 +124,7 @@ If <code>name</code> contains a trailing &quot;.so&quot;, it will be removed.</p
         </tr></table>
 
 ## Test {#Test}
-*Defined in [fuchsia.device.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.device.test/test.fidl;l=24)*
+*Defined in [fuchsia.device.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.test/test.fidl;l=24)*
 
 
 ### RunTests {#fuchsia.device.test/Test.RunTests}
@@ -159,7 +159,7 @@ the socket set by SetOutputSocket().</p>
 ## **STRUCTS**
 
 ### TestReport {#TestReport}
-*Defined in [fuchsia.device.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.device.test/test.fidl;l=14)*
+*Defined in [fuchsia.device.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.test/test.fidl;l=14)*
 
 <p>Returns the result summary of a test run</p>
 
@@ -206,14 +206,14 @@ the socket set by SetOutputSocket().</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="CONTROL_DEVICE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.device.test/test.fidl;l=10">CONTROL_DEVICE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.test/test.fidl;l=10">CONTROL_DEVICE</a></td>
             <td><code>/dev/test/test</code></td>
                     <td><code>String</code></td>
             <td><p>The path which can be used to open the control device</p>
 </td>
         </tr>
     <tr id="MAX_DEVICE_NAME_LEN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.device.test/test.fidl;l=47">MAX_DEVICE_NAME_LEN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.test/test.fidl;l=47">MAX_DEVICE_NAME_LEN</a></td>
             <td>
                     <code>31</code>
                 </td>
@@ -222,7 +222,7 @@ the socket set by SetOutputSocket().</p>
 </td>
         </tr>
     <tr id="MAX_DEVICE_PATH_LEN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.device.test/test.fidl;l=50">MAX_DEVICE_PATH_LEN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.test/test.fidl;l=50">MAX_DEVICE_PATH_LEN</a></td>
             <td>
                     <code>1024</code>
                 </td>

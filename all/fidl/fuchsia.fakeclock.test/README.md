@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Example {#Example}
-*Defined in [fuchsia.fakeclock.test/fakeclock.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fake-clock/examples/fidl/fakeclock.test.fidl;l=10)*
+*Defined in [fuchsia.fakeclock.test/fakeclock.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fake-clock/examples/fidl/fakeclock.test.fidl;l=10)*
 
 <p>An example protocol for demonstrating fake time.</p>
 

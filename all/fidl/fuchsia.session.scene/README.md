@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Manager {#Manager}
-*Defined in [fuchsia.session.scene/scene_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.session.scene/scene_manager.fidl;l=17)*
+*Defined in [fuchsia.session.scene/scene_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session.scene/scene_manager.fidl;l=17)*
 
 <p>A protocol used to manage the scene graph of the session.</p>
 <p>This protocol is exposed by the <code>scene_manager</code> component. The <code>scene_manager</code>
@@ -92,7 +92,7 @@ of <code>Manager</code>.</p>
 ## **STRUCTS**
 
 ### Manager_RequestFocus_Response {#Manager_RequestFocus_Response}
-*Defined in [fuchsia.session.scene/scene_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.session.scene/scene_manager.fidl;l=31)*
+*Defined in [fuchsia.session.scene/scene_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session.scene/scene_manager.fidl;l=31)*
 
 
 
@@ -109,7 +109,7 @@ of <code>Manager</code>.</p>
 ## **UNIONS**
 
 ### Manager_RequestFocus_Result {#Manager_RequestFocus_Result}
-*Defined in [fuchsia.session.scene/scene_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.session.scene/scene_manager.fidl;l=31)*
+*Defined in [fuchsia.session.scene/scene_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.session.scene/scene_manager.fidl;l=31)*
 
 
 <table>

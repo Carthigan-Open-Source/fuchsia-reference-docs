@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## FibonacciService {#FibonacciService}
-*Defined in [fuchsia.fibonacci/fibonacci_service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:examples/dart/fuchsia_modular/fidl/fibonacci_service.fidl;l=8)*
+*Defined in [fuchsia.fibonacci/fibonacci_service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/dart/fuchsia_modular/fidl/fibonacci_service.fidl;l=8)*
 
 
 ### CalcFibonacci {#fuchsia.fibonacci/FibonacciService.CalcFibonacci}

@@ -8,7 +8,7 @@
 ## **STRUCTS**
 
 ### Bar {#Bar}
-*Defined in [banjo.examples.order6/order6.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/order6.test.fidl;l=16)*
+*Defined in [banjo.examples.order6/order6.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/order6.test.fidl;l=16)*
 
 
 
@@ -37,7 +37,7 @@
 ### Random {#Random}
 Type: <code>int8</code>
 
-*Defined in [banjo.examples.order6/order6.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/order6.test.fidl;l=21)*
+*Defined in [banjo.examples.order6/order6.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/order6.test.fidl;l=21)*
 
 
 
@@ -63,7 +63,7 @@ Type: <code>int8</code>
 ## **UNIONS**
 
 ### Foo {#Foo}
-*Defined in [banjo.examples.order6/order6.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/order6.test.fidl;l=11)*
+*Defined in [banjo.examples.order6/order6.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/order6.test.fidl;l=11)*
 
 
 <table>

@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Device {#Device}
-*Defined in [fuchsia.hardware.i2c/i2c.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.i2c/i2c.fidl;l=31)*
+*Defined in [fuchsia.hardware.i2c/i2c.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.i2c/i2c.fidl;l=31)*
 
 
 ### SubordinateTransfer {#fuchsia.hardware.i2c/Device.SubordinateTransfer}
@@ -40,7 +40,7 @@
         </tr></table>
 
 ## Device2 {#Device2}
-*Defined in [fuchsia.hardware.i2c/i2c.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.i2c/i2c.fidl;l=39)*
+*Defined in [fuchsia.hardware.i2c/i2c.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.i2c/i2c.fidl;l=39)*
 
 
 ### Transfer {#fuchsia.hardware.i2c/Device2.Transfer}
@@ -91,7 +91,7 @@ read.</p>
         </tr></table>
 
 ## I2c {#I2c}
-*Defined in [fuchsia.hardware.i2c/i2c.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.i2c/i2c.fidl;l=21)*
+*Defined in [fuchsia.hardware.i2c/i2c.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.i2c/i2c.fidl;l=21)*
 
 
 ### GetInterrupt {#fuchsia.hardware.i2c/I2c.GetInterrupt}
@@ -189,7 +189,7 @@ The cookie parameter can be used to pass your own private data to the transact_c
 ## **STRUCTS**
 
 ### Device2_Transfer_Response {#Device2_Transfer_Response}
-*Defined in [fuchsia.hardware.i2c/i2c.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.i2c/i2c.fidl;l=58)*
+*Defined in [fuchsia.hardware.i2c/i2c.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.i2c/i2c.fidl;l=58)*
 
 
 
@@ -205,7 +205,7 @@ The cookie parameter can be used to pass your own private data to the transact_c
 </table>
 
 ### I2cOp {#I2cOp}
-*Defined in [fuchsia.hardware.i2c/i2c.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.i2c/i2c.fidl;l=14)*
+*Defined in [fuchsia.hardware.i2c/i2c.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.i2c/i2c.fidl;l=14)*
 
 <p>See <code>Transact</code> below for usage.</p>
 
@@ -236,7 +236,7 @@ The cookie parameter can be used to pass your own private data to the transact_c
 </table>
 
 ### Segment {#Segment}
-*Defined in [fuchsia.hardware.i2c/i2c.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.i2c/i2c.fidl;l=25)*
+*Defined in [fuchsia.hardware.i2c/i2c.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.i2c/i2c.fidl;l=25)*
 
 <p>Segment header for a serialized SubordinateTransfer.
 TODO(fxbug.dev/32864): Avoid requiring serialization and have SubordinateTransfer take an argument of
@@ -268,7 +268,7 @@ TODO(fxbug.dev/32864): Avoid requiring serialization and have SubordinateTransfe
 ### SegmentType {#SegmentType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.i2c/i2c.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.i2c/i2c.fidl;l=12)*
+*Defined in [fuchsia.hardware.i2c/i2c.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.i2c/i2c.fidl;l=12)*
 
 
 
@@ -297,7 +297,7 @@ Type: <code>uint32</code>
 ## **UNIONS**
 
 ### Device2_Transfer_Result {#Device2_Transfer_Result}
-*Defined in [fuchsia.hardware.i2c/i2c.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.i2c/i2c.fidl;l=58)*
+*Defined in [fuchsia.hardware.i2c/i2c.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.i2c/i2c.fidl;l=58)*
 
 
 <table>
@@ -323,7 +323,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="I2C_10_BIT_ADDR_MASK">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.i2c/i2c.fidl;l=9">I2C_10_BIT_ADDR_MASK</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.i2c/i2c.fidl;l=9">I2C_10_BIT_ADDR_MASK</a></td>
             <td>
                     <code>61440</code>
                 </td>
@@ -331,7 +331,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
     <tr id="I2C_MAX_RW_OPS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.i2c/i2c.fidl;l=10">I2C_MAX_RW_OPS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.i2c/i2c.fidl;l=10">I2C_MAX_RW_OPS</a></td>
             <td>
                     <code>8</code>
                 </td>
@@ -339,7 +339,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
     <tr id="I2C_MAX_TOTAL_TRANSFER">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.i2c/i2c.fidl;l=11">I2C_MAX_TOTAL_TRANSFER</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.i2c/i2c.fidl;l=11">I2C_MAX_TOTAL_TRANSFER</a></td>
             <td>
                     <code>4096</code>
                 </td>
@@ -347,7 +347,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
     <tr id="MAX_COUNT_SEGMENTS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.i2c/i2c.fidl;l=10">MAX_COUNT_SEGMENTS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.i2c/i2c.fidl;l=10">MAX_COUNT_SEGMENTS</a></td>
             <td>
                     <code>8</code>
                 </td>
@@ -355,7 +355,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
     <tr id="MAX_TRANSFER_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.i2c/i2c.fidl;l=9">MAX_TRANSFER_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.i2c/i2c.fidl;l=9">MAX_TRANSFER_SIZE</a></td>
             <td>
                     <code>8196</code>
                 </td>

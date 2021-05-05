@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## IiInterface {#IiInterface}
-*Defined in [banjo.examples.order/order.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/order.test.fidl;l=26)*
+*Defined in [banjo.examples.order/order.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/order.test.fidl;l=26)*
 
 
 ### DoSomething {#banjo.examples.order/IiInterface.DoSomething}
@@ -28,7 +28,7 @@
 ## **STRUCTS**
 
 ### XxStruct {#XxStruct}
-*Defined in [banjo.examples.order/order.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/order.test.fidl;l=20)*
+*Defined in [banjo.examples.order/order.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/order.test.fidl;l=20)*
 
 
 
@@ -51,7 +51,7 @@
 </table>
 
 ### ZzStruct {#ZzStruct}
-*Defined in [banjo.examples.order/order.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/order.test.fidl;l=10)*
+*Defined in [banjo.examples.order/order.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/order.test.fidl;l=10)*
 
 
 
@@ -73,7 +73,7 @@
 ### MmEnum {#MmEnum}
 Type: <code>uint32</code>
 
-*Defined in [banjo.examples.order/order.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/order.test.fidl;l=14)*
+*Defined in [banjo.examples.order/order.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/order.test.fidl;l=14)*
 
 
 
@@ -104,7 +104,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="LL_CONSTANT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/order.test.fidl;l=7">LL_CONSTANT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/order.test.fidl;l=7">LL_CONSTANT</a></td>
             <td>
                     <code>12345</code>
                 </td>
@@ -112,7 +112,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
     <tr id="yy_constant">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/order.test.fidl;l=8">yy_constant</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/order.test.fidl;l=8">yy_constant</a></td>
             <td>
                     <code>17</code>
                 </td>

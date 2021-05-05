@@ -8,7 +8,7 @@
 ## **STRUCTS**
 
 ### packing_0 {#packing_0}
-*Defined in [banjo.examples.alignment/alignment.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/alignment.test.fidl;l=8)*
+*Defined in [banjo.examples.alignment/alignment.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/alignment.test.fidl;l=8)*
 
 
 
@@ -38,7 +38,7 @@
 </table>
 
 ### packing_1 {#packing_1}
-*Defined in [banjo.examples.alignment/alignment.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/alignment.test.fidl;l=15)*
+*Defined in [banjo.examples.alignment/alignment.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/alignment.test.fidl;l=15)*
 
 
 
@@ -75,7 +75,7 @@
 </table>
 
 ### packing_2 {#packing_2}
-*Defined in [banjo.examples.alignment/alignment.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/alignment.test.fidl;l=23)*
+*Defined in [banjo.examples.alignment/alignment.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/alignment.test.fidl;l=23)*
 
 
 
@@ -112,7 +112,7 @@
 </table>
 
 ### packing_3 {#packing_3}
-*Defined in [banjo.examples.alignment/alignment.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/alignment.test.fidl;l=31)*
+*Defined in [banjo.examples.alignment/alignment.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/alignment.test.fidl;l=31)*
 
 
 

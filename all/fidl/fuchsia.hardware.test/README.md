@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Device {#Device}
-*Defined in [fuchsia.hardware.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tests/fuchsia-hardware-test/test.fidl;l=10)*
+*Defined in [fuchsia.hardware.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/fuchsia-hardware-test/test.fidl;l=10)*
 
 
 ### GetChannel {#fuchsia.hardware.test/Device.GetChannel}
@@ -29,7 +29,7 @@
         </tr></table>
 
 ## Test {#Test}
-*Defined in [fuchsia.hardware.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.test/test.fidl;l=21)*
+*Defined in [fuchsia.hardware.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.test/test.fidl;l=21)*
 
 
 ### Destroy {#fuchsia.hardware.test/Test.Destroy}
@@ -153,7 +153,7 @@
     </table>
 
 ## TestFuncCallback {#TestFuncCallback}
-*Defined in [fuchsia.hardware.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.test/test.fidl;l=16)*
+*Defined in [fuchsia.hardware.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.test/test.fidl;l=16)*
 
 
 ### Callback {#fuchsia.hardware.test/TestFuncCallback.Callback}
@@ -185,7 +185,7 @@
 ## **STRUCTS**
 
 ### TestReport {#TestReport}
-*Defined in [fuchsia.hardware.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.test/test.fidl;l=9)*
+*Defined in [fuchsia.hardware.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.test/test.fidl;l=9)*
 
 
 

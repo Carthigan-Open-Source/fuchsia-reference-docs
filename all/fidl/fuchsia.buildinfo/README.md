@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Provider {#Provider}
-*Defined in [fuchsia.buildinfo/buildinfo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.buildinfo/buildinfo.fidl;l=33)*
+*Defined in [fuchsia.buildinfo/buildinfo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.buildinfo/buildinfo.fidl;l=33)*
 
 <p>Returns build information about a Fuchsia system.</p>
 
@@ -65,7 +65,7 @@ much longer than the maximum FIDL message size.</p>
 ### BuildInfo {#BuildInfo}
 
 
-*Defined in [fuchsia.buildinfo/buildinfo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.buildinfo/buildinfo.fidl;l=11)*
+*Defined in [fuchsia.buildinfo/buildinfo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.buildinfo/buildinfo.fidl;l=11)*
 
 
 
@@ -121,7 +121,7 @@ the UTC timezone. Example: &quot;2019-03-28T15:42:20+00:00&quot;</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_STRING_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.buildinfo/buildinfo.fidl;l=9">MAX_STRING_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.buildinfo/buildinfo.fidl;l=9">MAX_STRING_LENGTH</a></td>
             <td>
                     <code>100</code>
                 </td>

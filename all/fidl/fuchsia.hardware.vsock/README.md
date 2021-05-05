@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Callbacks {#Callbacks}
-*Defined in [fuchsia.hardware.vsock/vsock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.vsock/vsock.fidl;l=22)*
+*Defined in [fuchsia.hardware.vsock/vsock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.vsock/vsock.fidl;l=22)*
 
 
 ### Request {#fuchsia.hardware.vsock/Callbacks.Request}
@@ -104,7 +104,7 @@
     </table>
 
 ## Device {#Device}
-*Defined in [fuchsia.hardware.vsock/vsock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.vsock/vsock.fidl;l=47)*
+*Defined in [fuchsia.hardware.vsock/vsock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.vsock/vsock.fidl;l=47)*
 
 
 ### GetCid {#fuchsia.hardware.vsock/Device.GetCid}
@@ -300,7 +300,7 @@
 ## **STRUCTS**
 
 ### Addr {#Addr}
-*Defined in [fuchsia.hardware.vsock/vsock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.vsock/vsock.fidl;l=13)*
+*Defined in [fuchsia.hardware.vsock/vsock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.vsock/vsock.fidl;l=13)*
 
 
 

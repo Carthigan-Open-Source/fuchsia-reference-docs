@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## QuickUi {#QuickUi}
-*Defined in [fuchsia.ui.remotewidgets/quickui.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.remotewidgets/quickui.fidl;l=130)*
+*Defined in [fuchsia.ui.remotewidgets/quickui.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.remotewidgets/quickui.fidl;l=130)*
 
 <p>Defines a protocol for a component to provide specs for building UI for
 quick settings or notifications, independent of any platform.</p>
@@ -47,7 +47,7 @@ this value was part of previous [Spec] and identifies the part of
 ## **STRUCTS**
 
 ### ButtonValue {#ButtonValue}
-*Defined in [fuchsia.ui.remotewidgets/quickui.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.remotewidgets/quickui.fidl;l=46)*
+*Defined in [fuchsia.ui.remotewidgets/quickui.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.remotewidgets/quickui.fidl;l=46)*
 
 <p>Represents a button type in a ui spec with an associated action.</p>
 
@@ -71,7 +71,7 @@ this value was part of previous [Spec] and identifies the part of
 </table>
 
 ### GraphValue {#GraphValue}
-*Defined in [fuchsia.ui.remotewidgets/quickui.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.remotewidgets/quickui.fidl;l=88)*
+*Defined in [fuchsia.ui.remotewidgets/quickui.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.remotewidgets/quickui.fidl;l=88)*
 
 <p>Represents a graph type in a ui spec with an associated action.</p>
 
@@ -102,7 +102,7 @@ this value was part of previous [Spec] and identifies the part of
 </table>
 
 ### GridValue {#GridValue}
-*Defined in [fuchsia.ui.remotewidgets/quickui.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.remotewidgets/quickui.fidl;l=74)*
+*Defined in [fuchsia.ui.remotewidgets/quickui.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.remotewidgets/quickui.fidl;l=74)*
 
 <p>Represents a grid of strings type in a ui spec with an associated action.</p>
 
@@ -126,7 +126,7 @@ this value was part of previous [Spec] and identifies the part of
 </table>
 
 ### IconValue {#IconValue}
-*Defined in [fuchsia.ui.remotewidgets/quickui.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.remotewidgets/quickui.fidl;l=67)*
+*Defined in [fuchsia.ui.remotewidgets/quickui.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.remotewidgets/quickui.fidl;l=67)*
 
 <p>Represents an icon type in a ui spec with an associated action.</p>
 
@@ -157,7 +157,7 @@ this value was part of previous [Spec] and identifies the part of
 </table>
 
 ### InputValue {#InputValue}
-*Defined in [fuchsia.ui.remotewidgets/quickui.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.remotewidgets/quickui.fidl;l=59)*
+*Defined in [fuchsia.ui.remotewidgets/quickui.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.remotewidgets/quickui.fidl;l=59)*
 
 <p>Represents an input type in a ui spec with an associated action.</p>
 
@@ -188,7 +188,7 @@ this value was part of previous [Spec] and identifies the part of
 </table>
 
 ### ListValue {#ListValue}
-*Defined in [fuchsia.ui.remotewidgets/quickui.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.remotewidgets/quickui.fidl;l=80)*
+*Defined in [fuchsia.ui.remotewidgets/quickui.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.remotewidgets/quickui.fidl;l=80)*
 
 <p>Represents a list of strings type in a ui spec.</p>
 
@@ -226,7 +226,7 @@ this value was part of previous [Spec] and identifies the part of
 </table>
 
 ### NumberValue {#NumberValue}
-*Defined in [fuchsia.ui.remotewidgets/quickui.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.remotewidgets/quickui.fidl;l=34)*
+*Defined in [fuchsia.ui.remotewidgets/quickui.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.remotewidgets/quickui.fidl;l=34)*
 
 <p>Represents a number type in a ui spec with an associated action.</p>
 
@@ -250,7 +250,7 @@ this value was part of previous [Spec] and identifies the part of
 </table>
 
 ### ProgressValue {#ProgressValue}
-*Defined in [fuchsia.ui.remotewidgets/quickui.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.remotewidgets/quickui.fidl;l=52)*
+*Defined in [fuchsia.ui.remotewidgets/quickui.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.remotewidgets/quickui.fidl;l=52)*
 
 <p>Represents a progress indicator type in a ui spec with an associated action.</p>
 
@@ -274,7 +274,7 @@ this value was part of previous [Spec] and identifies the part of
 </table>
 
 ### TextValue {#TextValue}
-*Defined in [fuchsia.ui.remotewidgets/quickui.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.remotewidgets/quickui.fidl;l=40)*
+*Defined in [fuchsia.ui.remotewidgets/quickui.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.remotewidgets/quickui.fidl;l=40)*
 
 <p>Represents a string type in a ui spec with an associated action.</p>
 
@@ -304,7 +304,7 @@ this value was part of previous [Spec] and identifies the part of
 ### QuickAction {#QuickAction}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.remotewidgets/quickui.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.remotewidgets/quickui.fidl;l=11)*
+*Defined in [fuchsia.ui.remotewidgets/quickui.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.remotewidgets/quickui.fidl;l=11)*
 
 <p>Defines special actions that are used on Values to control QuickUi
 navigation or provide extra semantics to actions associated with them.</p>
@@ -344,7 +344,7 @@ consider the associated list item as selected.</p>
 ### Group {#Group}
 
 
-*Defined in [fuchsia.ui.remotewidgets/quickui.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.remotewidgets/quickui.fidl;l=110)*
+*Defined in [fuchsia.ui.remotewidgets/quickui.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.remotewidgets/quickui.fidl;l=110)*
 
 <p>Represents a group of [Value]s with a title.</p>
 
@@ -377,7 +377,7 @@ consider the associated list item as selected.</p>
 ### Spec {#Spec}
 
 
-*Defined in [fuchsia.ui.remotewidgets/quickui.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.remotewidgets/quickui.fidl;l=120)*
+*Defined in [fuchsia.ui.remotewidgets/quickui.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.remotewidgets/quickui.fidl;l=120)*
 
 <p>Describes a specification of quick UI.</p>
 
@@ -405,7 +405,7 @@ consider the associated list item as selected.</p>
 ## **UNIONS**
 
 ### Number {#Number}
-*Defined in [fuchsia.ui.remotewidgets/quickui.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.remotewidgets/quickui.fidl;l=27)*
+*Defined in [fuchsia.ui.remotewidgets/quickui.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.remotewidgets/quickui.fidl;l=27)*
 
 <p>The value to hold these numeric types.</p>
 
@@ -431,7 +431,7 @@ consider the associated list item as selected.</p>
         </tr></table>
 
 ### Value {#Value}
-*Defined in [fuchsia.ui.remotewidgets/quickui.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.ui.remotewidgets/quickui.fidl;l=97)*
+*Defined in [fuchsia.ui.remotewidgets/quickui.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.remotewidgets/quickui.fidl;l=97)*
 
 <p>Represents a Value that is union of all types.</p>
 

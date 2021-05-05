@@ -8,7 +8,7 @@
 ## **STRUCTS**
 
 ### FramePresentedInfo {#FramePresentedInfo}
-*Defined in [fuchsia.scenic.scheduling/prediction_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.scenic.scheduling/prediction_info.fidl;l=55)*
+*Defined in [fuchsia.scenic.scheduling/prediction_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.scenic.scheduling/prediction_info.fidl;l=55)*
 
 
 
@@ -44,7 +44,7 @@ content of this frame. These are ordered by present submission order.</p>
 </table>
 
 ### FuturePresentationTimes {#FuturePresentationTimes}
-*Defined in [fuchsia.scenic.scheduling/prediction_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.scenic.scheduling/prediction_info.fidl;l=37)*
+*Defined in [fuchsia.scenic.scheduling/prediction_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.scenic.scheduling/prediction_info.fidl;l=37)*
 
 <p>The data type returned in <code>fuchsia.ui.scenic::RequestPresentationTimes</code>. See
 that method description for more information.</p>
@@ -87,7 +87,7 @@ OnFramePresented() event.</p>
 ### PresentReceivedInfo {#PresentReceivedInfo}
 
 
-*Defined in [fuchsia.scenic.scheduling/prediction_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.scenic.scheduling/prediction_info.fidl;l=26)*
+*Defined in [fuchsia.scenic.scheduling/prediction_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.scenic.scheduling/prediction_info.fidl;l=26)*
 
 <p>The times we record for each Present2, expressed in nanoseconds in the
 <code>CLOCK_MONOTONIC</code> timebase.</p>
@@ -117,7 +117,7 @@ greater than the <code>present_received_time</code>.</p>
 ### PresentationInfo {#PresentationInfo}
 
 
-*Defined in [fuchsia.scenic.scheduling/prediction_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.scenic.scheduling/prediction_info.fidl;l=11)*
+*Defined in [fuchsia.scenic.scheduling/prediction_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.scenic.scheduling/prediction_info.fidl;l=11)*
 
 <p>The times we predict for a future presentation, expressed in nanoseconds in
 the <code>CLOCK_MONOTONIC</code> timebase.</p>

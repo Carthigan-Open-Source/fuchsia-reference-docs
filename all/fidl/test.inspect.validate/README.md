@@ -11,7 +11,7 @@ correctness and memory-packing efficiency.)</p>
 ## **PROTOCOLS**
 
 ## Validate {#Validate}
-*Defined in [test.inspect.validate/validate.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/diagnostics/validator/inspect/fidl/validate.test.fidl;l=247)*
+*Defined in [test.inspect.validate/validate.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/diagnostics/validator/inspect/fidl/validate.test.fidl;l=247)*
 
 
 ### Act {#test.inspect.validate/Validate.Act}
@@ -172,7 +172,7 @@ Publish at once. Unpublish must be called to cleanup.</p>
 ## **STRUCTS**
 
 ### AddNumber {#AddNumber}
-*Defined in [test.inspect.validate/validate.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/diagnostics/validator/inspect/fidl/validate.test.fidl;l=103)*
+*Defined in [test.inspect.validate/validate.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/diagnostics/validator/inspect/fidl/validate.test.fidl;l=103)*
 
 
 
@@ -195,7 +195,7 @@ Publish at once. Unpublish must be called to cleanup.</p>
 </table>
 
 ### ArrayAdd {#ArrayAdd}
-*Defined in [test.inspect.validate/validate.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/diagnostics/validator/inspect/fidl/validate.test.fidl;l=147)*
+*Defined in [test.inspect.validate/validate.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/diagnostics/validator/inspect/fidl/validate.test.fidl;l=147)*
 
 
 
@@ -225,7 +225,7 @@ Publish at once. Unpublish must be called to cleanup.</p>
 </table>
 
 ### ArraySet {#ArraySet}
-*Defined in [test.inspect.validate/validate.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/diagnostics/validator/inspect/fidl/validate.test.fidl;l=141)*
+*Defined in [test.inspect.validate/validate.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/diagnostics/validator/inspect/fidl/validate.test.fidl;l=141)*
 
 
 
@@ -255,7 +255,7 @@ Publish at once. Unpublish must be called to cleanup.</p>
 </table>
 
 ### ArraySubtract {#ArraySubtract}
-*Defined in [test.inspect.validate/validate.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/diagnostics/validator/inspect/fidl/validate.test.fidl;l=153)*
+*Defined in [test.inspect.validate/validate.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/diagnostics/validator/inspect/fidl/validate.test.fidl;l=153)*
 
 
 
@@ -285,7 +285,7 @@ Publish at once. Unpublish must be called to cleanup.</p>
 </table>
 
 ### CreateArrayProperty {#CreateArrayProperty}
-*Defined in [test.inspect.validate/validate.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/diagnostics/validator/inspect/fidl/validate.test.fidl;l=133)*
+*Defined in [test.inspect.validate/validate.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/diagnostics/validator/inspect/fidl/validate.test.fidl;l=133)*
 
 
 
@@ -329,7 +329,7 @@ Publish at once. Unpublish must be called to cleanup.</p>
 </table>
 
 ### CreateBoolProperty {#CreateBoolProperty}
-*Defined in [test.inspect.validate/validate.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/diagnostics/validator/inspect/fidl/validate.test.fidl;l=91)*
+*Defined in [test.inspect.validate/validate.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/diagnostics/validator/inspect/fidl/validate.test.fidl;l=91)*
 
 <p>Tells the puppet to create a property with the given bool value.</p>
 
@@ -367,7 +367,7 @@ Publish at once. Unpublish must be called to cleanup.</p>
 </table>
 
 ### CreateBytesProperty {#CreateBytesProperty}
-*Defined in [test.inspect.validate/validate.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/diagnostics/validator/inspect/fidl/validate.test.fidl;l=75)*
+*Defined in [test.inspect.validate/validate.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/diagnostics/validator/inspect/fidl/validate.test.fidl;l=75)*
 
 <p>Tells the puppet to create a property with the given byte array value.</p>
 
@@ -405,7 +405,7 @@ Publish at once. Unpublish must be called to cleanup.</p>
 </table>
 
 ### CreateExponentialHistogram {#CreateExponentialHistogram}
-*Defined in [test.inspect.validate/validate.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/diagnostics/validator/inspect/fidl/validate.test.fidl;l=168)*
+*Defined in [test.inspect.validate/validate.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/diagnostics/validator/inspect/fidl/validate.test.fidl;l=168)*
 
 
 
@@ -463,7 +463,7 @@ Publish at once. Unpublish must be called to cleanup.</p>
 </table>
 
 ### CreateLazyNode {#CreateLazyNode}
-*Defined in [test.inspect.validate/validate.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/diagnostics/validator/inspect/fidl/validate.test.fidl;l=191)*
+*Defined in [test.inspect.validate/validate.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/diagnostics/validator/inspect/fidl/validate.test.fidl;l=191)*
 
 
 
@@ -507,7 +507,7 @@ Publish at once. Unpublish must be called to cleanup.</p>
 </table>
 
 ### CreateLinearHistogram {#CreateLinearHistogram}
-*Defined in [test.inspect.validate/validate.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/diagnostics/validator/inspect/fidl/validate.test.fidl;l=159)*
+*Defined in [test.inspect.validate/validate.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/diagnostics/validator/inspect/fidl/validate.test.fidl;l=159)*
 
 
 
@@ -558,7 +558,7 @@ Publish at once. Unpublish must be called to cleanup.</p>
 </table>
 
 ### CreateNode {#CreateNode}
-*Defined in [test.inspect.validate/validate.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/diagnostics/validator/inspect/fidl/validate.test.fidl;l=43)*
+*Defined in [test.inspect.validate/validate.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/diagnostics/validator/inspect/fidl/validate.test.fidl;l=43)*
 
 <p>Tells the puppet to create a Node with the given name, parentage, and ID
 (the id is specified so other nodes can later be created under it).</p>
@@ -590,7 +590,7 @@ Publish at once. Unpublish must be called to cleanup.</p>
 </table>
 
 ### CreateNumericProperty {#CreateNumericProperty}
-*Defined in [test.inspect.validate/validate.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/diagnostics/validator/inspect/fidl/validate.test.fidl;l=67)*
+*Defined in [test.inspect.validate/validate.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/diagnostics/validator/inspect/fidl/validate.test.fidl;l=67)*
 
 <p>Tells the puppet to create a property with the given numeric value.</p>
 
@@ -628,7 +628,7 @@ Publish at once. Unpublish must be called to cleanup.</p>
 </table>
 
 ### CreateStringProperty {#CreateStringProperty}
-*Defined in [test.inspect.validate/validate.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/diagnostics/validator/inspect/fidl/validate.test.fidl;l=83)*
+*Defined in [test.inspect.validate/validate.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/diagnostics/validator/inspect/fidl/validate.test.fidl;l=83)*
 
 <p>Tells the puppet to create a property with the given string value.</p>
 
@@ -666,7 +666,7 @@ Publish at once. Unpublish must be called to cleanup.</p>
 </table>
 
 ### DeleteLazyNode {#DeleteLazyNode}
-*Defined in [test.inspect.validate/validate.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/diagnostics/validator/inspect/fidl/validate.test.fidl;l=210)*
+*Defined in [test.inspect.validate/validate.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/diagnostics/validator/inspect/fidl/validate.test.fidl;l=210)*
 
 
 
@@ -682,7 +682,7 @@ Publish at once. Unpublish must be called to cleanup.</p>
 </table>
 
 ### DeleteNode {#DeleteNode}
-*Defined in [test.inspect.validate/validate.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/diagnostics/validator/inspect/fidl/validate.test.fidl;l=50)*
+*Defined in [test.inspect.validate/validate.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/diagnostics/validator/inspect/fidl/validate.test.fidl;l=50)*
 
 <p>Tells the puppet to delete the given node.</p>
 
@@ -699,7 +699,7 @@ Publish at once. Unpublish must be called to cleanup.</p>
 </table>
 
 ### DeleteProperty {#DeleteProperty}
-*Defined in [test.inspect.validate/validate.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/diagnostics/validator/inspect/fidl/validate.test.fidl;l=99)*
+*Defined in [test.inspect.validate/validate.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/diagnostics/validator/inspect/fidl/validate.test.fidl;l=99)*
 
 <p>Tells the puppet to delete an existing property.</p>
 
@@ -716,7 +716,7 @@ Publish at once. Unpublish must be called to cleanup.</p>
 </table>
 
 ### Insert {#Insert}
-*Defined in [test.inspect.validate/validate.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/diagnostics/validator/inspect/fidl/validate.test.fidl;l=178)*
+*Defined in [test.inspect.validate/validate.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/diagnostics/validator/inspect/fidl/validate.test.fidl;l=178)*
 
 
 
@@ -739,7 +739,7 @@ Publish at once. Unpublish must be called to cleanup.</p>
 </table>
 
 ### InsertMultiple {#InsertMultiple}
-*Defined in [test.inspect.validate/validate.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/diagnostics/validator/inspect/fidl/validate.test.fidl;l=183)*
+*Defined in [test.inspect.validate/validate.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/diagnostics/validator/inspect/fidl/validate.test.fidl;l=183)*
 
 
 
@@ -769,7 +769,7 @@ Publish at once. Unpublish must be called to cleanup.</p>
 </table>
 
 ### SetBool {#SetBool}
-*Defined in [test.inspect.validate/validate.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/diagnostics/validator/inspect/fidl/validate.test.fidl;l=128)*
+*Defined in [test.inspect.validate/validate.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/diagnostics/validator/inspect/fidl/validate.test.fidl;l=128)*
 
 
 
@@ -792,7 +792,7 @@ Publish at once. Unpublish must be called to cleanup.</p>
 </table>
 
 ### SetBytes {#SetBytes}
-*Defined in [test.inspect.validate/validate.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/diagnostics/validator/inspect/fidl/validate.test.fidl;l=118)*
+*Defined in [test.inspect.validate/validate.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/diagnostics/validator/inspect/fidl/validate.test.fidl;l=118)*
 
 
 
@@ -815,7 +815,7 @@ Publish at once. Unpublish must be called to cleanup.</p>
 </table>
 
 ### SetNumber {#SetNumber}
-*Defined in [test.inspect.validate/validate.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/diagnostics/validator/inspect/fidl/validate.test.fidl;l=113)*
+*Defined in [test.inspect.validate/validate.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/diagnostics/validator/inspect/fidl/validate.test.fidl;l=113)*
 
 
 
@@ -838,7 +838,7 @@ Publish at once. Unpublish must be called to cleanup.</p>
 </table>
 
 ### SetString {#SetString}
-*Defined in [test.inspect.validate/validate.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/diagnostics/validator/inspect/fidl/validate.test.fidl;l=123)*
+*Defined in [test.inspect.validate/validate.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/diagnostics/validator/inspect/fidl/validate.test.fidl;l=123)*
 
 
 
@@ -861,7 +861,7 @@ Publish at once. Unpublish must be called to cleanup.</p>
 </table>
 
 ### SubtractNumber {#SubtractNumber}
-*Defined in [test.inspect.validate/validate.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/diagnostics/validator/inspect/fidl/validate.test.fidl;l=108)*
+*Defined in [test.inspect.validate/validate.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/diagnostics/validator/inspect/fidl/validate.test.fidl;l=108)*
 
 
 
@@ -890,7 +890,7 @@ Publish at once. Unpublish must be called to cleanup.</p>
 ### LinkDisposition {#LinkDisposition}
 Type: <code>uint32</code>
 
-*Defined in [test.inspect.validate/validate.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/diagnostics/validator/inspect/fidl/validate.test.fidl;l=32)*
+*Defined in [test.inspect.validate/validate.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/diagnostics/validator/inspect/fidl/validate.test.fidl;l=32)*
 
 
 
@@ -908,7 +908,7 @@ Type: <code>uint32</code>
 ### NumberType {#NumberType}
 Type: <code>uint8</code>
 
-*Defined in [test.inspect.validate/validate.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/diagnostics/validator/inspect/fidl/validate.test.fidl;l=54)*
+*Defined in [test.inspect.validate/validate.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/diagnostics/validator/inspect/fidl/validate.test.fidl;l=54)*
 
 
 
@@ -930,7 +930,7 @@ Type: <code>uint8</code>
 ### TestResult {#TestResult}
 Type: <code>uint32</code>
 
-*Defined in [test.inspect.validate/validate.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/diagnostics/validator/inspect/fidl/validate.test.fidl;l=20)*
+*Defined in [test.inspect.validate/validate.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/diagnostics/validator/inspect/fidl/validate.test.fidl;l=20)*
 
 <p>TestResult tells the result of executing an Initialize or Act command.</p>
 
@@ -965,7 +965,7 @@ Type: <code>uint32</code>
 ### InitializationParams {#InitializationParams}
 
 
-*Defined in [test.inspect.validate/validate.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/diagnostics/validator/inspect/fidl/validate.test.fidl;l=15)*
+*Defined in [test.inspect.validate/validate.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/diagnostics/validator/inspect/fidl/validate.test.fidl;l=15)*
 
 <p>InitializationParams tells how to initialize the Inspect library.</p>
 
@@ -986,7 +986,7 @@ Type: <code>uint32</code>
 ## **UNIONS**
 
 ### Action {#Action}
-*Defined in [test.inspect.validate/validate.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/diagnostics/validator/inspect/fidl/validate.test.fidl;l=216)*
+*Defined in [test.inspect.validate/validate.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/diagnostics/validator/inspect/fidl/validate.test.fidl;l=216)*
 
 <p>Tells the puppet to do something to modify the VMO.</p>
 
@@ -1120,7 +1120,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### LazyAction {#LazyAction}
-*Defined in [test.inspect.validate/validate.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/diagnostics/validator/inspect/fidl/validate.test.fidl;l=241)*
+*Defined in [test.inspect.validate/validate.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/diagnostics/validator/inspect/fidl/validate.test.fidl;l=241)*
 
 <p>Tells the puppet to do something to modify a lazy node.</p>
 
@@ -1140,7 +1140,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Number {#Number}
-*Defined in [test.inspect.validate/validate.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/diagnostics/validator/inspect/fidl/validate.test.fidl;l=60)*
+*Defined in [test.inspect.validate/validate.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/diagnostics/validator/inspect/fidl/validate.test.fidl;l=60)*
 
 
 <table>
@@ -1172,7 +1172,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="ROOT_ID">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:src/diagnostics/validator/inspect/fidl/validate.test.fidl;l=39">ROOT_ID</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/diagnostics/validator/inspect/fidl/validate.test.fidl;l=39">ROOT_ID</a></td>
             <td>
                     <code>0</code>
                 </td>

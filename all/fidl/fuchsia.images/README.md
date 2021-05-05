@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## ImagePipe {#ImagePipe}
-*Defined in [fuchsia.images/image_pipe.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.images/image_pipe.fidl;l=66)*
+*Defined in [fuchsia.images/image_pipe.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images/image_pipe.fidl;l=66)*
 
 <p>ImagePipe is a mechanism for streaming shared images between a producer
 and a consumer which may be running in different processes.</p>
@@ -208,7 +208,7 @@ the image may still be in use in the presentation queue.</p>
 
 
 ## ImagePipe2 {#ImagePipe2}
-*Defined in [fuchsia.images/image_pipe2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.images/image_pipe2.fidl;l=72)*
+*Defined in [fuchsia.images/image_pipe2.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images/image_pipe2.fidl;l=72)*
 
 <p>ImagePipe is a mechanism for streaming shared images between a producer
 and a consumer which may be running in different processes.</p>
@@ -470,7 +470,7 @@ the image may still be in use in the presentation queue.</p>
 ## **STRUCTS**
 
 ### EncodedImage {#EncodedImage}
-*Defined in [fuchsia.images/encoded_image.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.images/encoded_image.fidl;l=9)*
+*Defined in [fuchsia.images/encoded_image.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images/encoded_image.fidl;l=9)*
 
 
 
@@ -495,7 +495,7 @@ the image may still be in use in the presentation queue.</p>
 </table>
 
 ### ImageInfo {#ImageInfo}
-*Defined in [fuchsia.images/image_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.images/image_info.fidl;l=127)*
+*Defined in [fuchsia.images/image_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images/image_info.fidl;l=127)*
 
 <p>Information about a graphical image (texture) including its format and size.</p>
 
@@ -568,7 +568,7 @@ the image may still be in use in the presentation queue.</p>
 </table>
 
 ### PresentationInfo {#PresentationInfo}
-*Defined in [fuchsia.images/presentation_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.images/presentation_info.fidl;l=10)*
+*Defined in [fuchsia.images/presentation_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images/presentation_info.fidl;l=10)*
 
 <p>Information returned by methods such as <code>ImagePipe.PresentImage()</code> and
 <code>Session.Present()</code>, when the consumer begins preparing the first frame
@@ -611,7 +611,7 @@ changing display modes.</p>
 ### AlphaFormat {#AlphaFormat}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.images/image_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.images/image_info.fidl;l=100)*
+*Defined in [fuchsia.images/image_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images/image_info.fidl;l=100)*
 
 <p>Specifies how alpha information should be interpreted.</p>
 
@@ -640,7 +640,7 @@ Blend function is: (src.RGB * src.A) + (dest.RGB * (1 - src.A))</p>
 ### ColorSpace {#ColorSpace}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.images/image_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.images/image_info.fidl;l=84)*
+*Defined in [fuchsia.images/image_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images/image_info.fidl;l=84)*
 
 <p>Specifies how pixel color information should be interpreted.</p>
 
@@ -655,7 +655,7 @@ Type: <code>uint32</code>
 ### MemoryType {#MemoryType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.images/memory_type.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.images/memory_type.fidl;l=8)*
+*Defined in [fuchsia.images/memory_type.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images/memory_type.fidl;l=8)*
 
 <p>Specifies the type of VMO's memory.</p>
 
@@ -677,7 +677,7 @@ VkImportMemoryFuchsiaHandleInfoKHR wrapped in a VkMemoryAllocateInfo.</p>
 ### PixelFormat {#PixelFormat}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.images/image_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.images/image_info.fidl;l=8)*
+*Defined in [fuchsia.images/image_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images/image_info.fidl;l=8)*
 
 <p>Specifies how pixels are represented in the image buffer.</p>
 
@@ -755,7 +755,7 @@ Equivalent to Zircon <code>ABGR_8888</code> pixel format on little-endian arch.<
 ### Tiling {#Tiling}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.images/image_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.images/image_info.fidl;l=89)*
+*Defined in [fuchsia.images/image_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images/image_info.fidl;l=89)*
 
 <p>Specifies how pixels are arranged in memory.</p>
 
@@ -778,7 +778,7 @@ Equivalent to <code>VK_IMAGE_TILING_OPTIMAL</code>.</p>
 ### Transform {#Transform}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.images/image_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.images/image_info.fidl;l=112)*
+*Defined in [fuchsia.images/image_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images/image_info.fidl;l=112)*
 
 
 
@@ -817,7 +817,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_ACQUIRE_RELEASE_FENCE_COUNT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.images/image_pipe2.fidl;l=11">MAX_ACQUIRE_RELEASE_FENCE_COUNT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.images/image_pipe2.fidl;l=11">MAX_ACQUIRE_RELEASE_FENCE_COUNT</a></td>
             <td>
                     <code>16</code>
                 </td>

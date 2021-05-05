@@ -6,9 +6,27 @@
 ## **PROTOCOLS**
 
 ## Loader {#Loader}
-*Defined in [fuchsia.vulkan.loader/loader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.vulkan.loader/loader.fidl;l=11)*
+*Defined in [fuchsia.vulkan.loader/loader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.vulkan.loader/loader.fidl;l=11)*
 
 <p>Service to provide Vulkan libraries to the loader.</p>
+
+### ConnectToDeviceFs {#fuchsia.vulkan.loader/Loader.ConnectToDeviceFs}
+
+<p>Connects to a FS serving fuchsia.io containing all device nodes
+potentially relevant to ICDs.  /dev/<devname> will be served under
+<devname> in this directory.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>channel</code></td>
+            <td>
+                <code>handle&lt;channel&gt;</code>
+            </td>
+        </tr></table>
+
+
 
 ### Get {#fuchsia.vulkan.loader/Loader.Get}
 

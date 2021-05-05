@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Harness {#Harness}
-*Defined in [test.fidl.pkg/test.fidl.pkg](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/sys/pkg/tests/pkgdir/pkg-harness/test.fidl.pkg;l=26)*
+*Defined in [test.fidl.pkg/test.fidl.pkg](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/pkg/tests/pkgdir/pkg-harness/test.fidl.pkg;l=26)*
 
 <p>This protocol can be used to connect to a package.</p>
 
@@ -56,7 +56,7 @@ not writable. For more context, see the package
 ## **STRUCTS**
 
 ### Harness_ConnectPackage_Response {#Harness_ConnectPackage_Response}
-*Defined in [test.fidl.pkg/test.fidl.pkg](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/sys/pkg/tests/pkgdir/pkg-harness/test.fidl.pkg;l=36)*
+*Defined in [test.fidl.pkg/test.fidl.pkg](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/pkg/tests/pkgdir/pkg-harness/test.fidl.pkg;l=36)*
 
 
 
@@ -71,7 +71,7 @@ not writable. For more context, see the package
 ### Backing {#Backing}
 Type: <code>uint32</code>
 
-*Defined in [test.fidl.pkg/test.fidl.pkg](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/sys/pkg/tests/pkgdir/pkg-harness/test.fidl.pkg;l=10)*
+*Defined in [test.fidl.pkg/test.fidl.pkg](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/pkg/tests/pkgdir/pkg-harness/test.fidl.pkg;l=10)*
 
 <p>Packages can either be backed by pkgfs (SWD v1) or pkgdir (SWD v2).</p>
 
@@ -90,7 +90,7 @@ Type: <code>uint32</code>
 ### ConnectError {#ConnectError}
 Type: <code>uint32</code>
 
-*Defined in [test.fidl.pkg/test.fidl.pkg](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/sys/pkg/tests/pkgdir/pkg-harness/test.fidl.pkg;l=16)*
+*Defined in [test.fidl.pkg/test.fidl.pkg](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/pkg/tests/pkgdir/pkg-harness/test.fidl.pkg;l=16)*
 
 <p>Error codes for <code>ConnectPackage</code>.</p>
 
@@ -115,7 +115,7 @@ Type: <code>uint32</code>
 ## **UNIONS**
 
 ### Harness_ConnectPackage_Result {#Harness_ConnectPackage_Result}
-*Defined in [test.fidl.pkg/test.fidl.pkg](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/sys/pkg/tests/pkgdir/pkg-harness/test.fidl.pkg;l=36)*
+*Defined in [test.fidl.pkg/test.fidl.pkg](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/pkg/tests/pkgdir/pkg-harness/test.fidl.pkg;l=36)*
 
 
 <table>

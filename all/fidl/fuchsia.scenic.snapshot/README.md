@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Loader {#Loader}
-*Defined in [fuchsia.scenic.snapshot/loader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.scenic.snapshot/loader.fidl;l=12)*
+*Defined in [fuchsia.scenic.snapshot/loader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.scenic.snapshot/loader.fidl;l=12)*
 
 <p>Snapshot loader exported by <code>ViewProvider</code> to load snapshots into views
 created from it.</p>

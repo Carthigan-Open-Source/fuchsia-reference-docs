@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## SerialImpl {#SerialImpl}
-*Defined in [fuchsia.hardware.serialimpl/serial-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.serialimpl/serial-impl.fidl;l=25)*
+*Defined in [fuchsia.hardware.serialimpl/serial-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.serialimpl/serial-impl.fidl;l=25)*
 
 
 ### Config {#fuchsia.hardware.serialimpl/SerialImpl.Config}
@@ -165,7 +165,7 @@
         </tr></table>
 
 ## SerialNotify {#SerialNotify}
-*Defined in [fuchsia.hardware.serialimpl/serial-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.serialimpl/serial-impl.fidl;l=20)*
+*Defined in [fuchsia.hardware.serialimpl/serial-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.serialimpl/serial-impl.fidl;l=20)*
 
 <p>Callback for notification of readable/writeable state changes
 This may be called from an interrupt thread it should just signal another thread
@@ -202,7 +202,7 @@ from these callbacks.</p>
 ### SerialState {#SerialState}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.serialimpl/serial-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.serialimpl/serial-impl.fidl;l=10)*
+*Defined in [fuchsia.hardware.serialimpl/serial-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.serialimpl/serial-impl.fidl;l=10)*
 
 
 

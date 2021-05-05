@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## SomeMethods {#SomeMethods}
-*Defined in [banjo.examples.buffer/buffer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/buffer.test.fidl;l=12)*
+*Defined in [banjo.examples.buffer/buffer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/buffer.test.fidl;l=12)*
 
 
 ### DoSomething {#banjo.examples.buffer/SomeMethods.DoSomething}
@@ -33,7 +33,7 @@
 ## **STRUCTS**
 
 ### SomeData {#SomeData}
-*Defined in [banjo.examples.buffer/buffer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/buffer.test.fidl;l=7)*
+*Defined in [banjo.examples.buffer/buffer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/buffer.test.fidl;l=7)*
 
 
 

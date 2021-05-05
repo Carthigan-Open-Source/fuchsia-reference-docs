@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## ArmMali {#ArmMali}
-*Defined in [fuchsia.hardware.gpu.mali/mali.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.gpu.mali/mali.fidl;l=20)*
+*Defined in [fuchsia.hardware.gpu.mali/mali.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.gpu.mali/mali.fidl;l=20)*
 
 <p>Low-level protocol between ARM Mali GPU driver and low-level SoC driver.</p>
 
@@ -101,7 +101,7 @@ FinishExitProtectedMode().</p>
 ## **STRUCTS**
 
 ### MaliProperties {#MaliProperties}
-*Defined in [fuchsia.hardware.gpu.mali/mali.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.gpu.mali/mali.fidl;l=9)*
+*Defined in [fuchsia.hardware.gpu.mali/mali.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.gpu.mali/mali.fidl;l=9)*
 
 
 

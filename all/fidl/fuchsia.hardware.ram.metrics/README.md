@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Device {#Device}
-*Defined in [fuchsia.hardware.ram.metrics/metrics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.ram.metrics/metrics.fidl;l=52)*
+*Defined in [fuchsia.hardware.ram.metrics/metrics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ram.metrics/metrics.fidl;l=52)*
 
 <p>Interface to obtain memory bandwidth usage measurements from hardware
 cycle counters. The interface supports up to 6 hardware counters
@@ -81,7 +81,7 @@ Other errors indicate internal failure.</p>
 ## **STRUCTS**
 
 ### BandwidthInfo {#BandwidthInfo}
-*Defined in [fuchsia.hardware.ram.metrics/metrics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.ram.metrics/metrics.fidl;l=28)*
+*Defined in [fuchsia.hardware.ram.metrics/metrics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ram.metrics/metrics.fidl;l=28)*
 
 
 
@@ -125,7 +125,7 @@ Other errors indicate internal failure.</p>
 </table>
 
 ### BandwidthMeasurementConfig {#BandwidthMeasurementConfig}
-*Defined in [fuchsia.hardware.ram.metrics/metrics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.ram.metrics/metrics.fidl;l=12)*
+*Defined in [fuchsia.hardware.ram.metrics/metrics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ram.metrics/metrics.fidl;l=12)*
 
 <p>Configures bus hardware to make one measurement.</p>
 
@@ -151,7 +151,7 @@ Other errors indicate internal failure.</p>
 </table>
 
 ### Device_GetDdrWindowingResults_Response {#Device_GetDdrWindowingResults_Response}
-*Defined in [fuchsia.hardware.ram.metrics/metrics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.ram.metrics/metrics.fidl;l=73)*
+*Defined in [fuchsia.hardware.ram.metrics/metrics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ram.metrics/metrics.fidl;l=73)*
 
 
 
@@ -167,7 +167,7 @@ Other errors indicate internal failure.</p>
 </table>
 
 ### Device_MeasureBandwidth_Response {#Device_MeasureBandwidth_Response}
-*Defined in [fuchsia.hardware.ram.metrics/metrics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.ram.metrics/metrics.fidl;l=64)*
+*Defined in [fuchsia.hardware.ram.metrics/metrics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ram.metrics/metrics.fidl;l=64)*
 
 
 
@@ -183,7 +183,7 @@ Other errors indicate internal failure.</p>
 </table>
 
 ### GrantedCyclesResult {#GrantedCyclesResult}
-*Defined in [fuchsia.hardware.ram.metrics/metrics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.ram.metrics/metrics.fidl;l=22)*
+*Defined in [fuchsia.hardware.ram.metrics/metrics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ram.metrics/metrics.fidl;l=22)*
 
 <p>Contains the actual cycles granted to each channel. Not all hardware
 supports all 3 counters. If a counter is not supported the value
@@ -224,7 +224,7 @@ returned is zero.</p>
 ## **UNIONS**
 
 ### Device_GetDdrWindowingResults_Result {#Device_GetDdrWindowingResults_Result}
-*Defined in [fuchsia.hardware.ram.metrics/metrics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.ram.metrics/metrics.fidl;l=73)*
+*Defined in [fuchsia.hardware.ram.metrics/metrics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ram.metrics/metrics.fidl;l=73)*
 
 
 <table>
@@ -243,7 +243,7 @@ returned is zero.</p>
         </tr></table>
 
 ### Device_MeasureBandwidth_Result {#Device_MeasureBandwidth_Result}
-*Defined in [fuchsia.hardware.ram.metrics/metrics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.ram.metrics/metrics.fidl;l=64)*
+*Defined in [fuchsia.hardware.ram.metrics/metrics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ram.metrics/metrics.fidl;l=64)*
 
 
 <table>
@@ -269,7 +269,7 @@ returned is zero.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_COUNT_CHANNELS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.ram.metrics/metrics.fidl;l=9">MAX_COUNT_CHANNELS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ram.metrics/metrics.fidl;l=9">MAX_COUNT_CHANNELS</a></td>
             <td>
                     <code>8</code>
                 </td>

@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## EchoHandleProtocol {#EchoHandleProtocol}
-*Defined in [fidl.rust.test.external/handle_rights.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/rust/external_tests/handle_rights.test.fidl;l=14)*
+*Defined in [fidl.rust.test.external/handle_rights.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/rust/external_tests/handle_rights.test.fidl;l=14)*
 
 
 ### EchoHandleRequestReducedRights {#fidl.rust.test.external/EchoHandleProtocol.EchoHandleRequestReducedRights}
@@ -130,7 +130,7 @@
         </tr></table>
 
 ## PushEventProtocol {#PushEventProtocol}
-*Defined in [fidl.rust.test.external/handle_rights.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/rust/external_tests/handle_rights.test.fidl;l=24)*
+*Defined in [fidl.rust.test.external/handle_rights.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/rust/external_tests/handle_rights.test.fidl;l=24)*
 
 
 ### PushEventReducedRights {#fidl.rust.test.external/PushEventProtocol.PushEventReducedRights}
@@ -164,7 +164,7 @@
         </tr></table>
 
 ## SendHandleProtocol {#SendHandleProtocol}
-*Defined in [fidl.rust.test.external/handle_rights.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/lib/fidl/rust/external_tests/handle_rights.test.fidl;l=9)*
+*Defined in [fidl.rust.test.external/handle_rights.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/rust/external_tests/handle_rights.test.fidl;l=9)*
 
 
 ### SendHandleReducedRights {#fidl.rust.test.external/SendHandleProtocol.SendHandleReducedRights}

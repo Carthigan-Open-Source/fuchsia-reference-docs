@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Harvester {#Harvester}
-*Defined in [fuchsia.systemmonitor/harvester.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.systemmonitor/harvester.fidl;l=10)*
+*Defined in [fuchsia.systemmonitor/harvester.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.systemmonitor/harvester.fidl;l=10)*
 
 
 ### ConnectGrpc {#fuchsia.systemmonitor/Harvester.ConnectGrpc}
@@ -39,7 +39,7 @@
 ## **STRUCTS**
 
 ### Harvester_ConnectGrpc_Response {#Harvester_ConnectGrpc_Response}
-*Defined in [fuchsia.systemmonitor/harvester.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.systemmonitor/harvester.fidl;l=12)*
+*Defined in [fuchsia.systemmonitor/harvester.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.systemmonitor/harvester.fidl;l=12)*
 
 
 
@@ -56,7 +56,7 @@
 ## **UNIONS**
 
 ### Harvester_ConnectGrpc_Result {#Harvester_ConnectGrpc_Result}
-*Defined in [fuchsia.systemmonitor/harvester.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.systemmonitor/harvester.fidl;l=12)*
+*Defined in [fuchsia.systemmonitor/harvester.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.systemmonitor/harvester.fidl;l=12)*
 
 
 <table>

@@ -8,7 +8,7 @@
 ## **STRUCTS**
 
 ### TableReserved16Struct {#TableReserved16Struct}
-*Defined in [benchmarkfidltablereserved/benchmarkfidltablereserved_table_reserved.gen.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidltablereserved_table_reserved.gen.test.fidl;l=9)*
+*Defined in [benchmarkfidltablereserved/benchmarkfidltablereserved_table_reserved.gen.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidltablereserved_table_reserved.gen.test.fidl;l=9)*
 
 
 
@@ -24,7 +24,7 @@
 </table>
 
 ### TableReserved256Struct {#TableReserved256Struct}
-*Defined in [benchmarkfidltablereserved/benchmarkfidltablereserved_table_reserved.gen.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidltablereserved_table_reserved.gen.test.fidl;l=33)*
+*Defined in [benchmarkfidltablereserved/benchmarkfidltablereserved_table_reserved.gen.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidltablereserved_table_reserved.gen.test.fidl;l=33)*
 
 
 
@@ -48,7 +48,7 @@
 ### TableReserved16 {#TableReserved16}
 
 
-*Defined in [benchmarkfidltablereserved/benchmarkfidltablereserved_table_reserved.gen.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidltablereserved_table_reserved.gen.test.fidl;l=13)*
+*Defined in [benchmarkfidltablereserved/benchmarkfidltablereserved_table_reserved.gen.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidltablereserved_table_reserved.gen.test.fidl;l=13)*
 
 
 
@@ -171,7 +171,7 @@
 ### TableReserved256 {#TableReserved256}
 
 
-*Defined in [benchmarkfidltablereserved/benchmarkfidltablereserved_table_reserved.gen.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidltablereserved_table_reserved.gen.test.fidl;l=37)*
+*Defined in [benchmarkfidltablereserved/benchmarkfidltablereserved_table_reserved.gen.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidltablereserved_table_reserved.gen.test.fidl;l=37)*
 
 
 

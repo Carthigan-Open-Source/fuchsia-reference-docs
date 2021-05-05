@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## AnotherSynchronousHandle {#AnotherSynchronousHandle}
-*Defined in [banjo.examples.protocolhandle/protocolhandle.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/protocolhandle.test.fidl;l=33)*
+*Defined in [banjo.examples.protocolhandle/protocolhandle.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/protocolhandle.test.fidl;l=33)*
 
 
 ### Handle {#banjo.examples.protocolhandle/AnotherSynchronousHandle.Handle}
@@ -39,7 +39,7 @@
         </tr></table>
 
 ## AsyncHandle {#AsyncHandle}
-*Defined in [banjo.examples.protocolhandle/protocolhandle.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/protocolhandle.test.fidl;l=38)*
+*Defined in [banjo.examples.protocolhandle/protocolhandle.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/protocolhandle.test.fidl;l=38)*
 
 
 ### Channel {#banjo.examples.protocolhandle/AsyncHandle.Channel}
@@ -536,7 +536,7 @@
         </tr></table>
 
 ## SynchronousHandle {#SynchronousHandle}
-*Defined in [banjo.examples.protocolhandle/protocolhandle.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/protocolhandle.test.fidl;l=12)*
+*Defined in [banjo.examples.protocolhandle/protocolhandle.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/protocolhandle.test.fidl;l=12)*
 
 
 ### Channel {#banjo.examples.protocolhandle/SynchronousHandle.Channel}

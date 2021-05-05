@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Bus {#Bus}
-*Defined in [fuchsia.netemul.sync/sync.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/connectivity/network/testing/netemul/lib/fidl/sync.fidl;l=22)*
+*Defined in [fuchsia.netemul.sync/sync.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul/lib/fidl/sync.fidl;l=22)*
 
 <p>Represents a named bus:
 a bus is a broadcast pub/sub network that distributes Events.
@@ -194,7 +194,7 @@ Use <code>timeout</code> &lt;= 0 for indefinite wait.</p>
         </tr></table>
 
 ## SyncManager {#SyncManager}
-*Defined in [fuchsia.netemul.sync/sync.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/connectivity/network/testing/netemul/lib/fidl/sync.fidl;l=57)*
+*Defined in [fuchsia.netemul.sync/sync.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul/lib/fidl/sync.fidl;l=57)*
 
 <p>The SyncManager is the entry point to attach a client to a bus or use other synchronization
 primitives.
@@ -278,7 +278,7 @@ Use <code>timeout</code> &lt;= 0 for indefinite wait.</p>
 ### Event {#Event}
 
 
-*Defined in [fuchsia.netemul.sync/sync.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/connectivity/network/testing/netemul/lib/fidl/sync.fidl;l=10)*
+*Defined in [fuchsia.netemul.sync/sync.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/testing/netemul/lib/fidl/sync.fidl;l=10)*
 
 <p>Simple data structure passed on netemul bus.</p>
 

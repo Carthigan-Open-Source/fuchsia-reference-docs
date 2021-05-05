@@ -14,7 +14,7 @@
 ### ComponentDiagnostics {#ComponentDiagnostics}
 
 
-*Defined in [fuchsia.diagnostics.types/component.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.diagnostics.types/component.fidl;l=38)*
+*Defined in [fuchsia.diagnostics.types/component.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics.types/component.fidl;l=38)*
 
 
 
@@ -32,7 +32,7 @@
 ### ComponentTasks {#ComponentTasks}
 
 
-*Defined in [fuchsia.diagnostics.types/component.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.diagnostics.types/component.fidl;l=19)*
+*Defined in [fuchsia.diagnostics.types/component.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics.types/component.fidl;l=19)*
 
 
 
@@ -59,7 +59,7 @@
 ## **UNIONS**
 
 ### Task {#Task}
-*Defined in [fuchsia.diagnostics.types/component.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.diagnostics.types/component.fidl;l=10)*
+*Defined in [fuchsia.diagnostics.types/component.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.diagnostics.types/component.fidl;l=10)*
 
 
 <table>

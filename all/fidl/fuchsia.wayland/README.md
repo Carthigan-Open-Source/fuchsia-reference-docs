@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## ViewProducer {#ViewProducer}
-*Defined in [fuchsia.wayland/view_producer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.wayland/view_producer.fidl;l=10)*
+*Defined in [fuchsia.wayland/view_producer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wayland/view_producer.fidl;l=10)*
 
 
 ### OnNewView {#fuchsia.wayland/ViewProducer.OnNewView}

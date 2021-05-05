@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## AsyncBase {#AsyncBase}
-*Defined in [banjo.examples.protocolbase/protocolbase.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/protocolbase.test.fidl;l=23)*
+*Defined in [banjo.examples.protocolbase/protocolbase.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/protocolbase.test.fidl;l=23)*
 
 
 ### Duration {#banjo.examples.protocolbase/AsyncBase.Duration}
@@ -271,7 +271,7 @@
         </tr></table>
 
 ## SynchronousBase {#SynchronousBase}
-*Defined in [banjo.examples.protocolbase/protocolbase.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/devices/tools/fidlgen_banjo/tests/fidl/protocolbase.test.fidl;l=10)*
+*Defined in [banjo.examples.protocolbase/protocolbase.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/protocolbase.test.fidl;l=10)*
 
 
 ### Duration {#banjo.examples.protocolbase/SynchronousBase.Duration}

@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## DataFileReaderWriter {#DataFileReaderWriter}
-*Defined in [test.appmgr.integration/data_file_reader_writer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:src/sys/appmgr/integration_tests/util/data_file_reader_writer.fidl;l=12)*
+*Defined in [test.appmgr.integration/data_file_reader_writer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/appmgr/integration_tests/util/data_file_reader_writer.fidl;l=12)*
 
 
 ### ReadFile {#test.appmgr.integration/DataFileReaderWriter.ReadFile}

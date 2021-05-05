@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Debugger {#Debugger}
-*Defined in [fuchsia.memory/monitor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.memory/monitor.fidl;l=55)*
+*Defined in [fuchsia.memory/monitor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.memory/monitor.fidl;l=55)*
 
 <p>Interface used to debug the singleton memory_monitor instance.</p>
 
@@ -30,7 +30,7 @@ kernel memory reclamation tasks.</p>
 
 
 ## Monitor {#Monitor}
-*Defined in [fuchsia.memory/monitor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.memory/monitor.fidl;l=10)*
+*Defined in [fuchsia.memory/monitor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.memory/monitor.fidl;l=10)*
 
 <p>Interface used to register for memory notifications.</p>
 
@@ -50,7 +50,7 @@ kernel memory reclamation tasks.</p>
 
 
 ## Watcher {#Watcher}
-*Defined in [fuchsia.memory/monitor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.memory/monitor.fidl;l=49)*
+*Defined in [fuchsia.memory/monitor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.memory/monitor.fidl;l=49)*
 
 <p>A watcher for memory changes</p>
 
@@ -74,7 +74,7 @@ kernel memory reclamation tasks.</p>
 ## **STRUCTS**
 
 ### Stats {#Stats}
-*Defined in [fuchsia.memory/monitor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.memory/monitor.fidl;l=14)*
+*Defined in [fuchsia.memory/monitor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.memory/monitor.fidl;l=14)*
 
 
 

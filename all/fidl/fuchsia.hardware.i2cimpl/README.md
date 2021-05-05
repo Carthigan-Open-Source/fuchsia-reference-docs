@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## I2cImpl {#I2cImpl}
-*Defined in [fuchsia.hardware.i2cimpl/i2c-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.i2cimpl/i2c-impl.fidl;l=19)*
+*Defined in [fuchsia.hardware.i2cimpl/i2c-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.i2cimpl/i2c-impl.fidl;l=19)*
 
 <p>Low-level protocol for i2c drivers.</p>
 
@@ -125,7 +125,7 @@
 ## **STRUCTS**
 
 ### I2cImplOp {#I2cImplOp}
-*Defined in [fuchsia.hardware.i2cimpl/i2c-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.i2cimpl/i2c-impl.fidl;l=10)*
+*Defined in [fuchsia.hardware.i2cimpl/i2c-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.i2cimpl/i2c-impl.fidl;l=10)*
 
 <p>See <code>Transact</code> below for usage.</p>
 

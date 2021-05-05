@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## GoldfishControl {#GoldfishControl}
-*Defined in [fuchsia.hardware.goldfish.control/goldfish-control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.goldfish.control/goldfish-control.fidl;l=10)*
+*Defined in [fuchsia.hardware.goldfish.control/goldfish-control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.goldfish.control/goldfish-control.fidl;l=10)*
 
 
 ### CreateSyncFence {#fuchsia.hardware.goldfish.control/GoldfishControl.CreateSyncFence}

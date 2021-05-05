@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Wlanphy {#Wlanphy}
-*Defined in [fuchsia.hardware.wlanphy/wlanphy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.wlanphy/wlanphy.fidl;l=8)*
+*Defined in [fuchsia.hardware.wlanphy/wlanphy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanphy/wlanphy.fidl;l=8)*
 
 
 ### Dummy {#fuchsia.hardware.wlanphy/Wlanphy.Dummy}

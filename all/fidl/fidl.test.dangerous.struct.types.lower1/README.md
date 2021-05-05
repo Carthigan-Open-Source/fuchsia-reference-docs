@@ -8,7 +8,7 @@
 ## **STRUCTS**
 
 ### DangerousMembers {#DangerousMembers}
-*Defined in [fidl.test.dangerous.struct.types.lower1/fidl.test.dangerous.struct.types.lower1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.lower1.test.fidl;l=64)*
+*Defined in [fidl.test.dangerous.struct.types.lower1/fidl.test.dangerous.struct.types.lower1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.lower1.test.fidl;l=64)*
 
 
 
@@ -409,7 +409,7 @@
 </table>
 
 ### abstract {#abstract}
-*Defined in [fidl.test.dangerous.struct.types.lower1/fidl.test.dangerous.struct.types.lower1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.lower1.test.fidl;l=7)*
+*Defined in [fidl.test.dangerous.struct.types.lower1/fidl.test.dangerous.struct.types.lower1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.lower1.test.fidl;l=7)*
 
 
 
@@ -425,7 +425,7 @@
 </table>
 
 ### and_eq {#and_eq}
-*Defined in [fidl.test.dangerous.struct.types.lower1/fidl.test.dangerous.struct.types.lower1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.lower1.test.fidl;l=8)*
+*Defined in [fidl.test.dangerous.struct.types.lower1/fidl.test.dangerous.struct.types.lower1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.lower1.test.fidl;l=8)*
 
 
 
@@ -441,7 +441,7 @@
 </table>
 
 ### async {#async}
-*Defined in [fidl.test.dangerous.struct.types.lower1/fidl.test.dangerous.struct.types.lower1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.lower1.test.fidl;l=9)*
+*Defined in [fidl.test.dangerous.struct.types.lower1/fidl.test.dangerous.struct.types.lower1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.lower1.test.fidl;l=9)*
 
 
 
@@ -457,7 +457,7 @@
 </table>
 
 ### auto {#auto}
-*Defined in [fidl.test.dangerous.struct.types.lower1/fidl.test.dangerous.struct.types.lower1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.lower1.test.fidl;l=10)*
+*Defined in [fidl.test.dangerous.struct.types.lower1/fidl.test.dangerous.struct.types.lower1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.lower1.test.fidl;l=10)*
 
 
 
@@ -473,7 +473,7 @@
 </table>
 
 ### bitor {#bitor}
-*Defined in [fidl.test.dangerous.struct.types.lower1/fidl.test.dangerous.struct.types.lower1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.lower1.test.fidl;l=11)*
+*Defined in [fidl.test.dangerous.struct.types.lower1/fidl.test.dangerous.struct.types.lower1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.lower1.test.fidl;l=11)*
 
 
 
@@ -489,7 +489,7 @@
 </table>
 
 ### byte {#byte}
-*Defined in [fidl.test.dangerous.struct.types.lower1/fidl.test.dangerous.struct.types.lower1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.lower1.test.fidl;l=12)*
+*Defined in [fidl.test.dangerous.struct.types.lower1/fidl.test.dangerous.struct.types.lower1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.lower1.test.fidl;l=12)*
 
 
 
@@ -505,7 +505,7 @@
 </table>
 
 ### chan {#chan}
-*Defined in [fidl.test.dangerous.struct.types.lower1/fidl.test.dangerous.struct.types.lower1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.lower1.test.fidl;l=13)*
+*Defined in [fidl.test.dangerous.struct.types.lower1/fidl.test.dangerous.struct.types.lower1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.lower1.test.fidl;l=13)*
 
 
 
@@ -521,7 +521,7 @@
 </table>
 
 ### class {#class}
-*Defined in [fidl.test.dangerous.struct.types.lower1/fidl.test.dangerous.struct.types.lower1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.lower1.test.fidl;l=14)*
+*Defined in [fidl.test.dangerous.struct.types.lower1/fidl.test.dangerous.struct.types.lower1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.lower1.test.fidl;l=14)*
 
 
 
@@ -537,7 +537,7 @@
 </table>
 
 ### co_yield {#co_yield}
-*Defined in [fidl.test.dangerous.struct.types.lower1/fidl.test.dangerous.struct.types.lower1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.lower1.test.fidl;l=15)*
+*Defined in [fidl.test.dangerous.struct.types.lower1/fidl.test.dangerous.struct.types.lower1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.lower1.test.fidl;l=15)*
 
 
 
@@ -553,7 +553,7 @@
 </table>
 
 ### const {#const}
-*Defined in [fidl.test.dangerous.struct.types.lower1/fidl.test.dangerous.struct.types.lower1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.lower1.test.fidl;l=16)*
+*Defined in [fidl.test.dangerous.struct.types.lower1/fidl.test.dangerous.struct.types.lower1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.lower1.test.fidl;l=16)*
 
 
 
@@ -569,7 +569,7 @@
 </table>
 
 ### controller {#controller}
-*Defined in [fidl.test.dangerous.struct.types.lower1/fidl.test.dangerous.struct.types.lower1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.lower1.test.fidl;l=17)*
+*Defined in [fidl.test.dangerous.struct.types.lower1/fidl.test.dangerous.struct.types.lower1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.lower1.test.fidl;l=17)*
 
 
 
@@ -585,7 +585,7 @@
 </table>
 
 ### decodable {#decodable}
-*Defined in [fidl.test.dangerous.struct.types.lower1/fidl.test.dangerous.struct.types.lower1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.lower1.test.fidl;l=18)*
+*Defined in [fidl.test.dangerous.struct.types.lower1/fidl.test.dangerous.struct.types.lower1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.lower1.test.fidl;l=18)*
 
 
 
@@ -601,7 +601,7 @@
 </table>
 
 ### deferred {#deferred}
-*Defined in [fidl.test.dangerous.struct.types.lower1/fidl.test.dangerous.struct.types.lower1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.lower1.test.fidl;l=19)*
+*Defined in [fidl.test.dangerous.struct.types.lower1/fidl.test.dangerous.struct.types.lower1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.lower1.test.fidl;l=19)*
 
 
 
@@ -617,7 +617,7 @@
 </table>
 
 ### dynamic {#dynamic}
-*Defined in [fidl.test.dangerous.struct.types.lower1/fidl.test.dangerous.struct.types.lower1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.lower1.test.fidl;l=20)*
+*Defined in [fidl.test.dangerous.struct.types.lower1/fidl.test.dangerous.struct.types.lower1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.lower1.test.fidl;l=20)*
 
 
 
@@ -633,7 +633,7 @@
 </table>
 
 ### encoder {#encoder}
-*Defined in [fidl.test.dangerous.struct.types.lower1/fidl.test.dangerous.struct.types.lower1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.lower1.test.fidl;l=21)*
+*Defined in [fidl.test.dangerous.struct.types.lower1/fidl.test.dangerous.struct.types.lower1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.lower1.test.fidl;l=21)*
 
 
 
@@ -649,7 +649,7 @@
 </table>
 
 ### err {#err}
-*Defined in [fidl.test.dangerous.struct.types.lower1/fidl.test.dangerous.struct.types.lower1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.lower1.test.fidl;l=22)*
+*Defined in [fidl.test.dangerous.struct.types.lower1/fidl.test.dangerous.struct.types.lower1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.lower1.test.fidl;l=22)*
 
 
 
@@ -665,7 +665,7 @@
 </table>
 
 ### extern {#extern}
-*Defined in [fidl.test.dangerous.struct.types.lower1/fidl.test.dangerous.struct.types.lower1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.lower1.test.fidl;l=23)*
+*Defined in [fidl.test.dangerous.struct.types.lower1/fidl.test.dangerous.struct.types.lower1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.lower1.test.fidl;l=23)*
 
 
 
@@ -681,7 +681,7 @@
 </table>
 
 ### false {#false}
-*Defined in [fidl.test.dangerous.struct.types.lower1/fidl.test.dangerous.struct.types.lower1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.lower1.test.fidl;l=24)*
+*Defined in [fidl.test.dangerous.struct.types.lower1/fidl.test.dangerous.struct.types.lower1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.lower1.test.fidl;l=24)*
 
 
 
@@ -697,7 +697,7 @@
 </table>
 
 ### finally {#finally}
-*Defined in [fidl.test.dangerous.struct.types.lower1/fidl.test.dangerous.struct.types.lower1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.lower1.test.fidl;l=25)*
+*Defined in [fidl.test.dangerous.struct.types.lower1/fidl.test.dangerous.struct.types.lower1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.lower1.test.fidl;l=25)*
 
 
 
@@ -713,7 +713,7 @@
 </table>
 
 ### frame {#frame}
-*Defined in [fidl.test.dangerous.struct.types.lower1/fidl.test.dangerous.struct.types.lower1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.lower1.test.fidl;l=26)*
+*Defined in [fidl.test.dangerous.struct.types.lower1/fidl.test.dangerous.struct.types.lower1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.lower1.test.fidl;l=26)*
 
 
 
@@ -729,7 +729,7 @@
 </table>
 
 ### futures {#futures}
-*Defined in [fidl.test.dangerous.struct.types.lower1/fidl.test.dangerous.struct.types.lower1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.lower1.test.fidl;l=27)*
+*Defined in [fidl.test.dangerous.struct.types.lower1/fidl.test.dangerous.struct.types.lower1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.lower1.test.fidl;l=27)*
 
 
 
@@ -745,7 +745,7 @@
 </table>
 
 ### has_invalid_tag {#has_invalid_tag}
-*Defined in [fidl.test.dangerous.struct.types.lower1/fidl.test.dangerous.struct.types.lower1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.lower1.test.fidl;l=28)*
+*Defined in [fidl.test.dangerous.struct.types.lower1/fidl.test.dangerous.struct.types.lower1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.lower1.test.fidl;l=28)*
 
 
 
@@ -761,7 +761,7 @@
 </table>
 
 ### implements {#implements}
-*Defined in [fidl.test.dangerous.struct.types.lower1/fidl.test.dangerous.struct.types.lower1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.lower1.test.fidl;l=29)*
+*Defined in [fidl.test.dangerous.struct.types.lower1/fidl.test.dangerous.struct.types.lower1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.lower1.test.fidl;l=29)*
 
 
 
@@ -777,7 +777,7 @@
 </table>
 
 ### inline {#inline}
-*Defined in [fidl.test.dangerous.struct.types.lower1/fidl.test.dangerous.struct.types.lower1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.lower1.test.fidl;l=30)*
+*Defined in [fidl.test.dangerous.struct.types.lower1/fidl.test.dangerous.struct.types.lower1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.lower1.test.fidl;l=30)*
 
 
 
@@ -793,7 +793,7 @@
 </table>
 
 ### int64 {#int64}
-*Defined in [fidl.test.dangerous.struct.types.lower1/fidl.test.dangerous.struct.types.lower1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.lower1.test.fidl;l=31)*
+*Defined in [fidl.test.dangerous.struct.types.lower1/fidl.test.dangerous.struct.types.lower1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.lower1.test.fidl;l=31)*
 
 
 
@@ -809,7 +809,7 @@
 </table>
 
 ### is {#is}
-*Defined in [fidl.test.dangerous.struct.types.lower1/fidl.test.dangerous.struct.types.lower1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.lower1.test.fidl;l=32)*
+*Defined in [fidl.test.dangerous.struct.types.lower1/fidl.test.dangerous.struct.types.lower1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.lower1.test.fidl;l=32)*
 
 
 
@@ -825,7 +825,7 @@
 </table>
 
 ### list {#list}
-*Defined in [fidl.test.dangerous.struct.types.lower1/fidl.test.dangerous.struct.types.lower1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.lower1.test.fidl;l=33)*
+*Defined in [fidl.test.dangerous.struct.types.lower1/fidl.test.dangerous.struct.types.lower1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.lower1.test.fidl;l=33)*
 
 
 
@@ -841,7 +841,7 @@
 </table>
 
 ### map {#map}
-*Defined in [fidl.test.dangerous.struct.types.lower1/fidl.test.dangerous.struct.types.lower1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.lower1.test.fidl;l=34)*
+*Defined in [fidl.test.dangerous.struct.types.lower1/fidl.test.dangerous.struct.types.lower1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.lower1.test.fidl;l=34)*
 
 
 
@@ -857,7 +857,7 @@
 </table>
 
 ### module {#module}
-*Defined in [fidl.test.dangerous.struct.types.lower1/fidl.test.dangerous.struct.types.lower1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.lower1.test.fidl;l=35)*
+*Defined in [fidl.test.dangerous.struct.types.lower1/fidl.test.dangerous.struct.types.lower1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.lower1.test.fidl;l=35)*
 
 
 
@@ -873,7 +873,7 @@
 </table>
 
 ### namespace {#namespace}
-*Defined in [fidl.test.dangerous.struct.types.lower1/fidl.test.dangerous.struct.types.lower1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.lower1.test.fidl;l=36)*
+*Defined in [fidl.test.dangerous.struct.types.lower1/fidl.test.dangerous.struct.types.lower1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.lower1.test.fidl;l=36)*
 
 
 
@@ -889,7 +889,7 @@
 </table>
 
 ### noexcept {#noexcept}
-*Defined in [fidl.test.dangerous.struct.types.lower1/fidl.test.dangerous.struct.types.lower1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.lower1.test.fidl;l=37)*
+*Defined in [fidl.test.dangerous.struct.types.lower1/fidl.test.dangerous.struct.types.lower1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.lower1.test.fidl;l=37)*
 
 
 
@@ -905,7 +905,7 @@
 </table>
 
 ### null {#null}
-*Defined in [fidl.test.dangerous.struct.types.lower1/fidl.test.dangerous.struct.types.lower1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.lower1.test.fidl;l=38)*
+*Defined in [fidl.test.dangerous.struct.types.lower1/fidl.test.dangerous.struct.types.lower1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.lower1.test.fidl;l=38)*
 
 
 
@@ -921,7 +921,7 @@
 </table>
 
 ### offset {#offset}
-*Defined in [fidl.test.dangerous.struct.types.lower1/fidl.test.dangerous.struct.types.lower1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.lower1.test.fidl;l=40)*
+*Defined in [fidl.test.dangerous.struct.types.lower1/fidl.test.dangerous.struct.types.lower1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.lower1.test.fidl;l=40)*
 
 
 
@@ -937,7 +937,7 @@
 </table>
 
 ### operator {#operator}
-*Defined in [fidl.test.dangerous.struct.types.lower1/fidl.test.dangerous.struct.types.lower1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.lower1.test.fidl;l=41)*
+*Defined in [fidl.test.dangerous.struct.types.lower1/fidl.test.dangerous.struct.types.lower1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.lower1.test.fidl;l=41)*
 
 
 
@@ -953,7 +953,7 @@
 </table>
 
 ### override {#override}
-*Defined in [fidl.test.dangerous.struct.types.lower1/fidl.test.dangerous.struct.types.lower1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.lower1.test.fidl;l=42)*
+*Defined in [fidl.test.dangerous.struct.types.lower1/fidl.test.dangerous.struct.types.lower1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.lower1.test.fidl;l=42)*
 
 
 
@@ -969,7 +969,7 @@
 </table>
 
 ### private {#private}
-*Defined in [fidl.test.dangerous.struct.types.lower1/fidl.test.dangerous.struct.types.lower1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.lower1.test.fidl;l=43)*
+*Defined in [fidl.test.dangerous.struct.types.lower1/fidl.test.dangerous.struct.types.lower1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.lower1.test.fidl;l=43)*
 
 
 
@@ -985,7 +985,7 @@
 </table>
 
 ### pub {#pub}
-*Defined in [fidl.test.dangerous.struct.types.lower1/fidl.test.dangerous.struct.types.lower1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.lower1.test.fidl;l=44)*
+*Defined in [fidl.test.dangerous.struct.types.lower1/fidl.test.dangerous.struct.types.lower1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.lower1.test.fidl;l=44)*
 
 
 
@@ -1001,7 +1001,7 @@
 </table>
 
 ### ref {#ref}
-*Defined in [fidl.test.dangerous.struct.types.lower1/fidl.test.dangerous.struct.types.lower1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.lower1.test.fidl;l=45)*
+*Defined in [fidl.test.dangerous.struct.types.lower1/fidl.test.dangerous.struct.types.lower1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.lower1.test.fidl;l=45)*
 
 
 
@@ -1017,7 +1017,7 @@
 </table>
 
 ### result {#result}
-*Defined in [fidl.test.dangerous.struct.types.lower1/fidl.test.dangerous.struct.types.lower1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.lower1.test.fidl;l=46)*
+*Defined in [fidl.test.dangerous.struct.types.lower1/fidl.test.dangerous.struct.types.lower1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.lower1.test.fidl;l=46)*
 
 
 
@@ -1033,7 +1033,7 @@
 </table>
 
 ### rune {#rune}
-*Defined in [fidl.test.dangerous.struct.types.lower1/fidl.test.dangerous.struct.types.lower1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.lower1.test.fidl;l=47)*
+*Defined in [fidl.test.dangerous.struct.types.lower1/fidl.test.dangerous.struct.types.lower1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.lower1.test.fidl;l=47)*
 
 
 
@@ -1049,7 +1049,7 @@
 </table>
 
 ### send {#send}
-*Defined in [fidl.test.dangerous.struct.types.lower1/fidl.test.dangerous.struct.types.lower1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.lower1.test.fidl;l=48)*
+*Defined in [fidl.test.dangerous.struct.types.lower1/fidl.test.dangerous.struct.types.lower1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.lower1.test.fidl;l=48)*
 
 
 
@@ -1065,7 +1065,7 @@
 </table>
 
 ### signed {#signed}
-*Defined in [fidl.test.dangerous.struct.types.lower1/fidl.test.dangerous.struct.types.lower1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.lower1.test.fidl;l=49)*
+*Defined in [fidl.test.dangerous.struct.types.lower1/fidl.test.dangerous.struct.types.lower1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.lower1.test.fidl;l=49)*
 
 
 
@@ -1081,7 +1081,7 @@
 </table>
 
 ### static_assert {#static_assert}
-*Defined in [fidl.test.dangerous.struct.types.lower1/fidl.test.dangerous.struct.types.lower1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.lower1.test.fidl;l=50)*
+*Defined in [fidl.test.dangerous.struct.types.lower1/fidl.test.dangerous.struct.types.lower1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.lower1.test.fidl;l=50)*
 
 
 
@@ -1097,7 +1097,7 @@
 </table>
 
 ### struct {#struct}
-*Defined in [fidl.test.dangerous.struct.types.lower1/fidl.test.dangerous.struct.types.lower1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.lower1.test.fidl;l=51)*
+*Defined in [fidl.test.dangerous.struct.types.lower1/fidl.test.dangerous.struct.types.lower1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.lower1.test.fidl;l=51)*
 
 
 
@@ -1113,7 +1113,7 @@
 </table>
 
 ### synchronized {#synchronized}
-*Defined in [fidl.test.dangerous.struct.types.lower1/fidl.test.dangerous.struct.types.lower1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.lower1.test.fidl;l=52)*
+*Defined in [fidl.test.dangerous.struct.types.lower1/fidl.test.dangerous.struct.types.lower1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.lower1.test.fidl;l=52)*
 
 
 
@@ -1129,7 +1129,7 @@
 </table>
 
 ### throw {#throw}
-*Defined in [fidl.test.dangerous.struct.types.lower1/fidl.test.dangerous.struct.types.lower1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.lower1.test.fidl;l=53)*
+*Defined in [fidl.test.dangerous.struct.types.lower1/fidl.test.dangerous.struct.types.lower1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.lower1.test.fidl;l=53)*
 
 
 
@@ -1145,7 +1145,7 @@
 </table>
 
 ### try {#try}
-*Defined in [fidl.test.dangerous.struct.types.lower1/fidl.test.dangerous.struct.types.lower1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.lower1.test.fidl;l=54)*
+*Defined in [fidl.test.dangerous.struct.types.lower1/fidl.test.dangerous.struct.types.lower1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.lower1.test.fidl;l=54)*
 
 
 
@@ -1161,7 +1161,7 @@
 </table>
 
 ### typename {#typename}
-*Defined in [fidl.test.dangerous.struct.types.lower1/fidl.test.dangerous.struct.types.lower1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.lower1.test.fidl;l=55)*
+*Defined in [fidl.test.dangerous.struct.types.lower1/fidl.test.dangerous.struct.types.lower1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.lower1.test.fidl;l=55)*
 
 
 
@@ -1177,7 +1177,7 @@
 </table>
 
 ### uint64 {#uint64}
-*Defined in [fidl.test.dangerous.struct.types.lower1/fidl.test.dangerous.struct.types.lower1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.lower1.test.fidl;l=56)*
+*Defined in [fidl.test.dangerous.struct.types.lower1/fidl.test.dangerous.struct.types.lower1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.lower1.test.fidl;l=56)*
 
 
 
@@ -1193,7 +1193,7 @@
 </table>
 
 ### unknown_bytes {#unknown_bytes}
-*Defined in [fidl.test.dangerous.struct.types.lower1/fidl.test.dangerous.struct.types.lower1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.lower1.test.fidl;l=57)*
+*Defined in [fidl.test.dangerous.struct.types.lower1/fidl.test.dangerous.struct.types.lower1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.lower1.test.fidl;l=57)*
 
 
 
@@ -1209,7 +1209,7 @@
 </table>
 
 ### unsized {#unsized}
-*Defined in [fidl.test.dangerous.struct.types.lower1/fidl.test.dangerous.struct.types.lower1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.lower1.test.fidl;l=58)*
+*Defined in [fidl.test.dangerous.struct.types.lower1/fidl.test.dangerous.struct.types.lower1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.lower1.test.fidl;l=58)*
 
 
 
@@ -1225,7 +1225,7 @@
 </table>
 
 ### value_of {#value_of}
-*Defined in [fidl.test.dangerous.struct.types.lower1/fidl.test.dangerous.struct.types.lower1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.lower1.test.fidl;l=59)*
+*Defined in [fidl.test.dangerous.struct.types.lower1/fidl.test.dangerous.struct.types.lower1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.lower1.test.fidl;l=59)*
 
 
 
@@ -1241,7 +1241,7 @@
 </table>
 
 ### vec {#vec}
-*Defined in [fidl.test.dangerous.struct.types.lower1/fidl.test.dangerous.struct.types.lower1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.lower1.test.fidl;l=60)*
+*Defined in [fidl.test.dangerous.struct.types.lower1/fidl.test.dangerous.struct.types.lower1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.lower1.test.fidl;l=60)*
 
 
 
@@ -1257,7 +1257,7 @@
 </table>
 
 ### wchar_t {#wchar_t}
-*Defined in [fidl.test.dangerous.struct.types.lower1/fidl.test.dangerous.struct.types.lower1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.lower1.test.fidl;l=61)*
+*Defined in [fidl.test.dangerous.struct.types.lower1/fidl.test.dangerous.struct.types.lower1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.lower1.test.fidl;l=61)*
 
 
 
@@ -1273,7 +1273,7 @@
 </table>
 
 ### with {#with}
-*Defined in [fidl.test.dangerous.struct.types.lower1/fidl.test.dangerous.struct.types.lower1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.lower1.test.fidl;l=62)*
+*Defined in [fidl.test.dangerous.struct.types.lower1/fidl.test.dangerous.struct.types.lower1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.lower1.test.fidl;l=62)*
 
 
 
@@ -1289,7 +1289,7 @@
 </table>
 
 ### yield {#yield}
-*Defined in [fidl.test.dangerous.struct.types.lower1/fidl.test.dangerous.struct.types.lower1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.lower1.test.fidl;l=63)*
+*Defined in [fidl.test.dangerous.struct.types.lower1/fidl.test.dangerous.struct.types.lower1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.lower1.test.fidl;l=63)*
 
 
 
@@ -1320,7 +1320,7 @@
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="membertype">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.lower1.test.fidl;l=6">membertype</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.struct.types.lower1.test.fidl;l=6">membertype</a></td>
             <td>
                 <code>uint32</code></td>
             <td></td>

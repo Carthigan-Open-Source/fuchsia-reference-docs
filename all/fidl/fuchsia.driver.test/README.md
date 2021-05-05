@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Logger {#Logger}
-*Defined in [fuchsia.driver.test/logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.driver.test/logger.fidl;l=22)*
+*Defined in [fuchsia.driver.test/logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/logger.fidl;l=22)*
 
 
 ### LogMessage {#fuchsia.driver.test/Logger.LogMessage}
@@ -51,7 +51,7 @@
 ## **STRUCTS**
 
 ### TestCaseResult {#TestCaseResult}
-*Defined in [fuchsia.driver.test/logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.driver.test/logger.fidl;l=12)*
+*Defined in [fuchsia.driver.test/logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/logger.fidl;l=12)*
 
 <p>Contains the counts of test results within the test case.</p>
 
@@ -98,7 +98,7 @@
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="LOG_MESSAGE_MAX">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.driver.test/logger.fidl;l=7">LOG_MESSAGE_MAX</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/logger.fidl;l=7">LOG_MESSAGE_MAX</a></td>
             <td>
                     <code>1024</code>
                 </td>
@@ -106,7 +106,7 @@
             <td></td>
         </tr>
     <tr id="TEST_CASE_NAME_MAX">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.driver.test/logger.fidl;l=8">TEST_CASE_NAME_MAX</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.test/logger.fidl;l=8">TEST_CASE_NAME_MAX</a></td>
             <td>
                     <code>256</code>
                 </td>

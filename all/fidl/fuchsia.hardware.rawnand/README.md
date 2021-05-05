@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## RawNand {#RawNand}
-*Defined in [fuchsia.hardware.rawnand/rawnand.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.rawnand/rawnand.fidl;l=11)*
+*Defined in [fuchsia.hardware.rawnand/rawnand.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.rawnand/rawnand.fidl;l=11)*
 
 
 ### EraseBlock {#fuchsia.hardware.rawnand/RawNand.EraseBlock}

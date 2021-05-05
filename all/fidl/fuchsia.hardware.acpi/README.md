@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Acpi {#Acpi}
-*Defined in [fuchsia.hardware.acpi/acpi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.acpi/acpi.fidl;l=18)*
+*Defined in [fuchsia.hardware.acpi/acpi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.acpi/acpi.fidl;l=18)*
 
 
 ### ConnectSysmem {#fuchsia.hardware.acpi/Acpi.ConnectSysmem}
@@ -184,7 +184,7 @@
         </tr></table>
 
 ## Acpi {#Acpi}
-*Defined in [fuchsia.hardware.acpi/acpi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.acpi/acpi.fidl;l=25)*
+*Defined in [fuchsia.hardware.acpi/acpi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.acpi/acpi.fidl;l=25)*
 
 <p>Defines access to raw system ACPI data.</p>
 <p>This interface is intended only for low-level debugging tools.</p>
@@ -251,7 +251,7 @@ which instance of the named table to return. A value of |n| returns the
         </tr></table>
 
 ## AcpiDevice {#AcpiDevice}
-*Defined in [fuchsia.hardware.acpi/acpi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.acpi/acpi.fidl;l=31)*
+*Defined in [fuchsia.hardware.acpi/acpi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.acpi/acpi.fidl;l=31)*
 
 <p>A generic ACPI device. This will allow devices to query information directly
 from ACPI, removing the need for them to be implemented directly in the
@@ -279,7 +279,7 @@ clearer.</p>
 ## **STRUCTS**
 
 ### AcpiMmio {#AcpiMmio}
-*Defined in [fuchsia.hardware.acpi/acpi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.acpi/acpi.fidl;l=9)*
+*Defined in [fuchsia.hardware.acpi/acpi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.acpi/acpi.fidl;l=9)*
 
 
 
@@ -311,7 +311,7 @@ clearer.</p>
 </table>
 
 ### Acpi_ListTableEntries_Response {#Acpi_ListTableEntries_Response}
-*Defined in [fuchsia.hardware.acpi/acpi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.acpi/acpi.fidl;l=27)*
+*Defined in [fuchsia.hardware.acpi/acpi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.acpi/acpi.fidl;l=27)*
 
 
 
@@ -327,7 +327,7 @@ clearer.</p>
 </table>
 
 ### Acpi_ReadNamedTable_Response {#Acpi_ReadNamedTable_Response}
-*Defined in [fuchsia.hardware.acpi/acpi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.acpi/acpi.fidl;l=39)*
+*Defined in [fuchsia.hardware.acpi/acpi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.acpi/acpi.fidl;l=39)*
 
 
 
@@ -343,7 +343,7 @@ clearer.</p>
 </table>
 
 ### TableInfo {#TableInfo}
-*Defined in [fuchsia.hardware.acpi/acpi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.acpi/acpi.fidl;l=14)*
+*Defined in [fuchsia.hardware.acpi/acpi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.acpi/acpi.fidl;l=14)*
 
 <p>Metadata about an ACPI table entry.</p>
 
@@ -377,7 +377,7 @@ clearer.</p>
 ## **UNIONS**
 
 ### Acpi_ListTableEntries_Result {#Acpi_ListTableEntries_Result}
-*Defined in [fuchsia.hardware.acpi/acpi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.acpi/acpi.fidl;l=27)*
+*Defined in [fuchsia.hardware.acpi/acpi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.acpi/acpi.fidl;l=27)*
 
 
 <table>
@@ -396,7 +396,7 @@ clearer.</p>
         </tr></table>
 
 ### Acpi_ReadNamedTable_Result {#Acpi_ReadNamedTable_Result}
-*Defined in [fuchsia.hardware.acpi/acpi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.acpi/acpi.fidl;l=39)*
+*Defined in [fuchsia.hardware.acpi/acpi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.acpi/acpi.fidl;l=39)*
 
 
 <table>
@@ -422,7 +422,7 @@ clearer.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_ACPI_TABLE_ENTRIES">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.acpi/acpi.fidl;l=8">MAX_ACPI_TABLE_ENTRIES</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.acpi/acpi.fidl;l=8">MAX_ACPI_TABLE_ENTRIES</a></td>
             <td>
                     <code>512</code>
                 </td>
@@ -438,7 +438,7 @@ clearer.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="AcpiTableSignature">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.acpi/acpi.fidl;l=11">AcpiTableSignature</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.acpi/acpi.fidl;l=11">AcpiTableSignature</a></td>
             <td>
                 <code>array</code>[<code>4</code>]</td>
             <td><p>An ACPI table name signature. This consists of four ASCII characters.</p>

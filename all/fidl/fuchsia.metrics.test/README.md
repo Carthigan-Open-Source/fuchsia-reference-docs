@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## MetricEventLoggerQuerier {#MetricEventLoggerQuerier}
-*Defined in [fuchsia.metrics.test/query.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.metrics.test/query.test.fidl;l=24)*
+*Defined in [fuchsia.metrics.test/query.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.metrics.test/query.test.fidl;l=24)*
 
 <p>LoggerQuerier provides a way to query mock metrics services to check that
 clients of metrics are logging events as expected.</p>
@@ -90,7 +90,7 @@ without sleeps or timeouts.</p>
 ### LogMethod {#LogMethod}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.metrics.test/query.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.metrics.test/query.test.fidl;l=13)*
+*Defined in [fuchsia.metrics.test/query.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.metrics.test/query.test.fidl;l=13)*
 
 <p>This is currently not exhaustive.</p>
 
@@ -130,7 +130,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_QUERY_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.metrics.test/query.test.fidl;l=10">MAX_QUERY_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.metrics.test/query.test.fidl;l=10">MAX_QUERY_LENGTH</a></td>
             <td>
                     <code>64</code>
                 </td>

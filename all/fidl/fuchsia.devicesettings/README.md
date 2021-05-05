@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## DeviceSettingsManager {#DeviceSettingsManager}
-*Defined in [fuchsia.devicesettings/devicesettings.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.devicesettings/devicesettings.fidl;l=22)*
+*Defined in [fuchsia.devicesettings/devicesettings.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.devicesettings/devicesettings.fidl;l=22)*
 
 <p>Manager interface used to manage settings</p>
 
@@ -160,7 +160,7 @@ Returns Status::ok, Status::errInvalidSetting or Status::errUnknown</p>
         </tr></table>
 
 ## DeviceSettingsWatcher {#DeviceSettingsWatcher}
-*Defined in [fuchsia.devicesettings/devicesettings.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.devicesettings/devicesettings.fidl;l=39)*
+*Defined in [fuchsia.devicesettings/devicesettings.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.devicesettings/devicesettings.fidl;l=39)*
 
 <p>A watcher for device settings changes</p>
 
@@ -190,7 +190,7 @@ Returns Status::ok, Status::errInvalidSetting or Status::errUnknown</p>
 ### Status {#Status}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.devicesettings/devicesettings.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.devicesettings/devicesettings.fidl;l=6)*
+*Defined in [fuchsia.devicesettings/devicesettings.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.devicesettings/devicesettings.fidl;l=6)*
 
 
 
@@ -224,7 +224,7 @@ Type: <code>uint8</code>
 ### ValueType {#ValueType}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.devicesettings/devicesettings.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.devicesettings/devicesettings.fidl;l=15)*
+*Defined in [fuchsia.devicesettings/devicesettings.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.devicesettings/devicesettings.fidl;l=15)*
 
 
 

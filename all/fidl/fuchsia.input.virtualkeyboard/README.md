@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Controller {#Controller}
-*Defined in [fuchsia.input.virtualkeyboard/virtual_keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.input.virtualkeyboard/virtual_keyboard.fidl;l=113)*
+*Defined in [fuchsia.input.virtualkeyboard/virtual_keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.virtualkeyboard/virtual_keyboard.fidl;l=113)*
 
 <p>Provides the ability to control a virtual keyboard.</p>
 <h1>Abstract model</h1>
@@ -161,7 +161,7 @@ does not guarantee that the keyboard is visible on screen)</li>
         </tr></table>
 
 ## ControllerCreator {#ControllerCreator}
-*Defined in [fuchsia.input.virtualkeyboard/virtual_keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.input.virtualkeyboard/virtual_keyboard.fidl;l=55)*
+*Defined in [fuchsia.input.virtualkeyboard/virtual_keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.virtualkeyboard/virtual_keyboard.fidl;l=55)*
 
 <p>Provides the ability to acquire a <code>Controller</code>.</p>
 <p>This protocol exists to bind <code>Controller</code>s to <code>View</code>s (via <code>ViewRef</code>s).
@@ -218,7 +218,7 @@ connection, without affecting their Controller(s).</p>
 
 
 ## Manager {#Manager}
-*Defined in [fuchsia.input.virtualkeyboard/virtual_keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.input.virtualkeyboard/virtual_keyboard.fidl;l=177)*
+*Defined in [fuchsia.input.virtualkeyboard/virtual_keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.virtualkeyboard/virtual_keyboard.fidl;l=177)*
 
 <p>Enables the virtual keyboard UI to synchronize state with the platform.</p>
 <h1>Roles</h1>
@@ -301,7 +301,7 @@ as possible.</p>
 ### TextType {#TextType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.input.virtualkeyboard/virtual_keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.input.virtualkeyboard/virtual_keyboard.fidl;l=10)*
+*Defined in [fuchsia.input.virtualkeyboard/virtual_keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.virtualkeyboard/virtual_keyboard.fidl;l=10)*
 
 <p>Describes the type of text expected to be input by a virtual keyboard.</p>
 
@@ -331,7 +331,7 @@ and punctuation used with phone numbers (e.g. '*', '#'}).</p>
 ### VisibilityChangeReason {#VisibilityChangeReason}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.input.virtualkeyboard/virtual_keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.input.virtualkeyboard/virtual_keyboard.fidl;l=27)*
+*Defined in [fuchsia.input.virtualkeyboard/virtual_keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.virtualkeyboard/virtual_keyboard.fidl;l=27)*
 
 <p>Describes reasons that the virtual keyboard might be added to, or
 removed from, the interface rendered to the user.</p>

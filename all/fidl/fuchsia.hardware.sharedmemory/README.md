@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## SharedVmoIo {#SharedVmoIo}
-*Defined in [fuchsia.hardware.sharedmemory/sharedmemory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.sharedmemory/sharedmemory.fidl;l=40)*
+*Defined in [fuchsia.hardware.sharedmemory/sharedmemory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sharedmemory/sharedmemory.fidl;l=40)*
 
 <p>This is a generic protocol for driver IO using shared VMOs. Drivers may compose this protocol
 and choose which methods to implement based on the uses of the hardware. This protocol is only
@@ -94,7 +94,7 @@ be the same.</p>
         </tr></table>
 
 ## SharedVmoRegister {#SharedVmoRegister}
-*Defined in [fuchsia.hardware.sharedmemory/sharedmemory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.sharedmemory/sharedmemory.fidl;l=24)*
+*Defined in [fuchsia.hardware.sharedmemory/sharedmemory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sharedmemory/sharedmemory.fidl;l=24)*
 
 <p>This is a generic protocol for sharing VMOs that drivers may compose.</p>
 
@@ -168,7 +168,7 @@ should assume that the driver will map and/or pin the VMO using these rights.</p
 ## **STRUCTS**
 
 ### SharedVmoBuffer {#SharedVmoBuffer}
-*Defined in [fuchsia.hardware.sharedmemory/sharedmemory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.sharedmemory/sharedmemory.fidl;l=17)*
+*Defined in [fuchsia.hardware.sharedmemory/sharedmemory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sharedmemory/sharedmemory.fidl;l=17)*
 
 
 
@@ -198,7 +198,7 @@ should assume that the driver will map and/or pin the VMO using these rights.</p
 </table>
 
 ### SharedVmoIo_Exchange_Response {#SharedVmoIo_Exchange_Response}
-*Defined in [fuchsia.hardware.sharedmemory/sharedmemory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.sharedmemory/sharedmemory.fidl;l=49)*
+*Defined in [fuchsia.hardware.sharedmemory/sharedmemory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sharedmemory/sharedmemory.fidl;l=49)*
 
 
 
@@ -207,7 +207,7 @@ should assume that the driver will map and/or pin the VMO using these rights.</p
 </table>
 
 ### SharedVmoIo_Receive_Response {#SharedVmoIo_Receive_Response}
-*Defined in [fuchsia.hardware.sharedmemory/sharedmemory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.sharedmemory/sharedmemory.fidl;l=45)*
+*Defined in [fuchsia.hardware.sharedmemory/sharedmemory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sharedmemory/sharedmemory.fidl;l=45)*
 
 
 
@@ -216,7 +216,7 @@ should assume that the driver will map and/or pin the VMO using these rights.</p
 </table>
 
 ### SharedVmoIo_Transmit_Response {#SharedVmoIo_Transmit_Response}
-*Defined in [fuchsia.hardware.sharedmemory/sharedmemory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.sharedmemory/sharedmemory.fidl;l=42)*
+*Defined in [fuchsia.hardware.sharedmemory/sharedmemory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sharedmemory/sharedmemory.fidl;l=42)*
 
 
 
@@ -225,7 +225,7 @@ should assume that the driver will map and/or pin the VMO using these rights.</p
 </table>
 
 ### SharedVmoRegister_RegisterVmo_Response {#SharedVmoRegister_RegisterVmo_Response}
-*Defined in [fuchsia.hardware.sharedmemory/sharedmemory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.sharedmemory/sharedmemory.fidl;l=31)*
+*Defined in [fuchsia.hardware.sharedmemory/sharedmemory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sharedmemory/sharedmemory.fidl;l=31)*
 
 
 
@@ -234,7 +234,7 @@ should assume that the driver will map and/or pin the VMO using these rights.</p
 </table>
 
 ### SharedVmoRegister_UnregisterVmo_Response {#SharedVmoRegister_UnregisterVmo_Response}
-*Defined in [fuchsia.hardware.sharedmemory/sharedmemory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.sharedmemory/sharedmemory.fidl;l=34)*
+*Defined in [fuchsia.hardware.sharedmemory/sharedmemory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sharedmemory/sharedmemory.fidl;l=34)*
 
 
 
@@ -258,7 +258,7 @@ should assume that the driver will map and/or pin the VMO using these rights.</p
 ## **UNIONS**
 
 ### SharedVmoIo_Exchange_Result {#SharedVmoIo_Exchange_Result}
-*Defined in [fuchsia.hardware.sharedmemory/sharedmemory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.sharedmemory/sharedmemory.fidl;l=49)*
+*Defined in [fuchsia.hardware.sharedmemory/sharedmemory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sharedmemory/sharedmemory.fidl;l=49)*
 
 
 <table>
@@ -277,7 +277,7 @@ should assume that the driver will map and/or pin the VMO using these rights.</p
         </tr></table>
 
 ### SharedVmoIo_Receive_Result {#SharedVmoIo_Receive_Result}
-*Defined in [fuchsia.hardware.sharedmemory/sharedmemory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.sharedmemory/sharedmemory.fidl;l=45)*
+*Defined in [fuchsia.hardware.sharedmemory/sharedmemory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sharedmemory/sharedmemory.fidl;l=45)*
 
 
 <table>
@@ -296,7 +296,7 @@ should assume that the driver will map and/or pin the VMO using these rights.</p
         </tr></table>
 
 ### SharedVmoIo_Transmit_Result {#SharedVmoIo_Transmit_Result}
-*Defined in [fuchsia.hardware.sharedmemory/sharedmemory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.sharedmemory/sharedmemory.fidl;l=42)*
+*Defined in [fuchsia.hardware.sharedmemory/sharedmemory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sharedmemory/sharedmemory.fidl;l=42)*
 
 
 <table>
@@ -315,7 +315,7 @@ should assume that the driver will map and/or pin the VMO using these rights.</p
         </tr></table>
 
 ### SharedVmoRegister_RegisterVmo_Result {#SharedVmoRegister_RegisterVmo_Result}
-*Defined in [fuchsia.hardware.sharedmemory/sharedmemory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.sharedmemory/sharedmemory.fidl;l=31)*
+*Defined in [fuchsia.hardware.sharedmemory/sharedmemory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sharedmemory/sharedmemory.fidl;l=31)*
 
 
 <table>
@@ -334,7 +334,7 @@ should assume that the driver will map and/or pin the VMO using these rights.</p
         </tr></table>
 
 ### SharedVmoRegister_UnregisterVmo_Result {#SharedVmoRegister_UnregisterVmo_Result}
-*Defined in [fuchsia.hardware.sharedmemory/sharedmemory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.sharedmemory/sharedmemory.fidl;l=34)*
+*Defined in [fuchsia.hardware.sharedmemory/sharedmemory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sharedmemory/sharedmemory.fidl;l=34)*
 
 
 <table>
@@ -359,7 +359,7 @@ should assume that the driver will map and/or pin the VMO using these rights.</p
 ### SharedVmoRight {#SharedVmoRight}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.sharedmemory/sharedmemory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.sharedmemory/sharedmemory.fidl;l=10)*
+*Defined in [fuchsia.hardware.sharedmemory/sharedmemory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sharedmemory/sharedmemory.fidl;l=10)*
 
 
 

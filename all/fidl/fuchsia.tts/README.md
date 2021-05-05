@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## TtsService {#TtsService}
-*Defined in [fuchsia.tts/tts.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.tts/tts.fidl;l=8)*
+*Defined in [fuchsia.tts/tts.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tts/tts.fidl;l=8)*
 
 
 ### Say {#fuchsia.tts/TtsService.Say}

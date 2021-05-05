@@ -8,7 +8,7 @@
 ## **STRUCTS**
 
 ### ErrorSyntaxResponse {#ErrorSyntaxResponse}
-*Defined in [benchmarkfidlresult/benchmarkfidlresult_result.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlresult_result.test.fidl;l=9)*
+*Defined in [benchmarkfidlresult/benchmarkfidlresult_result.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlresult_result.test.fidl;l=9)*
 
 
 
@@ -66,7 +66,7 @@
 </table>
 
 ### ErrorSyntaxResultStruct {#ErrorSyntaxResultStruct}
-*Defined in [benchmarkfidlresult/benchmarkfidlresult_result.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlresult_result.test.fidl;l=25)*
+*Defined in [benchmarkfidlresult/benchmarkfidlresult_result.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlresult_result.test.fidl;l=25)*
 
 
 
@@ -90,7 +90,7 @@
 ## **UNIONS**
 
 ### ErrorSyntaxResult {#ErrorSyntaxResult}
-*Defined in [benchmarkfidlresult/benchmarkfidlresult_result.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlresult_result.test.fidl;l=20)*
+*Defined in [benchmarkfidlresult/benchmarkfidlresult_result.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlresult_result.test.fidl;l=20)*
 
 
 <table>

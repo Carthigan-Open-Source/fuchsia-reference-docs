@@ -7,7 +7,7 @@
 ## **PROTOCOLS**
 
 ## EmergencyProvider {#EmergencyProvider}
-*Defined in [fuchsia.location.position/position.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.location.position/position.fidl;l=42)*
+*Defined in [fuchsia.location.position/position.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.location.position/position.fidl;l=42)*
 
 <p>Provides access to position data for emergency purposes. Implementations
 of this service are expected to be subject to different power and privacy
@@ -38,7 +38,7 @@ controls than more general location services.</p>
 ## **STRUCTS**
 
 ### EmergencyProvider_GetCurrent_Response {#EmergencyProvider_GetCurrent_Response}
-*Defined in [fuchsia.location.position/position.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.location.position/position.fidl;l=44)*
+*Defined in [fuchsia.location.position/position.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.location.position/position.fidl;l=44)*
 
 
 
@@ -54,7 +54,7 @@ controls than more general location services.</p>
 </table>
 
 ### Position {#Position}
-*Defined in [fuchsia.location.position/position.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.location.position/position.fidl;l=19)*
+*Defined in [fuchsia.location.position/position.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.location.position/position.fidl;l=19)*
 
 <p>Describes a position on Earth.</p>
 <p>A fully-specified position includes latitude and longitude,
@@ -99,7 +99,7 @@ within <code>extras</code>.</p>
 ### PositionExtras {#PositionExtras}
 
 
-*Defined in [fuchsia.location.position/position.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.location.position/position.fidl;l=33)*
+*Defined in [fuchsia.location.position/position.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.location.position/position.fidl;l=33)*
 
 <p>Extra information about a position on Earth.</p>
 <p>The radius of accuracy may incorporate any sources of
@@ -132,7 +132,7 @@ motion compensation.</p>
 ## **UNIONS**
 
 ### EmergencyProvider_GetCurrent_Result {#EmergencyProvider_GetCurrent_Result}
-*Defined in [fuchsia.location.position/position.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.location.position/position.fidl;l=44)*
+*Defined in [fuchsia.location.position/position.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.location.position/position.fidl;l=44)*
 
 
 <table>

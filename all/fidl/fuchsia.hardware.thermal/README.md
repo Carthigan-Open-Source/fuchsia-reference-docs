@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Device {#Device}
-*Defined in [fuchsia.hardware.thermal/thermal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.thermal/thermal.fidl;l=104)*
+*Defined in [fuchsia.hardware.thermal/thermal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.thermal/thermal.fidl;l=104)*
 
 
 ### GetDeviceInfo {#fuchsia.hardware.thermal/Device.GetDeviceInfo}
@@ -308,7 +308,7 @@ device will notify on an event.</p>
         </tr></table>
 
 ## Thermal {#Thermal}
-*Defined in [fuchsia.hardware.thermal/thermal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/banjo/fuchsia.hardware.thermal/thermal.fidl;l=12)*
+*Defined in [fuchsia.hardware.thermal/thermal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.thermal/thermal.fidl;l=12)*
 
 <p>This is somewhat of a dummy protocol that's only useful for
 connecting to the thermal driver's FIDL interface via Banjo.</p>
@@ -344,7 +344,7 @@ FIDL interface.</p>
 ## **STRUCTS**
 
 ### OperatingPoint {#OperatingPoint}
-*Defined in [fuchsia.hardware.thermal/thermal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.thermal/thermal.fidl;l=33)*
+*Defined in [fuchsia.hardware.thermal/thermal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.thermal/thermal.fidl;l=33)*
 
 <p>scpi_opp_t is typedef'd to this.</p>
 
@@ -378,7 +378,7 @@ FIDL interface.</p>
 </table>
 
 ### OperatingPointEntry {#OperatingPointEntry}
-*Defined in [fuchsia.hardware.thermal/thermal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.thermal/thermal.fidl;l=44)*
+*Defined in [fuchsia.hardware.thermal/thermal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.thermal/thermal.fidl;l=44)*
 
 <p>scpi_opp_entry_t is typedef'd to this.</p>
 
@@ -404,7 +404,7 @@ FIDL interface.</p>
 </table>
 
 ### ThermalDeviceInfo {#ThermalDeviceInfo}
-*Defined in [fuchsia.hardware.thermal/thermal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.thermal/thermal.fidl;l=84)*
+*Defined in [fuchsia.hardware.thermal/thermal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.thermal/thermal.fidl;l=84)*
 
 
 
@@ -477,7 +477,7 @@ FIDL interface.</p>
 </table>
 
 ### ThermalInfo {#ThermalInfo}
-*Defined in [fuchsia.hardware.thermal/thermal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.thermal/thermal.fidl;l=53)*
+*Defined in [fuchsia.hardware.thermal/thermal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.thermal/thermal.fidl;l=53)*
 
 <p>Temperature units are degrees Celsius.</p>
 
@@ -527,7 +527,7 @@ FIDL interface.</p>
 </table>
 
 ### ThermalTemperatureInfo {#ThermalTemperatureInfo}
-*Defined in [fuchsia.hardware.thermal/thermal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.thermal/thermal.fidl;l=68)*
+*Defined in [fuchsia.hardware.thermal/thermal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.thermal/thermal.fidl;l=68)*
 
 <p>Temperature units are degrees Celsius.</p>
 
@@ -591,7 +591,7 @@ FIDL interface.</p>
 ### PowerDomain {#PowerDomain}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.thermal/thermal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.thermal/thermal.fidl;l=26)*
+*Defined in [fuchsia.hardware.thermal/thermal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.thermal/thermal.fidl;l=26)*
 
 <p>Devices with big-little architecture may have different operating points for each cluster.
 Other devices use <code>BIG_CLUSTER_POWER_DOMAIN</code> for getting/setting the operating point.</p>
@@ -620,7 +620,7 @@ Other devices use <code>BIG_CLUSTER_POWER_DOMAIN</code> for getting/setting the 
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_DVFS_DOMAINS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.thermal/thermal.fidl;l=15">MAX_DVFS_DOMAINS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.thermal/thermal.fidl;l=15">MAX_DVFS_DOMAINS</a></td>
             <td>
                     <code>2</code>
                 </td>
@@ -630,7 +630,7 @@ architecture).</p>
 </td>
         </tr>
     <tr id="MAX_DVFS_OPPS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.thermal/thermal.fidl;l=18">MAX_DVFS_OPPS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.thermal/thermal.fidl;l=18">MAX_DVFS_OPPS</a></td>
             <td>
                     <code>16</code>
                 </td>
@@ -639,7 +639,7 @@ architecture).</p>
 </td>
         </tr>
     <tr id="MAX_TRIP_POINTS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.thermal/thermal.fidl;l=11">MAX_TRIP_POINTS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.thermal/thermal.fidl;l=11">MAX_TRIP_POINTS</a></td>
             <td>
                     <code>16</code>
                 </td>
@@ -648,7 +648,7 @@ architecture).</p>
 </td>
         </tr>
     <tr id="THERMAL_STATE_NORMAL">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.thermal/thermal.fidl;l=21">THERMAL_STATE_NORMAL</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.thermal/thermal.fidl;l=21">THERMAL_STATE_NORMAL</a></td>
             <td>
                     <code>0</code>
                 </td>
@@ -657,7 +657,7 @@ architecture).</p>
 </td>
         </tr>
     <tr id="THERMAL_STATE_TRIP_VIOLATION">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.hardware.thermal/thermal.fidl;l=22">THERMAL_STATE_TRIP_VIOLATION</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.thermal/thermal.fidl;l=22">THERMAL_STATE_TRIP_VIOLATION</a></td>
             <td>
                     <code>1</code>
                 </td>

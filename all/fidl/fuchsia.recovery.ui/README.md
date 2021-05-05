@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## FactoryResetCountdown {#FactoryResetCountdown}
-*Defined in [fuchsia.recovery.ui/countdown.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.recovery.ui/countdown.fidl;l=21)*
+*Defined in [fuchsia.recovery.ui/countdown.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.recovery.ui/countdown.fidl;l=21)*
 
 <p>Protocol to watch for changes when a factory reset countdown is started or
 cancelled. An immediate factory reset does not start a countdown.</p>
@@ -46,7 +46,7 @@ call per connection and then on change after that.</p>
 ### FactoryResetCountdownState {#FactoryResetCountdownState}
 
 
-*Defined in [fuchsia.recovery.ui/countdown.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/master:sdk/fidl/fuchsia.recovery.ui/countdown.fidl;l=11)*
+*Defined in [fuchsia.recovery.ui/countdown.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.recovery.ui/countdown.fidl;l=11)*
 
 <p>Information provided through the FactoryResetCountdown protocol on the
 current factory reset state.</p>
