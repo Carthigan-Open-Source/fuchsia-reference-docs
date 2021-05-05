@@ -422,9 +422,11 @@ performs a no-op, and will not make any changes.</p>
 ### SetStates {#fuchsia.settings/Input.SetStates}
 
 <p>Requests software input devices to set their software state. May
-not necessarily change the overall state of the device, depending on the
-hardware state. Will modify the software state of the existing device if a
-known id is passed. Otherwise it will add a new input device.</p>
+not necessarily change the overall state of the device, depending on
+the hardware state. Will modify the software state of the existing
+device if a known device_name and device_type are passed. Otherwise
+it will add a new input device. Devices not included in the SetStates
+call will not be modified.</p>
 
 #### Request
 <table>
@@ -473,7 +475,11 @@ will be closed.</p>
 ### Watch2 {#fuchsia.settings/Input.Watch2}
 
 <p>Gets the current |InputSettings|. Returns immediately on first call;
-subsequent calls return when the value changes.</p>
+subsequent calls return when the value changes. To find the state of a
+specific device, the devices vector contained in settings can be iterated
+through to find a specific [DeviceType]. If there are multiple devices of
+the same [DeviceType] the [InputDevice]'s device_name can be examined to
+find the specific device.</p>
 <p>If this call fails, it is considered a fatal error and the channel
 will be closed.</p>
 
@@ -901,7 +907,7 @@ will be closed.</p>
 </table>
 
 ### Input_SetStates_Response {#Input_SetStates_Response}
-*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=39)*
+*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=45)*
 
 
 
@@ -1076,7 +1082,7 @@ light.</p>
 ### DeviceStateSource {#DeviceStateSource}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=61)*
+*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=67)*
 
 
 
@@ -1094,7 +1100,7 @@ Type: <code>uint32</code>
 ### DeviceType {#DeviceType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=56)*
+*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=62)*
 
 
 
@@ -1612,7 +1618,7 @@ is currently running. Read-only field, cannot be set by client.</p>
 ### DeviceState {#DeviceState}
 
 
-*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=85)*
+*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=100)*
 
 <p>Holds the state for an |InputDevice|.</p>
 
@@ -1769,8 +1775,10 @@ When false, that functionality is disabled.</p>
 ### InputDevice {#InputDevice}
 
 
-*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=71)*
+*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=85)*
 
+<p>Contains the information for an input device. The device is uniquely identified
+by the combination of device_name and device_type.</p>
 
 
 <table>
@@ -1797,7 +1805,7 @@ When false, that functionality is disabled.</p>
             <td>
                 <code>vector&lt;<a class='link' href='#SourceState'>SourceState</a>&gt;</code>
             </td>
-            <td><p>The state for each source (e.g. hardware, software).</p>
+            <td><p>The state for each individual [DeviceStateSource].</p>
 </td>
         </tr><tr id="InputDevice.mutable_toggle_state">
             <td>4</td>
@@ -1813,14 +1821,15 @@ When false, that functionality is disabled.</p>
             <td>
                 <code><a class='link' href='#DeviceState'>DeviceState</a></code>
             </td>
-            <td><p>The overall state of the device considering the source states.</p>
+            <td><p>The overall state of the device, considering the combination
+of the source states.</p>
 </td>
         </tr></table>
 
 ### InputDeviceSettings {#InputDeviceSettings}
 
 
-*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=109)*
+*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=124)*
 
 <p>Settings related to audio input. Replacement for fuchsia.settings.AudioSettings.input.</p>
 
@@ -1839,9 +1848,14 @@ When false, that functionality is disabled.</p>
 ### InputSettings {#InputSettings}
 
 
-*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=67)*
+*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=79)*
 
 <p>Settings related to device input. New format for InputDeviceSettings.</p>
+<p>InputSettings contains a list of input devices, e.g. Microphone and Camera
+devices. There may be multiple devices of each type. If so, they will be
+differentiated by the device_name. If there is only one device of a certain
+[DeviceType], then the name defaults to the same as the device type, e.g.
+DeviceType::Microphone -&gt; &quot;microphone&quot;.</p>
 
 
 <table>
@@ -1858,7 +1872,7 @@ When false, that functionality is disabled.</p>
 ### InputState {#InputState}
 
 
-*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=98)*
+*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=113)*
 
 <p>A subset of |DeviceState|'s properties that clients may pass to change the
 software state of an InputDevice.</p>
@@ -2031,7 +2045,7 @@ visible until the light group is back on.</p>
 ### Microphone {#Microphone}
 
 
-*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=114)*
+*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=129)*
 
 <p>Settings related to the microphone.</p>
 
@@ -2116,7 +2130,7 @@ over during setup.</p>
 ### SourceState {#SourceState}
 
 
-*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=91)*
+*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=106)*
 
 <p>Describes what the |source|'s |state| is.</p>
 
@@ -2294,7 +2308,7 @@ regardless of <code>level</code>.</p>
         </tr></table>
 
 ### Input_SetStates_Result {#Input_SetStates_Result}
-*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=39)*
+*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=45)*
 
 
 <table>
@@ -2521,7 +2535,7 @@ Type: <code>uint32</code>
 ### ToggleStateFlags {#ToggleStateFlags}
 Type: <code>uint64</code>
 
-*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=43)*
+*Defined in [fuchsia.settings/input.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/input.fidl;l=49)*
 
 <p>A series of flags determining the state of an input device mute toggle.</p>
 
