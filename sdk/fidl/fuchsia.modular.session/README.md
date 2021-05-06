@@ -192,7 +192,7 @@ Default: true</p>
 </td>
         </tr><tr id="BasemgrConfig.">
             <td>2</td>
-            <td><code></code></td>
+            <td><code>RESERVED</code></td>
             <td>
                 <code></code>
             </td>
@@ -234,7 +234,7 @@ Default: false</p>
 </td>
         </tr><tr id="BasemgrConfig.">
             <td>7</td>
-            <td><code></code></td>
+            <td><code>RESERVED</code></td>
             <td>
                 <code></code>
             </td>
@@ -363,7 +363,7 @@ to launch sessionmgr with a particular configuration.</p>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="SessionmgrConfig.">
             <td>1</td>
-            <td><code></code></td>
+            <td><code>RESERVED</code></td>
             <td>
                 <code></code>
             </td>
@@ -387,7 +387,7 @@ Default: true</p>
             <td></td>
         </tr><tr id="SessionmgrConfig.">
             <td>4</td>
-            <td><code></code></td>
+            <td><code>RESERVED</code></td>
             <td>
                 <code></code>
             </td>
@@ -428,7 +428,7 @@ startup with PuppetMaster and FocusProvider services.</p>
 </td>
         </tr><tr id="SessionmgrConfig.">
             <td>9</td>
-            <td><code></code></td>
+            <td><code>RESERVED</code></td>
             <td>
                 <code></code>
             </td>

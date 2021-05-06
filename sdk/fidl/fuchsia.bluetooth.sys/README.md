@@ -1145,14 +1145,14 @@ Type: <code>uint32</code>
 </td>
         </tr><tr id="BondingData.">
             <td>4</td>
-            <td><code></code></td>
+            <td><code>RESERVED</code></td>
             <td>
                 <code></code>
             </td>
             <td></td>
         </tr><tr id="BondingData.">
             <td>5</td>
-            <td><code></code></td>
+            <td><code>RESERVED</code></td>
             <td>
                 <code></code>
             </td>
