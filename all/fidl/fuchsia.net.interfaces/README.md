@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## State {#State}
-*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=77)*
+*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=89)*
 
 <p>Network interface state inspection and observation.</p>
 
@@ -41,7 +41,7 @@ observed.</li>
 
 
 ## Watcher {#Watcher}
-*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=93)*
+*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=105)*
 
 <p>Observer protocol for changes to network interfaces (addition, deletion, and
 interface property changes).</p>
@@ -91,7 +91,7 @@ if the property has changed.</li>
 ## **STRUCTS**
 
 ### Empty {#Empty}
-*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=11)*
+*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=12)*
 
 
 
@@ -108,7 +108,7 @@ if the property has changed.</li>
 ### Address {#Address}
 
 
-*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=45)*
+*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=46)*
 
 <p>An address and its properties.</p>
 
@@ -123,12 +123,27 @@ if the property has changed.</li>
             </td>
             <td><p>The address and prefix length.</p>
 </td>
+        </tr><tr id="Address.valid_until">
+            <td>2</td>
+            <td><code>valid_until</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
+            </td>
+            <td><p>The time after which the address will no longer be valid.</p>
+<p>Its value must be greater than 0. A value of <code>ZX_TIME_INFINITE</code>
+indicates that the address will always be valid. The value is derived
+from the monotonic clock.</p>
+<p>As a <code>zx.time</code>, the value has <a href="https://fuchsia.dev/fuchsia-src/concepts/time/monotonic?hl=en">monotonic clock
+semantics</a>,
+which implies that it has no meaning outside of the host on which it was
+generated and no meaning across host restarts.</p>
+</td>
         </tr></table>
 
 ### Properties {#Properties}
 
 
-*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=51)*
+*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=63)*
 
 <p>Properties of a network interface.</p>
 
@@ -197,7 +212,7 @@ even if the device is removed and subsequently re-added. Immutable.</p>
 ### WatcherOptions {#WatcherOptions}
 
 
-*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=72)*
+*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=84)*
 
 <p>Options for configuring the interface state watcher.</p>
 
@@ -211,7 +226,7 @@ even if the device is removed and subsequently re-added. Immutable.</p>
 ## **UNIONS**
 
 ### DeviceClass {#DeviceClass}
-*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=35)*
+*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=36)*
 
 <p>An interface's device class.</p>
 
@@ -233,7 +248,7 @@ even if the device is removed and subsequently re-added. Immutable.</p>
         </tr></table>
 
 ### Event {#Event}
-*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=15)*
+*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces/interfaces.fidl;l=16)*
 
 <p>An interface-state change event.</p>
 
