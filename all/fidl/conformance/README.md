@@ -5801,7 +5801,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr><tr id="FidlvizTable.">
             <td>2</td>
-            <td><code></code></td>
+            <td><code>RESERVED</code></td>
             <td>
                 <code></code>
             </td>
@@ -5905,21 +5905,21 @@ Type: <code>uint32</code>
             <td></td>
         </tr><tr id="Regression10TableV2.">
             <td>2</td>
-            <td><code></code></td>
+            <td><code>RESERVED</code></td>
             <td>
                 <code></code>
             </td>
             <td></td>
         </tr><tr id="Regression10TableV2.">
             <td>3</td>
-            <td><code></code></td>
+            <td><code>RESERVED</code></td>
             <td>
                 <code></code>
             </td>
             <td></td>
         </tr><tr id="Regression10TableV2.">
             <td>4</td>
-            <td><code></code></td>
+            <td><code>RESERVED</code></td>
             <td>
                 <code></code>
             </td>
@@ -5951,21 +5951,21 @@ Type: <code>uint32</code>
             <td></td>
         </tr><tr id="Regression10TableV3.">
             <td>2</td>
-            <td><code></code></td>
+            <td><code>RESERVED</code></td>
             <td>
                 <code></code>
             </td>
             <td></td>
         </tr><tr id="Regression10TableV3.">
             <td>3</td>
-            <td><code></code></td>
+            <td><code>RESERVED</code></td>
             <td>
                 <code></code>
             </td>
             <td></td>
         </tr><tr id="Regression10TableV3.">
             <td>4</td>
-            <td><code></code></td>
+            <td><code>RESERVED</code></td>
             <td>
                 <code></code>
             </td>
@@ -5986,7 +5986,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr><tr id="Regression10TableV3.">
             <td>7</td>
-            <td><code></code></td>
+            <td><code>RESERVED</code></td>
             <td>
                 <code></code>
             </td>
@@ -6004,7 +6004,7 @@ Type: <code>uint32</code>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="ReservedFieldTable.">
             <td>1</td>
-            <td><code></code></td>
+            <td><code>RESERVED</code></td>
             <td>
                 <code></code>
             </td>
@@ -6029,7 +6029,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr><tr id="ReverseOrdinalTable.">
             <td>3</td>
-            <td><code></code></td>
+            <td><code>RESERVED</code></td>
             <td>
                 <code></code>
             </td>
@@ -6068,21 +6068,21 @@ Type: <code>uint32</code>
             <td></td>
         </tr><tr id="SimpleResourceTable.">
             <td>2</td>
-            <td><code></code></td>
+            <td><code>RESERVED</code></td>
             <td>
                 <code></code>
             </td>
             <td></td>
         </tr><tr id="SimpleResourceTable.">
             <td>3</td>
-            <td><code></code></td>
+            <td><code>RESERVED</code></td>
             <td>
                 <code></code>
             </td>
             <td></td>
         </tr><tr id="SimpleResourceTable.">
             <td>4</td>
-            <td><code></code></td>
+            <td><code>RESERVED</code></td>
             <td>
                 <code></code>
             </td>
@@ -6114,21 +6114,21 @@ Type: <code>uint32</code>
             <td></td>
         </tr><tr id="SimpleTable.">
             <td>2</td>
-            <td><code></code></td>
+            <td><code>RESERVED</code></td>
             <td>
                 <code></code>
             </td>
             <td></td>
         </tr><tr id="SimpleTable.">
             <td>3</td>
-            <td><code></code></td>
+            <td><code>RESERVED</code></td>
             <td>
                 <code></code>
             </td>
             <td></td>
         </tr><tr id="SimpleTable.">
             <td>4</td>
-            <td><code></code></td>
+            <td><code>RESERVED</code></td>
             <td>
                 <code></code>
             </td>
@@ -6153,14 +6153,14 @@ Type: <code>uint32</code>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="TableOfUnionThenXUnionThenTableThenXUnionThenUnion.">
             <td>1</td>
-            <td><code></code></td>
+            <td><code>RESERVED</code></td>
             <td>
                 <code></code>
             </td>
             <td></td>
         </tr><tr id="TableOfUnionThenXUnionThenTableThenXUnionThenUnion.">
             <td>2</td>
-            <td><code></code></td>
+            <td><code>RESERVED</code></td>
             <td>
                 <code></code>
             </td>
@@ -6185,7 +6185,7 @@ Type: <code>uint32</code>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="TableOfXUnionThenUnion.">
             <td>1</td>
-            <td><code></code></td>
+            <td><code>RESERVED</code></td>
             <td>
                 <code></code>
             </td>
@@ -6267,7 +6267,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr><tr id="TableWithUnionSize12Align4.">
             <td>2</td>
-            <td><code></code></td>
+            <td><code>RESERVED</code></td>
             <td>
                 <code></code>
             </td>
@@ -6281,7 +6281,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr><tr id="TableWithUnionSize12Align4.">
             <td>4</td>
-            <td><code></code></td>
+            <td><code>RESERVED</code></td>
             <td>
                 <code></code>
             </td>
@@ -6353,7 +6353,7 @@ Type: <code>uint32</code>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="Table_StructWithReservedSandwich.">
             <td>1</td>
-            <td><code></code></td>
+            <td><code>RESERVED</code></td>
             <td>
                 <code></code>
             </td>
@@ -6374,7 +6374,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr><tr id="Table_StructWithReservedSandwich.">
             <td>4</td>
-            <td><code></code></td>
+            <td><code>RESERVED</code></td>
             <td>
                 <code></code>
             </td>
@@ -6431,14 +6431,14 @@ Type: <code>uint32</code>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="Table_TwoReservedFields.">
             <td>1</td>
-            <td><code></code></td>
+            <td><code>RESERVED</code></td>
             <td>
                 <code></code>
             </td>
             <td></td>
         </tr><tr id="Table_TwoReservedFields.">
             <td>2</td>
-            <td><code></code></td>
+            <td><code>RESERVED</code></td>
             <td>
                 <code></code>
             </td>
@@ -6456,7 +6456,7 @@ Type: <code>uint32</code>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="Table_UnionWithVector_ReservedSandwich.">
             <td>1</td>
-            <td><code></code></td>
+            <td><code>RESERVED</code></td>
             <td>
                 <code></code>
             </td>
@@ -6470,7 +6470,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr><tr id="Table_UnionWithVector_ReservedSandwich.">
             <td>3</td>
-            <td><code></code></td>
+            <td><code>RESERVED</code></td>
             <td>
                 <code></code>
             </td>

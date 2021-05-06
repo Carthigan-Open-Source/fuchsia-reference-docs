@@ -1065,7 +1065,7 @@ to the device.</p>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="KeyboardInputDescriptor.">
             <td>1</td>
-            <td><code></code></td>
+            <td><code>RESERVED</code></td>
             <td>
                 <code></code>
             </td>
@@ -1092,7 +1092,7 @@ to the device.</p>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="KeyboardInputReport.">
             <td>1</td>
-            <td><code></code></td>
+            <td><code>RESERVED</code></td>
             <td>
                 <code></code>
             </td>

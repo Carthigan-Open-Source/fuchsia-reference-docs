@@ -1434,7 +1434,7 @@ Type: <code>int32</code>
 </td>
         </tr><tr id="MirrorConfig.">
             <td>3</td>
-            <td><code></code></td>
+            <td><code>RESERVED</code></td>
             <td>
                 <code></code>
             </td>

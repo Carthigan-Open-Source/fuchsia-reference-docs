@@ -1207,7 +1207,7 @@ Type: <code>uint32</code>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="SmallerTableOfStructWithHandle.">
             <td>1</td>
-            <td><code></code></td>
+            <td><code>RESERVED</code></td>
             <td>
                 <code></code>
             </td>

@@ -4952,21 +4952,21 @@ changed, but not an error if the same value is repeated.</p>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr id="EncryptedFormat.">
             <td>1</td>
-            <td><code></code></td>
+            <td><code>RESERVED</code></td>
             <td>
                 <code></code>
             </td>
             <td></td>
         </tr><tr id="EncryptedFormat.">
             <td>2</td>
-            <td><code></code></td>
+            <td><code>RESERVED</code></td>
             <td>
                 <code></code>
             </td>
             <td></td>
         </tr><tr id="EncryptedFormat.">
             <td>7</td>
-            <td><code></code></td>
+            <td><code>RESERVED</code></td>
             <td>
                 <code></code>
             </td>

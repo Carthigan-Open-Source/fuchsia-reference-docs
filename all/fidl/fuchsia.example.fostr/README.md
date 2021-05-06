@@ -95,7 +95,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr><tr id="SimpleTable.">
             <td>2</td>
-            <td><code></code></td>
+            <td><code>RESERVED</code></td>
             <td>
                 <code></code>
             </td>

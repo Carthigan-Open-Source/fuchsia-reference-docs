@@ -193,14 +193,14 @@ Enumerates keyboard interaction options for shortcuts' activations.</p>
 </td>
         </tr><tr id="Shortcut.">
             <td>2</td>
-            <td><code></code></td>
+            <td><code>RESERVED</code></td>
             <td>
                 <code></code>
             </td>
             <td></td>
         </tr><tr id="Shortcut.">
             <td>3</td>
-            <td><code></code></td>
+            <td><code>RESERVED</code></td>
             <td>
                 <code></code>
             </td>

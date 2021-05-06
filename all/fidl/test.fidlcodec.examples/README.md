@@ -1605,7 +1605,7 @@ Type: <code>int8</code>
             <td></td>
         </tr><tr id="ReservedExample.">
             <td>2</td>
-            <td><code></code></td>
+            <td><code>RESERVED</code></td>
             <td>
                 <code></code>
             </td>
@@ -1637,7 +1637,7 @@ Type: <code>int8</code>
             <td></td>
         </tr><tr id="ValueTable.">
             <td>3</td>
-            <td><code></code></td>
+            <td><code>RESERVED</code></td>
             <td>
                 <code></code>
             </td>
