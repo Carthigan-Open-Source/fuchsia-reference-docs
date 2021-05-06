@@ -929,7 +929,7 @@ callback has been processed. If this happens, the <a class='link' href='#Frame'>
 
 
 ## MessagePort {#MessagePort}
-*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=359)*
+*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=356)*
 
 <p>Represents one end of an HTML5 MessageChannel. Can be used to send and exchange Messages with
 the peered MessagePort in the Frame's script context. The port is destroyed when either end of
@@ -1166,7 +1166,7 @@ received. The returned <a class='link' href='#NavigationDecision'>NavigationDeci
         </tr></table>
 
 ## PopupFrameCreationListener {#PopupFrameCreationListener}
-*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=385)*
+*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=382)*
 
 
 ### OnPopupFrameCreated {#fuchsia.web/PopupFrameCreationListener.OnPopupFrameCreated}
@@ -1260,7 +1260,7 @@ the acknowledgement callback is invoked.</p>
 </table>
 
 ### MessagePort_PostMessage_Response {#MessagePort_PostMessage_Response}
-*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=367)*
+*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=364)*
 
 
 
@@ -2066,7 +2066,7 @@ TITLE tags not exceed 64 characters in length, there is no actual limit.</p>
 ### PopupFrameCreationInfo {#PopupFrameCreationInfo}
 
 
-*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=376)*
+*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=373)*
 
 <p>Specifies additional information about a newly created popup frame.</p>
 
@@ -2361,7 +2361,7 @@ Requests are allowed by default.</p>
 ### WebMessage {#WebMessage}
 
 
-*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=337)*
+*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=334)*
 
 
 
@@ -2493,7 +2493,7 @@ Requests are allowed by default.</p>
         </tr></table>
 
 ### IncomingTransferable {#IncomingTransferable}
-*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=352)*
+*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=349)*
 
 
 <table>
@@ -2506,7 +2506,7 @@ Requests are allowed by default.</p>
         </tr></table>
 
 ### MessagePort_PostMessage_Result {#MessagePort_PostMessage_Result}
-*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=367)*
+*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=364)*
 
 
 <table>
@@ -2567,7 +2567,7 @@ Requests are allowed by default.</p>
         </tr></table>
 
 ### OutgoingTransferable {#OutgoingTransferable}
-*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=348)*
+*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=345)*
 
 
 <table>
