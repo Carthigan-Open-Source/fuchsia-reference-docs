@@ -507,6 +507,57 @@ directory, or else <code>ZX_ERR_NOT_DIR</code> should be returned.</p>
             </td>
         </tr></table>
 
+### Rename2 {#fuchsia.io/Directory.Rename2}
+
+<p>Renames a node named <code>src</code> to the name <code>dst</code>, in a directory represented
+by <code>dst_parent_token</code>.</p>
+<p><code>src</code> and <code>dst</code> must be valid node names.
+See <a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#Name'>Name</a> for what constitutes a valid name.</p>
+<p>This method requires the following rights on both the current
+connection, and the connection identified by <code>dst_parent_token</code>:</p>
+<ul>
+<li>
+<p><a class='link' href='#Rights.ENUMERATE'>Rights.ENUMERATE</a></p>
+</li>
+<li>
+<p><a class='link' href='#Rights.MODIFY_DIRECTORY'>Rights.MODIFY_DIRECTORY</a></p>
+</li>
+<li>
+<p>error <code>ZX_ERR_INVALID_ARGS</code> if <code>src</code> or <code>dst</code> is invalid.</p>
+</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>src</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#Name'>Name</a></code>
+            </td>
+        </tr><tr>
+            <td><code>dst_parent_token</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#Token'>Token</a></code>
+            </td>
+        </tr><tr>
+            <td><code>dst</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#Name'>Name</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Directory_Rename2_Result'>Directory_Rename2_Result</a></code>
+            </td>
+        </tr></table>
+
 ### Rewind {#fuchsia.io/Directory.Rewind}
 
 <p>Resets the directory seek offset.</p>
@@ -729,7 +780,7 @@ Options must be zero; it is reserved.</p>
         </tr></table>
 
 ## DirectoryAdmin {#DirectoryAdmin}
-*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=692)*
+*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=710)*
 
 <p>DirectoryAdmin defines a directory which is capable of handling
 administrator tasks within the filesystem.</p>
@@ -1342,6 +1393,57 @@ directory, or else <code>ZX_ERR_NOT_DIR</code> should be returned.</p>
             <td><code>s</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr></table>
+
+### Rename2 {#fuchsia.io/DirectoryAdmin.Rename2}
+
+<p>Renames a node named <code>src</code> to the name <code>dst</code>, in a directory represented
+by <code>dst_parent_token</code>.</p>
+<p><code>src</code> and <code>dst</code> must be valid node names.
+See <a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#Name'>Name</a> for what constitutes a valid name.</p>
+<p>This method requires the following rights on both the current
+connection, and the connection identified by <code>dst_parent_token</code>:</p>
+<ul>
+<li>
+<p><a class='link' href='#Rights.ENUMERATE'>Rights.ENUMERATE</a></p>
+</li>
+<li>
+<p><a class='link' href='#Rights.MODIFY_DIRECTORY'>Rights.MODIFY_DIRECTORY</a></p>
+</li>
+<li>
+<p>error <code>ZX_ERR_INVALID_ARGS</code> if <code>src</code> or <code>dst</code> is invalid.</p>
+</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>src</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#Name'>Name</a></code>
+            </td>
+        </tr><tr>
+            <td><code>dst_parent_token</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#Token'>Token</a></code>
+            </td>
+        </tr><tr>
+            <td><code>dst</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#Name'>Name</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Directory_Rename2_Result'>Directory_Rename2_Result</a></code>
             </td>
         </tr></table>
 
@@ -2529,6 +2631,15 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
+### Directory_Rename2_Response {#Directory_Rename2_Response}
+*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=638)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
 ### Directory_Unlink2_Response {#Directory_Unlink2_Response}
 *Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=569)*
 
@@ -2570,7 +2681,7 @@ connection that does not have the capability to read.</p>
 </table>
 
 ### FilesystemInfo {#FilesystemInfo}
-*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=662)*
+*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=680)*
 
 
 
@@ -2898,6 +3009,25 @@ Type: <code>uint32</code>
 
 ## **UNIONS**
 
+### Directory_Rename2_Result {#Directory_Rename2_Result}
+*Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=638)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Directory_Rename2_Result.response">
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Directory_Rename2_Response'>Directory_Rename2_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr id="Directory_Rename2_Result.err">
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
 ### Directory_Unlink2_Result {#Directory_Unlink2_Result}
 *Defined in [fuchsia.io/io.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=569)*
 
@@ -3152,7 +3282,7 @@ This capacity is currently set somewhat arbitrarily.</p>
 </td>
         </tr>
     <tr id="MAX_FS_NAME_BUFFER">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=660">MAX_FS_NAME_BUFFER</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=678">MAX_FS_NAME_BUFFER</a></td>
             <td>
                     <code>32</code>
                 </td>
@@ -3232,7 +3362,7 @@ for a node type is to take 'mode', bitwise AND it with the
             <td></td>
         </tr>
     <tr id="MOUNT_CREATE_FLAG_REPLACE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=658">MOUNT_CREATE_FLAG_REPLACE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io/io.fidl;l=676">MOUNT_CREATE_FLAG_REPLACE</a></td>
             <td>
                     <code>1</code>
                 </td>

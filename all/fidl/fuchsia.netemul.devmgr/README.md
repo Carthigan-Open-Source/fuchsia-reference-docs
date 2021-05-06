@@ -511,6 +511,57 @@ directory, or else <code>ZX_ERR_NOT_DIR</code> should be returned.</p>
             </td>
         </tr></table>
 
+### Rename2 {#fuchsia.netemul.devmgr/IsolatedDevmgr.Rename2}
+
+<p>Renames a node named <code>src</code> to the name <code>dst</code>, in a directory represented
+by <code>dst_parent_token</code>.</p>
+<p><code>src</code> and <code>dst</code> must be valid node names.
+See <a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#Name'>Name</a> for what constitutes a valid name.</p>
+<p>This method requires the following rights on both the current
+connection, and the connection identified by <code>dst_parent_token</code>:</p>
+<ul>
+<li>
+<p><a class='link' href='#Rights.ENUMERATE'>Rights.ENUMERATE</a></p>
+</li>
+<li>
+<p><a class='link' href='#Rights.MODIFY_DIRECTORY'>Rights.MODIFY_DIRECTORY</a></p>
+</li>
+<li>
+<p>error <code>ZX_ERR_INVALID_ARGS</code> if <code>src</code> or <code>dst</code> is invalid.</p>
+</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>src</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#Name'>Name</a></code>
+            </td>
+        </tr><tr>
+            <td><code>dst_parent_token</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#Token'>Token</a></code>
+            </td>
+        </tr><tr>
+            <td><code>dst</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#Name'>Name</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory_Rename2_Result'>Directory_Rename2_Result</a></code>
+            </td>
+        </tr></table>
+
 ### Rewind {#fuchsia.netemul.devmgr/IsolatedDevmgr.Rewind}
 
 <p>Resets the directory seek offset.</p>
