@@ -200,9 +200,8 @@ and can be used to reload the session after closing. If the
 immediately close the <code>license_session</code>.</p>
 <ul>
 <li>request <code>session_type</code> a field containing either
-<a class='link' href='#LicenseSessionType.TEMPORARY'>LicenseSessionType.TEMPORARY</a>,
-<a class='link' href='#LicenseSessionType.PERSISTENT_LICENSE'>LicenseSessionType.PERSISTENT_LICENSE</a> or
-<a class='link' href='#LicenseSessionType.PERSISTENT_USAGE_RECORD'>LicenseSessionType.PERSISTENT_USAGE_RECORD</a></li>
+<a class='link' href='#LicenseSessionType.TEMPORARY'>LicenseSessionType.TEMPORARY</a> or
+<a class='link' href='#LicenseSessionType.PERSISTENT_LICENSE'>LicenseSessionType.PERSISTENT_LICENSE</a></li>
 <li>request <code>license_session</code> the server endpoint of the
 <a class='link' href='#LicenseSession'>LicenseSession</a></li>
 </ul>
@@ -528,7 +527,7 @@ implementation.</li>
         </tr></table>
 
 ## LicenseSession {#LicenseSession}
-*Defined in [fuchsia.media.drm/license_session.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.drm/license_session.fidl;l=87)*
+*Defined in [fuchsia.media.drm/license_session.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.drm/license_session.fidl;l=84)*
 
 <p>A protocol for exchanging messages pertaining to the establishment of a
 media license and the encryption keys associated with it.</p>
@@ -1077,7 +1076,7 @@ implementation.</li>
 </table>
 
 ### LicenseInitData {#LicenseInitData}
-*Defined in [fuchsia.media.drm/license_session.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.drm/license_session.fidl;l=36)*
+*Defined in [fuchsia.media.drm/license_session.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.drm/license_session.fidl;l=33)*
 
 
 
@@ -1103,7 +1102,7 @@ also define their own.</p>
 </table>
 
 ### LicenseMessage {#LicenseMessage}
-*Defined in [fuchsia.media.drm/license_session.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.drm/license_session.fidl;l=46)*
+*Defined in [fuchsia.media.drm/license_session.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.drm/license_session.fidl;l=43)*
 
 <p>A message originating from the <a class='link' href='#LicenseSession'>LicenseSession</a> that the caller must route
 to the license server.</p>
@@ -1128,7 +1127,7 @@ to the license server.</p>
 </table>
 
 ### LicenseServerMessage {#LicenseServerMessage}
-*Defined in [fuchsia.media.drm/license_session.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.drm/license_session.fidl;l=53)*
+*Defined in [fuchsia.media.drm/license_session.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.drm/license_session.fidl;l=50)*
 
 <p>A message originating from the license server that the caller must provide
 to the <a class='link' href='#LicenseSession'>LicenseSession</a> via <code>ProcessLicenseServerMessage</code>.</p>
@@ -1146,7 +1145,7 @@ to the <a class='link' href='#LicenseSession'>LicenseSession</a> via <code>Proce
 </table>
 
 ### LicenseSession_GenerateLicenseRelease_Response {#LicenseSession_GenerateLicenseRelease_Response}
-*Defined in [fuchsia.media.drm/license_session.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.drm/license_session.fidl;l=119)*
+*Defined in [fuchsia.media.drm/license_session.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.drm/license_session.fidl;l=116)*
 
 
 
@@ -1155,7 +1154,7 @@ to the <a class='link' href='#LicenseSession'>LicenseSession</a> via <code>Proce
 </table>
 
 ### LicenseSession_GenerateLicenseRequest_Response {#LicenseSession_GenerateLicenseRequest_Response}
-*Defined in [fuchsia.media.drm/license_session.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.drm/license_session.fidl;l=102)*
+*Defined in [fuchsia.media.drm/license_session.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.drm/license_session.fidl;l=99)*
 
 
 
@@ -1164,7 +1163,7 @@ to the <a class='link' href='#LicenseSession'>LicenseSession</a> via <code>Proce
 </table>
 
 ### LicenseSession_ProcessLicenseResponse_Response {#LicenseSession_ProcessLicenseResponse_Response}
-*Defined in [fuchsia.media.drm/license_session.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.drm/license_session.fidl;l=129)*
+*Defined in [fuchsia.media.drm/license_session.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.drm/license_session.fidl;l=126)*
 
 
 
@@ -1286,7 +1285,7 @@ additional provisioning.</p>
 ### KeyStatus {#KeyStatus}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.media.drm/license_session.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.drm/license_session.fidl;l=57)*
+*Defined in [fuchsia.media.drm/license_session.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.drm/license_session.fidl;l=54)*
 
 
 
@@ -1334,7 +1333,7 @@ may be usable for decryption with lower quality content.</p>
 ### LicenseMessageType {#LicenseMessageType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.media.drm/license_session.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.drm/license_session.fidl;l=30)*
+*Defined in [fuchsia.media.drm/license_session.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.drm/license_session.fidl;l=27)*
 
 
 
@@ -1373,12 +1372,6 @@ persisted.</p>
             <td><p>A session for which the license, keys, and record of the session will be
 persisted for offline use and can subsequently be loaded using
 LoadSession().</p>
-</td>
-        </tr><tr id="LicenseSessionType.PERSISTENT_USAGE_RECORD">
-            <td><code>PERSISTENT_USAGE_RECORD</code></td>
-            <td><code>3</code></td>
-            <td><p>A session for which the the record of the session will be persisted, but
-the keys and license will not be.</p>
 </td>
         </tr></table>
 
@@ -1479,7 +1472,7 @@ to secure buffers.</p>
 ### KeyState {#KeyState}
 
 
-*Defined in [fuchsia.media.drm/license_session.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.drm/license_session.fidl;l=77)*
+*Defined in [fuchsia.media.drm/license_session.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.drm/license_session.fidl;l=74)*
 
 
 
@@ -1601,7 +1594,7 @@ the list must not be empty.</p>
         </tr></table>
 
 ### LicenseSession_GenerateLicenseRelease_Result {#LicenseSession_GenerateLicenseRelease_Result}
-*Defined in [fuchsia.media.drm/license_session.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.drm/license_session.fidl;l=119)*
+*Defined in [fuchsia.media.drm/license_session.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.drm/license_session.fidl;l=116)*
 
 
 <table>
@@ -1620,7 +1613,7 @@ the list must not be empty.</p>
         </tr></table>
 
 ### LicenseSession_GenerateLicenseRequest_Result {#LicenseSession_GenerateLicenseRequest_Result}
-*Defined in [fuchsia.media.drm/license_session.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.drm/license_session.fidl;l=102)*
+*Defined in [fuchsia.media.drm/license_session.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.drm/license_session.fidl;l=99)*
 
 
 <table>
@@ -1639,7 +1632,7 @@ the list must not be empty.</p>
         </tr></table>
 
 ### LicenseSession_ProcessLicenseResponse_Result {#LicenseSession_ProcessLicenseResponse_Result}
-*Defined in [fuchsia.media.drm/license_session.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.drm/license_session.fidl;l=129)*
+*Defined in [fuchsia.media.drm/license_session.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.drm/license_session.fidl;l=126)*
 
 
 <table>
