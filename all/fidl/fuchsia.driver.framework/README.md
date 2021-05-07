@@ -72,7 +72,7 @@
         </tr></table>
 
 ## Node {#Node}
-*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=84)*
+*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=86)*
 
 <p>Protocol through which a driver manages a node that it is bound to.</p>
 
@@ -158,7 +158,7 @@ appropriate driver to bind the child to.</p>
 </table>
 
 ### Node_AddChild_Response {#Node_AddChild_Response}
-*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=92)*
+*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=94)*
 
 
 
@@ -179,39 +179,43 @@ Type: <code>uint32</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="NodeError.NAME_MISSING">
-            <td><code>NAME_MISSING</code></td>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="NodeError.NODE_REMOVED">
+            <td><code>NODE_REMOVED</code></td>
             <td><code>1</code></td>
+            <td></td>
+        </tr><tr id="NodeError.NAME_MISSING">
+            <td><code>NAME_MISSING</code></td>
+            <td><code>2</code></td>
             <td></td>
         </tr><tr id="NodeError.NAME_INVALID">
             <td><code>NAME_INVALID</code></td>
-            <td><code>2</code></td>
+            <td><code>3</code></td>
             <td><p>The Node's name is invalid. Specifically, it must not contain a period
 in its name.</p>
 </td>
         </tr><tr id="NodeError.NAME_ALREADY_EXISTS">
             <td><code>NAME_ALREADY_EXISTS</code></td>
-            <td><code>3</code></td>
+            <td><code>4</code></td>
             <td><p>A sibling Node exists with the same name.</p>
 </td>
         </tr><tr id="NodeError.OFFER_ALREADY_EXISTS">
             <td><code>OFFER_ALREADY_EXISTS</code></td>
-            <td><code>4</code></td>
+            <td><code>5</code></td>
             <td><p>There is another offer for this Node with the same name.</p>
 </td>
         </tr><tr id="NodeError.SYMBOL_NAME_MISSING">
             <td><code>SYMBOL_NAME_MISSING</code></td>
-            <td><code>5</code></td>
+            <td><code>6</code></td>
             <td><p>A symbol for this Node is missing a name.</p>
 </td>
         </tr><tr id="NodeError.SYMBOL_ADDRESS_MISSING">
             <td><code>SYMBOL_ADDRESS_MISSING</code></td>
-            <td><code>6</code></td>
+            <td><code>7</code></td>
             <td><p>A symbol for this Node is missing an address.</p>
 </td>
         </tr><tr id="NodeError.SYMBOL_ALREADY_EXISTS">
             <td><code>SYMBOL_ALREADY_EXISTS</code></td>
-            <td><code>7</code></td>
+            <td><code>8</code></td>
             <td><p>There is another symbol for this Node with the same name.</p>
 </td>
         </tr></table>
@@ -435,7 +439,7 @@ a driver host.</p>
         </tr></table>
 
 ### Node_AddChild_Result {#Node_AddChild_Result}
-*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=92)*
+*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=94)*
 
 
 <table>
