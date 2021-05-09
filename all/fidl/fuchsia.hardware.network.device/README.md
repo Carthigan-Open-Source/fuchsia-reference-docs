@@ -64,7 +64,7 @@ complete referencing the buffer's identifier to
 ## **PROTOCOLS**
 
 ## NetworkDeviceIfc {#NetworkDeviceIfc}
-*Defined in [fuchsia.hardware.network.device/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.network.device/network-device.fidl;l=247)*
+*Defined in [fuchsia.hardware.network.device/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.network.device/network-device.fidl;l=252)*
 
 
 ### AddPort {#fuchsia.hardware.network.device/NetworkDeviceIfc.AddPort}
@@ -208,7 +208,7 @@ interface, otherwise any buffers in <code>Snoop</code> will be ignored.</p>
 
 
 ## NetworkDeviceImpl {#NetworkDeviceImpl}
-*Defined in [fuchsia.hardware.network.device/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.network.device/network-device.fidl;l=399)*
+*Defined in [fuchsia.hardware.network.device/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.network.device/network-device.fidl;l=404)*
 
 
 ### GetInfo {#fuchsia.hardware.network.device/NetworkDeviceImpl.GetInfo}
@@ -408,7 +408,7 @@ will be reclaimed.</p>
     </table>
 
 ## NetworkPort {#NetworkPort}
-*Defined in [fuchsia.hardware.network.device/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.network.device/network-device.fidl;l=215)*
+*Defined in [fuchsia.hardware.network.device/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.network.device/network-device.fidl;l=220)*
 
 
 ### GetInfo {#fuchsia.hardware.network.device/NetworkPort.GetInfo}
@@ -626,7 +626,7 @@ necessarily translate into contiguous physical memory.</p>
 </table>
 
 ### DeviceInfo {#DeviceInfo}
-*Defined in [fuchsia.hardware.network.device/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.network.device/network-device.fidl;l=328)*
+*Defined in [fuchsia.hardware.network.device/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.network.device/network-device.fidl;l=333)*
 
 <p>Static device information.
 <code>DeviceInfo</code> must not change for the entire lifetime of a device.</p>
@@ -785,7 +785,7 @@ the <code>TX_ACCEL_n</code> flag.</p>
 </table>
 
 ### PortInfo {#PortInfo}
-*Defined in [fuchsia.hardware.network.device/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.network.device/network-device.fidl;l=317)*
+*Defined in [fuchsia.hardware.network.device/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.network.device/network-device.fidl;l=322)*
 
 <p>Static port information.</p>
 
@@ -819,7 +819,7 @@ the <code>TX_ACCEL_n</code> flag.</p>
 </table>
 
 ### PortStatus {#PortStatus}
-*Defined in [fuchsia.hardware.network.device/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.network.device/network-device.fidl;l=390)*
+*Defined in [fuchsia.hardware.network.device/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.network.device/network-device.fidl;l=395)*
 
 <p>Dynamic port information.
 <code>Status</code> reflects the operational status of a port, changes to status are reported through
@@ -988,6 +988,7 @@ originated this <code>TxResult</code>.</p>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
             <td><p>The result status to report.</p>
+<p>Error results map to their equivalents in <a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.network</a>/<a class='link' href='../fuchsia.hardware.network/#TxReturnFlags'>TxReturnFlags</a>.</p>
 <ul>
 <li><code>ZX_OK</code> if the frame was sent successfully.</li>
 <li><code>ZX_ERR_NOT_SUPPORTED</code> if any of the frame's flags are not supported.</li>
@@ -995,6 +996,8 @@ originated this <code>TxResult</code>.</p>
 frame.</li>
 <li><code>ZX_ERR_UNAVAILABLE</code> if the device is offline (or went offline before getting a
 confirmation that the frame was sent).</li>
+<li><code>ZX_ERR_INTERNAL</code> or any other unlisted errors will be reported as a generic
+<a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.network</a>/<a class='link' href='../fuchsia.hardware.network/#TxReturnFlags.TX_RET_ERROR'>TxReturnFlags.TX_RET_ERROR</a>.</li>
 </ul>
 </td>
             <td>No default</td>
@@ -1002,7 +1005,7 @@ confirmation that the frame was sent).</li>
 </table>
 
 ### TxSupport {#TxSupport}
-*Defined in [fuchsia.hardware.network.device/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.network.device/network-device.fidl;l=307)*
+*Defined in [fuchsia.hardware.network.device/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.network.device/network-device.fidl;l=312)*
 
 <p>Supported tx frame types</p>
 
