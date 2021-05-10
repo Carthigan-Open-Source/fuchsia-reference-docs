@@ -314,6 +314,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.ffx.test/index">fuchsia.ffx.test</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.fonts/index">fuchsia.fonts</a></td>
     <td></td>
 </tr>
