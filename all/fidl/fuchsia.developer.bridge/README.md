@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Daemon {#Daemon}
-*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=33)*
+*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=44)*
 
 
 ### AddTarget {#fuchsia.developer.bridge/Daemon.AddTarget}
@@ -31,6 +31,42 @@
             <td><code>result</code></td>
             <td>
                 <code><a class='link' href='#Daemon_AddTarget_Result'>Daemon_AddTarget_Result</a></code>
+            </td>
+        </tr></table>
+
+### ConnectToService {#fuchsia.developer.bridge/Daemon.ConnectToService}
+
+<p>Connects to a deamon service.</p>
+<p>Takes a service name under which the channel will be connected (the
+caller is intended to know the type of the channel a priori).</p>
+<p>Developers are not intended to use this directly. Instead this should
+be invoked automatically through the FFX plugin/service framework.</p>
+<p>Again for emphasis: if you are a developer and you are invoking this
+function directly, you should reconsider your actions.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>name</code></td>
+            <td>
+                <code>string[255]</code>
+            </td>
+        </tr><tr>
+            <td><code>server_channel</code></td>
+            <td>
+                <code>handle&lt;channel&gt;</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Daemon_ConnectToService_Result'>Daemon_ConnectToService_Result</a></code>
             </td>
         </tr></table>
 
@@ -394,6 +430,35 @@ eventually support multi-target log streaming.</li>
             </td>
         </tr></table>
 
+## Echo {#Echo}
+*Defined in [fuchsia.developer.bridge/echo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/echo.fidl;l=8)*
+
+
+### EchoString {#fuchsia.developer.bridge/Echo.EchoString}
+
+<p>Returns the input.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>value</code></td>
+            <td>
+                <code>string[255]</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>response</code></td>
+            <td>
+                <code>string[255]</code>
+            </td>
+        </tr></table>
+
 ## Fastboot {#Fastboot}
 *Defined in [fuchsia.developer.bridge/fastboot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/fastboot.fidl;l=33)*
 
@@ -752,7 +817,16 @@ bootloader.</p>
 ## **STRUCTS**
 
 ### Daemon_AddTarget_Response {#Daemon_AddTarget_Response}
-*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=94)*
+*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=105)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### Daemon_ConnectToService_Response {#Daemon_ConnectToService_Response}
+*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=154)*
 
 
 
@@ -761,7 +835,7 @@ bootloader.</p>
 </table>
 
 ### Daemon_GetFastboot_Response {#Daemon_GetFastboot_Response}
-*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=72)*
+*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=83)*
 
 
 
@@ -770,7 +844,7 @@ bootloader.</p>
 </table>
 
 ### Daemon_GetRemoteControl_Response {#Daemon_GetRemoteControl_Response}
-*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=60)*
+*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=71)*
 
 
 
@@ -779,7 +853,7 @@ bootloader.</p>
 </table>
 
 ### Daemon_GetSshAddress_Response {#Daemon_GetSshAddress_Response}
-*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=88)*
+*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=99)*
 
 
 
@@ -795,7 +869,7 @@ bootloader.</p>
 </table>
 
 ### Daemon_GetTarget_Response {#Daemon_GetTarget_Response}
-*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=129)*
+*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=140)*
 
 
 
@@ -804,7 +878,7 @@ bootloader.</p>
 </table>
 
 ### Daemon_RemoveTarget_Response {#Daemon_RemoveTarget_Response}
-*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=99)*
+*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=110)*
 
 
 
@@ -820,7 +894,7 @@ bootloader.</p>
 </table>
 
 ### Daemon_StreamDiagnostics_Response {#Daemon_StreamDiagnostics_Response}
-*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=117)*
+*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=128)*
 
 
 
@@ -994,7 +1068,7 @@ bootloader.</p>
 ### DaemonError {#DaemonError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=10)*
+*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=12)*
 
 
 
@@ -1042,6 +1116,25 @@ of the query.</p>
             <td><code>NON_FASTBOOT_DEVICE</code></td>
             <td><code>9</code></td>
             <td><p>Fastboot device expected.</p>
+</td>
+        </tr><tr id="DaemonError.SERVICE_NOT_FOUND">
+            <td><code>SERVICE_NOT_FOUND</code></td>
+            <td><code>10</code></td>
+            <td><p>When attempting to connect to a service that does not exist on the
+daemon.</p>
+</td>
+        </tr><tr id="DaemonError.SERVICE_OPEN_ERROR">
+            <td><code>SERVICE_OPEN_ERROR</code></td>
+            <td><code>11</code></td>
+            <td><p>An error was encountered when attempting to open a service stream.</p>
+</td>
+        </tr><tr id="DaemonError.BAD_SERVICE_REGISTER_STATE">
+            <td><code>BAD_SERVICE_REGISTER_STATE</code></td>
+            <td><code>12</code></td>
+            <td><p>An error encountered when the daemon's service register is in a bad
+state internally. This is primarily caused by trying to open a service
+while the daaemon is actively shutting down, and should be extremely
+rare.</p>
 </td>
         </tr></table>
 
@@ -1400,7 +1493,7 @@ port number has been set.</p>
 ## **UNIONS**
 
 ### Daemon_AddTarget_Result {#Daemon_AddTarget_Result}
-*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=94)*
+*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=105)*
 
 
 <table>
@@ -1418,8 +1511,27 @@ port number has been set.</p>
             <td></td>
         </tr></table>
 
+### Daemon_ConnectToService_Result {#Daemon_ConnectToService_Result}
+*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=154)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Daemon_ConnectToService_Result.response">
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Daemon_ConnectToService_Response'>Daemon_ConnectToService_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr id="Daemon_ConnectToService_Result.err">
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#DaemonError'>DaemonError</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
 ### Daemon_GetFastboot_Result {#Daemon_GetFastboot_Result}
-*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=72)*
+*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=83)*
 
 
 <table>
@@ -1438,7 +1550,7 @@ port number has been set.</p>
         </tr></table>
 
 ### Daemon_GetRemoteControl_Result {#Daemon_GetRemoteControl_Result}
-*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=60)*
+*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=71)*
 
 
 <table>
@@ -1457,7 +1569,7 @@ port number has been set.</p>
         </tr></table>
 
 ### Daemon_GetSshAddress_Result {#Daemon_GetSshAddress_Result}
-*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=88)*
+*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=99)*
 
 
 <table>
@@ -1476,7 +1588,7 @@ port number has been set.</p>
         </tr></table>
 
 ### Daemon_GetTarget_Result {#Daemon_GetTarget_Result}
-*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=129)*
+*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=140)*
 
 
 <table>
@@ -1495,7 +1607,7 @@ port number has been set.</p>
         </tr></table>
 
 ### Daemon_RemoveTarget_Result {#Daemon_RemoveTarget_Result}
-*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=99)*
+*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=110)*
 
 
 <table>
@@ -1514,7 +1626,7 @@ port number has been set.</p>
         </tr></table>
 
 ### Daemon_StreamDiagnostics_Result {#Daemon_StreamDiagnostics_Result}
-*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=117)*
+*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=128)*
 
 
 <table>
@@ -1781,6 +1893,14 @@ port number has been set.</p>
                     <code>40</code>
                 </td>
                 <td><code>uint16</code></td>
+            <td></td>
+        </tr>
+    <tr id="MAX_SERVICE_NAME_SIZE">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=10">MAX_SERVICE_NAME_SIZE</a></td>
+            <td>
+                    <code>255</code>
+                </td>
+                <td><code>uint8</code></td>
             <td></td>
         </tr>
     

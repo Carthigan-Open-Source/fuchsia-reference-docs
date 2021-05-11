@@ -1766,6 +1766,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.ffx.test/index">fuchsia.ffx.test</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.fibonacci/index">fuchsia.fibonacci</a></td>
     <td></td>
 </tr>

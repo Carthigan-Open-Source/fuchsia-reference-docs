@@ -877,6 +877,8 @@ toc:
     path: /reference/fidl/fuchsia.feedback
   - title: fuchsia.feedback.testing
     path: /reference/fidl/fuchsia.feedback.testing
+  - title: fuchsia.ffx.test
+    path: /reference/fidl/fuchsia.ffx.test
   - title: fuchsia.fibonacci
     path: /reference/fidl/fuchsia.fibonacci
   - title: fuchsia.fonts
