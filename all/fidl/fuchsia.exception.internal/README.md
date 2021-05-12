@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## CrashReporter {#CrashReporter}
-*Defined in [fuchsia.exception.internal/crash_reporter.internal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/developer/forensics/exceptions/fidl/crash_reporter.internal.fidl;l=11)*
+*Defined in [fuchsia.exception.internal/crash_reporter.internal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/developer/forensics/exceptions/fidl/crash_reporter.internal.fidl;l=12)*
 
 <p>Internal protocol that allows exceptions.cmx to build crash reports and send them to the system
 crash reporter in an isolated process.</p>
@@ -15,6 +15,7 @@ crash reporter in an isolated process.</p>
 
 <p>A CrashReporter needs an optional exception, process, and thread so it can attempt to create
 a crash report with a minidump and annotations on the thread that crashed.</p>
+<p>Returns the moniker of the component that crashed, if available.</p>
 
 #### Request
 <table>
@@ -40,7 +41,12 @@ a crash report with a minidump and annotations on the thread that crashed.</p>
 #### Response
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    </table>
+    <tr>
+            <td><code>moniker</code></td>
+            <td>
+                <code>string[4096]?</code>
+            </td>
+        </tr></table>
 
 
 
