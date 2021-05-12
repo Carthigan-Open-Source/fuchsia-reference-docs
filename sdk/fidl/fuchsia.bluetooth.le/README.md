@@ -5,8 +5,57 @@
 
 ## **PROTOCOLS**
 
+## AdvertisedPeripheral {#AdvertisedPeripheral}
+*Defined in [fuchsia.bluetooth.le/peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peripheral.fidl;l=92)*
+
+<p>Protocol that is valid for the duration of advertising. The caller can close
+the protocol to stop advertising. If the system internally stops advertising
+for any reason, the protocol will be closed to communicate this to the
+client.</p>
+
+### OnConnected {#fuchsia.bluetooth.le/AdvertisedPeripheral.OnConnected}
+
+<p>Called when a remote LE central connects to this peripheral when
+connectable advertising is enabled via
+<a class='link' href='#Peripheral.Advertise'>Peripheral.Advertise</a>.</p>
+<p>The returned <a class='link' href='#Connection'>Connection</a> protocol can be used to
+interact with the peer. It also represents a peripheral's ownership over
+the connection: the client can drop the protocol to request a
+disconnection. Similarly, the protocol is closed by the system to
+indicate that the connection to the peer has been lost.</p>
+<ul>
+<li>request <code>peer</code> Information about the central that initiated the
+connection.</li>
+<li>request <code>connection</code> Represents the connection.</li>
+</ul>
+<ul>
+<li>response An empty response should be sent immediately to
+acknowledge the connection (for flow control).</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>peer</code></td>
+            <td>
+                <code><a class='link' href='#Peer'>Peer</a></code>
+            </td>
+        </tr><tr>
+            <td><code>connection</code></td>
+            <td>
+                <code><a class='link' href='#Connection'>Connection</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
 ## AdvertisingHandle {#AdvertisingHandle}
-*Defined in [fuchsia.bluetooth.le/peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peripheral.fidl;l=83)*
+*Defined in [fuchsia.bluetooth.le/peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peripheral.fidl;l=85)*
 
 <p>Capability that is valid for the duration of advertising. The caller can close the handle to
 stop advertising. If the system internally stops advertising for any reason, the handle will be
@@ -237,8 +286,69 @@ should generally filter results by at least one of <code>filter.service_uuids</c
 services and establish L2CAP channels.</p>
 
 ## Peripheral {#Peripheral}
-*Defined in [fuchsia.bluetooth.le/peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peripheral.fidl;l=87)*
+*Defined in [fuchsia.bluetooth.le/peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peripheral.fidl;l=112)*
 
+
+### Advertise {#fuchsia.bluetooth.le/Peripheral.Advertise}
+
+<p>Start advertising continuously as a LE peripheral. If advertising cannot
+be initiated then <code>advertised_peripheral</code> will be closed with an
+epitaph.</p>
+<p>This method can get called any number of times and successive calls can
+be made to reconfigure the advertising parameters.</p>
+<p>If the client closes its end of the
+<a class='link' href='#AdvertisedPeripheral'>AdvertisedPeripheral</a> channel,
+advertising will be stopped. If the handle is closed before the request
+is fulfilled, advertising may be briefly enabled before it is
+terminated.</p>
+<p>The following epitaphs may be sent by the <code>advertised_peripheral</code>
+protocol on error:
++ <code>ZX_ERR_OUT_OF_RANGE</code>: The encoded advertising or scan response data
+is too long. Specify fewer or shorter fields.
++ <code>ZX_ERR_INVALID_ARGS</code>: The requested parameters are invalid.
++ <code>ZX_ERR_NOT_SUPPORTED</code>: The operation or parameters are not supported
+on the current hardware.
++ <code>ZX_ERR_CANCELED</code>: The request to advertise was canceled, for example
+by issuing a new request.
++ <code>ZX_ERR_INTERNAL</code>: Advertising could not be initiated due to a system
+error.</p>
+<ul>
+<li>request <code>parameters</code> Parameters used while configuring the advertising
+instance.</li>
+<li>request <code>advertised_peripheral</code> Protocol that remains valid for the
+duration of this advertising session.</li>
+</ul>
+<ul>
+<li>response An empty response will be returned when the advertisement has
+been completed (after the <code>advertised_peripheral</code> protocol has been
+closed). An empty response will be sent when the advertisement is
+successfully stopped (due to error or release of the
+<code>advertised_peripheral</code> protocol). To prevent overlapping similar
+advertisements and transient errors with limited advertising
+resources, waiting for a response is recommended before calling
+<code>Advertise</code> again.</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>parameters</code></td>
+            <td>
+                <code><a class='link' href='#AdvertisingParameters'>AdvertisingParameters</a></code>
+            </td>
+        </tr><tr>
+            <td><code>advertised_peripheral</code></td>
+            <td>
+                <code><a class='link' href='#AdvertisedPeripheral'>AdvertisedPeripheral</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
 
 ### OnPeerConnected {#fuchsia.bluetooth.le/Peripheral.OnPeerConnected}
 
@@ -448,7 +558,7 @@ These are full URIs (they are encoded/decoded automatically)</p>
 </table>
 
 ### Peripheral_StartAdvertising_Response {#Peripheral_StartAdvertising_Response}
-*Defined in [fuchsia.bluetooth.le/peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peripheral.fidl;l=108)*
+*Defined in [fuchsia.bluetooth.le/peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peripheral.fidl;l=174)*
 
 
 
@@ -625,7 +735,7 @@ loss calculation;</li>
 ### AdvertisingModeHint {#AdvertisingModeHint}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.bluetooth.le/peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peripheral.fidl;l=35)*
+*Defined in [fuchsia.bluetooth.le/peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peripheral.fidl;l=36)*
 
 <p>A client can indicate the transmission rate of advertising packets by specifying a mode. The
 mode provides a hint to the system when configuring the controller with advertising interval and
@@ -660,7 +770,7 @@ on the coded PHY.</p>
 ### PeripheralError {#PeripheralError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.bluetooth.le/peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peripheral.fidl;l=7)*
+*Defined in [fuchsia.bluetooth.le/peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peripheral.fidl;l=8)*
 
 
 
@@ -781,7 +891,7 @@ for code-points used by the system to compress the scheme to save space in the p
 ### AdvertisingParameters {#AdvertisingParameters}
 
 
-*Defined in [fuchsia.bluetooth.le/peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peripheral.fidl;l=51)*
+*Defined in [fuchsia.bluetooth.le/peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peripheral.fidl;l=52)*
 
 <p>Represents the parameters for configuring advertisements.</p>
 
@@ -823,8 +933,7 @@ Defaults to <a class='link' href='#AdvertisingModeHint.SLOW'>AdvertisingModeHint
             <td>
                 <code>bool</code>
             </td>
-            <td><p>[[DEPRECATED]]: Prefer to use the ConnectionOptions field for new code.
-If present and true then the controller will broadcast connectable advertisements which
+            <td><p>If present and true then the controller will broadcast connectable advertisements which
 allows remote LE centrals to initiate a connection to the Peripheral. If false or otherwise
 not present then the advertisements will be non-connectable.</p>
 </td>
@@ -834,9 +943,10 @@ not present then the advertisements will be non-connectable.</p>
             <td>
                 <code><a class='link' href='#ConnectionOptions'>ConnectionOptions</a></code>
             </td>
-            <td><p>If present, the controller will broadcast connectable advertisements which allow remote LE
-centrals to initiate connections to the Peripheral. The fields of ConnectionOptions will
-configure any connections set up from advertising.</p>
+            <td><p>If present, the controller will broadcast connectable advertisements
+which allow peers to initiate connections to the Peripheral. The fields
+of <code>ConnectionOptions</code> will configure any connections set up from
+advertising.</p>
 </td>
         </tr></table>
 
@@ -927,7 +1037,7 @@ peripherals.</p>
 ## **UNIONS**
 
 ### Peripheral_StartAdvertising_Result {#Peripheral_StartAdvertising_Result}
-*Defined in [fuchsia.bluetooth.le/peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peripheral.fidl;l=108)*
+*Defined in [fuchsia.bluetooth.le/peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peripheral.fidl;l=174)*
 
 
 <table>
