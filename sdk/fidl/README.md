@@ -623,6 +623,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.hardware.ramdisk/index">fuchsia.hardware.ramdisk</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.hardware.registers/index">fuchsia.hardware.registers</a></td>
     <td></td>
 </tr>
