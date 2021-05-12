@@ -743,6 +743,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.hardware.usb.fwloader/index">fuchsia.hardware.usb.fwloader</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.hardware.usb.hci/index">fuchsia.hardware.usb.hci</a></td>
     <td></td>
 </tr>

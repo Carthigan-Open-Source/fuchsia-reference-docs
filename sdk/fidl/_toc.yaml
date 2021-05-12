@@ -365,6 +365,8 @@ toc:
     path: /reference/fidl/fuchsia.hardware.usb.device
   - title: fuchsia.hardware.usb.function
     path: /reference/fidl/fuchsia.hardware.usb.function
+  - title: fuchsia.hardware.usb.fwloader
+    path: /reference/fidl/fuchsia.hardware.usb.fwloader
   - title: fuchsia.hardware.usb.hci
     path: /reference/fidl/fuchsia.hardware.usb.hci
   - title: fuchsia.hardware.usb.hub
