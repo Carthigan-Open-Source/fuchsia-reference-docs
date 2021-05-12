@@ -154,6 +154,55 @@ do:</li>
             </td>
         </tr></table>
 
+## TypesTest {#TypesTest}
+*Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=138)*
+
+
+### NonNullableChannel {#fidl.llcpp.types.test/TypesTest.NonNullableChannel}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>channel</code></td>
+            <td>
+                <code>handle&lt;channel&gt;</code>
+            </td>
+        </tr></table>
+
+
+
+### RequestOf512Bytes {#fidl.llcpp.types.test/TypesTest.RequestOf512Bytes}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>value</code></td>
+            <td>
+                <code>uint8[496]</code>
+            </td>
+        </tr></table>
+
+
+
+### RequestOf513Bytes {#fidl.llcpp.types.test/TypesTest.RequestOf513Bytes}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>value</code></td>
+            <td>
+                <code>uint8[497]</code>
+            </td>
+        </tr></table>
+
+
+
 
 
 ## **STRUCTS**
