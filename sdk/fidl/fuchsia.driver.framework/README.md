@@ -42,7 +42,7 @@
 
 
 ## DriverIndex {#DriverIndex}
-*Defined in [fuchsia.driver.framework/driver_index.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_index.fidl;l=13)*
+*Defined in [fuchsia.driver.framework/driver_index.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_index.fidl;l=25)*
 
 <p>Protocol through which the driver index can be queried.</p>
 
@@ -135,22 +135,15 @@ appropriate driver to bind the child to.</p>
 ## **STRUCTS**
 
 ### DriverIndex_MatchDriver_Response {#DriverIndex_MatchDriver_Response}
-*Defined in [fuchsia.driver.framework/driver_index.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_index.fidl;l=16)*
+*Defined in [fuchsia.driver.framework/driver_index.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_index.fidl;l=27)*
 
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DriverIndex_MatchDriver_Response.url">
-            <td><code>url</code></td>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DriverIndex_MatchDriver_Response.driver">
+            <td><code>driver</code></td>
             <td>
-                <code>string[4096]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr id="DriverIndex_MatchDriver_Response.matched_args">
-            <td><code>matched_args</code></td>
-            <td>
-                <code><a class='link' href='#NodeAddArgs'>NodeAddArgs</a></code>
+                <code><a class='link' href='#MatchedDriver'>MatchedDriver</a></code>
             </td>
             <td></td>
             <td>No default</td>
@@ -313,6 +306,42 @@ driver will be launched in a new driver host.</li>
 </td>
         </tr></table>
 
+### MatchedDriver {#MatchedDriver}
+
+
+*Defined in [fuchsia.driver.framework/driver_index.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_index.fidl;l=12)*
+
+<p>Driver matched by the driver index.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="MatchedDriver.url">
+            <td>1</td>
+            <td><code>url</code></td>
+            <td>
+                <code>string[4096]</code>
+            </td>
+            <td><p>URL of the driver.</p>
+</td>
+        </tr><tr id="MatchedDriver.node_id">
+            <td>2</td>
+            <td><code>node_id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Node ID for a composite driver (optional).</p>
+</td>
+        </tr><tr id="MatchedDriver.num_nodes">
+            <td>3</td>
+            <td><code>num_nodes</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Total number of nodes for a composite driver (optional).</p>
+</td>
+        </tr></table>
+
 ### NodeAddArgs {#NodeAddArgs}
 
 
@@ -420,7 +449,7 @@ a driver host.</p>
 ## **UNIONS**
 
 ### DriverIndex_MatchDriver_Result {#DriverIndex_MatchDriver_Result}
-*Defined in [fuchsia.driver.framework/driver_index.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_index.fidl;l=16)*
+*Defined in [fuchsia.driver.framework/driver_index.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_index.fidl;l=27)*
 
 
 <table>
