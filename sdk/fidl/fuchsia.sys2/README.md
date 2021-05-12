@@ -266,6 +266,11 @@ operation fails.</p>
             <td>
                 <code>string[4096]</code>
             </td>
+        </tr><tr>
+            <td><code>is_recursive</code></td>
+            <td>
+                <code>bool</code>
+            </td>
         </tr></table>
 
 
