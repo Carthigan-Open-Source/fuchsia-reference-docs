@@ -991,6 +991,8 @@ toc:
     path: /reference/fidl/fuchsia.hardware.gpioimpl
   - title: fuchsia.hardware.gpu.amlogic
     path: /reference/fidl/fuchsia.hardware.gpu.amlogic
+  - title: fuchsia.hardware.gpu.clock
+    path: /reference/fidl/fuchsia.hardware.gpu.clock
   - title: fuchsia.hardware.gpu.mali
     path: /reference/fidl/fuchsia.hardware.gpu.mali
   - title: fuchsia.hardware.hdmi

@@ -1994,6 +1994,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.hardware.gpu.clock/index">fuchsia.hardware.gpu.clock</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.hardware.gpu.mali/index">fuchsia.hardware.gpu.mali</a></td>
     <td></td>
 </tr>
