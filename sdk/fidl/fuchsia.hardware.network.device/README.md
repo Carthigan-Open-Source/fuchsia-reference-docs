@@ -100,8 +100,12 @@ Port identifiers don't need to be allocated in any specific order as long as
 <p>Callers should attempt to batch as many buffers as possible in a single call.
 Number of buffers in a single call must be limited to the
 <a class='link' href='#DeviceInfo.rx_depth'>DeviceInfo.rx_depth</a> reported by the <code>NetworkDeviceImpl</code>
-that is returning the buffers.
-By calling <code>CompleteRx</code> the caller relinquishes ownership of all buffers that are being
+that is returning the buffers.</p>
+<p>Buffers with zero length are considered &quot;unfulfilled&quot;. They're not reported to any sessions
+and the buffer space comprising them may be reused. Devices should return any outstanding
+buffer space as unfulfilled on stop. See
+<a class='link' href='#NetworkDeviceImpl.Stop'>NetworkDeviceImpl.Stop</a>.</p>
+<p>By calling <code>CompleteRx</code> the caller relinquishes ownership of all buffers that are being
 marked as complete.</p>
 
 #### Request
@@ -119,11 +123,11 @@ marked as complete.</p>
 ### CompleteTx {#fuchsia.hardware.network.device/NetworkDeviceIfc.CompleteTx}
 
 <p>Notifies interface of complete transmit buffers.
-Callers should attempt to batch as many buffers as possible in a single call.
-Number of buffers in a single call must be limited to the
+Callers should attempt to batch as many buffers as possible in a single call.</p>
+<p>Number of buffers in a single call must be limited to the
 <a class='link' href='#DeviceInfo.tx_depth'>DeviceInfo.tx_depth</a> reported by the <code>NetworkDeviceImpl</code>
-that is returning the buffers.
-By calling <code>CompleteTx</code> the caller relinquishes ownership of all buffers that are being
+that is returning the buffers.</p>
+<p>By calling <code>CompleteTx</code> the caller relinquishes ownership of all buffers that are being
 returned.</p>
 
 #### Request
@@ -207,7 +211,7 @@ interface, otherwise any buffers in <code>Snoop</code> will be ignored.</p>
 
 
 ## NetworkDeviceImpl {#NetworkDeviceImpl}
-*Defined in [fuchsia.hardware.network.device/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.network.device/network-device.fidl;l=419)*
+*Defined in [fuchsia.hardware.network.device/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.network.device/network-device.fidl;l=427)*
 
 
 ### GetInfo {#fuchsia.hardware.network.device/NetworkDeviceImpl.GetInfo}
@@ -236,7 +240,7 @@ of the lifetime of the device.</p>
 <p>Initializes the network device.
 <code>Init</code> is only called once during the lifetime of the device to register <code>iface</code> as the
 callback target for the Network Device implementation.
-Upon initialization, the device is expected to be in a &quot;Stopped&quot; state, the <code>Start</code> method
+Upon initialization, the device is expected to be in the &quot;Stopped&quot; state, the <code>Start</code> method
 will be called once the data path needs to be opened.</p>
 
 #### Request
@@ -286,12 +290,14 @@ Implementers must store the VMO handle referenced by <code>vmo_id</code> until
 
 ### QueueRxSpace {#fuchsia.hardware.network.device/NetworkDeviceImpl.QueueRxSpace}
 
-<p>Enqueues a list of rx buffer space on the network device.
-The driver takes ownership of the buffer and must complete the transaction (once network
-data arrives) using <a class='link' href='#NetworkDeviceIfc.CompleteRx'>NetworkDeviceIfc.CompleteRx</a>.
-The total number of outstanding rx buffers given to a device will never exceed the reported
+<p>Enqueues a list of rx buffer space on the network device.</p>
+<p>The driver takes ownership of the buffer and must complete the transaction (once network
+data arrives) using <a class='link' href='#NetworkDeviceIfc.CompleteRx'>NetworkDeviceIfc.CompleteRx</a>.</p>
+<p>The total number of outstanding rx buffers given to a device will never exceed the reported
 <a class='link' href='#DeviceInfo.rx_depth'>DeviceInfo.rx_depth</a> value. Which also means that no more
 than <code>rx_depth</code> buffers are going to be informed at once in a single call to <code>QueueRxSpace</code>.</p>
+<p>Buffers enqueued while the device in is the stopped state must be returned with a zero
+length.</p>
 
 #### Request
 <table>
@@ -307,13 +313,16 @@ than <code>rx_depth</code> buffers are going to be informed at once in a single 
 
 ### QueueTx {#fuchsia.hardware.network.device/NetworkDeviceImpl.QueueTx}
 
-<p>Enqueues a list of buffers for transmission on the network device.
-The driver takes ownership of the buffer and must complete the tx transaction by using
+<p>Enqueues a list of buffers for transmission on the network device.</p>
+<p>The driver takes ownership of the buffer and must complete the tx transaction by using
 <a class='link' href='#NetworkDeviceIfc.CompleteTx'>NetworkDeviceIfc.CompleteTx</a> operations once it is done
-with each buffer in <code>buffers</code>.
-The total number of outstanding tx buffers given to a device will never exceed the reported
+with each buffer in <code>buffers</code>.</p>
+<p>The total number of outstanding tx buffers given to a device will never exceed the reported
 <a class='link' href='#DeviceInfo.tx_depth'>DeviceInfo.tx_depth</a> value. Which also means that no more
 than <code>tx_depth</code> buffers are going to be informed at once in a single call to <code>QueueTx</code>.</p>
+<p>Buffers enqueued while the device in is the stopped state must be returned with an
+appropriate error. See <a class='link' href='#TxResult.status'>TxResult.status</a> for specific
+error codes.</p>
 
 #### Request
 <table>
@@ -386,14 +395,13 @@ upheld.</p>
 
 ### Stop {#fuchsia.hardware.network.device/NetworkDeviceImpl.Stop}
 
-<p>Stops the network device, data-path callbacks to the NetworkDeviceIfc are no longer allowed
-after <code>Stop</code> returns.
-Implementation may turn off the rx path on the underlying hardware upon receiving this call.
-Upon completion, no more calls can be made to open data path sessions with
-<code>NetworkDeviceIfc</code> (doing so is a logic error and may be protected by assertions) and all
-the data buffers that were previously held by the implementation are automatically returned
-back. Pending tx buffers will be returned with an incomplete error, and pending rx buffers
-will be reclaimed.</p>
+<p>Stops the network device.</p>
+<p>The device implementation must return all outstanding Tx and Rx buffers upon receiving this
+call. Any new buffers received in the stopped state must be returned with an appropriate
+error (tx) or unfulfilled (rx). See
+<a class='link' href='#NetworkDeviceIfc.CompleteTx'>NetworkDeviceIfc.CompleteTx</a> and
+<a class='link' href='#NetworkDeviceIfc.CompleteRx'>NetworkDeviceIfc.CompleteRx</a> for details.</p>
+<p>The device implementation may perform any power saving measures after observing stop.</p>
 
 #### Request
 <table>
@@ -625,7 +633,7 @@ necessarily translate into contiguous physical memory.</p>
 </table>
 
 ### DeviceInfo {#DeviceInfo}
-*Defined in [fuchsia.hardware.network.device/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.network.device/network-device.fidl;l=348)*
+*Defined in [fuchsia.hardware.network.device/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.network.device/network-device.fidl;l=356)*
 
 <p>Static device information.
 <code>DeviceInfo</code> must not change for the entire lifetime of a device.</p>
@@ -784,7 +792,7 @@ the <code>TX_ACCEL_n</code> flag.</p>
 </table>
 
 ### PortInfo {#PortInfo}
-*Defined in [fuchsia.hardware.network.device/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.network.device/network-device.fidl;l=337)*
+*Defined in [fuchsia.hardware.network.device/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.network.device/network-device.fidl;l=345)*
 
 <p>Static port information.</p>
 
@@ -818,7 +826,7 @@ the <code>TX_ACCEL_n</code> flag.</p>
 </table>
 
 ### PortStatus {#PortStatus}
-*Defined in [fuchsia.hardware.network.device/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.network.device/network-device.fidl;l=410)*
+*Defined in [fuchsia.hardware.network.device/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.network.device/network-device.fidl;l=418)*
 
 <p>Dynamic port information.
 <code>Status</code> reflects the operational status of a port, changes to status are reported through
@@ -994,7 +1002,7 @@ originated this <code>TxResult</code>.</p>
 <li><code>ZX_ERR_NO_RESOURCES</code> if the transmit failed to allocate space in its output queue for the
 frame.</li>
 <li><code>ZX_ERR_UNAVAILABLE</code> if the device is offline (or went offline before getting a
-confirmation that the frame was sent).</li>
+confirmation that the frame was sent) or stopped.</li>
 <li><code>ZX_ERR_INTERNAL</code> or any other unlisted errors will be reported as a generic
 <a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.network</a>/<a class='link' href='../fuchsia.hardware.network/#TxReturnFlags.TX_RET_ERROR'>TxReturnFlags.TX_RET_ERROR</a>.</li>
 </ul>
@@ -1004,7 +1012,7 @@ confirmation that the frame was sent).</li>
 </table>
 
 ### TxSupport {#TxSupport}
-*Defined in [fuchsia.hardware.network.device/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.network.device/network-device.fidl;l=327)*
+*Defined in [fuchsia.hardware.network.device/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.network.device/network-device.fidl;l=335)*
 
 <p>Supported tx frame types</p>
 
