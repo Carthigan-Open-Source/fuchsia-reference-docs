@@ -813,6 +813,8 @@ toc:
     path: /reference/fidl/fuchsia.device.lifecycle.test
   - title: fuchsia.device.manager
     path: /reference/fidl/fuchsia.device.manager
+  - title: fuchsia.device.manager.test
+    path: /reference/fidl/fuchsia.device.manager.test
   - title: fuchsia.device.mock
     path: /reference/fidl/fuchsia.device.mock
   - title: fuchsia.device.power.test
@@ -1057,6 +1059,8 @@ toc:
     path: /reference/fidl/fuchsia.hardware.radar
   - title: fuchsia.hardware.ram.metrics
     path: /reference/fidl/fuchsia.hardware.ram.metrics
+  - title: fuchsia.hardware.ramdisk
+    path: /reference/fidl/fuchsia.hardware.ramdisk
   - title: fuchsia.hardware.rawnand
     path: /reference/fidl/fuchsia.hardware.rawnand
   - title: fuchsia.hardware.registers

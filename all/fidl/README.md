@@ -1637,6 +1637,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.device.manager.test/index">fuchsia.device.manager.test</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.device.mock/index">fuchsia.device.mock</a></td>
     <td></td>
 </tr>
@@ -2128,6 +2132,10 @@
 </tr>
 <tr>
     <td><a href="fuchsia.hardware.ram.metrics/index">fuchsia.hardware.ram.metrics</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.hardware.ramdisk/index">fuchsia.hardware.ramdisk</a></td>
     <td></td>
 </tr>
 <tr>
