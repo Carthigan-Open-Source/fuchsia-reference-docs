@@ -754,6 +754,9 @@ each corresponding to the field being set to true, set to false, or not set resp
             </td>
             <td><p>The product name on the crash server.</p>
 <ul>
+<li>The first character has to be alphanumeric. The remaining characters must be printable,
+but cannot be a space, which leaves values 33 to 127 in the ASCII table. Any other
+characters will result in a ZX_ERR_INVALID_ARGS epitaph.</li>
 <li>Missing this required field will result in a ZX_ERR_INVALID_ARGS epitaph.</li>
 </ul>
 </td>
@@ -764,6 +767,11 @@ each corresponding to the field being set to true, set to false, or not set resp
                 <code>string</code>
             </td>
             <td><p>Optional product version of the component.</p>
+<ul>
+<li>The first character has to be alphanumeric. The remaining characters must be printable,
+but cannot be a space, which leaves values 33 to 127 in the ASCII table. Any other
+characters will result in a ZX_ERR_INVALID_ARGS epitaph.</li>
+</ul>
 <p>If no version is specified then none is reported to the crash server.</p>
 </td>
         </tr><tr id="CrashReportingProduct.channel">
