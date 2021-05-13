@@ -324,13 +324,13 @@ driver will be launched in a new driver host.</li>
             </td>
             <td><p>URL of the driver.</p>
 </td>
-        </tr><tr id="MatchedDriver.node_id">
+        </tr><tr id="MatchedDriver.node_index">
             <td>2</td>
-            <td><code>node_id</code></td>
+            <td><code>node_index</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td><p>Node ID for a composite driver (optional).</p>
+            <td><p>Node index for a composite driver (optional).</p>
 </td>
         </tr><tr id="MatchedDriver.num_nodes">
             <td>3</td>

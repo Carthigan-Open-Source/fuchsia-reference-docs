@@ -569,7 +569,7 @@ this returns an empty vector.</p>
         </tr></table>
 
 ## PackageResolver {#PackageResolver}
-*Defined in [fuchsia.pkg/resolver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg/resolver.fidl;l=46)*
+*Defined in [fuchsia.pkg/resolver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg/resolver.fidl;l=49)*
 
 <p>This resolves packages from a repository.</p>
 <p>This is intended to be implemented by package resolver components, and used by
@@ -632,20 +632,7 @@ parameter will be ignored.</li>
 been successfully cached.</li>
 </ul>
 <ul>
-<li>error a zx_status value indicating failure. One of the following:
-<ul>
-<li><code>ZX_ERR_ACCESS_DENIED</code> if the resolver does not have permission to fetch a
-package blob.</li>
-<li><code>ZX_ERR_INTERNAL</code> if the resolver encountered an otherwise unspecified error while
-handling the request.</li>
-<li><code>ZX_ERR_IO</code> if there is some other unspecified error during I/O.</li>
-<li><code>ZX_ERR_NOT_FOUND</code> if the package or a blob in the package does not exist.</li>
-<li><code>ZX_ERR_NO_SPACE</code> if there is no space available to store the package.</li>
-<li><code>ZX_ERR_UNAVAILABLE</code> if the resolver is currently unable to fetch a package blob.</li>
-<li><code>ZX_ERR_BAD_STATE</code> if the resolver does not know about the repository specified by
-<code>package_url</code>.</li>
-</ul>
-</li>
+<li>error indicates failure. See <code>ResolveError</code> for values and error scenarios.</li>
 </ul>
 
 #### Request
@@ -1142,7 +1129,7 @@ artifact's length in bytes.</p>
 </table>
 
 ### PackageResolver_GetHash_Response {#PackageResolver_GetHash_Response}
-*Defined in [fuchsia.pkg/resolver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg/resolver.fidl;l=89)*
+*Defined in [fuchsia.pkg/resolver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg/resolver.fidl;l=82)*
 
 
 
@@ -1158,7 +1145,7 @@ artifact's length in bytes.</p>
 </table>
 
 ### PackageResolver_Resolve_Response {#PackageResolver_Resolve_Response}
-*Defined in [fuchsia.pkg/resolver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg/resolver.fidl;l=74)*
+*Defined in [fuchsia.pkg/resolver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg/resolver.fidl;l=67)*
 
 
 
@@ -1399,6 +1386,11 @@ Type: <code>int32</code>
             <td><code>UNAVAILABLE_REPO_METADATA</code></td>
             <td><code>9</code></td>
             <td><p>The resolver is currently unable to fetch a repository's metadata.</p>
+</td>
+        </tr><tr id="ResolveError.INVALID_URL">
+            <td><code>INVALID_URL</code></td>
+            <td><code>10</code></td>
+            <td><p>The <code>package_url</code> provided to resolver is invalid.</p>
 </td>
         </tr></table>
 
@@ -1700,7 +1692,7 @@ to be EPHEMERAL.</p>
         </tr></table>
 
 ### PackageResolver_GetHash_Result {#PackageResolver_GetHash_Result}
-*Defined in [fuchsia.pkg/resolver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg/resolver.fidl;l=89)*
+*Defined in [fuchsia.pkg/resolver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg/resolver.fidl;l=82)*
 
 
 <table>
@@ -1719,7 +1711,7 @@ to be EPHEMERAL.</p>
         </tr></table>
 
 ### PackageResolver_Resolve_Result {#PackageResolver_Resolve_Result}
-*Defined in [fuchsia.pkg/resolver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg/resolver.fidl;l=74)*
+*Defined in [fuchsia.pkg/resolver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg/resolver.fidl;l=67)*
 
 
 <table>
@@ -1732,7 +1724,7 @@ to be EPHEMERAL.</p>
         </tr><tr id="PackageResolver_Resolve_Result.err">
             <td><code>err</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code><a class='link' href='#ResolveError'>ResolveError</a></code>
             </td>
             <td></td>
         </tr></table>
