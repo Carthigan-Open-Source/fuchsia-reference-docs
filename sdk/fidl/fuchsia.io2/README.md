@@ -4389,58 +4389,33 @@ byte vectors.</p>
 </td>
         </tr>
     <tr id="RW_STAR_DIR">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/rights-abilities.fidl;l=63">RW_STAR_DIR</a></td>
-            <td>
-                    <code>503</code>
-                </td>
-                <td><code>uint64</code></td>
-            <td><p>Alias for directory permission alias rw*
-CONNECT | ENUMERATE | TRAVERSE | READ_BYTES | WRITE_BYTES |
-MODIFY_DIRECTORY | GET_ATTRIBUTES | UPDATE_ATTRIBUTES</p>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/rights-abilities.fidl;l=58">RW_STAR_DIR</a></td>
+            
+            <td><p>Alias for directory permission alias rw*</p>
 </td>
         </tr>
     <tr id="RX_STAR_DIR">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/rights-abilities.fidl;l=67">RX_STAR_DIR</a></td>
-            <td>
-                    <code>219</code>
-                </td>
-                <td><code>uint64</code></td>
-            <td><p>Alias for directory permission alias rx*
-CONNECT | ENUMERATE | TRAVERSE | READ_BYTES | GET_ATTRIBUTES | EXECUTE</p>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/rights-abilities.fidl;l=64">RX_STAR_DIR</a></td>
+            
+            <td><p>Alias for directory permission alias rx*</p>
 </td>
         </tr>
     <tr id="R_STAR_DIR">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/rights-abilities.fidl;l=58">R_STAR_DIR</a></td>
-            <td>
-                    <code>211</code>
-                </td>
-                <td><code>uint64</code></td>
-            <td><p>Right Aliases - Useful constants for commonly used collections of
-rights. Currently FIDL doesn't support expressions on assignment so
-these cannot be defined. They are left here as documentation.
-Alias for directory permission alias r*
-CONNECT | ENUMERATE | TRAVERSE | READ_BYTES | GET_ATTRIBUTES</p>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/rights-abilities.fidl;l=54">R_STAR_DIR</a></td>
+            
+            <td><p>Alias for directory permission alias r*</p>
 </td>
         </tr>
     <tr id="W_STAR_DIR">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/rights-abilities.fidl;l=72">W_STAR_DIR</a></td>
-            <td>
-                    <code>485</code>
-                </td>
-                <td><code>uint64</code></td>
-            <td><p>Alias for directory permission alias w*
-CONNECT | ENUMERATE | TRAVERSE | WRITE_BYTES | MODIFY_DIRECTORY |
-UPDATE_ATTRIBUTES</p>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/rights-abilities.fidl;l=69">W_STAR_DIR</a></td>
+            
+            <td><p>Alias for directory permission alias w*</p>
 </td>
         </tr>
     <tr id="X_STAR_DIR">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/rights-abilities.fidl;l=76">X_STAR_DIR</a></td>
-            <td>
-                    <code>201</code>
-                </td>
-                <td><code>uint64</code></td>
-            <td><p>Alias for directory permission alias x*
-CONNECT | ENUMERATE | TRAVERSE | EXECUTE</p>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/rights-abilities.fidl;l=74">X_STAR_DIR</a></td>
+            
+            <td><p>Alias for directory permission alias x*</p>
 </td>
         </tr>
     
@@ -4452,7 +4427,7 @@ CONNECT | ENUMERATE | TRAVERSE | EXECUTE</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Abilities">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/rights-abilities.fidl;l=92">Abilities</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/rights-abilities.fidl;l=91">Abilities</a></td>
             <td>
                 <code>fuchsia.io2/Operations</code></td>
             <td><p>Abilities are properties intrinsic to a node. They specify which operations
@@ -4518,7 +4493,7 @@ For example, a client should convert <code>&quot;foo/bar/.././baz/&quot;</code> 
 before using it as a path.</p>
 </td>
         </tr><tr id="Rights">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/rights-abilities.fidl;l=83">Rights</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/rights-abilities.fidl;l=82">Rights</a></td>
             <td>
                 <code>fuchsia.io2/Operations</code></td>
             <td><p>Rights are properties specific to a connection. They limit which operations
