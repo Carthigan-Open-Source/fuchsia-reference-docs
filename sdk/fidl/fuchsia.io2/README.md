@@ -2655,115 +2655,6 @@ on that file.</p>
 </td>
         </tr></table>
 
-### InotifyWatchMask {#InotifyWatchMask}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.io2/inotify.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/inotify.fidl;l=19)*
-
-<p>Used by InotifyAddWatch to indicate the server the events to be watched on.
-Also used by <a class='link' href='#Node.Inotify'>Node.Inotify</a> to indicate the types of events
-that occured on server side, to be notified to clients. See InotifyEvent.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="InotifyWatchMask.ACCESS">
-            <td><code>ACCESS</code></td>
-            <td><code>1</code></td>
-            <td></td>
-        </tr><tr id="InotifyWatchMask.MODIFY">
-            <td><code>MODIFY</code></td>
-            <td><code>2</code></td>
-            <td></td>
-        </tr><tr id="InotifyWatchMask.ATTRIB">
-            <td><code>ATTRIB</code></td>
-            <td><code>4</code></td>
-            <td></td>
-        </tr><tr id="InotifyWatchMask.CLOSE_WRITE">
-            <td><code>CLOSE_WRITE</code></td>
-            <td><code>8</code></td>
-            <td></td>
-        </tr><tr id="InotifyWatchMask.CLOSE_NOWRITE">
-            <td><code>CLOSE_NOWRITE</code></td>
-            <td><code>16</code></td>
-            <td></td>
-        </tr><tr id="InotifyWatchMask.OPEN">
-            <td><code>OPEN</code></td>
-            <td><code>32</code></td>
-            <td></td>
-        </tr><tr id="InotifyWatchMask.MOVED_FROM">
-            <td><code>MOVED_FROM</code></td>
-            <td><code>64</code></td>
-            <td></td>
-        </tr><tr id="InotifyWatchMask.MOVED_TO">
-            <td><code>MOVED_TO</code></td>
-            <td><code>128</code></td>
-            <td></td>
-        </tr><tr id="InotifyWatchMask.CREATE">
-            <td><code>CREATE</code></td>
-            <td><code>256</code></td>
-            <td></td>
-        </tr><tr id="InotifyWatchMask.DELETE">
-            <td><code>DELETE</code></td>
-            <td><code>512</code></td>
-            <td></td>
-        </tr><tr id="InotifyWatchMask.DELETE_SELF">
-            <td><code>DELETE_SELF</code></td>
-            <td><code>1024</code></td>
-            <td></td>
-        </tr><tr id="InotifyWatchMask.MOVE_SELF">
-            <td><code>MOVE_SELF</code></td>
-            <td><code>2048</code></td>
-            <td></td>
-        </tr><tr id="InotifyWatchMask.UNMOUNT">
-            <td><code>UNMOUNT</code></td>
-            <td><code>8192</code></td>
-            <td></td>
-        </tr><tr id="InotifyWatchMask.Q_OVERFLOW">
-            <td><code>Q_OVERFLOW</code></td>
-            <td><code>16384</code></td>
-            <td></td>
-        </tr><tr id="InotifyWatchMask.IGNORED">
-            <td><code>IGNORED</code></td>
-            <td><code>32768</code></td>
-            <td></td>
-        </tr><tr id="InotifyWatchMask.CLOSE">
-            <td><code>CLOSE</code></td>
-            <td><code>24</code></td>
-            <td></td>
-        </tr><tr id="InotifyWatchMask.MOVE">
-            <td><code>MOVE</code></td>
-            <td><code>192</code></td>
-            <td></td>
-        </tr><tr id="InotifyWatchMask.ONLYDIR">
-            <td><code>ONLYDIR</code></td>
-            <td><code>16777216</code></td>
-            <td></td>
-        </tr><tr id="InotifyWatchMask.DONT_FOLLOW">
-            <td><code>DONT_FOLLOW</code></td>
-            <td><code>33554432</code></td>
-            <td></td>
-        </tr><tr id="InotifyWatchMask.EXCL_UNLINK">
-            <td><code>EXCL_UNLINK</code></td>
-            <td><code>67108864</code></td>
-            <td></td>
-        </tr><tr id="InotifyWatchMask.MASK_CREATE">
-            <td><code>MASK_CREATE</code></td>
-            <td><code>268435456</code></td>
-            <td></td>
-        </tr><tr id="InotifyWatchMask.MASK_ADD">
-            <td><code>MASK_ADD</code></td>
-            <td><code>536870912</code></td>
-            <td></td>
-        </tr><tr id="InotifyWatchMask.ISDIRECTORY">
-            <td><code>ISDIRECTORY</code></td>
-            <td><code>1073741824</code></td>
-            <td></td>
-        </tr><tr id="InotifyWatchMask.ONESHOT">
-            <td><code>ONESHOT</code></td>
-            <td><code>2147483648</code></td>
-            <td></td>
-        </tr></table>
-
 ### OpenMode {#OpenMode}
 Type: <code>uint32</code>
 
@@ -4089,6 +3980,107 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
+### InotifyWatchMask {#InotifyWatchMask}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.io2/inotify.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/inotify.fidl;l=19)*
+
+<p>Used by InotifyAddWatch to indicate the server the events to be watched on.
+Also used by <a class='link' href='#Node.Inotify'>Node.Inotify</a> to indicate the types of events
+that occured on server side, to be notified to clients. See InotifyEvent.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="InotifyWatchMask.ACCESS">
+            <td>ACCESS</td>
+            <td>1</td>
+            <td></td>
+        </tr><tr id="InotifyWatchMask.MODIFY">
+            <td>MODIFY</td>
+            <td>2</td>
+            <td></td>
+        </tr><tr id="InotifyWatchMask.ATTRIB">
+            <td>ATTRIB</td>
+            <td>4</td>
+            <td></td>
+        </tr><tr id="InotifyWatchMask.CLOSE_WRITE">
+            <td>CLOSE_WRITE</td>
+            <td>8</td>
+            <td></td>
+        </tr><tr id="InotifyWatchMask.CLOSE_NOWRITE">
+            <td>CLOSE_NOWRITE</td>
+            <td>16</td>
+            <td></td>
+        </tr><tr id="InotifyWatchMask.OPEN">
+            <td>OPEN</td>
+            <td>32</td>
+            <td></td>
+        </tr><tr id="InotifyWatchMask.MOVED_FROM">
+            <td>MOVED_FROM</td>
+            <td>64</td>
+            <td></td>
+        </tr><tr id="InotifyWatchMask.MOVED_TO">
+            <td>MOVED_TO</td>
+            <td>128</td>
+            <td></td>
+        </tr><tr id="InotifyWatchMask.CREATE">
+            <td>CREATE</td>
+            <td>256</td>
+            <td></td>
+        </tr><tr id="InotifyWatchMask.DELETE">
+            <td>DELETE</td>
+            <td>512</td>
+            <td></td>
+        </tr><tr id="InotifyWatchMask.DELETE_SELF">
+            <td>DELETE_SELF</td>
+            <td>1024</td>
+            <td></td>
+        </tr><tr id="InotifyWatchMask.MOVE_SELF">
+            <td>MOVE_SELF</td>
+            <td>2048</td>
+            <td></td>
+        </tr><tr id="InotifyWatchMask.UNMOUNT">
+            <td>UNMOUNT</td>
+            <td>8192</td>
+            <td></td>
+        </tr><tr id="InotifyWatchMask.Q_OVERFLOW">
+            <td>Q_OVERFLOW</td>
+            <td>16384</td>
+            <td></td>
+        </tr><tr id="InotifyWatchMask.IGNORED">
+            <td>IGNORED</td>
+            <td>32768</td>
+            <td></td>
+        </tr><tr id="InotifyWatchMask.ONLYDIR">
+            <td>ONLYDIR</td>
+            <td>16777216</td>
+            <td></td>
+        </tr><tr id="InotifyWatchMask.DONT_FOLLOW">
+            <td>DONT_FOLLOW</td>
+            <td>33554432</td>
+            <td></td>
+        </tr><tr id="InotifyWatchMask.EXCL_UNLINK">
+            <td>EXCL_UNLINK</td>
+            <td>67108864</td>
+            <td></td>
+        </tr><tr id="InotifyWatchMask.MASK_CREATE">
+            <td>MASK_CREATE</td>
+            <td>268435456</td>
+            <td></td>
+        </tr><tr id="InotifyWatchMask.MASK_ADD">
+            <td>MASK_ADD</td>
+            <td>536870912</td>
+            <td></td>
+        </tr><tr id="InotifyWatchMask.ISDIRECTORY">
+            <td>ISDIRECTORY</td>
+            <td>1073741824</td>
+            <td></td>
+        </tr><tr id="InotifyWatchMask.ONESHOT">
+            <td>ONESHOT</td>
+            <td>2147483648</td>
+            <td></td>
+        </tr></table>
+
 ### NodeAttributesQuery {#NodeAttributesQuery}
 Type: <code>uint64</code>
 
@@ -4350,7 +4342,12 @@ May not be supplied with <code>PRIVATE_CLONE</code>.</p>
 ## **CONSTANTS**
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_DIRECTORY_BATCH_SIZE">
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="CLOSE_ALL">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/inotify.fidl;l=48">CLOSE_ALL</a></td>
+            
+            <td></td>
+        </tr>
+    <tr id="MAX_DIRECTORY_BATCH_SIZE">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/directory-iterator.fidl;l=30">MAX_DIRECTORY_BATCH_SIZE</a></td>
             <td>
                     <code>8192</code>
@@ -4387,6 +4384,11 @@ in a batch by a hanging-get pattern.</p>
             <td><p>The maximum I/O size that is allowed for read/write operations using
 byte vectors.</p>
 </td>
+        </tr>
+    <tr id="MOVE">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/inotify.fidl;l=49">MOVE</a></td>
+            
+            <td></td>
         </tr>
     <tr id="RW_STAR_DIR">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io2/rights-abilities.fidl;l=58">RW_STAR_DIR</a></td>
