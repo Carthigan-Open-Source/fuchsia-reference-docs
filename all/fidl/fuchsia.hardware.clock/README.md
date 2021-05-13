@@ -238,10 +238,79 @@ as the index to SetInput.</p>
             </td>
         </tr></table>
 
+## Device {#Device}
+*Defined in [fuchsia.hardware.clock/clock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.clock/clock.fidl;l=16)*
+
+
+### GetCount {#fuchsia.hardware.clock/Device.GetCount}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>count</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr></table>
+
+### Measure {#fuchsia.hardware.clock/Device.Measure}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>clock</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>info</code></td>
+            <td>
+                <code><a class='link' href='#FrequencyInfo'>FrequencyInfo</a></code>
+            </td>
+        </tr></table>
+
 
 
 ## **STRUCTS**
 
+### FrequencyInfo {#FrequencyInfo}
+*Defined in [fuchsia.hardware.clock/clock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.clock/clock.fidl;l=10)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="FrequencyInfo.name">
+            <td><code>name</code></td>
+            <td>
+                <code>uint8[30]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="FrequencyInfo.frequency">
+            <td><code>frequency</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
 
 
 
@@ -251,6 +320,21 @@ as the index to SetInput.</p>
 
 
 
+
+
+## **CONSTANTS**
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="NAME_LEN">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.clock/clock.fidl;l=7">NAME_LEN</a></td>
+            <td>
+                    <code>30</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    
+</table>
 
 
 
