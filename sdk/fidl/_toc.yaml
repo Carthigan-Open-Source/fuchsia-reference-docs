@@ -385,6 +385,8 @@ toc:
     path: /reference/fidl/fuchsia.hardware.virtioconsole
   - title: fuchsia.hardware.vreg
     path: /reference/fidl/fuchsia.hardware.vreg
+  - title: fuchsia.hardware.vsock
+    path: /reference/fidl/fuchsia.hardware.vsock
   - title: fuchsia.hardware.wlan.info
     path: /reference/fidl/fuchsia.hardware.wlan.info
   - title: fuchsia.hardware.wlan.mac

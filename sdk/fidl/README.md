@@ -783,6 +783,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.hardware.vsock/index">fuchsia.hardware.vsock</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.hardware.wlan.info/index">fuchsia.hardware.wlan.info</a></td>
     <td></td>
 </tr>
