@@ -2014,6 +2014,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.hardware.hidctl/index">fuchsia.hardware.hidctl</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.hardware.hiddevice/index">fuchsia.hardware.hiddevice</a></td>
     <td></td>
 </tr>
@@ -2260,6 +2264,10 @@
 </tr>
 <tr>
     <td><a href="fuchsia.hardware.usb.function/index">fuchsia.hardware.usb.function</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.hardware.usb.fwloader/index">fuchsia.hardware.usb.fwloader</a></td>
     <td></td>
 </tr>
 <tr>
@@ -2856,6 +2864,10 @@
 </tr>
 <tr>
     <td><a href="fuchsia.space/index">fuchsia.space</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.ssh/index">fuchsia.ssh</a></td>
     <td></td>
 </tr>
 <tr>

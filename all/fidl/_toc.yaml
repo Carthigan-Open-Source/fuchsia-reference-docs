@@ -1001,6 +1001,8 @@ toc:
     path: /reference/fidl/fuchsia.hardware.hdmi
   - title: fuchsia.hardware.hidbus
     path: /reference/fidl/fuchsia.hardware.hidbus
+  - title: fuchsia.hardware.hidctl
+    path: /reference/fidl/fuchsia.hardware.hidctl
   - title: fuchsia.hardware.hiddevice
     path: /reference/fidl/fuchsia.hardware.hiddevice
   - title: fuchsia.hardware.i2c
@@ -1123,6 +1125,8 @@ toc:
     path: /reference/fidl/fuchsia.hardware.usb.device
   - title: fuchsia.hardware.usb.function
     path: /reference/fidl/fuchsia.hardware.usb.function
+  - title: fuchsia.hardware.usb.fwloader
+    path: /reference/fidl/fuchsia.hardware.usb.fwloader
   - title: fuchsia.hardware.usb.hci
     path: /reference/fidl/fuchsia.hardware.usb.hci
   - title: fuchsia.hardware.usb.hcitest
@@ -1411,6 +1415,8 @@ toc:
     path: /reference/fidl/fuchsia.shell
   - title: fuchsia.space
     path: /reference/fidl/fuchsia.space
+  - title: fuchsia.ssh
+    path: /reference/fidl/fuchsia.ssh
   - title: fuchsia.starnix.developer
     path: /reference/fidl/fuchsia.starnix.developer
   - title: fuchsia.stash
