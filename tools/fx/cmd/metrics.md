@@ -25,4 +25,4 @@ Google in accordance with the Google privacy policy
 (https://policies.google.com/privacy)
 ```
 
-[metrics source code](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/devshell/metrics)
+[metrics source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/metrics)

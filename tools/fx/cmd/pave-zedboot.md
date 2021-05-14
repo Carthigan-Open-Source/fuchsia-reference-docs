@@ -6,4 +6,4 @@ run bootserver for paving zedboot
 usage: fx pave-zedboot [extra bootserver arguments]
 ```
 
-[pave-zedboot source code](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/devshell/pave-zedboot)
+[pave-zedboot source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/pave-zedboot)

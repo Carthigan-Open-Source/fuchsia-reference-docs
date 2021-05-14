@@ -17,4 +17,4 @@ how to use these files.  It should work on any machine connected to the
 Internet with no prior setup.
 ```
 
-[qemu-cipd-ensure source code](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/devshell/contrib/qemu-cipd-ensure)
+[qemu-cipd-ensure source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/contrib/qemu-cipd-ensure)

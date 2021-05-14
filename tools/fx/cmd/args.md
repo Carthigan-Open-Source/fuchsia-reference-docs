@@ -9,4 +9,4 @@ It is useful for seeing and editing the arguments that are currently
 configured.
 ```
 
-[args source code](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/devshell/args)
+[args source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/args)

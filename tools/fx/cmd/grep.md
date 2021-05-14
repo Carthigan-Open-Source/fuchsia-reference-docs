@@ -24,4 +24,4 @@ The following example searches both C++ and Python files for 'tcgetattr':
   fx grep tcgetattr -- cpp py
 ```
 
-[grep source code](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/devshell/contrib/grep)
+[grep source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/contrib/grep)

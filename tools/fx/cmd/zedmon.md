@@ -11,4 +11,4 @@ https://fuchsia.googlesource.com/zedmon for more on zedmon.
 Use "fx zedmon -h" to see available subcommands.
 ```
 
-[zedmon source code](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/devshell/contrib/zedmon)
+[zedmon source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/contrib/zedmon)

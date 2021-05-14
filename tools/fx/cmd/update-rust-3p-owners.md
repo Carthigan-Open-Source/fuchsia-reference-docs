@@ -12,4 +12,4 @@ See https://fuchsia.dev/fuchsia-src/development/languages/rust/third_party.md
 for more details.
 ```
 
-[update-rust-3p-owners source code](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/devshell/contrib/update-rust-3p-owners)
+[update-rust-3p-owners source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/contrib/update-rust-3p-owners)

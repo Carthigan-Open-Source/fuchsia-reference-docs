@@ -6,4 +6,4 @@ start fuchsia in qemu via netboot
 No help found. Try `fx run-netboot -h`
 ```
 
-[run-netboot source code](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/devshell/run-netboot)
+[run-netboot source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/run-netboot)

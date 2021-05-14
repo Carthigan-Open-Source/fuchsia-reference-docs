@@ -6,4 +6,4 @@ list attached usb disks
 No help found. Try `fx list-usb-disks -h`
 ```
 
-[list-usb-disks source code](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/devshell/list-usb-disks)
+[list-usb-disks source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/list-usb-disks)

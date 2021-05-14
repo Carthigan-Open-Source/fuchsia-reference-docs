@@ -16,4 +16,4 @@ Arguments:
   -h|--help    Print out this message.
 ```
 
-[dart-remote-test source code](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/devshell/contrib/dart-remote-test)
+[dart-remote-test source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/contrib/dart-remote-test)

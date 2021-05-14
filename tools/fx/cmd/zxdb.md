@@ -6,4 +6,4 @@ Fuchsia native debugger
 Usage: fx zxdb
 ```
 
-[zxdb source code](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/devshell/zxdb.fx)
+[zxdb source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/zxdb.fx)

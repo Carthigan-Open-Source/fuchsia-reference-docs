@@ -39,4 +39,4 @@ documented in that script, and can be discovered by passing -h or --help.
 
 ```
 
-[qemu source code](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/devshell/qemu)
+[qemu source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/qemu)

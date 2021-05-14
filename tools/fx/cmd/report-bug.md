@@ -32,4 +32,4 @@ Be sure to include the <args> so the the bug report can show the exact
 command invocation that exhibited the reported issue.
 ```
 
-[report-bug source code](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/devshell/report-bug)
+[report-bug source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/report-bug)

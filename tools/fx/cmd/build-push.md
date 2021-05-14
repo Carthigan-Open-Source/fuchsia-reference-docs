@@ -20,4 +20,4 @@ explicitly this will push to the single connected device. If multiple devices
 are connected and no device is specified, pushing will fail.
 ```
 
-[build-push source code](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/devshell/build-push)
+[build-push source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/build-push)

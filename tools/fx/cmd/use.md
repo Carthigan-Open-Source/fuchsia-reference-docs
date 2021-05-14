@@ -17,4 +17,4 @@ fx use without arguments will list the available build directories, naming
 the current active build directory (if any).
 ```
 
-[use source code](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/devshell/use)
+[use source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/use)

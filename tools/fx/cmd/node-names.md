@@ -12,4 +12,4 @@ hostname can be:
 Gen 0 names (step-atom-yard-juicy) aren't forward-mappable into new name.
 ```
 
-[node-names source code](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/devshell/node-names)
+[node-names source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/node-names)

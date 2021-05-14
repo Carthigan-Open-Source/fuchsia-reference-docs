@@ -67,4 +67,4 @@ same configuration that a fresh `fx set` will with the `--goma` switch
 
 ```
 
-[goma source code](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/devshell/contrib/goma)
+[goma source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/contrib/goma)

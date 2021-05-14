@@ -46,4 +46,4 @@ Example:
   Unarchived foo.far under /tmp/foo
 ```
 
-[unarchive-package source code](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/devshell/contrib/unarchive-package)
+[unarchive-package source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/contrib/unarchive-package)

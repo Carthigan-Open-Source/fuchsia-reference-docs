@@ -13,4 +13,4 @@ usage: fx netboot [-h|--help] [--no-build] [bootserver flags]
    oriented flags such as -b and -w should work.
 ```
 
-[netboot source code](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/devshell/netboot)
+[netboot source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/netboot)

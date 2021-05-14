@@ -22,7 +22,9 @@ Command | Category | Description
 [build-push](cmd/build-push.md) | [Software delivery](software_delivery) | DEPRECATED! build Fuchsia and push to device
 [cipd](cmd/cipd.md) | [Source tree](source_tree) | run the cipd command line tool
 [clean](cmd/clean.md) | [Build](build) | clean the current Fuchsia and Zircon build artifacts
-[clean-build](cmd/clean-build.md) | [Build](build) | clean the build directory and then perform a full build
+[clean-build](cmd/clean-build.md) | [Build](build) | Clean the build directory and then perform a full build
+[cleandead](cmd/cleandead.md) | [Build](build) | Delete stale generated files in the build output directory.
+[cleandead-build](cmd/cleandead-build.md) | [Build](build) | Delete stale generated files and then perform a full build.
 [cmc](cmd/cmc.md) | [Build](build) | Component manifest compiler
 [cp](cmd/cp.md) | [Device management](device_management) | copy a file to/from a target device
 [create](cmd/create.md) | [Source tree](source_tree) | Scaffold new projects
@@ -79,6 +81,7 @@ Command | Category | Description
 [qemu](cmd/qemu.md) | [Run, inspect and debug](run_inspect_and_debug) | start fuchsia in qemu with a FVM disk
 [reboot](cmd/reboot.md) | [Device management](device_management) | reboot a target fuchsia system
 [report-bug](cmd/report-bug.md) | [Software delivery](software_delivery) | report a bug for an fx command
+[repro](cmd/repro.md) | [Build](build) | [EXPERIMENTAL] locally replicate the result of infra builds and tests
 [run](cmd/run.md) | [Software delivery](software_delivery) | build Fuchsia and push to device
 [run-host-tests](cmd/run-host-tests.md) | [Run, inspect and debug](run_inspect_and_debug) | DEPRECATED! build and run tests on host
 [run-netboot](cmd/run-netboot.md) | [Run, inspect and debug](run_inspect_and_debug) | start fuchsia in qemu via netboot
@@ -115,7 +118,7 @@ Command | Category | Description
 ## Contrib subcommands
 
 Subcommands that have been contributed by project members that have other levels of support, ownership, or both.
-The [OWNERS file](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/devshell/contrib/OWNERS) in the
+The [OWNERS file](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/contrib/OWNERS) in the
 contrib directory provides a pointer to the member that supports each script.
 
 Command | Category | Description
@@ -138,6 +141,7 @@ Command | Category | Description
 [dart-tunnel](cmd/dart-tunnel.md) | [Run, inspect and debug](run_inspect_and_debug) | forward local ports to Dart VMs on the device.
 [debug](cmd/debug.md) | [Run, inspect and debug](run_inspect_and_debug) | run the debug agent on target and connect to it with zxdb
 [delta](cmd/delta.md) | [Software delivery](software_delivery) | compare all built Fuchsia packages with a prior package snapshot
+[dis](cmd/dis.md) | [Diagnostic](diagnostic) | Dumps disassembly for binaries from the build.
 [disk-extract-serial-log](cmd/disk-extract-serial-log.md) | [Run, inspect and debug](run_inspect_and_debug) | Extract disk image from serial logs.
 [exec-host-tests](cmd/exec-host-tests.md) | [Other](other) | 
 [extract_pprof](cmd/extract_pprof.md) | [Run, inspect and debug](run_inspect_and_debug) | Extract pprof data from inspect.json
@@ -192,6 +196,8 @@ Command | Category | Description
 [sniff](cmd/sniff.md) | [Run, inspect and debug](run_inspect_and_debug) | packet capture and display tool
 [symbol-index](cmd/symbol-index.md) | [Build](build) | manipulate the symbol-index file
 [sync-from-stem](cmd/sync-from-stem.md) | [Source tree](source_tree) | sync integration and deps to a state matching fuchsia.git state
+[test-stats](cmd/test-stats.md) | [Other](other) | Query and calculate test stats.
+[test-stats.py](cmd/test-stats.py.md) | [Other](other) | Query and calculate test stats.
 [traceutil](cmd/traceutil.md) | [Run, inspect and debug](run_inspect_and_debug) | Fuchsia tracing utility
 [triage](cmd/triage.md) | [Run, inspect and debug](run_inspect_and_debug) | generate a report of error conditions
 [unarchive-package](cmd/unarchive-package.md) | [Software delivery](software_delivery) | unarchive a Fuchsia package archive in FAR format

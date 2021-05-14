@@ -6,4 +6,4 @@
 No help found. Try `fx vdl -h`
 ```
 
-[vdl source code](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/devshell/vdl)
+[vdl source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/vdl)

@@ -34,4 +34,4 @@ Examples:
 To unset, use `fx unset-device`.
 ```
 
-[set-device source code](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/devshell/set-device)
+[set-device source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/set-device)

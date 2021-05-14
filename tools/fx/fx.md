@@ -41,8 +41,8 @@ Global fx options: fx [OPTION]  ...
             (default=enabled, current=enabled)
             Use 'fint' in 'fx set' for a build process more similar to infra.
       legacy_fastboot
-            (default=disabled, current=enabled)
+            (default=disabled, current=disabled)
             Device provisioning based on legacy fastboot instead of ffx.
 ```
 
-[fx source code](https://cs.opensource.google/fuchsia/fuchsia/+/master:scripts/fx)
+[fx source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:scripts/fx)

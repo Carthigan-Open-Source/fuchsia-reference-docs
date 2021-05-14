@@ -6,4 +6,4 @@ extract a snoop log from a snapshot as pcap formatted data
 No help found. Try `fx bt-snoop-from-snapshot -h`
 ```
 
-[bt-snoop-from-snapshot source code](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/devshell/contrib/bt-snoop-from-snapshot)
+[bt-snoop-from-snapshot source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/contrib/bt-snoop-from-snapshot)

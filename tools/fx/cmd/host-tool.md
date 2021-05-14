@@ -23,4 +23,4 @@ The tool will be built if host-tool is being run interactively,
 otherwise an error will be produced if the tool is missing.
 ```
 
-[host-tool source code](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/devshell/host-tool)
+[host-tool source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/host-tool)

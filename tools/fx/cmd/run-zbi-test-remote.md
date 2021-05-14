@@ -18,4 +18,4 @@ HOST and DIR are persisted in the file //.fx-remote-config and are reused as
 defaults in future invocations of any 'fx *-remote' tools.
 ```
 
-[run-zbi-test-remote source code](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/devshell/contrib/run-zbi-test-remote)
+[run-zbi-test-remote source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/contrib/run-zbi-test-remote)

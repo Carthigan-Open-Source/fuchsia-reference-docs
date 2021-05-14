@@ -20,4 +20,4 @@ See https://fuchsia.dev/fuchsia-src/development/build/boards_and_products
 for more information about using these package sets.
 ```
 
-[list-packages source code](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/devshell/list-packages)
+[list-packages source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/list-packages)

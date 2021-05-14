@@ -11,4 +11,4 @@ This will reboot the device specified with `fx set-device`; otherwise
 one of the devices on the link-local network.
 ```
 
-[reboot source code](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/devshell/reboot)
+[reboot source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/reboot)

@@ -23,4 +23,4 @@ usage: fx disk-extract-serial-log --input FILE --output FILE
 
 ```
 
-[disk-extract-serial-log source code](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/devshell/contrib/disk-extract-serial-log)
+[disk-extract-serial-log source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/contrib/disk-extract-serial-log)

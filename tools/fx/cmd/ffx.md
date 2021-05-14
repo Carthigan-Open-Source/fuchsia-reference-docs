@@ -6,4 +6,4 @@ execute ffx - future fx
 See fx ffx help for more information.
 ```
 
-[ffx source code](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/devshell/contrib/ffx)
+[ffx source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/contrib/ffx)

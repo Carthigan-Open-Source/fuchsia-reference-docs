@@ -14,4 +14,4 @@ Defaults are defined by the "incremental" feature:
    'fx --disable=incremental flash'  defaults to "--no-build"
 ```
 
-[flash source code](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/devshell/flash)
+[flash source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/flash)

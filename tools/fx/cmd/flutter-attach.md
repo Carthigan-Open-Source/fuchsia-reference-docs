@@ -12,4 +12,4 @@ Arguments:
   -h|--help    Print out this message.
 ```
 
-[flutter-attach source code](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/devshell/contrib/flutter-attach)
+[flutter-attach source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/contrib/flutter-attach)

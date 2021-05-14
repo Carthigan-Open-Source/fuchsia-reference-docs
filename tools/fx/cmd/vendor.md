@@ -6,4 +6,4 @@ forward commands to vendor/\*/scripts/devshell
 usage: fx vendor <vendor-dir> [command]
 ```
 
-[vendor source code](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/devshell/vendor)
+[vendor source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/vendor)
