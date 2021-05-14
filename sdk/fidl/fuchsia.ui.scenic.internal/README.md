@@ -646,6 +646,32 @@ presented operations have been executed.</p>
             </td>
         </tr></table>
 
+## FlatlandDisplay {#FlatlandDisplay}
+*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl;l=489)*
+
+<p>This API connects to the singleton &quot;primary display&quot;, and allows a tree of Flatland content to
+be attached underneath.  Only one FlatlandDisplay client connection is allowed at one time.</p>
+
+### SetContent {#fuchsia.ui.scenic.internal/FlatlandDisplay.SetContent}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>token</code></td>
+            <td>
+                <code><a class='link' href='#ContentLinkToken'>ContentLinkToken</a></code>
+            </td>
+        </tr><tr>
+            <td><code>content_link</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#ContentLink'>ContentLink</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
+
 ## GraphLink {#GraphLink}
 *Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl;l=58)*
 
