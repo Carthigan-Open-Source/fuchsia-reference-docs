@@ -110,7 +110,7 @@ driver should return ZX_ERR_IO_DATA_INTEGRITY.</p>
         </tr></table>
 
 ## RamNand {#RamNand}
-*Defined in [fuchsia.hardware.nand/ram-nand.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.nand/ram-nand.fidl;l=77)*
+*Defined in [fuchsia.hardware.nand/ram-nand.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.nand/ram-nand.fidl;l=80)*
 
 
 ### Unlink {#fuchsia.hardware.nand/RamNand.Unlink}
@@ -134,7 +134,7 @@ driver should return ZX_ERR_IO_DATA_INTEGRITY.</p>
         </tr></table>
 
 ## RamNandCtl {#RamNandCtl}
-*Defined in [fuchsia.hardware.nand/ram-nand.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.nand/ram-nand.fidl;l=70)*
+*Defined in [fuchsia.hardware.nand/ram-nand.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.nand/ram-nand.fidl;l=73)*
 
 
 ### CreateDevice {#fuchsia.hardware.nand/RamNandCtl.CreateDevice}
@@ -519,6 +519,14 @@ it will be extracted from this map.</p>
                 <code>bool</code>
             </td>
             <td><p>if true, export a boot partition map as metadata.</p>
+</td>
+            <td>No default</td>
+        </tr><tr id="RamNandInfo.fail_after">
+            <td><code>fail_after</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>If non-zero, fail after <code>fail_after</code> writes.</p>
 </td>
             <td>No default</td>
         </tr>
