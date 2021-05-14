@@ -418,7 +418,7 @@ construct a new Transform).</p>
 
 
 
-### SetContentOnTransform {#fuchsia.ui.scenic.internal/Flatland.SetContentOnTransform}
+### SetContent {#fuchsia.ui.scenic.internal/Flatland.SetContent}
 
 <p>Setting a piece of Content on a Transform makes that Content visible in the render tree as
 long as the Transform is visible from the root Transform. The Content will be rendered
