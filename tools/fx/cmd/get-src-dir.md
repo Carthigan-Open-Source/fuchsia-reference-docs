@@ -6,4 +6,4 @@ print the Fuchsia source directory (checkout root, aka "//")
 equivalent to `fx exec echo ${FUCHSIA_DIR}`
 ```
 
-[get-src-dir source code](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/devshell/get-src-dir)
+[get-src-dir source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/get-src-dir)

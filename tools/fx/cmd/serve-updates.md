@@ -16,4 +16,4 @@ auto-publish packages as they are created or modified.
 To enable incremental package serving, run "fx --enable=incremental serve-updates ..."
 ```
 
-[serve-updates source code](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/devshell/serve-updates)
+[serve-updates source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/serve-updates)

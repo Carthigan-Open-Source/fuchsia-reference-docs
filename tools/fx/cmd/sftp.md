@@ -14,4 +14,4 @@ Example usage:
   fx sftp "[$(fx get-device-addr)]:source_file" dest_file
 ```
 
-[sftp source code](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/devshell/sftp)
+[sftp source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/sftp)

@@ -8,4 +8,4 @@ usage: fx set-relay [--off|--on] /dev/ttyUSB0
 Turn on or off a USB-connected relay on the specified device.
 ```
 
-[set-relay source code](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/devshell/contrib/set-relay)
+[set-relay source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/contrib/set-relay)

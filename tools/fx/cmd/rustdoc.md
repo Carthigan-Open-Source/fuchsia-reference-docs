@@ -6,4 +6,4 @@ generate documentation for Rust code
 No help found. Try `fx rustdoc -h`
 ```
 
-[rustdoc source code](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/devshell/contrib/rustdoc.fx)
+[rustdoc source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/contrib/rustdoc.fx)

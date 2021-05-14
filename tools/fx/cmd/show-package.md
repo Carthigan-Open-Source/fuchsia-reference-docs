@@ -11,4 +11,4 @@ Note that you may need to ensure your build is up to date to get correct
 results (fx build).
 ```
 
-[show-package source code](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/devshell/contrib/show-package)
+[show-package source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/contrib/show-package)

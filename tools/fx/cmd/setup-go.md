@@ -21,4 +21,4 @@ optional arguments:
          safe to run multiple times in a row).
 ```
 
-[setup-go source code](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/devshell/contrib/setup-go)
+[setup-go source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/contrib/setup-go)

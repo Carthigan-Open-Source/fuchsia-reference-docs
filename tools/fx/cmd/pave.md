@@ -20,4 +20,4 @@ Defaults are defined by the "incremental" feature:
 For bootserver specific arguments, use 'fx pave --help'
 ```
 
-[pave source code](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/devshell/pave)
+[pave source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/pave)

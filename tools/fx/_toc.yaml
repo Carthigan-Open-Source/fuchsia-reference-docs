@@ -19,6 +19,10 @@ toc:
   path: /reference/tools/fx/device_management
   section:
   - include: /reference/tools/fx/device_management_toc.yaml
+- title: "Diagnostic commands"
+  path: /reference/tools/fx/diagnostic
+  section:
+  - include: /reference/tools/fx/diagnostic_toc.yaml
 - title: "Documentation commands"
   path: /reference/tools/fx/documentation
   section:

@@ -17,4 +17,4 @@ fx set-build-dir without arguments will list the available build directories, na
 the current active build directory (if any).
 ```
 
-[set-build-dir source code](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/devshell/set-build-dir)
+[set-build-dir source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/set-build-dir)

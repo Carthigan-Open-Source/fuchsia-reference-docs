@@ -6,4 +6,4 @@ format Rust code
 No help found. Try `fx rustfmt -h`
 ```
 
-[rustfmt source code](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/devshell/contrib/rustfmt.fx)
+[rustfmt source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/contrib/rustfmt.fx)

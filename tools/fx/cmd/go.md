@@ -10,4 +10,4 @@ Entrypoint to Fuchsia's Go toolchain.
 Run `fx go help` to see all subcommands and flags.
 ```
 
-[go source code](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/devshell/go)
+[go source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/go)

@@ -31,4 +31,4 @@ Usage: fx format-code
             to filter what files are affected.
 ```
 
-[format-code source code](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/devshell/contrib/format-code)
+[format-code source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/contrib/format-code)

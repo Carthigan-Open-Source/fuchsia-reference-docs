@@ -8,4 +8,4 @@ usage: fx setup-usb-ethernet
    This script is only for Linux systems.
 ```
 
-[setup-usb-ethernet source code](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/devshell/contrib/setup-usb-ethernet)
+[setup-usb-ethernet source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/contrib/setup-usb-ethernet)

@@ -75,6 +75,10 @@ toc:
   path: /reference/tools/fx/cmd/setup-usb-ethernet.md
 - title: "smoke-test"
   path: /reference/tools/fx/cmd/smoke-test.md
+- title: "test-stats"
+  path: /reference/tools/fx/cmd/test-stats.md
+- title: "test-stats.py"
+  path: /reference/tools/fx/cmd/test-stats.py.md
 - title: "wipe-partition-tables"
   path: /reference/tools/fx/cmd/wipe-partition-tables.md
 - title: "zedmon"

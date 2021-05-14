@@ -7,4 +7,4 @@ start Fuchsia System Recovery in qemu
 Run "fx build recovery_image" first.
 ```
 
-[run-recovery source code](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/devshell/contrib/run-recovery)
+[run-recovery source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/contrib/run-recovery)

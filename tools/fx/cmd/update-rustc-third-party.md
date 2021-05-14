@@ -11,4 +11,4 @@ See https://fuchsia.dev/fuchsia-src/development/languages/rust/third_party.md
 for more details.
 ```
 
-[update-rustc-third-party source code](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/devshell/contrib/update-rustc-third-party)
+[update-rustc-third-party source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/contrib/update-rustc-third-party)

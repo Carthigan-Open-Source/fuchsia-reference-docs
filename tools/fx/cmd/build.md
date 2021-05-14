@@ -18,4 +18,4 @@ Other arguments are passed through to Ninja.
 Run `fx build -h` to see Ninja argument details.
 ```
 
-[build source code](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/devshell/build)
+[build source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/build)

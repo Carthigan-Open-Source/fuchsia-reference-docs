@@ -6,4 +6,4 @@ generate documentation for FIDL
 No help found. Try `fx fidldoc -h`
 ```
 
-[fidldoc source code](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/devshell/contrib/fidldoc.fx)
+[fidldoc source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/contrib/fidldoc.fx)

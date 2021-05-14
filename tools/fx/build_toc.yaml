@@ -7,6 +7,10 @@ toc:
   path: /reference/tools/fx/cmd/clean.md
 - title: "clean-build"
   path: /reference/tools/fx/cmd/clean-build.md
+- title: "cleandead"
+  path: /reference/tools/fx/cmd/cleandead.md
+- title: "cleandead-build"
+  path: /reference/tools/fx/cmd/cleandead-build.md
 - title: "cmc"
   path: /reference/tools/fx/cmd/cmc.md
 - title: "fargo"
@@ -39,6 +43,8 @@ toc:
   path: /reference/tools/fx/cmd/ninja.md
 - title: "ninjatrace2json"
   path: /reference/tools/fx/cmd/ninjatrace2json.md
+- title: "repro"
+  path: /reference/tools/fx/cmd/repro.md
 - title: "self-build"
   path: /reference/tools/fx/cmd/self-build.md
 - title: "set"

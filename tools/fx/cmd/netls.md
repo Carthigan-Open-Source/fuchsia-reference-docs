@@ -6,4 +6,4 @@ list running fuchsia systems on the local network
 No help found. Try `fx netls -h`
 ```
 
-[netls source code](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/devshell/netls)
+[netls source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/netls)

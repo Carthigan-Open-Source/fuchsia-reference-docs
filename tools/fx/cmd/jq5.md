@@ -8,4 +8,4 @@ Usage: run `fx jq5 -h`
 Or see [`//tools/jq5/README.md`](/tools/jq5/README.md)
 ```
 
-[jq5 source code](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/devshell/jq5.fx)
+[jq5 source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/jq5.fx)

@@ -19,4 +19,4 @@ Usage: fx snapshot [(--output-directory|-o)] <DIRECTORY>] -- <TARGET ARGS>
                          Must be an existing directory.
 ```
 
-[snapshot source code](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/devshell/contrib/snapshot)
+[snapshot source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/contrib/snapshot)

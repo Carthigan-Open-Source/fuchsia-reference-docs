@@ -38,4 +38,4 @@ Troubleshooting:
     error: expected identifier, found `<<`
 ```
 
-[regen-goldens source code](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/devshell/contrib/regen-goldens)
+[regen-goldens source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/contrib/regen-goldens)

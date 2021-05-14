@@ -15,4 +15,4 @@ Arguments:
                for a list of available flags.
 ```
 
-[shell source code](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/devshell/shell)
+[shell source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/shell)

@@ -6,4 +6,4 @@ compute some blobfs statistics from the build
 No help found. Try `fx blobstats -h`
 ```
 
-[blobstats source code](https://cs.opensource.google/fuchsia/fuchsia/+/master:tools/devshell/contrib/blobstats)
+[blobstats source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/contrib/blobstats)
