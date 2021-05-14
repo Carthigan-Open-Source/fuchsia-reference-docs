@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## SamplerTestController {#SamplerTestController}
-*Defined in [fuchsia.samplertestcontroller/sampler_test_controller.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/diagnostics/sampler/tests/fidl-for-test/sampler_test_controller.test.fidl;l=12)*
+*Defined in [fuchsia.samplertestcontroller/sampler_test_controller.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/diagnostics/sampler/tests/fidl/sampler_test_controller.test.fidl;l=12)*
 
 
 ### IncrementInt {#fuchsia.samplertestcontroller/SamplerTestController.IncrementInt}
@@ -48,7 +48,7 @@
 ## **STRUCTS**
 
 ### SamplerTestController_WaitForSample_Response {#SamplerTestController_WaitForSample_Response}
-*Defined in [fuchsia.samplertestcontroller/sampler_test_controller.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/diagnostics/sampler/tests/fidl-for-test/sampler_test_controller.test.fidl;l=14)*
+*Defined in [fuchsia.samplertestcontroller/sampler_test_controller.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/diagnostics/sampler/tests/fidl/sampler_test_controller.test.fidl;l=14)*
 
 
 
@@ -63,7 +63,7 @@
 ### SamplingError {#SamplingError}
 Type: <code>int32</code>
 
-*Defined in [fuchsia.samplertestcontroller/sampler_test_controller.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/diagnostics/sampler/tests/fidl-for-test/sampler_test_controller.test.fidl;l=7)*
+*Defined in [fuchsia.samplertestcontroller/sampler_test_controller.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/diagnostics/sampler/tests/fidl/sampler_test_controller.test.fidl;l=7)*
 
 
 
@@ -81,7 +81,7 @@ Type: <code>int32</code>
 ## **UNIONS**
 
 ### SamplerTestController_WaitForSample_Result {#SamplerTestController_WaitForSample_Result}
-*Defined in [fuchsia.samplertestcontroller/sampler_test_controller.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/diagnostics/sampler/tests/fidl-for-test/sampler_test_controller.test.fidl;l=14)*
+*Defined in [fuchsia.samplertestcontroller/sampler_test_controller.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/diagnostics/sampler/tests/fidl/sampler_test_controller.test.fidl;l=14)*
 
 
 <table>

@@ -353,6 +353,34 @@ capability, programs that just want stats should use this service instead. If fo
 the protocol fails to retrieve stats, which will be an un-recoverable error, it will close the
 channel.</p>
 
+### GetCpuLoad {#fuchsia.kernel/Stats.GetCpuLoad}
+
+<p>Gets the average load as a percentage (0.0 - 100.0) from each CPU over the specified
+duration.</p>
+<p>Load is calculated as (100 - %idle), where %idle is the percentage value of idle_time (from
+PerCpuStats) over a time duration.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>duration</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>per_cpu_load</code></td>
+            <td>
+                <code>vector&lt;float32&gt;[512]</code>
+            </td>
+        </tr></table>
+
 ### GetCpuStats {#fuchsia.kernel/Stats.GetCpuStats}
 
 

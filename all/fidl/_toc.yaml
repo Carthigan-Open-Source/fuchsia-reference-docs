@@ -1189,6 +1189,8 @@ toc:
     path: /reference/fidl/fuchsia.input
   - title: fuchsia.input.injection
     path: /reference/fidl/fuchsia.input.injection
+  - title: fuchsia.input.keymap
+    path: /reference/fidl/fuchsia.input.keymap
   - title: fuchsia.input.report
     path: /reference/fidl/fuchsia.input.report
   - title: fuchsia.input.virtualkeyboard
