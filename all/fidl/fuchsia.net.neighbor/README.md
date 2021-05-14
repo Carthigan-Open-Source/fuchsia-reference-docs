@@ -500,10 +500,10 @@ after transmitting the maximum number of reachability probes.</p>
 <li>Dynamic entries are discovered automatically by neighbor discovery
 protocols (e.g. ARP, NDP). These protocols will attempt to reconfirm
 reachability with the device once its <code>state</code> becomes
-<a class='link' href='#EntryState.stale'>EntryState.stale</a>.</li>
+<a class='link' href='#EntryState.STALE'>EntryState.STALE</a>.</li>
 <li>Static entries are explicitly added by a user with
 <a class='link' href='#Controller.AddStaticEntry'>Controller.AddStaticEntry</a> and have no expiration. Their <code>state</code> is
-always <a class='link' href='#EntryState.static'>EntryState.static</a>.</li>
+always <a class='link' href='#EntryState.STATIC'>EntryState.STATIC</a>.</li>
 </ol>
 
 
@@ -541,7 +541,7 @@ state machine defined by RFC 4861 section 7.3.</p>
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#MacAddress'>MacAddress</a></code>
             </td>
             <td><p>MAC address of the neighboring device's network interface controller.
-Absent for dynamic entries in <a class='link' href='#EntryState.incomplete'>EntryState.incomplete</a>.</p>
+Absent for dynamic entries in <a class='link' href='#EntryState.INCOMPLETE'>EntryState.INCOMPLETE</a>.</p>
 </td>
         </tr><tr id="Entry.updated_at">
             <td>5</td>
