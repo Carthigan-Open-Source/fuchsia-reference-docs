@@ -25,11 +25,12 @@ FuchsiaViewConnection(
       assert(!usePointerInjection || viewRef?.reference != null),
       _onViewConnected = onViewConnected,
       _onViewDisconnected = onViewDisconnected,
+      _onViewStateChanged = onViewStateChanged,
       super(
         viewId: viewHolderToken.value.handle!.handle,
         onViewConnected: _handleViewConnected,
         onViewDisconnected: _handleViewDisconnected,
-        onViewStateChanged: onViewStateChanged,
+        onViewStateChanged: _handleViewStateChanged,
         onPointerEvent: _handlePointerEvent,
       );
 ```
