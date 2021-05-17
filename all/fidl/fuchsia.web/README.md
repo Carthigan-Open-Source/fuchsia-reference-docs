@@ -928,6 +928,32 @@ callback has been processed. If this happens, the <a class='link' href='#Frame'>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
+### WatchFavicon {#fuchsia.web/Frame.WatchFavicon}
+
+<p>Returns the favicon for the main document. The first call returns immediately.
+Subsequent calls will block until the favicon is updated.
+If the page has no favicon or a navigation has not yet completed, the WebImage will be
+an empty table.
+On navigations that change the document, an empty WebImage will be sent when the
+navigation begins. The favicon for the new page will be sent once it is available.
+The favicon may also change between navigations, such as to indicate a notification.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>image</code></td>
+            <td>
+                <code><a class='link' href='#WebImage'>WebImage</a></code>
+            </td>
+        </tr></table>
+
 ## FrameHost {#FrameHost}
 *Defined in [fuchsia.web/context.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/context.fidl;l=256)*
 
@@ -955,7 +981,7 @@ callback has been processed. If this happens, the <a class='link' href='#Frame'>
 
 
 ## MessagePort {#MessagePort}
-*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=371)*
+*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=392)*
 
 <p>Represents one end of an HTML5 MessageChannel. Can be used to send and exchange Messages with
 the peered MessagePort in the Frame's script context. The port is destroyed when either end of
@@ -1192,7 +1218,7 @@ received. The returned <a class='link' href='#NavigationDecision'>NavigationDeci
         </tr></table>
 
 ## PopupFrameCreationListener {#PopupFrameCreationListener}
-*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=397)*
+*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=418)*
 
 
 ### OnPopupFrameCreated {#fuchsia.web/PopupFrameCreationListener.OnPopupFrameCreated}
@@ -1286,7 +1312,7 @@ the acknowledgement callback is invoked.</p>
 </table>
 
 ### MessagePort_PostMessage_Response {#MessagePort_PostMessage_Response}
-*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=379)*
+*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=400)*
 
 
 
@@ -2092,7 +2118,7 @@ TITLE tags not exceed 64 characters in length, there is no actual limit.</p>
 ### PopupFrameCreationInfo {#PopupFrameCreationInfo}
 
 
-*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=388)*
+*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=409)*
 
 <p>Specifies additional information about a newly created popup frame.</p>
 
@@ -2384,10 +2410,45 @@ Requests are allowed by default.</p>
             <td></td>
         </tr></table>
 
+### WebImage {#WebImage}
+
+
+*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=359)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="WebImage.data">
+            <td>1</td>
+            <td><code>data</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
+            </td>
+            <td><p>The message payload, encoded as an RGBA bitmap. The size will be 4 x width x height.</p>
+</td>
+        </tr><tr id="WebImage.width">
+            <td>2</td>
+            <td><code>width</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The width of the image.</p>
+</td>
+        </tr><tr id="WebImage.height">
+            <td>3</td>
+            <td><code>height</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The height of the image.</p>
+</td>
+        </tr></table>
+
 ### WebMessage {#WebMessage}
 
 
-*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=349)*
+*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=370)*
 
 
 
@@ -2519,7 +2580,7 @@ Requests are allowed by default.</p>
         </tr></table>
 
 ### IncomingTransferable {#IncomingTransferable}
-*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=364)*
+*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=385)*
 
 
 <table>
@@ -2532,7 +2593,7 @@ Requests are allowed by default.</p>
         </tr></table>
 
 ### MessagePort_PostMessage_Result {#MessagePort_PostMessage_Result}
-*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=379)*
+*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=400)*
 
 
 <table>
@@ -2593,7 +2654,7 @@ Requests are allowed by default.</p>
         </tr></table>
 
 ### OutgoingTransferable {#OutgoingTransferable}
-*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=360)*
+*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=381)*
 
 
 <table>
