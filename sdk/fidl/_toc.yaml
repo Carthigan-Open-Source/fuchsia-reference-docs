@@ -483,6 +483,8 @@ toc:
     path: /reference/fidl/fuchsia.modular.session
   - title: fuchsia.modular.testing
     path: /reference/fidl/fuchsia.modular.testing
+  - title: fuchsia.nand
+    path: /reference/fidl/fuchsia.nand
   - title: fuchsia.net
     path: /reference/fidl/fuchsia.net
   - title: fuchsia.net.dhcp
