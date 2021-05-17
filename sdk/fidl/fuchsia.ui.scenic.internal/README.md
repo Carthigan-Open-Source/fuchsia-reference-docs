@@ -331,7 +331,7 @@ channel, when irrecoverable errors are detected.</p>
 <p>Released Images will be garbage collected by the system once they are no longer necessary
 for rendering. For Images, this means the Image is no longer attached to any Transform and
 any pending rendering that references the Image is complete.</p>
-<p>Use SetImageOnTransform(transform_id, 0) to clean up references to released Images.</p>
+<p>Use SetContent(transform_id, 0) to clean up references to released Images.</p>
 <p>Once released, the id immediately goes out of scope for future function calls and can be
 reused when creating new Images.</p>
 <p>It is an error to call functions with a released id (unless that id has been reused to
@@ -355,7 +355,7 @@ construct a new Image).</p>
 connected to a Transform. Unlike other resources, Links are garbage collected by the system
 during the next Present() because a released Link is guaranteed to provide no renderable
 content.</p>
-<p>Use SetLinkOnTransform(transform_id, 0) to clean up references to deleted Links.</p>
+<p>Use SetContent(transform_id, 0) to clean up references to deleted Links.</p>
 <p>Despite having a return type, this function is still feed-forward like LinkToParent() and
 requires a call to Present() to be executed. The ContentLinkToken will be returned after the
 presented operations have been executed.</p>
