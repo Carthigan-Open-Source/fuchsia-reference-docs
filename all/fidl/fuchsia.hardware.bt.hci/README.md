@@ -9,7 +9,7 @@
 *Defined in [fuchsia.hardware.bt.hci/bt-hci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.bt.hci/bt-hci.fidl;l=10)*
 
 
-### OpenAclDataChannel {#fuchsia.hardware.bt.hci/BtHci.OpenAclDataChannel}
+### OpenAclDataChannel {#BtHci.OpenAclDataChannel}
 
 <p>Open the two-way HCI ACL data channel.
 Returns ZX_ERR_ALREADY_BOUND if the channel is already open.</p>
@@ -35,7 +35,7 @@ Returns ZX_ERR_ALREADY_BOUND if the channel is already open.</p>
             </td>
         </tr></table>
 
-### OpenCommandChannel {#fuchsia.hardware.bt.hci/BtHci.OpenCommandChannel}
+### OpenCommandChannel {#BtHci.OpenCommandChannel}
 
 <p>Open the two-way HCI command channel for sending HCI commands and
 receiving event packets.  Returns ZX_ERR_ALREADY_BOUND if the channel
@@ -62,7 +62,7 @@ is already open.</p>
             </td>
         </tr></table>
 
-### OpenSnoopChannel {#fuchsia.hardware.bt.hci/BtHci.OpenSnoopChannel}
+### OpenSnoopChannel {#BtHci.OpenSnoopChannel}
 
 <p>Open an output-only channel for monitoring HCI traffic.
 The format of each message is: [1-octet flags] [n-octet payload]

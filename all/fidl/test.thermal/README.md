@@ -16,7 +16,7 @@ thermal actors have subscribed, a test suite would retrieve the number of
 subscribed thermal actors and their supported thermal states, and would
 directly trigger state-change commands sent to subscribed actors.</p>
 
-### GetSubscriberInfo {#test.thermal/Control.GetSubscriberInfo}
+### GetSubscriberInfo {#Control.GetSubscriberInfo}
 
 <p>Retrieve the subscriber type and the number of thermal states supported by
 each subscriber, sorted by time of subscription (from earliest to latest).</p>
@@ -37,7 +37,7 @@ each subscriber, sorted by time of subscription (from earliest to latest).</p>
             </td>
         </tr></table>
 
-### SetThermalState {#test.thermal/Control.SetThermalState}
+### SetThermalState {#Control.SetThermalState}
 
 <p>Send a thermal state change to the specified subscriber.
 This method's completion occurs only after its internal

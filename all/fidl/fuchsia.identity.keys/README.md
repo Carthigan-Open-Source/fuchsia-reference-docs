@@ -24,7 +24,7 @@ synchronization may take many minutes or even longer when devices are
 offline. The <code>KeyManager</code> is able to report information about the progress
 of this synchronization via <code>SynchonizationState</code>.</p>
 
-### DeleteKeySet {#fuchsia.identity.keys/KeyManager.DeleteKeySet}
+### DeleteKeySet {#KeyManager.DeleteKeySet}
 
 <p>Deletes a previously created <code>KeySet</code>.</p>
 <p>Fails with <code>NOT_FOUND</code> if the requested name does not exist. Once the
@@ -55,7 +55,7 @@ be successfully committed.</p>
             </td>
         </tr></table>
 
-### DeleteKeySingleton {#fuchsia.identity.keys/KeyManager.DeleteKeySingleton}
+### DeleteKeySingleton {#KeyManager.DeleteKeySingleton}
 
 <p>Deletes a previously created <code>KeySingleton</code>.</p>
 <p>Fails with <code>NOT_FOUND</code> if the requested name does not exist. This method
@@ -84,7 +84,7 @@ guarantee that the deletion will be successfully committed.</p>
             </td>
         </tr></table>
 
-### FreezeKeySet {#fuchsia.identity.keys/KeyManager.FreezeKeySet}
+### FreezeKeySet {#KeyManager.FreezeKeySet}
 
 <p>Freezes a previously created <code>KeySet</code>.</p>
 <p>Fails with <code>NOT_FOUND</code> if the requested name does not exist.  The method
@@ -115,7 +115,7 @@ or <code>FROZEN</code> state this operation has no effect.</p>
             </td>
         </tr></table>
 
-### GetKeySet {#fuchsia.identity.keys/KeyManager.GetKeySet}
+### GetKeySet {#KeyManager.GetKeySet}
 
 <p>Connects a channel to a previously created <code>KeySet</code>.</p>
 <p>Fails with <code>NOT_FOUND</code> if the requested name does not exist.</p>
@@ -148,7 +148,7 @@ or <code>FROZEN</code> state this operation has no effect.</p>
             </td>
         </tr></table>
 
-### GetOrCreateKeySet {#fuchsia.identity.keys/KeyManager.GetOrCreateKeySet}
+### GetOrCreateKeySet {#KeyManager.GetOrCreateKeySet}
 
 <p>Connects a channel to the <code>KeySet</code> with the name supplied in
 <code>properties</code> or creates a new <code>KeySet</code> containing a single <code>Key</code> if this
@@ -192,7 +192,7 @@ new <code>KeySet</code> reaching the <code>LIVE</code> state.
             </td>
         </tr></table>
 
-### WatchKeySingleton {#fuchsia.identity.keys/KeyManager.WatchKeySingleton}
+### WatchKeySingleton {#KeyManager.WatchKeySingleton}
 
 <p>Returns the <code>KeySingleton</code> with the specified name.</p>
 <p>Fails with <code>NOT_FOUND</code> if the requested name does not exist. This method
@@ -226,7 +226,7 @@ with uid populated.
             </td>
         </tr></table>
 
-### WatchOrCreateKeySingleton {#fuchsia.identity.keys/KeyManager.WatchOrCreateKeySingleton}
+### WatchOrCreateKeySingleton {#KeyManager.WatchOrCreateKeySingleton}
 
 <p>Returns the <code>KeySingleton</code> with the name supplied in <code>properties</code> or
 creates a new <code>KeySingleton</code> if this name does not exist.</p>
@@ -290,7 +290,7 @@ latest key that has been marked on any device.</p>
 further mark operations may be performed. Keys may still be deleted from a
 frozen key set.</p>
 
-### AddKey {#fuchsia.identity.keys/KeySet.AddKey}
+### AddKey {#KeySet.AddKey}
 
 <p>Adds a new <code>Key</code> to the key set, i.e. performs a manual key rotation.</p>
 <p>The method returns once the addition has been recorded locally and this
@@ -314,7 +314,7 @@ is false or with <code>FROZEN</code> if the key set has been frozen.</p>
             </td>
         </tr></table>
 
-### DeleteKey {#fuchsia.identity.keys/KeySet.DeleteKey}
+### DeleteKey {#KeySet.DeleteKey}
 
 <p>Deletes a <code>Key</code> from the key set.</p>
 <p>Fails with <code>NOT_FOUND</code> if the requested key does not exist. The method
@@ -343,7 +343,7 @@ guarantee that the deletion will be successfully committed.</p>
             </td>
         </tr></table>
 
-### GetProperties {#fuchsia.identity.keys/KeySet.GetProperties}
+### GetProperties {#KeySet.GetProperties}
 
 <p>Returns the <code>KeySetProperties</code> for this key set.</p>
 <p>These properties are fixed and will not change through the life of the
@@ -365,7 +365,7 @@ key set.</p>
             </td>
         </tr></table>
 
-### MarkId {#fuchsia.identity.keys/KeySet.MarkId}
+### MarkId {#KeySet.MarkId}
 
 <p>Performs a &quot;Mark&quot; operation on a key, such that it is eligible to be
 returned by <code>GetMaxMarkedId</code>.</p>
@@ -396,7 +396,7 @@ NOT_FOUND if this key does not exist.</p>
             </td>
         </tr></table>
 
-### WatchAllIds {#fuchsia.identity.keys/KeySet.WatchAllIds}
+### WatchAllIds {#KeySet.WatchAllIds}
 
 <p>Return a vector of the <code>KeyId</code> for all keys in the key set, whatever
 their <code>SynchronizationState</code>.</p>
@@ -426,7 +426,7 @@ Each rotation moves a key from the <code>LIVE</code> state to the
             </td>
         </tr></table>
 
-### WatchKey {#fuchsia.identity.keys/KeySet.WatchKey}
+### WatchKey {#KeySet.WatchKey}
 
 <p>Returns a <code>Key</code> from the key set.</p>
 <p>Fails with <code>NOT_FOUND</code> if the requested key does not exist. This method
@@ -460,7 +460,7 @@ might be reused for a different <code>Key</code> in the future.</p>
             </td>
         </tr></table>
 
-### WatchMaxCommittedMarkedId {#fuchsia.identity.keys/KeySet.WatchMaxCommittedMarkedId}
+### WatchMaxCommittedMarkedId {#KeySet.WatchMaxCommittedMarkedId}
 
 <p>Returns the maximum <code>KeyId</code> on which <code>MarkId</code> has been called and
 successfully commited.</p>
@@ -486,7 +486,7 @@ calls have been committed.</p>
             </td>
         </tr></table>
 
-### WatchMaxPendingMarkedId {#fuchsia.identity.keys/KeySet.WatchMaxPendingMarkedId}
+### WatchMaxPendingMarkedId {#KeySet.WatchMaxPendingMarkedId}
 
 <p>Returns the maximum <code>KeyId</code> on which <code>MarkId</code> has been called, even if
 this has not yet been successfully committed.</p>
@@ -511,7 +511,7 @@ made, or zero if no <code>MarkId</code> calls have been made.</p>
             </td>
         </tr></table>
 
-### WatchSynchronizationState {#fuchsia.identity.keys/KeySet.WatchSynchronizationState}
+### WatchSynchronizationState {#KeySet.WatchSynchronizationState}
 
 <p>Returns the <code>SynchronizationState</code> for the entire <code>KeySet</code>. Refer to the
 documentation on <code>SynchronizationState</code> for the available states and
@@ -535,7 +535,7 @@ the response would be different than the previous request.</p>
             </td>
         </tr></table>
 
-### WatchSynchronizedIds {#fuchsia.identity.keys/KeySet.WatchSynchronizedIds}
+### WatchSynchronizedIds {#KeySet.WatchSynchronizedIds}
 
 <p>Return a vector of the <code>KeyId</code> for all keys in the key set with
 <code>SynchronizationState == LIVE</code>.</p>

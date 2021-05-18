@@ -10,7 +10,7 @@
 
 <p>Interface that provides cast config data.</p>
 
-### Notify {#fuchsia.castconfig/Provider.Notify}
+### Notify {#Provider.Notify}
 
 <p>Notifies the config provider of the config status.</p>
 <p><code>processed</code>: <code>true</code> if successfully recieved and processed
@@ -38,7 +38,7 @@ is appropriate.</p>
             </td>
         </tr></table>
 
-### Watch {#fuchsia.castconfig/Provider.Watch}
+### Watch {#Provider.Watch}
 
 <p>Requests a buffer containing cast config data.
 This call implements the Hanging Get protocol as detailed in

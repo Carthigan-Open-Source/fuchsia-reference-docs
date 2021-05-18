@@ -11,7 +11,7 @@
 <p>An interface for interacting with the isolated system cache. Typically only
 accessed from tests.</p>
 
-### Clear {#fuchsia.sys.test/CacheControl.Clear}
+### Clear {#CacheControl.Clear}
 
 <p>Causes all isolated caches for the system to be cleared.</p>
 

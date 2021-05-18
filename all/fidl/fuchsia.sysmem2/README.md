@@ -10,7 +10,7 @@
 
 <p>Manages resources on a specific sysmem heap.</p>
 
-### AllocateVmo {#fuchsia.sysmem2/Heap.AllocateVmo}
+### AllocateVmo {#Heap.AllocateVmo}
 
 <p>Request a new memory allocation of <code>size</code> on heap.
 For heaps which don't permit CPU access to the buffer data, this
@@ -51,7 +51,7 @@ to the returned VMO or any associated child VMO being used.</p>
             </td>
         </tr></table>
 
-### CreateResource {#fuchsia.sysmem2/Heap.CreateResource}
+### CreateResource {#Heap.CreateResource}
 
 <p>Create resources and associate heap-specific resources with the
 passed-in VMO. Resources can be hardware specific and their
@@ -103,7 +103,7 @@ the heap can get the vmo's koid for the heap's mapping.</p>
             </td>
         </tr></table>
 
-### DestroyResource {#fuchsia.sysmem2/Heap.DestroyResource}
+### DestroyResource {#Heap.DestroyResource}
 
 <p>Destroy previously created resources.</p>
 
@@ -123,7 +123,7 @@ the heap can get the vmo's koid for the heap's mapping.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### OnRegister {#fuchsia.sysmem2/Heap.OnRegister}
+### OnRegister {#Heap.OnRegister}
 
 <p>This event is triggered when the Heap is registered. Properties
 of this Heap will be sent to the sysmem device in the event.</p>

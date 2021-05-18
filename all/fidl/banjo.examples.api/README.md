@@ -9,7 +9,7 @@
 *Defined in [banjo.examples.api/api.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/api.test.fidl;l=10)*
 
 
-### bool {#banjo.examples.api/Api.bool}
+### bool {#Api.bool}
 
 
 #### Request
@@ -38,7 +38,7 @@
             </td>
         </tr></table>
 
-### duration {#banjo.examples.api/Api.duration}
+### duration {#Api.duration}
 
 
 #### Request
@@ -67,7 +67,7 @@
             </td>
         </tr></table>
 
-### float32 {#banjo.examples.api/Api.float32}
+### float32 {#Api.float32}
 
 
 #### Request
@@ -96,7 +96,7 @@
             </td>
         </tr></table>
 
-### float64 {#banjo.examples.api/Api.float64}
+### float64 {#Api.float64}
 
 
 #### Request
@@ -125,7 +125,7 @@
             </td>
         </tr></table>
 
-### int16 {#banjo.examples.api/Api.int16}
+### int16 {#Api.int16}
 
 
 #### Request
@@ -154,7 +154,7 @@
             </td>
         </tr></table>
 
-### int32 {#banjo.examples.api/Api.int32}
+### int32 {#Api.int32}
 
 
 #### Request
@@ -183,7 +183,7 @@
             </td>
         </tr></table>
 
-### int64 {#banjo.examples.api/Api.int64}
+### int64 {#Api.int64}
 
 
 #### Request
@@ -212,7 +212,7 @@
             </td>
         </tr></table>
 
-### int8 {#banjo.examples.api/Api.int8}
+### int8 {#Api.int8}
 
 
 #### Request
@@ -241,7 +241,7 @@
             </td>
         </tr></table>
 
-### koid {#banjo.examples.api/Api.koid}
+### koid {#Api.koid}
 
 
 #### Request
@@ -270,7 +270,7 @@
             </td>
         </tr></table>
 
-### output_bool {#banjo.examples.api/Api.output_bool}
+### output_bool {#Api.output_bool}
 
 
 #### Request
@@ -299,7 +299,7 @@
             </td>
         </tr></table>
 
-### output_duration {#banjo.examples.api/Api.output_duration}
+### output_duration {#Api.output_duration}
 
 
 #### Request
@@ -328,7 +328,7 @@
             </td>
         </tr></table>
 
-### output_float32 {#banjo.examples.api/Api.output_float32}
+### output_float32 {#Api.output_float32}
 
 
 #### Request
@@ -357,7 +357,7 @@
             </td>
         </tr></table>
 
-### output_float64 {#banjo.examples.api/Api.output_float64}
+### output_float64 {#Api.output_float64}
 
 
 #### Request
@@ -386,7 +386,7 @@
             </td>
         </tr></table>
 
-### output_int16 {#banjo.examples.api/Api.output_int16}
+### output_int16 {#Api.output_int16}
 
 
 #### Request
@@ -415,7 +415,7 @@
             </td>
         </tr></table>
 
-### output_int32 {#banjo.examples.api/Api.output_int32}
+### output_int32 {#Api.output_int32}
 
 
 #### Request
@@ -444,7 +444,7 @@
             </td>
         </tr></table>
 
-### output_int64 {#banjo.examples.api/Api.output_int64}
+### output_int64 {#Api.output_int64}
 
 
 #### Request
@@ -473,7 +473,7 @@
             </td>
         </tr></table>
 
-### output_int8 {#banjo.examples.api/Api.output_int8}
+### output_int8 {#Api.output_int8}
 
 
 #### Request
@@ -502,7 +502,7 @@
             </td>
         </tr></table>
 
-### output_koid {#banjo.examples.api/Api.output_koid}
+### output_koid {#Api.output_koid}
 
 
 #### Request
@@ -531,7 +531,7 @@
             </td>
         </tr></table>
 
-### output_paddr {#banjo.examples.api/Api.output_paddr}
+### output_paddr {#Api.output_paddr}
 
 
 #### Request
@@ -560,7 +560,7 @@
             </td>
         </tr></table>
 
-### output_signals {#banjo.examples.api/Api.output_signals}
+### output_signals {#Api.output_signals}
 
 
 #### Request
@@ -589,7 +589,7 @@
             </td>
         </tr></table>
 
-### output_time {#banjo.examples.api/Api.output_time}
+### output_time {#Api.output_time}
 
 
 #### Request
@@ -618,7 +618,7 @@
             </td>
         </tr></table>
 
-### output_uint16 {#banjo.examples.api/Api.output_uint16}
+### output_uint16 {#Api.output_uint16}
 
 
 #### Request
@@ -647,7 +647,7 @@
             </td>
         </tr></table>
 
-### output_uint32 {#banjo.examples.api/Api.output_uint32}
+### output_uint32 {#Api.output_uint32}
 
 
 #### Request
@@ -676,7 +676,7 @@
             </td>
         </tr></table>
 
-### output_uint64 {#banjo.examples.api/Api.output_uint64}
+### output_uint64 {#Api.output_uint64}
 
 
 #### Request
@@ -705,7 +705,7 @@
             </td>
         </tr></table>
 
-### output_uint8 {#banjo.examples.api/Api.output_uint8}
+### output_uint8 {#Api.output_uint8}
 
 
 #### Request
@@ -734,7 +734,7 @@
             </td>
         </tr></table>
 
-### output_vaddr {#banjo.examples.api/Api.output_vaddr}
+### output_vaddr {#Api.output_vaddr}
 
 
 #### Request
@@ -763,7 +763,7 @@
             </td>
         </tr></table>
 
-### paddr {#banjo.examples.api/Api.paddr}
+### paddr {#Api.paddr}
 
 
 #### Request
@@ -792,7 +792,7 @@
             </td>
         </tr></table>
 
-### return_status {#banjo.examples.api/Api.return_status}
+### return_status {#Api.return_status}
 
 
 #### Request
@@ -816,7 +816,7 @@
             </td>
         </tr></table>
 
-### return_ticks {#banjo.examples.api/Api.return_ticks}
+### return_ticks {#Api.return_ticks}
 
 
 #### Request
@@ -840,7 +840,7 @@
             </td>
         </tr></table>
 
-### return_time {#banjo.examples.api/Api.return_time}
+### return_time {#Api.return_time}
 
 
 #### Request
@@ -864,7 +864,7 @@
             </td>
         </tr></table>
 
-### return_uint32 {#banjo.examples.api/Api.return_uint32}
+### return_uint32 {#Api.return_uint32}
 
 
 #### Request
@@ -888,7 +888,7 @@
             </td>
         </tr></table>
 
-### return_uint64 {#banjo.examples.api/Api.return_uint64}
+### return_uint64 {#Api.return_uint64}
 
 
 #### Request
@@ -912,7 +912,7 @@
             </td>
         </tr></table>
 
-### return_void {#banjo.examples.api/Api.return_void}
+### return_void {#Api.return_void}
 
 
 #### Request
@@ -931,7 +931,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### signals {#banjo.examples.api/Api.signals}
+### signals {#Api.signals}
 
 
 #### Request
@@ -960,7 +960,7 @@
             </td>
         </tr></table>
 
-### time {#banjo.examples.api/Api.time}
+### time {#Api.time}
 
 
 #### Request
@@ -989,7 +989,7 @@
             </td>
         </tr></table>
 
-### uint16 {#banjo.examples.api/Api.uint16}
+### uint16 {#Api.uint16}
 
 
 #### Request
@@ -1018,7 +1018,7 @@
             </td>
         </tr></table>
 
-### uint32 {#banjo.examples.api/Api.uint32}
+### uint32 {#Api.uint32}
 
 
 #### Request
@@ -1047,7 +1047,7 @@
             </td>
         </tr></table>
 
-### uint64 {#banjo.examples.api/Api.uint64}
+### uint64 {#Api.uint64}
 
 
 #### Request
@@ -1076,7 +1076,7 @@
             </td>
         </tr></table>
 
-### uint8 {#banjo.examples.api/Api.uint8}
+### uint8 {#Api.uint8}
 
 
 #### Request
@@ -1105,7 +1105,7 @@
             </td>
         </tr></table>
 
-### vaddr {#banjo.examples.api/Api.vaddr}
+### vaddr {#Api.vaddr}
 
 
 #### Request

@@ -10,7 +10,7 @@
 
 <p>This protocol can be used to connect to a package.</p>
 
-### ConnectPackage {#test.fidl.pkg/Harness.ConnectPackage}
+### ConnectPackage {#Harness.ConnectPackage}
 
 <p>Connects to a package backed by either pkgfs or pkg-dir. A package is a directory tree with
 additional constraints: e.g. there is a meta/ subdirectory, meta/contents and meta/package

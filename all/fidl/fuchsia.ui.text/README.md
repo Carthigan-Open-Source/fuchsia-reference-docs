@@ -15,7 +15,7 @@ Assumptions:</p>
 <li>no support for conflict resolution</li>
 </ul>
 
-### Replace {#fuchsia.ui.text/EditableTextField.Replace}
+### Replace {#EditableTextField.Replace}
 
 <p>Replaces text in the range with <code>new_text</code>.
 Can be used to replace, insert, or delete text.
@@ -48,7 +48,7 @@ As a result of calling this method text field content is updated as well as
 <p>Text retrieving and state monitoring capabilities of the <code>TextField</code>.
 This protocol should not be used directly by clients, <code>TextField</code> should be used instead.</p>
 
-### GetContents {#fuchsia.ui.text/ReadableTextField.GetContents}
+### GetContents {#ReadableTextField.GetContents}
 
 <p>Returns a string of unicode code points between two positions.
 It's the caller's responsibility to make sure that text isn't too long for a FIDL
@@ -81,7 +81,7 @@ calls.</p>
             </td>
         </tr></table>
 
-### WatchState {#fuchsia.ui.text/ReadableTextField.WatchState}
+### WatchState {#ReadableTextField.WatchState}
 
 <p>Returns current state of the <code>TextField</code>. First call to this method will be
 responded immediately. Responses to subsequent requests are responded as <code>revision</code>
@@ -110,7 +110,7 @@ number of <code>TextInputState</code> changes.</p>
 text input.
 Clients should be only using <code>TextField</code>.</p>
 
-### GetContents {#fuchsia.ui.text/TextField.GetContents}
+### GetContents {#TextField.GetContents}
 
 <p>Returns a string of unicode code points between two positions.
 It's the caller's responsibility to make sure that text isn't too long for a FIDL
@@ -143,7 +143,7 @@ calls.</p>
             </td>
         </tr></table>
 
-### Replace {#fuchsia.ui.text/TextField.Replace}
+### Replace {#TextField.Replace}
 
 <p>Replaces text in the range with <code>new_text</code>.
 Can be used to replace, insert, or delete text.
@@ -170,7 +170,7 @@ As a result of calling this method text field content is updated as well as
 
 
 
-### WatchState {#fuchsia.ui.text/TextField.WatchState}
+### WatchState {#TextField.WatchState}
 
 <p>Returns current state of the <code>TextField</code>. First call to this method will be
 responded immediately. Responses to subsequent requests are responded as <code>revision</code>
@@ -206,7 +206,7 @@ number passed to BeginEdit is still valid. TextFieldLegacy implementations can
 assume that there will only be one client at a time; they don't need to
 keep track of a separate transaction list for each client.</p>
 
-### AbortEdit {#fuchsia.ui.text/TextFieldLegacy.AbortEdit}
+### AbortEdit {#TextFieldLegacy.AbortEdit}
 
 <p>Discards the current transaction.</p>
 
@@ -217,7 +217,7 @@ keep track of a separate transaction list for each client.</p>
 
 
 
-### BeginEdit {#fuchsia.ui.text/TextFieldLegacy.BeginEdit}
+### BeginEdit {#TextFieldLegacy.BeginEdit}
 
 <p>Starts a transaction. If it's called a second time with no CommitEdit()
 call, the changes from the first uncommitted transaction are discarded as
@@ -235,7 +235,7 @@ though AbortEdit() was called.</p>
 
 
 
-### ClearComposition {#fuchsia.ui.text/TextFieldLegacy.ClearComposition}
+### ClearComposition {#TextFieldLegacy.ClearComposition}
 
 <p>Clears both the composition range, and the composition highlight range.</p>
 
@@ -246,7 +246,7 @@ though AbortEdit() was called.</p>
 
 
 
-### ClearDeadKeyHighlight {#fuchsia.ui.text/TextFieldLegacy.ClearDeadKeyHighlight}
+### ClearDeadKeyHighlight {#TextFieldLegacy.ClearDeadKeyHighlight}
 
 <p>Clears the dead key highlight range.</p>
 
@@ -257,7 +257,7 @@ though AbortEdit() was called.</p>
 
 
 
-### CommitEdit {#fuchsia.ui.text/TextFieldLegacy.CommitEdit}
+### CommitEdit {#TextFieldLegacy.CommitEdit}
 
 <p>If the transaction's revision number (from BeginEdit) is still current,
 runs all edit commands queued in this transaction. If not, returns
@@ -279,7 +279,7 @@ runs all edit commands queued in this transaction. If not, returns
             </td>
         </tr></table>
 
-### Contents {#fuchsia.ui.text/TextFieldLegacy.Contents}
+### Contents {#TextFieldLegacy.Contents}
 
 <p>Returns string of unicode code points between two positions</p>
 
@@ -319,7 +319,7 @@ runs all edit commands queued in this transaction. If not, returns
             </td>
         </tr></table>
 
-### Distance {#fuchsia.ui.text/TextFieldLegacy.Distance}
+### Distance {#TextFieldLegacy.Distance}
 
 <p>Returns number of unicode code points between two positions. If the position range.start is after
 range.end, then the range is considered <code>inverted</code> and distance will be negative.
@@ -356,7 +356,7 @@ For all positions A and B, PositionOffset(A, Distance(A, B)) == B</p>
             </td>
         </tr></table>
 
-### OnUpdate {#fuchsia.ui.text/TextFieldLegacy.OnUpdate}
+### OnUpdate {#TextFieldLegacy.OnUpdate}
 
 <p>Any time the revision number increments, this event fires, with the latest version of
 the state. It also fires when a new client connects to the service, so it can get an
@@ -374,7 +374,7 @@ initial state without waiting for an edit.</p>
             </td>
         </tr></table>
 
-### PositionOffset {#fuchsia.ui.text/TextFieldLegacy.PositionOffset}
+### PositionOffset {#TextFieldLegacy.PositionOffset}
 
 <p>Returns a new position that is <code>offset</code> unicode code points away from <code>old_position</code></p>
 
@@ -414,7 +414,7 @@ initial state without waiting for an edit.</p>
             </td>
         </tr></table>
 
-### Replace {#fuchsia.ui.text/TextFieldLegacy.Replace}
+### Replace {#TextFieldLegacy.Replace}
 
 <p>Replaces text in the range with new_text. It's the client's
 responsibility to make sure new_text isn't too long for a FIDL message;
@@ -438,7 +438,7 @@ calls.</p>
 
 
 
-### SetComposition {#fuchsia.ui.text/TextFieldLegacy.SetComposition}
+### SetComposition {#TextFieldLegacy.SetComposition}
 
 <p>Sets the composition range and the composition highlight range. For more info,
 see TextState's comments.</p>
@@ -460,7 +460,7 @@ see TextState's comments.</p>
 
 
 
-### SetDeadKeyHighlight {#fuchsia.ui.text/TextFieldLegacy.SetDeadKeyHighlight}
+### SetDeadKeyHighlight {#TextFieldLegacy.SetDeadKeyHighlight}
 
 <p>Sets the dead key highlight range. For more info, see TextState's comments.</p>
 
@@ -476,7 +476,7 @@ see TextState's comments.</p>
 
 
 
-### SetSelection {#fuchsia.ui.text/TextFieldLegacy.SetSelection}
+### SetSelection {#TextFieldLegacy.SetSelection}
 
 <p>Sets the selection range.</p>
 
@@ -497,7 +497,7 @@ see TextState's comments.</p>
 
 <p>Allows clients to receive a <code>TextField</code> interface for the currently focused text field.</p>
 
-### WatchFocusedTextField {#fuchsia.ui.text/TextInputContext.WatchFocusedTextField}
+### WatchFocusedTextField {#TextInputContext.WatchFocusedTextField}
 
 <p>Get current focused text field.
 Server will not respond until a text field is focused. Server also responds when
@@ -529,7 +529,7 @@ interface for the currently focused text field. Requests to this TextField
 interface are proxied through the TextManager to batch edits together,
 and to ensure requests aren't sent to unfocused TextFields.</p>
 
-### HideKeyboard {#fuchsia.ui.text/TextInputContextLegacy.HideKeyboard}
+### HideKeyboard {#TextInputContextLegacy.HideKeyboard}
 
 <p>Tells anyone listening to ImeVisibilityService (usually a shell) to hide
 the onscreen keyboard.</p>
@@ -541,7 +541,7 @@ the onscreen keyboard.</p>
 
 
 
-### OnFocus {#fuchsia.ui.text/TextInputContextLegacy.OnFocus}
+### OnFocus {#TextInputContextLegacy.OnFocus}
 
 <p>This event fires any time a new text field is focused. It also is sent to
 newly connected keyboards when they connect, if there is a focused text
@@ -559,7 +559,7 @@ field. If focus is lost, the TextField handle will be closed.</p>
             </td>
         </tr></table>
 
-### OnInputEvent {#fuchsia.ui.text/TextInputContextLegacy.OnInputEvent}
+### OnInputEvent {#TextInputContextLegacy.OnInputEvent}
 
 <p>This event fires any time a physical keyboard event is sent to the
 TextManager. The keyboard may translate it into an edit on the focused
@@ -579,7 +579,7 @@ Deprecated: <code>OnKey3Event</code> should be used instead.</p>
             </td>
         </tr></table>
 
-### OnKey3Event {#fuchsia.ui.text/TextInputContextLegacy.OnKey3Event}
+### OnKey3Event {#TextInputContextLegacy.OnKey3Event}
 
 <p>This event fires any time a physical keyboard event is sent to the
 TextManager. The keyboard may translate it into an edit on the focused
@@ -604,7 +604,7 @@ as the routing for keyboard events and keymaps evolves.</p>
 <p>Allows clients to manage currently focused <code>TextField</code> interface.
 When the focused text field changes, <code>TextInputContext</code> clients receive a notification.</p>
 
-### CreateNewFocusedTextField {#fuchsia.ui.text/TextInputContextManager.CreateNewFocusedTextField}
+### CreateNewFocusedTextField {#TextInputContextManager.CreateNewFocusedTextField}
 
 <p>Create a new focused <code>TextField</code> handle and binds the <code>TextField</code> to the channel
 provided, following the recommended pattern for request pipelining.
@@ -626,7 +626,7 @@ Server will not respond until the client is focused.</p>
 
 
 
-### SetView {#fuchsia.ui.text/TextInputContextManager.SetView}
+### SetView {#TextInputContextManager.SetView}
 
 <p>Reports client's <code>ViewRef</code> to the protocol provider.
 Server ensures the client is focused prior to handling other methods defined in

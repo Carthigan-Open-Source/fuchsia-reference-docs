@@ -9,7 +9,7 @@
 *Defined in [banjo.examples.handles/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/handles.test.fidl;l=15)*
 
 
-### DoSomething {#banjo.examples.handles/Doer.DoSomething}
+### DoSomething {#Doer.DoSomething}
 
 
 #### Request
@@ -28,7 +28,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### DoSomethingElse {#banjo.examples.handles/Doer.DoSomethingElse}
+### DoSomethingElse {#Doer.DoSomethingElse}
 
 
 #### Request

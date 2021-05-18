@@ -9,7 +9,7 @@
 *Defined in [fuchsia.developer.tiles/tiles.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.tiles/tiles.fidl;l=11)*
 
 
-### AddTileFromURL {#fuchsia.developer.tiles/Controller.AddTileFromURL}
+### AddTileFromURL {#Controller.AddTileFromURL}
 
 <p>Instantiates a component by its URL and adds a tile backed by that component's ViewProvider.
 Returns a key for the tile that can be used for resizing or removing the tile, or 0 on failure.</p>
@@ -45,7 +45,7 @@ Returns a key for the tile that can be used for resizing or removing the tile, o
             </td>
         </tr></table>
 
-### AddTileFromViewProvider {#fuchsia.developer.tiles/Controller.AddTileFromViewProvider}
+### AddTileFromViewProvider {#Controller.AddTileFromViewProvider}
 
 <p>Adds a tile backed by a view from the view provider.
 Returns a key for the tile that can be used for resizing or removing the tile, or 0 on failure.</p>
@@ -76,7 +76,7 @@ Returns a key for the tile that can be used for resizing or removing the tile, o
             </td>
         </tr></table>
 
-### ListTiles {#fuchsia.developer.tiles/Controller.ListTiles}
+### ListTiles {#Controller.ListTiles}
 
 <p>Returns a list of tiles.</p>
 
@@ -111,7 +111,7 @@ Returns a key for the tile that can be used for resizing or removing the tile, o
             </td>
         </tr></table>
 
-### Quit {#fuchsia.developer.tiles/Controller.Quit}
+### Quit {#Controller.Quit}
 
 <p>Asks the tiles component to quit.</p>
 
@@ -122,7 +122,7 @@ Returns a key for the tile that can be used for resizing or removing the tile, o
 
 
 
-### RemoveTile {#fuchsia.developer.tiles/Controller.RemoveTile}
+### RemoveTile {#Controller.RemoveTile}
 
 <p>Removes the tile with the given key.</p>
 

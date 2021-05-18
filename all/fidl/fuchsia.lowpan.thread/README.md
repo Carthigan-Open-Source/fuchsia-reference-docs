@@ -13,7 +13,7 @@ Only one instance of this protocol may be valid at a time: after the
 first request all subsequent requests for this protocol will fail until
 the first instance is closed.</p>
 
-### MakeJoinable {#fuchsia.lowpan.thread/LegacyJoining.MakeJoinable}
+### MakeJoinable {#LegacyJoining.MakeJoinable}
 
 <p>Makes the interface joinable for Thread devices that need to use a
 non-standard in-band commissioning protocol. It is not used for

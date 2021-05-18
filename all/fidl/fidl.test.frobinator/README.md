@@ -13,7 +13,7 @@
 *Defined in [fidl.test.frobinator/frobinator.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/testing/fidl/frobinator.test.fidl;l=12)*
 
 
-### Fail {#fidl.test.frobinator/Frobinator.Fail}
+### Fail {#Frobinator.Fail}
 
 
 #### Request
@@ -37,7 +37,7 @@
             </td>
         </tr></table>
 
-### FailHard {#fidl.test.frobinator/Frobinator.FailHard}
+### FailHard {#Frobinator.FailHard}
 
 
 #### Request
@@ -61,7 +61,7 @@
             </td>
         </tr></table>
 
-### FailHardest {#fidl.test.frobinator/Frobinator.FailHardest}
+### FailHardest {#Frobinator.FailHardest}
 
 
 #### Request
@@ -85,7 +85,7 @@
             </td>
         </tr></table>
 
-### Frob {#fidl.test.frobinator/Frobinator.Frob}
+### Frob {#Frobinator.Frob}
 
 
 #### Request
@@ -100,7 +100,7 @@
 
 
 
-### Grob {#fidl.test.frobinator/Frobinator.Grob}
+### Grob {#Frobinator.Grob}
 
 
 #### Request
@@ -124,7 +124,7 @@
             </td>
         </tr></table>
 
-### Hrob {#fidl.test.frobinator/Frobinator.Hrob}
+### Hrob {#Frobinator.Hrob}
 
 
 
@@ -139,7 +139,7 @@
             </td>
         </tr></table>
 
-### SendEventHandle {#fidl.test.frobinator/Frobinator.SendEventHandle}
+### SendEventHandle {#Frobinator.SendEventHandle}
 
 
 #### Request
@@ -154,7 +154,7 @@
 
 
 
-### SendProtocol {#fidl.test.frobinator/Frobinator.SendProtocol}
+### SendProtocol {#Frobinator.SendProtocol}
 
 
 #### Request

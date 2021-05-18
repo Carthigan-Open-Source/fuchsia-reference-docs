@@ -9,7 +9,7 @@
 *Defined in [fuchsia.modular.test.harness/test_harness_builder.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/lib/modular/testing/cpp/test_harness_builder.test.fidl;l=8)*
 
 
-### Ping {#fuchsia.modular.test.harness/Pinger.Ping}
+### Ping {#Pinger.Ping}
 
 
 #### Request

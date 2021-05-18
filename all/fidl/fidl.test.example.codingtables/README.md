@@ -9,7 +9,7 @@
 *Defined in [fidl.test.example.codingtables/coding_tables.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/c/coding_tables_tests/coding_tables.test.fidl;l=96)*
 
 
-### ForeignXUnions {#fidl.test.example.codingtables/Coding.ForeignXUnions}
+### ForeignXUnions {#Coding.ForeignXUnions}
 
 
 #### Request
@@ -33,7 +33,7 @@
             </td>
         </tr></table>
 
-### MyBits {#fidl.test.example.codingtables/Coding.MyBits}
+### MyBits {#Coding.MyBits}
 
 
 #### Request
@@ -48,7 +48,7 @@
 
 
 
-### MyEnum {#fidl.test.example.codingtables/Coding.MyEnum}
+### MyEnum {#Coding.MyEnum}
 
 
 #### Request
@@ -63,7 +63,7 @@
 
 
 
-### MyStrictXUnion {#fidl.test.example.codingtables/Coding.MyStrictXUnion}
+### MyStrictXUnion {#Coding.MyStrictXUnion}
 
 
 #### Request
@@ -78,7 +78,7 @@
 
 
 
-### MyStrictXUnion2 {#fidl.test.example.codingtables/Coding.MyStrictXUnion2}
+### MyStrictXUnion2 {#Coding.MyStrictXUnion2}
 
 
 #### Request
@@ -93,7 +93,7 @@
 
 
 
-### MyXUnion {#fidl.test.example.codingtables/Coding.MyXUnion}
+### MyXUnion {#Coding.MyXUnion}
 
 
 #### Request
@@ -108,7 +108,7 @@
 
 
 
-### MyXUnion2 {#fidl.test.example.codingtables/Coding.MyXUnion2}
+### MyXUnion2 {#Coding.MyXUnion2}
 
 
 #### Request
@@ -123,7 +123,7 @@
 
 
 
-### NumberCollision {#fidl.test.example.codingtables/Coding.NumberCollision}
+### NumberCollision {#Coding.NumberCollision}
 
 
 #### Request
@@ -138,7 +138,7 @@
 
 
 
-### SomeStruct {#fidl.test.example.codingtables/Coding.SomeStruct}
+### SomeStruct {#Coding.SomeStruct}
 
 
 #### Request
@@ -153,7 +153,7 @@
 
 
 
-### StructWithSomeFieldsRemovedFromCodingTables {#fidl.test.example.codingtables/Coding.StructWithSomeFieldsRemovedFromCodingTables}
+### StructWithSomeFieldsRemovedFromCodingTables {#Coding.StructWithSomeFieldsRemovedFromCodingTables}
 
 
 #### Request
@@ -168,7 +168,7 @@
 
 
 
-### VectorOfMyStrictXUnion {#fidl.test.example.codingtables/Coding.VectorOfMyStrictXUnion}
+### VectorOfMyStrictXUnion {#Coding.VectorOfMyStrictXUnion}
 
 
 #### Request
@@ -183,7 +183,7 @@
 
 
 
-### VectorOfMyTable {#fidl.test.example.codingtables/Coding.VectorOfMyTable}
+### VectorOfMyTable {#Coding.VectorOfMyTable}
 
 
 #### Request
@@ -198,7 +198,7 @@
 
 
 
-### VectorOfMyXUnion {#fidl.test.example.codingtables/Coding.VectorOfMyXUnion}
+### VectorOfMyXUnion {#Coding.VectorOfMyXUnion}
 
 
 #### Request

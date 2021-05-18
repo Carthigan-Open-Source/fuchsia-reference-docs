@@ -17,7 +17,7 @@ Service will no longer determine state based on input to the
 fuchsia.ui.activity.Tracker protocol, and instead will only report state
 transitions occuring through the Control protocol.</p>
 
-### SetState {#fuchsia.ui.activity.control/Control.SetState}
+### SetState {#Control.SetState}
 
 <p>Sets the Activity Service's state to <code>state</code>.
 All listeners registered through the Provider protocol will immediately

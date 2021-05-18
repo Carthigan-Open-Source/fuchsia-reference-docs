@@ -9,7 +9,7 @@
 *Defined in [test.logs.budget/socket_puppet.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/diagnostics/archivist/tests/logs-budget/fidl/socket_puppet.test.fidl;l=13)*
 
 
-### ConnectToLogSink {#test.logs.budget/SocketPuppet.ConnectToLogSink}
+### ConnectToLogSink {#SocketPuppet.ConnectToLogSink}
 
 
 #### Request
@@ -23,7 +23,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### EmitPacket {#test.logs.budget/SocketPuppet.EmitPacket}
+### EmitPacket {#SocketPuppet.EmitPacket}
 
 
 #### Request
@@ -46,7 +46,7 @@
 *Defined in [test.logs.budget/socket_puppet.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/diagnostics/archivist/tests/logs-budget/fidl/socket_puppet.test.fidl;l=8)*
 
 
-### ControlPuppet {#test.logs.budget/SocketPuppetController.ControlPuppet}
+### ControlPuppet {#SocketPuppetController.ControlPuppet}
 
 <p>Send a puppet client to the controller. This channel is closed after this call.</p>
 

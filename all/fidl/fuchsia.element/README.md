@@ -11,7 +11,7 @@
 <p>An interface to create, read, update, and delete annotations,
 typically on an element or its view.</p>
 
-### GetAnnotations {#fuchsia.element/AnnotationController.GetAnnotations}
+### GetAnnotations {#AnnotationController.GetAnnotations}
 
 <p>Returns the current <code>Annotations</code> for the element.</p>
 <ul>
@@ -34,7 +34,7 @@ typically on an element or its view.</p>
             </td>
         </tr></table>
 
-### UpdateAnnotations {#fuchsia.element/AnnotationController.UpdateAnnotations}
+### UpdateAnnotations {#AnnotationController.UpdateAnnotations}
 
 <p>Adds, updates, and removes annotations.</p>
 <p>The server is expected to adhere to the following conventions:</p>
@@ -94,7 +94,7 @@ remains in the session and is not destroyed. Once <code>Controller</code> is clo
 the element and its component will be terminated. The element may also terminate
 itself, which will cause <code>Controller</code> to close.</p>
 
-### GetAnnotations {#fuchsia.element/Controller.GetAnnotations}
+### GetAnnotations {#Controller.GetAnnotations}
 
 <p>Returns the current <code>Annotations</code> for the element.</p>
 <ul>
@@ -117,7 +117,7 @@ itself, which will cause <code>Controller</code> to close.</p>
             </td>
         </tr></table>
 
-### UpdateAnnotations {#fuchsia.element/Controller.UpdateAnnotations}
+### UpdateAnnotations {#Controller.UpdateAnnotations}
 
 <p>Adds, updates, and removes annotations.</p>
 <p>The server is expected to adhere to the following conventions:</p>
@@ -175,7 +175,7 @@ its child that presents element views.</p>
 <p>The presented views can be annotated with <code>fuchsia.element.Annotations</code> to communicate
 presentation properties to the <code>GraphicalPresenter</code>.</p>
 
-### PresentView {#fuchsia.element/GraphicalPresenter.PresentView}
+### PresentView {#GraphicalPresenter.PresentView}
 
 <p>Presents the view described by <code>view_spec</code>.</p>
 <h2>ViewController</h2>
@@ -248,7 +248,7 @@ element to the session via the <code>Manager</code> protocol. Similarly,
 the element proposer may be part of an interactive user interface that
 proposes elements based on user input.</p>
 
-### ProposeElement {#fuchsia.element/Manager.ProposeElement}
+### ProposeElement {#Manager.ProposeElement}
 
 <p>Proposes to add an element to the session.</p>
 <p>If <code>ProposeElement</code> returns without error, the caller can assume
@@ -336,7 +336,7 @@ component once the <code>ViewController</code> is closed.</p>
 <li><code>ZX_OK</code> when the view is dismissed</li>
 </ul>
 
-### Dismiss {#fuchsia.element/ViewController.Dismiss}
+### Dismiss {#ViewController.Dismiss}
 
 <p>Instructs the presenter to dismiss the associated view.</p>
 <p>This call results in the <code>ViewController</code> being closed with a
@@ -351,7 +351,7 @@ instance serving the view can be terminated.</p>
 
 
 
-### OnPresented {#fuchsia.element/ViewController.OnPresented}
+### OnPresented {#ViewController.OnPresented}
 
 <p>Informs the view controller that the view was presented successfully.</p>
 

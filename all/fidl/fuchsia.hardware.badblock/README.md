@@ -9,7 +9,7 @@
 *Defined in [fuchsia.hardware.badblock/bad-block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.badblock/bad-block.fidl;l=10)*
 
 
-### GetBadBlockList {#fuchsia.hardware.badblock/BadBlock.GetBadBlockList}
+### GetBadBlockList {#BadBlock.GetBadBlockList}
 
 <p>Fills in |bad_blocks| with a list of bad blocks, up until
 |bad_blocks_count|. The order of blocks is undefined.
@@ -38,7 +38,7 @@ equal to 0 in order to determine how large the |bad_blocks| is.</p>
             </td>
         </tr></table>
 
-### MarkBlockBad {#fuchsia.hardware.badblock/BadBlock.MarkBlockBad}
+### MarkBlockBad {#BadBlock.MarkBlockBad}
 
 <p>Sets |block| as bad. If block is already marked bad, it has no effect.</p>
 

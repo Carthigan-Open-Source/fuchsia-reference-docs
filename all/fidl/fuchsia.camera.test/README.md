@@ -11,7 +11,7 @@
 <p>This interface provides manipulation methods for a standard DeviceWatcher. This is intended for
 test purposes only.</p>
 
-### InjectDevice {#fuchsia.camera.test/DeviceWatcherTester.InjectDevice}
+### InjectDevice {#DeviceWatcherTester.InjectDevice}
 
 <p>Inserts the given controller implementation as a new device.</p>
 

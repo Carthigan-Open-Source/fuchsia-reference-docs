@@ -10,7 +10,7 @@
 
 <p>Provides access to the system's routing state.</p>
 
-### Resolve {#fuchsia.net.routes/State.Resolve}
+### Resolve {#State.Resolve}
 
 <p>Resolves the route to a destination.</p>
 <ul>

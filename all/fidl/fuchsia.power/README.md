@@ -10,7 +10,7 @@
 
 <p>Provider interface used to obtain battery status details</p>
 
-### GetBatteryInfo {#fuchsia.power/BatteryInfoProvider.GetBatteryInfo}
+### GetBatteryInfo {#BatteryInfoProvider.GetBatteryInfo}
 
 <p>Gets battery info</p>
 
@@ -30,7 +30,7 @@
             </td>
         </tr></table>
 
-### Watch {#fuchsia.power/BatteryInfoProvider.Watch}
+### Watch {#BatteryInfoProvider.Watch}
 
 <p>Registers a watcher for battery info changes</p>
 
@@ -51,7 +51,7 @@
 
 <p>Watcher on battery info</p>
 
-### OnChangeBatteryInfo {#fuchsia.power/BatteryInfoWatcher.OnChangeBatteryInfo}
+### OnChangeBatteryInfo {#BatteryInfoWatcher.OnChangeBatteryInfo}
 
 <p>Callback triggered when battery info changes</p>
 
@@ -76,7 +76,7 @@
 
 <p>General manager interface for battery management</p>
 
-### GetBatteryInfo {#fuchsia.power/BatteryManager.GetBatteryInfo}
+### GetBatteryInfo {#BatteryManager.GetBatteryInfo}
 
 <p>Gets battery info</p>
 
@@ -96,7 +96,7 @@
             </td>
         </tr></table>
 
-### Watch {#fuchsia.power/BatteryManager.Watch}
+### Watch {#BatteryManager.Watch}
 
 <p>Registers a watcher for battery info changes</p>
 

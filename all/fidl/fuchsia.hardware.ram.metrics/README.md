@@ -19,7 +19,7 @@ channel[3] &lt;- image_isp + h264_encoder</p>
 <p>The number of channels and which bit patterns to use for each port
 are hardware specific.</p>
 
-### GetDdrWindowingResults {#fuchsia.hardware.ram.metrics/Device.GetDdrWindowingResults}
+### GetDdrWindowingResults {#Device.GetDdrWindowingResults}
 
 <p>Retrieve the DDR Windowing tool results
 The windowing tool runs in the bootloader and stores results in a sticky register.</p>
@@ -43,7 +43,7 @@ reading the sticky register.</p>
             </td>
         </tr></table>
 
-### MeasureBandwidth {#fuchsia.hardware.ram.metrics/Device.MeasureBandwidth}
+### MeasureBandwidth {#Device.MeasureBandwidth}
 
 <p>Trigger one measurement. This can be called again before the reply
 arrives but it won't be serviced until previous requests are completed.</p>

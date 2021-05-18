@@ -49,7 +49,7 @@ would be reasonable to mint a new augmentation.</li>
 <li>The augmented data are scoped to the view of the client.</li>
 </ul>
 
-### Upgrade {#fuchsia.ui.pointer.augment/GlobalMouse.Upgrade}
+### Upgrade {#GlobalMouse.Upgrade}
 
 <p>An exchange from an <code>original</code> mouse protocol endpoint to an <code>augmented</code>
 mouse protocol endpoint. If successful, <code>error</code> is empty, <code>original</code> is
@@ -89,7 +89,7 @@ the <code>error</code> carries back <code>original</code> for the client's use, 
 <p>A method for a client to upgrade its touch event protocol to additionally
 receive local-hit data for touch events.</p>
 
-### Upgrade {#fuchsia.ui.pointer.augment/LocalHit.Upgrade}
+### Upgrade {#LocalHit.Upgrade}
 
 <p>An exchange from an <code>original</code> touch protocol endpoint to an <code>augmented</code>
 touch protocol endpoint. If successful, <code>error</code> is empty, <code>original</code> is
@@ -131,7 +131,7 @@ about the global position of mouse events, and otherwise identical in
 operation. See <a class='link' href='#fuchsia.ui.pointer.MouseSource'>fuchsia.ui.pointer.MouseSource</a> for regular usage
 information.</p>
 
-### Watch {#fuchsia.ui.pointer.augment/MouseSourceWithGlobalMouse.Watch}
+### Watch {#MouseSourceWithGlobalMouse.Watch}
 
 <p>Identical usage to <a class='link' href='#fuchsia.ui.pointer.MouseSource.Watch'>fuchsia.ui.pointer.MouseSource.Watch</a>, but with
 augmented data.</p>
@@ -160,7 +160,7 @@ about the local-hit position of touch events, and otherwise identical in
 operation. See <a class='link' href='#fuchsia.ui.pointer.TouchSource'>fuchsia.ui.pointer.TouchSource</a> for regular usage
 information.</p>
 
-### UpdateResponse {#fuchsia.ui.pointer.augment/TouchSourceWithLocalHit.UpdateResponse}
+### UpdateResponse {#TouchSourceWithLocalHit.UpdateResponse}
 
 <p>Identical usage to <a class='link' href='#fuchsia.ui.pointer.TouchSource.UpdateResponse'>fuchsia.ui.pointer.TouchSource.UpdateResponse</a>.</p>
 
@@ -185,7 +185,7 @@ information.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### Watch {#fuchsia.ui.pointer.augment/TouchSourceWithLocalHit.Watch}
+### Watch {#TouchSourceWithLocalHit.Watch}
 
 <p>Identical usage to <a class='link' href='#fuchsia.ui.pointer.TouchSource.Watch'>fuchsia.ui.pointer.TouchSource.Watch</a>, but with
 augmented data.</p>

@@ -9,7 +9,7 @@
 *Defined in [banjo.examples.types/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/types.test.fidl;l=18)*
 
 
-### Copy {#banjo.examples.types/this_is_an_interface.Copy}
+### Copy {#this_is_an_interface.Copy}
 
 
 #### Request

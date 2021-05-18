@@ -9,7 +9,7 @@
 *Defined in [fidl.test.dangerous.method.event.arguments.lower3/fidl.test.dangerous.method.event.arguments.lower3.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.method.event.arguments.lower3.test.fidl;l=7)*
 
 
-### Event0 {#fidl.test.dangerous.method.event.arguments.lower3/DangerousResponseArguments.Event0}
+### Event0 {#DangerousResponseArguments.Event0}
 
 
 
@@ -24,7 +24,7 @@
             </td>
         </tr></table>
 
-### Event1 {#fidl.test.dangerous.method.event.arguments.lower3/DangerousResponseArguments.Event1}
+### Event1 {#DangerousResponseArguments.Event1}
 
 
 
@@ -39,7 +39,7 @@
             </td>
         </tr></table>
 
-### Event10 {#fidl.test.dangerous.method.event.arguments.lower3/DangerousResponseArguments.Event10}
+### Event10 {#DangerousResponseArguments.Event10}
 
 
 
@@ -54,7 +54,7 @@
             </td>
         </tr></table>
 
-### Event11 {#fidl.test.dangerous.method.event.arguments.lower3/DangerousResponseArguments.Event11}
+### Event11 {#DangerousResponseArguments.Event11}
 
 
 
@@ -69,7 +69,7 @@
             </td>
         </tr></table>
 
-### Event12 {#fidl.test.dangerous.method.event.arguments.lower3/DangerousResponseArguments.Event12}
+### Event12 {#DangerousResponseArguments.Event12}
 
 
 
@@ -84,7 +84,7 @@
             </td>
         </tr></table>
 
-### Event13 {#fidl.test.dangerous.method.event.arguments.lower3/DangerousResponseArguments.Event13}
+### Event13 {#DangerousResponseArguments.Event13}
 
 
 
@@ -99,7 +99,7 @@
             </td>
         </tr></table>
 
-### Event14 {#fidl.test.dangerous.method.event.arguments.lower3/DangerousResponseArguments.Event14}
+### Event14 {#DangerousResponseArguments.Event14}
 
 
 
@@ -114,7 +114,7 @@
             </td>
         </tr></table>
 
-### Event15 {#fidl.test.dangerous.method.event.arguments.lower3/DangerousResponseArguments.Event15}
+### Event15 {#DangerousResponseArguments.Event15}
 
 
 
@@ -129,7 +129,7 @@
             </td>
         </tr></table>
 
-### Event16 {#fidl.test.dangerous.method.event.arguments.lower3/DangerousResponseArguments.Event16}
+### Event16 {#DangerousResponseArguments.Event16}
 
 
 
@@ -144,7 +144,7 @@
             </td>
         </tr></table>
 
-### Event17 {#fidl.test.dangerous.method.event.arguments.lower3/DangerousResponseArguments.Event17}
+### Event17 {#DangerousResponseArguments.Event17}
 
 
 
@@ -159,7 +159,7 @@
             </td>
         </tr></table>
 
-### Event18 {#fidl.test.dangerous.method.event.arguments.lower3/DangerousResponseArguments.Event18}
+### Event18 {#DangerousResponseArguments.Event18}
 
 
 
@@ -174,7 +174,7 @@
             </td>
         </tr></table>
 
-### Event19 {#fidl.test.dangerous.method.event.arguments.lower3/DangerousResponseArguments.Event19}
+### Event19 {#DangerousResponseArguments.Event19}
 
 
 
@@ -189,7 +189,7 @@
             </td>
         </tr></table>
 
-### Event2 {#fidl.test.dangerous.method.event.arguments.lower3/DangerousResponseArguments.Event2}
+### Event2 {#DangerousResponseArguments.Event2}
 
 
 
@@ -204,7 +204,7 @@
             </td>
         </tr></table>
 
-### Event20 {#fidl.test.dangerous.method.event.arguments.lower3/DangerousResponseArguments.Event20}
+### Event20 {#DangerousResponseArguments.Event20}
 
 
 
@@ -219,7 +219,7 @@
             </td>
         </tr></table>
 
-### Event21 {#fidl.test.dangerous.method.event.arguments.lower3/DangerousResponseArguments.Event21}
+### Event21 {#DangerousResponseArguments.Event21}
 
 
 
@@ -234,7 +234,7 @@
             </td>
         </tr></table>
 
-### Event22 {#fidl.test.dangerous.method.event.arguments.lower3/DangerousResponseArguments.Event22}
+### Event22 {#DangerousResponseArguments.Event22}
 
 
 
@@ -249,7 +249,7 @@
             </td>
         </tr></table>
 
-### Event23 {#fidl.test.dangerous.method.event.arguments.lower3/DangerousResponseArguments.Event23}
+### Event23 {#DangerousResponseArguments.Event23}
 
 
 
@@ -264,7 +264,7 @@
             </td>
         </tr></table>
 
-### Event24 {#fidl.test.dangerous.method.event.arguments.lower3/DangerousResponseArguments.Event24}
+### Event24 {#DangerousResponseArguments.Event24}
 
 
 
@@ -279,7 +279,7 @@
             </td>
         </tr></table>
 
-### Event25 {#fidl.test.dangerous.method.event.arguments.lower3/DangerousResponseArguments.Event25}
+### Event25 {#DangerousResponseArguments.Event25}
 
 
 
@@ -294,7 +294,7 @@
             </td>
         </tr></table>
 
-### Event26 {#fidl.test.dangerous.method.event.arguments.lower3/DangerousResponseArguments.Event26}
+### Event26 {#DangerousResponseArguments.Event26}
 
 
 
@@ -309,7 +309,7 @@
             </td>
         </tr></table>
 
-### Event27 {#fidl.test.dangerous.method.event.arguments.lower3/DangerousResponseArguments.Event27}
+### Event27 {#DangerousResponseArguments.Event27}
 
 
 
@@ -324,7 +324,7 @@
             </td>
         </tr></table>
 
-### Event28 {#fidl.test.dangerous.method.event.arguments.lower3/DangerousResponseArguments.Event28}
+### Event28 {#DangerousResponseArguments.Event28}
 
 
 
@@ -339,7 +339,7 @@
             </td>
         </tr></table>
 
-### Event29 {#fidl.test.dangerous.method.event.arguments.lower3/DangerousResponseArguments.Event29}
+### Event29 {#DangerousResponseArguments.Event29}
 
 
 
@@ -354,7 +354,7 @@
             </td>
         </tr></table>
 
-### Event3 {#fidl.test.dangerous.method.event.arguments.lower3/DangerousResponseArguments.Event3}
+### Event3 {#DangerousResponseArguments.Event3}
 
 
 
@@ -369,7 +369,7 @@
             </td>
         </tr></table>
 
-### Event30 {#fidl.test.dangerous.method.event.arguments.lower3/DangerousResponseArguments.Event30}
+### Event30 {#DangerousResponseArguments.Event30}
 
 
 
@@ -384,7 +384,7 @@
             </td>
         </tr></table>
 
-### Event31 {#fidl.test.dangerous.method.event.arguments.lower3/DangerousResponseArguments.Event31}
+### Event31 {#DangerousResponseArguments.Event31}
 
 
 
@@ -399,7 +399,7 @@
             </td>
         </tr></table>
 
-### Event32 {#fidl.test.dangerous.method.event.arguments.lower3/DangerousResponseArguments.Event32}
+### Event32 {#DangerousResponseArguments.Event32}
 
 
 
@@ -414,7 +414,7 @@
             </td>
         </tr></table>
 
-### Event33 {#fidl.test.dangerous.method.event.arguments.lower3/DangerousResponseArguments.Event33}
+### Event33 {#DangerousResponseArguments.Event33}
 
 
 
@@ -429,7 +429,7 @@
             </td>
         </tr></table>
 
-### Event34 {#fidl.test.dangerous.method.event.arguments.lower3/DangerousResponseArguments.Event34}
+### Event34 {#DangerousResponseArguments.Event34}
 
 
 
@@ -444,7 +444,7 @@
             </td>
         </tr></table>
 
-### Event35 {#fidl.test.dangerous.method.event.arguments.lower3/DangerousResponseArguments.Event35}
+### Event35 {#DangerousResponseArguments.Event35}
 
 
 
@@ -459,7 +459,7 @@
             </td>
         </tr></table>
 
-### Event36 {#fidl.test.dangerous.method.event.arguments.lower3/DangerousResponseArguments.Event36}
+### Event36 {#DangerousResponseArguments.Event36}
 
 
 
@@ -474,7 +474,7 @@
             </td>
         </tr></table>
 
-### Event37 {#fidl.test.dangerous.method.event.arguments.lower3/DangerousResponseArguments.Event37}
+### Event37 {#DangerousResponseArguments.Event37}
 
 
 
@@ -489,7 +489,7 @@
             </td>
         </tr></table>
 
-### Event38 {#fidl.test.dangerous.method.event.arguments.lower3/DangerousResponseArguments.Event38}
+### Event38 {#DangerousResponseArguments.Event38}
 
 
 
@@ -504,7 +504,7 @@
             </td>
         </tr></table>
 
-### Event39 {#fidl.test.dangerous.method.event.arguments.lower3/DangerousResponseArguments.Event39}
+### Event39 {#DangerousResponseArguments.Event39}
 
 
 
@@ -519,7 +519,7 @@
             </td>
         </tr></table>
 
-### Event4 {#fidl.test.dangerous.method.event.arguments.lower3/DangerousResponseArguments.Event4}
+### Event4 {#DangerousResponseArguments.Event4}
 
 
 
@@ -534,7 +534,7 @@
             </td>
         </tr></table>
 
-### Event40 {#fidl.test.dangerous.method.event.arguments.lower3/DangerousResponseArguments.Event40}
+### Event40 {#DangerousResponseArguments.Event40}
 
 
 
@@ -549,7 +549,7 @@
             </td>
         </tr></table>
 
-### Event41 {#fidl.test.dangerous.method.event.arguments.lower3/DangerousResponseArguments.Event41}
+### Event41 {#DangerousResponseArguments.Event41}
 
 
 
@@ -564,7 +564,7 @@
             </td>
         </tr></table>
 
-### Event42 {#fidl.test.dangerous.method.event.arguments.lower3/DangerousResponseArguments.Event42}
+### Event42 {#DangerousResponseArguments.Event42}
 
 
 
@@ -579,7 +579,7 @@
             </td>
         </tr></table>
 
-### Event43 {#fidl.test.dangerous.method.event.arguments.lower3/DangerousResponseArguments.Event43}
+### Event43 {#DangerousResponseArguments.Event43}
 
 
 
@@ -594,7 +594,7 @@
             </td>
         </tr></table>
 
-### Event44 {#fidl.test.dangerous.method.event.arguments.lower3/DangerousResponseArguments.Event44}
+### Event44 {#DangerousResponseArguments.Event44}
 
 
 
@@ -609,7 +609,7 @@
             </td>
         </tr></table>
 
-### Event45 {#fidl.test.dangerous.method.event.arguments.lower3/DangerousResponseArguments.Event45}
+### Event45 {#DangerousResponseArguments.Event45}
 
 
 
@@ -624,7 +624,7 @@
             </td>
         </tr></table>
 
-### Event46 {#fidl.test.dangerous.method.event.arguments.lower3/DangerousResponseArguments.Event46}
+### Event46 {#DangerousResponseArguments.Event46}
 
 
 
@@ -639,7 +639,7 @@
             </td>
         </tr></table>
 
-### Event47 {#fidl.test.dangerous.method.event.arguments.lower3/DangerousResponseArguments.Event47}
+### Event47 {#DangerousResponseArguments.Event47}
 
 
 
@@ -654,7 +654,7 @@
             </td>
         </tr></table>
 
-### Event48 {#fidl.test.dangerous.method.event.arguments.lower3/DangerousResponseArguments.Event48}
+### Event48 {#DangerousResponseArguments.Event48}
 
 
 
@@ -669,7 +669,7 @@
             </td>
         </tr></table>
 
-### Event49 {#fidl.test.dangerous.method.event.arguments.lower3/DangerousResponseArguments.Event49}
+### Event49 {#DangerousResponseArguments.Event49}
 
 
 
@@ -684,7 +684,7 @@
             </td>
         </tr></table>
 
-### Event5 {#fidl.test.dangerous.method.event.arguments.lower3/DangerousResponseArguments.Event5}
+### Event5 {#DangerousResponseArguments.Event5}
 
 
 
@@ -699,7 +699,7 @@
             </td>
         </tr></table>
 
-### Event50 {#fidl.test.dangerous.method.event.arguments.lower3/DangerousResponseArguments.Event50}
+### Event50 {#DangerousResponseArguments.Event50}
 
 
 
@@ -714,7 +714,7 @@
             </td>
         </tr></table>
 
-### Event51 {#fidl.test.dangerous.method.event.arguments.lower3/DangerousResponseArguments.Event51}
+### Event51 {#DangerousResponseArguments.Event51}
 
 
 
@@ -729,7 +729,7 @@
             </td>
         </tr></table>
 
-### Event52 {#fidl.test.dangerous.method.event.arguments.lower3/DangerousResponseArguments.Event52}
+### Event52 {#DangerousResponseArguments.Event52}
 
 
 
@@ -744,7 +744,7 @@
             </td>
         </tr></table>
 
-### Event53 {#fidl.test.dangerous.method.event.arguments.lower3/DangerousResponseArguments.Event53}
+### Event53 {#DangerousResponseArguments.Event53}
 
 
 
@@ -759,7 +759,7 @@
             </td>
         </tr></table>
 
-### Event54 {#fidl.test.dangerous.method.event.arguments.lower3/DangerousResponseArguments.Event54}
+### Event54 {#DangerousResponseArguments.Event54}
 
 
 
@@ -774,7 +774,7 @@
             </td>
         </tr></table>
 
-### Event6 {#fidl.test.dangerous.method.event.arguments.lower3/DangerousResponseArguments.Event6}
+### Event6 {#DangerousResponseArguments.Event6}
 
 
 
@@ -789,7 +789,7 @@
             </td>
         </tr></table>
 
-### Event7 {#fidl.test.dangerous.method.event.arguments.lower3/DangerousResponseArguments.Event7}
+### Event7 {#DangerousResponseArguments.Event7}
 
 
 
@@ -804,7 +804,7 @@
             </td>
         </tr></table>
 
-### Event8 {#fidl.test.dangerous.method.event.arguments.lower3/DangerousResponseArguments.Event8}
+### Event8 {#DangerousResponseArguments.Event8}
 
 
 
@@ -819,7 +819,7 @@
             </td>
         </tr></table>
 
-### Event9 {#fidl.test.dangerous.method.event.arguments.lower3/DangerousResponseArguments.Event9}
+### Event9 {#DangerousResponseArguments.Event9}
 
 
 

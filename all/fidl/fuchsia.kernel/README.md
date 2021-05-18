@@ -10,7 +10,7 @@
 
 <p>Protocol for retrieving kcounter information.</p>
 
-### GetInspectVmo {#fuchsia.kernel/Counter.GetInspectVmo}
+### GetInspectVmo {#Counter.GetInspectVmo}
 
 <p>Retrives a VMO containining summarized kcounter data. The vmo returned
 in <code>buffer</code> is in &quot;inspect-vmo&quot; format, documented elsewhere.</p>
@@ -36,7 +36,7 @@ in <code>buffer</code> is in &quot;inspect-vmo&quot; format, documented elsewher
             </td>
         </tr></table>
 
-### UpdateInspectVmo {#fuchsia.kernel/Counter.UpdateInspectVmo}
+### UpdateInspectVmo {#Counter.UpdateInspectVmo}
 
 <p>Request that the previously-returned VMO buffer's data be updated. The
 data may not be updated if it was already recently updated (updates are
@@ -63,7 +63,7 @@ limited to an unspecified rate, but approximately every few seconds).</p>
 
 <p>Acts on behalf of the caller to interact with privileged debug system calls.</p>
 
-### SendDebugCommand {#fuchsia.kernel/DebugBroker.SendDebugCommand}
+### SendDebugCommand {#DebugBroker.SendDebugCommand}
 
 <p>Pass debug command through to the kernel shell.
 Look at zx_debug_send_command syscall handling to find valid values.</p>
@@ -89,7 +89,7 @@ Look at zx_debug_send_command syscall handling to find valid values.</p>
             </td>
         </tr></table>
 
-### SetTracingEnabled {#fuchsia.kernel/DebugBroker.SetTracingEnabled}
+### SetTracingEnabled {#DebugBroker.SetTracingEnabled}
 
 <p>Sets whether kernel tracing (ktrace) is enabled or disabled.</p>
 
@@ -120,7 +120,7 @@ Look at zx_debug_send_command syscall handling to find valid values.</p>
 <p>Protocol for providing a <code>ZX_RSRC_KIND_SYSTEM</code> with base
 <code>ZX_RSRC_SYSTEM_DEBUG_BASE</code>.</p>
 
-### Get {#fuchsia.kernel/DebugResource.Get}
+### Get {#DebugResource.Get}
 
 <p>Get a debug resource handle as <code>debug_resource</code>.</p>
 
@@ -145,7 +145,7 @@ Look at zx_debug_send_command syscall handling to find valid values.</p>
 
 <p>Protocol for providing the hypervisor resource.</p>
 
-### Get {#fuchsia.kernel/HypervisorResource.Get}
+### Get {#HypervisorResource.Get}
 
 <p>Get the hypervisor resource handle.</p>
 
@@ -171,7 +171,7 @@ Look at zx_debug_send_command syscall handling to find valid values.</p>
 <p>Protocol for providing a <code>ZX_RSRC_KIND_SYSTEM</code> with base
 <code>ZX_RSRC_SYSTEM_INFO_BASE</code>.</p>
 
-### Get {#fuchsia.kernel/InfoResource.Get}
+### Get {#InfoResource.Get}
 
 <p>Get a info resource handle as <code>info_resource</code>.</p>
 
@@ -196,7 +196,7 @@ Look at zx_debug_send_command syscall handling to find valid values.</p>
 
 <p>Protocol for providing an IO Port resource with access to all valid ranges.</p>
 
-### Get {#fuchsia.kernel/IoportResource.Get}
+### Get {#IoportResource.Get}
 
 <p>Get the IO Port resource handle.</p>
 
@@ -221,7 +221,7 @@ Look at zx_debug_send_command syscall handling to find valid values.</p>
 
 <p>Protocol for providing an IRQ resource with access to all valid ranges.</p>
 
-### Get {#fuchsia.kernel/IrqResource.Get}
+### Get {#IrqResource.Get}
 
 <p>Get the IRQ resource handle.</p>
 
@@ -246,7 +246,7 @@ Look at zx_debug_send_command syscall handling to find valid values.</p>
 
 <p>Protocol for providing an MMIO resource with access to all valid ranges.</p>
 
-### Get {#fuchsia.kernel/MmioResource.Get}
+### Get {#MmioResource.Get}
 
 <p>Get the MMIO resource handle.</p>
 
@@ -272,7 +272,7 @@ Look at zx_debug_send_command syscall handling to find valid values.</p>
 <p>Protocol for providing the root job.</p>
 <p>TODO(fxbug.dev/33856): Do not use this without first consulting the Zircon team.</p>
 
-### Get {#fuchsia.kernel/RootJob.Get}
+### Get {#RootJob.Get}
 
 <p>Get the root <code>job</code>.</p>
 
@@ -298,7 +298,7 @@ Look at zx_debug_send_command syscall handling to find valid values.</p>
 <p>Protocol for providing the root job with restricted rights, specifically:
 INSPECT | ENUMERATE | DUPLICATE | TRANSFER</p>
 
-### Get {#fuchsia.kernel/RootJobForInspect.Get}
+### Get {#RootJobForInspect.Get}
 
 <p>Get the root <code>job</code>.</p>
 
@@ -323,7 +323,7 @@ INSPECT | ENUMERATE | DUPLICATE | TRANSFER</p>
 
 <p>Protocol for providing an SMC resource with access to all valid ranges.</p>
 
-### Get {#fuchsia.kernel/SmcResource.Get}
+### Get {#SmcResource.Get}
 
 <p>Get the SMC resource handle.</p>
 
@@ -353,7 +353,7 @@ capability, programs that just want stats should use this service instead. If fo
 the protocol fails to retrieve stats, which will be an un-recoverable error, it will close the
 channel.</p>
 
-### GetCpuLoad {#fuchsia.kernel/Stats.GetCpuLoad}
+### GetCpuLoad {#Stats.GetCpuLoad}
 
 <p>Gets the average load as a percentage (0.0 - 100.0) from each CPU over the specified
 duration.</p>
@@ -381,7 +381,7 @@ PerCpuStats) over a time duration.</p>
             </td>
         </tr></table>
 
-### GetCpuStats {#fuchsia.kernel/Stats.GetCpuStats}
+### GetCpuStats {#Stats.GetCpuStats}
 
 
 #### Request
@@ -400,7 +400,7 @@ PerCpuStats) over a time duration.</p>
             </td>
         </tr></table>
 
-### GetMemoryStats {#fuchsia.kernel/Stats.GetMemoryStats}
+### GetMemoryStats {#Stats.GetMemoryStats}
 
 
 #### Request
@@ -419,7 +419,7 @@ PerCpuStats) over a time duration.</p>
             </td>
         </tr></table>
 
-### GetMemoryStatsExtended {#fuchsia.kernel/Stats.GetMemoryStatsExtended}
+### GetMemoryStatsExtended {#Stats.GetMemoryStatsExtended}
 
 
 #### Request
@@ -445,7 +445,7 @@ PerCpuStats) over a time duration.</p>
 <code>ZX_SYS_RSRC_BASE_VMEX</code> to programs that should be able to mark VMOs as
 executable.</p>
 
-### Get {#fuchsia.kernel/VmexResource.Get}
+### Get {#VmexResource.Get}
 
 <p>Get a VMEX resource handle as <code>resource</code>.</p>
 

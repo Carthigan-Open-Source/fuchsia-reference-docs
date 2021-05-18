@@ -9,7 +9,7 @@
 *Defined in [benchmarkfidlmedia/benchmarkfidlmedia_media.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlmedia_media.test.fidl;l=23)*
 
 
-### Echo {#benchmarkfidlmedia/StreamPacketEchoCall.Echo}
+### Echo {#StreamPacketEchoCall.Echo}
 
 
 #### Request
@@ -37,7 +37,7 @@
 *Defined in [benchmarkfidlmedia/benchmarkfidlmedia_media.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlmedia_media.test.fidl;l=19)*
 
 
-### Send {#benchmarkfidlmedia/StreamPacketEventProtocol.Send}
+### Send {#StreamPacketEventProtocol.Send}
 
 
 

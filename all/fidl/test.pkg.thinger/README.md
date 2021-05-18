@@ -9,7 +9,7 @@
 *Defined in [test.pkg.thinger/thinger.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/pkg/testing/dir-reflector/integration-tests/thinger.test.fidl;l=8)*
 
 
-### DoThing {#test.pkg.thinger/Thinger.DoThing}
+### DoThing {#Thinger.DoThing}
 
 
 #### Request

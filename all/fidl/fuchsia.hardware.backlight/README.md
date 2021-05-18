@@ -9,7 +9,7 @@
 *Defined in [fuchsia.hardware.backlight/backlight.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.backlight/backlight.fidl;l=22)*
 
 
-### GetMaxAbsoluteBrightness {#fuchsia.hardware.backlight/Device.GetMaxAbsoluteBrightness}
+### GetMaxAbsoluteBrightness {#Device.GetMaxAbsoluteBrightness}
 
 <p>Gets the maximum supported backlight brightness in nits, if known.
 Otherwise returns error ZX_ERR_NOT_SUPPORTED.</p>
@@ -30,7 +30,7 @@ Otherwise returns error ZX_ERR_NOT_SUPPORTED.</p>
             </td>
         </tr></table>
 
-### GetNormalizedBrightnessScale {#fuchsia.hardware.backlight/Device.GetNormalizedBrightnessScale}
+### GetNormalizedBrightnessScale {#Device.GetNormalizedBrightnessScale}
 
 <p>Gets the current normalized brightness scale as a percentage value in
 [0.0, 1.0].</p>
@@ -51,7 +51,7 @@ Otherwise returns error ZX_ERR_NOT_SUPPORTED.</p>
             </td>
         </tr></table>
 
-### GetStateAbsolute {#fuchsia.hardware.backlight/Device.GetStateAbsolute}
+### GetStateAbsolute {#Device.GetStateAbsolute}
 
 <p>Gets the current backlight brightness in nits</p>
 
@@ -71,7 +71,7 @@ Otherwise returns error ZX_ERR_NOT_SUPPORTED.</p>
             </td>
         </tr></table>
 
-### GetStateNormalized {#fuchsia.hardware.backlight/Device.GetStateNormalized}
+### GetStateNormalized {#Device.GetStateNormalized}
 
 <p>Gets the current backlight brightness as a percentage value between 0.0
 and 1.0</p>
@@ -92,7 +92,7 @@ and 1.0</p>
             </td>
         </tr></table>
 
-### SetNormalizedBrightnessScale {#fuchsia.hardware.backlight/Device.SetNormalizedBrightnessScale}
+### SetNormalizedBrightnessScale {#Device.SetNormalizedBrightnessScale}
 
 <p>Scales the maximum normalized brightness by a percentage value in
 [0.0, 1.0], if supported. Otherwise returns error ZX_ERR_NOT_SUPPORTED.
@@ -121,7 +121,7 @@ change the current absolute brightness.</p>
             </td>
         </tr></table>
 
-### SetStateAbsolute {#fuchsia.hardware.backlight/Device.SetStateAbsolute}
+### SetStateAbsolute {#Device.SetStateAbsolute}
 
 <p>Sets the current backlight brightness in nits. Not affected by the scale
 set by SetNormalizedBrightnessScale.</p>
@@ -147,7 +147,7 @@ set by SetNormalizedBrightnessScale.</p>
             </td>
         </tr></table>
 
-### SetStateNormalized {#fuchsia.hardware.backlight/Device.SetStateNormalized}
+### SetStateNormalized {#Device.SetStateNormalized}
 
 <p>Sets the current backlight brightness as a percentage value between 0.0
 and 1.0</p>

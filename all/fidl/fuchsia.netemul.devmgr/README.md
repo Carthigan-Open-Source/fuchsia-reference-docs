@@ -14,7 +14,7 @@ an isolated devmgr component instance (//src/lib/isolated_devmgr). It is exposed
 isolated devmgr instances launched by netemul and it represents the devfs that is
 served by devmgr.</p>
 
-### AddInotifyFilter {#fuchsia.netemul.devmgr/IsolatedDevmgr.AddInotifyFilter}
+### AddInotifyFilter {#IsolatedDevmgr.AddInotifyFilter}
 
 <p>Adds a new inotify filter for an object relative to this directory object.</p>
 <ul>
@@ -70,7 +70,7 @@ inotify instance on inotify init.</li>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### AdvisoryLock {#fuchsia.netemul.devmgr/IsolatedDevmgr.AdvisoryLock}
+### AdvisoryLock {#IsolatedDevmgr.AdvisoryLock}
 
 <p>Acquires an advisory lock on the underlying file.</p>
 <p>The lock lasts until either this connection is closed or
@@ -115,7 +115,7 @@ to acquire the given type of lock.</li>
             </td>
         </tr></table>
 
-### Clone {#fuchsia.netemul.devmgr/IsolatedDevmgr.Clone}
+### Clone {#IsolatedDevmgr.Clone}
 
 <p>Create another connection to the same remote object.</p>
 <p><code>flags</code> may be any of:</p>
@@ -152,7 +152,7 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
 
 
 
-### Close {#fuchsia.netemul.devmgr/IsolatedDevmgr.Close}
+### Close {#IsolatedDevmgr.Close}
 
 <p>Terminates connection with object.</p>
 <p>This method does not require any rights.</p>
@@ -173,7 +173,7 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
             </td>
         </tr></table>
 
-### Describe {#fuchsia.netemul.devmgr/IsolatedDevmgr.Describe}
+### Describe {#IsolatedDevmgr.Describe}
 
 <p>Returns extra information about the type of the object.
 If the <code>Describe</code> operation fails, the connection is closed.</p>
@@ -195,7 +195,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
             </td>
         </tr></table>
 
-### GetAttr {#fuchsia.netemul.devmgr/IsolatedDevmgr.GetAttr}
+### GetAttr {#IsolatedDevmgr.GetAttr}
 
 <p>Acquires information about the node.</p>
 <p>This method does not require any rights.</p>
@@ -221,7 +221,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
             </td>
         </tr></table>
 
-### GetToken {#fuchsia.netemul.devmgr/IsolatedDevmgr.GetToken}
+### GetToken {#IsolatedDevmgr.GetToken}
 
 <p>Acquires a token to a Directory which can be used to identify
 access to it at a later point in time.</p>
@@ -249,7 +249,7 @@ access to it at a later point in time.</p>
             </td>
         </tr></table>
 
-### Link {#fuchsia.netemul.devmgr/IsolatedDevmgr.Link}
+### Link {#IsolatedDevmgr.Link}
 
 <p>Creates a link to an object named src by the name dst, within a directory represented by
 token.</p>
@@ -291,7 +291,7 @@ return <code>ZX_ERR_INVALID_ARGS</code>.</p>
             </td>
         </tr></table>
 
-### NodeGetFlags {#fuchsia.netemul.devmgr/IsolatedDevmgr.NodeGetFlags}
+### NodeGetFlags {#IsolatedDevmgr.NodeGetFlags}
 
 <p>Acquires the <code>Directory.Open</code> rights and flags used to access this file.</p>
 <p>This method does not require any rights.
@@ -319,7 +319,7 @@ meant as an in-progress replacement.</p>
             </td>
         </tr></table>
 
-### NodeSetFlags {#fuchsia.netemul.devmgr/IsolatedDevmgr.NodeSetFlags}
+### NodeSetFlags {#IsolatedDevmgr.NodeSetFlags}
 
 <p>Changes the <code>Directory.Open</code> flags used to access the file.
 Supported flags which can be turned on / off:</p>
@@ -351,7 +351,7 @@ meant as an in-progress replacement.</p>
             </td>
         </tr></table>
 
-### OnOpen {#fuchsia.netemul.devmgr/IsolatedDevmgr.OnOpen}
+### OnOpen {#IsolatedDevmgr.OnOpen}
 
 <p>An event produced eagerly by a FIDL server if requested by <code>OPEN_FLAG_DESCRIBE</code>.</p>
 <p>Indicates the success or failure of the open operation, and optionally describes the
@@ -375,7 +375,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### Open {#fuchsia.netemul.devmgr/IsolatedDevmgr.Open}
+### Open {#IsolatedDevmgr.Open}
 
 <p>Opens a new object relative to this directory object.</p>
 <p><code>path</code> may contain multiple segments, separated by &quot;/&quot; characters,
@@ -422,7 +422,7 @@ the <code>OPEN_FLAG_NODE_REFERENCE</code> flag.</p>
 
 
 
-### ReadDirents {#fuchsia.netemul.devmgr/IsolatedDevmgr.ReadDirents}
+### ReadDirents {#IsolatedDevmgr.ReadDirents}
 
 <p>Reads a collection of variably sized dirents into a buffer.
 The number of dirents in a directory may be very large: akin to
@@ -470,7 +470,7 @@ directory contents by triggering name conflicts during file creation.</p>
             </td>
         </tr></table>
 
-### Rename {#fuchsia.netemul.devmgr/IsolatedDevmgr.Rename}
+### Rename {#IsolatedDevmgr.Rename}
 
 <p>Renames an object named src to the name dst, in a directory represented by token.</p>
 <p><code>src/dst</code> must be resolved object names. Including &quot;/&quot; in any position
@@ -511,7 +511,7 @@ directory, or else <code>ZX_ERR_NOT_DIR</code> should be returned.</p>
             </td>
         </tr></table>
 
-### Rename2 {#fuchsia.netemul.devmgr/IsolatedDevmgr.Rename2}
+### Rename2 {#IsolatedDevmgr.Rename2}
 
 <p>Renames a node named <code>src</code> to the name <code>dst</code>, in a directory represented
 by <code>dst_parent_token</code>.</p>
@@ -562,7 +562,7 @@ connection, and the connection identified by <code>dst_parent_token</code>:</p>
             </td>
         </tr></table>
 
-### Rewind {#fuchsia.netemul.devmgr/IsolatedDevmgr.Rewind}
+### Rewind {#IsolatedDevmgr.Rewind}
 
 <p>Resets the directory seek offset.</p>
 <p>This method does not require any rights, similar to ReadDirents.</p>
@@ -583,7 +583,7 @@ connection, and the connection identified by <code>dst_parent_token</code>:</p>
             </td>
         </tr></table>
 
-### SetAttr {#fuchsia.netemul.devmgr/IsolatedDevmgr.SetAttr}
+### SetAttr {#IsolatedDevmgr.SetAttr}
 
 <p>Updates information about the node.
 <code>flags</code> may be any of <code>NODE_ATTRIBUTE_FLAG_*</code>.</p>
@@ -616,7 +616,7 @@ connection, and the connection identified by <code>dst_parent_token</code>:</p>
             </td>
         </tr></table>
 
-### Sync {#fuchsia.netemul.devmgr/IsolatedDevmgr.Sync}
+### Sync {#IsolatedDevmgr.Sync}
 
 <p>Synchronizes updates to the node to the underlying media, if it exists.</p>
 <p>This method does not require any rights.</p>
@@ -637,7 +637,7 @@ connection, and the connection identified by <code>dst_parent_token</code>:</p>
             </td>
         </tr></table>
 
-### Unlink {#fuchsia.netemul.devmgr/IsolatedDevmgr.Unlink}
+### Unlink {#IsolatedDevmgr.Unlink}
 
 <p>Detaches an object from this directory object.</p>
 <p>The underlying object may or may not be deleted after this method
@@ -683,7 +683,7 @@ allow writable access.
             </td>
         </tr></table>
 
-### Unlink2 {#fuchsia.netemul.devmgr/IsolatedDevmgr.Unlink2}
+### Unlink2 {#IsolatedDevmgr.Unlink2}
 
 <p>Removes a child node from the this directory's list of entries.</p>
 <p>Note: this does not guarantee that the underlying object is destroyed.
@@ -735,7 +735,7 @@ directory was found.</li>
             </td>
         </tr></table>
 
-### Watch {#fuchsia.netemul.devmgr/IsolatedDevmgr.Watch}
+### Watch {#IsolatedDevmgr.Watch}
 
 <p>Watches a directory, receiving events of added messages on the
 watcher request channel.</p>

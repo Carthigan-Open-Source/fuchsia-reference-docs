@@ -10,7 +10,7 @@
 
 <p>Sample interface that keeps a stateful integer counter starting at zero.</p>
 
-### ConnectToService {#fuchsia.netemul.test/Counter.ConnectToService}
+### ConnectToService {#Counter.ConnectToService}
 
 <p>Connects <code>request</code> to a service named <code>service_name</code>.</p>
 
@@ -31,7 +31,7 @@
 
 
 
-### Increment {#fuchsia.netemul.test/Counter.Increment}
+### Increment {#Counter.Increment}
 
 <p>Increments internal counter by one and returns new counter value.</p>
 

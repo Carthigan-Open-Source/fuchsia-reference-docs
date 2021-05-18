@@ -14,7 +14,7 @@ media::StreamProcessor instances for decoders and encoders.</p>
 <p>The interface methods don't attempt to homogenize all codec types,
 preferring to have a separate dedicated message for decoders.</p>
 
-### AttachLifetimeTracking {#fuchsia.mediacodec/CodecFactory.AttachLifetimeTracking}
+### AttachLifetimeTracking {#CodecFactory.AttachLifetimeTracking}
 
 <p>AttachLifetimeTracking:</p>
 <p>Attach an eventpair endpoint to the next Create{X}(), so that the
@@ -70,7 +70,7 @@ without causing CodecFactory channel failure).</p>
 
 
 
-### CreateDecoder {#fuchsia.mediacodec/CodecFactory.CreateDecoder}
+### CreateDecoder {#CodecFactory.CreateDecoder}
 
 <p>CreateDecoder:</p>
 <p>decoder_params - See CreateDecoder_Params comments for required
@@ -105,7 +105,7 @@ CreateDecoder(params, decoder_request);</p>
 
 
 
-### CreateEncoder {#fuchsia.mediacodec/CodecFactory.CreateEncoder}
+### CreateEncoder {#CodecFactory.CreateEncoder}
 
 <p>CreateEncoder:</p>
 <p>encoder_params - See CreateEncoder_Params comments for required
@@ -134,7 +134,7 @@ will be selected, if any.</p>
 
 
 
-### OnCodecList {#fuchsia.mediacodec/CodecFactory.OnCodecList}
+### OnCodecList {#CodecFactory.OnCodecList}
 
 <p>Driver-based local CodecFactory(s) will send this once shortly after the
 main CodecFactory connects to the driver-local CodecFactory.</p>

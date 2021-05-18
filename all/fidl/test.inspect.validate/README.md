@@ -14,7 +14,7 @@ correctness and memory-packing efficiency.)</p>
 *Defined in [test.inspect.validate/validate.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/diagnostics/validator/inspect/fidl/validate.test.fidl;l=248)*
 
 
-### Act {#test.inspect.validate/Validate.Act}
+### Act {#Validate.Act}
 
 <p>Modifies the contents of the VMO.</p>
 
@@ -39,7 +39,7 @@ correctness and memory-packing efficiency.)</p>
             </td>
         </tr></table>
 
-### ActLazy {#test.inspect.validate/Validate.ActLazy}
+### ActLazy {#Validate.ActLazy}
 
 <p>Modifies the contents of a lazy node.</p>
 
@@ -64,7 +64,7 @@ correctness and memory-packing efficiency.)</p>
             </td>
         </tr></table>
 
-### Initialize {#test.inspect.validate/Validate.Initialize}
+### Initialize {#Validate.Initialize}
 
 <p>Initializes the Inspect library being tested by the puppet.</p>
 
@@ -94,7 +94,7 @@ correctness and memory-packing efficiency.)</p>
             </td>
         </tr></table>
 
-### InitializeTree {#test.inspect.validate/Validate.InitializeTree}
+### InitializeTree {#Validate.InitializeTree}
 
 <p>Use instead of <code>Initialize</code> on puppets which support the Tree / Lazy method of getting VMOs.
 The root VMO can be obtained via the returned Tree protocol.</p>
@@ -125,7 +125,7 @@ The root VMO can be obtained via the returned Tree protocol.</p>
             </td>
         </tr></table>
 
-### Publish {#test.inspect.validate/Validate.Publish}
+### Publish {#Validate.Publish}
 
 <p>Instruct the puppet to expose its current data in its out/diagnostics directory.</p>
 <p>Note: It is an error for more than one Validate connection to
@@ -147,7 +147,7 @@ Publish at once. Unpublish must be called to cleanup.</p>
             </td>
         </tr></table>
 
-### Unpublish {#test.inspect.validate/Validate.Unpublish}
+### Unpublish {#Validate.Unpublish}
 
 <p>Instruct the puppet to unpublish any data it currently has present in out/diagnostics.</p>
 

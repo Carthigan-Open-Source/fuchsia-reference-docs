@@ -9,7 +9,7 @@
 *Defined in [fuchsia.hardware.platform.device/platform-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.platform.device/platform-device.fidl;l=43)*
 
 
-### GetBoardInfo {#fuchsia.hardware.platform.device/PDev.GetBoardInfo}
+### GetBoardInfo {#PDev.GetBoardInfo}
 
 
 #### Request
@@ -33,7 +33,7 @@
             </td>
         </tr></table>
 
-### GetBti {#fuchsia.hardware.platform.device/PDev.GetBti}
+### GetBti {#PDev.GetBti}
 
 
 #### Request
@@ -62,7 +62,7 @@
             </td>
         </tr></table>
 
-### GetDeviceInfo {#fuchsia.hardware.platform.device/PDev.GetDeviceInfo}
+### GetDeviceInfo {#PDev.GetDeviceInfo}
 
 
 #### Request
@@ -86,7 +86,7 @@
             </td>
         </tr></table>
 
-### GetInterrupt {#fuchsia.hardware.platform.device/PDev.GetInterrupt}
+### GetInterrupt {#PDev.GetInterrupt}
 
 
 #### Request
@@ -120,7 +120,7 @@
             </td>
         </tr></table>
 
-### GetMmio {#fuchsia.hardware.platform.device/PDev.GetMmio}
+### GetMmio {#PDev.GetMmio}
 
 
 #### Request
@@ -149,7 +149,7 @@
             </td>
         </tr></table>
 
-### GetSmc {#fuchsia.hardware.platform.device/PDev.GetSmc}
+### GetSmc {#PDev.GetSmc}
 
 
 #### Request

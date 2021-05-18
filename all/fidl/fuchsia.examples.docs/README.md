@@ -10,7 +10,7 @@
 *Defined in [fuchsia.examples.docs/api_rubric.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/api_rubric.test.fidl;l=10)*
 
 
-### B {#fuchsia.examples.docs/A.B}
+### B {#A.B}
 
 
 #### Request
@@ -34,7 +34,7 @@
 *Defined in [fuchsia.examples.docs/api_rubric.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/api_rubric.test.fidl;l=78)*
 
 
-### GetBar {#fuchsia.examples.docs/BadFoo.GetBar}
+### GetBar {#BadFoo.GetBar}
 
 
 #### Request
@@ -66,7 +66,7 @@
 *Defined in [fuchsia.examples.docs/api_rubric.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/api_rubric.test.fidl;l=202)*
 
 
-### GetNext {#fuchsia.examples.docs/BarIterator.GetNext}
+### GetNext {#BarIterator.GetNext}
 
 
 #### Request
@@ -89,7 +89,7 @@
 *Defined in [fuchsia.examples.docs/api_rubric.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/api_rubric.test.fidl;l=183)*
 
 
-### Add {#fuchsia.examples.docs/BarTransaction.Add}
+### Add {#BarTransaction.Add}
 
 
 #### Request
@@ -104,7 +104,7 @@
 
 
 
-### Commit {#fuchsia.examples.docs/BarTransaction.Commit}
+### Commit {#BarTransaction.Commit}
 
 
 #### Request
@@ -131,7 +131,7 @@
 *Defined in [fuchsia.examples.docs/language_reference.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/language_reference.test.fidl;l=293)*
 
 
-### Add {#fuchsia.examples.docs/Calculator.Add}
+### Add {#Calculator.Add}
 
 
 #### Request
@@ -160,7 +160,7 @@
             </td>
         </tr></table>
 
-### Clear {#fuchsia.examples.docs/Calculator.Clear}
+### Clear {#Calculator.Clear}
 
 
 #### Request
@@ -170,7 +170,7 @@
 
 
 
-### Divide {#fuchsia.examples.docs/Calculator.Divide}
+### Divide {#Calculator.Divide}
 
 
 #### Request
@@ -199,7 +199,7 @@
             </td>
         </tr></table>
 
-### OnError {#fuchsia.examples.docs/Calculator.OnError}
+### OnError {#Calculator.OnError}
 
 
 
@@ -218,7 +218,7 @@
 *Defined in [fuchsia.examples.docs/api_rubric.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/api_rubric.test.fidl;l=147)*
 
 
-### Clear {#fuchsia.examples.docs/Canvas.Clear}
+### Clear {#Canvas.Clear}
 
 
 #### Request
@@ -228,7 +228,7 @@
 
 
 
-### DiscardImage {#fuchsia.examples.docs/Canvas.DiscardImage}
+### DiscardImage {#Canvas.DiscardImage}
 
 
 #### Request
@@ -243,7 +243,7 @@
 
 
 
-### Flush {#fuchsia.examples.docs/Canvas.Flush}
+### Flush {#Canvas.Flush}
 
 
 #### Request
@@ -262,7 +262,7 @@
             </td>
         </tr></table>
 
-### PaintImage {#fuchsia.examples.docs/Canvas.PaintImage}
+### PaintImage {#Canvas.PaintImage}
 
 
 #### Request
@@ -287,7 +287,7 @@
 
 
 
-### PaintMoustache {#fuchsia.examples.docs/Canvas.PaintMoustache}
+### PaintMoustache {#Canvas.PaintMoustache}
 
 
 #### Request
@@ -307,7 +307,7 @@
 
 
 
-### PaintSmileyFace {#fuchsia.examples.docs/Canvas.PaintSmileyFace}
+### PaintSmileyFace {#Canvas.PaintSmileyFace}
 
 
 #### Request
@@ -327,7 +327,7 @@
 
 
 
-### UploadImage {#fuchsia.examples.docs/Canvas.UploadImage}
+### UploadImage {#Canvas.UploadImage}
 
 
 #### Request
@@ -351,7 +351,7 @@
 *Defined in [fuchsia.examples.docs/api_rubric.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/api_rubric.test.fidl;l=206)*
 
 
-### GetBars {#fuchsia.examples.docs/ChannelBasedGetter.GetBars}
+### GetBars {#ChannelBasedGetter.GetBars}
 
 
 #### Request
@@ -370,7 +370,7 @@
 *Defined in [fuchsia.examples.docs/language_reference.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/language_reference.test.fidl;l=249)*
 
 
-### CurrentTimeZone {#fuchsia.examples.docs/Clock.CurrentTimeZone}
+### CurrentTimeZone {#Clock.CurrentTimeZone}
 
 
 #### Request
@@ -389,7 +389,7 @@
             </td>
         </tr></table>
 
-### Now {#fuchsia.examples.docs/Clock.Now}
+### Now {#Clock.Now}
 
 
 #### Request
@@ -416,7 +416,7 @@
 *Defined in [fuchsia.examples.docs/api_rubric.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/api_rubric.test.fidl;l=92)*
 
 
-### OnReady {#fuchsia.examples.docs/Codec2.OnReady}
+### OnReady {#Codec2.OnReady}
 
 
 
@@ -430,7 +430,7 @@
 *Defined in [fuchsia.examples.docs/api_rubric.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/api_rubric.test.fidl;l=86)*
 
 
-### TryToCreateCodec {#fuchsia.examples.docs/CodecProvider.TryToCreateCodec}
+### TryToCreateCodec {#CodecProvider.TryToCreateCodec}
 
 
 #### Request
@@ -463,7 +463,7 @@
 *Defined in [fuchsia.examples.docs/api_rubric.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/api_rubric.test.fidl;l=96)*
 
 
-### TryToCreateCodec {#fuchsia.examples.docs/CodecProvider2.TryToCreateCodec}
+### TryToCreateCodec {#CodecProvider2.TryToCreateCodec}
 
 
 #### Request
@@ -487,7 +487,7 @@
 *Defined in [fuchsia.examples.docs/api_rubric.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/api_rubric.test.fidl;l=115)*
 
 
-### OnFatalError {#fuchsia.examples.docs/DeathWish.OnFatalError}
+### OnFatalError {#DeathWish.OnFatalError}
 
 
 
@@ -506,7 +506,7 @@
 *Defined in [fuchsia.examples.docs/language_reference.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/language_reference.test.fidl;l=222)*
 
 
-### Circle {#fuchsia.examples.docs/Drawer.Circle}
+### Circle {#Drawer.Circle}
 
 
 #### Request
@@ -531,7 +531,7 @@
 
 
 
-### SetBackground {#fuchsia.examples.docs/Drawer.SetBackground}
+### SetBackground {#Drawer.SetBackground}
 
 
 #### Request
@@ -546,7 +546,7 @@
 
 
 
-### SetForeground {#fuchsia.examples.docs/Drawer.SetForeground}
+### SetForeground {#Drawer.SetForeground}
 
 
 #### Request
@@ -561,7 +561,7 @@
 
 
 
-### Square {#fuchsia.examples.docs/Drawer.Square}
+### Square {#Drawer.Square}
 
 
 #### Request
@@ -590,7 +590,7 @@
 *Defined in [fuchsia.examples.docs/api_rubric.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/api_rubric.test.fidl;l=194)*
 
 
-### GetBars {#fuchsia.examples.docs/EventBasedGetter.GetBars}
+### GetBars {#EventBasedGetter.GetBars}
 
 
 #### Request
@@ -600,7 +600,7 @@
 
 
 
-### OnBars {#fuchsia.examples.docs/EventBasedGetter.OnBars}
+### OnBars {#EventBasedGetter.OnBars}
 
 
 
@@ -615,7 +615,7 @@
             </td>
         </tr></table>
 
-### OnBarsDone {#fuchsia.examples.docs/EventBasedGetter.OnBarsDone}
+### OnBarsDone {#EventBasedGetter.OnBarsDone}
 
 
 
@@ -629,7 +629,7 @@
 *Defined in [fuchsia.examples.docs/api_rubric.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/api_rubric.test.fidl;l=226)*
 
 
-### ExportThing {#fuchsia.examples.docs/Exporter.ExportThing}
+### ExportThing {#Exporter.ExportThing}
 
 
 #### Request
@@ -654,7 +654,7 @@
 
 <p>An abstract representation of a <a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Node'>Node</a> whose layout is flat.</p>
 
-### GetBuffer {#fuchsia.examples.docs/File.GetBuffer}
+### GetBuffer {#File.GetBuffer}
 
 <p>Acquires a <a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a> representing this file, if
 there is one, with the requested access rights.</p>
@@ -706,7 +706,7 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 *Defined in [fuchsia.examples.docs/language_reference.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/language_reference.test.fidl;l=235)*
 
 
-### Bold {#fuchsia.examples.docs/FontController.Bold}
+### Bold {#FontController.Bold}
 
 
 #### Request
@@ -721,7 +721,7 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 
 
 
-### Italic {#fuchsia.examples.docs/FontController.Italic}
+### Italic {#FontController.Italic}
 
 
 #### Request
@@ -736,7 +736,7 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 
 
 
-### SetFontName {#fuchsia.examples.docs/FontController.SetFontName}
+### SetFontName {#FontController.SetFontName}
 
 
 #### Request
@@ -751,7 +751,7 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 
 
 
-### SetPointSize {#fuchsia.examples.docs/FontController.SetPointSize}
+### SetPointSize {#FontController.SetPointSize}
 
 
 #### Request
@@ -766,7 +766,7 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 
 
 
-### Strikethrough {#fuchsia.examples.docs/FontController.Strikethrough}
+### Strikethrough {#FontController.Strikethrough}
 
 
 #### Request
@@ -781,7 +781,7 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 
 
 
-### Underscore {#fuchsia.examples.docs/FontController.Underscore}
+### Underscore {#FontController.Underscore}
 
 
 #### Request
@@ -804,7 +804,7 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 *Defined in [fuchsia.examples.docs/api_rubric.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/api_rubric.test.fidl;l=176)*
 
 
-### AddBars {#fuchsia.examples.docs/Foo1.AddBars}
+### AddBars {#Foo1.AddBars}
 
 
 #### Request
@@ -819,7 +819,7 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 
 
 
-### UseTheBars {#fuchsia.examples.docs/Foo1.UseTheBars}
+### UseTheBars {#Foo1.UseTheBars}
 
 
 #### Request
@@ -842,7 +842,7 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 *Defined in [fuchsia.examples.docs/api_rubric.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/api_rubric.test.fidl;l=188)*
 
 
-### StartBarTransaction {#fuchsia.examples.docs/Foo2.StartBarTransaction}
+### StartBarTransaction {#Foo2.StartBarTransaction}
 
 
 #### Request
@@ -865,7 +865,7 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 *Defined in [fuchsia.examples.docs/api_rubric.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/api_rubric.test.fidl;l=103)*
 
 
-### WatchFoo {#fuchsia.examples.docs/FooProvider.WatchFoo}
+### WatchFoo {#FooProvider.WatchFoo}
 
 
 #### Request
@@ -893,7 +893,7 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 *Defined in [fuchsia.examples.docs/api_rubric.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/api_rubric.test.fidl;l=30)*
 
 
-### Frobinate {#fuchsia.examples.docs/Frobinator.Frobinate}
+### Frobinate {#Frobinator.Frobinate}
 
 
 #### Request
@@ -916,7 +916,7 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 *Defined in [fuchsia.examples.docs/api_rubric.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/api_rubric.test.fidl;l=42)*
 
 
-### Frobinate {#fuchsia.examples.docs/Frobinator2.Frobinate}
+### Frobinate {#Frobinator2.Frobinate}
 
 
 #### Request
@@ -944,7 +944,7 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 *Defined in [fuchsia.examples.docs/api_rubric.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/api_rubric.test.fidl;l=73)*
 
 
-### GetBar {#fuchsia.examples.docs/GoodFoo.GetBar}
+### GetBar {#GoodFoo.GetBar}
 
 
 #### Request
@@ -968,7 +968,7 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 *Defined in [fuchsia.examples.docs/misc.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/misc.test.fidl;l=74)*
 
 
-### Hash {#fuchsia.examples.docs/Hasher.Hash}
+### Hash {#Hasher.Hash}
 
 
 #### Request
@@ -996,7 +996,7 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 *Defined in [fuchsia.examples.docs/api_rubric.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/api_rubric.test.fidl;l=169)*
 
 
-### Commit {#fuchsia.examples.docs/HighVolumeSink.Commit}
+### Commit {#HighVolumeSink.Commit}
 
 
 #### Request
@@ -1015,7 +1015,7 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
             </td>
         </tr></table>
 
-### Enqueue {#fuchsia.examples.docs/HighVolumeSink.Enqueue}
+### Enqueue {#HighVolumeSink.Enqueue}
 
 
 #### Request
@@ -1034,7 +1034,7 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 *Defined in [fuchsia.examples.docs/language_reference.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/language_reference.test.fidl;l=256)*
 
 
-### SetCurrentTimeZone {#fuchsia.examples.docs/Horologist.SetCurrentTimeZone}
+### SetCurrentTimeZone {#Horologist.SetCurrentTimeZone}
 
 
 #### Request
@@ -1049,7 +1049,7 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 
 
 
-### SetTime {#fuchsia.examples.docs/Horologist.SetTime}
+### SetTime {#Horologist.SetTime}
 
 
 #### Request
@@ -1068,7 +1068,7 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 *Defined in [fuchsia.examples.docs/api_rubric.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/api_rubric.test.fidl;l=230)*
 
 
-### ImportThing {#fuchsia.examples.docs/Importer.ImportThing}
+### ImportThing {#Importer.ImportThing}
 
 
 #### Request
@@ -1092,7 +1092,7 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 *Defined in [fuchsia.examples.docs/api_rubric.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/api_rubric.test.fidl;l=109)*
 
 
-### OnBar {#fuchsia.examples.docs/Listener.OnBar}
+### OnBar {#Listener.OnBar}
 
 
 #### Request
@@ -1119,7 +1119,7 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 *Defined in [fuchsia.examples.docs/api_rubric.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/api_rubric.test.fidl;l=121)*
 
 
-### OnNetworkDiscovered {#fuchsia.examples.docs/NetworkScanner.OnNetworkDiscovered}
+### OnNetworkDiscovered {#NetworkScanner.OnNetworkDiscovered}
 
 
 
@@ -1134,7 +1134,7 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
             </td>
         </tr></table>
 
-### OnScanFinished {#fuchsia.examples.docs/NetworkScanner.OnScanFinished}
+### OnScanFinished {#NetworkScanner.OnScanFinished}
 
 
 
@@ -1144,7 +1144,7 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### ScanForNetworks {#fuchsia.examples.docs/NetworkScanner.ScanForNetworks}
+### ScanForNetworks {#NetworkScanner.ScanForNetworks}
 
 
 #### Request
@@ -1162,7 +1162,7 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 *Defined in [fuchsia.examples.docs/attributes.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/attributes.test.fidl;l=44)*
 
 
-### Productionize {#fuchsia.examples.docs/Org.Productionize}
+### Productionize {#Org.Productionize}
 
 
 #### Request
@@ -1184,7 +1184,7 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 *Defined in [fuchsia.examples.docs/language_reference.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/language_reference.test.fidl;l=215)*
 
 
-### SetBackground {#fuchsia.examples.docs/SceneryController.SetBackground}
+### SetBackground {#SceneryController.SetBackground}
 
 
 #### Request
@@ -1199,7 +1199,7 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 
 
 
-### SetForeground {#fuchsia.examples.docs/SceneryController.SetForeground}
+### SetForeground {#SceneryController.SetForeground}
 
 
 #### Request
@@ -1218,7 +1218,7 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 *Defined in [fuchsia.examples.docs/attributes.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/attributes.test.fidl;l=38)*
 
 
-### Experiment {#fuchsia.examples.docs/Science.Experiment}
+### Experiment {#Science.Experiment}
 
 
 #### Request
@@ -1232,7 +1232,7 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 *Defined in [fuchsia.examples.docs/api_rubric.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/api_rubric.test.fidl;l=50)*
 
 
-### Emit {#fuchsia.examples.docs/Sender.Emit}
+### Emit {#Sender.Emit}
 
 
 #### Request
@@ -1251,7 +1251,7 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 *Defined in [fuchsia.examples.docs/api_rubric.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/api_rubric.test.fidl;l=272)*
 
 
-### GetBar {#fuchsia.examples.docs/ServiceHub.GetBar}
+### GetBar {#ServiceHub.GetBar}
 
 
 #### Request
@@ -1266,7 +1266,7 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 
 
 
-### GetBaz {#fuchsia.examples.docs/ServiceHub.GetBaz}
+### GetBaz {#ServiceHub.GetBaz}
 
 
 #### Request
@@ -1281,7 +1281,7 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 
 
 
-### GetFoo {#fuchsia.examples.docs/ServiceHub.GetFoo}
+### GetFoo {#ServiceHub.GetFoo}
 
 
 #### Request
@@ -1296,7 +1296,7 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 
 
 
-### GetQux {#fuchsia.examples.docs/ServiceHub.GetQux}
+### GetQux {#ServiceHub.GetQux}
 
 
 #### Request
@@ -1315,7 +1315,7 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 *Defined in [fuchsia.examples.docs/attributes.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/attributes.test.fidl;l=32)*
 
 
-### DynamicCountOfFixedArguments {#fuchsia.examples.docs/SimpleProtocol.DynamicCountOfFixedArguments}
+### DynamicCountOfFixedArguments {#SimpleProtocol.DynamicCountOfFixedArguments}
 
 
 #### Request
@@ -1334,7 +1334,7 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 *Defined in [fuchsia.examples.docs/language_reference.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/language_reference.test.fidl;l=263)*
 
 
-### CurrentTimeZone {#fuchsia.examples.docs/SystemClock.CurrentTimeZone}
+### CurrentTimeZone {#SystemClock.CurrentTimeZone}
 
 
 #### Request
@@ -1353,7 +1353,7 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
             </td>
         </tr></table>
 
-### Now {#fuchsia.examples.docs/SystemClock.Now}
+### Now {#SystemClock.Now}
 
 
 #### Request
@@ -1372,7 +1372,7 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
             </td>
         </tr></table>
 
-### SetCurrentTimeZone {#fuchsia.examples.docs/SystemClock.SetCurrentTimeZone}
+### SetCurrentTimeZone {#SystemClock.SetCurrentTimeZone}
 
 
 #### Request
@@ -1387,7 +1387,7 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 
 
 
-### SetTime {#fuchsia.examples.docs/SystemClock.SetTime}
+### SetTime {#SystemClock.SetTime}
 
 
 #### Request
@@ -1406,7 +1406,7 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 *Defined in [fuchsia.examples.docs/api_rubric.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/api_rubric.test.fidl;l=261)*
 
 
-### Replace {#fuchsia.examples.docs/TheManagerOfOtherSorts.Replace}
+### Replace {#TheManagerOfOtherSorts.Replace}
 
 <p>Description how the override modifies the behavior.</p>
 <p>This replaces the setting.</p>
@@ -1436,7 +1436,7 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 *Defined in [fuchsia.examples.docs/api_rubric.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/api_rubric.test.fidl;l=252)*
 
 
-### Update {#fuchsia.examples.docs/TheManagerOfSomeSorts.Update}
+### Update {#TheManagerOfSomeSorts.Update}
 
 <p>Description how the update modifies the behavior.</p>
 <p>Only fields present in the settings value will be changed.</p>
@@ -1466,7 +1466,7 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 *Defined in [fuchsia.examples.docs/api_rubric.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/api_rubric.test.fidl;l=217)*
 
 
-### GetEntries {#fuchsia.examples.docs/TokenBasedGetter.GetEntries}
+### GetEntries {#TokenBasedGetter.GetEntries}
 
 
 #### Request
@@ -1499,7 +1499,7 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 *Defined in [fuchsia.examples.docs/api_rubric.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/api_rubric.test.fidl;l=130)*
 
 
-### NotifyInputEventHandled {#fuchsia.examples.docs/View1.NotifyInputEventHandled}
+### NotifyInputEventHandled {#View1.NotifyInputEventHandled}
 
 
 #### Request
@@ -1509,7 +1509,7 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 
 
 
-### OnInputEvent {#fuchsia.examples.docs/View1.OnInputEvent}
+### OnInputEvent {#View1.OnInputEvent}
 
 
 
@@ -1528,7 +1528,7 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 *Defined in [fuchsia.examples.docs/api_rubric.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/api_rubric.test.fidl;l=138)*
 
 
-### NotifyEventsHandled {#fuchsia.examples.docs/View2.NotifyEventsHandled}
+### NotifyEventsHandled {#View2.NotifyEventsHandled}
 
 
 #### Request
@@ -1543,7 +1543,7 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 
 
 
-### OnFocusChangedEvent {#fuchsia.examples.docs/View2.OnFocusChangedEvent}
+### OnFocusChangedEvent {#View2.OnFocusChangedEvent}
 
 
 
@@ -1563,7 +1563,7 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
             </td>
         </tr></table>
 
-### OnInputEvent {#fuchsia.examples.docs/View2.OnInputEvent}
+### OnInputEvent {#View2.OnInputEvent}
 
 
 
@@ -1587,7 +1587,7 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 *Defined in [fuchsia.examples.docs/language_reference.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples.docs/language_reference.test.fidl;l=228)*
 
 
-### SetBackground {#fuchsia.examples.docs/Writer.SetBackground}
+### SetBackground {#Writer.SetBackground}
 
 
 #### Request
@@ -1602,7 +1602,7 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 
 
 
-### SetForeground {#fuchsia.examples.docs/Writer.SetForeground}
+### SetForeground {#Writer.SetForeground}
 
 
 #### Request
@@ -1617,7 +1617,7 @@ https://fuchsia.googlesource.com/fuchsia/+/9853fad50ca70256f0e86201c0e20424f1c25
 
 
 
-### Text {#fuchsia.examples.docs/Writer.Text}
+### Text {#Writer.Text}
 
 
 #### Request

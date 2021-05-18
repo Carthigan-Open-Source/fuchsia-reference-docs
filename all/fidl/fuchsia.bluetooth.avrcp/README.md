@@ -13,7 +13,7 @@ Absolute volume is represented as a percentage using one byte with the most sign
 reserved. 0% is represented as 0x0 and 100% as 0x7f. Volume should scaled between the
 two values.</p>
 
-### GetCurrentVolume {#fuchsia.bluetooth.avrcp/AbsoluteVolumeHandler.GetCurrentVolume}
+### GetCurrentVolume {#AbsoluteVolumeHandler.GetCurrentVolume}
 
 <p>Returns the current volume immediately.</p>
 
@@ -33,7 +33,7 @@ two values.</p>
             </td>
         </tr></table>
 
-### OnVolumeChanged {#fuchsia.bluetooth.avrcp/AbsoluteVolumeHandler.OnVolumeChanged}
+### OnVolumeChanged {#AbsoluteVolumeHandler.OnVolumeChanged}
 
 <p>Returns latest volume of the handler to the AVRCP service. This function should return
 immediately on the first call and if the volume has changed since the last call to this
@@ -57,7 +57,7 @@ return when the volume has been changed.</p>
             </td>
         </tr></table>
 
-### SetVolume {#fuchsia.bluetooth.avrcp/AbsoluteVolumeHandler.SetVolume}
+### SetVolume {#AbsoluteVolumeHandler.SetVolume}
 
 <p>Requests that the absolute volume of the player be changed.
 <code>requested_volume</code> is the requested volume by the peer.
@@ -92,7 +92,7 @@ A client is high level construct and does not represent a connection with a devi
 Connections are internally managed and may be shared by multiple clients.
 The actual connection may be opened on-demand after any command here is called.</p>
 
-### GetMediaAttributes {#fuchsia.bluetooth.avrcp/Controller.GetMediaAttributes}
+### GetMediaAttributes {#Controller.GetMediaAttributes}
 
 <p>Returns the currently playing media attributes.
 May send either the GetElementAttributes or GetItemAttributes command depending on what
@@ -114,7 +114,7 @@ is supported.</p>
             </td>
         </tr></table>
 
-### GetPlayStatus {#fuchsia.bluetooth.avrcp/Controller.GetPlayStatus}
+### GetPlayStatus {#Controller.GetPlayStatus}
 
 <p>Returns the status of the currently playing media.</p>
 
@@ -134,7 +134,7 @@ is supported.</p>
             </td>
         </tr></table>
 
-### GetPlayerApplicationSettings {#fuchsia.bluetooth.avrcp/Controller.GetPlayerApplicationSettings}
+### GetPlayerApplicationSettings {#Controller.GetPlayerApplicationSettings}
 
 <p>Returns currently set player application setting values for the <code>attribute_ids</code>.
 If no <code>attribute_ids</code> are provided, this method will query the TG for all valid
@@ -161,7 +161,7 @@ attribute ID's, and return the currently set player application setting values.<
             </td>
         </tr></table>
 
-### InformBatteryStatus {#fuchsia.bluetooth.avrcp/Controller.InformBatteryStatus}
+### InformBatteryStatus {#Controller.InformBatteryStatus}
 
 <p>Inform target of the controller's battery level.</p>
 
@@ -186,7 +186,7 @@ attribute ID's, and return the currently set player application setting values.<
             </td>
         </tr></table>
 
-### NotifyNotificationHandled {#fuchsia.bluetooth.avrcp/Controller.NotifyNotificationHandled}
+### NotifyNotificationHandled {#Controller.NotifyNotificationHandled}
 
 <p>Call to acknowledge handling of a notification from <a class='link' href='#OnNotification'>OnNotification</a>.</p>
 
@@ -197,7 +197,7 @@ attribute ID's, and return the currently set player application setting values.<
 
 
 
-### OnNotification {#fuchsia.bluetooth.avrcp/Controller.OnNotification}
+### OnNotification {#Controller.OnNotification}
 
 <p>Incoming notification events from the target peer. <code>timestamp</code> is monotonic wall time
 of when the event was received by the peer.
@@ -225,7 +225,7 @@ notifications.</p>
             </td>
         </tr></table>
 
-### SendCommand {#fuchsia.bluetooth.avrcp/Controller.SendCommand}
+### SendCommand {#Controller.SendCommand}
 
 <p>Send an AV\C passthrough key command. Sends both a key down and key up event.</p>
 
@@ -250,7 +250,7 @@ notifications.</p>
             </td>
         </tr></table>
 
-### SetAbsoluteVolume {#fuchsia.bluetooth.avrcp/Controller.SetAbsoluteVolume}
+### SetAbsoluteVolume {#Controller.SetAbsoluteVolume}
 
 <p>Request the absolute volume on the peer be changed. Returns the actual volume set by the
 peer. Values can range from 0x00 to 0x7F (with 100% volume being 0x7F). You may not get a
@@ -277,7 +277,7 @@ volume changed notification event from the remote peer as result of changing thi
             </td>
         </tr></table>
 
-### SetAddressedPlayer {#fuchsia.bluetooth.avrcp/Controller.SetAddressedPlayer}
+### SetAddressedPlayer {#Controller.SetAddressedPlayer}
 
 <p>Changes the addressed <code>player_id</code> on the target when multiple are supported.</p>
 
@@ -302,7 +302,7 @@ volume changed notification event from the remote peer as result of changing thi
             </td>
         </tr></table>
 
-### SetNotificationFilter {#fuchsia.bluetooth.avrcp/Controller.SetNotificationFilter}
+### SetNotificationFilter {#Controller.SetNotificationFilter}
 
 <p>Filters notifications that will be received with <a class='link' href='#OnNotification'>OnNotification</a>. Not all notifications
 are supported by all peers. Resetting the notification filter may trigger all requested
@@ -330,7 +330,7 @@ than requested.</p>
 
 
 
-### SetPlayerApplicationSettings {#fuchsia.bluetooth.avrcp/Controller.SetPlayerApplicationSettings}
+### SetPlayerApplicationSettings {#Controller.SetPlayerApplicationSettings}
 
 <p>Sets the player application settings specified by <code>requested_settings</code>. Only
 settings specified in the input <code>requested_settings</code> will be overwritten.
@@ -364,7 +364,7 @@ that were successfully set on the remote target.</p>
 *Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl;l=11)*
 
 
-### GetControllerForTarget {#fuchsia.bluetooth.avrcp/PeerManager.GetControllerForTarget}
+### GetControllerForTarget {#PeerManager.GetControllerForTarget}
 
 <p>Returns a controller client to a remote target (TG) service at the peer specified by
 <code>peer_id</code>.</p>
@@ -395,7 +395,7 @@ that were successfully set on the remote target.</p>
             </td>
         </tr></table>
 
-### RegisterTargetHandler {#fuchsia.bluetooth.avrcp/PeerManager.RegisterTargetHandler}
+### RegisterTargetHandler {#PeerManager.RegisterTargetHandler}
 
 <p>Sets an implementation of target handler that will vend delegates for each incoming
 remote TG -&gt; local CT connections to handle the commands being sent by the remote TG.</p>
@@ -421,7 +421,7 @@ remote TG -&gt; local CT connections to handle the commands being sent by the re
             </td>
         </tr></table>
 
-### SetAbsoluteVolumeHandler {#fuchsia.bluetooth.avrcp/PeerManager.SetAbsoluteVolumeHandler}
+### SetAbsoluteVolumeHandler {#PeerManager.SetAbsoluteVolumeHandler}
 
 <p>Set the absolute volume handler.  Only one handler may be set  at at time.
 If a second handler is registered it will be dropped and an error will
@@ -454,7 +454,7 @@ be returned.</p>
 <p>Client wrapper for the local target.
 A client is a high level construct and does not represent a connection with a device.</p>
 
-### GetEventsSupported {#fuchsia.bluetooth.avrcp/TargetHandler.GetEventsSupported}
+### GetEventsSupported {#TargetHandler.GetEventsSupported}
 
 <p>Returns the event notification ids that are supported by the TG.</p>
 
@@ -474,7 +474,7 @@ A client is a high level construct and does not represent a connection with a de
             </td>
         </tr></table>
 
-### GetMediaAttributes {#fuchsia.bluetooth.avrcp/TargetHandler.GetMediaAttributes}
+### GetMediaAttributes {#TargetHandler.GetMediaAttributes}
 
 <p>Returns the currently playing media attributes.
 May send either the GetElementAttributes or GetItemAttributes command depending on what
@@ -496,7 +496,7 @@ is supported.</p>
             </td>
         </tr></table>
 
-### GetMediaPlayerItems {#fuchsia.bluetooth.avrcp/TargetHandler.GetMediaPlayerItems}
+### GetMediaPlayerItems {#TargetHandler.GetMediaPlayerItems}
 
 <p>Returns a list of media player information about the players on the target.</p>
 
@@ -516,7 +516,7 @@ is supported.</p>
             </td>
         </tr></table>
 
-### GetNotification {#fuchsia.bluetooth.avrcp/TargetHandler.GetNotification}
+### GetNotification {#TargetHandler.GetNotification}
 
 <p>Returns the current value for the notification specified by <code>event_id</code>.</p>
 
@@ -541,7 +541,7 @@ is supported.</p>
             </td>
         </tr></table>
 
-### GetPlayStatus {#fuchsia.bluetooth.avrcp/TargetHandler.GetPlayStatus}
+### GetPlayStatus {#TargetHandler.GetPlayStatus}
 
 <p>Returns the status of the currently playing media.</p>
 
@@ -561,7 +561,7 @@ is supported.</p>
             </td>
         </tr></table>
 
-### GetPlayerApplicationSettings {#fuchsia.bluetooth.avrcp/TargetHandler.GetPlayerApplicationSettings}
+### GetPlayerApplicationSettings {#TargetHandler.GetPlayerApplicationSettings}
 
 <p>Returns currently set player application setting values for the <code>attribute_ids</code>.
 If no <code>attribute_ids</code> are provided, this method will query the TG for all valid
@@ -588,7 +588,7 @@ attribute ID's, and return the currently set player application setting values.<
             </td>
         </tr></table>
 
-### ListPlayerApplicationSettingAttributes {#fuchsia.bluetooth.avrcp/TargetHandler.ListPlayerApplicationSettingAttributes}
+### ListPlayerApplicationSettingAttributes {#TargetHandler.ListPlayerApplicationSettingAttributes}
 
 <p>Request the target device to provide all the target supported player application
 setting attributes.</p>
@@ -609,7 +609,7 @@ setting attributes.</p>
             </td>
         </tr></table>
 
-### SendCommand {#fuchsia.bluetooth.avrcp/TargetHandler.SendCommand}
+### SendCommand {#TargetHandler.SendCommand}
 
 <p>Send an AV\C passthrough key command.
 If <code>key_pressed</code>, then the AV\C passthrough command shall be interpreted as a key
@@ -641,7 +641,7 @@ press down event. Otherwise, the command shall be interpreted as a key release e
             </td>
         </tr></table>
 
-### SetAddressedPlayer {#fuchsia.bluetooth.avrcp/TargetHandler.SetAddressedPlayer}
+### SetAddressedPlayer {#TargetHandler.SetAddressedPlayer}
 
 <p>Changes the addressed <code>player_id</code> on the target when multiple are supported.</p>
 
@@ -666,7 +666,7 @@ press down event. Otherwise, the command shall be interpreted as a key release e
             </td>
         </tr></table>
 
-### SetPlayerApplicationSettings {#fuchsia.bluetooth.avrcp/TargetHandler.SetPlayerApplicationSettings}
+### SetPlayerApplicationSettings {#TargetHandler.SetPlayerApplicationSettings}
 
 <p>Sets the player application settings specified by <code>requested_settings</code>. Only
 settings specified in the input <code>requested_settings</code> will be overwritten.
@@ -697,7 +697,7 @@ successfully set on the remote target.</p>
             </td>
         </tr></table>
 
-### WatchNotification {#fuchsia.bluetooth.avrcp/TargetHandler.WatchNotification}
+### WatchNotification {#TargetHandler.WatchNotification}
 
 <p>Returns the changed value of the notification specified by 'event_id'.
 A changed value refers to any value that is different than the input parameter

@@ -10,7 +10,7 @@
 
 <p>Provides read-only access to a bank account.</p>
 
-### GetBalance {#fuchsia.examples.services/ReadOnlyAccount.GetBalance}
+### GetBalance {#ReadOnlyAccount.GetBalance}
 
 <p>Returns the bank account's current balance in cents.</p>
 
@@ -30,7 +30,7 @@
             </td>
         </tr></table>
 
-### GetOwner {#fuchsia.examples.services/ReadOnlyAccount.GetOwner}
+### GetOwner {#ReadOnlyAccount.GetOwner}
 
 <p>Returns the bank account owner's name.</p>
 
@@ -55,7 +55,7 @@
 
 <p>Provides read-write access to a bank account.</p>
 
-### Credit {#fuchsia.examples.services/ReadWriteAccount.Credit}
+### Credit {#ReadWriteAccount.Credit}
 
 <p>Deposits <code>amount</code> cents to the bank account.</p>
 
@@ -75,7 +75,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### Debit {#fuchsia.examples.services/ReadWriteAccount.Debit}
+### Debit {#ReadWriteAccount.Debit}
 
 <p>Withdraws <code>amount</code> cents from the bank account.
 Returns false if the account had insufficient funds.</p>
@@ -101,7 +101,7 @@ Returns false if the account had insufficient funds.</p>
             </td>
         </tr></table>
 
-### GetBalance {#fuchsia.examples.services/ReadWriteAccount.GetBalance}
+### GetBalance {#ReadWriteAccount.GetBalance}
 
 <p>Returns the bank account's current balance in cents.</p>
 
@@ -121,7 +121,7 @@ Returns false if the account had insufficient funds.</p>
             </td>
         </tr></table>
 
-### GetOwner {#fuchsia.examples.services/ReadWriteAccount.GetOwner}
+### GetOwner {#ReadWriteAccount.GetOwner}
 
 <p>Returns the bank account owner's name.</p>
 

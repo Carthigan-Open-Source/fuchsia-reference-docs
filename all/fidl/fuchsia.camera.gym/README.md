@@ -9,7 +9,7 @@
 *Defined in [fuchsia.camera.gym/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/camera/bin/camera-gym/fidl/controller.fidl;l=51)*
 
 
-### SendCommand {#fuchsia.camera.gym/Controller.SendCommand}
+### SendCommand {#Controller.SendCommand}
 
 
 #### Request

@@ -21,7 +21,7 @@ ZX_ERR_OUT_OF_RANGE        - Args fall outside of min/max constraints.
 ZX_ERR_BUFFER_TOO_SMALL    - Buffer provided cannot hold all required data.
 ZX_ERR_IO_NOT_PRESENT      - There is no sensor device present or bound.</p>
 
-### DeInit {#fuchsia.hardware.camera.sensor/CameraSensor2.DeInit}
+### DeInit {#CameraSensor2.DeInit}
 
 <p>De-Initializes the sensor.</p>
 
@@ -36,7 +36,7 @@ ZX_ERR_IO_NOT_PRESENT      - There is no sensor device present or bound.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### GetAnalogGain {#fuchsia.hardware.camera.sensor/CameraSensor2.GetAnalogGain}
+### GetAnalogGain {#CameraSensor2.GetAnalogGain}
 
 <p>Retrieve analog gain value.</p>
 
@@ -61,7 +61,7 @@ ZX_ERR_IO_NOT_PRESENT      - There is no sensor device present or bound.</p>
             </td>
         </tr></table>
 
-### GetAvailableModes {#fuchsia.hardware.camera.sensor/CameraSensor2.GetAvailableModes}
+### GetAvailableModes {#CameraSensor2.GetAvailableModes}
 
 <p>Retrieve a vector of available modes.</p>
 
@@ -86,7 +86,7 @@ ZX_ERR_IO_NOT_PRESENT      - There is no sensor device present or bound.</p>
             </td>
         </tr></table>
 
-### GetDigitalGain {#fuchsia.hardware.camera.sensor/CameraSensor2.GetDigitalGain}
+### GetDigitalGain {#CameraSensor2.GetDigitalGain}
 
 <p>Retrieve digital gain value.</p>
 
@@ -111,7 +111,7 @@ ZX_ERR_IO_NOT_PRESENT      - There is no sensor device present or bound.</p>
             </td>
         </tr></table>
 
-### GetExtensionValue {#fuchsia.hardware.camera.sensor/CameraSensor2.GetExtensionValue}
+### GetExtensionValue {#CameraSensor2.GetExtensionValue}
 
 <p>This subset of the API provides implementers with the flexibility to provide custom
 endpoints for elements not otherwise included.
@@ -143,7 +143,7 @@ Retrieves the specified element. The caller must reference the implementer's ID 
             </td>
         </tr></table>
 
-### GetIntegrationTime {#fuchsia.hardware.camera.sensor/CameraSensor2.GetIntegrationTime}
+### GetIntegrationTime {#CameraSensor2.GetIntegrationTime}
 
 <p>Retrieve integration time value.</p>
 
@@ -168,7 +168,7 @@ Retrieves the specified element. The caller must reference the implementer's ID 
             </td>
         </tr></table>
 
-### GetOtpData {#fuchsia.hardware.camera.sensor/CameraSensor2.GetOtpData}
+### GetOtpData {#CameraSensor2.GetOtpData}
 
 <p>Retrieve the specified amount of OTP data at the offset and write them to
 the provided vmo.</p>
@@ -204,7 +204,7 @@ the provided vmo.</p>
             </td>
         </tr></table>
 
-### GetOtpSize {#fuchsia.hardware.camera.sensor/CameraSensor2.GetOtpSize}
+### GetOtpSize {#CameraSensor2.GetOtpSize}
 
 <p>Retrieve the total size of the data stored in the OTP module.</p>
 
@@ -229,7 +229,7 @@ the provided vmo.</p>
             </td>
         </tr></table>
 
-### GetSensorId {#fuchsia.hardware.camera.sensor/CameraSensor2.GetSensorId}
+### GetSensorId {#CameraSensor2.GetSensorId}
 
 <p>Retrieves the sensor's ID.</p>
 
@@ -254,7 +254,7 @@ the provided vmo.</p>
             </td>
         </tr></table>
 
-### GetTestCursorData {#fuchsia.hardware.camera.sensor/CameraSensor2.GetTestCursorData}
+### GetTestCursorData {#CameraSensor2.GetTestCursorData}
 
 <p>Retrieves the test cursor data being used.</p>
 
@@ -279,7 +279,7 @@ the provided vmo.</p>
             </td>
         </tr></table>
 
-### GetTestPatternData {#fuchsia.hardware.camera.sensor/CameraSensor2.GetTestPatternData}
+### GetTestPatternData {#CameraSensor2.GetTestPatternData}
 
 <p>Retrieves the test pattern data being used.</p>
 
@@ -304,7 +304,7 @@ the provided vmo.</p>
             </td>
         </tr></table>
 
-### GetTestPatternMode {#fuchsia.hardware.camera.sensor/CameraSensor2.GetTestPatternMode}
+### GetTestPatternMode {#CameraSensor2.GetTestPatternMode}
 
 <p>Retrieves the test pattern mode the sensor is set to.
 0            – No pattern (default)
@@ -336,7 +336,7 @@ the provided vmo.</p>
             </td>
         </tr></table>
 
-### Init {#fuchsia.hardware.camera.sensor/CameraSensor2.Init}
+### Init {#CameraSensor2.Init}
 
 <p>Initializes the sensor.</p>
 
@@ -356,7 +356,7 @@ the provided vmo.</p>
             </td>
         </tr></table>
 
-### SetAnalogGain {#fuchsia.hardware.camera.sensor/CameraSensor2.SetAnalogGain}
+### SetAnalogGain {#CameraSensor2.SetAnalogGain}
 
 <p>Changes analog gain value.</p>
 
@@ -386,7 +386,7 @@ the provided vmo.</p>
             </td>
         </tr></table>
 
-### SetDigitalGain {#fuchsia.hardware.camera.sensor/CameraSensor2.SetDigitalGain}
+### SetDigitalGain {#CameraSensor2.SetDigitalGain}
 
 <p>Changes digital gain value.</p>
 
@@ -416,7 +416,7 @@ the provided vmo.</p>
             </td>
         </tr></table>
 
-### SetExtensionValue {#fuchsia.hardware.camera.sensor/CameraSensor2.SetExtensionValue}
+### SetExtensionValue {#CameraSensor2.SetExtensionValue}
 
 <p>This subset of the API provides implementers with the flexibility to provide custom
 endpoints for elements not otherwise included.
@@ -453,7 +453,7 @@ Changes the specified element. The caller must reference the implementer's ID li
             </td>
         </tr></table>
 
-### SetIntegrationTime {#fuchsia.hardware.camera.sensor/CameraSensor2.SetIntegrationTime}
+### SetIntegrationTime {#CameraSensor2.SetIntegrationTime}
 
 <p>Changes Integration Time.</p>
 
@@ -483,7 +483,7 @@ Changes the specified element. The caller must reference the implementer's ID li
             </td>
         </tr></table>
 
-### SetMode {#fuchsia.hardware.camera.sensor/CameraSensor2.SetMode}
+### SetMode {#CameraSensor2.SetMode}
 
 <p>Use a specific mode for the initialization sequence.</p>
 
@@ -508,7 +508,7 @@ Changes the specified element. The caller must reference the implementer's ID li
             </td>
         </tr></table>
 
-### SetTestCursorData {#fuchsia.hardware.camera.sensor/CameraSensor2.SetTestCursorData}
+### SetTestCursorData {#CameraSensor2.SetTestCursorData}
 
 <p>Changes the sensor's cursor-related parameters.</p>
 
@@ -533,7 +533,7 @@ Changes the specified element. The caller must reference the implementer's ID li
             </td>
         </tr></table>
 
-### SetTestPatternData {#fuchsia.hardware.camera.sensor/CameraSensor2.SetTestPatternData}
+### SetTestPatternData {#CameraSensor2.SetTestPatternData}
 
 <p>Changes data used by the test pattern. Only used by certain modes.</p>
 
@@ -558,7 +558,7 @@ Changes the specified element. The caller must reference the implementer's ID li
             </td>
         </tr></table>
 
-### SetTestPatternMode {#fuchsia.hardware.camera.sensor/CameraSensor2.SetTestPatternMode}
+### SetTestPatternMode {#CameraSensor2.SetTestPatternMode}
 
 <p>Changes the sensor's test pattern mode.</p>
 
@@ -583,7 +583,7 @@ Changes the specified element. The caller must reference the implementer's ID li
             </td>
         </tr></table>
 
-### StartStreaming {#fuchsia.hardware.camera.sensor/CameraSensor2.StartStreaming}
+### StartStreaming {#CameraSensor2.StartStreaming}
 
 <p>Start streaming.
 Is safe to call this if streaming is already started.</p>
@@ -604,7 +604,7 @@ Is safe to call this if streaming is already started.</p>
             </td>
         </tr></table>
 
-### StopStreaming {#fuchsia.hardware.camera.sensor/CameraSensor2.StopStreaming}
+### StopStreaming {#CameraSensor2.StopStreaming}
 
 <p>Stop streaming.
 It is safe to call this if streaming is already stopped.</p>
@@ -620,7 +620,7 @@ It is safe to call this if streaming is already stopped.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### Update {#fuchsia.hardware.camera.sensor/CameraSensor2.Update}
+### Update {#CameraSensor2.Update}
 
 <p>Update the sensor with new parameters.</p>
 

@@ -14,7 +14,7 @@ The associated |Config| applies to injected pointer events.</p>
 <em>dispatch</em> of pointer events to UI clients within that target's view tree
 will depend on the dispatch policy and the scene topology.</p>
 
-### Inject {#fuchsia.ui.pointerinjector/Device.Inject}
+### Inject {#Device.Inject}
 
 <p>Injects events into a target.</p>
 <p>Batching: The caller is expected to batch-inject all events that share the
@@ -86,7 +86,7 @@ channel is closed. If an event stream was in flight, the server dispatches a
 final CANCEL event following channel closure; this CANCEL event is then
 propagated according to dispatch policy.</p>
 
-### Register {#fuchsia.ui.pointerinjector/Registry.Register}
+### Register {#Registry.Register}
 
 <p>Sets up a context for a |Device|, the target for the |Device|, and
 directs the |Device| at the target via a viewport, positioned in the

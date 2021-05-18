@@ -9,7 +9,7 @@
 *Defined in [banjo.examples.references/references.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/references.test.fidl;l=24)*
 
 
-### DoSomeDefaultThing {#banjo.examples.references/InOutProtocol.DoSomeDefaultThing}
+### DoSomeDefaultThing {#InOutProtocol.DoSomeDefaultThing}
 
 
 #### Request
@@ -28,7 +28,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### DoSomeOtherThing {#banjo.examples.references/InOutProtocol.DoSomeOtherThing}
+### DoSomeOtherThing {#InOutProtocol.DoSomeOtherThing}
 
 
 #### Request
@@ -47,7 +47,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### DoSomething {#banjo.examples.references/InOutProtocol.DoSomething}
+### DoSomething {#InOutProtocol.DoSomething}
 
 
 #### Request

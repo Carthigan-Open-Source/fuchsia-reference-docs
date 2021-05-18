@@ -9,7 +9,7 @@
 *Defined in [fuchsia.hardware.adc/adc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.adc/adc.fidl;l=8)*
 
 
-### GetNormalizedSample {#fuchsia.hardware.adc/Device.GetNormalizedSample}
+### GetNormalizedSample {#Device.GetNormalizedSample}
 
 <p>Get sample normalized to [0.0-1.0]</p>
 
@@ -29,7 +29,7 @@
             </td>
         </tr></table>
 
-### GetResolution {#fuchsia.hardware.adc/Device.GetResolution}
+### GetResolution {#Device.GetResolution}
 
 <p>Get adc resolution in number of bits</p>
 
@@ -49,7 +49,7 @@
             </td>
         </tr></table>
 
-### GetSample {#fuchsia.hardware.adc/Device.GetSample}
+### GetSample {#Device.GetSample}
 
 <p>Get sample - raw count from adc</p>
 

@@ -9,7 +9,7 @@
 *Defined in [fuchsia.kms/key_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.kms/key_manager.fidl;l=133)*
 
 
-### GetKeyAlgorithm {#fuchsia.kms/AsymmetricPrivateKey.GetKeyAlgorithm}
+### GetKeyAlgorithm {#AsymmetricPrivateKey.GetKeyAlgorithm}
 
 <p>Get the key algorithm.</p>
 
@@ -29,7 +29,7 @@
             </td>
         </tr></table>
 
-### GetKeyOrigin {#fuchsia.kms/AsymmetricPrivateKey.GetKeyOrigin}
+### GetKeyOrigin {#AsymmetricPrivateKey.GetKeyOrigin}
 
 <p>Get the key origin (generated/imported).</p>
 
@@ -49,7 +49,7 @@
             </td>
         </tr></table>
 
-### GetKeyProvider {#fuchsia.kms/AsymmetricPrivateKey.GetKeyProvider}
+### GetKeyProvider {#AsymmetricPrivateKey.GetKeyProvider}
 
 <p>Get the name for the crypto provider backing up the key.</p>
 
@@ -69,7 +69,7 @@
             </td>
         </tr></table>
 
-### GetPublicKey {#fuchsia.kms/AsymmetricPrivateKey.GetPublicKey}
+### GetPublicKey {#AsymmetricPrivateKey.GetPublicKey}
 
 <p>Get the DER format public key for the current private key.</p>
 
@@ -89,7 +89,7 @@
             </td>
         </tr></table>
 
-### Sign {#fuchsia.kms/AsymmetricPrivateKey.Sign}
+### Sign {#AsymmetricPrivateKey.Sign}
 
 <p>Sign <code>data</code> using the current key. <code>data</code> needs to be less than <code>MAX_DATA_SIZE</code> bytes.</p>
 
@@ -118,7 +118,7 @@
 *Defined in [fuchsia.kms/key_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.kms/key_manager.fidl;l=125)*
 
 
-### GetKeyOrigin {#fuchsia.kms/Key.GetKeyOrigin}
+### GetKeyOrigin {#Key.GetKeyOrigin}
 
 <p>Get the key origin (generated/imported).</p>
 
@@ -138,7 +138,7 @@
             </td>
         </tr></table>
 
-### GetKeyProvider {#fuchsia.kms/Key.GetKeyProvider}
+### GetKeyProvider {#Key.GetKeyProvider}
 
 <p>Get the name for the crypto provider backing up the key.</p>
 
@@ -162,7 +162,7 @@
 *Defined in [fuchsia.kms/key_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.kms/key_manager.fidl;l=65)*
 
 
-### DeleteKey {#fuchsia.kms/KeyManager.DeleteKey}
+### DeleteKey {#KeyManager.DeleteKey}
 
 <p>Delete a key.</p>
 <p>Delete a key for <code>key_name</code>.  For all the current handle to the deleted key, they would
@@ -190,7 +190,7 @@ should close the invalid handles once get <code>KEY_NOT_FOUND</code> error.</p>
             </td>
         </tr></table>
 
-### GenerateAsymmetricKey {#fuchsia.kms/KeyManager.GenerateAsymmetricKey}
+### GenerateAsymmetricKey {#KeyManager.GenerateAsymmetricKey}
 
 <p>Generate an asymmetric key.</p>
 <p>Generate an asymmetric key using <code>key_name</code> as the unique name. <code>key</code> is the generated
@@ -224,7 +224,7 @@ generating asymmetric key is <code>ECDSA_SHA512_P521</code>.</p>
             </td>
         </tr></table>
 
-### GenerateAsymmetricKeyWithAlgorithm {#fuchsia.kms/KeyManager.GenerateAsymmetricKeyWithAlgorithm}
+### GenerateAsymmetricKeyWithAlgorithm {#KeyManager.GenerateAsymmetricKeyWithAlgorithm}
 
 <p>Generate an asymmetric key with a specific algorithm.</p>
 <p>Generate an asymmetric key using <code>key_name</code> as the unique name and <code>key_algorithm</code> as
@@ -262,7 +262,7 @@ unique, you would get <code>KEY_ALREADY_EXISTS</code>.</p>
             </td>
         </tr></table>
 
-### GetAsymmetricPrivateKey {#fuchsia.kms/KeyManager.GetAsymmetricPrivateKey}
+### GetAsymmetricPrivateKey {#KeyManager.GetAsymmetricPrivateKey}
 
 <p>Get an asymmetric private key handle.</p>
 <p>Get an asymmetric private key handle using the <code>key_name</code>. If such key is not found, would
@@ -294,7 +294,7 @@ return <code>KEY_NOT_FOUND</code>.</p>
             </td>
         </tr></table>
 
-### ImportAsymmetricPrivateKey {#fuchsia.kms/KeyManager.ImportAsymmetricPrivateKey}
+### ImportAsymmetricPrivateKey {#KeyManager.ImportAsymmetricPrivateKey}
 
 <p>Import an asymmetric private key with a specific algorithm.</p>
 <p>Import an asymmetric private key using <code>key_name</code> as the unique name, <code>key_algorithm</code> as
@@ -338,7 +338,7 @@ data should be in asn.1 encoded DER format. If the <code>key_name</code> is not 
             </td>
         </tr></table>
 
-### SealData {#fuchsia.kms/KeyManager.SealData}
+### SealData {#KeyManager.SealData}
 
 <p>Seal data to an encrypted form.</p>
 <p>Seal data to an encrypted form. The sealed data can only be unsealed by the same KMS instance
@@ -365,7 +365,7 @@ by using UnsealData. <code>plain_text</code> needs to be less than <code>MAX_DAT
             </td>
         </tr></table>
 
-### UnsealData {#fuchsia.kms/KeyManager.UnsealData}
+### UnsealData {#KeyManager.UnsealData}
 
 <p>Unseal sealed data.</p>
 <p>Unseal data previously sealed by this KMS instance.</p>
@@ -395,7 +395,7 @@ by using UnsealData. <code>plain_text</code> needs to be less than <code>MAX_DAT
 *Defined in [fuchsia.kms/key_manager_stateless.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.kms/key_manager_stateless.fidl;l=11)*
 
 
-### GetHardwareDerivedKey {#fuchsia.kms/StatelessKeyManager.GetHardwareDerivedKey}
+### GetHardwareDerivedKey {#StatelessKeyManager.GetHardwareDerivedKey}
 
 <p>Get a hardware key derived key.</p>
 <p>Get a key derived from hardware root key using <code>key_info</code> as info and the trusted app ID

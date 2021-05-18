@@ -9,7 +9,7 @@
 *Defined in [fidl.test.protocolmethodremove/step_00_before.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/source_compatibility/protocol-method-remove/fidl/step_00_before.test.fidl;l=7)*
 
 
-### ExistingMethod {#fidl.test.protocolmethodremove/Example.ExistingMethod}
+### ExistingMethod {#Example.ExistingMethod}
 
 
 #### Request
@@ -19,7 +19,7 @@
 
 
 
-### OldMethod {#fidl.test.protocolmethodremove/Example.OldMethod}
+### OldMethod {#Example.OldMethod}
 
 
 #### Request
@@ -33,7 +33,7 @@
 *Defined in [fidl.test.protocolmethodremove/step_01_during.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/source_compatibility/protocol-method-remove/fidl/step_01_during.test.fidl;l=7)*
 
 
-### ExistingMethod {#fidl.test.protocolmethodremove/Example.ExistingMethod}
+### ExistingMethod {#Example.ExistingMethod}
 
 
 #### Request
@@ -43,7 +43,7 @@
 
 
 
-### OldMethod {#fidl.test.protocolmethodremove/Example.OldMethod}
+### OldMethod {#Example.OldMethod}
 
 
 #### Request
@@ -57,7 +57,7 @@
 *Defined in [fidl.test.protocolmethodremove/step_03_after.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/source_compatibility/protocol-method-remove/fidl/step_03_after.test.fidl;l=7)*
 
 
-### ExistingMethod {#fidl.test.protocolmethodremove/Example.ExistingMethod}
+### ExistingMethod {#Example.ExistingMethod}
 
 
 #### Request

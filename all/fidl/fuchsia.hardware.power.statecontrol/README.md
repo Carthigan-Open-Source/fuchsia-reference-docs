@@ -22,7 +22,7 @@ and <a class='link' href='#RebootMethodsWatcher.OnReboot'>RebootMethodsWatcher.O
 Alternatively, the caller could choose to use an asynchronous FIDL client with this protocol to
 avoid blocking their calling thread.</p>
 
-### Mexec {#fuchsia.hardware.power.statecontrol/Admin.Mexec}
+### Mexec {#Admin.Mexec}
 
 <p>Performs a kernel mexec.</p>
 
@@ -42,7 +42,7 @@ avoid blocking their calling thread.</p>
             </td>
         </tr></table>
 
-### PowerFullyOn {#fuchsia.hardware.power.statecontrol/Admin.PowerFullyOn}
+### PowerFullyOn {#Admin.PowerFullyOn}
 
 <p>Asks the device to enter a fully on state.</p>
 
@@ -62,7 +62,7 @@ avoid blocking their calling thread.</p>
             </td>
         </tr></table>
 
-### Poweroff {#fuchsia.hardware.power.statecontrol/Admin.Poweroff}
+### Poweroff {#Admin.Poweroff}
 
 <p>Asks all devices to enter a powered off state.</p>
 
@@ -82,7 +82,7 @@ avoid blocking their calling thread.</p>
             </td>
         </tr></table>
 
-### Reboot {#fuchsia.hardware.power.statecontrol/Admin.Reboot}
+### Reboot {#Admin.Reboot}
 
 <p>Asks the device to reboot.</p>
 
@@ -107,7 +107,7 @@ avoid blocking their calling thread.</p>
             </td>
         </tr></table>
 
-### RebootToBootloader {#fuchsia.hardware.power.statecontrol/Admin.RebootToBootloader}
+### RebootToBootloader {#Admin.RebootToBootloader}
 
 <p>Asks the device to reboot into the bootloader.</p>
 
@@ -127,7 +127,7 @@ avoid blocking their calling thread.</p>
             </td>
         </tr></table>
 
-### RebootToRecovery {#fuchsia.hardware.power.statecontrol/Admin.RebootToRecovery}
+### RebootToRecovery {#Admin.RebootToRecovery}
 
 <p>Asks the device to reboot into the recovery partition.</p>
 
@@ -147,7 +147,7 @@ avoid blocking their calling thread.</p>
             </td>
         </tr></table>
 
-### SuspendToRam {#fuchsia.hardware.power.statecontrol/Admin.SuspendToRam}
+### SuspendToRam {#Admin.SuspendToRam}
 
 
 #### Request
@@ -174,7 +174,7 @@ avoid blocking their calling thread.</p>
 The channel will be used once to send a notification to the watcher. Once the watcher responds
 or the timeout expires, the channel will be closed by the client of RebootMethodsWatcher.</p>
 
-### OnReboot {#fuchsia.hardware.power.statecontrol/RebootMethodsWatcher.OnReboot}
+### OnReboot {#RebootMethodsWatcher.OnReboot}
 
 
 #### Request
@@ -200,7 +200,7 @@ or the timeout expires, the channel will be closed by the client of RebootMethod
 The main purpose of this protocol is to be able to track reboot reasons. Consider relying on
 Component Framework's orderly shutdown if you're looking at using this protocol.</p>
 
-### Register {#fuchsia.hardware.power.statecontrol/RebootMethodsWatcherRegister.Register}
+### Register {#RebootMethodsWatcherRegister.Register}
 
 <p>Register a watcher to be notified when a Reboot method is called. The Register channel
 will be used at most once to notify the watcher of an impending reboot and allow it

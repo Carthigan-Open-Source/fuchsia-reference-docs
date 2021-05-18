@@ -9,7 +9,7 @@
 *Defined in [fuchsia.hardware.pciroot/pciroot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.pciroot/pciroot.fidl;l=67)*
 
 
-### AllocateMsi {#fuchsia.hardware.pciroot/Pciroot.AllocateMsi}
+### AllocateMsi {#Pciroot.AllocateMsi}
 
 <p>Allocate |msi_count| MSIs and return a handle to the backing MsiAllocation.</p>
 
@@ -44,7 +44,7 @@
             </td>
         </tr></table>
 
-### ConfigRead16 {#fuchsia.hardware.pciroot/Pciroot.ConfigRead16}
+### ConfigRead16 {#Pciroot.ConfigRead16}
 
 <p>Read 16 bytes from config space for device at bdf address |address|, offset |offset|.</p>
 
@@ -79,7 +79,7 @@
             </td>
         </tr></table>
 
-### ConfigRead32 {#fuchsia.hardware.pciroot/Pciroot.ConfigRead32}
+### ConfigRead32 {#Pciroot.ConfigRead32}
 
 <p>Read 32 bytes from config space for device at bdf address |address|, offset |offset|.</p>
 
@@ -114,7 +114,7 @@
             </td>
         </tr></table>
 
-### ConfigRead8 {#fuchsia.hardware.pciroot/Pciroot.ConfigRead8}
+### ConfigRead8 {#Pciroot.ConfigRead8}
 
 <p>Read 8 bytes from config space for device at bdf address |address|:we, offset |offset|.</p>
 
@@ -149,7 +149,7 @@
             </td>
         </tr></table>
 
-### ConfigWrite16 {#fuchsia.hardware.pciroot/Pciroot.ConfigWrite16}
+### ConfigWrite16 {#Pciroot.ConfigWrite16}
 
 <p>Write 16 bytes to config space for device at bdf |address| offset |offset|.</p>
 
@@ -184,7 +184,7 @@
             </td>
         </tr></table>
 
-### ConfigWrite32 {#fuchsia.hardware.pciroot/Pciroot.ConfigWrite32}
+### ConfigWrite32 {#Pciroot.ConfigWrite32}
 
 <p>Write 32 bytes to config space for device at bdf |address| offset |offset|.</p>
 
@@ -219,7 +219,7 @@
             </td>
         </tr></table>
 
-### ConfigWrite8 {#fuchsia.hardware.pciroot/Pciroot.ConfigWrite8}
+### ConfigWrite8 {#Pciroot.ConfigWrite8}
 
 <p>Write 8 bytes to config space for device at bdf |address| offset |offset|.</p>
 
@@ -254,7 +254,7 @@
             </td>
         </tr></table>
 
-### ConnectSysmem {#fuchsia.hardware.pciroot/Pciroot.ConnectSysmem}
+### ConnectSysmem {#Pciroot.ConnectSysmem}
 
 <p>Legacy methods
 Create a sysmem connection - used to implement fuchsia.hardware.sysmem.</p>
@@ -280,7 +280,7 @@ Create a sysmem connection - used to implement fuchsia.hardware.sysmem.</p>
             </td>
         </tr></table>
 
-### DriverShouldProxyConfig {#fuchsia.hardware.pciroot/Pciroot.DriverShouldProxyConfig}
+### DriverShouldProxyConfig {#Pciroot.DriverShouldProxyConfig}
 
 <p>Contemporary methods:
 Returns true if the bus driver should proxy all device config access to pciroot. This is
@@ -303,7 +303,7 @@ map in device config headers.</p>
             </td>
         </tr></table>
 
-### GetAddressSpace {#fuchsia.hardware.pciroot/Pciroot.GetAddressSpace}
+### GetAddressSpace {#Pciroot.GetAddressSpace}
 
 <p>Request address space reservations from platform bus to use for mapping bars / bridges
 |in_base| is an optional requested start address which should otherwise be 0. |size| is the
@@ -364,7 +364,7 @@ being &gt;=4GB, or if a requested |in_base| cannot be provided.</p>
             </td>
         </tr></table>
 
-### GetBti {#fuchsia.hardware.pciroot/Pciroot.GetBti}
+### GetBti {#Pciroot.GetBti}
 
 
 #### Request
@@ -398,7 +398,7 @@ being &gt;=4GB, or if a requested |in_base| cannot be provided.</p>
             </td>
         </tr></table>
 
-### GetPciPlatformInfo {#fuchsia.hardware.pciroot/Pciroot.GetPciPlatformInfo}
+### GetPciPlatformInfo {#Pciroot.GetPciPlatformInfo}
 
 <p>Get the platform information structure from the pciroot protocol to be used for bus init.</p>
 

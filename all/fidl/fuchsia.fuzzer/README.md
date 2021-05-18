@@ -47,7 +47,7 @@ can consume a portion of the test input using this protocol.</p>
 is &quot;fuzzer-stable&quot;, i.e. most mutations such as adding or removing bytes shouldn't radically
 alter what data the consumers receive.</p>
 
-### Register {#fuchsia.fuzzer/DataProvider.Register}
+### Register {#DataProvider.Register}
 
 <p>Associates a shared VMO with a partition label.</p>
 <p>Registers the provided VMO to be used for transferring the test input of an additional data
@@ -94,7 +94,7 @@ only be used during set-up (Connect, AddCoverage) or tear-down (HandleError). Al
 coordination between processes during fuzzing should use the objects shared during set-up, e.g.
 the eventpair and VMOs.</p>
 
-### AddCoverage {#fuchsia.fuzzer/Proxy.AddCoverage}
+### AddCoverage {#Proxy.AddCoverage}
 
 <p>Registers the provided VMOs to be used for inline 8-bit edge counters and PC tables.</p>
 <p>This should be called for each element in a process's DSO map, i.e. for the process itself
@@ -126,7 +126,7 @@ https://clang.llvm.org/docs/SanitizerCoverage.html#pc-table</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### Connect {#fuchsia.fuzzer/Proxy.Connect}
+### Connect {#Proxy.Connect}
 
 <p>Registers the remote process with the fuzzing engine.</p>
 <p>This method is called once per connection by the remote process to register its process ID,
@@ -161,7 +161,7 @@ are needed by the remote process.</p>
             </td>
         </tr></table>
 
-### HandleError {#fuchsia.fuzzer/Proxy.HandleError}
+### HandleError {#Proxy.HandleError}
 
 <p>Reports detection of a monitored error condition.</p>
 <p>libFuzzer has a number of error conditions it monitors. It will halt fuzzing and report
@@ -206,7 +206,7 @@ the engine process a means to send these requests back to the remote process.</p
 <p>Implementations should take care to track the thread and/or other execution context that
 instantiates the service, as requests should be satisfied from the same context.</p>
 
-### PrintMemoryProfile {#fuchsia.fuzzer/RemoteDiagnostics.PrintMemoryProfile}
+### PrintMemoryProfile {#RemoteDiagnostics.PrintMemoryProfile}
 
 <p>Prints the memory statistics from the thread that invoked Proxy.HandleError to the remote
 process's standard output, which is either the engine process's stdout or logfile.</p>
@@ -222,7 +222,7 @@ process's standard output, which is either the engine process's stdout or logfil
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### PrintStackTrace {#fuchsia.fuzzer/RemoteDiagnostics.PrintStackTrace}
+### PrintStackTrace {#RemoteDiagnostics.PrintStackTrace}
 
 <p>Prints the call stack from the thread that invoked Proxy.HandleError to the remote process's
 standard output, which is either the engine process's stdout or logfile.</p>

@@ -13,7 +13,7 @@
 *Defined in [fidl.test.collision/collision.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/testing/fidl/collision.test.fidl;l=18)*
 
 
-### NameCollision {#fidl.test.collision/ReturnsCollision.NameCollision}
+### NameCollision {#ReturnsCollision.NameCollision}
 
 
 #### Request
@@ -32,7 +32,7 @@
             </td>
         </tr></table>
 
-### NullableUnionCollision {#fidl.test.collision/ReturnsCollision.NullableUnionCollision}
+### NullableUnionCollision {#ReturnsCollision.NullableUnionCollision}
 
 
 #### Request
@@ -51,7 +51,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### UnionCollision {#fidl.test.collision/ReturnsCollision.UnionCollision}
+### UnionCollision {#ReturnsCollision.UnionCollision}
 
 
 #### Request

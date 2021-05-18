@@ -9,7 +9,7 @@
 *Defined in [banjo.examples.example9/example9.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/example9.test.fidl;l=20)*
 
 
-### Echo32 {#banjo.examples.example9/Echo.Echo32}
+### Echo32 {#Echo.Echo32}
 
 
 #### Request
@@ -33,7 +33,7 @@
             </td>
         </tr></table>
 
-### Echo64 {#banjo.examples.example9/Echo.Echo64}
+### Echo64 {#Echo.Echo64}
 
 
 #### Request
@@ -57,7 +57,7 @@
             </td>
         </tr></table>
 
-### EchoChannel {#banjo.examples.example9/Echo.EchoChannel}
+### EchoChannel {#Echo.EchoChannel}
 
 
 #### Request
@@ -81,7 +81,7 @@
             </td>
         </tr></table>
 
-### EchoEnum {#banjo.examples.example9/Echo.EchoEnum}
+### EchoEnum {#Echo.EchoEnum}
 
 
 #### Request
@@ -105,7 +105,7 @@
             </td>
         </tr></table>
 
-### EchoHandle {#banjo.examples.example9/Echo.EchoHandle}
+### EchoHandle {#Echo.EchoHandle}
 
 
 #### Request
@@ -129,7 +129,7 @@
             </td>
         </tr></table>
 
-### EchoStruct {#banjo.examples.example9/Echo.EchoStruct}
+### EchoStruct {#Echo.EchoStruct}
 
 
 #### Request

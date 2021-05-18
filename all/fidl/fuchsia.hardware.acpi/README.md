@@ -9,7 +9,7 @@
 *Defined in [fuchsia.hardware.acpi/acpi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.acpi/acpi.fidl;l=18)*
 
 
-### ConnectSysmem {#fuchsia.hardware.acpi/Acpi.ConnectSysmem}
+### ConnectSysmem {#Acpi.ConnectSysmem}
 
 
 #### Request
@@ -33,7 +33,7 @@
             </td>
         </tr></table>
 
-### GetBti {#fuchsia.hardware.acpi/Acpi.GetBti}
+### GetBti {#Acpi.GetBti}
 
 
 #### Request
@@ -67,7 +67,7 @@
             </td>
         </tr></table>
 
-### GetMmio {#fuchsia.hardware.acpi/Acpi.GetMmio}
+### GetMmio {#Acpi.GetMmio}
 
 
 #### Request
@@ -96,7 +96,7 @@
             </td>
         </tr></table>
 
-### GetPio {#fuchsia.hardware.acpi/Acpi.GetPio}
+### GetPio {#Acpi.GetPio}
 
 
 #### Request
@@ -125,7 +125,7 @@
             </td>
         </tr></table>
 
-### MapInterrupt {#fuchsia.hardware.acpi/Acpi.MapInterrupt}
+### MapInterrupt {#Acpi.MapInterrupt}
 
 
 #### Request
@@ -154,7 +154,7 @@
             </td>
         </tr></table>
 
-### RegisterSysmemHeap {#fuchsia.hardware.acpi/Acpi.RegisterSysmemHeap}
+### RegisterSysmemHeap {#Acpi.RegisterSysmemHeap}
 
 
 #### Request
@@ -189,7 +189,7 @@
 <p>Defines access to raw system ACPI data.</p>
 <p>This interface is intended only for low-level debugging tools.</p>
 
-### ListTableEntries {#fuchsia.hardware.acpi/Acpi.ListTableEntries}
+### ListTableEntries {#Acpi.ListTableEntries}
 
 <p>Return the list of ACPI tables present in the system.</p>
 
@@ -209,7 +209,7 @@
             </td>
         </tr></table>
 
-### ReadNamedTable {#fuchsia.hardware.acpi/Acpi.ReadNamedTable}
+### ReadNamedTable {#Acpi.ReadNamedTable}
 
 <p>Write the raw content of the named ACPI table into the given VMO.</p>
 <p>Some systems may have multiple ACPI tables with the same name (&quot;SSDT&quot; is
@@ -257,7 +257,7 @@ which instance of the named table to return. A value of |n| returns the
 from ACPI, removing the need for them to be implemented directly in the
 board driver.</p>
 
-### Stub {#fuchsia.hardware.acpi/AcpiDevice.Stub}
+### Stub {#AcpiDevice.Stub}
 
 <p>For now, this has a single stub method, since banjo protocols require
 at least one method, but we will add methods as the requirements become

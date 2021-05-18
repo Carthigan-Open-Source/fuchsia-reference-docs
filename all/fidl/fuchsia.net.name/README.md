@@ -10,7 +10,7 @@
 
 <p>Provides a hanging get interface to watch for DNS servers configuration.</p>
 
-### WatchServers {#fuchsia.net.name/DnsServerWatcher.WatchServers}
+### WatchServers {#DnsServerWatcher.WatchServers}
 
 <p>Returns a list of DNS servers.</p>
 <p>First call always returns a snapshot of the current list of servers or blocks if an empty
@@ -45,7 +45,7 @@ cause the <code>DnsServerWatcher</code> channel to be closed.</p>
 
 <p>Provides administration controls over name resolution settings.</p>
 
-### GetDnsServers {#fuchsia.net.name/LookupAdmin.GetDnsServers}
+### GetDnsServers {#LookupAdmin.GetDnsServers}
 
 <p>Gets the DNS servers currently in use to resolve name lookups.</p>
 <ul>
@@ -68,7 +68,7 @@ cause the <code>DnsServerWatcher</code> channel to be closed.</p>
             </td>
         </tr></table>
 
-### SetDnsServers {#fuchsia.net.name/LookupAdmin.SetDnsServers}
+### SetDnsServers {#LookupAdmin.SetDnsServers}
 
 <p>Sets the DNS servers to <code>servers</code></p>
 <ul>

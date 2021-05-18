@@ -12,7 +12,7 @@
 <p>Supported SettingsEpitaph enums:
 REQUEST_NOT_SUPPORTED, INTERNAL_SERVICE_ERROR, PERSISTENT_STORAGE_ERROR</p>
 
-### Set {#fuchsia.settings/Accessibility.Set}
+### Set {#Accessibility.Set}
 
 <p>Sets [AccessibilitySettings] settings. Any field not explicitly set in the table performs a
 no-op, and will not make any changes.</p>
@@ -38,7 +38,7 @@ no-op, and will not make any changes.</p>
             </td>
         </tr></table>
 
-### Watch {#fuchsia.settings/Accessibility.Watch}
+### Watch {#Accessibility.Watch}
 
 <p>Gets the current value of all accessibility settings. Returns
 immediately on first call; subsequent calls return when any of the
@@ -75,7 +75,7 @@ will be closed.</p>
 <p>Supported SettingsEpitaph enums:
 REQUEST_NOT_SUPPORTED, INTERNAL_SERVICE_ERROR, PERSISTENT_STORAGE_ERROR</p>
 
-### Set {#fuchsia.settings/Audio.Set}
+### Set {#Audio.Set}
 
 <p>Sets audio settings. Any field not explicitly set in the table performs a
 no-op, and will not make any changes.</p>
@@ -101,7 +101,7 @@ no-op, and will not make any changes.</p>
             </td>
         </tr></table>
 
-### Watch {#fuchsia.settings/Audio.Watch}
+### Watch {#Audio.Watch}
 
 <p>Gets the current [AudioSettings]. Returns immediately on first call;
 subsequent calls return when the value changes.</p>
@@ -131,7 +131,7 @@ will be closed.</p>
 <p>Supported SettingsEpitaph enums:
 FILE_READ_ERROR, INTERNAL_SERVICE_ERROR</p>
 
-### Watch {#fuchsia.settings/Device.Watch}
+### Watch {#Device.Watch}
 
 <p>Notifies of a change in information about the device.</p>
 <p>On a given connection, the first call will return the current <code>settings</code> value while
@@ -163,7 +163,7 @@ will be closed.</p>
 <p>Supported SettingsEpitaph enums:
 REQUEST_NOT_SUPPORTED, INTERNAL_SERVICE_ERROR, PERSISTENT_STORAGE_ERROR</p>
 
-### Set {#fuchsia.settings/Display.Set}
+### Set {#Display.Set}
 
 <p>Sets display settings. Any field not explicitly set in the table performs a
 no-op, and will not make any changes.</p>
@@ -189,7 +189,7 @@ no-op, and will not make any changes.</p>
             </td>
         </tr></table>
 
-### Watch {#fuchsia.settings/Display.Watch}
+### Watch {#Display.Watch}
 
 <p>Gets the current [DisplaySettings]. Returns immediately on first call;
 subsequent calls return when the value changes.</p>
@@ -212,7 +212,7 @@ will be closed.</p>
             </td>
         </tr></table>
 
-### WatchLightSensor {#fuchsia.settings/Display.WatchLightSensor}
+### WatchLightSensor {#Display.WatchLightSensor}
 
 <p>Obtains the current data from the light sensor. Returns immediately on
 first call; subsequent calls return when the light sensor value changes
@@ -241,7 +241,7 @@ will be closed.</p>
             </td>
         </tr></table>
 
-### WatchLightSensor2 {#fuchsia.settings/Display.WatchLightSensor2}
+### WatchLightSensor2 {#Display.WatchLightSensor2}
 
 <p>Obtains the current data from the light sensor. Returns immediately on
 first call; subsequent calls return when the light sensor value changes
@@ -281,7 +281,7 @@ allowed.</p>
 <p>Supported SettingsEpitaph enums:
 REQUEST_NOT_SUPPORTED, INTERNAL_SERVICE_ERROR, PERSISTENT_STORAGE_ERROR</p>
 
-### Set {#fuchsia.settings/DoNotDisturb.Set}
+### Set {#DoNotDisturb.Set}
 
 <p>Sets <a class='link' href='#DoNotDisturbSettings'>DoNotDisturbSettings</a> settings. Any field not explicitly set in
 the table performs a no-op, and will not make any changes.</p>
@@ -307,7 +307,7 @@ the table performs a no-op, and will not make any changes.</p>
             </td>
         </tr></table>
 
-### Watch {#fuchsia.settings/DoNotDisturb.Watch}
+### Watch {#DoNotDisturb.Watch}
 
 <p>Gets the current <a class='link' href='#DoNotDisturbSettings'>DoNotDisturbSettings</a>. Returns immediately on first
 call; subsequent calls return when the values change.</p>
@@ -335,7 +335,7 @@ will be closed.</p>
 
 <p>Settings related to factory reset.</p>
 
-### Set {#fuchsia.settings/FactoryReset.Set}
+### Set {#FactoryReset.Set}
 
 <p>Sets factory reset settings. Any field not explicitly set in the table
 performs a no-op, and will not make any changes.</p>
@@ -361,7 +361,7 @@ performs a no-op, and will not make any changes.</p>
             </td>
         </tr></table>
 
-### Watch {#fuchsia.settings/FactoryReset.Watch}
+### Watch {#FactoryReset.Watch}
 
 <p>Notifies of a change in information about the factory reset settings.</p>
 <p>On a given connection, the first call will return the current <code>settings</code>
@@ -393,7 +393,7 @@ be closed.</p>
 <p>Supported SettingsEpitaph enums:
 REQUEST_NOT_SUPPORTED, INTERNAL_SERVICE_ERROR, PERSISTENT_STORAGE_ERROR</p>
 
-### Set {#fuchsia.settings/Input.Set}
+### Set {#Input.Set}
 
 <p>Sets |InputDeviceSettings|. Any field not explicitly set in the table
 performs a no-op, and will not make any changes.</p>
@@ -419,7 +419,7 @@ performs a no-op, and will not make any changes.</p>
             </td>
         </tr></table>
 
-### SetStates {#fuchsia.settings/Input.SetStates}
+### SetStates {#Input.SetStates}
 
 <p>Requests software input devices to set their software state. May
 not necessarily change the overall state of the device, depending on
@@ -449,7 +449,7 @@ call will not be modified.</p>
             </td>
         </tr></table>
 
-### Watch {#fuchsia.settings/Input.Watch}
+### Watch {#Input.Watch}
 
 <p>Gets the current |InputDeviceSettings|. Returns immediately on first call;
 subsequent calls return when the value changes.</p>
@@ -472,7 +472,7 @@ will be closed.</p>
             </td>
         </tr></table>
 
-### Watch2 {#fuchsia.settings/Input.Watch2}
+### Watch2 {#Input.Watch2}
 
 <p>Gets the current |InputSettings|. Returns immediately on first call;
 subsequent calls return when the value changes. To find the state of a
@@ -508,7 +508,7 @@ temperature units.</p>
 REQUEST_NOT_SUPPORTED, INTERNAL_SERVICE_ERROR, PERSISTENT_STORAGE_ERROR,
 FILE_READ_ERROR</p>
 
-### Set {#fuchsia.settings/Intl.Set}
+### Set {#Intl.Set}
 
 <p>Sets [IntlSettings] settings. Any field not explicitly set in the table performs a
 no-op, and will not make any changes.</p>
@@ -534,7 +534,7 @@ no-op, and will not make any changes.</p>
             </td>
         </tr></table>
 
-### Watch {#fuchsia.settings/Intl.Watch}
+### Watch {#Intl.Watch}
 
 <p>Gets the current [IntlSettings]. Returns immediately on first call;
 subsequent calls return when the value changes.</p>
@@ -561,7 +561,7 @@ will be closed.</p>
 *Defined in [fuchsia.settings/light.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/light.fidl;l=84)*
 
 
-### SetLightGroupValues {#fuchsia.settings/Light.SetLightGroupValues}
+### SetLightGroupValues {#Light.SetLightGroupValues}
 
 <p>Sets the values for the lights in the group with the given name.</p>
 <p>If the provided value does not match the light group's type, this
@@ -596,7 +596,7 @@ call will still succeed, but the light's value may not change.</p>
             </td>
         </tr></table>
 
-### WatchLightGroup {#fuchsia.settings/Light.WatchLightGroup}
+### WatchLightGroup {#Light.WatchLightGroup}
 
 <p>Fetches information on an individual light group on the device with the
 given name. Returns immediately on first call; subsequent calls return
@@ -625,7 +625,7 @@ will be closed.</p>
             </td>
         </tr></table>
 
-### WatchLightGroups {#fuchsia.settings/Light.WatchLightGroups}
+### WatchLightGroups {#Light.WatchLightGroups}
 
 <p>Fetches information on the controllable light groups on the device.
 Returns immediately on first call; subsequent calls return when the
@@ -664,7 +664,7 @@ mode, the following settings apply as per night mode parameters:</p>
 <p>Supported SettingsEpitaph enums:
 REQUEST_NOT_SUPPORTED, INTERNAL_SERVICE_ERROR, PERSISTENT_STORAGE_ERROR</p>
 
-### Set {#fuchsia.settings/NightMode.Set}
+### Set {#NightMode.Set}
 
 <p>Sets <a class='link' href='#NightModeSettings'>NightModeSettings</a> settings. Any field not explicitly set in
 the table performs a no-op, and will not make any changes.</p>
@@ -690,7 +690,7 @@ the table performs a no-op, and will not make any changes.</p>
             </td>
         </tr></table>
 
-### Watch {#fuchsia.settings/NightMode.Watch}
+### Watch {#NightMode.Watch}
 
 <p>Gets the current <a class='link' href='#NightModeSettings'>NightModeSettings</a>. Returns immediately on first
 call; subsequent calls return when the values change.</p>
@@ -720,7 +720,7 @@ will be closed.</p>
 <p>Supported SettingsEpitaph enums:
 REQUEST_NOT_SUPPORTED, INTERNAL_SERVICE_ERROR, PERSISTENT_STORAGE_ERROR</p>
 
-### Set {#fuchsia.settings/Privacy.Set}
+### Set {#Privacy.Set}
 
 <p>Sets the privacy settings.</p>
 <p>Any field not explicitly set in <code>settings</code> performs a no-op, and will not make any changes.</p>
@@ -746,7 +746,7 @@ REQUEST_NOT_SUPPORTED, INTERNAL_SERVICE_ERROR, PERSISTENT_STORAGE_ERROR</p>
             </td>
         </tr></table>
 
-### Watch {#fuchsia.settings/Privacy.Watch}
+### Watch {#Privacy.Watch}
 
 <p>Notifies of a change in privacy settings.</p>
 <p>On a given connection, the server will return immediately if this is the first call made,
@@ -777,7 +777,7 @@ wait on a value change before returning the new value. This follows the hanging 
 <p>Supported SettingsEpitaph enums:
 REQUEST_NOT_SUPPORTED, INTERNAL_SERVICE_ERROR, PERSISTENT_STORAGE_ERROR</p>
 
-### Set {#fuchsia.settings/Setup.Set}
+### Set {#Setup.Set}
 
 <p>Changes the settings specified in [SetupSettings]. Any field not set in
 the table will not perform any system operation. An error will be
@@ -805,7 +805,7 @@ it is empty).</p>
             </td>
         </tr></table>
 
-### Set2 {#fuchsia.settings/Setup.Set2}
+### Set2 {#Setup.Set2}
 
 
 #### Request
@@ -834,7 +834,7 @@ it is empty).</p>
             </td>
         </tr></table>
 
-### Watch {#fuchsia.settings/Setup.Watch}
+### Watch {#Setup.Watch}
 
 <p>Gets the current [SetupSettings]. Returns immediately on first call;
 subsequent calls return when the value changes.</p>

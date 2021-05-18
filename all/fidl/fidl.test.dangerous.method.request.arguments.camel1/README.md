@@ -9,7 +9,7 @@
 *Defined in [fidl.test.dangerous.method.request.arguments.camel1/fidl.test.dangerous.method.request.arguments.camel1.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.method.request.arguments.camel1.test.fidl;l=7)*
 
 
-### Method0 {#fidl.test.dangerous.method.request.arguments.camel1/DangerousRequestArguments.Method0}
+### Method0 {#DangerousRequestArguments.Method0}
 
 
 #### Request
@@ -24,7 +24,7 @@
 
 
 
-### Method1 {#fidl.test.dangerous.method.request.arguments.camel1/DangerousRequestArguments.Method1}
+### Method1 {#DangerousRequestArguments.Method1}
 
 
 #### Request
@@ -39,7 +39,7 @@
 
 
 
-### Method10 {#fidl.test.dangerous.method.request.arguments.camel1/DangerousRequestArguments.Method10}
+### Method10 {#DangerousRequestArguments.Method10}
 
 
 #### Request
@@ -54,7 +54,7 @@
 
 
 
-### Method11 {#fidl.test.dangerous.method.request.arguments.camel1/DangerousRequestArguments.Method11}
+### Method11 {#DangerousRequestArguments.Method11}
 
 
 #### Request
@@ -69,7 +69,7 @@
 
 
 
-### Method12 {#fidl.test.dangerous.method.request.arguments.camel1/DangerousRequestArguments.Method12}
+### Method12 {#DangerousRequestArguments.Method12}
 
 
 #### Request
@@ -84,7 +84,7 @@
 
 
 
-### Method13 {#fidl.test.dangerous.method.request.arguments.camel1/DangerousRequestArguments.Method13}
+### Method13 {#DangerousRequestArguments.Method13}
 
 
 #### Request
@@ -99,7 +99,7 @@
 
 
 
-### Method14 {#fidl.test.dangerous.method.request.arguments.camel1/DangerousRequestArguments.Method14}
+### Method14 {#DangerousRequestArguments.Method14}
 
 
 #### Request
@@ -114,7 +114,7 @@
 
 
 
-### Method15 {#fidl.test.dangerous.method.request.arguments.camel1/DangerousRequestArguments.Method15}
+### Method15 {#DangerousRequestArguments.Method15}
 
 
 #### Request
@@ -129,7 +129,7 @@
 
 
 
-### Method16 {#fidl.test.dangerous.method.request.arguments.camel1/DangerousRequestArguments.Method16}
+### Method16 {#DangerousRequestArguments.Method16}
 
 
 #### Request
@@ -144,7 +144,7 @@
 
 
 
-### Method17 {#fidl.test.dangerous.method.request.arguments.camel1/DangerousRequestArguments.Method17}
+### Method17 {#DangerousRequestArguments.Method17}
 
 
 #### Request
@@ -159,7 +159,7 @@
 
 
 
-### Method18 {#fidl.test.dangerous.method.request.arguments.camel1/DangerousRequestArguments.Method18}
+### Method18 {#DangerousRequestArguments.Method18}
 
 
 #### Request
@@ -174,7 +174,7 @@
 
 
 
-### Method19 {#fidl.test.dangerous.method.request.arguments.camel1/DangerousRequestArguments.Method19}
+### Method19 {#DangerousRequestArguments.Method19}
 
 
 #### Request
@@ -189,7 +189,7 @@
 
 
 
-### Method2 {#fidl.test.dangerous.method.request.arguments.camel1/DangerousRequestArguments.Method2}
+### Method2 {#DangerousRequestArguments.Method2}
 
 
 #### Request
@@ -204,7 +204,7 @@
 
 
 
-### Method20 {#fidl.test.dangerous.method.request.arguments.camel1/DangerousRequestArguments.Method20}
+### Method20 {#DangerousRequestArguments.Method20}
 
 
 #### Request
@@ -219,7 +219,7 @@
 
 
 
-### Method21 {#fidl.test.dangerous.method.request.arguments.camel1/DangerousRequestArguments.Method21}
+### Method21 {#DangerousRequestArguments.Method21}
 
 
 #### Request
@@ -234,7 +234,7 @@
 
 
 
-### Method22 {#fidl.test.dangerous.method.request.arguments.camel1/DangerousRequestArguments.Method22}
+### Method22 {#DangerousRequestArguments.Method22}
 
 
 #### Request
@@ -249,7 +249,7 @@
 
 
 
-### Method23 {#fidl.test.dangerous.method.request.arguments.camel1/DangerousRequestArguments.Method23}
+### Method23 {#DangerousRequestArguments.Method23}
 
 
 #### Request
@@ -264,7 +264,7 @@
 
 
 
-### Method24 {#fidl.test.dangerous.method.request.arguments.camel1/DangerousRequestArguments.Method24}
+### Method24 {#DangerousRequestArguments.Method24}
 
 
 #### Request
@@ -279,7 +279,7 @@
 
 
 
-### Method25 {#fidl.test.dangerous.method.request.arguments.camel1/DangerousRequestArguments.Method25}
+### Method25 {#DangerousRequestArguments.Method25}
 
 
 #### Request
@@ -294,7 +294,7 @@
 
 
 
-### Method26 {#fidl.test.dangerous.method.request.arguments.camel1/DangerousRequestArguments.Method26}
+### Method26 {#DangerousRequestArguments.Method26}
 
 
 #### Request
@@ -309,7 +309,7 @@
 
 
 
-### Method27 {#fidl.test.dangerous.method.request.arguments.camel1/DangerousRequestArguments.Method27}
+### Method27 {#DangerousRequestArguments.Method27}
 
 
 #### Request
@@ -324,7 +324,7 @@
 
 
 
-### Method28 {#fidl.test.dangerous.method.request.arguments.camel1/DangerousRequestArguments.Method28}
+### Method28 {#DangerousRequestArguments.Method28}
 
 
 #### Request
@@ -339,7 +339,7 @@
 
 
 
-### Method29 {#fidl.test.dangerous.method.request.arguments.camel1/DangerousRequestArguments.Method29}
+### Method29 {#DangerousRequestArguments.Method29}
 
 
 #### Request
@@ -354,7 +354,7 @@
 
 
 
-### Method3 {#fidl.test.dangerous.method.request.arguments.camel1/DangerousRequestArguments.Method3}
+### Method3 {#DangerousRequestArguments.Method3}
 
 
 #### Request
@@ -369,7 +369,7 @@
 
 
 
-### Method30 {#fidl.test.dangerous.method.request.arguments.camel1/DangerousRequestArguments.Method30}
+### Method30 {#DangerousRequestArguments.Method30}
 
 
 #### Request
@@ -384,7 +384,7 @@
 
 
 
-### Method31 {#fidl.test.dangerous.method.request.arguments.camel1/DangerousRequestArguments.Method31}
+### Method31 {#DangerousRequestArguments.Method31}
 
 
 #### Request
@@ -399,7 +399,7 @@
 
 
 
-### Method32 {#fidl.test.dangerous.method.request.arguments.camel1/DangerousRequestArguments.Method32}
+### Method32 {#DangerousRequestArguments.Method32}
 
 
 #### Request
@@ -414,7 +414,7 @@
 
 
 
-### Method33 {#fidl.test.dangerous.method.request.arguments.camel1/DangerousRequestArguments.Method33}
+### Method33 {#DangerousRequestArguments.Method33}
 
 
 #### Request
@@ -429,7 +429,7 @@
 
 
 
-### Method34 {#fidl.test.dangerous.method.request.arguments.camel1/DangerousRequestArguments.Method34}
+### Method34 {#DangerousRequestArguments.Method34}
 
 
 #### Request
@@ -444,7 +444,7 @@
 
 
 
-### Method35 {#fidl.test.dangerous.method.request.arguments.camel1/DangerousRequestArguments.Method35}
+### Method35 {#DangerousRequestArguments.Method35}
 
 
 #### Request
@@ -459,7 +459,7 @@
 
 
 
-### Method36 {#fidl.test.dangerous.method.request.arguments.camel1/DangerousRequestArguments.Method36}
+### Method36 {#DangerousRequestArguments.Method36}
 
 
 #### Request
@@ -474,7 +474,7 @@
 
 
 
-### Method37 {#fidl.test.dangerous.method.request.arguments.camel1/DangerousRequestArguments.Method37}
+### Method37 {#DangerousRequestArguments.Method37}
 
 
 #### Request
@@ -489,7 +489,7 @@
 
 
 
-### Method38 {#fidl.test.dangerous.method.request.arguments.camel1/DangerousRequestArguments.Method38}
+### Method38 {#DangerousRequestArguments.Method38}
 
 
 #### Request
@@ -504,7 +504,7 @@
 
 
 
-### Method39 {#fidl.test.dangerous.method.request.arguments.camel1/DangerousRequestArguments.Method39}
+### Method39 {#DangerousRequestArguments.Method39}
 
 
 #### Request
@@ -519,7 +519,7 @@
 
 
 
-### Method4 {#fidl.test.dangerous.method.request.arguments.camel1/DangerousRequestArguments.Method4}
+### Method4 {#DangerousRequestArguments.Method4}
 
 
 #### Request
@@ -534,7 +534,7 @@
 
 
 
-### Method40 {#fidl.test.dangerous.method.request.arguments.camel1/DangerousRequestArguments.Method40}
+### Method40 {#DangerousRequestArguments.Method40}
 
 
 #### Request
@@ -549,7 +549,7 @@
 
 
 
-### Method41 {#fidl.test.dangerous.method.request.arguments.camel1/DangerousRequestArguments.Method41}
+### Method41 {#DangerousRequestArguments.Method41}
 
 
 #### Request
@@ -564,7 +564,7 @@
 
 
 
-### Method42 {#fidl.test.dangerous.method.request.arguments.camel1/DangerousRequestArguments.Method42}
+### Method42 {#DangerousRequestArguments.Method42}
 
 
 #### Request
@@ -579,7 +579,7 @@
 
 
 
-### Method43 {#fidl.test.dangerous.method.request.arguments.camel1/DangerousRequestArguments.Method43}
+### Method43 {#DangerousRequestArguments.Method43}
 
 
 #### Request
@@ -594,7 +594,7 @@
 
 
 
-### Method44 {#fidl.test.dangerous.method.request.arguments.camel1/DangerousRequestArguments.Method44}
+### Method44 {#DangerousRequestArguments.Method44}
 
 
 #### Request
@@ -609,7 +609,7 @@
 
 
 
-### Method45 {#fidl.test.dangerous.method.request.arguments.camel1/DangerousRequestArguments.Method45}
+### Method45 {#DangerousRequestArguments.Method45}
 
 
 #### Request
@@ -624,7 +624,7 @@
 
 
 
-### Method46 {#fidl.test.dangerous.method.request.arguments.camel1/DangerousRequestArguments.Method46}
+### Method46 {#DangerousRequestArguments.Method46}
 
 
 #### Request
@@ -639,7 +639,7 @@
 
 
 
-### Method47 {#fidl.test.dangerous.method.request.arguments.camel1/DangerousRequestArguments.Method47}
+### Method47 {#DangerousRequestArguments.Method47}
 
 
 #### Request
@@ -654,7 +654,7 @@
 
 
 
-### Method48 {#fidl.test.dangerous.method.request.arguments.camel1/DangerousRequestArguments.Method48}
+### Method48 {#DangerousRequestArguments.Method48}
 
 
 #### Request
@@ -669,7 +669,7 @@
 
 
 
-### Method49 {#fidl.test.dangerous.method.request.arguments.camel1/DangerousRequestArguments.Method49}
+### Method49 {#DangerousRequestArguments.Method49}
 
 
 #### Request
@@ -684,7 +684,7 @@
 
 
 
-### Method5 {#fidl.test.dangerous.method.request.arguments.camel1/DangerousRequestArguments.Method5}
+### Method5 {#DangerousRequestArguments.Method5}
 
 
 #### Request
@@ -699,7 +699,7 @@
 
 
 
-### Method50 {#fidl.test.dangerous.method.request.arguments.camel1/DangerousRequestArguments.Method50}
+### Method50 {#DangerousRequestArguments.Method50}
 
 
 #### Request
@@ -714,7 +714,7 @@
 
 
 
-### Method51 {#fidl.test.dangerous.method.request.arguments.camel1/DangerousRequestArguments.Method51}
+### Method51 {#DangerousRequestArguments.Method51}
 
 
 #### Request
@@ -729,7 +729,7 @@
 
 
 
-### Method52 {#fidl.test.dangerous.method.request.arguments.camel1/DangerousRequestArguments.Method52}
+### Method52 {#DangerousRequestArguments.Method52}
 
 
 #### Request
@@ -744,7 +744,7 @@
 
 
 
-### Method53 {#fidl.test.dangerous.method.request.arguments.camel1/DangerousRequestArguments.Method53}
+### Method53 {#DangerousRequestArguments.Method53}
 
 
 #### Request
@@ -759,7 +759,7 @@
 
 
 
-### Method54 {#fidl.test.dangerous.method.request.arguments.camel1/DangerousRequestArguments.Method54}
+### Method54 {#DangerousRequestArguments.Method54}
 
 
 #### Request
@@ -774,7 +774,7 @@
 
 
 
-### Method55 {#fidl.test.dangerous.method.request.arguments.camel1/DangerousRequestArguments.Method55}
+### Method55 {#DangerousRequestArguments.Method55}
 
 
 #### Request
@@ -789,7 +789,7 @@
 
 
 
-### Method6 {#fidl.test.dangerous.method.request.arguments.camel1/DangerousRequestArguments.Method6}
+### Method6 {#DangerousRequestArguments.Method6}
 
 
 #### Request
@@ -804,7 +804,7 @@
 
 
 
-### Method7 {#fidl.test.dangerous.method.request.arguments.camel1/DangerousRequestArguments.Method7}
+### Method7 {#DangerousRequestArguments.Method7}
 
 
 #### Request
@@ -819,7 +819,7 @@
 
 
 
-### Method8 {#fidl.test.dangerous.method.request.arguments.camel1/DangerousRequestArguments.Method8}
+### Method8 {#DangerousRequestArguments.Method8}
 
 
 #### Request
@@ -834,7 +834,7 @@
 
 
 
-### Method9 {#fidl.test.dangerous.method.request.arguments.camel1/DangerousRequestArguments.Method9}
+### Method9 {#DangerousRequestArguments.Method9}
 
 
 #### Request

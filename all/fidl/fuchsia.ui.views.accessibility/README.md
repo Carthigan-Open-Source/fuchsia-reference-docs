@@ -20,7 +20,7 @@ necessarily the one that normally drives focus in a particular device.</p>
 this protocol associates this request with a view that sits high in the view
 hierarchy.</p>
 
-### RegisterFocuser {#fuchsia.ui.views.accessibility/FocuserRegistry.RegisterFocuser}
+### RegisterFocuser {#FocuserRegistry.RegisterFocuser}
 
 
 #### Request

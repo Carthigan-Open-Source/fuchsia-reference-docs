@@ -10,7 +10,7 @@
 
 <p>A protocol used to to inject input devices for testing.</p>
 
-### Register {#fuchsia.input.injection/InputDeviceRegistry.Register}
+### Register {#InputDeviceRegistry.Register}
 
 <p>Registers an input device represented by <code>device</code>.
 On registration, the InputDeviceRegistry starts listening for input reports on the

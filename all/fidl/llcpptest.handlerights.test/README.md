@@ -9,7 +9,7 @@
 *Defined in [llcpptest.handlerights.test/handle_rights.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/handle_rights.test.fidl;l=9)*
 
 
-### AsyncGetHandleWithTooFewRights {#llcpptest.handlerights.test/HandleRights.AsyncGetHandleWithTooFewRights}
+### AsyncGetHandleWithTooFewRights {#HandleRights.AsyncGetHandleWithTooFewRights}
 
 
 #### Request
@@ -28,7 +28,7 @@
             </td>
         </tr></table>
 
-### AsyncGetHandleWithTooManyRights {#llcpptest.handlerights.test/HandleRights.AsyncGetHandleWithTooManyRights}
+### AsyncGetHandleWithTooManyRights {#HandleRights.AsyncGetHandleWithTooManyRights}
 
 
 #### Request
@@ -47,7 +47,7 @@
             </td>
         </tr></table>
 
-### AsyncGetHandleWithWrongType {#llcpptest.handlerights.test/HandleRights.AsyncGetHandleWithWrongType}
+### AsyncGetHandleWithWrongType {#HandleRights.AsyncGetHandleWithWrongType}
 
 
 #### Request
@@ -66,7 +66,7 @@
             </td>
         </tr></table>
 
-### SendChannel {#llcpptest.handlerights.test/HandleRights.SendChannel}
+### SendChannel {#HandleRights.SendChannel}
 
 
 #### Request
@@ -81,7 +81,7 @@
 
 
 
-### SendEventWithTransferAndSignal {#llcpptest.handlerights.test/HandleRights.SendEventWithTransferAndSignal}
+### SendEventWithTransferAndSignal {#HandleRights.SendEventWithTransferAndSignal}
 
 
 #### Request
@@ -96,26 +96,7 @@
 
 
 
-### SyncGetHandleWithTooFewRights {#llcpptest.handlerights.test/HandleRights.SyncGetHandleWithTooFewRights}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>h</code></td>
-            <td>
-                <code>handle&lt;event&gt;</code>
-            </td>
-        </tr></table>
-
-### SyncGetHandleWithTooManyRights {#llcpptest.handlerights.test/HandleRights.SyncGetHandleWithTooManyRights}
+### SyncGetHandleWithTooFewRights {#HandleRights.SyncGetHandleWithTooFewRights}
 
 
 #### Request
@@ -134,7 +115,26 @@
             </td>
         </tr></table>
 
-### SyncGetHandleWithWrongType {#llcpptest.handlerights.test/HandleRights.SyncGetHandleWithWrongType}
+### SyncGetHandleWithTooManyRights {#HandleRights.SyncGetHandleWithTooManyRights}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>h</code></td>
+            <td>
+                <code>handle&lt;event&gt;</code>
+            </td>
+        </tr></table>
+
+### SyncGetHandleWithWrongType {#HandleRights.SyncGetHandleWithWrongType}
 
 
 #### Request

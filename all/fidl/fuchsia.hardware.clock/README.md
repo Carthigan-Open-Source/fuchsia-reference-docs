@@ -9,7 +9,7 @@
 *Defined in [fuchsia.hardware.clock/clock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.clock/clock.fidl;l=10)*
 
 
-### Disable {#fuchsia.hardware.clock/Clock.Disable}
+### Disable {#Clock.Disable}
 
 <p>Disables (gates) this clock.
 Drivers should call this method to indicate to the clock subsystem that
@@ -31,7 +31,7 @@ a particular clock signal is no longer necessary.</p>
             </td>
         </tr></table>
 
-### Enable {#fuchsia.hardware.clock/Clock.Enable}
+### Enable {#Clock.Enable}
 
 <p>Enables (ungates) this clock.
 Drivers <em>must</em> call enable on all clocks they depend upon.</p>
@@ -52,7 +52,7 @@ Drivers <em>must</em> call enable on all clocks they depend upon.</p>
             </td>
         </tr></table>
 
-### GetInput {#fuchsia.hardware.clock/Clock.GetInput}
+### GetInput {#Clock.GetInput}
 
 <p>Returns the index of the current input of this clock.</p>
 
@@ -77,7 +77,7 @@ Drivers <em>must</em> call enable on all clocks they depend upon.</p>
             </td>
         </tr></table>
 
-### GetNumInputs {#fuchsia.hardware.clock/Clock.GetNumInputs}
+### GetNumInputs {#Clock.GetNumInputs}
 
 <p>Returns the number of inputs this clock has.
 Any value between 0 and UINT32_MAX is a valid return for this method.
@@ -104,7 +104,7 @@ A Root Oscillator may return 0 for instance, if it has no inputs.</p>
             </td>
         </tr></table>
 
-### GetRate {#fuchsia.hardware.clock/Clock.GetRate}
+### GetRate {#Clock.GetRate}
 
 <p>Returns the current rate that a given clock is running at.</p>
 
@@ -129,7 +129,7 @@ A Root Oscillator may return 0 for instance, if it has no inputs.</p>
             </td>
         </tr></table>
 
-### IsEnabled {#fuchsia.hardware.clock/Clock.IsEnabled}
+### IsEnabled {#Clock.IsEnabled}
 
 <p>Returns <code>true</code> if a given clock is running.
 May query the hardware or return a cached value.</p>
@@ -155,7 +155,7 @@ May query the hardware or return a cached value.</p>
             </td>
         </tr></table>
 
-### QuerySupportedRate {#fuchsia.hardware.clock/Clock.QuerySupportedRate}
+### QuerySupportedRate {#Clock.QuerySupportedRate}
 
 <p>Query the hardware for the highest supported rate that does not
 exceed hz_in.</p>
@@ -186,7 +186,7 @@ exceed hz_in.</p>
             </td>
         </tr></table>
 
-### SetInput {#fuchsia.hardware.clock/Clock.SetInput}
+### SetInput {#Clock.SetInput}
 
 <p>Sets the input of this clock by index. I.e. by selecting a mux.
 This clock has N inputs defined 0 through N-1, which are valid arguemts
@@ -213,7 +213,7 @@ as the index to SetInput.</p>
             </td>
         </tr></table>
 
-### SetRate {#fuchsia.hardware.clock/Clock.SetRate}
+### SetRate {#Clock.SetRate}
 
 <p>Attempt to set the rate of the clock provider.</p>
 
@@ -242,7 +242,7 @@ as the index to SetInput.</p>
 *Defined in [fuchsia.hardware.clock/clock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.clock/clock.fidl;l=16)*
 
 
-### GetCount {#fuchsia.hardware.clock/Device.GetCount}
+### GetCount {#Device.GetCount}
 
 
 #### Request
@@ -261,7 +261,7 @@ as the index to SetInput.</p>
             </td>
         </tr></table>
 
-### Measure {#fuchsia.hardware.clock/Device.Measure}
+### Measure {#Device.Measure}
 
 
 #### Request

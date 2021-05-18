@@ -9,7 +9,7 @@
 *Defined in [fuchsia.hardware.sdio/sdio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdio/sdio.fidl;l=68)*
 
 
-### DisableFn {#fuchsia.hardware.sdio/Device.DisableFn}
+### DisableFn {#Device.DisableFn}
 
 
 #### Request
@@ -28,7 +28,7 @@
             </td>
         </tr></table>
 
-### DisableFnIntr {#fuchsia.hardware.sdio/Device.DisableFnIntr}
+### DisableFnIntr {#Device.DisableFnIntr}
 
 
 #### Request
@@ -47,7 +47,7 @@
             </td>
         </tr></table>
 
-### DoRwByte {#fuchsia.hardware.sdio/Device.DoRwByte}
+### DoRwByte {#Device.DoRwByte}
 
 
 #### Request
@@ -81,7 +81,7 @@
             </td>
         </tr></table>
 
-### DoRwTxn {#fuchsia.hardware.sdio/Device.DoRwTxn}
+### DoRwTxn {#Device.DoRwTxn}
 
 
 #### Request
@@ -105,7 +105,7 @@
             </td>
         </tr></table>
 
-### DoVendorControlRwByte {#fuchsia.hardware.sdio/Device.DoVendorControlRwByte}
+### DoVendorControlRwByte {#Device.DoVendorControlRwByte}
 
 <p>Reads or writes to a vendor CCCR register. addr must be in [0xF0, 0xFF].</p>
 
@@ -140,7 +140,7 @@
             </td>
         </tr></table>
 
-### EnableFn {#fuchsia.hardware.sdio/Device.EnableFn}
+### EnableFn {#Device.EnableFn}
 
 
 #### Request
@@ -159,7 +159,7 @@
             </td>
         </tr></table>
 
-### EnableFnIntr {#fuchsia.hardware.sdio/Device.EnableFnIntr}
+### EnableFnIntr {#Device.EnableFnIntr}
 
 
 #### Request
@@ -178,7 +178,7 @@
             </td>
         </tr></table>
 
-### GetBlockSize {#fuchsia.hardware.sdio/Device.GetBlockSize}
+### GetBlockSize {#Device.GetBlockSize}
 
 
 #### Request
@@ -197,7 +197,7 @@
             </td>
         </tr></table>
 
-### GetDevHwInfo {#fuchsia.hardware.sdio/Device.GetDevHwInfo}
+### GetDevHwInfo {#Device.GetDevHwInfo}
 
 
 #### Request
@@ -216,7 +216,7 @@
             </td>
         </tr></table>
 
-### GetInBandIntr {#fuchsia.hardware.sdio/Device.GetInBandIntr}
+### GetInBandIntr {#Device.GetInBandIntr}
 
 
 #### Request
@@ -235,7 +235,7 @@
             </td>
         </tr></table>
 
-### IntrPending {#fuchsia.hardware.sdio/Device.IntrPending}
+### IntrPending {#Device.IntrPending}
 
 <p>Returns true if an interrupt is pending for function fn_idx, false otherwise.</p>
 
@@ -255,7 +255,7 @@
             </td>
         </tr></table>
 
-### IoAbort {#fuchsia.hardware.sdio/Device.IoAbort}
+### IoAbort {#Device.IoAbort}
 
 <p>The following functions access the card common control registers (CCCR) on function 0.
 Aborts an I/O operation occurring on the specified function.</p>
@@ -276,7 +276,7 @@ Aborts an I/O operation occurring on the specified function.</p>
             </td>
         </tr></table>
 
-### UpdateBlockSize {#fuchsia.hardware.sdio/Device.UpdateBlockSize}
+### UpdateBlockSize {#Device.UpdateBlockSize}
 
 
 #### Request
@@ -309,7 +309,7 @@ Aborts an I/O operation occurring on the specified function.</p>
 *Defined in [fuchsia.hardware.sdio/sdio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.sdio/sdio.fidl;l=80)*
 
 
-### DisableFn {#fuchsia.hardware.sdio/Sdio.DisableFn}
+### DisableFn {#Sdio.DisableFn}
 
 
 #### Request
@@ -328,7 +328,7 @@ Aborts an I/O operation occurring on the specified function.</p>
             </td>
         </tr></table>
 
-### DisableFnIntr {#fuchsia.hardware.sdio/Sdio.DisableFnIntr}
+### DisableFnIntr {#Sdio.DisableFnIntr}
 
 
 #### Request
@@ -347,7 +347,7 @@ Aborts an I/O operation occurring on the specified function.</p>
             </td>
         </tr></table>
 
-### DoRwByte {#fuchsia.hardware.sdio/Sdio.DoRwByte}
+### DoRwByte {#Sdio.DoRwByte}
 
 
 #### Request
@@ -386,7 +386,7 @@ Aborts an I/O operation occurring on the specified function.</p>
             </td>
         </tr></table>
 
-### DoRwTxn {#fuchsia.hardware.sdio/Sdio.DoRwTxn}
+### DoRwTxn {#Sdio.DoRwTxn}
 
 
 #### Request
@@ -410,7 +410,7 @@ Aborts an I/O operation occurring on the specified function.</p>
             </td>
         </tr></table>
 
-### DoRwTxnNew {#fuchsia.hardware.sdio/Sdio.DoRwTxnNew}
+### DoRwTxnNew {#Sdio.DoRwTxnNew}
 
 <p>Clients are responsible for performing the following cache operations:</p>
 <p>After read requests:</p>
@@ -449,7 +449,7 @@ client.</li>
             </td>
         </tr></table>
 
-### DoVendorControlRwByte {#fuchsia.hardware.sdio/Sdio.DoVendorControlRwByte}
+### DoVendorControlRwByte {#Sdio.DoVendorControlRwByte}
 
 <p>Reads or writes to a vendor CCCR register. addr must be in [0xF0, 0xFF].</p>
 
@@ -489,7 +489,7 @@ client.</li>
             </td>
         </tr></table>
 
-### EnableFn {#fuchsia.hardware.sdio/Sdio.EnableFn}
+### EnableFn {#Sdio.EnableFn}
 
 
 #### Request
@@ -508,7 +508,7 @@ client.</li>
             </td>
         </tr></table>
 
-### EnableFnIntr {#fuchsia.hardware.sdio/Sdio.EnableFnIntr}
+### EnableFnIntr {#Sdio.EnableFnIntr}
 
 
 #### Request
@@ -527,7 +527,7 @@ client.</li>
             </td>
         </tr></table>
 
-### GetBlockSize {#fuchsia.hardware.sdio/Sdio.GetBlockSize}
+### GetBlockSize {#Sdio.GetBlockSize}
 
 
 #### Request
@@ -551,7 +551,7 @@ client.</li>
             </td>
         </tr></table>
 
-### GetDevHwInfo {#fuchsia.hardware.sdio/Sdio.GetDevHwInfo}
+### GetDevHwInfo {#Sdio.GetDevHwInfo}
 
 
 #### Request
@@ -575,7 +575,7 @@ client.</li>
             </td>
         </tr></table>
 
-### GetInBandIntr {#fuchsia.hardware.sdio/Sdio.GetInBandIntr}
+### GetInBandIntr {#Sdio.GetInBandIntr}
 
 
 #### Request
@@ -599,7 +599,7 @@ client.</li>
             </td>
         </tr></table>
 
-### IntrPending {#fuchsia.hardware.sdio/Sdio.IntrPending}
+### IntrPending {#Sdio.IntrPending}
 
 <p>Returns true if an interrupt is pending for function fn_idx, false otherwise.</p>
 
@@ -624,7 +624,7 @@ client.</li>
             </td>
         </tr></table>
 
-### IoAbort {#fuchsia.hardware.sdio/Sdio.IoAbort}
+### IoAbort {#Sdio.IoAbort}
 
 <p>The following functions access the card common control registers (CCCR) on function 0.
 Aborts an I/O operation occurring on the specified function.</p>
@@ -645,7 +645,7 @@ Aborts an I/O operation occurring on the specified function.</p>
             </td>
         </tr></table>
 
-### RegisterVmo {#fuchsia.hardware.sdio/Sdio.RegisterVmo}
+### RegisterVmo {#Sdio.RegisterVmo}
 
 
 #### Request
@@ -689,7 +689,7 @@ Aborts an I/O operation occurring on the specified function.</p>
             </td>
         </tr></table>
 
-### RunDiagnostics {#fuchsia.hardware.sdio/Sdio.RunDiagnostics}
+### RunDiagnostics {#Sdio.RunDiagnostics}
 
 <p>Runs tests and logs the results in order to diagnose issues with the bus. Clients should
 call this before shutting down due to unrecoverable errors. This method may block for some
@@ -705,7 +705,7 @@ TODO(fxbug.dev/64166): Remove this when the SDIO issues have been investigated.<
 
 
 
-### UnregisterVmo {#fuchsia.hardware.sdio/Sdio.UnregisterVmo}
+### UnregisterVmo {#Sdio.UnregisterVmo}
 
 
 #### Request
@@ -734,7 +734,7 @@ TODO(fxbug.dev/64166): Remove this when the SDIO issues have been investigated.<
             </td>
         </tr></table>
 
-### UpdateBlockSize {#fuchsia.hardware.sdio/Sdio.UpdateBlockSize}
+### UpdateBlockSize {#Sdio.UpdateBlockSize}
 
 
 #### Request

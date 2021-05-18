@@ -9,7 +9,7 @@
 *Defined in [fuchsia.test.pwrbtn/pwrbtn.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/bringup/bin/pwrbtn-monitor/test/fidl/pwrbtn.test.fidl;l=8)*
 
 
-### Run {#fuchsia.test.pwrbtn/Tests.Run}
+### Run {#Tests.Run}
 
 <p>Run the tests. This function returns when the tests have successfully
 passed, and is closed without a response when the tests fail.</p>

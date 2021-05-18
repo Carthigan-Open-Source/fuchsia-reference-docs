@@ -9,7 +9,7 @@
 *Defined in [banjo.examples.simple/simple.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/simple.test.fidl;l=26)*
 
 
-### Describe {#banjo.examples.simple/Drawing.Describe}
+### Describe {#Drawing.Describe}
 
 
 #### Request
@@ -33,7 +33,7 @@
             </td>
         </tr></table>
 
-### Draw {#banjo.examples.simple/Drawing.Draw}
+### Draw {#Drawing.Draw}
 
 
 #### Request
@@ -57,7 +57,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### DrawArray {#banjo.examples.simple/Drawing.DrawArray}
+### DrawArray {#Drawing.DrawArray}
 
 
 #### Request
@@ -81,7 +81,7 @@
             </td>
         </tr></table>
 
-### DrawLots {#banjo.examples.simple/Drawing.DrawLots}
+### DrawLots {#Drawing.DrawLots}
 
 
 #### Request

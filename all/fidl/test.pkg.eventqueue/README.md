@@ -9,7 +9,7 @@
 *Defined in [test.pkg.eventqueue/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/pkg/lib/event-queue/test.fidl;l=8)*
 
 
-### OnEvent {#test.pkg.eventqueue/ExampleEventMonitor.OnEvent}
+### OnEvent {#ExampleEventMonitor.OnEvent}
 
 
 #### Request

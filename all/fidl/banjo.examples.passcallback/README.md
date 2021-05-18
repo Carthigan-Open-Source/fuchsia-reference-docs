@@ -9,7 +9,7 @@
 *Defined in [banjo.examples.passcallback/passcallback.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/passcallback.test.fidl;l=27)*
 
 
-### Callback {#banjo.examples.passcallback/ActionNotify.Callback}
+### Callback {#ActionNotify.Callback}
 
 
 #### Request
@@ -37,7 +37,7 @@
 *Defined in [banjo.examples.passcallback/passcallback.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/passcallback.test.fidl;l=32)*
 
 
-### GetCallback {#banjo.examples.passcallback/ActionProtocol.GetCallback}
+### GetCallback {#ActionProtocol.GetCallback}
 
 
 #### Request
@@ -66,7 +66,7 @@
             </td>
         </tr></table>
 
-### RegisterCallback {#banjo.examples.passcallback/ActionProtocol.RegisterCallback}
+### RegisterCallback {#ActionProtocol.RegisterCallback}
 
 
 #### Request

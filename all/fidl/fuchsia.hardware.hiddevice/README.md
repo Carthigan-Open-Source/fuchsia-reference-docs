@@ -9,7 +9,7 @@
 *Defined in [fuchsia.hardware.hiddevice/hiddevice.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.hiddevice/hiddevice.fidl;l=33)*
 
 
-### GetDescriptor {#fuchsia.hardware.hiddevice/HidDevice.GetDescriptor}
+### GetDescriptor {#HidDevice.GetDescriptor}
 
 
 #### Request
@@ -33,7 +33,7 @@
             </td>
         </tr></table>
 
-### GetHidDeviceInfo {#fuchsia.hardware.hiddevice/HidDevice.GetHidDeviceInfo}
+### GetHidDeviceInfo {#HidDevice.GetHidDeviceInfo}
 
 
 #### Request
@@ -52,7 +52,7 @@
             </td>
         </tr></table>
 
-### GetReport {#fuchsia.hardware.hiddevice/HidDevice.GetReport}
+### GetReport {#HidDevice.GetReport}
 
 <p>Request a given report. Can be used to get FEATURE and INPUT reports. Getting an OUTPUT
 report is an error. This should be used most frequently to get FEATURE reports,
@@ -89,7 +89,7 @@ since most devices will send normal INPUT reports through the Listener API.</p>
             </td>
         </tr></table>
 
-### RegisterListener {#fuchsia.hardware.hiddevice/HidDevice.RegisterListener}
+### RegisterListener {#HidDevice.RegisterListener}
 
 <p>Register a listener to begin receiving HID Reports. At the moment only a single listener
 is supported. It is an error to call this without unregistering.</p>
@@ -115,7 +115,7 @@ is supported. It is an error to call this without unregistering.</p>
             </td>
         </tr></table>
 
-### SetReport {#fuchsia.hardware.hiddevice/HidDevice.SetReport}
+### SetReport {#HidDevice.SetReport}
 
 <p>Set a given report. Only FEATURE and OUTPUT type reports can be set. Setting an INPUT
 report is an error.</p>
@@ -151,7 +151,7 @@ report is an error.</p>
             </td>
         </tr></table>
 
-### UnregisterListener {#fuchsia.hardware.hiddevice/HidDevice.UnregisterListener}
+### UnregisterListener {#HidDevice.UnregisterListener}
 
 <p>Unregister the listener.</p>
 
@@ -166,7 +166,7 @@ report is an error.</p>
 *Defined in [fuchsia.hardware.hiddevice/hiddevice.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.hiddevice/hiddevice.fidl;l=20)*
 
 
-### ReceiveReport {#fuchsia.hardware.hiddevice/HidReportListener.ReceiveReport}
+### ReceiveReport {#HidReportListener.ReceiveReport}
 
 <p>Sends a single report to the listener. This comes with a timestamp that was gotten
 from the computer's monotonic clock.</p>

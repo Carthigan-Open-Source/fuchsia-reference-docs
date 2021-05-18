@@ -19,7 +19,7 @@ representation of the contents of the device which, if presented to
 <code>OpenForVerifiedRead</code>, ensures any contents read from the <code>verified</code> child
 device will match those last written while in <code>authoring</code> mode.</p>
 
-### Close {#fuchsia.hardware.block.verified/DeviceManager.Close}
+### Close {#DeviceManager.Close}
 
 <p>Requests that the device in either <code>authoring</code> mode or <code>verified-read</code> mode
 unbind any child devices and return to <code>closed</code> mode.
@@ -49,7 +49,7 @@ On success, the device does the following:</p>
             </td>
         </tr></table>
 
-### CloseAndGenerateSeal {#fuchsia.hardware.block.verified/DeviceManager.CloseAndGenerateSeal}
+### CloseAndGenerateSeal {#DeviceManager.CloseAndGenerateSeal}
 
 <p>Requests that the device in <code>authoring</code> mode:</p>
 <ul>
@@ -87,7 +87,7 @@ retrieved and presented in a future <code>OpenForVerifiedRead</code> call.</p>
             </td>
         </tr></table>
 
-### OpenForVerifiedRead {#fuchsia.hardware.block.verified/DeviceManager.OpenForVerifiedRead}
+### OpenForVerifiedRead {#DeviceManager.OpenForVerifiedRead}
 
 <p>Requests that the device verify that the provided <code>config</code> matches the
 one on disk, and that the given <code>seal</code> covers the content of the
@@ -141,7 +141,7 @@ returns an error.</li>
             </td>
         </tr></table>
 
-### OpenForWrite {#fuchsia.hardware.block.verified/DeviceManager.OpenForWrite}
+### OpenForWrite {#DeviceManager.OpenForWrite}
 
 <p>Requests that the driver format the underlying block device as described
 by the parameters in <code>config</code>, and enter <code>authoring</code> mode.

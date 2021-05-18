@@ -9,7 +9,7 @@
 *Defined in [fidl.test.dangerous.method.response.arguments.upper3/fidl.test.dangerous.method.response.arguments.upper3.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.method.response.arguments.upper3.test.fidl;l=7)*
 
 
-### Method0 {#fidl.test.dangerous.method.response.arguments.upper3/DangerousResponseArguments.Method0}
+### Method0 {#DangerousResponseArguments.Method0}
 
 
 #### Request
@@ -28,7 +28,7 @@
             </td>
         </tr></table>
 
-### Method1 {#fidl.test.dangerous.method.response.arguments.upper3/DangerousResponseArguments.Method1}
+### Method1 {#DangerousResponseArguments.Method1}
 
 
 #### Request
@@ -47,7 +47,7 @@
             </td>
         </tr></table>
 
-### Method10 {#fidl.test.dangerous.method.response.arguments.upper3/DangerousResponseArguments.Method10}
+### Method10 {#DangerousResponseArguments.Method10}
 
 
 #### Request
@@ -66,7 +66,7 @@
             </td>
         </tr></table>
 
-### Method11 {#fidl.test.dangerous.method.response.arguments.upper3/DangerousResponseArguments.Method11}
+### Method11 {#DangerousResponseArguments.Method11}
 
 
 #### Request
@@ -85,7 +85,7 @@
             </td>
         </tr></table>
 
-### Method12 {#fidl.test.dangerous.method.response.arguments.upper3/DangerousResponseArguments.Method12}
+### Method12 {#DangerousResponseArguments.Method12}
 
 
 #### Request
@@ -104,7 +104,7 @@
             </td>
         </tr></table>
 
-### Method13 {#fidl.test.dangerous.method.response.arguments.upper3/DangerousResponseArguments.Method13}
+### Method13 {#DangerousResponseArguments.Method13}
 
 
 #### Request
@@ -123,7 +123,7 @@
             </td>
         </tr></table>
 
-### Method14 {#fidl.test.dangerous.method.response.arguments.upper3/DangerousResponseArguments.Method14}
+### Method14 {#DangerousResponseArguments.Method14}
 
 
 #### Request
@@ -142,7 +142,7 @@
             </td>
         </tr></table>
 
-### Method15 {#fidl.test.dangerous.method.response.arguments.upper3/DangerousResponseArguments.Method15}
+### Method15 {#DangerousResponseArguments.Method15}
 
 
 #### Request
@@ -161,7 +161,7 @@
             </td>
         </tr></table>
 
-### Method16 {#fidl.test.dangerous.method.response.arguments.upper3/DangerousResponseArguments.Method16}
+### Method16 {#DangerousResponseArguments.Method16}
 
 
 #### Request
@@ -180,7 +180,7 @@
             </td>
         </tr></table>
 
-### Method17 {#fidl.test.dangerous.method.response.arguments.upper3/DangerousResponseArguments.Method17}
+### Method17 {#DangerousResponseArguments.Method17}
 
 
 #### Request
@@ -199,7 +199,7 @@
             </td>
         </tr></table>
 
-### Method18 {#fidl.test.dangerous.method.response.arguments.upper3/DangerousResponseArguments.Method18}
+### Method18 {#DangerousResponseArguments.Method18}
 
 
 #### Request
@@ -218,7 +218,7 @@
             </td>
         </tr></table>
 
-### Method19 {#fidl.test.dangerous.method.response.arguments.upper3/DangerousResponseArguments.Method19}
+### Method19 {#DangerousResponseArguments.Method19}
 
 
 #### Request
@@ -237,7 +237,7 @@
             </td>
         </tr></table>
 
-### Method2 {#fidl.test.dangerous.method.response.arguments.upper3/DangerousResponseArguments.Method2}
+### Method2 {#DangerousResponseArguments.Method2}
 
 
 #### Request
@@ -256,7 +256,7 @@
             </td>
         </tr></table>
 
-### Method20 {#fidl.test.dangerous.method.response.arguments.upper3/DangerousResponseArguments.Method20}
+### Method20 {#DangerousResponseArguments.Method20}
 
 
 #### Request
@@ -275,7 +275,7 @@
             </td>
         </tr></table>
 
-### Method21 {#fidl.test.dangerous.method.response.arguments.upper3/DangerousResponseArguments.Method21}
+### Method21 {#DangerousResponseArguments.Method21}
 
 
 #### Request
@@ -294,7 +294,7 @@
             </td>
         </tr></table>
 
-### Method22 {#fidl.test.dangerous.method.response.arguments.upper3/DangerousResponseArguments.Method22}
+### Method22 {#DangerousResponseArguments.Method22}
 
 
 #### Request
@@ -313,7 +313,7 @@
             </td>
         </tr></table>
 
-### Method23 {#fidl.test.dangerous.method.response.arguments.upper3/DangerousResponseArguments.Method23}
+### Method23 {#DangerousResponseArguments.Method23}
 
 
 #### Request
@@ -332,7 +332,7 @@
             </td>
         </tr></table>
 
-### Method24 {#fidl.test.dangerous.method.response.arguments.upper3/DangerousResponseArguments.Method24}
+### Method24 {#DangerousResponseArguments.Method24}
 
 
 #### Request
@@ -351,7 +351,7 @@
             </td>
         </tr></table>
 
-### Method25 {#fidl.test.dangerous.method.response.arguments.upper3/DangerousResponseArguments.Method25}
+### Method25 {#DangerousResponseArguments.Method25}
 
 
 #### Request
@@ -370,7 +370,7 @@
             </td>
         </tr></table>
 
-### Method26 {#fidl.test.dangerous.method.response.arguments.upper3/DangerousResponseArguments.Method26}
+### Method26 {#DangerousResponseArguments.Method26}
 
 
 #### Request
@@ -389,7 +389,7 @@
             </td>
         </tr></table>
 
-### Method27 {#fidl.test.dangerous.method.response.arguments.upper3/DangerousResponseArguments.Method27}
+### Method27 {#DangerousResponseArguments.Method27}
 
 
 #### Request
@@ -408,7 +408,7 @@
             </td>
         </tr></table>
 
-### Method28 {#fidl.test.dangerous.method.response.arguments.upper3/DangerousResponseArguments.Method28}
+### Method28 {#DangerousResponseArguments.Method28}
 
 
 #### Request
@@ -427,7 +427,7 @@
             </td>
         </tr></table>
 
-### Method29 {#fidl.test.dangerous.method.response.arguments.upper3/DangerousResponseArguments.Method29}
+### Method29 {#DangerousResponseArguments.Method29}
 
 
 #### Request
@@ -446,7 +446,7 @@
             </td>
         </tr></table>
 
-### Method3 {#fidl.test.dangerous.method.response.arguments.upper3/DangerousResponseArguments.Method3}
+### Method3 {#DangerousResponseArguments.Method3}
 
 
 #### Request
@@ -465,7 +465,7 @@
             </td>
         </tr></table>
 
-### Method30 {#fidl.test.dangerous.method.response.arguments.upper3/DangerousResponseArguments.Method30}
+### Method30 {#DangerousResponseArguments.Method30}
 
 
 #### Request
@@ -484,7 +484,7 @@
             </td>
         </tr></table>
 
-### Method31 {#fidl.test.dangerous.method.response.arguments.upper3/DangerousResponseArguments.Method31}
+### Method31 {#DangerousResponseArguments.Method31}
 
 
 #### Request
@@ -503,7 +503,7 @@
             </td>
         </tr></table>
 
-### Method32 {#fidl.test.dangerous.method.response.arguments.upper3/DangerousResponseArguments.Method32}
+### Method32 {#DangerousResponseArguments.Method32}
 
 
 #### Request
@@ -522,7 +522,7 @@
             </td>
         </tr></table>
 
-### Method33 {#fidl.test.dangerous.method.response.arguments.upper3/DangerousResponseArguments.Method33}
+### Method33 {#DangerousResponseArguments.Method33}
 
 
 #### Request
@@ -541,7 +541,7 @@
             </td>
         </tr></table>
 
-### Method34 {#fidl.test.dangerous.method.response.arguments.upper3/DangerousResponseArguments.Method34}
+### Method34 {#DangerousResponseArguments.Method34}
 
 
 #### Request
@@ -560,7 +560,7 @@
             </td>
         </tr></table>
 
-### Method35 {#fidl.test.dangerous.method.response.arguments.upper3/DangerousResponseArguments.Method35}
+### Method35 {#DangerousResponseArguments.Method35}
 
 
 #### Request
@@ -579,7 +579,7 @@
             </td>
         </tr></table>
 
-### Method36 {#fidl.test.dangerous.method.response.arguments.upper3/DangerousResponseArguments.Method36}
+### Method36 {#DangerousResponseArguments.Method36}
 
 
 #### Request
@@ -598,7 +598,7 @@
             </td>
         </tr></table>
 
-### Method37 {#fidl.test.dangerous.method.response.arguments.upper3/DangerousResponseArguments.Method37}
+### Method37 {#DangerousResponseArguments.Method37}
 
 
 #### Request
@@ -617,7 +617,7 @@
             </td>
         </tr></table>
 
-### Method38 {#fidl.test.dangerous.method.response.arguments.upper3/DangerousResponseArguments.Method38}
+### Method38 {#DangerousResponseArguments.Method38}
 
 
 #### Request
@@ -636,7 +636,7 @@
             </td>
         </tr></table>
 
-### Method39 {#fidl.test.dangerous.method.response.arguments.upper3/DangerousResponseArguments.Method39}
+### Method39 {#DangerousResponseArguments.Method39}
 
 
 #### Request
@@ -655,7 +655,7 @@
             </td>
         </tr></table>
 
-### Method4 {#fidl.test.dangerous.method.response.arguments.upper3/DangerousResponseArguments.Method4}
+### Method4 {#DangerousResponseArguments.Method4}
 
 
 #### Request
@@ -674,7 +674,7 @@
             </td>
         </tr></table>
 
-### Method40 {#fidl.test.dangerous.method.response.arguments.upper3/DangerousResponseArguments.Method40}
+### Method40 {#DangerousResponseArguments.Method40}
 
 
 #### Request
@@ -693,7 +693,7 @@
             </td>
         </tr></table>
 
-### Method41 {#fidl.test.dangerous.method.response.arguments.upper3/DangerousResponseArguments.Method41}
+### Method41 {#DangerousResponseArguments.Method41}
 
 
 #### Request
@@ -712,7 +712,7 @@
             </td>
         </tr></table>
 
-### Method42 {#fidl.test.dangerous.method.response.arguments.upper3/DangerousResponseArguments.Method42}
+### Method42 {#DangerousResponseArguments.Method42}
 
 
 #### Request
@@ -731,7 +731,7 @@
             </td>
         </tr></table>
 
-### Method43 {#fidl.test.dangerous.method.response.arguments.upper3/DangerousResponseArguments.Method43}
+### Method43 {#DangerousResponseArguments.Method43}
 
 
 #### Request
@@ -750,7 +750,7 @@
             </td>
         </tr></table>
 
-### Method44 {#fidl.test.dangerous.method.response.arguments.upper3/DangerousResponseArguments.Method44}
+### Method44 {#DangerousResponseArguments.Method44}
 
 
 #### Request
@@ -769,7 +769,7 @@
             </td>
         </tr></table>
 
-### Method45 {#fidl.test.dangerous.method.response.arguments.upper3/DangerousResponseArguments.Method45}
+### Method45 {#DangerousResponseArguments.Method45}
 
 
 #### Request
@@ -788,7 +788,7 @@
             </td>
         </tr></table>
 
-### Method46 {#fidl.test.dangerous.method.response.arguments.upper3/DangerousResponseArguments.Method46}
+### Method46 {#DangerousResponseArguments.Method46}
 
 
 #### Request
@@ -807,7 +807,7 @@
             </td>
         </tr></table>
 
-### Method47 {#fidl.test.dangerous.method.response.arguments.upper3/DangerousResponseArguments.Method47}
+### Method47 {#DangerousResponseArguments.Method47}
 
 
 #### Request
@@ -826,7 +826,7 @@
             </td>
         </tr></table>
 
-### Method48 {#fidl.test.dangerous.method.response.arguments.upper3/DangerousResponseArguments.Method48}
+### Method48 {#DangerousResponseArguments.Method48}
 
 
 #### Request
@@ -845,7 +845,7 @@
             </td>
         </tr></table>
 
-### Method49 {#fidl.test.dangerous.method.response.arguments.upper3/DangerousResponseArguments.Method49}
+### Method49 {#DangerousResponseArguments.Method49}
 
 
 #### Request
@@ -864,7 +864,7 @@
             </td>
         </tr></table>
 
-### Method5 {#fidl.test.dangerous.method.response.arguments.upper3/DangerousResponseArguments.Method5}
+### Method5 {#DangerousResponseArguments.Method5}
 
 
 #### Request
@@ -883,7 +883,7 @@
             </td>
         </tr></table>
 
-### Method50 {#fidl.test.dangerous.method.response.arguments.upper3/DangerousResponseArguments.Method50}
+### Method50 {#DangerousResponseArguments.Method50}
 
 
 #### Request
@@ -902,7 +902,7 @@
             </td>
         </tr></table>
 
-### Method51 {#fidl.test.dangerous.method.response.arguments.upper3/DangerousResponseArguments.Method51}
+### Method51 {#DangerousResponseArguments.Method51}
 
 
 #### Request
@@ -921,7 +921,7 @@
             </td>
         </tr></table>
 
-### Method52 {#fidl.test.dangerous.method.response.arguments.upper3/DangerousResponseArguments.Method52}
+### Method52 {#DangerousResponseArguments.Method52}
 
 
 #### Request
@@ -940,7 +940,7 @@
             </td>
         </tr></table>
 
-### Method53 {#fidl.test.dangerous.method.response.arguments.upper3/DangerousResponseArguments.Method53}
+### Method53 {#DangerousResponseArguments.Method53}
 
 
 #### Request
@@ -959,7 +959,7 @@
             </td>
         </tr></table>
 
-### Method54 {#fidl.test.dangerous.method.response.arguments.upper3/DangerousResponseArguments.Method54}
+### Method54 {#DangerousResponseArguments.Method54}
 
 
 #### Request
@@ -978,7 +978,7 @@
             </td>
         </tr></table>
 
-### Method6 {#fidl.test.dangerous.method.response.arguments.upper3/DangerousResponseArguments.Method6}
+### Method6 {#DangerousResponseArguments.Method6}
 
 
 #### Request
@@ -997,7 +997,7 @@
             </td>
         </tr></table>
 
-### Method7 {#fidl.test.dangerous.method.response.arguments.upper3/DangerousResponseArguments.Method7}
+### Method7 {#DangerousResponseArguments.Method7}
 
 
 #### Request
@@ -1016,7 +1016,7 @@
             </td>
         </tr></table>
 
-### Method8 {#fidl.test.dangerous.method.response.arguments.upper3/DangerousResponseArguments.Method8}
+### Method8 {#DangerousResponseArguments.Method8}
 
 
 #### Request
@@ -1035,7 +1035,7 @@
             </td>
         </tr></table>
 
-### Method9 {#fidl.test.dangerous.method.response.arguments.upper3/DangerousResponseArguments.Method9}
+### Method9 {#DangerousResponseArguments.Method9}
 
 
 #### Request

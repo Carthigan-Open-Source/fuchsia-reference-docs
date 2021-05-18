@@ -10,7 +10,7 @@
 
 <p>A <code>BalloonController</code> controls a guest instance's memory balloon.</p>
 
-### GetMemStats {#fuchsia.virtualization/BalloonController.GetMemStats}
+### GetMemStats {#BalloonController.GetMemStats}
 
 <p>Get memory statistics of the guest instance.</p>
 
@@ -35,7 +35,7 @@
             </td>
         </tr></table>
 
-### GetNumPages {#fuchsia.virtualization/BalloonController.GetNumPages}
+### GetNumPages {#BalloonController.GetNumPages}
 
 <p>Get the number of pages in the memory balloon.</p>
 
@@ -55,7 +55,7 @@
             </td>
         </tr></table>
 
-### RequestNumPages {#fuchsia.virtualization/BalloonController.RequestNumPages}
+### RequestNumPages {#BalloonController.RequestNumPages}
 
 <p>Request a number of pages to be supplied to the memory balloon.</p>
 <p>If <code>num_pages</code> is greater than the current value, the guest instance will
@@ -80,7 +80,7 @@ the memory balloon.</p>
 
 <p>A <code>Guest</code> provides access to services of a guest instance.</p>
 
-### GetSerial {#fuchsia.virtualization/Guest.GetSerial}
+### GetSerial {#Guest.GetSerial}
 
 <p>Get the socket for the primary serial device of the guest. The details
 regarding what output is produced and what input is accepted are
@@ -107,7 +107,7 @@ determined by each guest.</p>
 
 <p>Protocol to provide a guest's configuration.</p>
 
-### Get {#fuchsia.virtualization/GuestConfigProvider.Get}
+### Get {#GuestConfigProvider.Get}
 
 <p>Get the |guest_config|.</p>
 
@@ -135,7 +135,7 @@ a connection, the <code>Accept</code> method will be called. If the port is open
 accepting connections, the implementation should return <code>ZX_OK</code>.</p>
 <p>Also see <code>GuestVsockEndpoint</code>.</p>
 
-### Accept {#fuchsia.virtualization/GuestVsockAcceptor.Accept}
+### Accept {#GuestVsockAcceptor.Accept}
 
 
 #### Request
@@ -183,7 +183,7 @@ provide a <code>HostVsockConnector</code> that can be used to establish outbound
 connections. The implementation should provide a <code>GuestVsockAcceptor</code>
 implementation that can handle any inbound connection requests.</p>
 
-### OnShutdown {#fuchsia.virtualization/GuestVsockEndpoint.OnShutdown}
+### OnShutdown {#GuestVsockEndpoint.OnShutdown}
 
 
 
@@ -213,7 +213,7 @@ implementation that can handle any inbound connection requests.</p>
             </td>
         </tr></table>
 
-### SetContextId {#fuchsia.virtualization/GuestVsockEndpoint.SetContextId}
+### SetContextId {#GuestVsockEndpoint.SetContextId}
 
 
 #### Request
@@ -246,7 +246,7 @@ implementation that can handle any inbound connection requests.</p>
 to communicate. The <code>handle</code> will be either a socket or a channel, depending
 on the current configuration.</p>
 
-### Accept {#fuchsia.virtualization/HostVsockAcceptor.Accept}
+### Accept {#HostVsockAcceptor.Accept}
 
 
 #### Request
@@ -294,7 +294,7 @@ identify itself via {src_cid, src_port}, and request to connect to
 to communicate. The <code>handle</code> will be either a socket or a channel, depending
 on the current configuration.</p>
 
-### Connect {#fuchsia.virtualization/HostVsockConnector.Connect}
+### Connect {#HostVsockConnector.Connect}
 
 
 #### Request
@@ -344,7 +344,7 @@ on the current configuration.</p>
 <p>Exposed by a host to provide the ability for listeners to be multiplexed by
 port and to manage dynamic port allocation for outbound connections.</p>
 
-### Connect {#fuchsia.virtualization/HostVsockEndpoint.Connect}
+### Connect {#HostVsockEndpoint.Connect}
 
 <p>Similar to <code>HostVsockConnector.Connect</code> except the <code>src_cid</code> is
 <code>HOST_CID</code> and <code>src_port</code> is generated automatically.</p>
@@ -380,7 +380,7 @@ port and to manage dynamic port allocation for outbound connections.</p>
             </td>
         </tr></table>
 
-### Listen {#fuchsia.virtualization/HostVsockEndpoint.Listen}
+### Listen {#HostVsockEndpoint.Listen}
 
 <p>Register <code>acceptor</code> to be invoked for any connection requests to <code>port</code>.</p>
 
@@ -414,7 +414,7 @@ port and to manage dynamic port allocation for outbound connections.</p>
 *Defined in [fuchsia.virtualization/manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.virtualization/manager.fidl;l=29)*
 
 
-### Connect {#fuchsia.virtualization/Manager.Connect}
+### Connect {#Manager.Connect}
 
 <p>Connect to a currently running guest environment identified by <code>id</code>. The
 <code>id</code> can be found via a call to <code>List</code>.</p>
@@ -437,7 +437,7 @@ port and to manage dynamic port allocation for outbound connections.</p>
 
 
 
-### Create {#fuchsia.virtualization/Manager.Create}
+### Create {#Manager.Create}
 
 <p>Create a new environment in which guests can be launched.</p>
 <p>The <code>label</code> is a string that is used for diagnostic purposes, such as
@@ -460,7 +460,7 @@ naming resources and dumping debug info.</p>
 
 
 
-### List {#fuchsia.virtualization/Manager.List}
+### List {#Manager.List}
 
 <p>Query for existing guest environments.</p>
 <p>This is intended for diagnostic purposes only.</p>
@@ -485,7 +485,7 @@ naming resources and dumping debug info.</p>
 *Defined in [fuchsia.virtualization/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.virtualization/realm.fidl;l=9)*
 
 
-### ConnectToBalloon {#fuchsia.virtualization/Realm.ConnectToBalloon}
+### ConnectToBalloon {#Realm.ConnectToBalloon}
 
 <p>Connect to the memory balloon of a currently running guest instance
 identified by <code>cid</code>.</p>
@@ -507,7 +507,7 @@ identified by <code>cid</code>.</p>
 
 
 
-### ConnectToInstance {#fuchsia.virtualization/Realm.ConnectToInstance}
+### ConnectToInstance {#Realm.ConnectToInstance}
 
 <p>Connect to a currently running guest instance identified by <code>cid</code>. The
 <code>cid</code> can be found via the return value of <code>LaunchInstance</code> or a call to
@@ -530,7 +530,7 @@ identified by <code>cid</code>.</p>
 
 
 
-### GetHostVsockEndpoint {#fuchsia.virtualization/Realm.GetHostVsockEndpoint}
+### GetHostVsockEndpoint {#Realm.GetHostVsockEndpoint}
 
 <p>Returns an interface that can be used to access the host vsock endpoint.</p>
 
@@ -546,7 +546,7 @@ identified by <code>cid</code>.</p>
 
 
 
-### LaunchInstance {#fuchsia.virtualization/Realm.LaunchInstance}
+### LaunchInstance {#Realm.LaunchInstance}
 
 <p>Launch a new guest instance into this environment. The <code>cid</code> of the
 instance is returned so that it can be uniquely identified.</p>
@@ -587,7 +587,7 @@ instance is returned so that it can be uniquely identified.</p>
             </td>
         </tr></table>
 
-### ListInstances {#fuchsia.virtualization/Realm.ListInstances}
+### ListInstances {#Realm.ListInstances}
 
 <p>Query for guests running in this environment.</p>
 
@@ -612,7 +612,7 @@ instance is returned so that it can be uniquely identified.</p>
 
 <p>Protocol to receive channels for Wayland connections.</p>
 
-### OnNewConnection {#fuchsia.virtualization/WaylandDispatcher.OnNewConnection}
+### OnNewConnection {#WaylandDispatcher.OnNewConnection}
 
 <p>Inform dispatcher of new connection.</p>
 <p>When a client opens a new connection to the virtio_wl device, a new

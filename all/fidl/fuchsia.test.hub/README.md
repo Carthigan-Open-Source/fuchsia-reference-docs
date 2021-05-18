@@ -11,7 +11,7 @@
 <p>A protocol used in testing by a component instance to propagate its view of
 hub directory to the integration test.</p>
 
-### ListDirectory {#fuchsia.test.hub/HubReport.ListDirectory}
+### ListDirectory {#HubReport.ListDirectory}
 
 <p>Returns a list of the entiries within the directories specified by the
 provided path.</p>
@@ -37,7 +37,7 @@ provided path.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### ReportFileContent {#fuchsia.test.hub/HubReport.ReportFileContent}
+### ReportFileContent {#HubReport.ReportFileContent}
 
 <p>Returns the content of the file specified by the provided path.</p>
 

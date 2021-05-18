@@ -10,7 +10,7 @@
 
 <p>Protocol for managing SSH keys on a device.</p>
 
-### AddKey {#fuchsia.ssh/AuthorizedKeys.AddKey}
+### AddKey {#AuthorizedKeys.AddKey}
 
 <p>Add a key to the device's authorized key list.</p>
 
@@ -35,7 +35,7 @@
             </td>
         </tr></table>
 
-### RemoveKey {#fuchsia.ssh/AuthorizedKeys.RemoveKey}
+### RemoveKey {#AuthorizedKeys.RemoveKey}
 
 <p>Remove the given key. |key| should be a value returned by |KeyIterator|.</p>
 
@@ -60,7 +60,7 @@
             </td>
         </tr></table>
 
-### WatchKeys {#fuchsia.ssh/AuthorizedKeys.WatchKeys}
+### WatchKeys {#AuthorizedKeys.WatchKeys}
 
 <p>Watch for keys by sending events to the given KeyWatcher.</p>
 
@@ -81,7 +81,7 @@
 
 <p>Used to send updates about the authorized key list from server to client.</p>
 
-### Next {#fuchsia.ssh/KeyWatcher.Next}
+### Next {#KeyWatcher.Next}
 
 <p>Blocks until the next event is ready.</p>
 

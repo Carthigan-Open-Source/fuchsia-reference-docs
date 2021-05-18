@@ -9,7 +9,7 @@
 *Defined in [fuchsia.hardware.virtioconsole/virtioconsole.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.virtioconsole/virtioconsole.fidl;l=9)*
 
 
-### GetChannel {#fuchsia.hardware.virtioconsole/Device.GetChannel}
+### GetChannel {#Device.GetChannel}
 
 <p>This API is temporary.  It exists because devhost multiplexes
 fuchsia.io.File on top of the device connections, and

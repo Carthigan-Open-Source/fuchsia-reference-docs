@@ -9,7 +9,7 @@
 *Defined in [fuchsia.tts/tts.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tts/tts.fidl;l=8)*
 
 
-### Say {#fuchsia.tts/TtsService.Say}
+### Say {#TtsService.Say}
 
 <p>Speak the string of words provided.  Return the provided token to the
 caller when the speaking has finished.</p>

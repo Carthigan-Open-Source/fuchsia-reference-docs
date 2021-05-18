@@ -9,7 +9,7 @@
 *Defined in [fuchsia.device.inspect.test/inspect.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/driver-inspect-test/inspect.test.fidl;l=9)*
 
 
-### ModifyInspect {#fuchsia.device.inspect.test/TestInspect.ModifyInspect}
+### ModifyInspect {#TestInspect.ModifyInspect}
 
 <p>Modify the device's inspect data</p>
 

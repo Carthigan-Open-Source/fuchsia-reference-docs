@@ -10,7 +10,7 @@
 
 <p>Protocol for a baker who outsources all of it's baking duties to others.</p>
 
-### DeRegister {#banjo.examples.interface/Baker.DeRegister}
+### DeRegister {#Baker.DeRegister}
 
 <p>De-registers a cookie maker device when it's no longer available.</p>
 
@@ -25,7 +25,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### Register {#banjo.examples.interface/Baker.Register}
+### Register {#Baker.Register}
 
 <p>Registers a cookie maker device which the baker can use.</p>
 
@@ -50,7 +50,7 @@
 
 <p>An interface for a device that's able to create and deliver cookies!</p>
 
-### Bake {#banjo.examples.interface/CookieMaker.Bake}
+### Bake {#CookieMaker.Bake}
 
 <p>Asynchonously bakes a cookie.
 Must only be called after preping finishes.</p>
@@ -81,7 +81,7 @@ Must only be called after preping finishes.</p>
             </td>
         </tr></table>
 
-### Deliver {#banjo.examples.interface/CookieMaker.Deliver}
+### Deliver {#CookieMaker.Deliver}
 
 <p>Synchronously deliver a cookie.
 Must be called only after Bake finishes.</p>
@@ -107,7 +107,7 @@ Must be called only after Bake finishes.</p>
             </td>
         </tr></table>
 
-### Prep {#banjo.examples.interface/CookieMaker.Prep}
+### Prep {#CookieMaker.Prep}
 
 <p>Asynchonously preps a cookie.</p>
 

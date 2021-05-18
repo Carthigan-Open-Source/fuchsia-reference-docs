@@ -20,7 +20,7 @@
 
 <p>A discoverable service.</p>
 
-### Foo {#fuchsia.component.client.test/ServiceA.Foo}
+### Foo {#ServiceA.Foo}
 
 <p>Does nothing.</p>
 
@@ -40,7 +40,7 @@
 
 <p>A discoverable service.</p>
 
-### Foo {#fuchsia.component.client.test/ServiceA.Foo}
+### Foo {#ServiceA.Foo}
 
 <p>Does nothing.</p>
 
@@ -60,7 +60,7 @@
 
 <p>Yet another discoverable service.</p>
 
-### Foo {#fuchsia.component.client.test/ServiceB.Foo}
+### Foo {#ServiceB.Foo}
 
 <p>Does nothing.</p>
 
@@ -80,7 +80,7 @@
 
 <p>Yet another discoverable service.</p>
 
-### Foo {#fuchsia.component.client.test/ServiceB.Foo}
+### Foo {#ServiceB.Foo}
 
 <p>Does nothing.</p>
 

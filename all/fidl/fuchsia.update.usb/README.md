@@ -10,7 +10,7 @@
 
 <p>The front door of an OTA via USB.</p>
 
-### Check {#fuchsia.update.usb/Checker.Check}
+### Check {#Checker.Check}
 
 <p>Triggers a USB OTA.</p>
 <ul>
@@ -66,7 +66,7 @@ system update.</li>
 
 <p>Monitors a single update check.</p>
 
-### OnUpdateStarted {#fuchsia.update.usb/Monitor.OnUpdateStarted}
+### OnUpdateStarted {#Monitor.OnUpdateStarted}
 
 <p>Called if and when <code>Checker.Check</code> triggers a system update.</p>
 <p>Never called if no update is needed.</p>

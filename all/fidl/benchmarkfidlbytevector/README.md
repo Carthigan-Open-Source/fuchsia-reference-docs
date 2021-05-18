@@ -9,7 +9,7 @@
 *Defined in [benchmarkfidlbytevector/benchmarkfidlbytevector_byte_vector.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlbytevector_byte_vector.test.fidl;l=15)*
 
 
-### Echo {#benchmarkfidlbytevector/ByteVectorEchoCall.Echo}
+### Echo {#ByteVectorEchoCall.Echo}
 
 
 #### Request
@@ -37,7 +37,7 @@
 *Defined in [benchmarkfidlbytevector/benchmarkfidlbytevector_byte_vector.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlbytevector_byte_vector.test.fidl;l=11)*
 
 
-### Send {#benchmarkfidlbytevector/ByteVectorEventProtocol.Send}
+### Send {#ByteVectorEventProtocol.Send}
 
 
 

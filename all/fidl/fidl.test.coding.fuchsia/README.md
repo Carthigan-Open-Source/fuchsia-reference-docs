@@ -12,7 +12,7 @@ instead.</p>
 *Defined in [fidl.test.coding.fuchsia/messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/c/walker_tests/messages.test.fidl;l=25)*
 
 
-### ArrayOfArrayOfNonnullableHandles {#fidl.test.coding.fuchsia/Arrays.ArrayOfArrayOfNonnullableHandles}
+### ArrayOfArrayOfNonnullableHandles {#Arrays.ArrayOfArrayOfNonnullableHandles}
 
 
 #### Request
@@ -27,7 +27,7 @@ instead.</p>
 
 
 
-### ArrayOfNonnullableHandles {#fidl.test.coding.fuchsia/Arrays.ArrayOfNonnullableHandles}
+### ArrayOfNonnullableHandles {#Arrays.ArrayOfNonnullableHandles}
 
 
 #### Request
@@ -42,7 +42,7 @@ instead.</p>
 
 
 
-### ArrayOfNullableHandles {#fidl.test.coding.fuchsia/Arrays.ArrayOfNullableHandles}
+### ArrayOfNullableHandles {#Arrays.ArrayOfNullableHandles}
 
 
 #### Request
@@ -57,7 +57,7 @@ instead.</p>
 
 
 
-### OutOfLineArrayOfNonnullableHandles {#fidl.test.coding.fuchsia/Arrays.OutOfLineArrayOfNonnullableHandles}
+### OutOfLineArrayOfNonnullableHandles {#Arrays.OutOfLineArrayOfNonnullableHandles}
 
 
 #### Request
@@ -76,7 +76,7 @@ instead.</p>
 *Defined in [fidl.test.coding.fuchsia/llcpp.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/llcpp.test.fidl;l=16)*
 
 
-### OnEvent {#fidl.test.coding.fuchsia/Example.OnEvent}
+### OnEvent {#Example.OnEvent}
 
 
 
@@ -91,7 +91,7 @@ instead.</p>
             </td>
         </tr></table>
 
-### OneWay {#fidl.test.coding.fuchsia/Example.OneWay}
+### OneWay {#Example.OneWay}
 
 
 #### Request
@@ -106,7 +106,7 @@ instead.</p>
 
 
 
-### TwoWay {#fidl.test.coding.fuchsia/Example.TwoWay}
+### TwoWay {#Example.TwoWay}
 
 
 #### Request
@@ -134,7 +134,7 @@ instead.</p>
 *Defined in [fidl.test.coding.fuchsia/messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/c/walker_tests/messages.test.fidl;l=12)*
 
 
-### MultipleNonnullableHandles {#fidl.test.coding.fuchsia/Handles.MultipleNonnullableHandles}
+### MultipleNonnullableHandles {#Handles.MultipleNonnullableHandles}
 
 
 #### Request
@@ -174,7 +174,7 @@ instead.</p>
 
 
 
-### MultipleNullableHandles {#fidl.test.coding.fuchsia/Handles.MultipleNullableHandles}
+### MultipleNullableHandles {#Handles.MultipleNullableHandles}
 
 
 #### Request
@@ -214,7 +214,7 @@ instead.</p>
 
 
 
-### NonnullableHandle {#fidl.test.coding.fuchsia/Handles.NonnullableHandle}
+### NonnullableHandle {#Handles.NonnullableHandle}
 
 
 #### Request
@@ -233,7 +233,7 @@ instead.</p>
 *Defined in [fidl.test.coding.fuchsia/extra_messages_fuchsia.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/c/walker_tests/extra_messages_fuchsia.test.fidl;l=12)*
 
 
-### VectorOfString {#fidl.test.coding.fuchsia/LinearizerTest.VectorOfString}
+### VectorOfString {#LinearizerTest.VectorOfString}
 
 
 #### Request
@@ -248,7 +248,7 @@ instead.</p>
 
 
 
-### VectorOfUint32 {#fidl.test.coding.fuchsia/LinearizerTest.VectorOfUint32}
+### VectorOfUint32 {#LinearizerTest.VectorOfUint32}
 
 
 #### Request
@@ -267,7 +267,7 @@ instead.</p>
 *Defined in [fidl.test.coding.fuchsia/llcpp.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/llcpp.test.fidl;l=11)*
 
 
-### Action {#fidl.test.coding.fuchsia/Llcpp.Action}
+### Action {#Llcpp.Action}
 
 
 #### Request
@@ -286,7 +286,7 @@ instead.</p>
             </td>
         </tr></table>
 
-### EnumAction {#fidl.test.coding.fuchsia/Llcpp.EnumAction}
+### EnumAction {#Llcpp.EnumAction}
 
 
 #### Request
@@ -309,7 +309,7 @@ instead.</p>
 *Defined in [fidl.test.coding.fuchsia/llcpp.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/llcpp.test.fidl;l=22)*
 
 
-### Close {#fidl.test.coding.fuchsia/Simple.Close}
+### Close {#Simple.Close}
 
 <p>Never actually replies.  Just closes instead.</p>
 
@@ -329,7 +329,7 @@ instead.</p>
             </td>
         </tr></table>
 
-### Echo {#fidl.test.coding.fuchsia/Simple.Echo}
+### Echo {#Simple.Echo}
 
 <p>Replies with the value requested.</p>
 
@@ -358,7 +358,7 @@ instead.</p>
 *Defined in [fidl.test.coding.fuchsia/messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/c/walker_tests/messages.test.fidl;l=32)*
 
 
-### Bounded32NonnullableString {#fidl.test.coding.fuchsia/Strings.Bounded32NonnullableString}
+### Bounded32NonnullableString {#Strings.Bounded32NonnullableString}
 
 
 #### Request
@@ -373,7 +373,7 @@ instead.</p>
 
 
 
-### Bounded32NullableString {#fidl.test.coding.fuchsia/Strings.Bounded32NullableString}
+### Bounded32NullableString {#Strings.Bounded32NullableString}
 
 
 #### Request
@@ -388,7 +388,7 @@ instead.</p>
 
 
 
-### MultipleNonnullableStrings {#fidl.test.coding.fuchsia/Strings.MultipleNonnullableStrings}
+### MultipleNonnullableStrings {#Strings.MultipleNonnullableStrings}
 
 
 #### Request
@@ -408,7 +408,7 @@ instead.</p>
 
 
 
-### MultipleNullableStrings {#fidl.test.coding.fuchsia/Strings.MultipleNullableStrings}
+### MultipleNullableStrings {#Strings.MultipleNullableStrings}
 
 
 #### Request
@@ -428,7 +428,7 @@ instead.</p>
 
 
 
-### UnboundedNonnullableString {#fidl.test.coding.fuchsia/Strings.UnboundedNonnullableString}
+### UnboundedNonnullableString {#Strings.UnboundedNonnullableString}
 
 
 #### Request
@@ -443,7 +443,7 @@ instead.</p>
 
 
 
-### UnboundedNullableString {#fidl.test.coding.fuchsia/Strings.UnboundedNullableString}
+### UnboundedNullableString {#Strings.UnboundedNullableString}
 
 
 #### Request
@@ -462,7 +462,7 @@ instead.</p>
 *Defined in [fidl.test.coding.fuchsia/messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/c/walker_tests/messages.test.fidl;l=135)*
 
 
-### Inline {#fidl.test.coding.fuchsia/Structs.Inline}
+### Inline {#Structs.Inline}
 
 
 #### Request
@@ -477,7 +477,7 @@ instead.</p>
 
 
 
-### OutOfLine {#fidl.test.coding.fuchsia/Structs.OutOfLine}
+### OutOfLine {#Structs.OutOfLine}
 
 
 #### Request
@@ -496,7 +496,7 @@ instead.</p>
 *Defined in [fidl.test.coding.fuchsia/messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/c/walker_tests/messages.test.fidl;l=76)*
 
 
-### MultipleHandlesUnion {#fidl.test.coding.fuchsia/Unions.MultipleHandlesUnion}
+### MultipleHandlesUnion {#Unions.MultipleHandlesUnion}
 
 
 #### Request
@@ -511,7 +511,7 @@ instead.</p>
 
 
 
-### MultipleHandlesUnionPointer {#fidl.test.coding.fuchsia/Unions.MultipleHandlesUnionPointer}
+### MultipleHandlesUnionPointer {#Unions.MultipleHandlesUnionPointer}
 
 
 #### Request
@@ -526,7 +526,7 @@ instead.</p>
 
 
 
-### Recursion {#fidl.test.coding.fuchsia/Unions.Recursion}
+### Recursion {#Unions.Recursion}
 
 
 #### Request
@@ -541,7 +541,7 @@ instead.</p>
 
 
 
-### SingleHandleUnion {#fidl.test.coding.fuchsia/Unions.SingleHandleUnion}
+### SingleHandleUnion {#Unions.SingleHandleUnion}
 
 
 #### Request
@@ -556,7 +556,7 @@ instead.</p>
 
 
 
-### SingleHandleUnionPointer {#fidl.test.coding.fuchsia/Unions.SingleHandleUnionPointer}
+### SingleHandleUnionPointer {#Unions.SingleHandleUnionPointer}
 
 
 #### Request
@@ -575,7 +575,7 @@ instead.</p>
 *Defined in [fidl.test.coding.fuchsia/messages.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/c/walker_tests/messages.test.fidl;l=41)*
 
 
-### Bounded32NonnullableVectorOfHandles {#fidl.test.coding.fuchsia/Vectors.Bounded32NonnullableVectorOfHandles}
+### Bounded32NonnullableVectorOfHandles {#Vectors.Bounded32NonnullableVectorOfHandles}
 
 
 #### Request
@@ -590,7 +590,7 @@ instead.</p>
 
 
 
-### Bounded32NonnullableVectorOfUint32s {#fidl.test.coding.fuchsia/Vectors.Bounded32NonnullableVectorOfUint32s}
+### Bounded32NonnullableVectorOfUint32s {#Vectors.Bounded32NonnullableVectorOfUint32s}
 
 
 #### Request
@@ -605,7 +605,7 @@ instead.</p>
 
 
 
-### Bounded32NullableVectorOfHandles {#fidl.test.coding.fuchsia/Vectors.Bounded32NullableVectorOfHandles}
+### Bounded32NullableVectorOfHandles {#Vectors.Bounded32NullableVectorOfHandles}
 
 
 #### Request
@@ -620,7 +620,7 @@ instead.</p>
 
 
 
-### Bounded32NullableVectorOfUint32s {#fidl.test.coding.fuchsia/Vectors.Bounded32NullableVectorOfUint32s}
+### Bounded32NullableVectorOfUint32s {#Vectors.Bounded32NullableVectorOfUint32s}
 
 
 #### Request
@@ -635,7 +635,7 @@ instead.</p>
 
 
 
-### MultipleNonnullableVectorsOfHandles {#fidl.test.coding.fuchsia/Vectors.MultipleNonnullableVectorsOfHandles}
+### MultipleNonnullableVectorsOfHandles {#Vectors.MultipleNonnullableVectorsOfHandles}
 
 
 #### Request
@@ -655,7 +655,7 @@ instead.</p>
 
 
 
-### MultipleNonnullableVectorsOfUint32s {#fidl.test.coding.fuchsia/Vectors.MultipleNonnullableVectorsOfUint32s}
+### MultipleNonnullableVectorsOfUint32s {#Vectors.MultipleNonnullableVectorsOfUint32s}
 
 
 #### Request
@@ -675,7 +675,7 @@ instead.</p>
 
 
 
-### MultipleNullableVectorsOfHandles {#fidl.test.coding.fuchsia/Vectors.MultipleNullableVectorsOfHandles}
+### MultipleNullableVectorsOfHandles {#Vectors.MultipleNullableVectorsOfHandles}
 
 
 #### Request
@@ -695,7 +695,7 @@ instead.</p>
 
 
 
-### MultipleNullableVectorsOfUint32s {#fidl.test.coding.fuchsia/Vectors.MultipleNullableVectorsOfUint32s}
+### MultipleNullableVectorsOfUint32s {#Vectors.MultipleNullableVectorsOfUint32s}
 
 
 #### Request
@@ -715,7 +715,7 @@ instead.</p>
 
 
 
-### UnboundedNonnullableVectorOfHandles {#fidl.test.coding.fuchsia/Vectors.UnboundedNonnullableVectorOfHandles}
+### UnboundedNonnullableVectorOfHandles {#Vectors.UnboundedNonnullableVectorOfHandles}
 
 
 #### Request
@@ -730,7 +730,7 @@ instead.</p>
 
 
 
-### UnboundedNonnullableVectorOfUint32s {#fidl.test.coding.fuchsia/Vectors.UnboundedNonnullableVectorOfUint32s}
+### UnboundedNonnullableVectorOfUint32s {#Vectors.UnboundedNonnullableVectorOfUint32s}
 
 
 #### Request
@@ -745,7 +745,7 @@ instead.</p>
 
 
 
-### UnboundedNullableVectorOfHandles {#fidl.test.coding.fuchsia/Vectors.UnboundedNullableVectorOfHandles}
+### UnboundedNullableVectorOfHandles {#Vectors.UnboundedNullableVectorOfHandles}
 
 
 #### Request
@@ -760,7 +760,7 @@ instead.</p>
 
 
 
-### UnboundedNullableVectorOfUint32s {#fidl.test.coding.fuchsia/Vectors.UnboundedNullableVectorOfUint32s}
+### UnboundedNullableVectorOfUint32s {#Vectors.UnboundedNullableVectorOfUint32s}
 
 
 #### Request

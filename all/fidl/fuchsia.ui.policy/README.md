@@ -10,7 +10,7 @@
 
 <p>Service for exposing state and events of devices, such as media buttons.</p>
 
-### RegisterListener {#fuchsia.ui.policy/DeviceListenerRegistry.RegisterListener}
+### RegisterListener {#DeviceListenerRegistry.RegisterListener}
 
 <p>Registers a listener to receive media button related events, such as
 changes from volume buttons and mute switches.
@@ -33,7 +33,7 @@ occured, if one exists, and all media button events going forward.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### RegisterMediaButtonsListener {#fuchsia.ui.policy/DeviceListenerRegistry.RegisterMediaButtonsListener}
+### RegisterMediaButtonsListener {#DeviceListenerRegistry.RegisterMediaButtonsListener}
 
 <p>Registers a listener to receive media button related events, such as
 changes from volume buttons and mute switches.</p>
@@ -64,7 +64,7 @@ minimum value is applied to a display; it is best effort.</p>
 manipulate display backlight functionality.</p>
 <p>Reference. Related to fuchsia.hardware.display.Controller.</p>
 
-### SetMinimumRgb {#fuchsia.ui.policy/DisplayBacklight.SetMinimumRgb}
+### SetMinimumRgb {#DisplayBacklight.SetMinimumRgb}
 
 <p>Submits a new minimum color channel value for display backlight.</p>
 <p>The valid range for a minimum value is [0, 255] (inclusive).  For a new
@@ -96,7 +96,7 @@ acknowledgment returns. Non-compliance results in channel closure.</p>
 will consume this listener interface and call <code>OnMediaButtonsEvent</code> when the
 registered media buttons event occurs.</p>
 
-### OnEvent {#fuchsia.ui.policy/MediaButtonsListener.OnEvent}
+### OnEvent {#MediaButtonsListener.OnEvent}
 
 
 #### Request
@@ -115,7 +115,7 @@ registered media buttons event occurs.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### OnMediaButtonsEvent {#fuchsia.ui.policy/MediaButtonsListener.OnMediaButtonsEvent}
+### OnMediaButtonsEvent {#MediaButtonsListener.OnMediaButtonsEvent}
 
 
 #### Request
@@ -136,7 +136,7 @@ registered media buttons event occurs.</p>
 <p><code>Presentation.CapturePointerEvent</code> will consume this listener interface and
 call <code>OnEvent</code> when a pointer event occurs.</p>
 
-### OnPointerEvent {#fuchsia.ui.policy/PointerCaptureListenerHACK.OnPointerEvent}
+### OnPointerEvent {#PointerCaptureListenerHACK.OnPointerEvent}
 
 
 #### Request
@@ -157,7 +157,7 @@ call <code>OnEvent</code> when a pointer event occurs.</p>
 <p>Allows clients of Presenter.Present() to control a presentation.
 Experimental.</p>
 
-### CapturePointerEventsHACK {#fuchsia.ui.policy/Presentation.CapturePointerEventsHACK}
+### CapturePointerEventsHACK {#Presentation.CapturePointerEventsHACK}
 
 <p>This call exists so that base shell can capture pointer events.</p>
 
@@ -180,7 +180,7 @@ Experimental.</p>
 added to a view tree, leaving any window management concerns up to the
 discretion of the presenter implementation.</p>
 
-### PresentOrReplaceView {#fuchsia.ui.policy/Presenter.PresentOrReplaceView}
+### PresentOrReplaceView {#Presenter.PresentOrReplaceView}
 
 <p>Request that the View's contents be displayed on the screen as a <code>Presentation</code>.
 Destroys any existing presentations and replaces them with the new one.
@@ -204,7 +204,7 @@ PresentView, PresentOrReplaceView or PresentOrReplaceView2.</p>
 
 
 
-### PresentOrReplaceView2 {#fuchsia.ui.policy/Presenter.PresentOrReplaceView2}
+### PresentOrReplaceView2 {#Presenter.PresentOrReplaceView2}
 
 
 #### Request
@@ -229,7 +229,7 @@ PresentView, PresentOrReplaceView or PresentOrReplaceView2.</p>
 
 
 
-### PresentView {#fuchsia.ui.policy/Presenter.PresentView}
+### PresentView {#Presenter.PresentView}
 
 <p>Request that the View's contents be displayed on the screen as a <code>Presentation</code>.
 Each call to <code>PresentView</code> creates a new <code>Presentation</code>. Having more than one simultaneous

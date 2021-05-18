@@ -10,7 +10,7 @@
 
 <p>Allows access to fake clocks managed by <code>FakeClockControl</code>.</p>
 
-### CancelEvent {#fuchsia.testing/FakeClock.CancelEvent}
+### CancelEvent {#FakeClock.CancelEvent}
 
 <p>Cancels a previously registered event.
 <code>event</code> is a duplicate of the client-side of the event pair, and it's used to retrieve the
@@ -32,7 +32,7 @@ originally registered event through its kernel object identifier.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### CreateNamedDeadline {#fuchsia.testing/FakeClock.CreateNamedDeadline}
+### CreateNamedDeadline {#FakeClock.CreateNamedDeadline}
 
 <p>Calculate and set a deadline associated with an id.
 The returned <code>deadline</code> is calculated as <code>duration</code> after the current fake time.
@@ -67,7 +67,7 @@ test can wait for a deadline event.</p>
             </td>
         </tr></table>
 
-### Get {#fuchsia.testing/FakeClock.Get}
+### Get {#FakeClock.Get}
 
 <p>Gets the current time.</p>
 
@@ -87,7 +87,7 @@ test can wait for a deadline event.</p>
             </td>
         </tr></table>
 
-### RegisterEvent {#fuchsia.testing/FakeClock.RegisterEvent}
+### RegisterEvent {#FakeClock.RegisterEvent}
 
 <p>Registers the event handle <code>event</code> to be signaled with <code>ZX_EVENTPAIR_SIGNALED</code> when the
 provided <code>time</code> is reached by the fake clock.
@@ -111,7 +111,7 @@ client-side of the provided event pair <code>event</code> is open.</p>
 
 
 
-### RescheduleEvent {#fuchsia.testing/FakeClock.RescheduleEvent}
+### RescheduleEvent {#FakeClock.RescheduleEvent}
 
 <p>Reschedules an event to be signalled with <code>ZX_EVENTPAIR_SIGNALED</code> at the new deadline in
 <code>time</code>.
@@ -151,7 +151,7 @@ well).</p>
 <p>The initial time value for every fake clock is read from the corresponding real clock at start
 up.</p>
 
-### AddStopPoint {#fuchsia.testing/FakeClockControl.AddStopPoint}
+### AddStopPoint {#FakeClockControl.AddStopPoint}
 
 <p>Registers interest in a deadline event.
 <code>deadline_id</code> and <code>event_type</code> identify the named deadline and the event associated with
@@ -199,7 +199,7 @@ registered for the same event, <code>ZX_ALREADY_BOUND</code> is returned.</p>
             </td>
         </tr></table>
 
-### Advance {#fuchsia.testing/FakeClockControl.Advance}
+### Advance {#FakeClockControl.Advance}
 
 <p>Advances the fake clock <code>increment</code> once.
 Returns <code>ZX_ERR_INVALID_ARGS</code> if the provided <code>increment</code> is invalid (such as a badly formed
@@ -226,7 +226,7 @@ RandomRange). Returns <code>ZX_ERR_ACCESS_DENIED</code> if called while the Fake
             </td>
         </tr></table>
 
-### Pause {#fuchsia.testing/FakeClockControl.Pause}
+### Pause {#FakeClockControl.Pause}
 
 <p>Pauses free-running increments on the fake clock.</p>
 
@@ -241,7 +241,7 @@ RandomRange). Returns <code>ZX_ERR_ACCESS_DENIED</code> if called while the Fake
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### ResumeWithIncrements {#fuchsia.testing/FakeClockControl.ResumeWithIncrements}
+### ResumeWithIncrements {#FakeClockControl.ResumeWithIncrements}
 
 <p>Resumes free-running increments on the fake clock.
 <code>real</code> is the period based on the real monotonic clock over which <code>increment</code> is going to be

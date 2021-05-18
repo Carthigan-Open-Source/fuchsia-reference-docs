@@ -9,7 +9,7 @@
 *Defined in [fuchsia.hardware.registers/register-util.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.registers/register-util.fidl;l=9)*
 
 
-### ReadRegister16 {#fuchsia.hardware.registers/Device.ReadRegister16}
+### ReadRegister16 {#Device.ReadRegister16}
 
 
 #### Request
@@ -38,7 +38,7 @@
             </td>
         </tr></table>
 
-### ReadRegister32 {#fuchsia.hardware.registers/Device.ReadRegister32}
+### ReadRegister32 {#Device.ReadRegister32}
 
 
 #### Request
@@ -67,7 +67,7 @@
             </td>
         </tr></table>
 
-### ReadRegister64 {#fuchsia.hardware.registers/Device.ReadRegister64}
+### ReadRegister64 {#Device.ReadRegister64}
 
 
 #### Request
@@ -96,7 +96,7 @@
             </td>
         </tr></table>
 
-### ReadRegister8 {#fuchsia.hardware.registers/Device.ReadRegister8}
+### ReadRegister8 {#Device.ReadRegister8}
 
 <p>Reads from the register from the specified MMIO offset in register width equal to 8, 16, 32, and
 64 bit variants.
@@ -133,7 +133,7 @@ register, mask should be 0x0000FFFF.
             </td>
         </tr></table>
 
-### WriteRegister16 {#fuchsia.hardware.registers/Device.WriteRegister16}
+### WriteRegister16 {#Device.WriteRegister16}
 
 
 #### Request
@@ -167,7 +167,7 @@ register, mask should be 0x0000FFFF.
             </td>
         </tr></table>
 
-### WriteRegister32 {#fuchsia.hardware.registers/Device.WriteRegister32}
+### WriteRegister32 {#Device.WriteRegister32}
 
 
 #### Request
@@ -201,7 +201,7 @@ register, mask should be 0x0000FFFF.
             </td>
         </tr></table>
 
-### WriteRegister64 {#fuchsia.hardware.registers/Device.WriteRegister64}
+### WriteRegister64 {#Device.WriteRegister64}
 
 
 #### Request
@@ -235,7 +235,7 @@ register, mask should be 0x0000FFFF.
             </td>
         </tr></table>
 
-### WriteRegister8 {#fuchsia.hardware.registers/Device.WriteRegister8}
+### WriteRegister8 {#Device.WriteRegister8}
 
 <p>Writes to the register at the specified MMIO offset in register width equal to 8, 16, 32, and
 64 bit variants
@@ -281,7 +281,7 @@ bit register, mask should be 0x0000FFFF.
 *Defined in [fuchsia.hardware.registers/registers.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.registers/registers.fidl;l=10)*
 
 
-### Connect {#fuchsia.hardware.registers/Registers.Connect}
+### Connect {#Registers.Connect}
 
 <p>Gets a channel for FIDL protocol.
 |chan| : Channel for FIDL protocol.</p>

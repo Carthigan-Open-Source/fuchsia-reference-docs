@@ -10,7 +10,7 @@
 
 <p>Test helper for asix-88179-function to explicitly control online.</p>
 
-### SetOnline {#fuchsia.hardware.ax88179/Hooks.SetOnline}
+### SetOnline {#Hooks.SetOnline}
 
 
 #### Request

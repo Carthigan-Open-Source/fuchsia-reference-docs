@@ -9,7 +9,7 @@
 *Defined in [test.ping/ping.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/base-resolver/tests/ping.test.fidl;l=11)*
 
 
-### Ping {#test.ping/Ping.Ping}
+### Ping {#Ping.Ping}
 
 <p>Returns a string that is the concatenation of the input <code>ping</code>
 a space and the string &quot;pong&quot;.</p>

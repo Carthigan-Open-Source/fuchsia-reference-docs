@@ -10,7 +10,7 @@
 
 <p>A unit of editing for rewrite rules.</p>
 
-### Add {#fuchsia.pkg.rewrite/EditTransaction.Add}
+### Add {#EditTransaction.Add}
 
 <p>Adds a rewrite rule with highest priority. If <code>rule</code> already exists, this
 API will prioritize it over other rules.</p>
@@ -49,7 +49,7 @@ https://fuchsia.dev/fuchsia-src/concepts/storage/package_url</p>
             </td>
         </tr></table>
 
-### Commit {#fuchsia.pkg.rewrite/EditTransaction.Commit}
+### Commit {#EditTransaction.Commit}
 
 <p>Commits this transaction, or detect another transaction that committed
 before this one.</p>
@@ -78,7 +78,7 @@ before this one.</p>
             </td>
         </tr></table>
 
-### ListDynamic {#fuchsia.pkg.rewrite/EditTransaction.ListDynamic}
+### ListDynamic {#EditTransaction.ListDynamic}
 
 <p>Returns an iterator over all dynamic (editable) rewrite rules. The
 iterator will reflect any changes made to the rewrite rules so far in
@@ -99,7 +99,7 @@ this transaction.</p>
 
 
 
-### ResetAll {#fuchsia.pkg.rewrite/EditTransaction.ResetAll}
+### ResetAll {#EditTransaction.ResetAll}
 
 <p>Removes all dynamically configured rewrite rules, leaving only any
 statically configured rules.</p>
@@ -126,7 +126,7 @@ rewrite engine will rewrite the given URL with the first rule that:</p>
 <p>This is intended to be implemented by package resolver components,
 and used by repository administration tools.</p>
 
-### List {#fuchsia.pkg.rewrite/Engine.List}
+### List {#Engine.List}
 
 <p>Returns an iterator over all rewrite rules.</p>
 <ul>
@@ -145,7 +145,7 @@ and used by repository administration tools.</p>
 
 
 
-### ListStatic {#fuchsia.pkg.rewrite/Engine.ListStatic}
+### ListStatic {#Engine.ListStatic}
 
 <p>Returns an iterator over all static (immutable) rewrite rules. These
 rules are handled as lower priority than dynamic rules and cannot be
@@ -166,7 +166,7 @@ modified (although they can be overridden) by <a class='link' href='#EditTransac
 
 
 
-### StartEditTransaction {#fuchsia.pkg.rewrite/Engine.StartEditTransaction}
+### StartEditTransaction {#Engine.StartEditTransaction}
 
 <p>Begins a rule edit transaction.</p>
 <ul>
@@ -185,7 +185,7 @@ modified (although they can be overridden) by <a class='link' href='#EditTransac
 
 
 
-### TestApply {#fuchsia.pkg.rewrite/Engine.TestApply}
+### TestApply {#Engine.TestApply}
 
 <p>Rewrites the given <code>url</code> with the current rewrite rule set, returning the
 <code>rewritten</code> url.  If no rules match or a rule matches but performs an
@@ -236,7 +236,7 @@ https://fuchsia.dev/fuchsia-src/concepts/storage/package_url</p>
 
 <p>The iterator over all the rewrite rules defined in a <a class='link' href='#Engine'>Engine</a>.</p>
 
-### Next {#fuchsia.pkg.rewrite/RuleIterator.Next}
+### Next {#RuleIterator.Next}
 
 <p>Advances the iterator and returns the next batch of rules.</p>
 <ul>

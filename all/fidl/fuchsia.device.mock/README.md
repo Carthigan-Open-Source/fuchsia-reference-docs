@@ -12,7 +12,7 @@
 Any method that returns a list of actions is interpreted as requesting the corresponding hook
 to perform that list of actions in order.</p>
 
-### AddDeviceDone {#fuchsia.device.mock/MockDevice.AddDeviceDone}
+### AddDeviceDone {#MockDevice.AddDeviceDone}
 
 <p>Notification that the requested action was done</p>
 
@@ -28,7 +28,7 @@ to perform that list of actions in order.</p>
 
 
 
-### Bind {#fuchsia.device.mock/MockDevice.Bind}
+### Bind {#MockDevice.Bind}
 
 <p><code>record.device_id</code> corresponds to the parent here.</p>
 
@@ -53,7 +53,7 @@ to perform that list of actions in order.</p>
             </td>
         </tr></table>
 
-### Close {#fuchsia.device.mock/MockDevice.Close}
+### Close {#MockDevice.Close}
 
 
 #### Request
@@ -82,7 +82,7 @@ to perform that list of actions in order.</p>
             </td>
         </tr></table>
 
-### GetProtocol {#fuchsia.device.mock/MockDevice.GetProtocol}
+### GetProtocol {#MockDevice.GetProtocol}
 
 
 #### Request
@@ -111,7 +111,7 @@ to perform that list of actions in order.</p>
             </td>
         </tr></table>
 
-### GetSize {#fuchsia.device.mock/MockDevice.GetSize}
+### GetSize {#MockDevice.GetSize}
 
 
 #### Request
@@ -135,7 +135,7 @@ to perform that list of actions in order.</p>
             </td>
         </tr></table>
 
-### Message {#fuchsia.device.mock/MockDevice.Message}
+### Message {#MockDevice.Message}
 
 
 #### Request
@@ -159,7 +159,7 @@ to perform that list of actions in order.</p>
             </td>
         </tr></table>
 
-### Open {#fuchsia.device.mock/MockDevice.Open}
+### Open {#MockDevice.Open}
 
 
 #### Request
@@ -188,7 +188,7 @@ to perform that list of actions in order.</p>
             </td>
         </tr></table>
 
-### Read {#fuchsia.device.mock/MockDevice.Read}
+### Read {#MockDevice.Read}
 
 
 #### Request
@@ -222,7 +222,7 @@ to perform that list of actions in order.</p>
             </td>
         </tr></table>
 
-### Release {#fuchsia.device.mock/MockDevice.Release}
+### Release {#MockDevice.Release}
 
 
 #### Request
@@ -237,7 +237,7 @@ to perform that list of actions in order.</p>
 
 
 
-### Resume {#fuchsia.device.mock/MockDevice.Resume}
+### Resume {#MockDevice.Resume}
 
 
 #### Request
@@ -266,7 +266,7 @@ to perform that list of actions in order.</p>
             </td>
         </tr></table>
 
-### ResumeReplyDone {#fuchsia.device.mock/MockDevice.ResumeReplyDone}
+### ResumeReplyDone {#MockDevice.ResumeReplyDone}
 
 
 #### Request
@@ -281,7 +281,7 @@ to perform that list of actions in order.</p>
 
 
 
-### Rxrpc {#fuchsia.device.mock/MockDevice.Rxrpc}
+### Rxrpc {#MockDevice.Rxrpc}
 
 
 #### Request
@@ -305,7 +305,7 @@ to perform that list of actions in order.</p>
             </td>
         </tr></table>
 
-### Suspend {#fuchsia.device.mock/MockDevice.Suspend}
+### Suspend {#MockDevice.Suspend}
 
 
 #### Request
@@ -344,7 +344,7 @@ to perform that list of actions in order.</p>
             </td>
         </tr></table>
 
-### SuspendReplyDone {#fuchsia.device.mock/MockDevice.SuspendReplyDone}
+### SuspendReplyDone {#MockDevice.SuspendReplyDone}
 
 
 #### Request
@@ -359,7 +359,7 @@ to perform that list of actions in order.</p>
 
 
 
-### Unbind {#fuchsia.device.mock/MockDevice.Unbind}
+### Unbind {#MockDevice.Unbind}
 
 
 #### Request
@@ -383,7 +383,7 @@ to perform that list of actions in order.</p>
             </td>
         </tr></table>
 
-### UnbindReplyDone {#fuchsia.device.mock/MockDevice.UnbindReplyDone}
+### UnbindReplyDone {#MockDevice.UnbindReplyDone}
 
 
 #### Request
@@ -398,7 +398,7 @@ to perform that list of actions in order.</p>
 
 
 
-### Write {#fuchsia.device.mock/MockDevice.Write}
+### Write {#MockDevice.Write}
 
 
 #### Request
@@ -439,7 +439,7 @@ to perform that list of actions in order.</p>
 Any method that returns a list of actions is interpreted as requesting the corresponding hook
 to perform that list of actions in order.</p>
 
-### AddDeviceDone {#fuchsia.device.mock/MockDevice.AddDeviceDone}
+### AddDeviceDone {#MockDevice.AddDeviceDone}
 
 <p>Notification that the requested action was done</p>
 
@@ -455,7 +455,7 @@ to perform that list of actions in order.</p>
 
 
 
-### Bind {#fuchsia.device.mock/MockDevice.Bind}
+### Bind {#MockDevice.Bind}
 
 <p><code>record.device_id</code> corresponds to the parent here.</p>
 
@@ -480,7 +480,7 @@ to perform that list of actions in order.</p>
             </td>
         </tr></table>
 
-### Close {#fuchsia.device.mock/MockDevice.Close}
+### Close {#MockDevice.Close}
 
 
 #### Request
@@ -509,7 +509,7 @@ to perform that list of actions in order.</p>
             </td>
         </tr></table>
 
-### GetProtocol {#fuchsia.device.mock/MockDevice.GetProtocol}
+### GetProtocol {#MockDevice.GetProtocol}
 
 
 #### Request
@@ -538,7 +538,7 @@ to perform that list of actions in order.</p>
             </td>
         </tr></table>
 
-### GetSize {#fuchsia.device.mock/MockDevice.GetSize}
+### GetSize {#MockDevice.GetSize}
 
 
 #### Request
@@ -562,7 +562,7 @@ to perform that list of actions in order.</p>
             </td>
         </tr></table>
 
-### Message {#fuchsia.device.mock/MockDevice.Message}
+### Message {#MockDevice.Message}
 
 
 #### Request
@@ -586,7 +586,7 @@ to perform that list of actions in order.</p>
             </td>
         </tr></table>
 
-### Open {#fuchsia.device.mock/MockDevice.Open}
+### Open {#MockDevice.Open}
 
 
 #### Request
@@ -615,7 +615,7 @@ to perform that list of actions in order.</p>
             </td>
         </tr></table>
 
-### Read {#fuchsia.device.mock/MockDevice.Read}
+### Read {#MockDevice.Read}
 
 
 #### Request
@@ -649,7 +649,7 @@ to perform that list of actions in order.</p>
             </td>
         </tr></table>
 
-### Release {#fuchsia.device.mock/MockDevice.Release}
+### Release {#MockDevice.Release}
 
 
 #### Request
@@ -664,7 +664,7 @@ to perform that list of actions in order.</p>
 
 
 
-### Resume {#fuchsia.device.mock/MockDevice.Resume}
+### Resume {#MockDevice.Resume}
 
 
 #### Request
@@ -693,7 +693,7 @@ to perform that list of actions in order.</p>
             </td>
         </tr></table>
 
-### ResumeReplyDone {#fuchsia.device.mock/MockDevice.ResumeReplyDone}
+### ResumeReplyDone {#MockDevice.ResumeReplyDone}
 
 
 #### Request
@@ -708,7 +708,7 @@ to perform that list of actions in order.</p>
 
 
 
-### Rxrpc {#fuchsia.device.mock/MockDevice.Rxrpc}
+### Rxrpc {#MockDevice.Rxrpc}
 
 
 #### Request
@@ -732,7 +732,7 @@ to perform that list of actions in order.</p>
             </td>
         </tr></table>
 
-### Suspend {#fuchsia.device.mock/MockDevice.Suspend}
+### Suspend {#MockDevice.Suspend}
 
 
 #### Request
@@ -771,7 +771,7 @@ to perform that list of actions in order.</p>
             </td>
         </tr></table>
 
-### SuspendReplyDone {#fuchsia.device.mock/MockDevice.SuspendReplyDone}
+### SuspendReplyDone {#MockDevice.SuspendReplyDone}
 
 
 #### Request
@@ -786,7 +786,7 @@ to perform that list of actions in order.</p>
 
 
 
-### Unbind {#fuchsia.device.mock/MockDevice.Unbind}
+### Unbind {#MockDevice.Unbind}
 
 
 #### Request
@@ -810,7 +810,7 @@ to perform that list of actions in order.</p>
             </td>
         </tr></table>
 
-### UnbindReplyDone {#fuchsia.device.mock/MockDevice.UnbindReplyDone}
+### UnbindReplyDone {#MockDevice.UnbindReplyDone}
 
 
 #### Request
@@ -825,7 +825,7 @@ to perform that list of actions in order.</p>
 
 
 
-### Write {#fuchsia.device.mock/MockDevice.Write}
+### Write {#MockDevice.Write}
 
 
 #### Request
@@ -865,7 +865,7 @@ to perform that list of actions in order.</p>
 <p>Interface for requesting a mock device thread do something.  The mock device implements
 this interface.  Closing the interface causes the thread to exit.</p>
 
-### AddDeviceDone {#fuchsia.device.mock/MockDeviceThread.AddDeviceDone}
+### AddDeviceDone {#MockDeviceThread.AddDeviceDone}
 
 <p>Notification that the requested action was done</p>
 
@@ -881,7 +881,7 @@ this interface.  Closing the interface causes the thread to exit.</p>
             </td>
         </tr></table>
 
-### PerformActions {#fuchsia.device.mock/MockDeviceThread.PerformActions}
+### PerformActions {#MockDeviceThread.PerformActions}
 
 <p>Perform the actions in the given list.  Threads may not create other threads.</p>
 
@@ -897,7 +897,7 @@ this interface.  Closing the interface causes the thread to exit.</p>
 
 
 
-### ResumeReplyDone {#fuchsia.device.mock/MockDeviceThread.ResumeReplyDone}
+### ResumeReplyDone {#MockDeviceThread.ResumeReplyDone}
 
 
 
@@ -912,7 +912,7 @@ this interface.  Closing the interface causes the thread to exit.</p>
             </td>
         </tr></table>
 
-### SuspendReplyDone {#fuchsia.device.mock/MockDeviceThread.SuspendReplyDone}
+### SuspendReplyDone {#MockDeviceThread.SuspendReplyDone}
 
 
 
@@ -927,7 +927,7 @@ this interface.  Closing the interface causes the thread to exit.</p>
             </td>
         </tr></table>
 
-### UnbindReplyDone {#fuchsia.device.mock/MockDeviceThread.UnbindReplyDone}
+### UnbindReplyDone {#MockDeviceThread.UnbindReplyDone}
 
 
 
@@ -948,7 +948,7 @@ this interface.  Closing the interface causes the thread to exit.</p>
 <p>Interface for requesting a mock device thread do something.  The mock device implements
 this interface.  Closing the interface causes the thread to exit.</p>
 
-### AddDeviceDone {#fuchsia.device.mock/MockDeviceThread.AddDeviceDone}
+### AddDeviceDone {#MockDeviceThread.AddDeviceDone}
 
 <p>Notification that the requested action was done</p>
 
@@ -964,7 +964,7 @@ this interface.  Closing the interface causes the thread to exit.</p>
             </td>
         </tr></table>
 
-### PerformActions {#fuchsia.device.mock/MockDeviceThread.PerformActions}
+### PerformActions {#MockDeviceThread.PerformActions}
 
 <p>Perform the actions in the given list.  Threads may not create other threads.</p>
 
@@ -980,7 +980,7 @@ this interface.  Closing the interface causes the thread to exit.</p>
 
 
 
-### ResumeReplyDone {#fuchsia.device.mock/MockDeviceThread.ResumeReplyDone}
+### ResumeReplyDone {#MockDeviceThread.ResumeReplyDone}
 
 
 
@@ -995,7 +995,7 @@ this interface.  Closing the interface causes the thread to exit.</p>
             </td>
         </tr></table>
 
-### SuspendReplyDone {#fuchsia.device.mock/MockDeviceThread.SuspendReplyDone}
+### SuspendReplyDone {#MockDeviceThread.SuspendReplyDone}
 
 
 
@@ -1010,7 +1010,7 @@ this interface.  Closing the interface causes the thread to exit.</p>
             </td>
         </tr></table>
 
-### UnbindReplyDone {#fuchsia.device.mock/MockDeviceThread.UnbindReplyDone}
+### UnbindReplyDone {#MockDeviceThread.UnbindReplyDone}
 
 
 

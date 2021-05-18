@@ -10,7 +10,7 @@
 
 <p>Test interface implemented by both C and LLCPP</p>
 
-### ConsumeSimpleStruct {#fidl.test.llcpp.basictypes/TestInterface.ConsumeSimpleStruct}
+### ConsumeSimpleStruct {#TestInterface.ConsumeSimpleStruct}
 
 <p>Verifies that all the handles are valid channels, then returns
 <code>ZX_OK</code> and loops back the field member. Otherwise, returns an error.</p>

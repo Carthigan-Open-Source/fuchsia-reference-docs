@@ -10,7 +10,7 @@
 
 <p>A 32-bit counter.</p>
 
-### GetAndIncrement {#fuchsia.component.test/Counter.GetAndIncrement}
+### GetAndIncrement {#Counter.GetAndIncrement}
 
 <p>Return the current counter value, then increment it.</p>
 
@@ -35,7 +35,7 @@
 
 <p>A new, 64-bit counter.</p>
 
-### GetAndIncrement {#fuchsia.component.test/CounterV2.GetAndIncrement}
+### GetAndIncrement {#CounterV2.GetAndIncrement}
 
 <p>Return the current counter value, then increment it.</p>
 

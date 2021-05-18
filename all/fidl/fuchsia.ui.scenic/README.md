@@ -9,7 +9,7 @@
 *Defined in [fuchsia.ui.scenic/scenic.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.scenic/scenic.fidl;l=50)*
 
 
-### CreateSession {#fuchsia.ui.scenic/Scenic.CreateSession}
+### CreateSession {#Scenic.CreateSession}
 
 <p>Create a new Session, which is the primary way to interact with Scenic.</p>
 
@@ -30,7 +30,7 @@
 
 
 
-### CreateSession2 {#fuchsia.ui.scenic/Scenic.CreateSession2}
+### CreateSession2 {#Scenic.CreateSession2}
 
 <p>Create a new Session, which is the primary way to interact with Scenic.</p>
 <p>In this variant, the caller may register a request for focus management.
@@ -60,7 +60,7 @@ for authority by <code>view_focuser</code> must come from <code>session</code>.<
 
 
 
-### CreateSessionT {#fuchsia.ui.scenic/Scenic.CreateSessionT}
+### CreateSessionT {#Scenic.CreateSessionT}
 
 <p>Create a new Session, which is the primary way to interact with Scenic.</p>
 <p>In this variant, the caller may submit a combination of protocols
@@ -87,7 +87,7 @@ creation may happen later.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### GetDisplayInfo {#fuchsia.ui.scenic/Scenic.GetDisplayInfo}
+### GetDisplayInfo {#Scenic.GetDisplayInfo}
 
 <p>Get information about the Scenic's primary display.</p>
 
@@ -107,7 +107,7 @@ creation may happen later.</p>
             </td>
         </tr></table>
 
-### GetDisplayOwnershipEvent {#fuchsia.ui.scenic/Scenic.GetDisplayOwnershipEvent}
+### GetDisplayOwnershipEvent {#Scenic.GetDisplayOwnershipEvent}
 
 <p>Gets an event signaled with displayOwnedSignal or displayNotOwnedSignal
 when display ownership changes.</p>
@@ -128,7 +128,7 @@ when display ownership changes.</p>
             </td>
         </tr></table>
 
-### TakeScreenshot {#fuchsia.ui.scenic/Scenic.TakeScreenshot}
+### TakeScreenshot {#Scenic.TakeScreenshot}
 
 <p>Take a screenshot and return the data in <code>img_data</code>. <code>img_data</code> will
 not contain BGRA data if <code>success</code> is false.</p>
@@ -160,7 +160,7 @@ not contain BGRA data if <code>success</code> is false.</p>
 <p>Client use Sessions to interact with a Scenic instance by enqueuing commands
 that create or modify resources.</p>
 
-### DeregisterBufferCollection {#fuchsia.ui.scenic/Session.DeregisterBufferCollection}
+### DeregisterBufferCollection {#Session.DeregisterBufferCollection}
 
 <p>Deregisters the BufferCollection previously registered with the <code>buffer_id</code> and sets it
 to be garbage collected as soon as it is no longer referenced by any resources.</p>
@@ -178,7 +178,7 @@ to be garbage collected as soon as it is no longer referenced by any resources.<
 
 
 
-### Enqueue {#fuchsia.ui.scenic/Session.Enqueue}
+### Enqueue {#Session.Enqueue}
 
 
 #### Request
@@ -193,7 +193,7 @@ to be garbage collected as soon as it is no longer referenced by any resources.<
 
 
 
-### OnFramePresented {#fuchsia.ui.scenic/Session.OnFramePresented}
+### OnFramePresented {#Session.OnFramePresented}
 
 <p>This event is fired whenever a set of one or more Present2s are
 presented simultaenously, and are therefore no longer in flight.</p>
@@ -210,7 +210,7 @@ presented simultaenously, and are therefore no longer in flight.</p>
             </td>
         </tr></table>
 
-### Present {#fuchsia.ui.scenic/Session.Present}
+### Present {#Session.Present}
 
 <p>Present all previously enqueued operations.  In order to pipeline the
 preparation of the resources required to render the scene, two lists of
@@ -325,7 +325,7 @@ resources made via the Session API are automatically synchronized.</p>
             </td>
         </tr></table>
 
-### Present2 {#fuchsia.ui.scenic/Session.Present2}
+### Present2 {#Session.Present2}
 
 <p>Present all previously enqueued operations. In order to pipeline the
 preparation of the resources required to render the scene, two lists of
@@ -366,7 +366,7 @@ what arguments are passed in and their role.</p>
             </td>
         </tr></table>
 
-### RegisterBufferCollection {#fuchsia.ui.scenic/Session.RegisterBufferCollection}
+### RegisterBufferCollection {#Session.RegisterBufferCollection}
 
 <p>Registers BufferCollection referenced by the <code>token</code> and sets contraints on it.
 It does not block on the buffers being allocated until content backed by one of the
@@ -391,7 +391,7 @@ are not currently in use.</p>
 
 
 
-### RequestPresentationTimes {#fuchsia.ui.scenic/Session.RequestPresentationTimes}
+### RequestPresentationTimes {#Session.RequestPresentationTimes}
 
 <p>Returns information about future presentation times, and their
 respective latch points. Clients can use the returned information to
@@ -423,7 +423,7 @@ displayed at a given <code>presentation_time</code>, they should aim to have all
             </td>
         </tr></table>
 
-### SetDebugName {#fuchsia.ui.scenic/Session.SetDebugName}
+### SetDebugName {#Session.SetDebugName}
 
 <p>Set an optional debug name for the session. The debug name will be
 output in things such as logging and trace events.</p>
@@ -445,7 +445,7 @@ output in things such as logging and trace events.</p>
 
 <p>Listens for events which occur within the session.</p>
 
-### OnScenicError {#fuchsia.ui.scenic/SessionListener.OnScenicError}
+### OnScenicError {#SessionListener.OnScenicError}
 
 <p>Called when an error has occurred and the session will be torn down.</p>
 
@@ -461,7 +461,7 @@ output in things such as logging and trace events.</p>
 
 
 
-### OnScenicEvent {#fuchsia.ui.scenic/SessionListener.OnScenicEvent}
+### OnScenicEvent {#SessionListener.OnScenicEvent}
 
 <p>Called to deliver a batch of one or more events to the listener.
 Use <code>SetEventMaskCmd</code> to enable event delivery for a resource.</p>

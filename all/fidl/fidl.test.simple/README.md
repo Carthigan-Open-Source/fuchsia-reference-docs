@@ -9,7 +9,7 @@
 *Defined in [fidl.test.simple/simple.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:zircon/system/ulib/fidl-async/test/simple.test.fidl;l=7)*
 
 
-### Close {#fidl.test.simple/Simple.Close}
+### Close {#Simple.Close}
 
 <p>Never actually replies.  Just closes instead.</p>
 
@@ -29,7 +29,7 @@
             </td>
         </tr></table>
 
-### Echo {#fidl.test.simple/Simple.Echo}
+### Echo {#Simple.Echo}
 
 <p>Replies with the value requested.</p>
 

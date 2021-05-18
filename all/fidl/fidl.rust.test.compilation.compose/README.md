@@ -9,7 +9,7 @@
 *Defined in [fidl.rust.test.compilation.compose/compilation_compose.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/rust/compilation_tests/compilation_compose.test.fidl;l=9)*
 
 
-### TestErrorMethod {#fidl.rust.test.compilation.compose/TestComposeInterface.TestErrorMethod}
+### TestErrorMethod {#TestComposeInterface.TestErrorMethod}
 
 
 #### Request
@@ -33,7 +33,7 @@
             </td>
         </tr></table>
 
-### TestMethod {#fidl.rust.test.compilation.compose/TestComposeInterface.TestMethod}
+### TestMethod {#TestComposeInterface.TestMethod}
 
 
 #### Request
@@ -57,7 +57,7 @@
             </td>
         </tr></table>
 
-### TestNameClashesEvent {#fidl.rust.test.compilation.compose/TestComposeInterface.TestNameClashesEvent}
+### TestNameClashesEvent {#TestComposeInterface.TestNameClashesEvent}
 
 
 
@@ -82,7 +82,7 @@
             </td>
         </tr></table>
 
-### TestNameClashesOneWay {#fidl.rust.test.compilation.compose/TestComposeInterface.TestNameClashesOneWay}
+### TestNameClashesOneWay {#TestComposeInterface.TestNameClashesOneWay}
 
 
 #### Request
@@ -107,7 +107,7 @@
 
 
 
-### TestNameClashesTwoWay {#fidl.rust.test.compilation.compose/TestComposeInterface.TestNameClashesTwoWay}
+### TestNameClashesTwoWay {#TestComposeInterface.TestNameClashesTwoWay}
 
 
 #### Request
@@ -151,7 +151,7 @@
             </td>
         </tr></table>
 
-### TestNewMethod {#fidl.rust.test.compilation.compose/TestComposeInterface.TestNewMethod}
+### TestNewMethod {#TestComposeInterface.TestNewMethod}
 
 
 #### Request
@@ -175,7 +175,7 @@
             </td>
         </tr></table>
 
-### TestNullableXUnion {#fidl.rust.test.compilation.compose/TestComposeInterface.TestNullableXUnion}
+### TestNullableXUnion {#TestComposeInterface.TestNullableXUnion}
 
 
 #### Request

@@ -9,7 +9,7 @@
 *Defined in [banjo.examples.view/view.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/view.test.fidl;l=10)*
 
 
-### MoveTo {#banjo.examples.view/View.MoveTo}
+### MoveTo {#View.MoveTo}
 
 
 #### Request

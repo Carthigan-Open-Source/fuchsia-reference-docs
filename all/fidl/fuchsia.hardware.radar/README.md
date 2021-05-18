@@ -9,7 +9,7 @@
 *Defined in [fuchsia.hardware.radar/radar.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.radar/radar.fidl;l=63)*
 
 
-### GetBurstSize {#fuchsia.hardware.radar/RadarBurstReader.GetBurstSize}
+### GetBurstSize {#RadarBurstReader.GetBurstSize}
 
 <p>Returns the size in bytes of each burst reported by this driver. Clients
 should use this size to create VMOs to be registered by the driver.</p>
@@ -33,7 +33,7 @@ should use this size to create VMOs to be registered by the driver.</p>
             </td>
         </tr></table>
 
-### OnBurst {#fuchsia.hardware.radar/RadarBurstReader.OnBurst}
+### OnBurst {#RadarBurstReader.OnBurst}
 
 <p>Returns the ID of a VMO containing a single burst, the time the burst
 was received. Ownership of the VMO must be returned to the driver by
@@ -92,7 +92,7 @@ time the burst was received.</li>
             </td>
         </tr></table>
 
-### RegisterVmos {#fuchsia.hardware.radar/RadarBurstReader.RegisterVmos}
+### RegisterVmos {#RadarBurstReader.RegisterVmos}
 
 <p>Registers the VMOs for future use and associates them with vmo_ids,
 which can be used with <code>UnregisterVmos()</code> and <code>OnBurst()</code>. vmos will be
@@ -162,7 +162,7 @@ assumed to be at least the burst size, and the sizes of <code>vmo_ids</code> and
             </td>
         </tr></table>
 
-### StartBursts {#fuchsia.hardware.radar/RadarBurstReader.StartBursts}
+### StartBursts {#RadarBurstReader.StartBursts}
 
 <p>Tells the driver to start sending bursts via <code>OnBurst()</code>.</p>
 
@@ -173,7 +173,7 @@ assumed to be at least the burst size, and the sizes of <code>vmo_ids</code> and
 
 
 
-### StopBursts {#fuchsia.hardware.radar/RadarBurstReader.StopBursts}
+### StopBursts {#RadarBurstReader.StopBursts}
 
 <p>Tells the driver to stop sending bursts via <code>OnBurst()</code>. If all clients
 call <code>StopBursts()</code> then the driver may choose to stop its worker thread.
@@ -193,7 +193,7 @@ the client.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### UnlockVmo {#fuchsia.hardware.radar/RadarBurstReader.UnlockVmo}
+### UnlockVmo {#RadarBurstReader.UnlockVmo}
 
 <p>Signals to the driver that the client is no longer reading the VMO. The
 client must not access the VMO after calling this.</p>
@@ -213,7 +213,7 @@ client must not access the VMO after calling this.</p>
 
 
 
-### UnregisterVmos {#fuchsia.hardware.radar/RadarBurstReader.UnregisterVmos}
+### UnregisterVmos {#RadarBurstReader.UnregisterVmos}
 
 <p>Removes the associations with the given VMO IDs and returns the VMOs to
 the client. The driver will not send any more <code>OnBurst()</code> events with
@@ -267,7 +267,7 @@ requested VMOs.</p>
 <p>The main protocol implemented by radar drivers. Clients use this protocol to
 establish a <code>RadarBurstReader</code> connection with the driver.</p>
 
-### Connect {#fuchsia.hardware.radar/RadarBurstReaderProvider.Connect}
+### Connect {#RadarBurstReaderProvider.Connect}
 
 <ul>
 <li>request <code>server</code> the <code>RadarBurstReader</code> server end for the driver to

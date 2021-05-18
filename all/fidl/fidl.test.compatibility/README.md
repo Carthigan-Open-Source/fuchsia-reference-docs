@@ -9,7 +9,7 @@
 *Defined in [fidl.test.compatibility/compatibility_service.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/compatibility/compatibility_service.test.fidl;l=572)*
 
 
-### EchoArrays {#fidl.test.compatibility/Echo.EchoArrays}
+### EchoArrays {#Echo.EchoArrays}
 
 
 #### Request
@@ -38,7 +38,7 @@
             </td>
         </tr></table>
 
-### EchoArraysWithError {#fidl.test.compatibility/Echo.EchoArraysWithError}
+### EchoArraysWithError {#Echo.EchoArraysWithError}
 
 
 #### Request
@@ -77,7 +77,7 @@
             </td>
         </tr></table>
 
-### EchoEvent {#fidl.test.compatibility/Echo.EchoEvent}
+### EchoEvent {#Echo.EchoEvent}
 
 
 
@@ -92,7 +92,7 @@
             </td>
         </tr></table>
 
-### EchoStruct {#fidl.test.compatibility/Echo.EchoStruct}
+### EchoStruct {#Echo.EchoStruct}
 
 
 #### Request
@@ -121,7 +121,7 @@
             </td>
         </tr></table>
 
-### EchoStructNoRetVal {#fidl.test.compatibility/Echo.EchoStructNoRetVal}
+### EchoStructNoRetVal {#Echo.EchoStructNoRetVal}
 
 
 #### Request
@@ -141,7 +141,7 @@
 
 
 
-### EchoStructWithError {#fidl.test.compatibility/Echo.EchoStructWithError}
+### EchoStructWithError {#Echo.EchoStructWithError}
 
 
 #### Request
@@ -180,7 +180,7 @@
             </td>
         </tr></table>
 
-### EchoTable {#fidl.test.compatibility/Echo.EchoTable}
+### EchoTable {#Echo.EchoTable}
 
 
 #### Request
@@ -209,7 +209,7 @@
             </td>
         </tr></table>
 
-### EchoTableWithError {#fidl.test.compatibility/Echo.EchoTableWithError}
+### EchoTableWithError {#Echo.EchoTableWithError}
 
 
 #### Request
@@ -248,7 +248,7 @@
             </td>
         </tr></table>
 
-### EchoVectors {#fidl.test.compatibility/Echo.EchoVectors}
+### EchoVectors {#Echo.EchoVectors}
 
 
 #### Request
@@ -277,7 +277,7 @@
             </td>
         </tr></table>
 
-### EchoVectorsWithError {#fidl.test.compatibility/Echo.EchoVectorsWithError}
+### EchoVectorsWithError {#Echo.EchoVectorsWithError}
 
 
 #### Request
@@ -316,7 +316,7 @@
             </td>
         </tr></table>
 
-### EchoXunions {#fidl.test.compatibility/Echo.EchoXunions}
+### EchoXunions {#Echo.EchoXunions}
 
 
 #### Request
@@ -345,7 +345,7 @@
             </td>
         </tr></table>
 
-### EchoXunionsWithError {#fidl.test.compatibility/Echo.EchoXunionsWithError}
+### EchoXunionsWithError {#Echo.EchoXunionsWithError}
 
 
 #### Request

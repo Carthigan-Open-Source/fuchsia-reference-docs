@@ -11,7 +11,7 @@
 <p>Interface for the Goldfish address space driver.
 See //sdk/fidl/fuchsia.hardware.goldfish for details.</p>
 
-### OpenChildDriver {#fuchsia.hardware.goldfish.addressspace/GoldfishAddressSpace.OpenChildDriver}
+### OpenChildDriver {#GoldfishAddressSpace.OpenChildDriver}
 
 
 #### Request

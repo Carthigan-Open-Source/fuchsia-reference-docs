@@ -9,7 +9,7 @@
 *Defined in [fuchsia.migration/migration.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.migration/migration.fidl;l=27)*
 
 
-### Get {#fuchsia.migration/CastProvider.Get}
+### Get {#CastProvider.Get}
 
 
 #### Request
@@ -24,7 +24,7 @@
 
 
 
-### Processed {#fuchsia.migration/CastProvider.Processed}
+### Processed {#CastProvider.Processed}
 
 
 #### Request
@@ -38,7 +38,7 @@
 *Defined in [fuchsia.migration/migration.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.migration/migration.fidl;l=32)*
 
 
-### Get {#fuchsia.migration/DisplayProvider.Get}
+### Get {#DisplayProvider.Get}
 
 
 #### Request
@@ -53,7 +53,7 @@
 
 
 
-### Processed {#fuchsia.migration/DisplayProvider.Processed}
+### Processed {#DisplayProvider.Processed}
 
 
 #### Request
@@ -67,7 +67,7 @@
 *Defined in [fuchsia.migration/migration.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.migration/migration.fidl;l=37)*
 
 
-### Get {#fuchsia.migration/KronkProvider.Get}
+### Get {#KronkProvider.Get}
 
 
 #### Request
@@ -82,7 +82,7 @@
 
 
 
-### Processed {#fuchsia.migration/KronkProvider.Processed}
+### Processed {#KronkProvider.Processed}
 
 
 #### Request
@@ -96,7 +96,7 @@
 *Defined in [fuchsia.migration/migration.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.migration/migration.fidl;l=21)*
 
 
-### Get {#fuchsia.migration/Provider.Get}
+### Get {#Provider.Get}
 
 
 #### Request
@@ -111,7 +111,7 @@
 
 
 
-### Processed {#fuchsia.migration/Provider.Processed}
+### Processed {#Provider.Processed}
 
 
 #### Request
@@ -126,7 +126,7 @@
 
 <p>Protocol to watch for changes when a migration of system data is started.</p>
 
-### Watch {#fuchsia.migration/State.Watch}
+### Watch {#State.Watch}
 
 <p>Hanging get. Will return immediatedly on first call per connection
 and then on change after that.</p>
@@ -151,7 +151,7 @@ and then on change after that.</p>
 *Defined in [fuchsia.migration/migration.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.migration/migration.fidl;l=42)*
 
 
-### Get {#fuchsia.migration/UltrasoundProvider.Get}
+### Get {#UltrasoundProvider.Get}
 
 
 #### Request
@@ -166,7 +166,7 @@ and then on change after that.</p>
 
 
 
-### Processed {#fuchsia.migration/UltrasoundProvider.Processed}
+### Processed {#UltrasoundProvider.Processed}
 
 
 #### Request

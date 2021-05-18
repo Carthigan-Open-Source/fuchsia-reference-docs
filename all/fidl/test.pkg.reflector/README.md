@@ -9,7 +9,7 @@
 *Defined in [test.pkg.reflector/reflector.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/pkg/testing/dir-reflector/reflector.test.fidl;l=10)*
 
 
-### Reflect {#test.pkg.reflector/Reflector.Reflect}
+### Reflect {#Reflector.Reflect}
 
 
 #### Request

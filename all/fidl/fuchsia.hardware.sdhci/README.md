@@ -9,7 +9,7 @@
 *Defined in [fuchsia.hardware.sdhci/sdhci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.sdhci/sdhci.fidl;l=38)*
 
 
-### GetBaseClock {#fuchsia.hardware.sdhci/Sdhci.GetBaseClock}
+### GetBaseClock {#Sdhci.GetBaseClock}
 
 
 #### Request
@@ -28,7 +28,7 @@
             </td>
         </tr></table>
 
-### GetBti {#fuchsia.hardware.sdhci/Sdhci.GetBti}
+### GetBti {#Sdhci.GetBti}
 
 <p>Gets a handle to the bus transaction initiator for the device. The caller
 receives ownership of the handle.</p>
@@ -59,7 +59,7 @@ receives ownership of the handle.</p>
             </td>
         </tr></table>
 
-### GetInterrupt {#fuchsia.hardware.sdhci/Sdhci.GetInterrupt}
+### GetInterrupt {#Sdhci.GetInterrupt}
 
 
 #### Request
@@ -83,7 +83,7 @@ receives ownership of the handle.</p>
             </td>
         </tr></table>
 
-### GetMmio {#fuchsia.hardware.sdhci/Sdhci.GetMmio}
+### GetMmio {#Sdhci.GetMmio}
 
 <p>mmio size minus offset must be at least 512 bytes as per the SDHCI specification.</p>
 
@@ -113,7 +113,7 @@ receives ownership of the handle.</p>
             </td>
         </tr></table>
 
-### GetQuirks {#fuchsia.hardware.sdhci/Sdhci.GetQuirks}
+### GetQuirks {#Sdhci.GetQuirks}
 
 <p>returns device quirks</p>
 
@@ -138,7 +138,7 @@ receives ownership of the handle.</p>
             </td>
         </tr></table>
 
-### HwReset {#fuchsia.hardware.sdhci/Sdhci.HwReset}
+### HwReset {#Sdhci.HwReset}
 
 <p>platform specific HW reset</p>
 

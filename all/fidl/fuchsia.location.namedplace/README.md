@@ -16,7 +16,7 @@ inform Location Services of the inputs that should be used to
 determine the regulatory region whose rules should govern the
 operation of radios on the system.</p>
 
-### SetRegion {#fuchsia.location.namedplace/RegulatoryRegionConfigurator.SetRegion}
+### SetRegion {#RegulatoryRegionConfigurator.SetRegion}
 
 <p>Sets the region.</p>
 <p>Clients should take care that their calls to this API arrive in a
@@ -61,7 +61,7 @@ service2.SetRegion(&quot;BB&quot;);
 radio subsystems to learn the currently applicable regulatory
 region, and to be notified when that value changes.</p>
 
-### GetRegionUpdate {#fuchsia.location.namedplace/RegulatoryRegionWatcher.GetRegionUpdate}
+### GetRegionUpdate {#RegulatoryRegionWatcher.GetRegionUpdate}
 
 <p>Returns the new RegionCode, when it changes.</p>
 <p>Notes:</p>
@@ -104,7 +104,7 @@ closed with <code>ZX_ERR_BAD_STATE</code>.</li>
             </td>
         </tr></table>
 
-### GetUpdate {#fuchsia.location.namedplace/RegulatoryRegionWatcher.GetUpdate}
+### GetUpdate {#RegulatoryRegionWatcher.GetUpdate}
 
 <p>This call is deprecated. Use GetRegionUpdate instead.</p>
 <p>Returns the new RegionCode, when it changes.</p>

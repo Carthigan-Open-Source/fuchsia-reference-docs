@@ -9,7 +9,7 @@
 *Defined in [fuchsia.hardware.network.mac/network-mac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.network.mac/network-mac.fidl;l=42)*
 
 
-### GetAddress {#fuchsia.hardware.network.mac/MacAddr.GetAddress}
+### GetAddress {#MacAddr.GetAddress}
 
 <p>Gets this device's MAC address.</p>
 
@@ -29,7 +29,7 @@
             </td>
         </tr></table>
 
-### GetFeatures {#fuchsia.hardware.network.mac/MacAddr.GetFeatures}
+### GetFeatures {#MacAddr.GetFeatures}
 
 <p>Gets this device's features.</p>
 
@@ -49,7 +49,7 @@
             </td>
         </tr></table>
 
-### SetMode {#fuchsia.hardware.network.mac/MacAddr.SetMode}
+### SetMode {#MacAddr.SetMode}
 
 <p>Sets this device's operating mode.</p>
 <p><code>mode</code> is one of the variants in <a class='link' href='#Mode'>Mode</a>, it's guaranteed to be one of the reported modes

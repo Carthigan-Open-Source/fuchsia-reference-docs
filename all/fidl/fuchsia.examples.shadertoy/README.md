@@ -9,7 +9,7 @@
 *Defined in [fuchsia.examples.shadertoy/shadertoy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/ui/examples/shadertoy/service/services/shadertoy.fidl;l=24)*
 
 
-### SetImage {#fuchsia.examples.shadertoy/Shadertoy.SetImage}
+### SetImage {#Shadertoy.SetImage}
 
 
 #### Request
@@ -29,7 +29,7 @@
 
 
 
-### SetMouse {#fuchsia.examples.shadertoy/Shadertoy.SetMouse}
+### SetMouse {#Shadertoy.SetMouse}
 
 
 #### Request
@@ -44,7 +44,7 @@
 
 
 
-### SetPaused {#fuchsia.examples.shadertoy/Shadertoy.SetPaused}
+### SetPaused {#Shadertoy.SetPaused}
 
 
 #### Request
@@ -59,7 +59,7 @@
 
 
 
-### SetResolution {#fuchsia.examples.shadertoy/Shadertoy.SetResolution}
+### SetResolution {#Shadertoy.SetResolution}
 
 
 #### Request
@@ -79,7 +79,7 @@
 
 
 
-### SetShaderCode {#fuchsia.examples.shadertoy/Shadertoy.SetShaderCode}
+### SetShaderCode {#Shadertoy.SetShaderCode}
 
 
 #### Request
@@ -107,7 +107,7 @@
 *Defined in [fuchsia.examples.shadertoy/shadertoy_factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/ui/examples/shadertoy/service/services/shadertoy_factory.fidl;l=13)*
 
 
-### NewImagePipeShadertoy {#fuchsia.examples.shadertoy/ShadertoyFactory.NewImagePipeShadertoy}
+### NewImagePipeShadertoy {#ShadertoyFactory.NewImagePipeShadertoy}
 
 
 #### Request
@@ -127,7 +127,7 @@
 
 
 
-### NewViewShadertoy {#fuchsia.examples.shadertoy/ShadertoyFactory.NewViewShadertoy}
+### NewViewShadertoy {#ShadertoyFactory.NewViewShadertoy}
 
 
 #### Request

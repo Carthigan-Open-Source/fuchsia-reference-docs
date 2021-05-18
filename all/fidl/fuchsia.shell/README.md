@@ -10,7 +10,7 @@
 
 <p>Defines the protocol to communicate with a shell interpreter.</p>
 
-### AddNodes {#fuchsia.shell/Shell.AddNodes}
+### AddNodes {#Shell.AddNodes}
 
 <p>Adds nodes to the AST. This message can be used several time to build an AST.</p>
 <ul>
@@ -39,7 +39,7 @@ calls.</li>
 
 
 
-### CreateExecutionContext {#fuchsia.shell/Shell.CreateExecutionContext}
+### CreateExecutionContext {#Shell.CreateExecutionContext}
 
 <p>Creates an execution context. An execution context can be a very small chunk of code.
 For example, with a command line interface for which the user types an instruction and
@@ -65,7 +65,7 @@ received.</li>
 
 
 
-### DumpExecutionContext {#fuchsia.shell/Shell.DumpExecutionContext}
+### DumpExecutionContext {#Shell.DumpExecutionContext}
 
 <p>Dumps all the pending instructions. This generates an OnTextResult event for each pending
 instruction with a brief description of that instruction.
@@ -88,7 +88,7 @@ CreateExecutionContext.</li>
 
 
 
-### ExecuteExecutionContext {#fuchsia.shell/Shell.ExecuteExecutionContext}
+### ExecuteExecutionContext {#Shell.ExecuteExecutionContext}
 
 <p>Executes all the pending instructions. This can generate one or several errors using
 OnError.
@@ -114,7 +114,7 @@ CreateExecutionContext.</li>
 
 
 
-### OnDumpDone {#fuchsia.shell/Shell.OnDumpDone}
+### OnDumpDone {#Shell.OnDumpDone}
 
 <p>Signals that the shell has dumped all the pending instructions.</p>
 <ul>
@@ -133,7 +133,7 @@ CreateExecutionContext.</li>
             </td>
         </tr></table>
 
-### OnError {#fuchsia.shell/Shell.OnError}
+### OnError {#Shell.OnError}
 
 <p>Called each time the shell detects an error. This method can be called several times.
 The execution is done (started with ExecuteExecutionContext) when OnExecutionDone is
@@ -170,7 +170,7 @@ For global errors (not relative to a file), this is empty.</li>
             </td>
         </tr></table>
 
-### OnExecutionDone {#fuchsia.shell/Shell.OnExecutionDone}
+### OnExecutionDone {#Shell.OnExecutionDone}
 
 <p>Signals that the shell has handled all the pending instructions.
 This will be called exactly once when the ExecutionContext is completely finished (the
@@ -198,7 +198,7 @@ Once this event is called, the execution context is destroyed.</p>
             </td>
         </tr></table>
 
-### OnResult {#fuchsia.shell/Shell.OnResult}
+### OnResult {#Shell.OnResult}
 
 <p>Called when an execution context has a result (emit_result instruction). If the result is
 too big to fit into one message, this event is called several times.
@@ -236,7 +236,7 @@ called. All the nodes must be used to reconstruct the original value.</li>
             </td>
         </tr></table>
 
-### OnTextResult {#fuchsia.shell/Shell.OnTextResult}
+### OnTextResult {#Shell.OnTextResult}
 
 <p>Called when an execution context has a textual result. If the result is too big to fit
 into one message, this event is called several times.
@@ -274,7 +274,7 @@ called. All the results must be concatenated to reconstruct the original text.</
             </td>
         </tr></table>
 
-### Shutdown {#fuchsia.shell/Shell.Shutdown}
+### Shutdown {#Shell.Shutdown}
 
 <p>Delete the current interpreter. The server will close the other side of the channel.</p>
 <ul>

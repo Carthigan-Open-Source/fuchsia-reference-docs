@@ -9,7 +9,7 @@
 *Defined in [bindingstest/test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/component/test.test.fidl;l=9)*
 
 
-### Echo {#bindingstest/Test1.Echo}
+### Echo {#Test1.Echo}
 
 
 #### Request
@@ -33,7 +33,7 @@
             </td>
         </tr></table>
 
-### EchoHandleRights {#bindingstest/Test1.EchoHandleRights}
+### EchoHandleRights {#Test1.EchoHandleRights}
 
 
 #### Request
@@ -57,7 +57,7 @@
             </td>
         </tr></table>
 
-### EmptyResponse {#bindingstest/Test1.EmptyResponse}
+### EmptyResponse {#Test1.EmptyResponse}
 
 
 #### Request
@@ -71,7 +71,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### NoResponse {#bindingstest/Test1.NoResponse}
+### NoResponse {#Test1.NoResponse}
 
 
 #### Request
@@ -81,7 +81,7 @@
 
 
 
-### Surprise {#bindingstest/Test1.Surprise}
+### Surprise {#Test1.Surprise}
 
 
 

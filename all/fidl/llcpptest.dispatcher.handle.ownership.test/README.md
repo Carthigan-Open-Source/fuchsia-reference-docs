@@ -9,7 +9,7 @@
 *Defined in [llcpptest.dispatcher.handle.ownership.test/dispatcher_handle_ownership.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/dispatcher_handle_ownership.test.fidl;l=13)*
 
 
-### GetResource {#llcpptest.dispatcher.handle.ownership.test/Protocol.GetResource}
+### GetResource {#Protocol.GetResource}
 
 
 #### Request
@@ -28,7 +28,7 @@
             </td>
         </tr></table>
 
-### ResourceEvent {#llcpptest.dispatcher.handle.ownership.test/Protocol.ResourceEvent}
+### ResourceEvent {#Protocol.ResourceEvent}
 
 
 
@@ -43,7 +43,7 @@
             </td>
         </tr></table>
 
-### SendResource {#llcpptest.dispatcher.handle.ownership.test/Protocol.SendResource}
+### SendResource {#Protocol.SendResource}
 
 
 #### Request

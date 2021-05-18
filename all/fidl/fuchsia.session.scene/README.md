@@ -13,7 +13,7 @@
 component configures and constructs a scene graph in Scenic. A product may
 use the <code>scene_manager</code> to reduce Scenic-related configuration code in their session.</p>
 
-### CapturePointerEvents {#fuchsia.session.scene/Manager.CapturePointerEvents}
+### CapturePointerEvents {#Manager.CapturePointerEvents}
 
 <p>Adds a listener for &quot;raw&quot; pointer events.</p>
 <p>This exists to support legacy clients, and new uses are discouraged. This method
@@ -31,7 +31,7 @@ will be removed prior to the inclusion of <code>Manager</code> in the SDK.</p>
 
 
 
-### RequestFocus {#fuchsia.session.scene/Manager.RequestFocus}
+### RequestFocus {#Manager.RequestFocus}
 
 <p>Focuses the provided <code>view_ref</code>.</p>
 <p>Returns once the view associated with <code>view_ref</code> has been focused, or if there
@@ -58,7 +58,7 @@ was an error focusing the specified view.</p>
             </td>
         </tr></table>
 
-### SetRootView {#fuchsia.session.scene/Manager.SetRootView}
+### SetRootView {#Manager.SetRootView}
 
 <p>Sets the root view of the scene graph to the view provided by <code>view_provider</code>.</p>
 <p>Subsequent calls will remove the existing root view, as well as any of its

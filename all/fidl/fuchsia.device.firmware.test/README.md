@@ -9,7 +9,7 @@
 *Defined in [fuchsia.device.firmware.test/firmware.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/ddk-firmware-test/firmware.test.fidl;l=9)*
 
 
-### LoadFirmware {#fuchsia.device.firmware.test/TestDevice.LoadFirmware}
+### LoadFirmware {#TestDevice.LoadFirmware}
 
 <p>Call load_firmware and make sure it worked.</p>
 
@@ -34,7 +34,7 @@
             </td>
         </tr></table>
 
-### LoadFirmwareAsync {#fuchsia.device.firmware.test/TestDevice.LoadFirmwareAsync}
+### LoadFirmwareAsync {#TestDevice.LoadFirmwareAsync}
 
 <p>Call load_firmware_async and make sure it worked.</p>
 

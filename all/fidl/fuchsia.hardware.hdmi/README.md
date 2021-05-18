@@ -9,7 +9,7 @@
 *Defined in [fuchsia.hardware.hdmi/hdmi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.hdmi/hdmi.fidl;l=9)*
 
 
-### Connect {#fuchsia.hardware.hdmi/Hdmi.Connect}
+### Connect {#Hdmi.Connect}
 
 <p>Pass a channel handle to the hdmi driver to connect to its
 FIDL interface.</p>
@@ -34,7 +34,7 @@ FIDL interface.</p>
 *Defined in [fuchsia.hardware.hdmi/hdmi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.hdmi/hdmi.fidl;l=67)*
 
 
-### EdidTransfer {#fuchsia.hardware.hdmi/Hdmi.EdidTransfer}
+### EdidTransfer {#Hdmi.EdidTransfer}
 
 <p>Similar to I2C FIDL.
 Write and read segments of data for EDID.</p>
@@ -82,7 +82,7 @@ read.</p>
             </td>
         </tr></table>
 
-### EnableBist {#fuchsia.hardware.hdmi/Hdmi.EnableBist}
+### EnableBist {#Hdmi.EnableBist}
 
 <p>This function enable BIST pattern generation. This is useful during development stages</p>
 
@@ -112,7 +112,7 @@ read.</p>
             </td>
         </tr></table>
 
-### IsPoweredUp {#fuchsia.hardware.hdmi/Hdmi.IsPoweredUp}
+### IsPoweredUp {#Hdmi.IsPoweredUp}
 
 <p>This function return true if the HDMI block is powered on and not in reset</p>
 
@@ -137,7 +137,7 @@ read.</p>
             </td>
         </tr></table>
 
-### ModeSet {#fuchsia.hardware.hdmi/Hdmi.ModeSet}
+### ModeSet {#Hdmi.ModeSet}
 
 <p>This function is called upon HDMI display change</p>
 
@@ -167,7 +167,7 @@ read.</p>
             </td>
         </tr></table>
 
-### PowerDown {#fuchsia.hardware.hdmi/Hdmi.PowerDown}
+### PowerDown {#Hdmi.PowerDown}
 
 <p>This function is called to power down the HDMI interface
 Should be called only once on shut down.</p>
@@ -188,7 +188,7 @@ Should be called only once on shut down.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### PowerUp {#fuchsia.hardware.hdmi/Hdmi.PowerUp}
+### PowerUp {#Hdmi.PowerUp}
 
 <p>This function is called to power up the HDMI interface
 Should be called once on boot. Any future calls should do nothing.</p>
@@ -214,7 +214,7 @@ Should be called once on boot. Any future calls should do nothing.</p>
             </td>
         </tr></table>
 
-### PrintHdmiRegisters {#fuchsia.hardware.hdmi/Hdmi.PrintHdmiRegisters}
+### PrintHdmiRegisters {#Hdmi.PrintHdmiRegisters}
 
 <p>This function prints the value of all HDMI registers</p>
 
@@ -229,7 +229,7 @@ Should be called once on boot. Any future calls should do nothing.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### ReadReg {#fuchsia.hardware.hdmi/Hdmi.ReadReg}
+### ReadReg {#Hdmi.ReadReg}
 
 <p>This function returns the value of any register within the HDMI IP block</p>
 
@@ -254,7 +254,7 @@ Should be called once on boot. Any future calls should do nothing.</p>
             </td>
         </tr></table>
 
-### Reset {#fuchsia.hardware.hdmi/Hdmi.Reset}
+### Reset {#Hdmi.Reset}
 
 <p>This function resets the HDMI IP block</p>
 
@@ -279,7 +279,7 @@ Should be called once on boot. Any future calls should do nothing.</p>
             </td>
         </tr></table>
 
-### WriteReg {#fuchsia.hardware.hdmi/Hdmi.WriteReg}
+### WriteReg {#Hdmi.WriteReg}
 
 <p>This function allows writing to any register within the HDMI block. This could be used
 for debug purposes during development stages without needing to modify the HDMI IMPL

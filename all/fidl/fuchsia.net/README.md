@@ -9,7 +9,7 @@
 *Defined in [fuchsia.net/namelookup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net/namelookup.fidl;l=81)*
 
 
-### LookupHostname {#fuchsia.net/NameLookup.LookupHostname}
+### LookupHostname {#NameLookup.LookupHostname}
 
 <p>Look up a hostname by IP address.</p>
 
@@ -34,7 +34,7 @@
             </td>
         </tr></table>
 
-### LookupIp {#fuchsia.net/NameLookup.LookupIp}
+### LookupIp {#NameLookup.LookupIp}
 
 <p>Look up a list of IP addresses by hostname.</p>
 <p>If <code>hostname</code> is an Internationalized Domain Name, it must be encoded as per RFC 3490.</p>
@@ -65,7 +65,7 @@
             </td>
         </tr></table>
 
-### LookupIp2 {#fuchsia.net/NameLookup.LookupIp2}
+### LookupIp2 {#NameLookup.LookupIp2}
 
 <p>Lookup a list of IP addresses by hostname.</p>
 <p>If <code>hostname</code> is an Internationalized Domain Name, it must be encoded as per RFC 3490.</p>

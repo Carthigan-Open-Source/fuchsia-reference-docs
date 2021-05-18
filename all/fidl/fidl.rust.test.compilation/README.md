@@ -9,7 +9,7 @@
 *Defined in [fidl.rust.test.compilation/compilation.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/rust/compilation_tests/compilation.test.fidl;l=20)*
 
 
-### TestErrorMethod {#fidl.rust.test.compilation/TestInterface.TestErrorMethod}
+### TestErrorMethod {#TestInterface.TestErrorMethod}
 
 
 #### Request
@@ -33,7 +33,7 @@
             </td>
         </tr></table>
 
-### TestMethod {#fidl.rust.test.compilation/TestInterface.TestMethod}
+### TestMethod {#TestInterface.TestMethod}
 
 
 #### Request
@@ -57,7 +57,7 @@
             </td>
         </tr></table>
 
-### TestNameClashesEvent {#fidl.rust.test.compilation/TestInterface.TestNameClashesEvent}
+### TestNameClashesEvent {#TestInterface.TestNameClashesEvent}
 
 
 
@@ -82,7 +82,7 @@
             </td>
         </tr></table>
 
-### TestNameClashesOneWay {#fidl.rust.test.compilation/TestInterface.TestNameClashesOneWay}
+### TestNameClashesOneWay {#TestInterface.TestNameClashesOneWay}
 
 
 #### Request
@@ -107,7 +107,7 @@
 
 
 
-### TestNameClashesTwoWay {#fidl.rust.test.compilation/TestInterface.TestNameClashesTwoWay}
+### TestNameClashesTwoWay {#TestInterface.TestNameClashesTwoWay}
 
 
 #### Request
@@ -151,7 +151,7 @@
             </td>
         </tr></table>
 
-### TestNullableXUnion {#fidl.rust.test.compilation/TestInterface.TestNullableXUnion}
+### TestNullableXUnion {#TestInterface.TestNullableXUnion}
 
 
 #### Request

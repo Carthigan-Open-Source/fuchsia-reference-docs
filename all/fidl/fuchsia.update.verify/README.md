@@ -10,7 +10,7 @@
 
 <p>An update verifier to determine if Blobfs is working as expected.</p>
 
-### Verify {#fuchsia.update.verify/BlobfsVerifier.Verify}
+### Verify {#BlobfsVerifier.Verify}
 
 <p>Verifies the update we just applied does not compromise an OTA dependency.
 If the verification fails, the <a class='link' href='#Verifier'>Verifier</a> should log the reason why.</p>
@@ -52,7 +52,7 @@ separate protocol because in the future, we may add more verifiers.</p>
 <p>This is unrelated to the verification in verified execution.</p>
 <p>TODO(fxbug.dev/55846) migrate to services design.</p>
 
-### Verify {#fuchsia.update.verify/Verifier.Verify}
+### Verify {#Verifier.Verify}
 
 <p>Verifies the update we just applied does not compromise an OTA dependency.
 If the verification fails, the <a class='link' href='#Verifier'>Verifier</a> should log the reason why.</p>

@@ -9,7 +9,7 @@
 *Defined in [banjo.examples.order2/order2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/order2.test.fidl;l=13)*
 
 
-### World {#banjo.examples.order2/Bar.World}
+### World {#Bar.World}
 
 
 #### Request
@@ -32,7 +32,7 @@
 *Defined in [banjo.examples.order2/order2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/order2.test.fidl;l=8)*
 
 
-### Hello {#banjo.examples.order2/Foo.Hello}
+### Hello {#Foo.Hello}
 
 
 #### Request

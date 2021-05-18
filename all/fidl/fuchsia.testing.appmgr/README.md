@@ -9,7 +9,7 @@
 *Defined in [fuchsia.testing.appmgr/crash_inducer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/appmgr/integration_tests/fidl/fuchsia.testing.appmgr/crash_inducer.fidl;l=8)*
 
 
-### Crash {#fuchsia.testing.appmgr/CrashInducer.Crash}
+### Crash {#CrashInducer.Crash}
 
 
 #### Request
@@ -23,7 +23,7 @@
 *Defined in [fuchsia.testing.appmgr/test_service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/appmgr/integration_tests/fidl/fuchsia.testing.appmgr/test_service.fidl;l=9)*
 
 
-### GetMessage {#fuchsia.testing.appmgr/TestService.GetMessage}
+### GetMessage {#TestService.GetMessage}
 
 
 #### Request
@@ -46,7 +46,7 @@
 *Defined in [fuchsia.testing.appmgr/test_service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/appmgr/integration_tests/fidl/fuchsia.testing.appmgr/test_service.fidl;l=16)*
 
 
-### GetMessage {#fuchsia.testing.appmgr/TestService2.GetMessage}
+### GetMessage {#TestService2.GetMessage}
 
 
 #### Request

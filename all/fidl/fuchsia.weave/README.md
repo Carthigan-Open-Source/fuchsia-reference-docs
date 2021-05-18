@@ -12,7 +12,7 @@
 an existing Weave implementation to ensure continuity of the Weave fabric and
 other Weave settings or configuration data.</p>
 
-### ImportWeaveConfig {#fuchsia.weave/Bootstrap.ImportWeaveConfig}
+### ImportWeaveConfig {#Bootstrap.ImportWeaveConfig}
 
 <p>Import a JSON-formatted Weave config providing data in the format
 expected to satisfy the Weave DeviceLayer
@@ -47,7 +47,7 @@ completion of this call.</p>
 <p>This protocol is used to retrieve factory data that may be encrypted at
 rest.</p>
 
-### GetPairingCode {#fuchsia.weave/FactoryDataManager.GetPairingCode}
+### GetPairingCode {#FactoryDataManager.GetPairingCode}
 
 <p>Return the device |pairing_code| on success.</p>
 
@@ -67,7 +67,7 @@ rest.</p>
             </td>
         </tr></table>
 
-### GetWeaveCertificate {#fuchsia.weave/FactoryDataManager.GetWeaveCertificate}
+### GetWeaveCertificate {#FactoryDataManager.GetWeaveCertificate}
 
 <p>Returns the factory provisioned Weave certificate in PEM format.</p>
 
@@ -93,7 +93,7 @@ rest.</p>
 <p>Watches for changes in pairing state in Weave. Retrieved from
 <a class='link' href='#Stack.GetPairingStateWatcher'>Stack.GetPairingStateWatcher</a>.</p>
 
-### WatchPairingState {#fuchsia.weave/PairingStateWatcher.WatchPairingState}
+### WatchPairingState {#PairingStateWatcher.WatchPairingState}
 
 <p>Returns the state of pairing.</p>
 <p>First call returns the current pairing state or blocks until the pairing
@@ -124,7 +124,7 @@ the channel to be closed with <code>ZX_ERR_BAD_STATE</code>.</p>
 <p>This protocol is used for signing operations with the factory-provisioned
 Weave key.</p>
 
-### SignHash {#fuchsia.weave/Signer.SignHash}
+### SignHash {#Signer.SignHash}
 
 <p>Sign the provided |hash| with the factory provisioned key. On success
 the result is returned in |signature|. The signature must be of a type
@@ -165,7 +165,7 @@ wrap the Weave adaptation and provide information or capabilities to Weave
 applications or components that are interested in information that Weave
 exposes.</p>
 
-### GetPairingStateWatcher {#fuchsia.weave/Stack.GetPairingStateWatcher}
+### GetPairingStateWatcher {#Stack.GetPairingStateWatcher}
 
 <p>Returns a PairingStateWatcher to watch for changes in pairing state.</p>
 
@@ -181,7 +181,7 @@ exposes.</p>
 
 
 
-### GetQrCode {#fuchsia.weave/Stack.GetQrCode}
+### GetQrCode {#Stack.GetQrCode}
 
 <p>Returns a QR code that can be used in the pairing process.</p>
 
@@ -201,7 +201,7 @@ exposes.</p>
             </td>
         </tr></table>
 
-### GetSvcDirectoryWatcher {#fuchsia.weave/Stack.GetSvcDirectoryWatcher}
+### GetSvcDirectoryWatcher {#Stack.GetSvcDirectoryWatcher}
 
 <p>Returns a SvcDirectoryWatcher to watch changes in the Weave service
 directory for a particular endpoint.</p>
@@ -223,7 +223,7 @@ directory for a particular endpoint.</p>
 
 
 
-### ResetConfig {#fuchsia.weave/Stack.ResetConfig}
+### ResetConfig {#Stack.ResetConfig}
 
 <p>Reset the Weave configuration.</p>
 
@@ -253,7 +253,7 @@ directory for a particular endpoint.</p>
 
 <p>Services Provided to WeaveStack by other components.</p>
 
-### SetWlanNetworkConfigProvider {#fuchsia.weave/StackProvider.SetWlanNetworkConfigProvider}
+### SetWlanNetworkConfigProvider {#StackProvider.SetWlanNetworkConfigProvider}
 
 <p>Registers a WLAN network configuration provider with WeaveStack.
 Only one provider can be set at a time.</p>
@@ -282,7 +282,7 @@ WLAN network configuration  can be shared amongst multiple components.</p>
 ID. The endpoint ID is specified in, and this protocol retrieved from
 <a class='link' href='#Stack.GetServiceDirectoryWatcher'>Stack.GetServiceDirectoryWatcher</a>.</p>
 
-### WatchServiceDirectory {#fuchsia.weave/SvcDirectoryWatcher.WatchServiceDirectory}
+### WatchServiceDirectory {#SvcDirectoryWatcher.WatchServiceDirectory}
 
 <p>Returns a vector of HostPorts for the watched endpoint ID.</p>
 <p>First call returns the current list of HostPorts or blocks until the list
@@ -314,7 +314,7 @@ cause the channel to be closed with <code>ZX_ERR_BAD_STATE</code>.</p>
 <p>Component acting as WLAN network configuration provider for WeaveStack need to
 implement this.</p>
 
-### WatchConnectedNetwork {#fuchsia.weave/WlanNetworkConfigProvider.WatchConnectedNetwork}
+### WatchConnectedNetwork {#WlanNetworkConfigProvider.WatchConnectedNetwork}
 
 <p>Returns current network configuration when new information is available.</p>
 <p>First call returns the current network configuration if available,

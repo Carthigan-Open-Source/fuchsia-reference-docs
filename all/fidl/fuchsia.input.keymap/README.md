@@ -12,7 +12,7 @@ preferences related to keymap choice.</p>
 
 <p>Mutator interface to the keymap configuration.</p>
 
-### SetLayout {#fuchsia.input.keymap/Configuration.SetLayout}
+### SetLayout {#Configuration.SetLayout}
 
 <p>Set a keymap by ID.
 If a keymap has never been set before, &quot;US_QWERTY&quot; is the assumed default.</p>

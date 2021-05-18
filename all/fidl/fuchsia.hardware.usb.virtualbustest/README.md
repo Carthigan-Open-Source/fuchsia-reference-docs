@@ -9,7 +9,7 @@
 *Defined in [fuchsia.hardware.usb.virtualbustest/usb-virtualbustest.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/usb/drivers/usb-virtual-bus/usb-virtualbustest.test.fidl;l=7)*
 
 
-### RunShortPacketTest {#fuchsia.hardware.usb.virtualbustest/BusTest.RunShortPacketTest}
+### RunShortPacketTest {#BusTest.RunShortPacketTest}
 
 
 #### Request

@@ -19,7 +19,7 @@
 <p>This protocol enables <code>integration-test</code> to confirm that the <code>DoWork</code> invocation reached
 <code>client</code>.</p>
 
-### OnDoWorkCalled {#fuchsia.test.workscheduler/WorkSchedulerDispatchReporter.OnDoWorkCalled}
+### OnDoWorkCalled {#WorkSchedulerDispatchReporter.OnDoWorkCalled}
 
 <p>Report that <code>WorkScheduler.DoWork(work_id)</code> was successfully invoked on a component.</p>
 

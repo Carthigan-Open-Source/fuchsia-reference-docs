@@ -10,7 +10,7 @@
 
 <p>Low-level protocol for i2c drivers.</p>
 
-### GetBusCount {#fuchsia.hardware.i2cimpl/I2cImpl.GetBusCount}
+### GetBusCount {#I2cImpl.GetBusCount}
 
 
 #### Request
@@ -29,7 +29,7 @@
             </td>
         </tr></table>
 
-### GetMaxTransferSize {#fuchsia.hardware.i2cimpl/I2cImpl.GetMaxTransferSize}
+### GetMaxTransferSize {#I2cImpl.GetMaxTransferSize}
 
 
 #### Request
@@ -58,7 +58,7 @@
             </td>
         </tr></table>
 
-### SetBitrate {#fuchsia.hardware.i2cimpl/I2cImpl.SetBitrate}
+### SetBitrate {#I2cImpl.SetBitrate}
 
 <p>Sets the bitrate for the i2c bus in KHz units.</p>
 
@@ -88,7 +88,7 @@
             </td>
         </tr></table>
 
-### Transact {#fuchsia.hardware.i2cimpl/I2cImpl.Transact}
+### Transact {#I2cImpl.Transact}
 
 <p>|Transact| assumes that all ops buf are not null.
 |Transact| assumes that all ops length are not zero.

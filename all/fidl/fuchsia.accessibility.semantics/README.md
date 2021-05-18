@@ -11,7 +11,7 @@
 <p>A semantic provider is the client-side interface that the manager can use to enable or disable
 semantic updates, and to ask clients to perform accessibility actions.</p>
 
-### HitTest {#fuchsia.accessibility.semantics/SemanticListener.HitTest}
+### HitTest {#SemanticListener.HitTest}
 
 <p>Asks the semantics provider to perform hit testing and return the result.</p>
 
@@ -36,7 +36,7 @@ semantic updates, and to ask clients to perform accessibility actions.</p>
             </td>
         </tr></table>
 
-### OnAccessibilityActionRequested {#fuchsia.accessibility.semantics/SemanticListener.OnAccessibilityActionRequested}
+### OnAccessibilityActionRequested {#SemanticListener.OnAccessibilityActionRequested}
 
 <p>Asks the semantics provider to perform an accessibility action on the
 node with node id in the front-end.</p>
@@ -67,7 +67,7 @@ node with node id in the front-end.</p>
             </td>
         </tr></table>
 
-### OnSemanticsModeChanged {#fuchsia.accessibility.semantics/SemanticListener.OnSemanticsModeChanged}
+### OnSemanticsModeChanged {#SemanticListener.OnSemanticsModeChanged}
 
 <p>Callback telling the client whether or not to send updates to the semantic tree.
 The semantics manager will clear all state when this is called with updates_enabled = false.
@@ -107,7 +107,7 @@ FIDL-compatible chunks, but commit them all at once.</p>
 invalid tree or unrecognized parent node id, the server will close the channel. The client is
 responsible for reconnecting and re-sending its state from scratch.</p>
 
-### CommitUpdates {#fuchsia.accessibility.semantics/SemanticTree.CommitUpdates}
+### CommitUpdates {#SemanticTree.CommitUpdates}
 
 <p>Commits pending changes to node tree associated with the view using UpdateSemanticNodes and
 DeleteSemanticNodes. Updates are processed in the order in which they are received. If the
@@ -125,7 +125,7 @@ the semantic manager will close the channel.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### DeleteSemanticNodes {#fuchsia.accessibility.semantics/SemanticTree.DeleteSemanticNodes}
+### DeleteSemanticNodes {#SemanticTree.DeleteSemanticNodes}
 
 <p>Tells the root to remove nodes with node_ids from the semantic tree on the next commit.</p>
 
@@ -141,7 +141,7 @@ the semantic manager will close the channel.</p>
 
 
 
-### SendSemanticEvent {#fuchsia.accessibility.semantics/SemanticTree.SendSemanticEvent}
+### SendSemanticEvent {#SemanticTree.SendSemanticEvent}
 
 <p>Sends a Semantic Event related to this tree. This applies immediately
 and does not wait for CommitUpdates(). It is the caller's
@@ -164,7 +164,7 @@ The return callback is invoked to acknowledge that the event was received.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### UpdateSemanticNodes {#fuchsia.accessibility.semantics/SemanticTree.UpdateSemanticNodes}
+### UpdateSemanticNodes {#SemanticTree.UpdateSemanticNodes}
 
 <p>Sends new/updated nodes to the root to add to the cache on the next commit.</p>
 
@@ -190,7 +190,7 @@ semantics manager supplies an interface to update, commit and delete information
 semantic tree for that view. If the semantic manager encounters an error, it will close the
 channel, delete any associated data and rely on the client to re-register.</p>
 
-### RegisterViewForSemantics {#fuchsia.accessibility.semantics/SemanticsManager.RegisterViewForSemantics}
+### RegisterViewForSemantics {#SemanticsManager.RegisterViewForSemantics}
 
 
 #### Request

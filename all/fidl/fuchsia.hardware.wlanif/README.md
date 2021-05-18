@@ -9,7 +9,7 @@
 *Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=667)*
 
 
-### AssocReq {#fuchsia.hardware.wlanif/WlanifImpl.AssocReq}
+### AssocReq {#WlanifImpl.AssocReq}
 
 
 #### Request
@@ -28,7 +28,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### AssocResp {#fuchsia.hardware.wlanif/WlanifImpl.AssocResp}
+### AssocResp {#WlanifImpl.AssocResp}
 
 
 #### Request
@@ -47,7 +47,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### AuthReq {#fuchsia.hardware.wlanif/WlanifImpl.AuthReq}
+### AuthReq {#WlanifImpl.AuthReq}
 
 
 #### Request
@@ -66,7 +66,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### AuthResp {#fuchsia.hardware.wlanif/WlanifImpl.AuthResp}
+### AuthResp {#WlanifImpl.AuthResp}
 
 
 #### Request
@@ -85,7 +85,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### DataQueueTx {#fuchsia.hardware.wlanif/WlanifImpl.DataQueueTx}
+### DataQueueTx {#WlanifImpl.DataQueueTx}
 
 
 #### Request
@@ -119,7 +119,7 @@
             </td>
         </tr></table>
 
-### DeauthReq {#fuchsia.hardware.wlanif/WlanifImpl.DeauthReq}
+### DeauthReq {#WlanifImpl.DeauthReq}
 
 
 #### Request
@@ -138,7 +138,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### DelKeysReq {#fuchsia.hardware.wlanif/WlanifImpl.DelKeysReq}
+### DelKeysReq {#WlanifImpl.DelKeysReq}
 
 
 #### Request
@@ -157,7 +157,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### DisassocReq {#fuchsia.hardware.wlanif/WlanifImpl.DisassocReq}
+### DisassocReq {#WlanifImpl.DisassocReq}
 
 
 #### Request
@@ -176,7 +176,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### EapolReq {#fuchsia.hardware.wlanif/WlanifImpl.EapolReq}
+### EapolReq {#WlanifImpl.EapolReq}
 
 
 #### Request
@@ -195,7 +195,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### JoinReq {#fuchsia.hardware.wlanif/WlanifImpl.JoinReq}
+### JoinReq {#WlanifImpl.JoinReq}
 
 
 #### Request
@@ -214,7 +214,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### Query {#fuchsia.hardware.wlanif/WlanifImpl.Query}
+### Query {#WlanifImpl.Query}
 
 
 #### Request
@@ -233,7 +233,7 @@
             </td>
         </tr></table>
 
-### ResetReq {#fuchsia.hardware.wlanif/WlanifImpl.ResetReq}
+### ResetReq {#WlanifImpl.ResetReq}
 
 
 #### Request
@@ -252,7 +252,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### SaeFrameTx {#fuchsia.hardware.wlanif/WlanifImpl.SaeFrameTx}
+### SaeFrameTx {#WlanifImpl.SaeFrameTx}
 
 
 #### Request
@@ -271,7 +271,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### SaeHandshakeResp {#fuchsia.hardware.wlanif/WlanifImpl.SaeHandshakeResp}
+### SaeHandshakeResp {#WlanifImpl.SaeHandshakeResp}
 
 
 #### Request
@@ -290,7 +290,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### SetKeysReq {#fuchsia.hardware.wlanif/WlanifImpl.SetKeysReq}
+### SetKeysReq {#WlanifImpl.SetKeysReq}
 
 
 #### Request
@@ -309,7 +309,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### SetMulticastPromisc {#fuchsia.hardware.wlanif/WlanifImpl.SetMulticastPromisc}
+### SetMulticastPromisc {#WlanifImpl.SetMulticastPromisc}
 
 
 #### Request
@@ -333,7 +333,7 @@
             </td>
         </tr></table>
 
-### Start {#fuchsia.hardware.wlanif/WlanifImpl.Start}
+### Start {#WlanifImpl.Start}
 
 
 #### Request
@@ -362,7 +362,7 @@
             </td>
         </tr></table>
 
-### StartCaptureFrames {#fuchsia.hardware.wlanif/WlanifImpl.StartCaptureFrames}
+### StartCaptureFrames {#WlanifImpl.StartCaptureFrames}
 
 
 #### Request
@@ -386,7 +386,7 @@
             </td>
         </tr></table>
 
-### StartReq {#fuchsia.hardware.wlanif/WlanifImpl.StartReq}
+### StartReq {#WlanifImpl.StartReq}
 
 
 #### Request
@@ -405,7 +405,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### StartScan {#fuchsia.hardware.wlanif/WlanifImpl.StartScan}
+### StartScan {#WlanifImpl.StartScan}
 
 
 #### Request
@@ -424,7 +424,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### StatsQueryReq {#fuchsia.hardware.wlanif/WlanifImpl.StatsQueryReq}
+### StatsQueryReq {#WlanifImpl.StatsQueryReq}
 
 
 #### Request
@@ -438,7 +438,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### Stop {#fuchsia.hardware.wlanif/WlanifImpl.Stop}
+### Stop {#WlanifImpl.Stop}
 
 
 #### Request
@@ -452,7 +452,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### StopCaptureFrames {#fuchsia.hardware.wlanif/WlanifImpl.StopCaptureFrames}
+### StopCaptureFrames {#WlanifImpl.StopCaptureFrames}
 
 
 #### Request
@@ -466,7 +466,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### StopReq {#fuchsia.hardware.wlanif/WlanifImpl.StopReq}
+### StopReq {#WlanifImpl.StopReq}
 
 
 #### Request
@@ -485,7 +485,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### WmmStatusReq {#fuchsia.hardware.wlanif/WlanifImpl.WmmStatusReq}
+### WmmStatusReq {#WlanifImpl.WmmStatusReq}
 
 
 #### Request
@@ -503,7 +503,7 @@
 *Defined in [fuchsia.hardware.wlanif/wlanif.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanif/wlanif.fidl;l=634)*
 
 
-### AssocConf {#fuchsia.hardware.wlanif/WlanifImplIfc.AssocConf}
+### AssocConf {#WlanifImplIfc.AssocConf}
 
 
 #### Request
@@ -522,7 +522,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### AssocInd {#fuchsia.hardware.wlanif/WlanifImplIfc.AssocInd}
+### AssocInd {#WlanifImplIfc.AssocInd}
 
 
 #### Request
@@ -541,7 +541,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### AuthConf {#fuchsia.hardware.wlanif/WlanifImplIfc.AuthConf}
+### AuthConf {#WlanifImplIfc.AuthConf}
 
 
 #### Request
@@ -560,7 +560,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### AuthInd {#fuchsia.hardware.wlanif/WlanifImplIfc.AuthInd}
+### AuthInd {#WlanifImplIfc.AuthInd}
 
 
 #### Request
@@ -579,7 +579,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### DataRecv {#fuchsia.hardware.wlanif/WlanifImplIfc.DataRecv}
+### DataRecv {#WlanifImplIfc.DataRecv}
 
 
 #### Request
@@ -603,7 +603,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### DeauthConf {#fuchsia.hardware.wlanif/WlanifImplIfc.DeauthConf}
+### DeauthConf {#WlanifImplIfc.DeauthConf}
 
 
 #### Request
@@ -622,7 +622,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### DeauthInd {#fuchsia.hardware.wlanif/WlanifImplIfc.DeauthInd}
+### DeauthInd {#WlanifImplIfc.DeauthInd}
 
 
 #### Request
@@ -641,7 +641,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### DisassocConf {#fuchsia.hardware.wlanif/WlanifImplIfc.DisassocConf}
+### DisassocConf {#WlanifImplIfc.DisassocConf}
 
 
 #### Request
@@ -660,7 +660,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### DisassocInd {#fuchsia.hardware.wlanif/WlanifImplIfc.DisassocInd}
+### DisassocInd {#WlanifImplIfc.DisassocInd}
 
 
 #### Request
@@ -679,7 +679,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### EapolConf {#fuchsia.hardware.wlanif/WlanifImplIfc.EapolConf}
+### EapolConf {#WlanifImplIfc.EapolConf}
 
 
 #### Request
@@ -698,7 +698,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### EapolInd {#fuchsia.hardware.wlanif/WlanifImplIfc.EapolInd}
+### EapolInd {#WlanifImplIfc.EapolInd}
 
 
 #### Request
@@ -717,7 +717,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### JoinConf {#fuchsia.hardware.wlanif/WlanifImplIfc.JoinConf}
+### JoinConf {#WlanifImplIfc.JoinConf}
 
 
 #### Request
@@ -736,7 +736,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### OnChannelSwitch {#fuchsia.hardware.wlanif/WlanifImplIfc.OnChannelSwitch}
+### OnChannelSwitch {#WlanifImplIfc.OnChannelSwitch}
 
 
 #### Request
@@ -755,7 +755,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### OnPmkAvailable {#fuchsia.hardware.wlanif/WlanifImplIfc.OnPmkAvailable}
+### OnPmkAvailable {#WlanifImplIfc.OnPmkAvailable}
 
 
 #### Request
@@ -774,7 +774,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### OnScanEnd {#fuchsia.hardware.wlanif/WlanifImplIfc.OnScanEnd}
+### OnScanEnd {#WlanifImplIfc.OnScanEnd}
 
 
 #### Request
@@ -793,7 +793,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### OnScanResult {#fuchsia.hardware.wlanif/WlanifImplIfc.OnScanResult}
+### OnScanResult {#WlanifImplIfc.OnScanResult}
 
 
 #### Request
@@ -812,7 +812,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### OnWmmStatusResp {#fuchsia.hardware.wlanif/WlanifImplIfc.OnWmmStatusResp}
+### OnWmmStatusResp {#WlanifImplIfc.OnWmmStatusResp}
 
 
 #### Request
@@ -836,7 +836,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### RelayCapturedFrame {#fuchsia.hardware.wlanif/WlanifImplIfc.RelayCapturedFrame}
+### RelayCapturedFrame {#WlanifImplIfc.RelayCapturedFrame}
 
 
 #### Request
@@ -855,7 +855,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### SaeFrameRx {#fuchsia.hardware.wlanif/WlanifImplIfc.SaeFrameRx}
+### SaeFrameRx {#WlanifImplIfc.SaeFrameRx}
 
 
 #### Request
@@ -874,7 +874,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### SaeHandshakeInd {#fuchsia.hardware.wlanif/WlanifImplIfc.SaeHandshakeInd}
+### SaeHandshakeInd {#WlanifImplIfc.SaeHandshakeInd}
 
 
 #### Request
@@ -893,7 +893,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### SignalReport {#fuchsia.hardware.wlanif/WlanifImplIfc.SignalReport}
+### SignalReport {#WlanifImplIfc.SignalReport}
 
 
 #### Request
@@ -912,7 +912,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### StartConf {#fuchsia.hardware.wlanif/WlanifImplIfc.StartConf}
+### StartConf {#WlanifImplIfc.StartConf}
 
 
 #### Request
@@ -931,7 +931,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### StatsQueryResp {#fuchsia.hardware.wlanif/WlanifImplIfc.StatsQueryResp}
+### StatsQueryResp {#WlanifImplIfc.StatsQueryResp}
 
 
 #### Request
@@ -950,7 +950,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### StopConf {#fuchsia.hardware.wlanif/WlanifImplIfc.StopConf}
+### StopConf {#WlanifImplIfc.StopConf}
 
 
 #### Request

@@ -11,7 +11,7 @@
 <p>DebugData defines the interface for instrumentation configuration and data
 publishing.</p>
 
-### LoadConfig {#fuchsia.debugdata/DebugData.LoadConfig}
+### LoadConfig {#DebugData.LoadConfig}
 
 <p>The program runtime names a <code>config_name</code> referring to a debug
 configuration of some kind and gets back a VMO to read configuration
@@ -40,7 +40,7 @@ strings.</p>
             </td>
         </tr></table>
 
-### Publish {#fuchsia.debugdata/DebugData.Publish}
+### Publish {#DebugData.Publish}
 
 <p>The program runtime sends a string naming a <code>data_sink</code> and transfers
 the sole handle to a VMO containing the <code>data</code> it wants published

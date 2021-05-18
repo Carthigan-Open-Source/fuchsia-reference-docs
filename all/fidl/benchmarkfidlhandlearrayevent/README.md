@@ -9,7 +9,7 @@
 *Defined in [benchmarkfidlhandlearrayevent/benchmarkfidlhandlearrayevent_handle_array_event_protocol.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlhandlearrayevent_handle_array_event_protocol.test.fidl;l=11)*
 
 
-### Echo {#benchmarkfidlhandlearrayevent/HandleArrayEvent64EchoCall.Echo}
+### Echo {#HandleArrayEvent64EchoCall.Echo}
 
 
 #### Request
@@ -37,7 +37,7 @@
 *Defined in [benchmarkfidlhandlearrayevent/benchmarkfidlhandlearrayevent_handle_array_event_protocol.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlhandlearrayevent_handle_array_event_protocol.test.fidl;l=7)*
 
 
-### Send {#benchmarkfidlhandlearrayevent/HandleArrayEvent64EventProtocol.Send}
+### Send {#HandleArrayEvent64EventProtocol.Send}
 
 
 

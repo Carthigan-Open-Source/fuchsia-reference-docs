@@ -10,7 +10,7 @@
 
 <p>A protocol for managing on-demand temperature logging.</p>
 
-### StartLogging {#fuchsia.thermal.test/TemperatureLogger.StartLogging}
+### StartLogging {#TemperatureLogger.StartLogging}
 
 <p>Initiates logging at the specified interval, for the provided duration. Logging may be
 terminated early with a call to <code>StopLogging</code>.</p>
@@ -53,7 +53,7 @@ failed.</li>
             </td>
         </tr></table>
 
-### StartLoggingForever {#fuchsia.thermal.test/TemperatureLogger.StartLoggingForever}
+### StartLoggingForever {#TemperatureLogger.StartLoggingForever}
 
 <p>Initiates logging at the specifed interval. Logging will only end upon a <code>StopLogging</code> call.</p>
 <p><code>StartLogging</code> should be preferred for usage in automated tests to ensure that logging
@@ -87,7 +87,7 @@ failed.</li>
             </td>
         </tr></table>
 
-### StopLogging {#fuchsia.thermal.test/TemperatureLogger.StopLogging}
+### StopLogging {#TemperatureLogger.StopLogging}
 
 <p>Terminates logging if active. It is valid to call this method when logging is inactive.</p>
 

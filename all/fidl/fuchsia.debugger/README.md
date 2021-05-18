@@ -9,7 +9,7 @@
 *Defined in [fuchsia.debugger/debug_agent.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugger/debug_agent.fidl;l=10)*
 
 
-### Connect {#fuchsia.debugger/DebugAgent.Connect}
+### Connect {#DebugAgent.Connect}
 
 <p>Hand the debug agent a socket that connects it to the debugger. This
 will return ZX_ERR_ALREADY_BOUND if a connection already exists.</p>

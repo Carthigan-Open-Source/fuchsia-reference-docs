@@ -12,7 +12,7 @@
 Closing this connection causes the component to be killed, and is
 equivalent in behaviour to the <code>ComponentController</code> being closed.</p>
 
-### Exit {#fuchsia.modular.testing/InterceptedComponent.Exit}
+### Exit {#InterceptedComponent.Exit}
 
 <p>Signals that component has exit'd with the specified exit code. The
 values here are bubbled up to the
@@ -36,7 +36,7 @@ is sent, and this InterceptedComponent handle is closed.</p>
 
 
 
-### OnKill {#fuchsia.modular.testing/InterceptedComponent.OnKill}
+### OnKill {#InterceptedComponent.OnKill}
 
 <p>The event is sent when the component is killed by the associated
 <code>fuchsia.sys.ComponentController</code>, or when <code>Exit()</code> is called.</p>
@@ -68,7 +68,7 @@ including the modular runtime running under it.</p>
 twice.</li>
 </ul>
 
-### ConnectToEnvironmentService {#fuchsia.modular.testing/TestHarness.ConnectToEnvironmentService}
+### ConnectToEnvironmentService {#TestHarness.ConnectToEnvironmentService}
 
 <p>Connects to environment services injected into the TestHarness
 environment.</p>
@@ -90,7 +90,7 @@ environment.</p>
 
 
 
-### ConnectToModularService {#fuchsia.modular.testing/TestHarness.ConnectToModularService}
+### ConnectToModularService {#TestHarness.ConnectToModularService}
 
 <p>Tests may use this method to connect to services provided by the modular
 runtime. These services share the same component namespace for any
@@ -115,7 +115,7 @@ names).</p>
 
 
 
-### OnNewComponent {#fuchsia.modular.testing/TestHarness.OnNewComponent}
+### OnNewComponent {#TestHarness.OnNewComponent}
 
 <p>This event is sent when a component specified in
 <code>TestHarnessSpec.components_to_intercept</code> is created.
@@ -141,7 +141,7 @@ InterceptedComponent/Exit to provide exit code and reason.</p>
             </td>
         </tr></table>
 
-### ParseConfig {#fuchsia.modular.testing/TestHarness.ParseConfig}
+### ParseConfig {#TestHarness.ParseConfig}
 
 <p>Parses a JSON modular configuration string into BasemgrConfig and
 SessionmgrConfig. This method may be called before <code>Run()</code> is called.</p>
@@ -172,7 +172,7 @@ SessionmgrConfig. This method may be called before <code>Run()</code> is called.
             </td>
         </tr></table>
 
-### Run {#fuchsia.modular.testing/TestHarness.Run}
+### Run {#TestHarness.Run}
 
 <p>Initializes an instance of the modular runtime in an enclosed
 environment, configured with parameters provided in <code>spec</code>. Closing the

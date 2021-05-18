@@ -11,7 +11,7 @@
 <p>A protocol used to launch sessionmgr.</p>
 <p>basemgr serves this protocol to session components.</p>
 
-### LaunchSessionmgr {#fuchsia.modular.session/Launcher.LaunchSessionmgr}
+### LaunchSessionmgr {#Launcher.LaunchSessionmgr}
 
 <p>Launches an instance of sessionmgr with the given Modular configuration.</p>
 <p>|config| should contain all configuration necessary for starting a
@@ -48,7 +48,7 @@ basemgr is shutting down.</p>
 
 
 
-### LaunchSessionmgrWithServices {#fuchsia.modular.session/Launcher.LaunchSessionmgrWithServices}
+### LaunchSessionmgrWithServices {#Launcher.LaunchSessionmgrWithServices}
 
 <p>Launches an instance of sessionmgr with the given Modular configuration and
 a list of services to be provided to agents in

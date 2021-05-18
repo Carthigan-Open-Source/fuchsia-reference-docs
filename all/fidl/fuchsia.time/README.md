@@ -13,7 +13,7 @@ keeping it up-to-date with external time sources.</p>
 <p>The client does not own the UTC clock, but is given
 a lease in order to keep the time synchronized.</p>
 
-### GetWritableUtcClock {#fuchsia.time/Maintenance.GetWritableUtcClock}
+### GetWritableUtcClock {#Maintenance.GetWritableUtcClock}
 
 <p>Retrieve a UTC clock handle with write rights.</p>
 

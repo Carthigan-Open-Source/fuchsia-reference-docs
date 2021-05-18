@@ -12,7 +12,7 @@
 instances may contain any number of ContentLinks, each of which may or may not be attached to
 the Root Transform. Each ContentLink has its own protocol instance.</p>
 
-### GetStatus {#fuchsia.ui.scenic.internal/ContentLink.GetStatus}
+### GetStatus {#ContentLink.GetStatus}
 
 <p>A hanging get for receiving the status of a Link. This provides information to the parent,
 such as whether or not the child has successfully presented content through this Link.</p>
@@ -50,7 +50,7 @@ particular output.</p>
 <p>All functions in this protocol are feed-forward. The operations they represent are not fully
 executed until Present() is called.</p>
 
-### AddChild {#fuchsia.ui.scenic.internal/Flatland.AddChild}
+### AddChild {#Flatland.AddChild}
 
 <p>Adds a child Transform to a parent Transform. The new child Transform, and any Content
 attached to it or its children, will be rendered on top of the parent's Content, as well as
@@ -73,7 +73,7 @@ any previously added children.</p>
 
 
 
-### ClearGraph {#fuchsia.ui.scenic.internal/Flatland.ClearGraph}
+### ClearGraph {#Flatland.ClearGraph}
 
 <p>This function will reset all state on this interface. This includes destroying all existing
 Links without returning the associated Token to the caller.</p>
@@ -85,7 +85,7 @@ Links without returning the associated Token to the caller.</p>
 
 
 
-### CreateImage {#fuchsia.ui.scenic.internal/Flatland.CreateImage}
+### CreateImage {#Flatland.CreateImage}
 
 <p>An Image is a bitmap backed by a specific VMO in a BufferCollection.</p>
 <p>Image creation requires an allocated BufferCollection registered with Allocator. This
@@ -124,7 +124,7 @@ use for another piece of Content (see ReleaseImage() for more details).</p>
 
 
 
-### CreateLink {#fuchsia.ui.scenic.internal/Flatland.CreateLink}
+### CreateLink {#Flatland.CreateLink}
 
 <p>A Link is a connection between the objects authored in this Graph, and the objects in
 another process. The parent process has control over how the linked Content is integrated
@@ -165,7 +165,7 @@ in use for another piece of Content (see ReleaseLink() for more details).</p>
 
 
 
-### CreateTransform {#fuchsia.ui.scenic.internal/Flatland.CreateTransform}
+### CreateTransform {#Flatland.CreateTransform}
 
 <p>Creates a new Transform node. Transforms are a hierarchical piece of a Flatland graph. They
 can have children, and can reference Content. A sub-graph represented by a Transform and its
@@ -194,7 +194,7 @@ in use (see ReleaseTransform() for more details).</p>
 
 
 
-### LinkToParent {#fuchsia.ui.scenic.internal/Flatland.LinkToParent}
+### LinkToParent {#Flatland.LinkToParent}
 
 <p>A Link is a connection between the objects authored in this Graph, and the objects in
 the Graph of another process. The parent process has control over how the linked content is
@@ -230,7 +230,7 @@ channel to be torn down.</p>
 
 
 
-### OnFramePresented {#fuchsia.ui.scenic.internal/Flatland.OnFramePresented}
+### OnFramePresented {#Flatland.OnFramePresented}
 
 <p>This event is fired whenever a set of one or more <a class='link' href='#Present'>Present</a>s are
 presented simultaneously, and are therefore no longer in flight.
@@ -248,7 +248,7 @@ TODO(fxbug.dev/63305): remove <code>num_presents_allowed</code> from this event.
             </td>
         </tr></table>
 
-### OnPresentProcessed {#fuchsia.ui.scenic.internal/Flatland.OnPresentProcessed}
+### OnPresentProcessed {#Flatland.OnPresentProcessed}
 
 <p>This event is fired when clients should expect minimal resource
 contention. Clients may use the timing of this event to begin their
@@ -278,7 +278,7 @@ presentation and latch times.</li>
             </td>
         </tr></table>
 
-### Present {#fuchsia.ui.scenic.internal/Flatland.Present}
+### Present {#Flatland.Present}
 
 <p>Complete execution of all feed-forward operations.</p>
 <p>If executing an operation produces an error (e.g., CreateTransform(0)),
@@ -326,7 +326,7 @@ channel, when irrecoverable errors are detected.</p>
             </td>
         </tr></table>
 
-### ReleaseImage {#fuchsia.ui.scenic.internal/Flatland.ReleaseImage}
+### ReleaseImage {#Flatland.ReleaseImage}
 
 <p>Released Images will be garbage collected by the system once they are no longer necessary
 for rendering. For Images, this means the Image is no longer attached to any Transform and
@@ -349,7 +349,7 @@ construct a new Image).</p>
 
 
 
-### ReleaseLink {#fuchsia.ui.scenic.internal/Flatland.ReleaseLink}
+### ReleaseLink {#Flatland.ReleaseLink}
 
 <p>Releasing a Link removes the attached sub-Graph from the scene, even if the Link is still
 connected to a Transform. Unlike other resources, Links are garbage collected by the system
@@ -381,7 +381,7 @@ presented operations have been executed.</p>
             </td>
         </tr></table>
 
-### ReleaseTransform {#fuchsia.ui.scenic.internal/Flatland.ReleaseTransform}
+### ReleaseTransform {#Flatland.ReleaseTransform}
 
 <p>Released Transforms will be garbage collected by the system once they are no longer
 necessary for rendering. For Transforms, this means there is no path from any unreleased
@@ -403,7 +403,7 @@ construct a new Transform).</p>
 
 
 
-### RemoveChild {#fuchsia.ui.scenic.internal/Flatland.RemoveChild}
+### RemoveChild {#Flatland.RemoveChild}
 
 <p>Removes a child Transform from a parent Transform.</p>
 
@@ -424,7 +424,7 @@ construct a new Transform).</p>
 
 
 
-### SetContent {#fuchsia.ui.scenic.internal/Flatland.SetContent}
+### SetContent {#Flatland.SetContent}
 
 <p>Setting a piece of Content on a Transform makes that Content visible in the render tree as
 long as the Transform is visible from the root Transform. The Content will be rendered
@@ -451,7 +451,7 @@ Transform.</p>
 
 
 
-### SetLinkProperties {#fuchsia.ui.scenic.internal/Flatland.SetLinkProperties}
+### SetLinkProperties {#Flatland.SetLinkProperties}
 
 <p>Transforms are usually sufficient to change how Content is presented. Links, however, have
 special properties that are not part of the Transform hierarchy. Those properties can be set
@@ -475,7 +475,7 @@ using this function.</p>
 
 
 
-### SetLinkSize {#fuchsia.ui.scenic.internal/Flatland.SetLinkSize}
+### SetLinkSize {#Flatland.SetLinkSize}
 
 <p>The Content size for a Link is the size of the rectangle in the parent's space that the
 Link occupies. This effectively applies a scale to the Link Content equal to the ratio from
@@ -499,7 +499,7 @@ its Content size to its logical_size.</p>
 
 
 
-### SetOpacity {#fuchsia.ui.scenic.internal/Flatland.SetOpacity}
+### SetOpacity {#Flatland.SetOpacity}
 
 <p>Sets an opacity in linear space to be applied to a transform and its descendents,
 which include other transforms and content. This is meant to support &quot;group opacity&quot;,
@@ -527,7 +527,7 @@ node, or if a child is added to an existing leaf node with an opacity value &lt;
 
 
 
-### SetOrientation {#fuchsia.ui.scenic.internal/Flatland.SetOrientation}
+### SetOrientation {#Flatland.SetOrientation}
 
 <p>Sets the orientation on a Transform. The order of geometric attribute application is
 addressed in the documentation for SetTranslation().</p>
@@ -549,7 +549,7 @@ addressed in the documentation for SetTranslation().</p>
 
 
 
-### SetRootTransform {#fuchsia.ui.scenic.internal/Flatland.SetRootTransform}
+### SetRootTransform {#Flatland.SetRootTransform}
 
 <p>Sets the Root Transform for the graph.</p>
 <p>The sub-graph defined by the Root Transform and its children will be rendered as Content
@@ -573,7 +573,7 @@ objects that are not referenced by the new root.</p>
 
 
 
-### SetScale {#fuchsia.ui.scenic.internal/Flatland.SetScale}
+### SetScale {#Flatland.SetScale}
 
 <p>Sets the scale on a Transform. The order of geometric attribute application is addressed
 in the documentation for SetTranslation().</p>
@@ -595,7 +595,7 @@ in the documentation for SetTranslation().</p>
 
 
 
-### SetTranslation {#fuchsia.ui.scenic.internal/Flatland.SetTranslation}
+### SetTranslation {#Flatland.SetTranslation}
 
 <p>All Transform objects support all attributes.</p>
 <p>Geometric attributes are applied in the following order:</p>
@@ -625,7 +625,7 @@ addressed above.</p>
 
 
 
-### UnlinkFromParent {#fuchsia.ui.scenic.internal/Flatland.UnlinkFromParent}
+### UnlinkFromParent {#Flatland.UnlinkFromParent}
 
 <p>Disconnects this Graph from its parent Graph and returns the GraphLinkToken used to
 establish the link. This token can then be used to establish a new link with the Parent
@@ -658,7 +658,7 @@ presented operations have been executed.</p>
 <p>This API connects to the singleton &quot;primary display&quot;, and allows a tree of Flatland content to
 be attached underneath.  Only one FlatlandDisplay client connection is allowed at one time.</p>
 
-### SetContent {#fuchsia.ui.scenic.internal/FlatlandDisplay.SetContent}
+### SetContent {#FlatlandDisplay.SetContent}
 
 
 #### Request
@@ -688,7 +688,7 @@ time for a particular Flatland instance. Specifically, when a Flatland instance 
 from using one Link to another, each Link will have a separate protocol instance, and more than
 one protocol may receive certain updates.</p>
 
-### GetLayout {#fuchsia.ui.scenic.internal/GraphLink.GetLayout}
+### GetLayout {#GraphLink.GetLayout}
 
 <p>A hanging get for receiving layout information. Clients may receive layout information
 before the GraphLink operation has been presented. This allows children to layout their
@@ -717,7 +717,7 @@ cause both this channel and the Flatland channel to be closed.</p>
             </td>
         </tr></table>
 
-### GetStatus {#fuchsia.ui.scenic.internal/GraphLink.GetStatus}
+### GetStatus {#GraphLink.GetStatus}
 
 <p>A hanging get for receiving the status of the Link. This provides global connectivity
 information to the child.</p>
@@ -748,7 +748,7 @@ cause both this channel and the Flatland channel to be closed.</p>
 <p>Defines an internal interface to take snapshots of the entire scene graph. This
 is only to be used by trusted clients.</p>
 
-### TakeSnapshot {#fuchsia.ui.scenic.internal/Snapshot.TakeSnapshot}
+### TakeSnapshot {#Snapshot.TakeSnapshot}
 
 <p>Takes a snapshot of the entire scene-graph, starting with the first
 compositor found. A separate buffer is returned for each compositor,

@@ -9,7 +9,7 @@
 *Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.usb.dci/usb-dci.fidl;l=12)*
 
 
-### CancelAll {#fuchsia.hardware.usb.dci/UsbDci.CancelAll}
+### CancelAll {#UsbDci.CancelAll}
 
 <p>Cancels all transactions currently queued on the specified endpoint.</p>
 
@@ -34,7 +34,7 @@
             </td>
         </tr></table>
 
-### ConfigEp {#fuchsia.hardware.usb.dci/UsbDci.ConfigEp}
+### ConfigEp {#UsbDci.ConfigEp}
 
 <p>Configures an endpoint based on provided descriptors.</p>
 
@@ -64,7 +64,7 @@
             </td>
         </tr></table>
 
-### DisableEp {#fuchsia.hardware.usb.dci/UsbDci.DisableEp}
+### DisableEp {#UsbDci.DisableEp}
 
 <p>Disables the specified endpoint.</p>
 
@@ -89,7 +89,7 @@
             </td>
         </tr></table>
 
-### EpClearStall {#fuchsia.hardware.usb.dci/UsbDci.EpClearStall}
+### EpClearStall {#UsbDci.EpClearStall}
 
 <p>Clears a stall condition for the specified endpoint.</p>
 
@@ -114,7 +114,7 @@
             </td>
         </tr></table>
 
-### EpSetStall {#fuchsia.hardware.usb.dci/UsbDci.EpSetStall}
+### EpSetStall {#UsbDci.EpSetStall}
 
 <p>Stalls the specified endpoint.</p>
 
@@ -139,7 +139,7 @@
             </td>
         </tr></table>
 
-### GetRequestSize {#fuchsia.hardware.usb.dci/UsbDci.GetRequestSize}
+### GetRequestSize {#UsbDci.GetRequestSize}
 
 <p>Returns the size needed for a |usb_request_t|, including private storage needed by the
 HCI driver.</p>
@@ -160,7 +160,7 @@ HCI driver.</p>
             </td>
         </tr></table>
 
-### RequestQueue {#fuchsia.hardware.usb.dci/UsbDci.RequestQueue}
+### RequestQueue {#UsbDci.RequestQueue}
 
 <p>Queues a USB request with the DCI driver.</p>
 
@@ -185,7 +185,7 @@ HCI driver.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### SetInterface {#fuchsia.hardware.usb.dci/UsbDci.SetInterface}
+### SetInterface {#UsbDci.SetInterface}
 
 <p>Registers callback interface with the DCI driver.</p>
 
@@ -215,7 +215,7 @@ HCI driver.</p>
 
 <p>Interface for use by the DCI controller to call into the USB peripheral driver.</p>
 
-### Control {#fuchsia.hardware.usb.dci/UsbDciInterface.Control}
+### Control {#UsbDciInterface.Control}
 
 <p>Callback for handling ep0 control requests.</p>
 
@@ -250,7 +250,7 @@ HCI driver.</p>
             </td>
         </tr></table>
 
-### SetConnected {#fuchsia.hardware.usb.dci/UsbDciInterface.SetConnected}
+### SetConnected {#UsbDciInterface.SetConnected}
 
 <p>Notifies change in USB connected state.</p>
 
@@ -270,7 +270,7 @@ HCI driver.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### SetSpeed {#fuchsia.hardware.usb.dci/UsbDciInterface.SetSpeed}
+### SetSpeed {#UsbDciInterface.SetSpeed}
 
 <p>Notifies current USB speed..</p>
 

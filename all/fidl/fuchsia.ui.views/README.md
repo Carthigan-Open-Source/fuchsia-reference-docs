@@ -12,7 +12,7 @@
 <p>The protocol client has implicit access to a requestor ViewRef, which is
 used as the basis for request authority.</p>
 
-### RequestFocus {#fuchsia.ui.views/Focuser.RequestFocus}
+### RequestFocus {#Focuser.RequestFocus}
 
 <p>Asks the server to transfer focus to the view specified by <code>view_ref</code>,
 with the authority of the requestor ViewRef. Such a request may be
@@ -123,7 +123,7 @@ as <code>fuchsia.ui.Scenic</code> and <code>fuchsia.ui.SessionListener</code>.</
 <p>See also: <code>fuchsia.intl.PropertyProvider</code>, <code>fuchsia.accessibility.PropertyProvider</code>.</p>
 <p>TODO(fxbug.dev/24402): Migrate all implementations of <code>ViewProvider</code> to use <code>View</code>.</p>
 
-### Present {#fuchsia.ui.views/View.Present}
+### Present {#View.Present}
 
 <p>Provides the View with an attachment point to Scenic's scene graph.</p>
 <p>When <code>Present()</code> is called the View's implementation should create a
@@ -159,7 +159,7 @@ or otherwise, need access to view-focus state, so the protocol is
 deliberately minimal. Possession of a ViewRef (and this protocol) does not
 grant the power to learn about a ViewRef's focus state.</p>
 
-### Watch {#fuchsia.ui.views/ViewRefFocused.Watch}
+### Watch {#ViewRefFocused.Watch}
 
 <p>Sets up a callback to fire when the implicit ViewRef has gained or lost
 focus. Typically, focus changes happen at a slow pace, such that every
@@ -216,7 +216,7 @@ depending on view tree topology.  As such, &quot;installed&quot; cannot imply
 &quot;currently connected to view tree&quot;; even a hypothetical
 &quot;ViewRefConnected&quot; protocol is fundamentally racy.</p>
 
-### Watch {#fuchsia.ui.views/ViewRefInstalled.Watch}
+### Watch {#ViewRefInstalled.Watch}
 
 <p>Sets up a callback to fire when the requested |view_ref| is installed.</p>
 <ul>

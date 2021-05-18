@@ -9,7 +9,7 @@
 *Defined in [benchmarkfidl/byte_vector.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/benchmarks/fidl/benchmark_suite/byte_vector.test.fidl;l=15)*
 
 
-### Echo {#benchmarkfidl/ByteVectorEchoCall.Echo}
+### Echo {#ByteVectorEchoCall.Echo}
 
 
 #### Request
@@ -37,7 +37,7 @@
 *Defined in [benchmarkfidl/byte_vector.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/benchmarks/fidl/benchmark_suite/byte_vector.test.fidl;l=11)*
 
 
-### Send {#benchmarkfidl/ByteVectorEventProtocol.Send}
+### Send {#ByteVectorEventProtocol.Send}
 
 
 
@@ -56,7 +56,7 @@
 *Defined in [benchmarkfidl/handle_array_event_protocol.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/benchmarks/fidl/benchmark_suite/handle_array_event_protocol.test.fidl;l=11)*
 
 
-### Echo {#benchmarkfidl/HandleArrayEvent64EchoCall.Echo}
+### Echo {#HandleArrayEvent64EchoCall.Echo}
 
 
 #### Request
@@ -84,7 +84,7 @@
 *Defined in [benchmarkfidl/handle_array_event_protocol.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/benchmarks/fidl/benchmark_suite/handle_array_event_protocol.test.fidl;l=7)*
 
 
-### Send {#benchmarkfidl/HandleArrayEvent64EventProtocol.Send}
+### Send {#HandleArrayEvent64EventProtocol.Send}
 
 
 
@@ -103,7 +103,7 @@
 *Defined in [benchmarkfidl/media.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/benchmarks/fidl/benchmark_suite/media.test.fidl;l=23)*
 
 
-### Echo {#benchmarkfidl/StreamPacketEchoCall.Echo}
+### Echo {#StreamPacketEchoCall.Echo}
 
 
 #### Request
@@ -131,7 +131,7 @@
 *Defined in [benchmarkfidl/media.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/benchmarks/fidl/benchmark_suite/media.test.fidl;l=19)*
 
 
-### Send {#benchmarkfidl/StreamPacketEventProtocol.Send}
+### Send {#StreamPacketEventProtocol.Send}
 
 
 

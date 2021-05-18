@@ -10,7 +10,7 @@
 
 <p>An example protocol for demonstrating fake time.</p>
 
-### GetMonotonic {#fuchsia.fakeclock.test/Example.GetMonotonic}
+### GetMonotonic {#Example.GetMonotonic}
 
 <p>Gets the current monotonic time.</p>
 
@@ -30,7 +30,7 @@
             </td>
         </tr></table>
 
-### WaitFor {#fuchsia.fakeclock.test/Example.WaitFor}
+### WaitFor {#Example.WaitFor}
 
 <p>Wait for <code>duration</code> time, then return.</p>
 
@@ -50,7 +50,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### WaitUntil {#fuchsia.fakeclock.test/Example.WaitUntil}
+### WaitUntil {#Example.WaitUntil}
 
 <p>Wait until the given absolute time, then return.</p>
 

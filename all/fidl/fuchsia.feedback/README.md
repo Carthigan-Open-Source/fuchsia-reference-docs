@@ -17,7 +17,7 @@ below for each request why they might be invalid.</p>
 <p>The epitaph ZX_ERR_NO_RESOURCES indicates that the server can no longer store additional
 component data and will not service new connections.</p>
 
-### Upsert {#fuchsia.feedback/ComponentDataRegister.Upsert}
+### Upsert {#ComponentDataRegister.Upsert}
 
 <p>Upserts, i.e. updates or inserts, extra component data to be included in feedback reports.</p>
 <p>The namespace and each annotation key are used to decide whether to update or insert an
@@ -78,7 +78,7 @@ annotation keys per namespace, picking up the latest values.</p>
 
 <p>Provides the ability to file crash reports.</p>
 
-### File {#fuchsia.feedback/CrashReporter.File}
+### File {#CrashReporter.File}
 
 <p>Files a crash <code>report</code>.</p>
 <p>This could mean generating a crash report in a local crash report database or uploading the
@@ -114,7 +114,7 @@ component under.</p>
 server. This API allows components to choose their own product while still benefiting from the
 platform's exception handling and crash reporting.</p>
 
-### Upsert {#fuchsia.feedback/CrashReportingProductRegister.Upsert}
+### Upsert {#CrashReportingProductRegister.Upsert}
 
 <p>Upserts, i.e. updates or inserts, a crash reporting product for a given component URL.</p>
 <p>Upsert() may be called multiple times for the same <code>component_url</code>, e.g., once for each
@@ -141,7 +141,7 @@ attributed to the product they specify.</p>
 
 
 
-### UpsertWithAck {#fuchsia.feedback/CrashReportingProductRegister.UpsertWithAck}
+### UpsertWithAck {#CrashReportingProductRegister.UpsertWithAck}
 
 <p>Upsert and notify the client when the operation is complete.</p>
 <p>This allows clients to prevent races between filing crash reports and calls to Upsert.
@@ -175,7 +175,7 @@ attriburted to the wrong product, leading to potentially incorrect crash data.</
 <p>Provides data useful to attach to feedback reports, e.g., a crash report filed by the system, a
 user feedback report filed by a user or a bug report filed by a developer.</p>
 
-### GetAnnotations {#fuchsia.feedback/DataProvider.GetAnnotations}
+### GetAnnotations {#DataProvider.GetAnnotations}
 
 <p>Returns a set of annotations about the device's state.</p>
 <p><code>annotations</code> may be empty if there was an issue collecting them.</p>
@@ -205,7 +205,7 @@ only part of the snapshot and not part of the annotations and can take some time
             </td>
         </tr></table>
 
-### GetScreenshot {#fuchsia.feedback/DataProvider.GetScreenshot}
+### GetScreenshot {#DataProvider.GetScreenshot}
 
 <p>Returns an image of the current view encoded in the provided <code>encoding</code>.</p>
 <p><code>screenshot</code> may be null if the encoding is not supported, the device does not have a
@@ -235,7 +235,7 @@ There are also a lot of clients that are not interested in the screenshot.</p>
             </td>
         </tr></table>
 
-### GetSnapshot {#fuchsia.feedback/DataProvider.GetSnapshot}
+### GetSnapshot {#DataProvider.GetSnapshot}
 
 <p>Returns a snapshot of the device's state.</p>
 <p><code>snapshot</code> may be empty if there was an issue generating the snapshot.</p>
@@ -267,7 +267,7 @@ There are also a lot of clients that are not interested in the screenshot.</p>
 <p>Used to externally control the data provider, say when disk space is becoming scarce or user
 privacy settings change.</p>
 
-### DisableAndDropPersistentLogs {#fuchsia.feedback/DataProviderController.DisableAndDropPersistentLogs}
+### DisableAndDropPersistentLogs {#DataProviderController.DisableAndDropPersistentLogs}
 
 <p>Disables persistent logging for the remainder of the boot and drops any logs that have been
 persisted. Returns when both have completed. Persistent logging cannot
@@ -295,7 +295,7 @@ current boot and can make debugging difficult.</p>
 is not intended to be used for any reporting purposes other than feedback,
 e.g., not intended to be used for telemetry.</p>
 
-### GetId {#fuchsia.feedback/DeviceIdProvider.GetId}
+### GetId {#DeviceIdProvider.GetId}
 
 <p>Returns the device's feedback ID.</p>
 <p>This method follows the hanging-get pattern and won't return a value until the ID since the
@@ -324,7 +324,7 @@ last call has changed.</p>
 since many developers phrase their questions about shutdowns in terms of reboots and most
 components are interested in knowing why the system just rebooted.</p>
 
-### Get {#fuchsia.feedback/LastRebootInfoProvider.Get}
+### Get {#LastRebootInfoProvider.Get}
 
 
 #### Request

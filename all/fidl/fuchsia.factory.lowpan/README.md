@@ -13,7 +13,7 @@
 <p>This protocol is implemented by LoWPAN drivers and used by client tools that need to issue
 factory commands. It is obtained from calling <code>FactoryLookup.Lookup()</code>.</p>
 
-### SendMfgCommand {#fuchsia.factory.lowpan/FactoryDevice.SendMfgCommand}
+### SendMfgCommand {#FactoryDevice.SendMfgCommand}
 
 <p>Send a proprietary manufacturing command to the device and return the response.</p>
 <p>This method is intended to be used to facilitate device testing on the assembly line and is
@@ -53,7 +53,7 @@ to return the device to normal behavior.</p>
 handling calls to <code>FactoryLookup.Lookup()</code>. It is registered with the service via
 a call to <code>FactoryRegister.Register()</code>.</p>
 
-### GetFactoryDevice {#fuchsia.factory.lowpan/FactoryDriver.GetFactoryDevice}
+### GetFactoryDevice {#FactoryDriver.GetFactoryDevice}
 
 <p>Used to obtain a <code>FactoryDevice</code> protocol instance.</p>
 
@@ -76,7 +76,7 @@ a call to <code>FactoryRegister.Register()</code>.</p>
 <p>This protocol is implemented by the LoWPAN service and used by client tools that need to issue
 factory commands.</p>
 
-### Lookup {#fuchsia.factory.lowpan/FactoryLookup.Lookup}
+### Lookup {#FactoryLookup.Lookup}
 
 <p>Connects the the associated <code>FactoryDevice</code> API for the given LoWPAN interface name.</p>
 
@@ -112,7 +112,7 @@ factory commands.</p>
 <p>Protocol for registering the factory instance of a LoWPAN driver with the LoWPAN service.</p>
 <p>This protocol is implemented by the LoWPAN service and used by LoWPAN drivers.</p>
 
-### Register {#fuchsia.factory.lowpan/FactoryRegister.Register}
+### Register {#FactoryRegister.Register}
 
 <p>Registers the given LoWPAN device factory API with the LoWPAN Service
 using the given interface name.</p>

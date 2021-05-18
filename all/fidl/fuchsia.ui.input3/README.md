@@ -31,7 +31,7 @@ and <code>DispatchKey3()</code></li>
 <p>Products should take care to limit access to this protocol, as events injected
 with this protocol are indistinguishable from those coming from physical devices.</p>
 
-### Inject {#fuchsia.ui.input3/KeyEventInjector.Inject}
+### Inject {#KeyEventInjector.Inject}
 
 <p>Inject an event into the keyboard subsystem.</p>
 <h1>Returns</h1>
@@ -69,7 +69,7 @@ any consumers, or no consumer reported that it <code>HANDLED</code> the event.</
 <p>Components may request this service from their namespace to be notified of
 physical key events.</p>
 
-### AddListener {#fuchsia.ui.input3/Keyboard.AddListener}
+### AddListener {#Keyboard.AddListener}
 
 <p>Add a key event listener for the specified View.
 If multiple listeners are added, each will receive key events independently and
@@ -104,7 +104,7 @@ connection to the <code>Keyboard</code> protocol will terminate <code>KeyboardLi
 
 <p>Client should implement this protocol to get notified of key events.</p>
 
-### OnKeyEvent {#fuchsia.ui.input3/KeyboardListener.OnKeyEvent}
+### OnKeyEvent {#KeyboardListener.OnKeyEvent}
 
 <p>Called when a key event takes place, such as key press or release.
 Protocol implementers must respond to acknowledge the event by returning Status

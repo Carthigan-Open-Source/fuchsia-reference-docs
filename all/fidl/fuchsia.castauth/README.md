@@ -12,7 +12,7 @@
 It is intended for short-term use only and will not be supported on all
 devices. It will eventually be replaced by an attestation service.</p>
 
-### GetCertificateChain {#fuchsia.castauth/CastKeySigner.GetCertificateChain}
+### GetCertificateChain {#CastKeySigner.GetCertificateChain}
 
 <p>Get the Cast certificate chain.</p>
 <p>The return value is the error code or the certificate chain if
@@ -35,7 +35,7 @@ one or more intermediate CA certs and root CA cert.</p>
             </td>
         </tr></table>
 
-### SignHash {#fuchsia.castauth/CastKeySigner.SignHash}
+### SignHash {#CastKeySigner.SignHash}
 
 <p>Use Cast key to sign a hash value.</p>
 <p>The input is hash value.

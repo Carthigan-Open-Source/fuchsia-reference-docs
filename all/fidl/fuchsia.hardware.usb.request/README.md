@@ -9,7 +9,7 @@
 *Defined in [fuchsia.hardware.usb.request/usb-request.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.usb.request/usb-request.fidl;l=93)*
 
 
-### Callback {#fuchsia.hardware.usb.request/UsbRequestCompleteCallback.Callback}
+### Callback {#UsbRequestCompleteCallback.Callback}
 
 
 #### Request

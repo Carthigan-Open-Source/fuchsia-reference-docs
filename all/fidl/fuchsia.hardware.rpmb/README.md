@@ -9,7 +9,7 @@
 *Defined in [fuchsia.hardware.rpmb/rpmb.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.rpmb/rpmb.fidl;l=10)*
 
 
-### ConnectServer {#fuchsia.hardware.rpmb/Rpmb.ConnectServer}
+### ConnectServer {#Rpmb.ConnectServer}
 
 <p>Tells the RPMB driver to start listening for fuchsia.hardware.rpmb messages on server.
 See sdk/fidl/fuchsia.hardware.rpmb/rpmb.fidl.</p>
@@ -34,7 +34,7 @@ See sdk/fidl/fuchsia.hardware.rpmb/rpmb.fidl.</p>
 *Defined in [fuchsia.hardware.rpmb/rpmb.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.rpmb/rpmb.fidl;l=48)*
 
 
-### GetDeviceInfo {#fuchsia.hardware.rpmb/Rpmb.GetDeviceInfo}
+### GetDeviceInfo {#Rpmb.GetDeviceInfo}
 
 
 #### Request
@@ -53,7 +53,7 @@ See sdk/fidl/fuchsia.hardware.rpmb/rpmb.fidl.</p>
             </td>
         </tr></table>
 
-### Request {#fuchsia.hardware.rpmb/Rpmb.Request}
+### Request {#Rpmb.Request}
 
 
 #### Request

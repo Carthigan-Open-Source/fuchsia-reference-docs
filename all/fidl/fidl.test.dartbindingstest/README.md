@@ -9,7 +9,7 @@
 *Defined in [fidl.test.dartbindingstest/bindings_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/dart_bindings_test/fidl/bindings_test.test.fidl;l=155)*
 
 
-### Ping {#fidl.test.dartbindingstest/SimpleServer.Ping}
+### Ping {#SimpleServer.Ping}
 
 
 #### Request
@@ -27,7 +27,7 @@
 *Defined in [fidl.test.dartbindingstest/bindings_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/dart_bindings_test/fidl/bindings_test.test.fidl;l=65)*
 
 
-### CloseConnection {#fidl.test.dartbindingstest/TestServer.CloseConnection}
+### CloseConnection {#TestServer.CloseConnection}
 
 
 #### Request
@@ -42,7 +42,7 @@
 
 
 
-### CloseConnectionWithEpitaph {#fidl.test.dartbindingstest/TestServer.CloseConnectionWithEpitaph}
+### CloseConnectionWithEpitaph {#TestServer.CloseConnectionWithEpitaph}
 
 
 #### Request
@@ -62,7 +62,7 @@
 
 
 
-### EmptyEvent {#fidl.test.dartbindingstest/TestServer.EmptyEvent}
+### EmptyEvent {#TestServer.EmptyEvent}
 
 
 
@@ -72,7 +72,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### MultipleEvent {#fidl.test.dartbindingstest/TestServer.MultipleEvent}
+### MultipleEvent {#TestServer.MultipleEvent}
 
 
 
@@ -87,7 +87,7 @@
             </td>
         </tr></table>
 
-### NeverEvent {#fidl.test.dartbindingstest/TestServer.NeverEvent}
+### NeverEvent {#TestServer.NeverEvent}
 
 
 
@@ -97,7 +97,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### OneWayExampleBits {#fidl.test.dartbindingstest/TestServer.OneWayExampleBits}
+### OneWayExampleBits {#TestServer.OneWayExampleBits}
 
 
 #### Request
@@ -112,7 +112,7 @@
 
 
 
-### OneWayExampleTable {#fidl.test.dartbindingstest/TestServer.OneWayExampleTable}
+### OneWayExampleTable {#TestServer.OneWayExampleTable}
 
 
 #### Request
@@ -127,7 +127,7 @@
 
 
 
-### OneWayExampleXunion {#fidl.test.dartbindingstest/TestServer.OneWayExampleXunion}
+### OneWayExampleXunion {#TestServer.OneWayExampleXunion}
 
 
 #### Request
@@ -142,7 +142,7 @@
 
 
 
-### OneWayNoArgs {#fidl.test.dartbindingstest/TestServer.OneWayNoArgs}
+### OneWayNoArgs {#TestServer.OneWayNoArgs}
 
 
 #### Request
@@ -152,7 +152,7 @@
 
 
 
-### OneWayStringArg {#fidl.test.dartbindingstest/TestServer.OneWayStringArg}
+### OneWayStringArg {#TestServer.OneWayStringArg}
 
 
 #### Request
@@ -167,7 +167,7 @@
 
 
 
-### OneWayThreeArgs {#fidl.test.dartbindingstest/TestServer.OneWayThreeArgs}
+### OneWayThreeArgs {#TestServer.OneWayThreeArgs}
 
 
 #### Request
@@ -192,7 +192,7 @@
 
 
 
-### ReceivedOneWayExampleBits {#fidl.test.dartbindingstest/TestServer.ReceivedOneWayExampleBits}
+### ReceivedOneWayExampleBits {#TestServer.ReceivedOneWayExampleBits}
 
 
 #### Request
@@ -211,7 +211,7 @@
             </td>
         </tr></table>
 
-### ReceivedOneWayExampleTable {#fidl.test.dartbindingstest/TestServer.ReceivedOneWayExampleTable}
+### ReceivedOneWayExampleTable {#TestServer.ReceivedOneWayExampleTable}
 
 
 #### Request
@@ -230,7 +230,7 @@
             </td>
         </tr></table>
 
-### ReceivedOneWayExampleXunion {#fidl.test.dartbindingstest/TestServer.ReceivedOneWayExampleXunion}
+### ReceivedOneWayExampleXunion {#TestServer.ReceivedOneWayExampleXunion}
 
 
 #### Request
@@ -249,7 +249,7 @@
             </td>
         </tr></table>
 
-### ReceivedOneWayNoArgs {#fidl.test.dartbindingstest/TestServer.ReceivedOneWayNoArgs}
+### ReceivedOneWayNoArgs {#TestServer.ReceivedOneWayNoArgs}
 
 
 #### Request
@@ -268,7 +268,7 @@
             </td>
         </tr></table>
 
-### ReceivedOneWayString {#fidl.test.dartbindingstest/TestServer.ReceivedOneWayString}
+### ReceivedOneWayString {#TestServer.ReceivedOneWayString}
 
 
 #### Request
@@ -287,7 +287,7 @@
             </td>
         </tr></table>
 
-### ReceivedOneWayThreeArgs {#fidl.test.dartbindingstest/TestServer.ReceivedOneWayThreeArgs}
+### ReceivedOneWayThreeArgs {#TestServer.ReceivedOneWayThreeArgs}
 
 
 #### Request
@@ -316,7 +316,7 @@
             </td>
         </tr></table>
 
-### ReplySlowly {#fidl.test.dartbindingstest/TestServer.ReplySlowly}
+### ReplySlowly {#TestServer.ReplySlowly}
 
 
 #### Request
@@ -345,7 +345,7 @@
             </td>
         </tr></table>
 
-### ReplyWithErrorEnumMore {#fidl.test.dartbindingstest/TestServer.ReplyWithErrorEnumMore}
+### ReplyWithErrorEnumMore {#TestServer.ReplyWithErrorEnumMore}
 
 
 #### Request
@@ -379,7 +379,7 @@
             </td>
         </tr></table>
 
-### ReplyWithErrorEnumOne {#fidl.test.dartbindingstest/TestServer.ReplyWithErrorEnumOne}
+### ReplyWithErrorEnumOne {#TestServer.ReplyWithErrorEnumOne}
 
 
 #### Request
@@ -408,7 +408,7 @@
             </td>
         </tr></table>
 
-### ReplyWithErrorEnumZero {#fidl.test.dartbindingstest/TestServer.ReplyWithErrorEnumZero}
+### ReplyWithErrorEnumZero {#TestServer.ReplyWithErrorEnumZero}
 
 
 #### Request
@@ -432,7 +432,7 @@
             </td>
         </tr></table>
 
-### ReplyWithErrorMore {#fidl.test.dartbindingstest/TestServer.ReplyWithErrorMore}
+### ReplyWithErrorMore {#TestServer.ReplyWithErrorMore}
 
 
 #### Request
@@ -466,7 +466,7 @@
             </td>
         </tr></table>
 
-### ReplyWithErrorOne {#fidl.test.dartbindingstest/TestServer.ReplyWithErrorOne}
+### ReplyWithErrorOne {#TestServer.ReplyWithErrorOne}
 
 
 #### Request
@@ -495,7 +495,7 @@
             </td>
         </tr></table>
 
-### ReplyWithErrorZero {#fidl.test.dartbindingstest/TestServer.ReplyWithErrorZero}
+### ReplyWithErrorZero {#TestServer.ReplyWithErrorZero}
 
 
 #### Request
@@ -519,7 +519,7 @@
             </td>
         </tr></table>
 
-### SendEmptyEvent {#fidl.test.dartbindingstest/TestServer.SendEmptyEvent}
+### SendEmptyEvent {#TestServer.SendEmptyEvent}
 
 
 #### Request
@@ -529,7 +529,7 @@
 
 
 
-### SendMultipleEvents {#fidl.test.dartbindingstest/TestServer.SendMultipleEvents}
+### SendMultipleEvents {#TestServer.SendMultipleEvents}
 
 
 #### Request
@@ -549,7 +549,7 @@
 
 
 
-### SendStringEvent {#fidl.test.dartbindingstest/TestServer.SendStringEvent}
+### SendStringEvent {#TestServer.SendStringEvent}
 
 
 #### Request
@@ -564,7 +564,7 @@
 
 
 
-### SendThreeArgEvent {#fidl.test.dartbindingstest/TestServer.SendThreeArgEvent}
+### SendThreeArgEvent {#TestServer.SendThreeArgEvent}
 
 
 #### Request
@@ -589,7 +589,7 @@
 
 
 
-### StringEvent {#fidl.test.dartbindingstest/TestServer.StringEvent}
+### StringEvent {#TestServer.StringEvent}
 
 
 
@@ -604,7 +604,7 @@
             </td>
         </tr></table>
 
-### ThreeArgEvent {#fidl.test.dartbindingstest/TestServer.ThreeArgEvent}
+### ThreeArgEvent {#TestServer.ThreeArgEvent}
 
 
 
@@ -629,7 +629,7 @@
             </td>
         </tr></table>
 
-### TwoWayNoArgs {#fidl.test.dartbindingstest/TestServer.TwoWayNoArgs}
+### TwoWayNoArgs {#TestServer.TwoWayNoArgs}
 
 
 #### Request
@@ -643,7 +643,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### TwoWayOneHandleArg {#fidl.test.dartbindingstest/TestServer.TwoWayOneHandleArg}
+### TwoWayOneHandleArg {#TestServer.TwoWayOneHandleArg}
 
 
 #### Request
@@ -667,7 +667,7 @@
             </td>
         </tr></table>
 
-### TwoWayStringArg {#fidl.test.dartbindingstest/TestServer.TwoWayStringArg}
+### TwoWayStringArg {#TestServer.TwoWayStringArg}
 
 
 #### Request
@@ -691,7 +691,7 @@
             </td>
         </tr></table>
 
-### TwoWayThreeArgs {#fidl.test.dartbindingstest/TestServer.TwoWayThreeArgs}
+### TwoWayThreeArgs {#TestServer.TwoWayThreeArgs}
 
 
 #### Request
@@ -735,7 +735,7 @@
             </td>
         </tr></table>
 
-### TwoWayTwoHandleArgs {#fidl.test.dartbindingstest/TestServer.TwoWayTwoHandleArgs}
+### TwoWayTwoHandleArgs {#TestServer.TwoWayTwoHandleArgs}
 
 
 #### Request

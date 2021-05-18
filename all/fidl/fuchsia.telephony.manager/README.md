@@ -10,7 +10,7 @@
 
 <p>Primary Telephony management interface</p>
 
-### GetRilHandle {#fuchsia.telephony.manager/Manager.GetRilHandle}
+### GetRilHandle {#Manager.GetRilHandle}
 
 <p>Get access to a RIL</p>
 
@@ -35,7 +35,7 @@
             </td>
         </tr></table>
 
-### IsAvailable {#fuchsia.telephony.manager/Manager.IsAvailable}
+### IsAvailable {#Manager.IsAvailable}
 
 <p>Returns whether or not a modem is currently available on the system.</p>
 

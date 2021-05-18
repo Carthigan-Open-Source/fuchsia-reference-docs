@@ -9,7 +9,7 @@
 *Defined in [banjo.examples.callback/callback.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/callback.test.fidl;l=23)*
 
 
-### Callback {#banjo.examples.callback/Draw.Callback}
+### Callback {#Draw.Callback}
 
 
 #### Request
@@ -37,7 +37,7 @@
 *Defined in [banjo.examples.callback/callback.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/callback.test.fidl;l=28)*
 
 
-### DeregisterCallback {#banjo.examples.callback/Drawing.DeregisterCallback}
+### DeregisterCallback {#Drawing.DeregisterCallback}
 
 
 #### Request
@@ -51,7 +51,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### Describe {#banjo.examples.callback/Drawing.Describe}
+### Describe {#Drawing.Describe}
 
 
 #### Request
@@ -75,7 +75,7 @@
             </td>
         </tr></table>
 
-### DrawArray {#banjo.examples.callback/Drawing.DrawArray}
+### DrawArray {#Drawing.DrawArray}
 
 
 #### Request
@@ -99,7 +99,7 @@
             </td>
         </tr></table>
 
-### DrawLots {#banjo.examples.callback/Drawing.DrawLots}
+### DrawLots {#Drawing.DrawLots}
 
 
 #### Request
@@ -128,7 +128,7 @@
             </td>
         </tr></table>
 
-### RegisterCallback {#banjo.examples.callback/Drawing.RegisterCallback}
+### RegisterCallback {#Drawing.RegisterCallback}
 
 
 #### Request
@@ -147,7 +147,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### RegisterCallback2 {#banjo.examples.callback/Drawing.RegisterCallback2}
+### RegisterCallback2 {#Drawing.RegisterCallback2}
 
 
 #### Request

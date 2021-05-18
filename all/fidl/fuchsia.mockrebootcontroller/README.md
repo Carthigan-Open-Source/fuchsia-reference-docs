@@ -9,7 +9,7 @@
 *Defined in [fuchsia.mockrebootcontroller/mock_reboot_controller.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/diagnostics/sampler/tests/fidl/mock_reboot_controller.test.fidl;l=13)*
 
 
-### CrashRebootChannel {#fuchsia.mockrebootcontroller/MockRebootController.CrashRebootChannel}
+### CrashRebootChannel {#MockRebootController.CrashRebootChannel}
 
 
 #### Request
@@ -28,7 +28,7 @@
             </td>
         </tr></table>
 
-### TriggerReboot {#fuchsia.mockrebootcontroller/MockRebootController.TriggerReboot}
+### TriggerReboot {#MockRebootController.TriggerReboot}
 
 
 #### Request

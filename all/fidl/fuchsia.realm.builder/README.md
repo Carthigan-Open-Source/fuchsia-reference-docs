@@ -16,7 +16,7 @@ cannot expose the runner and resolver services itself. To work around this,
 a child component using the elf runner exposes these services and this
 protocol is used to interact with the child.</p>
 
-### OnMockRunRequest {#fuchsia.realm.builder/FrameworkIntermediary.OnMockRunRequest}
+### OnMockRunRequest {#FrameworkIntermediary.OnMockRunRequest}
 
 <p>The component framework is requesting that a mock component start
 running</p>
@@ -38,7 +38,7 @@ running</p>
             </td>
         </tr></table>
 
-### OnMockStopRequest {#fuchsia.realm.builder/FrameworkIntermediary.OnMockStopRequest}
+### OnMockStopRequest {#FrameworkIntermediary.OnMockStopRequest}
 
 <p>The component framework is requesting that a mock component stop
 running</p>
@@ -55,7 +55,7 @@ running</p>
             </td>
         </tr></table>
 
-### RegisterDecl {#fuchsia.realm.builder/FrameworkIntermediary.RegisterDecl}
+### RegisterDecl {#FrameworkIntermediary.RegisterDecl}
 
 <p>Registers a new component declaration, and returns the URL at which the
 framework intermediary will make this declaration available to the
@@ -82,7 +82,7 @@ framework.</p>
             </td>
         </tr></table>
 
-### RegisterMock {#fuchsia.realm.builder/FrameworkIntermediary.RegisterMock}
+### RegisterMock {#FrameworkIntermediary.RegisterMock}
 
 <p>Registers a new mock component. When a mock component with the returned
 ID in its program.mock_id field is run, <code>OnMockRunRequest</code> is called

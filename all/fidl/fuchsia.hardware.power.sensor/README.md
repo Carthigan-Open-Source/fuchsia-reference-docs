@@ -9,7 +9,7 @@
 *Defined in [fuchsia.hardware.power.sensor/sensor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.power.sensor/sensor.fidl;l=8)*
 
 
-### GetPowerWatts {#fuchsia.hardware.power.sensor/Device.GetPowerWatts}
+### GetPowerWatts {#Device.GetPowerWatts}
 
 
 #### Request

@@ -9,7 +9,7 @@
 *Defined in [banjo.examples.protocolprimitive/protocolprimitive.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/protocolprimitive.test.fidl;l=23)*
 
 
-### Bool {#banjo.examples.protocolprimitive/AsyncPrimitive.Bool}
+### Bool {#AsyncPrimitive.Bool}
 
 
 #### Request
@@ -38,7 +38,7 @@
             </td>
         </tr></table>
 
-### Float32 {#banjo.examples.protocolprimitive/AsyncPrimitive.Float32}
+### Float32 {#AsyncPrimitive.Float32}
 
 
 #### Request
@@ -67,7 +67,7 @@
             </td>
         </tr></table>
 
-### Float64 {#banjo.examples.protocolprimitive/AsyncPrimitive.Float64}
+### Float64 {#AsyncPrimitive.Float64}
 
 
 #### Request
@@ -96,7 +96,7 @@
             </td>
         </tr></table>
 
-### Int16 {#banjo.examples.protocolprimitive/AsyncPrimitive.Int16}
+### Int16 {#AsyncPrimitive.Int16}
 
 
 #### Request
@@ -125,7 +125,7 @@
             </td>
         </tr></table>
 
-### Int32 {#banjo.examples.protocolprimitive/AsyncPrimitive.Int32}
+### Int32 {#AsyncPrimitive.Int32}
 
 
 #### Request
@@ -154,7 +154,7 @@
             </td>
         </tr></table>
 
-### Int64 {#banjo.examples.protocolprimitive/AsyncPrimitive.Int64}
+### Int64 {#AsyncPrimitive.Int64}
 
 
 #### Request
@@ -183,7 +183,7 @@
             </td>
         </tr></table>
 
-### Int8 {#banjo.examples.protocolprimitive/AsyncPrimitive.Int8}
+### Int8 {#AsyncPrimitive.Int8}
 
 
 #### Request
@@ -212,7 +212,7 @@
             </td>
         </tr></table>
 
-### Uint16 {#banjo.examples.protocolprimitive/AsyncPrimitive.Uint16}
+### Uint16 {#AsyncPrimitive.Uint16}
 
 
 #### Request
@@ -241,7 +241,7 @@
             </td>
         </tr></table>
 
-### Uint32 {#banjo.examples.protocolprimitive/AsyncPrimitive.Uint32}
+### Uint32 {#AsyncPrimitive.Uint32}
 
 
 #### Request
@@ -270,7 +270,7 @@
             </td>
         </tr></table>
 
-### Uint64 {#banjo.examples.protocolprimitive/AsyncPrimitive.Uint64}
+### Uint64 {#AsyncPrimitive.Uint64}
 
 
 #### Request
@@ -299,7 +299,7 @@
             </td>
         </tr></table>
 
-### Uint8 {#banjo.examples.protocolprimitive/AsyncPrimitive.Uint8}
+### Uint8 {#AsyncPrimitive.Uint8}
 
 
 #### Request
@@ -332,7 +332,7 @@
 *Defined in [banjo.examples.protocolprimitive/protocolprimitive.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/protocolprimitive.test.fidl;l=8)*
 
 
-### Bool {#banjo.examples.protocolprimitive/SynchronousPrimitive.Bool}
+### Bool {#SynchronousPrimitive.Bool}
 
 
 #### Request
@@ -361,7 +361,7 @@
             </td>
         </tr></table>
 
-### Float32 {#banjo.examples.protocolprimitive/SynchronousPrimitive.Float32}
+### Float32 {#SynchronousPrimitive.Float32}
 
 
 #### Request
@@ -390,7 +390,7 @@
             </td>
         </tr></table>
 
-### Float64 {#banjo.examples.protocolprimitive/SynchronousPrimitive.Float64}
+### Float64 {#SynchronousPrimitive.Float64}
 
 
 #### Request
@@ -419,7 +419,7 @@
             </td>
         </tr></table>
 
-### Int16 {#banjo.examples.protocolprimitive/SynchronousPrimitive.Int16}
+### Int16 {#SynchronousPrimitive.Int16}
 
 
 #### Request
@@ -448,7 +448,7 @@
             </td>
         </tr></table>
 
-### Int32 {#banjo.examples.protocolprimitive/SynchronousPrimitive.Int32}
+### Int32 {#SynchronousPrimitive.Int32}
 
 
 #### Request
@@ -477,7 +477,7 @@
             </td>
         </tr></table>
 
-### Int64 {#banjo.examples.protocolprimitive/SynchronousPrimitive.Int64}
+### Int64 {#SynchronousPrimitive.Int64}
 
 
 #### Request
@@ -506,7 +506,7 @@
             </td>
         </tr></table>
 
-### Int8 {#banjo.examples.protocolprimitive/SynchronousPrimitive.Int8}
+### Int8 {#SynchronousPrimitive.Int8}
 
 
 #### Request
@@ -535,7 +535,7 @@
             </td>
         </tr></table>
 
-### Uint16 {#banjo.examples.protocolprimitive/SynchronousPrimitive.Uint16}
+### Uint16 {#SynchronousPrimitive.Uint16}
 
 
 #### Request
@@ -564,7 +564,7 @@
             </td>
         </tr></table>
 
-### Uint32 {#banjo.examples.protocolprimitive/SynchronousPrimitive.Uint32}
+### Uint32 {#SynchronousPrimitive.Uint32}
 
 
 #### Request
@@ -593,7 +593,7 @@
             </td>
         </tr></table>
 
-### Uint64 {#banjo.examples.protocolprimitive/SynchronousPrimitive.Uint64}
+### Uint64 {#SynchronousPrimitive.Uint64}
 
 
 #### Request
@@ -622,7 +622,7 @@
             </td>
         </tr></table>
 
-### Uint8 {#banjo.examples.protocolprimitive/SynchronousPrimitive.Uint8}
+### Uint8 {#SynchronousPrimitive.Uint8}
 
 
 #### Request

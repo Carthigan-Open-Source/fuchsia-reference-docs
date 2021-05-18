@@ -9,7 +9,7 @@
 *Defined in [fuchsia.zircon.benchmarks/async_loop.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/microbenchmarks/async_loop.fidl;l=8)*
 
 
-### Notify {#fuchsia.zircon.benchmarks/Notification.Notify}
+### Notify {#Notification.Notify}
 
 
 #### Request
@@ -23,7 +23,7 @@
 *Defined in [fuchsia.zircon.benchmarks/round_trip_service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/microbenchmarks/round_trip_service.fidl;l=8)*
 
 
-### RoundTripTest {#fuchsia.zircon.benchmarks/RoundTripService.RoundTripTest}
+### RoundTripTest {#RoundTripService.RoundTripTest}
 
 
 #### Request

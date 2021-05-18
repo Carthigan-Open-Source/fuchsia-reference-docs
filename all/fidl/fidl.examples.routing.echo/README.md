@@ -9,7 +9,7 @@
 *Defined in [fidl.examples.routing.echo/echo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/components/routing/fidl/echo.fidl;l=8)*
 
 
-### EchoString {#fidl.examples.routing.echo/Echo.EchoString}
+### EchoString {#Echo.EchoString}
 
 <p>Returns the input.</p>
 

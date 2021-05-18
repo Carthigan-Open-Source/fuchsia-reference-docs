@@ -9,7 +9,7 @@
 *Defined in [fidl.test.protocoleventadd/step_00_before.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/source_compatibility/protocol-event-add/fidl/step_00_before.test.fidl;l=7)*
 
 
-### OnExistingEvent {#fidl.test.protocoleventadd/Example.OnExistingEvent}
+### OnExistingEvent {#Example.OnExistingEvent}
 
 
 
@@ -23,7 +23,7 @@
 *Defined in [fidl.test.protocoleventadd/step_02_during.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/source_compatibility/protocol-event-add/fidl/step_02_during.test.fidl;l=7)*
 
 
-### OnExistingEvent {#fidl.test.protocoleventadd/Example.OnExistingEvent}
+### OnExistingEvent {#Example.OnExistingEvent}
 
 
 
@@ -33,7 +33,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### OnNewEvent {#fidl.test.protocoleventadd/Example.OnNewEvent}
+### OnNewEvent {#Example.OnNewEvent}
 
 
 
@@ -47,7 +47,7 @@
 *Defined in [fidl.test.protocoleventadd/step_04_after.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/source_compatibility/protocol-event-add/fidl/step_04_after.test.fidl;l=7)*
 
 
-### OnExistingEvent {#fidl.test.protocoleventadd/Example.OnExistingEvent}
+### OnExistingEvent {#Example.OnExistingEvent}
 
 
 
@@ -57,7 +57,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### OnNewEvent {#fidl.test.protocoleventadd/Example.OnNewEvent}
+### OnNewEvent {#Example.OnNewEvent}
 
 
 

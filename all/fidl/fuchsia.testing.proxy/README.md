@@ -23,7 +23,7 @@ access debug services that normally accept only local connections.</p>
 to port 9999. The host test then calls port 10000 to access the web browser's
 debug service.</p>
 
-### OpenProxy {#fuchsia.testing.proxy/TcpProxyControl.OpenProxy}
+### OpenProxy {#TcpProxyControl.OpenProxy}
 
 <p>Opens a proxy to the given |target_port|. If a proxy is already open
 for the specified |target_port|, the existing |open_port| is returned.

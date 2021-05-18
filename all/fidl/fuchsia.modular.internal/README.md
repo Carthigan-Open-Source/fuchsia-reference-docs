@@ -11,7 +11,7 @@
 <p>A debug interface exposed by <code>basemgr</code> to allow developer tools to control
 state within the <code>basemgr</code> process.</p>
 
-### RestartSession {#fuchsia.modular.internal/BasemgrDebug.RestartSession}
+### RestartSession {#BasemgrDebug.RestartSession}
 
 <p>Restarts the current session.</p>
 <p>If the original session was started with a random session ID the new
@@ -32,7 +32,7 @@ current session.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### Shutdown {#fuchsia.modular.internal/BasemgrDebug.Shutdown}
+### Shutdown {#BasemgrDebug.Shutdown}
 
 <p>Kills the running instance of basemgr.</p>
 <p>Closes the channel with ZX_OK after successful shutdown.</p>
@@ -44,7 +44,7 @@ current session.</p>
 
 
 
-### StartSessionWithRandomId {#fuchsia.modular.internal/BasemgrDebug.StartSessionWithRandomId}
+### StartSessionWithRandomId {#BasemgrDebug.StartSessionWithRandomId}
 
 <p>Starts a new session using a randomly generated session ID.</p>
 <p>This has no effect if a session is already running.</p>
@@ -61,7 +61,7 @@ current session.</p>
 
 <p>This interface is provided by basemgr to <code>Sessionmgr</code>.</p>
 
-### GetPresentation {#fuchsia.modular.internal/SessionContext.GetPresentation}
+### GetPresentation {#SessionContext.GetPresentation}
 
 
 #### Request
@@ -76,7 +76,7 @@ current session.</p>
 
 
 
-### Restart {#fuchsia.modular.internal/SessionContext.Restart}
+### Restart {#SessionContext.Restart}
 
 <p>Restarts the session.</p>
 
@@ -87,7 +87,7 @@ current session.</p>
 
 
 
-### RestartDueToCriticalFailure {#fuchsia.modular.internal/SessionContext.RestartDueToCriticalFailure}
+### RestartDueToCriticalFailure {#SessionContext.RestartDueToCriticalFailure}
 
 <p>Restarts the session due to an unrecoverable error. This may reboot the
 device.</p>
@@ -105,7 +105,7 @@ device.</p>
 <p>The basemgr application (there is no <code>Basemgr</code> service) requests
 an instance of this service in order to launch and display a <code>Sessionmgr</code>.</p>
 
-### Initialize {#fuchsia.modular.internal/Sessionmgr.Initialize}
+### Initialize {#Sessionmgr.Initialize}
 
 <p>Launches a sessionmgr instance identified by a unique device-local
 <code>session_id</code>. The uniqueness of <code>session_id</code> must be guaranteed by the

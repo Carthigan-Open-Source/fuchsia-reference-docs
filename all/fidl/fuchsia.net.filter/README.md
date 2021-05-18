@@ -9,7 +9,7 @@
 *Defined in [fuchsia.net.filter/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.filter/commands.fidl;l=20)*
 
 
-### Enable {#fuchsia.net.filter/Filter.Enable}
+### Enable {#Filter.Enable}
 
 <p>Enable enables the filter if true is passed.
 It disables the filter if false is passed.</p>
@@ -35,7 +35,7 @@ It disables the filter if false is passed.</p>
             </td>
         </tr></table>
 
-### GetNatRules {#fuchsia.net.filter/Filter.GetNatRules}
+### GetNatRules {#Filter.GetNatRules}
 
 <p>GetNatRules gets the current NAT rules.</p>
 <p>It also returns a generation number that can be passed to UpdateNatRules.</p>
@@ -66,7 +66,7 @@ It disables the filter if false is passed.</p>
             </td>
         </tr></table>
 
-### GetRdrRules {#fuchsia.net.filter/Filter.GetRdrRules}
+### GetRdrRules {#Filter.GetRdrRules}
 
 <p>GetRdrRules gets the current RDR rules.</p>
 <p>It also returns a generation number that can be passed to UpdateRdrRules.</p>
@@ -97,7 +97,7 @@ It disables the filter if false is passed.</p>
             </td>
         </tr></table>
 
-### GetRules {#fuchsia.net.filter/Filter.GetRules}
+### GetRules {#Filter.GetRules}
 
 <p>GetRules gets the current rules. They do not include NAT or RDR rules.
 (use GetNatRules or GetRdrRules instead).</p>
@@ -130,7 +130,7 @@ rules.</p>
             </td>
         </tr></table>
 
-### IsEnabled {#fuchsia.net.filter/Filter.IsEnabled}
+### IsEnabled {#Filter.IsEnabled}
 
 <p>IsEnabled returns true if the filter is enabled.</p>
 
@@ -150,7 +150,7 @@ rules.</p>
             </td>
         </tr></table>
 
-### UpdateNatRules {#fuchsia.net.filter/Filter.UpdateNatRules}
+### UpdateNatRules {#Filter.UpdateNatRules}
 
 <p>UpdateNatRules updates the current NAT rules.</p>
 <p>It takes a generation number that is returned from GetNatRules. To
@@ -183,7 +183,7 @@ UpdateNatRules needs to be up-to-date.</p>
             </td>
         </tr></table>
 
-### UpdateRdrRules {#fuchsia.net.filter/Filter.UpdateRdrRules}
+### UpdateRdrRules {#Filter.UpdateRdrRules}
 
 <p>UpdateRdrRules updates the previous RDR rules with new rules.</p>
 <p>It takes a generation number that is returned from GetRdrRules. To
@@ -216,7 +216,7 @@ UpdateRdrRules needs to be up-to-date.</p>
             </td>
         </tr></table>
 
-### UpdateRules {#fuchsia.net.filter/Filter.UpdateRules}
+### UpdateRules {#Filter.UpdateRules}
 
 <p>UpdateRules updates the current rules. It does not update NAT or RDR rules
 (use UpdateNatRules or UpdateRdrRules instead).</p>

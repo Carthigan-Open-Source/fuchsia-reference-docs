@@ -16,7 +16,7 @@ Conversely, each instance of ZX_PROTOCOL_CLOCK pertains to only one clock
 in the system.
 See clock.banjo for documentation for each method.</p>
 
-### Disable {#fuchsia.hardware.clockimpl/ClockImpl.Disable}
+### Disable {#ClockImpl.Disable}
 
 
 #### Request
@@ -40,7 +40,7 @@ See clock.banjo for documentation for each method.</p>
             </td>
         </tr></table>
 
-### Enable {#fuchsia.hardware.clockimpl/ClockImpl.Enable}
+### Enable {#ClockImpl.Enable}
 
 <p>Clock Gating Control.</p>
 
@@ -65,7 +65,7 @@ See clock.banjo for documentation for each method.</p>
             </td>
         </tr></table>
 
-### GetInput {#fuchsia.hardware.clockimpl/ClockImpl.GetInput}
+### GetInput {#ClockImpl.GetInput}
 
 
 #### Request
@@ -94,7 +94,7 @@ See clock.banjo for documentation for each method.</p>
             </td>
         </tr></table>
 
-### GetNumInputs {#fuchsia.hardware.clockimpl/ClockImpl.GetNumInputs}
+### GetNumInputs {#ClockImpl.GetNumInputs}
 
 
 #### Request
@@ -123,7 +123,7 @@ See clock.banjo for documentation for each method.</p>
             </td>
         </tr></table>
 
-### GetRate {#fuchsia.hardware.clockimpl/ClockImpl.GetRate}
+### GetRate {#ClockImpl.GetRate}
 
 
 #### Request
@@ -152,7 +152,7 @@ See clock.banjo for documentation for each method.</p>
             </td>
         </tr></table>
 
-### IsEnabled {#fuchsia.hardware.clockimpl/ClockImpl.IsEnabled}
+### IsEnabled {#ClockImpl.IsEnabled}
 
 
 #### Request
@@ -181,7 +181,7 @@ See clock.banjo for documentation for each method.</p>
             </td>
         </tr></table>
 
-### QuerySupportedRate {#fuchsia.hardware.clockimpl/ClockImpl.QuerySupportedRate}
+### QuerySupportedRate {#ClockImpl.QuerySupportedRate}
 
 
 #### Request
@@ -215,7 +215,7 @@ See clock.banjo for documentation for each method.</p>
             </td>
         </tr></table>
 
-### SetInput {#fuchsia.hardware.clockimpl/ClockImpl.SetInput}
+### SetInput {#ClockImpl.SetInput}
 
 <p>Clock input control.</p>
 
@@ -245,7 +245,7 @@ See clock.banjo for documentation for each method.</p>
             </td>
         </tr></table>
 
-### SetRate {#fuchsia.hardware.clockimpl/ClockImpl.SetRate}
+### SetRate {#ClockImpl.SetRate}
 
 <p>Clock Frequency Scaling Control.</p>
 

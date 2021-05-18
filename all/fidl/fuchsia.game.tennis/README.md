@@ -9,7 +9,7 @@
 *Defined in [fuchsia.game.tennis/tennis.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.game.tennis/tennis.fidl;l=26)*
 
 
-### Down {#fuchsia.game.tennis/Paddle.Down}
+### Down {#Paddle.Down}
 
 
 
@@ -19,7 +19,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### NewGame {#fuchsia.game.tennis/Paddle.NewGame}
+### NewGame {#Paddle.NewGame}
 
 
 #### Request
@@ -34,7 +34,7 @@
 
 
 
-### Stop {#fuchsia.game.tennis/Paddle.Stop}
+### Stop {#Paddle.Stop}
 
 
 
@@ -44,7 +44,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### Up {#fuchsia.game.tennis/Paddle.Up}
+### Up {#Paddle.Up}
 
 
 
@@ -58,7 +58,7 @@
 *Defined in [fuchsia.game.tennis/tennis.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.game.tennis/tennis.fidl;l=8)*
 
 
-### GetState {#fuchsia.game.tennis/TennisService.GetState}
+### GetState {#TennisService.GetState}
 
 
 #### Request
@@ -77,7 +77,7 @@
             </td>
         </tr></table>
 
-### RegisterPaddle {#fuchsia.game.tennis/TennisService.RegisterPaddle}
+### RegisterPaddle {#TennisService.RegisterPaddle}
 
 
 #### Request

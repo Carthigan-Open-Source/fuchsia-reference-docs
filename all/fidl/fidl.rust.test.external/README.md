@@ -9,7 +9,7 @@
 *Defined in [fidl.rust.test.external/handle_rights.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/rust/external_tests/handle_rights.test.fidl;l=14)*
 
 
-### EchoHandleRequestReducedRights {#fidl.rust.test.external/EchoHandleProtocol.EchoHandleRequestReducedRights}
+### EchoHandleRequestReducedRights {#EchoHandleProtocol.EchoHandleRequestReducedRights}
 
 
 #### Request
@@ -33,7 +33,7 @@
             </td>
         </tr></table>
 
-### EchoHandleRequestResponseReducedRights {#fidl.rust.test.external/EchoHandleProtocol.EchoHandleRequestResponseReducedRights}
+### EchoHandleRequestResponseReducedRights {#EchoHandleProtocol.EchoHandleRequestResponseReducedRights}
 
 
 #### Request
@@ -57,7 +57,7 @@
             </td>
         </tr></table>
 
-### EchoHandleRequestSameRights {#fidl.rust.test.external/EchoHandleProtocol.EchoHandleRequestSameRights}
+### EchoHandleRequestSameRights {#EchoHandleProtocol.EchoHandleRequestSameRights}
 
 
 #### Request
@@ -81,7 +81,7 @@
             </td>
         </tr></table>
 
-### EchoHandleResponseReducedRights {#fidl.rust.test.external/EchoHandleProtocol.EchoHandleResponseReducedRights}
+### EchoHandleResponseReducedRights {#EchoHandleProtocol.EchoHandleResponseReducedRights}
 
 
 #### Request
@@ -105,7 +105,7 @@
             </td>
         </tr></table>
 
-### EchoHandleResponseSameRights {#fidl.rust.test.external/EchoHandleProtocol.EchoHandleResponseSameRights}
+### EchoHandleResponseSameRights {#EchoHandleProtocol.EchoHandleResponseSameRights}
 
 
 #### Request
@@ -133,7 +133,7 @@
 *Defined in [fidl.rust.test.external/handle_rights.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/rust/external_tests/handle_rights.test.fidl;l=29)*
 
 
-### TestErrorSyntax {#fidl.rust.test.external/ErrorSyntaxProtocol.TestErrorSyntax}
+### TestErrorSyntax {#ErrorSyntaxProtocol.TestErrorSyntax}
 
 
 #### Request
@@ -156,7 +156,7 @@
 *Defined in [fidl.rust.test.external/handle_rights.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/rust/external_tests/handle_rights.test.fidl;l=24)*
 
 
-### PushEventReducedRights {#fidl.rust.test.external/PushEventProtocol.PushEventReducedRights}
+### PushEventReducedRights {#PushEventProtocol.PushEventReducedRights}
 
 
 
@@ -171,7 +171,7 @@
             </td>
         </tr></table>
 
-### PushEventSameRights {#fidl.rust.test.external/PushEventProtocol.PushEventSameRights}
+### PushEventSameRights {#PushEventProtocol.PushEventSameRights}
 
 
 
@@ -190,7 +190,7 @@
 *Defined in [fidl.rust.test.external/handle_rights.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/rust/external_tests/handle_rights.test.fidl;l=9)*
 
 
-### SendHandleReducedRights {#fidl.rust.test.external/SendHandleProtocol.SendHandleReducedRights}
+### SendHandleReducedRights {#SendHandleProtocol.SendHandleReducedRights}
 
 
 #### Request
@@ -205,7 +205,7 @@
 
 
 
-### SendHandleSameRights {#fidl.rust.test.external/SendHandleProtocol.SendHandleSameRights}
+### SendHandleSameRights {#SendHandleProtocol.SendHandleSameRights}
 
 
 #### Request

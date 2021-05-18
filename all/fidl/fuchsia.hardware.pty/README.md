@@ -17,7 +17,7 @@ Controlling PTY.</p>
 *Defined in [fuchsia.hardware.pty/pty.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pty/pty.fidl;l=41)*
 
 
-### AdvisoryLock {#fuchsia.hardware.pty/Device.AdvisoryLock}
+### AdvisoryLock {#Device.AdvisoryLock}
 
 <p>Acquires an advisory lock on the underlying file.</p>
 <p>The lock lasts until either this connection is closed or
@@ -62,7 +62,7 @@ to acquire the given type of lock.</li>
             </td>
         </tr></table>
 
-### Clone {#fuchsia.hardware.pty/Device.Clone}
+### Clone {#Device.Clone}
 
 <p>Create another connection to the same remote object.</p>
 <p><code>flags</code> may be any of:</p>
@@ -99,7 +99,7 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
 
 
 
-### Close {#fuchsia.hardware.pty/Device.Close}
+### Close {#Device.Close}
 
 <p>Terminates connection with object.</p>
 <p>This method does not require any rights.</p>
@@ -120,7 +120,7 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
             </td>
         </tr></table>
 
-### ClrSetFeature {#fuchsia.hardware.pty/Device.ClrSetFeature}
+### ClrSetFeature {#Device.ClrSetFeature}
 
 <h2>allowed on Client PTYs</h2>
 <p>Clear and/or Set PTY Features</p>
@@ -156,7 +156,7 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
             </td>
         </tr></table>
 
-### Describe {#fuchsia.hardware.pty/Device.Describe}
+### Describe {#Device.Describe}
 
 <p>Returns extra information about the type of the object.
 If the <code>Describe</code> operation fails, the connection is closed.</p>
@@ -178,7 +178,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
             </td>
         </tr></table>
 
-### GetAttr {#fuchsia.hardware.pty/Device.GetAttr}
+### GetAttr {#Device.GetAttr}
 
 <p>Acquires information about the node.</p>
 <p>This method does not require any rights.</p>
@@ -204,7 +204,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
             </td>
         </tr></table>
 
-### GetBuffer {#fuchsia.hardware.pty/Device.GetBuffer}
+### GetBuffer {#Device.GetBuffer}
 
 <p>Acquires a buffer representing this file, if there is one, with the
 requested access rights.</p>
@@ -241,7 +241,7 @@ requested access rights.</p>
             </td>
         </tr></table>
 
-### GetFlags {#fuchsia.hardware.pty/Device.GetFlags}
+### GetFlags {#Device.GetFlags}
 
 <p>Acquires the <code>Directory.Open</code> rights and flags used to access this file.</p>
 <p>This method does not require any rights.</p>
@@ -267,7 +267,7 @@ requested access rights.</p>
             </td>
         </tr></table>
 
-### GetWindowSize {#fuchsia.hardware.pty/Device.GetWindowSize}
+### GetWindowSize {#Device.GetWindowSize}
 
 <p>Obtain the window size (in character cells)</p>
 
@@ -292,7 +292,7 @@ requested access rights.</p>
             </td>
         </tr></table>
 
-### MakeActive {#fuchsia.hardware.pty/Device.MakeActive}
+### MakeActive {#Device.MakeActive}
 
 <h2>allowed on the Controlling PTY</h2>
 <p>Select which Client PTY receives input.
@@ -319,7 +319,7 @@ Reads will simply block on non-active PTYs.</p>
             </td>
         </tr></table>
 
-### NodeGetFlags {#fuchsia.hardware.pty/Device.NodeGetFlags}
+### NodeGetFlags {#Device.NodeGetFlags}
 
 <p>Acquires the <code>Directory.Open</code> rights and flags used to access this file.</p>
 <p>This method does not require any rights.
@@ -347,7 +347,7 @@ meant as an in-progress replacement.</p>
             </td>
         </tr></table>
 
-### NodeSetFlags {#fuchsia.hardware.pty/Device.NodeSetFlags}
+### NodeSetFlags {#Device.NodeSetFlags}
 
 <p>Changes the <code>Directory.Open</code> flags used to access the file.
 Supported flags which can be turned on / off:</p>
@@ -379,7 +379,7 @@ meant as an in-progress replacement.</p>
             </td>
         </tr></table>
 
-### OnOpen {#fuchsia.hardware.pty/Device.OnOpen}
+### OnOpen {#Device.OnOpen}
 
 <p>An event produced eagerly by a FIDL server if requested by <code>OPEN_FLAG_DESCRIBE</code>.</p>
 <p>Indicates the success or failure of the open operation, and optionally describes the
@@ -403,7 +403,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### OpenClient {#fuchsia.hardware.pty/Device.OpenClient}
+### OpenClient {#Device.OpenClient}
 
 <p>Open a client PTY device with a unique <code>id</code>. <code>client</code> should be a handle
 to one endpoint of a channel that (on success) will become an open
@@ -441,7 +441,7 @@ Otherwise the status code from <code>device_add</code> is passed on.</p>
             </td>
         </tr></table>
 
-### Read {#fuchsia.hardware.pty/Device.Read}
+### Read {#Device.Read}
 
 <p>Reads <code>count</code> bytes at the seek offset.
 The seek offset is moved forward by the number of bytes read.</p>
@@ -474,7 +474,7 @@ The seek offset is moved forward by the number of bytes read.</p>
             </td>
         </tr></table>
 
-### ReadAt {#fuchsia.hardware.pty/Device.ReadAt}
+### ReadAt {#Device.ReadAt}
 
 <p>Reads <code>count</code> bytes at the provided offset.
 Does not affect the seek offset.</p>
@@ -512,7 +512,7 @@ Does not affect the seek offset.</p>
             </td>
         </tr></table>
 
-### ReadEvents {#fuchsia.hardware.pty/Device.ReadEvents}
+### ReadEvents {#Device.ReadEvents}
 
 <p>Returns pending OOB events, simultaneously clearing them</p>
 
@@ -537,7 +537,7 @@ Does not affect the seek offset.</p>
             </td>
         </tr></table>
 
-### Seek {#fuchsia.hardware.pty/Device.Seek}
+### Seek {#Device.Seek}
 
 <p>Moves the offset at which the next invocation of <code>Read()</code> or <code>Write()</code> will
 occur.</p>
@@ -574,7 +574,7 @@ occur.</p>
             </td>
         </tr></table>
 
-### SetAttr {#fuchsia.hardware.pty/Device.SetAttr}
+### SetAttr {#Device.SetAttr}
 
 <p>Updates information about the node.
 <code>flags</code> may be any of <code>NODE_ATTRIBUTE_FLAG_*</code>.</p>
@@ -607,7 +607,7 @@ occur.</p>
             </td>
         </tr></table>
 
-### SetFlags {#fuchsia.hardware.pty/Device.SetFlags}
+### SetFlags {#Device.SetFlags}
 
 <p>Changes the <code>Directory.Open</code> flags used to access the file.
 Supported flags which can be turned on / off:</p>
@@ -637,7 +637,7 @@ Supported flags which can be turned on / off:</p>
             </td>
         </tr></table>
 
-### SetWindowSize {#fuchsia.hardware.pty/Device.SetWindowSize}
+### SetWindowSize {#Device.SetWindowSize}
 
 <h2>allowed on the Server PTY</h2>
 <p>Sets the window size</p>
@@ -663,7 +663,7 @@ Supported flags which can be turned on / off:</p>
             </td>
         </tr></table>
 
-### Sync {#fuchsia.hardware.pty/Device.Sync}
+### Sync {#Device.Sync}
 
 <p>Synchronizes updates to the node to the underlying media, if it exists.</p>
 <p>This method does not require any rights.</p>
@@ -684,7 +684,7 @@ Supported flags which can be turned on / off:</p>
             </td>
         </tr></table>
 
-### Truncate {#fuchsia.hardware.pty/Device.Truncate}
+### Truncate {#Device.Truncate}
 
 <p>Shrinks the file size to 'length' bytes.</p>
 <p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>, otherwise returns
@@ -711,7 +711,7 @@ Supported flags which can be turned on / off:</p>
             </td>
         </tr></table>
 
-### Write {#fuchsia.hardware.pty/Device.Write}
+### Write {#Device.Write}
 
 <p>Writes data at the seek offset.
 The seek offset is moved forward by the number of bytes written.</p>
@@ -744,7 +744,7 @@ The seek offset is moved forward by the number of bytes written.</p>
             </td>
         </tr></table>
 
-### WriteAt {#fuchsia.hardware.pty/Device.WriteAt}
+### WriteAt {#Device.WriteAt}
 
 <p>Writes data to the provided offset.
 Does not affect the seek offset.</p>

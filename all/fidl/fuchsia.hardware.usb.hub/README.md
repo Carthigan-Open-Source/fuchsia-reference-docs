@@ -9,7 +9,7 @@
 *Defined in [fuchsia.hardware.usb.hub/usb-hub.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.usb.hub/usb-hub.fidl;l=10)*
 
 
-### ResetPort {#fuchsia.hardware.usb.hub/UsbHubInterface.ResetPort}
+### ResetPort {#UsbHubInterface.ResetPort}
 
 <p>Resets the specified port on the hub.</p>
 

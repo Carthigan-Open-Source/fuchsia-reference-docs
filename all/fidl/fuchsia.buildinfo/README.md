@@ -10,7 +10,7 @@
 
 <p>Returns build information about a Fuchsia system.</p>
 
-### GetBuildInfo {#fuchsia.buildinfo/Provider.GetBuildInfo}
+### GetBuildInfo {#Provider.GetBuildInfo}
 
 <p>Returns a table of build information.</p>
 
@@ -30,7 +30,7 @@
             </td>
         </tr></table>
 
-### GetSnapshotInfo {#fuchsia.buildinfo/Provider.GetSnapshotInfo}
+### GetSnapshotInfo {#Provider.GetSnapshotInfo}
 
 <p>Returns a vmo containing the jiri snapshot of the most recent
 'jiri update'. Returned as a vmo because snapshots are typically

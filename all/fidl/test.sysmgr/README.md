@@ -9,7 +9,7 @@
 *Defined in [test.sysmgr/interface.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/sysmgr/integration_tests/interface.test.fidl;l=8)*
 
 
-### Ping {#test.sysmgr/Interface.Ping}
+### Ping {#Interface.Ping}
 
 
 #### Request

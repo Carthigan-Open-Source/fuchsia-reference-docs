@@ -9,7 +9,7 @@
 *Defined in [banjo.examples.protocolvector/protocolvector.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/protocolvector.test.fidl;l=12)*
 
 
-### Bool {#banjo.examples.protocolvector/Vector.Bool}
+### Bool {#Vector.Bool}
 
 
 #### Request
@@ -33,7 +33,7 @@
             </td>
         </tr></table>
 
-### Float32 {#banjo.examples.protocolvector/Vector.Float32}
+### Float32 {#Vector.Float32}
 
 
 #### Request
@@ -57,7 +57,7 @@
             </td>
         </tr></table>
 
-### Float64 {#banjo.examples.protocolvector/Vector.Float64}
+### Float64 {#Vector.Float64}
 
 
 #### Request
@@ -81,7 +81,7 @@
             </td>
         </tr></table>
 
-### Handle {#banjo.examples.protocolvector/Vector.Handle}
+### Handle {#Vector.Handle}
 
 
 #### Request
@@ -105,7 +105,7 @@
             </td>
         </tr></table>
 
-### Int16 {#banjo.examples.protocolvector/Vector.Int16}
+### Int16 {#Vector.Int16}
 
 
 #### Request
@@ -129,7 +129,7 @@
             </td>
         </tr></table>
 
-### Int32 {#banjo.examples.protocolvector/Vector.Int32}
+### Int32 {#Vector.Int32}
 
 
 #### Request
@@ -153,7 +153,7 @@
             </td>
         </tr></table>
 
-### Int64 {#banjo.examples.protocolvector/Vector.Int64}
+### Int64 {#Vector.Int64}
 
 
 #### Request
@@ -177,7 +177,7 @@
             </td>
         </tr></table>
 
-### Int8 {#banjo.examples.protocolvector/Vector.Int8}
+### Int8 {#Vector.Int8}
 
 
 #### Request
@@ -201,7 +201,7 @@
             </td>
         </tr></table>
 
-### Uint16 {#banjo.examples.protocolvector/Vector.Uint16}
+### Uint16 {#Vector.Uint16}
 
 
 #### Request
@@ -225,7 +225,7 @@
             </td>
         </tr></table>
 
-### Uint32 {#banjo.examples.protocolvector/Vector.Uint32}
+### Uint32 {#Vector.Uint32}
 
 
 #### Request
@@ -249,7 +249,7 @@
             </td>
         </tr></table>
 
-### Uint64 {#banjo.examples.protocolvector/Vector.Uint64}
+### Uint64 {#Vector.Uint64}
 
 
 #### Request
@@ -273,7 +273,7 @@
             </td>
         </tr></table>
 
-### Uint8 {#banjo.examples.protocolvector/Vector.Uint8}
+### Uint8 {#Vector.Uint8}
 
 
 #### Request
@@ -301,7 +301,7 @@
 *Defined in [banjo.examples.protocolvector/protocolvector.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/protocolvector.test.fidl;l=30)*
 
 
-### Bool {#banjo.examples.protocolvector/Vector2.Bool}
+### Bool {#Vector2.Bool}
 
 
 #### Request
@@ -325,7 +325,7 @@
             </td>
         </tr></table>
 
-### Float32 {#banjo.examples.protocolvector/Vector2.Float32}
+### Float32 {#Vector2.Float32}
 
 
 #### Request
@@ -349,7 +349,7 @@
             </td>
         </tr></table>
 
-### Float64 {#banjo.examples.protocolvector/Vector2.Float64}
+### Float64 {#Vector2.Float64}
 
 
 #### Request
@@ -373,7 +373,7 @@
             </td>
         </tr></table>
 
-### Handle {#banjo.examples.protocolvector/Vector2.Handle}
+### Handle {#Vector2.Handle}
 
 
 #### Request
@@ -397,7 +397,7 @@
             </td>
         </tr></table>
 
-### Int16 {#banjo.examples.protocolvector/Vector2.Int16}
+### Int16 {#Vector2.Int16}
 
 
 #### Request
@@ -421,7 +421,7 @@
             </td>
         </tr></table>
 
-### Int32 {#banjo.examples.protocolvector/Vector2.Int32}
+### Int32 {#Vector2.Int32}
 
 
 #### Request
@@ -445,7 +445,7 @@
             </td>
         </tr></table>
 
-### Int64 {#banjo.examples.protocolvector/Vector2.Int64}
+### Int64 {#Vector2.Int64}
 
 
 #### Request
@@ -469,7 +469,7 @@
             </td>
         </tr></table>
 
-### Int8 {#banjo.examples.protocolvector/Vector2.Int8}
+### Int8 {#Vector2.Int8}
 
 
 #### Request
@@ -493,7 +493,7 @@
             </td>
         </tr></table>
 
-### Uint16 {#banjo.examples.protocolvector/Vector2.Uint16}
+### Uint16 {#Vector2.Uint16}
 
 
 #### Request
@@ -517,7 +517,7 @@
             </td>
         </tr></table>
 
-### Uint32 {#banjo.examples.protocolvector/Vector2.Uint32}
+### Uint32 {#Vector2.Uint32}
 
 
 #### Request
@@ -541,7 +541,7 @@
             </td>
         </tr></table>
 
-### Uint64 {#banjo.examples.protocolvector/Vector2.Uint64}
+### Uint64 {#Vector2.Uint64}
 
 
 #### Request
@@ -565,7 +565,7 @@
             </td>
         </tr></table>
 
-### Uint8 {#banjo.examples.protocolvector/Vector2.Uint8}
+### Uint8 {#Vector2.Uint8}
 
 
 #### Request
@@ -593,7 +593,7 @@
 *Defined in [banjo.examples.protocolvector/protocolvector.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/protocolvector.test.fidl;l=46)*
 
 
-### Bool {#banjo.examples.protocolvector/VectorOfVectors.Bool}
+### Bool {#VectorOfVectors.Bool}
 
 
 #### Request
@@ -617,7 +617,7 @@
             </td>
         </tr></table>
 
-### Float32 {#banjo.examples.protocolvector/VectorOfVectors.Float32}
+### Float32 {#VectorOfVectors.Float32}
 
 
 #### Request
@@ -641,7 +641,7 @@
             </td>
         </tr></table>
 
-### Float64 {#banjo.examples.protocolvector/VectorOfVectors.Float64}
+### Float64 {#VectorOfVectors.Float64}
 
 
 #### Request
@@ -665,7 +665,7 @@
             </td>
         </tr></table>
 
-### Handle {#banjo.examples.protocolvector/VectorOfVectors.Handle}
+### Handle {#VectorOfVectors.Handle}
 
 
 #### Request
@@ -689,7 +689,7 @@
             </td>
         </tr></table>
 
-### Int16 {#banjo.examples.protocolvector/VectorOfVectors.Int16}
+### Int16 {#VectorOfVectors.Int16}
 
 
 #### Request
@@ -713,7 +713,7 @@
             </td>
         </tr></table>
 
-### Int32 {#banjo.examples.protocolvector/VectorOfVectors.Int32}
+### Int32 {#VectorOfVectors.Int32}
 
 
 #### Request
@@ -737,7 +737,7 @@
             </td>
         </tr></table>
 
-### Int64 {#banjo.examples.protocolvector/VectorOfVectors.Int64}
+### Int64 {#VectorOfVectors.Int64}
 
 
 #### Request
@@ -761,7 +761,7 @@
             </td>
         </tr></table>
 
-### Int8 {#banjo.examples.protocolvector/VectorOfVectors.Int8}
+### Int8 {#VectorOfVectors.Int8}
 
 
 #### Request
@@ -785,7 +785,7 @@
             </td>
         </tr></table>
 
-### Uint16 {#banjo.examples.protocolvector/VectorOfVectors.Uint16}
+### Uint16 {#VectorOfVectors.Uint16}
 
 
 #### Request
@@ -809,7 +809,7 @@
             </td>
         </tr></table>
 
-### Uint32 {#banjo.examples.protocolvector/VectorOfVectors.Uint32}
+### Uint32 {#VectorOfVectors.Uint32}
 
 
 #### Request
@@ -833,7 +833,7 @@
             </td>
         </tr></table>
 
-### Uint64 {#banjo.examples.protocolvector/VectorOfVectors.Uint64}
+### Uint64 {#VectorOfVectors.Uint64}
 
 
 #### Request
@@ -857,7 +857,7 @@
             </td>
         </tr></table>
 
-### Uint8 {#banjo.examples.protocolvector/VectorOfVectors.Uint8}
+### Uint8 {#VectorOfVectors.Uint8}
 
 
 #### Request

@@ -9,7 +9,7 @@
 *Defined in [fuchsia.hardware.audio/audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.audio/audio.fidl;l=9)*
 
 
-### Connect {#fuchsia.hardware.audio/Codec.Connect}
+### Connect {#Codec.Connect}
 
 <p>This method connects a channel in order to serve FIDL over it outside the driver host
 control.</p>
@@ -41,7 +41,7 @@ control.</p>
 <p>For an overview see
 <a href="//docs/concepts/drivers/driver_interfaces/audio_codec.md">Audio Codec Interface</a></p>
 
-### GetDaiFormats {#fuchsia.hardware.audio/Codec.GetDaiFormats}
+### GetDaiFormats {#Codec.GetDaiFormats}
 
 <p>Retrieves the DAI formats supported by the codec, if not available at the time the codec
 may reply with an error status and the controller may retry at a later time.
@@ -64,7 +64,7 @@ combinations of the parameters in DaiSupportedFormats may be supported.</p>
             </td>
         </tr></table>
 
-### GetGainFormat {#fuchsia.hardware.audio/Codec.GetGainFormat}
+### GetGainFormat {#Codec.GetGainFormat}
 
 <p>Retrieves gain format.</p>
 
@@ -84,7 +84,7 @@ combinations of the parameters in DaiSupportedFormats may be supported.</p>
             </td>
         </tr></table>
 
-### GetInfo {#fuchsia.hardware.audio/Codec.GetInfo}
+### GetInfo {#Codec.GetInfo}
 
 <p>Retrieves textual information about the codec.</p>
 
@@ -104,7 +104,7 @@ combinations of the parameters in DaiSupportedFormats may be supported.</p>
             </td>
         </tr></table>
 
-### GetPlugDetectCapabilities {#fuchsia.hardware.audio/Codec.GetPlugDetectCapabilities}
+### GetPlugDetectCapabilities {#Codec.GetPlugDetectCapabilities}
 
 <p>Retrieves Plug Detect Capabilities.</p>
 
@@ -124,7 +124,7 @@ combinations of the parameters in DaiSupportedFormats may be supported.</p>
             </td>
         </tr></table>
 
-### IsBridgeable {#fuchsia.hardware.audio/Codec.IsBridgeable}
+### IsBridgeable {#Codec.IsBridgeable}
 
 <p>Retrieves bridgeable mode from a codec.</p>
 
@@ -144,7 +144,7 @@ combinations of the parameters in DaiSupportedFormats may be supported.</p>
             </td>
         </tr></table>
 
-### Reset {#fuchsia.hardware.audio/Codec.Reset}
+### Reset {#Codec.Reset}
 
 <p>Resets the codec.
 <code>Reset</code> returns when the reset is completed. If the driver can't successfully reset the
@@ -162,7 +162,7 @@ codec protocol channel and retry.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### SetBridgedMode {#fuchsia.hardware.audio/Codec.SetBridgedMode}
+### SetBridgedMode {#Codec.SetBridgedMode}
 
 <p>Sets a codec's bridged mode.  Only required if the codec supports bridged mode as specified
 by IsBridgeable's reply.</p>
@@ -179,7 +179,7 @@ by IsBridgeable's reply.</p>
 
 
 
-### SetDaiFormat {#fuchsia.hardware.audio/Codec.SetDaiFormat}
+### SetDaiFormat {#Codec.SetDaiFormat}
 
 <p>Sets the DAI format to be used in the interface between the controller and codec, if
 the codec is not able to support the DAI format anymore, e.g. for a removable component
@@ -206,7 +206,7 @@ then the function may return an error status.</p>
             </td>
         </tr></table>
 
-### SetGainState {#fuchsia.hardware.audio/Codec.SetGainState}
+### SetGainState {#Codec.SetGainState}
 
 <p>Client update of the gain state.</p>
 
@@ -222,7 +222,7 @@ then the function may return an error status.</p>
 
 
 
-### Start {#fuchsia.hardware.audio/Codec.Start}
+### Start {#Codec.Start}
 
 <p>Start/Re-start the codec operation.
 <code>Start</code> returns when starting the codec is completed. If the driver can't successfully start
@@ -240,7 +240,7 @@ codec protocol channel and retry.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### Stop {#fuchsia.hardware.audio/Codec.Stop}
+### Stop {#Codec.Stop}
 
 <p>Stops the codec operation.
 <code>Stop</code> returns when stopping the codec is completed. If the driver can't successfully stop
@@ -258,7 +258,7 @@ codec protocol channel and retry.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### WatchGainState {#fuchsia.hardware.audio/Codec.WatchGainState}
+### WatchGainState {#Codec.WatchGainState}
 
 <p>Get the gain state via a hanging get. The driver will reply to the first <code>WatchGainState</code>
 sent by the client and this reply must include a <code>gain_db</code> set to 0dB or lower. The driver
@@ -281,7 +281,7 @@ from what was most recently reported.</p>
             </td>
         </tr></table>
 
-### WatchPlugState {#fuchsia.hardware.audio/Codec.WatchPlugState}
+### WatchPlugState {#Codec.WatchPlugState}
 
 <p>Get the plug detect state via a hanging get. The driver will reply to the first
 <code>WatchPlugState</code> sent by the client. The driver will not respond to subsequent client
@@ -307,7 +307,7 @@ from what was most recently reported.</p>
 *Defined in [fuchsia.hardware.audio/audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.audio/audio.fidl;l=16)*
 
 
-### Connect {#fuchsia.hardware.audio/Dai.Connect}
+### Connect {#Dai.Connect}
 
 <p>This method connects a channel in order to serve FIDL over it outside the driver host
 control.</p>
@@ -339,7 +339,7 @@ control.</p>
 <p>For an overview see
 <a href="//docs/concepts/drivers/driver_interfaces/audio_dai.md">Digital Audio Interface</a></p>
 
-### CreateRingBuffer {#fuchsia.hardware.audio/Dai.CreateRingBuffer}
+### CreateRingBuffer {#Dai.CreateRingBuffer}
 
 <p><code>CreateRingBuffer</code> is sent by clients to select both a DAI format and a ring buffer format
 based on information that the driver provides in <code>GetDaiFormats</code> and <code>GetRingBufferFormats</code>,
@@ -370,7 +370,7 @@ gracefully quiesce any on-going streaming operations in the process.</p>
 
 
 
-### GetDaiFormats {#fuchsia.hardware.audio/Dai.GetDaiFormats}
+### GetDaiFormats {#Dai.GetDaiFormats}
 
 <p>Retrieves the DAI formats supported by the DAI, if not available at the time the DAI
 may reply with an error status and the client may retry at a later time.
@@ -393,7 +393,7 @@ the parameters in SupportedFormats may be supported.</p>
             </td>
         </tr></table>
 
-### GetProperties {#fuchsia.hardware.audio/Dai.GetProperties}
+### GetProperties {#Dai.GetProperties}
 
 <p>Retrieves top level static properties.</p>
 
@@ -413,7 +413,7 @@ the parameters in SupportedFormats may be supported.</p>
             </td>
         </tr></table>
 
-### GetRingBufferFormats {#fuchsia.hardware.audio/Dai.GetRingBufferFormats}
+### GetRingBufferFormats {#Dai.GetRingBufferFormats}
 
 <p>Retrieves the ring buffer formats supported by the DAI, if not available at the time the DAI
 may reply with an error status and the client may retry at a later time.
@@ -436,7 +436,7 @@ the parameters in <code>SupportedFormats</code> may be supported.</p>
             </td>
         </tr></table>
 
-### Reset {#fuchsia.hardware.audio/Dai.Reset}
+### Reset {#Dai.Reset}
 
 <p>Resets the DAI HW. The <code>ring_buffer</code> channel obtained via <code>CreateRingBuffer</code> may be closed
 by the driver, in this case the client needs to obtain a new <code>ring_buffer</code>.
@@ -461,7 +461,7 @@ protocol channel and retry.</p>
 <p>For an overview of the DAI protocols see
 <a href="//docs/concepts/drivers/driver_architectures/audio_drivers/audio_dai.md">Digital Audio Interface</a></p>
 
-### Connect {#fuchsia.hardware.audio/DaiConnect.Connect}
+### Connect {#DaiConnect.Connect}
 
 <p>This connects to a DAI protocol server.</p>
 
@@ -483,7 +483,7 @@ protocol channel and retry.</p>
 <p>For an overview see
 <a href="//docs/concepts/drivers/driver_interfaces/audio_streaming.md">Audio Driver Streaming Interface</a></p>
 
-### GetChannel {#fuchsia.hardware.audio/Device.GetChannel}
+### GetChannel {#Device.GetChannel}
 
 <p>This method obtains a channel in order to serve FIDL over it outside the devhost's control.</p>
 
@@ -509,7 +509,7 @@ protocol channel and retry.</p>
 <p>For an overview see
 <a href="//docs/concepts/drivers/driver_interfaces/audio_streaming.md">Audio Driver Streaming Interface</a></p>
 
-### GetProperties {#fuchsia.hardware.audio/RingBuffer.GetProperties}
+### GetProperties {#RingBuffer.GetProperties}
 
 <p>Accessor for top level static properties.</p>
 
@@ -529,7 +529,7 @@ protocol channel and retry.</p>
             </td>
         </tr></table>
 
-### GetVmo {#fuchsia.hardware.audio/RingBuffer.GetVmo}
+### GetVmo {#RingBuffer.GetVmo}
 
 <p>Requests a shared buffer to be used for moving bulk audio data. Requests the buffer size to
 fit at least <code>min_frames</code>, and returns the actual <code>num_frames</code> allocated in
@@ -565,7 +565,7 @@ for clock recovery.</p>
             </td>
         </tr></table>
 
-### Start {#fuchsia.hardware.audio/RingBuffer.Start}
+### Start {#RingBuffer.Start}
 
 <p>Start the ring buffer. The <code>start_time</code> value (in the CLOCK_MONOTONIC timeline) indicates
 when position began moving, starting at the beginning of the ring buffer.
@@ -587,7 +587,7 @@ external_delay impact should not be incorporated into 'start_time'.</p>
             </td>
         </tr></table>
 
-### Stop {#fuchsia.hardware.audio/RingBuffer.Stop}
+### Stop {#RingBuffer.Stop}
 
 <p>Stop the ring buffer. Once this call's response is received, no further position
 notifications will be sent until <code>Start</code> is called again.</p>
@@ -603,7 +603,7 @@ notifications will be sent until <code>Start</code> is called again.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### WatchClockRecoveryPositionInfo {#fuchsia.hardware.audio/RingBuffer.WatchClockRecoveryPositionInfo}
+### WatchClockRecoveryPositionInfo {#RingBuffer.WatchClockRecoveryPositionInfo}
 
 <p>Gets the ring buffer current position via a hanging get. The driver must respond to a
 client's first <code>WatchClockRecoveryPositionInfo</code> call, but will not respond to subsequent
@@ -639,7 +639,7 @@ Must be delivered with timestamps that are monotonically increasing.</p>
 <p>For an overview see
 <a href="//docs/concepts/drivers/driver_interfaces/audio_streaming.md">Audio Driver Streaming Interface</a></p>
 
-### CreateRingBuffer {#fuchsia.hardware.audio/StreamConfig.CreateRingBuffer}
+### CreateRingBuffer {#StreamConfig.CreateRingBuffer}
 
 <p><code>CreateRingBuffer</code> is sent by clients to select a stream format based on information that
 the driver provides in <code>GetSupportedFormats</code> what is supported by the client, and any other
@@ -665,7 +665,7 @@ operations in the process.</p>
 
 
 
-### GetProperties {#fuchsia.hardware.audio/StreamConfig.GetProperties}
+### GetProperties {#StreamConfig.GetProperties}
 
 <p>Retrieves top level static properties.</p>
 
@@ -685,7 +685,7 @@ operations in the process.</p>
             </td>
         </tr></table>
 
-### GetSupportedFormats {#fuchsia.hardware.audio/StreamConfig.GetSupportedFormats}
+### GetSupportedFormats {#StreamConfig.GetSupportedFormats}
 
 <p>Gets formats supported by a given driver. When not all combinations supported by the
 driver can be described with one <code>SupportedFormats</code>, the driver returns more than one
@@ -713,7 +713,7 @@ either 48 or 96KHz, the driver would reply with 1 <code>SupportedFormats</code>:
             </td>
         </tr></table>
 
-### SetGain {#fuchsia.hardware.audio/StreamConfig.SetGain}
+### SetGain {#StreamConfig.SetGain}
 
 <p>Client update of the gain state.</p>
 
@@ -729,7 +729,7 @@ either 48 or 96KHz, the driver would reply with 1 <code>SupportedFormats</code>:
 
 
 
-### WatchGainState {#fuchsia.hardware.audio/StreamConfig.WatchGainState}
+### WatchGainState {#StreamConfig.WatchGainState}
 
 <p>Get the gain state via a hanging get. The driver will reply to the first <code>WatchGainState</code>
 sent by the client and this reply must include a <code>gain_db</code> set to 0dB or lower. The driver
@@ -752,7 +752,7 @@ from what was most recently reported.</p>
             </td>
         </tr></table>
 
-### WatchPlugState {#fuchsia.hardware.audio/StreamConfig.WatchPlugState}
+### WatchPlugState {#StreamConfig.WatchPlugState}
 
 <p>Get the plug detect state via a hanging get. The driver will reply to the first
 <code>WatchPlugState</code> sent by the client. The driver will not respond to subsequent client

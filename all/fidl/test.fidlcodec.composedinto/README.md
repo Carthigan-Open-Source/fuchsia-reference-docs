@@ -9,7 +9,7 @@
 *Defined in [test.fidlcodec.composedinto/composed_into.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl_codec/testdata/composed_into.test.fidl;l=16)*
 
 
-### Method {#test.fidlcodec.composedinto/ComposedParamProtocol.Method}
+### Method {#ComposedParamProtocol.Method}
 
 
 #### Request

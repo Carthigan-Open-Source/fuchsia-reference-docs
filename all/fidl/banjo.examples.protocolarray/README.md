@@ -9,7 +9,7 @@
 *Defined in [banjo.examples.protocolarray/protocolarray.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/protocolarray.test.fidl;l=13)*
 
 
-### Bool {#banjo.examples.protocolarray/Array.Bool}
+### Bool {#Array.Bool}
 
 
 #### Request
@@ -33,7 +33,7 @@
             </td>
         </tr></table>
 
-### Float32 {#banjo.examples.protocolarray/Array.Float32}
+### Float32 {#Array.Float32}
 
 
 #### Request
@@ -57,7 +57,7 @@
             </td>
         </tr></table>
 
-### Float64 {#banjo.examples.protocolarray/Array.Float64}
+### Float64 {#Array.Float64}
 
 
 #### Request
@@ -81,7 +81,7 @@
             </td>
         </tr></table>
 
-### Handle {#banjo.examples.protocolarray/Array.Handle}
+### Handle {#Array.Handle}
 
 
 #### Request
@@ -105,7 +105,7 @@
             </td>
         </tr></table>
 
-### Int16 {#banjo.examples.protocolarray/Array.Int16}
+### Int16 {#Array.Int16}
 
 
 #### Request
@@ -129,7 +129,7 @@
             </td>
         </tr></table>
 
-### Int32 {#banjo.examples.protocolarray/Array.Int32}
+### Int32 {#Array.Int32}
 
 
 #### Request
@@ -153,7 +153,7 @@
             </td>
         </tr></table>
 
-### Int64 {#banjo.examples.protocolarray/Array.Int64}
+### Int64 {#Array.Int64}
 
 
 #### Request
@@ -177,7 +177,7 @@
             </td>
         </tr></table>
 
-### Int8 {#banjo.examples.protocolarray/Array.Int8}
+### Int8 {#Array.Int8}
 
 
 #### Request
@@ -201,7 +201,7 @@
             </td>
         </tr></table>
 
-### Uint16 {#banjo.examples.protocolarray/Array.Uint16}
+### Uint16 {#Array.Uint16}
 
 
 #### Request
@@ -225,7 +225,7 @@
             </td>
         </tr></table>
 
-### Uint32 {#banjo.examples.protocolarray/Array.Uint32}
+### Uint32 {#Array.Uint32}
 
 
 #### Request
@@ -249,7 +249,7 @@
             </td>
         </tr></table>
 
-### Uint64 {#banjo.examples.protocolarray/Array.Uint64}
+### Uint64 {#Array.Uint64}
 
 
 #### Request
@@ -273,7 +273,7 @@
             </td>
         </tr></table>
 
-### Uint8 {#banjo.examples.protocolarray/Array.Uint8}
+### Uint8 {#Array.Uint8}
 
 
 #### Request
@@ -301,7 +301,7 @@
 *Defined in [banjo.examples.protocolarray/protocolarray.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/protocolarray.test.fidl;l=31)*
 
 
-### Bool {#banjo.examples.protocolarray/Array2.Bool}
+### Bool {#Array2.Bool}
 
 
 #### Request
@@ -325,7 +325,7 @@
             </td>
         </tr></table>
 
-### Float32 {#banjo.examples.protocolarray/Array2.Float32}
+### Float32 {#Array2.Float32}
 
 
 #### Request
@@ -349,7 +349,7 @@
             </td>
         </tr></table>
 
-### Float64 {#banjo.examples.protocolarray/Array2.Float64}
+### Float64 {#Array2.Float64}
 
 
 #### Request
@@ -373,7 +373,7 @@
             </td>
         </tr></table>
 
-### Handle {#banjo.examples.protocolarray/Array2.Handle}
+### Handle {#Array2.Handle}
 
 
 #### Request
@@ -397,7 +397,7 @@
             </td>
         </tr></table>
 
-### Int16 {#banjo.examples.protocolarray/Array2.Int16}
+### Int16 {#Array2.Int16}
 
 
 #### Request
@@ -421,7 +421,7 @@
             </td>
         </tr></table>
 
-### Int32 {#banjo.examples.protocolarray/Array2.Int32}
+### Int32 {#Array2.Int32}
 
 
 #### Request
@@ -445,7 +445,7 @@
             </td>
         </tr></table>
 
-### Int64 {#banjo.examples.protocolarray/Array2.Int64}
+### Int64 {#Array2.Int64}
 
 
 #### Request
@@ -469,7 +469,7 @@
             </td>
         </tr></table>
 
-### Int8 {#banjo.examples.protocolarray/Array2.Int8}
+### Int8 {#Array2.Int8}
 
 
 #### Request
@@ -493,7 +493,7 @@
             </td>
         </tr></table>
 
-### Uint16 {#banjo.examples.protocolarray/Array2.Uint16}
+### Uint16 {#Array2.Uint16}
 
 
 #### Request
@@ -517,7 +517,7 @@
             </td>
         </tr></table>
 
-### Uint32 {#banjo.examples.protocolarray/Array2.Uint32}
+### Uint32 {#Array2.Uint32}
 
 
 #### Request
@@ -541,7 +541,7 @@
             </td>
         </tr></table>
 
-### Uint64 {#banjo.examples.protocolarray/Array2.Uint64}
+### Uint64 {#Array2.Uint64}
 
 
 #### Request
@@ -565,7 +565,7 @@
             </td>
         </tr></table>
 
-### Uint8 {#banjo.examples.protocolarray/Array2.Uint8}
+### Uint8 {#Array2.Uint8}
 
 
 #### Request
@@ -593,7 +593,7 @@
 *Defined in [banjo.examples.protocolarray/protocolarray.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/protocolarray.test.fidl;l=47)*
 
 
-### Bool {#banjo.examples.protocolarray/ArrayofArrays.Bool}
+### Bool {#ArrayofArrays.Bool}
 
 
 #### Request
@@ -617,7 +617,7 @@
             </td>
         </tr></table>
 
-### Float32 {#banjo.examples.protocolarray/ArrayofArrays.Float32}
+### Float32 {#ArrayofArrays.Float32}
 
 
 #### Request
@@ -641,7 +641,7 @@
             </td>
         </tr></table>
 
-### Float64 {#banjo.examples.protocolarray/ArrayofArrays.Float64}
+### Float64 {#ArrayofArrays.Float64}
 
 
 #### Request
@@ -665,7 +665,7 @@
             </td>
         </tr></table>
 
-### Handle {#banjo.examples.protocolarray/ArrayofArrays.Handle}
+### Handle {#ArrayofArrays.Handle}
 
 
 #### Request
@@ -689,7 +689,7 @@
             </td>
         </tr></table>
 
-### Int16 {#banjo.examples.protocolarray/ArrayofArrays.Int16}
+### Int16 {#ArrayofArrays.Int16}
 
 
 #### Request
@@ -713,7 +713,7 @@
             </td>
         </tr></table>
 
-### Int32 {#banjo.examples.protocolarray/ArrayofArrays.Int32}
+### Int32 {#ArrayofArrays.Int32}
 
 
 #### Request
@@ -737,7 +737,7 @@
             </td>
         </tr></table>
 
-### Int64 {#banjo.examples.protocolarray/ArrayofArrays.Int64}
+### Int64 {#ArrayofArrays.Int64}
 
 
 #### Request
@@ -761,7 +761,7 @@
             </td>
         </tr></table>
 
-### Int8 {#banjo.examples.protocolarray/ArrayofArrays.Int8}
+### Int8 {#ArrayofArrays.Int8}
 
 
 #### Request
@@ -785,7 +785,7 @@
             </td>
         </tr></table>
 
-### Uint16 {#banjo.examples.protocolarray/ArrayofArrays.Uint16}
+### Uint16 {#ArrayofArrays.Uint16}
 
 
 #### Request
@@ -809,7 +809,7 @@
             </td>
         </tr></table>
 
-### Uint32 {#banjo.examples.protocolarray/ArrayofArrays.Uint32}
+### Uint32 {#ArrayofArrays.Uint32}
 
 
 #### Request
@@ -833,7 +833,7 @@
             </td>
         </tr></table>
 
-### Uint64 {#banjo.examples.protocolarray/ArrayofArrays.Uint64}
+### Uint64 {#ArrayofArrays.Uint64}
 
 
 #### Request
@@ -857,7 +857,7 @@
             </td>
         </tr></table>
 
-### Uint8 {#banjo.examples.protocolarray/ArrayofArrays.Uint8}
+### Uint8 {#ArrayofArrays.Uint8}
 
 
 #### Request

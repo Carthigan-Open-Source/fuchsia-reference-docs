@@ -10,7 +10,7 @@
 
 <p>Control the target update channel, this is the channel we will use on the next update check.</p>
 
-### GetCurrent {#fuchsia.update.channelcontrol/ChannelControl.GetCurrent}
+### GetCurrent {#ChannelControl.GetCurrent}
 
 <p>Retrieve the currently active update channel.</p>
 <ul>
@@ -33,7 +33,7 @@
             </td>
         </tr></table>
 
-### GetTarget {#fuchsia.update.channelcontrol/ChannelControl.GetTarget}
+### GetTarget {#ChannelControl.GetTarget}
 
 <p>Get the current tentative target channel for updates.
 This returns the channel that the update client is using to perform update
@@ -61,7 +61,7 @@ checks.  It's always one of:
             </td>
         </tr></table>
 
-### GetTargetList {#fuchsia.update.channelcontrol/ChannelControl.GetTargetList}
+### GetTargetList {#ChannelControl.GetTargetList}
 
 <p>Get the list of well-known target channels that can be passed to SetTarget().
 There may be other, unlisted channels.</p>
@@ -82,7 +82,7 @@ There may be other, unlisted channels.</p>
             </td>
         </tr></table>
 
-### SetTarget {#fuchsia.update.channelcontrol/ChannelControl.SetTarget}
+### SetTarget {#ChannelControl.SetTarget}
 
 <p>Set a new desired target channel.  This tells the updater to attempt to
 check for updates using a new channel.  This is tentative, and won't be

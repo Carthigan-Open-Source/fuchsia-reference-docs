@@ -11,7 +11,7 @@
 <p>The server will be implemented manually to purposefully return xunion/tables
 with an unknown ordinal.</p>
 
-### GetUnknownTableMoreBytes {#llcpptest.flexible.test/ReceiveFlexibleEnvelope.GetUnknownTableMoreBytes}
+### GetUnknownTableMoreBytes {#ReceiveFlexibleEnvelope.GetUnknownTableMoreBytes}
 
 <p>Receive a table with an unknown ordinal (suppose coming from a newer
 server) which contains more bytes than the current max message size.</p>
@@ -32,7 +32,7 @@ server) which contains more bytes than the current max message size.</p>
             </td>
         </tr></table>
 
-### GetUnknownTableMoreHandles {#llcpptest.flexible.test/ReceiveFlexibleEnvelope.GetUnknownTableMoreHandles}
+### GetUnknownTableMoreHandles {#ReceiveFlexibleEnvelope.GetUnknownTableMoreHandles}
 
 <p>Receive a table with an unknown ordinal (suppose coming from a newer
 server) which contains more handles than the current max message handle
@@ -54,7 +54,7 @@ count.</p>
             </td>
         </tr></table>
 
-### GetUnknownXUnionMoreBytes {#llcpptest.flexible.test/ReceiveFlexibleEnvelope.GetUnknownXUnionMoreBytes}
+### GetUnknownXUnionMoreBytes {#ReceiveFlexibleEnvelope.GetUnknownXUnionMoreBytes}
 
 <p>Receive a xunion with an unknown ordinal (suppose coming from a newer
 server) which contains more bytes than the current max message size.</p>
@@ -75,7 +75,7 @@ server) which contains more bytes than the current max message size.</p>
             </td>
         </tr></table>
 
-### GetUnknownXUnionMoreHandles {#llcpptest.flexible.test/ReceiveFlexibleEnvelope.GetUnknownXUnionMoreHandles}
+### GetUnknownXUnionMoreHandles {#ReceiveFlexibleEnvelope.GetUnknownXUnionMoreHandles}
 
 <p>Receive a xunion with an unknown ordinal (suppose coming from a newer
 server) which contains more handles than the current max message handle
@@ -104,7 +104,7 @@ count.</p>
 while that to GetUnboundedXUnion is allocated on the heap, through
 compile-time assertions.</p>
 
-### GetBoundedXUnion {#llcpptest.flexible.test/ReceiveStrictEnvelope.GetBoundedXUnion}
+### GetBoundedXUnion {#ReceiveStrictEnvelope.GetBoundedXUnion}
 
 
 #### Request
@@ -123,7 +123,7 @@ compile-time assertions.</p>
             </td>
         </tr></table>
 
-### GetUnboundedXUnion {#llcpptest.flexible.test/ReceiveStrictEnvelope.GetUnboundedXUnion}
+### GetUnboundedXUnion {#ReceiveStrictEnvelope.GetUnboundedXUnion}
 
 
 #### Request

@@ -13,7 +13,7 @@ the protocol to stop advertising. If the system internally stops advertising
 for any reason, the protocol will be closed to communicate this to the
 client.</p>
 
-### OnConnected {#fuchsia.bluetooth.le/AdvertisedPeripheral.OnConnected}
+### OnConnected {#AdvertisedPeripheral.OnConnected}
 
 <p>Called when a remote LE central connects to this peripheral when
 connectable advertising is enabled via
@@ -65,7 +65,7 @@ closed to communicate this to the client.</p>
 *Defined in [fuchsia.bluetooth.le/central.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/central.fidl;l=11)*
 
 
-### ConnectPeripheral {#fuchsia.bluetooth.le/Central.ConnectPeripheral}
+### ConnectPeripheral {#Central.ConnectPeripheral}
 
 <p>Creates a connection to the peripheral device with the given identifier.
 Returns the status of the operation in <code>status</code>.</p>
@@ -104,7 +104,7 @@ indicate an error.</p>
             </td>
         </tr></table>
 
-### DisconnectPeripheral {#fuchsia.bluetooth.le/Central.DisconnectPeripheral}
+### DisconnectPeripheral {#Central.DisconnectPeripheral}
 
 <p>Disconnects this Central's connection to the peripheral with the given identifier.</p>
 
@@ -129,7 +129,7 @@ indicate an error.</p>
             </td>
         </tr></table>
 
-### GetPeripheral {#fuchsia.bluetooth.le/Central.GetPeripheral}
+### GetPeripheral {#Central.GetPeripheral}
 
 <p><strong>This method is not implemented by the Fuchsia core stack- TODO(fxbug.dev/1424)</strong></p>
 <p>Returns information about a single peripheral that is known to the system from previous scan,
@@ -157,7 +157,7 @@ connection, and/or bonding procedures based on its unique identifier. Returns nu
             </td>
         </tr></table>
 
-### GetPeripherals {#fuchsia.bluetooth.le/Central.GetPeripherals}
+### GetPeripherals {#Central.GetPeripherals}
 
 <p><strong>This method is not implemented by the Fuchsia core stack- TODO(fxbug.dev/1424)</strong></p>
 <p>Returns the list of peripherals that are known to the system from previous scan, connection,
@@ -186,7 +186,7 @@ be present on the peripheral.</p>
             </td>
         </tr></table>
 
-### OnDeviceDiscovered {#fuchsia.bluetooth.le/Central.OnDeviceDiscovered}
+### OnDeviceDiscovered {#Central.OnDeviceDiscovered}
 
 <p>Called for each peripheral/broadcaster that is discovered during a scan session. <code>rssi</code>
 contains the received signal strength of the advertising packet that generated this event, if
@@ -204,7 +204,7 @@ available.</p>
             </td>
         </tr></table>
 
-### OnPeripheralDisconnected {#fuchsia.bluetooth.le/Central.OnPeripheralDisconnected}
+### OnPeripheralDisconnected {#Central.OnPeripheralDisconnected}
 
 <p>Called when this Central's connection to a peripheral with the given identifier is terminated.</p>
 
@@ -220,7 +220,7 @@ available.</p>
             </td>
         </tr></table>
 
-### OnScanStateChanged {#fuchsia.bluetooth.le/Central.OnScanStateChanged}
+### OnScanStateChanged {#Central.OnScanStateChanged}
 
 <p>Called when the scan state changes, e.g. when a scan session terminates due to a call to
 Central.StopScan() or another unexpected condition.</p>
@@ -237,7 +237,7 @@ Central.StopScan() or another unexpected condition.</p>
             </td>
         </tr></table>
 
-### StartScan {#fuchsia.bluetooth.le/Central.StartScan}
+### StartScan {#Central.StartScan}
 
 <p>Initiates a scan session for nearby peripherals and broadcasters. Discovered devices will be
 reported via CentralDelegate.OnDeviceDiscovered(). If a scan session is already in progress,
@@ -268,7 +268,7 @@ should generally filter results by at least one of <code>filter.service_uuids</c
             </td>
         </tr></table>
 
-### StopScan {#fuchsia.bluetooth.le/Central.StopScan}
+### StopScan {#Central.StopScan}
 
 <p>Terminate a previously started scan session.</p>
 
@@ -289,7 +289,7 @@ services and establish L2CAP channels.</p>
 *Defined in [fuchsia.bluetooth.le/peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peripheral.fidl;l=112)*
 
 
-### Advertise {#fuchsia.bluetooth.le/Peripheral.Advertise}
+### Advertise {#Peripheral.Advertise}
 
 <p>Start advertising continuously as a LE peripheral. If advertising cannot
 be initiated then <code>advertised_peripheral</code> will be closed with an
@@ -350,7 +350,7 @@ resources, waiting for a response is recommended before calling
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### OnPeerConnected {#fuchsia.bluetooth.le/Peripheral.OnPeerConnected}
+### OnPeerConnected {#Peripheral.OnPeerConnected}
 
 <p>Event delivered when a remote LE central initiates a connection to this Peripheral when
 connectable advertising is enabled via
@@ -381,7 +381,7 @@ indicate that the connection to the peer has been lost.</p>
             </td>
         </tr></table>
 
-### StartAdvertising {#fuchsia.bluetooth.le/Peripheral.StartAdvertising}
+### StartAdvertising {#Peripheral.StartAdvertising}
 
 <p>Start advertising as a LE peripheral. An empty response is sent to indicate when advertising
 has successfully initiated. If advertising cannot be initiated, then the response will

@@ -9,7 +9,7 @@
 *Defined in [fuchsia.hardware.mediacodec/mediacodec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.mediacodec/mediacodec.fidl;l=10)*
 
 
-### GetCodecFactory {#fuchsia.hardware.mediacodec/Device.GetCodecFactory}
+### GetCodecFactory {#Device.GetCodecFactory}
 
 <p>This method connects the caller with a fuchsia.mediacodec.CodecFactory.</p>
 
@@ -25,7 +25,7 @@
 
 
 
-### SetAuxServiceDirectory {#fuchsia.hardware.mediacodec/Device.SetAuxServiceDirectory}
+### SetAuxServiceDirectory {#Device.SetAuxServiceDirectory}
 
 <p>This method hands a service directory to the codec.  Currently the only service available
 via this service directory is fuchsia.cobalt.LoggerFactory.  Any services available via this
@@ -50,7 +50,7 @@ directory.</p>
 
 <p>This protocol is used by a client to run the amlogic video decoder tests.</p>
 
-### RunTests {#fuchsia.hardware.mediacodec/Tester.RunTests}
+### RunTests {#Tester.RunTests}
 
 <p>Runs the full suite of tests. Test output will go to klog.</p>
 
@@ -70,7 +70,7 @@ directory.</p>
             </td>
         </tr></table>
 
-### SetOutputDirectoryHandle {#fuchsia.hardware.mediacodec/Tester.SetOutputDirectoryHandle}
+### SetOutputDirectoryHandle {#Tester.SetOutputDirectoryHandle}
 
 <p>Takes a directory handle from the client and installs that as /tmp in the driver so that debugging files can be written there.</p>
 

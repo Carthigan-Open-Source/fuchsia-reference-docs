@@ -9,7 +9,7 @@
 *Defined in [fidl.test.dangerous.event.names.camel2/fidl.test.dangerous.event.names.camel2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.event.names.camel2.test.fidl;l=6)*
 
 
-### Alignas {#fidl.test.dangerous.event.names.camel2/DangerousEvents.Alignas}
+### Alignas {#DangerousEvents.Alignas}
 
 
 
@@ -19,7 +19,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### As {#fidl.test.dangerous.event.names.camel2/DangerousEvents.As}
+### As {#DangerousEvents.As}
 
 
 
@@ -29,7 +29,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### AtomicCancel {#fidl.test.dangerous.event.names.camel2/DangerousEvents.AtomicCancel}
+### AtomicCancel {#DangerousEvents.AtomicCancel}
 
 
 
@@ -39,7 +39,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### Await {#fidl.test.dangerous.event.names.camel2/DangerousEvents.Await}
+### Await {#DangerousEvents.Await}
 
 
 
@@ -49,7 +49,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### Bool {#fidl.test.dangerous.event.names.camel2/DangerousEvents.Bool}
+### Bool {#DangerousEvents.Bool}
 
 
 
@@ -59,7 +59,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### Bytes {#fidl.test.dangerous.event.names.camel2/DangerousEvents.Bytes}
+### Bytes {#DangerousEvents.Bytes}
 
 
 
@@ -69,7 +69,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### Char {#fidl.test.dangerous.event.names.camel2/DangerousEvents.Char}
+### Char {#DangerousEvents.Char}
 
 
 
@@ -79,7 +79,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### Clone {#fidl.test.dangerous.event.names.camel2/DangerousEvents.Clone}
+### Clone {#DangerousEvents.Clone}
 
 
 
@@ -89,7 +89,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### CodingTraits {#fidl.test.dangerous.event.names.camel2/DangerousEvents.CodingTraits}
+### CodingTraits {#DangerousEvents.CodingTraits}
 
 
 
@@ -99,7 +99,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### ConstCast {#fidl.test.dangerous.event.names.camel2/DangerousEvents.ConstCast}
+### ConstCast {#DangerousEvents.ConstCast}
 
 
 
@@ -109,7 +109,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### Covariant {#fidl.test.dangerous.event.names.camel2/DangerousEvents.Covariant}
+### Covariant {#DangerousEvents.Covariant}
 
 
 
@@ -119,7 +119,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### Decoder {#fidl.test.dangerous.event.names.camel2/DangerousEvents.Decoder}
+### Decoder {#DangerousEvents.Decoder}
 
 
 
@@ -129,7 +129,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### Delete {#fidl.test.dangerous.event.names.camel2/DangerousEvents.Delete}
+### Delete {#DangerousEvents.Delete}
 
 
 
@@ -139,7 +139,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### DynamicCast {#fidl.test.dangerous.event.names.camel2/DangerousEvents.DynamicCast}
+### DynamicCast {#DangerousEvents.DynamicCast}
 
 
 
@@ -149,7 +149,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### EnsureValuesInstantiated {#fidl.test.dangerous.event.names.camel2/DangerousEvents.EnsureValuesInstantiated}
+### EnsureValuesInstantiated {#DangerousEvents.EnsureValuesInstantiated}
 
 
 
@@ -159,7 +159,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### Explicit {#fidl.test.dangerous.event.names.camel2/DangerousEvents.Explicit}
+### Explicit {#DangerousEvents.Explicit}
 
 
 
@@ -169,7 +169,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### External {#fidl.test.dangerous.event.names.camel2/DangerousEvents.External}
+### External {#DangerousEvents.External}
 
 
 
@@ -179,7 +179,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### Fidl {#fidl.test.dangerous.event.names.camel2/DangerousEvents.Fidl}
+### Fidl {#DangerousEvents.Fidl}
 
 
 
@@ -189,7 +189,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### Float {#fidl.test.dangerous.event.names.camel2/DangerousEvents.Float}
+### Float {#DangerousEvents.Float}
 
 
 
@@ -199,7 +199,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### Friend {#fidl.test.dangerous.event.names.camel2/DangerousEvents.Friend}
+### Friend {#DangerousEvents.Friend}
 
 
 
@@ -209,7 +209,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### Get {#fidl.test.dangerous.event.names.camel2/DangerousEvents.Get}
+### Get {#DangerousEvents.Get}
 
 
 
@@ -219,7 +219,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### HashCode {#fidl.test.dangerous.event.names.camel2/DangerousEvents.HashCode}
+### HashCode {#DangerousEvents.HashCode}
 
 
 
@@ -229,7 +229,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### Import {#fidl.test.dangerous.event.names.camel2/DangerousEvents.Import}
+### Import {#DangerousEvents.Import}
 
 
 
@@ -239,7 +239,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### Int {#fidl.test.dangerous.event.names.camel2/DangerousEvents.Int}
+### Int {#DangerousEvents.Int}
 
 
 
@@ -249,7 +249,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### Int8 {#fidl.test.dangerous.event.names.camel2/DangerousEvents.Int8}
+### Int8 {#DangerousEvents.Int8}
 
 
 
@@ -259,7 +259,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### Let {#fidl.test.dangerous.event.names.camel2/DangerousEvents.Let}
+### Let {#DangerousEvents.Let}
 
 
 
@@ -269,7 +269,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### Long {#fidl.test.dangerous.event.names.camel2/DangerousEvents.Long}
+### Long {#DangerousEvents.Long}
 
 
 
@@ -279,7 +279,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### Match {#fidl.test.dangerous.event.names.camel2/DangerousEvents.Match}
+### Match {#DangerousEvents.Match}
 
 
 
@@ -289,7 +289,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### Move {#fidl.test.dangerous.event.names.camel2/DangerousEvents.Move}
+### Move {#DangerousEvents.Move}
 
 
 
@@ -299,7 +299,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### Never {#fidl.test.dangerous.event.names.camel2/DangerousEvents.Never}
+### Never {#DangerousEvents.Never}
 
 
 
@@ -309,7 +309,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### None {#fidl.test.dangerous.event.names.camel2/DangerousEvents.None}
+### None {#DangerousEvents.None}
 
 
 
@@ -319,7 +319,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### Nullptr {#fidl.test.dangerous.event.names.camel2/DangerousEvents.Nullptr}
+### Nullptr {#DangerousEvents.Nullptr}
 
 
 
@@ -329,7 +329,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### Offsetof {#fidl.test.dangerous.event.names.camel2/DangerousEvents.Offsetof}
+### Offsetof {#DangerousEvents.Offsetof}
 
 
 
@@ -339,7 +339,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### Option {#fidl.test.dangerous.event.names.camel2/DangerousEvents.Option}
+### Option {#DangerousEvents.Option}
 
 
 
@@ -349,7 +349,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### Package {#fidl.test.dangerous.event.names.camel2/DangerousEvents.Package}
+### Package {#DangerousEvents.Package}
 
 
 
@@ -359,7 +359,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### Proc {#fidl.test.dangerous.event.names.camel2/DangerousEvents.Proc}
+### Proc {#DangerousEvents.Proc}
 
 
 
@@ -369,7 +369,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### Public {#fidl.test.dangerous.event.names.camel2/DangerousEvents.Public}
+### Public {#DangerousEvents.Public}
 
 
 
@@ -379,7 +379,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### Register {#fidl.test.dangerous.event.names.camel2/DangerousEvents.Register}
+### Register {#DangerousEvents.Register}
 
 
 
@@ -389,7 +389,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### Rethrow {#fidl.test.dangerous.event.names.camel2/DangerousEvents.Rethrow}
+### Rethrow {#DangerousEvents.Rethrow}
 
 
 
@@ -399,7 +399,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### RuntimeType {#fidl.test.dangerous.event.names.camel2/DangerousEvents.RuntimeType}
+### RuntimeType {#DangerousEvents.RuntimeType}
 
 
 
@@ -409,7 +409,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### Set {#fidl.test.dangerous.event.names.camel2/DangerousEvents.Set}
+### Set {#DangerousEvents.Set}
 
 
 
@@ -419,7 +419,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### Sizeof {#fidl.test.dangerous.event.names.camel2/DangerousEvents.Sizeof}
+### Sizeof {#DangerousEvents.Sizeof}
 
 
 
@@ -429,7 +429,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### StaticCast {#fidl.test.dangerous.event.names.camel2/DangerousEvents.StaticCast}
+### StaticCast {#DangerousEvents.StaticCast}
 
 
 
@@ -439,7 +439,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### Stub {#fidl.test.dangerous.event.names.camel2/DangerousEvents.Stub}
+### Stub {#DangerousEvents.Stub}
 
 
 
@@ -449,7 +449,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### Template {#fidl.test.dangerous.event.names.camel2/DangerousEvents.Template}
+### Template {#DangerousEvents.Template}
 
 
 
@@ -459,7 +459,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### ToString {#fidl.test.dangerous.event.names.camel2/DangerousEvents.ToString}
+### ToString {#DangerousEvents.ToString}
 
 
 
@@ -469,7 +469,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### Type {#fidl.test.dangerous.event.names.camel2/DangerousEvents.Type}
+### Type {#DangerousEvents.Type}
 
 
 
@@ -479,7 +479,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### Typeof {#fidl.test.dangerous.event.names.camel2/DangerousEvents.Typeof}
+### Typeof {#DangerousEvents.Typeof}
 
 
 
@@ -489,7 +489,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### Uint8 {#fidl.test.dangerous.event.names.camel2/DangerousEvents.Uint8}
+### Uint8 {#DangerousEvents.Uint8}
 
 
 
@@ -499,7 +499,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### UnknownData {#fidl.test.dangerous.event.names.camel2/DangerousEvents.UnknownData}
+### UnknownData {#DangerousEvents.UnknownData}
 
 
 
@@ -509,7 +509,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### Use {#fidl.test.dangerous.event.names.camel2/DangerousEvents.Use}
+### Use {#DangerousEvents.Use}
 
 
 
@@ -519,7 +519,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### ValueUnion {#fidl.test.dangerous.event.names.camel2/DangerousEvents.ValueUnion}
+### ValueUnion {#DangerousEvents.ValueUnion}
 
 
 
@@ -529,7 +529,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### Virtual {#fidl.test.dangerous.event.names.camel2/DangerousEvents.Virtual}
+### Virtual {#DangerousEvents.Virtual}
 
 
 
@@ -539,7 +539,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### Where {#fidl.test.dangerous.event.names.camel2/DangerousEvents.Where}
+### Where {#DangerousEvents.Where}
 
 
 
@@ -549,7 +549,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### Xor {#fidl.test.dangerous.event.names.camel2/DangerousEvents.Xor}
+### Xor {#DangerousEvents.Xor}
 
 
 
@@ -559,7 +559,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### Zx {#fidl.test.dangerous.event.names.camel2/DangerousEvents.Zx}
+### Zx {#DangerousEvents.Zx}
 
 
 

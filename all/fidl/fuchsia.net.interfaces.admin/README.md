@@ -12,7 +12,7 @@
 <p>Closing the channel will cause the IP address to be removed from the
 interface.</p>
 
-### OnAddressRemoved {#fuchsia.net.interfaces.admin/AddressStateProvider.OnAddressRemoved}
+### OnAddressRemoved {#AddressStateProvider.OnAddressRemoved}
 
 <p>Event to signal that the address was removed.</p>
 <p>The channel is closed after sending this event. The event is always
@@ -33,7 +33,7 @@ sent prior to channel closure by the server.</p>
             </td>
         </tr></table>
 
-### UpdateAddressProperties {#fuchsia.net.interfaces.admin/AddressStateProvider.UpdateAddressProperties}
+### UpdateAddressProperties {#AddressStateProvider.UpdateAddressProperties}
 
 <p>Push an update when the address properties change.</p>
 <p>The client pushes updates on address properties changes, such as the
@@ -60,7 +60,7 @@ expected to cache address properties.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### WatchAddressAssignmentState {#fuchsia.net.interfaces.admin/AddressStateProvider.WatchAddressAssignmentState}
+### WatchAddressAssignmentState {#AddressStateProvider.WatchAddressAssignmentState}
 
 <p>Hanging get for address assignment state.</p>
 <p>The server does not keep a queue of assignment states, it returns the

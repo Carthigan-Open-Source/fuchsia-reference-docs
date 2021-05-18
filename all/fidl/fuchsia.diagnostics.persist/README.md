@@ -11,7 +11,7 @@
 <p>Stores limited amounts of Inspect-formatted data till the next boot and publishes it in
 the &quot;diagnostics-persistence&quot; component's inspect tree.</p>
 
-### Persist {#fuchsia.diagnostics.persist/DataPersistence.Persist}
+### Persist {#DataPersistence.Persist}
 
 <p>Schedule the persistence the selected data associated with this
 tag in diagnostics-persistence config files.  Fetching the selected

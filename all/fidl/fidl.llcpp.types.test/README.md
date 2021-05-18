@@ -9,7 +9,7 @@
 *Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=85)*
 
 
-### Foo {#fidl.llcpp.types.test/Baz.Foo}
+### Foo {#Baz.Foo}
 
 
 #### Request
@@ -50,7 +50,7 @@ do:</li>
 <li>write tests in C++ using MsgWrapper::MyUnionResponse</li>
 </ul>
 
-### TestNonResourceXUnion {#fidl.llcpp.types.test/MsgWrapper.TestNonResourceXUnion}
+### TestNonResourceXUnion {#MsgWrapper.TestNonResourceXUnion}
 
 
 #### Request
@@ -69,7 +69,7 @@ do:</li>
             </td>
         </tr></table>
 
-### TestResourceTable {#fidl.llcpp.types.test/MsgWrapper.TestResourceTable}
+### TestResourceTable {#MsgWrapper.TestResourceTable}
 
 
 #### Request
@@ -88,7 +88,7 @@ do:</li>
             </td>
         </tr></table>
 
-### TestTable {#fidl.llcpp.types.test/MsgWrapper.TestTable}
+### TestTable {#MsgWrapper.TestTable}
 
 
 #### Request
@@ -107,7 +107,7 @@ do:</li>
             </td>
         </tr></table>
 
-### TestXUnion {#fidl.llcpp.types.test/MsgWrapper.TestXUnion}
+### TestXUnion {#MsgWrapper.TestXUnion}
 
 
 #### Request
@@ -130,7 +130,7 @@ do:</li>
 *Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=72)*
 
 
-### TestMethod {#fidl.llcpp.types.test/TestInterface.TestMethod}
+### TestMethod {#TestInterface.TestMethod}
 
 
 #### Request
@@ -158,7 +158,7 @@ do:</li>
 *Defined in [fidl.llcpp.types.test/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/wire_types/types.test.fidl;l=138)*
 
 
-### NonNullableChannel {#fidl.llcpp.types.test/TypesTest.NonNullableChannel}
+### NonNullableChannel {#TypesTest.NonNullableChannel}
 
 
 #### Request
@@ -173,7 +173,7 @@ do:</li>
 
 
 
-### RequestOf512Bytes {#fidl.llcpp.types.test/TypesTest.RequestOf512Bytes}
+### RequestOf512Bytes {#TypesTest.RequestOf512Bytes}
 
 
 #### Request
@@ -188,7 +188,7 @@ do:</li>
 
 
 
-### RequestOf513Bytes {#fidl.llcpp.types.test/TypesTest.RequestOf513Bytes}
+### RequestOf513Bytes {#TypesTest.RequestOf513Bytes}
 
 
 #### Request

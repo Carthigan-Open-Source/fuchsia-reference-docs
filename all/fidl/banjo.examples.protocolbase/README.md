@@ -9,7 +9,7 @@
 *Defined in [banjo.examples.protocolbase/protocolbase.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/protocolbase.test.fidl;l=23)*
 
 
-### Duration {#banjo.examples.protocolbase/AsyncBase.Duration}
+### Duration {#AsyncBase.Duration}
 
 
 #### Request
@@ -38,7 +38,7 @@
             </td>
         </tr></table>
 
-### Gpaddr {#banjo.examples.protocolbase/AsyncBase.Gpaddr}
+### Gpaddr {#AsyncBase.Gpaddr}
 
 
 #### Request
@@ -67,7 +67,7 @@
             </td>
         </tr></table>
 
-### Koid {#banjo.examples.protocolbase/AsyncBase.Koid}
+### Koid {#AsyncBase.Koid}
 
 
 #### Request
@@ -96,7 +96,7 @@
             </td>
         </tr></table>
 
-### Off {#banjo.examples.protocolbase/AsyncBase.Off}
+### Off {#AsyncBase.Off}
 
 
 #### Request
@@ -125,7 +125,7 @@
             </td>
         </tr></table>
 
-### Paddr {#banjo.examples.protocolbase/AsyncBase.Paddr}
+### Paddr {#AsyncBase.Paddr}
 
 
 #### Request
@@ -154,7 +154,7 @@
             </td>
         </tr></table>
 
-### Paddr32 {#banjo.examples.protocolbase/AsyncBase.Paddr32}
+### Paddr32 {#AsyncBase.Paddr32}
 
 
 #### Request
@@ -183,7 +183,7 @@
             </td>
         </tr></table>
 
-### Status {#banjo.examples.protocolbase/AsyncBase.Status}
+### Status {#AsyncBase.Status}
 
 
 #### Request
@@ -212,7 +212,7 @@
             </td>
         </tr></table>
 
-### Time {#banjo.examples.protocolbase/AsyncBase.Time}
+### Time {#AsyncBase.Time}
 
 
 #### Request
@@ -241,7 +241,7 @@
             </td>
         </tr></table>
 
-### Vaddr {#banjo.examples.protocolbase/AsyncBase.Vaddr}
+### Vaddr {#AsyncBase.Vaddr}
 
 
 #### Request
@@ -274,7 +274,7 @@
 *Defined in [banjo.examples.protocolbase/protocolbase.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/protocolbase.test.fidl;l=10)*
 
 
-### Duration {#banjo.examples.protocolbase/SynchronousBase.Duration}
+### Duration {#SynchronousBase.Duration}
 
 
 #### Request
@@ -303,7 +303,7 @@
             </td>
         </tr></table>
 
-### Gpaddr {#banjo.examples.protocolbase/SynchronousBase.Gpaddr}
+### Gpaddr {#SynchronousBase.Gpaddr}
 
 
 #### Request
@@ -332,7 +332,7 @@
             </td>
         </tr></table>
 
-### Koid {#banjo.examples.protocolbase/SynchronousBase.Koid}
+### Koid {#SynchronousBase.Koid}
 
 
 #### Request
@@ -361,7 +361,7 @@
             </td>
         </tr></table>
 
-### Off {#banjo.examples.protocolbase/SynchronousBase.Off}
+### Off {#SynchronousBase.Off}
 
 
 #### Request
@@ -390,7 +390,7 @@
             </td>
         </tr></table>
 
-### Paddr {#banjo.examples.protocolbase/SynchronousBase.Paddr}
+### Paddr {#SynchronousBase.Paddr}
 
 
 #### Request
@@ -419,7 +419,7 @@
             </td>
         </tr></table>
 
-### Paddr32 {#banjo.examples.protocolbase/SynchronousBase.Paddr32}
+### Paddr32 {#SynchronousBase.Paddr32}
 
 
 #### Request
@@ -448,7 +448,7 @@
             </td>
         </tr></table>
 
-### Status {#banjo.examples.protocolbase/SynchronousBase.Status}
+### Status {#SynchronousBase.Status}
 
 
 #### Request
@@ -477,7 +477,7 @@
             </td>
         </tr></table>
 
-### Time {#banjo.examples.protocolbase/SynchronousBase.Time}
+### Time {#SynchronousBase.Time}
 
 
 #### Request
@@ -506,7 +506,7 @@
             </td>
         </tr></table>
 
-### Vaddr {#banjo.examples.protocolbase/SynchronousBase.Vaddr}
+### Vaddr {#SynchronousBase.Vaddr}
 
 
 #### Request
@@ -539,7 +539,7 @@
 *Defined in [banjo.examples.protocolbase/protocolbase.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/protocolbase.test.fidl;l=44)*
 
 
-### Duration {#banjo.examples.protocolbase/WrongTransport.Duration}
+### Duration {#WrongTransport.Duration}
 
 
 #### Request
@@ -568,7 +568,7 @@
             </td>
         </tr></table>
 
-### Gpaddr {#banjo.examples.protocolbase/WrongTransport.Gpaddr}
+### Gpaddr {#WrongTransport.Gpaddr}
 
 
 #### Request
@@ -597,7 +597,7 @@
             </td>
         </tr></table>
 
-### Koid {#banjo.examples.protocolbase/WrongTransport.Koid}
+### Koid {#WrongTransport.Koid}
 
 
 #### Request
@@ -626,7 +626,7 @@
             </td>
         </tr></table>
 
-### Off {#banjo.examples.protocolbase/WrongTransport.Off}
+### Off {#WrongTransport.Off}
 
 
 #### Request
@@ -655,7 +655,7 @@
             </td>
         </tr></table>
 
-### Paddr {#banjo.examples.protocolbase/WrongTransport.Paddr}
+### Paddr {#WrongTransport.Paddr}
 
 
 #### Request
@@ -684,7 +684,7 @@
             </td>
         </tr></table>
 
-### Paddr32 {#banjo.examples.protocolbase/WrongTransport.Paddr32}
+### Paddr32 {#WrongTransport.Paddr32}
 
 
 #### Request
@@ -713,7 +713,7 @@
             </td>
         </tr></table>
 
-### Status {#banjo.examples.protocolbase/WrongTransport.Status}
+### Status {#WrongTransport.Status}
 
 
 #### Request
@@ -742,7 +742,7 @@
             </td>
         </tr></table>
 
-### Time {#banjo.examples.protocolbase/WrongTransport.Time}
+### Time {#WrongTransport.Time}
 
 
 #### Request
@@ -771,7 +771,7 @@
             </td>
         </tr></table>
 
-### Vaddr {#banjo.examples.protocolbase/WrongTransport.Vaddr}
+### Vaddr {#WrongTransport.Vaddr}
 
 
 #### Request

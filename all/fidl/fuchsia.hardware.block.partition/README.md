@@ -9,7 +9,7 @@
 *Defined in [fuchsia.hardware.block.partition/partition.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.block.partition/partition.fidl;l=29)*
 
 
-### GetGuid {#fuchsia.hardware.block.partition/BlockPartition.GetGuid}
+### GetGuid {#BlockPartition.GetGuid}
 
 <p>Get a GUID of the partition (if one exists).</p>
 
@@ -39,7 +39,7 @@
             </td>
         </tr></table>
 
-### GetName {#fuchsia.hardware.block.partition/BlockPartition.GetName}
+### GetName {#BlockPartition.GetName}
 
 <p>Get the name of the partition (if one exists).</p>
 
@@ -70,7 +70,7 @@
 <p>Partition describes a region of one or more block devices, labelled
 with distinguishing identifiers.</p>
 
-### AttachVmo {#fuchsia.hardware.block.partition/Partition.AttachVmo}
+### AttachVmo {#Partition.AttachVmo}
 
 <p>Attaches a VMO to the currently running FIFO server.</p>
 
@@ -100,7 +100,7 @@ with distinguishing identifiers.</p>
             </td>
         </tr></table>
 
-### CloseFifo {#fuchsia.hardware.block.partition/Partition.CloseFifo}
+### CloseFifo {#Partition.CloseFifo}
 
 <p>Shuts down the fifo server, waiting for it to be ready to be started again.</p>
 <p>When this method returns, a client may safely invoke GetFifo to acquire
@@ -127,7 +127,7 @@ however, the client will have no guarantee that the next invocation of
             </td>
         </tr></table>
 
-### GetFifo {#fuchsia.hardware.block.partition/Partition.GetFifo}
+### GetFifo {#Partition.GetFifo}
 
 <p>Sets up a FIFO-based server on the block device; acquire the handle to it.</p>
 
@@ -152,7 +152,7 @@ however, the client will have no guarantee that the next invocation of
             </td>
         </tr></table>
 
-### GetInfo {#fuchsia.hardware.block.partition/Partition.GetInfo}
+### GetInfo {#Partition.GetInfo}
 
 <p>Get information about the underlying block device.</p>
 
@@ -177,7 +177,7 @@ however, the client will have no guarantee that the next invocation of
             </td>
         </tr></table>
 
-### GetInstanceGuid {#fuchsia.hardware.block.partition/Partition.GetInstanceGuid}
+### GetInstanceGuid {#Partition.GetInstanceGuid}
 
 <p>Gets the instance GUID of the partition (if one exists).
 If the partition has no instance GUID, ZX_ERR_NOT_SUPPORTED is returned.</p>
@@ -203,7 +203,7 @@ If the partition has no instance GUID, ZX_ERR_NOT_SUPPORTED is returned.</p>
             </td>
         </tr></table>
 
-### GetName {#fuchsia.hardware.block.partition/Partition.GetName}
+### GetName {#Partition.GetName}
 
 <p>Gets the name of the partition (if one exists).
 If the partition has no name, ZX_ERR_NOT_SUPPORTED is returned.</p>
@@ -229,7 +229,7 @@ If the partition has no name, ZX_ERR_NOT_SUPPORTED is returned.</p>
             </td>
         </tr></table>
 
-### GetStats {#fuchsia.hardware.block.partition/Partition.GetStats}
+### GetStats {#Partition.GetStats}
 
 <p>Returns stats about the block device on the provided buffer and optionally
 clears the counters.</p>
@@ -260,7 +260,7 @@ clears the counters.</p>
             </td>
         </tr></table>
 
-### GetTypeGuid {#fuchsia.hardware.block.partition/Partition.GetTypeGuid}
+### GetTypeGuid {#Partition.GetTypeGuid}
 
 <p>Gets the type GUID of the partition (if one exists).
 If the partition has no type GUID, ZX_ERR_NOT_SUPPORTED is returned.</p>
@@ -286,7 +286,7 @@ If the partition has no type GUID, ZX_ERR_NOT_SUPPORTED is returned.</p>
             </td>
         </tr></table>
 
-### RebindDevice {#fuchsia.hardware.block.partition/Partition.RebindDevice}
+### RebindDevice {#Partition.RebindDevice}
 
 <p>Rebinds the block device (if supported).</p>
 <p>WARNING: This is only added for parity with block device ioctls;

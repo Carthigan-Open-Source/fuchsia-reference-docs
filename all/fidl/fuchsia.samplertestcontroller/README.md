@@ -9,7 +9,7 @@
 *Defined in [fuchsia.samplertestcontroller/sampler_test_controller.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/diagnostics/sampler/tests/fidl/sampler_test_controller.test.fidl;l=12)*
 
 
-### IncrementInt {#fuchsia.samplertestcontroller/SamplerTestController.IncrementInt}
+### IncrementInt {#SamplerTestController.IncrementInt}
 
 
 #### Request
@@ -24,7 +24,7 @@
 
 
 
-### WaitForSample {#fuchsia.samplertestcontroller/SamplerTestController.WaitForSample}
+### WaitForSample {#SamplerTestController.WaitForSample}
 
 
 #### Request

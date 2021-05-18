@@ -11,7 +11,7 @@
 <p>Protocol to query a driver's metadata. This is only used to test that the
 isolateddevmgr sends test metadata correctly to drivers.</p>
 
-### GetMetadata {#fuchsia.device.manager.test/Metadata.GetMetadata}
+### GetMetadata {#Metadata.GetMetadata}
 
 <p>Recieves the metadata that the driver has been given.</p>
 

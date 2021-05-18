@@ -9,7 +9,7 @@
 *Defined in [test.component.mockrunner/runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/appmgr/integration_tests/fidl/runner.fidl;l=16)*
 
 
-### ConnectToService {#test.component.mockrunner/MockComponent.ConnectToService}
+### ConnectToService {#MockComponent.ConnectToService}
 
 
 #### Request
@@ -29,7 +29,7 @@
 
 
 
-### GetProgramMetadata {#test.component.mockrunner/MockComponent.GetProgramMetadata}
+### GetProgramMetadata {#MockComponent.GetProgramMetadata}
 
 
 #### Request
@@ -48,7 +48,7 @@
             </td>
         </tr></table>
 
-### Kill {#test.component.mockrunner/MockComponent.Kill}
+### Kill {#MockComponent.Kill}
 
 
 #### Request
@@ -63,7 +63,7 @@
 
 
 
-### PublishService {#test.component.mockrunner/MockComponent.PublishService}
+### PublishService {#MockComponent.PublishService}
 
 
 #### Request
@@ -82,7 +82,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### SetServiceDirectory {#test.component.mockrunner/MockComponent.SetServiceDirectory}
+### SetServiceDirectory {#MockComponent.SetServiceDirectory}
 
 
 #### Request
@@ -101,7 +101,7 @@
 *Defined in [test.component.mockrunner/runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/appmgr/integration_tests/fidl/runner.fidl;l=32)*
 
 
-### ConnectToComponent {#test.component.mockrunner/MockRunner.ConnectToComponent}
+### ConnectToComponent {#MockRunner.ConnectToComponent}
 
 
 #### Request
@@ -121,7 +121,7 @@
 
 
 
-### Crash {#test.component.mockrunner/MockRunner.Crash}
+### Crash {#MockRunner.Crash}
 
 
 #### Request
@@ -131,7 +131,7 @@
 
 
 
-### OnComponentCreated {#test.component.mockrunner/MockRunner.OnComponentCreated}
+### OnComponentCreated {#MockRunner.OnComponentCreated}
 
 
 
@@ -146,7 +146,7 @@
             </td>
         </tr></table>
 
-### OnComponentKilled {#test.component.mockrunner/MockRunner.OnComponentKilled}
+### OnComponentKilled {#MockRunner.OnComponentKilled}
 
 
 
@@ -165,7 +165,7 @@
 *Defined in [test.component.mockrunner/runner.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/appmgr/integration_tests/fidl/runner.fidl;l=45)*
 
 
-### Register {#test.component.mockrunner/MockRunnerRegistry.Register}
+### Register {#MockRunnerRegistry.Register}
 
 
 #### Request

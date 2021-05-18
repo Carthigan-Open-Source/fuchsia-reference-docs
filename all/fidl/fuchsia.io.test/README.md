@@ -9,7 +9,7 @@
 *Defined in [fuchsia.io.test/io.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io.test/io.test.fidl;l=96)*
 
 
-### GetConfig {#fuchsia.io.test/Io1Harness.GetConfig}
+### GetConfig {#Io1Harness.GetConfig}
 
 <p>Returns the list of properties of the filesystem.</p>
 
@@ -29,7 +29,7 @@
             </td>
         </tr></table>
 
-### GetDirectory {#fuchsia.io.test/Io1Harness.GetDirectory}
+### GetDirectory {#Io1Harness.GetDirectory}
 
 <p>Serves a directory with the given contents.</p>
 <p><code>root</code> describes the initial layout of the filesystem that will be
@@ -59,7 +59,7 @@ given <code>flags</code>.</p>
 
 
 
-### GetDirectoryWithRemoteDirectory {#fuchsia.io.test/Io1Harness.GetDirectoryWithRemoteDirectory}
+### GetDirectoryWithRemoteDirectory {#Io1Harness.GetDirectoryWithRemoteDirectory}
 
 <p>Serves a directory that holds a child <code>remote_directory</code> with name
 <code>dir_name</code>. The <code>directory_request</code> connection to the root directory
@@ -111,7 +111,7 @@ TODO(fxbug.dev/46082): Add separate io2 test harness api once we come up with a
 good enough set of functions that we have enough flexibility to create
 variable directory structures to with explicit permission settings for tests.</p>
 
-### GetEmptyDirectory {#fuchsia.io.test/Io2Harness.GetEmptyDirectory}
+### GetEmptyDirectory {#Io2Harness.GetEmptyDirectory}
 
 <p>Prepares a test case with an empty directory. The directory metadata
 and directory entires should be read-only.</p>

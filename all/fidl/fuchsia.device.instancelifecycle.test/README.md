@@ -9,7 +9,7 @@
 *Defined in [fuchsia.device.instancelifecycle.test/instancelifecycle.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/ddk-instance-lifecycle-test/instancelifecycle.test.fidl;l=16)*
 
 
-### RemoveDevice {#fuchsia.device.instancelifecycle.test/InstanceDevice.RemoveDevice}
+### RemoveDevice {#InstanceDevice.RemoveDevice}
 
 <p>Request the asynchronous removal of the main device, rather than the instance devices.</p>
 
@@ -20,7 +20,7 @@
 
 
 
-### SubscribeToLifecycle {#fuchsia.device.instancelifecycle.test/InstanceDevice.SubscribeToLifecycle}
+### SubscribeToLifecycle {#InstanceDevice.SubscribeToLifecycle}
 
 <p>Get a stream of lifecycle events for this instance device</p>
 
@@ -49,7 +49,7 @@
 *Defined in [fuchsia.device.instancelifecycle.test/instancelifecycle.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/ddk-instance-lifecycle-test/instancelifecycle.test.fidl;l=24)*
 
 
-### OnClose {#fuchsia.device.instancelifecycle.test/Lifecycle.OnClose}
+### OnClose {#Lifecycle.OnClose}
 
 <p>Sent when the Close hook is called.</p>
 
@@ -60,7 +60,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### OnOpen {#fuchsia.device.instancelifecycle.test/Lifecycle.OnOpen}
+### OnOpen {#Lifecycle.OnOpen}
 
 <p>Sent when the Open hook is called.</p>
 
@@ -71,7 +71,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### OnRelease {#fuchsia.device.instancelifecycle.test/Lifecycle.OnRelease}
+### OnRelease {#Lifecycle.OnRelease}
 
 <p>Sent when the Release hook is called.</p>
 
@@ -82,7 +82,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### OnUnbind {#fuchsia.device.instancelifecycle.test/Lifecycle.OnUnbind}
+### OnUnbind {#Lifecycle.OnUnbind}
 
 <p>Sent when the Unbind hook is called.</p>
 
@@ -97,7 +97,7 @@
 *Defined in [fuchsia.device.instancelifecycle.test/instancelifecycle.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/ddk-instance-lifecycle-test/instancelifecycle.test.fidl;l=9)*
 
 
-### CreateDevice {#fuchsia.device.instancelifecycle.test/TestDevice.CreateDevice}
+### CreateDevice {#TestDevice.CreateDevice}
 
 <p>Creates a new device that will return instance devices on open().
 |lifecycle| will provide a stream of lifecycle events for the device itself.</p>

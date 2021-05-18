@@ -9,7 +9,7 @@
 *Defined in [fuchsia.camera2/manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera2/manager.fidl;l=11)*
 
 
-### AcknowledgeDeviceEvent {#fuchsia.camera2/Manager.AcknowledgeDeviceEvent}
+### AcknowledgeDeviceEvent {#Manager.AcknowledgeDeviceEvent}
 
 <p>AcknowledgeDeviceEvent must be called after any of the above events before more
 events will be sent.</p>
@@ -21,7 +21,7 @@ events will be sent.</p>
 
 
 
-### ConnectToStream {#fuchsia.camera2/Manager.ConnectToStream}
+### ConnectToStream {#Manager.ConnectToStream}
 
 <p>Connect to a camera stream:
 <code>device_id</code> Refers to a specific device_id that has been advertised by OnDeviceAvailable.
@@ -75,7 +75,7 @@ The connection is considered to be successful once a response has been given, un
             </td>
         </tr></table>
 
-### OnDeviceAvailable {#fuchsia.camera2/Manager.OnDeviceAvailable}
+### OnDeviceAvailable {#Manager.OnDeviceAvailable}
 
 <p>Notifies the client when a camera becomes available.  A number of these events will
 be sent when a client first connects to this protocol.
@@ -107,7 +107,7 @@ of all the devices it currently knows about.
             </td>
         </tr></table>
 
-### OnDeviceMuteChanged {#fuchsia.camera2/Manager.OnDeviceMuteChanged}
+### OnDeviceMuteChanged {#Manager.OnDeviceMuteChanged}
 
 <p>Notifies the client when a camera becomes muted or unmuted.
 <code>device_id</code> refers to the device_id from the description of a previous OnDeviceAvailable
@@ -130,7 +130,7 @@ call.</p>
             </td>
         </tr></table>
 
-### OnDeviceUnavailable {#fuchsia.camera2/Manager.OnDeviceUnavailable}
+### OnDeviceUnavailable {#Manager.OnDeviceUnavailable}
 
 <p>Notifies the client when a camera becomes unavailable.</p>
 
@@ -150,7 +150,7 @@ call.</p>
 *Defined in [fuchsia.camera2/manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera2/manager.fidl;l=54)*
 
 
-### Mute {#fuchsia.camera2/MuteControl.Mute}
+### Mute {#MuteControl.Mute}
 
 <p>Mutes a camera.  This is independent from stopping or closing a stream.  A muted
 camera will not produce any more images until
@@ -179,7 +179,7 @@ will not produce frames until the camera is unmuted.
             </td>
         </tr></table>
 
-### Unmute {#fuchsia.camera2/MuteControl.Unmute}
+### Unmute {#MuteControl.Unmute}
 
 
 #### Request
@@ -207,7 +207,7 @@ will not produce frames until the camera is unmuted.
 *Defined in [fuchsia.camera2/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.camera2/stream.fidl;l=77)*
 
 
-### AcknowledgeFrameError {#fuchsia.camera2/Stream.AcknowledgeFrameError}
+### AcknowledgeFrameError {#Stream.AcknowledgeFrameError}
 
 <p>Provides flow control for receiving frame errors. See OnFrameAvailable comment.</p>
 
@@ -218,7 +218,7 @@ will not produce frames until the camera is unmuted.
 
 
 
-### GetBuffers {#fuchsia.camera2/Stream.GetBuffers}
+### GetBuffers {#Stream.GetBuffers}
 
 <p>Returns a token to the buffers that are being used to output frames on the stream. The
 token is <code>dispensable</code> which means it doesn't have to be turned in to sysmem for allocation
@@ -242,7 +242,7 @@ on the token will fail.</p>
             </td>
         </tr></table>
 
-### GetImageFormats {#fuchsia.camera2/Stream.GetImageFormats}
+### GetImageFormats {#Stream.GetImageFormats}
 
 <p>Get the image formats that this stream supports.</p>
 
@@ -262,7 +262,7 @@ on the token will fail.</p>
             </td>
         </tr></table>
 
-### OnFrameAvailable {#fuchsia.camera2/Stream.OnFrameAvailable}
+### OnFrameAvailable {#Stream.OnFrameAvailable}
 
 <p>Sent by the driver to the client when a frame is available for processing,
 or an error occurred.  The frame is considered read-locked by the client
@@ -283,7 +283,7 @@ another OnFrameAvailable will be called with an error frame.</p>
             </td>
         </tr></table>
 
-### ReleaseFrame {#fuchsia.camera2/Stream.ReleaseFrame}
+### ReleaseFrame {#Stream.ReleaseFrame}
 
 <p>Unlocks the specified frame, allowing the driver to reuse the memory.</p>
 
@@ -299,7 +299,7 @@ another OnFrameAvailable will be called with an error frame.</p>
 
 
 
-### SetImageFormat {#fuchsia.camera2/Stream.SetImageFormat}
+### SetImageFormat {#Stream.SetImageFormat}
 
 <p>Change the image format of the stream. This is called when clients want
 to dynamically change the resolution of the stream while the streaming is
@@ -326,7 +326,7 @@ is going on.</p>
             </td>
         </tr></table>
 
-### SetRegionOfInterest {#fuchsia.camera2/Stream.SetRegionOfInterest}
+### SetRegionOfInterest {#Stream.SetRegionOfInterest}
 
 <p>Data operations
 This is used by clients to provide inputs for region of interest
@@ -371,7 +371,7 @@ return an error.</p>
             </td>
         </tr></table>
 
-### Start {#fuchsia.camera2/Stream.Start}
+### Start {#Stream.Start}
 
 <p>Control Operations
 Starts the streaming of frames.</p>
@@ -383,7 +383,7 @@ Starts the streaming of frames.</p>
 
 
 
-### Stop {#fuchsia.camera2/Stream.Stop}
+### Stop {#Stream.Stop}
 
 <p>Stops the streaming of frames.</p>
 

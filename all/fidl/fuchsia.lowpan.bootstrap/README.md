@@ -12,7 +12,7 @@
 an existing Thread implementation to ensure continuity of the Thread network and
 other thread settings.</p>
 
-### ImportSettings {#fuchsia.lowpan.bootstrap/Thread.ImportSettings}
+### ImportSettings {#Thread.ImportSettings}
 
 <p>Import a json data file containing the Thread configuration as created by
 [ThreadConfigManager]

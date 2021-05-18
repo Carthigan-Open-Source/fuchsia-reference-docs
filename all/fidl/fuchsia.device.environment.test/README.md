@@ -9,7 +9,7 @@
 *Defined in [fuchsia.device.environment.test/environment.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/ddk-environment-test/environment.test.fidl;l=7)*
 
 
-### GetServiceList {#fuchsia.device.environment.test/TestDevice.GetServiceList}
+### GetServiceList {#TestDevice.GetServiceList}
 
 <p>Returns a list of all services available under /svc/.</p>
 

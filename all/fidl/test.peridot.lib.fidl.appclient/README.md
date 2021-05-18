@@ -9,7 +9,7 @@
 *Defined in [test.peridot.lib.fidl.appclient/app_client_unittest.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/modular/lib/fidl/app_client_unittest.fidl;l=10)*
 
 
-### Terminate {#test.peridot.lib.fidl.appclient/TerminateService.Terminate}
+### Terminate {#TerminateService.Terminate}
 
 
 #### Request

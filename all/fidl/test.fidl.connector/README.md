@@ -9,7 +9,7 @@
 *Defined in [test.fidl.connector/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/lib/fidl-connector/test.fidl;l=9)*
 
 
-### Disconnect {#test.fidl.connector/Test.Disconnect}
+### Disconnect {#Test.Disconnect}
 
 
 #### Request
@@ -23,7 +23,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### Ping {#test.fidl.connector/Test.Ping}
+### Ping {#Test.Ping}
 
 
 #### Request

@@ -9,7 +9,7 @@
 *Defined in [fuchsia.hardware.ge2d/ge2d.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.ge2d/ge2d.fidl;l=40)*
 
 
-### InitTaskInPlaceWaterMark {#fuchsia.hardware.ge2d/Ge2d.InitTaskInPlaceWaterMark}
+### InitTaskInPlaceWaterMark {#Ge2d.InitTaskInPlaceWaterMark}
 
 
 #### Request
@@ -68,7 +68,7 @@
             </td>
         </tr></table>
 
-### InitTaskResize {#fuchsia.hardware.ge2d/Ge2d.InitTaskResize}
+### InitTaskResize {#Ge2d.InitTaskResize}
 
 
 #### Request
@@ -137,7 +137,7 @@
             </td>
         </tr></table>
 
-### InitTaskWaterMark {#fuchsia.hardware.ge2d/Ge2d.InitTaskWaterMark}
+### InitTaskWaterMark {#Ge2d.InitTaskWaterMark}
 
 
 #### Request
@@ -201,7 +201,7 @@
             </td>
         </tr></table>
 
-### ProcessFrame {#fuchsia.hardware.ge2d/Ge2d.ProcessFrame}
+### ProcessFrame {#Ge2d.ProcessFrame}
 
 
 #### Request
@@ -235,7 +235,7 @@
             </td>
         </tr></table>
 
-### ReleaseFrame {#fuchsia.hardware.ge2d/Ge2d.ReleaseFrame}
+### ReleaseFrame {#Ge2d.ReleaseFrame}
 
 
 #### Request
@@ -255,7 +255,7 @@
 
 
 
-### RemoveTask {#fuchsia.hardware.ge2d/Ge2d.RemoveTask}
+### RemoveTask {#Ge2d.RemoveTask}
 
 
 #### Request
@@ -270,7 +270,7 @@
 
 
 
-### SetCropRect {#fuchsia.hardware.ge2d/Ge2d.SetCropRect}
+### SetCropRect {#Ge2d.SetCropRect}
 
 
 #### Request
@@ -290,7 +290,7 @@
 
 
 
-### SetInputAndOutputResolution {#fuchsia.hardware.ge2d/Ge2d.SetInputAndOutputResolution}
+### SetInputAndOutputResolution {#Ge2d.SetInputAndOutputResolution}
 
 
 #### Request
@@ -319,7 +319,7 @@
             </td>
         </tr></table>
 
-### SetOutputResolution {#fuchsia.hardware.ge2d/Ge2d.SetOutputResolution}
+### SetOutputResolution {#Ge2d.SetOutputResolution}
 
 
 #### Request

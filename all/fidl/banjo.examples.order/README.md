@@ -9,7 +9,7 @@
 *Defined in [banjo.examples.order/order.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/order.test.fidl;l=26)*
 
 
-### DoSomething {#banjo.examples.order/IiInterface.DoSomething}
+### DoSomething {#IiInterface.DoSomething}
 
 
 #### Request

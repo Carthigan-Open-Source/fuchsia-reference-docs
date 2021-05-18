@@ -10,7 +10,7 @@
 
 <p>Value change notification callback of the |EnableNotifications| function.</p>
 
-### Callback {#fuchsia.hardware.bt.gattsvc/BtGattNotificationValue.Callback}
+### Callback {#BtGattNotificationValue.Callback}
 
 
 #### Request
@@ -38,7 +38,7 @@
 *Defined in [fuchsia.hardware.bt.gattsvc/bt-gatt-svc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.bt.gattsvc/bt-gatt-svc.fidl;l=92)*
 
 
-### Connect {#fuchsia.hardware.bt.gattsvc/BtGattSvc.Connect}
+### Connect {#BtGattSvc.Connect}
 
 <p>Connects to and starts characteristic discovery on the remote service.</p>
 <p>|status| will contain the result of the characteristic discovery procedure if it was
@@ -66,7 +66,7 @@ has been called successfully and the |status| callback has been called with succ
             </td>
         </tr></table>
 
-### EnableNotifications {#fuchsia.hardware.bt.gattsvc/BtGattSvc.EnableNotifications}
+### EnableNotifications {#BtGattSvc.EnableNotifications}
 
 <p>Enables notifications from the characteristic with the given ID. Returns
 <code>ZX_ERR_BAD_STATE</code> if the service has not been started yet.</p>
@@ -105,7 +105,7 @@ of this operation.</p>
             </td>
         </tr></table>
 
-### ReadCharacteristic {#fuchsia.hardware.bt.gattsvc/BtGattSvc.ReadCharacteristic}
+### ReadCharacteristic {#BtGattSvc.ReadCharacteristic}
 
 <p>Reads the value of the characteristic with the given ID.</p>
 
@@ -140,7 +140,7 @@ of this operation.</p>
             </td>
         </tr></table>
 
-### ReadLongCharacteristic {#fuchsia.hardware.bt.gattsvc/BtGattSvc.ReadLongCharacteristic}
+### ReadLongCharacteristic {#BtGattSvc.ReadLongCharacteristic}
 
 <p>Reads the long value of the characteristic with the given ID.</p>
 
@@ -185,7 +185,7 @@ of this operation.</p>
             </td>
         </tr></table>
 
-### Stop {#fuchsia.hardware.bt.gattsvc/BtGattSvc.Stop}
+### Stop {#BtGattSvc.Stop}
 
 <p>Stops this service and unregisters previously registered callbacks.</p>
 
@@ -200,7 +200,7 @@ of this operation.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### WriteCharacteristic {#fuchsia.hardware.bt.gattsvc/BtGattSvc.WriteCharacteristic}
+### WriteCharacteristic {#BtGattSvc.WriteCharacteristic}
 
 <p>Writes a characteristic with the given ID. Automatically handles long writes
 if required by the mtu size.</p>

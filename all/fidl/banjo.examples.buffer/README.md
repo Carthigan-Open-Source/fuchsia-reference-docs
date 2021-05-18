@@ -9,7 +9,7 @@
 *Defined in [banjo.examples.buffer/buffer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/buffer.test.fidl;l=12)*
 
 
-### DoSomething {#banjo.examples.buffer/SomeMethods.DoSomething}
+### DoSomething {#SomeMethods.DoSomething}
 
 
 #### Request

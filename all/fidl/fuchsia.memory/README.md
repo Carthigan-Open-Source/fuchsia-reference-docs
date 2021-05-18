@@ -10,7 +10,7 @@
 
 <p>Interface used to debug the singleton memory_monitor instance.</p>
 
-### SignalMemoryPressure {#fuchsia.memory/Debugger.SignalMemoryPressure}
+### SignalMemoryPressure {#Debugger.SignalMemoryPressure}
 
 <p>Signals registered watchers of the fuchsia.memorypressure service with
 the specified memory pressure level. Intended for debugging only. Does
@@ -34,7 +34,7 @@ kernel memory reclamation tasks.</p>
 
 <p>Interface used to register for memory notifications.</p>
 
-### Watch {#fuchsia.memory/Monitor.Watch}
+### Watch {#Monitor.Watch}
 
 
 #### Request
@@ -54,7 +54,7 @@ kernel memory reclamation tasks.</p>
 
 <p>A watcher for memory changes</p>
 
-### OnChange {#fuchsia.memory/Watcher.OnChange}
+### OnChange {#Watcher.OnChange}
 
 
 #### Request

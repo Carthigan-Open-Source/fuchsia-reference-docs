@@ -9,7 +9,7 @@
 *Defined in [test.fidlcodec.sys/sys.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl_codec/testdata/sys.test.fidl;l=57)*
 
 
-### Detach {#test.fidlcodec.sys/ComponentController.Detach}
+### Detach {#ComponentController.Detach}
 
 
 #### Request
@@ -19,7 +19,7 @@
 
 
 
-### Kill {#test.fidlcodec.sys/ComponentController.Kill}
+### Kill {#ComponentController.Kill}
 
 
 #### Request
@@ -29,7 +29,7 @@
 
 
 
-### OnDirectoryReady {#test.fidlcodec.sys/ComponentController.OnDirectoryReady}
+### OnDirectoryReady {#ComponentController.OnDirectoryReady}
 
 
 
@@ -39,7 +39,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### OnTerminated {#test.fidlcodec.sys/ComponentController.OnTerminated}
+### OnTerminated {#ComponentController.OnTerminated}
 
 
 
@@ -63,7 +63,7 @@
 *Defined in [test.fidlcodec.sys/sys.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl_codec/testdata/sys.test.fidl;l=139)*
 
 
-### CreateNestedEnvironment {#test.fidlcodec.sys/Environment.CreateNestedEnvironment}
+### CreateNestedEnvironment {#Environment.CreateNestedEnvironment}
 
 
 #### Request
@@ -98,7 +98,7 @@
 
 
 
-### GetDirectory {#test.fidlcodec.sys/Environment.GetDirectory}
+### GetDirectory {#Environment.GetDirectory}
 
 
 #### Request
@@ -113,7 +113,7 @@
 
 
 
-### GetLauncher {#test.fidlcodec.sys/Environment.GetLauncher}
+### GetLauncher {#Environment.GetLauncher}
 
 
 #### Request
@@ -128,7 +128,7 @@
 
 
 
-### GetServices {#test.fidlcodec.sys/Environment.GetServices}
+### GetServices {#Environment.GetServices}
 
 
 #### Request
@@ -147,7 +147,7 @@
 *Defined in [test.fidlcodec.sys/sys.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl_codec/testdata/sys.test.fidl;l=96)*
 
 
-### Detach {#test.fidlcodec.sys/EnvironmentController.Detach}
+### Detach {#EnvironmentController.Detach}
 
 
 #### Request
@@ -157,7 +157,7 @@
 
 
 
-### Kill {#test.fidlcodec.sys/EnvironmentController.Kill}
+### Kill {#EnvironmentController.Kill}
 
 
 #### Request
@@ -171,7 +171,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### OnCreated {#test.fidlcodec.sys/EnvironmentController.OnCreated}
+### OnCreated {#EnvironmentController.OnCreated}
 
 
 
@@ -185,7 +185,7 @@
 *Defined in [test.fidlcodec.sys/sys.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl_codec/testdata/sys.test.fidl;l=200)*
 
 
-### GetJob {#test.fidlcodec.sys/JobProvider.GetJob}
+### GetJob {#JobProvider.GetJob}
 
 
 #### Request
@@ -208,7 +208,7 @@
 *Defined in [test.fidlcodec.sys/sys.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl_codec/testdata/sys.test.fidl;l=276)*
 
 
-### CreateComponent {#test.fidlcodec.sys/Launcher.CreateComponent}
+### CreateComponent {#Launcher.CreateComponent}
 
 
 #### Request
@@ -232,7 +232,7 @@
 *Defined in [test.fidlcodec.sys/sys.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl_codec/testdata/sys.test.fidl;l=293)*
 
 
-### LoadUrl {#test.fidlcodec.sys/Loader.LoadUrl}
+### LoadUrl {#Loader.LoadUrl}
 
 
 #### Request
@@ -260,7 +260,7 @@
 *Defined in [test.fidlcodec.sys/sys.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl_codec/testdata/sys.test.fidl;l=377)*
 
 
-### ConnectToService {#test.fidlcodec.sys/Provider.ConnectToService}
+### ConnectToService {#Provider.ConnectToService}
 
 
 #### Request
@@ -284,7 +284,7 @@
 *Defined in [test.fidlcodec.sys/sys.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl_codec/testdata/sys.test.fidl;l=354)*
 
 
-### StartComponent {#test.fidlcodec.sys/Runner.StartComponent}
+### StartComponent {#Runner.StartComponent}
 
 
 #### Request

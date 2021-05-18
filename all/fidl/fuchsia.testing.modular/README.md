@@ -9,7 +9,7 @@
 *Defined in [fuchsia.testing.modular/test_service.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/modular/tests/test_service.test.fidl;l=9)*
 
 
-### GetMessage {#fuchsia.testing.modular/TestProtocol.GetMessage}
+### GetMessage {#TestProtocol.GetMessage}
 
 
 #### Request

@@ -9,7 +9,7 @@
 *Defined in [fuchsia.netstack/netstack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.netstack/netstack.fidl;l=92)*
 
 
-### AddEthernetDevice {#fuchsia.netstack/Netstack.AddEthernetDevice}
+### AddEthernetDevice {#Netstack.AddEthernetDevice}
 
 <p>Adds a new interface backed by the given ethernet device.</p>
 
@@ -44,7 +44,7 @@
             </td>
         </tr></table>
 
-### BridgeInterfaces {#fuchsia.netstack/Netstack.BridgeInterfaces}
+### BridgeInterfaces {#Netstack.BridgeInterfaces}
 
 <p>Creates a bridge and returns the newly created nicid or an
 error if the creation fails.</p>
@@ -75,7 +75,7 @@ error if the creation fails.</p>
             </td>
         </tr></table>
 
-### GetDhcpClient {#fuchsia.netstack/Netstack.GetDhcpClient}
+### GetDhcpClient {#Netstack.GetDhcpClient}
 
 
 #### Request
@@ -104,7 +104,7 @@ error if the creation fails.</p>
             </td>
         </tr></table>
 
-### GetInterfaces {#fuchsia.netstack/Netstack.GetInterfaces}
+### GetInterfaces {#Netstack.GetInterfaces}
 
 <p>Returns the list of registered network interfaces.</p>
 
@@ -124,7 +124,7 @@ error if the creation fails.</p>
             </td>
         </tr></table>
 
-### GetRouteTable {#fuchsia.netstack/Netstack.GetRouteTable}
+### GetRouteTable {#Netstack.GetRouteTable}
 
 <p>Returns current route table.</p>
 
@@ -144,7 +144,7 @@ error if the creation fails.</p>
             </td>
         </tr></table>
 
-### RemoveInterfaceAddress {#fuchsia.netstack/Netstack.RemoveInterfaceAddress}
+### RemoveInterfaceAddress {#Netstack.RemoveInterfaceAddress}
 
 <p>Removes the address for the interface with the given nicid.
 Masks off addr.PrefixLen bits from addr.Addr to set the subnet.</p>
@@ -180,7 +180,7 @@ Masks off addr.PrefixLen bits from addr.Addr to set the subnet.</p>
             </td>
         </tr></table>
 
-### SetInterfaceAddress {#fuchsia.netstack/Netstack.SetInterfaceAddress}
+### SetInterfaceAddress {#Netstack.SetInterfaceAddress}
 
 <p>Sets the address for the interface with the given nicid.
 Masks off addr.PrefixLen bits from addr.Addr to set the subnet.</p>
@@ -216,7 +216,7 @@ Masks off addr.PrefixLen bits from addr.Addr to set the subnet.</p>
             </td>
         </tr></table>
 
-### SetInterfaceMetric {#fuchsia.netstack/Netstack.SetInterfaceMetric}
+### SetInterfaceMetric {#Netstack.SetInterfaceMetric}
 
 <p>Sets the route metric for the interface with the given nicid.</p>
 
@@ -246,7 +246,7 @@ Masks off addr.PrefixLen bits from addr.Addr to set the subnet.</p>
             </td>
         </tr></table>
 
-### SetInterfaceStatus {#fuchsia.netstack/Netstack.SetInterfaceStatus}
+### SetInterfaceStatus {#Netstack.SetInterfaceStatus}
 
 <p>Sets the status (up or down) for the interface with the given nicid.</p>
 
@@ -267,7 +267,7 @@ Masks off addr.PrefixLen bits from addr.Addr to set the subnet.</p>
 
 
 
-### StartRouteTableTransaction {#fuchsia.netstack/Netstack.StartRouteTableTransaction}
+### StartRouteTableTransaction {#Netstack.StartRouteTableTransaction}
 
 <p>Begin a route transaction to synchronize updates to the route table.</p>
 <p>Returns <code>ZX_OK</code> if a transaction can be started; <code>ZX_ERR_SHOULD_WAIT</code> if a transaction is
@@ -298,7 +298,7 @@ currently in progress.</p>
 *Defined in [fuchsia.netstack/netstack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.netstack/netstack.fidl;l=135)*
 
 
-### AddRoute {#fuchsia.netstack/RouteTableTransaction.AddRoute}
+### AddRoute {#RouteTableTransaction.AddRoute}
 
 
 #### Request
@@ -322,7 +322,7 @@ currently in progress.</p>
             </td>
         </tr></table>
 
-### DelRoute {#fuchsia.netstack/RouteTableTransaction.DelRoute}
+### DelRoute {#RouteTableTransaction.DelRoute}
 
 
 #### Request

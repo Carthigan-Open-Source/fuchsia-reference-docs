@@ -12,7 +12,7 @@
 <p>The device is controlled through a socket that can Read/Write HID reports. When the socket
 is closed the device will remove itself from the system.</p>
 
-### MakeHidDevice {#fuchsia.hardware.hidctl/Device.MakeHidDevice}
+### MakeHidDevice {#Device.MakeHidDevice}
 
 <p>Create a fake HID device with a given report descriptor. Returns a
 socket that can Read/Write HID reports.</p>

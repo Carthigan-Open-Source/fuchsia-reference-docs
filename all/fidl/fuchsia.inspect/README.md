@@ -18,7 +18,7 @@ in memory. Clients are recommended to traverse the trees in depth-first
 order to reduce memory usage. Serving components are free to deny
 connections to avoid unbounded memory usage.</p>
 
-### GetContent {#fuchsia.inspect/Tree.GetContent}
+### GetContent {#Tree.GetContent}
 
 <p>Get the content for the Inspect VMO backing this tree.</p>
 <p>So long as the Tree connection is still maintained, the contents
@@ -44,7 +44,7 @@ requests for the same Tree.</p>
             </td>
         </tr></table>
 
-### ListChildNames {#fuchsia.inspect/Tree.ListChildNames}
+### ListChildNames {#Tree.ListChildNames}
 
 <p>Iterate over the names of Trees that are children of this Tree.</p>
 <p>The underlying list of children may change in between calls to
@@ -62,7 +62,7 @@ ListChildNames and OpenChild.</p>
 
 
 
-### OpenChild {#fuchsia.inspect/Tree.OpenChild}
+### OpenChild {#Tree.OpenChild}
 
 <p>Open a child Tree by name.</p>
 <p>If the child cannot be opened, the given request is closed.</p>
@@ -89,7 +89,7 @@ ListChildNames and OpenChild.</p>
 
 <p>Iterator protocol for listing the names of children of a particular Tree.</p>
 
-### GetNext {#fuchsia.inspect/TreeNameIterator.GetNext}
+### GetNext {#TreeNameIterator.GetNext}
 
 <p>Get the next batch of names.</p>
 <p>Returns an empty vector and closes the channel when no more names are present.

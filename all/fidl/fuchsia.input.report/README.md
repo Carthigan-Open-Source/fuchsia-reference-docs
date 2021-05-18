@@ -14,7 +14,7 @@ reports for each client that connects. Reports are removed from the FIFO
 once they are read by the client. If the FIFO is full, it will drop the
 oldest report to make room for an incoming report.</p>
 
-### GetDescriptor {#fuchsia.input.report/InputDevice.GetDescriptor}
+### GetDescriptor {#InputDevice.GetDescriptor}
 
 <p>Gets the device descriptor for this device.</p>
 
@@ -34,7 +34,7 @@ oldest report to make room for an incoming report.</p>
             </td>
         </tr></table>
 
-### GetFeatureReport {#fuchsia.input.report/InputDevice.GetFeatureReport}
+### GetFeatureReport {#InputDevice.GetFeatureReport}
 
 <p>Get the feature report for a given device. This requests the state of
 the device's features.</p>
@@ -55,7 +55,7 @@ the device's features.</p>
             </td>
         </tr></table>
 
-### GetInputReportsReader {#fuchsia.input.report/InputDevice.GetInputReportsReader}
+### GetInputReportsReader {#InputDevice.GetInputReportsReader}
 
 <p>Open a new InputReportsReader on this device. Each reader receives
 their own reports.</p>
@@ -72,7 +72,7 @@ their own reports.</p>
 
 
 
-### SendOutputReport {#fuchsia.input.report/InputDevice.SendOutputReport}
+### SendOutputReport {#InputDevice.SendOutputReport}
 
 <p>Send a single output report to the device. This will throw an error
 if the output report does not follow the OutputDescriptor.</p>
@@ -98,7 +98,7 @@ if the output report does not follow the OutputDescriptor.</p>
             </td>
         </tr></table>
 
-### SetFeatureReport {#fuchsia.input.report/InputDevice.SetFeatureReport}
+### SetFeatureReport {#InputDevice.SetFeatureReport}
 
 <p>Set the feature report for a given device. This sets the state of
 the device's features.</p>
@@ -132,7 +132,7 @@ When ReadInputReports is called it drains the InputReports FIFO.
 If too many InputReports are created before the FIFO is drained, then
 the oldest InputReport will be silently discarded.</p>
 
-### ReadInputReports {#fuchsia.input.report/InputReportsReader.ReadInputReports}
+### ReadInputReports {#InputReportsReader.ReadInputReports}
 
 <p>This is a Hanging-Get function to read the reports in the
 InputReport FIFO. This will not reply until there is at least one

@@ -9,7 +9,7 @@
 *Defined in [test.processbuilder/test_util.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/process_builder/test_util.test.fidl;l=13)*
 
 
-### DumpNamespace {#test.processbuilder/Util.DumpNamespace}
+### DumpNamespace {#Util.DumpNamespace}
 
 
 #### Request
@@ -28,7 +28,7 @@
             </td>
         </tr></table>
 
-### GetArgumentCount {#test.processbuilder/Util.GetArgumentCount}
+### GetArgumentCount {#Util.GetArgumentCount}
 
 
 #### Request
@@ -47,7 +47,7 @@
             </td>
         </tr></table>
 
-### GetArguments {#test.processbuilder/Util.GetArguments}
+### GetArguments {#Util.GetArguments}
 
 
 #### Request
@@ -66,7 +66,7 @@
             </td>
         </tr></table>
 
-### GetEnvironment {#test.processbuilder/Util.GetEnvironment}
+### GetEnvironment {#Util.GetEnvironment}
 
 
 #### Request
@@ -85,7 +85,7 @@
             </td>
         </tr></table>
 
-### GetEnvironmentCount {#test.processbuilder/Util.GetEnvironmentCount}
+### GetEnvironmentCount {#Util.GetEnvironmentCount}
 
 
 #### Request
@@ -104,7 +104,7 @@
             </td>
         </tr></table>
 
-### GetLifecycleKoid {#test.processbuilder/Util.GetLifecycleKoid}
+### GetLifecycleKoid {#Util.GetLifecycleKoid}
 
 
 #### Request
@@ -123,7 +123,7 @@
             </td>
         </tr></table>
 
-### ReadFile {#test.processbuilder/Util.ReadFile}
+### ReadFile {#Util.ReadFile}
 
 
 #### Request

@@ -12,7 +12,7 @@ This API is not to be used within the Fuchsia tree.</p>
 
 <p>Registry that hosts APIs on behalf of clients.</p>
 
-### RegisterApi {#fuchsia.castsetup/ApiRegistry.RegisterApi}
+### RegisterApi {#ApiRegistry.RegisterApi}
 
 <p>Registers an API that may accept incoming data.</p>
 <p><code>path</code> identifies how to access the API. If multiple registrations occur with
@@ -54,7 +54,7 @@ adhere to.</p>
 
 <p>Registered API that handles an incoming request.</p>
 
-### HandleRequest {#fuchsia.castsetup/ApiRequestHandler.HandleRequest}
+### HandleRequest {#ApiRequestHandler.HandleRequest}
 
 <p>Called to handle a request to this setup API. The request <code>data</code> is JSON.
 The response <code>data</code> must be JSON.</p>
@@ -90,7 +90,7 @@ The response <code>data</code> must be JSON.</p>
 
 <p>Interface that allows watching of changes to the cast setup state.</p>
 
-### Watch {#fuchsia.castsetup/StateWatcher.Watch}
+### Watch {#StateWatcher.Watch}
 
 <p>Will immediately return on first call; subsequent calls will return on
 change.</p>

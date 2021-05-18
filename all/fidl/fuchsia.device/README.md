@@ -10,7 +10,7 @@
 
 <p>Interface for manipulating a device in a devhost</p>
 
-### Bind {#fuchsia.device/Controller.Bind}
+### Bind {#Controller.Bind}
 
 <p>Attempt to bind the requested driver to this device. This should just be the name of the
 shared object for the driver e.g. &quot;fvm.so&quot;. A full path can be specified but this is
@@ -37,7 +37,7 @@ deprecated.</p>
             </td>
         </tr></table>
 
-### ConfigureAutoSuspend {#fuchsia.device/Controller.ConfigureAutoSuspend}
+### ConfigureAutoSuspend {#Controller.ConfigureAutoSuspend}
 
 <p>Configure autosuspend of device to this deepest sleep state.</p>
 
@@ -67,7 +67,7 @@ deprecated.</p>
             </td>
         </tr></table>
 
-### GetCurrentPerformanceState {#fuchsia.device/Controller.GetCurrentPerformanceState}
+### GetCurrentPerformanceState {#Controller.GetCurrentPerformanceState}
 
 <p>Gets the current performance state of the device.
 out_state is the state_id published via GetDevicePerformanceStates.
@@ -90,7 +90,7 @@ state that the device will be in, after it is resumed.</p>
             </td>
         </tr></table>
 
-### GetDeviceName {#fuchsia.device/Controller.GetDeviceName}
+### GetDeviceName {#Controller.GetDeviceName}
 
 <p>Return the name of the device</p>
 
@@ -110,7 +110,7 @@ state that the device will be in, after it is resumed.</p>
             </td>
         </tr></table>
 
-### GetDevicePerformanceStates {#fuchsia.device/Controller.GetDevicePerformanceStates}
+### GetDevicePerformanceStates {#Controller.GetDevicePerformanceStates}
 
 <p>Gets the device performance states. Used by the system wide power manager
 to manage power for this device.</p>
@@ -136,7 +136,7 @@ to manage power for this device.</p>
             </td>
         </tr></table>
 
-### GetDevicePowerCaps {#fuchsia.device/Controller.GetDevicePowerCaps}
+### GetDevicePowerCaps {#Controller.GetDevicePowerCaps}
 
 <p>Gets the device power capabilities. Used by the system wide power manager
 to manage power for this device.</p>
@@ -157,7 +157,7 @@ to manage power for this device.</p>
             </td>
         </tr></table>
 
-### GetDriverLogFlags {#fuchsia.device/Controller.GetDriverLogFlags}
+### GetDriverLogFlags {#Controller.GetDriverLogFlags}
 
 <p>Return the current logging flags for this device's driver</p>
 
@@ -182,7 +182,7 @@ to manage power for this device.</p>
             </td>
         </tr></table>
 
-### GetDriverName {#fuchsia.device/Controller.GetDriverName}
+### GetDriverName {#Controller.GetDriverName}
 
 <p>Return the name of the driver managing this the device</p>
 
@@ -207,7 +207,7 @@ to manage power for this device.</p>
             </td>
         </tr></table>
 
-### GetEventHandle {#fuchsia.device/Controller.GetEventHandle}
+### GetEventHandle {#Controller.GetEventHandle}
 
 <p>Get an event for monitoring device conditions (see <code>DEVICE_SIGNAL_*</code> constants)</p>
 
@@ -232,7 +232,7 @@ to manage power for this device.</p>
             </td>
         </tr></table>
 
-### GetPowerStateMapping {#fuchsia.device/Controller.GetPowerStateMapping}
+### GetPowerStateMapping {#Controller.GetPowerStateMapping}
 
 <p>Get the mapping between system power states to device power states. Used by the system
 wide power manager to manage power for this device.</p>
@@ -253,7 +253,7 @@ wide power manager to manage power for this device.</p>
             </td>
         </tr></table>
 
-### GetTopologicalPath {#fuchsia.device/Controller.GetTopologicalPath}
+### GetTopologicalPath {#Controller.GetTopologicalPath}
 
 <p>Return the topological path for this device</p>
 
@@ -273,7 +273,7 @@ wide power manager to manage power for this device.</p>
             </td>
         </tr></table>
 
-### Rebind {#fuchsia.device/Controller.Rebind}
+### Rebind {#Controller.Rebind}
 
 <p>This api will unbind all the children of this device and bind the
 requested driver. If the driver is empty, it will autobind.
@@ -301,7 +301,7 @@ call.</p>
             </td>
         </tr></table>
 
-### Resume {#fuchsia.device/Controller.Resume}
+### Resume {#Controller.Resume}
 
 <p>Transition this device from a sleep state to a working state.
 out_power_state is the power state the device is currently in.
@@ -343,7 +343,7 @@ in this case.</p>
             </td>
         </tr></table>
 
-### RunCompatibilityTests {#fuchsia.device/Controller.RunCompatibilityTests}
+### RunCompatibilityTests {#Controller.RunCompatibilityTests}
 
 <p>Runs compatibility tests for the driver that binds to this device.
 The <code>hook_wait_time</code> is the time that the driver expects to take for
@@ -371,7 +371,7 @@ Returns whether the driver passed the compatibility check.</p>
             </td>
         </tr></table>
 
-### ScheduleUnbind {#fuchsia.device/Controller.ScheduleUnbind}
+### ScheduleUnbind {#Controller.ScheduleUnbind}
 
 <p>Disconnect this device and allow its parent to be bound again.
 This may not complete before it returns.</p>
@@ -392,7 +392,7 @@ This may not complete before it returns.</p>
             </td>
         </tr></table>
 
-### SetDriverLogFlags {#fuchsia.device/Controller.SetDriverLogFlags}
+### SetDriverLogFlags {#Controller.SetDriverLogFlags}
 
 <p>Set the logging flags for this device's driver.
 Each set bit in <code>clear_flags</code> will be cleared in the log flags state.
@@ -424,7 +424,7 @@ Each set bit in <code>set_flags</code> will then be set in the log flags state.<
             </td>
         </tr></table>
 
-### SetPerformanceState {#fuchsia.device/Controller.SetPerformanceState}
+### SetPerformanceState {#Controller.SetPerformanceState}
 
 <p>Set the performance state of this device to the requested performance state. This is only
 called for the current device and none of the descendants are aware of the state
@@ -464,7 +464,7 @@ is the state that the device is currently in.</p>
             </td>
         </tr></table>
 
-### Suspend {#fuchsia.device/Controller.Suspend}
+### Suspend {#Controller.Suspend}
 
 <p>Transition this device from a working to a sleep state or from a sleep state to a deeper sleep
 state.
@@ -497,7 +497,7 @@ On failure, the out_state is the state the device is currently in.</p>
             </td>
         </tr></table>
 
-### UnbindChildren {#fuchsia.device/Controller.UnbindChildren}
+### UnbindChildren {#Controller.UnbindChildren}
 
 <p>This api will unbind all the children of this device synchronously.
 This will avoid watching for device removal by the clients.</p>
@@ -518,7 +518,7 @@ This will avoid watching for device removal by the clients.</p>
             </td>
         </tr></table>
 
-### UpdatePowerStateMapping {#fuchsia.device/Controller.UpdatePowerStateMapping}
+### UpdatePowerStateMapping {#Controller.UpdatePowerStateMapping}
 
 <p>Updates the mapping between system power states to device power states. Used by the system
 wide power manager to manage power for this device</p>
@@ -549,7 +549,7 @@ wide power manager to manage power for this device</p>
 
 <p>Interface for getting device names.</p>
 
-### GetDeviceName {#fuchsia.device/NameProvider.GetDeviceName}
+### GetDeviceName {#NameProvider.GetDeviceName}
 
 <p>Return the name of this Fuchsia device.</p>
 

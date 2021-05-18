@@ -9,7 +9,7 @@
 *Defined in [test.policy/policy.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/component_manager/tests/security_policy/capability_allowlist/policy.test.fidl;l=20)*
 
 
-### AccessRestrictedDirectory {#test.policy/Access.AccessRestrictedDirectory}
+### AccessRestrictedDirectory {#Access.AccessRestrictedDirectory}
 
 
 #### Request
@@ -28,7 +28,7 @@
             </td>
         </tr></table>
 
-### AccessRestrictedProtocol {#test.policy/Access.AccessRestrictedProtocol}
+### AccessRestrictedProtocol {#Access.AccessRestrictedProtocol}
 
 
 #### Request
@@ -47,7 +47,7 @@
             </td>
         </tr></table>
 
-### AccessUnrestrictedDirectory {#test.policy/Access.AccessUnrestrictedDirectory}
+### AccessUnrestrictedDirectory {#Access.AccessUnrestrictedDirectory}
 
 
 #### Request
@@ -66,7 +66,7 @@
             </td>
         </tr></table>
 
-### AccessUnrestrictedProtocol {#test.policy/Access.AccessUnrestrictedProtocol}
+### AccessUnrestrictedProtocol {#Access.AccessUnrestrictedProtocol}
 
 
 #### Request
@@ -89,7 +89,7 @@
 *Defined in [test.policy/policy.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/component_manager/tests/security_policy/main_process_critical/policy.test.fidl;l=8)*
 
 
-### Exit {#test.policy/ExitController.Exit}
+### Exit {#ExitController.Exit}
 
 
 #### Request
@@ -108,7 +108,7 @@
 *Defined in [test.policy/policy.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/component_manager/tests/security_policy/ambient_mark_vmo_exec/policy.test.fidl;l=10)*
 
 
-### AmbientReplaceAsExecutable {#test.policy/ProtectedOperations.AmbientReplaceAsExecutable}
+### AmbientReplaceAsExecutable {#ProtectedOperations.AmbientReplaceAsExecutable}
 
 
 #### Request
@@ -136,7 +136,7 @@
 *Defined in [test.policy/policy.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/component_manager/tests/security_policy/capability_allowlist/policy.test.fidl;l=8)*
 
 
-### GetRestricted {#test.policy/Restricted.GetRestricted}
+### GetRestricted {#Restricted.GetRestricted}
 
 
 #### Request
@@ -159,7 +159,7 @@
 *Defined in [test.policy/policy.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/component_manager/tests/security_policy/capability_allowlist/policy.test.fidl;l=14)*
 
 
-### GetUnrestricted {#test.policy/Unrestricted.GetUnrestricted}
+### GetUnrestricted {#Unrestricted.GetUnrestricted}
 
 
 #### Request

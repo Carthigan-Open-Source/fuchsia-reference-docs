@@ -14,7 +14,7 @@ the pipe and should issue a 'close' command before destroying a previously
 opened pipe. Failure to do so may result in host side resources that are
 not cleaned up properly.</p>
 
-### ConnectSysmem {#fuchsia.hardware.goldfish.pipe/GoldfishPipe.ConnectSysmem}
+### ConnectSysmem {#GoldfishPipe.ConnectSysmem}
 
 <p>Create a sysmem connection - used to implement fuchsia.hardware.sysmem.</p>
 
@@ -39,7 +39,7 @@ not cleaned up properly.</p>
             </td>
         </tr></table>
 
-### Create {#fuchsia.hardware.goldfish.pipe/GoldfishPipe.Create}
+### Create {#GoldfishPipe.Create}
 
 <p>Create a new pipe connection. The |id| identifies the pipe and must be
 used for all subsequent commands. The memory that will be used as
@@ -71,7 +71,7 @@ command structure is returned in |vmo|.</p>
             </td>
         </tr></table>
 
-### Destroy {#fuchsia.hardware.goldfish.pipe/GoldfishPipe.Destroy}
+### Destroy {#GoldfishPipe.Destroy}
 
 <p>Destroy a previously created pipe connection.</p>
 
@@ -87,7 +87,7 @@ command structure is returned in |vmo|.</p>
 
 
 
-### Exec {#fuchsia.hardware.goldfish.pipe/GoldfishPipe.Exec}
+### Exec {#GoldfishPipe.Exec}
 
 <p>Execute pipe command stored in associated command structure.</p>
 
@@ -103,7 +103,7 @@ command structure is returned in |vmo|.</p>
 
 
 
-### GetBti {#fuchsia.hardware.goldfish.pipe/GoldfishPipe.GetBti}
+### GetBti {#GoldfishPipe.GetBti}
 
 <p>Get BTI that can be used create IO buffers for read/write commands.</p>
 
@@ -128,7 +128,7 @@ command structure is returned in |vmo|.</p>
             </td>
         </tr></table>
 
-### Open {#fuchsia.hardware.goldfish.pipe/GoldfishPipe.Open}
+### Open {#GoldfishPipe.Open}
 
 <p>Open pipe connection. This must be called before any other
 commands are issued and will cause the physical address of the
@@ -148,7 +148,7 @@ request is issued.</p>
 
 
 
-### RegisterSysmemHeap {#fuchsia.hardware.goldfish.pipe/GoldfishPipe.RegisterSysmemHeap}
+### RegisterSysmemHeap {#GoldfishPipe.RegisterSysmemHeap}
 
 <p>Register a sysmem heap.</p>
 
@@ -178,7 +178,7 @@ request is issued.</p>
             </td>
         </tr></table>
 
-### SetEvent {#fuchsia.hardware.goldfish.pipe/GoldfishPipe.SetEvent}
+### SetEvent {#GoldfishPipe.SetEvent}
 
 <p>Set event used to signal device state. Discards existing event
 after having transferred device state to the new event, if event

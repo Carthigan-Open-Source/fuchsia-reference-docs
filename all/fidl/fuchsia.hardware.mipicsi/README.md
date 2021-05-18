@@ -9,7 +9,7 @@
 *Defined in [fuchsia.hardware.mipicsi/mipicsi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.mipicsi/mipicsi.fidl;l=53)*
 
 
-### DeInit {#fuchsia.hardware.mipicsi/MipiCsi.DeInit}
+### DeInit {#MipiCsi.DeInit}
 
 
 #### Request
@@ -28,7 +28,7 @@
             </td>
         </tr></table>
 
-### Init {#fuchsia.hardware.mipicsi/MipiCsi.Init}
+### Init {#MipiCsi.Init}
 
 
 #### Request

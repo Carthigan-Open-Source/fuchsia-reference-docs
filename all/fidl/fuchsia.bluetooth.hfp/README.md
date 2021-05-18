@@ -10,7 +10,7 @@
 
 <p>Controls the lifecycle of a call that has been routed through a headset.</p>
 
-### RequestActive {#fuchsia.bluetooth.hfp/Call.RequestActive}
+### RequestActive {#Call.RequestActive}
 
 <p>Request that the Call be set to the ONGOING_ACTIVE CallState.
 This has the side effect of placing all other Calls that are routed to
@@ -23,7 +23,7 @@ this peer in the ONGOING_HELD call state if it succeeds.</p>
 
 
 
-### RequestHold {#fuchsia.bluetooth.hfp/Call.RequestHold}
+### RequestHold {#Call.RequestHold}
 
 <p>Request that the Call be set to the ONGOING_HELD CallState</p>
 
@@ -34,7 +34,7 @@ this peer in the ONGOING_HELD call state if it succeeds.</p>
 
 
 
-### RequestTerminate {#fuchsia.bluetooth.hfp/Call.RequestTerminate}
+### RequestTerminate {#Call.RequestTerminate}
 
 <p>Request that the Call be TERMINATED.</p>
 
@@ -45,7 +45,7 @@ this peer in the ONGOING_HELD call state if it succeeds.</p>
 
 
 
-### RequestTransferAudio {#fuchsia.bluetooth.hfp/Call.RequestTransferAudio}
+### RequestTransferAudio {#Call.RequestTransferAudio}
 
 <p>Request that the Call's audio be transfered to the Audio Gateway and
 the call state set to TRANSFERRED_TO_AG.</p>
@@ -57,7 +57,7 @@ the call state set to TRANSFERRED_TO_AG.</p>
 
 
 
-### SendDtmfCode {#fuchsia.bluetooth.hfp/Call.SendDtmfCode}
+### SendDtmfCode {#Call.SendDtmfCode}
 
 <p>Send a code that the call manager should transmit to its network
 connection. The request returns after the code has been transmitted to
@@ -86,7 +86,7 @@ the network.</p>
             </td>
         </tr></table>
 
-### WatchState {#fuchsia.bluetooth.hfp/Call.WatchState}
+### WatchState {#Call.WatchState}
 
 <p>A hanging get method for call state. See the <code>CallState</code> documentation
 for information on possible states.</p>
@@ -111,7 +111,7 @@ for information on possible states.</p>
 *Defined in [fuchsia.bluetooth.hfp/hfp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.hfp/hfp.fidl;l=80)*
 
 
-### PeerConnected {#fuchsia.bluetooth.hfp/CallManager.PeerConnected}
+### PeerConnected {#CallManager.PeerConnected}
 
 <p>Signal that a peer that supports the HFP Hands-Free role is connected.</p>
 <p><code>id</code> is the unique identifier associated with the peer.
@@ -164,7 +164,7 @@ with this error, the client should not attempt to reopen it using the
 invalid arguments are passed to requests. See documentation on specific
 requests for more details.</p>
 
-### SetMicrophoneGain {#fuchsia.bluetooth.hfp/HeadsetGain.SetMicrophoneGain}
+### SetMicrophoneGain {#HeadsetGain.SetMicrophoneGain}
 
 <p>Make a request to the Headset to set the microphone gain to <code>requested</code>.</p>
 <p><code>requested</code> must be in the range [0-15] inclusive. Any values outside of
@@ -183,7 +183,7 @@ this range will result in the channel closing with a
 
 
 
-### SetSpeakerGain {#fuchsia.bluetooth.hfp/HeadsetGain.SetSpeakerGain}
+### SetSpeakerGain {#HeadsetGain.SetSpeakerGain}
 
 <p>Make a request to the headset to set the speaker gain to <code>requested</code>.</p>
 <p><code>requested</code> must be in the range [0-15] inclusive. Any values outside of
@@ -202,7 +202,7 @@ this range will result in the channel closing with a
 
 
 
-### WatchMicrophoneGain {#fuchsia.bluetooth.hfp/HeadsetGain.WatchMicrophoneGain}
+### WatchMicrophoneGain {#HeadsetGain.WatchMicrophoneGain}
 
 <p>Hanging get to watch for updates to the headset microphone gain. Responses
 represent the current gain value that is set.</p>
@@ -224,7 +224,7 @@ represent the current gain value that is set.</p>
             </td>
         </tr></table>
 
-### WatchSpeakerGain {#fuchsia.bluetooth.hfp/HeadsetGain.WatchSpeakerGain}
+### WatchSpeakerGain {#HeadsetGain.WatchSpeakerGain}
 
 <p>Hanging get to watch for updates to the headset speaker gain. Responses
 represent the current gain value that is set.</p>
@@ -250,7 +250,7 @@ represent the current gain value that is set.</p>
 *Defined in [fuchsia.bluetooth.hfp/hfp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.hfp/hfp.fidl;l=71)*
 
 
-### Register {#fuchsia.bluetooth.hfp/Hfp.Register}
+### Register {#Hfp.Register}
 
 <p>Register as the call manager for this device.</p>
 <p>There can only be one call manager registered at a time. If one is
@@ -279,7 +279,7 @@ associated with this peer handler are closed. This includes any Call,
 and HeadsetGain protocols. Channels closed by a server end will include an
 epitaph <code>ZX_ERR_HANDLE_CLOSED</code> in this situation.</p>
 
-### GainControl {#fuchsia.bluetooth.hfp/PeerHandler.GainControl}
+### GainControl {#PeerHandler.GainControl}
 
 <p>Tear off protocol for Headset Gain.</p>
 <p>Only one HeadsetGain protocol can be active for a PeerHandler protocol
@@ -299,7 +299,7 @@ the new HeadsetGain protocol will be closed immediately.</p>
 
 
 
-### QueryOperator {#fuchsia.bluetooth.hfp/PeerHandler.QueryOperator}
+### QueryOperator {#PeerHandler.QueryOperator}
 
 <p>Request the name of the network operator for the call manager. A null
 value is returned if there is no operator name available.</p>
@@ -320,7 +320,7 @@ value is returned if there is no operator name available.</p>
             </td>
         </tr></table>
 
-### ReportHeadsetBatteryLevel {#fuchsia.bluetooth.hfp/PeerHandler.ReportHeadsetBatteryLevel}
+### ReportHeadsetBatteryLevel {#PeerHandler.ReportHeadsetBatteryLevel}
 
 <p>Headset battery level from 0 ~ 100
 See https://www.bluetooth.com/specifications/assigned-numbers/hands-free-profile/</p>
@@ -337,7 +337,7 @@ See https://www.bluetooth.com/specifications/assigned-numbers/hands-free-profile
 
 
 
-### RequestOutgoingCall {#fuchsia.bluetooth.hfp/PeerHandler.RequestOutgoingCall}
+### RequestOutgoingCall {#PeerHandler.RequestOutgoingCall}
 
 <p>Used to request an outgoing call be initiated by the call manager.
 <code>RequestOutgoingCall</code> shall complete after the outgoing call has been
@@ -370,7 +370,7 @@ and the system does not support additional calls.</p>
             </td>
         </tr></table>
 
-### SetNrecMode {#fuchsia.bluetooth.hfp/PeerHandler.SetNrecMode}
+### SetNrecMode {#PeerHandler.SetNrecMode}
 
 <p>Request by the HF to enable or disable the Noise Reduction/Echo Cancellation
 functionality on the AG based on the <code>enabled</code> boolean.
@@ -398,7 +398,7 @@ Cancellation is not supported by the device.</p>
             </td>
         </tr></table>
 
-### SubscriberNumberInformation {#fuchsia.bluetooth.hfp/PeerHandler.SubscriberNumberInformation}
+### SubscriberNumberInformation {#PeerHandler.SubscriberNumberInformation}
 
 <p>Request subscriber numbers from the call manager. There can be zero
 or more numbers returned. Sending more than 128 numbers is not supported
@@ -420,7 +420,7 @@ at this time.</p>
             </td>
         </tr></table>
 
-### WatchNetworkInformation {#fuchsia.bluetooth.hfp/PeerHandler.WatchNetworkInformation}
+### WatchNetworkInformation {#PeerHandler.WatchNetworkInformation}
 
 <p>Hanging get to provide the Hfp service with an <code>update</code> on the
 <code>NetworkInformation</code>. Any fields in <code>update</code> that are not present will
@@ -447,7 +447,7 @@ peer if it supports AG Indicators.</p>
             </td>
         </tr></table>
 
-### WatchNextCall {#fuchsia.bluetooth.hfp/PeerHandler.WatchNextCall}
+### WatchNextCall {#PeerHandler.WatchNextCall}
 
 <p>Hanging get which returns when a new call Client is initiated by the
 call manager or an ongoing call is transferred to the headset.

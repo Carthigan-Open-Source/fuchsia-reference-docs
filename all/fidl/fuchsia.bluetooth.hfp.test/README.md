@@ -10,7 +10,7 @@
 
 <p>Provides additional methods not in <code>Hfp</code> that are strictly for testing.</p>
 
-### BatteryIndicator {#fuchsia.bluetooth.hfp.test/HfpTest.BatteryIndicator}
+### BatteryIndicator {#HfpTest.BatteryIndicator}
 
 <p>Set the value of the AG battery indicator.</p>
 <p><code>level</code> must be within the range 0-5 inclusive. Values outside of this

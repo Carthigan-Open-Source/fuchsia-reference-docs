@@ -22,7 +22,7 @@ For example, a11y_manager.</li>
 it (the protocol consumer) should retry <code>Registry.Register()</code>, applying
 back-off logic to avoid tight loops.</p>
 
-### OnVisibilityChanged {#fuchsia.accessibility.virtualkeyboard/Listener.OnVisibilityChanged}
+### OnVisibilityChanged {#Listener.OnVisibilityChanged}
 
 <p>Informs the <code>Listener</code> of a change in keyboard visibility.</p>
 <p>Consumers of this protocol should wait for each call to be acknowledged
@@ -59,7 +59,7 @@ For example, a11y_manager.</li>
 <li>Consumed by components which provide a GUI affordance for text input.</li>
 </ul>
 
-### Register {#fuchsia.accessibility.virtualkeyboard/Registry.Register}
+### Register {#Registry.Register}
 
 <p>Registers the <code>View</code> referenced by <code>view_ref</code> as a <code>View</code>
 which may contain a virtual keyboard.</p>

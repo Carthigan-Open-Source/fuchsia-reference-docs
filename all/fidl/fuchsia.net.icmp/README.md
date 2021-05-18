@@ -14,7 +14,7 @@ ICMP echo replies.</p>
 handled by the network stack itself and not exposed by this API.</p>
 <p>The OnOpen event will trigger with a status code once opened.</p>
 
-### OnOpen {#fuchsia.net.icmp/EchoSocket.OnOpen}
+### OnOpen {#EchoSocket.OnOpen}
 
 <p>Triggers when the socket opens. Indicates the success or failure of the
 open operation.</p>
@@ -33,7 +33,7 @@ addresses do not match IP versions.</p>
             </td>
         </tr></table>
 
-### SendRequest {#fuchsia.net.icmp/EchoSocket.SendRequest}
+### SendRequest {#EchoSocket.SendRequest}
 
 <p>Send an ICMP echo request.</p>
 <p>The source address on the packet is chosen purely based on the remote
@@ -52,7 +52,7 @@ address for the time being. The configured local address from
 
 
 
-### Watch {#fuchsia.net.icmp/EchoSocket.Watch}
+### Watch {#EchoSocket.Watch}
 
 <p>Watch for an ICMP echo reply or error. If a reply or error hasn't been
 received yet, block until one arrives; otherwise, return immediately.</p>
@@ -86,7 +86,7 @@ ignored local address from <code>EchoSocketConfig</code>.</p>
 
 <p>Provides clients access to ICMP echo sockets through EchoSockets.</p>
 
-### OpenEchoSocket {#fuchsia.net.icmp/Provider.OpenEchoSocket}
+### OpenEchoSocket {#Provider.OpenEchoSocket}
 
 <p>Open an ICMP socket soley for sending ICMP echo requests and receiving
 ICMP echo replies. A protocol request <code>socket</code> provides an interface to

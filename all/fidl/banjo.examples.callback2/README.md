@@ -9,7 +9,7 @@
 *Defined in [banjo.examples.callback2/callback2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/callback2.test.fidl;l=8)*
 
 
-### Callback {#banjo.examples.callback2/DrawCallback.Callback}
+### Callback {#DrawCallback.Callback}
 
 
 #### Request

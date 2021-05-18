@@ -12,7 +12,7 @@
 This should be implemented by the component that configures the scene
 (Root Presenter or Scene Manager).</p>
 
-### GetViewRefs {#fuchsia.ui.pointerinjector.configuration/Setup.GetViewRefs}
+### GetViewRefs {#Setup.GetViewRefs}
 
 <p>Returns the viewrefs for injection authority (<code>Config.context</code>) and injection
 destination (<code>Config.target</code>).</p>
@@ -40,7 +40,7 @@ Typically called just once.</p>
             </td>
         </tr></table>
 
-### WatchViewport {#fuchsia.ui.pointerinjector.configuration/Setup.WatchViewport}
+### WatchViewport {#Setup.WatchViewport}
 
 <p>Returns the current viewport. Follows the hanging get pattern.</p>
 <p>The first call to this function will return the current viewport, whenever

@@ -9,7 +9,7 @@
 *Defined in [fidl.test.handles/fidl_test_handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/testing/fidl/fidl_test_handles.test.fidl;l=9)*
 
 
-### Bar {#fidl.test.handles/Foo.Bar}
+### Bar {#Foo.Bar}
 
 
 #### Request

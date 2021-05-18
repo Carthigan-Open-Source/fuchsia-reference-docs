@@ -9,7 +9,7 @@
 *Defined in [fuchsia.hardware.intelgpucore/intel-gpu-core.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.intelgpucore/intel-gpu-core.fidl;l=19)*
 
 
-### GetPciBti {#fuchsia.hardware.intelgpucore/ZxIntelGpuCore.GetPciBti}
+### GetPciBti {#ZxIntelGpuCore.GetPciBti}
 
 <p>Returns a bus transaction initiator.</p>
 
@@ -39,7 +39,7 @@
             </td>
         </tr></table>
 
-### GttAlloc {#fuchsia.hardware.intelgpucore/ZxIntelGpuCore.GttAlloc}
+### GttAlloc {#ZxIntelGpuCore.GttAlloc}
 
 <p>Allocates a region of the GTT of the given |page_count|, returning the page-aligned virtual
 address in |addr_out|.</p>
@@ -70,7 +70,7 @@ address in |addr_out|.</p>
             </td>
         </tr></table>
 
-### GttClear {#fuchsia.hardware.intelgpucore/ZxIntelGpuCore.GttClear}
+### GttClear {#ZxIntelGpuCore.GttClear}
 
 <p>Clears the page table entries for the GTT allocation given by |addr|.</p>
 
@@ -95,7 +95,7 @@ address in |addr_out|.</p>
             </td>
         </tr></table>
 
-### GttFree {#fuchsia.hardware.intelgpucore/ZxIntelGpuCore.GttFree}
+### GttFree {#ZxIntelGpuCore.GttFree}
 
 <p>Frees the GTT allocation given by |addr|.</p>
 
@@ -120,7 +120,7 @@ address in |addr_out|.</p>
             </td>
         </tr></table>
 
-### GttGetSize {#fuchsia.hardware.intelgpucore/ZxIntelGpuCore.GttGetSize}
+### GttGetSize {#ZxIntelGpuCore.GttGetSize}
 
 <p>Returns the size of the GTT (global translation table) in bytes.</p>
 
@@ -140,7 +140,7 @@ address in |addr_out|.</p>
             </td>
         </tr></table>
 
-### GttInsert {#fuchsia.hardware.intelgpucore/ZxIntelGpuCore.GttInsert}
+### GttInsert {#ZxIntelGpuCore.GttInsert}
 
 <p>Inserts page tables entries for the GTT allocation given by |addr| for the vmo represented by
 handle |buffer|, at the given |page_offset| and |page_count|. Takes ownership of |buffer|.</p>
@@ -181,7 +181,7 @@ handle |buffer|, at the given |page_offset| and |page_count|. Takes ownership of
             </td>
         </tr></table>
 
-### MapPciMmio {#fuchsia.hardware.intelgpucore/ZxIntelGpuCore.MapPciMmio}
+### MapPciMmio {#ZxIntelGpuCore.MapPciMmio}
 
 <p>Maps the given |pci_bar|; address returned in |addr_out|, size in bytes returned in
 |size_out|.</p>
@@ -212,7 +212,7 @@ handle |buffer|, at the given |page_offset| and |page_count|. Takes ownership of
             </td>
         </tr></table>
 
-### ReadPciConfig16 {#fuchsia.hardware.intelgpucore/ZxIntelGpuCore.ReadPciConfig16}
+### ReadPciConfig16 {#ZxIntelGpuCore.ReadPciConfig16}
 
 <p>Reads 16 bits from pci config space; returned in |value_out|.</p>
 
@@ -242,7 +242,7 @@ handle |buffer|, at the given |page_offset| and |page_count|. Takes ownership of
             </td>
         </tr></table>
 
-### RegisterInterruptCallback {#fuchsia.hardware.intelgpucore/ZxIntelGpuCore.RegisterInterruptCallback}
+### RegisterInterruptCallback {#ZxIntelGpuCore.RegisterInterruptCallback}
 
 <p>Registers the given |callback| to be invoked with parameter |data| when an interrupt occurs
 matching |interrupt_mask|.</p>
@@ -273,7 +273,7 @@ matching |interrupt_mask|.</p>
             </td>
         </tr></table>
 
-### UnmapPciMmio {#fuchsia.hardware.intelgpucore/ZxIntelGpuCore.UnmapPciMmio}
+### UnmapPciMmio {#ZxIntelGpuCore.UnmapPciMmio}
 
 <p>Unmaps the given |pci_bar|.</p>
 
@@ -298,7 +298,7 @@ matching |interrupt_mask|.</p>
             </td>
         </tr></table>
 
-### UnregisterInterruptCallback {#fuchsia.hardware.intelgpucore/ZxIntelGpuCore.UnregisterInterruptCallback}
+### UnregisterInterruptCallback {#ZxIntelGpuCore.UnregisterInterruptCallback}
 
 <p>Un-registers a previously registered interrupt callback.</p>
 
@@ -322,7 +322,7 @@ matching |interrupt_mask|.</p>
 *Defined in [fuchsia.hardware.intelgpucore/intel-gpu-core.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.intelgpucore/intel-gpu-core.fidl;l=14)*
 
 
-### Callback {#fuchsia.hardware.intelgpucore/ZxIntelGpuCoreInterrupt.Callback}
+### Callback {#ZxIntelGpuCoreInterrupt.Callback}
 
 
 #### Request

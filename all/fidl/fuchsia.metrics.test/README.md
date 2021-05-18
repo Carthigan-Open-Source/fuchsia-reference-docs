@@ -11,7 +11,7 @@
 <p>LoggerQuerier provides a way to query mock metrics services to check that
 clients of metrics are logging events as expected.</p>
 
-### ResetLogger {#fuchsia.metrics.test/MetricEventLoggerQuerier.ResetLogger}
+### ResetLogger {#MetricEventLoggerQuerier.ResetLogger}
 
 <p>Clear all logged events by logging <code>method</code> for the logger with the
 given <code>project_id</code>.</p>
@@ -36,7 +36,7 @@ does not already exist.</p>
 
 
 
-### WatchLogs {#fuchsia.metrics.test/MetricEventLoggerQuerier.WatchLogs}
+### WatchLogs {#MetricEventLoggerQuerier.WatchLogs}
 
 <p>Returns the <em>first</em> N events that were logged for the logger with the
 given <code>project_id</code> and a <code>more</code> flag indicating whether there were

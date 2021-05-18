@@ -11,7 +11,7 @@
 <p>Interface for a service that, given a <code>fuchsia.intl.Profile</code> and some basic parameters, can
 provide pithy strings of wisdom to demonstrate the use of <code>Profile</code>.</p>
 
-### AskForWisdom {#fuchsia.examples.intl.wisdom/IntlWisdomServer.AskForWisdom}
+### AskForWisdom {#IntlWisdomServer.AskForWisdom}
 
 <p>Asks for a wisdom string.</p>
 <p>Params:

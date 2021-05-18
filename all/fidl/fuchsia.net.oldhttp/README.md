@@ -9,7 +9,7 @@
 *Defined in [fuchsia.net.oldhttp/http_service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.oldhttp/http_service.fidl;l=8)*
 
 
-### CreateURLLoader {#fuchsia.net.oldhttp/HttpService.CreateURLLoader}
+### CreateURLLoader {#HttpService.CreateURLLoader}
 
 
 #### Request
@@ -28,7 +28,7 @@
 *Defined in [fuchsia.net.oldhttp/url_loader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.oldhttp/url_loader.fidl;l=21)*
 
 
-### FollowRedirect {#fuchsia.net.oldhttp/URLLoader.FollowRedirect}
+### FollowRedirect {#URLLoader.FollowRedirect}
 
 <p>If the request passed to <code>Start</code> had <code>auto_follow_redirects</code> set to false,
 then upon receiving an URLResponse with a non-NULL <code>redirect_url</code> field,
@@ -50,7 +50,7 @@ then upon receiving an URLResponse with a non-NULL <code>redirect_url</code> fie
             </td>
         </tr></table>
 
-### QueryStatus {#fuchsia.net.oldhttp/URLLoader.QueryStatus}
+### QueryStatus {#URLLoader.QueryStatus}
 
 <p>Query status about the URLLoader.</p>
 
@@ -70,7 +70,7 @@ then upon receiving an URLResponse with a non-NULL <code>redirect_url</code> fie
             </td>
         </tr></table>
 
-### Start {#fuchsia.net.oldhttp/URLLoader.Start}
+### Start {#URLLoader.Start}
 
 <p>Loads the given <code>request</code>, asynchronously producing <code>response</code>. Consult
 <code>response</code> to determine if the request resulted in an error, was

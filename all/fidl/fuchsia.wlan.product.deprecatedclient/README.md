@@ -10,7 +10,7 @@
 
 <p>Allows legacy interactions with a WLAN client interface.</p>
 
-### Status {#fuchsia.wlan.product.deprecatedclient/DeprecatedClient.Status}
+### Status {#DeprecatedClient.Status}
 
 <p>Queries the status of the most recently discovered WLAN client interface.</p>
 

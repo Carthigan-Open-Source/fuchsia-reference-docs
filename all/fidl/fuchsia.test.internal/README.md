@@ -10,7 +10,7 @@
 
 <p>Introspection API to get information about a test.</p>
 
-### GetTestUrl {#fuchsia.test.internal/Info.GetTestUrl}
+### GetTestUrl {#Info.GetTestUrl}
 
 <p>Returns the URL of the test running in the realm designated by the 
 <code>moniker</code>. The moniker should be relative to test manager.

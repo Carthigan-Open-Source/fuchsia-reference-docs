@@ -9,7 +9,7 @@
 *Defined in [fuchsia.storage.ext4/ext4_readonly.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/storage/ext4/server/fidl/ext4_readonly.fidl;l=196)*
 
 
-### MountVmo {#fuchsia.storage.ext4/Server.MountVmo}
+### MountVmo {#Server.MountVmo}
 
 <p>Read the VMO content as an Ext4 image and return a channel to the
 root of the mounted file system.</p>

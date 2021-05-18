@@ -45,7 +45,7 @@ of spuriously rejecting valid calls, due to the race condition above.
 Instead, implementations <em>should</em> buffer requests as described in the
 per-method comments.</p>
 
-### RequestHide {#fuchsia.input.virtualkeyboard/Controller.RequestHide}
+### RequestHide {#Controller.RequestHide}
 
 <p>Requests that the keyboard be hidden.</p>
 <ul>
@@ -69,7 +69,7 @@ that request.</li>
 
 
 
-### RequestShow {#fuchsia.input.virtualkeyboard/Controller.RequestShow}
+### RequestShow {#Controller.RequestShow}
 
 <p>Requests that the keyboard be made visible.</p>
 <ul>
@@ -89,7 +89,7 @@ such a pending request.</li>
 
 
 
-### SetTextType {#fuchsia.input.virtualkeyboard/Controller.SetTextType}
+### SetTextType {#Controller.SetTextType}
 
 <p>Requests a change in text type for the virtual keyboard.</p>
 <ul>
@@ -114,7 +114,7 @@ focus, the  callee will apply the value from the most recent call.</li>
 
 
 
-### WatchVisibility {#fuchsia.input.virtualkeyboard/Controller.WatchVisibility}
+### WatchVisibility {#Controller.WatchVisibility}
 
 <p>Waits for the visibility to change, then reports the new value.</p>
 <ul>
@@ -179,7 +179,7 @@ For example, Root Presenter, or the Workstation Session.</li>
 <li>Consumed by application runtimes. For example, Flutter, Chromium.</li>
 </ul>
 
-### Create {#fuchsia.input.virtualkeyboard/ControllerCreator.Create}
+### Create {#ControllerCreator.Create}
 
 <p>Requests that the <code>Controller</code> at the other end of the
 <code>request&lt;Controller&gt;</code> channel be associated with the <code>View</code>
@@ -229,7 +229,7 @@ For example, Root Presenter, or the Workstation Session.</li>
 <li>Consumed by components which provide a GUI affordance for text input.</li>
 </ul>
 
-### Notify {#fuchsia.input.virtualkeyboard/Manager.Notify}
+### Notify {#Manager.Notify}
 
 <p>Informs the callee that the visibility of the virtual keyboard has
 changed, and what triggered the change.</p>
@@ -257,7 +257,7 @@ method again, to avoid overloading the callee.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### WatchTypeAndVisibility {#fuchsia.input.virtualkeyboard/Manager.WatchTypeAndVisibility}
+### WatchTypeAndVisibility {#Manager.WatchTypeAndVisibility}
 
 <p>Waits for a change in intended <code>text_type</code> or visibility, then
 reports the new value. In response to a status change, the caller

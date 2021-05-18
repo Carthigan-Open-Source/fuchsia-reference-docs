@@ -13,7 +13,7 @@
 the default state if it's invalid.
 The new configuration is not guaranteed to persist to storage before Flush() is called.</p>
 
-### Flush {#fuchsia.paver/BootManager.Flush}
+### Flush {#BootManager.Flush}
 
 <p>Flush all previously buffered writes to persistent storage.</p>
 
@@ -33,7 +33,7 @@ The new configuration is not guaranteed to persist to storage before Flush() is 
             </td>
         </tr></table>
 
-### QueryActiveConfiguration {#fuchsia.paver/BootManager.QueryActiveConfiguration}
+### QueryActiveConfiguration {#BootManager.QueryActiveConfiguration}
 
 <p>Queries the configuration which will be used as the default boot choice on a normal cold
 boot, which may differ from the currently running configuration. <code>Configuration::RECOVERY</code>
@@ -56,7 +56,7 @@ should never be active.</p>
             </td>
         </tr></table>
 
-### QueryConfigurationStatus {#fuchsia.paver/BootManager.QueryConfigurationStatus}
+### QueryConfigurationStatus {#BootManager.QueryConfigurationStatus}
 
 <p>Queries status of <code>configuration</code>.</p>
 <p>Returns <code>ZX_ERR_INVALID_ARGS</code> if <code>Configuration.RECOVERY</code> is passed in via <code>configuration</code>.</p>
@@ -82,7 +82,7 @@ should never be active.</p>
             </td>
         </tr></table>
 
-### QueryCurrentConfiguration {#fuchsia.paver/BootManager.QueryCurrentConfiguration}
+### QueryCurrentConfiguration {#BootManager.QueryCurrentConfiguration}
 
 <p>Queries the configuration the system is currently running.</p>
 <p>Returns <code>ZX_ERR_NOT_SUPPORTED</code> if the <code>zvb.current_slot</code> boot argument cannot be read
@@ -104,7 +104,7 @@ or is an unexpected value.</p>
             </td>
         </tr></table>
 
-### SetConfigurationActive {#fuchsia.paver/BootManager.SetConfigurationActive}
+### SetConfigurationActive {#BootManager.SetConfigurationActive}
 
 <p>Updates persistent metadata identifying which configuration should be selected as 'primary'
 for booting purposes. Should only be called after <code>KERNEL</code> as well as optional
@@ -132,7 +132,7 @@ for booting purposes. Should only be called after <code>KERNEL</code> as well as
             </td>
         </tr></table>
 
-### SetConfigurationHealthy {#fuchsia.paver/BootManager.SetConfigurationHealthy}
+### SetConfigurationHealthy {#BootManager.SetConfigurationHealthy}
 
 <p>Updates persistent metadata to mark a <a class='link' href='#Configuration'>Configuration</a>
 as successful.</p>
@@ -176,7 +176,7 @@ not be <code>RECOVERY</code>.</li>
             </td>
         </tr></table>
 
-### SetConfigurationUnbootable {#fuchsia.paver/BootManager.SetConfigurationUnbootable}
+### SetConfigurationUnbootable {#BootManager.SetConfigurationUnbootable}
 
 <p>Updates persistent metadata identifying whether <code>configuration</code> is bootable.
 Should only be called in the following situations:</p>
@@ -230,7 +230,7 @@ before new system images.
 DataSink.Write<a href="">...</a> --&gt; DataSink.Flush() --&gt; BootManager.Set<a href="">...</a> --&gt; BootManager.Flush()
 DataSink.Write<a href="">...</a> --&gt; BootManager.Set<a href="">...</a> --&gt; DataSink.Flush() --&gt; BootManager.Flush()</p>
 
-### Flush {#fuchsia.paver/DataSink.Flush}
+### Flush {#DataSink.Flush}
 
 <p>Flush all previously buffered writes to persistent storage.</p>
 
@@ -250,7 +250,7 @@ DataSink.Write<a href="">...</a> --&gt; BootManager.Set<a href="">...</a> --&gt;
             </td>
         </tr></table>
 
-### ReadAsset {#fuchsia.paver/DataSink.ReadAsset}
+### ReadAsset {#DataSink.ReadAsset}
 
 <p>Reads partition corresponding to <code>configuration</code> and <code>asset</code> into a
 vmo and returns it.</p>
@@ -281,7 +281,7 @@ vmo and returns it.</p>
             </td>
         </tr></table>
 
-### WipeVolume {#fuchsia.paver/DataSink.WipeVolume}
+### WipeVolume {#DataSink.WipeVolume}
 
 <p>Wipes the FVM partition from the device. Should not be confused with factory reset, which
 is less intrusive. The result is that the default FVM volumes are re-created, but empty.</p>
@@ -309,7 +309,7 @@ which one to target. It assumed that channel backing <code>block_device</code> a
             </td>
         </tr></table>
 
-### WriteAsset {#fuchsia.paver/DataSink.WriteAsset}
+### WriteAsset {#DataSink.WriteAsset}
 
 <p>Writes partition corresponding to <code>configuration</code> and <code>asset</code> with data from <code>payload</code>.
 <code>payload</code> may need to be resized to the partition size, so the provided vmo must have
@@ -349,7 +349,7 @@ than the size of the partition being written.</p>
             </td>
         </tr></table>
 
-### WriteBootloader {#fuchsia.paver/DataSink.WriteBootloader}
+### WriteBootloader {#DataSink.WriteBootloader}
 
 <p>Writes bootloader partition with data from <code>payload</code>.</p>
 <p><code>payload</code> may need to be resized to the partition size, so the provided vmo must have
@@ -377,7 +377,7 @@ been created with <code>ZX_VMO_RESIZABLE</code> or must be a child VMO that was 
             </td>
         </tr></table>
 
-### WriteDataFile {#fuchsia.paver/DataSink.WriteDataFile}
+### WriteDataFile {#DataSink.WriteDataFile}
 
 <p>Writes /data/<code>filename</code> with data from <code>payload</code>. Overwrites file if it already exists.</p>
 
@@ -407,7 +407,7 @@ been created with <code>ZX_VMO_RESIZABLE</code> or must be a child VMO that was 
             </td>
         </tr></table>
 
-### WriteFirmware {#fuchsia.paver/DataSink.WriteFirmware}
+### WriteFirmware {#DataSink.WriteFirmware}
 
 <p>Writes firmware data from <code>payload</code>.</p>
 <p><code>configuration</code> represents the A/B/R configuration. For platforms that do not support
@@ -452,7 +452,7 @@ VMO that was created with <code>ZX_VMO_CHILD_RESIZABLE</code>.</p>
             </td>
         </tr></table>
 
-### WriteVolumes {#fuchsia.paver/DataSink.WriteVolumes}
+### WriteVolumes {#DataSink.WriteVolumes}
 
 <p>Writes FVM with data from streamed via <code>payload</code>. This potentially affects all
 configurations.</p>
@@ -483,7 +483,7 @@ configurations.</p>
 
 <p>Specialized DataSink with dynamic partition tables.</p>
 
-### Flush {#fuchsia.paver/DynamicDataSink.Flush}
+### Flush {#DynamicDataSink.Flush}
 
 <p>Flush all previously buffered writes to persistent storage.</p>
 
@@ -503,7 +503,7 @@ configurations.</p>
             </td>
         </tr></table>
 
-### InitializePartitionTables {#fuchsia.paver/DynamicDataSink.InitializePartitionTables}
+### InitializePartitionTables {#DynamicDataSink.InitializePartitionTables}
 
 <p>Initializes partitions on given block device.</p>
 
@@ -523,7 +523,7 @@ configurations.</p>
             </td>
         </tr></table>
 
-### ReadAsset {#fuchsia.paver/DynamicDataSink.ReadAsset}
+### ReadAsset {#DynamicDataSink.ReadAsset}
 
 <p>Reads partition corresponding to <code>configuration</code> and <code>asset</code> into a
 vmo and returns it.</p>
@@ -554,7 +554,7 @@ vmo and returns it.</p>
             </td>
         </tr></table>
 
-### WipePartitionTables {#fuchsia.paver/DynamicDataSink.WipePartitionTables}
+### WipePartitionTables {#DynamicDataSink.WipePartitionTables}
 
 <p>Wipes all entries from the partition table of the specified block device.
 Currently only supported on devices with a GPT.</p>
@@ -577,7 +577,7 @@ the block device.</p>
             </td>
         </tr></table>
 
-### WipeVolume {#fuchsia.paver/DynamicDataSink.WipeVolume}
+### WipeVolume {#DynamicDataSink.WipeVolume}
 
 <p>Wipes the FVM partition from the device. Should not be confused with factory reset, which
 is less intrusive. The result is that the default FVM volumes are re-created, but empty.</p>
@@ -605,7 +605,7 @@ which one to target. It assumed that channel backing <code>block_device</code> a
             </td>
         </tr></table>
 
-### WriteAsset {#fuchsia.paver/DynamicDataSink.WriteAsset}
+### WriteAsset {#DynamicDataSink.WriteAsset}
 
 <p>Writes partition corresponding to <code>configuration</code> and <code>asset</code> with data from <code>payload</code>.
 <code>payload</code> may need to be resized to the partition size, so the provided vmo must have
@@ -645,7 +645,7 @@ than the size of the partition being written.</p>
             </td>
         </tr></table>
 
-### WriteBootloader {#fuchsia.paver/DynamicDataSink.WriteBootloader}
+### WriteBootloader {#DynamicDataSink.WriteBootloader}
 
 <p>Writes bootloader partition with data from <code>payload</code>.</p>
 <p><code>payload</code> may need to be resized to the partition size, so the provided vmo must have
@@ -673,7 +673,7 @@ been created with <code>ZX_VMO_RESIZABLE</code> or must be a child VMO that was 
             </td>
         </tr></table>
 
-### WriteDataFile {#fuchsia.paver/DynamicDataSink.WriteDataFile}
+### WriteDataFile {#DynamicDataSink.WriteDataFile}
 
 <p>Writes /data/<code>filename</code> with data from <code>payload</code>. Overwrites file if it already exists.</p>
 
@@ -703,7 +703,7 @@ been created with <code>ZX_VMO_RESIZABLE</code> or must be a child VMO that was 
             </td>
         </tr></table>
 
-### WriteFirmware {#fuchsia.paver/DynamicDataSink.WriteFirmware}
+### WriteFirmware {#DynamicDataSink.WriteFirmware}
 
 <p>Writes firmware data from <code>payload</code>.</p>
 <p><code>configuration</code> represents the A/B/R configuration. For platforms that do not support
@@ -748,7 +748,7 @@ VMO that was created with <code>ZX_VMO_CHILD_RESIZABLE</code>.</p>
             </td>
         </tr></table>
 
-### WriteVolumes {#fuchsia.paver/DynamicDataSink.WriteVolumes}
+### WriteVolumes {#DynamicDataSink.WriteVolumes}
 
 <p>Writes FVM with data from streamed via <code>payload</code>. This potentially affects all
 configurations.</p>
@@ -778,7 +778,7 @@ configurations.</p>
 *Defined in [fuchsia.paver/paver.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.paver/paver.fidl;l=81)*
 
 
-### FindBootManager {#fuchsia.paver/Paver.FindBootManager}
+### FindBootManager {#Paver.FindBootManager}
 
 <p>Attempts to auto-discover the boot manager.</p>
 <p><code>boot_manager</code> will be closed on error, with an epitaph provided on failure reason.
@@ -796,7 +796,7 @@ ZX_ERR_NOT_SUPPORTED indicates lack of support and configuration A is always boo
 
 
 
-### FindDataSink {#fuchsia.paver/Paver.FindDataSink}
+### FindDataSink {#Paver.FindDataSink}
 
 <p>Attempts to auto-discover the data sink where assets and volumes will get paved to.
 On devices with GPT, the partition must have a valid FVM partition in order for
@@ -815,7 +815,7 @@ auto-discovery to find it. If multiple devices are found suitable, error is retu
 
 
 
-### FindSysconfig {#fuchsia.paver/Paver.FindSysconfig}
+### FindSysconfig {#Paver.FindSysconfig}
 
 <p>Find Sysconfig service.</p>
 
@@ -831,7 +831,7 @@ auto-discovery to find it. If multiple devices are found suitable, error is retu
 
 
 
-### UseBlockDevice {#fuchsia.paver/Paver.UseBlockDevice}
+### UseBlockDevice {#Paver.UseBlockDevice}
 
 <p>Provide a block device to use as a data sink. Assets and volumes will be paved to
 partitions within this block device.</p>
@@ -860,7 +860,7 @@ partitions within this block device.</p>
 
 <p>Protocol for streaming the FVM payload.</p>
 
-### ReadData {#fuchsia.paver/PayloadStream.ReadData}
+### ReadData {#PayloadStream.ReadData}
 
 <p>Reads data into the pre-registered vmo.</p>
 
@@ -880,7 +880,7 @@ partitions within this block device.</p>
             </td>
         </tr></table>
 
-### RegisterVmo {#fuchsia.paver/PayloadStream.RegisterVmo}
+### RegisterVmo {#PayloadStream.RegisterVmo}
 
 <p>Registers a VMO to stream into.</p>
 <p>This can be called once per PayloadStream.
@@ -914,7 +914,7 @@ Any subsequent calls will return ZX_ERR_ALREADY_BOUND.</p>
 The main user of the protocol are pkg-solver and system update-checker, which need to
 read/write sysconfig-data channel.</p>
 
-### Flush {#fuchsia.paver/Sysconfig.Flush}
+### Flush {#Sysconfig.Flush}
 
 <p>Flush all previously buffered data to persistent storage.</p>
 
@@ -934,7 +934,7 @@ read/write sysconfig-data channel.</p>
             </td>
         </tr></table>
 
-### GetPartitionSize {#fuchsia.paver/Sysconfig.GetPartitionSize}
+### GetPartitionSize {#Sysconfig.GetPartitionSize}
 
 <p>Get sub-partition size.</p>
 
@@ -954,7 +954,7 @@ read/write sysconfig-data channel.</p>
             </td>
         </tr></table>
 
-### Read {#fuchsia.paver/Sysconfig.Read}
+### Read {#Sysconfig.Read}
 
 <p>Read from the sub-partition</p>
 
@@ -974,7 +974,7 @@ read/write sysconfig-data channel.</p>
             </td>
         </tr></table>
 
-### Wipe {#fuchsia.paver/Sysconfig.Wipe}
+### Wipe {#Sysconfig.Wipe}
 
 <p>Wipe all data in the sub-partition (write 0 to all bytes).</p>
 
@@ -994,7 +994,7 @@ read/write sysconfig-data channel.</p>
             </td>
         </tr></table>
 
-### Write {#fuchsia.paver/Sysconfig.Write}
+### Write {#Sysconfig.Write}
 
 <p>Writes to the sub-partition</p>
 

@@ -12,7 +12,7 @@
 <p>The lifetime of the the client is tied to the channel; closing the channel
 will result in shutting down the client.</p>
 
-### Shutdown {#fuchsia.net.dhcpv6/Client.Shutdown}
+### Shutdown {#Client.Shutdown}
 
 <p>Shuts down the <code>Client</code>.</p>
 <p>Blocks until any held addresses are gracefully released, as described
@@ -42,7 +42,7 @@ or the interface is down and sending Release fails.</li>
             </td>
         </tr></table>
 
-### WatchAddress {#fuchsia.net.dhcpv6/Client.WatchAddress}
+### WatchAddress {#Client.WatchAddress}
 
 <p>Returns an address and its parameters.</p>
 <p>Yields a value for every address acquired by the client.</p>
@@ -77,7 +77,7 @@ still pending. Doing so will cause the channel to be closed.</p>
             </td>
         </tr></table>
 
-### WatchServers {#fuchsia.net.dhcpv6/Client.WatchServers}
+### WatchServers {#Client.WatchServers}
 
 <p>Returns a list of DNS servers.</p>
 <p>First call always returns a snapshot of the current list of servers or blocks if an empty
@@ -112,7 +112,7 @@ cause the <code>DnsServerWatcher</code> channel to be closed.</p>
 
 <p>Provides a method to create new clients.</p>
 
-### NewClient {#fuchsia.net.dhcpv6/ClientProvider.NewClient}
+### NewClient {#ClientProvider.NewClient}
 
 <p>Provides a DHCPv6 client.</p>
 <ul>

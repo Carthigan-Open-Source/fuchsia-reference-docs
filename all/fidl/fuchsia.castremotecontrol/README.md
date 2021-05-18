@@ -9,7 +9,7 @@
 *Defined in [fuchsia.castremotecontrol/remote_control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.castremotecontrol/remote_control.fidl;l=18)*
 
 
-### Launch {#fuchsia.castremotecontrol/Launcher.Launch}
+### Launch {#Launcher.Launch}
 
 <p>Launches the Cast remote control application for the device
 identified by |device_id|.</p>

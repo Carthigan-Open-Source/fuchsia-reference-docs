@@ -9,7 +9,7 @@
 *Defined in [fuchsia.hardware.dsi/dsi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.dsi/dsi.fidl;l=9)*
 
 
-### Connect {#fuchsia.hardware.dsi/Dsi.Connect}
+### Connect {#Dsi.Connect}
 
 <p>This function takes the server end of a FIDL connection that will serve
 fuchsia.hardware.dsi.</p>
@@ -43,7 +43,7 @@ Returns ZX_OK upon successful connection.</p>
 *Defined in [fuchsia.hardware.dsi/dsi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.dsi/dsi.fidl;l=78)*
 
 
-### SendCmd {#fuchsia.hardware.dsi/DsiBase.SendCmd}
+### SendCmd {#DsiBase.SendCmd}
 
 <p>This function is used to send a MIPI-DSI command.</p>
 
@@ -77,7 +77,7 @@ Returns ZX_OK upon successful connection.</p>
 *Defined in [fuchsia.hardware.dsi/dsi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.dsi/dsi.fidl;l=85)*
 
 
-### Config {#fuchsia.hardware.dsi/DsiExtended.Config}
+### Config {#DsiExtended.Config}
 
 <p>This function is used to configure all the DSI parameters needed to operated in both
 Command and Video Mode.</p>
@@ -103,7 +103,7 @@ Command and Video Mode.</p>
             </td>
         </tr></table>
 
-### EnableBist {#fuchsia.hardware.dsi/DsiExtended.EnableBist}
+### EnableBist {#DsiExtended.EnableBist}
 
 <p>This function enables Built-In Self-Test (BIST) pattern generation.</p>
 
@@ -128,7 +128,7 @@ Command and Video Mode.</p>
             </td>
         </tr></table>
 
-### IsPoweredUp {#fuchsia.hardware.dsi/DsiExtended.IsPoweredUp}
+### IsPoweredUp {#DsiExtended.IsPoweredUp}
 
 <p>This function returns true if the DSI IP block is powered on and not in reset.</p>
 
@@ -148,7 +148,7 @@ Command and Video Mode.</p>
             </td>
         </tr></table>
 
-### PhyConfig {#fuchsia.hardware.dsi/DsiExtended.PhyConfig}
+### PhyConfig {#DsiExtended.PhyConfig}
 
 <p>This function configures the MIPI D-PHY block if it exists within the DSI IP block.</p>
 
@@ -173,7 +173,7 @@ Command and Video Mode.</p>
             </td>
         </tr></table>
 
-### PhyPowerDown {#fuchsia.hardware.dsi/DsiExtended.PhyPowerDown}
+### PhyPowerDown {#DsiExtended.PhyPowerDown}
 
 <p>This function is used to power down the MIPI D-PHY block.</p>
 
@@ -188,7 +188,7 @@ Command and Video Mode.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### PhyPowerUp {#fuchsia.hardware.dsi/DsiExtended.PhyPowerUp}
+### PhyPowerUp {#DsiExtended.PhyPowerUp}
 
 <p>This function is used to power up the MIPI D-PHY block.</p>
 
@@ -203,7 +203,7 @@ Command and Video Mode.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### PhySendCode {#fuchsia.hardware.dsi/DsiExtended.PhySendCode}
+### PhySendCode {#DsiExtended.PhySendCode}
 
 <p>This function is used to communicate with the MIPI D-PHY block.</p>
 
@@ -228,7 +228,7 @@ Command and Video Mode.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### PhyWaitForReady {#fuchsia.hardware.dsi/DsiExtended.PhyWaitForReady}
+### PhyWaitForReady {#DsiExtended.PhyWaitForReady}
 
 <p>This function returns ZX_OK once MIPI D-PHY block is ready. MIPI D-PHY block is
 considered ready once the LOCK Bit and StopStateClk bit are set.</p>
@@ -249,7 +249,7 @@ considered ready once the LOCK Bit and StopStateClk bit are set.</p>
             </td>
         </tr></table>
 
-### PowerDown {#fuchsia.hardware.dsi/DsiExtended.PowerDown}
+### PowerDown {#DsiExtended.PowerDown}
 
 <p>This function is called to power down the DSI interface.</p>
 
@@ -264,7 +264,7 @@ considered ready once the LOCK Bit and StopStateClk bit are set.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### PowerUp {#fuchsia.hardware.dsi/DsiExtended.PowerUp}
+### PowerUp {#DsiExtended.PowerUp}
 
 <p>This function is called to power up the DSI interface.</p>
 
@@ -279,7 +279,7 @@ considered ready once the LOCK Bit and StopStateClk bit are set.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### PrintDsiRegisters {#fuchsia.hardware.dsi/DsiExtended.PrintDsiRegisters}
+### PrintDsiRegisters {#DsiExtended.PrintDsiRegisters}
 
 <p>This function prints the value of all DSI IP block registers.</p>
 
@@ -294,7 +294,7 @@ considered ready once the LOCK Bit and StopStateClk bit are set.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### ReadReg {#fuchsia.hardware.dsi/DsiExtended.ReadReg}
+### ReadReg {#DsiExtended.ReadReg}
 
 <p>This function returns the value of any register within the DSI IP block.</p>
 
@@ -319,7 +319,7 @@ considered ready once the LOCK Bit and StopStateClk bit are set.</p>
             </td>
         </tr></table>
 
-### Reset {#fuchsia.hardware.dsi/DsiExtended.Reset}
+### Reset {#DsiExtended.Reset}
 
 <p>This function resets the DSI IP block.</p>
 
@@ -334,7 +334,7 @@ considered ready once the LOCK Bit and StopStateClk bit are set.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### SendCmd {#fuchsia.hardware.dsi/DsiExtended.SendCmd}
+### SendCmd {#DsiExtended.SendCmd}
 
 <p>This function is used to send a MIPI-DSI command.</p>
 
@@ -364,7 +364,7 @@ considered ready once the LOCK Bit and StopStateClk bit are set.</p>
             </td>
         </tr></table>
 
-### SetMode {#fuchsia.hardware.dsi/DsiExtended.SetMode}
+### SetMode {#DsiExtended.SetMode}
 
 <p>This function is used to change modes between Video and Command.</p>
 
@@ -384,7 +384,7 @@ considered ready once the LOCK Bit and StopStateClk bit are set.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### WriteReg {#fuchsia.hardware.dsi/DsiExtended.WriteReg}
+### WriteReg {#DsiExtended.WriteReg}
 
 <p>This function allows writing to any register within the DSI IP block. This could be used
 for debug purposes during development stages.</p>

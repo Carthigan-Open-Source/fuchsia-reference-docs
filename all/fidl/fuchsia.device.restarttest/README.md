@@ -10,7 +10,7 @@
 
 <p>Interface for communication between tests and the test device.</p>
 
-### GetPid {#fuchsia.device.restarttest/TestDevice.GetPid}
+### GetPid {#TestDevice.GetPid}
 
 <p>Get the pid of the driver.</p>
 

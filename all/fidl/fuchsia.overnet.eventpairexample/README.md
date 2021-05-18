@@ -9,7 +9,7 @@
 *Defined in [fuchsia.overnet.eventpairexample/event_pair.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/overnet/examples/event_pair/service/event_pair.test.fidl;l=10)*
 
 
-### Pass {#fuchsia.overnet.eventpairexample/Example.Pass}
+### Pass {#Example.Pass}
 
 
 #### Request

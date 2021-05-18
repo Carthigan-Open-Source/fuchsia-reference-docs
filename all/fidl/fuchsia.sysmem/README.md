@@ -10,7 +10,7 @@
 
 <p>Allocates system memory buffers.</p>
 
-### AllocateNonSharedCollection {#fuchsia.sysmem/Allocator.AllocateNonSharedCollection}
+### AllocateNonSharedCollection {#Allocator.AllocateNonSharedCollection}
 
 <p>Allocates a BufferCollection on behalf of a single client (aka initiator)
 who is also the only participant (from the point of view of sysmem).</p>
@@ -41,7 +41,7 @@ using the BufferCollection ASAP.</p>
 
 
 
-### AllocateSharedCollection {#fuchsia.sysmem/Allocator.AllocateSharedCollection}
+### AllocateSharedCollection {#Allocator.AllocateSharedCollection}
 
 <p>Creates a logical BufferCollectionToken which can be shared among
 participants (using BufferCollectionToken.Duplicate()), and then
@@ -61,7 +61,7 @@ determined via the BufferCollection interface.</p>
 
 
 
-### BindSharedCollection {#fuchsia.sysmem/Allocator.BindSharedCollection}
+### BindSharedCollection {#Allocator.BindSharedCollection}
 
 <p>Convert a BufferCollectionToken into a connection to the logical
 BufferCollection.  The BufferCollection hasn't yet been populated with
@@ -98,7 +98,7 @@ with their own BufferCollection channel to the logical BufferCollection.</p>
 
 
 
-### SetDebugClientInfo {#fuchsia.sysmem/Allocator.SetDebugClientInfo}
+### SetDebugClientInfo {#Allocator.SetDebugClientInfo}
 
 <p>Set information about the current client that can be used by sysmem to
 help debug leaking memory and hangs waiting for constraints. |name| can
@@ -128,7 +128,7 @@ often passed cross-process and should have their names managed manually.</p>
 
 
 
-### ValidateBufferCollectionToken {#fuchsia.sysmem/Allocator.ValidateBufferCollectionToken}
+### ValidateBufferCollectionToken {#Allocator.ValidateBufferCollectionToken}
 
 <p>Validate that a BufferCollectionToken is known to the sysmem server.</p>
 <p>This can be used in cases where BindSharedCollection() won't be called
@@ -213,7 +213,7 @@ memory fragmentation and avoid overlap of buffer allocation lifetimes for
 the old and new collections. Collections can be large enough that it's worth
 avoiding allocation overlap (in time).</p>
 
-### AllocateSingleBuffer {#fuchsia.sysmem/BufferCollection.AllocateSingleBuffer}
+### AllocateSingleBuffer {#BufferCollection.AllocateSingleBuffer}
 
 <p>This allocates a new buffer that is consistent with the most recent call
 to SetConstraints(), if possible.  If not possible, this indicates the
@@ -235,7 +235,7 @@ constraints.</p>
 
 
 
-### AttachLifetimeTracking {#fuchsia.sysmem/BufferCollection.AttachLifetimeTracking}
+### AttachLifetimeTracking {#BufferCollection.AttachLifetimeTracking}
 
 <p>AttachLifetimeTracking:</p>
 <p>AttachLifetimeTracking() is intended to allow a client to wait until an
@@ -309,7 +309,7 @@ transfer without causing CodecFactory channel failure).</p>
 
 
 
-### AttachToken {#fuchsia.sysmem/BufferCollection.AttachToken}
+### AttachToken {#BufferCollection.AttachToken}
 
 <p>Create a new token, for trying to add a new participant to an existing
 collection, if the existing collection's buffer counts, constraints,
@@ -386,7 +386,7 @@ to help diagnose the bug in client code):</p>
 
 
 
-### CheckBuffersAllocated {#fuchsia.sysmem/BufferCollection.CheckBuffersAllocated}
+### CheckBuffersAllocated {#BufferCollection.CheckBuffersAllocated}
 
 <p>This returns the same result code as WaitForBuffersAllocated if the
 buffer collection has been allocated or failed, or <code>ZX_ERR_UNAVAILABLE</code>
@@ -408,7 +408,7 @@ if WaitForBuffersAllocated would block.</p>
             </td>
         </tr></table>
 
-### CheckSingleBufferAllocated {#fuchsia.sysmem/BufferCollection.CheckSingleBufferAllocated}
+### CheckSingleBufferAllocated {#BufferCollection.CheckSingleBufferAllocated}
 
 <p>A participant can use this message to have sysmem verify that this
 buffer_index exists.  This message is intentionally ignored by the
@@ -434,7 +434,7 @@ OnAllocateSingleBufferDone() message regarding this buffer_index.</p>
 
 
 
-### Close {#fuchsia.sysmem/BufferCollection.Close}
+### Close {#BufferCollection.Close}
 
 <p>The server handles unexpected failure of a BufferCollection by failing
 the whole logical buffer collection.  Partly this is to expedite closing
@@ -451,7 +451,7 @@ logical buffer collection will still go away.</p>
 
 
 
-### CloseSingleBuffer {#fuchsia.sysmem/BufferCollection.CloseSingleBuffer}
+### CloseSingleBuffer {#BufferCollection.CloseSingleBuffer}
 
 <p>The CloseBuffer() doesn't immediately force all VMO handles to that
 buffer to close, but it does close any handle held by sysmem, and does
@@ -474,7 +474,7 @@ closed this has no effect (idempotent).</p>
 
 
 
-### GetAuxBuffers {#fuchsia.sysmem/BufferCollection.GetAuxBuffers}
+### GetAuxBuffers {#BufferCollection.GetAuxBuffers}
 
 <p>Allows getting any aux buffers allocated after using
 SetConstraintsAuxBuffers().</p>
@@ -521,7 +521,7 @@ which case buffer[0].vmo will not be set.</p>
             </td>
         </tr></table>
 
-### SetConstraints {#fuchsia.sysmem/BufferCollection.SetConstraints}
+### SetConstraints {#BufferCollection.SetConstraints}
 
 <p>Provide BufferCollectionConstraints to the logical BufferCollection.</p>
 <p>A participant may only call SetConstraints() once.</p>
@@ -564,7 +564,7 @@ buffer_index.</p>
 
 
 
-### SetConstraintsAuxBuffers {#fuchsia.sysmem/BufferCollection.SetConstraintsAuxBuffers}
+### SetConstraintsAuxBuffers {#BufferCollection.SetConstraintsAuxBuffers}
 
 <p>Optionally sent before SetConstraints() to set constraints related to
 clear (not encrypted, not in protected/secure memory) aux buffers.  This
@@ -584,7 +584,7 @@ sysmem.</p>
 
 
 
-### SetDebugClientInfo {#fuchsia.sysmem/BufferCollection.SetDebugClientInfo}
+### SetDebugClientInfo {#BufferCollection.SetDebugClientInfo}
 
 <p>See BufferCollectionToken.SetClientDebugInfo.</p>
 
@@ -605,7 +605,7 @@ sysmem.</p>
 
 
 
-### SetEventSink {#fuchsia.sysmem/BufferCollection.SetEventSink}
+### SetEventSink {#BufferCollection.SetEventSink}
 
 <p>At least for now, the only way to get events from a BufferCollection is
 to set a reverse BufferCollectionEvents channel.  This can be sent up to
@@ -630,7 +630,7 @@ may be relevant to the overall logical BufferCollection).</p>
 
 
 
-### SetName {#fuchsia.sysmem/BufferCollection.SetName}
+### SetName {#BufferCollection.SetName}
 
 <p>Set a name for VMOs in this buffer collection. The name may be truncated shorter. The name
 only affects VMOs allocated after it's set - this call does not rename existing VMOs. If
@@ -653,7 +653,7 @@ multiple clients set different names then the larger priority value will win.</p
 
 
 
-### Sync {#fuchsia.sysmem/BufferCollection.Sync}
+### Sync {#BufferCollection.Sync}
 
 <p>See comments on BufferCollectionToken::Sync().</p>
 
@@ -668,7 +668,7 @@ multiple clients set different names then the larger priority value will win.</p
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### WaitForBuffersAllocated {#fuchsia.sysmem/BufferCollection.WaitForBuffersAllocated}
+### WaitForBuffersAllocated {#BufferCollection.WaitForBuffersAllocated}
 
 <p>This request completes when buffers have been allocated, responds with
 some failure detail if allocation has been attempted but failed.</p>
@@ -722,7 +722,7 @@ satisfied, perhaps due to hardware limitations.</p>
             </td>
         </tr></table>
 
-### WaitForSingleBufferAllocated {#fuchsia.sysmem/BufferCollection.WaitForSingleBufferAllocated}
+### WaitForSingleBufferAllocated {#BufferCollection.WaitForSingleBufferAllocated}
 
 <p>Completes when AllocateBuffer is done.  Callers who wish to avoid
 blocking a thread while waiting can use OnAllocateSingleBufferDone()
@@ -762,7 +762,7 @@ OnOldBufferClosed(), because such an event could arrive at a participant too
 soon to be useful.  Instead, such an indication should be made in-band within
 FIDL interfaces that deliver packets to downstream participants.</p>
 
-### OnAllocateSingleBufferDone {#fuchsia.sysmem/BufferCollectionEvents.OnAllocateSingleBufferDone}
+### OnAllocateSingleBufferDone {#BufferCollectionEvents.OnAllocateSingleBufferDone}
 
 <p>A participant can learn when a new buffer is allocated via this event.
 The only participant that will see a failing status is the participant
@@ -801,7 +801,7 @@ perhaps due to hardware limitations.</p>
 
 
 
-### OnBuffersAllocated {#fuchsia.sysmem/BufferCollectionEvents.OnBuffersAllocated}
+### OnBuffersAllocated {#BufferCollectionEvents.OnBuffersAllocated}
 
 <p>This event indicates that buffer allocation is over, whether successful
 or failed.</p>
@@ -837,7 +837,7 @@ initialized and contains no meaningful information.</p>
 
 
 
-### OnDuplicatedTokensKnownByServer {#fuchsia.sysmem/BufferCollectionEvents.OnDuplicatedTokensKnownByServer}
+### OnDuplicatedTokensKnownByServer {#BufferCollectionEvents.OnDuplicatedTokensKnownByServer}
 
 <p>See comments on BufferCollectionToken::Sync().</p>
 <p>This message only indicates that the server has reached the point where
@@ -861,7 +861,7 @@ being allocated.</p>
 (pair) because this way we can detect error conditions like a participant
 dying mid-create.</p>
 
-### Close {#fuchsia.sysmem/BufferCollectionToken.Close}
+### Close {#BufferCollectionToken.Close}
 
 <p>Normally a participant will convert the token into a BufferCollection
 view, but a particpant is also free to Close() the token (and then close
@@ -877,7 +877,7 @@ logical buffer collection failure.</p>
 
 
 
-### Duplicate {#fuchsia.sysmem/BufferCollectionToken.Duplicate}
+### Duplicate {#BufferCollectionToken.Duplicate}
 
 <p>The initiator or a participant can send Duplicate() as part of creating
 another participant-side handle to the same logical
@@ -956,7 +956,7 @@ after turning in this token for a BufferCollection.</p>
 
 
 
-### SetDebugClientInfo {#fuchsia.sysmem/BufferCollectionToken.SetDebugClientInfo}
+### SetDebugClientInfo {#BufferCollectionToken.SetDebugClientInfo}
 
 <p>Set information about the current client that can be used by sysmem to
 help debug leaking memory and hangs waiting for constraints. |name| can
@@ -982,7 +982,7 @@ good default.</p>
 
 
 
-### SetDebugTimeoutLogDeadline {#fuchsia.sysmem/BufferCollectionToken.SetDebugTimeoutLogDeadline}
+### SetDebugTimeoutLogDeadline {#BufferCollectionToken.SetDebugTimeoutLogDeadline}
 
 <p>Sysmem logs a warning if not all clients have set constraints 5 seconds
 after creating a collection. Clients can call this method to change
@@ -1001,7 +1001,7 @@ unspecified which deadline will take effect.</p>
 
 
 
-### SetDispensable {#fuchsia.sysmem/BufferCollectionToken.SetDispensable}
+### SetDispensable {#BufferCollectionToken.SetDispensable}
 
 <p>A dispensable token can fail after buffers are logically allocated
 without causing failure of its parent (if any).</p>
@@ -1044,7 +1044,7 @@ to notice failure of that other process via other means.</p>
 
 
 
-### SetName {#fuchsia.sysmem/BufferCollectionToken.SetName}
+### SetName {#BufferCollectionToken.SetName}
 
 <p>Set a name for VMOs in this buffer collection. The name may be truncated shorter. The name
 only affects VMOs allocated after it's set - this call does not rename existing VMOs. If
@@ -1067,7 +1067,7 @@ multiple clients set different names then the larger priority value will win.</p
 
 
 
-### Sync {#fuchsia.sysmem/BufferCollectionToken.Sync}
+### Sync {#BufferCollectionToken.Sync}
 
 <p>Ensure that previous Duplicate() messages have been received server side,
 so that it's safe to send the client end of token_request to another
@@ -1124,7 +1124,7 @@ for proper functioning of at least the BufferCollection interface since
 that interface has requests that don't complete until the devhost has
 constraints from other participants.</p>
 
-### Connect {#fuchsia.sysmem/DriverConnector.Connect}
+### Connect {#DriverConnector.Connect}
 
 <p>This one-way message sends in the server end of an Allocator channel.</p>
 <p><code>allocator_request</code> will be served by the sysmem driver (or the channel
@@ -1159,7 +1159,7 @@ TEE, as the plumbing goes from the bootloader to the TEE.  However, this
 protocol intentionally doesn't care which heaps are dynamically-allocated
 and which are fixed-location.</p>
 
-### GetPhysicalSecureHeaps {#fuchsia.sysmem/SecureMem.GetPhysicalSecureHeaps}
+### GetPhysicalSecureHeaps {#SecureMem.GetPhysicalSecureHeaps}
 
 <p>Gets the physical address and length of any secure heap whose physical
 range is configured via the TEE.</p>
@@ -1196,7 +1196,7 @@ server propagation of zx_status_t failures</li>
             </td>
         </tr></table>
 
-### SetPhysicalSecureHeaps {#fuchsia.sysmem/SecureMem.SetPhysicalSecureHeaps}
+### SetPhysicalSecureHeaps {#SecureMem.SetPhysicalSecureHeaps}
 
 <p>This request from sysmem to the securemem driver lets the TEE know the
 physical memory address and length of any secure heap whose location is

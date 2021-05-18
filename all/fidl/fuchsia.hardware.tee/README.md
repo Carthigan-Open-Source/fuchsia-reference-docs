@@ -10,7 +10,7 @@
 
 <p>Protocol used by the TEE Manager to proxy requests for TEE access to the driver.</p>
 
-### ConnectToApplication {#fuchsia.hardware.tee/DeviceConnector.ConnectToApplication}
+### ConnectToApplication {#DeviceConnector.ConnectToApplication}
 
 <p>Requests an <code>Application</code> connection from the TEE driver while the caller provides a client
 channel end to a <code>Provider</code> server that supports the driver on any RPCs.</p>
@@ -38,7 +38,7 @@ channel end to a <code>Provider</code> server that supports the driver on any RP
 
 
 
-### ConnectToDeviceInfo {#fuchsia.hardware.tee/DeviceConnector.ConnectToDeviceInfo}
+### ConnectToDeviceInfo {#DeviceConnector.ConnectToDeviceInfo}
 
 <p>Requests a <code>DeviceInfo</code> connection to the TEE driver to enumerate device info.</p>
 <p>The sole caller of this should be the TEE Manager.</p>
@@ -59,7 +59,7 @@ channel end to a <code>Provider</code> server that supports the driver on any RP
 *Defined in [fuchsia.hardware.tee/tee.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.tee/tee.fidl;l=17)*
 
 
-### ConnectToApplication {#fuchsia.hardware.tee/Tee.ConnectToApplication}
+### ConnectToApplication {#Tee.ConnectToApplication}
 
 <p>Takes the server end of a FIDL connection that'll serve fuchsia.tee.Application for the
 given application_uuid.</p>

@@ -23,7 +23,7 @@ E.g. Root Presenter, or the Workstation Session.</li>
 <li><code>fuchsia.ui.input.InputMethodEditor</code> (for text editing)</li>
 </ul>
 
-### Notify {#fuchsia.ui.keyboard.focus/Controller.Notify}
+### Notify {#Controller.Notify}
 
 <p>Informs the implementer of <code>Controller</code> that further keyboard
 data should be routed to the keystroke/text consumer

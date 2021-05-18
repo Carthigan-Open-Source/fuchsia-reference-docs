@@ -14,7 +14,7 @@ devices to exchange information.</p>
 between AccountManagers on remotely attested devices.  No components on
 the same device should connect over this protocol.</p>
 
-### ReceiveAccount {#fuchsia.identity.transfer/AccountManagerPeer.ReceiveAccount}
+### ReceiveAccount {#AccountManagerPeer.ReceiveAccount}
 
 <p>Requests an account transfer.
 <code>lifetime</code> The lifetime that the transferred account should have
@@ -52,7 +52,7 @@ The source device should then encrypt the account using the <code>target_key</co
 and complete the transfer with <code>CompleteAccountTransfer</code>.
 Once the account transfer is complete, the channel is closed.</p>
 
-### CompleteAccountTransfer {#fuchsia.identity.transfer/AccountTransfer.CompleteAccountTransfer}
+### CompleteAccountTransfer {#AccountTransfer.CompleteAccountTransfer}
 
 <p>Completes the account transfer by sending the transfered data.
 The data is opaque to the AccountManager binary, and should be
@@ -82,7 +82,7 @@ with UNSUPPORTED_OPERATION.</p>
             </td>
         </tr></table>
 
-### OnTransferReady {#fuchsia.identity.transfer/AccountTransfer.OnTransferReady}
+### OnTransferReady {#AccountTransfer.OnTransferReady}
 
 <p>This event is sent once by the target device when it has completed
 preparing to receive an account.  The event contains a <code>target_key</code>

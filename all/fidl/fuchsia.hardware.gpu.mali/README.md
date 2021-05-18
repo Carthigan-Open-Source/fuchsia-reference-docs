@@ -10,7 +10,7 @@
 
 <p>Low-level protocol between ARM Mali GPU driver and low-level SoC driver.</p>
 
-### EnterProtectedMode {#fuchsia.hardware.gpu.mali/ArmMali.EnterProtectedMode}
+### EnterProtectedMode {#ArmMali.EnterProtectedMode}
 
 <p>Cause the GPU to enter protected mode. All buses must be idle and the L2
 cache cleared before executing this command.</p>
@@ -31,7 +31,7 @@ cache cleared before executing this command.</p>
             </td>
         </tr></table>
 
-### FinishExitProtectedMode {#fuchsia.hardware.gpu.mali/ArmMali.FinishExitProtectedMode}
+### FinishExitProtectedMode {#ArmMali.FinishExitProtectedMode}
 
 <p>Allows the GPU to access non-protected memory. Must only be called after
 StartExitProtectedMode. The RESET_COMPLETED bit in the GPU_IRQ_RAWSTAT
@@ -53,7 +53,7 @@ register must be set while this is called.</p>
             </td>
         </tr></table>
 
-### GetProperties {#fuchsia.hardware.gpu.mali/ArmMali.GetProperties}
+### GetProperties {#ArmMali.GetProperties}
 
 
 #### Request
@@ -72,7 +72,7 @@ register must be set while this is called.</p>
             </td>
         </tr></table>
 
-### StartExitProtectedMode {#fuchsia.hardware.gpu.mali/ArmMali.StartExitProtectedMode}
+### StartExitProtectedMode {#ArmMali.StartExitProtectedMode}
 
 <p>Start the process of exiting protected mode. All buses must be idle and
 the L2 cache cleared before executing this command. The GPU will not be

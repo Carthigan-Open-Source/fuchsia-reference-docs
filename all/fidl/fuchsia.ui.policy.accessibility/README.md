@@ -9,7 +9,7 @@
 *Defined in [fuchsia.ui.policy.accessibility/accessibility.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.policy.accessibility/accessibility.fidl;l=10)*
 
 
-### Register {#fuchsia.ui.policy.accessibility/PointerEventRegistry.Register}
+### Register {#PointerEventRegistry.Register}
 
 <p>Registers a listener with Scenic which will receive accessibility
 pointer events. These events will be handled by the accessibility

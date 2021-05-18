@@ -9,7 +9,7 @@
 *Defined in [fuchsia.hardware.i2c/i2c.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.i2c/i2c.fidl;l=31)*
 
 
-### SubordinateTransfer {#fuchsia.hardware.i2c/Device.SubordinateTransfer}
+### SubordinateTransfer {#Device.SubordinateTransfer}
 
 <p>Send and receive data on the I2C device.</p>
 
@@ -43,7 +43,7 @@
 *Defined in [fuchsia.hardware.i2c/i2c.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.i2c/i2c.fidl;l=39)*
 
 
-### Transfer {#fuchsia.hardware.i2c/Device2.Transfer}
+### Transfer {#Device2.Transfer}
 
 <p>Write and read segments of data for a particular I2C device.</p>
 <p>The <code>segments_is_write</code> vector specifies the type (write or read) of each segment.
@@ -94,7 +94,7 @@ read.</p>
 *Defined in [fuchsia.hardware.i2c/i2c.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.i2c/i2c.fidl;l=21)*
 
 
-### GetInterrupt {#fuchsia.hardware.i2c/I2c.GetInterrupt}
+### GetInterrupt {#I2c.GetInterrupt}
 
 
 #### Request
@@ -123,7 +123,7 @@ read.</p>
             </td>
         </tr></table>
 
-### GetMaxTransferSize {#fuchsia.hardware.i2c/I2c.GetMaxTransferSize}
+### GetMaxTransferSize {#I2c.GetMaxTransferSize}
 
 <p>Returns the maximum transfer size for read and write operations on the channel.</p>
 
@@ -148,7 +148,7 @@ read.</p>
             </td>
         </tr></table>
 
-### Transact {#fuchsia.hardware.i2c/I2c.Transact}
+### Transact {#I2c.Transact}
 
 <p>Writes and reads data on an i2c channel. Up to I2C_MAX_RW_OPS operations can be passed in
 with a maximum of I2C_MAX_TOTAL_TRANSFER total bytes transfered.

@@ -9,7 +9,7 @@
 *Defined in [banjo.examples.example4/example4.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/example4.test.fidl;l=16)*
 
 
-### func {#banjo.examples.example4/Interface.func}
+### func {#Interface.func}
 
 
 #### Request

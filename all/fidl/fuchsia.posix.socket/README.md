@@ -17,7 +17,7 @@ support Linux-specific arguments to {Get,Set}SockOpt.</p>
 use the BSD sockets API to interact with sockets. We plan to change this protocol substantially
 and clients that couple directly to this protocol will make those changes more difficult.</p>
 
-### AddIpMembership {#fuchsia.posix.socket/BaseSocket.AddIpMembership}
+### AddIpMembership {#BaseSocket.AddIpMembership}
 
 <p>Set <code>SOL_IP</code> -&gt; <code>IP_ADD_MEMBERSHIP</code></p>
 
@@ -42,7 +42,7 @@ and clients that couple directly to this protocol will make those changes more d
             </td>
         </tr></table>
 
-### AddIpv6Membership {#fuchsia.posix.socket/BaseSocket.AddIpv6Membership}
+### AddIpv6Membership {#BaseSocket.AddIpv6Membership}
 
 <p>Set <code>SOL_IPV6</code> -&gt; <code>IPV6_ADD_MEMBERSHIP</code>.</p>
 
@@ -67,7 +67,7 @@ and clients that couple directly to this protocol will make those changes more d
             </td>
         </tr></table>
 
-### Bind {#fuchsia.posix.socket/BaseSocket.Bind}
+### Bind {#BaseSocket.Bind}
 
 <p>Sets the local address used for the socket.</p>
 
@@ -92,7 +92,7 @@ and clients that couple directly to this protocol will make those changes more d
             </td>
         </tr></table>
 
-### Clone {#fuchsia.posix.socket/BaseSocket.Clone}
+### Clone {#BaseSocket.Clone}
 
 <p>Create another connection to the same remote object.</p>
 <p><code>flags</code> may be any of:</p>
@@ -129,7 +129,7 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
 
 
 
-### Close {#fuchsia.posix.socket/BaseSocket.Close}
+### Close {#BaseSocket.Close}
 
 <p>Terminates connection with object.</p>
 <p>This method does not require any rights.</p>
@@ -150,7 +150,7 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
             </td>
         </tr></table>
 
-### Connect {#fuchsia.posix.socket/BaseSocket.Connect}
+### Connect {#BaseSocket.Connect}
 
 <p>Initiates a connection to a remote address.</p>
 
@@ -175,7 +175,7 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
             </td>
         </tr></table>
 
-### Describe {#fuchsia.posix.socket/BaseSocket.Describe}
+### Describe {#BaseSocket.Describe}
 
 <p>Returns extra information about the type of the object.
 If the <code>Describe</code> operation fails, the connection is closed.</p>
@@ -197,7 +197,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
             </td>
         </tr></table>
 
-### Disconnect {#fuchsia.posix.socket/BaseSocket.Disconnect}
+### Disconnect {#BaseSocket.Disconnect}
 
 <p>Clears connection information from this socket.</p>
 
@@ -217,7 +217,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
             </td>
         </tr></table>
 
-### DropIpMembership {#fuchsia.posix.socket/BaseSocket.DropIpMembership}
+### DropIpMembership {#BaseSocket.DropIpMembership}
 
 <p>Set <code>SOL_IP</code> -&gt; <code>IP_DROP_MEMBERSHIP</code></p>
 
@@ -242,7 +242,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
             </td>
         </tr></table>
 
-### DropIpv6Membership {#fuchsia.posix.socket/BaseSocket.DropIpv6Membership}
+### DropIpv6Membership {#BaseSocket.DropIpv6Membership}
 
 <p>Set <code>SOL_IPV6</code> -&gt; <code>IPV6_DROP_MEMBERSHIP</code>.</p>
 
@@ -267,7 +267,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
             </td>
         </tr></table>
 
-### GetAcceptConn {#fuchsia.posix.socket/BaseSocket.GetAcceptConn}
+### GetAcceptConn {#BaseSocket.GetAcceptConn}
 
 <p>Get <code>SOL_SOCKET</code> -&gt; <code>SO_ACCEPTCONN</code>.</p>
 
@@ -287,7 +287,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
             </td>
         </tr></table>
 
-### GetAttr {#fuchsia.posix.socket/BaseSocket.GetAttr}
+### GetAttr {#BaseSocket.GetAttr}
 
 <p>Acquires information about the node.</p>
 <p>This method does not require any rights.</p>
@@ -313,7 +313,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
             </td>
         </tr></table>
 
-### GetBindToDevice {#fuchsia.posix.socket/BaseSocket.GetBindToDevice}
+### GetBindToDevice {#BaseSocket.GetBindToDevice}
 
 <p>Get <code>SOL_SOCKET</code> -&gt; <code>SO_BINDTODEVICE</code>.</p>
 
@@ -333,7 +333,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
             </td>
         </tr></table>
 
-### GetBroadcast {#fuchsia.posix.socket/BaseSocket.GetBroadcast}
+### GetBroadcast {#BaseSocket.GetBroadcast}
 
 <p>Get <code>SOL_SOCKET</code> -&gt; <code>SO_BROADCAST</code>.</p>
 
@@ -353,7 +353,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
             </td>
         </tr></table>
 
-### GetError {#fuchsia.posix.socket/BaseSocket.GetError}
+### GetError {#BaseSocket.GetError}
 
 <p>Get <code>SOL_SOCKET</code> -&gt; <code>SO_ERROR</code>.
 Returns the last error if there is an error set on the socket.</p>
@@ -374,7 +374,7 @@ Returns the last error if there is an error set on the socket.</p>
             </td>
         </tr></table>
 
-### GetIpMulticastInterface {#fuchsia.posix.socket/BaseSocket.GetIpMulticastInterface}
+### GetIpMulticastInterface {#BaseSocket.GetIpMulticastInterface}
 
 <p>Get <code>SOL_IP</code> -&gt; <code>IP_MULTICAST_IF</code>.</p>
 
@@ -394,7 +394,7 @@ Returns the last error if there is an error set on the socket.</p>
             </td>
         </tr></table>
 
-### GetIpMulticastLoopback {#fuchsia.posix.socket/BaseSocket.GetIpMulticastLoopback}
+### GetIpMulticastLoopback {#BaseSocket.GetIpMulticastLoopback}
 
 <p>Get <code>SOL_IP</code> -&gt; <code>IP_MULTICAST_LOOP</code>.</p>
 
@@ -414,7 +414,7 @@ Returns the last error if there is an error set on the socket.</p>
             </td>
         </tr></table>
 
-### GetIpMulticastTtl {#fuchsia.posix.socket/BaseSocket.GetIpMulticastTtl}
+### GetIpMulticastTtl {#BaseSocket.GetIpMulticastTtl}
 
 <p>Get <code>SOL_IP</code> -&gt; <code>IP_MULTICAST_TTL</code>.</p>
 
@@ -434,7 +434,7 @@ Returns the last error if there is an error set on the socket.</p>
             </td>
         </tr></table>
 
-### GetIpPacketInfo {#fuchsia.posix.socket/BaseSocket.GetIpPacketInfo}
+### GetIpPacketInfo {#BaseSocket.GetIpPacketInfo}
 
 <p>Get <code>SOL_IP</code> -&gt; <code>IP_PKTINFO</code>.</p>
 
@@ -454,7 +454,7 @@ Returns the last error if there is an error set on the socket.</p>
             </td>
         </tr></table>
 
-### GetIpReceiveTypeOfService {#fuchsia.posix.socket/BaseSocket.GetIpReceiveTypeOfService}
+### GetIpReceiveTypeOfService {#BaseSocket.GetIpReceiveTypeOfService}
 
 <p>Get <code>SOL_IP</code> -&gt; <code>IP_RECVTOS</code>.</p>
 
@@ -474,7 +474,7 @@ Returns the last error if there is an error set on the socket.</p>
             </td>
         </tr></table>
 
-### GetIpTtl {#fuchsia.posix.socket/BaseSocket.GetIpTtl}
+### GetIpTtl {#BaseSocket.GetIpTtl}
 
 <p>Get <code>SOL_IP</code> -&gt; <code>IP_TTL</code>.</p>
 
@@ -494,7 +494,7 @@ Returns the last error if there is an error set on the socket.</p>
             </td>
         </tr></table>
 
-### GetIpTypeOfService {#fuchsia.posix.socket/BaseSocket.GetIpTypeOfService}
+### GetIpTypeOfService {#BaseSocket.GetIpTypeOfService}
 
 <p>Get <code>SOL_IP</code> -&gt; <code>IP_TOS</code>.</p>
 
@@ -514,7 +514,7 @@ Returns the last error if there is an error set on the socket.</p>
             </td>
         </tr></table>
 
-### GetIpv6MulticastHops {#fuchsia.posix.socket/BaseSocket.GetIpv6MulticastHops}
+### GetIpv6MulticastHops {#BaseSocket.GetIpv6MulticastHops}
 
 <p>Get <code>SOL_IPV6</code> -&gt; <code>IPV6_MULTICAST_HOPS</code>.</p>
 
@@ -534,7 +534,7 @@ Returns the last error if there is an error set on the socket.</p>
             </td>
         </tr></table>
 
-### GetIpv6MulticastInterface {#fuchsia.posix.socket/BaseSocket.GetIpv6MulticastInterface}
+### GetIpv6MulticastInterface {#BaseSocket.GetIpv6MulticastInterface}
 
 <p>Get <code>SOL_IPV6</code> -&gt; <code>IPV6_MULTICAST_IF</code>.</p>
 
@@ -554,7 +554,7 @@ Returns the last error if there is an error set on the socket.</p>
             </td>
         </tr></table>
 
-### GetIpv6MulticastLoopback {#fuchsia.posix.socket/BaseSocket.GetIpv6MulticastLoopback}
+### GetIpv6MulticastLoopback {#BaseSocket.GetIpv6MulticastLoopback}
 
 <p>Get <code>SOL_IPV6</code> -&gt; <code>IPV6_MULTICAST_LOOP</code>.</p>
 
@@ -574,7 +574,7 @@ Returns the last error if there is an error set on the socket.</p>
             </td>
         </tr></table>
 
-### GetIpv6Only {#fuchsia.posix.socket/BaseSocket.GetIpv6Only}
+### GetIpv6Only {#BaseSocket.GetIpv6Only}
 
 <p>Get <code>SOL_IPV6</code> -&gt; <code>IPV6_V6ONLY</code>.</p>
 
@@ -594,7 +594,7 @@ Returns the last error if there is an error set on the socket.</p>
             </td>
         </tr></table>
 
-### GetIpv6ReceiveTrafficClass {#fuchsia.posix.socket/BaseSocket.GetIpv6ReceiveTrafficClass}
+### GetIpv6ReceiveTrafficClass {#BaseSocket.GetIpv6ReceiveTrafficClass}
 
 <p>Get <code>SOL_IPV6</code> -&gt; <code>IPV6_RECVTCLASS</code>.</p>
 
@@ -614,7 +614,7 @@ Returns the last error if there is an error set on the socket.</p>
             </td>
         </tr></table>
 
-### GetIpv6TrafficClass {#fuchsia.posix.socket/BaseSocket.GetIpv6TrafficClass}
+### GetIpv6TrafficClass {#BaseSocket.GetIpv6TrafficClass}
 
 <p>Get <code>SOL_IPV6</code> -&gt; <code>IPV6_TCLASS</code>.</p>
 
@@ -634,7 +634,7 @@ Returns the last error if there is an error set on the socket.</p>
             </td>
         </tr></table>
 
-### GetKeepAlive {#fuchsia.posix.socket/BaseSocket.GetKeepAlive}
+### GetKeepAlive {#BaseSocket.GetKeepAlive}
 
 <p>Get <code>SOL_SOCKET</code> -&gt; <code>SO_KEEPALIVE</code>.</p>
 
@@ -654,7 +654,7 @@ Returns the last error if there is an error set on the socket.</p>
             </td>
         </tr></table>
 
-### GetLinger {#fuchsia.posix.socket/BaseSocket.GetLinger}
+### GetLinger {#BaseSocket.GetLinger}
 
 <p>Get <code>SOL_SOCKET</code> -&gt; <code>SO_LINGER</code>.</p>
 
@@ -674,7 +674,7 @@ Returns the last error if there is an error set on the socket.</p>
             </td>
         </tr></table>
 
-### GetNoCheck {#fuchsia.posix.socket/BaseSocket.GetNoCheck}
+### GetNoCheck {#BaseSocket.GetNoCheck}
 
 <p>Get <code>SOL_SOCKET</code> -&gt; <code>SO_NO_CHECK</code>.</p>
 
@@ -694,7 +694,7 @@ Returns the last error if there is an error set on the socket.</p>
             </td>
         </tr></table>
 
-### GetOutOfBandInline {#fuchsia.posix.socket/BaseSocket.GetOutOfBandInline}
+### GetOutOfBandInline {#BaseSocket.GetOutOfBandInline}
 
 <p>Get <code>SOL_SOCKET</code> -&gt; <code>SO_OOBINLINE</code>.</p>
 
@@ -714,7 +714,7 @@ Returns the last error if there is an error set on the socket.</p>
             </td>
         </tr></table>
 
-### GetPeerName {#fuchsia.posix.socket/BaseSocket.GetPeerName}
+### GetPeerName {#BaseSocket.GetPeerName}
 
 <p>Retrieves the remote socket address.</p>
 
@@ -734,7 +734,7 @@ Returns the last error if there is an error set on the socket.</p>
             </td>
         </tr></table>
 
-### GetReceiveBuffer {#fuchsia.posix.socket/BaseSocket.GetReceiveBuffer}
+### GetReceiveBuffer {#BaseSocket.GetReceiveBuffer}
 
 <p>Get <code>SOL_SOCKET</code> -&gt; <code>SO_RCVBUF</code>.</p>
 
@@ -754,7 +754,7 @@ Returns the last error if there is an error set on the socket.</p>
             </td>
         </tr></table>
 
-### GetReuseAddress {#fuchsia.posix.socket/BaseSocket.GetReuseAddress}
+### GetReuseAddress {#BaseSocket.GetReuseAddress}
 
 <p>Get <code>SOL_SOCKET</code> -&gt; <code>SO_REUSEADDR</code>.</p>
 
@@ -774,7 +774,7 @@ Returns the last error if there is an error set on the socket.</p>
             </td>
         </tr></table>
 
-### GetReusePort {#fuchsia.posix.socket/BaseSocket.GetReusePort}
+### GetReusePort {#BaseSocket.GetReusePort}
 
 <p>Get <code>SOL_SOCKET</code> -&gt; <code>SO_REUSEPORT</code>.</p>
 
@@ -794,7 +794,7 @@ Returns the last error if there is an error set on the socket.</p>
             </td>
         </tr></table>
 
-### GetSendBuffer {#fuchsia.posix.socket/BaseSocket.GetSendBuffer}
+### GetSendBuffer {#BaseSocket.GetSendBuffer}
 
 <p>Get <code>SOL_SOCKET</code> -&gt; <code>SO_SNDBUF</code>.</p>
 
@@ -814,7 +814,7 @@ Returns the last error if there is an error set on the socket.</p>
             </td>
         </tr></table>
 
-### GetSockName {#fuchsia.posix.socket/BaseSocket.GetSockName}
+### GetSockName {#BaseSocket.GetSockName}
 
 <p>Retrieves the local socket address.</p>
 
@@ -834,7 +834,7 @@ Returns the last error if there is an error set on the socket.</p>
             </td>
         </tr></table>
 
-### GetSockOpt {#fuchsia.posix.socket/BaseSocket.GetSockOpt}
+### GetSockOpt {#BaseSocket.GetSockOpt}
 
 <p>Retrieves the value of a socket option.</p>
 
@@ -864,7 +864,7 @@ Returns the last error if there is an error set on the socket.</p>
             </td>
         </tr></table>
 
-### GetTimestamp {#fuchsia.posix.socket/BaseSocket.GetTimestamp}
+### GetTimestamp {#BaseSocket.GetTimestamp}
 
 <p>Get <code>SOL_SOCKET</code> -&gt; <code>SO_TIMESTAMP</code>.</p>
 
@@ -884,7 +884,7 @@ Returns the last error if there is an error set on the socket.</p>
             </td>
         </tr></table>
 
-### NodeGetFlags {#fuchsia.posix.socket/BaseSocket.NodeGetFlags}
+### NodeGetFlags {#BaseSocket.NodeGetFlags}
 
 <p>Acquires the <code>Directory.Open</code> rights and flags used to access this file.</p>
 <p>This method does not require any rights.
@@ -912,7 +912,7 @@ meant as an in-progress replacement.</p>
             </td>
         </tr></table>
 
-### NodeSetFlags {#fuchsia.posix.socket/BaseSocket.NodeSetFlags}
+### NodeSetFlags {#BaseSocket.NodeSetFlags}
 
 <p>Changes the <code>Directory.Open</code> flags used to access the file.
 Supported flags which can be turned on / off:</p>
@@ -944,7 +944,7 @@ meant as an in-progress replacement.</p>
             </td>
         </tr></table>
 
-### OnOpen {#fuchsia.posix.socket/BaseSocket.OnOpen}
+### OnOpen {#BaseSocket.OnOpen}
 
 <p>An event produced eagerly by a FIDL server if requested by <code>OPEN_FLAG_DESCRIBE</code>.</p>
 <p>Indicates the success or failure of the open operation, and optionally describes the
@@ -968,7 +968,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### SetAttr {#fuchsia.posix.socket/BaseSocket.SetAttr}
+### SetAttr {#BaseSocket.SetAttr}
 
 <p>Updates information about the node.
 <code>flags</code> may be any of <code>NODE_ATTRIBUTE_FLAG_*</code>.</p>
@@ -1001,7 +1001,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### SetBindToDevice {#fuchsia.posix.socket/BaseSocket.SetBindToDevice}
+### SetBindToDevice {#BaseSocket.SetBindToDevice}
 
 <p>Set <code>SOL_SOCKET</code> -&gt; <code>SO_BINDTODEVICE</code>.</p>
 
@@ -1026,7 +1026,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### SetBroadcast {#fuchsia.posix.socket/BaseSocket.SetBroadcast}
+### SetBroadcast {#BaseSocket.SetBroadcast}
 
 <p>Set <code>SOL_SOCKET</code> -&gt; <code>SO_BROADCAST</code>.</p>
 
@@ -1051,7 +1051,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### SetIpMulticastInterface {#fuchsia.posix.socket/BaseSocket.SetIpMulticastInterface}
+### SetIpMulticastInterface {#BaseSocket.SetIpMulticastInterface}
 
 <p>Set <code>SOL_IP</code> -&gt; <code>IP_MULTICAST_IF</code>.</p>
 
@@ -1081,7 +1081,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### SetIpMulticastLoopback {#fuchsia.posix.socket/BaseSocket.SetIpMulticastLoopback}
+### SetIpMulticastLoopback {#BaseSocket.SetIpMulticastLoopback}
 
 <p>Set <code>SOL_IP</code> -&gt; <code>IP_MULTICAST_LOOP</code>.</p>
 
@@ -1106,7 +1106,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### SetIpMulticastTtl {#fuchsia.posix.socket/BaseSocket.SetIpMulticastTtl}
+### SetIpMulticastTtl {#BaseSocket.SetIpMulticastTtl}
 
 <p>Set <code>SOL_IP</code> -&gt; <code>IP_MULTICAST_TTL</code>.</p>
 
@@ -1131,7 +1131,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### SetIpPacketInfo {#fuchsia.posix.socket/BaseSocket.SetIpPacketInfo}
+### SetIpPacketInfo {#BaseSocket.SetIpPacketInfo}
 
 <p>Set <code>SOL_IP</code> -&gt; <code>IP_PKTINFO</code>.</p>
 
@@ -1156,7 +1156,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### SetIpReceiveTypeOfService {#fuchsia.posix.socket/BaseSocket.SetIpReceiveTypeOfService}
+### SetIpReceiveTypeOfService {#BaseSocket.SetIpReceiveTypeOfService}
 
 <p>Set <code>SOL_IP</code> -&gt; <code>IP_RECVTOS</code>.</p>
 
@@ -1181,7 +1181,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### SetIpTtl {#fuchsia.posix.socket/BaseSocket.SetIpTtl}
+### SetIpTtl {#BaseSocket.SetIpTtl}
 
 <p>Set <code>SOL_IP</code> -&gt; <code>IP_TTL</code>.</p>
 
@@ -1206,7 +1206,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### SetIpTypeOfService {#fuchsia.posix.socket/BaseSocket.SetIpTypeOfService}
+### SetIpTypeOfService {#BaseSocket.SetIpTypeOfService}
 
 <p>Set <code>SOL_IP</code> -&gt; <code>IP_TOS</code>.</p>
 
@@ -1231,7 +1231,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### SetIpv6MulticastHops {#fuchsia.posix.socket/BaseSocket.SetIpv6MulticastHops}
+### SetIpv6MulticastHops {#BaseSocket.SetIpv6MulticastHops}
 
 <p>Set <code>SOL_IPV6</code> -&gt; <code>IPV6_MULTICAST_HOPS</code>.</p>
 
@@ -1256,7 +1256,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### SetIpv6MulticastInterface {#fuchsia.posix.socket/BaseSocket.SetIpv6MulticastInterface}
+### SetIpv6MulticastInterface {#BaseSocket.SetIpv6MulticastInterface}
 
 <p>Set <code>SOL_IPV6</code> -&gt; <code>IPV6_MULTICAST_IF</code>.</p>
 
@@ -1281,7 +1281,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### SetIpv6MulticastLoopback {#fuchsia.posix.socket/BaseSocket.SetIpv6MulticastLoopback}
+### SetIpv6MulticastLoopback {#BaseSocket.SetIpv6MulticastLoopback}
 
 <p>Set <code>SOL_IPV6</code> -&gt; <code>IPV6_MULTICAST_LOOP</code>.</p>
 
@@ -1306,7 +1306,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### SetIpv6Only {#fuchsia.posix.socket/BaseSocket.SetIpv6Only}
+### SetIpv6Only {#BaseSocket.SetIpv6Only}
 
 <p>Set <code>SOL_IPV6</code> -&gt; <code>IPV6_V6ONLY</code>.</p>
 
@@ -1331,7 +1331,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### SetIpv6ReceiveTrafficClass {#fuchsia.posix.socket/BaseSocket.SetIpv6ReceiveTrafficClass}
+### SetIpv6ReceiveTrafficClass {#BaseSocket.SetIpv6ReceiveTrafficClass}
 
 <p>Set <code>SOL_IPV6</code> -&gt; <code>IPV6_RECVTCLASS</code>.</p>
 
@@ -1356,7 +1356,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### SetIpv6TrafficClass {#fuchsia.posix.socket/BaseSocket.SetIpv6TrafficClass}
+### SetIpv6TrafficClass {#BaseSocket.SetIpv6TrafficClass}
 
 <p>Set <code>SOL_IPV6</code> -&gt; <code>IPV6_TCLASS</code></p>
 
@@ -1381,7 +1381,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### SetKeepAlive {#fuchsia.posix.socket/BaseSocket.SetKeepAlive}
+### SetKeepAlive {#BaseSocket.SetKeepAlive}
 
 <p>Set <code>SOL_SOCKET</code> -&gt; <code>SO_KEEPALIVE</code>.</p>
 
@@ -1406,7 +1406,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### SetLinger {#fuchsia.posix.socket/BaseSocket.SetLinger}
+### SetLinger {#BaseSocket.SetLinger}
 
 <p>Set <code>SOL_SOCKET</code> -&gt; <code>SO_LINGER</code>.</p>
 
@@ -1436,7 +1436,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### SetNoCheck {#fuchsia.posix.socket/BaseSocket.SetNoCheck}
+### SetNoCheck {#BaseSocket.SetNoCheck}
 
 <p>Set <code>SOL_SOCKET</code> -&gt; <code>SO_NO_CHECK</code>.</p>
 
@@ -1461,7 +1461,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### SetOutOfBandInline {#fuchsia.posix.socket/BaseSocket.SetOutOfBandInline}
+### SetOutOfBandInline {#BaseSocket.SetOutOfBandInline}
 
 <p>Set <code>SOL_SOCKET</code> -&gt; <code>SO_OOBINLINE</code>.</p>
 
@@ -1486,7 +1486,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### SetReceiveBuffer {#fuchsia.posix.socket/BaseSocket.SetReceiveBuffer}
+### SetReceiveBuffer {#BaseSocket.SetReceiveBuffer}
 
 <p>Set <code>SOL_SOCKET</code> -&gt; <code>SO_RCVBUF</code>.</p>
 
@@ -1511,7 +1511,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### SetReuseAddress {#fuchsia.posix.socket/BaseSocket.SetReuseAddress}
+### SetReuseAddress {#BaseSocket.SetReuseAddress}
 
 <p>Set <code>SOL_SOCKET</code> -&gt; <code>SO_REUSEADDR</code>.</p>
 
@@ -1536,7 +1536,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### SetReusePort {#fuchsia.posix.socket/BaseSocket.SetReusePort}
+### SetReusePort {#BaseSocket.SetReusePort}
 
 <p>Set <code>SOL_SOCKET</code> -&gt; <code>SO_REUSEPORT</code>.</p>
 
@@ -1561,7 +1561,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### SetSendBuffer {#fuchsia.posix.socket/BaseSocket.SetSendBuffer}
+### SetSendBuffer {#BaseSocket.SetSendBuffer}
 
 <p>Set <code>SOL_SOCKET</code> -&gt; <code>SO_SNDBUF</code>.</p>
 
@@ -1586,7 +1586,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### SetSockOpt {#fuchsia.posix.socket/BaseSocket.SetSockOpt}
+### SetSockOpt {#BaseSocket.SetSockOpt}
 
 <p>Sets the value of a socket option.</p>
 
@@ -1621,7 +1621,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### SetTimestamp {#fuchsia.posix.socket/BaseSocket.SetTimestamp}
+### SetTimestamp {#BaseSocket.SetTimestamp}
 
 <p>Set <code>SOL_SOCKET</code> -&gt; <code>SO_TIMESTAMP</code>.</p>
 
@@ -1646,7 +1646,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### Sync {#fuchsia.posix.socket/BaseSocket.Sync}
+### Sync {#BaseSocket.Sync}
 
 <p>Synchronizes updates to the node to the underlying media, if it exists.</p>
 <p>This method does not require any rights.</p>
@@ -1675,7 +1675,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 additional information about the state of the socket such as readiness or shutdown-ness.</p>
 <p>All methods on this type are nonblocking; their exact behaviors match their Linux counterparts.</p>
 
-### AddIpMembership {#fuchsia.posix.socket/DatagramSocket.AddIpMembership}
+### AddIpMembership {#DatagramSocket.AddIpMembership}
 
 <p>Set <code>SOL_IP</code> -&gt; <code>IP_ADD_MEMBERSHIP</code></p>
 
@@ -1700,7 +1700,7 @@ additional information about the state of the socket such as readiness or shutdo
             </td>
         </tr></table>
 
-### AddIpv6Membership {#fuchsia.posix.socket/DatagramSocket.AddIpv6Membership}
+### AddIpv6Membership {#DatagramSocket.AddIpv6Membership}
 
 <p>Set <code>SOL_IPV6</code> -&gt; <code>IPV6_ADD_MEMBERSHIP</code>.</p>
 
@@ -1725,7 +1725,7 @@ additional information about the state of the socket such as readiness or shutdo
             </td>
         </tr></table>
 
-### Bind {#fuchsia.posix.socket/DatagramSocket.Bind}
+### Bind {#DatagramSocket.Bind}
 
 <p>Sets the local address used for the socket.</p>
 
@@ -1750,7 +1750,7 @@ additional information about the state of the socket such as readiness or shutdo
             </td>
         </tr></table>
 
-### Clone {#fuchsia.posix.socket/DatagramSocket.Clone}
+### Clone {#DatagramSocket.Clone}
 
 <p>Create another connection to the same remote object.</p>
 <p><code>flags</code> may be any of:</p>
@@ -1787,7 +1787,7 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
 
 
 
-### Close {#fuchsia.posix.socket/DatagramSocket.Close}
+### Close {#DatagramSocket.Close}
 
 <p>Terminates connection with object.</p>
 <p>This method does not require any rights.</p>
@@ -1808,7 +1808,7 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
             </td>
         </tr></table>
 
-### Connect {#fuchsia.posix.socket/DatagramSocket.Connect}
+### Connect {#DatagramSocket.Connect}
 
 <p>Initiates a connection to a remote address.</p>
 
@@ -1833,7 +1833,7 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
             </td>
         </tr></table>
 
-### Describe {#fuchsia.posix.socket/DatagramSocket.Describe}
+### Describe {#DatagramSocket.Describe}
 
 <p>Returns extra information about the type of the object.
 If the <code>Describe</code> operation fails, the connection is closed.</p>
@@ -1855,7 +1855,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
             </td>
         </tr></table>
 
-### Disconnect {#fuchsia.posix.socket/DatagramSocket.Disconnect}
+### Disconnect {#DatagramSocket.Disconnect}
 
 <p>Clears connection information from this socket.</p>
 
@@ -1875,7 +1875,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
             </td>
         </tr></table>
 
-### DropIpMembership {#fuchsia.posix.socket/DatagramSocket.DropIpMembership}
+### DropIpMembership {#DatagramSocket.DropIpMembership}
 
 <p>Set <code>SOL_IP</code> -&gt; <code>IP_DROP_MEMBERSHIP</code></p>
 
@@ -1900,7 +1900,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
             </td>
         </tr></table>
 
-### DropIpv6Membership {#fuchsia.posix.socket/DatagramSocket.DropIpv6Membership}
+### DropIpv6Membership {#DatagramSocket.DropIpv6Membership}
 
 <p>Set <code>SOL_IPV6</code> -&gt; <code>IPV6_DROP_MEMBERSHIP</code>.</p>
 
@@ -1925,7 +1925,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
             </td>
         </tr></table>
 
-### GetAcceptConn {#fuchsia.posix.socket/DatagramSocket.GetAcceptConn}
+### GetAcceptConn {#DatagramSocket.GetAcceptConn}
 
 <p>Get <code>SOL_SOCKET</code> -&gt; <code>SO_ACCEPTCONN</code>.</p>
 
@@ -1945,7 +1945,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
             </td>
         </tr></table>
 
-### GetAttr {#fuchsia.posix.socket/DatagramSocket.GetAttr}
+### GetAttr {#DatagramSocket.GetAttr}
 
 <p>Acquires information about the node.</p>
 <p>This method does not require any rights.</p>
@@ -1971,7 +1971,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
             </td>
         </tr></table>
 
-### GetBindToDevice {#fuchsia.posix.socket/DatagramSocket.GetBindToDevice}
+### GetBindToDevice {#DatagramSocket.GetBindToDevice}
 
 <p>Get <code>SOL_SOCKET</code> -&gt; <code>SO_BINDTODEVICE</code>.</p>
 
@@ -1991,7 +1991,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
             </td>
         </tr></table>
 
-### GetBroadcast {#fuchsia.posix.socket/DatagramSocket.GetBroadcast}
+### GetBroadcast {#DatagramSocket.GetBroadcast}
 
 <p>Get <code>SOL_SOCKET</code> -&gt; <code>SO_BROADCAST</code>.</p>
 
@@ -2011,7 +2011,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
             </td>
         </tr></table>
 
-### GetError {#fuchsia.posix.socket/DatagramSocket.GetError}
+### GetError {#DatagramSocket.GetError}
 
 <p>Get <code>SOL_SOCKET</code> -&gt; <code>SO_ERROR</code>.
 Returns the last error if there is an error set on the socket.</p>
@@ -2032,7 +2032,7 @@ Returns the last error if there is an error set on the socket.</p>
             </td>
         </tr></table>
 
-### GetInfo {#fuchsia.posix.socket/DatagramSocket.GetInfo}
+### GetInfo {#DatagramSocket.GetInfo}
 
 <p>Retrieves creation information from the socket.</p>
 
@@ -2052,7 +2052,7 @@ Returns the last error if there is an error set on the socket.</p>
             </td>
         </tr></table>
 
-### GetIpMulticastInterface {#fuchsia.posix.socket/DatagramSocket.GetIpMulticastInterface}
+### GetIpMulticastInterface {#DatagramSocket.GetIpMulticastInterface}
 
 <p>Get <code>SOL_IP</code> -&gt; <code>IP_MULTICAST_IF</code>.</p>
 
@@ -2072,7 +2072,7 @@ Returns the last error if there is an error set on the socket.</p>
             </td>
         </tr></table>
 
-### GetIpMulticastLoopback {#fuchsia.posix.socket/DatagramSocket.GetIpMulticastLoopback}
+### GetIpMulticastLoopback {#DatagramSocket.GetIpMulticastLoopback}
 
 <p>Get <code>SOL_IP</code> -&gt; <code>IP_MULTICAST_LOOP</code>.</p>
 
@@ -2092,7 +2092,7 @@ Returns the last error if there is an error set on the socket.</p>
             </td>
         </tr></table>
 
-### GetIpMulticastTtl {#fuchsia.posix.socket/DatagramSocket.GetIpMulticastTtl}
+### GetIpMulticastTtl {#DatagramSocket.GetIpMulticastTtl}
 
 <p>Get <code>SOL_IP</code> -&gt; <code>IP_MULTICAST_TTL</code>.</p>
 
@@ -2112,7 +2112,7 @@ Returns the last error if there is an error set on the socket.</p>
             </td>
         </tr></table>
 
-### GetIpPacketInfo {#fuchsia.posix.socket/DatagramSocket.GetIpPacketInfo}
+### GetIpPacketInfo {#DatagramSocket.GetIpPacketInfo}
 
 <p>Get <code>SOL_IP</code> -&gt; <code>IP_PKTINFO</code>.</p>
 
@@ -2132,7 +2132,7 @@ Returns the last error if there is an error set on the socket.</p>
             </td>
         </tr></table>
 
-### GetIpReceiveTypeOfService {#fuchsia.posix.socket/DatagramSocket.GetIpReceiveTypeOfService}
+### GetIpReceiveTypeOfService {#DatagramSocket.GetIpReceiveTypeOfService}
 
 <p>Get <code>SOL_IP</code> -&gt; <code>IP_RECVTOS</code>.</p>
 
@@ -2152,7 +2152,7 @@ Returns the last error if there is an error set on the socket.</p>
             </td>
         </tr></table>
 
-### GetIpTtl {#fuchsia.posix.socket/DatagramSocket.GetIpTtl}
+### GetIpTtl {#DatagramSocket.GetIpTtl}
 
 <p>Get <code>SOL_IP</code> -&gt; <code>IP_TTL</code>.</p>
 
@@ -2172,7 +2172,7 @@ Returns the last error if there is an error set on the socket.</p>
             </td>
         </tr></table>
 
-### GetIpTypeOfService {#fuchsia.posix.socket/DatagramSocket.GetIpTypeOfService}
+### GetIpTypeOfService {#DatagramSocket.GetIpTypeOfService}
 
 <p>Get <code>SOL_IP</code> -&gt; <code>IP_TOS</code>.</p>
 
@@ -2192,7 +2192,7 @@ Returns the last error if there is an error set on the socket.</p>
             </td>
         </tr></table>
 
-### GetIpv6MulticastHops {#fuchsia.posix.socket/DatagramSocket.GetIpv6MulticastHops}
+### GetIpv6MulticastHops {#DatagramSocket.GetIpv6MulticastHops}
 
 <p>Get <code>SOL_IPV6</code> -&gt; <code>IPV6_MULTICAST_HOPS</code>.</p>
 
@@ -2212,7 +2212,7 @@ Returns the last error if there is an error set on the socket.</p>
             </td>
         </tr></table>
 
-### GetIpv6MulticastInterface {#fuchsia.posix.socket/DatagramSocket.GetIpv6MulticastInterface}
+### GetIpv6MulticastInterface {#DatagramSocket.GetIpv6MulticastInterface}
 
 <p>Get <code>SOL_IPV6</code> -&gt; <code>IPV6_MULTICAST_IF</code>.</p>
 
@@ -2232,7 +2232,7 @@ Returns the last error if there is an error set on the socket.</p>
             </td>
         </tr></table>
 
-### GetIpv6MulticastLoopback {#fuchsia.posix.socket/DatagramSocket.GetIpv6MulticastLoopback}
+### GetIpv6MulticastLoopback {#DatagramSocket.GetIpv6MulticastLoopback}
 
 <p>Get <code>SOL_IPV6</code> -&gt; <code>IPV6_MULTICAST_LOOP</code>.</p>
 
@@ -2252,7 +2252,7 @@ Returns the last error if there is an error set on the socket.</p>
             </td>
         </tr></table>
 
-### GetIpv6Only {#fuchsia.posix.socket/DatagramSocket.GetIpv6Only}
+### GetIpv6Only {#DatagramSocket.GetIpv6Only}
 
 <p>Get <code>SOL_IPV6</code> -&gt; <code>IPV6_V6ONLY</code>.</p>
 
@@ -2272,7 +2272,7 @@ Returns the last error if there is an error set on the socket.</p>
             </td>
         </tr></table>
 
-### GetIpv6ReceiveTrafficClass {#fuchsia.posix.socket/DatagramSocket.GetIpv6ReceiveTrafficClass}
+### GetIpv6ReceiveTrafficClass {#DatagramSocket.GetIpv6ReceiveTrafficClass}
 
 <p>Get <code>SOL_IPV6</code> -&gt; <code>IPV6_RECVTCLASS</code>.</p>
 
@@ -2292,7 +2292,7 @@ Returns the last error if there is an error set on the socket.</p>
             </td>
         </tr></table>
 
-### GetIpv6TrafficClass {#fuchsia.posix.socket/DatagramSocket.GetIpv6TrafficClass}
+### GetIpv6TrafficClass {#DatagramSocket.GetIpv6TrafficClass}
 
 <p>Get <code>SOL_IPV6</code> -&gt; <code>IPV6_TCLASS</code>.</p>
 
@@ -2312,7 +2312,7 @@ Returns the last error if there is an error set on the socket.</p>
             </td>
         </tr></table>
 
-### GetKeepAlive {#fuchsia.posix.socket/DatagramSocket.GetKeepAlive}
+### GetKeepAlive {#DatagramSocket.GetKeepAlive}
 
 <p>Get <code>SOL_SOCKET</code> -&gt; <code>SO_KEEPALIVE</code>.</p>
 
@@ -2332,7 +2332,7 @@ Returns the last error if there is an error set on the socket.</p>
             </td>
         </tr></table>
 
-### GetLinger {#fuchsia.posix.socket/DatagramSocket.GetLinger}
+### GetLinger {#DatagramSocket.GetLinger}
 
 <p>Get <code>SOL_SOCKET</code> -&gt; <code>SO_LINGER</code>.</p>
 
@@ -2352,7 +2352,7 @@ Returns the last error if there is an error set on the socket.</p>
             </td>
         </tr></table>
 
-### GetNoCheck {#fuchsia.posix.socket/DatagramSocket.GetNoCheck}
+### GetNoCheck {#DatagramSocket.GetNoCheck}
 
 <p>Get <code>SOL_SOCKET</code> -&gt; <code>SO_NO_CHECK</code>.</p>
 
@@ -2372,7 +2372,7 @@ Returns the last error if there is an error set on the socket.</p>
             </td>
         </tr></table>
 
-### GetOutOfBandInline {#fuchsia.posix.socket/DatagramSocket.GetOutOfBandInline}
+### GetOutOfBandInline {#DatagramSocket.GetOutOfBandInline}
 
 <p>Get <code>SOL_SOCKET</code> -&gt; <code>SO_OOBINLINE</code>.</p>
 
@@ -2392,7 +2392,7 @@ Returns the last error if there is an error set on the socket.</p>
             </td>
         </tr></table>
 
-### GetPeerName {#fuchsia.posix.socket/DatagramSocket.GetPeerName}
+### GetPeerName {#DatagramSocket.GetPeerName}
 
 <p>Retrieves the remote socket address.</p>
 
@@ -2412,7 +2412,7 @@ Returns the last error if there is an error set on the socket.</p>
             </td>
         </tr></table>
 
-### GetReceiveBuffer {#fuchsia.posix.socket/DatagramSocket.GetReceiveBuffer}
+### GetReceiveBuffer {#DatagramSocket.GetReceiveBuffer}
 
 <p>Get <code>SOL_SOCKET</code> -&gt; <code>SO_RCVBUF</code>.</p>
 
@@ -2432,7 +2432,7 @@ Returns the last error if there is an error set on the socket.</p>
             </td>
         </tr></table>
 
-### GetReuseAddress {#fuchsia.posix.socket/DatagramSocket.GetReuseAddress}
+### GetReuseAddress {#DatagramSocket.GetReuseAddress}
 
 <p>Get <code>SOL_SOCKET</code> -&gt; <code>SO_REUSEADDR</code>.</p>
 
@@ -2452,7 +2452,7 @@ Returns the last error if there is an error set on the socket.</p>
             </td>
         </tr></table>
 
-### GetReusePort {#fuchsia.posix.socket/DatagramSocket.GetReusePort}
+### GetReusePort {#DatagramSocket.GetReusePort}
 
 <p>Get <code>SOL_SOCKET</code> -&gt; <code>SO_REUSEPORT</code>.</p>
 
@@ -2472,7 +2472,7 @@ Returns the last error if there is an error set on the socket.</p>
             </td>
         </tr></table>
 
-### GetSendBuffer {#fuchsia.posix.socket/DatagramSocket.GetSendBuffer}
+### GetSendBuffer {#DatagramSocket.GetSendBuffer}
 
 <p>Get <code>SOL_SOCKET</code> -&gt; <code>SO_SNDBUF</code>.</p>
 
@@ -2492,7 +2492,7 @@ Returns the last error if there is an error set on the socket.</p>
             </td>
         </tr></table>
 
-### GetSockName {#fuchsia.posix.socket/DatagramSocket.GetSockName}
+### GetSockName {#DatagramSocket.GetSockName}
 
 <p>Retrieves the local socket address.</p>
 
@@ -2512,7 +2512,7 @@ Returns the last error if there is an error set on the socket.</p>
             </td>
         </tr></table>
 
-### GetSockOpt {#fuchsia.posix.socket/DatagramSocket.GetSockOpt}
+### GetSockOpt {#DatagramSocket.GetSockOpt}
 
 <p>Retrieves the value of a socket option.</p>
 
@@ -2542,7 +2542,7 @@ Returns the last error if there is an error set on the socket.</p>
             </td>
         </tr></table>
 
-### GetTimestamp {#fuchsia.posix.socket/DatagramSocket.GetTimestamp}
+### GetTimestamp {#DatagramSocket.GetTimestamp}
 
 <p>Get <code>SOL_SOCKET</code> -&gt; <code>SO_TIMESTAMP</code>.</p>
 
@@ -2562,7 +2562,7 @@ Returns the last error if there is an error set on the socket.</p>
             </td>
         </tr></table>
 
-### NodeGetFlags {#fuchsia.posix.socket/DatagramSocket.NodeGetFlags}
+### NodeGetFlags {#DatagramSocket.NodeGetFlags}
 
 <p>Acquires the <code>Directory.Open</code> rights and flags used to access this file.</p>
 <p>This method does not require any rights.
@@ -2590,7 +2590,7 @@ meant as an in-progress replacement.</p>
             </td>
         </tr></table>
 
-### NodeSetFlags {#fuchsia.posix.socket/DatagramSocket.NodeSetFlags}
+### NodeSetFlags {#DatagramSocket.NodeSetFlags}
 
 <p>Changes the <code>Directory.Open</code> flags used to access the file.
 Supported flags which can be turned on / off:</p>
@@ -2622,7 +2622,7 @@ meant as an in-progress replacement.</p>
             </td>
         </tr></table>
 
-### OnOpen {#fuchsia.posix.socket/DatagramSocket.OnOpen}
+### OnOpen {#DatagramSocket.OnOpen}
 
 <p>An event produced eagerly by a FIDL server if requested by <code>OPEN_FLAG_DESCRIBE</code>.</p>
 <p>Indicates the success or failure of the open operation, and optionally describes the
@@ -2646,7 +2646,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### RecvMsg {#fuchsia.posix.socket/DatagramSocket.RecvMsg}
+### RecvMsg {#DatagramSocket.RecvMsg}
 
 <p>Receives a message from the socket.</p>
 
@@ -2686,7 +2686,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### SendMsg {#fuchsia.posix.socket/DatagramSocket.SendMsg}
+### SendMsg {#DatagramSocket.SendMsg}
 
 <p>Sends a message on the socket.</p>
 
@@ -2726,7 +2726,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### SetAttr {#fuchsia.posix.socket/DatagramSocket.SetAttr}
+### SetAttr {#DatagramSocket.SetAttr}
 
 <p>Updates information about the node.
 <code>flags</code> may be any of <code>NODE_ATTRIBUTE_FLAG_*</code>.</p>
@@ -2759,7 +2759,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### SetBindToDevice {#fuchsia.posix.socket/DatagramSocket.SetBindToDevice}
+### SetBindToDevice {#DatagramSocket.SetBindToDevice}
 
 <p>Set <code>SOL_SOCKET</code> -&gt; <code>SO_BINDTODEVICE</code>.</p>
 
@@ -2784,7 +2784,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### SetBroadcast {#fuchsia.posix.socket/DatagramSocket.SetBroadcast}
+### SetBroadcast {#DatagramSocket.SetBroadcast}
 
 <p>Set <code>SOL_SOCKET</code> -&gt; <code>SO_BROADCAST</code>.</p>
 
@@ -2809,7 +2809,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### SetIpMulticastInterface {#fuchsia.posix.socket/DatagramSocket.SetIpMulticastInterface}
+### SetIpMulticastInterface {#DatagramSocket.SetIpMulticastInterface}
 
 <p>Set <code>SOL_IP</code> -&gt; <code>IP_MULTICAST_IF</code>.</p>
 
@@ -2839,7 +2839,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### SetIpMulticastLoopback {#fuchsia.posix.socket/DatagramSocket.SetIpMulticastLoopback}
+### SetIpMulticastLoopback {#DatagramSocket.SetIpMulticastLoopback}
 
 <p>Set <code>SOL_IP</code> -&gt; <code>IP_MULTICAST_LOOP</code>.</p>
 
@@ -2864,7 +2864,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### SetIpMulticastTtl {#fuchsia.posix.socket/DatagramSocket.SetIpMulticastTtl}
+### SetIpMulticastTtl {#DatagramSocket.SetIpMulticastTtl}
 
 <p>Set <code>SOL_IP</code> -&gt; <code>IP_MULTICAST_TTL</code>.</p>
 
@@ -2889,7 +2889,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### SetIpPacketInfo {#fuchsia.posix.socket/DatagramSocket.SetIpPacketInfo}
+### SetIpPacketInfo {#DatagramSocket.SetIpPacketInfo}
 
 <p>Set <code>SOL_IP</code> -&gt; <code>IP_PKTINFO</code>.</p>
 
@@ -2914,7 +2914,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### SetIpReceiveTypeOfService {#fuchsia.posix.socket/DatagramSocket.SetIpReceiveTypeOfService}
+### SetIpReceiveTypeOfService {#DatagramSocket.SetIpReceiveTypeOfService}
 
 <p>Set <code>SOL_IP</code> -&gt; <code>IP_RECVTOS</code>.</p>
 
@@ -2939,7 +2939,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### SetIpTtl {#fuchsia.posix.socket/DatagramSocket.SetIpTtl}
+### SetIpTtl {#DatagramSocket.SetIpTtl}
 
 <p>Set <code>SOL_IP</code> -&gt; <code>IP_TTL</code>.</p>
 
@@ -2964,7 +2964,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### SetIpTypeOfService {#fuchsia.posix.socket/DatagramSocket.SetIpTypeOfService}
+### SetIpTypeOfService {#DatagramSocket.SetIpTypeOfService}
 
 <p>Set <code>SOL_IP</code> -&gt; <code>IP_TOS</code>.</p>
 
@@ -2989,7 +2989,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### SetIpv6MulticastHops {#fuchsia.posix.socket/DatagramSocket.SetIpv6MulticastHops}
+### SetIpv6MulticastHops {#DatagramSocket.SetIpv6MulticastHops}
 
 <p>Set <code>SOL_IPV6</code> -&gt; <code>IPV6_MULTICAST_HOPS</code>.</p>
 
@@ -3014,7 +3014,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### SetIpv6MulticastInterface {#fuchsia.posix.socket/DatagramSocket.SetIpv6MulticastInterface}
+### SetIpv6MulticastInterface {#DatagramSocket.SetIpv6MulticastInterface}
 
 <p>Set <code>SOL_IPV6</code> -&gt; <code>IPV6_MULTICAST_IF</code>.</p>
 
@@ -3039,7 +3039,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### SetIpv6MulticastLoopback {#fuchsia.posix.socket/DatagramSocket.SetIpv6MulticastLoopback}
+### SetIpv6MulticastLoopback {#DatagramSocket.SetIpv6MulticastLoopback}
 
 <p>Set <code>SOL_IPV6</code> -&gt; <code>IPV6_MULTICAST_LOOP</code>.</p>
 
@@ -3064,7 +3064,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### SetIpv6Only {#fuchsia.posix.socket/DatagramSocket.SetIpv6Only}
+### SetIpv6Only {#DatagramSocket.SetIpv6Only}
 
 <p>Set <code>SOL_IPV6</code> -&gt; <code>IPV6_V6ONLY</code>.</p>
 
@@ -3089,7 +3089,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### SetIpv6ReceiveTrafficClass {#fuchsia.posix.socket/DatagramSocket.SetIpv6ReceiveTrafficClass}
+### SetIpv6ReceiveTrafficClass {#DatagramSocket.SetIpv6ReceiveTrafficClass}
 
 <p>Set <code>SOL_IPV6</code> -&gt; <code>IPV6_RECVTCLASS</code>.</p>
 
@@ -3114,7 +3114,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### SetIpv6TrafficClass {#fuchsia.posix.socket/DatagramSocket.SetIpv6TrafficClass}
+### SetIpv6TrafficClass {#DatagramSocket.SetIpv6TrafficClass}
 
 <p>Set <code>SOL_IPV6</code> -&gt; <code>IPV6_TCLASS</code></p>
 
@@ -3139,7 +3139,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### SetKeepAlive {#fuchsia.posix.socket/DatagramSocket.SetKeepAlive}
+### SetKeepAlive {#DatagramSocket.SetKeepAlive}
 
 <p>Set <code>SOL_SOCKET</code> -&gt; <code>SO_KEEPALIVE</code>.</p>
 
@@ -3164,7 +3164,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### SetLinger {#fuchsia.posix.socket/DatagramSocket.SetLinger}
+### SetLinger {#DatagramSocket.SetLinger}
 
 <p>Set <code>SOL_SOCKET</code> -&gt; <code>SO_LINGER</code>.</p>
 
@@ -3194,7 +3194,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### SetNoCheck {#fuchsia.posix.socket/DatagramSocket.SetNoCheck}
+### SetNoCheck {#DatagramSocket.SetNoCheck}
 
 <p>Set <code>SOL_SOCKET</code> -&gt; <code>SO_NO_CHECK</code>.</p>
 
@@ -3219,7 +3219,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### SetOutOfBandInline {#fuchsia.posix.socket/DatagramSocket.SetOutOfBandInline}
+### SetOutOfBandInline {#DatagramSocket.SetOutOfBandInline}
 
 <p>Set <code>SOL_SOCKET</code> -&gt; <code>SO_OOBINLINE</code>.</p>
 
@@ -3244,7 +3244,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### SetReceiveBuffer {#fuchsia.posix.socket/DatagramSocket.SetReceiveBuffer}
+### SetReceiveBuffer {#DatagramSocket.SetReceiveBuffer}
 
 <p>Set <code>SOL_SOCKET</code> -&gt; <code>SO_RCVBUF</code>.</p>
 
@@ -3269,7 +3269,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### SetReuseAddress {#fuchsia.posix.socket/DatagramSocket.SetReuseAddress}
+### SetReuseAddress {#DatagramSocket.SetReuseAddress}
 
 <p>Set <code>SOL_SOCKET</code> -&gt; <code>SO_REUSEADDR</code>.</p>
 
@@ -3294,7 +3294,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### SetReusePort {#fuchsia.posix.socket/DatagramSocket.SetReusePort}
+### SetReusePort {#DatagramSocket.SetReusePort}
 
 <p>Set <code>SOL_SOCKET</code> -&gt; <code>SO_REUSEPORT</code>.</p>
 
@@ -3319,7 +3319,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### SetSendBuffer {#fuchsia.posix.socket/DatagramSocket.SetSendBuffer}
+### SetSendBuffer {#DatagramSocket.SetSendBuffer}
 
 <p>Set <code>SOL_SOCKET</code> -&gt; <code>SO_SNDBUF</code>.</p>
 
@@ -3344,7 +3344,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### SetSockOpt {#fuchsia.posix.socket/DatagramSocket.SetSockOpt}
+### SetSockOpt {#DatagramSocket.SetSockOpt}
 
 <p>Sets the value of a socket option.</p>
 
@@ -3379,7 +3379,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### SetTimestamp {#fuchsia.posix.socket/DatagramSocket.SetTimestamp}
+### SetTimestamp {#DatagramSocket.SetTimestamp}
 
 <p>Set <code>SOL_SOCKET</code> -&gt; <code>SO_TIMESTAMP</code>.</p>
 
@@ -3404,7 +3404,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### Shutdown {#fuchsia.posix.socket/DatagramSocket.Shutdown}
+### Shutdown {#DatagramSocket.Shutdown}
 
 <p>Shuts down part of the socket.</p>
 
@@ -3429,7 +3429,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### Sync {#fuchsia.posix.socket/DatagramSocket.Sync}
+### Sync {#DatagramSocket.Sync}
 
 <p>Synchronizes updates to the node to the underlying media, if it exists.</p>
 <p>This method does not require any rights.</p>
@@ -3455,7 +3455,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 <p>Provider implements the POSIX sockets API.</p>
 
-### DatagramSocket {#fuchsia.posix.socket/Provider.DatagramSocket}
+### DatagramSocket {#Provider.DatagramSocket}
 
 <p>Requests a datagram socket with the specified parameters.</p>
 
@@ -3485,7 +3485,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### GetInterfaceAddresses {#fuchsia.posix.socket/Provider.GetInterfaceAddresses}
+### GetInterfaceAddresses {#Provider.GetInterfaceAddresses}
 
 <p>Requests a list of <a class='link' href='#fuchsia.posix.socket.InterfaceAddresses'>fuchsia.posix.socket.InterfaceAddresses</a>
 describing the network interfaces on the system.</p>
@@ -3506,7 +3506,7 @@ describing the network interfaces on the system.</p>
             </td>
         </tr></table>
 
-### InterfaceIndexToName {#fuchsia.posix.socket/Provider.InterfaceIndexToName}
+### InterfaceIndexToName {#Provider.InterfaceIndexToName}
 
 <p>Looks up an interface by its index and returns its name. Returns <code>ZX_ERR_NOT_FOUND</code> if the
 specified index doesn't exist.</p>
@@ -3532,7 +3532,7 @@ specified index doesn't exist.</p>
             </td>
         </tr></table>
 
-### InterfaceNameToFlags {#fuchsia.posix.socket/Provider.InterfaceNameToFlags}
+### InterfaceNameToFlags {#Provider.InterfaceNameToFlags}
 
 <p>Looks up an interface by its name and returns its flags. Returns <code>ZX_ERR_NOT_FOUND</code> if the
 specified name doesn't exist.</p>
@@ -3558,7 +3558,7 @@ specified name doesn't exist.</p>
             </td>
         </tr></table>
 
-### InterfaceNameToIndex {#fuchsia.posix.socket/Provider.InterfaceNameToIndex}
+### InterfaceNameToIndex {#Provider.InterfaceNameToIndex}
 
 <p>Looks up an interface by its name and returns its index. Returns <code>ZX_ERR_NOT_FOUND</code> if the
 specified name doesn't exist.</p>
@@ -3584,7 +3584,7 @@ specified name doesn't exist.</p>
             </td>
         </tr></table>
 
-### StreamSocket {#fuchsia.posix.socket/Provider.StreamSocket}
+### StreamSocket {#Provider.StreamSocket}
 
 <p>Requests a stream socket with the specified parameters.</p>
 
@@ -3624,7 +3624,7 @@ of the socket such as connectedness and the presence of incoming connections in 
 listening socket.</p>
 <p>All methods on this type are nonblocking; their exact behaviors match their Linux counterparts.</p>
 
-### Accept {#fuchsia.posix.socket/StreamSocket.Accept}
+### Accept {#StreamSocket.Accept}
 
 <p>Accepts a buffered incoming connection.</p>
 
@@ -3649,7 +3649,7 @@ listening socket.</p>
             </td>
         </tr></table>
 
-### AddIpMembership {#fuchsia.posix.socket/StreamSocket.AddIpMembership}
+### AddIpMembership {#StreamSocket.AddIpMembership}
 
 <p>Set <code>SOL_IP</code> -&gt; <code>IP_ADD_MEMBERSHIP</code></p>
 
@@ -3674,7 +3674,7 @@ listening socket.</p>
             </td>
         </tr></table>
 
-### AddIpv6Membership {#fuchsia.posix.socket/StreamSocket.AddIpv6Membership}
+### AddIpv6Membership {#StreamSocket.AddIpv6Membership}
 
 <p>Set <code>SOL_IPV6</code> -&gt; <code>IPV6_ADD_MEMBERSHIP</code>.</p>
 
@@ -3699,7 +3699,7 @@ listening socket.</p>
             </td>
         </tr></table>
 
-### Bind {#fuchsia.posix.socket/StreamSocket.Bind}
+### Bind {#StreamSocket.Bind}
 
 <p>Sets the local address used for the socket.</p>
 
@@ -3724,7 +3724,7 @@ listening socket.</p>
             </td>
         </tr></table>
 
-### Clone {#fuchsia.posix.socket/StreamSocket.Clone}
+### Clone {#StreamSocket.Clone}
 
 <p>Create another connection to the same remote object.</p>
 <p><code>flags</code> may be any of:</p>
@@ -3761,7 +3761,7 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
 
 
 
-### Close {#fuchsia.posix.socket/StreamSocket.Close}
+### Close {#StreamSocket.Close}
 
 <p>Terminates connection with object.</p>
 <p>This method does not require any rights.</p>
@@ -3782,7 +3782,7 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
             </td>
         </tr></table>
 
-### Connect {#fuchsia.posix.socket/StreamSocket.Connect}
+### Connect {#StreamSocket.Connect}
 
 <p>Initiates a connection to a remote address.</p>
 
@@ -3807,7 +3807,7 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
             </td>
         </tr></table>
 
-### Describe {#fuchsia.posix.socket/StreamSocket.Describe}
+### Describe {#StreamSocket.Describe}
 
 <p>Returns extra information about the type of the object.
 If the <code>Describe</code> operation fails, the connection is closed.</p>
@@ -3829,7 +3829,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
             </td>
         </tr></table>
 
-### Disconnect {#fuchsia.posix.socket/StreamSocket.Disconnect}
+### Disconnect {#StreamSocket.Disconnect}
 
 <p>Clears connection information from this socket.</p>
 
@@ -3849,7 +3849,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
             </td>
         </tr></table>
 
-### DropIpMembership {#fuchsia.posix.socket/StreamSocket.DropIpMembership}
+### DropIpMembership {#StreamSocket.DropIpMembership}
 
 <p>Set <code>SOL_IP</code> -&gt; <code>IP_DROP_MEMBERSHIP</code></p>
 
@@ -3874,7 +3874,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
             </td>
         </tr></table>
 
-### DropIpv6Membership {#fuchsia.posix.socket/StreamSocket.DropIpv6Membership}
+### DropIpv6Membership {#StreamSocket.DropIpv6Membership}
 
 <p>Set <code>SOL_IPV6</code> -&gt; <code>IPV6_DROP_MEMBERSHIP</code>.</p>
 
@@ -3899,7 +3899,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
             </td>
         </tr></table>
 
-### GetAcceptConn {#fuchsia.posix.socket/StreamSocket.GetAcceptConn}
+### GetAcceptConn {#StreamSocket.GetAcceptConn}
 
 <p>Get <code>SOL_SOCKET</code> -&gt; <code>SO_ACCEPTCONN</code>.</p>
 
@@ -3919,7 +3919,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
             </td>
         </tr></table>
 
-### GetAttr {#fuchsia.posix.socket/StreamSocket.GetAttr}
+### GetAttr {#StreamSocket.GetAttr}
 
 <p>Acquires information about the node.</p>
 <p>This method does not require any rights.</p>
@@ -3945,7 +3945,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
             </td>
         </tr></table>
 
-### GetBindToDevice {#fuchsia.posix.socket/StreamSocket.GetBindToDevice}
+### GetBindToDevice {#StreamSocket.GetBindToDevice}
 
 <p>Get <code>SOL_SOCKET</code> -&gt; <code>SO_BINDTODEVICE</code>.</p>
 
@@ -3965,7 +3965,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
             </td>
         </tr></table>
 
-### GetBroadcast {#fuchsia.posix.socket/StreamSocket.GetBroadcast}
+### GetBroadcast {#StreamSocket.GetBroadcast}
 
 <p>Get <code>SOL_SOCKET</code> -&gt; <code>SO_BROADCAST</code>.</p>
 
@@ -3985,7 +3985,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
             </td>
         </tr></table>
 
-### GetError {#fuchsia.posix.socket/StreamSocket.GetError}
+### GetError {#StreamSocket.GetError}
 
 <p>Get <code>SOL_SOCKET</code> -&gt; <code>SO_ERROR</code>.
 Returns the last error if there is an error set on the socket.</p>
@@ -4006,7 +4006,7 @@ Returns the last error if there is an error set on the socket.</p>
             </td>
         </tr></table>
 
-### GetInfo {#fuchsia.posix.socket/StreamSocket.GetInfo}
+### GetInfo {#StreamSocket.GetInfo}
 
 <p>Retrieves creation information from the socket.</p>
 
@@ -4026,7 +4026,7 @@ Returns the last error if there is an error set on the socket.</p>
             </td>
         </tr></table>
 
-### GetIpMulticastInterface {#fuchsia.posix.socket/StreamSocket.GetIpMulticastInterface}
+### GetIpMulticastInterface {#StreamSocket.GetIpMulticastInterface}
 
 <p>Get <code>SOL_IP</code> -&gt; <code>IP_MULTICAST_IF</code>.</p>
 
@@ -4046,7 +4046,7 @@ Returns the last error if there is an error set on the socket.</p>
             </td>
         </tr></table>
 
-### GetIpMulticastLoopback {#fuchsia.posix.socket/StreamSocket.GetIpMulticastLoopback}
+### GetIpMulticastLoopback {#StreamSocket.GetIpMulticastLoopback}
 
 <p>Get <code>SOL_IP</code> -&gt; <code>IP_MULTICAST_LOOP</code>.</p>
 
@@ -4066,7 +4066,7 @@ Returns the last error if there is an error set on the socket.</p>
             </td>
         </tr></table>
 
-### GetIpMulticastTtl {#fuchsia.posix.socket/StreamSocket.GetIpMulticastTtl}
+### GetIpMulticastTtl {#StreamSocket.GetIpMulticastTtl}
 
 <p>Get <code>SOL_IP</code> -&gt; <code>IP_MULTICAST_TTL</code>.</p>
 
@@ -4086,7 +4086,7 @@ Returns the last error if there is an error set on the socket.</p>
             </td>
         </tr></table>
 
-### GetIpPacketInfo {#fuchsia.posix.socket/StreamSocket.GetIpPacketInfo}
+### GetIpPacketInfo {#StreamSocket.GetIpPacketInfo}
 
 <p>Get <code>SOL_IP</code> -&gt; <code>IP_PKTINFO</code>.</p>
 
@@ -4106,7 +4106,7 @@ Returns the last error if there is an error set on the socket.</p>
             </td>
         </tr></table>
 
-### GetIpReceiveTypeOfService {#fuchsia.posix.socket/StreamSocket.GetIpReceiveTypeOfService}
+### GetIpReceiveTypeOfService {#StreamSocket.GetIpReceiveTypeOfService}
 
 <p>Get <code>SOL_IP</code> -&gt; <code>IP_RECVTOS</code>.</p>
 
@@ -4126,7 +4126,7 @@ Returns the last error if there is an error set on the socket.</p>
             </td>
         </tr></table>
 
-### GetIpTtl {#fuchsia.posix.socket/StreamSocket.GetIpTtl}
+### GetIpTtl {#StreamSocket.GetIpTtl}
 
 <p>Get <code>SOL_IP</code> -&gt; <code>IP_TTL</code>.</p>
 
@@ -4146,7 +4146,7 @@ Returns the last error if there is an error set on the socket.</p>
             </td>
         </tr></table>
 
-### GetIpTypeOfService {#fuchsia.posix.socket/StreamSocket.GetIpTypeOfService}
+### GetIpTypeOfService {#StreamSocket.GetIpTypeOfService}
 
 <p>Get <code>SOL_IP</code> -&gt; <code>IP_TOS</code>.</p>
 
@@ -4166,7 +4166,7 @@ Returns the last error if there is an error set on the socket.</p>
             </td>
         </tr></table>
 
-### GetIpv6MulticastHops {#fuchsia.posix.socket/StreamSocket.GetIpv6MulticastHops}
+### GetIpv6MulticastHops {#StreamSocket.GetIpv6MulticastHops}
 
 <p>Get <code>SOL_IPV6</code> -&gt; <code>IPV6_MULTICAST_HOPS</code>.</p>
 
@@ -4186,7 +4186,7 @@ Returns the last error if there is an error set on the socket.</p>
             </td>
         </tr></table>
 
-### GetIpv6MulticastInterface {#fuchsia.posix.socket/StreamSocket.GetIpv6MulticastInterface}
+### GetIpv6MulticastInterface {#StreamSocket.GetIpv6MulticastInterface}
 
 <p>Get <code>SOL_IPV6</code> -&gt; <code>IPV6_MULTICAST_IF</code>.</p>
 
@@ -4206,7 +4206,7 @@ Returns the last error if there is an error set on the socket.</p>
             </td>
         </tr></table>
 
-### GetIpv6MulticastLoopback {#fuchsia.posix.socket/StreamSocket.GetIpv6MulticastLoopback}
+### GetIpv6MulticastLoopback {#StreamSocket.GetIpv6MulticastLoopback}
 
 <p>Get <code>SOL_IPV6</code> -&gt; <code>IPV6_MULTICAST_LOOP</code>.</p>
 
@@ -4226,7 +4226,7 @@ Returns the last error if there is an error set on the socket.</p>
             </td>
         </tr></table>
 
-### GetIpv6Only {#fuchsia.posix.socket/StreamSocket.GetIpv6Only}
+### GetIpv6Only {#StreamSocket.GetIpv6Only}
 
 <p>Get <code>SOL_IPV6</code> -&gt; <code>IPV6_V6ONLY</code>.</p>
 
@@ -4246,7 +4246,7 @@ Returns the last error if there is an error set on the socket.</p>
             </td>
         </tr></table>
 
-### GetIpv6ReceiveTrafficClass {#fuchsia.posix.socket/StreamSocket.GetIpv6ReceiveTrafficClass}
+### GetIpv6ReceiveTrafficClass {#StreamSocket.GetIpv6ReceiveTrafficClass}
 
 <p>Get <code>SOL_IPV6</code> -&gt; <code>IPV6_RECVTCLASS</code>.</p>
 
@@ -4266,7 +4266,7 @@ Returns the last error if there is an error set on the socket.</p>
             </td>
         </tr></table>
 
-### GetIpv6TrafficClass {#fuchsia.posix.socket/StreamSocket.GetIpv6TrafficClass}
+### GetIpv6TrafficClass {#StreamSocket.GetIpv6TrafficClass}
 
 <p>Get <code>SOL_IPV6</code> -&gt; <code>IPV6_TCLASS</code>.</p>
 
@@ -4286,7 +4286,7 @@ Returns the last error if there is an error set on the socket.</p>
             </td>
         </tr></table>
 
-### GetKeepAlive {#fuchsia.posix.socket/StreamSocket.GetKeepAlive}
+### GetKeepAlive {#StreamSocket.GetKeepAlive}
 
 <p>Get <code>SOL_SOCKET</code> -&gt; <code>SO_KEEPALIVE</code>.</p>
 
@@ -4306,7 +4306,7 @@ Returns the last error if there is an error set on the socket.</p>
             </td>
         </tr></table>
 
-### GetLinger {#fuchsia.posix.socket/StreamSocket.GetLinger}
+### GetLinger {#StreamSocket.GetLinger}
 
 <p>Get <code>SOL_SOCKET</code> -&gt; <code>SO_LINGER</code>.</p>
 
@@ -4326,7 +4326,7 @@ Returns the last error if there is an error set on the socket.</p>
             </td>
         </tr></table>
 
-### GetNoCheck {#fuchsia.posix.socket/StreamSocket.GetNoCheck}
+### GetNoCheck {#StreamSocket.GetNoCheck}
 
 <p>Get <code>SOL_SOCKET</code> -&gt; <code>SO_NO_CHECK</code>.</p>
 
@@ -4346,7 +4346,7 @@ Returns the last error if there is an error set on the socket.</p>
             </td>
         </tr></table>
 
-### GetOutOfBandInline {#fuchsia.posix.socket/StreamSocket.GetOutOfBandInline}
+### GetOutOfBandInline {#StreamSocket.GetOutOfBandInline}
 
 <p>Get <code>SOL_SOCKET</code> -&gt; <code>SO_OOBINLINE</code>.</p>
 
@@ -4366,7 +4366,7 @@ Returns the last error if there is an error set on the socket.</p>
             </td>
         </tr></table>
 
-### GetPeerName {#fuchsia.posix.socket/StreamSocket.GetPeerName}
+### GetPeerName {#StreamSocket.GetPeerName}
 
 <p>Retrieves the remote socket address.</p>
 
@@ -4386,7 +4386,7 @@ Returns the last error if there is an error set on the socket.</p>
             </td>
         </tr></table>
 
-### GetReceiveBuffer {#fuchsia.posix.socket/StreamSocket.GetReceiveBuffer}
+### GetReceiveBuffer {#StreamSocket.GetReceiveBuffer}
 
 <p>Get <code>SOL_SOCKET</code> -&gt; <code>SO_RCVBUF</code>.</p>
 
@@ -4406,7 +4406,7 @@ Returns the last error if there is an error set on the socket.</p>
             </td>
         </tr></table>
 
-### GetReuseAddress {#fuchsia.posix.socket/StreamSocket.GetReuseAddress}
+### GetReuseAddress {#StreamSocket.GetReuseAddress}
 
 <p>Get <code>SOL_SOCKET</code> -&gt; <code>SO_REUSEADDR</code>.</p>
 
@@ -4426,7 +4426,7 @@ Returns the last error if there is an error set on the socket.</p>
             </td>
         </tr></table>
 
-### GetReusePort {#fuchsia.posix.socket/StreamSocket.GetReusePort}
+### GetReusePort {#StreamSocket.GetReusePort}
 
 <p>Get <code>SOL_SOCKET</code> -&gt; <code>SO_REUSEPORT</code>.</p>
 
@@ -4446,7 +4446,7 @@ Returns the last error if there is an error set on the socket.</p>
             </td>
         </tr></table>
 
-### GetSendBuffer {#fuchsia.posix.socket/StreamSocket.GetSendBuffer}
+### GetSendBuffer {#StreamSocket.GetSendBuffer}
 
 <p>Get <code>SOL_SOCKET</code> -&gt; <code>SO_SNDBUF</code>.</p>
 
@@ -4466,7 +4466,7 @@ Returns the last error if there is an error set on the socket.</p>
             </td>
         </tr></table>
 
-### GetSockName {#fuchsia.posix.socket/StreamSocket.GetSockName}
+### GetSockName {#StreamSocket.GetSockName}
 
 <p>Retrieves the local socket address.</p>
 
@@ -4486,7 +4486,7 @@ Returns the last error if there is an error set on the socket.</p>
             </td>
         </tr></table>
 
-### GetSockOpt {#fuchsia.posix.socket/StreamSocket.GetSockOpt}
+### GetSockOpt {#StreamSocket.GetSockOpt}
 
 <p>Retrieves the value of a socket option.</p>
 
@@ -4516,7 +4516,7 @@ Returns the last error if there is an error set on the socket.</p>
             </td>
         </tr></table>
 
-### GetTcpCongestion {#fuchsia.posix.socket/StreamSocket.GetTcpCongestion}
+### GetTcpCongestion {#StreamSocket.GetTcpCongestion}
 
 <p>Get <code>SOL_TCP</code> -&gt; <code>TCP_CONGESTION</code>.</p>
 
@@ -4536,7 +4536,7 @@ Returns the last error if there is an error set on the socket.</p>
             </td>
         </tr></table>
 
-### GetTcpCork {#fuchsia.posix.socket/StreamSocket.GetTcpCork}
+### GetTcpCork {#StreamSocket.GetTcpCork}
 
 <p>Get <code>SOL_TCP</code> -&gt; <code>TCP_CORK</code>.</p>
 
@@ -4556,7 +4556,7 @@ Returns the last error if there is an error set on the socket.</p>
             </td>
         </tr></table>
 
-### GetTcpDeferAccept {#fuchsia.posix.socket/StreamSocket.GetTcpDeferAccept}
+### GetTcpDeferAccept {#StreamSocket.GetTcpDeferAccept}
 
 <p>Get <code>SOL_TCP</code> -&gt; <code>TCP_DEFER_ACCEPT</code>.</p>
 
@@ -4576,7 +4576,7 @@ Returns the last error if there is an error set on the socket.</p>
             </td>
         </tr></table>
 
-### GetTcpInfo {#fuchsia.posix.socket/StreamSocket.GetTcpInfo}
+### GetTcpInfo {#StreamSocket.GetTcpInfo}
 
 <p>Get <code>SOL_TCP</code> -&gt; <code>TCP_INFO</code>.</p>
 
@@ -4596,7 +4596,7 @@ Returns the last error if there is an error set on the socket.</p>
             </td>
         </tr></table>
 
-### GetTcpKeepAliveCount {#fuchsia.posix.socket/StreamSocket.GetTcpKeepAliveCount}
+### GetTcpKeepAliveCount {#StreamSocket.GetTcpKeepAliveCount}
 
 <p>Get <code>SOL_TCP</code> -&gt; <code>TCP_KEEPCNT</code>.</p>
 
@@ -4616,7 +4616,7 @@ Returns the last error if there is an error set on the socket.</p>
             </td>
         </tr></table>
 
-### GetTcpKeepAliveIdle {#fuchsia.posix.socket/StreamSocket.GetTcpKeepAliveIdle}
+### GetTcpKeepAliveIdle {#StreamSocket.GetTcpKeepAliveIdle}
 
 <p>Get <code>SOL_TCP</code> -&gt; <code>TCP_KEEPIDLE</code>.</p>
 
@@ -4636,7 +4636,7 @@ Returns the last error if there is an error set on the socket.</p>
             </td>
         </tr></table>
 
-### GetTcpKeepAliveInterval {#fuchsia.posix.socket/StreamSocket.GetTcpKeepAliveInterval}
+### GetTcpKeepAliveInterval {#StreamSocket.GetTcpKeepAliveInterval}
 
 <p>Get <code>SOL_TCP</code> -&gt; <code>TCP_KEEPINTVL</code>.</p>
 
@@ -4656,7 +4656,7 @@ Returns the last error if there is an error set on the socket.</p>
             </td>
         </tr></table>
 
-### GetTcpLinger {#fuchsia.posix.socket/StreamSocket.GetTcpLinger}
+### GetTcpLinger {#StreamSocket.GetTcpLinger}
 
 <p>Get <code>SOL_TCP</code> -&gt; <code>TCP_LINGER2</code>.</p>
 
@@ -4676,7 +4676,7 @@ Returns the last error if there is an error set on the socket.</p>
             </td>
         </tr></table>
 
-### GetTcpMaxSegment {#fuchsia.posix.socket/StreamSocket.GetTcpMaxSegment}
+### GetTcpMaxSegment {#StreamSocket.GetTcpMaxSegment}
 
 <p>Get <code>SOL_TCP</code> -&gt; <code>TCP_MAXSEG</code>.</p>
 
@@ -4696,7 +4696,7 @@ Returns the last error if there is an error set on the socket.</p>
             </td>
         </tr></table>
 
-### GetTcpNoDelay {#fuchsia.posix.socket/StreamSocket.GetTcpNoDelay}
+### GetTcpNoDelay {#StreamSocket.GetTcpNoDelay}
 
 <p>Get <code>SOL_TCP</code> -&gt; <code>TCP_NODELAY</code>.</p>
 
@@ -4716,7 +4716,7 @@ Returns the last error if there is an error set on the socket.</p>
             </td>
         </tr></table>
 
-### GetTcpQuickAck {#fuchsia.posix.socket/StreamSocket.GetTcpQuickAck}
+### GetTcpQuickAck {#StreamSocket.GetTcpQuickAck}
 
 <p>Get <code>SOL_TCP</code> -&gt; <code>TCP_QUICKACK</code>.</p>
 
@@ -4736,7 +4736,7 @@ Returns the last error if there is an error set on the socket.</p>
             </td>
         </tr></table>
 
-### GetTcpSynCount {#fuchsia.posix.socket/StreamSocket.GetTcpSynCount}
+### GetTcpSynCount {#StreamSocket.GetTcpSynCount}
 
 <p>Get <code>SOL_TCP</code> -&gt; <code>TCP_SYNCNT</code>.</p>
 
@@ -4756,7 +4756,7 @@ Returns the last error if there is an error set on the socket.</p>
             </td>
         </tr></table>
 
-### GetTcpUserTimeout {#fuchsia.posix.socket/StreamSocket.GetTcpUserTimeout}
+### GetTcpUserTimeout {#StreamSocket.GetTcpUserTimeout}
 
 <p>Get <code>SOL_TCP</code> -&gt; <code>TCP_USER_TIMEOUT</code>.</p>
 
@@ -4776,7 +4776,7 @@ Returns the last error if there is an error set on the socket.</p>
             </td>
         </tr></table>
 
-### GetTcpWindowClamp {#fuchsia.posix.socket/StreamSocket.GetTcpWindowClamp}
+### GetTcpWindowClamp {#StreamSocket.GetTcpWindowClamp}
 
 <p>Get <code>SOL_TCP</code> -&gt; <code>TCP_WINDOW_CLAMP</code>.</p>
 
@@ -4796,7 +4796,7 @@ Returns the last error if there is an error set on the socket.</p>
             </td>
         </tr></table>
 
-### GetTimestamp {#fuchsia.posix.socket/StreamSocket.GetTimestamp}
+### GetTimestamp {#StreamSocket.GetTimestamp}
 
 <p>Get <code>SOL_SOCKET</code> -&gt; <code>SO_TIMESTAMP</code>.</p>
 
@@ -4816,7 +4816,7 @@ Returns the last error if there is an error set on the socket.</p>
             </td>
         </tr></table>
 
-### Listen {#fuchsia.posix.socket/StreamSocket.Listen}
+### Listen {#StreamSocket.Listen}
 
 <p>Begins listening for new incoming connections. At most <code>backlog</code> connections will be
 buffered.</p>
@@ -4842,7 +4842,7 @@ buffered.</p>
             </td>
         </tr></table>
 
-### NodeGetFlags {#fuchsia.posix.socket/StreamSocket.NodeGetFlags}
+### NodeGetFlags {#StreamSocket.NodeGetFlags}
 
 <p>Acquires the <code>Directory.Open</code> rights and flags used to access this file.</p>
 <p>This method does not require any rights.
@@ -4870,7 +4870,7 @@ meant as an in-progress replacement.</p>
             </td>
         </tr></table>
 
-### NodeSetFlags {#fuchsia.posix.socket/StreamSocket.NodeSetFlags}
+### NodeSetFlags {#StreamSocket.NodeSetFlags}
 
 <p>Changes the <code>Directory.Open</code> flags used to access the file.
 Supported flags which can be turned on / off:</p>
@@ -4902,7 +4902,7 @@ meant as an in-progress replacement.</p>
             </td>
         </tr></table>
 
-### OnOpen {#fuchsia.posix.socket/StreamSocket.OnOpen}
+### OnOpen {#StreamSocket.OnOpen}
 
 <p>An event produced eagerly by a FIDL server if requested by <code>OPEN_FLAG_DESCRIBE</code>.</p>
 <p>Indicates the success or failure of the open operation, and optionally describes the
@@ -4926,7 +4926,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### SetAttr {#fuchsia.posix.socket/StreamSocket.SetAttr}
+### SetAttr {#StreamSocket.SetAttr}
 
 <p>Updates information about the node.
 <code>flags</code> may be any of <code>NODE_ATTRIBUTE_FLAG_*</code>.</p>
@@ -4959,7 +4959,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### SetBindToDevice {#fuchsia.posix.socket/StreamSocket.SetBindToDevice}
+### SetBindToDevice {#StreamSocket.SetBindToDevice}
 
 <p>Set <code>SOL_SOCKET</code> -&gt; <code>SO_BINDTODEVICE</code>.</p>
 
@@ -4984,7 +4984,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### SetBroadcast {#fuchsia.posix.socket/StreamSocket.SetBroadcast}
+### SetBroadcast {#StreamSocket.SetBroadcast}
 
 <p>Set <code>SOL_SOCKET</code> -&gt; <code>SO_BROADCAST</code>.</p>
 
@@ -5009,7 +5009,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### SetIpMulticastInterface {#fuchsia.posix.socket/StreamSocket.SetIpMulticastInterface}
+### SetIpMulticastInterface {#StreamSocket.SetIpMulticastInterface}
 
 <p>Set <code>SOL_IP</code> -&gt; <code>IP_MULTICAST_IF</code>.</p>
 
@@ -5039,7 +5039,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### SetIpMulticastLoopback {#fuchsia.posix.socket/StreamSocket.SetIpMulticastLoopback}
+### SetIpMulticastLoopback {#StreamSocket.SetIpMulticastLoopback}
 
 <p>Set <code>SOL_IP</code> -&gt; <code>IP_MULTICAST_LOOP</code>.</p>
 
@@ -5064,7 +5064,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### SetIpMulticastTtl {#fuchsia.posix.socket/StreamSocket.SetIpMulticastTtl}
+### SetIpMulticastTtl {#StreamSocket.SetIpMulticastTtl}
 
 <p>Set <code>SOL_IP</code> -&gt; <code>IP_MULTICAST_TTL</code>.</p>
 
@@ -5089,7 +5089,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### SetIpPacketInfo {#fuchsia.posix.socket/StreamSocket.SetIpPacketInfo}
+### SetIpPacketInfo {#StreamSocket.SetIpPacketInfo}
 
 <p>Set <code>SOL_IP</code> -&gt; <code>IP_PKTINFO</code>.</p>
 
@@ -5114,7 +5114,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### SetIpReceiveTypeOfService {#fuchsia.posix.socket/StreamSocket.SetIpReceiveTypeOfService}
+### SetIpReceiveTypeOfService {#StreamSocket.SetIpReceiveTypeOfService}
 
 <p>Set <code>SOL_IP</code> -&gt; <code>IP_RECVTOS</code>.</p>
 
@@ -5139,7 +5139,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### SetIpTtl {#fuchsia.posix.socket/StreamSocket.SetIpTtl}
+### SetIpTtl {#StreamSocket.SetIpTtl}
 
 <p>Set <code>SOL_IP</code> -&gt; <code>IP_TTL</code>.</p>
 
@@ -5164,7 +5164,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### SetIpTypeOfService {#fuchsia.posix.socket/StreamSocket.SetIpTypeOfService}
+### SetIpTypeOfService {#StreamSocket.SetIpTypeOfService}
 
 <p>Set <code>SOL_IP</code> -&gt; <code>IP_TOS</code>.</p>
 
@@ -5189,7 +5189,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### SetIpv6MulticastHops {#fuchsia.posix.socket/StreamSocket.SetIpv6MulticastHops}
+### SetIpv6MulticastHops {#StreamSocket.SetIpv6MulticastHops}
 
 <p>Set <code>SOL_IPV6</code> -&gt; <code>IPV6_MULTICAST_HOPS</code>.</p>
 
@@ -5214,7 +5214,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### SetIpv6MulticastInterface {#fuchsia.posix.socket/StreamSocket.SetIpv6MulticastInterface}
+### SetIpv6MulticastInterface {#StreamSocket.SetIpv6MulticastInterface}
 
 <p>Set <code>SOL_IPV6</code> -&gt; <code>IPV6_MULTICAST_IF</code>.</p>
 
@@ -5239,7 +5239,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### SetIpv6MulticastLoopback {#fuchsia.posix.socket/StreamSocket.SetIpv6MulticastLoopback}
+### SetIpv6MulticastLoopback {#StreamSocket.SetIpv6MulticastLoopback}
 
 <p>Set <code>SOL_IPV6</code> -&gt; <code>IPV6_MULTICAST_LOOP</code>.</p>
 
@@ -5264,7 +5264,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### SetIpv6Only {#fuchsia.posix.socket/StreamSocket.SetIpv6Only}
+### SetIpv6Only {#StreamSocket.SetIpv6Only}
 
 <p>Set <code>SOL_IPV6</code> -&gt; <code>IPV6_V6ONLY</code>.</p>
 
@@ -5289,7 +5289,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### SetIpv6ReceiveTrafficClass {#fuchsia.posix.socket/StreamSocket.SetIpv6ReceiveTrafficClass}
+### SetIpv6ReceiveTrafficClass {#StreamSocket.SetIpv6ReceiveTrafficClass}
 
 <p>Set <code>SOL_IPV6</code> -&gt; <code>IPV6_RECVTCLASS</code>.</p>
 
@@ -5314,7 +5314,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### SetIpv6TrafficClass {#fuchsia.posix.socket/StreamSocket.SetIpv6TrafficClass}
+### SetIpv6TrafficClass {#StreamSocket.SetIpv6TrafficClass}
 
 <p>Set <code>SOL_IPV6</code> -&gt; <code>IPV6_TCLASS</code></p>
 
@@ -5339,7 +5339,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### SetKeepAlive {#fuchsia.posix.socket/StreamSocket.SetKeepAlive}
+### SetKeepAlive {#StreamSocket.SetKeepAlive}
 
 <p>Set <code>SOL_SOCKET</code> -&gt; <code>SO_KEEPALIVE</code>.</p>
 
@@ -5364,7 +5364,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### SetLinger {#fuchsia.posix.socket/StreamSocket.SetLinger}
+### SetLinger {#StreamSocket.SetLinger}
 
 <p>Set <code>SOL_SOCKET</code> -&gt; <code>SO_LINGER</code>.</p>
 
@@ -5394,7 +5394,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### SetNoCheck {#fuchsia.posix.socket/StreamSocket.SetNoCheck}
+### SetNoCheck {#StreamSocket.SetNoCheck}
 
 <p>Set <code>SOL_SOCKET</code> -&gt; <code>SO_NO_CHECK</code>.</p>
 
@@ -5419,7 +5419,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### SetOutOfBandInline {#fuchsia.posix.socket/StreamSocket.SetOutOfBandInline}
+### SetOutOfBandInline {#StreamSocket.SetOutOfBandInline}
 
 <p>Set <code>SOL_SOCKET</code> -&gt; <code>SO_OOBINLINE</code>.</p>
 
@@ -5444,7 +5444,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### SetReceiveBuffer {#fuchsia.posix.socket/StreamSocket.SetReceiveBuffer}
+### SetReceiveBuffer {#StreamSocket.SetReceiveBuffer}
 
 <p>Set <code>SOL_SOCKET</code> -&gt; <code>SO_RCVBUF</code>.</p>
 
@@ -5469,7 +5469,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### SetReuseAddress {#fuchsia.posix.socket/StreamSocket.SetReuseAddress}
+### SetReuseAddress {#StreamSocket.SetReuseAddress}
 
 <p>Set <code>SOL_SOCKET</code> -&gt; <code>SO_REUSEADDR</code>.</p>
 
@@ -5494,7 +5494,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### SetReusePort {#fuchsia.posix.socket/StreamSocket.SetReusePort}
+### SetReusePort {#StreamSocket.SetReusePort}
 
 <p>Set <code>SOL_SOCKET</code> -&gt; <code>SO_REUSEPORT</code>.</p>
 
@@ -5519,7 +5519,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### SetSendBuffer {#fuchsia.posix.socket/StreamSocket.SetSendBuffer}
+### SetSendBuffer {#StreamSocket.SetSendBuffer}
 
 <p>Set <code>SOL_SOCKET</code> -&gt; <code>SO_SNDBUF</code>.</p>
 
@@ -5544,7 +5544,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### SetSockOpt {#fuchsia.posix.socket/StreamSocket.SetSockOpt}
+### SetSockOpt {#StreamSocket.SetSockOpt}
 
 <p>Sets the value of a socket option.</p>
 
@@ -5579,7 +5579,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### SetTcpCongestion {#fuchsia.posix.socket/StreamSocket.SetTcpCongestion}
+### SetTcpCongestion {#StreamSocket.SetTcpCongestion}
 
 <p>Set <code>SOL_TCP</code> -&gt; <code>TCP_CONGESTION</code>.</p>
 
@@ -5604,7 +5604,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### SetTcpCork {#fuchsia.posix.socket/StreamSocket.SetTcpCork}
+### SetTcpCork {#StreamSocket.SetTcpCork}
 
 <p>Set <code>SOL_TCP</code> -&gt; <code>TCP_CORK</code>.</p>
 
@@ -5629,7 +5629,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### SetTcpDeferAccept {#fuchsia.posix.socket/StreamSocket.SetTcpDeferAccept}
+### SetTcpDeferAccept {#StreamSocket.SetTcpDeferAccept}
 
 <p>Set <code>SOL_TCP</code> -&gt; <code>TCP_DEFER_ACCEPT</code>.</p>
 
@@ -5654,7 +5654,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### SetTcpKeepAliveCount {#fuchsia.posix.socket/StreamSocket.SetTcpKeepAliveCount}
+### SetTcpKeepAliveCount {#StreamSocket.SetTcpKeepAliveCount}
 
 <p>Set <code>SOL_TCP</code> -&gt; <code>TCP_KEEPCNT</code>.</p>
 
@@ -5679,7 +5679,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### SetTcpKeepAliveIdle {#fuchsia.posix.socket/StreamSocket.SetTcpKeepAliveIdle}
+### SetTcpKeepAliveIdle {#StreamSocket.SetTcpKeepAliveIdle}
 
 <p>Set <code>SOL_TCP</code> -&gt; <code>TCP_KEEPIDLE</code>.</p>
 
@@ -5704,7 +5704,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### SetTcpKeepAliveInterval {#fuchsia.posix.socket/StreamSocket.SetTcpKeepAliveInterval}
+### SetTcpKeepAliveInterval {#StreamSocket.SetTcpKeepAliveInterval}
 
 <p>Set <code>SOL_TCP</code> -&gt; <code>TCP_KEEPINTVL</code>.</p>
 
@@ -5729,7 +5729,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### SetTcpLinger {#fuchsia.posix.socket/StreamSocket.SetTcpLinger}
+### SetTcpLinger {#StreamSocket.SetTcpLinger}
 
 <p>Set <code>SOL_TCP</code> -&gt; <code>TCP_LINGER2</code>.</p>
 
@@ -5754,7 +5754,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### SetTcpMaxSegment {#fuchsia.posix.socket/StreamSocket.SetTcpMaxSegment}
+### SetTcpMaxSegment {#StreamSocket.SetTcpMaxSegment}
 
 <p>Set <code>SOL_TCP</code> -&gt; <code>TCP_MAXSEG</code>.</p>
 
@@ -5779,7 +5779,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### SetTcpNoDelay {#fuchsia.posix.socket/StreamSocket.SetTcpNoDelay}
+### SetTcpNoDelay {#StreamSocket.SetTcpNoDelay}
 
 <p>Set <code>SOL_TCP</code> -&gt; <code>TCP_NODELAY</code>.</p>
 
@@ -5804,7 +5804,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### SetTcpQuickAck {#fuchsia.posix.socket/StreamSocket.SetTcpQuickAck}
+### SetTcpQuickAck {#StreamSocket.SetTcpQuickAck}
 
 <p>Set <code>SOL_TCP</code> -&gt; <code>TCP_QUICKACK</code>.</p>
 
@@ -5829,7 +5829,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### SetTcpSynCount {#fuchsia.posix.socket/StreamSocket.SetTcpSynCount}
+### SetTcpSynCount {#StreamSocket.SetTcpSynCount}
 
 <p>Set <code>SOL_TCP</code> -&gt; <code>TCP_SYNCNT</code>.</p>
 
@@ -5854,7 +5854,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### SetTcpUserTimeout {#fuchsia.posix.socket/StreamSocket.SetTcpUserTimeout}
+### SetTcpUserTimeout {#StreamSocket.SetTcpUserTimeout}
 
 <p>Set <code>SOL_TCP</code> -&gt; <code>TCP_USER_TIMEOUT</code>.</p>
 
@@ -5879,7 +5879,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### SetTcpWindowClamp {#fuchsia.posix.socket/StreamSocket.SetTcpWindowClamp}
+### SetTcpWindowClamp {#StreamSocket.SetTcpWindowClamp}
 
 <p>Set <code>SOL_TCP</code> -&gt; <code>TCP_WINDOW_CLAMP</code>.</p>
 
@@ -5904,7 +5904,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### SetTimestamp {#fuchsia.posix.socket/StreamSocket.SetTimestamp}
+### SetTimestamp {#StreamSocket.SetTimestamp}
 
 <p>Set <code>SOL_SOCKET</code> -&gt; <code>SO_TIMESTAMP</code>.</p>
 
@@ -5929,7 +5929,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### Sync {#fuchsia.posix.socket/StreamSocket.Sync}
+### Sync {#StreamSocket.Sync}
 
 <p>Synchronizes updates to the node to the underlying media, if it exists.</p>
 <p>This method does not require any rights.</p>

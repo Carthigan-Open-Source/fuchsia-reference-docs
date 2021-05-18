@@ -9,7 +9,7 @@
 *Defined in [fuchsia.hardware.sdmmc/sdmmc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.sdmmc/sdmmc.fidl;l=147)*
 
 
-### Callback {#fuchsia.hardware.sdmmc/InBandInterrupt.Callback}
+### Callback {#InBandInterrupt.Callback}
 
 
 #### Request
@@ -27,7 +27,7 @@
 *Defined in [fuchsia.hardware.sdmmc/sdmmc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.sdmmc/sdmmc.fidl;l=152)*
 
 
-### HostInfo {#fuchsia.hardware.sdmmc/Sdmmc.HostInfo}
+### HostInfo {#Sdmmc.HostInfo}
 
 <p>Get host info.</p>
 
@@ -52,7 +52,7 @@
             </td>
         </tr></table>
 
-### HwReset {#fuchsia.hardware.sdmmc/Sdmmc.HwReset}
+### HwReset {#Sdmmc.HwReset}
 
 <p>Issue a hw reset.</p>
 
@@ -67,7 +67,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### PerformTuning {#fuchsia.hardware.sdmmc/Sdmmc.PerformTuning}
+### PerformTuning {#Sdmmc.PerformTuning}
 
 <p>Perform tuning.</p>
 
@@ -92,7 +92,7 @@
             </td>
         </tr></table>
 
-### RegisterInBandInterrupt {#fuchsia.hardware.sdmmc/Sdmmc.RegisterInBandInterrupt}
+### RegisterInBandInterrupt {#Sdmmc.RegisterInBandInterrupt}
 
 
 #### Request
@@ -116,7 +116,7 @@
             </td>
         </tr></table>
 
-### RegisterVmo {#fuchsia.hardware.sdmmc/Sdmmc.RegisterVmo}
+### RegisterVmo {#Sdmmc.RegisterVmo}
 
 <p>In the methods below, vmo_id is used to uniquely identify a VMO that will be passed to
 Request in an SdmmcBufferRegion. VMO IDs are chosen by the caller, and may be any uint32
@@ -175,7 +175,7 @@ registered for different clients).</p>
             </td>
         </tr></table>
 
-### Request {#fuchsia.hardware.sdmmc/Sdmmc.Request}
+### Request {#Sdmmc.Request}
 
 <p>Issue a request.</p>
 
@@ -200,7 +200,7 @@ registered for different clients).</p>
             </td>
         </tr></table>
 
-### RequestNew {#fuchsia.hardware.sdmmc/Sdmmc.RequestNew}
+### RequestNew {#Sdmmc.RequestNew}
 
 <p>Perform the request. The protocol implementation chooses whether or not to use DMA depending
 on the properties of the request and the capabilities of the controller.</p>
@@ -246,7 +246,7 @@ client.</li>
             </td>
         </tr></table>
 
-### SetBusFreq {#fuchsia.hardware.sdmmc/Sdmmc.SetBusFreq}
+### SetBusFreq {#Sdmmc.SetBusFreq}
 
 <p>Set bus frequency, zero means disable the clock to the card.</p>
 
@@ -271,7 +271,7 @@ client.</li>
             </td>
         </tr></table>
 
-### SetBusWidth {#fuchsia.hardware.sdmmc/Sdmmc.SetBusWidth}
+### SetBusWidth {#Sdmmc.SetBusWidth}
 
 <p>Set bus width.</p>
 
@@ -296,7 +296,7 @@ client.</li>
             </td>
         </tr></table>
 
-### SetSignalVoltage {#fuchsia.hardware.sdmmc/Sdmmc.SetSignalVoltage}
+### SetSignalVoltage {#Sdmmc.SetSignalVoltage}
 
 <p>Set signal voltage.</p>
 
@@ -321,7 +321,7 @@ client.</li>
             </td>
         </tr></table>
 
-### SetTiming {#fuchsia.hardware.sdmmc/Sdmmc.SetTiming}
+### SetTiming {#Sdmmc.SetTiming}
 
 <p>Set mmc timing.</p>
 
@@ -346,7 +346,7 @@ client.</li>
             </td>
         </tr></table>
 
-### UnregisterVmo {#fuchsia.hardware.sdmmc/Sdmmc.UnregisterVmo}
+### UnregisterVmo {#Sdmmc.UnregisterVmo}
 
 <p>The callee unmaps/unpins the VMO and returns ownership to the caller.</p>
 

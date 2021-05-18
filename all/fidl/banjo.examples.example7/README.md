@@ -9,7 +9,7 @@
 *Defined in [banjo.examples.example7/example7.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/example7.test.fidl;l=10)*
 
 
-### Say {#banjo.examples.example7/Hello.Say}
+### Say {#Hello.Say}
 
 
 #### Request

@@ -10,7 +10,7 @@
 
 <p>Provides a way for VirtioInput to listen to keyboard events.</p>
 
-### OnKeyboardEvent {#fuchsia.virtualization.hardware/KeyboardListener.OnKeyboardEvent}
+### OnKeyboardEvent {#KeyboardListener.OnKeyboardEvent}
 
 <p>Called when a view receives keyboard events.</p>
 
@@ -31,7 +31,7 @@
 
 <p>Provides a way for VirtioInput to listen to pointer events.</p>
 
-### OnPointerEvent {#fuchsia.virtualization.hardware/PointerListener.OnPointerEvent}
+### OnPointerEvent {#PointerListener.OnPointerEvent}
 
 <p>Called when a view receives pointer events.</p>
 
@@ -47,7 +47,7 @@
 
 
 
-### OnSizeChanged {#fuchsia.virtualization.hardware/PointerListener.OnSizeChanged}
+### OnSizeChanged {#PointerListener.OnSizeChanged}
 
 <p>Called when a view's size changes.</p>
 
@@ -67,7 +67,7 @@
 *Defined in [fuchsia.virtualization.hardware/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.virtualization.hardware/device.fidl;l=71)*
 
 
-### ConfigureQueue {#fuchsia.virtualization.hardware/VirtioBalloon.ConfigureQueue}
+### ConfigureQueue {#VirtioBalloon.ConfigureQueue}
 
 <p>Configure a <code>queue</code> for the device. This specifies the <code>size</code> and the
 guest physical addresses of the queue: <code>desc</code>, <code>avail</code>, and <code>used</code>.</p>
@@ -108,7 +108,7 @@ guest physical addresses of the queue: <code>desc</code>, <code>avail</code>, an
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### GetMemStats {#fuchsia.virtualization.hardware/VirtioBalloon.GetMemStats}
+### GetMemStats {#VirtioBalloon.GetMemStats}
 
 <p>Get memory statistics from the balloon device.</p>
 
@@ -133,7 +133,7 @@ guest physical addresses of the queue: <code>desc</code>, <code>avail</code>, an
             </td>
         </tr></table>
 
-### NotifyQueue {#fuchsia.virtualization.hardware/VirtioBalloon.NotifyQueue}
+### NotifyQueue {#VirtioBalloon.NotifyQueue}
 
 <p>Notify a <code>queue</code> for the device. Primarily used for black-box testing.</p>
 
@@ -149,7 +149,7 @@ guest physical addresses of the queue: <code>desc</code>, <code>avail</code>, an
 
 
 
-### Ready {#fuchsia.virtualization.hardware/VirtioBalloon.Ready}
+### Ready {#VirtioBalloon.Ready}
 
 <p>Ready a device. This provides the set of <code>negotiated_features</code> that the
 driver and device have agreed upon.</p>
@@ -170,7 +170,7 @@ driver and device have agreed upon.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### Start {#fuchsia.virtualization.hardware/VirtioBalloon.Start}
+### Start {#VirtioBalloon.Start}
 
 <p>Start the balloon device.</p>
 
@@ -194,7 +194,7 @@ driver and device have agreed upon.</p>
 *Defined in [fuchsia.virtualization.hardware/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.virtualization.hardware/device.fidl;l=83)*
 
 
-### ConfigureQueue {#fuchsia.virtualization.hardware/VirtioBlock.ConfigureQueue}
+### ConfigureQueue {#VirtioBlock.ConfigureQueue}
 
 <p>Configure a <code>queue</code> for the device. This specifies the <code>size</code> and the
 guest physical addresses of the queue: <code>desc</code>, <code>avail</code>, and <code>used</code>.</p>
@@ -235,7 +235,7 @@ guest physical addresses of the queue: <code>desc</code>, <code>avail</code>, an
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### NotifyQueue {#fuchsia.virtualization.hardware/VirtioBlock.NotifyQueue}
+### NotifyQueue {#VirtioBlock.NotifyQueue}
 
 <p>Notify a <code>queue</code> for the device. Primarily used for black-box testing.</p>
 
@@ -251,7 +251,7 @@ guest physical addresses of the queue: <code>desc</code>, <code>avail</code>, an
 
 
 
-### Ready {#fuchsia.virtualization.hardware/VirtioBlock.Ready}
+### Ready {#VirtioBlock.Ready}
 
 <p>Ready a device. This provides the set of <code>negotiated_features</code> that the
 driver and device have agreed upon.</p>
@@ -272,7 +272,7 @@ driver and device have agreed upon.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### Start {#fuchsia.virtualization.hardware/VirtioBlock.Start}
+### Start {#VirtioBlock.Start}
 
 <p>Start the block device.</p>
 
@@ -321,7 +321,7 @@ driver and device have agreed upon.</p>
 *Defined in [fuchsia.virtualization.hardware/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.virtualization.hardware/device.fidl;l=94)*
 
 
-### ConfigureQueue {#fuchsia.virtualization.hardware/VirtioConsole.ConfigureQueue}
+### ConfigureQueue {#VirtioConsole.ConfigureQueue}
 
 <p>Configure a <code>queue</code> for the device. This specifies the <code>size</code> and the
 guest physical addresses of the queue: <code>desc</code>, <code>avail</code>, and <code>used</code>.</p>
@@ -362,7 +362,7 @@ guest physical addresses of the queue: <code>desc</code>, <code>avail</code>, an
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### NotifyQueue {#fuchsia.virtualization.hardware/VirtioConsole.NotifyQueue}
+### NotifyQueue {#VirtioConsole.NotifyQueue}
 
 <p>Notify a <code>queue</code> for the device. Primarily used for black-box testing.</p>
 
@@ -378,7 +378,7 @@ guest physical addresses of the queue: <code>desc</code>, <code>avail</code>, an
 
 
 
-### Ready {#fuchsia.virtualization.hardware/VirtioConsole.Ready}
+### Ready {#VirtioConsole.Ready}
 
 <p>Ready a device. This provides the set of <code>negotiated_features</code> that the
 driver and device have agreed upon.</p>
@@ -399,7 +399,7 @@ driver and device have agreed upon.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### Start {#fuchsia.virtualization.hardware/VirtioConsole.Start}
+### Start {#VirtioConsole.Start}
 
 <p>Start the console device. This uses <code>socket</code> to handle input and output.</p>
 
@@ -428,7 +428,7 @@ driver and device have agreed upon.</p>
 *Defined in [fuchsia.virtualization.hardware/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.virtualization.hardware/device.fidl;l=56)*
 
 
-### ConfigureQueue {#fuchsia.virtualization.hardware/VirtioDevice.ConfigureQueue}
+### ConfigureQueue {#VirtioDevice.ConfigureQueue}
 
 <p>Configure a <code>queue</code> for the device. This specifies the <code>size</code> and the
 guest physical addresses of the queue: <code>desc</code>, <code>avail</code>, and <code>used</code>.</p>
@@ -469,7 +469,7 @@ guest physical addresses of the queue: <code>desc</code>, <code>avail</code>, an
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### NotifyQueue {#fuchsia.virtualization.hardware/VirtioDevice.NotifyQueue}
+### NotifyQueue {#VirtioDevice.NotifyQueue}
 
 <p>Notify a <code>queue</code> for the device. Primarily used for black-box testing.</p>
 
@@ -485,7 +485,7 @@ guest physical addresses of the queue: <code>desc</code>, <code>avail</code>, an
 
 
 
-### Ready {#fuchsia.virtualization.hardware/VirtioDevice.Ready}
+### Ready {#VirtioDevice.Ready}
 
 <p>Ready a device. This provides the set of <code>negotiated_features</code> that the
 driver and device have agreed upon.</p>
@@ -510,7 +510,7 @@ driver and device have agreed upon.</p>
 *Defined in [fuchsia.virtualization.hardware/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.virtualization.hardware/device.fidl;l=119)*
 
 
-### ConfigureQueue {#fuchsia.virtualization.hardware/VirtioGpu.ConfigureQueue}
+### ConfigureQueue {#VirtioGpu.ConfigureQueue}
 
 <p>Configure a <code>queue</code> for the device. This specifies the <code>size</code> and the
 guest physical addresses of the queue: <code>desc</code>, <code>avail</code>, and <code>used</code>.</p>
@@ -551,7 +551,7 @@ guest physical addresses of the queue: <code>desc</code>, <code>avail</code>, an
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### NotifyQueue {#fuchsia.virtualization.hardware/VirtioGpu.NotifyQueue}
+### NotifyQueue {#VirtioGpu.NotifyQueue}
 
 <p>Notify a <code>queue</code> for the device. Primarily used for black-box testing.</p>
 
@@ -567,7 +567,7 @@ guest physical addresses of the queue: <code>desc</code>, <code>avail</code>, an
 
 
 
-### OnConfigChanged {#fuchsia.virtualization.hardware/VirtioGpu.OnConfigChanged}
+### OnConfigChanged {#VirtioGpu.OnConfigChanged}
 
 <p>Called when a device's configuration is changed.</p>
 
@@ -578,7 +578,7 @@ guest physical addresses of the queue: <code>desc</code>, <code>avail</code>, an
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### Ready {#fuchsia.virtualization.hardware/VirtioGpu.Ready}
+### Ready {#VirtioGpu.Ready}
 
 <p>Ready a device. This provides the set of <code>negotiated_features</code> that the
 driver and device have agreed upon.</p>
@@ -599,7 +599,7 @@ driver and device have agreed upon.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### Start {#fuchsia.virtualization.hardware/VirtioGpu.Start}
+### Start {#VirtioGpu.Start}
 
 <p>Start the GPU device.</p>
 
@@ -633,7 +633,7 @@ driver and device have agreed upon.</p>
 *Defined in [fuchsia.virtualization.hardware/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.virtualization.hardware/device.fidl;l=131)*
 
 
-### ConfigureQueue {#fuchsia.virtualization.hardware/VirtioInput.ConfigureQueue}
+### ConfigureQueue {#VirtioInput.ConfigureQueue}
 
 <p>Configure a <code>queue</code> for the device. This specifies the <code>size</code> and the
 guest physical addresses of the queue: <code>desc</code>, <code>avail</code>, and <code>used</code>.</p>
@@ -674,7 +674,7 @@ guest physical addresses of the queue: <code>desc</code>, <code>avail</code>, an
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### NotifyQueue {#fuchsia.virtualization.hardware/VirtioInput.NotifyQueue}
+### NotifyQueue {#VirtioInput.NotifyQueue}
 
 <p>Notify a <code>queue</code> for the device. Primarily used for black-box testing.</p>
 
@@ -690,7 +690,7 @@ guest physical addresses of the queue: <code>desc</code>, <code>avail</code>, an
 
 
 
-### Ready {#fuchsia.virtualization.hardware/VirtioInput.Ready}
+### Ready {#VirtioInput.Ready}
 
 <p>Ready a device. This provides the set of <code>negotiated_features</code> that the
 driver and device have agreed upon.</p>
@@ -711,7 +711,7 @@ driver and device have agreed upon.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### Start {#fuchsia.virtualization.hardware/VirtioInput.Start}
+### Start {#VirtioInput.Start}
 
 <p>Start the input device.</p>
 
@@ -735,7 +735,7 @@ driver and device have agreed upon.</p>
 *Defined in [fuchsia.virtualization.hardware/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.virtualization.hardware/device.fidl;l=139)*
 
 
-### ConfigureQueue {#fuchsia.virtualization.hardware/VirtioMagma.ConfigureQueue}
+### ConfigureQueue {#VirtioMagma.ConfigureQueue}
 
 <p>Configure a <code>queue</code> for the device. This specifies the <code>size</code> and the
 guest physical addresses of the queue: <code>desc</code>, <code>avail</code>, and <code>used</code>.</p>
@@ -776,7 +776,7 @@ guest physical addresses of the queue: <code>desc</code>, <code>avail</code>, an
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### NotifyQueue {#fuchsia.virtualization.hardware/VirtioMagma.NotifyQueue}
+### NotifyQueue {#VirtioMagma.NotifyQueue}
 
 <p>Notify a <code>queue</code> for the device. Primarily used for black-box testing.</p>
 
@@ -792,7 +792,7 @@ guest physical addresses of the queue: <code>desc</code>, <code>avail</code>, an
 
 
 
-### Ready {#fuchsia.virtualization.hardware/VirtioMagma.Ready}
+### Ready {#VirtioMagma.Ready}
 
 <p>Ready a device. This provides the set of <code>negotiated_features</code> that the
 driver and device have agreed upon.</p>
@@ -813,7 +813,7 @@ driver and device have agreed upon.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### Start {#fuchsia.virtualization.hardware/VirtioMagma.Start}
+### Start {#VirtioMagma.Start}
 
 <p>Start the magma device.</p>
 
@@ -852,7 +852,7 @@ driver and device have agreed upon.</p>
 *Defined in [fuchsia.virtualization.hardware/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.virtualization.hardware/device.fidl;l=149)*
 
 
-### ConfigureQueue {#fuchsia.virtualization.hardware/VirtioNet.ConfigureQueue}
+### ConfigureQueue {#VirtioNet.ConfigureQueue}
 
 <p>Configure a <code>queue</code> for the device. This specifies the <code>size</code> and the
 guest physical addresses of the queue: <code>desc</code>, <code>avail</code>, and <code>used</code>.</p>
@@ -893,7 +893,7 @@ guest physical addresses of the queue: <code>desc</code>, <code>avail</code>, an
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### NotifyQueue {#fuchsia.virtualization.hardware/VirtioNet.NotifyQueue}
+### NotifyQueue {#VirtioNet.NotifyQueue}
 
 <p>Notify a <code>queue</code> for the device. Primarily used for black-box testing.</p>
 
@@ -909,7 +909,7 @@ guest physical addresses of the queue: <code>desc</code>, <code>avail</code>, an
 
 
 
-### Ready {#fuchsia.virtualization.hardware/VirtioNet.Ready}
+### Ready {#VirtioNet.Ready}
 
 <p>Ready a device. This provides the set of <code>negotiated_features</code> that the
 driver and device have agreed upon.</p>
@@ -930,7 +930,7 @@ driver and device have agreed upon.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### Start {#fuchsia.virtualization.hardware/VirtioNet.Start}
+### Start {#VirtioNet.Start}
 
 <p>Start the net device.</p>
 
@@ -964,7 +964,7 @@ driver and device have agreed upon.</p>
 *Defined in [fuchsia.virtualization.hardware/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.virtualization.hardware/device.fidl;l=158)*
 
 
-### ConfigureQueue {#fuchsia.virtualization.hardware/VirtioRng.ConfigureQueue}
+### ConfigureQueue {#VirtioRng.ConfigureQueue}
 
 <p>Configure a <code>queue</code> for the device. This specifies the <code>size</code> and the
 guest physical addresses of the queue: <code>desc</code>, <code>avail</code>, and <code>used</code>.</p>
@@ -1005,7 +1005,7 @@ guest physical addresses of the queue: <code>desc</code>, <code>avail</code>, an
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### NotifyQueue {#fuchsia.virtualization.hardware/VirtioRng.NotifyQueue}
+### NotifyQueue {#VirtioRng.NotifyQueue}
 
 <p>Notify a <code>queue</code> for the device. Primarily used for black-box testing.</p>
 
@@ -1021,7 +1021,7 @@ guest physical addresses of the queue: <code>desc</code>, <code>avail</code>, an
 
 
 
-### Ready {#fuchsia.virtualization.hardware/VirtioRng.Ready}
+### Ready {#VirtioRng.Ready}
 
 <p>Ready a device. This provides the set of <code>negotiated_features</code> that the
 driver and device have agreed upon.</p>
@@ -1042,7 +1042,7 @@ driver and device have agreed upon.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### Start {#fuchsia.virtualization.hardware/VirtioRng.Start}
+### Start {#VirtioRng.Start}
 
 <p>Start the RNG device.</p>
 
@@ -1066,7 +1066,7 @@ driver and device have agreed upon.</p>
 *Defined in [fuchsia.virtualization.hardware/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.virtualization.hardware/device.fidl;l=187)*
 
 
-### ConfigureQueue {#fuchsia.virtualization.hardware/VirtioWayland.ConfigureQueue}
+### ConfigureQueue {#VirtioWayland.ConfigureQueue}
 
 <p>Configure a <code>queue</code> for the device. This specifies the <code>size</code> and the
 guest physical addresses of the queue: <code>desc</code>, <code>avail</code>, and <code>used</code>.</p>
@@ -1107,7 +1107,7 @@ guest physical addresses of the queue: <code>desc</code>, <code>avail</code>, an
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### GetImporter {#fuchsia.virtualization.hardware/VirtioWayland.GetImporter}
+### GetImporter {#VirtioWayland.GetImporter}
 
 
 #### Request
@@ -1122,7 +1122,7 @@ guest physical addresses of the queue: <code>desc</code>, <code>avail</code>, an
 
 
 
-### NotifyQueue {#fuchsia.virtualization.hardware/VirtioWayland.NotifyQueue}
+### NotifyQueue {#VirtioWayland.NotifyQueue}
 
 <p>Notify a <code>queue</code> for the device. Primarily used for black-box testing.</p>
 
@@ -1138,7 +1138,7 @@ guest physical addresses of the queue: <code>desc</code>, <code>avail</code>, an
 
 
 
-### Ready {#fuchsia.virtualization.hardware/VirtioWayland.Ready}
+### Ready {#VirtioWayland.Ready}
 
 <p>Ready a device. This provides the set of <code>negotiated_features</code> that the
 driver and device have agreed upon.</p>
@@ -1159,7 +1159,7 @@ driver and device have agreed upon.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### Start {#fuchsia.virtualization.hardware/VirtioWayland.Start}
+### Start {#VirtioWayland.Start}
 
 <p>Start the wayland device.</p>
 
@@ -1203,7 +1203,7 @@ driver and device have agreed upon.</p>
 *Defined in [fuchsia.virtualization.hardware/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.virtualization.hardware/device.fidl;l=181)*
 
 
-### ExportImage {#fuchsia.virtualization.hardware/VirtioWaylandImporter.ExportImage}
+### ExportImage {#VirtioWaylandImporter.ExportImage}
 
 
 #### Request
@@ -1232,7 +1232,7 @@ driver and device have agreed upon.</p>
             </td>
         </tr></table>
 
-### ImportImage {#fuchsia.virtualization.hardware/VirtioWaylandImporter.ImportImage}
+### ImportImage {#VirtioWaylandImporter.ImportImage}
 
 
 #### Request

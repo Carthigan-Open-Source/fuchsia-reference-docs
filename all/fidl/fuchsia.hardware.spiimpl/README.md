@@ -10,7 +10,7 @@
 
 <p>Low-level protocol for spi drivers.</p>
 
-### Exchange {#fuchsia.hardware.spiimpl/SpiImpl.Exchange}
+### Exchange {#SpiImpl.Exchange}
 
 <p>Perform a SPI bus transaction of the specified length. Either txdata or rxdata may be
 NULL, in which case the transaction will be half-duplex in the appropriate direction.
@@ -47,7 +47,7 @@ Regardless, both vectors must have the same length.</p>
             </td>
         </tr></table>
 
-### ExchangeVmo {#fuchsia.hardware.spiimpl/SpiImpl.ExchangeVmo}
+### ExchangeVmo {#SpiImpl.ExchangeVmo}
 
 
 #### Request
@@ -96,7 +96,7 @@ Regardless, both vectors must have the same length.</p>
             </td>
         </tr></table>
 
-### GetChipSelectCount {#fuchsia.hardware.spiimpl/SpiImpl.GetChipSelectCount}
+### GetChipSelectCount {#SpiImpl.GetChipSelectCount}
 
 <p>Returns the number of chip select lines available or provided by the driver instance.
 To be used as a limit on the acceptable values for the `chip_select' field in the Exchange()
@@ -118,7 +118,7 @@ and ExchangeVmo() methods.</p>
             </td>
         </tr></table>
 
-### ReceiveVmo {#fuchsia.hardware.spiimpl/SpiImpl.ReceiveVmo}
+### ReceiveVmo {#SpiImpl.ReceiveVmo}
 
 
 #### Request
@@ -157,7 +157,7 @@ and ExchangeVmo() methods.</p>
             </td>
         </tr></table>
 
-### RegisterVmo {#fuchsia.hardware.spiimpl/SpiImpl.RegisterVmo}
+### RegisterVmo {#SpiImpl.RegisterVmo}
 
 <p>rights is a bit field containing SpiVmoRight values, and determines the read/write
 permissions used by the implementation when pinning or mapping the VMO.</p>
@@ -208,7 +208,7 @@ permissions used by the implementation when pinning or mapping the VMO.</p>
             </td>
         </tr></table>
 
-### TransmitVmo {#fuchsia.hardware.spiimpl/SpiImpl.TransmitVmo}
+### TransmitVmo {#SpiImpl.TransmitVmo}
 
 
 #### Request
@@ -247,7 +247,7 @@ permissions used by the implementation when pinning or mapping the VMO.</p>
             </td>
         </tr></table>
 
-### UnregisterVmo {#fuchsia.hardware.spiimpl/SpiImpl.UnregisterVmo}
+### UnregisterVmo {#SpiImpl.UnregisterVmo}
 
 
 #### Request

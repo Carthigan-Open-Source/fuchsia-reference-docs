@@ -13,7 +13,7 @@
 *Defined in [llcpptest.protocol.test/protocol.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/protocol.test.fidl;l=51)*
 
 
-### GetEnum {#llcpptest.protocol.test/EnumMethods.GetEnum}
+### GetEnum {#EnumMethods.GetEnum}
 
 
 #### Request
@@ -32,7 +32,7 @@
             </td>
         </tr></table>
 
-### SendEnum {#llcpptest.protocol.test/EnumMethods.SendEnum}
+### SendEnum {#EnumMethods.SendEnum}
 
 
 #### Request
@@ -55,7 +55,7 @@ In the implementation, each method is hardcoded to return either the
 success or the error case. This should follow the naming of the method,
 e.g. ReturnPrimitiveError will always return the error case.</p>
 
-### ManyArgsCustomError {#llcpptest.protocol.test/ErrorMethods.ManyArgsCustomError}
+### ManyArgsCustomError {#ErrorMethods.ManyArgsCustomError}
 
 
 #### Request
@@ -79,7 +79,7 @@ e.g. ReturnPrimitiveError will always return the error case.</p>
             </td>
         </tr></table>
 
-### NoArgsPrimitiveError {#llcpptest.protocol.test/ErrorMethods.NoArgsPrimitiveError}
+### NoArgsPrimitiveError {#ErrorMethods.NoArgsPrimitiveError}
 
 
 #### Request
@@ -107,7 +107,7 @@ e.g. ReturnPrimitiveError will always return the error case.</p>
 *Defined in [llcpptest.protocol.test/protocol.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/protocol.test.fidl;l=39)*
 
 
-### Frob {#llcpptest.protocol.test/Frobinator.Frob}
+### Frob {#Frobinator.Frob}
 
 
 #### Request
@@ -122,7 +122,7 @@ e.g. ReturnPrimitiveError will always return the error case.</p>
 
 
 
-### Grob {#llcpptest.protocol.test/Frobinator.Grob}
+### Grob {#Frobinator.Grob}
 
 
 #### Request
@@ -146,7 +146,7 @@ e.g. ReturnPrimitiveError will always return the error case.</p>
             </td>
         </tr></table>
 
-### Hrob {#llcpptest.protocol.test/Frobinator.Hrob}
+### Hrob {#Frobinator.Hrob}
 
 
 
@@ -165,7 +165,7 @@ e.g. ReturnPrimitiveError will always return the error case.</p>
 *Defined in [llcpptest.protocol.test/protocol.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/protocol.test.fidl;l=45)*
 
 
-### GetHandle {#llcpptest.protocol.test/HandleProvider.GetHandle}
+### GetHandle {#HandleProvider.GetHandle}
 
 
 #### Request
@@ -184,7 +184,7 @@ e.g. ReturnPrimitiveError will always return the error case.</p>
             </td>
         </tr></table>
 
-### GetHandleUnion {#llcpptest.protocol.test/HandleProvider.GetHandleUnion}
+### GetHandleUnion {#HandleProvider.GetHandleUnion}
 
 
 #### Request
@@ -203,7 +203,7 @@ e.g. ReturnPrimitiveError will always return the error case.</p>
             </td>
         </tr></table>
 
-### GetHandleVector {#llcpptest.protocol.test/HandleProvider.GetHandleVector}
+### GetHandleVector {#HandleProvider.GetHandleVector}
 
 
 #### Request

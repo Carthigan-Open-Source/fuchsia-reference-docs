@@ -16,7 +16,7 @@ remains in the session and is not destroyed. Once <code>ElementController</code>
 the element and its component will be terminated. The element may also terminate
 itself, which will cause <code>ElementController</code> to close.</p>
 
-### GetAnnotations {#fuchsia.session/ElementController.GetAnnotations}
+### GetAnnotations {#ElementController.GetAnnotations}
 
 <p>Returns the current <code>Annotations</code> for the element.</p>
 <ul>
@@ -39,7 +39,7 @@ itself, which will cause <code>ElementController</code> to close.</p>
             </td>
         </tr></table>
 
-### SetAnnotations {#fuchsia.session/ElementController.SetAnnotations}
+### SetAnnotations {#ElementController.SetAnnotations}
 
 <p>Adds, updates, or removes annotations on the element.</p>
 <p>When <code>annotations.custom_annotations</code> is specified, the server is
@@ -100,7 +100,7 @@ element to the session via the <code>ElementManager</code> protocol. Similarly,
 the element proposer may be part of an interactive user interface that
 proposes elements based on user input.</p>
 
-### ProposeElement {#fuchsia.session/ElementManager.ProposeElement}
+### ProposeElement {#ElementManager.ProposeElement}
 
 <p>Proposes to add an element to the session.</p>
 <p>If <code>ProposeElement</code> returns without error, the caller can assume
@@ -177,7 +177,7 @@ its child that presents element views.</p>
 <p>The presented views can be annotated with <code>fuchsia.session.Annotations</code> to communicate
 presentation properties to the <code>GraphicalPresenter</code>.</p>
 
-### PresentView {#fuchsia.session/GraphicalPresenter.PresentView}
+### PresentView {#GraphicalPresenter.PresentView}
 
 <p>Presents the view described by <code>view_spec</code>.</p>
 <h2>ViewSpec</h2>
@@ -221,7 +221,7 @@ with an epitaph, <code>ViewControllerEpitaph</code>. See <a class='link' href='#
 
 <p>A protocol used to launch sessions.</p>
 
-### Launch {#fuchsia.session/Launcher.Launch}
+### Launch {#Launcher.Launch}
 
 <p>Launches the session detailed in <code>configuration</code>.</p>
 <p>If a session is currently running, the component associated with the running
@@ -265,7 +265,7 @@ could not be started. No session will be running at this point.</li>
 
 <p>A protocol used to restart the currently running session.</p>
 
-### Restart {#fuchsia.session/Restarter.Restart}
+### Restart {#Restarter.Restart}
 
 <p>Restarts the session.</p>
 <ul>
@@ -316,7 +316,7 @@ to present the view (see <a class='link' href='#GraphicalPresenter.PresentView'>
 <li><code>ViewControllerEpitaph.ZX_OK</code> when the view is dismissed</li>
 </ul>
 
-### Annotate {#fuchsia.session/ViewController.Annotate}
+### Annotate {#ViewController.Annotate}
 
 <p>Annotates the view with <code>annotations</code>.</p>
 <p>The presenter must observe incoming annotation requests and update
@@ -347,7 +347,7 @@ been updated and incorporated into the presentation.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### Dismiss {#fuchsia.session/ViewController.Dismiss}
+### Dismiss {#ViewController.Dismiss}
 
 <p>Instructs the presenter to dismiss the associated view.</p>
 <p>This call results in the <code>ViewController</code> being closed with a
@@ -362,7 +362,7 @@ instance serving the view can be terminated.</p>
 
 
 
-### OnPresented {#fuchsia.session/ViewController.OnPresented}
+### OnPresented {#ViewController.OnPresented}
 
 <p>Informs the view controller that the view was presented successfully.</p>
 

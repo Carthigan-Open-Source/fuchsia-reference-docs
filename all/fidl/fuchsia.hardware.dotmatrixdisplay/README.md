@@ -15,7 +15,7 @@ of pixels. The display could be monochromatic or have RGB values. This
 protocol is NOT for a display with lots of pixels or extra hardware like an
 HDMI or DP display.</p>
 
-### GetConfig {#fuchsia.hardware.dotmatrixdisplay/DotmatrixDisplay.GetConfig}
+### GetConfig {#DotmatrixDisplay.GetConfig}
 
 <p>Get the configuration to display the screen.</p>
 
@@ -35,7 +35,7 @@ HDMI or DP display.</p>
             </td>
         </tr></table>
 
-### SetScreen {#fuchsia.hardware.dotmatrixdisplay/DotmatrixDisplay.SetScreen}
+### SetScreen {#DotmatrixDisplay.SetScreen}
 
 <p>Set the screen memory. Calling this function will update the display.</p>
 
@@ -70,7 +70,7 @@ of pixels. The display could be monochromatic or have RGB values. This
 protocol is NOT for a display with lots of pixels or extra hardware like an
 HDMI or DP display.</p>
 
-### GetConfig {#fuchsia.hardware.dotmatrixdisplay/DotmatrixDisplay.GetConfig}
+### GetConfig {#DotmatrixDisplay.GetConfig}
 
 <p>Get the configuration to display the screen.</p>
 
@@ -90,7 +90,7 @@ HDMI or DP display.</p>
             </td>
         </tr></table>
 
-### SetScreen {#fuchsia.hardware.dotmatrixdisplay/DotmatrixDisplay.SetScreen}
+### SetScreen {#DotmatrixDisplay.SetScreen}
 
 <p>Set the screen memory. Calling this function will update the display.</p>
 

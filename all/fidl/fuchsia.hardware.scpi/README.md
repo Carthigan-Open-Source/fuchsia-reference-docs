@@ -9,7 +9,7 @@
 *Defined in [fuchsia.hardware.scpi/scpi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.scpi/scpi.fidl;l=28)*
 
 
-### GetDvfsIdx {#fuchsia.hardware.scpi/Scpi.GetDvfsIdx}
+### GetDvfsIdx {#Scpi.GetDvfsIdx}
 
 
 #### Request
@@ -38,7 +38,7 @@
             </td>
         </tr></table>
 
-### GetDvfsInfo {#fuchsia.hardware.scpi/Scpi.GetDvfsInfo}
+### GetDvfsInfo {#Scpi.GetDvfsInfo}
 
 
 #### Request
@@ -67,7 +67,7 @@
             </td>
         </tr></table>
 
-### GetSensor {#fuchsia.hardware.scpi/Scpi.GetSensor}
+### GetSensor {#Scpi.GetSensor}
 
 
 #### Request
@@ -96,7 +96,7 @@
             </td>
         </tr></table>
 
-### GetSensorValue {#fuchsia.hardware.scpi/Scpi.GetSensorValue}
+### GetSensorValue {#Scpi.GetSensorValue}
 
 
 #### Request
@@ -125,7 +125,7 @@
             </td>
         </tr></table>
 
-### SetDvfsIdx {#fuchsia.hardware.scpi/Scpi.SetDvfsIdx}
+### SetDvfsIdx {#Scpi.SetDvfsIdx}
 
 
 #### Request

@@ -9,7 +9,7 @@
 *Defined in [fuchsia.scenic.allocation/allocator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.scenic.allocation/allocator.fidl;l=27)*
 
 
-### RegisterBufferCollection {#fuchsia.scenic.allocation/Allocator.RegisterBufferCollection}
+### RegisterBufferCollection {#Allocator.RegisterBufferCollection}
 
 <p>A BufferCollection is a set of VMOs created by Sysmem and shared by a number of
 participants, one of which is the Flatland Renderer. Some content, such as Images, use a

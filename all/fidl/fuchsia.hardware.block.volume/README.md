@@ -9,7 +9,7 @@
 *Defined in [fuchsia.hardware.block.volume/volume.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.block.volume/volume.fidl;l=38)*
 
 
-### Destroy {#fuchsia.hardware.block.volume/BlockVolume.Destroy}
+### Destroy {#BlockVolume.Destroy}
 
 <p>Destroys the current partition, removing it from the Volume Manager, and
 freeing all underlying storage.</p>
@@ -30,7 +30,7 @@ freeing all underlying storage.</p>
             </td>
         </tr></table>
 
-### Extend {#fuchsia.hardware.block.volume/BlockVolume.Extend}
+### Extend {#BlockVolume.Extend}
 
 <p>Attempts to extend a virtual partition.</p>
 
@@ -55,7 +55,7 @@ freeing all underlying storage.</p>
             </td>
         </tr></table>
 
-### Query {#fuchsia.hardware.block.volume/BlockVolume.Query}
+### Query {#BlockVolume.Query}
 
 <p>Acquire slice size information about the parent volume.</p>
 
@@ -80,7 +80,7 @@ freeing all underlying storage.</p>
             </td>
         </tr></table>
 
-### QuerySlices {#fuchsia.hardware.block.volume/BlockVolume.QuerySlices}
+### QuerySlices {#BlockVolume.QuerySlices}
 
 <p>Returns the number of contiguous slices from a collection
 of start offsets.</p>
@@ -111,7 +111,7 @@ of start offsets.</p>
             </td>
         </tr></table>
 
-### Shrink {#fuchsia.hardware.block.volume/BlockVolume.Shrink}
+### Shrink {#BlockVolume.Shrink}
 
 <p>Shrinks a virtual Partition.</p>
 
@@ -141,7 +141,7 @@ of start offsets.</p>
 
 <p>Volume is a partition which may access virtually-mapped blocks within a device.</p>
 
-### AttachVmo {#fuchsia.hardware.block.volume/Volume.AttachVmo}
+### AttachVmo {#Volume.AttachVmo}
 
 <p>Attaches a VMO to the currently running FIFO server.</p>
 
@@ -171,7 +171,7 @@ of start offsets.</p>
             </td>
         </tr></table>
 
-### CloseFifo {#fuchsia.hardware.block.volume/Volume.CloseFifo}
+### CloseFifo {#Volume.CloseFifo}
 
 <p>Shuts down the fifo server, waiting for it to be ready to be started again.</p>
 <p>When this method returns, a client may safely invoke GetFifo to acquire
@@ -198,7 +198,7 @@ however, the client will have no guarantee that the next invocation of
             </td>
         </tr></table>
 
-### Destroy {#fuchsia.hardware.block.volume/Volume.Destroy}
+### Destroy {#Volume.Destroy}
 
 <p>Destroys the current partition, removing it from the VolumeManager, and
 freeing all underlying storage. The connection to the volume is also closed.</p>
@@ -219,7 +219,7 @@ freeing all underlying storage. The connection to the volume is also closed.</p>
             </td>
         </tr></table>
 
-### Extend {#fuchsia.hardware.block.volume/Volume.Extend}
+### Extend {#Volume.Extend}
 
 <p>Extends the mapping of this partition.</p>
 <p>The ability to extend the partition is dependent on having sufficient free space on the
@@ -252,7 +252,7 @@ manager header, and the partition limit (see VolumeManager.SetPartitionLimit).</
             </td>
         </tr></table>
 
-### GetFifo {#fuchsia.hardware.block.volume/Volume.GetFifo}
+### GetFifo {#Volume.GetFifo}
 
 <p>Sets up a FIFO-based server on the block device; acquire the handle to it.</p>
 
@@ -277,7 +277,7 @@ manager header, and the partition limit (see VolumeManager.SetPartitionLimit).</
             </td>
         </tr></table>
 
-### GetInfo {#fuchsia.hardware.block.volume/Volume.GetInfo}
+### GetInfo {#Volume.GetInfo}
 
 <p>Get information about the underlying block device.</p>
 
@@ -302,7 +302,7 @@ manager header, and the partition limit (see VolumeManager.SetPartitionLimit).</
             </td>
         </tr></table>
 
-### GetInstanceGuid {#fuchsia.hardware.block.volume/Volume.GetInstanceGuid}
+### GetInstanceGuid {#Volume.GetInstanceGuid}
 
 <p>Gets the instance GUID of the partition (if one exists).
 If the partition has no instance GUID, ZX_ERR_NOT_SUPPORTED is returned.</p>
@@ -328,7 +328,7 @@ If the partition has no instance GUID, ZX_ERR_NOT_SUPPORTED is returned.</p>
             </td>
         </tr></table>
 
-### GetName {#fuchsia.hardware.block.volume/Volume.GetName}
+### GetName {#Volume.GetName}
 
 <p>Gets the name of the partition (if one exists).
 If the partition has no name, ZX_ERR_NOT_SUPPORTED is returned.</p>
@@ -354,7 +354,7 @@ If the partition has no name, ZX_ERR_NOT_SUPPORTED is returned.</p>
             </td>
         </tr></table>
 
-### GetStats {#fuchsia.hardware.block.volume/Volume.GetStats}
+### GetStats {#Volume.GetStats}
 
 <p>Returns stats about the block device on the provided buffer and optionally
 clears the counters.</p>
@@ -385,7 +385,7 @@ clears the counters.</p>
             </td>
         </tr></table>
 
-### GetTypeGuid {#fuchsia.hardware.block.volume/Volume.GetTypeGuid}
+### GetTypeGuid {#Volume.GetTypeGuid}
 
 <p>Gets the type GUID of the partition (if one exists).
 If the partition has no type GUID, ZX_ERR_NOT_SUPPORTED is returned.</p>
@@ -411,7 +411,7 @@ If the partition has no type GUID, ZX_ERR_NOT_SUPPORTED is returned.</p>
             </td>
         </tr></table>
 
-### Query {#fuchsia.hardware.block.volume/Volume.Query}
+### Query {#Volume.Query}
 
 <p>Gets slice size information about the parent volume.</p>
 
@@ -436,7 +436,7 @@ If the partition has no type GUID, ZX_ERR_NOT_SUPPORTED is returned.</p>
             </td>
         </tr></table>
 
-### QuerySlices {#fuchsia.hardware.block.volume/Volume.QuerySlices}
+### QuerySlices {#Volume.QuerySlices}
 
 <p>Returns the number of contiguous allocated (or unallocated) vslices
 starting from each vslice.</p>
@@ -472,7 +472,7 @@ starting from each vslice.</p>
             </td>
         </tr></table>
 
-### RebindDevice {#fuchsia.hardware.block.volume/Volume.RebindDevice}
+### RebindDevice {#Volume.RebindDevice}
 
 <p>Rebinds the block device (if supported).</p>
 <p>WARNING: This is only added for parity with block device ioctls;
@@ -494,7 +494,7 @@ this is going to move into the device FIDL API.</p>
             </td>
         </tr></table>
 
-### Shrink {#fuchsia.hardware.block.volume/Volume.Shrink}
+### Shrink {#Volume.Shrink}
 
 <p>Shrinks a virtual partition. Returns <code>ZX_OK</code> if ANY slices are
 freed, even if part of the requested range contains unallocated slices.</p>
@@ -530,7 +530,7 @@ freed, even if part of the requested range contains unallocated slices.</p>
 
 <p>VolumeManager controls a collection of Volumes.</p>
 
-### Activate {#fuchsia.hardware.block.volume/VolumeManager.Activate}
+### Activate {#VolumeManager.Activate}
 
 <p>Atomically marks a vpartition (by instance GUID) as inactive, while finding
 another partition (by instance GUID) and marking it as active.</p>
@@ -571,7 +571,7 @@ since it will allow activating updated partitions.</p>
             </td>
         </tr></table>
 
-### AllocatePartition {#fuchsia.hardware.block.volume/VolumeManager.AllocatePartition}
+### AllocatePartition {#VolumeManager.AllocatePartition}
 
 <p>Allocates a virtual partition with the requested features.</p>
 <p><code>slice_count</code> is the number of slices initially allocated to the partition, at
@@ -620,7 +620,7 @@ offset zero. The number of slices allocated to a new partition must be at least 
             </td>
         </tr></table>
 
-### GetInfo {#fuchsia.hardware.block.volume/VolumeManager.GetInfo}
+### GetInfo {#VolumeManager.GetInfo}
 
 <p>Gets the VolumeManagerInfo describing this instance of the <code>VolumeManager</code>.</p>
 
@@ -645,7 +645,7 @@ offset zero. The number of slices allocated to a new partition must be at least 
             </td>
         </tr></table>
 
-### GetPartitionLimit {#fuchsia.hardware.block.volume/VolumeManager.GetPartitionLimit}
+### GetPartitionLimit {#VolumeManager.GetPartitionLimit}
 
 <p>Retrieves the allocation limit for the partition. A return value of 0 indicates that there
 is no limit and the partition can be extended as long as there is available space on the
@@ -679,7 +679,7 @@ future.</p>
             </td>
         </tr></table>
 
-### Query {#fuchsia.hardware.block.volume/VolumeManager.Query}
+### Query {#VolumeManager.Query}
 
 <p>Gets slice size information about all volumes.</p>
 
@@ -704,7 +704,7 @@ future.</p>
             </td>
         </tr></table>
 
-### SetPartitionLimit {#fuchsia.hardware.block.volume/VolumeManager.SetPartitionLimit}
+### SetPartitionLimit {#VolumeManager.SetPartitionLimit}
 
 <p>Sets the allocation limit for the partition. Partitions can not be extended beyond their
 allocation limit.</p>

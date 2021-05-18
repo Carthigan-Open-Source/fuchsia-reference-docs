@@ -9,7 +9,7 @@
 *Defined in [fuchsia.hardware.gpioimpl/gpio-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.gpioimpl/gpio-impl.fidl;l=11)*
 
 
-### ConfigIn {#fuchsia.hardware.gpioimpl/GpioImpl.ConfigIn}
+### ConfigIn {#GpioImpl.ConfigIn}
 
 <p>Configures a GPIO for input.</p>
 
@@ -39,7 +39,7 @@
             </td>
         </tr></table>
 
-### ConfigOut {#fuchsia.hardware.gpioimpl/GpioImpl.ConfigOut}
+### ConfigOut {#GpioImpl.ConfigOut}
 
 <p>Configures a GPIO for output.</p>
 
@@ -69,7 +69,7 @@
             </td>
         </tr></table>
 
-### GetInterrupt {#fuchsia.hardware.gpioimpl/GpioImpl.GetInterrupt}
+### GetInterrupt {#GpioImpl.GetInterrupt}
 
 <p>Gets an interrupt object pertaining to a particular GPIO pin.</p>
 
@@ -104,7 +104,7 @@
             </td>
         </tr></table>
 
-### Read {#fuchsia.hardware.gpioimpl/GpioImpl.Read}
+### Read {#GpioImpl.Read}
 
 <p>Reads the current value of a GPIO (0 or 1).</p>
 
@@ -134,7 +134,7 @@
             </td>
         </tr></table>
 
-### ReleaseInterrupt {#fuchsia.hardware.gpioimpl/GpioImpl.ReleaseInterrupt}
+### ReleaseInterrupt {#GpioImpl.ReleaseInterrupt}
 
 <p>Release the interrupt.</p>
 
@@ -159,7 +159,7 @@
             </td>
         </tr></table>
 
-### SetAltFunction {#fuchsia.hardware.gpioimpl/GpioImpl.SetAltFunction}
+### SetAltFunction {#GpioImpl.SetAltFunction}
 
 <p>Configures the GPIO pin for an alternate function (I2C, SPI, etc)
 the interpretation of &quot;function&quot; is platform dependent.</p>
@@ -190,7 +190,7 @@ the interpretation of &quot;function&quot; is platform dependent.</p>
             </td>
         </tr></table>
 
-### SetDriveStrength {#fuchsia.hardware.gpioimpl/GpioImpl.SetDriveStrength}
+### SetDriveStrength {#GpioImpl.SetDriveStrength}
 
 <p>Configures the GPIO pin drive strength.</p>
 
@@ -225,7 +225,7 @@ the interpretation of &quot;function&quot; is platform dependent.</p>
             </td>
         </tr></table>
 
-### SetPolarity {#fuchsia.hardware.gpioimpl/GpioImpl.SetPolarity}
+### SetPolarity {#GpioImpl.SetPolarity}
 
 <p>Set GPIO polarity.</p>
 
@@ -255,7 +255,7 @@ the interpretation of &quot;function&quot; is platform dependent.</p>
             </td>
         </tr></table>
 
-### Write {#fuchsia.hardware.gpioimpl/GpioImpl.Write}
+### Write {#GpioImpl.Write}
 
 <p>Sets the current value of the GPIO (any non-zero value maps to 1).</p>
 

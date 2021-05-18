@@ -9,7 +9,7 @@
 *Defined in [fuchsia.wayland/view_producer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wayland/view_producer.fidl;l=10)*
 
 
-### OnNewView {#fuchsia.wayland/ViewProducer.OnNewView}
+### OnNewView {#ViewProducer.OnNewView}
 
 
 
@@ -24,7 +24,7 @@
             </td>
         </tr></table>
 
-### OnNewView2 {#fuchsia.wayland/ViewProducer.OnNewView2}
+### OnNewView2 {#ViewProducer.OnNewView2}
 
 
 
@@ -44,7 +44,7 @@
             </td>
         </tr></table>
 
-### OnShutdownView {#fuchsia.wayland/ViewProducer.OnShutdownView}
+### OnShutdownView {#ViewProducer.OnShutdownView}
 
 
 

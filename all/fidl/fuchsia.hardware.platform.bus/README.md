@@ -9,7 +9,7 @@
 *Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.platform.bus/platform-bus.fidl;l=95)*
 
 
-### CompositeDeviceAdd {#fuchsia.hardware.platform.bus/PBus.CompositeDeviceAdd}
+### CompositeDeviceAdd {#PBus.CompositeDeviceAdd}
 
 <p>Adds a composite platform device to the bus. The platform device specified by |dev|
 is the zeroth fragment and the |fragments| array specifies fragments 1 through n.
@@ -54,7 +54,7 @@ drivers running in the platform bus's devhost.</p>
             </td>
         </tr></table>
 
-### DeviceAdd {#fuchsia.hardware.platform.bus/PBus.DeviceAdd}
+### DeviceAdd {#PBus.DeviceAdd}
 
 <p>Adds a new platform device to the bus, using configuration provided by |dev|.
 Platform devices are created in their own separate devhosts.</p>
@@ -80,7 +80,7 @@ Platform devices are created in their own separate devhosts.</p>
             </td>
         </tr></table>
 
-### GetBoardInfo {#fuchsia.hardware.platform.bus/PBus.GetBoardInfo}
+### GetBoardInfo {#PBus.GetBoardInfo}
 
 <p>Board drivers may use this to get information about the board, and to
 differentiate between multiple boards that they support.</p>
@@ -106,7 +106,7 @@ differentiate between multiple boards that they support.</p>
             </td>
         </tr></table>
 
-### ProtocolDeviceAdd {#fuchsia.hardware.platform.bus/PBus.ProtocolDeviceAdd}
+### ProtocolDeviceAdd {#PBus.ProtocolDeviceAdd}
 
 <p>Adds a device for binding a protocol implementation driver.
 These devices are added in the same devhost as the platform bus.
@@ -141,7 +141,7 @@ registers its protocol (or times out).</p>
             </td>
         </tr></table>
 
-### RegisterProtocol {#fuchsia.hardware.platform.bus/PBus.RegisterProtocol}
+### RegisterProtocol {#PBus.RegisterProtocol}
 
 <p>Called by protocol implementation drivers to register their protocol
 with the platform bus.</p>
@@ -172,7 +172,7 @@ with the platform bus.</p>
             </td>
         </tr></table>
 
-### RegisterSysSuspendCallback {#fuchsia.hardware.platform.bus/PBus.RegisterSysSuspendCallback}
+### RegisterSysSuspendCallback {#PBus.RegisterSysSuspendCallback}
 
 
 #### Request
@@ -196,7 +196,7 @@ with the platform bus.</p>
             </td>
         </tr></table>
 
-### SetBoardInfo {#fuchsia.hardware.platform.bus/PBus.SetBoardInfo}
+### SetBoardInfo {#PBus.SetBoardInfo}
 
 <p>Board drivers may use this to set information about the board
 (like the board revision number).
@@ -223,7 +223,7 @@ Platform device drivers can access this via <code>pdev_get_board_info()</code>.<
             </td>
         </tr></table>
 
-### SetBootloaderInfo {#fuchsia.hardware.platform.bus/PBus.SetBootloaderInfo}
+### SetBootloaderInfo {#PBus.SetBootloaderInfo}
 
 <p>Board drivers may use this to set information about the bootloader.</p>
 
@@ -252,7 +252,7 @@ Platform device drivers can access this via <code>pdev_get_board_info()</code>.<
 *Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.platform.bus/platform-bus.fidl;l=89)*
 
 
-### Callback {#fuchsia.hardware.platform.bus/PbusSysSuspend.Callback}
+### Callback {#PbusSysSuspend.Callback}
 
 
 #### Request

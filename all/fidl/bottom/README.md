@@ -9,7 +9,7 @@
 *Defined in [bottom/bottom.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/transitive_dependencies_compose/bottom.test.fidl;l=7)*
 
 
-### GetFoo {#bottom/Bottom.GetFoo}
+### GetFoo {#Bottom.GetFoo}
 
 
 #### Request

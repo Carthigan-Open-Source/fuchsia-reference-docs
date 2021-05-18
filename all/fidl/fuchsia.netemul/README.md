@@ -20,7 +20,7 @@ and <a class='link' href='#RemoveDevice'>RemoveDevice</a> methods.</p>
 <p>The lifetime of a <code>ManagedRealm</code> and all its children are tied to its
 channel. Upon closure, all children of the realm will be destroyed.</p>
 
-### AddDevice {#fuchsia.netemul/ManagedRealm.AddDevice}
+### AddDevice {#ManagedRealm.AddDevice}
 
 <p>Mounts new virtual device <code>device</code> on netemul's <code>devfs</code> instance within
 this realm.</p>
@@ -62,7 +62,7 @@ to be added to the realm.</li>
             </td>
         </tr></table>
 
-### ConnectToService {#fuchsia.netemul/ManagedRealm.ConnectToService}
+### ConnectToService {#ManagedRealm.ConnectToService}
 
 <p>Connects to a service named <code>service_name</code> provided by a child in this
 realm.</p>
@@ -98,7 +98,7 @@ service.</li>
 
 
 
-### GetDevfs {#fuchsia.netemul/ManagedRealm.GetDevfs}
+### GetDevfs {#ManagedRealm.GetDevfs}
 
 <p>Connects to netemul's <code>devfs</code> instance for this realm.</p>
 <ul>
@@ -117,7 +117,7 @@ service.</li>
 
 
 
-### GetMoniker {#fuchsia.netemul/ManagedRealm.GetMoniker}
+### GetMoniker {#ManagedRealm.GetMoniker}
 
 <p>Returns the relative moniker of the root of the managed realm.</p>
 <ul>
@@ -141,7 +141,7 @@ topology that contains this realm's child components.</li>
             </td>
         </tr></table>
 
-### RemoveDevice {#fuchsia.netemul/ManagedRealm.RemoveDevice}
+### RemoveDevice {#ManagedRealm.RemoveDevice}
 
 <p>Removes virtual device mounted at <code>path</code>.</p>
 <ul>
@@ -187,7 +187,7 @@ that are exposed to any <code>ManagedRealm</code>s created by the <code>Sandbox<
 the connection to the <code>Sandbox</code> service. If the channel is closed, all the
 realms and the components created within them will be terminated.</p>
 
-### CreateRealm {#fuchsia.netemul/Sandbox.CreateRealm}
+### CreateRealm {#Sandbox.CreateRealm}
 
 <p>Creates a new realm configured by <code>options</code>.</p>
 <ul>
@@ -219,7 +219,7 @@ build the requested component topology.</li>
 
 
 
-### GetNetworkContext {#fuchsia.netemul/Sandbox.GetNetworkContext}
+### GetNetworkContext {#Sandbox.GetNetworkContext}
 
 <p>Gets this sandbox's network context.</p>
 <ul>
@@ -238,7 +238,7 @@ build the requested component topology.</li>
 
 
 
-### GetSyncManager {#fuchsia.netemul/Sandbox.GetSyncManager}
+### GetSyncManager {#Sandbox.GetSyncManager}
 
 <p>Gets this sandbox's synchronization manager.</p>
 <ul>

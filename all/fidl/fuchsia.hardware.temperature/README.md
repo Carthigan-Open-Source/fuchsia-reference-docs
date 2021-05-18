@@ -9,7 +9,7 @@
 *Defined in [fuchsia.hardware.temperature/temperature.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.temperature/temperature.fidl;l=10)*
 
 
-### GetTemperatureCelsius {#fuchsia.hardware.temperature/Device.GetTemperatureCelsius}
+### GetTemperatureCelsius {#Device.GetTemperatureCelsius}
 
 <p>Get the current temperature in degrees Celsius.</p>
 

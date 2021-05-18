@@ -16,7 +16,7 @@ We provide a fake implementation so netemul-backed devfs looks similar to
 the real one. Note, clients expect that both the device-specific protocol
 and <code>fuchsia.device/Controller</code> are served on the same channel.</p>
 
-### Bind {#fuchsia.netemul.internal/NetworkDeviceInstance.Bind}
+### Bind {#NetworkDeviceInstance.Bind}
 
 <p>Attempt to bind the requested driver to this device. This should just be the name of the
 shared object for the driver e.g. &quot;fvm.so&quot;. A full path can be specified but this is
@@ -43,7 +43,7 @@ deprecated.</p>
             </td>
         </tr></table>
 
-### ConfigureAutoSuspend {#fuchsia.netemul.internal/NetworkDeviceInstance.ConfigureAutoSuspend}
+### ConfigureAutoSuspend {#NetworkDeviceInstance.ConfigureAutoSuspend}
 
 <p>Configure autosuspend of device to this deepest sleep state.</p>
 
@@ -73,7 +73,7 @@ deprecated.</p>
             </td>
         </tr></table>
 
-### GetCurrentPerformanceState {#fuchsia.netemul.internal/NetworkDeviceInstance.GetCurrentPerformanceState}
+### GetCurrentPerformanceState {#NetworkDeviceInstance.GetCurrentPerformanceState}
 
 <p>Gets the current performance state of the device.
 out_state is the state_id published via GetDevicePerformanceStates.
@@ -96,7 +96,7 @@ state that the device will be in, after it is resumed.</p>
             </td>
         </tr></table>
 
-### GetDevice {#fuchsia.netemul.internal/NetworkDeviceInstance.GetDevice}
+### GetDevice {#NetworkDeviceInstance.GetDevice}
 
 <p>Connects to the <a class='link' href='#Device'>Device</a> implementation.</p>
 <ul>
@@ -115,7 +115,7 @@ state that the device will be in, after it is resumed.</p>
 
 
 
-### GetDeviceName {#fuchsia.netemul.internal/NetworkDeviceInstance.GetDeviceName}
+### GetDeviceName {#NetworkDeviceInstance.GetDeviceName}
 
 <p>Return the name of the device</p>
 
@@ -135,7 +135,7 @@ state that the device will be in, after it is resumed.</p>
             </td>
         </tr></table>
 
-### GetDevicePerformanceStates {#fuchsia.netemul.internal/NetworkDeviceInstance.GetDevicePerformanceStates}
+### GetDevicePerformanceStates {#NetworkDeviceInstance.GetDevicePerformanceStates}
 
 <p>Gets the device performance states. Used by the system wide power manager
 to manage power for this device.</p>
@@ -161,7 +161,7 @@ to manage power for this device.</p>
             </td>
         </tr></table>
 
-### GetDevicePowerCaps {#fuchsia.netemul.internal/NetworkDeviceInstance.GetDevicePowerCaps}
+### GetDevicePowerCaps {#NetworkDeviceInstance.GetDevicePowerCaps}
 
 <p>Gets the device power capabilities. Used by the system wide power manager
 to manage power for this device.</p>
@@ -182,7 +182,7 @@ to manage power for this device.</p>
             </td>
         </tr></table>
 
-### GetDriverLogFlags {#fuchsia.netemul.internal/NetworkDeviceInstance.GetDriverLogFlags}
+### GetDriverLogFlags {#NetworkDeviceInstance.GetDriverLogFlags}
 
 <p>Return the current logging flags for this device's driver</p>
 
@@ -207,7 +207,7 @@ to manage power for this device.</p>
             </td>
         </tr></table>
 
-### GetDriverName {#fuchsia.netemul.internal/NetworkDeviceInstance.GetDriverName}
+### GetDriverName {#NetworkDeviceInstance.GetDriverName}
 
 <p>Return the name of the driver managing this the device</p>
 
@@ -232,7 +232,7 @@ to manage power for this device.</p>
             </td>
         </tr></table>
 
-### GetEventHandle {#fuchsia.netemul.internal/NetworkDeviceInstance.GetEventHandle}
+### GetEventHandle {#NetworkDeviceInstance.GetEventHandle}
 
 <p>Get an event for monitoring device conditions (see <code>DEVICE_SIGNAL_*</code> constants)</p>
 
@@ -257,7 +257,7 @@ to manage power for this device.</p>
             </td>
         </tr></table>
 
-### GetMacAddressing {#fuchsia.netemul.internal/NetworkDeviceInstance.GetMacAddressing}
+### GetMacAddressing {#NetworkDeviceInstance.GetMacAddressing}
 
 <p>Connects to the <a class='link' href='#MacAddressing'>MacAddressing</a> implementation.</p>
 <p><code>DeviceInstance</code>s that do not support <code>MacAddressing</code> will have the request immediately
@@ -278,7 +278,7 @@ closed.</p>
 
 
 
-### GetPowerStateMapping {#fuchsia.netemul.internal/NetworkDeviceInstance.GetPowerStateMapping}
+### GetPowerStateMapping {#NetworkDeviceInstance.GetPowerStateMapping}
 
 <p>Get the mapping between system power states to device power states. Used by the system
 wide power manager to manage power for this device.</p>
@@ -299,7 +299,7 @@ wide power manager to manage power for this device.</p>
             </td>
         </tr></table>
 
-### GetTopologicalPath {#fuchsia.netemul.internal/NetworkDeviceInstance.GetTopologicalPath}
+### GetTopologicalPath {#NetworkDeviceInstance.GetTopologicalPath}
 
 <p>Return the topological path for this device</p>
 
@@ -319,7 +319,7 @@ wide power manager to manage power for this device.</p>
             </td>
         </tr></table>
 
-### Rebind {#fuchsia.netemul.internal/NetworkDeviceInstance.Rebind}
+### Rebind {#NetworkDeviceInstance.Rebind}
 
 <p>This api will unbind all the children of this device and bind the
 requested driver. If the driver is empty, it will autobind.
@@ -347,7 +347,7 @@ call.</p>
             </td>
         </tr></table>
 
-### Resume {#fuchsia.netemul.internal/NetworkDeviceInstance.Resume}
+### Resume {#NetworkDeviceInstance.Resume}
 
 <p>Transition this device from a sleep state to a working state.
 out_power_state is the power state the device is currently in.
@@ -389,7 +389,7 @@ in this case.</p>
             </td>
         </tr></table>
 
-### RunCompatibilityTests {#fuchsia.netemul.internal/NetworkDeviceInstance.RunCompatibilityTests}
+### RunCompatibilityTests {#NetworkDeviceInstance.RunCompatibilityTests}
 
 <p>Runs compatibility tests for the driver that binds to this device.
 The <code>hook_wait_time</code> is the time that the driver expects to take for
@@ -417,7 +417,7 @@ Returns whether the driver passed the compatibility check.</p>
             </td>
         </tr></table>
 
-### ScheduleUnbind {#fuchsia.netemul.internal/NetworkDeviceInstance.ScheduleUnbind}
+### ScheduleUnbind {#NetworkDeviceInstance.ScheduleUnbind}
 
 <p>Disconnect this device and allow its parent to be bound again.
 This may not complete before it returns.</p>
@@ -438,7 +438,7 @@ This may not complete before it returns.</p>
             </td>
         </tr></table>
 
-### SetDriverLogFlags {#fuchsia.netemul.internal/NetworkDeviceInstance.SetDriverLogFlags}
+### SetDriverLogFlags {#NetworkDeviceInstance.SetDriverLogFlags}
 
 <p>Set the logging flags for this device's driver.
 Each set bit in <code>clear_flags</code> will be cleared in the log flags state.
@@ -470,7 +470,7 @@ Each set bit in <code>set_flags</code> will then be set in the log flags state.<
             </td>
         </tr></table>
 
-### SetPerformanceState {#fuchsia.netemul.internal/NetworkDeviceInstance.SetPerformanceState}
+### SetPerformanceState {#NetworkDeviceInstance.SetPerformanceState}
 
 <p>Set the performance state of this device to the requested performance state. This is only
 called for the current device and none of the descendants are aware of the state
@@ -510,7 +510,7 @@ is the state that the device is currently in.</p>
             </td>
         </tr></table>
 
-### Suspend {#fuchsia.netemul.internal/NetworkDeviceInstance.Suspend}
+### Suspend {#NetworkDeviceInstance.Suspend}
 
 <p>Transition this device from a working to a sleep state or from a sleep state to a deeper sleep
 state.
@@ -543,7 +543,7 @@ On failure, the out_state is the state the device is currently in.</p>
             </td>
         </tr></table>
 
-### UnbindChildren {#fuchsia.netemul.internal/NetworkDeviceInstance.UnbindChildren}
+### UnbindChildren {#NetworkDeviceInstance.UnbindChildren}
 
 <p>This api will unbind all the children of this device synchronously.
 This will avoid watching for device removal by the clients.</p>
@@ -564,7 +564,7 @@ This will avoid watching for device removal by the clients.</p>
             </td>
         </tr></table>
 
-### UpdatePowerStateMapping {#fuchsia.netemul.internal/NetworkDeviceInstance.UpdatePowerStateMapping}
+### UpdatePowerStateMapping {#NetworkDeviceInstance.UpdatePowerStateMapping}
 
 <p>Updates the mapping between system power states to device power states. Used by the system
 wide power manager to manage power for this device</p>

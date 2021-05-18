@@ -23,7 +23,7 @@ exposes a writable data directory.</p>
 <p>An Account provides access to sensitive long term identifiers and is only
 intended only for use by a small number of trusted system components.</p>
 
-### CreateAuthMechanismEnrollment {#fuchsia.identity.account/Account.CreateAuthMechanismEnrollment}
+### CreateAuthMechanismEnrollment {#Account.CreateAuthMechanismEnrollment}
 
 <p>Create a new enrollment of the provided authentication mechanism,
 and add it to the account.</p>
@@ -52,7 +52,7 @@ use for the enrollment.</p>
             </td>
         </tr></table>
 
-### GetAccountName {#fuchsia.identity.account/Account.GetAccountName}
+### GetAccountName {#Account.GetAccountName}
 
 <p>Returns a human readable name for the account. Account names are set by
 a human and are not guaranteed to be meaningful or unique, even among
@@ -74,7 +74,7 @@ the accounts on a single device.</p>
             </td>
         </tr></table>
 
-### GetAuthMechanismEnrollments {#fuchsia.identity.account/Account.GetAuthMechanismEnrollments}
+### GetAuthMechanismEnrollments {#Account.GetAuthMechanismEnrollments}
 
 <p>Returns all authentication mechanism enrollments.</p>
 
@@ -94,7 +94,7 @@ the accounts on a single device.</p>
             </td>
         </tr></table>
 
-### GetAuthState {#fuchsia.identity.account/Account.GetAuthState}
+### GetAuthState {#Account.GetAuthState}
 
 <p>Returns the current <code>AuthState</code> of the target.</p>
 <p><code>scenario</code> The scenario to produce the authentication state for.</p>
@@ -121,7 +121,7 @@ the accounts on a single device.</p>
             </td>
         </tr></table>
 
-### GetDataDirectory {#fuchsia.identity.account/Account.GetDataDirectory}
+### GetDataDirectory {#Account.GetDataDirectory}
 
 <p>Connects a channel to access a data directory of the account. The directory is
 writable, and is initially empty for a newly created account. The
@@ -153,7 +153,7 @@ supported.</p>
             </td>
         </tr></table>
 
-### GetDefaultPersona {#fuchsia.identity.account/Account.GetDefaultPersona}
+### GetDefaultPersona {#Account.GetDefaultPersona}
 
 <p>Connects a channel to read properties of and access tokens for
 the default persona for the account.</p>
@@ -181,7 +181,7 @@ the default persona for the account.</p>
             </td>
         </tr></table>
 
-### GetLifetime {#fuchsia.identity.account/Account.GetLifetime}
+### GetLifetime {#Account.GetLifetime}
 
 <p>Returns the account's lifetime.</p>
 
@@ -201,7 +201,7 @@ the default persona for the account.</p>
             </td>
         </tr></table>
 
-### GetPersona {#fuchsia.identity.account/Account.GetPersona}
+### GetPersona {#Account.GetPersona}
 
 <p>Connects a channel to read properties of and access tokens for
 one of the personae for the account.</p>
@@ -234,7 +234,7 @@ one of the personae for the account.</p>
             </td>
         </tr></table>
 
-### GetPersonaIds {#fuchsia.identity.account/Account.GetPersonaIds}
+### GetPersonaIds {#Account.GetPersonaIds}
 
 <p>Returns a vector of all the personae defined for the account.
 NOTE: Currently all Fuchsia accounts have exactly one persona.</p>
@@ -255,7 +255,7 @@ NOTE: Currently all Fuchsia accounts have exactly one persona.</p>
             </td>
         </tr></table>
 
-### GetRecoveryAccount {#fuchsia.identity.account/Account.GetRecoveryAccount}
+### GetRecoveryAccount {#Account.GetRecoveryAccount}
 
 <p>Returns the service provider account that can be used to access the
 Fuchsia account if more direct methods of authentication are not
@@ -278,7 +278,7 @@ available, provided such an account exists.</p>
             </td>
         </tr></table>
 
-### Lock {#fuchsia.identity.account/Account.Lock}
+### Lock {#Account.Lock}
 
 <p>Lock an account. After a successful call, all Account and Persona
 channels for this account will be terminated. If storage unlock is not
@@ -300,7 +300,7 @@ enabled for the account, a FailedPrecondition error is returned.</p>
             </td>
         </tr></table>
 
-### RegisterAuthListener {#fuchsia.identity.account/Account.RegisterAuthListener}
+### RegisterAuthListener {#Account.RegisterAuthListener}
 
 <p>Connects a channel that will receive changes in the authentication
 state of the target.</p>
@@ -347,7 +347,7 @@ callback</p>
             </td>
         </tr></table>
 
-### RemoveAuthMechanismEnrollment {#fuchsia.identity.account/Account.RemoveAuthMechanismEnrollment}
+### RemoveAuthMechanismEnrollment {#Account.RemoveAuthMechanismEnrollment}
 
 <p>Remove an authentication mechanism enrollment for the account.</p>
 <p><code>enrollment_id</code> The id of the enrollment to remove.</p>
@@ -373,7 +373,7 @@ callback</p>
             </td>
         </tr></table>
 
-### SetRecoveryAccount {#fuchsia.identity.account/Account.SetRecoveryAccount}
+### SetRecoveryAccount {#Account.SetRecoveryAccount}
 
 <p>Sets the service provider account that can be used to access the Fuchsia
 account if more direct methods of authentication are not available.</p>
@@ -414,7 +414,7 @@ event onto which the change events may be safely accumulated.</p>
 <p>All methods include an empty response to follow the &quot;Throttle push using
 acknowledgements&quot; FIDL design pattern.</p>
 
-### OnAccountAdded {#fuchsia.identity.account/AccountListener.OnAccountAdded}
+### OnAccountAdded {#AccountListener.OnAccountAdded}
 
 <p>A method that is called when a new account is added to the device.
 This method is only called if AccountListenerOptions.add_account was
@@ -437,7 +437,7 @@ set when creating the AccountListener.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### OnAccountRemoved {#fuchsia.identity.account/AccountListener.OnAccountRemoved}
+### OnAccountRemoved {#AccountListener.OnAccountRemoved}
 
 <p>A method that is called when a provisioned account is removed.
 This method is only called if AccountListenerOptions.remove_account was
@@ -459,7 +459,7 @@ set when creating the AccountListener.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### OnAuthStateChanged {#fuchsia.identity.account/AccountListener.OnAuthStateChanged}
+### OnAuthStateChanged {#AccountListener.OnAuthStateChanged}
 
 <p>A method that is called when the authentication state of any provisioned
 account changes.</p>
@@ -480,7 +480,7 @@ account changes.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### OnInitialize {#fuchsia.identity.account/AccountListener.OnInitialize}
+### OnInitialize {#AccountListener.OnInitialize}
 
 <p>A method that is called to communicate the initial set of accounts and
 their authentication states. OnInitialize is called exactly once if and
@@ -516,7 +516,7 @@ these accounts.</p>
 <p>The AccountManager is the most powerful protocol in the authentication
 system and is intended only for use by the most trusted parts of the system.</p>
 
-### GetAccount {#fuchsia.identity.account/AccountManager.GetAccount}
+### GetAccount {#AccountManager.GetAccount}
 
 <p>Connects a channel to read properties of and perform operations on
 one account. If the account is locked, an interactive authentication
@@ -558,7 +558,7 @@ authentication on this account
             </td>
         </tr></table>
 
-### GetAccountAuthStates {#fuchsia.identity.account/AccountManager.GetAccountAuthStates}
+### GetAccountAuthStates {#AccountManager.GetAccountAuthStates}
 
 <p>Returns a vector of all accounts provisioned on the current
 device and the current authentication state for each.</p>
@@ -587,7 +587,7 @@ account given the provided scenario.</p>
             </td>
         </tr></table>
 
-### GetAccountIds {#fuchsia.identity.account/AccountManager.GetAccountIds}
+### GetAccountIds {#AccountManager.GetAccountIds}
 
 <p>Returns a vector of all accounts provisioned on the current device.</p>
 
@@ -607,7 +607,7 @@ account given the provided scenario.</p>
             </td>
         </tr></table>
 
-### GetAuthenticationMechanisms {#fuchsia.identity.account/AccountManager.GetAuthenticationMechanisms}
+### GetAuthenticationMechanisms {#AccountManager.GetAuthenticationMechanisms}
 
 <p>Returns all available authentication mechanisms.</p>
 
@@ -627,7 +627,7 @@ account given the provided scenario.</p>
             </td>
         </tr></table>
 
-### ProvisionFromAuthProvider {#fuchsia.identity.account/AccountManager.ProvisionFromAuthProvider}
+### ProvisionFromAuthProvider {#AccountManager.ProvisionFromAuthProvider}
 
 <p>Adds a Fuchsia account to the current device based on authenticating
 to a service provider (such as Google). If the service provider account
@@ -685,7 +685,7 @@ unlock.</p>
             </td>
         </tr></table>
 
-### ProvisionNewAccount {#fuchsia.identity.account/AccountManager.ProvisionNewAccount}
+### ProvisionNewAccount {#AccountManager.ProvisionNewAccount}
 
 <p>Adds a new, initially empty, Fuchsia account to the current device. If a
 storage unlock-capable authentication mechanism is provided, a single
@@ -724,7 +724,7 @@ unlock.</p>
             </td>
         </tr></table>
 
-### RegisterAccountListener {#fuchsia.identity.account/AccountManager.RegisterAccountListener}
+### RegisterAccountListener {#AccountManager.RegisterAccountListener}
 
 <p>Connects a channel that will receive changes in the provisioned
 accounts and their authentication state. Optionally this channel will
@@ -760,7 +760,7 @@ be sent to the listener.</p>
             </td>
         </tr></table>
 
-### RemoveAccount {#fuchsia.identity.account/AccountManager.RemoveAccount}
+### RemoveAccount {#AccountManager.RemoveAccount}
 
 <p>Removes a provisioned Fuchsia account from the current device, revoking
 any credentials that are held for the account.</p>
@@ -807,7 +807,7 @@ should be sent to the listener.</p>
 <p>All methods include an empty response to follow the &quot;Throttle push using
 acknowledgements&quot; FIDL design pattern.</p>
 
-### OnAuthStateChanged {#fuchsia.identity.account/AuthListener.OnAuthStateChanged}
+### OnAuthStateChanged {#AuthListener.OnAuthStateChanged}
 
 <p>A method that is called when the authentication state of the account
 changes.</p>
@@ -828,7 +828,7 @@ changes.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### OnInitialize {#fuchsia.identity.account/AuthListener.OnInitialize}
+### OnInitialize {#AuthListener.OnInitialize}
 
 <p>A method that is called when the AccountListener is first connected.</p>
 
@@ -857,7 +857,7 @@ Fuchsia account or persona.</p>
 <p>AuthTarget defines a set of methods to monitor the current authentication
 state of an entity and to request changes in that authentication state.</p>
 
-### GetAuthState {#fuchsia.identity.account/AuthTarget.GetAuthState}
+### GetAuthState {#AuthTarget.GetAuthState}
 
 <p>Returns the current <code>AuthState</code> of the target.</p>
 <p><code>scenario</code> The scenario to produce the authentication state for.</p>
@@ -884,7 +884,7 @@ state of an entity and to request changes in that authentication state.</p>
             </td>
         </tr></table>
 
-### RegisterAuthListener {#fuchsia.identity.account/AuthTarget.RegisterAuthListener}
+### RegisterAuthListener {#AuthTarget.RegisterAuthListener}
 
 <p>Connects a channel that will receive changes in the authentication
 state of the target.</p>
@@ -941,7 +941,7 @@ identifier for the persona. This is to support components in the system that
 work with short lived identifiers (e.g. SessionManager), but note that long
 term identifiers can usually still be derived via the TokenManger protocol.</p>
 
-### GetAuthState {#fuchsia.identity.account/Persona.GetAuthState}
+### GetAuthState {#Persona.GetAuthState}
 
 <p>Returns the current <code>AuthState</code> of the target.</p>
 <p><code>scenario</code> The scenario to produce the authentication state for.</p>
@@ -968,7 +968,7 @@ term identifiers can usually still be derived via the TokenManger protocol.</p>
             </td>
         </tr></table>
 
-### GetKeyManager {#fuchsia.identity.account/Persona.GetKeyManager}
+### GetKeyManager {#Persona.GetKeyManager}
 
 <p>Connects a channel to access and manage key material that is consistent
 across all devices with access to this persona.</p>
@@ -1006,7 +1006,7 @@ their own keys.
             </td>
         </tr></table>
 
-### GetLifetime {#fuchsia.identity.account/Persona.GetLifetime}
+### GetLifetime {#Persona.GetLifetime}
 
 <p>Returns the lifetime of this persona.</p>
 
@@ -1026,7 +1026,7 @@ their own keys.
             </td>
         </tr></table>
 
-### GetTokenManager {#fuchsia.identity.account/Persona.GetTokenManager}
+### GetTokenManager {#Persona.GetTokenManager}
 
 <p>Connects a channel to acquire and revoke authentication tokens for
 service provider (aka cloud service) accounts that are visible through
@@ -1062,7 +1062,7 @@ tokens that they created.
             </td>
         </tr></table>
 
-### RegisterAuthListener {#fuchsia.identity.account/Persona.RegisterAuthListener}
+### RegisterAuthListener {#Persona.RegisterAuthListener}
 
 <p>Connects a channel that will receive changes in the authentication
 state of the target.</p>

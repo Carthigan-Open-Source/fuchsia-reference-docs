@@ -9,7 +9,7 @@
 *Defined in [fuchsia.device.power.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/ddk-power/test.fidl;l=21)*
 
 
-### AddDeviceWithPowerArgs {#fuchsia.device.power.test/TestDevice.AddDeviceWithPowerArgs}
+### AddDeviceWithPowerArgs {#TestDevice.AddDeviceWithPowerArgs}
 
 <p>Add Test Device with some powerargs</p>
 
@@ -44,7 +44,7 @@
             </td>
         </tr></table>
 
-### GetCurrentDeviceAutoSuspendConfig {#fuchsia.device.power.test/TestDevice.GetCurrentDeviceAutoSuspendConfig}
+### GetCurrentDeviceAutoSuspendConfig {#TestDevice.GetCurrentDeviceAutoSuspendConfig}
 
 <p>Get current auto suspend status and deepest_sleep_state</p>
 
@@ -64,7 +64,7 @@
             </td>
         </tr></table>
 
-### GetCurrentDevicePowerState {#fuchsia.device.power.test/TestDevice.GetCurrentDevicePowerState}
+### GetCurrentDevicePowerState {#TestDevice.GetCurrentDevicePowerState}
 
 <p>Get current power state of the device</p>
 
@@ -84,7 +84,7 @@
             </td>
         </tr></table>
 
-### GetCurrentSuspendReason {#fuchsia.device.power.test/TestDevice.GetCurrentSuspendReason}
+### GetCurrentSuspendReason {#TestDevice.GetCurrentSuspendReason}
 
 <p>Get the suspend reason of the last suspend call</p>
 
@@ -104,7 +104,7 @@
             </td>
         </tr></table>
 
-### GetSuspendCompletionEvent {#fuchsia.device.power.test/TestDevice.GetSuspendCompletionEvent}
+### GetSuspendCompletionEvent {#TestDevice.GetSuspendCompletionEvent}
 
 
 #### Request
@@ -123,7 +123,7 @@
             </td>
         </tr></table>
 
-### SetTestStatusInfo {#fuchsia.device.power.test/TestDevice.SetTestStatusInfo}
+### SetTestStatusInfo {#TestDevice.SetTestStatusInfo}
 
 
 #### Request

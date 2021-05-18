@@ -10,7 +10,7 @@
 
 <p>A protocol for managing on-demand system metrics logging.</p>
 
-### StartLogging {#fuchsia.systemmetrics.test/SystemMetricsLogger.StartLogging}
+### StartLogging {#SystemMetricsLogger.StartLogging}
 
 <p>Initiates logging at the specified interval, for the provided duration. Logging may be
 terminated early with a call to <code>StopLogging</code>.</p>
@@ -51,7 +51,7 @@ request failed.</li>
             </td>
         </tr></table>
 
-### StartLoggingForever {#fuchsia.systemmetrics.test/SystemMetricsLogger.StartLoggingForever}
+### StartLoggingForever {#SystemMetricsLogger.StartLoggingForever}
 
 <p>Initiates logging at the specifed interval. Logging will only end upon a <code>StopLogging</code> call.</p>
 <p><code>StartLogging</code> should be preferred for usage in automated tests to ensure that logging
@@ -83,7 +83,7 @@ request failed.</li>
             </td>
         </tr></table>
 
-### StopLogging {#fuchsia.systemmetrics.test/SystemMetricsLogger.StopLogging}
+### StopLogging {#SystemMetricsLogger.StopLogging}
 
 <p>Terminates logging if active. It is valid to call this method when logging is inactive.</p>
 

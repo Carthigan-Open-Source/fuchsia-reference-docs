@@ -9,7 +9,7 @@
 *Defined in [fuchsia.hardware.gpu.clock/clock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gpu.clock/clock.fidl;l=10)*
 
 
-### SetFrequencySource {#fuchsia.hardware.gpu.clock/Clock.SetFrequencySource}
+### SetFrequencySource {#Clock.SetFrequencySource}
 
 
 #### Request

@@ -9,7 +9,7 @@
 *Defined in [fuchsia.overnet.examples.interfacepassing/interface_passing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/overnet/examples/interface_passing/service/interface_passing.fidl;l=10)*
 
 
-### Request {#fuchsia.overnet.examples.interfacepassing/Example.Request}
+### Request {#Example.Request}
 
 
 #### Request

@@ -9,7 +9,7 @@
 *Defined in [fuchsia.validate.logs/validate_logs.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/diagnostics/validator/logs/encoding/fidl/validate_logs.test.fidl;l=15)*
 
 
-### Encode {#fuchsia.validate.logs/EncodingPuppet.Encode}
+### Encode {#EncodingPuppet.Encode}
 
 <p>Log takes a record and converts it into a buffer.
 Returns an error if record contains unsupported type</p>
@@ -39,7 +39,7 @@ Returns an error if record contains unsupported type</p>
 *Defined in [fuchsia.validate.logs/sink-puppet.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/diagnostics/validator/logs/sink/fidl/sink-puppet.test.fidl;l=40)*
 
 
-### EmitLog {#fuchsia.validate.logs/LogSinkPuppet.EmitLog}
+### EmitLog {#LogSinkPuppet.EmitLog}
 
 <p>Logs a record.</p>
 
@@ -59,7 +59,7 @@ Returns an error if record contains unsupported type</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### EmitPrintfLog {#fuchsia.validate.logs/LogSinkPuppet.EmitPrintfLog}
+### EmitPrintfLog {#LogSinkPuppet.EmitPrintfLog}
 
 <p>Logs a printf record.</p>
 
@@ -79,7 +79,7 @@ Returns an error if record contains unsupported type</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### GetInfo {#fuchsia.validate.logs/LogSinkPuppet.GetInfo}
+### GetInfo {#LogSinkPuppet.GetInfo}
 
 <p>Returns the information the puppet knows about itself.</p>
 

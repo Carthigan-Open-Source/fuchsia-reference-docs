@@ -21,7 +21,7 @@ details on how to use these interfaces with Cobalt, see README.md.</p>
 
 <p>A logger for events that are associated with one project's metrics.</p>
 
-### LogCustomEvent {#fuchsia.metrics/MetricEventLogger.LogCustomEvent}
+### LogCustomEvent {#MetricEventLogger.LogCustomEvent}
 
 <p>Logs a custom Event.</p>
 <p><code>metric_id</code> ID of the metric being logged.</p>
@@ -55,7 +55,7 @@ be consistent with the dimensions declared in the metric definition.</p>
             </td>
         </tr></table>
 
-### LogInteger {#fuchsia.metrics/MetricEventLogger.LogInteger}
+### LogInteger {#MetricEventLogger.LogInteger}
 
 <p>Logs an integer measurement.</p>
 <p><code>metric_id</code> ID of the metric being logged.</p>
@@ -95,7 +95,7 @@ based on these parameters.</p>
             </td>
         </tr></table>
 
-### LogIntegerHistogram {#fuchsia.metrics/MetricEventLogger.LogIntegerHistogram}
+### LogIntegerHistogram {#MetricEventLogger.LogIntegerHistogram}
 
 <p>Logs a histogram giving many approximate integer measurements.</p>
 <p><code>metric_id</code> ID of the metric being logged.</p>
@@ -135,7 +135,7 @@ based on these parameters.</p>
             </td>
         </tr></table>
 
-### LogMetricEvents {#fuchsia.metrics/MetricEventLogger.LogMetricEvents}
+### LogMetricEvents {#MetricEventLogger.LogMetricEvents}
 
 <p>Bulk logging method, equivalent to making many of the above Log*() calls
 at once.</p>
@@ -161,7 +161,7 @@ at once.</p>
             </td>
         </tr></table>
 
-### LogOccurrence {#fuchsia.metrics/MetricEventLogger.LogOccurrence}
+### LogOccurrence {#MetricEventLogger.LogOccurrence}
 
 <p>Logs the fact that an event has occurred a number of times.</p>
 <p><code>metric_id</code> ID of the metric being logged.</p>
@@ -202,7 +202,7 @@ based on these parameters.</p>
             </td>
         </tr></table>
 
-### LogString {#fuchsia.metrics/MetricEventLogger.LogString}
+### LogString {#MetricEventLogger.LogString}
 
 <p>Logs a string value that was observed.</p>
 <p><code>metric_id</code> ID of the metric being logged.</p>
@@ -247,7 +247,7 @@ these parameters.</p>
 
 <p>A factory that is used to create a MetricEventLogger for a specific project.</p>
 
-### CreateMetricEventLogger {#fuchsia.metrics/MetricEventLoggerFactory.CreateMetricEventLogger}
+### CreateMetricEventLogger {#MetricEventLoggerFactory.CreateMetricEventLogger}
 
 <p>Create a MetricEventLogger for the project specified by <code>project_spec</code>.</p>
 

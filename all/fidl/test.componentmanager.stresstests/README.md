@@ -10,7 +10,7 @@
 
 <p>The way for parent to conrtol lifecycle of its child in a stress test.</p>
 
-### CreateChildren {#test.componentmanager.stresstests/ChildRealm.CreateChildren}
+### CreateChildren {#ChildRealm.CreateChildren}
 
 <p>Create nested children in this realm.
 <code>direct_children</code> - Num of direct children of this realm.
@@ -38,7 +38,7 @@ Returns once all children are running.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### OnConnected {#test.componentmanager.stresstests/ChildRealm.OnConnected}
+### OnConnected {#ChildRealm.OnConnected}
 
 <p>Fired when the server is connected</p>
 
@@ -49,7 +49,7 @@ Returns once all children are running.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### Stop {#test.componentmanager.stresstests/ChildRealm.Stop}
+### Stop {#ChildRealm.Stop}
 
 <p>Component will gracefully exit.</p>
 
@@ -60,7 +60,7 @@ Returns once all children are running.</p>
 
 
 
-### StopChildren {#test.componentmanager.stresstests/ChildRealm.StopChildren}
+### StopChildren {#ChildRealm.StopChildren}
 
 
 #### Request

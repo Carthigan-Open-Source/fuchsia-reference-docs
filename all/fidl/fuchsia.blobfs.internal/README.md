@@ -9,7 +9,7 @@
 *Defined in [fuchsia.blobfs.internal/decompressor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/storage/blobfs/compression/decompressor_sandbox/decompressor.fidl;l=52)*
 
 
-### Create {#fuchsia.blobfs.internal/DecompressorCreator.Create}
+### Create {#DecompressorCreator.Create}
 
 <p>Takes the server end of a fifo for <code>DecompressRangeRequest</code> objects to
 handle requests and put <code>DecopmressRangeResponse</code> responses on. Data
