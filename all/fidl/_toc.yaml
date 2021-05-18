@@ -1689,10 +1689,6 @@ toc:
     path: /reference/fidl/test.ping
   - title: test.pkg.eventqueue
     path: /reference/fidl/test.pkg.eventqueue
-  - title: test.pkg.reflector
-    path: /reference/fidl/test.pkg.reflector
-  - title: test.pkg.thinger
-    path: /reference/fidl/test.pkg.thinger
   - title: test.placeholders
     path: /reference/fidl/test.placeholders
   - title: test.policy
