@@ -98,8 +98,10 @@ state that the device will be in, after it is resumed.</p>
 
 ### GetDevice {#fuchsia.netemul.internal/NetworkDeviceInstance.GetDevice}
 
-<p>Connects to the <a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.network</a>/<a class='link' href='../fuchsia.hardware.network/#Device'>Device</a> implementation, giving access to
-data-plane features.</p>
+<p>Connects to the <a class='link' href='#Device'>Device</a> implementation.</p>
+<ul>
+<li>request <code>device</code> device handle.</li>
+</ul>
 
 #### Request
 <table>
@@ -257,9 +259,12 @@ to manage power for this device.</p>
 
 ### GetMacAddressing {#fuchsia.netemul.internal/NetworkDeviceInstance.GetMacAddressing}
 
-<p>Connects to the <a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.network</a>/<a class='link' href='../fuchsia.hardware.network/#MacAddressing'>MacAddressing</a> implementation, giving access to
-MAC filtering control. <code>DeviceInstance</code>s that do not support <code>MacAddressing</code> will have the
-request immediately closed.</p>
+<p>Connects to the <a class='link' href='#MacAddressing'>MacAddressing</a> implementation.</p>
+<p><code>DeviceInstance</code>s that do not support <code>MacAddressing</code> will have the request immediately
+closed.</p>
+<ul>
+<li>request <code>mac</code> mac handle.</li>
+</ul>
 
 #### Request
 <table>

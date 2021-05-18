@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## MacAddr {#MacAddr}
-*Defined in [fuchsia.hardware.network.mac/network-mac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.network.mac/network-mac.fidl;l=41)*
+*Defined in [fuchsia.hardware.network.mac/network-mac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.network.mac/network-mac.fidl;l=42)*
 
 
 ### GetAddress {#fuchsia.hardware.network.mac/MacAddr.GetAddress}
@@ -51,11 +51,11 @@
 
 ### SetMode {#fuchsia.hardware.network.mac/MacAddr.SetMode}
 
-<p>Sets this device's operating mode.
-<code>mode</code> is one of the variants in <a class='link' href='#Mode'>Mode</a>, it's guaranteed to
-be one of the reported modes in this device's reported features. <code>multicast_macs</code> is only
-provided (though it can still be empty) when <code>mode</code> is <code>MULTICAST_FILTER</code>. <code>multicast_macs</code>
-is always guaranteed to be at most <code>multicast_filter_count</code> entries.</p>
+<p>Sets this device's operating mode.</p>
+<p><code>mode</code> is one of the variants in <a class='link' href='#Mode'>Mode</a>, it's guaranteed to be one of the reported modes
+in this device's reported features. <code>multicast_macs</code> is only provided (though it can still
+be empty) when <code>mode</code> is <code>MULTICAST_FILTER</code>. <code>multicast_macs</code> is always guaranteed to be at
+most <code>multicast_filter_count</code> entries.</p>
 
 #### Request
 <table>
@@ -94,9 +94,9 @@ is always guaranteed to be at most <code>multicast_filter_count</code> entries.<
             <td>
                 <code>uint32</code>
             </td>
-            <td><p>The maximum number of multicast filtering entries available on this device. Implementations
-must set 0 if multicast filtering is not supported. Values will always be saturated to
-<a class='link' href='#MAX_MAC_FILTER'>MAX_MAC_FILTER</a>.</p>
+            <td><p>The maximum number of multicast filtering entries available on this device.</p>
+<p>Implementations must set 0 if multicast filtering is not supported. Values will always be
+saturated to <a class='link' href='#MAX_MAC_FILTER'>MAX_MAC_FILTER</a>.</p>
 </td>
             <td>No default</td>
         </tr><tr id="Features.supported_modes">
@@ -104,9 +104,8 @@ must set 0 if multicast filtering is not supported. Values will always be satura
             <td>
                 <code>uint32</code>
             </td>
-            <td><p>The filtering operating modes supported by this device. Bitfield of possible
-<a class='link' href='#Mode'>Mode</a> values that can be passed to
-<a class='link' href='#MacAddr.SetMode'>MacAddr.SetMode</a>.</p>
+            <td><p>The filtering operating modes supported by this device.</p>
+<p>Bitfield of possible <a class='link' href='#Mode'>Mode</a> values that can be passed to <a class='link' href='#MacAddr.SetMode'>MacAddr.SetMode</a>.</p>
 </td>
             <td>No default</td>
         </tr>

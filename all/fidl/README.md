@@ -3164,6 +3164,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.ui.pointerinjector.configuration/index">fuchsia.ui.pointerinjector.configuration</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.ui.policy/index">fuchsia.ui.policy</a></td>
     <td></td>
 </tr>

@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Controller {#Controller}
-*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=232)*
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=248)*
 
 <p>Interface for accessing the display hardware.</p>
 <p>A display configuration can be separated into two parts: the layer layout and
@@ -43,6 +43,48 @@ being closed.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
+
+
+
+### ApplyConfig2 {#fuchsia.hardware.display/Controller.ApplyConfig2}
+
+<p>Applies any pending changes to the current configuration. This will
+not apply pending changes to layers which are not on any display.</p>
+<p>For each <code>event</code> in <code>signal_fences</code>, once the pending configuration is
+applied to and contents are displayed on all the displays in its
+<code>displays</code> bitmap, the fence signal will be signaled immediately.</p>
+<p>Arguments</p>
+<p><code>display_ids</code>:
+Lists all display IDs which are used on the incoming configuration.
+Each display ID represents the corresponding bit in the <code>display</code>
+field of <code>signal_fences</code>.</p>
+<p><code>signal_fences</code>:
+Stores all fence events that will be signaled once the configuration
+is applied and display scopes of each event. See the definition of
+<code>DisplayFences</code> for details.</p>
+<p>Error handling</p>
+<pre><code> If the input is invalid, for example:
+     - `signal_fences` contains invalid events
+     - `display` has bits referring to display ID `INVALID_DISP_ID`.
+ or the pending configuration cannot be applied, this call will
+ silently fail, so the client should ensure its configuration is
+ valid with CheckConfig().
+</code></pre>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>display_ids</code></td>
+            <td>
+                <code>vector&lt;uint64&gt;[32]</code>
+            </td>
+        </tr><tr>
+            <td><code>signal_fences</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#DisplayFence'>DisplayFence</a>&gt;[32]</code>
+            </td>
+        </tr></table>
 
 
 
@@ -931,7 +973,7 @@ Returns ZX_ERR_NOT_SUPPORTED if controller does not support capture</p>
         </tr></table>
 
 ## Provider {#Provider}
-*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=194)*
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=210)*
 
 <p>Provider for display controllers.</p>
 <p>The driver supports two simultaneous clients - a primary client and a virtcon
@@ -1050,7 +1092,7 @@ conversion and gamma tables.</p>
 </table>
 
 ### Controller_ImportImageForCapture_Response {#Controller_ImportImageForCapture_Response}
-*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=553)*
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=601)*
 
 
 
@@ -1066,7 +1108,7 @@ conversion and gamma tables.</p>
 </table>
 
 ### Controller_IsCaptureSupported_Response {#Controller_IsCaptureSupported_Response}
-*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=544)*
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=592)*
 
 
 
@@ -1082,7 +1124,7 @@ conversion and gamma tables.</p>
 </table>
 
 ### Controller_ReleaseCapture_Response {#Controller_ReleaseCapture_Response}
-*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=564)*
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=612)*
 
 
 
@@ -1091,7 +1133,7 @@ conversion and gamma tables.</p>
 </table>
 
 ### Controller_SetMinimumRgb_Response {#Controller_SetMinimumRgb_Response}
-*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=573)*
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=621)*
 
 
 
@@ -1100,7 +1142,7 @@ conversion and gamma tables.</p>
 </table>
 
 ### Controller_StartCapture_Response {#Controller_StartCapture_Response}
-*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=560)*
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=608)*
 
 
 
@@ -1134,6 +1176,33 @@ conversion and gamma tables.</p>
                 <code>uint32</code>
             </td>
             <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### DisplayFence {#DisplayFence}
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=187)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DisplayFence.event">
+            <td><code>event</code></td>
+            <td>
+                <code>handle&lt;event&gt;</code>
+            </td>
+            <td><p>The internal event object to signal.</p>
+</td>
+            <td>No default</td>
+        </tr><tr id="DisplayFence.displays">
+            <td><code>displays</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>A bitmap indicating the scope of displays the event will affect.
+Each bit in <code>displays</code> represents a display in an array defined
+elsewhere (e.g. for ApplyConfig2(), the array is <code>display_ids</code>.)</p>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1507,7 +1576,7 @@ Type: <code>uint8</code>
 ## **UNIONS**
 
 ### Controller_ImportImageForCapture_Result {#Controller_ImportImageForCapture_Result}
-*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=553)*
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=601)*
 
 
 <table>
@@ -1526,7 +1595,7 @@ Type: <code>uint8</code>
         </tr></table>
 
 ### Controller_IsCaptureSupported_Result {#Controller_IsCaptureSupported_Result}
-*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=544)*
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=592)*
 
 
 <table>
@@ -1545,7 +1614,7 @@ Type: <code>uint8</code>
         </tr></table>
 
 ### Controller_ReleaseCapture_Result {#Controller_ReleaseCapture_Result}
-*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=564)*
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=612)*
 
 
 <table>
@@ -1564,7 +1633,7 @@ Type: <code>uint8</code>
         </tr></table>
 
 ### Controller_SetMinimumRgb_Result {#Controller_SetMinimumRgb_Result}
-*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=573)*
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=621)*
 
 
 <table>
@@ -1583,7 +1652,7 @@ Type: <code>uint8</code>
         </tr></table>
 
 ### Controller_StartCapture_Result {#Controller_StartCapture_Result}
-*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=560)*
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=608)*
 
 
 <table>
@@ -1608,7 +1677,25 @@ Type: <code>uint8</code>
 ## **CONSTANTS**
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="IDENTIFIER_MAX_LEN">
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="APPLY_CONFIG_MAX_DISPLAYS">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=198">APPLY_CONFIG_MAX_DISPLAYS</a></td>
+            <td>
+                    <code>32</code>
+                </td>
+                <td><code>uint64</code></td>
+            <td><p>Maximum number of <code>displays</code> supported in an ApplyConfig2() call.</p>
+</td>
+        </tr>
+    <tr id="APPLY_CONFIG_MAX_SIGNAL_FENCES">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=201">APPLY_CONFIG_MAX_SIGNAL_FENCES</a></td>
+            <td>
+                    <code>32</code>
+                </td>
+                <td><code>uint64</code></td>
+            <td><p>Maximum number of <code>signal_fences</code> supported in an ApplyConfig2() call.</p>
+</td>
+        </tr>
+    <tr id="IDENTIFIER_MAX_LEN">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=45">IDENTIFIER_MAX_LEN</a></td>
             <td>
                     <code>128</code>
