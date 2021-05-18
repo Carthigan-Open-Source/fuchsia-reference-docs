@@ -10,7 +10,7 @@
 
 <p>A FocusChainListener receives an updated FocusChain when focus changes.</p>
 
-### OnFocusChange {#fuchsia.ui.focus/FocusChainListener.OnFocusChange}
+### OnFocusChange {#FocusChainListener.OnFocusChange}
 
 <p>Sent when a focus change occurs.  Since <code>focus_chain</code> may contain an
 empty update, every handler MUST respond to the message even
@@ -37,7 +37,7 @@ if its contents are not immediately useful.</p>
 
 <p>A FocusChainListenerRegistry allows listening to FocusChain updates.</p>
 
-### Register {#fuchsia.ui.focus/FocusChainListenerRegistry.Register}
+### Register {#FocusChainListenerRegistry.Register}
 
 
 #### Request

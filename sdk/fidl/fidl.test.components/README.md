@@ -10,7 +10,7 @@
 
 <p>Simple FIDL protocol for tests that allows triggering an action.</p>
 
-### Run {#fidl.test.components/Trigger.Run}
+### Run {#Trigger.Run}
 
 <p>Triggers some action, returning a string encoding the result.</p>
 

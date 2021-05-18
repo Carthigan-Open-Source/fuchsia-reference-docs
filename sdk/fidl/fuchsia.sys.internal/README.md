@@ -14,7 +14,7 @@ components that were already in the Realm tree. If some sub-realm has a
 listener attached, events for components under that realm's subtree won't be
 synthesized.</p>
 
-### OnDiagnosticsDirReady {#fuchsia.sys.internal/ComponentEventListener.OnDiagnosticsDirReady}
+### OnDiagnosticsDirReady {#ComponentEventListener.OnDiagnosticsDirReady}
 
 <p>Notifies the client that the out/diagnostics directory of a component is ready
 and provides a handle to it.</p>
@@ -36,7 +36,7 @@ and provides a handle to it.</p>
 
 
 
-### OnStart {#fuchsia.sys.internal/ComponentEventListener.OnStart}
+### OnStart {#ComponentEventListener.OnStart}
 
 <p>Notifies the client that a component has started in the realm.</p>
 
@@ -52,7 +52,7 @@ and provides a handle to it.</p>
 
 
 
-### OnStop {#fuchsia.sys.internal/ComponentEventListener.OnStop}
+### OnStop {#ComponentEventListener.OnStop}
 
 <p>Notifies the client that a component has stopped.</p>
 
@@ -74,7 +74,7 @@ and provides a handle to it.</p>
 <p>Service exposed by appmgr that enables a component (such as archivist) to listen for
 lifecycle events of components in the realm tree.</p>
 
-### SetListener {#fuchsia.sys.internal/ComponentEventProvider.SetListener}
+### SetListener {#ComponentEventProvider.SetListener}
 
 <p>Requests a hook to get lifecycle events for the realm from where this service
 was connected to.</p>
@@ -95,7 +95,7 @@ was connected to.</p>
 *Defined in [fuchsia.sys.internal/crash_introspect.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys.internal/crash_introspect.fidl;l=11)*
 
 
-### FindComponentByThreadKoid {#fuchsia.sys.internal/CrashIntrospect.FindComponentByThreadKoid}
+### FindComponentByThreadKoid {#CrashIntrospect.FindComponentByThreadKoid}
 
 
 #### Request
@@ -125,7 +125,7 @@ was connected to.</p>
 <p><code>LogConnectorListener</code> receives attributed log connections from a consumer such as the Archivist.
 This protocol is meant to be used with a <code>LogConnector</code>.</p>
 
-### OnNewConnection {#fuchsia.sys.internal/LogConnectionListener.OnNewConnection}
+### OnNewConnection {#LogConnectionListener.OnNewConnection}
 
 <p>Adds a new connection.</p>
 
@@ -153,7 +153,7 @@ LogConnectionListener.</p>
 consumer must be started before other components in the realm. The consumer does not need to
 begin executing, just have its namespace constructed.</p>
 
-### TakeLogConnectionListener {#fuchsia.sys.internal/LogConnector.TakeLogConnectionListener}
+### TakeLogConnectionListener {#LogConnector.TakeLogConnectionListener}
 
 <p>Removes the <code>LogConnectionListener</code> from this realm, returning the request-side if it had not already been taken.
 Clients should bind an implementation to the <code>LogConnectionListener</code> protocol in order to receive LogSinks.</p>

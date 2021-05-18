@@ -11,7 +11,7 @@
 <p>Test-only protocol used to demo attaching interposers to channels sent over
 a &quot;factory&quot; channel.</p>
 
-### RequestEchoProtocol {#fuchsia.test.echofactory/EchoFactory.RequestEchoProtocol}
+### RequestEchoProtocol {#EchoFactory.RequestEchoProtocol}
 
 
 #### Request

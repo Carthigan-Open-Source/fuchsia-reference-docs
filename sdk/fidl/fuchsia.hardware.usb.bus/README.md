@@ -9,7 +9,7 @@
 *Defined in [fuchsia.hardware.usb.bus/usb-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.usb.bus/usb-bus.fidl;l=16)*
 
 
-### ConfigureHub {#fuchsia.hardware.usb.bus/UsbBus.ConfigureHub}
+### ConfigureHub {#UsbBus.ConfigureHub}
 
 <p>Configures a new hub based on its USB hub descriptor.</p>
 
@@ -49,7 +49,7 @@
             </td>
         </tr></table>
 
-### DeviceAdded {#fuchsia.hardware.usb.bus/UsbBus.DeviceAdded}
+### DeviceAdded {#UsbBus.DeviceAdded}
 
 <p>Informs the USB bus that a new device has been added.</p>
 
@@ -84,7 +84,7 @@
             </td>
         </tr></table>
 
-### DeviceRemoved {#fuchsia.hardware.usb.bus/UsbBus.DeviceRemoved}
+### DeviceRemoved {#UsbBus.DeviceRemoved}
 
 <p>Informs the USB bus that a device has been removed.</p>
 
@@ -114,7 +114,7 @@
             </td>
         </tr></table>
 
-### SetHubInterface {#fuchsia.hardware.usb.bus/UsbBus.SetHubInterface}
+### SetHubInterface {#UsbBus.SetHubInterface}
 
 <p>Used by USB hub driver to register its USB hub protocol with the USB bus driver.</p>
 
@@ -149,7 +149,7 @@
 
 <p>Interface for use by the HCI controller to use to notify when devices are added and removed.</p>
 
-### AddDevice {#fuchsia.hardware.usb.bus/UsbBusInterface.AddDevice}
+### AddDevice {#UsbBusInterface.AddDevice}
 
 <p>Notifies the USB bus driver that a new device has been added.</p>
 
@@ -184,7 +184,7 @@
             </td>
         </tr></table>
 
-### ReinitializeDevice {#fuchsia.hardware.usb.bus/UsbBusInterface.ReinitializeDevice}
+### ReinitializeDevice {#UsbBusInterface.ReinitializeDevice}
 
 <p>Used by the HCI controller to reinitialize a device after it has been reset.</p>
 
@@ -209,7 +209,7 @@
             </td>
         </tr></table>
 
-### RemoveDevice {#fuchsia.hardware.usb.bus/UsbBusInterface.RemoveDevice}
+### RemoveDevice {#UsbBusInterface.RemoveDevice}
 
 <p>Notifies the USB bus driver that a device has been removed.</p>
 
@@ -234,7 +234,7 @@
             </td>
         </tr></table>
 
-### ResetPort {#fuchsia.hardware.usb.bus/UsbBusInterface.ResetPort}
+### ResetPort {#UsbBusInterface.ResetPort}
 
 <p>Used by the HCI controller to reset a port on a USB hub.</p>
 

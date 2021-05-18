@@ -10,7 +10,7 @@
 
 <p>Exposes Cast system info, as modeled in the SystemInfo table.</p>
 
-### GetSystemInfo {#fuchsia.castsysteminfo/Provider.GetSystemInfo}
+### GetSystemInfo {#Provider.GetSystemInfo}
 
 <p>Retrieves the SystemInfo fields that are generated at first boot and are
 available at startup.</p>

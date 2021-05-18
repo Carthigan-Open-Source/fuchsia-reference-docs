@@ -15,7 +15,7 @@ v2 component test.</p>
 <p>If test suite doesn't expose <code>fuchsia.test.Suite</code> protocol, this
 call will suceed but call on suite protocol will fail with <code>PEER_CLOSED</code> error.</p>
 
-### LaunchSuite {#fuchsia.test.manager/Harness.LaunchSuite}
+### LaunchSuite {#Harness.LaunchSuite}
 
 
 #### Request
@@ -59,7 +59,7 @@ call will suceed but call on suite protocol will fail with <code>PEER_CLOSED</co
 
 <p>Controller for running suite. Suite would be destroyed when client end of this protocol is closed.</p>
 
-### Kill {#fuchsia.test.manager/SuiteController.Kill}
+### Kill {#SuiteController.Kill}
 
 <p>Destroys running suite.</p>
 

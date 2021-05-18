@@ -10,7 +10,7 @@
 
 <p>Administration functionality for filesystems.</p>
 
-### GetRoot {#fuchsia.fs/Admin.GetRoot}
+### GetRoot {#Admin.GetRoot}
 
 <p>Opens the given handle to the root directory of the filesystem.
 If the open fails, the handle will be closed with an epitaph indicating
@@ -28,7 +28,7 @@ what went wrong.</p>
 
 
 
-### Shutdown {#fuchsia.fs/Admin.Shutdown}
+### Shutdown {#Admin.Shutdown}
 
 <p>Shuts down the filesystem. Once the filesystem recieves the shutdown request, it will
 complete any active requests before terminating, but will not respond to new requests. This
@@ -53,7 +53,7 @@ closes this channel.</p>
 <p><code>Query</code> exposes objective filesystem information independent of specific
 files and directories.</p>
 
-### GetInfo {#fuchsia.fs/Query.GetInfo}
+### GetInfo {#Query.GetInfo}
 
 <p>Queries the filesystem.</p>
 <ul>
@@ -85,7 +85,7 @@ interested in.</li>
             </td>
         </tr></table>
 
-### IsNodeInFilesystem {#fuchsia.fs/Query.IsNodeInFilesystem}
+### IsNodeInFilesystem {#Query.IsNodeInFilesystem}
 
 <p>Checks if a node is associated with this filesystem, given some token
 representing a connection to that node.</p>

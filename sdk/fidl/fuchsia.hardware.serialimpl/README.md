@@ -9,7 +9,7 @@
 *Defined in [fuchsia.hardware.serialimpl/serial-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.serialimpl/serial-impl.fidl;l=25)*
 
 
-### Config {#fuchsia.hardware.serialimpl/SerialImpl.Config}
+### Config {#SerialImpl.Config}
 
 <p>Configures the given serial port.</p>
 
@@ -39,7 +39,7 @@
             </td>
         </tr></table>
 
-### Enable {#fuchsia.hardware.serialimpl/SerialImpl.Enable}
+### Enable {#SerialImpl.Enable}
 
 
 #### Request
@@ -63,7 +63,7 @@
             </td>
         </tr></table>
 
-### GetInfo {#fuchsia.hardware.serialimpl/SerialImpl.GetInfo}
+### GetInfo {#SerialImpl.GetInfo}
 
 
 #### Request
@@ -87,7 +87,7 @@
             </td>
         </tr></table>
 
-### Read {#fuchsia.hardware.serialimpl/SerialImpl.Read}
+### Read {#SerialImpl.Read}
 
 
 #### Request
@@ -111,7 +111,7 @@
             </td>
         </tr></table>
 
-### SetNotifyCallback {#fuchsia.hardware.serialimpl/SerialImpl.SetNotifyCallback}
+### SetNotifyCallback {#SerialImpl.SetNotifyCallback}
 
 
 #### Request
@@ -135,7 +135,7 @@
             </td>
         </tr></table>
 
-### Write {#fuchsia.hardware.serialimpl/SerialImpl.Write}
+### Write {#SerialImpl.Write}
 
 
 #### Request
@@ -172,7 +172,7 @@ This may be called from an interrupt thread it should just signal another thread
 and return as soon as possible. In particular, it may not be safe to make protocol calls
 from these callbacks.</p>
 
-### Callback {#fuchsia.hardware.serialimpl/SerialNotify.Callback}
+### Callback {#SerialNotify.Callback}
 
 
 #### Request

@@ -10,7 +10,7 @@
 
 <p>This protocol is used to connect to the real Phy protocol underlying this device.</p>
 
-### Connect {#fuchsia.wlan.device/Connector.Connect}
+### Connect {#Connector.Connect}
 
 
 #### Request
@@ -29,7 +29,7 @@
 *Defined in [fuchsia.wlan.device/phy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device/phy.fidl;l=99)*
 
 
-### ClearCountry {#fuchsia.wlan.device/Phy.ClearCountry}
+### ClearCountry {#Phy.ClearCountry}
 
 
 #### Request
@@ -48,7 +48,7 @@
             </td>
         </tr></table>
 
-### CreateIface {#fuchsia.wlan.device/Phy.CreateIface}
+### CreateIface {#Phy.CreateIface}
 
 
 #### Request
@@ -72,7 +72,7 @@
             </td>
         </tr></table>
 
-### DestroyIface {#fuchsia.wlan.device/Phy.DestroyIface}
+### DestroyIface {#Phy.DestroyIface}
 
 
 #### Request
@@ -96,7 +96,7 @@
             </td>
         </tr></table>
 
-### GetCountry {#fuchsia.wlan.device/Phy.GetCountry}
+### GetCountry {#Phy.GetCountry}
 
 
 #### Request
@@ -115,7 +115,7 @@
             </td>
         </tr></table>
 
-### Query {#fuchsia.wlan.device/Phy.Query}
+### Query {#Phy.Query}
 
 
 #### Request
@@ -134,7 +134,7 @@
             </td>
         </tr></table>
 
-### SetCountry {#fuchsia.wlan.device/Phy.SetCountry}
+### SetCountry {#Phy.SetCountry}
 
 
 #### Request

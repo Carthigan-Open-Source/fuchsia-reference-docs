@@ -11,7 +11,7 @@
 <p>Diagnostic information exported by Overnet peers.
 This interface is additionally exported to the Overnet mesh.</p>
 
-### Probe {#fuchsia.overnet.protocol/Diagnostic.Probe}
+### Probe {#Diagnostic.Probe}
 
 <p>Probe some basic statistics from this node</p>
 
@@ -49,7 +49,7 @@ UDP based link.</li>
 nodes.</li>
 </ul>
 
-### GetPossibleAddressList {#fuchsia.overnet.protocol/UdpReachable.GetPossibleAddressList}
+### GetPossibleAddressList {#UdpReachable.GetPossibleAddressList}
 
 <p>Hanging-get style returns the latest list of socket addresses that this node <em>may</em> be
 reachable from.

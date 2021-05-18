@@ -9,7 +9,7 @@
 *Defined in [fuchsia.hardware.gpio/gpio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.gpio/gpio.fidl;l=22)*
 
 
-### ConfigIn {#fuchsia.hardware.gpio/Gpio.ConfigIn}
+### ConfigIn {#Gpio.ConfigIn}
 
 <p>Configures a GPIO for input.</p>
 
@@ -34,7 +34,7 @@
             </td>
         </tr></table>
 
-### ConfigOut {#fuchsia.hardware.gpio/Gpio.ConfigOut}
+### ConfigOut {#Gpio.ConfigOut}
 
 <p>Configures a GPIO for output.</p>
 
@@ -59,7 +59,7 @@
             </td>
         </tr></table>
 
-### GetInterrupt {#fuchsia.hardware.gpio/Gpio.GetInterrupt}
+### GetInterrupt {#Gpio.GetInterrupt}
 
 <p>Gets an interrupt object pertaining to a particular GPIO pin.</p>
 
@@ -89,7 +89,7 @@
             </td>
         </tr></table>
 
-### Read {#fuchsia.hardware.gpio/Gpio.Read}
+### Read {#Gpio.Read}
 
 <p>Reads the current value of a GPIO (0 or 1).</p>
 
@@ -114,7 +114,7 @@
             </td>
         </tr></table>
 
-### ReleaseInterrupt {#fuchsia.hardware.gpio/Gpio.ReleaseInterrupt}
+### ReleaseInterrupt {#Gpio.ReleaseInterrupt}
 
 <p>Release the interrupt.</p>
 
@@ -134,7 +134,7 @@
             </td>
         </tr></table>
 
-### SetAltFunction {#fuchsia.hardware.gpio/Gpio.SetAltFunction}
+### SetAltFunction {#Gpio.SetAltFunction}
 
 <p>Configures the GPIO pin for an alternate function (I2C, SPI, etc)
 the interpretation of &quot;function&quot; is platform dependent.</p>
@@ -160,7 +160,7 @@ the interpretation of &quot;function&quot; is platform dependent.</p>
             </td>
         </tr></table>
 
-### SetDriveStrength {#fuchsia.hardware.gpio/Gpio.SetDriveStrength}
+### SetDriveStrength {#Gpio.SetDriveStrength}
 
 <p>Set GPIO drive strength.</p>
 
@@ -190,7 +190,7 @@ the interpretation of &quot;function&quot; is platform dependent.</p>
             </td>
         </tr></table>
 
-### SetPolarity {#fuchsia.hardware.gpio/Gpio.SetPolarity}
+### SetPolarity {#Gpio.SetPolarity}
 
 <p>Set GPIO polarity.</p>
 
@@ -215,7 +215,7 @@ the interpretation of &quot;function&quot; is platform dependent.</p>
             </td>
         </tr></table>
 
-### Write {#fuchsia.hardware.gpio/Gpio.Write}
+### Write {#Gpio.Write}
 
 <p>Sets the current value of the GPIO (any non-zero value maps to 1).</p>
 
@@ -244,7 +244,7 @@ the interpretation of &quot;function&quot; is platform dependent.</p>
 *Defined in [fuchsia.hardware.gpio/gpio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gpio/gpio.fidl;l=17)*
 
 
-### ConfigIn {#fuchsia.hardware.gpio/Gpio.ConfigIn}
+### ConfigIn {#Gpio.ConfigIn}
 
 <p>Configures a GPIO for input.</p>
 
@@ -269,7 +269,7 @@ the interpretation of &quot;function&quot; is platform dependent.</p>
             </td>
         </tr></table>
 
-### ConfigOut {#fuchsia.hardware.gpio/Gpio.ConfigOut}
+### ConfigOut {#Gpio.ConfigOut}
 
 <p>Configures a GPIO for output.</p>
 
@@ -294,7 +294,7 @@ the interpretation of &quot;function&quot; is platform dependent.</p>
             </td>
         </tr></table>
 
-### Read {#fuchsia.hardware.gpio/Gpio.Read}
+### Read {#Gpio.Read}
 
 <p>Reads the current value of a GPIO (0 or 1).</p>
 
@@ -314,7 +314,7 @@ the interpretation of &quot;function&quot; is platform dependent.</p>
             </td>
         </tr></table>
 
-### SetDriveStrength {#fuchsia.hardware.gpio/Gpio.SetDriveStrength}
+### SetDriveStrength {#Gpio.SetDriveStrength}
 
 <p>Sets the drive strength of the GPIO.
 actual_ds_ua is always &gt;= ds_ua. If ds_ua is larger than max value, the drive strength will be set to the max value.
@@ -341,7 +341,7 @@ Return error if unable to set drive strength. actual_ds_ua is not set in this ca
             </td>
         </tr></table>
 
-### Write {#fuchsia.hardware.gpio/Gpio.Write}
+### Write {#Gpio.Write}
 
 <p>Sets the current value of the GPIO (any non-zero value maps to 1).</p>
 

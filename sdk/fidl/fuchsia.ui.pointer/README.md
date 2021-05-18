@@ -21,7 +21,7 @@ mouse movement will be observed at a constant scale, even under effects such
 as magnification or panning. However, other effects, such as enlargening the
 view's clip bounds, may trigger a change in the viewport extents.</p>
 
-### Watch {#fuchsia.ui.pointer/MouseSource.Watch}
+### Watch {#MouseSource.Watch}
 
 <p>A method for a client to receive mouse pointer events.</p>
 <p>This call is formulated as a &quot;hanging get&quot; pattern: the client asks for
@@ -76,7 +76,7 @@ swipe will be observed at a constant scale, even under effects such as
 magnification or panning. However, other effects, such as enlargening the
 view's clip bounds, may trigger a change in the viewport extents.</p>
 
-### UpdateResponse {#fuchsia.ui.pointer/TouchSource.UpdateResponse}
+### UpdateResponse {#TouchSource.UpdateResponse}
 
 <p>The gesture protocol allows a client to enact a &quot;hold&quot; on an open
 interaction of touch events; it prevents resolution of interaction
@@ -113,7 +113,7 @@ the overwritten response is expected to be a &quot;hold&quot; response.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### Watch {#fuchsia.ui.pointer/TouchSource.Watch}
+### Watch {#TouchSource.Watch}
 
 <p>A method for a client to receive touch pointer events.</p>
 <p>This call is formulated as a &quot;hanging get&quot; pattern: the client asks for

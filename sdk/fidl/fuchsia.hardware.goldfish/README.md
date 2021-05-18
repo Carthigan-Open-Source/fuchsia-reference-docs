@@ -9,7 +9,7 @@
 *Defined in [fuchsia.hardware.goldfish/goldfish_address_space.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.goldfish/goldfish_address_space.fidl;l=73)*
 
 
-### AllocateBlock {#fuchsia.hardware.goldfish/AddressSpaceChildDriver.AllocateBlock}
+### AllocateBlock {#AddressSpaceChildDriver.AllocateBlock}
 
 <p>Allocates goldfish address space of given size.</p>
 
@@ -44,7 +44,7 @@
             </td>
         </tr></table>
 
-### ClaimSharedBlock {#fuchsia.hardware.goldfish/AddressSpaceChildDriver.ClaimSharedBlock}
+### ClaimSharedBlock {#AddressSpaceChildDriver.ClaimSharedBlock}
 
 <p>Claim a region at <code>[offset, offset + size)</code> that is a subregion of a
 larger region managed by hardware.  It is possible to share the same
@@ -83,7 +83,7 @@ require the claimed regions to be disjoint. Otherwise,
             </td>
         </tr></table>
 
-### DeallocateBlock {#fuchsia.hardware.goldfish/AddressSpaceChildDriver.DeallocateBlock}
+### DeallocateBlock {#AddressSpaceChildDriver.DeallocateBlock}
 
 <p>Free goldfish address space associated with given ID.</p>
 
@@ -108,7 +108,7 @@ require the claimed regions to be disjoint. Otherwise,
             </td>
         </tr></table>
 
-### Ping {#fuchsia.hardware.goldfish/AddressSpaceChildDriver.Ping}
+### Ping {#AddressSpaceChildDriver.Ping}
 
 <p>Ping (General notification for child drivers)</p>
 
@@ -138,7 +138,7 @@ require the claimed regions to be disjoint. Otherwise,
             </td>
         </tr></table>
 
-### UnclaimSharedBlock {#fuchsia.hardware.goldfish/AddressSpaceChildDriver.UnclaimSharedBlock}
+### UnclaimSharedBlock {#AddressSpaceChildDriver.UnclaimSharedBlock}
 
 <p>Unclaim a hardware-shared region. This must correspond to an existing 
 claimed region in the current connection. Otherwise,
@@ -194,7 +194,7 @@ with a particular type of child driver, discussed next.</p>
 </li>
 </ol>
 
-### OpenChildDriver {#fuchsia.hardware.goldfish/AddressSpaceDevice.OpenChildDriver}
+### OpenChildDriver {#AddressSpaceDevice.OpenChildDriver}
 
 
 #### Request
@@ -220,7 +220,7 @@ with a particular type of child driver, discussed next.</p>
 <p>Interface for the Goldfish control driver providing color buffers and
 data buffers.</p>
 
-### CreateBuffer2 {#fuchsia.hardware.goldfish/ControlDevice.CreateBuffer2}
+### CreateBuffer2 {#ControlDevice.CreateBuffer2}
 
 <p>Create shared data buffer. Buffer is automatically freed when
 all references to <code>vmo</code> have been closed. Fails if VMO is not
@@ -266,7 +266,7 @@ already been created for this VMO.
             </td>
         </tr></table>
 
-### CreateColorBuffer2 {#fuchsia.hardware.goldfish/ControlDevice.CreateColorBuffer2}
+### CreateColorBuffer2 {#ControlDevice.CreateColorBuffer2}
 
 <p>Create shared color buffer. Color buffer is automatically freed when
 all references to <code>vmo</code> have been closed. Fails if VMO is not
@@ -316,7 +316,7 @@ failed allocation, this value is negative.</p>
             </td>
         </tr></table>
 
-### CreateSyncFence {#fuchsia.hardware.goldfish/ControlDevice.CreateSyncFence}
+### CreateSyncFence {#ControlDevice.CreateSyncFence}
 
 <p>Create a sync fence on goldfish control device. Client pass half of an
 eventpair to this method, and <code>event</code> will signal its peer when all the
@@ -347,7 +347,7 @@ trigger the wait.</p>
             </td>
         </tr></table>
 
-### GetBufferHandle {#fuchsia.hardware.goldfish/ControlDevice.GetBufferHandle}
+### GetBufferHandle {#ControlDevice.GetBufferHandle}
 
 <p>Get a buffer handle for VMO and the type of the handle.
 Fails if VMO is not associated with neither a color buffer nor a buffer.</p>
@@ -384,7 +384,7 @@ Fails if VMO is not associated with neither a color buffer nor a buffer.</p>
             </td>
         </tr></table>
 
-### GetBufferHandleInfo {#fuchsia.hardware.goldfish/ControlDevice.GetBufferHandleInfo}
+### GetBufferHandleInfo {#ControlDevice.GetBufferHandleInfo}
 
 <p>Get the info of buffer handle from a given VMO.</p>
 <p>Return value
@@ -421,7 +421,7 @@ goldfish Buffer or ColorBuffer.</p>
 *Defined in [fuchsia.hardware.goldfish/goldfish_pipe.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.goldfish/goldfish_pipe.fidl;l=30)*
 
 
-### DoCall {#fuchsia.hardware.goldfish/Pipe.DoCall}
+### DoCall {#Pipe.DoCall}
 
 <p>Writes <code>count</code> bytes from the IO buffer at specified write
 <code>offset</code>. Returns <code>ZX_ERR_SHOULD_WAIT</code> if pipe device is not writable.</p>
@@ -475,7 +475,7 @@ this method attempting to compile as if it were a constructor.</p>
             </td>
         </tr></table>
 
-### GetBuffer {#fuchsia.hardware.goldfish/Pipe.GetBuffer}
+### GetBuffer {#Pipe.GetBuffer}
 
 <p>Acquire VMO for IO buffer. Can be called multiple times. Each call
 returns a new handle to the VMO.</p>
@@ -501,7 +501,7 @@ returns a new handle to the VMO.</p>
             </td>
         </tr></table>
 
-### Read {#fuchsia.hardware.goldfish/Pipe.Read}
+### Read {#Pipe.Read}
 
 <p>Attempt to read up to count bytes into IO buffer at specified offset.
 Returns <code>ZX_ERR_SHOULD_WAIT</code> if pipe device is not readable.</p>
@@ -537,7 +537,7 @@ Returns <code>ZX_ERR_SHOULD_WAIT</code> if pipe device is not readable.</p>
             </td>
         </tr></table>
 
-### SetBufferSize {#fuchsia.hardware.goldfish/Pipe.SetBufferSize}
+### SetBufferSize {#Pipe.SetBufferSize}
 
 <p>Request new IO buffer size. Can fail if out of memory. Discards
 contents of existing buffer on success. Leaves existing buffer
@@ -564,7 +564,7 @@ intact on failure.</p>
             </td>
         </tr></table>
 
-### SetEvent {#fuchsia.hardware.goldfish/Pipe.SetEvent}
+### SetEvent {#Pipe.SetEvent}
 
 <p>Set event used to signal device state. Discards existing event
 after having transferred device state to the new event.</p>
@@ -581,7 +581,7 @@ after having transferred device state to the new event.</p>
 
 
 
-### Write {#fuchsia.hardware.goldfish/Pipe.Write}
+### Write {#Pipe.Write}
 
 <p>Writes up to count bytes from the IO buffer at specified offset.
 Returns <code>ZX_ERR_SHOULD_WAIT</code> if pipe device is not writable.</p>
@@ -622,7 +622,7 @@ Returns <code>ZX_ERR_SHOULD_WAIT</code> if pipe device is not writable.</p>
 
 <p>Interface for the Goldfish pipe driver.</p>
 
-### OpenPipe {#fuchsia.hardware.goldfish/PipeDevice.OpenPipe}
+### OpenPipe {#PipeDevice.OpenPipe}
 
 <p>Open pipe. A protocol request <code>pipe_request</code> provides an interface
 to the pipe. Multiple pipes can be opened for a single device.
@@ -652,7 +652,7 @@ notify Fuchsia once the command finishes.</p>
 multiple commands (i.e. &quot;guest-&gt;host&quot; commands) and signal specific Fuchsia
 events once a command finishes executing on device.</p>
 
-### CreateTimeline {#fuchsia.hardware.goldfish/SyncDevice.CreateTimeline}
+### CreateTimeline {#SyncDevice.CreateTimeline}
 
 <p>Create a new sync timeline.</p>
 <p>A protocol request <code>timeline_req</code> provides an interface to the
@@ -683,7 +683,7 @@ command finishes executing.</p>
 <p>The SyncTimeline should be kept alive until both the timeline connection
 and all events returned from SyncTimeline are closed by clients.</p>
 
-### TriggerHostWait {#fuchsia.hardware.goldfish/SyncTimeline.TriggerHostWait}
+### TriggerHostWait {#SyncTimeline.TriggerHostWait}
 
 <p>Runs <code>CMD_TRIGGER_HOST_WAIT</code> command: Starts a wait on the sync device
 (&quot;host&quot;) with the given GlSync object and sync thread handles.

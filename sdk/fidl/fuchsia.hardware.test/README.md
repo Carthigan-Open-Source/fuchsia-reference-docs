@@ -9,7 +9,7 @@
 *Defined in [fuchsia.hardware.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.test/test.fidl;l=21)*
 
 
-### Destroy {#fuchsia.hardware.test/Test.Destroy}
+### Destroy {#Test.Destroy}
 
 <p>Calls <code>device_remove()</code>.</p>
 
@@ -24,7 +24,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### GetChannel {#fuchsia.hardware.test/Test.GetChannel}
+### GetChannel {#Test.GetChannel}
 
 <p>Gets test channel.  This has per-test meaning.</p>
 
@@ -44,7 +44,7 @@
             </td>
         </tr></table>
 
-### GetOutputSocket {#fuchsia.hardware.test/Test.GetOutputSocket}
+### GetOutputSocket {#Test.GetOutputSocket}
 
 <p>Gets test output socket.</p>
 
@@ -64,7 +64,7 @@
             </td>
         </tr></table>
 
-### RunTests {#fuchsia.hardware.test/Test.RunTests}
+### RunTests {#Test.RunTests}
 
 <p>Run tests, calls the function set in |SetTestFunc|.</p>
 
@@ -89,7 +89,7 @@
             </td>
         </tr></table>
 
-### SetOutputSocket {#fuchsia.hardware.test/Test.SetOutputSocket}
+### SetOutputSocket {#Test.SetOutputSocket}
 
 <p>Sets test output socket.</p>
 
@@ -109,7 +109,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### SetTestFunc {#fuchsia.hardware.test/Test.SetTestFunc}
+### SetTestFunc {#Test.SetTestFunc}
 
 <p>Sets test function.</p>
 
@@ -133,7 +133,7 @@
 *Defined in [fuchsia.hardware.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.test/test.fidl;l=16)*
 
 
-### Callback {#fuchsia.hardware.test/TestFuncCallback.Callback}
+### Callback {#TestFuncCallback.Callback}
 
 
 #### Request

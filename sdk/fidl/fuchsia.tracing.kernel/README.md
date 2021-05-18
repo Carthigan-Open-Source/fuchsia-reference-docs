@@ -9,7 +9,7 @@
 *Defined in [fuchsia.tracing.kernel/ktrace.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.kernel/ktrace.fidl;l=12)*
 
 
-### Rewind {#fuchsia.tracing.kernel/Controller.Rewind}
+### Rewind {#Controller.Rewind}
 
 <p>Rewind the trace buffer.</p>
 
@@ -29,7 +29,7 @@
             </td>
         </tr></table>
 
-### Start {#fuchsia.tracing.kernel/Controller.Start}
+### Start {#Controller.Start}
 
 <p>Start tracing.</p>
 
@@ -54,7 +54,7 @@
             </td>
         </tr></table>
 
-### Stop {#fuchsia.tracing.kernel/Controller.Stop}
+### Stop {#Controller.Stop}
 
 <p>Stop tracing.</p>
 
@@ -78,7 +78,7 @@
 *Defined in [fuchsia.tracing.kernel/ktrace.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.tracing.kernel/ktrace.fidl;l=26)*
 
 
-### GetBytesWritten {#fuchsia.tracing.kernel/Reader.GetBytesWritten}
+### GetBytesWritten {#Reader.GetBytesWritten}
 
 <p>Get the number of bytes written to the trace buffer.
 <code>size</code> is valid if, and only if, <code>status</code> is <code>ZX_OK</code>.</p>
@@ -104,7 +104,7 @@
             </td>
         </tr></table>
 
-### ReadAt {#fuchsia.tracing.kernel/Reader.ReadAt}
+### ReadAt {#Reader.ReadAt}
 
 <p>Read <code>count</code> bytes from ktrace buffer at <code>offset</code>
 and return <code>data</code> read upon success</p>

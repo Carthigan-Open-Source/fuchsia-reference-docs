@@ -10,7 +10,7 @@
 
 <p>A protocol for intitiating a factory reset.</p>
 
-### Reset {#fuchsia.recovery/FactoryReset.Reset}
+### Reset {#FactoryReset.Reset}
 
 <p>Request an immediate factory reset. If unsuccessful will return an
 error.</p>

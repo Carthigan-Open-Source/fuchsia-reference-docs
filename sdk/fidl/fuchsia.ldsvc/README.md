@@ -13,7 +13,7 @@ description of this and related process bootstrapping protocols, and
 for specifics about the default global loader service's
 interpretation of names, paths, and configurations.</p>
 
-### Clone {#fuchsia.ldsvc/Loader.Clone}
+### Clone {#Loader.Clone}
 
 <p>Obtain a new loader service connection.</p>
 
@@ -38,7 +38,7 @@ interpretation of names, paths, and configurations.</p>
             </td>
         </tr></table>
 
-### Config {#fuchsia.ldsvc/Loader.Config}
+### Config {#Loader.Config}
 
 <p>The dynamic linker sends a <code>config</code> identifying its load
 configuration.  This is intended to affect how later
@@ -66,7 +66,7 @@ file to supply for a given name.</p>
             </td>
         </tr></table>
 
-### Done {#fuchsia.ldsvc/Loader.Done}
+### Done {#Loader.Done}
 
 <p>Cleanly shutdown the connection to the Loader service.</p>
 
@@ -77,7 +77,7 @@ file to supply for a given name.</p>
 
 
 
-### LoadObject {#fuchsia.ldsvc/Loader.LoadObject}
+### LoadObject {#Loader.LoadObject}
 
 <p>The dynamic linker sends <code>object_name</code> and gets back a VMO
 handle containing the file.</p>

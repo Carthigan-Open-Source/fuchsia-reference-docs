@@ -9,7 +9,7 @@
 *Defined in [fuchsia.hardware.intelhda.codec/intel-hda-codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.intelhda.codec/intel-hda-codec.fidl;l=10)*
 
 
-### GetDriverChannel {#fuchsia.hardware.intelhda.codec/IhdaCodec.GetDriverChannel}
+### GetDriverChannel {#IhdaCodec.GetDriverChannel}
 
 <p>Fetch a zx_handle_t to a channel which can be used to communicate with the codec device.</p>
 

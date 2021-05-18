@@ -27,7 +27,7 @@ are returned along with the fifo handles from GetFifos().</p>
 <p>See //zircon/system/public/zircon/device/ethernet.h for fifo entry layout
 and request / response message bits.</p>
 
-### ConfigMulticastAddMac {#fuchsia.hardware.ethernet/Device.ConfigMulticastAddMac}
+### ConfigMulticastAddMac {#Device.ConfigMulticastAddMac}
 
 
 #### Request
@@ -51,7 +51,7 @@ and request / response message bits.</p>
             </td>
         </tr></table>
 
-### ConfigMulticastDeleteMac {#fuchsia.hardware.ethernet/Device.ConfigMulticastDeleteMac}
+### ConfigMulticastDeleteMac {#Device.ConfigMulticastDeleteMac}
 
 
 #### Request
@@ -75,7 +75,7 @@ and request / response message bits.</p>
             </td>
         </tr></table>
 
-### ConfigMulticastSetPromiscuousMode {#fuchsia.hardware.ethernet/Device.ConfigMulticastSetPromiscuousMode}
+### ConfigMulticastSetPromiscuousMode {#Device.ConfigMulticastSetPromiscuousMode}
 
 
 #### Request
@@ -99,7 +99,7 @@ and request / response message bits.</p>
             </td>
         </tr></table>
 
-### ConfigMulticastTestFilter {#fuchsia.hardware.ethernet/Device.ConfigMulticastTestFilter}
+### ConfigMulticastTestFilter {#Device.ConfigMulticastTestFilter}
 
 
 #### Request
@@ -118,7 +118,7 @@ and request / response message bits.</p>
             </td>
         </tr></table>
 
-### DumpRegisters {#fuchsia.hardware.ethernet/Device.DumpRegisters}
+### DumpRegisters {#Device.DumpRegisters}
 
 
 #### Request
@@ -137,7 +137,7 @@ and request / response message bits.</p>
             </td>
         </tr></table>
 
-### GetFifos {#fuchsia.hardware.ethernet/Device.GetFifos}
+### GetFifos {#Device.GetFifos}
 
 <p>Obtain a pair of fifos for queueing tx and rx operations</p>
 
@@ -162,7 +162,7 @@ and request / response message bits.</p>
             </td>
         </tr></table>
 
-### GetInfo {#fuchsia.hardware.ethernet/Device.GetInfo}
+### GetInfo {#Device.GetInfo}
 
 <p>Obtain information about device</p>
 
@@ -182,7 +182,7 @@ and request / response message bits.</p>
             </td>
         </tr></table>
 
-### GetStatus {#fuchsia.hardware.ethernet/Device.GetStatus}
+### GetStatus {#Device.GetStatus}
 
 <p>Obtain the device status bits
 When these change, the signal SIGNAL_STATUS is asserted on the rx fifo.
@@ -204,7 +204,7 @@ When these are read, the signal is deasserted.</p>
             </td>
         </tr></table>
 
-### ListenStart {#fuchsia.hardware.ethernet/Device.ListenStart}
+### ListenStart {#Device.ListenStart}
 
 <p>Start listening to the packets that we're transmitting
 as well as the packets we're receiving.</p>
@@ -225,7 +225,7 @@ as well as the packets we're receiving.</p>
             </td>
         </tr></table>
 
-### ListenStop {#fuchsia.hardware.ethernet/Device.ListenStop}
+### ListenStop {#Device.ListenStop}
 
 <p>Stop listening to the packets that we're transmitting.</p>
 
@@ -240,7 +240,7 @@ as well as the packets we're receiving.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### SetClientName {#fuchsia.hardware.ethernet/Device.SetClientName}
+### SetClientName {#Device.SetClientName}
 
 
 #### Request
@@ -264,7 +264,7 @@ as well as the packets we're receiving.</p>
             </td>
         </tr></table>
 
-### SetIOBuffer {#fuchsia.hardware.ethernet/Device.SetIOBuffer}
+### SetIOBuffer {#Device.SetIOBuffer}
 
 <p>Set the IO Buffer that will provide the data buffers for tx and rx operations</p>
 
@@ -289,7 +289,7 @@ as well as the packets we're receiving.</p>
             </td>
         </tr></table>
 
-### SetPromiscuousMode {#fuchsia.hardware.ethernet/Device.SetPromiscuousMode}
+### SetPromiscuousMode {#Device.SetPromiscuousMode}
 
 
 #### Request
@@ -313,7 +313,7 @@ as well as the packets we're receiving.</p>
             </td>
         </tr></table>
 
-### Start {#fuchsia.hardware.ethernet/Device.Start}
+### Start {#Device.Start}
 
 <p>Start transferring packets
 Start will not succeed (ZX_ERR_BAD_STATE) until the fifos have been
@@ -335,7 +335,7 @@ obtained and an io buffer vmo has been registered.</p>
             </td>
         </tr></table>
 
-### Stop {#fuchsia.hardware.ethernet/Device.Stop}
+### Stop {#Device.Stop}
 
 <p>Stop transferring packets</p>
 
@@ -354,7 +354,7 @@ obtained and an io buffer vmo has been registered.</p>
 *Defined in [fuchsia.hardware.ethernet/ethernet.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.ethernet/ethernet.fidl;l=56)*
 
 
-### Recv {#fuchsia.hardware.ethernet/EthernetIfc.Recv}
+### Recv {#EthernetIfc.Recv}
 
 
 #### Request
@@ -378,7 +378,7 @@ obtained and an io buffer vmo has been registered.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### Status {#fuchsia.hardware.ethernet/EthernetIfc.Status}
+### Status {#EthernetIfc.Status}
 
 <p>Value with bits set from the |ETHERNET_STATUS_*| flags</p>
 
@@ -406,7 +406,7 @@ methods from multiple threads simultaneously, but it
 can call send() methods at the same time as non-send
 methods.</p>
 
-### GetBti {#fuchsia.hardware.ethernet/EthernetImpl.GetBti}
+### GetBti {#EthernetImpl.GetBti}
 
 <p>Get the BTI handle (needed to pin DMA memory) for this device.
 This method is only valid on devices that advertise ETHERNET_FEATURE_DMA
@@ -428,7 +428,7 @@ The caller takes ownership of the BTI handle.</p>
             </td>
         </tr></table>
 
-### Query {#fuchsia.hardware.ethernet/EthernetImpl.Query}
+### Query {#EthernetImpl.Query}
 
 <p>Obtain information about the ethermac device and supported features
 Safe to call at any time.</p>
@@ -459,7 +459,7 @@ Safe to call at any time.</p>
             </td>
         </tr></table>
 
-### QueueTx {#fuchsia.hardware.ethernet/EthernetImpl.QueueTx}
+### QueueTx {#EthernetImpl.QueueTx}
 
 <p>Request transmission of the packet in netbuf. The driver takes ownership of the netbuf and
 must call the completion callback passed in to return it once the enqueue is complete.
@@ -504,7 +504,7 @@ the completion state of the transmission itself.</p>
             </td>
         </tr></table>
 
-### SetParam {#fuchsia.hardware.ethernet/EthernetImpl.SetParam}
+### SetParam {#EthernetImpl.SetParam}
 
 <p>Request a settings change for the driver. Return status indicates disposition:
 ZX_OK: Request has been handled.
@@ -545,7 +545,7 @@ simultaneously.</p>
             </td>
         </tr></table>
 
-### Start {#fuchsia.hardware.ethernet/EthernetImpl.Start}
+### Start {#EthernetImpl.Start}
 
 <p>Start ethermac running with ifc_virt
 Callbacks on ifc may be invoked from now until stop() is called</p>
@@ -571,7 +571,7 @@ Callbacks on ifc may be invoked from now until stop() is called</p>
             </td>
         </tr></table>
 
-### Stop {#fuchsia.hardware.ethernet/EthernetImpl.Stop}
+### Stop {#EthernetImpl.Stop}
 
 <p>Shut down a running ethermac
 Safe to call if the ethermac is already stopped.</p>

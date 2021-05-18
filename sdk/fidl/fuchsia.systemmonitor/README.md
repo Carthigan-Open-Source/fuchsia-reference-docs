@@ -9,7 +9,7 @@
 *Defined in [fuchsia.systemmonitor/harvester.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.systemmonitor/harvester.fidl;l=10)*
 
 
-### ConnectGrpc {#fuchsia.systemmonitor/Harvester.ConnectGrpc}
+### ConnectGrpc {#Harvester.ConnectGrpc}
 
 <p>Connect a socket over which the legacy gRPC protocol can be used.</p>
 

@@ -10,7 +10,7 @@
 
 <p>Protocol spoken by the host implementation to access various sub-interfaces.</p>
 
-### ConnectMeshController {#fuchsia.overnet/HostOvernet.ConnectMeshController}
+### ConnectMeshController {#HostOvernet.ConnectMeshController}
 
 
 #### Request
@@ -25,7 +25,7 @@
 
 
 
-### ConnectServiceConsumer {#fuchsia.overnet/HostOvernet.ConnectServiceConsumer}
+### ConnectServiceConsumer {#HostOvernet.ConnectServiceConsumer}
 
 
 #### Request
@@ -40,7 +40,7 @@
 
 
 
-### ConnectServicePublisher {#fuchsia.overnet/HostOvernet.ConnectServicePublisher}
+### ConnectServicePublisher {#HostOvernet.ConnectServicePublisher}
 
 
 #### Request
@@ -60,7 +60,7 @@
 
 <p>Interfaces applicable to controlling an Overnet mesh</p>
 
-### AttachSocketLink {#fuchsia.overnet/MeshController.AttachSocketLink}
+### AttachSocketLink {#MeshController.AttachSocketLink}
 
 <p>Attach a socket as a new link.</p>
 
@@ -81,7 +81,7 @@
 
 <p>Interfaces applicable to consuming services from other devices</p>
 
-### ConnectToService {#fuchsia.overnet/ServiceConsumer.ConnectToService}
+### ConnectToService {#ServiceConsumer.ConnectToService}
 
 <p>Connect <code>chan</code> to some external service on <code>node</code> with name <code>service_name</code>.</p>
 
@@ -107,7 +107,7 @@
 
 
 
-### ListPeers {#fuchsia.overnet/ServiceConsumer.ListPeers}
+### ListPeers {#ServiceConsumer.ListPeers}
 
 <p>Returns a list of all peers that are connected to this Overnet.
 If this list has not been updated since the last call to this method, it waits until
@@ -135,7 +135,7 @@ Concurrent calls to ListPeers will result in channel closure.</p>
 
 <p>A ServiceProvider is a factory for one service.</p>
 
-### ConnectToService {#fuchsia.overnet/ServiceProvider.ConnectToService}
+### ConnectToService {#ServiceProvider.ConnectToService}
 
 <p>Connect <code>chan</code> to the service (called in response to Overnet.ConnectToService).
 <code>info</code> provides additional data about the connection request.</p>
@@ -162,7 +162,7 @@ Concurrent calls to ListPeers will result in channel closure.</p>
 
 <p>Interfaces applicable to sharing services with ServiceConsumer's</p>
 
-### PublishService {#fuchsia.overnet/ServicePublisher.PublishService}
+### PublishService {#ServicePublisher.PublishService}
 
 <p>Register a new service to be exported by Overnet.
 If an existing service has the same <code>service_name</code>, it's replaced by this service.</p>

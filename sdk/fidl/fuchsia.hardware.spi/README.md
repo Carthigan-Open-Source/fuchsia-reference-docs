@@ -9,7 +9,7 @@
 *Defined in [fuchsia.hardware.spi/spi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spi/spi.fidl;l=12)*
 
 
-### Exchange {#fuchsia.hardware.spi/Device.Exchange}
+### Exchange {#Device.Exchange}
 
 <p>Simultaneously transmits and receives data. The size fields of tx_buffer and rx_buffer must
 be the same.</p>
@@ -40,7 +40,7 @@ be the same.</p>
             </td>
         </tr></table>
 
-### ExchangeVector {#fuchsia.hardware.spi/Device.ExchangeVector}
+### ExchangeVector {#Device.ExchangeVector}
 
 <p>Full-duplex SPI transaction. Received data will exactly equal the length of the transmit
 buffer.</p>
@@ -71,7 +71,7 @@ buffer.</p>
             </td>
         </tr></table>
 
-### Receive {#fuchsia.hardware.spi/Device.Receive}
+### Receive {#Device.Receive}
 
 <p>Receives data from the device into buffer.</p>
 
@@ -96,7 +96,7 @@ buffer.</p>
             </td>
         </tr></table>
 
-### ReceiveVector {#fuchsia.hardware.spi/Device.ReceiveVector}
+### ReceiveVector {#Device.ReceiveVector}
 
 <p>Half-duplex receive data from a SPI device; always reads the full size requested.</p>
 
@@ -126,7 +126,7 @@ buffer.</p>
             </td>
         </tr></table>
 
-### RegisterVmo {#fuchsia.hardware.spi/Device.RegisterVmo}
+### RegisterVmo {#Device.RegisterVmo}
 
 <p>Registers a VMO and transfers ownership to the driver.
 vmo_id: The ID chosen by the client that will be used in operations on this VMO.
@@ -166,7 +166,7 @@ should assume that the driver will map and/or pin the VMO using these rights.</p
             </td>
         </tr></table>
 
-### Transmit {#fuchsia.hardware.spi/Device.Transmit}
+### Transmit {#Device.Transmit}
 
 <p>Sends the data in buffer to the device.</p>
 
@@ -191,7 +191,7 @@ should assume that the driver will map and/or pin the VMO using these rights.</p
             </td>
         </tr></table>
 
-### TransmitVector {#fuchsia.hardware.spi/Device.TransmitVector}
+### TransmitVector {#Device.TransmitVector}
 
 <p>Half-duplex transmit data to a SPI device; always transmits the entire buffer on success.</p>
 
@@ -216,7 +216,7 @@ should assume that the driver will map and/or pin the VMO using these rights.</p
             </td>
         </tr></table>
 
-### UnregisterVmo {#fuchsia.hardware.spi/Device.UnregisterVmo}
+### UnregisterVmo {#Device.UnregisterVmo}
 
 <p>Unmaps and/or unpins the VMO and returns the handle to the caller.</p>
 
@@ -245,7 +245,7 @@ should assume that the driver will map and/or pin the VMO using these rights.</p
 *Defined in [fuchsia.hardware.spi/spi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.spi/spi.fidl;l=10)*
 
 
-### ConnectServer {#fuchsia.hardware.spi/Spi.ConnectServer}
+### ConnectServer {#Spi.ConnectServer}
 
 <p>Tells the SPI driver to start listening for fuchsia.hardware.spi messages on server.
 See sdk/fidl/fuchsia.hardware.spi/spi.fidl.</p>
@@ -266,7 +266,7 @@ See sdk/fidl/fuchsia.hardware.spi/spi.fidl.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### Exchange {#fuchsia.hardware.spi/Spi.Exchange}
+### Exchange {#Spi.Exchange}
 
 <p>Full-duplex SPI transaction. Received data will exactly equal the length of the transmit
 buffer.</p>
@@ -297,7 +297,7 @@ buffer.</p>
             </td>
         </tr></table>
 
-### Receive {#fuchsia.hardware.spi/Spi.Receive}
+### Receive {#Spi.Receive}
 
 <p>Half-duplex receive data from a SPI device; always reads the full size requested.</p>
 
@@ -327,7 +327,7 @@ buffer.</p>
             </td>
         </tr></table>
 
-### Transmit {#fuchsia.hardware.spi/Spi.Transmit}
+### Transmit {#Spi.Transmit}
 
 <p>Half-duplex transmit data to a SPI device; always transmits the entire buffer on success.</p>
 

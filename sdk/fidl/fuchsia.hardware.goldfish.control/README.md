@@ -9,7 +9,7 @@
 *Defined in [fuchsia.hardware.goldfish.control/goldfish-control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.goldfish.control/goldfish-control.fidl;l=10)*
 
 
-### CreateSyncFence {#fuchsia.hardware.goldfish.control/GoldfishControl.CreateSyncFence}
+### CreateSyncFence {#GoldfishControl.CreateSyncFence}
 
 <p>Create a sync fence on goldfish control device. The fence <code>event</code>
 argument will signal its peer once all the graphics work already queued
@@ -39,7 +39,7 @@ trigger the wait.</p>
             </td>
         </tr></table>
 
-### GetColorBuffer {#fuchsia.hardware.goldfish.control/GoldfishControl.GetColorBuffer}
+### GetColorBuffer {#GoldfishControl.GetColorBuffer}
 
 <p>Get color buffer for VMO. Fails if VMO is not associated with a color
 buffer.</p>

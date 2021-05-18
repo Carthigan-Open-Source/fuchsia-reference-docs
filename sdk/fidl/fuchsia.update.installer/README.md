@@ -12,7 +12,7 @@
 <p>This protocol is intended to be consumed by a component capable of
 discovering when to update and what version of the system to install.</p>
 
-### GetLastUpdateResult {#fuchsia.update.installer/Installer.GetLastUpdateResult}
+### GetLastUpdateResult {#Installer.GetLastUpdateResult}
 
 <p>Get the status of the last update attempt. If this device hasn't
 attempted an update since the last factory reset, every field in the
@@ -37,7 +37,7 @@ result will be absent.</p>
             </td>
         </tr></table>
 
-### GetUpdateResult {#fuchsia.update.installer/Installer.GetUpdateResult}
+### GetUpdateResult {#Installer.GetUpdateResult}
 
 <p>Get the status of the given update attempt, if it exists. If this device
 hasn't attempted an update with the given <code>attempt_id</code> or forgotten about
@@ -70,7 +70,7 @@ that attempt, every field in the result will be absent.</p>
             </td>
         </tr></table>
 
-### MonitorUpdate {#fuchsia.update.installer/Installer.MonitorUpdate}
+### MonitorUpdate {#Installer.MonitorUpdate}
 
 <p>Attempt to monitor a specific update attempt, if it exists. This request
 will not start an update if one is not already running.</p>
@@ -111,7 +111,7 @@ by the server.</li>
             </td>
         </tr></table>
 
-### StartUpdate {#fuchsia.update.installer/Installer.StartUpdate}
+### StartUpdate {#Installer.StartUpdate}
 
 <p>Start an update if one is not running, or attach to a pending update
 attempt if one is running and
@@ -179,7 +179,7 @@ attempts that start post-reboot.</li>
 should implement this protocol and provide the client end to
 <a class='link' href='#Installer.StartUpdate'>Installer.StartUpdate</a> or <a class='link' href='#Installer.MonitorUpdate'>Installer.MonitorUpdate</a>.</p>
 
-### OnState {#fuchsia.update.installer/Monitor.OnState}
+### OnState {#Monitor.OnState}
 
 <p>Receives a status update for this installation attempt.</p>
 <p>This request will be called for all state changes, skipping none.
@@ -226,7 +226,7 @@ manner.</p>
 <a class='link' href='#RebootController.Detach()'>RebootController.Detach()</a>, the update attempt will fall back to the
 default behavior of rebooting as soon as it is ready.</p>
 
-### Detach {#fuchsia.update.installer/RebootController.Detach}
+### Detach {#RebootController.Detach}
 
 <p>Informs the update attempt that it should wait to reboot indefinitely,
 even if this <a class='link' href='#RebootController'>RebootController</a> connection is dropped.</p>
@@ -238,7 +238,7 @@ even if this <a class='link' href='#RebootController'>RebootController</a> conne
 
 
 
-### Unblock {#fuchsia.update.installer/RebootController.Unblock}
+### Unblock {#RebootController.Unblock}
 
 <p>Informs the update attempt that it may reboot when ready, unblocking a
 pending reboot if it is already ready to reboot.</p>

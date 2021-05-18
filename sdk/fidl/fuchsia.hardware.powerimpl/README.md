@@ -9,7 +9,7 @@
 *Defined in [fuchsia.hardware.powerimpl/power-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.powerimpl/power-impl.fidl;l=11)*
 
 
-### DisablePowerDomain {#fuchsia.hardware.powerimpl/PowerImpl.DisablePowerDomain}
+### DisablePowerDomain {#PowerImpl.DisablePowerDomain}
 
 <p>Disable a power domain</p>
 
@@ -34,7 +34,7 @@
             </td>
         </tr></table>
 
-### EnablePowerDomain {#fuchsia.hardware.powerimpl/PowerImpl.EnablePowerDomain}
+### EnablePowerDomain {#PowerImpl.EnablePowerDomain}
 
 <p>Enable a power domain</p>
 
@@ -59,7 +59,7 @@
             </td>
         </tr></table>
 
-### GetCurrentVoltage {#fuchsia.hardware.powerimpl/PowerImpl.GetCurrentVoltage}
+### GetCurrentVoltage {#PowerImpl.GetCurrentVoltage}
 
 <p>Get current voltage in uV.</p>
 
@@ -89,7 +89,7 @@
             </td>
         </tr></table>
 
-### GetPowerDomainStatus {#fuchsia.hardware.powerimpl/PowerImpl.GetPowerDomainStatus}
+### GetPowerDomainStatus {#PowerImpl.GetPowerDomainStatus}
 
 <p>Get status of a power domain</p>
 
@@ -119,7 +119,7 @@
             </td>
         </tr></table>
 
-### GetSupportedVoltageRange {#fuchsia.hardware.powerimpl/PowerImpl.GetSupportedVoltageRange}
+### GetSupportedVoltageRange {#PowerImpl.GetSupportedVoltageRange}
 
 <p>Get Supported Voltage Range. min and max are in uV.</p>
 
@@ -154,7 +154,7 @@
             </td>
         </tr></table>
 
-### ReadPmicCtrlReg {#fuchsia.hardware.powerimpl/PowerImpl.ReadPmicCtrlReg}
+### ReadPmicCtrlReg {#PowerImpl.ReadPmicCtrlReg}
 
 <p>Read ctrl register of PMIC</p>
 
@@ -189,7 +189,7 @@
             </td>
         </tr></table>
 
-### RequestVoltage {#fuchsia.hardware.powerimpl/PowerImpl.RequestVoltage}
+### RequestVoltage {#PowerImpl.RequestVoltage}
 
 <p>Request for a particular voltage. &quot;voltage&quot; and actual_voltage are in microvolts(uV)</p>
 
@@ -224,7 +224,7 @@
             </td>
         </tr></table>
 
-### WritePmicCtrlReg {#fuchsia.hardware.powerimpl/PowerImpl.WritePmicCtrlReg}
+### WritePmicCtrlReg {#PowerImpl.WritePmicCtrlReg}
 
 <p>Write to ctrl register of PMIC</p>
 

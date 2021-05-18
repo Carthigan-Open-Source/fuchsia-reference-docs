@@ -9,7 +9,7 @@
 *Defined in [fuchsia.hardware.amlogiccanvas/amlogic-canvas.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.amlogiccanvas/amlogic-canvas.fidl;l=24)*
 
 
-### Config {#fuchsia.hardware.amlogiccanvas/AmlogicCanvas.Config}
+### Config {#AmlogicCanvas.Config}
 
 <p>Configures a canvas.
 Adds a framebuffer to the canvas lookup table.</p>
@@ -50,7 +50,7 @@ Adds a framebuffer to the canvas lookup table.</p>
             </td>
         </tr></table>
 
-### Free {#fuchsia.hardware.amlogiccanvas/AmlogicCanvas.Free}
+### Free {#AmlogicCanvas.Free}
 
 <p>Frees up a canvas.</p>
 

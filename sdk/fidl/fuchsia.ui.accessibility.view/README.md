@@ -11,7 +11,7 @@
 <p>Registry allows a privileged client to create an accessibility ViewHolder
 as a child of the root view in the scene graph.</p>
 
-### CreateAccessibilityViewHolder {#fuchsia.ui.accessibility.view/Registry.CreateAccessibilityViewHolder}
+### CreateAccessibilityViewHolder {#Registry.CreateAccessibilityViewHolder}
 
 <p>Creates a new accessibility <code>ViewHolder</code> as a child of the root view
 in the scene graph. The created ViewHolder holds an accessibility view.

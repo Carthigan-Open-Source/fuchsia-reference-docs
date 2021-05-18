@@ -10,7 +10,7 @@
 
 <p>Protocol for retrieving boot arguments.</p>
 
-### Collect {#fuchsia.boot/Arguments.Collect}
+### Collect {#Arguments.Collect}
 
 <p>Get all boot arguments with keys starting with
 <code>prefix</code>. Returns a vector with strings of the form 'key=value'.
@@ -37,7 +37,7 @@ TODO(fxbug.dev/33460) - remove Collect once boot arguments have been componentis
             </td>
         </tr></table>
 
-### GetBool {#fuchsia.boot/Arguments.GetBool}
+### GetBool {#Arguments.GetBool}
 
 <p>Get the boolean value of a boot argument <code>keys</code>,
 or return <code>defaultval</code> if the argument is not present.
@@ -71,7 +71,7 @@ as true.</p>
             </td>
         </tr></table>
 
-### GetBools {#fuchsia.boot/Arguments.GetBools}
+### GetBools {#Arguments.GetBools}
 
 <p>Get the boolean values of a list of boot arguments <code>keys.key</code>,
 or return <code>keys.defaultval</code> for each if not present.</p>
@@ -97,7 +97,7 @@ or return <code>keys.defaultval</code> for each if not present.</p>
             </td>
         </tr></table>
 
-### GetString {#fuchsia.boot/Arguments.GetString}
+### GetString {#Arguments.GetString}
 
 <p>Get the value of a boot argument <code>key</code>.</p>
 
@@ -122,7 +122,7 @@ or return <code>keys.defaultval</code> for each if not present.</p>
             </td>
         </tr></table>
 
-### GetStrings {#fuchsia.boot/Arguments.GetStrings}
+### GetStrings {#Arguments.GetStrings}
 
 <p>Get the values of a list of arguments specified in <code>keys</code>.</p>
 
@@ -152,7 +152,7 @@ or return <code>keys.defaultval</code> for each if not present.</p>
 
 <p>Protocol for retrieving factory boot item payloads.</p>
 
-### Get {#fuchsia.boot/FactoryItems.Get}
+### Get {#FactoryItems.Get}
 
 <p>Gets a <code>payload</code> for a <code>ZBI_TYPE_STORAGE_BOOTFS_FACTORY</code> boot item with
 extra field set to <code>extra</code>.</p>
@@ -189,7 +189,7 @@ extra field set to <code>extra</code>.</p>
 
 <p>Protocol for retrieving boot item payloads.</p>
 
-### Get {#fuchsia.boot/Items.Get}
+### Get {#Items.Get}
 
 <p>Get a <code>payload</code> for a boot item of <code>type</code> and <code>extra</code>.
 NOTE: We return the <code>length</code> of the item, as VMOs must be page-aligned.</p>
@@ -228,7 +228,7 @@ For a list of <code>extra</code>s, refer to &lt;zircon/boot/driver-config.h&gt;.
             </td>
         </tr></table>
 
-### GetBootloaderFile {#fuchsia.boot/Items.GetBootloaderFile}
+### GetBootloaderFile {#Items.GetBootloaderFile}
 
 <p>Gets the <code>payload</code> for a <code>ZBI_TYPE_BOOTLOADER_FILE</code> boot item.
 Note: ZX_PROP_VMO_CONTENT_SIZE will be set to the actual file content size</p>
@@ -259,7 +259,7 @@ Note: ZX_PROP_VMO_CONTENT_SIZE will be set to the actual file content size</p>
 
 <p>Protocol for providing the kernel log, readable.</p>
 
-### Get {#fuchsia.boot/ReadOnlyLog.Get}
+### Get {#ReadOnlyLog.Get}
 
 <p>Get read-only handle to the kernel <code>log</code>.</p>
 
@@ -284,7 +284,7 @@ Note: ZX_PROP_VMO_CONTENT_SIZE will be set to the actual file content size</p>
 
 <p>Protocol for providing the root resource.</p>
 
-### Get {#fuchsia.boot/RootResource.Get}
+### Get {#RootResource.Get}
 
 <p>Get the root <code>resource</code>.</p>
 
@@ -309,7 +309,7 @@ Note: ZX_PROP_VMO_CONTENT_SIZE will be set to the actual file content size</p>
 
 <p>Protocol for providing the kernel log, writable.</p>
 
-### Get {#fuchsia.boot/WriteOnlyLog.Get}
+### Get {#WriteOnlyLog.Get}
 
 <p>Get write-only handle to the kernel <code>log</code>.</p>
 

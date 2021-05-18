@@ -9,7 +9,7 @@
 *Defined in [fuchsia.hardware.thermal/thermal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.thermal/thermal.fidl;l=104)*
 
 
-### GetDeviceInfo {#fuchsia.hardware.thermal/Device.GetDeviceInfo}
+### GetDeviceInfo {#Device.GetDeviceInfo}
 
 <p>Get information about the device's thermal capabilities and trip points.</p>
 
@@ -34,7 +34,7 @@
             </td>
         </tr></table>
 
-### GetDvfsInfo {#fuchsia.hardware.thermal/Device.GetDvfsInfo}
+### GetDvfsInfo {#Device.GetDvfsInfo}
 
 <p>Get the device's operating points.
 TODO(bradenkell): Can this be removed? GetDeviceInfo() provides the same information.</p>
@@ -65,7 +65,7 @@ TODO(bradenkell): Can this be removed? GetDeviceInfo() provides the same informa
             </td>
         </tr></table>
 
-### GetDvfsOperatingPoint {#fuchsia.hardware.thermal/Device.GetDvfsOperatingPoint}
+### GetDvfsOperatingPoint {#Device.GetDvfsOperatingPoint}
 
 <p>Get the current operating point index.</p>
 
@@ -95,7 +95,7 @@ TODO(bradenkell): Can this be removed? GetDeviceInfo() provides the same informa
             </td>
         </tr></table>
 
-### GetFanLevel {#fuchsia.hardware.thermal/Device.GetFanLevel}
+### GetFanLevel {#Device.GetFanLevel}
 
 <p>Get the current fan level.</p>
 
@@ -120,7 +120,7 @@ TODO(bradenkell): Can this be removed? GetDeviceInfo() provides the same informa
             </td>
         </tr></table>
 
-### GetInfo {#fuchsia.hardware.thermal/Device.GetInfo}
+### GetInfo {#Device.GetInfo}
 
 <p>Get information about the device's current state.</p>
 
@@ -145,7 +145,7 @@ TODO(bradenkell): Can this be removed? GetDeviceInfo() provides the same informa
             </td>
         </tr></table>
 
-### GetStateChangeEvent {#fuchsia.hardware.thermal/Device.GetStateChangeEvent}
+### GetStateChangeEvent {#Device.GetStateChangeEvent}
 
 <p>Get an event to get trip point notifications on. <code>ZX_USER_SIGNAL_</code>0 is changed when either
 trip point is reached. It is deasserted when the state is read via GetInfo.</p>
@@ -171,7 +171,7 @@ trip point is reached. It is deasserted when the state is read via GetInfo.</p>
             </td>
         </tr></table>
 
-### GetStateChangePort {#fuchsia.hardware.thermal/Device.GetStateChangePort}
+### GetStateChangePort {#Device.GetStateChangePort}
 
 <p>Get a port to get trip point notification packets.</p>
 
@@ -196,7 +196,7 @@ trip point is reached. It is deasserted when the state is read via GetInfo.</p>
             </td>
         </tr></table>
 
-### GetTemperatureCelsius {#fuchsia.hardware.thermal/Device.GetTemperatureCelsius}
+### GetTemperatureCelsius {#Device.GetTemperatureCelsius}
 
 <p>Get the current temperature in degrees Celsius.</p>
 
@@ -221,7 +221,7 @@ trip point is reached. It is deasserted when the state is read via GetInfo.</p>
             </td>
         </tr></table>
 
-### SetDvfsOperatingPoint {#fuchsia.hardware.thermal/Device.SetDvfsOperatingPoint}
+### SetDvfsOperatingPoint {#Device.SetDvfsOperatingPoint}
 
 <p>Set the operating point index.</p>
 
@@ -251,7 +251,7 @@ trip point is reached. It is deasserted when the state is read via GetInfo.</p>
             </td>
         </tr></table>
 
-### SetFanLevel {#fuchsia.hardware.thermal/Device.SetFanLevel}
+### SetFanLevel {#Device.SetFanLevel}
 
 <p>Set the fan level.</p>
 
@@ -276,7 +276,7 @@ trip point is reached. It is deasserted when the state is read via GetInfo.</p>
             </td>
         </tr></table>
 
-### SetTripCelsius {#fuchsia.hardware.thermal/Device.SetTripCelsius}
+### SetTripCelsius {#Device.SetTripCelsius}
 
 <p>Sets a trip point in degrees Celsius. When the sensor reaches the trip point temperature the
 device will notify on an event.</p>
@@ -313,7 +313,7 @@ device will notify on an event.</p>
 <p>This is somewhat of a dummy protocol that's only useful for
 connecting to the thermal driver's FIDL interface via Banjo.</p>
 
-### Connect {#fuchsia.hardware.thermal/Thermal.Connect}
+### Connect {#Thermal.Connect}
 
 <p>Pass a channel handle to the thermal driver to connect to its
 FIDL interface.</p>

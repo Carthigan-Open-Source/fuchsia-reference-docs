@@ -9,7 +9,7 @@
 *Defined in [fuchsia.developer.remotecontrol/diagnostics-bridge.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/diagnostics-bridge.fidl;l=40)*
 
 
-### GetNext {#fuchsia.developer.remotecontrol/ArchiveIterator.GetNext}
+### GetNext {#ArchiveIterator.GetNext}
 
 
 #### Request
@@ -32,7 +32,7 @@
 *Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl;l=24)*
 
 
-### AddId {#fuchsia.developer.remotecontrol/RemoteControl.AddId}
+### AddId {#RemoteControl.AddId}
 
 
 #### Request
@@ -51,7 +51,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### Connect {#fuchsia.developer.remotecontrol/RemoteControl.Connect}
+### Connect {#RemoteControl.Connect}
 
 
 #### Request
@@ -80,7 +80,7 @@
             </td>
         </tr></table>
 
-### IdentifyHost {#fuchsia.developer.remotecontrol/RemoteControl.IdentifyHost}
+### IdentifyHost {#RemoteControl.IdentifyHost}
 
 
 #### Request
@@ -99,7 +99,7 @@
             </td>
         </tr></table>
 
-### OpenHub {#fuchsia.developer.remotecontrol/RemoteControl.OpenHub}
+### OpenHub {#RemoteControl.OpenHub}
 
 
 #### Request
@@ -123,7 +123,7 @@
             </td>
         </tr></table>
 
-### Select {#fuchsia.developer.remotecontrol/RemoteControl.Select}
+### Select {#RemoteControl.Select}
 
 
 #### Request
@@ -151,7 +151,7 @@
 *Defined in [fuchsia.developer.remotecontrol/diagnostics-bridge.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/diagnostics-bridge.fidl;l=45)*
 
 
-### Hello {#fuchsia.developer.remotecontrol/RemoteDiagnosticsBridge.Hello}
+### Hello {#RemoteDiagnosticsBridge.Hello}
 
 
 #### Request
@@ -165,7 +165,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### StreamDiagnostics {#fuchsia.developer.remotecontrol/RemoteDiagnosticsBridge.StreamDiagnostics}
+### StreamDiagnostics {#RemoteDiagnosticsBridge.StreamDiagnostics}
 
 
 #### Request

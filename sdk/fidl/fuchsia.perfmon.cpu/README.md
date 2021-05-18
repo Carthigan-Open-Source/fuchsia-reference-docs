@@ -9,7 +9,7 @@
 *Defined in [fuchsia.perfmon.cpu/perfmon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.perfmon.cpu/perfmon.fidl;l=134)*
 
 
-### GetAllocation {#fuchsia.perfmon.cpu/Controller.GetAllocation}
+### GetAllocation {#Controller.GetAllocation}
 
 <p>Return the trace allocation configuration, if there is one.</p>
 
@@ -29,7 +29,7 @@
             </td>
         </tr></table>
 
-### GetBufferHandle {#fuchsia.perfmon.cpu/Controller.GetBufferHandle}
+### GetBufferHandle {#Controller.GetBufferHandle}
 
 <p>Return a handle of a trace buffer, if it exists, and if <code>descriptor</code>
 is valid.
@@ -56,7 +56,7 @@ is valid.
             </td>
         </tr></table>
 
-### GetConfig {#fuchsia.perfmon.cpu/Controller.GetConfig}
+### GetConfig {#Controller.GetConfig}
 
 <p>Fetch performance monitor specification for a cpu, if it exists.
 Must be called with data collection off and after <code>StageConfig()</code>.</p>
@@ -77,7 +77,7 @@ Must be called with data collection off and after <code>StageConfig()</code>.</p
             </td>
         </tr></table>
 
-### GetProperties {#fuchsia.perfmon.cpu/Controller.GetProperties}
+### GetProperties {#Controller.GetProperties}
 
 <p>Fetch the performance monitor properties of the system.</p>
 
@@ -97,7 +97,7 @@ Must be called with data collection off and after <code>StageConfig()</code>.</p
             </td>
         </tr></table>
 
-### Initialize {#fuchsia.perfmon.cpu/Controller.Initialize}
+### Initialize {#Controller.Initialize}
 
 <p>Create a trace, allocating the needed trace buffers and other resources.
 &quot;other resources&quot; is basically a catch-all for other things that will
@@ -125,7 +125,7 @@ later by <code>StageConfig()</code>.</p>
             </td>
         </tr></table>
 
-### StageConfig {#fuchsia.perfmon.cpu/Controller.StageConfig}
+### StageConfig {#Controller.StageConfig}
 
 <p>Stage performance monitor specification for a cpu.
 Must be called with data collection off and after <code>Initialize()</code>.
@@ -153,7 +153,7 @@ the values for subsequent use by <code>Start()</code>.</p>
             </td>
         </tr></table>
 
-### Start {#fuchsia.perfmon.cpu/Controller.Start}
+### Start {#Controller.Start}
 
 <p>Turn on data collection.
 Must be called after <code>Initialize()</code> + <code>StageConfig()</code> and with data
@@ -175,7 +175,7 @@ collection off.</p>
             </td>
         </tr></table>
 
-### Stop {#fuchsia.perfmon.cpu/Controller.Stop}
+### Stop {#Controller.Stop}
 
 <p>Turn off data collection.
 May be called any time after <code>Initialize()</code> has been called and before
@@ -193,7 +193,7 @@ May be called multiple times.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### Terminate {#fuchsia.perfmon.cpu/Controller.Terminate}
+### Terminate {#Controller.Terminate}
 
 <p>Free all trace buffers and any other resources allocated for the trace.
 This is also done when the connection is closed.

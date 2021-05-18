@@ -9,7 +9,7 @@
 *Defined in [fuchsia.hardware.display.capture/display-capture.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.display.capture/display-capture.fidl;l=17)*
 
 
-### ImportImageForCapture {#fuchsia.hardware.display.capture/DisplayCaptureImpl.ImportImageForCapture}
+### ImportImageForCapture {#DisplayCaptureImpl.ImportImageForCapture}
 
 <p>Import BufferCollection backed VMO pointed to by index.
 Importing the VMO usually involves pinning the VMO and updating display
@@ -48,7 +48,7 @@ resource</p>
             </td>
         </tr></table>
 
-### IsCaptureCompleted {#fuchsia.hardware.display.capture/DisplayCaptureImpl.IsCaptureCompleted}
+### IsCaptureCompleted {#DisplayCaptureImpl.IsCaptureCompleted}
 
 <p>Returns true if capture is completed. False otherwise.</p>
 
@@ -68,7 +68,7 @@ resource</p>
             </td>
         </tr></table>
 
-### ReleaseCapture {#fuchsia.hardware.display.capture/DisplayCaptureImpl.ReleaseCapture}
+### ReleaseCapture {#DisplayCaptureImpl.ReleaseCapture}
 
 <p>Releases resources allocated by capture_handle.
 Releasing resources from an active capture is not allowed and will cause
@@ -95,7 +95,7 @@ unexpected behavior.</p>
             </td>
         </tr></table>
 
-### SetDisplayCaptureInterface {#fuchsia.hardware.display.capture/DisplayCaptureImpl.SetDisplayCaptureInterface}
+### SetDisplayCaptureInterface {#DisplayCaptureImpl.SetDisplayCaptureInterface}
 
 <p>The function will only be called once, and it will be called before any other
 functions are called.</p>
@@ -116,7 +116,7 @@ functions are called.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### StartCapture {#fuchsia.hardware.display.capture/DisplayCaptureImpl.StartCapture}
+### StartCapture {#DisplayCaptureImpl.StartCapture}
 
 <p>Starts capture into the resource mapped by capture_handle (non-blocking)
 Only one active capture is allowed at a time.
@@ -151,7 +151,7 @@ image is being displayed.</p>
 *Defined in [fuchsia.hardware.display.capture/display-capture.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.display.capture/display-capture.fidl;l=12)*
 
 
-### OnCaptureComplete {#fuchsia.hardware.display.capture/DisplayCaptureInterface.OnCaptureComplete}
+### OnCaptureComplete {#DisplayCaptureInterface.OnCaptureComplete}
 
 
 #### Request

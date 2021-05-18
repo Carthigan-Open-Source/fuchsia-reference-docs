@@ -9,7 +9,7 @@
 *Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=46)*
 
 
-### AddTarget {#fuchsia.developer.bridge/Daemon.AddTarget}
+### AddTarget {#Daemon.AddTarget}
 
 <p>Manually add a target that cannot be discovered via MDNS.</p>
 
@@ -34,7 +34,7 @@
             </td>
         </tr></table>
 
-### ConnectToService {#fuchsia.developer.bridge/Daemon.ConnectToService}
+### ConnectToService {#Daemon.ConnectToService}
 
 <p>Connects to a deamon service.</p>
 <p>Takes a service name under which the channel will be connected (the
@@ -70,7 +70,7 @@ function directly, you should reconsider your actions.</p>
             </td>
         </tr></table>
 
-### Crash {#fuchsia.developer.bridge/Daemon.Crash}
+### Crash {#Daemon.Crash}
 
 <p>Crashes the daemon. Primarily used for testing.</p>
 
@@ -85,7 +85,7 @@ function directly, you should reconsider your actions.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### EchoString {#fuchsia.developer.bridge/Daemon.EchoString}
+### EchoString {#Daemon.EchoString}
 
 <p>Returns the input.</p>
 
@@ -110,7 +110,7 @@ function directly, you should reconsider your actions.</p>
             </td>
         </tr></table>
 
-### GetFastboot {#fuchsia.developer.bridge/Daemon.GetFastboot}
+### GetFastboot {#Daemon.GetFastboot}
 
 <p>Gets a fastboot proxy for the given target.
 The target param expects an exact match with a target's
@@ -146,7 +146,7 @@ will wait until the client chooses to time out.</p>
             </td>
         </tr></table>
 
-### GetHash {#fuchsia.developer.bridge/Daemon.GetHash}
+### GetHash {#Daemon.GetHash}
 
 
 #### Request
@@ -165,7 +165,7 @@ will wait until the client chooses to time out.</p>
             </td>
         </tr></table>
 
-### GetRemoteControl {#fuchsia.developer.bridge/Daemon.GetRemoteControl}
+### GetRemoteControl {#Daemon.GetRemoteControl}
 
 <p>Gets a remote control proxy for the given target.
 The target param expects an exact match with a target's
@@ -201,7 +201,7 @@ will wait until the client chooses to time out.</p>
             </td>
         </tr></table>
 
-### GetSshAddress {#fuchsia.developer.bridge/Daemon.GetSshAddress}
+### GetSshAddress {#Daemon.GetSshAddress}
 
 <p>Attempts to get the SSH address for a given target.</p>
 <p>Waits for:
@@ -244,7 +244,7 @@ running the function to completion.</li>
             </td>
         </tr></table>
 
-### GetTarget {#fuchsia.developer.bridge/Daemon.GetTarget}
+### GetTarget {#Daemon.GetTarget}
 
 <p>Gets a target proxy for the given target.
 The target param expects an exact match with a target's
@@ -280,7 +280,7 @@ will wait until the client chooses to time out.</p>
             </td>
         </tr></table>
 
-### GetVersionInfo {#fuchsia.developer.bridge/Daemon.GetVersionInfo}
+### GetVersionInfo {#Daemon.GetVersionInfo}
 
 
 #### Request
@@ -299,7 +299,7 @@ will wait until the client chooses to time out.</p>
             </td>
         </tr></table>
 
-### Hang {#fuchsia.developer.bridge/Daemon.Hang}
+### Hang {#Daemon.Hang}
 
 <p>Hang the daemon. Primarily used for testing.</p>
 
@@ -314,7 +314,7 @@ will wait until the client chooses to time out.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### ListTargets {#fuchsia.developer.bridge/Daemon.ListTargets}
+### ListTargets {#Daemon.ListTargets}
 
 <p>Lists targets by nodename.
 TODO(fxbug.dev/52798): Use an iterator instead of a limited vector.</p>
@@ -340,7 +340,7 @@ TODO(fxbug.dev/52798): Use an iterator instead of a limited vector.</p>
             </td>
         </tr></table>
 
-### Quit {#fuchsia.developer.bridge/Daemon.Quit}
+### Quit {#Daemon.Quit}
 
 <p>Make the daemon exit.</p>
 
@@ -360,7 +360,7 @@ TODO(fxbug.dev/52798): Use an iterator instead of a limited vector.</p>
             </td>
         </tr></table>
 
-### RemoveTarget {#fuchsia.developer.bridge/Daemon.RemoveTarget}
+### RemoveTarget {#Daemon.RemoveTarget}
 
 <p>Manually remove a target from the target list.</p>
 <p>If target_id doesn't match a device name, the daemon will try to interpret it as an IP.</p>
@@ -386,7 +386,7 @@ TODO(fxbug.dev/52798): Use an iterator instead of a limited vector.</p>
             </td>
         </tr></table>
 
-### StreamDiagnostics {#fuchsia.developer.bridge/Daemon.StreamDiagnostics}
+### StreamDiagnostics {#Daemon.StreamDiagnostics}
 
 <p>Creates an iterator over diagnostics data. At present, this means cached log data.</p>
 <p>Note that there is some duplication in this API and the StreamDiagnostics API in RCS.
@@ -434,7 +434,7 @@ eventually support multi-target log streaming.</li>
 *Defined in [fuchsia.developer.bridge/echo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/echo.fidl;l=8)*
 
 
-### EchoString {#fuchsia.developer.bridge/Echo.EchoString}
+### EchoString {#Echo.EchoString}
 
 <p>Returns the input.</p>
 
@@ -463,7 +463,7 @@ eventually support multi-target log streaming.</li>
 *Defined in [fuchsia.developer.bridge/fastboot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/fastboot.fidl;l=33)*
 
 
-### ContinueBoot {#fuchsia.developer.bridge/Fastboot.ContinueBoot}
+### ContinueBoot {#Fastboot.ContinueBoot}
 
 
 #### Request
@@ -482,7 +482,7 @@ eventually support multi-target log streaming.</li>
             </td>
         </tr></table>
 
-### Erase {#fuchsia.developer.bridge/Fastboot.Erase}
+### Erase {#Fastboot.Erase}
 
 
 #### Request
@@ -506,7 +506,7 @@ eventually support multi-target log streaming.</li>
             </td>
         </tr></table>
 
-### Flash {#fuchsia.developer.bridge/Fastboot.Flash}
+### Flash {#Fastboot.Flash}
 
 
 #### Request
@@ -540,7 +540,7 @@ eventually support multi-target log streaming.</li>
             </td>
         </tr></table>
 
-### GetVar {#fuchsia.developer.bridge/Fastboot.GetVar}
+### GetVar {#Fastboot.GetVar}
 
 
 #### Request
@@ -564,7 +564,7 @@ eventually support multi-target log streaming.</li>
             </td>
         </tr></table>
 
-### Oem {#fuchsia.developer.bridge/Fastboot.Oem}
+### Oem {#Fastboot.Oem}
 
 
 #### Request
@@ -588,7 +588,7 @@ eventually support multi-target log streaming.</li>
             </td>
         </tr></table>
 
-### Prepare {#fuchsia.developer.bridge/Fastboot.Prepare}
+### Prepare {#Fastboot.Prepare}
 
 
 #### Request
@@ -612,7 +612,7 @@ eventually support multi-target log streaming.</li>
             </td>
         </tr></table>
 
-### Reboot {#fuchsia.developer.bridge/Fastboot.Reboot}
+### Reboot {#Fastboot.Reboot}
 
 
 #### Request
@@ -631,7 +631,7 @@ eventually support multi-target log streaming.</li>
             </td>
         </tr></table>
 
-### RebootBootloader {#fuchsia.developer.bridge/Fastboot.RebootBootloader}
+### RebootBootloader {#Fastboot.RebootBootloader}
 
 
 #### Request
@@ -655,7 +655,7 @@ eventually support multi-target log streaming.</li>
             </td>
         </tr></table>
 
-### SetActive {#fuchsia.developer.bridge/Fastboot.SetActive}
+### SetActive {#Fastboot.SetActive}
 
 
 #### Request
@@ -679,7 +679,7 @@ eventually support multi-target log streaming.</li>
             </td>
         </tr></table>
 
-### Stage {#fuchsia.developer.bridge/Fastboot.Stage}
+### Stage {#Fastboot.Stage}
 
 
 #### Request
@@ -714,7 +714,7 @@ eventually support multi-target log streaming.</li>
 <p>Callback event listener for when the device reboots to the
 bootloader.</p>
 
-### OnReboot {#fuchsia.developer.bridge/RebootListener.OnReboot}
+### OnReboot {#RebootListener.OnReboot}
 
 
 #### Request
@@ -728,7 +728,7 @@ bootloader.</p>
 *Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=86)*
 
 
-### Reboot {#fuchsia.developer.bridge/TargetControl.Reboot}
+### Reboot {#TargetControl.Reboot}
 
 
 #### Request
@@ -757,7 +757,7 @@ bootloader.</p>
 
 <p>Callback event listener for upload progress.</p>
 
-### OnError {#fuchsia.developer.bridge/UploadProgressListener.OnError}
+### OnError {#UploadProgressListener.OnError}
 
 
 #### Request
@@ -772,7 +772,7 @@ bootloader.</p>
 
 
 
-### OnFinished {#fuchsia.developer.bridge/UploadProgressListener.OnFinished}
+### OnFinished {#UploadProgressListener.OnFinished}
 
 
 #### Request
@@ -782,7 +782,7 @@ bootloader.</p>
 
 
 
-### OnProgress {#fuchsia.developer.bridge/UploadProgressListener.OnProgress}
+### OnProgress {#UploadProgressListener.OnProgress}
 
 
 #### Request
@@ -797,7 +797,7 @@ bootloader.</p>
 
 
 
-### OnStarted {#fuchsia.developer.bridge/UploadProgressListener.OnStarted}
+### OnStarted {#UploadProgressListener.OnStarted}
 
 
 #### Request

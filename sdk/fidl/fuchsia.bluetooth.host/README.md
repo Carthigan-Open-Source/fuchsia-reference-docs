@@ -10,7 +10,7 @@
 
 <p>Interface for interacting with a Bluetooth host device (bt-host)</p>
 
-### Close {#fuchsia.bluetooth.host/Host.Close}
+### Close {#Host.Close}
 
 <p>Shuts down the host, ending all active Bluetooth procedures:</p>
 <ul>
@@ -32,7 +32,7 @@ terminated.</p>
 
 
 
-### Connect {#fuchsia.bluetooth.host/Host.Connect}
+### Connect {#Host.Connect}
 
 <p>Establish a BR/EDR and/or LE connection to the peer with identifier <code>id</code>:</p>
 <ul>
@@ -77,7 +77,7 @@ error Status will be returned and neither transport will be connected.</p>
             </td>
         </tr></table>
 
-### Disconnect {#fuchsia.bluetooth.host/Host.Disconnect}
+### Disconnect {#Host.Disconnect}
 
 <p>Terminate all connections (BR/EDR or LE) to the remote peer with identifier <code>id</code>.</p>
 <ul>
@@ -110,7 +110,7 @@ disconnected.</li>
             </td>
         </tr></table>
 
-### EnableBackgroundScan {#fuchsia.bluetooth.host/Host.EnableBackgroundScan}
+### EnableBackgroundScan {#Host.EnableBackgroundScan}
 
 <p>Enable or disable a passive LE background scan. When enabled, the bt-host
 device will continuously perform a passive LE scan in the background when
@@ -129,7 +129,7 @@ bonded peripherals.</p>
 
 
 
-### EnablePrivacy {#fuchsia.bluetooth.host/Host.EnablePrivacy}
+### EnablePrivacy {#Host.EnablePrivacy}
 
 <p>Enable or disable the LE privacy feature. When enabled, the bt-host device will use a private
 device address in all LE procedures. When disabled, the public identity address will be used
@@ -147,7 +147,7 @@ instead (which is the default).</p>
 
 
 
-### Forget {#fuchsia.bluetooth.host/Host.Forget}
+### Forget {#Host.Forget}
 
 <p>Deletes a peer from the Bluetooth host. If the peer is connected, it will be disconnected.
 <code>device_id</code> will no longer refer to any peer, even if a device with the same address is
@@ -177,7 +177,7 @@ disconnected or deleted and still exists.</p>
             </td>
         </tr></table>
 
-### OnNewBondingData {#fuchsia.bluetooth.host/Host.OnNewBondingData}
+### OnNewBondingData {#Host.OnNewBondingData}
 
 <p>Notifies when bonding data for a peer has been updated.</p>
 
@@ -193,7 +193,7 @@ disconnected or deleted and still exists.</p>
             </td>
         </tr></table>
 
-### Pair {#fuchsia.bluetooth.host/Host.Pair}
+### Pair {#Host.Pair}
 
 <p>Initiates pairing to the peer with the supplied <code>id</code> and <code>options</code>. Returns an error if no
 connected peer with <code>id</code> is found or the pairing procedure fails.</p>
@@ -230,7 +230,7 @@ enforced during service access.</p>
             </td>
         </tr></table>
 
-### RequestGattServer {#fuchsia.bluetooth.host/Host.RequestGattServer}
+### RequestGattServer {#Host.RequestGattServer}
 
 
 #### Request
@@ -245,7 +245,7 @@ enforced during service access.</p>
 
 
 
-### RequestLowEnergyCentral {#fuchsia.bluetooth.host/Host.RequestLowEnergyCentral}
+### RequestLowEnergyCentral {#Host.RequestLowEnergyCentral}
 
 <p>The following methods fulfill a given interface request. bt-host device
 will start processing FIDL messages. If the request cannot be fulfilled,
@@ -263,7 +263,7 @@ the bt-host device will close its end of the given channel.</p>
 
 
 
-### RequestLowEnergyPeripheral {#fuchsia.bluetooth.host/Host.RequestLowEnergyPeripheral}
+### RequestLowEnergyPeripheral {#Host.RequestLowEnergyPeripheral}
 
 
 #### Request
@@ -278,7 +278,7 @@ the bt-host device will close its end of the given channel.</p>
 
 
 
-### RequestProfile {#fuchsia.bluetooth.host/Host.RequestProfile}
+### RequestProfile {#Host.RequestProfile}
 
 
 #### Request
@@ -293,7 +293,7 @@ the bt-host device will close its end of the given channel.</p>
 
 
 
-### RestoreBonds {#fuchsia.bluetooth.host/Host.RestoreBonds}
+### RestoreBonds {#Host.RestoreBonds}
 
 <p>Restores existing bonded devices to the host. An authenticated session will be established
 for future connections using the provided bonding data.</p>
@@ -325,7 +325,7 @@ restored.</p>
             </td>
         </tr></table>
 
-### SetConnectable {#fuchsia.bluetooth.host/Host.SetConnectable}
+### SetConnectable {#Host.SetConnectable}
 
 <p>Sets whether this host should be connectable.</p>
 
@@ -350,7 +350,7 @@ restored.</p>
             </td>
         </tr></table>
 
-### SetDeviceClass {#fuchsia.bluetooth.host/Host.SetDeviceClass}
+### SetDeviceClass {#Host.SetDeviceClass}
 
 <p>Sets the device class for this host device.</p>
 
@@ -375,7 +375,7 @@ restored.</p>
             </td>
         </tr></table>
 
-### SetDiscoverable {#fuchsia.bluetooth.host/Host.SetDiscoverable}
+### SetDiscoverable {#Host.SetDiscoverable}
 
 <p>Sets whether this host should be discoverable.</p>
 
@@ -400,7 +400,7 @@ restored.</p>
             </td>
         </tr></table>
 
-### SetLeSecurityMode {#fuchsia.bluetooth.host/Host.SetLeSecurityMode}
+### SetLeSecurityMode {#Host.SetLeSecurityMode}
 
 <p>Set the GAP LE Security Mode of the host. bt-host only supports encrypted, connection-based
 security modes, i.e. Mode 1 and Secure Connections Only mode. If the security mode is set
@@ -419,7 +419,7 @@ security requirements of Secure Connections Only mode will be disconnected.</p>
 
 
 
-### SetLocalData {#fuchsia.bluetooth.host/Host.SetLocalData}
+### SetLocalData {#Host.SetLocalData}
 
 <p>Assigns local data to this host.</p>
 
@@ -435,7 +435,7 @@ security requirements of Secure Connections Only mode will be disconnected.</p>
 
 
 
-### SetLocalName {#fuchsia.bluetooth.host/Host.SetLocalName}
+### SetLocalName {#Host.SetLocalName}
 
 <p>Sets the local name for this host device.</p>
 
@@ -460,7 +460,7 @@ security requirements of Secure Connections Only mode will be disconnected.</p>
             </td>
         </tr></table>
 
-### SetPairingDelegate {#fuchsia.bluetooth.host/Host.SetPairingDelegate}
+### SetPairingDelegate {#Host.SetPairingDelegate}
 
 <p>Assigns the pairing delegate that will respond to authentication challenges using the given
 I/O capabilities. Calling this method cancels any on-going pairing procedure started
@@ -489,7 +489,7 @@ assigned.</p>
 
 
 
-### StartDiscovery {#fuchsia.bluetooth.host/Host.StartDiscovery}
+### StartDiscovery {#Host.StartDiscovery}
 
 <p>Initiates a general discovery procedure for BR/EDR and LE devices. On success, discovered
 peers can be monitored using the <a class='link' href='#Host.WatchPeers'>Host.WatchPeers</a> method.</p>
@@ -514,7 +514,7 @@ performed.</p>
             </td>
         </tr></table>
 
-### StopDiscovery {#fuchsia.bluetooth.host/Host.StopDiscovery}
+### StopDiscovery {#Host.StopDiscovery}
 
 <p>Terminates discovery if one was started via StartDiscovery().</p>
 <p>NOTE: If another client is performing discovery (e.g. via its own le.Central interface handle),
@@ -528,7 +528,7 @@ success.</p>
 
 
 
-### WatchPeers {#fuchsia.bluetooth.host/Host.WatchPeers}
+### WatchPeers {#Host.WatchPeers}
 
 <p>Monitors updates for connectable peers known to the system. Replies only when
 peers have been added, modified, or removed since the most recent call to WatchPeers().</p>
@@ -564,7 +564,7 @@ of time and the peer is neither connected nor bonded.</p>
             </td>
         </tr></table>
 
-### WatchState {#fuchsia.bluetooth.host/Host.WatchState}
+### WatchState {#Host.WatchState}
 
 <p>Returns information about the Bluetooth host subsystem and controller managed by this Host
 instance. If there has been no change to the state since the last call to this method, the

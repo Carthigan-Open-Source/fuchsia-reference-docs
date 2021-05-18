@@ -10,7 +10,7 @@
 
 <p>A protocol to iterate over the list of children in a realm.</p>
 
-### Next {#fuchsia.sys2/ChildIterator.Next}
+### Next {#ChildIterator.Next}
 
 <p>Advance the iterator and return the next batch of children.</p>
 <p>Returns a vector of <code>ChildRef</code>. Returns an empty vector when there are
@@ -45,7 +45,7 @@ in your realm's manifest.  (TODO: explain in more detail)</p>
 <p>Note: The component manager is the only intended direct client of this
 interface.</p>
 
-### Resolve {#fuchsia.sys2/ComponentResolver.Resolve}
+### Resolve {#ComponentResolver.Resolve}
 
 <p>Resolves a component with the given URL.</p>
 <p><code>component_url</code> is the unescaped URL of the component to resolve.</p>
@@ -79,7 +79,7 @@ that was resolved.</p>
 
 <p>Subscribe to events in component manager.</p>
 
-### Subscribe {#fuchsia.sys2/EventSource.Subscribe}
+### Subscribe {#EventSource.Subscribe}
 
 <p>Subscribes to the events of the provided EventTypes.</p>
 <p>Returns a EventStreamSync which can be used
@@ -116,7 +116,7 @@ to some event in the requested <code>events</code>.</li>
             </td>
         </tr></table>
 
-### TakeStaticEventStream {#fuchsia.sys2/EventSource.TakeStaticEventStream}
+### TakeStaticEventStream {#EventSource.TakeStaticEventStream}
 
 <p>Returns the server end of a static EventStream of the provided path if it exists.
 If this stream is discarded afterward then all <code>sync</code> events on the channel will be
@@ -154,7 +154,7 @@ or has already been taken.</li>
 <p>Listener for events on the component hierarchy. The server won't wait for the client
 to handle the request before sending more events.</p>
 
-### OnEvent {#fuchsia.sys2/EventStream.OnEvent}
+### OnEvent {#EventStream.OnEvent}
 
 
 #### Request
@@ -174,7 +174,7 @@ to handle the request before sending more events.</p>
 
 <p>Every Event supports this basic handler to allow resumption.</p>
 
-### Resume {#fuchsia.sys2/Handler.Resume}
+### Resume {#Handler.Resume}
 
 <p>Resumes/unblocks from an event.</p>
 
@@ -195,7 +195,7 @@ to handle the request before sending more events.</p>
 <p>A protocol exposed in a component's hub to allow component tools
 to resolve, bind, stop component manifests.</p>
 
-### Bind {#fuchsia.sys2/LifecycleController.Bind}
+### Bind {#LifecycleController.Bind}
 
 <p>Binds to the component designated by the provided relative moniker
 relative to the component to which the protocol is scoped.</p>
@@ -223,7 +223,7 @@ operation fails.</p>
             </td>
         </tr></table>
 
-### Resolve {#fuchsia.sys2/LifecycleController.Resolve}
+### Resolve {#LifecycleController.Resolve}
 
 <p>Resolves the component designated by the provided relative moniker
 relative to the component to which the protocol is scoped.</p>
@@ -251,7 +251,7 @@ operation fails.</p>
             </td>
         </tr></table>
 
-### Stop {#fuchsia.sys2/LifecycleController.Stop}
+### Stop {#LifecycleController.Stop}
 
 <p>Stops the component designated by the provided relative moniker
 relative to the component to which the protocol is scoped.</p>
@@ -292,7 +292,7 @@ binding to its children.</p>
 <p>The component manager provides this service to components that use
 <code>fuchsia.sys2.Realm</code>.</p>
 
-### BindChild {#fuchsia.sys2/Realm.BindChild}
+### BindChild {#Realm.BindChild}
 
 <p>Binds to a child component instance, causing it to start running if it
 is not already. When this function successfully returns, <code>child</code> is
@@ -344,7 +344,7 @@ starting it.</li>
             </td>
         </tr></table>
 
-### CreateChild {#fuchsia.sys2/Realm.CreateChild}
+### CreateChild {#Realm.CreateChild}
 
 <p>Creates a child component instance dynamically. When this function
 returns successfully, the instance exists, but it may not be running.</p>
@@ -386,7 +386,7 @@ is not a valid declaration.</li>
             </td>
         </tr></table>
 
-### DestroyChild {#fuchsia.sys2/Realm.DestroyChild}
+### DestroyChild {#Realm.DestroyChild}
 
 <p>Destroys a dynamically-created component instance. When this function
 returns, the client should assume the instance no longer exists.
@@ -423,7 +423,7 @@ to a dynamic instance.</li>
             </td>
         </tr></table>
 
-### ListChildren {#fuchsia.sys2/Realm.ListChildren}
+### ListChildren {#Realm.ListChildren}
 
 <p>Returns an iterator that lists all instances in a collection.</p>
 <p>NOTE: The results are not guaranteed to be consistent. Instances may be
@@ -469,7 +469,7 @@ return <code>ACCESS_DENIED</code> or component manager may close <code>iter</cod
 *Defined in [fuchsia.sys2/storage_admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/storage_admin.fidl;l=11)*
 
 
-### DeleteComponentStorage {#fuchsia.sys2/StorageAdmin.DeleteComponentStorage}
+### DeleteComponentStorage {#StorageAdmin.DeleteComponentStorage}
 
 <p>Deletes the contents of the storage for this component. Does not delete the component's
 subdirectory itself from the backing directory.</p>
@@ -495,7 +495,7 @@ subdirectory itself from the backing directory.</p>
             </td>
         </tr></table>
 
-### OpenComponentStorage {#fuchsia.sys2/StorageAdmin.OpenComponentStorage}
+### OpenComponentStorage {#StorageAdmin.OpenComponentStorage}
 
 <p>Opens the isolated directory for the given component. The open request will fail if
 the given component's storage has not been provisioned yet.</p>
@@ -533,7 +533,7 @@ the given component's storage has not been provisioned yet.</p>
 <p>An interface implemented by ComponentManager that requests the
 ComponentManager stop all components and exit.</p>
 
-### Shutdown {#fuchsia.sys2/SystemController.Shutdown}
+### Shutdown {#SystemController.Shutdown}
 
 <p>Stop all components, return an empty result, close this protocol's
 channel, and exit ComponentManager. If this is the root ComponentManager
@@ -561,7 +561,7 @@ its notion of <em>roughly</em>, and may provide a configuration API to tune this
 has a <code>WorkId</code> that is unique with respect to scheduled work items belonging to the same
 component instance.</p>
 
-### CancelWork {#fuchsia.sys2/WorkScheduler.CancelWork}
+### CancelWork {#WorkScheduler.CancelWork}
 
 <p>Cancel the scheduled work item specified by <code>work_id</code>.</p>
 
@@ -586,7 +586,7 @@ component instance.</p>
             </td>
         </tr></table>
 
-### ScheduleWork {#fuchsia.sys2/WorkScheduler.ScheduleWork}
+### ScheduleWork {#WorkScheduler.ScheduleWork}
 
 <p>Schedule a new work item identified by <code>work_id</code>. The work item is to be scheduled roughly
 at the time corresponding to <code>work_request.start</code>. When <code>work_request.period</code> is specified,
@@ -629,7 +629,7 @@ would be scheduled in the next <code>batch_period</code>, at which point it will
 deadline. This strategy ensures that each work item is dispatched approximately within
 <code>batch_period</code> of its deadline.</p>
 
-### GetBatchPeriod {#fuchsia.sys2/WorkSchedulerControl.GetBatchPeriod}
+### GetBatchPeriod {#WorkSchedulerControl.GetBatchPeriod}
 
 <p>Get the current period between <code>WorkScheduler</code> attempts to dispatch a batch of work.
 <code>batch_period</code> is a non-negative 64-bit integer in the range [0, 2^63-1], representing a
@@ -651,7 +651,7 @@ number of nanoseconds between dispatching batches of work.</p>
             </td>
         </tr></table>
 
-### SetBatchPeriod {#fuchsia.sys2/WorkSchedulerControl.SetBatchPeriod}
+### SetBatchPeriod {#WorkSchedulerControl.SetBatchPeriod}
 
 <p>Set the current period between <code>WorkScheduler</code> attempts to batch and dispatch a batch of
 work. <code>batch_period</code> is a non-negative 64-bit integer in the range [0, 2^63-1], representing
@@ -687,7 +687,7 @@ the scheduled work item identified by <code>work_id</code>.</p>
 <p>Note: The intent of exposing this service is to expose it to the <code>WorkScheduler</code> service
 provider (i.e., the framework) and no one else.</p>
 
-### DoWork {#fuchsia.sys2/Worker.DoWork}
+### DoWork {#Worker.DoWork}
 
 
 #### Request

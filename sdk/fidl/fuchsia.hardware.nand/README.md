@@ -19,7 +19,7 @@ fail, and corrected_bit_flips will be undefined.</p>
 *Defined in [fuchsia.hardware.nand/nand.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.nand/nand.fidl;l=108)*
 
 
-### GetFactoryBadBlockList {#fuchsia.hardware.nand/Nand.GetFactoryBadBlockList}
+### GetFactoryBadBlockList {#Nand.GetFactoryBadBlockList}
 
 <p>Gets the list of bad erase blocks, as reported by the nand manufacturer.
 This should only be called before writing any data to the nand, and the
@@ -47,7 +47,7 @@ bad after they've been in use.</p>
             </td>
         </tr></table>
 
-### Query {#fuchsia.hardware.nand/Nand.Query}
+### Query {#Nand.Query}
 
 <p>Obtains the parameters of the nand device and the required
 size of |NandOperation|. The |NandOperation| submitted via Queue() must have
@@ -75,7 +75,7 @@ structure for the use of the driver.</p>
             </td>
         </tr></table>
 
-### Queue {#fuchsia.hardware.nand/Nand.Queue}
+### Queue {#Nand.Queue}
 
 <p>Submits an IO request for processing. Success or failure will be reported
 via the callback. The callback may be called before the Queue() method returns.
@@ -113,7 +113,7 @@ driver should return ZX_ERR_IO_DATA_INTEGRITY.</p>
 *Defined in [fuchsia.hardware.nand/ram-nand.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.nand/ram-nand.fidl;l=80)*
 
 
-### Unlink {#fuchsia.hardware.nand/RamNand.Unlink}
+### Unlink {#RamNand.Unlink}
 
 <p>Removes the device.</p>
 
@@ -137,7 +137,7 @@ driver should return ZX_ERR_IO_DATA_INTEGRITY.</p>
 *Defined in [fuchsia.hardware.nand/ram-nand.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.nand/ram-nand.fidl;l=73)*
 
 
-### CreateDevice {#fuchsia.hardware.nand/RamNandCtl.CreateDevice}
+### CreateDevice {#RamNandCtl.CreateDevice}
 
 <p>Creates a new ram-nand device. On success, returns the device's name (not the full
 topological name, just the last component).</p>

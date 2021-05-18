@@ -12,7 +12,7 @@
 to an unbound physical camera, however the &quot;Rebind&quot; method can be used to create multiple
 connections to it to be used by a coordinated set of clients.</p>
 
-### ConnectToStream {#fuchsia.camera3/Device.ConnectToStream}
+### ConnectToStream {#Device.ConnectToStream}
 
 <p>Connects to the Stream at the provided index. If any clients already exist for this stream,
 the request is closed with the ZX_ERR_ALREADY_BOUND epitaph.</p>
@@ -34,7 +34,7 @@ the request is closed with the ZX_ERR_ALREADY_BOUND epitaph.</p>
 
 
 
-### GetConfigurations {#fuchsia.camera3/Device.GetConfigurations}
+### GetConfigurations {#Device.GetConfigurations}
 
 <p>Returns a list of configurations supported by the camera. All cameras will have at least
 one configuration. The values returned are immutable - they will not change for the
@@ -56,7 +56,7 @@ lifetime of the client's connection to the Camera.</p>
             </td>
         </tr></table>
 
-### GetConfigurations2 {#fuchsia.camera3/Device.GetConfigurations2}
+### GetConfigurations2 {#Device.GetConfigurations2}
 
 <p>Returns a list of configurations supported by the camera. All cameras will have at least
 one configuration. The values returned are immutable - they will not change for the
@@ -78,7 +78,7 @@ lifetime of the client's connection to the Camera.</p>
             </td>
         </tr></table>
 
-### GetIdentifier {#fuchsia.camera3/Device.GetIdentifier}
+### GetIdentifier {#Device.GetIdentifier}
 
 <p>Returns an identifier for the camera. If present, identical devices on different systems
 will have the same identifier. Clients may use this to determine if additional semantics
@@ -100,7 +100,7 @@ known a priori for a given device apply to the current camera.</p>
             </td>
         </tr></table>
 
-### Rebind {#fuchsia.camera3/Device.Rebind}
+### Rebind {#Device.Rebind}
 
 <p>Request another connection to this Device. This allows a client to delegate different
 operations to different coordinated clients.</p>
@@ -117,7 +117,7 @@ operations to different coordinated clients.</p>
 
 
 
-### SetCurrentConfiguration {#fuchsia.camera3/Device.SetCurrentConfiguration}
+### SetCurrentConfiguration {#Device.SetCurrentConfiguration}
 
 <p>Sets the configuration using the provided index. Calling this method disconnects any
 existing Stream clients associated with this camera. An epitaph of ZX_OK
@@ -135,7 +135,7 @@ will be sent for any connected Stream clients on closing.</p>
 
 
 
-### SetSoftwareMuteState {#fuchsia.camera3/Device.SetSoftwareMuteState}
+### SetSoftwareMuteState {#Device.SetSoftwareMuteState}
 
 <p>Sets the current camera's software mute state. When transitioning to the muted state, this
 method returns when the camera has successfully ceased sending new frames to stream
@@ -157,7 +157,7 @@ clients. When transitioning to the unmuted state, this method returns immediatel
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### WatchCurrentConfiguration {#fuchsia.camera3/Device.WatchCurrentConfiguration}
+### WatchCurrentConfiguration {#Device.WatchCurrentConfiguration}
 
 <p>Returns the index of the current configuration when it has changed from a previously
 returned configuration, or is called by a client for the first time.</p>
@@ -178,7 +178,7 @@ returned configuration, or is called by a client for the first time.</p>
             </td>
         </tr></table>
 
-### WatchMuteState {#fuchsia.camera3/Device.WatchMuteState}
+### WatchMuteState {#Device.WatchMuteState}
 
 <p>Returns the camera's current mute state when it has changed from a previously returned
 state, or is called by a client for the first time. A camera may be muted using
@@ -215,7 +215,7 @@ which will allow multiple instances of the same protocol to exist side-by-side. 
 not required to maintain a connection to the Watcher in order to use established Camera
 connections.</p>
 
-### ConnectToDevice {#fuchsia.camera3/DeviceWatcher.ConnectToDevice}
+### ConnectToDevice {#DeviceWatcher.ConnectToDevice}
 
 <p>Acquires a camera interface for the given ID. If any clients already exist for this camera,
 the request is closed with the ZX_ERR_ALREADY_BOUND epitaph.</p>
@@ -237,7 +237,7 @@ the request is closed with the ZX_ERR_ALREADY_BOUND epitaph.</p>
 
 
 
-### WatchDevices {#fuchsia.camera3/DeviceWatcher.WatchDevices}
+### WatchDevices {#DeviceWatcher.WatchDevices}
 
 <p>Returns a list of available camera IDs when it has changed from the previously returned
 list of IDs, or when it is called by a client for the first time. The returned list may be
@@ -274,7 +274,7 @@ is temporary on such a platform.</p>
 <p>A Stream represents timing, sequencing, and other camera-specific properties applied to a buffer
 collection.</p>
 
-### GetNextFrame {#fuchsia.camera3/Stream.GetNextFrame}
+### GetNextFrame {#Stream.GetNextFrame}
 
 <p>See GetNextFrame2.</p>
 
@@ -294,7 +294,7 @@ collection.</p>
             </td>
         </tr></table>
 
-### GetNextFrame2 {#fuchsia.camera3/Stream.GetNextFrame2}
+### GetNextFrame2 {#Stream.GetNextFrame2}
 
 <p>Request the next available frame for this stream that has not yet been acquired by the
 current client. Multiple participating clients may concurrently hold the same frame. Returns
@@ -319,7 +319,7 @@ return only after the negotiation is complete and a new collection is available.
             </td>
         </tr></table>
 
-### GetProperties {#fuchsia.camera3/Stream.GetProperties}
+### GetProperties {#Stream.GetProperties}
 
 <p>Gets the properties associated with this stream. The value returned is identical to the one
 corresponding to this stream as returned by |Device.GetConfigurations|.</p>
@@ -340,7 +340,7 @@ corresponding to this stream as returned by |Device.GetConfigurations|.</p>
             </td>
         </tr></table>
 
-### GetProperties2 {#fuchsia.camera3/Stream.GetProperties2}
+### GetProperties2 {#Stream.GetProperties2}
 
 <p>Gets the properties associated with this stream. The value returned is identical to the one
 corresponding to this stream as returned by |Device.GetConfigurations|.</p>
@@ -361,7 +361,7 @@ corresponding to this stream as returned by |Device.GetConfigurations|.</p>
             </td>
         </tr></table>
 
-### Rebind {#fuchsia.camera3/Stream.Rebind}
+### Rebind {#Stream.Rebind}
 
 <p>Request another connection to this Stream. This allows a client to delegate different
 operations to different coordinated clients, or have multiple clients concurrently observe
@@ -379,7 +379,7 @@ frames produced by the stream.</p>
 
 
 
-### SetBufferCollection {#fuchsia.camera3/Stream.SetBufferCollection}
+### SetBufferCollection {#Stream.SetBufferCollection}
 
 <p>If non-null, requests renegotiation of the buffer collection backing this stream, and
 identifies this client as a participant in buffer negotiation. If null, identifies this
@@ -400,7 +400,7 @@ respond to current and future renegotiation requests.</p>
 
 
 
-### SetCropRegion {#fuchsia.camera3/Stream.SetCropRegion}
+### SetCropRegion {#Stream.SetCropRegion}
 
 <p>Sets the Stream's crop region to the provided region, with the top-left of the image
 represented by (0,0) and the bottom-right of the image represented by (1,1). The resulting
@@ -423,7 +423,7 @@ ZX_ERR_NOT_SUPPORTED epitaph.</p>
 
 
 
-### SetResolution {#fuchsia.camera3/Stream.SetResolution}
+### SetResolution {#Stream.SetResolution}
 
 <p>Sets the resolution of the stream to the provided value. If the implementation does not
 precisely support the provided value, it will be expanded to the minimum resolution that
@@ -441,7 +441,7 @@ exceeds the provided resolution.</p>
 
 
 
-### WatchBufferCollection {#fuchsia.camera3/Stream.WatchBufferCollection}
+### WatchBufferCollection {#Stream.WatchBufferCollection}
 
 <p>Returns when the server or any buffer negotiation participant (including the current client)
 requires buffer renegotiation, and the current client is registered as a participant. Frame
@@ -466,7 +466,7 @@ their |fuchsia.sysmem.BufferMemoryConstraints|.</p>
             </td>
         </tr></table>
 
-### WatchCropRegion {#fuchsia.camera3/Stream.WatchCropRegion}
+### WatchCropRegion {#Stream.WatchCropRegion}
 
 <p>Returns the crop region if it has changed from a previously returned value, or is called by
 a client for the first time. Frame callbacks received after receiving this callback reflect
@@ -488,7 +488,7 @@ the use of the new region. See SetCropRegion for a description of the region par
             </td>
         </tr></table>
 
-### WatchOrientation {#fuchsia.camera3/Stream.WatchOrientation}
+### WatchOrientation {#Stream.WatchOrientation}
 
 <p>Returns the orientation if it has changed from a previously returned value, or is called by
 a client for the first time. Frame callbacks received after receiving this callback reflect
@@ -510,7 +510,7 @@ the new orientation.</p>
             </td>
         </tr></table>
 
-### WatchResolution {#fuchsia.camera3/Stream.WatchResolution}
+### WatchResolution {#Stream.WatchResolution}
 
 <p>Returns the resolution if it has changed from a previously returned value, or is called by
 a client for the first time. Frame callbacks received after receiving this callback reflect

@@ -9,7 +9,7 @@
 *Defined in [fuchsia.hardware.pwm/pwm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.pwm/pwm.fidl;l=37)*
 
 
-### Disable {#fuchsia.hardware.pwm/Pwm.Disable}
+### Disable {#Pwm.Disable}
 
 <p>Disables the PWM.
 @Returns : |s| : ZX_OK  if success.</p>
@@ -30,7 +30,7 @@
             </td>
         </tr></table>
 
-### Enable {#fuchsia.hardware.pwm/Pwm.Enable}
+### Enable {#Pwm.Enable}
 
 <p>Enables the PWM.
 @Returns : |s| : ZX_OK if success.</p>
@@ -51,7 +51,7 @@
             </td>
         </tr></table>
 
-### GetConfig {#fuchsia.hardware.pwm/Pwm.GetConfig}
+### GetConfig {#Pwm.GetConfig}
 
 <p>Gets the current config of the PWM.
 @Returns : |s| : ZX_OK if success.
@@ -78,7 +78,7 @@
             </td>
         </tr></table>
 
-### SetConfig {#fuchsia.hardware.pwm/Pwm.SetConfig}
+### SetConfig {#Pwm.SetConfig}
 
 <p>Sets the configurations of the PWM
 |config| : Configurations.
@@ -109,7 +109,7 @@
 *Defined in [fuchsia.hardware.pwm/pwm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.pwm/pwm.fidl;l=58)*
 
 
-### Disable {#fuchsia.hardware.pwm/PwmImpl.Disable}
+### Disable {#PwmImpl.Disable}
 
 <p>Disables the PWM.
 |idx| : Index of requested PWM.
@@ -136,7 +136,7 @@
             </td>
         </tr></table>
 
-### Enable {#fuchsia.hardware.pwm/PwmImpl.Enable}
+### Enable {#PwmImpl.Enable}
 
 <p>Enables the PWM.
 |idx| : Index of requested PWM.
@@ -163,7 +163,7 @@
             </td>
         </tr></table>
 
-### GetConfig {#fuchsia.hardware.pwm/PwmImpl.GetConfig}
+### GetConfig {#PwmImpl.GetConfig}
 
 <p>Gets the current config of the PWM.
 |idx| : Index of requested PWM.
@@ -196,7 +196,7 @@
             </td>
         </tr></table>
 
-### SetConfig {#fuchsia.hardware.pwm/PwmImpl.SetConfig}
+### SetConfig {#PwmImpl.SetConfig}
 
 <p>Sets the configurations of the PWM.
 |idx| : Index of requested PWM.

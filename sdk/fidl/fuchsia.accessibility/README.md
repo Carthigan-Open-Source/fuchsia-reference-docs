@@ -11,7 +11,7 @@
 <p>Allows a presentation owner to register a handler for color transforms. This API is implemented
 by the Accessibility manager and called by Root Presenter.</p>
 
-### RegisterColorTransformHandler {#fuchsia.accessibility/ColorTransform.RegisterColorTransformHandler}
+### RegisterColorTransformHandler {#ColorTransform.RegisterColorTransformHandler}
 
 <p>Registers a handler for changes in the color transform configuration.</p>
 
@@ -33,7 +33,7 @@ by the Accessibility manager and called by Root Presenter.</p>
 <p>Handler implemented by the owner of the presentation. Accessibility manager uses this protocol
 to make changes to the screen's color transform.</p>
 
-### SetColorTransformConfiguration {#fuchsia.accessibility/ColorTransformHandler.SetColorTransformConfiguration}
+### SetColorTransformConfiguration {#ColorTransformHandler.SetColorTransformConfiguration}
 
 <p>Called when the color transform configuration has changed.</p>
 
@@ -59,7 +59,7 @@ to make changes to the screen's color transform.</p>
 <p>Exposes a privileged magnifier API for camera control, typically on a
 <code>fuchsia.ui.policy.Presentation</code>.</p>
 
-### SetClipSpaceTransform {#fuchsia.accessibility/MagnificationHandler.SetClipSpaceTransform}
+### SetClipSpaceTransform {#MagnificationHandler.SetClipSpaceTransform}
 
 <p>Sets clip-space x-offset, y-offset, and scale for the presentation.
 x and y are in Vulkan NDC and are applied after scaling, which occurs
@@ -97,7 +97,7 @@ natural state.</p>
 *Defined in [fuchsia.accessibility/magnifier.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility/magnifier.fidl;l=19)*
 
 
-### RegisterHandler {#fuchsia.accessibility/Magnifier.RegisterHandler}
+### RegisterHandler {#Magnifier.RegisterHandler}
 
 <p>Registers the camera control to be used for applying magnification. If
 a previous handler had been registered, that handler is dropped.</p>

@@ -9,7 +9,7 @@
 *Defined in [fuchsia.deprecatedtimezone/deprecated_time_zone.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.deprecatedtimezone/deprecated_time_zone.fidl;l=18)*
 
 
-### GetTimezoneId {#fuchsia.deprecatedtimezone/Timezone.GetTimezoneId}
+### GetTimezoneId {#Timezone.GetTimezoneId}
 
 <p>Gets the timezone ID string.</p>
 
@@ -29,7 +29,7 @@
             </td>
         </tr></table>
 
-### GetTimezoneOffsetMinutes {#fuchsia.deprecatedtimezone/Timezone.GetTimezoneOffsetMinutes}
+### GetTimezoneOffsetMinutes {#Timezone.GetTimezoneOffsetMinutes}
 
 <p>Returns local timezone offset (in minutes from UTC. Can be negative) for
 the supplied number of milliseconds since the Unix epoch. Returns a
@@ -61,7 +61,7 @@ non-zero DST offset when appropriate.</p>
             </td>
         </tr></table>
 
-### SetTimezone {#fuchsia.deprecatedtimezone/Timezone.SetTimezone}
+### SetTimezone {#Timezone.SetTimezone}
 
 <p>Sets the timezone for the machine based on an ICU ID.</p>
 
@@ -86,7 +86,7 @@ non-zero DST offset when appropriate.</p>
             </td>
         </tr></table>
 
-### Watch {#fuchsia.deprecatedtimezone/Timezone.Watch}
+### Watch {#Timezone.Watch}
 
 <p>Watches for updates to the timezone ID.</p>
 
@@ -106,7 +106,7 @@ non-zero DST offset when appropriate.</p>
 *Defined in [fuchsia.deprecatedtimezone/deprecated_time_zone.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.deprecatedtimezone/deprecated_time_zone.fidl;l=35)*
 
 
-### OnTimezoneOffsetChange {#fuchsia.deprecatedtimezone/TimezoneWatcher.OnTimezoneOffsetChange}
+### OnTimezoneOffsetChange {#TimezoneWatcher.OnTimezoneOffsetChange}
 
 <p>When the timezone changes, returns the new timezone ID.</p>
 

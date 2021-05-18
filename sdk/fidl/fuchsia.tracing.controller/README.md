@@ -18,7 +18,7 @@ themselves.  For example, it does not try to check argument lengths in
 events.  This ensures that the trace format can be extended without needing
 to modify the trace controller.</p>
 
-### GetKnownCategories {#fuchsia.tracing.controller/Controller.GetKnownCategories}
+### GetKnownCategories {#Controller.GetKnownCategories}
 
 
 #### Request
@@ -37,7 +37,7 @@ to modify the trace controller.</p>
             </td>
         </tr></table>
 
-### GetProviders {#fuchsia.tracing.controller/Controller.GetProviders}
+### GetProviders {#Controller.GetProviders}
 
 <p>Return the set of registered providers.</p>
 
@@ -57,7 +57,7 @@ to modify the trace controller.</p>
             </td>
         </tr></table>
 
-### InitializeTracing {#fuchsia.tracing.controller/Controller.InitializeTracing}
+### InitializeTracing {#Controller.InitializeTracing}
 
 <p>Requests to initialize tracing with the specified <code>config</code>.</p>
 <p>A bad request will terminate the connection.</p>
@@ -82,7 +82,7 @@ are delimited by metadata records within the stream.</p>
 
 
 
-### OnSessionStateChange {#fuchsia.tracing.controller/Controller.OnSessionStateChange}
+### OnSessionStateChange {#Controller.OnSessionStateChange}
 
 <p>Event sent when the session state changes.</p>
 
@@ -98,7 +98,7 @@ are delimited by metadata records within the stream.</p>
             </td>
         </tr></table>
 
-### StartTracing {#fuchsia.tracing.controller/Controller.StartTracing}
+### StartTracing {#Controller.StartTracing}
 
 <p>Requests to start tracing with the specified <code>options</code>.</p>
 <p>If tracing has already started then the request is ignored,
@@ -131,7 +131,7 @@ providers are started.</p>
             </td>
         </tr></table>
 
-### StopTracing {#fuchsia.tracing.controller/Controller.StopTracing}
+### StopTracing {#Controller.StopTracing}
 
 <p>Requests to stop tracing.</p>
 <p>If tracing has already stopped then this does nothing.
@@ -154,7 +154,7 @@ start tracing again.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### TerminateTracing {#fuchsia.tracing.controller/Controller.TerminateTracing}
+### TerminateTracing {#Controller.TerminateTracing}
 
 <p>Requests to terminate tracing.</p>
 <p>If tracing has not yet stopped it is stopped first.
@@ -183,7 +183,7 @@ until finished, then closes the output.</p>
             </td>
         </tr></table>
 
-### WatchAlert {#fuchsia.tracing.controller/Controller.WatchAlert}
+### WatchAlert {#Controller.WatchAlert}
 
 <p>Returns the next alert when it arrives.</p>
 

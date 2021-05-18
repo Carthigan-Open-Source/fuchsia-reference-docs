@@ -9,7 +9,7 @@
 *Defined in [fuchsia.starnix.developer/developer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.starnix.developer/developer.fidl;l=21)*
 
 
-### Start {#fuchsia.starnix.developer/Manager.Start}
+### Start {#Manager.Start}
 
 
 #### Request
@@ -28,7 +28,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### StartShell {#fuchsia.starnix.developer/Manager.StartShell}
+### StartShell {#Manager.StartShell}
 
 
 #### Request
@@ -52,7 +52,7 @@
 *Defined in [fuchsia.starnix.developer/developer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.starnix.developer/developer.fidl;l=16)*
 
 
-### OnTerminated {#fuchsia.starnix.developer/ShellController.OnTerminated}
+### OnTerminated {#ShellController.OnTerminated}
 
 
 

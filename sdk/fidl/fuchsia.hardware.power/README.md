@@ -9,7 +9,7 @@
 *Defined in [fuchsia.hardware.power/power.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.power/power.fidl;l=15)*
 
 
-### GetCurrentVoltage {#fuchsia.hardware.power/Power.GetCurrentVoltage}
+### GetCurrentVoltage {#Power.GetCurrentVoltage}
 
 <p>Get current voltage in uV.</p>
 
@@ -39,7 +39,7 @@
             </td>
         </tr></table>
 
-### GetPowerDomainStatus {#fuchsia.hardware.power/Power.GetPowerDomainStatus}
+### GetPowerDomainStatus {#Power.GetPowerDomainStatus}
 
 <p>Get power domain status</p>
 
@@ -64,7 +64,7 @@
             </td>
         </tr></table>
 
-### GetSupportedVoltageRange {#fuchsia.hardware.power/Power.GetSupportedVoltageRange}
+### GetSupportedVoltageRange {#Power.GetSupportedVoltageRange}
 
 <p>Get Supported Voltage Range. min and max are in micorVolts(uV)</p>
 
@@ -94,7 +94,7 @@
             </td>
         </tr></table>
 
-### ReadPmicCtrlReg {#fuchsia.hardware.power/Power.ReadPmicCtrlReg}
+### ReadPmicCtrlReg {#Power.ReadPmicCtrlReg}
 
 <p>Read ctrl register of PMIC</p>
 
@@ -124,7 +124,7 @@
             </td>
         </tr></table>
 
-### RegisterPowerDomain {#fuchsia.hardware.power/Power.RegisterPowerDomain}
+### RegisterPowerDomain {#Power.RegisterPowerDomain}
 
 <p>Register the callee for this power domain. The callee will be registered until
 UnregisterPowerDomain is called. Any voltage changes to the power domain will
@@ -158,7 +158,7 @@ GetSupportedVoltageRange), the callee will be registered with the supported volt
             </td>
         </tr></table>
 
-### RequestVoltage {#fuchsia.hardware.power/Power.RequestVoltage}
+### RequestVoltage {#Power.RequestVoltage}
 
 <p>Request a particular voltage. The actual_voltage is the voltage that the power domain
 is transitioned to after considering supported voltage ranges of all the registered
@@ -190,7 +190,7 @@ dependents. &quot;voltage&quot; should be in uV.</p>
             </td>
         </tr></table>
 
-### UnregisterPowerDomain {#fuchsia.hardware.power/Power.UnregisterPowerDomain}
+### UnregisterPowerDomain {#Power.UnregisterPowerDomain}
 
 <p>Unregister the callee for this power domain. The callee will no longer be considered as
 a dependent of this power domain.</p>
@@ -211,7 +211,7 @@ a dependent of this power domain.</p>
             </td>
         </tr></table>
 
-### WritePmicCtrlReg {#fuchsia.hardware.power/Power.WritePmicCtrlReg}
+### WritePmicCtrlReg {#Power.WritePmicCtrlReg}
 
 <p>Write to ctrl register of PMIC</p>
 

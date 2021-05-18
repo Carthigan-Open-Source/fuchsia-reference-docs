@@ -9,7 +9,7 @@
 *Defined in [fuchsia.net.stack/stack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.stack/stack.fidl;l=213)*
 
 
-### SetLogLevel {#fuchsia.net.stack/Log.SetLogLevel}
+### SetLogLevel {#Log.SetLogLevel}
 
 <p>Dynamically set a syslog level.</p>
 
@@ -34,7 +34,7 @@
             </td>
         </tr></table>
 
-### SetLogPackets {#fuchsia.net.stack/Log.SetLogPackets}
+### SetLogPackets {#Log.SetLogPackets}
 
 <p>Dynamically set packet logging.</p>
 
@@ -58,7 +58,7 @@
 *Defined in [fuchsia.net.stack/stack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.stack/stack.fidl;l=144)*
 
 
-### AddEthernetInterface {#fuchsia.net.stack/Stack.AddEthernetInterface}
+### AddEthernetInterface {#Stack.AddEthernetInterface}
 
 <p>Add an Ethernet interface to the network stack. On success, returns the identifier assigned
 by the stack for use in subsequent calls.</p>
@@ -89,7 +89,7 @@ by the stack for use in subsequent calls.</p>
             </td>
         </tr></table>
 
-### AddForwardingEntry {#fuchsia.net.stack/Stack.AddForwardingEntry}
+### AddForwardingEntry {#Stack.AddForwardingEntry}
 
 <p>Add a new entry to the forwarding table.</p>
 <p>If the table already contains an entry with the same subnet and destination, an already
@@ -116,7 +116,7 @@ exists error is returned.</p>
             </td>
         </tr></table>
 
-### AddInterface {#fuchsia.net.stack/Stack.AddInterface}
+### AddInterface {#Stack.AddInterface}
 
 <p>Add a new interface to the network stack backed by the provided <code>DeviceDefinition</code>. On
 success, returns the identifier assigned by the stack for use in subsequent calls.</p>
@@ -147,7 +147,7 @@ success, returns the identifier assigned by the stack for use in subsequent call
             </td>
         </tr></table>
 
-### AddInterfaceAddress {#fuchsia.net.stack/Stack.AddInterfaceAddress}
+### AddInterfaceAddress {#Stack.AddInterfaceAddress}
 
 <p>Add an address to the interface. If the interface already has an address of a given type that
 does not allow duplicates, this method will return an error.</p>
@@ -178,7 +178,7 @@ does not allow duplicates, this method will return an error.</p>
             </td>
         </tr></table>
 
-### DelEthernetInterface {#fuchsia.net.stack/Stack.DelEthernetInterface}
+### DelEthernetInterface {#Stack.DelEthernetInterface}
 
 <p>Remove an Ethernet interface from the network stack.</p>
 
@@ -203,7 +203,7 @@ does not allow duplicates, this method will return an error.</p>
             </td>
         </tr></table>
 
-### DelForwardingEntry {#fuchsia.net.stack/Stack.DelForwardingEntry}
+### DelForwardingEntry {#Stack.DelForwardingEntry}
 
 <p>Removes the forwarding entry with the given subnet. This will not affect any overlapping
 subnets (superset or subset) so the subnet must exactly match an entry in the forwarding
@@ -230,7 +230,7 @@ table. If no entry for the subnet exists, an error is returned.</p>
             </td>
         </tr></table>
 
-### DelInterfaceAddress {#fuchsia.net.stack/Stack.DelInterfaceAddress}
+### DelInterfaceAddress {#Stack.DelInterfaceAddress}
 
 <p>Remove the address from the interface. If the address is not assigned to the interface, an
 error is returned.</p>
@@ -261,7 +261,7 @@ error is returned.</p>
             </td>
         </tr></table>
 
-### DisableInterface {#fuchsia.net.stack/Stack.DisableInterface}
+### DisableInterface {#Stack.DisableInterface}
 
 <p>Disable the interface. The stack will no longer process packets after this call.</p>
 
@@ -286,7 +286,7 @@ error is returned.</p>
             </td>
         </tr></table>
 
-### DisableIpForwarding {#fuchsia.net.stack/Stack.DisableIpForwarding}
+### DisableIpForwarding {#Stack.DisableIpForwarding}
 
 <p>Disable IP Forwarding.</p>
 
@@ -301,7 +301,7 @@ error is returned.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### DisablePacketFilter {#fuchsia.net.stack/Stack.DisablePacketFilter}
+### DisablePacketFilter {#Stack.DisablePacketFilter}
 
 <p>Disable the packet filter on a specific interface.</p>
 
@@ -326,7 +326,7 @@ error is returned.</p>
             </td>
         </tr></table>
 
-### EnableInterface {#fuchsia.net.stack/Stack.EnableInterface}
+### EnableInterface {#Stack.EnableInterface}
 
 <p>Enable the interface. Packets may be processed by the stack after this call is processed.</p>
 
@@ -351,7 +351,7 @@ error is returned.</p>
             </td>
         </tr></table>
 
-### EnableIpForwarding {#fuchsia.net.stack/Stack.EnableIpForwarding}
+### EnableIpForwarding {#Stack.EnableIpForwarding}
 
 <p>Enable IP Forwarding.</p>
 
@@ -366,7 +366,7 @@ error is returned.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### EnablePacketFilter {#fuchsia.net.stack/Stack.EnablePacketFilter}
+### EnablePacketFilter {#Stack.EnablePacketFilter}
 
 <p>Enable the packet filter on a specific interface.</p>
 
@@ -391,7 +391,7 @@ error is returned.</p>
             </td>
         </tr></table>
 
-### GetDnsServerWatcher {#fuchsia.net.stack/Stack.GetDnsServerWatcher}
+### GetDnsServerWatcher {#Stack.GetDnsServerWatcher}
 
 <p>Get a <a class='link' href='../fuchsia.net.name/'>fuchsia.net.name</a>/<a class='link' href='../fuchsia.net.name/#DnsServerWatcher'>DnsServerWatcher</a>.</p>
 
@@ -407,7 +407,7 @@ error is returned.</p>
 
 
 
-### GetForwardingTable {#fuchsia.net.stack/Stack.GetForwardingTable}
+### GetForwardingTable {#Stack.GetForwardingTable}
 
 <p>List all the entries in the forwarding table for the network stack.</p>
 
@@ -427,7 +427,7 @@ error is returned.</p>
             </td>
         </tr></table>
 
-### GetInterfaceInfo {#fuchsia.net.stack/Stack.GetInterfaceInfo}
+### GetInterfaceInfo {#Stack.GetInterfaceInfo}
 
 <p>Retrieve info about a specific interface.</p>
 
@@ -452,7 +452,7 @@ error is returned.</p>
             </td>
         </tr></table>
 
-### ListInterfaces {#fuchsia.net.stack/Stack.ListInterfaces}
+### ListInterfaces {#Stack.ListInterfaces}
 
 <p>List all the interfaces available in the network stack.</p>
 

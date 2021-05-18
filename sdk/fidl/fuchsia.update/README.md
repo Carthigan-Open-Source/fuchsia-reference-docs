@@ -20,7 +20,7 @@ update is committed, this means:</p>
 That way, if we discover the newly written version is bad (e.g. it cannot itself
 update), then the system can fall back to the previous committed version.</p>
 
-### IsCurrentSystemCommitted {#fuchsia.update/CommitStatusProvider.IsCurrentSystemCommitted}
+### IsCurrentSystemCommitted {#CommitStatusProvider.IsCurrentSystemCommitted}
 
 <p>Determines whether the currently booted system is committed, and immediately
 returns an EventPair.</p>
@@ -63,7 +63,7 @@ update, or follow the status of ongoing updates.</p>
 <p>The Manager provides a mechanism for checking for updates via the
 <a class='link' href='#Manager.CheckNow'>Manager.CheckNow</a> message.</p>
 
-### CheckNow {#fuchsia.update/Manager.CheckNow}
+### CheckNow {#Manager.CheckNow}
 
 <p>Immediately check for an update, and optionally track the state and
 progress of that update check.</p>
@@ -114,7 +114,7 @@ The <a class='link' href='#Monitor'>Monitor</a>, if provided, will not receive a
             </td>
         </tr></table>
 
-### PerformPendingReboot {#fuchsia.update/Manager.PerformPendingReboot}
+### PerformPendingReboot {#Manager.PerformPendingReboot}
 
 <p>Performs any pending reboot of the system into an updated OS, if an
 update has been staged for the next system startup.</p>
@@ -158,7 +158,7 @@ update was pending reboot.</li>
 should implement this protocol and provide the client end to
 <a class='link' href='#Manager.CheckNow'>Manager.CheckNow</a>.</p>
 
-### OnState {#fuchsia.update/Monitor.OnState}
+### OnState {#Monitor.OnState}
 
 <p>Receives a status update for this update check.</p>
 <p>This request will be called for all state changes, skipping none.

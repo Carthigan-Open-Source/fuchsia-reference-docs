@@ -9,7 +9,7 @@
 *Defined in [fuchsia.hardware.wlanphyimpl/wlanphy-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlanphyimpl/wlanphy-impl.fidl;l=46)*
 
 
-### ClearCountry {#fuchsia.hardware.wlanphyimpl/WlanphyImpl.ClearCountry}
+### ClearCountry {#WlanphyImpl.ClearCountry}
 
 <p>Set device to a world-safe country</p>
 
@@ -29,7 +29,7 @@
             </td>
         </tr></table>
 
-### CreateIface {#fuchsia.hardware.wlanphyimpl/WlanphyImpl.CreateIface}
+### CreateIface {#WlanphyImpl.CreateIface}
 
 <p>Create a new interface with the specified role, returning the interface id.
 Some common error codes are:
@@ -62,7 +62,7 @@ ZX_ERR_NOT_SUPPORTED: device does not support the specified role</p>
             </td>
         </tr></table>
 
-### DestroyIface {#fuchsia.hardware.wlanphyimpl/WlanphyImpl.DestroyIface}
+### DestroyIface {#WlanphyImpl.DestroyIface}
 
 <p>Destroy the interface with the matching id.</p>
 
@@ -87,7 +87,7 @@ ZX_ERR_NOT_SUPPORTED: device does not support the specified role</p>
             </td>
         </tr></table>
 
-### GetCountry {#fuchsia.hardware.wlanphyimpl/WlanphyImpl.GetCountry}
+### GetCountry {#WlanphyImpl.GetCountry}
 
 <p>Read currently configured country. Implementations are advised to read the
 country directly from the firmware, where possible.</p>
@@ -113,7 +113,7 @@ country directly from the firmware, where possible.</p>
             </td>
         </tr></table>
 
-### Query {#fuchsia.hardware.wlanphyimpl/WlanphyImpl.Query}
+### Query {#WlanphyImpl.Query}
 
 <p>Get information about the capabilities of the physical device.</p>
 
@@ -138,7 +138,7 @@ country directly from the firmware, where possible.</p>
             </td>
         </tr></table>
 
-### SetCountry {#fuchsia.hardware.wlanphyimpl/WlanphyImpl.SetCountry}
+### SetCountry {#WlanphyImpl.SetCountry}
 
 <p>Set country with a WlanphyCountry</p>
 

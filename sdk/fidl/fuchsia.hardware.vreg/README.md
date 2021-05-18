@@ -9,7 +9,7 @@
 *Defined in [fuchsia.hardware.vreg/vreg.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.vreg/vreg.fidl;l=28)*
 
 
-### GetRegulatorParams {#fuchsia.hardware.vreg/Vreg.GetRegulatorParams}
+### GetRegulatorParams {#Vreg.GetRegulatorParams}
 
 
 #### Request
@@ -28,7 +28,7 @@
             </td>
         </tr></table>
 
-### GetVoltageStep {#fuchsia.hardware.vreg/Vreg.GetVoltageStep}
+### GetVoltageStep {#Vreg.GetVoltageStep}
 
 
 #### Request
@@ -47,7 +47,7 @@
             </td>
         </tr></table>
 
-### SetVoltageStep {#fuchsia.hardware.vreg/Vreg.SetVoltageStep}
+### SetVoltageStep {#Vreg.SetVoltageStep}
 
 
 #### Request

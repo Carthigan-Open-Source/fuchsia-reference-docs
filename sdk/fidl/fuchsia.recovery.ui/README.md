@@ -11,7 +11,7 @@
 <p>Protocol to watch for changes when a factory reset countdown is started or
 cancelled. An immediate factory reset does not start a countdown.</p>
 
-### Watch {#fuchsia.recovery.ui/FactoryResetCountdown.Watch}
+### Watch {#FactoryResetCountdown.Watch}
 
 <p>Hanging get that returns when a factory reset is scheduled or a
 scheduled factory reset is cancelled. Will return immediately on first

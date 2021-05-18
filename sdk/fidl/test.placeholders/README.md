@@ -9,7 +9,7 @@
 *Defined in [test.placeholders/placeholders.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/testing/fidl/placeholders.test.fidl;l=8)*
 
 
-### EchoString {#test.placeholders/Echo.EchoString}
+### EchoString {#Echo.EchoString}
 
 
 #### Request

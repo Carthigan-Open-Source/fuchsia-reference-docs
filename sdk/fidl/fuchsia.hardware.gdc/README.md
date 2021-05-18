@@ -9,7 +9,7 @@
 *Defined in [fuchsia.hardware.gdc/gdc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.gdc/gdc.fidl;l=16)*
 
 
-### InitTask {#fuchsia.hardware.gdc/Gdc.InitTask}
+### InitTask {#Gdc.InitTask}
 
 
 #### Request
@@ -78,7 +78,7 @@
             </td>
         </tr></table>
 
-### ProcessFrame {#fuchsia.hardware.gdc/Gdc.ProcessFrame}
+### ProcessFrame {#Gdc.ProcessFrame}
 
 
 #### Request
@@ -112,7 +112,7 @@
             </td>
         </tr></table>
 
-### ReleaseFrame {#fuchsia.hardware.gdc/Gdc.ReleaseFrame}
+### ReleaseFrame {#Gdc.ReleaseFrame}
 
 
 #### Request
@@ -132,7 +132,7 @@
 
 
 
-### RemoveTask {#fuchsia.hardware.gdc/Gdc.RemoveTask}
+### RemoveTask {#Gdc.RemoveTask}
 
 
 #### Request
@@ -147,7 +147,7 @@
 
 
 
-### SetOutputResolution {#fuchsia.hardware.gdc/Gdc.SetOutputResolution}
+### SetOutputResolution {#Gdc.SetOutputResolution}
 
 
 #### Request

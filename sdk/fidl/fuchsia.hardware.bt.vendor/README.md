@@ -11,7 +11,7 @@
 <p>The BtVendor protocol may be implemented by vendor drivers to support feature interrogation
 and vendor command encoding.</p>
 
-### EncodeCommand {#fuchsia.hardware.bt.vendor/BtVendor.EncodeCommand}
+### EncodeCommand {#BtVendor.EncodeCommand}
 
 <p>Encodes the vendor HCI command <code>command</code> using <code>params</code> and returns the encoded command as
 a buffer. <code>params</code> must contain the parameter struct for the specified command, as
@@ -49,7 +49,7 @@ Returns an error status if the command is not supported or the paramaters are in
             </td>
         </tr></table>
 
-### GetFeatures {#fuchsia.hardware.bt.vendor/BtVendor.GetFeatures}
+### GetFeatures {#BtVendor.GetFeatures}
 
 <p>Returns bitmask of the features the vendor supports.</p>
 

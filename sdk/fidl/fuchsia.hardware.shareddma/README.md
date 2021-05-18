@@ -9,7 +9,7 @@
 *Defined in [fuchsia.hardware.shareddma/shareddma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.shareddma/shareddma.fidl;l=19)*
 
 
-### Callback {#fuchsia.hardware.shareddma/DmaNotifyCallback.Callback}
+### Callback {#DmaNotifyCallback.Callback}
 
 
 #### Request
@@ -32,7 +32,7 @@
 *Defined in [fuchsia.hardware.shareddma/shareddma.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.shareddma/shareddma.fidl;l=24)*
 
 
-### GetBufferPosition {#fuchsia.hardware.shareddma/SharedDma.GetBufferPosition}
+### GetBufferPosition {#SharedDma.GetBufferPosition}
 
 <p>Returns the current position within memory where is the DMA has written to or read from.</p>
 
@@ -57,7 +57,7 @@
             </td>
         </tr></table>
 
-### GetTransferSize {#fuchsia.hardware.shareddma/SharedDma.GetTransferSize}
+### GetTransferSize {#SharedDma.GetTransferSize}
 
 <p>It must always be assumed that the DMA is in the process of transfering this amount
 of data (accounting for warp around) into or from memory, hence for:
@@ -85,7 +85,7 @@ Memory to device DMAs, it is not safe to write this amount before the buffer pos
             </td>
         </tr></table>
 
-### InitializeAndGetBuffer {#fuchsia.hardware.shareddma/SharedDma.InitializeAndGetBuffer}
+### InitializeAndGetBuffer {#SharedDma.InitializeAndGetBuffer}
 
 <p>Initializes and provides a VMO for memory source or destination.
 Only supports device to memory and memory to device DMAs.
@@ -129,7 +129,7 @@ managed within the shared DMA driver.</p>
             </td>
         </tr></table>
 
-### SetNotifyCallback {#fuchsia.hardware.shareddma/SharedDma.SetNotifyCallback}
+### SetNotifyCallback {#SharedDma.SetNotifyCallback}
 
 <p>Specifies a callback for notifications of state change.</p>
 
@@ -159,7 +159,7 @@ managed within the shared DMA driver.</p>
             </td>
         </tr></table>
 
-### Start {#fuchsia.hardware.shareddma/SharedDma.Start}
+### Start {#SharedDma.Start}
 
 <p>Start DMA</p>
 
@@ -175,7 +175,7 @@ managed within the shared DMA driver.</p>
 
 
 
-### Stop {#fuchsia.hardware.shareddma/SharedDma.Stop}
+### Stop {#SharedDma.Stop}
 
 <p>Stop DMA</p>
 

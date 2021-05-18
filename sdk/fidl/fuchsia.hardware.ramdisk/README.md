@@ -10,7 +10,7 @@
 
 <p>The protocol for interacting with a instance of a ramdisk.</p>
 
-### GetBlockCounts {#fuchsia.hardware.ramdisk/Ramdisk.GetBlockCounts}
+### GetBlockCounts {#Ramdisk.GetBlockCounts}
 
 <p>Returns the number of write requests since the last call to either
 &quot;SleepAfter&quot; or &quot;Wake&quot;.</p>
@@ -36,7 +36,7 @@
             </td>
         </tr></table>
 
-### Grow {#fuchsia.hardware.ramdisk/Ramdisk.Grow}
+### Grow {#Ramdisk.Grow}
 
 <p>Causes the ramdisk size to grow to <code>required_size</code> in bytes.
 If <code>required_size</code> is smaller than the current size an error will be
@@ -63,7 +63,7 @@ returned. <code>required_size</code> must be a multiple of <code>block_size</cod
             </td>
         </tr></table>
 
-### SetFlags {#fuchsia.hardware.ramdisk/Ramdisk.SetFlags}
+### SetFlags {#Ramdisk.SetFlags}
 
 <p>Sets any of the <code>RAMDISK_FLAG_*</code> flags.</p>
 
@@ -88,7 +88,7 @@ returned. <code>required_size</code> must be a multiple of <code>block_size</cod
             </td>
         </tr></table>
 
-### SleepAfter {#fuchsia.hardware.ramdisk/Ramdisk.SleepAfter}
+### SleepAfter {#Ramdisk.SleepAfter}
 
 <p>Causes the ramdisk to sleep after <code>count</code> blocks are written successfully.
 After <code>count</code> blocks are written, requests either wait for the ramdisk to
@@ -116,7 +116,7 @@ be awoken (if RESUME_ON_WAKE has been set), or begin failing immediately.</p>
             </td>
         </tr></table>
 
-### Wake {#fuchsia.hardware.ramdisk/Ramdisk.Wake}
+### Wake {#Ramdisk.Wake}
 
 <p>Wakes a ramdisk, if it was sleeping.</p>
 <p>Resets the block counts being stored by the ramdisk.</p>
@@ -141,7 +141,7 @@ be awoken (if RESUME_ON_WAKE has been set), or begin failing immediately.</p>
 *Defined in [fuchsia.hardware.ramdisk/ramdisk.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ramdisk/ramdisk.fidl;l=75)*
 
 
-### Create {#fuchsia.hardware.ramdisk/RamdiskController.Create}
+### Create {#RamdiskController.Create}
 
 <p>Initializes a new Ramdisk instance with the provided block size and block count.
 Takes an optional <code>type_guid</code>, which may be queried from the ramdisk instance.</p>
@@ -182,7 +182,7 @@ Takes an optional <code>type_guid</code>, which may be queried from the ramdisk 
             </td>
         </tr></table>
 
-### CreateFromVmo {#fuchsia.hardware.ramdisk/RamdiskController.CreateFromVmo}
+### CreateFromVmo {#RamdiskController.CreateFromVmo}
 
 <p>Initializes a new Ramdisk instance from a VMO. Uses a block size of <code>PAGE_SIZE</code>,
 and derives the block count from the size of the VMO.</p>
@@ -213,7 +213,7 @@ and derives the block count from the size of the VMO.</p>
             </td>
         </tr></table>
 
-### CreateFromVmoWithBlockSize {#fuchsia.hardware.ramdisk/RamdiskController.CreateFromVmoWithBlockSize}
+### CreateFromVmoWithBlockSize {#RamdiskController.CreateFromVmoWithBlockSize}
 
 
 #### Request

@@ -10,7 +10,7 @@
 
 <p>Protocol for forwarding messages to Snooper.</p>
 
-### SendMessage {#fuchsia.telephony.snoop/Publisher.SendMessage}
+### SendMessage {#Publisher.SendMessage}
 
 
 #### Request
@@ -30,7 +30,7 @@
 
 <p>Protocol for forwarding Message from Snooper.</p>
 
-### GetDeviceNum {#fuchsia.telephony.snoop/Snooper.GetDeviceNum}
+### GetDeviceNum {#Snooper.GetDeviceNum}
 
 <p>Get number of devices that connect to Snooper.</p>
 
@@ -50,7 +50,7 @@
             </td>
         </tr></table>
 
-### OnMessage {#fuchsia.telephony.snoop/Snooper.OnMessage}
+### OnMessage {#Snooper.OnMessage}
 
 <p>Snoop message which receives by Snooper client.</p>
 

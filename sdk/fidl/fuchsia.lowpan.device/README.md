@@ -12,7 +12,7 @@
 <p>Closing the client end of an instance of this protocol will effectively
 cancel the scan operation.</p>
 
-### Next {#fuchsia.lowpan.device/BeaconInfoStream.Next}
+### Next {#BeaconInfoStream.Next}
 
 <p>Called to fetch the next set of received beacons.</p>
 <p>The last set will have zero items. Once all received
@@ -38,7 +38,7 @@ beacons have been returned, this channel will close.</p>
 *Defined in [fuchsia.lowpan.device/device_counters.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.device/device_counters.fidl;l=7)*
 
 
-### Get {#fuchsia.lowpan.device/Counters.Get}
+### Get {#Counters.Get}
 
 <p>Returns a snapshot of the counters without resetting the counters.</p>
 
@@ -58,7 +58,7 @@ beacons have been returned, this channel will close.</p>
             </td>
         </tr></table>
 
-### Reset {#fuchsia.lowpan.device/Counters.Reset}
+### Reset {#Counters.Reset}
 
 <p>Resets all of the counters to zero returning the counter values
 immediately prior.</p>
@@ -88,7 +88,7 @@ monitor the device.</p>
 <p>Note that aspects of the device that deal with PII must
 be monitored and controlled via the <code>DeviceExtra</code> protocol.</p>
 
-### GetSupportedChannels {#fuchsia.lowpan.device/Device.GetSupportedChannels}
+### GetSupportedChannels {#Device.GetSupportedChannels}
 
 <p>Returns a vector of information about the
 channels supported by this interface.</p>
@@ -109,7 +109,7 @@ channels supported by this interface.</p>
             </td>
         </tr></table>
 
-### GetSupportedNetworkTypes {#fuchsia.lowpan.device/Device.GetSupportedNetworkTypes}
+### GetSupportedNetworkTypes {#Device.GetSupportedNetworkTypes}
 
 <p>Returns the types of networks supported by this interface.</p>
 <p>LoWPAN devices typically only support a single network type,
@@ -132,7 +132,7 @@ network types may be returned.</p>
             </td>
         </tr></table>
 
-### LeaveNetwork {#fuchsia.lowpan.device/Device.LeaveNetwork}
+### LeaveNetwork {#Device.LeaveNetwork}
 
 <p>Bring down the network interface and forget
 all non-volatile details about the current network.</p>
@@ -161,7 +161,7 @@ calling this method does nothing.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### ProvisionNetwork {#fuchsia.lowpan.device/Device.ProvisionNetwork}
+### ProvisionNetwork {#Device.ProvisionNetwork}
 
 <p>Provision the interface for the network described by identity
 and credential. This is similar to <code>JoinNetwork</code>, except that
@@ -203,7 +203,7 @@ will result in the protocol being closed.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### SetActive {#fuchsia.lowpan.device/Device.SetActive}
+### SetActive {#Device.SetActive}
 
 <p>Activate (&quot;bring-up&quot;) or deactivate (&quot;shut-down&quot;) the
 network interface.</p>
@@ -232,7 +232,7 @@ will result in the protocol being closed.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### WatchDeviceState {#fuchsia.lowpan.device/Device.WatchDeviceState}
+### WatchDeviceState {#Device.WatchDeviceState}
 
 <p>Observes changes to the <code>DeviceState</code>.</p>
 <p>First call always returns a snapshot of the current state.
@@ -266,7 +266,7 @@ had happened in-between calls.</p>
 monitor aspects of the LoWPAN device that can, either
 directly or indirectly, leak PII or cryptographic keys.</p>
 
-### CommissionNetwork {#fuchsia.lowpan.device/DeviceExtra.CommissionNetwork}
+### CommissionNetwork {#DeviceExtra.CommissionNetwork}
 
 <p>Attempts to find and join a pre-existing nearby network
 that is configured to accept and provision devices with
@@ -298,7 +298,7 @@ commission operation to be canceled.</p>
 
 
 
-### FormNetwork {#fuchsia.lowpan.device/DeviceExtra.FormNetwork}
+### FormNetwork {#DeviceExtra.FormNetwork}
 
 <p>Forms a new network with the given provisioning parameters.</p>
 <p>Any unspecified fields that are required by the underlying
@@ -334,7 +334,7 @@ commission operation to be canceled.</p>
 
 
 
-### GetCredential {#fuchsia.lowpan.device/DeviceExtra.GetCredential}
+### GetCredential {#DeviceExtra.GetCredential}
 
 <p>Fetches the current credential.</p>
 <p>The returned credential will have originated from a previous call
@@ -358,7 +358,7 @@ then this method returns nothing.</p>
             </td>
         </tr></table>
 
-### JoinNetwork {#fuchsia.lowpan.device/DeviceExtra.JoinNetwork}
+### JoinNetwork {#DeviceExtra.JoinNetwork}
 
 <p>Attempts to join a pre-existing nearby network
 with the given provisioning parameters.</p>
@@ -387,7 +387,7 @@ commission operation to be canceled.</p>
 
 
 
-### StartEnergyScan {#fuchsia.lowpan.device/DeviceExtra.StartEnergyScan}
+### StartEnergyScan {#DeviceExtra.StartEnergyScan}
 
 <p>Starts an energy scan operation.</p>
 <p>This can be used for surveying the spectrum to identify channels
@@ -422,7 +422,7 @@ location information.</p>
 
 
 
-### StartNetworkScan {#fuchsia.lowpan.device/DeviceExtra.StartNetworkScan}
+### StartNetworkScan {#DeviceExtra.StartNetworkScan}
 
 <p>Starts an active network scan operation.</p>
 <p>This scan is used to identify other nearby networks in order
@@ -456,7 +456,7 @@ location information.</p>
 
 
 
-### WatchIdentity {#fuchsia.lowpan.device/DeviceExtra.WatchIdentity}
+### WatchIdentity {#DeviceExtra.WatchIdentity}
 
 <p>Observes changes to the current network identity.</p>
 <p>First call always returns a snapshot of the current identity.
@@ -502,7 +502,7 @@ do not expose PII.</p>
 <p>Note that methods that deal with PII are located in the
 <code>DeviceRouteExtra</code> protocol.</p>
 
-### RegisterExternalRoute {#fuchsia.lowpan.device/DeviceRoute.RegisterExternalRoute}
+### RegisterExternalRoute {#DeviceRoute.RegisterExternalRoute}
 
 <p>Registers an external route to be advertised on the
 current network.</p>
@@ -534,7 +534,7 @@ be closed with the epitaph <code>ZX_ERR_NO_RESOURCES</code>.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### RegisterOnMeshPrefix {#fuchsia.lowpan.device/DeviceRoute.RegisterOnMeshPrefix}
+### RegisterOnMeshPrefix {#DeviceRoute.RegisterOnMeshPrefix}
 
 <p>Registers an on-mesh prefix to be advertised on the
 current network.</p>
@@ -566,7 +566,7 @@ be closed with the epitaph <code>ZX_ERR_NO_RESOURCES</code>.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### UnregisterExternalRoute {#fuchsia.lowpan.device/DeviceRoute.UnregisterExternalRoute}
+### UnregisterExternalRoute {#DeviceRoute.UnregisterExternalRoute}
 
 <p>Unregisters any external route that was previously registered with
 <code>RegisterExternalRoute</code>. It returns once the external route has
@@ -590,7 +590,7 @@ no action is taken.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### UnregisterOnMeshPrefix {#fuchsia.lowpan.device/DeviceRoute.UnregisterOnMeshPrefix}
+### UnregisterOnMeshPrefix {#DeviceRoute.UnregisterOnMeshPrefix}
 
 <p>Unregisters any on-mesh prefix that was previously registered with
 <code>RegisterOnMeshPrefix</code>.  It returns once the on-mesh prefix has
@@ -622,7 +622,7 @@ expose PII.</p>
 <p>Note that methods that do not deal with PII are located in the
 <code>DeviceRoute</code> protocol.</p>
 
-### GetLocalExternalRoutes {#fuchsia.lowpan.device/DeviceRouteExtra.GetLocalExternalRoutes}
+### GetLocalExternalRoutes {#DeviceRouteExtra.GetLocalExternalRoutes}
 
 <p>Returns a vector containing all of the locally added external routes.</p>
 
@@ -642,7 +642,7 @@ expose PII.</p>
             </td>
         </tr></table>
 
-### GetLocalOnMeshPrefixes {#fuchsia.lowpan.device/DeviceRouteExtra.GetLocalOnMeshPrefixes}
+### GetLocalOnMeshPrefixes {#DeviceRouteExtra.GetLocalOnMeshPrefixes}
 
 <p>Returns a vector containing all of the locally added on-mesh prefixes.</p>
 
@@ -667,7 +667,7 @@ expose PII.</p>
 
 <p>Protocol representing a LoWPAN driver instance.</p>
 
-### GetProtocols {#fuchsia.lowpan.device/Driver.GetProtocols}
+### GetProtocols {#Driver.GetProtocols}
 
 <p>Request protocols to control this device.
 Unsupported protocols are closed.</p>
@@ -690,7 +690,7 @@ Unsupported protocols are closed.</p>
 <p>Protocol for returning the results of an energy scan operation.</p>
 <p>Closing the protocol will cancel the associated scan operation.</p>
 
-### Next {#fuchsia.lowpan.device/EnergyScanResultStream.Next}
+### Next {#EnergyScanResultStream.Next}
 
 <p>Called to fetch the next set of energy scan results.</p>
 <p>The last set will have zero items and the protocol will be closed.</p>
@@ -717,7 +717,7 @@ Unsupported protocols are closed.</p>
 <p>Protocol for discovering and resolving LoWPAN interfaces and their
 associated control protocol instances.</p>
 
-### GetDevices {#fuchsia.lowpan.device/Lookup.GetDevices}
+### GetDevices {#Lookup.GetDevices}
 
 <p>Returns the list of all registered LoWPAN device interface names.</p>
 
@@ -737,7 +737,7 @@ associated control protocol instances.</p>
             </td>
         </tr></table>
 
-### LookupDevice {#fuchsia.lowpan.device/Lookup.LookupDevice}
+### LookupDevice {#Lookup.LookupDevice}
 
 <p>Looks up the LoWPAN <code>Device</code> for the given interface name.</p>
 <p>The name of the interface can be learned by calling <code>GetDevices()</code>.</p>
@@ -768,7 +768,7 @@ associated control protocol instances.</p>
             </td>
         </tr></table>
 
-### WatchDevices {#fuchsia.lowpan.device/Lookup.WatchDevices}
+### WatchDevices {#Lookup.WatchDevices}
 
 <p>Observes when devices are added or removed.</p>
 <p>The first call to this method returns immediately with a
@@ -812,7 +812,7 @@ on the server will always have this behavior.</p>
 <p>If there was a problem with the arguments passed to the originating
 function (Join/Form) then the channel will be closed with <code>ZX_ERR_INVALID_ARGS</code>.</p>
 
-### WatchProgress {#fuchsia.lowpan.device/ProvisioningMonitor.WatchProgress}
+### WatchProgress {#ProvisioningMonitor.WatchProgress}
 
 <p>Call this method to receive an update on the provisioning progress.</p>
 <p>When first called, this method will return immediately with the
@@ -845,7 +845,7 @@ the ProvisioningMonitor will close with <code>ZX_OK</code>.</p>
 <p>Protocol for registering LoWPAN interfaces and their
 associated control protocols with the LoWPAN service.</p>
 
-### RegisterDevice {#fuchsia.lowpan.device/Register.RegisterDevice}
+### RegisterDevice {#Register.RegisterDevice}
 
 <p>Registers the given LoWPAN device with the LoWPAN Service
 using the given interface name.</p>

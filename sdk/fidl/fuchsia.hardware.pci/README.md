@@ -9,7 +9,7 @@
 *Defined in [fuchsia.hardware.pci/pci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.pci/pci.fidl;l=52)*
 
 
-### GetDevices {#fuchsia.hardware.pci/Bus.GetDevices}
+### GetDevices {#Bus.GetDevices}
 
 
 #### Request
@@ -28,7 +28,7 @@
             </td>
         </tr></table>
 
-### GetHostBridgeInfo {#fuchsia.hardware.pci/Bus.GetHostBridgeInfo}
+### GetHostBridgeInfo {#Bus.GetHostBridgeInfo}
 
 
 #### Request
@@ -52,7 +52,7 @@
 
 <p>fxbug.dev/33713: Remove the zx_pcie types and implement them here</p>
 
-### AckInterrupt {#fuchsia.hardware.pci/Pci.AckInterrupt}
+### AckInterrupt {#Pci.AckInterrupt}
 
 
 #### Request
@@ -71,7 +71,7 @@
             </td>
         </tr></table>
 
-### ConfigRead16 {#fuchsia.hardware.pci/Pci.ConfigRead16}
+### ConfigRead16 {#Pci.ConfigRead16}
 
 
 #### Request
@@ -100,7 +100,7 @@
             </td>
         </tr></table>
 
-### ConfigRead32 {#fuchsia.hardware.pci/Pci.ConfigRead32}
+### ConfigRead32 {#Pci.ConfigRead32}
 
 
 #### Request
@@ -129,7 +129,7 @@
             </td>
         </tr></table>
 
-### ConfigRead8 {#fuchsia.hardware.pci/Pci.ConfigRead8}
+### ConfigRead8 {#Pci.ConfigRead8}
 
 
 #### Request
@@ -158,7 +158,7 @@
             </td>
         </tr></table>
 
-### ConfigWrite16 {#fuchsia.hardware.pci/Pci.ConfigWrite16}
+### ConfigWrite16 {#Pci.ConfigWrite16}
 
 
 #### Request
@@ -187,7 +187,7 @@
             </td>
         </tr></table>
 
-### ConfigWrite32 {#fuchsia.hardware.pci/Pci.ConfigWrite32}
+### ConfigWrite32 {#Pci.ConfigWrite32}
 
 
 #### Request
@@ -216,7 +216,7 @@
             </td>
         </tr></table>
 
-### ConfigWrite8 {#fuchsia.hardware.pci/Pci.ConfigWrite8}
+### ConfigWrite8 {#Pci.ConfigWrite8}
 
 
 #### Request
@@ -245,7 +245,7 @@
             </td>
         </tr></table>
 
-### ConfigureIrqMode {#fuchsia.hardware.pci/Pci.ConfigureIrqMode}
+### ConfigureIrqMode {#Pci.ConfigureIrqMode}
 
 
 #### Request
@@ -274,7 +274,7 @@
             </td>
         </tr></table>
 
-### EnableBusMaster {#fuchsia.hardware.pci/Pci.EnableBusMaster}
+### EnableBusMaster {#Pci.EnableBusMaster}
 
 
 #### Request
@@ -298,7 +298,7 @@
             </td>
         </tr></table>
 
-### GetBar {#fuchsia.hardware.pci/Pci.GetBar}
+### GetBar {#Pci.GetBar}
 
 
 #### Request
@@ -327,7 +327,7 @@
             </td>
         </tr></table>
 
-### GetBti {#fuchsia.hardware.pci/Pci.GetBti}
+### GetBti {#Pci.GetBti}
 
 
 #### Request
@@ -356,7 +356,7 @@
             </td>
         </tr></table>
 
-### GetDeviceInfo {#fuchsia.hardware.pci/Pci.GetDeviceInfo}
+### GetDeviceInfo {#Pci.GetDeviceInfo}
 
 
 #### Request
@@ -380,7 +380,7 @@
             </td>
         </tr></table>
 
-### GetFirstCapability {#fuchsia.hardware.pci/Pci.GetFirstCapability}
+### GetFirstCapability {#Pci.GetFirstCapability}
 
 
 #### Request
@@ -409,7 +409,7 @@
             </td>
         </tr></table>
 
-### GetFirstExtendedCapability {#fuchsia.hardware.pci/Pci.GetFirstExtendedCapability}
+### GetFirstExtendedCapability {#Pci.GetFirstExtendedCapability}
 
 
 #### Request
@@ -438,7 +438,7 @@
             </td>
         </tr></table>
 
-### GetNextCapability {#fuchsia.hardware.pci/Pci.GetNextCapability}
+### GetNextCapability {#Pci.GetNextCapability}
 
 
 #### Request
@@ -472,7 +472,7 @@
             </td>
         </tr></table>
 
-### GetNextExtendedCapability {#fuchsia.hardware.pci/Pci.GetNextExtendedCapability}
+### GetNextExtendedCapability {#Pci.GetNextExtendedCapability}
 
 
 #### Request
@@ -506,7 +506,7 @@
             </td>
         </tr></table>
 
-### MapInterrupt {#fuchsia.hardware.pci/Pci.MapInterrupt}
+### MapInterrupt {#Pci.MapInterrupt}
 
 
 #### Request
@@ -535,7 +535,7 @@
             </td>
         </tr></table>
 
-### QueryIrqMode {#fuchsia.hardware.pci/Pci.QueryIrqMode}
+### QueryIrqMode {#Pci.QueryIrqMode}
 
 
 #### Request
@@ -564,7 +564,7 @@
             </td>
         </tr></table>
 
-### ResetDevice {#fuchsia.hardware.pci/Pci.ResetDevice}
+### ResetDevice {#Pci.ResetDevice}
 
 
 #### Request
@@ -583,7 +583,7 @@
             </td>
         </tr></table>
 
-### SetIrqMode {#fuchsia.hardware.pci/Pci.SetIrqMode}
+### SetIrqMode {#Pci.SetIrqMode}
 
 
 #### Request

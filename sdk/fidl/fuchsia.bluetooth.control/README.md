@@ -10,7 +10,7 @@
 
 <p>Primary Bluetooth control service to access bluetooth</p>
 
-### Connect {#fuchsia.bluetooth.control/Control.Connect}
+### Connect {#Control.Connect}
 
 <p>Attempt to connect to the remote <code>device_id</code>.</p>
 
@@ -35,7 +35,7 @@
             </td>
         </tr></table>
 
-### Disconnect {#fuchsia.bluetooth.control/Control.Disconnect}
+### Disconnect {#Control.Disconnect}
 
 <p>Disconnect a previously-connected device.
 Note: This does not remove a device bond, see Control::Forget.</p>
@@ -61,7 +61,7 @@ Note: This does not remove a device bond, see Control::Forget.</p>
             </td>
         </tr></table>
 
-### Forget {#fuchsia.bluetooth.control/Control.Forget}
+### Forget {#Control.Forget}
 
 <p>Forget <code>device_id</code> completely, removing all bonding information.
 This will disconnect a device if it is connected.</p>
@@ -87,7 +87,7 @@ This will disconnect a device if it is connected.</p>
             </td>
         </tr></table>
 
-### GetActiveAdapterInfo {#fuchsia.bluetooth.control/Control.GetActiveAdapterInfo}
+### GetActiveAdapterInfo {#Control.GetActiveAdapterInfo}
 
 <p>Returns information on the current active adapter, if it exists.</p>
 
@@ -107,7 +107,7 @@ This will disconnect a device if it is connected.</p>
             </td>
         </tr></table>
 
-### GetAdapters {#fuchsia.bluetooth.control/Control.GetAdapters}
+### GetAdapters {#Control.GetAdapters}
 
 <p>Returns information about all local adapters that are known to the system.</p>
 
@@ -127,7 +127,7 @@ This will disconnect a device if it is connected.</p>
             </td>
         </tr></table>
 
-### GetKnownRemoteDevices {#fuchsia.bluetooth.control/Control.GetKnownRemoteDevices}
+### GetKnownRemoteDevices {#Control.GetKnownRemoteDevices}
 
 <p>Retrieve the set of known remote devices.
 Note: These devices are not guaranteed to still be reachable.</p>
@@ -148,7 +148,7 @@ Note: These devices are not guaranteed to still be reachable.</p>
             </td>
         </tr></table>
 
-### IsBluetoothAvailable {#fuchsia.bluetooth.control/Control.IsBluetoothAvailable}
+### IsBluetoothAvailable {#Control.IsBluetoothAvailable}
 
 <p>Returns whether or not Bluetooth is currently available on the system.</p>
 
@@ -168,7 +168,7 @@ Note: These devices are not guaranteed to still be reachable.</p>
             </td>
         </tr></table>
 
-### OnActiveAdapterChanged {#fuchsia.bluetooth.control/Control.OnActiveAdapterChanged}
+### OnActiveAdapterChanged {#Control.OnActiveAdapterChanged}
 
 <p>Sent when the active adapter has been updated. If <code>active_adapter</code> is
 null, then no adapter is currently active.</p>
@@ -185,7 +185,7 @@ null, then no adapter is currently active.</p>
             </td>
         </tr></table>
 
-### OnAdapterRemoved {#fuchsia.bluetooth.control/Control.OnAdapterRemoved}
+### OnAdapterRemoved {#Control.OnAdapterRemoved}
 
 <p>Sent when an adapter with the given <code>identifier</code> has been removed from
 the system.</p>
@@ -202,7 +202,7 @@ the system.</p>
             </td>
         </tr></table>
 
-### OnAdapterUpdated {#fuchsia.bluetooth.control/Control.OnAdapterUpdated}
+### OnAdapterUpdated {#Control.OnAdapterUpdated}
 
 <p>Sent when an adapter has been updated.</p>
 
@@ -218,7 +218,7 @@ the system.</p>
             </td>
         </tr></table>
 
-### OnDeviceRemoved {#fuchsia.bluetooth.control/Control.OnDeviceRemoved}
+### OnDeviceRemoved {#Control.OnDeviceRemoved}
 
 <p>Sent when a peer is removed.</p>
 
@@ -234,7 +234,7 @@ the system.</p>
             </td>
         </tr></table>
 
-### OnDeviceUpdated {#fuchsia.bluetooth.control/Control.OnDeviceUpdated}
+### OnDeviceUpdated {#Control.OnDeviceUpdated}
 
 <p>Sent when a peer is updated.</p>
 
@@ -250,7 +250,7 @@ the system.</p>
             </td>
         </tr></table>
 
-### Pair {#fuchsia.bluetooth.control/Control.Pair}
+### Pair {#Control.Pair}
 
 <p>Initiate a pairing to the remote <code>id</code> with the given <code>options</code>. Returns an error
 variant of fuchsia.bluetooth.Status if no connected peer with <code>id</code> is found or the pairing
@@ -283,7 +283,7 @@ the PairingOptions.le_security_level is more secure than the current security le
             </td>
         </tr></table>
 
-### RequestDiscovery {#fuchsia.bluetooth.control/Control.RequestDiscovery}
+### RequestDiscovery {#Control.RequestDiscovery}
 
 <p>If <code>discovery</code> is true, active discovery is requested.
 When requesting discovery, general discovery for BR/EDR and LE will be
@@ -313,7 +313,7 @@ If an error occurs when starting discovery, it is reflected in <code>status</cod
             </td>
         </tr></table>
 
-### SetActiveAdapter {#fuchsia.bluetooth.control/Control.SetActiveAdapter}
+### SetActiveAdapter {#Control.SetActiveAdapter}
 
 <p>Sets the local adapter with the given <code>identifier</code> to act as the backing
 adapter for all Bluetooth interfaces.</p>
@@ -339,7 +339,7 @@ adapter for all Bluetooth interfaces.</p>
             </td>
         </tr></table>
 
-### SetDeviceClass {#fuchsia.bluetooth.control/Control.SetDeviceClass}
+### SetDeviceClass {#Control.SetDeviceClass}
 
 <p>Set the Device Class for the active Bluetooth adapter.
 Values are defined in https://www.bluetooth.com/specifications/assigned-numbers/baseband</p>
@@ -365,7 +365,7 @@ Values are defined in https://www.bluetooth.com/specifications/assigned-numbers/
             </td>
         </tr></table>
 
-### SetDiscoverable {#fuchsia.bluetooth.control/Control.SetDiscoverable}
+### SetDiscoverable {#Control.SetDiscoverable}
 
 <p>Set the discoverability of this device.</p>
 
@@ -390,7 +390,7 @@ Values are defined in https://www.bluetooth.com/specifications/assigned-numbers/
             </td>
         </tr></table>
 
-### SetIOCapabilities {#fuchsia.bluetooth.control/Control.SetIOCapabilities}
+### SetIOCapabilities {#Control.SetIOCapabilities}
 
 <p>Set local IO Capabilities to use during pairing.</p>
 
@@ -411,7 +411,7 @@ Values are defined in https://www.bluetooth.com/specifications/assigned-numbers/
 
 
 
-### SetName {#fuchsia.bluetooth.control/Control.SetName}
+### SetName {#Control.SetName}
 
 <p>Sets the public Bluetooth name for this device, or resets to the default
 name if <code>name</code> is not present.</p>
@@ -437,7 +437,7 @@ name if <code>name</code> is not present.</p>
             </td>
         </tr></table>
 
-### SetPairingDelegate {#fuchsia.bluetooth.control/Control.SetPairingDelegate}
+### SetPairingDelegate {#Control.SetPairingDelegate}
 
 <p>Registers a delegate to handle pairing requests.
 Indicate the capability type of the PairingDelegate using <code>in</code> and <code>out</code>.
@@ -471,7 +471,7 @@ Setting a pairing delegate closes the previously assigned pairing Delegate.</p>
 *Defined in [fuchsia.bluetooth.control/pairing_delegate.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.control/pairing_delegate.fidl;l=55)*
 
 
-### OnLocalKeypress {#fuchsia.bluetooth.control/PairingDelegate.OnLocalKeypress}
+### OnLocalKeypress {#PairingDelegate.OnLocalKeypress}
 
 <p>The delegate can send this event to notify the peer of local keypresses
 during pairing using PairingMethod.PASSKEY_ENTRY.</p>
@@ -493,7 +493,7 @@ during pairing using PairingMethod.PASSKEY_ENTRY.</p>
             </td>
         </tr></table>
 
-### OnPairingComplete {#fuchsia.bluetooth.control/PairingDelegate.OnPairingComplete}
+### OnPairingComplete {#PairingDelegate.OnPairingComplete}
 
 <p>Called if the pairing procedure for the device with the given ID is completed.
 This can be due to successful completion or an error (e.g. due to cancellation
@@ -516,7 +516,7 @@ by the peer, a timeout, or disconnection) which is indicated by <code>status</co
 
 
 
-### OnPairingRequest {#fuchsia.bluetooth.control/PairingDelegate.OnPairingRequest}
+### OnPairingRequest {#PairingDelegate.OnPairingRequest}
 
 <p>Called for most pairing requests. The delegate must respond with &quot;true&quot; or &quot;false&quot; to
 either accept or reject the pairing request. If the pairing method requires a passkey
@@ -560,7 +560,7 @@ event has already been sent for <code>device</code>.</p>
             </td>
         </tr></table>
 
-### OnRemoteKeypress {#fuchsia.bluetooth.control/PairingDelegate.OnRemoteKeypress}
+### OnRemoteKeypress {#PairingDelegate.OnRemoteKeypress}
 
 <p>Called to notify keypresses from the peer device during pairing using
 PairingMethod.PASSKEY_DISPLAY.</p>

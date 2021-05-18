@@ -9,7 +9,7 @@
 *Defined in [fuchsia.scheduler/profile.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.scheduler/profile.fidl;l=16)*
 
 
-### GetCpuAffinityProfile {#fuchsia.scheduler/ProfileProvider.GetCpuAffinityProfile}
+### GetCpuAffinityProfile {#ProfileProvider.GetCpuAffinityProfile}
 
 <p>Obtain a handle for a profile that sets CPU affinity.</p>
 <p>TODO(fxbug.dev/40858): This API will be deprecated and removed in the future, use
@@ -41,7 +41,7 @@ SetProfileByRole instead.</p>
             </td>
         </tr></table>
 
-### GetDeadlineProfile {#fuchsia.scheduler/ProfileProvider.GetDeadlineProfile}
+### GetDeadlineProfile {#ProfileProvider.GetDeadlineProfile}
 
 <p>Obtain a deadline profile handle.</p>
 <p>TODO(fxbug.dev/40858): This API will be deprecated and removed in the future, use
@@ -88,7 +88,7 @@ SetProfileByRole instead.</p>
             </td>
         </tr></table>
 
-### GetProfile {#fuchsia.scheduler/ProfileProvider.GetProfile}
+### GetProfile {#ProfileProvider.GetProfile}
 
 <p>Obtain a profile handle.</p>
 <p>TODO(fxbug.dev/40858): This API will be deprecated and removed in the future, use
@@ -125,7 +125,7 @@ SetProfileByRole instead.</p>
             </td>
         </tr></table>
 
-### SetProfileByRole {#fuchsia.scheduler/ProfileProvider.SetProfileByRole}
+### SetProfileByRole {#ProfileProvider.SetProfileByRole}
 
 <p>Sets the given thread's profile based on the requested role. The exact
 parameters of the profile are system dependent and may vary based on

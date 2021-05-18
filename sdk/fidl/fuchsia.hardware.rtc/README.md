@@ -9,7 +9,7 @@
 *Defined in [fuchsia.hardware.rtc/rtc.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.rtc/rtc.fidl;l=20)*
 
 
-### Get {#fuchsia.hardware.rtc/Device.Get}
+### Get {#Device.Get}
 
 <p>Get the current RTC time</p>
 
@@ -29,7 +29,7 @@
             </td>
         </tr></table>
 
-### Set {#fuchsia.hardware.rtc/Device.Set}
+### Set {#Device.Set}
 
 <p>Set the RTC time</p>
 

@@ -11,7 +11,7 @@
 <p>The client guarantees that check_configuration and apply_configuration are always
 made from a single thread. The client makes no other threading guarantees.</p>
 
-### ApplyConfiguration {#fuchsia.hardware.display.controller/DisplayControllerImpl.ApplyConfiguration}
+### ApplyConfiguration {#DisplayControllerImpl.ApplyConfiguration}
 
 <p>Applies the configuration.</p>
 <p>All configurations passed to this function will be derived from configurations which
@@ -43,7 +43,7 @@ callback after doing so.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### CheckConfiguration {#fuchsia.hardware.display.controller/DisplayControllerImpl.CheckConfiguration}
+### CheckConfiguration {#DisplayControllerImpl.CheckConfiguration}
 
 <p>Validates the given configuration.</p>
 <p>The configuration may not include all displays. Omitted displays should be treated as
@@ -89,7 +89,7 @@ TODO: Fix me...</p>
             </td>
         </tr></table>
 
-### GetSingleBufferFramebuffer {#fuchsia.hardware.display.controller/DisplayControllerImpl.GetSingleBufferFramebuffer}
+### GetSingleBufferFramebuffer {#DisplayControllerImpl.GetSingleBufferFramebuffer}
 
 
 #### Request
@@ -118,7 +118,7 @@ TODO: Fix me...</p>
             </td>
         </tr></table>
 
-### GetSysmemConnection {#fuchsia.hardware.display.controller/DisplayControllerImpl.GetSysmemConnection}
+### GetSysmemConnection {#DisplayControllerImpl.GetSysmemConnection}
 
 
 #### Request
@@ -142,7 +142,7 @@ TODO: Fix me...</p>
             </td>
         </tr></table>
 
-### ImportImage {#fuchsia.hardware.display.controller/DisplayControllerImpl.ImportImage}
+### ImportImage {#DisplayControllerImpl.ImportImage}
 
 <p>Imports an image from a buffer collection into the driver. The driver should set
 image-&gt;handle.</p>
@@ -178,7 +178,7 @@ image-&gt;handle.</p>
             </td>
         </tr></table>
 
-### ImportVmoImage {#fuchsia.hardware.display.controller/DisplayControllerImpl.ImportVmoImage}
+### ImportVmoImage {#DisplayControllerImpl.ImportVmoImage}
 
 <p>Imports a VMO backed image into the driver. The driver should set image-&gt;handle. The
 driver does not own the vmo handle passed to this function.</p>
@@ -214,7 +214,7 @@ driver does not own the vmo handle passed to this function.</p>
             </td>
         </tr></table>
 
-### ReleaseImage {#fuchsia.hardware.display.controller/DisplayControllerImpl.ReleaseImage}
+### ReleaseImage {#DisplayControllerImpl.ReleaseImage}
 
 <p>Releases any driver state associated with the given image. The client guarantees that
 any images passed to apply_config will not be released until a vsync occurs with a
@@ -236,7 +236,7 @@ more recent image.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### SetBufferCollectionConstraints {#fuchsia.hardware.display.controller/DisplayControllerImpl.SetBufferCollectionConstraints}
+### SetBufferCollectionConstraints {#DisplayControllerImpl.SetBufferCollectionConstraints}
 
 
 #### Request
@@ -265,7 +265,7 @@ more recent image.</p>
             </td>
         </tr></table>
 
-### SetDisplayControllerInterface {#fuchsia.hardware.display.controller/DisplayControllerImpl.SetDisplayControllerInterface}
+### SetDisplayControllerInterface {#DisplayControllerImpl.SetDisplayControllerInterface}
 
 <p>The function will only be called once, and it will be called before any other
 functions are called.</p>
@@ -286,7 +286,7 @@ functions are called.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### SetEld {#fuchsia.hardware.display.controller/DisplayControllerImpl.SetEld}
+### SetEld {#DisplayControllerImpl.SetEld}
 
 <p>Set ELD for one display.</p>
 <p>This method is called independently from the CheckConfiguration and ApplyConfiguration
@@ -323,7 +323,7 @@ The driver must not retain references to the ELD after this function returns.</p
 <p>The client will not make any <code>ZX_PROTOCOL_DISPLAY_CONTROLLER_IMPL</code> calls into the device
 during these callbacks.</p>
 
-### GetAudioFormat {#fuchsia.hardware.display.controller/DisplayControllerInterface.GetAudioFormat}
+### GetAudioFormat {#DisplayControllerInterface.GetAudioFormat}
 
 
 #### Request
@@ -357,7 +357,7 @@ during these callbacks.</p>
             </td>
         </tr></table>
 
-### OnDisplayVsync {#fuchsia.hardware.display.controller/DisplayControllerInterface.OnDisplayVsync}
+### OnDisplayVsync {#DisplayControllerInterface.OnDisplayVsync}
 
 <p>|timestamp| is the ZX_CLOCK_MONOTONIC timestamp at which the vsync occurred.
 |handles| points to an array of image handles of each framebuffer being
@@ -391,7 +391,7 @@ if the display has no images displayed.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### OnDisplaysChanged {#fuchsia.hardware.display.controller/DisplayControllerInterface.OnDisplaysChanged}
+### OnDisplaysChanged {#DisplayControllerInterface.OnDisplaysChanged}
 
 <p>Callbacks which are invoked when displays are added or removed. |added_display_list| and
 |removed_display_list| point to arrays of the display ids which were added and removed. If

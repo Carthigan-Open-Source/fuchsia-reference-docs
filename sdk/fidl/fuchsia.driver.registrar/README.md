@@ -10,7 +10,7 @@
 
 <p>Protocol for registering additional driver packages with the driver manager.</p>
 
-### Register {#fuchsia.driver.registrar/DriverRegistrar.Register}
+### Register {#DriverRegistrar.Register}
 
 <p>Informs the driver manager that a new driver package is available.
 The driver manager will cache a copy of the driver.</p>

@@ -9,7 +9,7 @@
 *Defined in [fuchsia.hardware.usb.modeswitch/usb-mode-switch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.usb.modeswitch/usb-mode-switch.fidl;l=18)*
 
 
-### SetMode {#fuchsia.hardware.usb.modeswitch/UsbModeSwitch.SetMode}
+### SetMode {#UsbModeSwitch.SetMode}
 
 <p>Sets the current USB mode.</p>
 

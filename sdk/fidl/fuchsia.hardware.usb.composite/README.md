@@ -9,7 +9,7 @@
 *Defined in [fuchsia.hardware.usb.composite/usb-composite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.usb.composite/usb-composite.fidl;l=11)*
 
 
-### ClaimInterface {#fuchsia.hardware.usb.composite/UsbComposite.ClaimInterface}
+### ClaimInterface {#UsbComposite.ClaimInterface}
 
 <p>Marks the interface as claimed and appends the interface descriptor to the
 interface's existing descriptors.</p>
@@ -40,7 +40,7 @@ interface's existing descriptors.</p>
             </td>
         </tr></table>
 
-### GetAdditionalDescriptorLength {#fuchsia.hardware.usb.composite/UsbComposite.GetAdditionalDescriptorLength}
+### GetAdditionalDescriptorLength {#UsbComposite.GetAdditionalDescriptorLength}
 
 <p>Returns the length of the additional descriptor list.</p>
 
@@ -60,7 +60,7 @@ interface's existing descriptors.</p>
             </td>
         </tr></table>
 
-### GetAdditionalDescriptorList {#fuchsia.hardware.usb.composite/UsbComposite.GetAdditionalDescriptorList}
+### GetAdditionalDescriptorList {#UsbComposite.GetAdditionalDescriptorList}
 
 <p>Returns the USB descriptors following the interface's existing descriptors.</p>
 

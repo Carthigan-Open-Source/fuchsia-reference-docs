@@ -21,7 +21,7 @@ Because those gestures can conflict with assistive technology gestures,
 accessibility services offer some alternative ones which can be bound to the
 UI actions.</p>
 
-### OnGesture {#fuchsia.accessibility.gesture/Listener.OnGesture}
+### OnGesture {#Listener.OnGesture}
 
 <p>When accessibility services detect a gesture, the listener is informed
 of which gesture was performed. The listener has the chance to handle
@@ -63,7 +63,7 @@ necessary to describe the result of the action.</p>
 
 <p>An interface for registering a listener of accessibility gestures.</p>
 
-### Register {#fuchsia.accessibility.gesture/ListenerRegistry.Register}
+### Register {#ListenerRegistry.Register}
 
 <p>A UI registers itself to start listening for accessibility gestures
 through <code>listener</code>.

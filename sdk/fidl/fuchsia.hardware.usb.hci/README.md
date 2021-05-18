@@ -9,7 +9,7 @@
 *Defined in [fuchsia.hardware.usb.hci/usb-hci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.usb.hci/usb-hci.fidl;l=14)*
 
 
-### CancelAll {#fuchsia.hardware.usb.hci/UsbHci.CancelAll}
+### CancelAll {#UsbHci.CancelAll}
 
 <p>Cancels all transactions currently queued on the specified endpoint.</p>
 
@@ -39,7 +39,7 @@
             </td>
         </tr></table>
 
-### ConfigureHub {#fuchsia.hardware.usb.hci/UsbHci.ConfigureHub}
+### ConfigureHub {#UsbHci.ConfigureHub}
 
 <p>Used by the USB hub driver to configure a newly enumerated USB hub.</p>
 
@@ -79,7 +79,7 @@
             </td>
         </tr></table>
 
-### EnableEndpoint {#fuchsia.hardware.usb.hci/UsbHci.EnableEndpoint}
+### EnableEndpoint {#UsbHci.EnableEndpoint}
 
 <p>Enables or disables an endpoint using parameters derived from |ep_desc|.</p>
 
@@ -119,7 +119,7 @@
             </td>
         </tr></table>
 
-### GetCurrentFrame {#fuchsia.hardware.usb.hci/UsbHci.GetCurrentFrame}
+### GetCurrentFrame {#UsbHci.GetCurrentFrame}
 
 <p>Returns the current frame (in milliseconds), used for isochronous transfers.</p>
 
@@ -139,7 +139,7 @@
             </td>
         </tr></table>
 
-### GetMaxDeviceCount {#fuchsia.hardware.usb.hci/UsbHci.GetMaxDeviceCount}
+### GetMaxDeviceCount {#UsbHci.GetMaxDeviceCount}
 
 <p>Returns the maximum number of USB devices that might be connected to the controller.</p>
 
@@ -159,7 +159,7 @@
             </td>
         </tr></table>
 
-### GetMaxTransferSize {#fuchsia.hardware.usb.hci/UsbHci.GetMaxTransferSize}
+### GetMaxTransferSize {#UsbHci.GetMaxTransferSize}
 
 <p>Returns the maximum size of a packet that can be queued on the specified endpoint.</p>
 
@@ -189,7 +189,7 @@
             </td>
         </tr></table>
 
-### GetRequestSize {#fuchsia.hardware.usb.hci/UsbHci.GetRequestSize}
+### GetRequestSize {#UsbHci.GetRequestSize}
 
 <p>Returns the size needed for a |usb_request_t|, including private storage needed by the
 HCI driver.</p>
@@ -210,7 +210,7 @@ HCI driver.</p>
             </td>
         </tr></table>
 
-### HubDeviceAdded {#fuchsia.hardware.usb.hci/UsbHci.HubDeviceAdded}
+### HubDeviceAdded {#UsbHci.HubDeviceAdded}
 
 <p>Used by the USB hub driver to notify the HCI driver when a new device is attached.</p>
 
@@ -245,7 +245,7 @@ HCI driver.</p>
             </td>
         </tr></table>
 
-### HubDeviceRemoved {#fuchsia.hardware.usb.hci/UsbHci.HubDeviceRemoved}
+### HubDeviceRemoved {#UsbHci.HubDeviceRemoved}
 
 <p>Used by the USB hub driver to notify the HCI driver when a device has been removed.</p>
 
@@ -275,7 +275,7 @@ HCI driver.</p>
             </td>
         </tr></table>
 
-### HubDeviceReset {#fuchsia.hardware.usb.hci/UsbHci.HubDeviceReset}
+### HubDeviceReset {#UsbHci.HubDeviceReset}
 
 <p>Used by the USB hub driver to notify the HCI driver when a device has been reset.</p>
 
@@ -305,7 +305,7 @@ HCI driver.</p>
             </td>
         </tr></table>
 
-### RequestQueue {#fuchsia.hardware.usb.hci/UsbHci.RequestQueue}
+### RequestQueue {#UsbHci.RequestQueue}
 
 <p>Queues a USB request with the HCI driver.</p>
 
@@ -330,7 +330,7 @@ HCI driver.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### ResetDevice {#fuchsia.hardware.usb.hci/UsbHci.ResetDevice}
+### ResetDevice {#UsbHci.ResetDevice}
 
 <p>Resets the specified device.</p>
 
@@ -360,7 +360,7 @@ HCI driver.</p>
             </td>
         </tr></table>
 
-### ResetEndpoint {#fuchsia.hardware.usb.hci/UsbHci.ResetEndpoint}
+### ResetEndpoint {#UsbHci.ResetEndpoint}
 
 <p>Resets an endpoint on the specified device.</p>
 
@@ -390,7 +390,7 @@ HCI driver.</p>
             </td>
         </tr></table>
 
-### SetBusInterface {#fuchsia.hardware.usb.hci/UsbHci.SetBusInterface}
+### SetBusInterface {#UsbHci.SetBusInterface}
 
 <p>Registers callbacks to the USB bus driver with the HCI driver.</p>
 

@@ -11,7 +11,7 @@
 <p>A chunked iterator of blob IDs, allowing transfer of more blob IDs that can
 fit in a single FIDL message.</p>
 
-### Next {#fuchsia.pkg/BlobIdIterator.Next}
+### Next {#BlobIdIterator.Next}
 
 <p>Responds with the next chunk of blob IDs. When the iterator is
 exhausted, responds with an empty vector and closes the connection.</p>
@@ -41,7 +41,7 @@ exhausted, responds with an empty vector and closes the connection.</p>
 <p>A chunked iterator of <a class='link' href='#BlobInfo'>BlobInfo</a>, allowing transfer of more <a class='link' href='#BlobInfo'>BlobInfo</a>s
 that can fit in a single FIDL message.</p>
 
-### Next {#fuchsia.pkg/BlobInfoIterator.Next}
+### Next {#BlobInfoIterator.Next}
 
 <p>Responds with the next chunk of <a class='link' href='#BlobInfo'>BlobInfo</a>s. When the iterator is
 exhausted, responds with an empty vector and closes the connection.</p>
@@ -74,7 +74,7 @@ exclusively by fuchsia.fonts.Provider.</p>
 <p>DEPRECATED. This is an interim solution, and will be revisited when Component Framework v2
 becomes available and allows non-component packages and easier directory routing.</p>
 
-### Resolve {#fuchsia.pkg/FontResolver.Resolve}
+### Resolve {#FontResolver.Resolve}
 
 <p>Populates or updates the cache of a font package, fetching it if it is not present on the
 local system.</p>
@@ -130,7 +130,7 @@ not known to be a font package.</li>
 
 <p>A collection of TUF repositories contained in an attached storage device.</p>
 
-### GetBlob {#fuchsia.pkg/LocalMirror.GetBlob}
+### GetBlob {#LocalMirror.GetBlob}
 
 <p>Obtains and returns a blob from an attached storage device.</p>
 <ul>
@@ -170,7 +170,7 @@ will receive an OnOpen with <code>Status::NOT_FOUND</code>.</li>
             </td>
         </tr></table>
 
-### GetMetadata {#fuchsia.pkg/LocalMirror.GetMetadata}
+### GetMetadata {#LocalMirror.GetMetadata}
 
 <p>Obtains and returns a named TUF metadata file from an attached storage
 device.</p>
@@ -233,7 +233,7 @@ and aborting the package cache operation.</p>
 complete the pending <a class='link' href='#PackageCache.Get'>PackageCache.Get</a> request and close this channel
 with a <code>ZX_OK</code> epitaph.</p>
 
-### Abort {#fuchsia.pkg/NeededBlobs.Abort}
+### Abort {#NeededBlobs.Abort}
 
 <p>Aborts this caching operation for the package.</p>
 <p>Any open blobs and any missing blobs iterator will be closed. Any <code>dir</code>
@@ -254,7 +254,7 @@ the ability to wait for the operation to be torn down.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### GetMissingBlobs {#fuchsia.pkg/NeededBlobs.GetMissingBlobs}
+### GetMissingBlobs {#NeededBlobs.GetMissingBlobs}
 
 <p>Returns an iterator of blobs that are not present on the system that
 must be written using the <code>OpenBlob</code> request before the package will be
@@ -279,7 +279,7 @@ that the client should try to write.</li>
 
 
 
-### OpenBlob {#fuchsia.pkg/NeededBlobs.OpenBlob}
+### OpenBlob {#NeededBlobs.OpenBlob}
 
 <p>Opens a content blob for writing.</p>
 <ul>
@@ -328,7 +328,7 @@ errors it considers to be fatal.</li>
             </td>
         </tr></table>
 
-### OpenMetaBlob {#fuchsia.pkg/NeededBlobs.OpenMetaBlob}
+### OpenMetaBlob {#NeededBlobs.OpenMetaBlob}
 
 <p>Opens the package's metadata blob for writing. <code>GetMissingBlobs()</code>
 should not be called until writing the meta blob or this request
@@ -380,7 +380,7 @@ errors it considers to be fatal.</li>
 <p>This is intended to be implemented by the package manager component and used by
 package resolver components.</p>
 
-### BasePackageIndex {#fuchsia.pkg/PackageCache.BasePackageIndex}
+### BasePackageIndex {#PackageCache.BasePackageIndex}
 
 <p>Retrieves a chunk iterator to the base package index.</p>
 <ul>
@@ -400,7 +400,7 @@ package resolver components.</p>
 
 
 
-### Get {#fuchsia.pkg/PackageCache.Get}
+### Get {#PackageCache.Get}
 
 <p>Gets the package directory if it is present on the local system. If it is not, the
 <code>missing_blobs</code> iterator will provide all the blobs in the package that are missing from
@@ -463,7 +463,7 @@ all the missing blobs were downloaded to the system.</li>
             </td>
         </tr></table>
 
-### Open {#fuchsia.pkg/PackageCache.Open}
+### Open {#PackageCache.Open}
 
 <p>Opens the package, or errors out if it is not present on the local system.</p>
 <ul>
@@ -511,7 +511,7 @@ successfully cached.</li>
             </td>
         </tr></table>
 
-### Sync {#fuchsia.pkg/PackageCache.Sync}
+### Sync {#PackageCache.Sync}
 
 <p>Synchronizes updates to the cached packages to the underlying persistent storage.</p>
 <ul>
@@ -544,7 +544,7 @@ successfully cached.</li>
 <p>A chunk iterator for the package index. This is required because it is possible for the
 package index to be too large to send over in a single request (over 64KiB).</p>
 
-### Next {#fuchsia.pkg/PackageIndexIterator.Next}
+### Next {#PackageIndexIterator.Next}
 
 <p>Returns the next chunk of package index entries. When the iterator is exhausted,
 this returns an empty vector.</p>
@@ -575,7 +575,7 @@ this returns an empty vector.</p>
 <p>This is intended to be implemented by package resolver components, and used by
 repository administration tools.</p>
 
-### GetHash {#fuchsia.pkg/PackageResolver.GetHash}
+### GetHash {#PackageResolver.GetHash}
 
 <p>Determines the hash of a package.</p>
 <ul>
@@ -618,7 +618,7 @@ while handling the request.</li>
             </td>
         </tr></table>
 
-### Resolve {#fuchsia.pkg/PackageResolver.Resolve}
+### Resolve {#PackageResolver.Resolve}
 
 <p>Populates or updates the cache of a package with the given selectors.</p>
 <p>Ensures that a package is on the local filesystem.</p>
@@ -671,7 +671,7 @@ been successfully cached.</li>
 
 <p>This configures a package resolver.</p>
 
-### SetExperimentState {#fuchsia.pkg/PackageResolverAdmin.SetExperimentState}
+### SetExperimentState {#PackageResolverAdmin.SetExperimentState}
 
 <p>Sets an experiment toggle to a specific state (on or off).</p>
 <p>Experiment states are not persisted and apply only while the resolver
@@ -707,7 +707,7 @@ is running.</p>
 
 <p>The iterator over all the repositories defined in a <code>PackageResolver</code>.</p>
 
-### Next {#fuchsia.pkg/RepositoryIterator.Next}
+### Next {#RepositoryIterator.Next}
 
 <p>Advances the iterator and returns the next batch of repositories.</p>
 <ul>
@@ -738,7 +738,7 @@ Will return an empty vector when there are no more repositories.</li>
 <p>This is intended to be implemented by package resolver components, and used by
 repository administration tools.</p>
 
-### Add {#fuchsia.pkg/RepositoryManager.Add}
+### Add {#RepositoryManager.Add}
 
 <p>Adds a repository. This will overwrite the repository if it already exists.</p>
 <ul>
@@ -775,7 +775,7 @@ repository administration tools.</p>
             </td>
         </tr></table>
 
-### AddMirror {#fuchsia.pkg/RepositoryManager.AddMirror}
+### AddMirror {#RepositoryManager.AddMirror}
 
 <p>Adds a mirror to a repository. This will overwrite the mirror if it already exists.</p>
 <ul>
@@ -818,7 +818,7 @@ repository administration tools.</p>
             </td>
         </tr></table>
 
-### List {#fuchsia.pkg/RepositoryManager.List}
+### List {#RepositoryManager.List}
 
 <p>Returns an iterator over all repositories.</p>
 <ul>
@@ -837,7 +837,7 @@ repository administration tools.</p>
 
 
 
-### Remove {#fuchsia.pkg/RepositoryManager.Remove}
+### Remove {#RepositoryManager.Remove}
 
 <p>Removes a repository.</p>
 <p>Removing a repository will prevent future packages from being cached from this repository,
@@ -877,7 +877,7 @@ but in-flight downloads may not be interrupted.</p>
             </td>
         </tr></table>
 
-### RemoveMirror {#fuchsia.pkg/RepositoryManager.RemoveMirror}
+### RemoveMirror {#RepositoryManager.RemoveMirror}
 
 <p>Removes a mirror from a repository.</p>
 <p>Removing a mirror will prevent future packages from being cached from that mirror, but
@@ -930,7 +930,7 @@ aren't fully present. There is only a single set active at once, and the
 provided APIs for configuring the set atomically replace that set. On boot,
 the retained package set is always initialized to the empty set.</p>
 
-### Clear {#fuchsia.pkg/RetainedPackages.Clear}
+### Clear {#RetainedPackages.Clear}
 
 <p>Atomically clear the retained package set, releasing any previously
 retained packages.</p>
@@ -946,7 +946,7 @@ retained packages.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### Replace {#fuchsia.pkg/RetainedPackages.Replace}
+### Replace {#RetainedPackages.Replace}
 
 <p>Atomically replace the retained package set with the package blob IDs
 provided by the given iterator.</p>

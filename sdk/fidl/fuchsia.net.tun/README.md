@@ -11,7 +11,7 @@
 <p>Control interface.
 <code>Control</code> allows creating an arbitrary number of <code>Device</code>s and <code>DevicePair</code>s.</p>
 
-### CreateDevice {#fuchsia.net.tun/Control.CreateDevice}
+### CreateDevice {#Control.CreateDevice}
 
 <p>Creates a <code>Device</code> with given <code>config</code>.
 If <code>config</code> is not valid or the device could not be created, <code>device</code> is closed with an
@@ -34,7 +34,7 @@ error epitaph.</p>
 
 
 
-### CreatePair {#fuchsia.net.tun/Control.CreatePair}
+### CreatePair {#Control.CreatePair}
 
 <p>Creates a <code>DevicePair</code> with given <code>config</code>.
 If <code>config</code> is not valid or the device could not be created, <code>device_pair</code> is closed
@@ -65,7 +65,7 @@ with an error epitaph.</p>
 <code>Device</code> channel will trigger the destruction and deallocation of the underlying device, as well
 as all associated endpoints.</p>
 
-### ConnectProtocols {#fuchsia.net.tun/Device.ConnectProtocols}
+### ConnectProtocols {#Device.ConnectProtocols}
 
 <p>Connects to the requested protocols for this <code>Device</code>.</p>
 
@@ -81,7 +81,7 @@ as all associated endpoints.</p>
 
 
 
-### GetSignals {#fuchsia.net.tun/Device.GetSignals}
+### GetSignals {#Device.GetSignals}
 
 <p>Retrieves an eventpair that is signalled with <code>SIGNAL_READABLE</code> and <code>SIGNAL_WRITABLE</code> when
 read and write buffers are available, respectively.</p>
@@ -102,7 +102,7 @@ read and write buffers are available, respectively.</p>
             </td>
         </tr></table>
 
-### GetState {#fuchsia.net.tun/Device.GetState}
+### GetState {#Device.GetState}
 
 <p>Gets a snapshot of the device's internal state.</p>
 
@@ -122,7 +122,7 @@ read and write buffers are available, respectively.</p>
             </td>
         </tr></table>
 
-### ReadFrame {#fuchsia.net.tun/Device.ReadFrame}
+### ReadFrame {#Device.ReadFrame}
 
 <p>Gets the next frame from the device (data coming from host-end).</p>
 <p>If the device was created with the <a class='link' href='#DeviceConfig.blocking'>DeviceConfig.blocking</a> option set to
@@ -148,7 +148,7 @@ way, after which <code>ZX_ERR_NO_RESOURCES</code> is returned.</p>
             </td>
         </tr></table>
 
-### SetOnline {#fuchsia.net.tun/Device.SetOnline}
+### SetOnline {#Device.SetOnline}
 
 <p>Sets the device's online status.</p>
 <p>The online status is visible through <a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.network</a>/<a class='link' href='../fuchsia.hardware.network/#Device.GetStatus'>Device.GetStatus</a>. Once
@@ -172,7 +172,7 @@ multi-channel operations.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### WatchState {#fuchsia.net.tun/Device.WatchState}
+### WatchState {#Device.WatchState}
 
 <p>Observes changes to internal state.</p>
 <p>The first call will always return the current internal state, subsequent calls will block
@@ -196,7 +196,7 @@ intermediary internal state changes are missed in between <code>WatchState</code
             </td>
         </tr></table>
 
-### WriteFrame {#fuchsia.net.tun/Device.WriteFrame}
+### WriteFrame {#Device.WriteFrame}
 
 <p>Writes a frame to the device (data coming from network-end).
 Returns <code>ZX_ERR_BAD_STATE</code> if the device is offline.</p>
@@ -243,7 +243,7 @@ provided on creation, the only supported MAC filtering mode is <code>PROMISCUOUS
 the underlying devices is tied to the <code>DevicePair</code> channel, closing a <code>DevicePair</code> channel will
 trigger the destruction and deallocation of the underlying devices.</p>
 
-### ConnectProtocols {#fuchsia.net.tun/DevicePair.ConnectProtocols}
+### ConnectProtocols {#DevicePair.ConnectProtocols}
 
 <p>Connects to the requested protocols of this <code>DevicePair</code>.</p>
 

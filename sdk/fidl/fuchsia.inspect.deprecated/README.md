@@ -9,7 +9,7 @@
 *Defined in [fuchsia.inspect.deprecated/inspect.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.inspect.deprecated/inspect.fidl;l=44)*
 
 
-### ListChildren {#fuchsia.inspect.deprecated/Inspect.ListChildren}
+### ListChildren {#Inspect.ListChildren}
 
 
 #### Request
@@ -28,7 +28,7 @@
             </td>
         </tr></table>
 
-### OpenChild {#fuchsia.inspect.deprecated/Inspect.OpenChild}
+### OpenChild {#Inspect.OpenChild}
 
 
 #### Request
@@ -57,7 +57,7 @@
             </td>
         </tr></table>
 
-### ReadData {#fuchsia.inspect.deprecated/Inspect.ReadData}
+### ReadData {#Inspect.ReadData}
 
 
 #### Request

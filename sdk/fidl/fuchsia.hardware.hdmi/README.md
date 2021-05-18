@@ -9,7 +9,7 @@
 *Defined in [fuchsia.hardware.hdmi/hdmi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.hdmi/hdmi.fidl;l=9)*
 
 
-### Connect {#fuchsia.hardware.hdmi/Hdmi.Connect}
+### Connect {#Hdmi.Connect}
 
 <p>Pass a channel handle to the hdmi driver to connect to its
 FIDL interface.</p>

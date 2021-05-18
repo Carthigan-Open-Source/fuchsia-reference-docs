@@ -33,7 +33,7 @@ may exit itself, or is killed by framework after a timeout.</p>
 <li>fuchsia.modular.Lifecycle for how Components get lifecycle events.</li>
 </ul>
 
-### Connect {#fuchsia.modular/Agent.Connect}
+### Connect {#Agent.Connect}
 
 <p>Called when some component tries to connect to this agent. <code>requestor_url</code>
 identifies the requesting client. Different client roles are identified differently:
@@ -83,7 +83,7 @@ the count goes to zero.</p>
 
 <p>Provided to all component instances in their incoming namespace.</p>
 
-### DeprecatedConnectToAgent {#fuchsia.modular/ComponentContext.DeprecatedConnectToAgent}
+### DeprecatedConnectToAgent {#ComponentContext.DeprecatedConnectToAgent}
 
 <p>DEPRECATED: use the component's incoming namespace (for C++, see sys.ComponentContext)
 to connect to services provided by agents. See
@@ -113,7 +113,7 @@ connect to it.</p>
 
 
 
-### DeprecatedConnectToAgentService {#fuchsia.modular/ComponentContext.DeprecatedConnectToAgentService}
+### DeprecatedConnectToAgentService {#ComponentContext.DeprecatedConnectToAgentService}
 
 <p>DEPRECATED: use the component's incoming namespace (for C++, see sys.ComponentContext)
 to connect to services provided by agents. See
@@ -146,7 +146,7 @@ the agent (either specified or discovered)</li>
 
 <p>An interface implemented by applications that wish to terminate gracefully.</p>
 
-### Terminate {#fuchsia.modular/Lifecycle.Terminate}
+### Terminate {#Lifecycle.Terminate}
 
 <p>The client of this application has requested that this application
 terminate gracefully.</p>
@@ -166,7 +166,7 @@ may forcibly terminate the application.</p>
 <p>This interface is exposed to all Module instances in a story. It allows to
 create Link instances and run more Module instances.</p>
 
-### RemoveSelfFromStory {#fuchsia.modular/ModuleContext.RemoveSelfFromStory}
+### RemoveSelfFromStory {#ModuleContext.RemoveSelfFromStory}
 
 <p>When a module calls [RemoveSelfFromStory()] the framework will stop the
 module and remove it from the story. If there are no more running modules
@@ -190,7 +190,7 @@ ModuleContext.StartOngoingActivity().</p>
 *Defined in [fuchsia.modular/puppet_master.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.modular/puppet_master.fidl;l=52)*
 
 
-### ControlStory {#fuchsia.modular/PuppetMaster.ControlStory}
+### ControlStory {#PuppetMaster.ControlStory}
 
 
 #### Request
@@ -210,7 +210,7 @@ ModuleContext.StartOngoingActivity().</p>
 
 
 
-### DeleteStory {#fuchsia.modular/PuppetMaster.DeleteStory}
+### DeleteStory {#PuppetMaster.DeleteStory}
 
 
 #### Request
@@ -229,7 +229,7 @@ ModuleContext.StartOngoingActivity().</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### GetStories {#fuchsia.modular/PuppetMaster.GetStories}
+### GetStories {#PuppetMaster.GetStories}
 
 
 #### Request
@@ -254,7 +254,7 @@ ModuleContext.StartOngoingActivity().</p>
 <p>A capability, typically offered from <code>sessionmgr</code> to select child components,
 allowing them to request the session to be restarted.</p>
 
-### Restart {#fuchsia.modular/SessionRestartController.Restart}
+### Restart {#SessionRestartController.Restart}
 
 <p>Requests to cleanly terminate and then immediately restart the session.</p>
 
@@ -272,7 +272,7 @@ allowing them to request the session to be restarted.</p>
 sessionmgr to hand to the session shell views of stories, or to notify that
 the view of a story is about to be closed.</p>
 
-### AttachView {#fuchsia.modular/SessionShell.AttachView}
+### AttachView {#SessionShell.AttachView}
 
 <p>Displays the given story view. The story this view belongs to is
 identified by <code>view_id.story_id</code>.
@@ -295,7 +295,7 @@ DEPRECATED.  For transitional purposes only.</p>
 
 
 
-### AttachView2 {#fuchsia.modular/SessionShell.AttachView2}
+### AttachView2 {#SessionShell.AttachView2}
 
 
 #### Request
@@ -315,7 +315,7 @@ DEPRECATED.  For transitional purposes only.</p>
 
 
 
-### DetachView {#fuchsia.modular/SessionShell.DetachView}
+### DetachView {#SessionShell.DetachView}
 
 <p>Instructs the session shell to detach the view identified by <code>view_id</code>
 that was previously provided by AttachView() from the UI of the session
@@ -354,7 +354,7 @@ shell will rather observe a call to Lifecycle.Terminate().</p>
 creator in a way that is more explicit about the services that are
 offered than a generic <code>ServiceProvider</code>.</p>
 
-### GetComponentContext {#fuchsia.modular/SessionShellContext.GetComponentContext}
+### GetComponentContext {#SessionShellContext.GetComponentContext}
 
 
 #### Request
@@ -369,7 +369,7 @@ offered than a generic <code>ServiceProvider</code>.</p>
 
 
 
-### GetPresentation {#fuchsia.modular/SessionShellContext.GetPresentation}
+### GetPresentation {#SessionShellContext.GetPresentation}
 
 
 #### Request
@@ -384,7 +384,7 @@ offered than a generic <code>ServiceProvider</code>.</p>
 
 
 
-### GetStoryProvider {#fuchsia.modular/SessionShellContext.GetStoryProvider}
+### GetStoryProvider {#SessionShellContext.GetStoryProvider}
 
 
 #### Request
@@ -399,7 +399,7 @@ offered than a generic <code>ServiceProvider</code>.</p>
 
 
 
-### Logout {#fuchsia.modular/SessionShellContext.Logout}
+### Logout {#SessionShellContext.Logout}
 
 <p>Deprecated: Equivalent to Restart().</p>
 
@@ -410,7 +410,7 @@ offered than a generic <code>ServiceProvider</code>.</p>
 
 
 
-### Restart {#fuchsia.modular/SessionShellContext.Restart}
+### Restart {#SessionShellContext.Restart}
 
 <p>Restarts the session.</p>
 
@@ -429,7 +429,7 @@ story. Created by StoryProvider.</p>
 <p>If <code>StoryController</code> is closed, the <code>StoryState</code> associated with this story
 does not change.</p>
 
-### Annotate {#fuchsia.modular/StoryController.Annotate}
+### Annotate {#StoryController.Annotate}
 
 <p>Attach the <code>annotations</code> to the story.</p>
 <p>Existing annotations with the same key will be overwritten.</p>
@@ -455,7 +455,7 @@ does not change.</p>
             </td>
         </tr></table>
 
-### GetInfo {#fuchsia.modular/StoryController.GetInfo}
+### GetInfo {#StoryController.GetInfo}
 
 <p>Gets information associated with the story.</p>
 
@@ -480,7 +480,7 @@ does not change.</p>
             </td>
         </tr></table>
 
-### GetInfo2 {#fuchsia.modular/StoryController.GetInfo2}
+### GetInfo2 {#StoryController.GetInfo2}
 
 <p>For transition purposes only.</p>
 
@@ -505,7 +505,7 @@ does not change.</p>
             </td>
         </tr></table>
 
-### RequestStart {#fuchsia.modular/StoryController.RequestStart}
+### RequestStart {#StoryController.RequestStart}
 
 <p>Requests to run the story controlled by this <code>StoryController</code> instance.
 When the story starts, if not yet running, the view of the newly started
@@ -518,7 +518,7 @@ story shell will be passed in a call to SessionShell.AttachView().</p>
 
 
 
-### Stop {#fuchsia.modular/StoryController.Stop}
+### Stop {#StoryController.Stop}
 
 <p>Requests to stop the story controlled by this <code>StoryController</code>. If Start()
 requests are pending when this request is issued, the request is queued
@@ -536,7 +536,7 @@ of the story will be taken and saved. Returns when the story is stopped.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### Watch {#fuchsia.modular/StoryController.Watch}
+### Watch {#StoryController.Watch}
 
 <p>Registers a watcher for changes of the story state.</p>
 <p>Note that stories can stop themselves at any time and it is advisable
@@ -562,7 +562,7 @@ operate on stories for the user.</p>
 <p>Closing a <code>StoryProvider</code> connection has no effect on the state of the
 framework.</p>
 
-### GetController {#fuchsia.modular/StoryProvider.GetController}
+### GetController {#StoryProvider.GetController}
 
 <p>Obtains a controller for a previously created story identified by its story
 ID. Obtaining the controller doesn't run it yet. If the story doesn't
@@ -585,7 +585,7 @@ exist, the interface request is closed.</p>
 
 
 
-### GetStories {#fuchsia.modular/StoryProvider.GetStories}
+### GetStories {#StoryProvider.GetStories}
 
 <p>Returns a list of existing stories. If <code>watcher</code> is provided, the client will
 be notified of story changes (new stories, deleted stories, runtime
@@ -612,7 +612,7 @@ state changes).</p>
             </td>
         </tr></table>
 
-### GetStories2 {#fuchsia.modular/StoryProvider.GetStories2}
+### GetStories2 {#StoryProvider.GetStories2}
 
 <p>For transition purposes only.</p>
 
@@ -637,7 +637,7 @@ state changes).</p>
             </td>
         </tr></table>
 
-### GetStoryInfo {#fuchsia.modular/StoryProvider.GetStoryInfo}
+### GetStoryInfo {#StoryProvider.GetStoryInfo}
 
 <p>Requests detailed information about the given story. If the story doesn't
 exist, returns null.</p>
@@ -663,7 +663,7 @@ exist, returns null.</p>
             </td>
         </tr></table>
 
-### GetStoryInfo2 {#fuchsia.modular/StoryProvider.GetStoryInfo2}
+### GetStoryInfo2 {#StoryProvider.GetStoryInfo2}
 
 <p>For transition purposes only.</p>
 
@@ -688,7 +688,7 @@ exist, returns null.</p>
             </td>
         </tr></table>
 
-### Watch {#fuchsia.modular/StoryProvider.Watch}
+### Watch {#StoryProvider.Watch}
 
 <p>Registers a watcher for changes in the story collection.
 DEPRECATED: In favor of GetStories().</p>
@@ -710,7 +710,7 @@ DEPRECATED: In favor of GetStories().</p>
 
 <p>Implemented by clients of StoryProvider.</p>
 
-### OnChange {#fuchsia.modular/StoryProviderWatcher.OnChange}
+### OnChange {#StoryProviderWatcher.OnChange}
 
 <p>Called in three different situations:</p>
 <ul>
@@ -754,7 +754,7 @@ when the story is started on the current device.</p>
 
 
 
-### OnChange2 {#fuchsia.modular/StoryProviderWatcher.OnChange2}
+### OnChange2 {#StoryProviderWatcher.OnChange2}
 
 <p>For transition purposes only.</p>
 
@@ -780,7 +780,7 @@ when the story is started on the current device.</p>
 
 
 
-### OnDelete {#fuchsia.modular/StoryProviderWatcher.OnDelete}
+### OnDelete {#StoryProviderWatcher.OnDelete}
 
 <p>Called when a story record is permanently deleted. The deletion could
 have originated on this or on another device.</p>
@@ -803,7 +803,7 @@ OnChange() will not be called first.</p>
 *Defined in [fuchsia.modular/puppet_master.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.modular/puppet_master.fidl;l=75)*
 
 
-### Annotate {#fuchsia.modular/StoryPuppetMaster.Annotate}
+### Annotate {#StoryPuppetMaster.Annotate}
 
 <p>Attach the <code>annotations</code> to the story. If the story does not yet exist,
 it will be created.</p>
@@ -831,7 +831,7 @@ deleted if new value is null.</p>
             </td>
         </tr></table>
 
-### Enqueue {#fuchsia.modular/StoryPuppetMaster.Enqueue}
+### Enqueue {#StoryPuppetMaster.Enqueue}
 
 
 #### Request
@@ -846,7 +846,7 @@ deleted if new value is null.</p>
 
 
 
-### Execute {#fuchsia.modular/StoryPuppetMaster.Execute}
+### Execute {#StoryPuppetMaster.Execute}
 
 
 #### Request
@@ -865,7 +865,7 @@ deleted if new value is null.</p>
             </td>
         </tr></table>
 
-### WatchAnnotations {#fuchsia.modular/StoryPuppetMaster.WatchAnnotations}
+### WatchAnnotations {#StoryPuppetMaster.WatchAnnotations}
 
 <p>Returns the annotations attached to this story.</p>
 <p>This is a &quot;hanging get&quot; that returns the current annotations on
@@ -901,7 +901,7 @@ shell may be implemented as a flutter component.</p>
 <p>Teardown may occur via the session shell calling StoryController.Stop(), the
 sessionmgr being terminated, or by the system shutting down.</p>
 
-### AddSurface {#fuchsia.modular/StoryShell.AddSurface}
+### AddSurface {#StoryShell.AddSurface}
 
 <p>Adds a new Surface and its corresponding view to be displayed by the
 StoryShell. More context that allows the story shell to decide how
@@ -927,7 +927,7 @@ focus is obviously missing.
 
 
 
-### AddSurface2 {#fuchsia.modular/StoryShell.AddSurface2}
+### AddSurface2 {#StoryShell.AddSurface2}
 
 <p>DEPRECATED.  For transition purposes only.</p>
 
@@ -948,7 +948,7 @@ focus is obviously missing.
 
 
 
-### AddSurface3 {#fuchsia.modular/StoryShell.AddSurface3}
+### AddSurface3 {#StoryShell.AddSurface3}
 
 <p>For transition purposes only.</p>
 
@@ -969,7 +969,7 @@ focus is obviously missing.
 
 
 
-### DefocusSurface {#fuchsia.modular/StoryShell.DefocusSurface}
+### DefocusSurface {#StoryShell.DefocusSurface}
 
 <p>Defocuses the surface with surface_id, dismissing it to the background.</p>
 
@@ -989,7 +989,7 @@ focus is obviously missing.
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### FocusSurface {#fuchsia.modular/StoryShell.FocusSurface}
+### FocusSurface {#StoryShell.FocusSurface}
 
 <p>Focuses the surface with surface_id, bringing it to the foreground.</p>
 
@@ -1005,7 +1005,7 @@ focus is obviously missing.
 
 
 
-### Initialize {#fuchsia.modular/StoryShell.Initialize}
+### Initialize {#StoryShell.Initialize}
 
 
 #### Request
@@ -1020,7 +1020,7 @@ focus is obviously missing.
 
 
 
-### OnSurfaceFocused {#fuchsia.modular/StoryShell.OnSurfaceFocused}
+### OnSurfaceFocused {#StoryShell.OnSurfaceFocused}
 
 <p>Notify when a Surface is focused in the story. The focus could be from
 a user interaction or requested by the framework through
@@ -1039,7 +1039,7 @@ EXPERIMENTAL</p>
             </td>
         </tr></table>
 
-### RemoveSurface {#fuchsia.modular/StoryShell.RemoveSurface}
+### RemoveSurface {#StoryShell.RemoveSurface}
 
 <p>Remove the Surface with surface_id from the StoryShell entirely. This is
 final. The Surface is removed from the graph. If necessary, the
@@ -1058,7 +1058,7 @@ DefocusSurface is called before this.</p>
 
 
 
-### UpdateSurface {#fuchsia.modular/StoryShell.UpdateSurface}
+### UpdateSurface {#StoryShell.UpdateSurface}
 
 <p>Update the surface
 This is called when the intent is to update the surface metadata in the
@@ -1085,7 +1085,7 @@ caller to already be running, to update associated metadata.</p>
 
 
 
-### UpdateSurface2 {#fuchsia.modular/StoryShell.UpdateSurface2}
+### UpdateSurface2 {#StoryShell.UpdateSurface2}
 
 <p>DEPRECATED.  For transition purposes only.</p>
 
@@ -1106,7 +1106,7 @@ caller to already be running, to update associated metadata.</p>
 
 
 
-### UpdateSurface3 {#fuchsia.modular/StoryShell.UpdateSurface3}
+### UpdateSurface3 {#StoryShell.UpdateSurface3}
 
 <p>For transition purposes only.</p>
 
@@ -1139,7 +1139,7 @@ caller to already be running, to update associated metadata.</p>
 This is intended to be implemented by session shells that want to implement
 StoryShell functionality themselves.</p>
 
-### AttachStory {#fuchsia.modular/StoryShellFactory.AttachStory}
+### AttachStory {#StoryShellFactory.AttachStory}
 
 <p>Requests a StoryShell for the story with the given <code>story_id</code>.</p>
 
@@ -1160,7 +1160,7 @@ StoryShell functionality themselves.</p>
 
 
 
-### DetachStory {#fuchsia.modular/StoryShellFactory.DetachStory}
+### DetachStory {#StoryShellFactory.DetachStory}
 
 <p>Instructs the session shell to teardown the story shell with the given <code>story_id</code>.
 This will be called before the story is stopped.</p>
@@ -1186,7 +1186,7 @@ This will be called before the story is stopped.</p>
 
 <p>Implemented by the client calling StoryController.Watch().</p>
 
-### OnModuleAdded {#fuchsia.modular/StoryWatcher.OnModuleAdded}
+### OnModuleAdded {#StoryWatcher.OnModuleAdded}
 
 <p>DEPRECATED</p>
 
@@ -1202,7 +1202,7 @@ This will be called before the story is stopped.</p>
 
 
 
-### OnModuleFocused {#fuchsia.modular/StoryWatcher.OnModuleFocused}
+### OnModuleFocused {#StoryWatcher.OnModuleFocused}
 
 <p>DEPRECATED</p>
 
@@ -1218,7 +1218,7 @@ This will be called before the story is stopped.</p>
 
 
 
-### OnStateChange {#fuchsia.modular/StoryWatcher.OnStateChange}
+### OnStateChange {#StoryWatcher.OnStateChange}
 
 <p>Called with the current state right after registration, and subsequently
 when the state changes.</p>

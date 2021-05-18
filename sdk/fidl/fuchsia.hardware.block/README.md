@@ -9,7 +9,7 @@
 *Defined in [fuchsia.hardware.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.block/block.fidl;l=255)*
 
 
-### Query {#fuchsia.hardware.block/Block.Query}
+### Query {#Block.Query}
 
 <p>Obtains the parameters of the block device (block_info_t) and
 the required size of block_txn_t.  The block_txn_t's submitted
@@ -37,7 +37,7 @@ available at the end of the structure for the use of the driver.</p>
             </td>
         </tr></table>
 
-### Queue {#fuchsia.hardware.block/Block.Queue}
+### Queue {#Block.Queue}
 
 <p>Submits an IO request for processing. Ownership of |op| is transferred to
 callee until |completion_cb| is invoked|. Success or failure will
@@ -76,7 +76,7 @@ before the queue() method returns.</p>
 <p>Defines access to a device which is accessible in block-granularity chunks
 for reading and writing.</p>
 
-### AttachVmo {#fuchsia.hardware.block/Block.AttachVmo}
+### AttachVmo {#Block.AttachVmo}
 
 <p>Attaches a VMO to the currently running FIFO server.</p>
 
@@ -106,7 +106,7 @@ for reading and writing.</p>
             </td>
         </tr></table>
 
-### CloseFifo {#fuchsia.hardware.block/Block.CloseFifo}
+### CloseFifo {#Block.CloseFifo}
 
 <p>Shuts down the fifo server, waiting for it to be ready to be started again.</p>
 <p>When this method returns, a client may safely invoke GetFifo to acquire
@@ -133,7 +133,7 @@ however, the client will have no guarantee that the next invocation of
             </td>
         </tr></table>
 
-### GetFifo {#fuchsia.hardware.block/Block.GetFifo}
+### GetFifo {#Block.GetFifo}
 
 <p>Sets up a FIFO-based server on the block device; acquire the handle to it.</p>
 
@@ -158,7 +158,7 @@ however, the client will have no guarantee that the next invocation of
             </td>
         </tr></table>
 
-### GetInfo {#fuchsia.hardware.block/Block.GetInfo}
+### GetInfo {#Block.GetInfo}
 
 <p>Get information about the underlying block device.</p>
 
@@ -183,7 +183,7 @@ however, the client will have no guarantee that the next invocation of
             </td>
         </tr></table>
 
-### GetStats {#fuchsia.hardware.block/Block.GetStats}
+### GetStats {#Block.GetStats}
 
 <p>Returns stats about the block device on the provided buffer and optionally
 clears the counters.</p>
@@ -214,7 +214,7 @@ clears the counters.</p>
             </td>
         </tr></table>
 
-### RebindDevice {#fuchsia.hardware.block/Block.RebindDevice}
+### RebindDevice {#Block.RebindDevice}
 
 <p>Rebinds the block device (if supported).</p>
 <p>WARNING: This is only added for parity with block device ioctls;
@@ -240,7 +240,7 @@ this is going to move into the device FIDL API.</p>
 *Defined in [fuchsia.hardware.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.block/block.fidl;l=239)*
 
 
-### Query {#fuchsia.hardware.block/BlockImpl.Query}
+### Query {#BlockImpl.Query}
 
 <p>Obtains the parameters of the block device (block_info_t) and
 the required size of block_txn_t.  The block_txn_t's submitted
@@ -268,7 +268,7 @@ available at the end of the structure for the use of the driver.</p>
             </td>
         </tr></table>
 
-### Queue {#fuchsia.hardware.block/BlockImpl.Queue}
+### Queue {#BlockImpl.Queue}
 
 <p>Submits an IO request for processing. Ownership of |op| is transferred to
 callee until |completion_cb| is invoked|. Success or failure will
@@ -305,7 +305,7 @@ before the queue() method returns.</p>
 *Defined in [fuchsia.hardware.block/ftl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.block/ftl.fidl;l=16)*
 
 
-### Format {#fuchsia.hardware.block/Ftl.Format}
+### Format {#Ftl.Format}
 
 <p>Discards previous contents and reinitializes the device.</p>
 
@@ -325,7 +325,7 @@ before the queue() method returns.</p>
             </td>
         </tr></table>
 
-### GetVmo {#fuchsia.hardware.block/Ftl.GetVmo}
+### GetVmo {#Ftl.GetVmo}
 
 <p>Requests the inspect vmo from the entity.</p>
 <ul>
@@ -353,7 +353,7 @@ before the queue() method returns.</p>
 
 <p>It is treated as a separate protocol for extension if necessary.</p>
 
-### GetVmo {#fuchsia.hardware.block/InspectVmoProvider.GetVmo}
+### GetVmo {#InspectVmoProvider.GetVmo}
 
 <p>Requests the inspect vmo from the entity.</p>
 <ul>

@@ -14,7 +14,7 @@ with each.</p>
 <p>This protocol won't be supported on the majority of devices, and shouldn't
 be used without permission from its maintainers.</p>
 
-### GetUpdatedCredentials {#fuchsia.auth.oldtokens/CredentialsProducer.GetUpdatedCredentials}
+### GetUpdatedCredentials {#CredentialsProducer.GetUpdatedCredentials}
 
 <p>Get the set of users linked to this device, and their corresponding access
 tokens. While the connection to the service remains uninterrumpted, the

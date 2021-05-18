@@ -10,7 +10,7 @@
 
 <p>Interface for LogListenerSafe to register to listen to logs.</p>
 
-### DumpLogs {#fuchsia.logger/Log.DumpLogs}
+### DumpLogs {#Log.DumpLogs}
 
 
 #### Request
@@ -30,7 +30,7 @@
 
 
 
-### DumpLogsSafe {#fuchsia.logger/Log.DumpLogsSafe}
+### DumpLogsSafe {#Log.DumpLogsSafe}
 
 <p>Dumps all cached logs by calling LogMany() followed by Done() on <code>log_listener</code>.
 A null <code>options</code> indicates no filtering is requested.</p>
@@ -52,7 +52,7 @@ A null <code>options</code> indicates no filtering is requested.</p>
 
 
 
-### Listen {#fuchsia.logger/Log.Listen}
+### Listen {#Log.Listen}
 
 
 #### Request
@@ -72,7 +72,7 @@ A null <code>options</code> indicates no filtering is requested.</p>
 
 
 
-### ListenSafe {#fuchsia.logger/Log.ListenSafe}
+### ListenSafe {#Log.ListenSafe}
 
 <p>Dumps all cached logs by calling LogMany() in batches followed by Log() for each new log
 message.
@@ -95,7 +95,7 @@ A null <code>options</code> indicates no filtering is requested.</p>
 
 
 
-### ListenSafeWithSelectors {#fuchsia.logger/Log.ListenSafeWithSelectors}
+### ListenSafeWithSelectors {#Log.ListenSafeWithSelectors}
 
 <p>Listens to new log entries by calling Log() on <code>log_listener</code>.
 A null <code>options</code> indicates no filtering is requested.</p>
@@ -127,7 +127,7 @@ A null <code>options</code> indicates no filtering is requested.</p>
 
 <p>Included temporarily for backwards compatiblity. Use <code>LogListenerSafe</code>.</p>
 
-### Done {#fuchsia.logger/LogListener.Done}
+### Done {#LogListener.Done}
 
 
 #### Request
@@ -137,7 +137,7 @@ A null <code>options</code> indicates no filtering is requested.</p>
 
 
 
-### Log {#fuchsia.logger/LogListener.Log}
+### Log {#LogListener.Log}
 
 
 #### Request
@@ -152,7 +152,7 @@ A null <code>options</code> indicates no filtering is requested.</p>
 
 
 
-### LogMany {#fuchsia.logger/LogListener.LogMany}
+### LogMany {#LogListener.LogMany}
 
 
 #### Request
@@ -172,7 +172,7 @@ A null <code>options</code> indicates no filtering is requested.</p>
 
 <p>A listener who will notify the <code>Log</code> of the receipt of each message.</p>
 
-### Done {#fuchsia.logger/LogListenerSafe.Done}
+### Done {#LogListenerSafe.Done}
 
 <p>Called when this listener was passed to <code>DumpLogsSafe()</code> and all cached logs have been sent.</p>
 
@@ -183,7 +183,7 @@ A null <code>options</code> indicates no filtering is requested.</p>
 
 
 
-### Log {#fuchsia.logger/LogListenerSafe.Log}
+### Log {#LogListenerSafe.Log}
 
 <p>Called for single messages.</p>
 <p>The return value is used for flow control, and implementers should acknowledge receipt of
@@ -205,7 +205,7 @@ each message in order to continue receiving future messages.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### LogMany {#fuchsia.logger/LogListenerSafe.LogMany}
+### LogMany {#LogListenerSafe.LogMany}
 
 <p>Called when serving cached logs.</p>
 <p>Max logs size per call is <code>MAX_LOG_MANY_SIZE_BYTES</code> bytes.</p>
@@ -233,7 +233,7 @@ each batch in order to continue receiving future messages.</p>
 
 <p>Drains a program's logs.</p>
 
-### Connect {#fuchsia.logger/LogSink.Connect}
+### Connect {#LogSink.Connect}
 
 <p>Send this socket to be drained.</p>
 <p>See //zircon/system/ulib/syslog/include/lib/syslog/wire_format.h for what is expected to be
@@ -251,7 +251,7 @@ received over the socket.</p>
 
 
 
-### ConnectStructured {#fuchsia.logger/LogSink.ConnectStructured}
+### ConnectStructured {#LogSink.ConnectStructured}
 
 <p>Send this socket to be drained, using the structured logs format.</p>
 <p>See //docs/reference/diagnostics/logs/encoding.md for what is expected to be recieved over
@@ -269,7 +269,7 @@ the socket.</p>
 
 
 
-### OnInterestChanged {#fuchsia.logger/LogSink.OnInterestChanged}
+### OnInterestChanged {#LogSink.OnInterestChanged}
 
 <p>Use OnRegisterInterest instead.</p>
 
@@ -285,7 +285,7 @@ the socket.</p>
             </td>
         </tr></table>
 
-### OnRegisterInterest {#fuchsia.logger/LogSink.OnRegisterInterest}
+### OnRegisterInterest {#LogSink.OnRegisterInterest}
 
 <p>LogSink implementers emit this event whenever the scope of their
 interest changes. Clients are expected to emit messages based on

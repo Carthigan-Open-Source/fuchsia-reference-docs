@@ -9,7 +9,7 @@
 *Defined in [fuchsia.lowpan.test/device_test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.lowpan.test/device_test.fidl;l=12)*
 
 
-### GetCurrentChannel {#fuchsia.lowpan.test/DeviceTest.GetCurrentChannel}
+### GetCurrentChannel {#DeviceTest.GetCurrentChannel}
 
 <p>Returns the current channel index for the radio.</p>
 
@@ -29,7 +29,7 @@
             </td>
         </tr></table>
 
-### GetCurrentMacAddress {#fuchsia.lowpan.test/DeviceTest.GetCurrentMacAddress}
+### GetCurrentMacAddress {#DeviceTest.GetCurrentMacAddress}
 
 <p>Returns the currently used MAC address, which can
 differ from the static factory-assigned MAC address.</p>
@@ -50,7 +50,7 @@ differ from the static factory-assigned MAC address.</p>
             </td>
         </tr></table>
 
-### GetCurrentRssi {#fuchsia.lowpan.test/DeviceTest.GetCurrentRssi}
+### GetCurrentRssi {#DeviceTest.GetCurrentRssi}
 
 <p>Returns the current RSSI measured by the radio.</p>
 
@@ -70,7 +70,7 @@ differ from the static factory-assigned MAC address.</p>
             </td>
         </tr></table>
 
-### GetFactoryMacAddress {#fuchsia.lowpan.test/DeviceTest.GetFactoryMacAddress}
+### GetFactoryMacAddress {#DeviceTest.GetFactoryMacAddress}
 
 <p>Returns the factory-assigned static MAC address.</p>
 
@@ -90,7 +90,7 @@ differ from the static factory-assigned MAC address.</p>
             </td>
         </tr></table>
 
-### GetMacAddressFilterSettings {#fuchsia.lowpan.test/DeviceTest.GetMacAddressFilterSettings}
+### GetMacAddressFilterSettings {#DeviceTest.GetMacAddressFilterSettings}
 
 <p>Returns the current address filter settings.</p>
 
@@ -110,7 +110,7 @@ differ from the static factory-assigned MAC address.</p>
             </td>
         </tr></table>
 
-### GetNcpVersion {#fuchsia.lowpan.test/DeviceTest.GetNcpVersion}
+### GetNcpVersion {#DeviceTest.GetNcpVersion}
 
 <p>Returns the version string describing the firmware/stack
 version that is in use.</p>
@@ -131,7 +131,7 @@ version that is in use.</p>
             </td>
         </tr></table>
 
-### GetNeighborTable {#fuchsia.lowpan.test/DeviceTest.GetNeighborTable}
+### GetNeighborTable {#DeviceTest.GetNeighborTable}
 
 <p>Returns a snapshot of the current neighbor table.</p>
 
@@ -151,7 +151,7 @@ version that is in use.</p>
             </td>
         </tr></table>
 
-### GetPartitionId {#fuchsia.lowpan.test/DeviceTest.GetPartitionId}
+### GetPartitionId {#DeviceTest.GetPartitionId}
 
 <p>Returns the partition ID of the currently associated
 network partition.</p>
@@ -172,7 +172,7 @@ network partition.</p>
             </td>
         </tr></table>
 
-### GetThreadRloc16 {#fuchsia.lowpan.test/DeviceTest.GetThreadRloc16}
+### GetThreadRloc16 {#DeviceTest.GetThreadRloc16}
 
 
 #### Request
@@ -191,7 +191,7 @@ network partition.</p>
             </td>
         </tr></table>
 
-### GetThreadRouterId {#fuchsia.lowpan.test/DeviceTest.GetThreadRouterId}
+### GetThreadRouterId {#DeviceTest.GetThreadRouterId}
 
 
 #### Request
@@ -210,7 +210,7 @@ network partition.</p>
             </td>
         </tr></table>
 
-### ReplaceMacAddressFilterSettings {#fuchsia.lowpan.test/DeviceTest.ReplaceMacAddressFilterSettings}
+### ReplaceMacAddressFilterSettings {#DeviceTest.ReplaceMacAddressFilterSettings}
 
 <p>Updates the address filter settings.</p>
 <p>Responds once the filter settings have taken effect.</p>
@@ -231,7 +231,7 @@ network partition.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### Reset {#fuchsia.lowpan.test/DeviceTest.Reset}
+### Reset {#DeviceTest.Reset}
 
 <p>Resets this network interface, returning
 all volatile state to default values. Any

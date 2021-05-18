@@ -9,7 +9,7 @@
 *Defined in [fuchsia.hardware.isp/isp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.isp/isp.fidl;l=42)*
 
 
-### CreateOutputStream {#fuchsia.hardware.isp/Isp.CreateOutputStream}
+### CreateOutputStream {#Isp.CreateOutputStream}
 
 
 #### Request
@@ -58,7 +58,7 @@
             </td>
         </tr></table>
 
-### SetFrameRateRange {#fuchsia.hardware.isp/Isp.SetFrameRateRange}
+### SetFrameRateRange {#Isp.SetFrameRateRange}
 
 
 #### Request
@@ -87,7 +87,7 @@
             </td>
         </tr></table>
 
-### SetTestPattern {#fuchsia.hardware.isp/Isp.SetTestPattern}
+### SetTestPattern {#Isp.SetTestPattern}
 
 <p>Changes the vendor-defined test pattern mode and sets any associated data.
 |mode|  The test pattern to use. A value of 0 disables it.
@@ -126,7 +126,7 @@ or if |data| is invalid for the given |mode|.</p>
 *Defined in [fuchsia.hardware.isp/isp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.isp/isp.fidl;l=20)*
 
 
-### ShutdownComplete {#fuchsia.hardware.isp/IspStreamShutdownCallback.ShutdownComplete}
+### ShutdownComplete {#IspStreamShutdownCallback.ShutdownComplete}
 
 
 #### Request
@@ -145,7 +145,7 @@ or if |data| is invalid for the given |mode|.</p>
 *Defined in [fuchsia.hardware.isp/isp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.isp/isp.fidl;l=26)*
 
 
-### ReleaseFrame {#fuchsia.hardware.isp/OutputStream.ReleaseFrame}
+### ReleaseFrame {#OutputStream.ReleaseFrame}
 
 
 #### Request
@@ -169,7 +169,7 @@ or if |data| is invalid for the given |mode|.</p>
             </td>
         </tr></table>
 
-### Shutdown {#fuchsia.hardware.isp/OutputStream.Shutdown}
+### Shutdown {#OutputStream.Shutdown}
 
 
 #### Request
@@ -193,7 +193,7 @@ or if |data| is invalid for the given |mode|.</p>
             </td>
         </tr></table>
 
-### Start {#fuchsia.hardware.isp/OutputStream.Start}
+### Start {#OutputStream.Start}
 
 
 #### Request
@@ -212,7 +212,7 @@ or if |data| is invalid for the given |mode|.</p>
             </td>
         </tr></table>
 
-### Stop {#fuchsia.hardware.isp/OutputStream.Stop}
+### Stop {#OutputStream.Stop}
 
 
 #### Request

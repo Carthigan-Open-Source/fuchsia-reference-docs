@@ -20,7 +20,7 @@
 
 <p>Protocol through which a driver host can be managed.</p>
 
-### Start {#fuchsia.driver.framework/DriverHost.Start}
+### Start {#DriverHost.Start}
 
 <p>Start a driver within a driver host.</p>
 
@@ -46,7 +46,7 @@
 
 <p>Protocol through which the driver index can be queried.</p>
 
-### MatchDriver {#fuchsia.driver.framework/DriverIndex.MatchDriver}
+### MatchDriver {#DriverIndex.MatchDriver}
 
 <p>Match a set of device arguments to a driver package URL.</p>
 
@@ -76,7 +76,7 @@
 
 <p>Protocol through which a driver manages a node that it is bound to.</p>
 
-### AddChild {#fuchsia.driver.framework/Node.AddChild}
+### AddChild {#Node.AddChild}
 
 <p>Adds a child node to this node.</p>
 <p>If <code>node</code> is present, this driver takes responsibility for binding to
@@ -119,7 +119,7 @@ appropriate driver to bind the child to.</p>
 
 <p>Protocol through which a parent node controls one of its children.</p>
 
-### Remove {#fuchsia.driver.framework/NodeController.Remove}
+### Remove {#NodeController.Remove}
 
 <p>Removes the node and all of its children.</p>
 

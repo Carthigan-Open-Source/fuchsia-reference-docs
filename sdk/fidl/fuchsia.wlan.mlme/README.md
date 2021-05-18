@@ -10,7 +10,7 @@
 
 <p>This protocol is used to connect to the interface's underlying MLME.</p>
 
-### Connect {#fuchsia.wlan.mlme/Connector.Connect}
+### Connect {#Connector.Connect}
 
 
 #### Request
@@ -29,7 +29,7 @@
 *Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl;l=513)*
 
 
-### AssociateConf {#fuchsia.wlan.mlme/MLME.AssociateConf}
+### AssociateConf {#MLME.AssociateConf}
 
 
 
@@ -44,7 +44,7 @@
             </td>
         </tr></table>
 
-### AssociateInd {#fuchsia.wlan.mlme/MLME.AssociateInd}
+### AssociateInd {#MLME.AssociateInd}
 
 
 
@@ -59,7 +59,7 @@
             </td>
         </tr></table>
 
-### AssociateReq {#fuchsia.wlan.mlme/MLME.AssociateReq}
+### AssociateReq {#MLME.AssociateReq}
 
 
 #### Request
@@ -74,7 +74,7 @@
 
 
 
-### AssociateResp {#fuchsia.wlan.mlme/MLME.AssociateResp}
+### AssociateResp {#MLME.AssociateResp}
 
 
 #### Request
@@ -89,7 +89,7 @@
 
 
 
-### AuthenticateConf {#fuchsia.wlan.mlme/MLME.AuthenticateConf}
+### AuthenticateConf {#MLME.AuthenticateConf}
 
 
 
@@ -104,7 +104,7 @@
             </td>
         </tr></table>
 
-### AuthenticateInd {#fuchsia.wlan.mlme/MLME.AuthenticateInd}
+### AuthenticateInd {#MLME.AuthenticateInd}
 
 
 
@@ -119,7 +119,7 @@
             </td>
         </tr></table>
 
-### AuthenticateReq {#fuchsia.wlan.mlme/MLME.AuthenticateReq}
+### AuthenticateReq {#MLME.AuthenticateReq}
 
 
 #### Request
@@ -134,7 +134,7 @@
 
 
 
-### AuthenticateResp {#fuchsia.wlan.mlme/MLME.AuthenticateResp}
+### AuthenticateResp {#MLME.AuthenticateResp}
 
 
 #### Request
@@ -149,7 +149,7 @@
 
 
 
-### DeauthenticateConf {#fuchsia.wlan.mlme/MLME.DeauthenticateConf}
+### DeauthenticateConf {#MLME.DeauthenticateConf}
 
 
 
@@ -164,7 +164,7 @@
             </td>
         </tr></table>
 
-### DeauthenticateInd {#fuchsia.wlan.mlme/MLME.DeauthenticateInd}
+### DeauthenticateInd {#MLME.DeauthenticateInd}
 
 
 
@@ -179,7 +179,7 @@
             </td>
         </tr></table>
 
-### DeauthenticateReq {#fuchsia.wlan.mlme/MLME.DeauthenticateReq}
+### DeauthenticateReq {#MLME.DeauthenticateReq}
 
 
 #### Request
@@ -194,7 +194,7 @@
 
 
 
-### DeleteKeysReq {#fuchsia.wlan.mlme/MLME.DeleteKeysReq}
+### DeleteKeysReq {#MLME.DeleteKeysReq}
 
 
 #### Request
@@ -209,7 +209,7 @@
 
 
 
-### DisassociateConf {#fuchsia.wlan.mlme/MLME.DisassociateConf}
+### DisassociateConf {#MLME.DisassociateConf}
 
 
 
@@ -224,7 +224,7 @@
             </td>
         </tr></table>
 
-### DisassociateInd {#fuchsia.wlan.mlme/MLME.DisassociateInd}
+### DisassociateInd {#MLME.DisassociateInd}
 
 
 
@@ -239,7 +239,7 @@
             </td>
         </tr></table>
 
-### DisassociateReq {#fuchsia.wlan.mlme/MLME.DisassociateReq}
+### DisassociateReq {#MLME.DisassociateReq}
 
 
 #### Request
@@ -254,7 +254,7 @@
 
 
 
-### EapolConf {#fuchsia.wlan.mlme/MLME.EapolConf}
+### EapolConf {#MLME.EapolConf}
 
 
 
@@ -269,7 +269,7 @@
             </td>
         </tr></table>
 
-### EapolInd {#fuchsia.wlan.mlme/MLME.EapolInd}
+### EapolInd {#MLME.EapolInd}
 
 
 
@@ -284,7 +284,7 @@
             </td>
         </tr></table>
 
-### EapolReq {#fuchsia.wlan.mlme/MLME.EapolReq}
+### EapolReq {#MLME.EapolReq}
 
 
 #### Request
@@ -299,7 +299,7 @@
 
 
 
-### FinalizeAssociationReq {#fuchsia.wlan.mlme/MLME.FinalizeAssociationReq}
+### FinalizeAssociationReq {#MLME.FinalizeAssociationReq}
 
 
 #### Request
@@ -314,7 +314,7 @@
 
 
 
-### GetMeshPathTableReq {#fuchsia.wlan.mlme/MLME.GetMeshPathTableReq}
+### GetMeshPathTableReq {#MLME.GetMeshPathTableReq}
 
 
 #### Request
@@ -338,7 +338,7 @@
             </td>
         </tr></table>
 
-### GetMinstrelStats {#fuchsia.wlan.mlme/MLME.GetMinstrelStats}
+### GetMinstrelStats {#MLME.GetMinstrelStats}
 
 
 #### Request
@@ -362,7 +362,7 @@
             </td>
         </tr></table>
 
-### IncomingMpConfirmAction {#fuchsia.wlan.mlme/MLME.IncomingMpConfirmAction}
+### IncomingMpConfirmAction {#MLME.IncomingMpConfirmAction}
 
 
 
@@ -377,7 +377,7 @@
             </td>
         </tr></table>
 
-### IncomingMpOpenAction {#fuchsia.wlan.mlme/MLME.IncomingMpOpenAction}
+### IncomingMpOpenAction {#MLME.IncomingMpOpenAction}
 
 
 
@@ -392,7 +392,7 @@
             </td>
         </tr></table>
 
-### JoinConf {#fuchsia.wlan.mlme/MLME.JoinConf}
+### JoinConf {#MLME.JoinConf}
 
 
 
@@ -407,7 +407,7 @@
             </td>
         </tr></table>
 
-### JoinReq {#fuchsia.wlan.mlme/MLME.JoinReq}
+### JoinReq {#MLME.JoinReq}
 
 
 #### Request
@@ -422,7 +422,7 @@
 
 
 
-### ListMinstrelPeers {#fuchsia.wlan.mlme/MLME.ListMinstrelPeers}
+### ListMinstrelPeers {#MLME.ListMinstrelPeers}
 
 
 #### Request
@@ -441,7 +441,7 @@
             </td>
         </tr></table>
 
-### MeshPeeringEstablished {#fuchsia.wlan.mlme/MLME.MeshPeeringEstablished}
+### MeshPeeringEstablished {#MLME.MeshPeeringEstablished}
 
 
 #### Request
@@ -456,7 +456,7 @@
 
 
 
-### OnChannelSwitched {#fuchsia.wlan.mlme/MLME.OnChannelSwitched}
+### OnChannelSwitched {#MLME.OnChannelSwitched}
 
 
 
@@ -471,7 +471,7 @@
             </td>
         </tr></table>
 
-### OnPmkAvailable {#fuchsia.wlan.mlme/MLME.OnPmkAvailable}
+### OnPmkAvailable {#MLME.OnPmkAvailable}
 
 
 
@@ -486,7 +486,7 @@
             </td>
         </tr></table>
 
-### OnSaeFrameRx {#fuchsia.wlan.mlme/MLME.OnSaeFrameRx}
+### OnSaeFrameRx {#MLME.OnSaeFrameRx}
 
 
 
@@ -501,7 +501,7 @@
             </td>
         </tr></table>
 
-### OnSaeHandshakeInd {#fuchsia.wlan.mlme/MLME.OnSaeHandshakeInd}
+### OnSaeHandshakeInd {#MLME.OnSaeHandshakeInd}
 
 
 
@@ -516,7 +516,7 @@
             </td>
         </tr></table>
 
-### OnScanEnd {#fuchsia.wlan.mlme/MLME.OnScanEnd}
+### OnScanEnd {#MLME.OnScanEnd}
 
 
 
@@ -531,7 +531,7 @@
             </td>
         </tr></table>
 
-### OnScanResult {#fuchsia.wlan.mlme/MLME.OnScanResult}
+### OnScanResult {#MLME.OnScanResult}
 
 
 
@@ -546,7 +546,7 @@
             </td>
         </tr></table>
 
-### OnWmmStatusResp {#fuchsia.wlan.mlme/MLME.OnWmmStatusResp}
+### OnWmmStatusResp {#MLME.OnWmmStatusResp}
 
 
 
@@ -566,7 +566,7 @@
             </td>
         </tr></table>
 
-### QueryDeviceInfo {#fuchsia.wlan.mlme/MLME.QueryDeviceInfo}
+### QueryDeviceInfo {#MLME.QueryDeviceInfo}
 
 
 #### Request
@@ -585,7 +585,7 @@
             </td>
         </tr></table>
 
-### RelayCapturedFrame {#fuchsia.wlan.mlme/MLME.RelayCapturedFrame}
+### RelayCapturedFrame {#MLME.RelayCapturedFrame}
 
 
 
@@ -600,7 +600,7 @@
             </td>
         </tr></table>
 
-### ResetReq {#fuchsia.wlan.mlme/MLME.ResetReq}
+### ResetReq {#MLME.ResetReq}
 
 
 #### Request
@@ -615,7 +615,7 @@
 
 
 
-### SaeFrameTx {#fuchsia.wlan.mlme/MLME.SaeFrameTx}
+### SaeFrameTx {#MLME.SaeFrameTx}
 
 
 #### Request
@@ -630,7 +630,7 @@
 
 
 
-### SaeHandshakeResp {#fuchsia.wlan.mlme/MLME.SaeHandshakeResp}
+### SaeHandshakeResp {#MLME.SaeHandshakeResp}
 
 
 #### Request
@@ -645,7 +645,7 @@
 
 
 
-### SendMpConfirmAction {#fuchsia.wlan.mlme/MLME.SendMpConfirmAction}
+### SendMpConfirmAction {#MLME.SendMpConfirmAction}
 
 
 #### Request
@@ -660,7 +660,7 @@
 
 
 
-### SendMpOpenAction {#fuchsia.wlan.mlme/MLME.SendMpOpenAction}
+### SendMpOpenAction {#MLME.SendMpOpenAction}
 
 
 #### Request
@@ -675,7 +675,7 @@
 
 
 
-### SetControlledPort {#fuchsia.wlan.mlme/MLME.SetControlledPort}
+### SetControlledPort {#MLME.SetControlledPort}
 
 
 #### Request
@@ -690,7 +690,7 @@
 
 
 
-### SetKeysReq {#fuchsia.wlan.mlme/MLME.SetKeysReq}
+### SetKeysReq {#MLME.SetKeysReq}
 
 
 #### Request
@@ -705,7 +705,7 @@
 
 
 
-### SignalReport {#fuchsia.wlan.mlme/MLME.SignalReport}
+### SignalReport {#MLME.SignalReport}
 
 
 
@@ -720,7 +720,7 @@
             </td>
         </tr></table>
 
-### StartCaptureFrames {#fuchsia.wlan.mlme/MLME.StartCaptureFrames}
+### StartCaptureFrames {#MLME.StartCaptureFrames}
 
 
 #### Request
@@ -744,7 +744,7 @@
             </td>
         </tr></table>
 
-### StartConf {#fuchsia.wlan.mlme/MLME.StartConf}
+### StartConf {#MLME.StartConf}
 
 
 
@@ -759,7 +759,7 @@
             </td>
         </tr></table>
 
-### StartReq {#fuchsia.wlan.mlme/MLME.StartReq}
+### StartReq {#MLME.StartReq}
 
 
 #### Request
@@ -774,7 +774,7 @@
 
 
 
-### StartScan {#fuchsia.wlan.mlme/MLME.StartScan}
+### StartScan {#MLME.StartScan}
 
 
 #### Request
@@ -789,7 +789,7 @@
 
 
 
-### StatsQueryReq {#fuchsia.wlan.mlme/MLME.StatsQueryReq}
+### StatsQueryReq {#MLME.StatsQueryReq}
 
 
 #### Request
@@ -799,7 +799,7 @@
 
 
 
-### StatsQueryResp {#fuchsia.wlan.mlme/MLME.StatsQueryResp}
+### StatsQueryResp {#MLME.StatsQueryResp}
 
 
 
@@ -814,7 +814,7 @@
             </td>
         </tr></table>
 
-### StopCaptureFrames {#fuchsia.wlan.mlme/MLME.StopCaptureFrames}
+### StopCaptureFrames {#MLME.StopCaptureFrames}
 
 
 #### Request
@@ -824,7 +824,7 @@
 
 
 
-### StopConf {#fuchsia.wlan.mlme/MLME.StopConf}
+### StopConf {#MLME.StopConf}
 
 
 
@@ -839,7 +839,7 @@
             </td>
         </tr></table>
 
-### StopReq {#fuchsia.wlan.mlme/MLME.StopReq}
+### StopReq {#MLME.StopReq}
 
 
 #### Request
@@ -854,7 +854,7 @@
 
 
 
-### WmmStatusReq {#fuchsia.wlan.mlme/MLME.WmmStatusReq}
+### WmmStatusReq {#MLME.WmmStatusReq}
 
 
 #### Request

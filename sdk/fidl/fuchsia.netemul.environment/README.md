@@ -12,7 +12,7 @@
 Typically this interface will be used by the root runner
 to setup the testing environment.</p>
 
-### AddDevice {#fuchsia.netemul.environment/ManagedEnvironment.AddDevice}
+### AddDevice {#ManagedEnvironment.AddDevice}
 
 <p>Exposes new virtual device <code>device</code> for all components within this environment</p>
 
@@ -28,7 +28,7 @@ to setup the testing environment.</p>
 
 
 
-### ConnectToService {#fuchsia.netemul.environment/ManagedEnvironment.ConnectToService}
+### ConnectToService {#ManagedEnvironment.ConnectToService}
 
 <p>Connects to a service named <code>name</code> provided by this environment.</p>
 
@@ -49,7 +49,7 @@ to setup the testing environment.</p>
 
 
 
-### CreateChildEnvironment {#fuchsia.netemul.environment/ManagedEnvironment.CreateChildEnvironment}
+### CreateChildEnvironment {#ManagedEnvironment.CreateChildEnvironment}
 
 <p>Creates a nested managed environment.</p>
 
@@ -70,7 +70,7 @@ to setup the testing environment.</p>
 
 
 
-### GetLauncher {#fuchsia.netemul.environment/ManagedEnvironment.GetLauncher}
+### GetLauncher {#ManagedEnvironment.GetLauncher}
 
 <p>Gets the managed launcher for the environment.</p>
 
@@ -86,7 +86,7 @@ to setup the testing environment.</p>
 
 
 
-### RemoveDevice {#fuchsia.netemul.environment/ManagedEnvironment.RemoveDevice}
+### RemoveDevice {#ManagedEnvironment.RemoveDevice}
 
 <p>Removes virtual device mounted at <code>path</code> (relative to /vdev)</p>
 

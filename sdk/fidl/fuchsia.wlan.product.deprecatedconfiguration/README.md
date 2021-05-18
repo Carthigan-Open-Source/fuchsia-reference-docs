@@ -10,7 +10,7 @@
 
 <p>Allows for the configuration of WLAN devices to support legacy applications.</p>
 
-### SuggestAccessPointMacAddress {#fuchsia.wlan.product.deprecatedconfiguration/DeprecatedConfigurator.SuggestAccessPointMacAddress}
+### SuggestAccessPointMacAddress {#DeprecatedConfigurator.SuggestAccessPointMacAddress}
 
 <p>Suggests a MAC address for <a class='link' href='../fuchsia.wlan.policy/'>fuchsia.wlan.policy</a>/<a class='link' href='../fuchsia.wlan.policy/#AccessPointProvider'>AccessPointProvider</a> to use when creating
 new soft access point interfaces and notifies when the request is complete.</p>

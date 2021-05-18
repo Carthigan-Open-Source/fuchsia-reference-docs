@@ -9,7 +9,7 @@
 *Defined in [fuchsia.hardware.usb.function/usb-function.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.usb.function/usb-function.fidl;l=12)*
 
 
-### AllocEp {#fuchsia.hardware.usb.function/UsbFunction.AllocEp}
+### AllocEp {#UsbFunction.AllocEp}
 
 <p>Allocates a unique endpoint descriptor number.</p>
 
@@ -39,7 +39,7 @@
             </td>
         </tr></table>
 
-### AllocInterface {#fuchsia.hardware.usb.function/UsbFunction.AllocInterface}
+### AllocInterface {#UsbFunction.AllocInterface}
 
 <p>Allocates a unique interface descriptor number.</p>
 
@@ -64,7 +64,7 @@
             </td>
         </tr></table>
 
-### AllocStringDesc {#fuchsia.hardware.usb.function/UsbFunction.AllocStringDesc}
+### AllocStringDesc {#UsbFunction.AllocStringDesc}
 
 <p>Adds a string descriptor to the device configuration.</p>
 
@@ -94,7 +94,7 @@
             </td>
         </tr></table>
 
-### CancelAll {#fuchsia.hardware.usb.function/UsbFunction.CancelAll}
+### CancelAll {#UsbFunction.CancelAll}
 
 <p>Cancels all transactions currently queued on the specified endpoint.</p>
 
@@ -119,7 +119,7 @@
             </td>
         </tr></table>
 
-### ConfigEp {#fuchsia.hardware.usb.function/UsbFunction.ConfigEp}
+### ConfigEp {#UsbFunction.ConfigEp}
 
 <p>Configures an endpoint based on provided descriptors.</p>
 
@@ -149,7 +149,7 @@
             </td>
         </tr></table>
 
-### DisableEp {#fuchsia.hardware.usb.function/UsbFunction.DisableEp}
+### DisableEp {#UsbFunction.DisableEp}
 
 <p>Disables the specified endpoint.</p>
 
@@ -174,7 +174,7 @@
             </td>
         </tr></table>
 
-### EpClearStall {#fuchsia.hardware.usb.function/UsbFunction.EpClearStall}
+### EpClearStall {#UsbFunction.EpClearStall}
 
 <p>Clears a stall condition for the specified endpoint.</p>
 
@@ -199,7 +199,7 @@
             </td>
         </tr></table>
 
-### EpSetStall {#fuchsia.hardware.usb.function/UsbFunction.EpSetStall}
+### EpSetStall {#UsbFunction.EpSetStall}
 
 <p>Stalls the specified endpoint.</p>
 
@@ -224,7 +224,7 @@
             </td>
         </tr></table>
 
-### GetRequestSize {#fuchsia.hardware.usb.function/UsbFunction.GetRequestSize}
+### GetRequestSize {#UsbFunction.GetRequestSize}
 
 <p>Returns the size needed for a |usb_request_t|, including private storage needed by the
 HCI driver.</p>
@@ -245,7 +245,7 @@ HCI driver.</p>
             </td>
         </tr></table>
 
-### RequestQueue {#fuchsia.hardware.usb.function/UsbFunction.RequestQueue}
+### RequestQueue {#UsbFunction.RequestQueue}
 
 <p>Queues a USB request with the lower level driver.</p>
 
@@ -270,7 +270,7 @@ HCI driver.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### SetInterface {#fuchsia.hardware.usb.function/UsbFunction.SetInterface}
+### SetInterface {#UsbFunction.SetInterface}
 
 <p>Registers callbacks to the USB function driver.</p>
 
@@ -300,7 +300,7 @@ HCI driver.</p>
 
 <p>Interface implemented by the USB function driver.</p>
 
-### Control {#fuchsia.hardware.usb.function/UsbFunctionInterface.Control}
+### Control {#UsbFunctionInterface.Control}
 
 <p>Callback for handling ep0 control requests.</p>
 
@@ -335,7 +335,7 @@ HCI driver.</p>
             </td>
         </tr></table>
 
-### GetDescriptors {#fuchsia.hardware.usb.function/UsbFunctionInterface.GetDescriptors}
+### GetDescriptors {#UsbFunctionInterface.GetDescriptors}
 
 <p>Returns the descriptor list for the function.
 TODO(voydanoff) - descriptors will likely vary (different max packet sizes, etc)
@@ -358,7 +358,7 @@ We will need to add a usb_speed_t argument to this callback.</p>
             </td>
         </tr></table>
 
-### GetDescriptorsSize {#fuchsia.hardware.usb.function/UsbFunctionInterface.GetDescriptorsSize}
+### GetDescriptorsSize {#UsbFunctionInterface.GetDescriptorsSize}
 
 <p>Returns the size of the descriptor list for the function.</p>
 
@@ -378,7 +378,7 @@ We will need to add a usb_speed_t argument to this callback.</p>
             </td>
         </tr></table>
 
-### SetConfigured {#fuchsia.hardware.usb.function/UsbFunctionInterface.SetConfigured}
+### SetConfigured {#UsbFunctionInterface.SetConfigured}
 
 <p>Called to inform the function driver when the USB device configured state changes.
 Called with configured == true in response to a SET_CONFIGURATION control request
@@ -413,7 +413,7 @@ The function driver should then call usb_function_disable_ep() to disable its en
             </td>
         </tr></table>
 
-### SetInterface {#fuchsia.hardware.usb.function/UsbFunctionInterface.SetInterface}
+### SetInterface {#UsbFunctionInterface.SetInterface}
 
 <p>Called to set an alternate setting for an interface due to a SET_INTERFACE control request.
 The function driver should call usb_function_config_ep() and/or usb_function_config_ep()

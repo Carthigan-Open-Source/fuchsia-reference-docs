@@ -20,7 +20,7 @@ should use the standard libraries provided by their runtime.</p>
 
 <p>A protocol for time sources that produce time samples on demand.</p>
 
-### NextPossibleSampleTime {#fuchsia.time.external/PullSource.NextPossibleSampleTime}
+### NextPossibleSampleTime {#PullSource.NextPossibleSampleTime}
 
 <p>Returns the monotonic time at which the PullSource is willing to produce
 another sample. If the PullSource is not rate limited it may return the
@@ -42,7 +42,7 @@ current monotonic time or earlier.</p>
             </td>
         </tr></table>
 
-### Sample {#fuchsia.time.external/PullSource.Sample}
+### Sample {#PullSource.Sample}
 
 <p>Produce a new time sample.</p>
 <p>Returns a RATE_LIMITED error if the client should wait before requesting
@@ -66,7 +66,7 @@ source make less frequent requests. In this case, the client should call
             </td>
         </tr></table>
 
-### UpdateDeviceProperties {#fuchsia.time.external/PullSource.UpdateDeviceProperties}
+### UpdateDeviceProperties {#PullSource.UpdateDeviceProperties}
 
 <p>Notifies the time source of changes to global properties of the device
 that it may use to increase accuracy of time measurements.</p>
@@ -92,7 +92,7 @@ for handling them internally. Instead, a PushSource reports a general health
 indication through the <code>WatchHealth</code> method to reflect whether or not it
 expects to successfully produce time samples.</p>
 
-### UpdateDeviceProperties {#fuchsia.time.external/PushSource.UpdateDeviceProperties}
+### UpdateDeviceProperties {#PushSource.UpdateDeviceProperties}
 
 <p>Notifies the time source of changes to global properties of the device
 that it may use to increase accuracy of time measurements.</p>
@@ -109,7 +109,7 @@ that it may use to increase accuracy of time measurements.</p>
 
 
 
-### WatchSample {#fuchsia.time.external/PushSource.WatchSample}
+### WatchSample {#PushSource.WatchSample}
 
 <p>Watch for new time samples from the time source. This method is a hanging
 get and returns the latest time sample if one is available and has not
@@ -138,7 +138,7 @@ epitaph.</p>
             </td>
         </tr></table>
 
-### WatchStatus {#fuchsia.time.external/PushSource.WatchStatus}
+### WatchStatus {#PushSource.WatchStatus}
 
 <p>Watch for changes in the status of the time source.</p>
 <p>This method is a hanging get that returns when the status changes from
@@ -169,7 +169,7 @@ epitaph.</p>
 <p>A protocol which defines common methods for all time sources. Should not be
 implemented directly.</p>
 
-### UpdateDeviceProperties {#fuchsia.time.external/TimeSource.UpdateDeviceProperties}
+### UpdateDeviceProperties {#TimeSource.UpdateDeviceProperties}
 
 <p>Notifies the time source of changes to global properties of the device
 that it may use to increase accuracy of time measurements.</p>

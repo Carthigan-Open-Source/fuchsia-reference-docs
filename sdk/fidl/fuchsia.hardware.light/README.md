@@ -9,7 +9,7 @@
 *Defined in [fuchsia.hardware.light/light.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.light/light.fidl;l=44)*
 
 
-### GetCurrentBrightnessValue {#fuchsia.hardware.light/Light.GetCurrentBrightnessValue}
+### GetCurrentBrightnessValue {#Light.GetCurrentBrightnessValue}
 
 <p>Returns the current brightness value (0.0 - 1.0) of the light indicated by index, where 0.0
 is minimum brightness and 1.0 is maximum.
@@ -38,7 +38,7 @@ index: a number between 0 inclusive and the count received from GetNumLights.</p
             </td>
         </tr></table>
 
-### GetCurrentRgbValue {#fuchsia.hardware.light/Light.GetCurrentRgbValue}
+### GetCurrentRgbValue {#Light.GetCurrentRgbValue}
 
 <p>Returns the current RGB value for the single light.
 If the capability 'RGB' is not supported by this light, returns NOT_SUPPORTED.
@@ -66,7 +66,7 @@ index: a number between 0 inclusive and the count received from GetNumLights.</p
             </td>
         </tr></table>
 
-### GetCurrentSimpleValue {#fuchsia.hardware.light/Light.GetCurrentSimpleValue}
+### GetCurrentSimpleValue {#Light.GetCurrentSimpleValue}
 
 <p>Returns the current value. If the light is ON, the value is True. If the light is OFF,
 the value is False.
@@ -95,7 +95,7 @@ index: a number between 0 inclusive and the count received from GetNumLights.</p
             </td>
         </tr></table>
 
-### GetGroupCurrentBrightnessValue {#fuchsia.hardware.light/Light.GetGroupCurrentBrightnessValue}
+### GetGroupCurrentBrightnessValue {#Light.GetGroupCurrentBrightnessValue}
 
 <p>Returns an array of the current brightness values (0.0 - 1.0) for the light group, where 0.0
 is minimum brightness and 1.0 is maximum.
@@ -125,7 +125,7 @@ group_id: a number between 0 inclusive and the count received from GetNumLightGr
             </td>
         </tr></table>
 
-### GetGroupCurrentRgbValue {#fuchsia.hardware.light/Light.GetGroupCurrentRgbValue}
+### GetGroupCurrentRgbValue {#Light.GetGroupCurrentRgbValue}
 
 <p>Returns an array of the current RGB values for the light group.
 If group_id is invalid, INVALID_INDEX will be returned.
@@ -154,7 +154,7 @@ group_id: a number between 0 inclusive and the count received from GetNumLightGr
             </td>
         </tr></table>
 
-### GetGroupCurrentSimpleValue {#fuchsia.hardware.light/Light.GetGroupCurrentSimpleValue}
+### GetGroupCurrentSimpleValue {#Light.GetGroupCurrentSimpleValue}
 
 <p>Returns an array of the current values.If the light is ON, the value is True. If the light
 is OFF, the value is False.
@@ -184,7 +184,7 @@ group_id: a number between 0 inclusive and the count received from GetNumLightGr
             </td>
         </tr></table>
 
-### GetGroupInfo {#fuchsia.hardware.light/Light.GetGroupInfo}
+### GetGroupInfo {#Light.GetGroupInfo}
 
 <p>Returns group info for the light group.
 group_id: a number between 0 inclusive and the count received from GetNumLightGroups.</p>
@@ -210,7 +210,7 @@ group_id: a number between 0 inclusive and the count received from GetNumLightGr
             </td>
         </tr></table>
 
-### GetInfo {#fuchsia.hardware.light/Light.GetInfo}
+### GetInfo {#Light.GetInfo}
 
 <p>Returns info for the single light.
 index: Index of the light defined by board. Must be less than value returned by GetNumLights.</p>
@@ -236,7 +236,7 @@ index: Index of the light defined by board. Must be less than value returned by 
             </td>
         </tr></table>
 
-### GetNumLightGroups {#fuchsia.hardware.light/Light.GetNumLightGroups}
+### GetNumLightGroups {#Light.GetNumLightGroups}
 
 <p>Returns the total number of light groups (does not count single lights).
 The light groups are addressed using &quot;group_id&quot; parameter in the calls below.</p>
@@ -257,7 +257,7 @@ The light groups are addressed using &quot;group_id&quot; parameter in the calls
             </td>
         </tr></table>
 
-### GetNumLights {#fuchsia.hardware.light/Light.GetNumLights}
+### GetNumLights {#Light.GetNumLights}
 
 <p>Returns the total number of physical lights.
 This will typically be 1 for a simple LED light, but may be greater than one for an array of
@@ -280,7 +280,7 @@ The multiple lights are addressed using &quot;index&quot; parameter in the calls
             </td>
         </tr></table>
 
-### SetBrightnessValue {#fuchsia.hardware.light/Light.SetBrightnessValue}
+### SetBrightnessValue {#Light.SetBrightnessValue}
 
 <p>Sets the current brightness value (0.0 - 1.0), where 0.0 is minimum brightness and 1.0 is
 maximum.
@@ -314,7 +314,7 @@ index: a number between 0 inclusive and the count received from GetNumLights.</p
             </td>
         </tr></table>
 
-### SetGroupBrightnessValue {#fuchsia.hardware.light/Light.SetGroupBrightnessValue}
+### SetGroupBrightnessValue {#Light.SetGroupBrightnessValue}
 
 <p>Sets the current brightness values (0.0 - 1.0) for the light group through the values array,
 where 0.0 is minimum brightness and 1.0 is maximum.
@@ -349,7 +349,7 @@ group_id: a number between 0 inclusive and the count received from GetNumLightGr
             </td>
         </tr></table>
 
-### SetGroupRgbValue {#fuchsia.hardware.light/Light.SetGroupRgbValue}
+### SetGroupRgbValue {#Light.SetGroupRgbValue}
 
 <p>Sets the current RGB value for the light group.
 If group_id is invalid, INVALID_INDEX will be returned.
@@ -383,7 +383,7 @@ group_id: a number between 0 inclusive and the count received from GetNumLightGr
             </td>
         </tr></table>
 
-### SetGroupSimpleValue {#fuchsia.hardware.light/Light.SetGroupSimpleValue}
+### SetGroupSimpleValue {#Light.SetGroupSimpleValue}
 
 <p>Sets the current values through the values array. Value should be set to 'TRUE' to turn on
 the light. Value should be set to 'FALSE' to turn off the light.
@@ -418,7 +418,7 @@ group_id: a number between 0 inclusive and the count received from GetNumLightGr
             </td>
         </tr></table>
 
-### SetRgbValue {#fuchsia.hardware.light/Light.SetRgbValue}
+### SetRgbValue {#Light.SetRgbValue}
 
 <p>Sets the current RGB value.
 If the capability 'RGB' is not supported by this light, returns NOT_SUPPORTED.
@@ -451,7 +451,7 @@ index: a number between 0 inclusive and the count received from GetNumLights.</p
             </td>
         </tr></table>
 
-### SetSimpleValue {#fuchsia.hardware.light/Light.SetSimpleValue}
+### SetSimpleValue {#Light.SetSimpleValue}
 
 <p>Sets the current value. Value should be set to 'TRUE' to turn on the light. Value should be
 set to 'FALSE' to turn off the light.

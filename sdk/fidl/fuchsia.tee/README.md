@@ -10,7 +10,7 @@
 
 <p>Represents a connection to an application running in the TEE.</p>
 
-### CloseSession {#fuchsia.tee/Application.CloseSession}
+### CloseSession {#Application.CloseSession}
 
 <p>Closes an established session.</p>
 
@@ -30,7 +30,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### InvokeCommand {#fuchsia.tee/Application.InvokeCommand}
+### InvokeCommand {#Application.InvokeCommand}
 
 <p>Requests the trusted application perform the provided command. The command is unique to the
 trusted application.</p>
@@ -66,7 +66,7 @@ trusted application.</p>
             </td>
         </tr></table>
 
-### OpenSession2 {#fuchsia.tee/Application.OpenSession2}
+### OpenSession2 {#Application.OpenSession2}
 
 <p>Initiates a communication session with the trusted application.</p>
 
@@ -101,7 +101,7 @@ trusted application.</p>
 
 <p>Provides information about the TEE device.</p>
 
-### GetOsInfo {#fuchsia.tee/DeviceInfo.GetOsInfo}
+### GetOsInfo {#DeviceInfo.GetOsInfo}
 
 <p>Obtains information about the TEE OS.</p>
 

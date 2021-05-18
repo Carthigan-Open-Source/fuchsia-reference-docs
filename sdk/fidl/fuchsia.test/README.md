@@ -10,7 +10,7 @@
 
 <p>Iterator for listing available test cases.</p>
 
-### GetNext {#fuchsia.test/CaseIterator.GetNext}
+### GetNext {#CaseIterator.GetNext}
 
 <p>Returns the next batch of test cases.</p>
 
@@ -35,7 +35,7 @@
 
 <p>Listens to updates from an individual test case run.</p>
 
-### Finished {#fuchsia.test/CaseListener.Finished}
+### Finished {#CaseListener.Finished}
 
 <p>Indicates that an invididual test case has completed and result is
 available.</p>
@@ -57,7 +57,7 @@ available.</p>
 
 <p>Listens to updates from test runs.</p>
 
-### OnFinished {#fuchsia.test/RunListener.OnFinished}
+### OnFinished {#RunListener.OnFinished}
 
 <p>Indicates that the last test case that started has finished, and no more test cases will start.</p>
 
@@ -68,7 +68,7 @@ available.</p>
 
 
 
-### OnTestCaseStarted {#fuchsia.test/RunListener.OnTestCaseStarted}
+### OnTestCaseStarted {#RunListener.OnTestCaseStarted}
 
 <p>Indicates that an individual test invocation has started execution.</p>
 
@@ -98,7 +98,7 @@ available.</p>
 *Defined in [fuchsia.test/suite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test/suite.fidl;l=99)*
 
 
-### GetTests {#fuchsia.test/Suite.GetTests}
+### GetTests {#Suite.GetTests}
 
 <p>Enumerate the test cases available in this test suite.</p>
 
@@ -114,7 +114,7 @@ available.</p>
 
 
 
-### Run {#fuchsia.test/Suite.Run}
+### Run {#Suite.Run}
 
 <p>Run the specified test cases. Results are returned over the results
 channel.</p>

@@ -9,7 +9,7 @@
 *Defined in [fuchsia.space/space.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.space/space.fidl;l=17)*
 
 
-### Gc {#fuchsia.space/Manager.Gc}
+### Gc {#Manager.Gc}
 
 <p>Trigger a garbage collection.</p>
 

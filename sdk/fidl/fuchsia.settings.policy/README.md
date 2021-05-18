@@ -13,7 +13,7 @@ fuchsia.settings.Audio API.</p>
 <p>Policies are automatically persisted across reboots and take effect again on
 boot.</p>
 
-### AddPolicy {#fuchsia.settings.policy/VolumePolicyController.AddPolicy}
+### AddPolicy {#VolumePolicyController.AddPolicy}
 
 <p>Adds a policy for the given target.</p>
 <p>Returns a policy_id for the added policy, which can be used to remove
@@ -54,7 +54,7 @@ greater than a specified maximum volume.</p>
             </td>
         </tr></table>
 
-### GetProperties {#fuchsia.settings.policy/VolumePolicyController.GetProperties}
+### GetProperties {#VolumePolicyController.GetProperties}
 
 <p>Gets a list of volume policy properties, including possible transforms
 and active policies for the property.</p>
@@ -75,7 +75,7 @@ and active policies for the property.</p>
             </td>
         </tr></table>
 
-### RemovePolicy {#fuchsia.settings.policy/VolumePolicyController.RemovePolicy}
+### RemovePolicy {#VolumePolicyController.RemovePolicy}
 
 <p>Removes a policy with the given policy id.</p>
 <p>Any client of this API can remove policies set by any other client.</p>

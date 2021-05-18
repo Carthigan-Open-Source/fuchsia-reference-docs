@@ -9,7 +9,7 @@
 *Defined in [fuchsia.hardware.usb.fwloader/usb-fwloader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.fwloader/usb-fwloader.fidl;l=20)*
 
 
-### LoadFirmware {#fuchsia.hardware.usb.fwloader/Device.LoadFirmware}
+### LoadFirmware {#Device.LoadFirmware}
 
 <p>Loads the firmware onto the USB test device, and renumerates as the new device.</p>
 
@@ -34,7 +34,7 @@
             </td>
         </tr></table>
 
-### LoadPrebuiltFirmware {#fuchsia.hardware.usb.fwloader/Device.LoadPrebuiltFirmware}
+### LoadPrebuiltFirmware {#Device.LoadPrebuiltFirmware}
 
 <p>Loads the prebuilt firmware onto the USB test device, and renumerates as the new device.</p>
 

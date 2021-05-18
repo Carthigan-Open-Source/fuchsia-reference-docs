@@ -12,7 +12,7 @@
 and choose which methods to implement based on the uses of the hardware. This protocol is only
 intended for simple use cases.</p>
 
-### Exchange {#fuchsia.hardware.sharedmemory/SharedVmoIo.Exchange}
+### Exchange {#SharedVmoIo.Exchange}
 
 <p>Simultaneously transmits and receives data. The size fields of tx_buffer and rx_buffer must
 be the same.</p>
@@ -43,7 +43,7 @@ be the same.</p>
             </td>
         </tr></table>
 
-### Receive {#fuchsia.hardware.sharedmemory/SharedVmoIo.Receive}
+### Receive {#SharedVmoIo.Receive}
 
 <p>Receives data from the device into buffer.</p>
 
@@ -68,7 +68,7 @@ be the same.</p>
             </td>
         </tr></table>
 
-### Transmit {#fuchsia.hardware.sharedmemory/SharedVmoIo.Transmit}
+### Transmit {#SharedVmoIo.Transmit}
 
 <p>Sends the data in buffer to the device.</p>
 
@@ -98,7 +98,7 @@ be the same.</p>
 
 <p>This is a generic protocol for sharing VMOs that drivers may compose.</p>
 
-### RegisterVmo {#fuchsia.hardware.sharedmemory/SharedVmoRegister.RegisterVmo}
+### RegisterVmo {#SharedVmoRegister.RegisterVmo}
 
 <p>Registers a VMO and transfers ownership to the driver.
 vmo_id: The ID chosen by the client that will be used in operations on this VMO.
@@ -138,7 +138,7 @@ should assume that the driver will map and/or pin the VMO using these rights.</p
             </td>
         </tr></table>
 
-### UnregisterVmo {#fuchsia.hardware.sharedmemory/SharedVmoRegister.UnregisterVmo}
+### UnregisterVmo {#SharedVmoRegister.UnregisterVmo}
 
 <p>Unmaps and/or unpins the VMO and returns the handle to the caller.</p>
 

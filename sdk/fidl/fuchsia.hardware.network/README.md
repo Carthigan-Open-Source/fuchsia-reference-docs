@@ -10,7 +10,7 @@
 
 <p>A Network Device.</p>
 
-### GetInfo {#fuchsia.hardware.network/Device.GetInfo}
+### GetInfo {#Device.GetInfo}
 
 <p>Obtain information about device</p>
 <ul>
@@ -33,7 +33,7 @@
             </td>
         </tr></table>
 
-### GetStatus {#fuchsia.hardware.network/Device.GetStatus}
+### GetStatus {#Device.GetStatus}
 
 <p>Obtain the operating device status.</p>
 <ul>
@@ -56,7 +56,7 @@
             </td>
         </tr></table>
 
-### GetStatusWatcher {#fuchsia.hardware.network/Device.GetStatusWatcher}
+### GetStatusWatcher {#Device.GetStatusWatcher}
 
 <p>Connects to a <a class='link' href='#StatusWatcher'>StatusWatcher</a> to observe device status changes.</p>
 <ul>
@@ -87,7 +87,7 @@ new ones.</li>
 
 
 
-### OpenSession {#fuchsia.hardware.network/Device.OpenSession}
+### OpenSession {#Device.OpenSession}
 
 <p>Opens a new session with the network device.</p>
 <ul>
@@ -137,7 +137,7 @@ information.</li>
 
 <p>An instance of a network device that may be capable of MAC address filtering.</p>
 
-### GetDevice {#fuchsia.hardware.network/DeviceInstance.GetDevice}
+### GetDevice {#DeviceInstance.GetDevice}
 
 <p>Connects to the <a class='link' href='#Device'>Device</a> implementation.</p>
 <ul>
@@ -156,7 +156,7 @@ information.</li>
 
 
 
-### GetMacAddressing {#fuchsia.hardware.network/DeviceInstance.GetMacAddressing}
+### GetMacAddressing {#DeviceInstance.GetMacAddressing}
 
 <p>Connects to the <a class='link' href='#MacAddressing'>MacAddressing</a> implementation.</p>
 <p><code>DeviceInstance</code>s that do not support <code>MacAddressing</code> will have the request immediately
@@ -181,7 +181,7 @@ closed.</p>
 *Defined in [fuchsia.hardware.network/mac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/mac.fidl;l=22)*
 
 
-### AddMulticastAddress {#fuchsia.hardware.network/MacAddressing.AddMulticastAddress}
+### AddMulticastAddress {#MacAddressing.AddMulticastAddress}
 
 <p>Adds multicast address to the list of multicast groups.</p>
 <p>The list of multicast addresses kept is untouched by calls to <code>SetMode</code>. If the device's
@@ -214,7 +214,7 @@ mode is not <code>MULTICAST_FILTER</code>, the list of multicast addresses is ig
             </td>
         </tr></table>
 
-### GetUnicastAddress {#fuchsia.hardware.network/MacAddressing.GetUnicastAddress}
+### GetUnicastAddress {#MacAddressing.GetUnicastAddress}
 
 <p>Gets the Device's current unicast MAC address.</p>
 <p>Implementers of this API do not need to return a uniquely identifiable MAC; the unicast
@@ -241,7 +241,7 @@ stability or uniqueness of the returned value to identify or disambiguate device
             </td>
         </tr></table>
 
-### RemoveMulticastAddress {#fuchsia.hardware.network/MacAddressing.RemoveMulticastAddress}
+### RemoveMulticastAddress {#MacAddressing.RemoveMulticastAddress}
 
 <p>Removes multicast address from the list of multicast groups.</p>
 <ul>
@@ -272,7 +272,7 @@ stability or uniqueness of the returned value to identify or disambiguate device
             </td>
         </tr></table>
 
-### SetMode {#fuchsia.hardware.network/MacAddressing.SetMode}
+### SetMode {#MacAddressing.SetMode}
 
 <p>Sets requested operating mode of this device to <code>mode</code>.</p>
 <p>The requested mode is attached to the current client connection to the device. Because
@@ -331,7 +331,7 @@ either the tx or rx FIFOs. Invalid descriptors include:
 - tx buffers smaller than <a class='link' href='#Info.min_tx_buffer_length'>Info.min_tx_buffer_length</a>.
 - tx buffers not respecting <a class='link' href='#Info.min_tx_buffer_head'>Info.min_tx_buffer_head</a> or <a class='link' href='#Info.min_tx_buffer_tail'>Info.min_tx_buffer_tail</a>.</p>
 
-### Close {#fuchsia.hardware.network/Session.Close}
+### Close {#Session.Close}
 
 <p>Cleanly closes a session.</p>
 <p>This will cause the session to send a <code>ZX_ERR_CANCELLED</code> epitaph and proceed to close the
@@ -346,7 +346,7 @@ Closing the rx or tx FIFO is equivalent to calling <code>Close</code>.</p>
 
 
 
-### SetPaused {#fuchsia.hardware.network/Session.SetPaused}
+### SetPaused {#Session.SetPaused}
 
 <p>Pauses or unpauses reception of frames on this session.</p>
 <ul>
@@ -370,7 +370,7 @@ Closing the rx or tx FIFO is equivalent to calling <code>Close</code>.</p>
 
 <p>Provides a way to receive updates on device status changes.</p>
 
-### WatchStatus {#fuchsia.hardware.network/StatusWatcher.WatchStatus}
+### WatchStatus {#StatusWatcher.WatchStatus}
 
 <p><code>WatchStatus</code> will block until the device's status has changed.</p>
 <p>The first call to <code>WatchStatus</code> will always return immediately with the current device

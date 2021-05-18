@@ -9,7 +9,7 @@
 *Defined in [fuchsia.hardware.goldfish.sync/goldfish-sync.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.goldfish.sync/goldfish-sync.fidl;l=10)*
 
 
-### CreateTimeline {#fuchsia.hardware.goldfish.sync/GoldfishSync.CreateTimeline}
+### CreateTimeline {#GoldfishSync.CreateTimeline}
 
 
 #### Request

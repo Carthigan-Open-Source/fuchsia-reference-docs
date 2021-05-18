@@ -9,7 +9,7 @@
 *Defined in [fuchsia.hardware.vsock/vsock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.vsock/vsock.fidl;l=22)*
 
 
-### Request {#fuchsia.hardware.vsock/Callbacks.Request}
+### Request {#Callbacks.Request}
 
 
 #### Request
@@ -24,7 +24,7 @@
 
 
 
-### Response {#fuchsia.hardware.vsock/Callbacks.Response}
+### Response {#Callbacks.Response}
 
 
 #### Request
@@ -39,7 +39,7 @@
 
 
 
-### Rst {#fuchsia.hardware.vsock/Callbacks.Rst}
+### Rst {#Callbacks.Rst}
 
 
 #### Request
@@ -54,7 +54,7 @@
 
 
 
-### SendVmoComplete {#fuchsia.hardware.vsock/Callbacks.SendVmoComplete}
+### SendVmoComplete {#Callbacks.SendVmoComplete}
 
 
 #### Request
@@ -69,7 +69,7 @@
 
 
 
-### Shutdown {#fuchsia.hardware.vsock/Callbacks.Shutdown}
+### Shutdown {#Callbacks.Shutdown}
 
 
 #### Request
@@ -84,7 +84,7 @@
 
 
 
-### TransportReset {#fuchsia.hardware.vsock/Callbacks.TransportReset}
+### TransportReset {#Callbacks.TransportReset}
 
 
 #### Request
@@ -107,7 +107,7 @@
 *Defined in [fuchsia.hardware.vsock/vsock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.vsock/vsock.fidl;l=47)*
 
 
-### GetCid {#fuchsia.hardware.vsock/Device.GetCid}
+### GetCid {#Device.GetCid}
 
 
 #### Request
@@ -126,7 +126,7 @@
             </td>
         </tr></table>
 
-### SendRequest {#fuchsia.hardware.vsock/Device.SendRequest}
+### SendRequest {#Device.SendRequest}
 
 
 #### Request
@@ -155,7 +155,7 @@
             </td>
         </tr></table>
 
-### SendResponse {#fuchsia.hardware.vsock/Device.SendResponse}
+### SendResponse {#Device.SendResponse}
 
 
 #### Request
@@ -184,7 +184,7 @@
             </td>
         </tr></table>
 
-### SendRst {#fuchsia.hardware.vsock/Device.SendRst}
+### SendRst {#Device.SendRst}
 
 
 #### Request
@@ -208,7 +208,7 @@
             </td>
         </tr></table>
 
-### SendShutdown {#fuchsia.hardware.vsock/Device.SendShutdown}
+### SendShutdown {#Device.SendShutdown}
 
 
 #### Request
@@ -232,7 +232,7 @@
             </td>
         </tr></table>
 
-### SendVmo {#fuchsia.hardware.vsock/Device.SendVmo}
+### SendVmo {#Device.SendVmo}
 
 
 #### Request
@@ -271,7 +271,7 @@
             </td>
         </tr></table>
 
-### Start {#fuchsia.hardware.vsock/Device.Start}
+### Start {#Device.Start}
 
 
 #### Request

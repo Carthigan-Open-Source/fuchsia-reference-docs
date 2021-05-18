@@ -9,7 +9,7 @@
 *Defined in [fuchsia.hardware.wlan.mac/mac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.mac/mac.fidl;l=258)*
 
 
-### ClearAssoc {#fuchsia.hardware.wlan.mac/Wlanmac.ClearAssoc}
+### ClearAssoc {#Wlanmac.ClearAssoc}
 
 <p>Notifies MAC and PHY that the peer has been de-associated.</p>
 
@@ -39,7 +39,7 @@
             </td>
         </tr></table>
 
-### ConfigureAssoc {#fuchsia.hardware.wlan.mac/Wlanmac.ConfigureAssoc}
+### ConfigureAssoc {#Wlanmac.ConfigureAssoc}
 
 <p>Notifies MAC and PHY parameters negotiated through a successful association</p>
 
@@ -69,7 +69,7 @@
             </td>
         </tr></table>
 
-### ConfigureBeacon {#fuchsia.hardware.wlan.mac/Wlanmac.ConfigureBeacon}
+### ConfigureBeacon {#Wlanmac.ConfigureBeacon}
 
 <p>Configures a Beacon frame in hardware to announce the BSS' existence.</p>
 <ul>
@@ -103,7 +103,7 @@ TODO(fxbug.dev/29298): Rename to update_beacon.</li>
             </td>
         </tr></table>
 
-### ConfigureBss {#fuchsia.hardware.wlan.mac/Wlanmac.ConfigureBss}
+### ConfigureBss {#Wlanmac.ConfigureBss}
 
 
 #### Request
@@ -132,7 +132,7 @@ TODO(fxbug.dev/29298): Rename to update_beacon.</li>
             </td>
         </tr></table>
 
-### EnableBeaconing {#fuchsia.hardware.wlan.mac/Wlanmac.EnableBeaconing}
+### EnableBeaconing {#Wlanmac.EnableBeaconing}
 
 
 #### Request
@@ -161,7 +161,7 @@ TODO(fxbug.dev/29298): Rename to update_beacon.</li>
             </td>
         </tr></table>
 
-### Query {#fuchsia.hardware.wlan.mac/Wlanmac.Query}
+### Query {#Wlanmac.Query}
 
 <p>Obtain information about the device and supported features
 Safe to call at any time.</p>
@@ -192,7 +192,7 @@ Safe to call at any time.</p>
             </td>
         </tr></table>
 
-### QueueTx {#fuchsia.hardware.wlan.mac/Wlanmac.QueueTx}
+### QueueTx {#Wlanmac.QueueTx}
 
 <p>Queue the data for transmit. Return status indicates queue state:
 ZX_ERR_SHOULD_WAIT: Packet is being enqueued.
@@ -231,7 +231,7 @@ simultaneously.</p>
             </td>
         </tr></table>
 
-### SetChannel {#fuchsia.hardware.wlan.mac/Wlanmac.SetChannel}
+### SetChannel {#Wlanmac.SetChannel}
 
 
 #### Request
@@ -260,7 +260,7 @@ simultaneously.</p>
             </td>
         </tr></table>
 
-### SetKey {#fuchsia.hardware.wlan.mac/Wlanmac.SetKey}
+### SetKey {#Wlanmac.SetKey}
 
 <p>Specify a key for frame protection.</p>
 
@@ -290,7 +290,7 @@ simultaneously.</p>
             </td>
         </tr></table>
 
-### Start {#fuchsia.hardware.wlan.mac/Wlanmac.Start}
+### Start {#Wlanmac.Start}
 
 <p>Start wlanmac running with ifc_virt
 Callbacks on ifc may be invoked from now until stop() is called</p>
@@ -321,7 +321,7 @@ Callbacks on ifc may be invoked from now until stop() is called</p>
             </td>
         </tr></table>
 
-### StartHwScan {#fuchsia.hardware.wlan.mac/Wlanmac.StartHwScan}
+### StartHwScan {#Wlanmac.StartHwScan}
 
 <p>Initiate a hardware scan</p>
 <p>Once the scan starts, scan results will be delivered as beacon and probe response frames
@@ -350,7 +350,7 @@ call wlanmac_ifc-&gt;hw_scan_complete()</p>
             </td>
         </tr></table>
 
-### Stop {#fuchsia.hardware.wlan.mac/Wlanmac.Stop}
+### Stop {#Wlanmac.Stop}
 
 <p>Shut down a running wlanmac
 Safe to call if the wlanmac is already stopped.</p>
@@ -366,7 +366,7 @@ Safe to call if the wlanmac is already stopped.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### UpdateWmmParams {#fuchsia.hardware.wlan.mac/Wlanmac.UpdateWmmParams}
+### UpdateWmmParams {#Wlanmac.UpdateWmmParams}
 
 <p>Notifies change of WMM parameters for specified AC</p>
 
@@ -400,7 +400,7 @@ Safe to call if the wlanmac is already stopped.</p>
 *Defined in [fuchsia.hardware.wlan.mac/mac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.mac/mac.fidl;l=230)*
 
 
-### CompleteTx {#fuchsia.hardware.wlan.mac/WlanmacIfc.CompleteTx}
+### CompleteTx {#WlanmacIfc.CompleteTx}
 
 <p>complete_tx() is called to return ownership of a packet to the wlan driver.
 Return status indicates queue state:
@@ -430,7 +430,7 @@ the completion state of the transmission itself.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### HwScanComplete {#fuchsia.hardware.wlan.mac/WlanmacIfc.HwScanComplete}
+### HwScanComplete {#WlanmacIfc.HwScanComplete}
 
 <p>Reports completion of a hardware scan</p>
 
@@ -446,7 +446,7 @@ the completion state of the transmission itself.</p>
 
 
 
-### Indication {#fuchsia.hardware.wlan.mac/WlanmacIfc.Indication}
+### Indication {#WlanmacIfc.Indication}
 
 <p>Reports an indication of a status, state or action to the wlan driver.</p>
 
@@ -462,7 +462,7 @@ the completion state of the transmission itself.</p>
 
 
 
-### Recv {#fuchsia.hardware.wlan.mac/WlanmacIfc.Recv}
+### Recv {#WlanmacIfc.Recv}
 
 <p>Submit received data to the next driver. info must not be NULL.</p>
 
@@ -488,7 +488,7 @@ the completion state of the transmission itself.</p>
 
 
 
-### ReportTxStatus {#fuchsia.hardware.wlan.mac/WlanmacIfc.ReportTxStatus}
+### ReportTxStatus {#WlanmacIfc.ReportTxStatus}
 
 <p>Reports the status of an attempted transmission.
 |tx_status|: contains status info of one transmitted packet to one peer at one specific rate.</p>
@@ -505,7 +505,7 @@ the completion state of the transmission itself.</p>
 
 
 
-### Status {#fuchsia.hardware.wlan.mac/WlanmacIfc.Status}
+### Status {#WlanmacIfc.Status}
 
 <p>Report the status of the wlanmac device.</p>
 

@@ -9,7 +9,7 @@
 *Defined in [fuchsia.hardware.dsiimpl/dsiimpl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.dsiimpl/dsiimpl.fidl;l=82)*
 
 
-### Config {#fuchsia.hardware.dsiimpl/DsiImpl.Config}
+### Config {#DsiImpl.Config}
 
 <p>This function is used to configure all the DSI parameters needed to operated in both
 Command and Video Mode</p>
@@ -35,7 +35,7 @@ Command and Video Mode</p>
             </td>
         </tr></table>
 
-### EnableBist {#fuchsia.hardware.dsiimpl/DsiImpl.EnableBist}
+### EnableBist {#DsiImpl.EnableBist}
 
 <p>This function enable BIST pattern generation. This is useful during development stages</p>
 
@@ -60,7 +60,7 @@ Command and Video Mode</p>
             </td>
         </tr></table>
 
-### IsPoweredUp {#fuchsia.hardware.dsiimpl/DsiImpl.IsPoweredUp}
+### IsPoweredUp {#DsiImpl.IsPoweredUp}
 
 <p>This function return true if the DSI block is powered on and not in reset</p>
 
@@ -80,7 +80,7 @@ Command and Video Mode</p>
             </td>
         </tr></table>
 
-### PhyConfig {#fuchsia.hardware.dsiimpl/DsiImpl.PhyConfig}
+### PhyConfig {#DsiImpl.PhyConfig}
 
 <p>This function configures the PHY IP (inf within the DSI block)</p>
 
@@ -105,7 +105,7 @@ Command and Video Mode</p>
             </td>
         </tr></table>
 
-### PhyPowerDown {#fuchsia.hardware.dsiimpl/DsiImpl.PhyPowerDown}
+### PhyPowerDown {#DsiImpl.PhyPowerDown}
 
 <p>This function is used to power up the MIPI D-PHY block</p>
 
@@ -120,7 +120,7 @@ Command and Video Mode</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### PhyPowerUp {#fuchsia.hardware.dsiimpl/DsiImpl.PhyPowerUp}
+### PhyPowerUp {#DsiImpl.PhyPowerUp}
 
 <p>This function is used to power up the MIPI D-PHY block</p>
 
@@ -135,7 +135,7 @@ Command and Video Mode</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### PhySendCode {#fuchsia.hardware.dsiimpl/DsiImpl.PhySendCode}
+### PhySendCode {#DsiImpl.PhySendCode}
 
 <p>This function is used to communicate the MIPI D-PHY</p>
 
@@ -160,7 +160,7 @@ Command and Video Mode</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### PhyWaitForReady {#fuchsia.hardware.dsiimpl/DsiImpl.PhyWaitForReady}
+### PhyWaitForReady {#DsiImpl.PhyWaitForReady}
 
 <p>This function checks two things in order to decide whether the PHY is
 ready or not. LOCK Bit and StopStateClk bit. According to spec, once these
@@ -182,7 +182,7 @@ are set, PHY has completed initialization</p>
             </td>
         </tr></table>
 
-### PowerDown {#fuchsia.hardware.dsiimpl/DsiImpl.PowerDown}
+### PowerDown {#DsiImpl.PowerDown}
 
 <p>This function is called to power down the DSI interface</p>
 
@@ -197,7 +197,7 @@ are set, PHY has completed initialization</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### PowerUp {#fuchsia.hardware.dsiimpl/DsiImpl.PowerUp}
+### PowerUp {#DsiImpl.PowerUp}
 
 <p>This function is called to power up the DSI interface</p>
 
@@ -212,7 +212,7 @@ are set, PHY has completed initialization</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### PrintDsiRegisters {#fuchsia.hardware.dsiimpl/DsiImpl.PrintDsiRegisters}
+### PrintDsiRegisters {#DsiImpl.PrintDsiRegisters}
 
 <p>This function prints the value of all DSI registers</p>
 
@@ -227,7 +227,7 @@ are set, PHY has completed initialization</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### ReadReg {#fuchsia.hardware.dsiimpl/DsiImpl.ReadReg}
+### ReadReg {#DsiImpl.ReadReg}
 
 <p>This function returns the value of any register within the DSI IP block</p>
 
@@ -257,7 +257,7 @@ are set, PHY has completed initialization</p>
             </td>
         </tr></table>
 
-### Reset {#fuchsia.hardware.dsiimpl/DsiImpl.Reset}
+### Reset {#DsiImpl.Reset}
 
 <p>This function resets the DSI IP block</p>
 
@@ -272,7 +272,7 @@ are set, PHY has completed initialization</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### SendCmd {#fuchsia.hardware.dsiimpl/DsiImpl.SendCmd}
+### SendCmd {#DsiImpl.SendCmd}
 
 <p>This function is used to send a MIPI-DSI command through the DSI block</p>
 
@@ -297,7 +297,7 @@ are set, PHY has completed initialization</p>
             </td>
         </tr></table>
 
-### SetMode {#fuchsia.hardware.dsiimpl/DsiImpl.SetMode}
+### SetMode {#DsiImpl.SetMode}
 
 <p>This function is used to change modes between Video and Command.</p>
 
@@ -317,7 +317,7 @@ are set, PHY has completed initialization</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### WriteReg {#fuchsia.hardware.dsiimpl/DsiImpl.WriteReg}
+### WriteReg {#DsiImpl.WriteReg}
 
 <p>This function allows writing to any register within the DSI block. This could be used
 for debug purposes during development stages without needing to modify the DSI IMPL

@@ -9,7 +9,7 @@
 *Defined in [fuchsia.wlan.device.service/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device.service/service.fidl;l=116)*
 
 
-### ClearCountry {#fuchsia.wlan.device.service/DeviceMonitor.ClearCountry}
+### ClearCountry {#DeviceMonitor.ClearCountry}
 
 
 #### Request
@@ -33,7 +33,7 @@
             </td>
         </tr></table>
 
-### CreateIface {#fuchsia.wlan.device.service/DeviceMonitor.CreateIface}
+### CreateIface {#DeviceMonitor.CreateIface}
 
 
 #### Request
@@ -62,7 +62,7 @@
             </td>
         </tr></table>
 
-### DestroyIface {#fuchsia.wlan.device.service/DeviceMonitor.DestroyIface}
+### DestroyIface {#DeviceMonitor.DestroyIface}
 
 
 #### Request
@@ -86,7 +86,7 @@
             </td>
         </tr></table>
 
-### GetCountry {#fuchsia.wlan.device.service/DeviceMonitor.GetCountry}
+### GetCountry {#DeviceMonitor.GetCountry}
 
 
 #### Request
@@ -110,7 +110,7 @@
             </td>
         </tr></table>
 
-### GetDevPath {#fuchsia.wlan.device.service/DeviceMonitor.GetDevPath}
+### GetDevPath {#DeviceMonitor.GetDevPath}
 
 
 #### Request
@@ -134,7 +134,7 @@
             </td>
         </tr></table>
 
-### GetSupportedMacRoles {#fuchsia.wlan.device.service/DeviceMonitor.GetSupportedMacRoles}
+### GetSupportedMacRoles {#DeviceMonitor.GetSupportedMacRoles}
 
 
 #### Request
@@ -158,7 +158,7 @@
             </td>
         </tr></table>
 
-### ListPhys {#fuchsia.wlan.device.service/DeviceMonitor.ListPhys}
+### ListPhys {#DeviceMonitor.ListPhys}
 
 
 #### Request
@@ -177,7 +177,7 @@
             </td>
         </tr></table>
 
-### SetCountry {#fuchsia.wlan.device.service/DeviceMonitor.SetCountry}
+### SetCountry {#DeviceMonitor.SetCountry}
 
 
 #### Request
@@ -201,7 +201,7 @@
             </td>
         </tr></table>
 
-### WatchDevices {#fuchsia.wlan.device.service/DeviceMonitor.WatchDevices}
+### WatchDevices {#DeviceMonitor.WatchDevices}
 
 
 #### Request
@@ -220,7 +220,7 @@
 *Defined in [fuchsia.wlan.device.service/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device.service/service.fidl;l=88)*
 
 
-### ClearCountry {#fuchsia.wlan.device.service/DeviceService.ClearCountry}
+### ClearCountry {#DeviceService.ClearCountry}
 
 
 #### Request
@@ -244,7 +244,7 @@
             </td>
         </tr></table>
 
-### CreateIface {#fuchsia.wlan.device.service/DeviceService.CreateIface}
+### CreateIface {#DeviceService.CreateIface}
 
 
 #### Request
@@ -273,7 +273,7 @@
             </td>
         </tr></table>
 
-### DestroyIface {#fuchsia.wlan.device.service/DeviceService.DestroyIface}
+### DestroyIface {#DeviceService.DestroyIface}
 
 
 #### Request
@@ -297,7 +297,7 @@
             </td>
         </tr></table>
 
-### GetApSme {#fuchsia.wlan.device.service/DeviceService.GetApSme}
+### GetApSme {#DeviceService.GetApSme}
 
 
 #### Request
@@ -326,7 +326,7 @@
             </td>
         </tr></table>
 
-### GetClientSme {#fuchsia.wlan.device.service/DeviceService.GetClientSme}
+### GetClientSme {#DeviceService.GetClientSme}
 
 
 #### Request
@@ -355,7 +355,7 @@
             </td>
         </tr></table>
 
-### GetCountry {#fuchsia.wlan.device.service/DeviceService.GetCountry}
+### GetCountry {#DeviceService.GetCountry}
 
 
 #### Request
@@ -379,7 +379,7 @@
             </td>
         </tr></table>
 
-### GetIfaceStats {#fuchsia.wlan.device.service/DeviceService.GetIfaceStats}
+### GetIfaceStats {#DeviceService.GetIfaceStats}
 
 
 #### Request
@@ -408,7 +408,7 @@
             </td>
         </tr></table>
 
-### GetMeshSme {#fuchsia.wlan.device.service/DeviceService.GetMeshSme}
+### GetMeshSme {#DeviceService.GetMeshSme}
 
 
 #### Request
@@ -437,7 +437,7 @@
             </td>
         </tr></table>
 
-### GetMinstrelList {#fuchsia.wlan.device.service/DeviceService.GetMinstrelList}
+### GetMinstrelList {#DeviceService.GetMinstrelList}
 
 
 #### Request
@@ -466,7 +466,7 @@
             </td>
         </tr></table>
 
-### GetMinstrelStats {#fuchsia.wlan.device.service/DeviceService.GetMinstrelStats}
+### GetMinstrelStats {#DeviceService.GetMinstrelStats}
 
 
 #### Request
@@ -500,7 +500,7 @@
             </td>
         </tr></table>
 
-### ListIfaces {#fuchsia.wlan.device.service/DeviceService.ListIfaces}
+### ListIfaces {#DeviceService.ListIfaces}
 
 
 #### Request
@@ -519,7 +519,7 @@
             </td>
         </tr></table>
 
-### ListPhys {#fuchsia.wlan.device.service/DeviceService.ListPhys}
+### ListPhys {#DeviceService.ListPhys}
 
 
 #### Request
@@ -538,7 +538,7 @@
             </td>
         </tr></table>
 
-### QueryIface {#fuchsia.wlan.device.service/DeviceService.QueryIface}
+### QueryIface {#DeviceService.QueryIface}
 
 
 #### Request
@@ -567,7 +567,7 @@
             </td>
         </tr></table>
 
-### QueryPhy {#fuchsia.wlan.device.service/DeviceService.QueryPhy}
+### QueryPhy {#DeviceService.QueryPhy}
 
 
 #### Request
@@ -596,7 +596,7 @@
             </td>
         </tr></table>
 
-### SetCountry {#fuchsia.wlan.device.service/DeviceService.SetCountry}
+### SetCountry {#DeviceService.SetCountry}
 
 
 #### Request
@@ -620,7 +620,7 @@
             </td>
         </tr></table>
 
-### WatchDevices {#fuchsia.wlan.device.service/DeviceService.WatchDevices}
+### WatchDevices {#DeviceService.WatchDevices}
 
 
 #### Request
@@ -639,7 +639,7 @@
 *Defined in [fuchsia.wlan.device.service/service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.device.service/service.fidl;l=80)*
 
 
-### OnIfaceAdded {#fuchsia.wlan.device.service/DeviceWatcher.OnIfaceAdded}
+### OnIfaceAdded {#DeviceWatcher.OnIfaceAdded}
 
 
 
@@ -654,7 +654,7 @@
             </td>
         </tr></table>
 
-### OnIfaceRemoved {#fuchsia.wlan.device.service/DeviceWatcher.OnIfaceRemoved}
+### OnIfaceRemoved {#DeviceWatcher.OnIfaceRemoved}
 
 
 
@@ -669,7 +669,7 @@
             </td>
         </tr></table>
 
-### OnPhyAdded {#fuchsia.wlan.device.service/DeviceWatcher.OnPhyAdded}
+### OnPhyAdded {#DeviceWatcher.OnPhyAdded}
 
 
 
@@ -684,7 +684,7 @@
             </td>
         </tr></table>
 
-### OnPhyRemoved {#fuchsia.wlan.device.service/DeviceWatcher.OnPhyRemoved}
+### OnPhyRemoved {#DeviceWatcher.OnPhyRemoved}
 
 
 

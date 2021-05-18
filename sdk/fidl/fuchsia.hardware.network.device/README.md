@@ -67,7 +67,7 @@ complete referencing the buffer's identifier to <a class='link' href='#NetworkDe
 *Defined in [fuchsia.hardware.network.device/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.network.device/network-device.fidl;l=275)*
 
 
-### AddPort {#fuchsia.hardware.network.device/NetworkDeviceIfc.AddPort}
+### AddPort {#NetworkDeviceIfc.AddPort}
 
 <p>Instantiates a new port with <code>id</code>.</p>
 <p><code>id</code> must not be currently in use by any other ports. <code>id</code>s may be reused once the provided
@@ -96,7 +96,7 @@ don't need to be allocated in any specific order as long as <a class='link' href
 
 
 
-### CompleteRx {#fuchsia.hardware.network.device/NetworkDeviceIfc.CompleteRx}
+### CompleteRx {#NetworkDeviceIfc.CompleteRx}
 
 <p>Notifies interface of incoming rx data, contained in <a class='link' href='#RxBuffer'>RxBuffer</a>.</p>
 <p>Callers should attempt to batch as many buffers as possible in a single call. Number of
@@ -123,7 +123,7 @@ marked as complete.</p>
 
 
 
-### CompleteTx {#fuchsia.hardware.network.device/NetworkDeviceIfc.CompleteTx}
+### CompleteTx {#NetworkDeviceIfc.CompleteTx}
 
 <p>Notifies interface of complete transmit buffers.</p>
 <p>Callers should attempt to batch as many buffers as possible in a single call.</p>
@@ -147,7 +147,7 @@ returned.</p>
 
 
 
-### PortStatusChanged {#fuchsia.hardware.network.device/NetworkDeviceIfc.PortStatusChanged}
+### PortStatusChanged {#NetworkDeviceIfc.PortStatusChanged}
 
 <p>Notifies the interface of status changes on port with <code>id</code>.</p>
 <p>Port status changes must always be notified through <code>StatusChanged</code>. The interface will not
@@ -174,7 +174,7 @@ poll ports for status via <a class='link' href='#NetworkPort.GetStatus'>NetworkP
 
 
 
-### RemovePort {#fuchsia.hardware.network.device/NetworkDeviceIfc.RemovePort}
+### RemovePort {#NetworkDeviceIfc.RemovePort}
 
 <p>Destroys port with <code>id</code>.</p>
 <p>NOTE: Resources associated with the port must not be freed until <a class='link' href='#NetworkPort.Removed'>NetworkPort.Removed</a> is
@@ -195,7 +195,7 @@ called.</p>
 
 
 
-### Snoop {#fuchsia.hardware.network.device/NetworkDeviceIfc.Snoop}
+### Snoop {#NetworkDeviceIfc.Snoop}
 
 <p>Notifies interface of a snooped tx frame.</p>
 <p>Typically used by implementations that have the <a class='link' href='#FEATURE_NO_AUTO_SNOOP'>FEATURE_NO_AUTO_SNOOP</a> bit set in
@@ -225,7 +225,7 @@ traffic snooping. Device implementations need to call <a class='link' href='#Net
 *Defined in [fuchsia.hardware.network.device/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.network.device/network-device.fidl;l=451)*
 
 
-### GetInfo {#fuchsia.hardware.network.device/NetworkDeviceImpl.GetInfo}
+### GetInfo {#NetworkDeviceImpl.GetInfo}
 
 <p>Gets information about the device.</p>
 <p>Device information must not change over the course of the lifetime of the device.</p>
@@ -249,7 +249,7 @@ traffic snooping. Device implementations need to call <a class='link' href='#Net
             </td>
         </tr></table>
 
-### Init {#fuchsia.hardware.network.device/NetworkDeviceImpl.Init}
+### Init {#NetworkDeviceImpl.Init}
 
 <p>Initializes the network device.</p>
 <p><code>Init</code> is only called once during the lifetime of the device to register <code>iface</code> as the
@@ -285,7 +285,7 @@ to unbind.</li>
             </td>
         </tr></table>
 
-### PrepareVmo {#fuchsia.hardware.network.device/NetworkDeviceImpl.PrepareVmo}
+### PrepareVmo {#NetworkDeviceImpl.PrepareVmo}
 
 <p>Informs device that a new VMO is being used to store frame data.</p>
 <p>Implementers must store the VMO handle referenced by <code>id</code> until
@@ -312,7 +312,7 @@ to unbind.</li>
 
 
 
-### QueueRxSpace {#fuchsia.hardware.network.device/NetworkDeviceImpl.QueueRxSpace}
+### QueueRxSpace {#NetworkDeviceImpl.QueueRxSpace}
 
 <p>Enqueues a list of rx buffer space on the network device.</p>
 <p>The driver takes ownership of the buffer and must complete the transaction (once network
@@ -338,7 +338,7 @@ length.</p>
 
 
 
-### QueueTx {#fuchsia.hardware.network.device/NetworkDeviceImpl.QueueTx}
+### QueueTx {#NetworkDeviceImpl.QueueTx}
 
 <p>Enqueues a list of buffers for transmission on the network device.</p>
 <p>The driver takes ownership of the buffer and must complete the tx transaction by using
@@ -366,7 +366,7 @@ error codes.</p>
 
 
 
-### ReleaseVmo {#fuchsia.hardware.network.device/NetworkDeviceImpl.ReleaseVmo}
+### ReleaseVmo {#NetworkDeviceImpl.ReleaseVmo}
 
 <p>Device may dispose of all references to the VMO referenced by <code>id</code>.</p>
 <p>No more buffers will be sent with this <code>id</code>.</p>
@@ -388,7 +388,7 @@ reference that <code>id</code>.</p>
 
 
 
-### SetSnoop {#fuchsia.hardware.network.device/NetworkDeviceImpl.SetSnoop}
+### SetSnoop {#NetworkDeviceImpl.SetSnoop}
 
 <p>Informs the device that it should start or stop reporting snooped transmit frames through
 <a class='link' href='#NetworkDeviceIfc.Snoop'>NetworkDeviceIfc.Snoop</a>.</p>
@@ -409,7 +409,7 @@ should stop reporting snooped frames. Upon initialization, device assumes <code>
 
 
 
-### Start {#fuchsia.hardware.network.device/NetworkDeviceImpl.Start}
+### Start {#NetworkDeviceImpl.Start}
 
 <p>Starts the device's data path.</p>
 <p><code>start</code> signals to the device implementation that it should bring up its data path and be
@@ -430,7 +430,7 @@ upheld.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### Stop {#fuchsia.hardware.network.device/NetworkDeviceImpl.Stop}
+### Stop {#NetworkDeviceImpl.Stop}
 
 <p>Stops the network device.</p>
 <p>The device implementation must return all outstanding Tx and Rx buffers upon receiving this
@@ -454,7 +454,7 @@ error (tx) or unfulfilled (rx). See <a class='link' href='#NetworkDeviceIfc.Comp
 *Defined in [fuchsia.hardware.network.device/network-device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.network.device/network-device.fidl;l=236)*
 
 
-### GetInfo {#fuchsia.hardware.network.device/NetworkPort.GetInfo}
+### GetInfo {#NetworkPort.GetInfo}
 
 <p>Gets information about the port.</p>
 <p>Port information must not change over the port's lifetime.</p>
@@ -478,7 +478,7 @@ error (tx) or unfulfilled (rx). See <a class='link' href='#NetworkDeviceIfc.Comp
             </td>
         </tr></table>
 
-### GetMac {#fuchsia.hardware.network.device/NetworkPort.GetMac}
+### GetMac {#NetworkPort.GetMac}
 
 <p>Gets an interface to the MAC addressing layer of the port.</p>
 <p>Ports that do not support MAC addressing must return an empty interface. That means the
@@ -503,7 +503,7 @@ generated-banjo bindings <code>ctx</code> and <code>ops</code> fields must both 
             </td>
         </tr></table>
 
-### GetStatus {#fuchsia.hardware.network.device/NetworkPort.GetStatus}
+### GetStatus {#NetworkPort.GetStatus}
 
 <p>Gets operational status of the port.</p>
 <p>Changes to operational status must be reported via <a class='link' href='#NetworkDeviceIfc.StatusChanged'>NetworkDeviceIfc.StatusChanged</a></p>
@@ -527,7 +527,7 @@ generated-banjo bindings <code>ctx</code> and <code>ops</code> fields must both 
             </td>
         </tr></table>
 
-### Removed {#fuchsia.hardware.network.device/NetworkPort.Removed}
+### Removed {#NetworkPort.Removed}
 
 <p>Notifies this port has been removed from the interface.</p>
 <p>Resources associated with the port must only be freed upon receiving the <code>Removed</code> call.</p>
@@ -539,7 +539,7 @@ generated-banjo bindings <code>ctx</code> and <code>ops</code> fields must both 
 
 
 
-### SetActive {#fuchsia.hardware.network.device/NetworkPort.SetActive}
+### SetActive {#NetworkPort.SetActive}
 
 <p>Notifies the port that there are sessions interested in it.</p>
 <p>An active port has sessions attached to it. Implementations may employ power saving or other

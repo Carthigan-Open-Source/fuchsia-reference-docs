@@ -10,7 +10,7 @@
 
 <p>Network interface state inspection and observation.</p>
 
-### GetWatcher {#fuchsia.net.interfaces/State.GetWatcher}
+### GetWatcher {#State.GetWatcher}
 
 <p>Initialize a watcher for interface state.</p>
 <p>The server enqueues interface addition, deletion and property changes as
@@ -46,7 +46,7 @@ observed.</li>
 <p>Observer protocol for changes to network interfaces (addition, deletion, and
 interface property changes).</p>
 
-### Watch {#fuchsia.net.interfaces/Watcher.Watch}
+### Watch {#Watcher.Watch}
 
 <p>Hanging get for an interface addition/deletion change.</p>
 <p>Clients should only have one call of this method at a time; a second

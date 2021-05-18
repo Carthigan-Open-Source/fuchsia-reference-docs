@@ -10,7 +10,7 @@
 
 <p>RouterAdmin provides APIs for administering the router.</p>
 
-### AddDnsEntry {#fuchsia.router.config/RouterAdmin.AddDnsEntry}
+### AddDnsEntry {#RouterAdmin.AddDnsEntry}
 
 
 #### Request
@@ -39,7 +39,7 @@
             </td>
         </tr></table>
 
-### CreateLan {#fuchsia.router.config/RouterAdmin.CreateLan}
+### CreateLan {#RouterAdmin.CreateLan}
 
 
 #### Request
@@ -78,7 +78,7 @@
             </td>
         </tr></table>
 
-### CreateWan {#fuchsia.router.config/RouterAdmin.CreateWan}
+### CreateWan {#RouterAdmin.CreateWan}
 
 
 #### Request
@@ -117,7 +117,7 @@
             </td>
         </tr></table>
 
-### CreateWlanNetwork {#fuchsia.router.config/RouterAdmin.CreateWlanNetwork}
+### CreateWlanNetwork {#RouterAdmin.CreateWlanNetwork}
 
 
 #### Request
@@ -146,7 +146,7 @@
             </td>
         </tr></table>
 
-### DeleteDhcpReservation {#fuchsia.router.config/RouterAdmin.DeleteDhcpReservation}
+### DeleteDhcpReservation {#RouterAdmin.DeleteDhcpReservation}
 
 
 #### Request
@@ -170,7 +170,7 @@
             </td>
         </tr></table>
 
-### DeleteDmzHost {#fuchsia.router.config/RouterAdmin.DeleteDmzHost}
+### DeleteDmzHost {#RouterAdmin.DeleteDmzHost}
 
 
 #### Request
@@ -194,7 +194,7 @@
             </td>
         </tr></table>
 
-### DeleteDnsEntry {#fuchsia.router.config/RouterAdmin.DeleteDnsEntry}
+### DeleteDnsEntry {#RouterAdmin.DeleteDnsEntry}
 
 
 #### Request
@@ -218,7 +218,7 @@
             </td>
         </tr></table>
 
-### DeleteFilter {#fuchsia.router.config/RouterAdmin.DeleteFilter}
+### DeleteFilter {#RouterAdmin.DeleteFilter}
 
 
 #### Request
@@ -242,7 +242,7 @@
             </td>
         </tr></table>
 
-### DeleteIpv6PinHole {#fuchsia.router.config/RouterAdmin.DeleteIpv6PinHole}
+### DeleteIpv6PinHole {#RouterAdmin.DeleteIpv6PinHole}
 
 
 #### Request
@@ -266,7 +266,7 @@
             </td>
         </tr></table>
 
-### DeletePortForward {#fuchsia.router.config/RouterAdmin.DeletePortForward}
+### DeletePortForward {#RouterAdmin.DeletePortForward}
 
 
 #### Request
@@ -290,7 +290,7 @@
             </td>
         </tr></table>
 
-### DeletePortTrigger {#fuchsia.router.config/RouterAdmin.DeletePortTrigger}
+### DeletePortTrigger {#RouterAdmin.DeletePortTrigger}
 
 
 #### Request
@@ -314,7 +314,7 @@
             </td>
         </tr></table>
 
-### DeleteRoute {#fuchsia.router.config/RouterAdmin.DeleteRoute}
+### DeleteRoute {#RouterAdmin.DeleteRoute}
 
 
 #### Request
@@ -338,7 +338,7 @@
             </td>
         </tr></table>
 
-### DeleteWlanNetwork {#fuchsia.router.config/RouterAdmin.DeleteWlanNetwork}
+### DeleteWlanNetwork {#RouterAdmin.DeleteWlanNetwork}
 
 
 #### Request
@@ -362,7 +362,7 @@
             </td>
         </tr></table>
 
-### RemoveLan {#fuchsia.router.config/RouterAdmin.RemoveLan}
+### RemoveLan {#RouterAdmin.RemoveLan}
 
 
 #### Request
@@ -386,7 +386,7 @@
             </td>
         </tr></table>
 
-### RemoveWan {#fuchsia.router.config/RouterAdmin.RemoveWan}
+### RemoveWan {#RouterAdmin.RemoveWan}
 
 
 #### Request
@@ -410,7 +410,7 @@
             </td>
         </tr></table>
 
-### SetDhcpAddressPool {#fuchsia.router.config/RouterAdmin.SetDhcpAddressPool}
+### SetDhcpAddressPool {#RouterAdmin.SetDhcpAddressPool}
 
 
 #### Request
@@ -439,7 +439,7 @@
             </td>
         </tr></table>
 
-### SetDhcpReservation {#fuchsia.router.config/RouterAdmin.SetDhcpReservation}
+### SetDhcpReservation {#RouterAdmin.SetDhcpReservation}
 
 
 #### Request
@@ -473,7 +473,7 @@
             </td>
         </tr></table>
 
-### SetDhcpServerOptions {#fuchsia.router.config/RouterAdmin.SetDhcpServerOptions}
+### SetDhcpServerOptions {#RouterAdmin.SetDhcpServerOptions}
 
 
 #### Request
@@ -502,7 +502,7 @@
             </td>
         </tr></table>
 
-### SetDmzHost {#fuchsia.router.config/RouterAdmin.SetDmzHost}
+### SetDmzHost {#RouterAdmin.SetDmzHost}
 
 
 #### Request
@@ -531,7 +531,7 @@
             </td>
         </tr></table>
 
-### SetDnsForwarder {#fuchsia.router.config/RouterAdmin.SetDnsForwarder}
+### SetDnsForwarder {#RouterAdmin.SetDnsForwarder}
 
 
 #### Request
@@ -555,7 +555,7 @@
             </td>
         </tr></table>
 
-### SetDnsResolver {#fuchsia.router.config/RouterAdmin.SetDnsResolver}
+### SetDnsResolver {#RouterAdmin.SetDnsResolver}
 
 
 #### Request
@@ -584,7 +584,7 @@
             </td>
         </tr></table>
 
-### SetFilter {#fuchsia.router.config/RouterAdmin.SetFilter}
+### SetFilter {#RouterAdmin.SetFilter}
 
 
 #### Request
@@ -613,7 +613,7 @@
             </td>
         </tr></table>
 
-### SetIpv6PinHole {#fuchsia.router.config/RouterAdmin.SetIpv6PinHole}
+### SetIpv6PinHole {#RouterAdmin.SetIpv6PinHole}
 
 
 #### Request
@@ -642,7 +642,7 @@
             </td>
         </tr></table>
 
-### SetLanProperties {#fuchsia.router.config/RouterAdmin.SetLanProperties}
+### SetLanProperties {#RouterAdmin.SetLanProperties}
 
 
 #### Request
@@ -671,7 +671,7 @@
             </td>
         </tr></table>
 
-### SetPortForward {#fuchsia.router.config/RouterAdmin.SetPortForward}
+### SetPortForward {#RouterAdmin.SetPortForward}
 
 
 #### Request
@@ -700,7 +700,7 @@
             </td>
         </tr></table>
 
-### SetPortTrigger {#fuchsia.router.config/RouterAdmin.SetPortTrigger}
+### SetPortTrigger {#RouterAdmin.SetPortTrigger}
 
 
 #### Request
@@ -729,7 +729,7 @@
             </td>
         </tr></table>
 
-### SetRoute {#fuchsia.router.config/RouterAdmin.SetRoute}
+### SetRoute {#RouterAdmin.SetRoute}
 
 
 #### Request
@@ -758,7 +758,7 @@
             </td>
         </tr></table>
 
-### SetSecurityFeatures {#fuchsia.router.config/RouterAdmin.SetSecurityFeatures}
+### SetSecurityFeatures {#RouterAdmin.SetSecurityFeatures}
 
 
 #### Request
@@ -782,7 +782,7 @@
             </td>
         </tr></table>
 
-### SetSystemConfig {#fuchsia.router.config/RouterAdmin.SetSystemConfig}
+### SetSystemConfig {#RouterAdmin.SetSystemConfig}
 
 
 #### Request
@@ -811,7 +811,7 @@
             </td>
         </tr></table>
 
-### SetWanProperties {#fuchsia.router.config/RouterAdmin.SetWanProperties}
+### SetWanProperties {#RouterAdmin.SetWanProperties}
 
 
 #### Request
@@ -840,7 +840,7 @@
             </td>
         </tr></table>
 
-### UpdateRouteMetric {#fuchsia.router.config/RouterAdmin.UpdateRouteMetric}
+### UpdateRouteMetric {#RouterAdmin.UpdateRouteMetric}
 
 
 #### Request
@@ -874,7 +874,7 @@
 
 <p>RouterState provide APIs for querying the router state.</p>
 
-### GetDevice {#fuchsia.router.config/RouterState.GetDevice}
+### GetDevice {#RouterState.GetDevice}
 
 
 #### Request
@@ -893,7 +893,7 @@
             </td>
         </tr></table>
 
-### GetDhcpConfig {#fuchsia.router.config/RouterState.GetDhcpConfig}
+### GetDhcpConfig {#RouterState.GetDhcpConfig}
 
 
 #### Request
@@ -922,7 +922,7 @@
             </td>
         </tr></table>
 
-### GetDmzHost {#fuchsia.router.config/RouterState.GetDmzHost}
+### GetDmzHost {#RouterState.GetDmzHost}
 
 
 #### Request
@@ -951,7 +951,7 @@
             </td>
         </tr></table>
 
-### GetDnsForwarder {#fuchsia.router.config/RouterState.GetDnsForwarder}
+### GetDnsForwarder {#RouterState.GetDnsForwarder}
 
 
 #### Request
@@ -970,7 +970,7 @@
             </td>
         </tr></table>
 
-### GetDnsResolver {#fuchsia.router.config/RouterState.GetDnsResolver}
+### GetDnsResolver {#RouterState.GetDnsResolver}
 
 
 #### Request
@@ -989,7 +989,7 @@
             </td>
         </tr></table>
 
-### GetFilter {#fuchsia.router.config/RouterState.GetFilter}
+### GetFilter {#RouterState.GetFilter}
 
 
 #### Request
@@ -1018,7 +1018,7 @@
             </td>
         </tr></table>
 
-### GetFilters {#fuchsia.router.config/RouterState.GetFilters}
+### GetFilters {#RouterState.GetFilters}
 
 
 #### Request
@@ -1037,7 +1037,7 @@
             </td>
         </tr></table>
 
-### GetIpv6PinHole {#fuchsia.router.config/RouterState.GetIpv6PinHole}
+### GetIpv6PinHole {#RouterState.GetIpv6PinHole}
 
 
 #### Request
@@ -1066,7 +1066,7 @@
             </td>
         </tr></table>
 
-### GetIpv6PinHoles {#fuchsia.router.config/RouterState.GetIpv6PinHoles}
+### GetIpv6PinHoles {#RouterState.GetIpv6PinHoles}
 
 
 #### Request
@@ -1085,7 +1085,7 @@
             </td>
         </tr></table>
 
-### GetLan {#fuchsia.router.config/RouterState.GetLan}
+### GetLan {#RouterState.GetLan}
 
 
 #### Request
@@ -1114,7 +1114,7 @@
             </td>
         </tr></table>
 
-### GetLanPorts {#fuchsia.router.config/RouterState.GetLanPorts}
+### GetLanPorts {#RouterState.GetLanPorts}
 
 
 #### Request
@@ -1143,7 +1143,7 @@
             </td>
         </tr></table>
 
-### GetLanProperties {#fuchsia.router.config/RouterState.GetLanProperties}
+### GetLanProperties {#RouterState.GetLanProperties}
 
 
 #### Request
@@ -1172,7 +1172,7 @@
             </td>
         </tr></table>
 
-### GetLans {#fuchsia.router.config/RouterState.GetLans}
+### GetLans {#RouterState.GetLans}
 
 
 #### Request
@@ -1191,7 +1191,7 @@
             </td>
         </tr></table>
 
-### GetPort {#fuchsia.router.config/RouterState.GetPort}
+### GetPort {#RouterState.GetPort}
 
 
 #### Request
@@ -1220,7 +1220,7 @@
             </td>
         </tr></table>
 
-### GetPortForward {#fuchsia.router.config/RouterState.GetPortForward}
+### GetPortForward {#RouterState.GetPortForward}
 
 
 #### Request
@@ -1249,7 +1249,7 @@
             </td>
         </tr></table>
 
-### GetPortForwards {#fuchsia.router.config/RouterState.GetPortForwards}
+### GetPortForwards {#RouterState.GetPortForwards}
 
 
 #### Request
@@ -1268,7 +1268,7 @@
             </td>
         </tr></table>
 
-### GetPortTrigger {#fuchsia.router.config/RouterState.GetPortTrigger}
+### GetPortTrigger {#RouterState.GetPortTrigger}
 
 
 #### Request
@@ -1297,7 +1297,7 @@
             </td>
         </tr></table>
 
-### GetPortTriggers {#fuchsia.router.config/RouterState.GetPortTriggers}
+### GetPortTriggers {#RouterState.GetPortTriggers}
 
 
 #### Request
@@ -1316,7 +1316,7 @@
             </td>
         </tr></table>
 
-### GetPorts {#fuchsia.router.config/RouterState.GetPorts}
+### GetPorts {#RouterState.GetPorts}
 
 
 #### Request
@@ -1335,7 +1335,7 @@
             </td>
         </tr></table>
 
-### GetRadios {#fuchsia.router.config/RouterState.GetRadios}
+### GetRadios {#RouterState.GetRadios}
 
 
 #### Request
@@ -1354,7 +1354,7 @@
             </td>
         </tr></table>
 
-### GetRoute {#fuchsia.router.config/RouterState.GetRoute}
+### GetRoute {#RouterState.GetRoute}
 
 
 #### Request
@@ -1383,7 +1383,7 @@
             </td>
         </tr></table>
 
-### GetRoutes {#fuchsia.router.config/RouterState.GetRoutes}
+### GetRoutes {#RouterState.GetRoutes}
 
 
 #### Request
@@ -1402,7 +1402,7 @@
             </td>
         </tr></table>
 
-### GetSecurityFeatures {#fuchsia.router.config/RouterState.GetSecurityFeatures}
+### GetSecurityFeatures {#RouterState.GetSecurityFeatures}
 
 
 #### Request
@@ -1421,7 +1421,7 @@
             </td>
         </tr></table>
 
-### GetSystemConfig {#fuchsia.router.config/RouterState.GetSystemConfig}
+### GetSystemConfig {#RouterState.GetSystemConfig}
 
 
 #### Request
@@ -1440,7 +1440,7 @@
             </td>
         </tr></table>
 
-### GetWan {#fuchsia.router.config/RouterState.GetWan}
+### GetWan {#RouterState.GetWan}
 
 
 #### Request
@@ -1469,7 +1469,7 @@
             </td>
         </tr></table>
 
-### GetWanPorts {#fuchsia.router.config/RouterState.GetWanPorts}
+### GetWanPorts {#RouterState.GetWanPorts}
 
 
 #### Request
@@ -1498,7 +1498,7 @@
             </td>
         </tr></table>
 
-### GetWanProperties {#fuchsia.router.config/RouterState.GetWanProperties}
+### GetWanProperties {#RouterState.GetWanProperties}
 
 
 #### Request
@@ -1527,7 +1527,7 @@
             </td>
         </tr></table>
 
-### GetWans {#fuchsia.router.config/RouterState.GetWans}
+### GetWans {#RouterState.GetWans}
 
 
 #### Request
@@ -1546,7 +1546,7 @@
             </td>
         </tr></table>
 
-### GetWlanNetworks {#fuchsia.router.config/RouterState.GetWlanNetworks}
+### GetWlanNetworks {#RouterState.GetWlanNetworks}
 
 
 #### Request
@@ -1565,7 +1565,7 @@
             </td>
         </tr></table>
 
-### OnChange {#fuchsia.router.config/RouterState.OnChange}
+### OnChange {#RouterState.OnChange}
 
 
 
@@ -1586,7 +1586,7 @@
 <p>RouterSystem provides APIs for managing features that are considered crytical for the system.
 For example, setting filter rules that come into effect on startup.</p>
 
-### DeleteAcl {#fuchsia.router.config/RouterSystem.DeleteAcl}
+### DeleteAcl {#RouterSystem.DeleteAcl}
 
 
 #### Request
@@ -1610,7 +1610,7 @@ For example, setting filter rules that come into effect on startup.</p>
             </td>
         </tr></table>
 
-### GetAcl {#fuchsia.router.config/RouterSystem.GetAcl}
+### GetAcl {#RouterSystem.GetAcl}
 
 
 #### Request
@@ -1639,7 +1639,7 @@ For example, setting filter rules that come into effect on startup.</p>
             </td>
         </tr></table>
 
-### GetAcls {#fuchsia.router.config/RouterSystem.GetAcls}
+### GetAcls {#RouterSystem.GetAcls}
 
 
 #### Request
@@ -1658,7 +1658,7 @@ For example, setting filter rules that come into effect on startup.</p>
             </td>
         </tr></table>
 
-### SetAcl {#fuchsia.router.config/RouterSystem.SetAcl}
+### SetAcl {#RouterSystem.SetAcl}
 
 
 #### Request

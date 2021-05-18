@@ -9,7 +9,7 @@
 *Defined in [fuchsia.hardware.hidbus/hidbus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.hidbus/hidbus.fidl;l=56)*
 
 
-### GetDescriptor {#fuchsia.hardware.hidbus/Hidbus.GetDescriptor}
+### GetDescriptor {#Hidbus.GetDescriptor}
 
 
 #### Request
@@ -38,7 +38,7 @@
             </td>
         </tr></table>
 
-### GetIdle {#fuchsia.hardware.hidbus/Hidbus.GetIdle}
+### GetIdle {#Hidbus.GetIdle}
 
 
 #### Request
@@ -67,7 +67,7 @@
             </td>
         </tr></table>
 
-### GetProtocol {#fuchsia.hardware.hidbus/Hidbus.GetProtocol}
+### GetProtocol {#Hidbus.GetProtocol}
 
 
 #### Request
@@ -91,7 +91,7 @@
             </td>
         </tr></table>
 
-### GetReport {#fuchsia.hardware.hidbus/Hidbus.GetReport}
+### GetReport {#Hidbus.GetReport}
 
 
 #### Request
@@ -125,7 +125,7 @@
             </td>
         </tr></table>
 
-### Query {#fuchsia.hardware.hidbus/Hidbus.Query}
+### Query {#Hidbus.Query}
 
 <p>Obtain information about the hidbus device and supported features.
 Safe to call at any time.</p>
@@ -156,7 +156,7 @@ Safe to call at any time.</p>
             </td>
         </tr></table>
 
-### SetIdle {#fuchsia.hardware.hidbus/Hidbus.SetIdle}
+### SetIdle {#Hidbus.SetIdle}
 
 
 #### Request
@@ -185,7 +185,7 @@ Safe to call at any time.</p>
             </td>
         </tr></table>
 
-### SetProtocol {#fuchsia.hardware.hidbus/Hidbus.SetProtocol}
+### SetProtocol {#Hidbus.SetProtocol}
 
 
 #### Request
@@ -209,7 +209,7 @@ Safe to call at any time.</p>
             </td>
         </tr></table>
 
-### SetReport {#fuchsia.hardware.hidbus/Hidbus.SetReport}
+### SetReport {#Hidbus.SetReport}
 
 
 #### Request
@@ -243,7 +243,7 @@ Safe to call at any time.</p>
             </td>
         </tr></table>
 
-### Start {#fuchsia.hardware.hidbus/Hidbus.Start}
+### Start {#Hidbus.Start}
 
 <p>Start the hidbus device. The device may begin queueing hid reports via
 ifc-&gt;io_queue before this function returns. It is an error to start an
@@ -270,7 +270,7 @@ already-started hidbus device.</p>
             </td>
         </tr></table>
 
-### Stop {#fuchsia.hardware.hidbus/Hidbus.Stop}
+### Stop {#Hidbus.Stop}
 
 <p>Stop the hidbus device. Safe to call if the hidbus is already stopped.</p>
 
@@ -289,7 +289,7 @@ already-started hidbus device.</p>
 *Defined in [fuchsia.hardware.hidbus/hidbus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.hidbus/hidbus.fidl;l=47)*
 
 
-### IoQueue {#fuchsia.hardware.hidbus/HidbusIfc.IoQueue}
+### IoQueue {#HidbusIfc.IoQueue}
 
 <p>Queues a report received by the hidbus device.
 Timestamp should be whenever the report was created. Ideally it should

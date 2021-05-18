@@ -12,7 +12,7 @@
 Packets are received by the client as datagrams through the fidl channel as <code>OnPacket</code>
 events.</p>
 
-### OnPacket {#fuchsia.bluetooth.snoop/Snoop.OnPacket}
+### OnPacket {#Snoop.OnPacket}
 
 <p>An event containing a packet that the client has registered interest in receiving and the
 <code>host_device</code> which generated the packet.</p>
@@ -34,7 +34,7 @@ events.</p>
             </td>
         </tr></table>
 
-### Start {#fuchsia.bluetooth.snoop/Snoop.Start}
+### Start {#Snoop.Start}
 
 <p>Subscribe to receive packets from the server. Packets that have been recorded are sent
 first.</p>

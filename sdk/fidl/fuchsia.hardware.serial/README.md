@@ -11,7 +11,7 @@
 <p>Legacy synchronous device interface.
 New drivers should implement NewDevice instead.</p>
 
-### GetClass {#fuchsia.hardware.serial/Device.GetClass}
+### GetClass {#Device.GetClass}
 
 <p>Lookup what type of serial device this is.</p>
 
@@ -31,7 +31,7 @@ New drivers should implement NewDevice instead.</p>
             </td>
         </tr></table>
 
-### SetConfig {#fuchsia.hardware.serial/Device.SetConfig}
+### SetConfig {#Device.SetConfig}
 
 <p>Set the configuration of this serial device.</p>
 
@@ -63,7 +63,7 @@ New drivers should implement NewDevice instead.</p>
 instead of the synchronous FDIO-backed read/write interface.
 New drivers should implement this instead of the Device interface above.</p>
 
-### GetClass {#fuchsia.hardware.serial/NewDevice.GetClass}
+### GetClass {#NewDevice.GetClass}
 
 <p>Lookup what type of serial device this is.</p>
 
@@ -83,7 +83,7 @@ New drivers should implement this instead of the Device interface above.</p>
             </td>
         </tr></table>
 
-### Read {#fuchsia.hardware.serial/NewDevice.Read}
+### Read {#NewDevice.Read}
 
 <p>Reads data from the serial port</p>
 
@@ -103,7 +103,7 @@ New drivers should implement this instead of the Device interface above.</p>
             </td>
         </tr></table>
 
-### SetConfig {#fuchsia.hardware.serial/NewDevice.SetConfig}
+### SetConfig {#NewDevice.SetConfig}
 
 <p>Set the configuration of this serial device.</p>
 
@@ -128,7 +128,7 @@ New drivers should implement this instead of the Device interface above.</p>
             </td>
         </tr></table>
 
-### Write {#fuchsia.hardware.serial/NewDevice.Write}
+### Write {#NewDevice.Write}
 
 <p>Writes data to the serial port</p>
 
@@ -157,7 +157,7 @@ New drivers should implement this instead of the Device interface above.</p>
 *Defined in [fuchsia.hardware.serial/serial.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.serial/serial.fidl;l=80)*
 
 
-### GetChannel {#fuchsia.hardware.serial/NewDeviceProxy.GetChannel}
+### GetChannel {#NewDeviceProxy.GetChannel}
 
 
 #### Request
@@ -180,7 +180,7 @@ When used with the platform device protocol, &quot;port&quot; will be relative t
 the list of serial ports assigned to your device rather than the global
 list of serial ports.</p>
 
-### Config {#fuchsia.hardware.serial/Serial.Config}
+### Config {#Serial.Config}
 
 <p>Configures the given serial port.</p>
 
@@ -210,7 +210,7 @@ list of serial ports.</p>
             </td>
         </tr></table>
 
-### GetInfo {#fuchsia.hardware.serial/Serial.GetInfo}
+### GetInfo {#Serial.GetInfo}
 
 
 #### Request
@@ -234,7 +234,7 @@ list of serial ports.</p>
             </td>
         </tr></table>
 
-### OpenSocket {#fuchsia.hardware.serial/Serial.OpenSocket}
+### OpenSocket {#Serial.OpenSocket}
 
 <p>Returns a socket that can be used for reading and writing data
 from the given serial port.</p>

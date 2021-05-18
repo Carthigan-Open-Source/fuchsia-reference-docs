@@ -9,7 +9,7 @@
 *Defined in [fuchsia.wlan.sme/sme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.sme/sme.fidl;l=196)*
 
 
-### Start {#fuchsia.wlan.sme/ApSme.Start}
+### Start {#ApSme.Start}
 
 
 #### Request
@@ -33,7 +33,7 @@
             </td>
         </tr></table>
 
-### Status {#fuchsia.wlan.sme/ApSme.Status}
+### Status {#ApSme.Status}
 
 
 #### Request
@@ -52,7 +52,7 @@
             </td>
         </tr></table>
 
-### Stop {#fuchsia.wlan.sme/ApSme.Stop}
+### Stop {#ApSme.Stop}
 
 
 #### Request
@@ -75,7 +75,7 @@
 *Defined in [fuchsia.wlan.sme/sme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.sme/sme.fidl;l=154)*
 
 
-### Connect {#fuchsia.wlan.sme/ClientSme.Connect}
+### Connect {#ClientSme.Connect}
 
 
 #### Request
@@ -95,7 +95,7 @@
 
 
 
-### Disconnect {#fuchsia.wlan.sme/ClientSme.Disconnect}
+### Disconnect {#ClientSme.Disconnect}
 
 
 #### Request
@@ -114,7 +114,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### Scan {#fuchsia.wlan.sme/ClientSme.Scan}
+### Scan {#ClientSme.Scan}
 
 
 #### Request
@@ -134,7 +134,7 @@
 
 
 
-### Status {#fuchsia.wlan.sme/ClientSme.Status}
+### Status {#ClientSme.Status}
 
 
 #### Request
@@ -153,7 +153,7 @@
             </td>
         </tr></table>
 
-### WmmStatus {#fuchsia.wlan.sme/ClientSme.WmmStatus}
+### WmmStatus {#ClientSme.WmmStatus}
 
 
 #### Request
@@ -176,7 +176,7 @@
 *Defined in [fuchsia.wlan.sme/sme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.sme/sme.fidl;l=103)*
 
 
-### OnFinished {#fuchsia.wlan.sme/ConnectTransaction.OnFinished}
+### OnFinished {#ConnectTransaction.OnFinished}
 
 
 
@@ -195,7 +195,7 @@
 *Defined in [fuchsia.wlan.sme/sme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.sme/sme.fidl;l=225)*
 
 
-### GetMeshPathTable {#fuchsia.wlan.sme/MeshSme.GetMeshPathTable}
+### GetMeshPathTable {#MeshSme.GetMeshPathTable}
 
 
 #### Request
@@ -219,7 +219,7 @@
             </td>
         </tr></table>
 
-### Join {#fuchsia.wlan.sme/MeshSme.Join}
+### Join {#MeshSme.Join}
 
 
 #### Request
@@ -243,7 +243,7 @@
             </td>
         </tr></table>
 
-### Leave {#fuchsia.wlan.sme/MeshSme.Leave}
+### Leave {#MeshSme.Leave}
 
 
 #### Request
@@ -266,7 +266,7 @@
 *Defined in [fuchsia.wlan.sme/sme.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.sme/sme.fidl;l=70)*
 
 
-### OnError {#fuchsia.wlan.sme/ScanTransaction.OnError}
+### OnError {#ScanTransaction.OnError}
 
 
 
@@ -281,7 +281,7 @@
             </td>
         </tr></table>
 
-### OnFinished {#fuchsia.wlan.sme/ScanTransaction.OnFinished}
+### OnFinished {#ScanTransaction.OnFinished}
 
 
 
@@ -291,7 +291,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### OnResult {#fuchsia.wlan.sme/ScanTransaction.OnResult}
+### OnResult {#ScanTransaction.OnResult}
 
 
 

@@ -44,7 +44,7 @@ processed by the networking stack where the DoS would first manifest.</p>
 
 <p>Modify the neighbor table and related interface configuration.</p>
 
-### AddEntry {#fuchsia.net.neighbor/Controller.AddEntry}
+### AddEntry {#Controller.AddEntry}
 
 <p>Create a static entry. If a conflict is found, overwrite the existing
 entry. Conflicts occur when two entries have the same interface
@@ -92,7 +92,7 @@ table (e.g. point-to-point links).</li>
             </td>
         </tr></table>
 
-### ClearEntries {#fuchsia.net.neighbor/Controller.ClearEntries}
+### ClearEntries {#Controller.ClearEntries}
 
 <p>Delete all dynamic and static entries belonging to an interface.</p>
 <ul>
@@ -132,7 +132,7 @@ table (e.g. point-to-point links).</li>
             </td>
         </tr></table>
 
-### RemoveEntry {#fuchsia.net.neighbor/Controller.RemoveEntry}
+### RemoveEntry {#Controller.RemoveEntry}
 
 <p>Delete a dynamic or static entry.</p>
 <ul>
@@ -173,7 +173,7 @@ table (e.g. point-to-point links).</li>
             </td>
         </tr></table>
 
-### UpdateUnreachabilityConfig {#fuchsia.net.neighbor/Controller.UpdateUnreachabilityConfig}
+### UpdateUnreachabilityConfig {#Controller.UpdateUnreachabilityConfig}
 
 <p>Change the configuration of the neighbor discovery algorithm for an
 interface.</p>
@@ -235,7 +235,7 @@ an EntryIterator. This snapshot consists of <code>existing</code> entries follow
 an <a class='link' href='#IdleEvent'>IdleEvent</a>. No other types of events will be sent before an
 <a class='link' href='#IdleEvent'>IdleEvent</a>.</p>
 
-### GetNext {#fuchsia.net.neighbor/EntryIterator.GetNext}
+### GetNext {#EntryIterator.GetNext}
 
 <p>Take items from the iterator. If no items are available, block until one
 is; otherwise, return immediately with items queued since the last
@@ -275,7 +275,7 @@ invocation of this method.</li>
 
 <p>Inspect the neighbor table and related interface configuration.</p>
 
-### GetUnreachabilityConfig {#fuchsia.net.neighbor/View.GetUnreachabilityConfig}
+### GetUnreachabilityConfig {#View.GetUnreachabilityConfig}
 
 <p>View the current configurations of an interface.</p>
 <ul>
@@ -315,7 +315,7 @@ invocation of this method.</li>
             </td>
         </tr></table>
 
-### OpenEntryIterator {#fuchsia.net.neighbor/View.OpenEntryIterator}
+### OpenEntryIterator {#View.OpenEntryIterator}
 
 <p>Open a connection to an <a class='link' href='#EntryIterator'>EntryIterator</a> for listing existing entries
 and optionally watching for state changes.</p>

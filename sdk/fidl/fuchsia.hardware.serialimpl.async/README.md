@@ -9,7 +9,7 @@
 *Defined in [fuchsia.hardware.serialimpl.async/serial-impl-async.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.serialimpl.async/serial-impl-async.fidl;l=16)*
 
 
-### CancelAll {#fuchsia.hardware.serialimpl.async/SerialImplAsync.CancelAll}
+### CancelAll {#SerialImplAsync.CancelAll}
 
 <p>Immediately cancels all outstanding asynchronous I/O</p>
 
@@ -24,7 +24,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### Config {#fuchsia.hardware.serialimpl.async/SerialImplAsync.Config}
+### Config {#SerialImplAsync.Config}
 
 <p>Configures the given serial port.</p>
 
@@ -54,7 +54,7 @@
             </td>
         </tr></table>
 
-### Enable {#fuchsia.hardware.serialimpl.async/SerialImplAsync.Enable}
+### Enable {#SerialImplAsync.Enable}
 
 
 #### Request
@@ -78,7 +78,7 @@
             </td>
         </tr></table>
 
-### GetInfo {#fuchsia.hardware.serialimpl.async/SerialImplAsync.GetInfo}
+### GetInfo {#SerialImplAsync.GetInfo}
 
 
 #### Request
@@ -102,7 +102,7 @@
             </td>
         </tr></table>
 
-### ReadAsync {#fuchsia.hardware.serialimpl.async/SerialImplAsync.ReadAsync}
+### ReadAsync {#SerialImplAsync.ReadAsync}
 
 <p>Queues a receive operation. It is an error to queue
 more than one receive operation at a time.
@@ -131,7 +131,7 @@ ZX_ERR_NOT_SUPPORTED will be returned if a read is already pending.</p>
             </td>
         </tr></table>
 
-### WriteAsync {#fuchsia.hardware.serialimpl.async/SerialImplAsync.WriteAsync}
+### WriteAsync {#SerialImplAsync.WriteAsync}
 
 <p>Queues a packet for transmission. It is an error to queue
 more than one transmit at a time. The callback will be invoked

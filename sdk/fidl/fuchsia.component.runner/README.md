@@ -61,7 +61,7 @@ failures by terminating the component runner's job to ensure system
 stability.</li>
 </ul>
 
-### Kill {#fuchsia.component.runner/ComponentController.Kill}
+### Kill {#ComponentController.Kill}
 
 <p>Stop this component instance immediately.</p>
 <p>The ComponentRunner must immediately kill the component instance, and
@@ -78,7 +78,7 @@ guaranteed.</p>
 
 
 
-### OnPublishDiagnostics {#fuchsia.component.runner/ComponentController.OnPublishDiagnostics}
+### OnPublishDiagnostics {#ComponentController.OnPublishDiagnostics}
 
 <p>Event for runners to publish diagnostics to the platform.</p>
 <p>This event signals to the platform that the runner for this
@@ -98,7 +98,7 @@ to clients.</p>
             </td>
         </tr></table>
 
-### Stop {#fuchsia.component.runner/ComponentController.Stop}
+### Stop {#ComponentController.Stop}
 
 <p>Request to stop the component instance.</p>
 <p>After stopping the component instance, the server should close this
@@ -122,7 +122,7 @@ environment for other components.</p>
 <p>Note: The component manager is the only intended direct client of this
 interface.</p>
 
-### Start {#fuchsia.component.runner/ComponentRunner.Start}
+### Start {#ComponentRunner.Start}
 
 <p>Start running a component instance described by <code>start_info</code>.</p>
 <p>Component manager binds and uses <code>controller</code> to control the

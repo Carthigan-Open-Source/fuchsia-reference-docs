@@ -11,7 +11,7 @@
 <p>Controller for an embedded Archivist.
 This is only to be used from tests.</p>
 
-### Stop {#fuchsia.diagnostics.test/Controller.Stop}
+### Stop {#Controller.Stop}
 
 <p>Consume/Drain all the pending messages and connection requests and clean exit.
 Clients should check for observer to die as this connection would be closed as

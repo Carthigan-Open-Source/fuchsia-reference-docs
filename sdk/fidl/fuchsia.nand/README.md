@@ -13,7 +13,7 @@ ever talking to the nand device, and all higher level clients have disconnected.
 access to raw nand is restricted from the system during production where nand-broker is not
 present.</p>
 
-### Erase {#fuchsia.nand/Broker.Erase}
+### Erase {#Broker.Erase}
 
 
 #### Request
@@ -37,7 +37,7 @@ present.</p>
             </td>
         </tr></table>
 
-### GetInfo {#fuchsia.nand/Broker.GetInfo}
+### GetInfo {#Broker.GetInfo}
 
 
 #### Request
@@ -61,7 +61,7 @@ present.</p>
             </td>
         </tr></table>
 
-### Read {#fuchsia.nand/Broker.Read}
+### Read {#Broker.Read}
 
 
 #### Request
@@ -90,7 +90,7 @@ present.</p>
             </td>
         </tr></table>
 
-### Write {#fuchsia.nand/Broker.Write}
+### Write {#Broker.Write}
 
 
 #### Request
