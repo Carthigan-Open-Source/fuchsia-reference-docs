@@ -968,10 +968,6 @@ Type: <code>uint32</code>
             <td><code>IS_TOTAL_TIME_SUPPORTED</code></td>
             <td><code>3</code></td>
             <td></td>
-        </tr><tr id="QueryId.MINIMUM_MAPPABLE_ADDRESS">
-            <td><code>MINIMUM_MAPPABLE_ADDRESS</code></td>
-            <td><code>4</code></td>
-            <td></td>
         </tr><tr id="QueryId.MAXIMUM_INFLIGHT_PARAMS">
             <td><code>MAXIMUM_INFLIGHT_PARAMS</code></td>
             <td><code>5</code></td>
