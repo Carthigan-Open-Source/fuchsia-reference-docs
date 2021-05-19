@@ -62,7 +62,48 @@ stop advertising. If the system internally stops advertising for any reason, the
 closed to communicate this to the client.</p>
 
 ## Central {#Central}
-*Defined in [fuchsia.bluetooth.le/central.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/central.fidl;l=11)*
+*Defined in [fuchsia.bluetooth.le/central.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/central.fidl;l=93)*
+
+
+### Connect {#Central.Connect}
+
+<p>Connect to the peer with the given identifier.</p>
+<p>The requested <a class='link' href='#Connection'>Connection</a> represents the
+client's interest on the LE connection to the peer. Closing the channel
+removes interest, but may not result in disconnection if another client
+holds a valid <a class='link' href='#Connection'>Connection</a> to the same peer.</p>
+<p>The <a class='link' href='#Connection'>Connection</a> <code>handle</code> will be closed by the
+system if the connection to the peer is lost or an error occurs.</p>
+<p>The following epitaphs may be sent by the server on error:
++ <code>INVALID_ARGS</code>: Some of the parameters are invalid.
++ <code>NOT_CONNECTED</code>: A connection could not be established.</p>
+<ul>
+<li>request <code>id</code> Identifier of the peer to initiate a connection to.</li>
+<li>request <code>options</code> Options used to configure the connection.</li>
+<li>request <code>handle</code> Handle that remains valid for the duration of this
+connection.</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>id</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#PeerId'>PeerId</a></code>
+            </td>
+        </tr><tr>
+            <td><code>options</code></td>
+            <td>
+                <code><a class='link' href='#ConnectionOptions'>ConnectionOptions</a></code>
+            </td>
+        </tr><tr>
+            <td><code>handle</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#Connection'>Connection</a>&gt;</code>
+            </td>
+        </tr></table>
+
 
 
 ### ConnectPeripheral {#Central.ConnectPeripheral}
@@ -159,7 +200,6 @@ connection, and/or bonding procedures based on its unique identifier. Returns nu
 
 ### GetPeripherals {#Central.GetPeripherals}
 
-<p><strong>This method is not implemented by the Fuchsia core stack- TODO(fxbug.dev/1424)</strong></p>
 <p>Returns the list of peripherals that are known to the system from previous scan, connection,
 and/or bonding procedures. The results can be filtered based on service UUIDs that are known to
 be present on the peripheral.</p>
@@ -237,6 +277,57 @@ Central.StopScan() or another unexpected condition.</p>
             </td>
         </tr></table>
 
+### Scan {#Central.Scan}
+
+<p>Scans for nearby LE peripherals and broadcasters. If the scan cannot be
+initiated, then <code>result_watcher</code> will be closed with an epitaph.</p>
+<p>A Central client is allowed to have only one active scan at a time.
+Accordingly, only one Scan request can be outstanding at a time.
+Additional calls to Scan will fail.</p>
+<p>The lifetime of the scan session is tied to the <code>result_watcher</code>
+protocol provided. The scan will be stopped if the channel is closed.</p>
+<p>Once a scan is started, the <a class='link' href='#ScanResultWatcher'>ScanResultWatcher</a>
+can be used to watch for scan results.</p>
+<ul>
+<li>request <code>options</code> Options used to configure the scan session.</li>
+<li>request <code>result_watcher</code> Protocol that remains valid for the duration
+of this scan session.</li>
+</ul>
+<ul>
+<li>response An empty response will be sent to acknowledge the scan has
+stopped.</li>
+</ul>
+<p>The following epitaphs may be sent by the server on error:</p>
+<ul>
+<li>error <code>ALREADY_EXISTS</code>: A scan is already in progress. Each <code>Central</code>
+protocol is only allowed 1 active scan.</li>
+<li>error <code>INVALID_ARGS</code>: Some of the scan <code>options</code> are invalid. See the
+<code>ScanOptions</code> documentation.</li>
+<li>error <code>INTERNAL</code>: An internal error occurred and a scan could not be
+started.</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>options</code></td>
+            <td>
+                <code><a class='link' href='#ScanOptions'>ScanOptions</a></code>
+            </td>
+        </tr><tr>
+            <td><code>result_watcher</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#ScanResultWatcher'>ScanResultWatcher</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
 ### StartScan {#Central.StartScan}
 
 <p>Initiates a scan session for nearby peripherals and broadcasters. Discovered devices will be
@@ -280,10 +371,12 @@ should generally filter results by at least one of <code>filter.service_uuids</c
 
 
 ## Connection {#Connection}
-*Defined in [fuchsia.bluetooth.le/peer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peer.fidl;l=33)*
+*Defined in [fuchsia.bluetooth.le/peer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peer.fidl;l=89)*
 
 <p>Protocol that represents the connection to a peer. This can be used to interact with GATT
 services and establish L2CAP channels.</p>
+<p>This lifetime of this capability is tied to that of the LE connection it represents. Closing the
+channel results in a disconnection if no other clients hold a Connection to the same peer.</p>
 
 ## Peripheral {#Peripheral}
 *Defined in [fuchsia.bluetooth.le/peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peripheral.fidl;l=112)*
@@ -427,6 +520,44 @@ initiated. In this case the <code>handle</code> will be closed.</li>
             <td><code>result</code></td>
             <td>
                 <code><a class='link' href='#Peripheral_StartAdvertising_Result'>Peripheral_StartAdvertising_Result</a></code>
+            </td>
+        </tr></table>
+
+## ScanResultWatcher {#ScanResultWatcher}
+*Defined in [fuchsia.bluetooth.le/central.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/central.fidl;l=78)*
+
+<p>Represents an active scan procedure. This protocol remains valid for the
+duration of a scan and can be used to obtain scan results. The client can
+close the protocol to stop scanning. If a scan is stopped by the system, the
+protocol will be closed with the epitaph <code>CANCELED</code> to communicate this to
+the client.</p>
+
+### Watch {#ScanResultWatcher.Watch}
+
+<p>Returns a list of all LE peers that satisfy the filters indicated in
+<code>ScanOptions</code>. The first response(s) will return matching discovered
+peers immediately. Subsequent calls receive a response only when peers
+have been scanned or updated since the last call. If a second call to
+<code>Watch</code> is erronously sent while one call is already pending, the scan
+will be canceled and the protocol will be closed.</p>
+<ul>
+<li>response <code>updated</code> Peers that were added or updated since the last
+call to Watch().</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>updated</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#Peer'>Peer</a>&gt;</code>
             </td>
         </tr></table>
 
@@ -767,6 +898,36 @@ on the coded PHY.</p>
 </td>
         </tr></table>
 
+### CentralError {#CentralError}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.bluetooth.le/central.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/central.fidl;l=10)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="CentralError.ABORTED">
+            <td><code>ABORTED</code></td>
+            <td><code>1</code></td>
+            <td><p>The request was aborted.</p>
+</td>
+        </tr><tr id="CentralError.IN_PROGRESS">
+            <td><code>IN_PROGRESS</code></td>
+            <td><code>2</code></td>
+            <td><p>The request is already in progress.</p>
+</td>
+        </tr><tr id="CentralError.INVALID_PARAMETERS">
+            <td><code>INVALID_PARAMETERS</code></td>
+            <td><code>3</code></td>
+            <td><p>The provided parameters are invalid.</p>
+</td>
+        </tr><tr id="CentralError.FAILED">
+            <td><code>FAILED</code></td>
+            <td><code>4</code></td>
+            <td><p>Advertising could not be initiated due to a hardware or system error.</p>
+</td>
+        </tr></table>
+
 ### PeripheralError {#PeripheralError}
 Type: <code>uint32</code>
 
@@ -845,9 +1006,7 @@ broadcaster.</p>
             <td>
                 <code>int8</code>
             </td>
-            <td><p>The radio transmit power level reported by an advertising peer. This field is disallowed
-when used with the Peripheral API.</p>
-</td>
+            <td></td>
         </tr><tr id="AdvertisingData.service_uuids">
             <td>4</td>
             <td><code>service_uuids</code></td>
@@ -885,6 +1044,14 @@ Each entry should be a UTF-8 string including the scheme. For more information, 
 <li>https://www.bluetooth.com/specifications/assigned-numbers/uri-scheme-name-string-mapping
 for code-points used by the system to compress the scheme to save space in the payload.</li>
 </ul>
+</td>
+        </tr><tr id="AdvertisingData.include_tx_power_level">
+            <td>8</td>
+            <td><code>include_tx_power_level</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Indicates whether the current TX power level should be included in the advertising data.</p>
 </td>
         </tr></table>
 
@@ -983,10 +1150,90 @@ services that match this field. Otherwise, by default all available services are
 </td>
         </tr></table>
 
+### Filter {#Filter}
+
+
+*Defined in [fuchsia.bluetooth.le/central.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/central.fidl;l=26)*
+
+<p>Filter parameters for use during a scan. A discovered peer only matches the
+filter if it satisfies all of the present filter parameters.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="Filter.service_uuid">
+            <td>1</td>
+            <td><code>service_uuid</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Uuid'>Uuid</a></code>
+            </td>
+            <td><p>Filter based on advertised service UUID.</p>
+</td>
+        </tr><tr id="Filter.service_data_uuid">
+            <td>2</td>
+            <td><code>service_data_uuid</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Uuid'>Uuid</a></code>
+            </td>
+            <td><p>Filter based on service data containing the given UUID.</p>
+</td>
+        </tr><tr id="Filter.manufacturer_id">
+            <td>3</td>
+            <td><code>manufacturer_id</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td><p>Filter based on a manufacturer identifier present in the manufacturer
+data. If this filter parameter is set, then the advertising payload must
+contain manufacturer specific data with the provided company identifier
+to satisfy this filter. Manufacturer identifiers can be found at
+https://www.bluetooth.com/specifications/assigned-numbers/company-identifiers/</p>
+</td>
+        </tr><tr id="Filter.connectable">
+            <td>4</td>
+            <td><code>connectable</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Filter based on whether or not a device is connectable. For example, a
+client that is only interested in peripherals that it can connect to can
+set this to true. Similarly a client can scan only for broadcasters by
+setting this to false.</p>
+</td>
+        </tr><tr id="Filter.name">
+            <td>5</td>
+            <td><code>name</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#DeviceName'>DeviceName</a></code>
+            </td>
+            <td><p>Filter results based on a portion of the advertised device name.
+Substring matches are allowed.</p>
+</td>
+        </tr><tr id="Filter.max_path_loss">
+            <td>6</td>
+            <td><code>max_path_loss</code></td>
+            <td>
+                <code>int8</code>
+            </td>
+            <td><p>Filter results based on the path loss of the radio wave. A device that
+matches this filter must satisfy the following:</p>
+<ol>
+<li>Radio transmission power level and received signal strength must be
+available for the path loss calculation;</li>
+<li>The calculated path loss value must be less than, or equal to,
+<code>max_path_loss</code>.</li>
+</ol>
+<p>NOTE: This field is calculated using the RSSI and TX Power information
+obtained from advertising and scan response data during a scan procedure.
+It should NOT be confused with information for an active connection
+obtained using the &quot;Path Loss Reporting&quot; feature.</p>
+</td>
+        </tr></table>
+
 ### Peer {#Peer}
 
 
-*Defined in [fuchsia.bluetooth.le/peer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peer.fidl;l=11)*
+*Defined in [fuchsia.bluetooth.le/peer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peer.fidl;l=40)*
 
 <p>Represents a Bluetooth Low Energy peer that may act in the broadcaster, peripheral, or central
 role. The peer's role depends on whether it is obtained from the Central or Peripheral protocol.</p>
@@ -1019,7 +1266,10 @@ broadcaster role.</p>
             <td>
                 <code>int8</code>
             </td>
-            <td><p>The last observed RSSI of this peer.</p>
+            <td><p>The last observed signal strength of this peer. This field is only present for a peer that
+is broadcasting. The RSSI can be stale if the peer has not been advertising.</p>
+<p>NOTE: This field should NOT be confused with the &quot;connection RSSI&quot; of a peer that is currently
+connected to the system.</p>
 </td>
         </tr><tr id="Peer.advertising_data">
             <td>4</td>
@@ -1027,8 +1277,133 @@ broadcaster role.</p>
             <td>
                 <code><a class='link' href='#AdvertisingData'>AdvertisingData</a></code>
             </td>
-            <td><p>Advertising and scan response data broadcast by this peer. Present in broadcasters and
-peripherals.</p>
+            <td></td>
+        </tr><tr id="Peer.name">
+            <td>5</td>
+            <td><code>name</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#DeviceName'>DeviceName</a></code>
+            </td>
+            <td><p>The name of this peer. The name is often obtained during a scan procedure and can get
+updated during the name discovery procedure following a connection.</p>
+<p>This field is present if the name is known.</p>
+</td>
+        </tr><tr id="Peer.data">
+            <td>6</td>
+            <td><code>data</code></td>
+            <td>
+                <code><a class='link' href='#ScanData'>ScanData</a></code>
+            </td>
+            <td><p>Information from advertising and scan response data broadcast by this peer. When present,
+this contains the advertising data last received from the peer.</p>
+</td>
+        </tr><tr id="Peer.bonded">
+            <td>7</td>
+            <td><code>bonded</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Whether or not this peer is bonded.</p>
+<p>This field is always present.</p>
+</td>
+        </tr><tr id="Peer.last_updated">
+            <td>8</td>
+            <td><code>last_updated</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
+            </td>
+            <td><p>The value of the system monotonic clock, measured at the time this peer
+was last updated (e.g. due to reception of an advertisement).</p>
+<p>This field is always present.</p>
+</td>
+        </tr></table>
+
+### ScanData {#ScanData}
+
+
+*Defined in [fuchsia.bluetooth.le/peer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peer.fidl;l=11)*
+
+<p>Information obtained from advertising and scan response data broadcast by a peer.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="ScanData.tx_power">
+            <td>1</td>
+            <td><code>tx_power</code></td>
+            <td>
+                <code>int8</code>
+            </td>
+            <td><p>The radio transmit power level reported by an advertising and/or scannable peer.</p>
+<p>NOTE: This field should NOT be confused with the &quot;connection TX Power Level&quot; of a peer that
+is currently connected to the system obtained via the &quot;Transmit Power reporting&quot; feature.</p>
+</td>
+        </tr><tr id="ScanData.appearance">
+            <td>2</td>
+            <td><code>appearance</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Appearance'>Appearance</a></code>
+            </td>
+            <td><p>The appearance of the device.</p>
+</td>
+        </tr><tr id="ScanData.service_uuids">
+            <td>3</td>
+            <td><code>service_uuids</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Uuid'>Uuid</a>&gt;</code>
+            </td>
+            <td><p>Service UUIDs.</p>
+</td>
+        </tr><tr id="ScanData.service_data">
+            <td>4</td>
+            <td><code>service_data</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#ServiceData'>ServiceData</a>&gt;</code>
+            </td>
+            <td><p>Service data entries.</p>
+</td>
+        </tr><tr id="ScanData.manufacturer_data">
+            <td>5</td>
+            <td><code>manufacturer_data</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#ManufacturerData'>ManufacturerData</a>&gt;</code>
+            </td>
+            <td><p>Manufacturer-specific data entries.</p>
+</td>
+        </tr><tr id="ScanData.uris">
+            <td>6</td>
+            <td><code>uris</code></td>
+            <td>
+                <code>vector&lt;string&gt;</code>
+            </td>
+            <td><p>String representing a URI to be advertised, as defined in <a href="https://tools.ietf.org/html/std66">IETF STD 66</a>.
+Each entry should be a UTF-8 string including the scheme. For more information, see
+https://www.iana.org/assignments/uri-schemes/uri-schemes.xhtml for allowed schemes;
+NOTE: Bluetooth advertising compresses schemas over the air to save space. See
+https://www.bluetooth.com/specifications/assigned-numbers/uri-scheme-name-string-mapping.</p>
+</td>
+        </tr></table>
+
+### ScanOptions {#ScanOptions}
+
+
+*Defined in [fuchsia.bluetooth.le/central.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/central.fidl;l=65)*
+
+<p>Parameters used during a scan.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="ScanOptions.filters">
+            <td>1</td>
+            <td><code>filters</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#Filter'>Filter</a>&gt;</code>
+            </td>
+            <td><p>List of filters for use during a scan. A peripheral that satisfies any
+of these filters will be reported. At least 1 filter must be specified.
+While not recommended, clients that require that all peripherals be
+reported can specify an empty filter.</p>
 </td>
         </tr></table>
 
