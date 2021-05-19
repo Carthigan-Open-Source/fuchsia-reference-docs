@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Driver {#Driver}
-*Defined in [fuchsia.driver.framework/driver_host.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_host.fidl;l=56)*
+*Defined in [fuchsia.driver.framework/driver_host.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_host.fidl;l=67)*
 
 <p>Protocol through which a driver's lifecycle can be managed.</p>
 <p>Closing the protocol's channel is used to signal:</p>
@@ -16,7 +16,7 @@
 </ol>
 
 ## DriverHost {#DriverHost}
-*Defined in [fuchsia.driver.framework/driver_host.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_host.fidl;l=61)*
+*Defined in [fuchsia.driver.framework/driver_host.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_host.fidl;l=72)*
 
 <p>Protocol through which a driver host can be managed.</p>
 
@@ -217,10 +217,47 @@ in its name.</p>
 
 ## **TABLES**
 
+### DriverCapabilities {#DriverCapabilities}
+
+
+*Defined in [fuchsia.driver.framework/driver_host.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_host.fidl;l=16)*
+
+<p>Capabilities for a driver.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="DriverCapabilities.node_name">
+            <td>1</td>
+            <td><code>node_name</code></td>
+            <td>
+                <code>string[128]</code>
+            </td>
+            <td><p>Name of the node that provided |offers|.</p>
+</td>
+        </tr><tr id="DriverCapabilities.offers">
+            <td>2</td>
+            <td><code>offers</code></td>
+            <td>
+                <code>vector&lt;string&gt;[64]</code>
+            </td>
+            <td><p>Offers provided to a driver. These are names of FIDL protocols that can
+be accessed through |exposed_dir|.</p>
+</td>
+        </tr><tr id="DriverCapabilities.exposed_dir">
+            <td>3</td>
+            <td><code>exposed_dir</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a></code>
+            </td>
+            <td><p>Exposed directory through which |offers| can be accessed.</p>
+</td>
+        </tr></table>
+
 ### DriverStartArgs {#DriverStartArgs}
 
 
-*Defined in [fuchsia.driver.framework/driver_host.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_host.fidl;l=14)*
+*Defined in [fuchsia.driver.framework/driver_host.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_host.fidl;l=29)*
 
 <p>Arguments for starting a driver.</p>
 
@@ -235,17 +272,8 @@ in its name.</p>
             </td>
             <td><p>Node that the driver is bound to.</p>
 </td>
-        </tr><tr id="DriverStartArgs.offers">
-            <td>2</td>
-            <td><code>offers</code></td>
-            <td>
-                <code>vector&lt;string&gt;[64]</code>
-            </td>
-            <td><p>Offers provided to the driver, for |node|. These are names of FIDL
-protocols that can be accessed through |exposed_dir|.</p>
-</td>
         </tr><tr id="DriverStartArgs.symbols">
-            <td>3</td>
+            <td>2</td>
             <td><code>symbols</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#NodeSymbol'>NodeSymbol</a>&gt;[64]</code>
@@ -255,7 +283,7 @@ that added |node|, and are filtered to the symbols requested in the bind
 program.</p>
 </td>
         </tr><tr id="DriverStartArgs.url">
-            <td>4</td>
+            <td>3</td>
             <td><code>url</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.url/'>fuchsia.url</a>/<a class='link' href='../fuchsia.url/#Url'>Url</a></code>
@@ -264,7 +292,7 @@ program.</p>
 used only to provide data for inspect.</p>
 </td>
         </tr><tr id="DriverStartArgs.program">
-            <td>5</td>
+            <td>4</td>
             <td><code>program</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.data/'>fuchsia.data</a>/<a class='link' href='../fuchsia.data/#Dictionary'>Dictionary</a></code>
@@ -281,7 +309,7 @@ driver will be launched in a new driver host.</li>
 </ol>
 </td>
         </tr><tr id="DriverStartArgs.ns">
-            <td>6</td>
+            <td>5</td>
             <td><code>ns</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='../fuchsia.component.runner/'>fuchsia.component.runner</a>/<a class='link' href='../fuchsia.component.runner/#ComponentNamespaceEntry'>ComponentNamespaceEntry</a>&gt;[32]</code>
@@ -289,20 +317,20 @@ driver will be launched in a new driver host.</li>
             <td><p>Incoming namespace provided to the driver.</p>
 </td>
         </tr><tr id="DriverStartArgs.outgoing_dir">
-            <td>7</td>
+            <td>6</td>
             <td><code>outgoing_dir</code></td>
             <td>
                 <code>request&lt;<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a>&gt;</code>
             </td>
             <td><p>Outgoing directory served by the driver.</p>
 </td>
-        </tr><tr id="DriverStartArgs.exposed_dir">
-            <td>8</td>
-            <td><code>exposed_dir</code></td>
+        </tr><tr id="DriverStartArgs.capabilities">
+            <td>7</td>
+            <td><code>capabilities</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a></code>
+                <code>vector&lt;<a class='link' href='#DriverCapabilities'>DriverCapabilities</a>&gt;[64]</code>
             </td>
-            <td><p>Exposed directory provided to the driver, for |node|.</p>
+            <td><p>Capabilities provided to the driver, for |node|.</p>
 </td>
         </tr></table>
 
@@ -493,7 +521,15 @@ a driver host.</p>
 ## **CONSTANTS**
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_NODE_NAME_LENGTH">
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_CAPABILITY_COUNT">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_host.fidl;l=13">MAX_CAPABILITY_COUNT</a></td>
+            <td>
+                    <code>64</code>
+                </td>
+                <td><code>uint8</code></td>
+            <td></td>
+        </tr>
+    <tr id="MAX_NODE_NAME_LENGTH">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=20">MAX_NODE_NAME_LENGTH</a></td>
             <td>
                     <code>128</code>
