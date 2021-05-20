@@ -724,6 +724,122 @@ bootloader.</p>
 
 
 
+## Repositories {#Repositories}
+*Defined in [fuchsia.developer.bridge/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=22)*
+
+
+### Add {#Repositories.Add}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>name</code></td>
+            <td>
+                <code>string[255]</code>
+            </td>
+        </tr><tr>
+            <td><code>repository</code></td>
+            <td>
+                <code><a class='link' href='#RepositorySpec'>RepositorySpec</a></code>
+            </td>
+        </tr></table>
+
+
+
+### List {#Repositories.List}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>iterator</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#RepositoryIterator'>RepositoryIterator</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
+
+### Remove {#Repositories.Remove}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>name</code></td>
+            <td>
+                <code>string[255]</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>found</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+        </tr></table>
+
+### Serve {#Repositories.Serve}
+
+<p>Starts the server listening on the given port.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>addr</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#IpAddress'>IpAddress</a></code>
+            </td>
+        </tr><tr>
+            <td><code>port</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>success</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+        </tr></table>
+
+## RepositoryIterator {#RepositoryIterator}
+*Defined in [fuchsia.developer.bridge/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=41)*
+
+
+### Next {#RepositoryIterator.Next}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>repos</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#RepositoryConfig'>RepositoryConfig</a>&gt;[512]</code>
+            </td>
+        </tr></table>
+
 ## TargetControl {#TargetControl}
 *Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=86)*
 
@@ -997,6 +1113,29 @@ bootloader.</p>
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### RepositoryConfig {#RepositoryConfig}
+*Defined in [fuchsia.developer.bridge/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=36)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RepositoryConfig.name">
+            <td><code>name</code></td>
+            <td>
+                <code>string[255]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="RepositoryConfig.spec">
+            <td><code>spec</code></td>
+            <td>
+                <code><a class='link' href='#RepositorySpec'>RepositorySpec</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
 </table>
 
 ### TargetControl_Reboot_Response {#TargetControl_Reboot_Response}
@@ -1377,6 +1516,24 @@ Type: <code>uint32</code>
             <td><code>min_target_timestamp_nanos</code></td>
             <td>
                 <code>uint64</code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### FileSystemRepositorySpec {#FileSystemRepositorySpec}
+
+
+*Defined in [fuchsia.developer.bridge/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=17)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="FileSystemRepositorySpec.path">
+            <td>1</td>
+            <td><code>path</code></td>
+            <td>
+                <code>string[4095]</code>
             </td>
             <td></td>
         </tr></table>
@@ -1843,6 +2000,19 @@ port number has been set.</p>
             <td></td>
         </tr></table>
 
+### RepositorySpec {#RepositorySpec}
+*Defined in [fuchsia.developer.bridge/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=13)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="RepositorySpec.filesystem">
+            <td><code>filesystem</code></td>
+            <td>
+                <code><a class='link' href='#FileSystemRepositorySpec'>FileSystemRepositorySpec</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
 ### TargetAddrInfo {#TargetAddrInfo}
 *Defined in [fuchsia.developer.bridge/target.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/target.fidl;l=22)*
 
@@ -1902,6 +2072,30 @@ port number has been set.</p>
                     <code>40</code>
                 </td>
                 <td><code>uint16</code></td>
+            <td></td>
+        </tr>
+    <tr id="MAX_NAME">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=9">MAX_NAME</a></td>
+            <td>
+                    <code>255</code>
+                </td>
+                <td><code>uint64</code></td>
+            <td></td>
+        </tr>
+    <tr id="MAX_PATH">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=10">MAX_PATH</a></td>
+            <td>
+                    <code>4095</code>
+                </td>
+                <td><code>uint64</code></td>
+            <td></td>
+        </tr>
+    <tr id="MAX_REPOS">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=11">MAX_REPOS</a></td>
+            <td>
+                    <code>512</code>
+                </td>
+                <td><code>uint64</code></td>
             <td></td>
         </tr>
     <tr id="MAX_SERVICE_NAME_SIZE">
