@@ -495,6 +495,12 @@ device's power supply in rapid succession.</p>
             <td><code>SOFTWARE_WATCHDOG_TIMEOUT</code></td>
             <td><code>8</code></td>
             <td></td>
+        </tr><tr id="RebootReason.ROOT_JOB_TERMINATION">
+            <td><code>ROOT_JOB_TERMINATION</code></td>
+            <td><code>19</code></td>
+            <td><p>The device rebooted because the userspace root job was terminated, most likely because one
+of its critical processes crashed.</p>
+</td>
         </tr><tr id="RebootReason.USER_REQUEST">
             <td><code>USER_REQUEST</code></td>
             <td><code>9</code></td>
