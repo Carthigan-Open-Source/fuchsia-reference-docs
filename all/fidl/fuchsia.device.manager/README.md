@@ -380,6 +380,11 @@ this will initiate the driver matching algorithm.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
+            <td><code>driver_path</code></td>
+            <td>
+                <code>string[1024]</code>
+            </td>
+        </tr><tr>
             <td><code>fw_path</code></td>
             <td>
                 <code>string[1024]</code>
