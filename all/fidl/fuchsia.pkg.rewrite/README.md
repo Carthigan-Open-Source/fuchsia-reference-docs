@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## EditTransaction {#EditTransaction}
-*Defined in [fuchsia.pkg.rewrite/rewrite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg.rewrite/rewrite.fidl;l=134)*
+*Defined in [fuchsia.pkg.rewrite/rewrite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg.rewrite/rewrite.fidl;l=123)*
 
 <p>A unit of editing for rewrite rules.</p>
 
@@ -112,7 +112,7 @@ statically configured rules.</p>
 
 
 ## Engine {#Engine}
-*Defined in [fuchsia.pkg.rewrite/rewrite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg.rewrite/rewrite.fidl;l=96)*
+*Defined in [fuchsia.pkg.rewrite/rewrite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg.rewrite/rewrite.fidl;l=85)*
 
 <p>This manages fuchsia-pkg:// rewrite rules.</p>
 <p>When a package resolver is asked to resolve a fuchsia-pkg URL, it must first
@@ -232,7 +232,7 @@ https://fuchsia.dev/fuchsia-src/concepts/storage/package_url</p>
         </tr></table>
 
 ## RuleIterator {#RuleIterator}
-*Defined in [fuchsia.pkg.rewrite/rewrite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg.rewrite/rewrite.fidl;l=168)*
+*Defined in [fuchsia.pkg.rewrite/rewrite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg.rewrite/rewrite.fidl;l=157)*
 
 <p>The iterator over all the rewrite rules defined in a <a class='link' href='#Engine'>Engine</a>.</p>
 
@@ -265,7 +265,7 @@ vector and then close the channel when there are no more rules.</li>
 ## **STRUCTS**
 
 ### EditTransaction_Add_Response {#EditTransaction_Add_Response}
-*Defined in [fuchsia.pkg.rewrite/rewrite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg.rewrite/rewrite.fidl;l=156)*
+*Defined in [fuchsia.pkg.rewrite/rewrite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg.rewrite/rewrite.fidl;l=145)*
 
 
 
@@ -274,7 +274,7 @@ vector and then close the channel when there are no more rules.</li>
 </table>
 
 ### EditTransaction_Commit_Response {#EditTransaction_Commit_Response}
-*Defined in [fuchsia.pkg.rewrite/rewrite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg.rewrite/rewrite.fidl;l=164)*
+*Defined in [fuchsia.pkg.rewrite/rewrite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg.rewrite/rewrite.fidl;l=153)*
 
 
 
@@ -283,7 +283,7 @@ vector and then close the channel when there are no more rules.</li>
 </table>
 
 ### Engine_TestApply_Response {#Engine_TestApply_Response}
-*Defined in [fuchsia.pkg.rewrite/rewrite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg.rewrite/rewrite.fidl;l=130)*
+*Defined in [fuchsia.pkg.rewrite/rewrite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg.rewrite/rewrite.fidl;l=119)*
 
 
 
@@ -299,7 +299,7 @@ vector and then close the channel when there are no more rules.</li>
 </table>
 
 ### LiteralRule {#LiteralRule}
-*Defined in [fuchsia.pkg.rewrite/rewrite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg.rewrite/rewrite.fidl;l=45)*
+*Defined in [fuchsia.pkg.rewrite/rewrite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg.rewrite/rewrite.fidl;l=34)*
 
 <p>A literal match and replacement rule.</p>
 <h1>Examples</h1>
@@ -319,15 +319,6 @@ repo would not be rewritten.</p>
     host_replacement: &quot;test.example.com&quot;
     path_prefix_match: &quot;/rolldice&quot;
     path_prefix_replacement: &quot;/rolldice&quot;
-}
-</code></pre>
-<p>Redirects all packages under &quot;fuchsia-pkg://example.com/examples/&quot; to
-&quot;fuchsia-pkg://example.com/examples/beta/&quot;.</p>
-<pre><code>{
-    host_match: &quot;example.com&quot;
-    host_replacement: &quot;example.com&quot;
-    path_prefix_match: &quot;/examples/&quot;
-    path_prefix_replacement: &quot;/examples/beta/&quot;
 }
 </code></pre>
 
@@ -391,7 +382,7 @@ allowed.</p>
 ## **UNIONS**
 
 ### EditTransaction_Add_Result {#EditTransaction_Add_Result}
-*Defined in [fuchsia.pkg.rewrite/rewrite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg.rewrite/rewrite.fidl;l=156)*
+*Defined in [fuchsia.pkg.rewrite/rewrite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg.rewrite/rewrite.fidl;l=145)*
 
 
 <table>
@@ -410,7 +401,7 @@ allowed.</p>
         </tr></table>
 
 ### EditTransaction_Commit_Result {#EditTransaction_Commit_Result}
-*Defined in [fuchsia.pkg.rewrite/rewrite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg.rewrite/rewrite.fidl;l=164)*
+*Defined in [fuchsia.pkg.rewrite/rewrite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg.rewrite/rewrite.fidl;l=153)*
 
 
 <table>
@@ -429,7 +420,7 @@ allowed.</p>
         </tr></table>
 
 ### Engine_TestApply_Result {#Engine_TestApply_Result}
-*Defined in [fuchsia.pkg.rewrite/rewrite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg.rewrite/rewrite.fidl;l=130)*
+*Defined in [fuchsia.pkg.rewrite/rewrite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg.rewrite/rewrite.fidl;l=119)*
 
 
 <table>
@@ -448,7 +439,7 @@ allowed.</p>
         </tr></table>
 
 ### Rule {#Rule}
-*Defined in [fuchsia.pkg.rewrite/rewrite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg.rewrite/rewrite.fidl;l=79)*
+*Defined in [fuchsia.pkg.rewrite/rewrite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg.rewrite/rewrite.fidl;l=68)*
 
 <p>A rewrite rule, represented as an xunion for future compatibility.</p>
 
