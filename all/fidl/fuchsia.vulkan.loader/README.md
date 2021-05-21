@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Loader {#Loader}
-*Defined in [fuchsia.vulkan.loader/loader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.vulkan.loader/loader.fidl;l=11)*
+*Defined in [fuchsia.vulkan.loader/loader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.vulkan.loader/loader.fidl;l=18)*
 
 <p>Service to provide Vulkan libraries to the loader.</p>
 
@@ -55,6 +55,26 @@ success, a null handle on failure.</p>
             </td>
         </tr></table>
 
+### GetSupportedFeatures {#Loader.GetSupportedFeatures}
+
+<p>Returns the set of features the loader service supports.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>features</code></td>
+            <td>
+                <code><a class='link' href='#Features'>Features</a></code>
+            </td>
+        </tr></table>
+
 
 
 ## **STRUCTS**
@@ -66,6 +86,28 @@ success, a null handle on failure.</p>
 
 
 
+
+## **BITS**
+
+### Features {#Features}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.vulkan.loader/loader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.vulkan.loader/loader.fidl;l=9)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Features.GET">
+            <td>GET</td>
+            <td>1</td>
+            <td><p>Implements Get().</p>
+</td>
+        </tr><tr id="Features.CONNECT_TO_DEVICE_FS">
+            <td>CONNECT_TO_DEVICE_FS</td>
+            <td>2</td>
+            <td><p>Implements ConnectToDeviceFs().</p>
+</td>
+        </tr></table>
 
 
 
