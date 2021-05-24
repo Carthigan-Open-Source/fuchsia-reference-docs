@@ -600,6 +600,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.hardware.power.sensor/index">fuchsia.hardware.power.sensor</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.hardware.power.statecontrol/index">fuchsia.hardware.power.statecontrol</a></td>
     <td></td>
 </tr>

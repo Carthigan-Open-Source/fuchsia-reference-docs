@@ -295,6 +295,8 @@ toc:
     path: /reference/fidl/fuchsia.hardware.platform.device
   - title: fuchsia.hardware.power
     path: /reference/fidl/fuchsia.hardware.power
+  - title: fuchsia.hardware.power.sensor
+    path: /reference/fidl/fuchsia.hardware.power.sensor
   - title: fuchsia.hardware.power.statecontrol
     path: /reference/fidl/fuchsia.hardware.power.statecontrol
   - title: fuchsia.hardware.powerimpl
