@@ -2852,10 +2852,14 @@ toc:
       path: /reference/dart/zircon/Channel/passHandle.md
     - title: queryAndRead
       path: /reference/dart/zircon/Channel/queryAndRead.md
+    - title: queryAndReadEtc
+      path: /reference/dart/zircon/Channel/queryAndReadEtc.md
     - title: toString
       path: /reference/dart/zircon/Channel/toString.md
     - title: write
       path: /reference/dart/zircon/Channel/write.md
+    - title: writeEtc
+      path: /reference/dart/zircon/Channel/writeEtc.md
     - heading: Properties
     - title: handle
       path: /reference/dart/zircon/Channel/handle.md
@@ -3076,6 +3080,58 @@ toc:
       path: /reference/dart/zircon/Handle/koid.md
     - title: runtimeType
       path: /reference/dart/zircon/Handle/runtimeType.md
+  - title: HandleDisposition
+    path: /reference/dart/zircon/HandleDisposition-class.md
+    section:
+    - heading: Constructors
+    - title: HandleDisposition
+      path: /reference/dart/zircon/HandleDisposition/HandleDisposition.md
+    - heading: Methods
+    - title: noSuchMethod
+      path: /reference/dart/zircon/HandleDisposition/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/zircon/HandleDisposition/operator_equals.md
+    - title: toString
+      path: /reference/dart/zircon/HandleDisposition/toString.md
+    - heading: Properties
+    - title: handle
+      path: /reference/dart/zircon/HandleDisposition/handle.md
+    - title: hashCode
+      path: /reference/dart/zircon/HandleDisposition/hashCode.md
+    - title: operation
+      path: /reference/dart/zircon/HandleDisposition/operation.md
+    - title: result
+      path: /reference/dart/zircon/HandleDisposition/result.md
+    - title: rights
+      path: /reference/dart/zircon/HandleDisposition/rights.md
+    - title: runtimeType
+      path: /reference/dart/zircon/HandleDisposition/runtimeType.md
+    - title: type
+      path: /reference/dart/zircon/HandleDisposition/type.md
+  - title: HandleInfo
+    path: /reference/dart/zircon/HandleInfo-class.md
+    section:
+    - heading: Constructors
+    - title: HandleInfo
+      path: /reference/dart/zircon/HandleInfo/HandleInfo.md
+    - heading: Methods
+    - title: noSuchMethod
+      path: /reference/dart/zircon/HandleInfo/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/zircon/HandleInfo/operator_equals.md
+    - title: toString
+      path: /reference/dart/zircon/HandleInfo/toString.md
+    - heading: Properties
+    - title: handle
+      path: /reference/dart/zircon/HandleInfo/handle.md
+    - title: hashCode
+      path: /reference/dart/zircon/HandleInfo/hashCode.md
+    - title: rights
+      path: /reference/dart/zircon/HandleInfo/rights.md
+    - title: runtimeType
+      path: /reference/dart/zircon/HandleInfo/runtimeType.md
+    - title: type
+      path: /reference/dart/zircon/HandleInfo/type.md
   - title: HandlePairResult
     path: /reference/dart/zircon/HandlePairResult-class.md
     section:
@@ -3161,6 +3217,36 @@ toc:
       path: /reference/dart/zircon/MapResult/runtimeType.md
     - title: status
       path: /reference/dart/zircon/MapResult/status.md
+  - title: ReadEtcResult
+    path: /reference/dart/zircon/ReadEtcResult-class.md
+    section:
+    - heading: Constructors
+    - title: ReadEtcResult
+      path: /reference/dart/zircon/ReadEtcResult/ReadEtcResult.md
+    - heading: Methods
+    - title: bytesAsUTF8String
+      path: /reference/dart/zircon/ReadEtcResult/bytesAsUTF8String.md
+    - title: bytesAsUint8List
+      path: /reference/dart/zircon/ReadEtcResult/bytesAsUint8List.md
+    - title: noSuchMethod
+      path: /reference/dart/zircon/ReadEtcResult/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/zircon/ReadEtcResult/operator_equals.md
+    - title: toString
+      path: /reference/dart/zircon/ReadEtcResult/toString.md
+    - heading: Properties
+    - title: bytes
+      path: /reference/dart/zircon/ReadEtcResult/bytes.md
+    - title: handleInfos
+      path: /reference/dart/zircon/ReadEtcResult/handleInfos.md
+    - title: hashCode
+      path: /reference/dart/zircon/ReadEtcResult/hashCode.md
+    - title: numBytes
+      path: /reference/dart/zircon/ReadEtcResult/numBytes.md
+    - title: runtimeType
+      path: /reference/dart/zircon/ReadEtcResult/runtimeType.md
+    - title: status
+      path: /reference/dart/zircon/ReadEtcResult/status.md
   - title: ReadResult
     path: /reference/dart/zircon/ReadResult-class.md
     section:
@@ -3351,8 +3437,12 @@ toc:
       path: /reference/dart/zircon/System/channelFromFile.md
     - title: channelQueryAndRead
       path: /reference/dart/zircon/System/channelQueryAndRead.md
+    - title: channelQueryAndReadEtc
+      path: /reference/dart/zircon/System/channelQueryAndReadEtc.md
     - title: channelWrite
       path: /reference/dart/zircon/System/channelWrite.md
+    - title: channelWriteEtc
+      path: /reference/dart/zircon/System/channelWriteEtc.md
     - title: clockGetMonotonic
       path: /reference/dart/zircon/System/clockGetMonotonic.md
     - title: connectToService
