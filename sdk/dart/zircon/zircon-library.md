@@ -48,6 +48,14 @@ zx_eventpair_create() syscall used to create them.
 
  
 
+##### [HandleDisposition](../zircon/HandleDisposition-class.md)
+
+ 
+
+##### [HandleInfo](../zircon/HandleInfo-class.md)
+
+ 
+
 ##### [HandlePairResult](../zircon/HandlePairResult-class.md)
 
  
@@ -61,6 +69,10 @@ zx_eventpair_create() syscall used to create them.
  
 
 ##### [MapResult](../zircon/MapResult-class.md)
+
+ 
+
+##### [ReadEtcResult](../zircon/ReadEtcResult-class.md)
 
  
 

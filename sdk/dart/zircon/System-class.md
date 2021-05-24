@@ -58,7 +58,17 @@ _inherited_
    
 
 
+##### [channelQueryAndReadEtc](../zircon/System/channelQueryAndReadEtc.md)([Handle](../zircon/Handle-class.md) channel) [ReadEtcResult](../zircon/ReadEtcResult-class.md)
+
+   
+
+
 ##### [channelWrite](../zircon/System/channelWrite.md)([Handle](../zircon/Handle-class.md)? channel, ByteData data, List&lt;[Handle](../zircon/Handle-class.md)>? handles) int
+
+   
+
+
+##### [channelWriteEtc](../zircon/System/channelWriteEtc.md)([Handle](../zircon/Handle-class.md) channel, ByteData data, List&lt;[HandleDisposition](../zircon/HandleDisposition-class.md)> handles) int
 
    
 

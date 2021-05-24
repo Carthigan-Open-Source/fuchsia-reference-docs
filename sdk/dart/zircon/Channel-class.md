@@ -64,12 +64,22 @@ _inherited_
    
 
 
+##### [queryAndReadEtc](../zircon/Channel/queryAndReadEtc.md)() [ReadEtcResult](../zircon/ReadEtcResult-class.md)
+
+   
+
+
 ##### [toString](../zircon/Channel/toString.md)() String
 
 Returns a string representation of this object.   
 _inherited_
 
 ##### [write](../zircon/Channel/write.md)(ByteData data, [List&lt;[Handle](../zircon/Handle-class.md)>? handles]) int
+
+   
+
+
+##### [writeEtc](../zircon/Channel/writeEtc.md)(ByteData data, [List&lt;[HandleDisposition](../zircon/HandleDisposition-class.md)>? handleDispositions]) int
 
    
 
