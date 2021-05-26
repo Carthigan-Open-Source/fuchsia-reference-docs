@@ -42,14 +42,14 @@ completion of this call.</p>
         </tr></table>
 
 ## FactoryDataManager {#FactoryDataManager}
-*Defined in [fuchsia.weave/auth.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.weave/auth.fidl;l=29)*
+*Defined in [fuchsia.weave/auth.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.weave/auth.fidl;l=63)*
 
 <p>This protocol is used to retrieve factory data that may be encrypted at
 rest.</p>
 
 ### GetPairingCode {#FactoryDataManager.GetPairingCode}
 
-<p>Return the device |pairing_code| on success.</p>
+<p>Return the device <code>pairing_code</code> on success.</p>
 
 #### Request
 <table>
@@ -118,23 +118,49 @@ the channel to be closed with <code>ZX_ERR_BAD_STATE</code>.</p>
             </td>
         </tr></table>
 
+## Provisioner {#Provisioner}
+*Defined in [fuchsia.weave/auth.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.weave/auth.fidl;l=29)*
+
+<p>This protocol is used for just-in-time provisioning operations.</p>
+
+### GenerateKeyPair {#Provisioner.GenerateKeyPair}
+
+<p>Generate key for just-in-time provisioning operations, used when
+working with Weave operational certificates. On success, a wrapped
+private key and public key pair is returned in <code>result</code>. The
+<code>wrapped_private_key</code> can be passed to <a class='link' href='#Signer.SignHashWithPrivateKey'>Signer.SignHashWithPrivateKey</a>
+to sign Weave messages.</p>
+<p>Currently, Weave only supports ECDSA signatures. This protocol returns
+a key-pair compatible with the Signer protocol (e.g. P256).</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Provisioner_GenerateKeyPair_Result'>Provisioner_GenerateKeyPair_Result</a></code>
+            </td>
+        </tr></table>
+
 ## Signer {#Signer}
-*Defined in [fuchsia.weave/auth.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.weave/auth.fidl;l=12)*
+*Defined in [fuchsia.weave/auth.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.weave/auth.fidl;l=44)*
 
 <p>This protocol is used for signing operations with the factory-provisioned
-Weave key.</p>
+Weave key or generated private keys.</p>
 
 ### SignHash {#Signer.SignHash}
 
-<p>Sign the provided |hash| with the factory provisioned key. On success
-the result is returned in |signature|. The signature must be of a type
+<p>Sign the provided <code>hash</code> with the factory provisioned key. On success
+the result is returned in <code>signature</code>. The signature must be of a type
 that is supported by Weave, and must take the standard form of an ASN.1
 DER SEQUENCE. This operation must support SHA1 and SHA256 hash values.</p>
-<p>Currently, Weave only supports ECDSA signatures using the P224 curve,
-however, to allow this protocol to support future changes to supported
-Weave signatures the maximum size of the returned signature is set to
-139 bytes which is the largest amount of space needed to return an
-encoded ECDSA P521 signature.</p>
 
 #### Request
 <table>
@@ -154,6 +180,40 @@ encoded ECDSA P521 signature.</p>
             <td><code>result</code></td>
             <td>
                 <code><a class='link' href='#Signer_SignHash_Result'>Signer_SignHash_Result</a></code>
+            </td>
+        </tr></table>
+
+### SignHashWithPrivateKey {#Signer.SignHashWithPrivateKey}
+
+<p>Sign the provided <code>hash</code> with the provided <code>wrapped_private_key</code>. On
+success, the result is returned in <code>signature</code>. The signature must be
+of a type that is supported by Weave, and must take the standard form
+of an ASN.1 DER SEQUENCE. This operation must support SHA1 and SHA256
+hash values.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>hash</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;[32]</code>
+            </td>
+        </tr><tr>
+            <td><code>wrapped_private_key</code></td>
+            <td>
+                <code><a class='link' href='#PrivateKey'>PrivateKey</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Signer_SignHashWithPrivateKey_Result'>Signer_SignHashWithPrivateKey_Result</a></code>
             </td>
         </tr></table>
 
@@ -351,7 +411,7 @@ and sends another request.</p>
 </table>
 
 ### FactoryDataManager_GetPairingCode_Response {#FactoryDataManager_GetPairingCode_Response}
-*Defined in [fuchsia.weave/auth.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.weave/auth.fidl;l=31)*
+*Defined in [fuchsia.weave/auth.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.weave/auth.fidl;l=65)*
 
 
 
@@ -367,7 +427,7 @@ and sends another request.</p>
 </table>
 
 ### FactoryDataManager_GetWeaveCertificate_Response {#FactoryDataManager_GetWeaveCertificate_Response}
-*Defined in [fuchsia.weave/auth.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.weave/auth.fidl;l=34)*
+*Defined in [fuchsia.weave/auth.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.weave/auth.fidl;l=68)*
 
 
 
@@ -406,6 +466,29 @@ and sends another request.</p>
         </tr>
 </table>
 
+### Provisioner_GenerateKeyPair_Response {#Provisioner_GenerateKeyPair_Response}
+*Defined in [fuchsia.weave/auth.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.weave/auth.fidl;l=38)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Provisioner_GenerateKeyPair_Response.wrapped_private_key">
+            <td><code>wrapped_private_key</code></td>
+            <td>
+                <code><a class='link' href='#PrivateKey'>PrivateKey</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="Provisioner_GenerateKeyPair_Response.public_key">
+            <td><code>public_key</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;[65]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### QrCode {#QrCode}
 *Defined in [fuchsia.weave/weavestack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.weave/weavestack.fidl;l=54)*
 
@@ -425,8 +508,24 @@ code should be sufficient for pairing.</p>
         </tr>
 </table>
 
+### Signer_SignHashWithPrivateKey_Response {#Signer_SignHashWithPrivateKey_Response}
+*Defined in [fuchsia.weave/auth.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.weave/auth.fidl;l=57)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Signer_SignHashWithPrivateKey_Response.signature">
+            <td><code>signature</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;[139]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### Signer_SignHash_Response {#Signer_SignHash_Response}
-*Defined in [fuchsia.weave/auth.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.weave/auth.fidl;l=23)*
+*Defined in [fuchsia.weave/auth.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.weave/auth.fidl;l=49)*
 
 
 
@@ -589,7 +688,7 @@ has been completed as expected as specified in the configuration.</p>
         </tr></table>
 
 ### FactoryDataManager_GetPairingCode_Result {#FactoryDataManager_GetPairingCode_Result}
-*Defined in [fuchsia.weave/auth.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.weave/auth.fidl;l=31)*
+*Defined in [fuchsia.weave/auth.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.weave/auth.fidl;l=65)*
 
 
 <table>
@@ -608,7 +707,7 @@ has been completed as expected as specified in the configuration.</p>
         </tr></table>
 
 ### FactoryDataManager_GetWeaveCertificate_Result {#FactoryDataManager_GetWeaveCertificate_Result}
-*Defined in [fuchsia.weave/auth.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.weave/auth.fidl;l=34)*
+*Defined in [fuchsia.weave/auth.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.weave/auth.fidl;l=68)*
 
 
 <table>
@@ -646,8 +745,46 @@ has been completed as expected as specified in the configuration.</p>
             <td></td>
         </tr></table>
 
+### Provisioner_GenerateKeyPair_Result {#Provisioner_GenerateKeyPair_Result}
+*Defined in [fuchsia.weave/auth.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.weave/auth.fidl;l=38)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Provisioner_GenerateKeyPair_Result.response">
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Provisioner_GenerateKeyPair_Response'>Provisioner_GenerateKeyPair_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr id="Provisioner_GenerateKeyPair_Result.err">
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#ErrorCode'>ErrorCode</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### Signer_SignHashWithPrivateKey_Result {#Signer_SignHashWithPrivateKey_Result}
+*Defined in [fuchsia.weave/auth.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.weave/auth.fidl;l=57)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Signer_SignHashWithPrivateKey_Result.response">
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Signer_SignHashWithPrivateKey_Response'>Signer_SignHashWithPrivateKey_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr id="Signer_SignHashWithPrivateKey_Result.err">
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#ErrorCode'>ErrorCode</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
 ### Signer_SignHash_Result {#Signer_SignHash_Result}
-*Defined in [fuchsia.weave/auth.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.weave/auth.fidl;l=23)*
+*Defined in [fuchsia.weave/auth.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.weave/auth.fidl;l=49)*
 
 
 <table>
@@ -753,6 +890,15 @@ Type: <code>uint16</code>
 weave indexes HostPortLists by a uint8.</p>
 </td>
         </tr>
+    <tr id="MAX_PUBLIC_KEY_SIZE">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.weave/auth.fidl;l=19">MAX_PUBLIC_KEY_SIZE</a></td>
+            <td>
+                    <code>65</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><p>The maximum size for a public key produced when generating a key pair.</p>
+</td>
+        </tr>
     <tr id="MAX_QR_CODE_SIZE">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.weave/weavestack.fidl;l=14">MAX_QR_CODE_SIZE</a></td>
             <td>
@@ -760,6 +906,20 @@ weave indexes HostPortLists by a uint8.</p>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>The largest supported size of a QR code encoded in string format may be.</p>
+</td>
+        </tr>
+    <tr id="MAX_SIGNATURE_SIZE">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.weave/auth.fidl;l=16">MAX_SIGNATURE_SIZE</a></td>
+            <td>
+                    <code>139</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><p>The maximum size of a signature supported by Weave.</p>
+<p>Currently, Weave only supports ECDSA signatures using the P224 curve,
+however, to allow this protocol to support future changes to supported
+Weave signatures the maximum size of the returned signature is set to
+139 bytes which is the largest amount of space needed to return an
+encoded ECDSA P521 signature.</p>
 </td>
         </tr>
     <tr id="RESET_CONFIG_ALL">
@@ -779,7 +939,16 @@ weave indexes HostPortLists by a uint8.</p>
 ## **TYPE ALIASES**
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ServiceEndpointId">
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="PrivateKey">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.weave/auth.fidl;l=25">PrivateKey</a></td>
+            <td>
+                <code>vector</code>[<code><a class='link' href='#MAX'>MAX</a></code>]</td>
+            <td><p>Bytes representing a wrapped private key. Since the size of the wrapping is
+implementation-defined, the bytes are only bounded by MAX. The bytes should
+be considered opaque, both in structure and in content, as the value is only
+meaningful to operations such as <a class='link' href='#Provisioner.GenerateKeyPair'>Provisioner.GenerateKeyPair</a>.</p>
+</td>
+        </tr><tr id="ServiceEndpointId">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.weave/weavestack.fidl;l=18">ServiceEndpointId</a></td>
             <td>
                 <code>uint64</code></td>
