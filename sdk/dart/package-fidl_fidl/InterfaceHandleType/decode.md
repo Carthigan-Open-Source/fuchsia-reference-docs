@@ -15,7 +15,8 @@ _override_
 ```dart
 @override
 InterfaceHandle<T> decode(Decoder decoder, int offset, int depth) =>
-    InterfaceHandle<T>(Channel(_decodeHandle(decoder, offset)));
+    InterfaceHandle<T>(Channel(_decodeHandle(
+        decoder, offset, ZX.OBJ_TYPE_CHANNEL, ZX.DEFAULT_CHANNEL_RIGHTS)));
 ```
 
 

@@ -13,7 +13,7 @@ int countUnclaimedHandles
 
 ```dart
 int countUnclaimedHandles() {
-  return handles.length - _nextHandle;
+  return handleInfos.length - _nextHandle;
 }
 ```
 

@@ -19,9 +19,10 @@ UnknownRawData decode(Decoder decoder, int offset, int depth) {
   for (var i = 0; i < numBytes; i++) {
     data[i] = decoder.decodeUint8(offset + i);
   }
-  final handles =
-      List<Handle>.generate(numHandles, (int i) => decoder.claimHandle());
-  return UnknownRawData(data, handles);
+  final handleInfos =
+      List<HandleInfo>.generate(numHandles, (int i) => decoder.claimHandle());
+  return UnknownRawData(
+      data, handleInfos.map((handleInfo) => handleInfo.handle).toList());
 }
 ```
 

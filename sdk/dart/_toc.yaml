@@ -316,8 +316,8 @@ toc:
     - heading: Properties
     - title: data
       path: /reference/dart/package-fidl_fidl/Decoder/data.md
-    - title: handles
-      path: /reference/dart/package-fidl_fidl/Decoder/handles.md
+    - title: handleInfos
+      path: /reference/dart/package-fidl_fidl/Decoder/handleInfos.md
     - title: hashCode
       path: /reference/dart/package-fidl_fidl/Decoder/hashCode.md
     - title: runtimeType
@@ -600,8 +600,8 @@ toc:
       path: /reference/dart/package-fidl_fidl/IncomingMessage/IncomingMessage.md
     - title: IncomingMessage.fromOutgoingMessage
       path: /reference/dart/package-fidl_fidl/IncomingMessage/IncomingMessage.fromOutgoingMessage.md
-    - title: IncomingMessage.fromReadResult
-      path: /reference/dart/package-fidl_fidl/IncomingMessage/IncomingMessage.fromReadResult.md
+    - title: IncomingMessage.fromReadEtcResult
+      path: /reference/dart/package-fidl_fidl/IncomingMessage/IncomingMessage.fromReadEtcResult.md
     - heading: Methods
     - title: closeHandles
       path: /reference/dart/package-fidl_fidl/IncomingMessage/closeHandles.md
@@ -618,8 +618,8 @@ toc:
     - heading: Properties
     - title: data
       path: /reference/dart/package-fidl_fidl/IncomingMessage/data.md
-    - title: handles
-      path: /reference/dart/package-fidl_fidl/IncomingMessage/handles.md
+    - title: handleInfos
+      path: /reference/dart/package-fidl_fidl/IncomingMessage/handleInfos.md
     - title: hashCode
       path: /reference/dart/package-fidl_fidl/IncomingMessage/hashCode.md
     - title: magic
