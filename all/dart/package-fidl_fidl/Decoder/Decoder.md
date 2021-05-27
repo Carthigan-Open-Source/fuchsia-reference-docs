@@ -13,7 +13,7 @@ Decoder([IncomingMessage](../../package-fidl_fidl/IncomingMessage-class.md) mess
 ```dart
 Decoder(IncomingMessage message)
     : data = message.data,
-      handles = message.handles;
+      handleInfos = message.handleInfos;
 ```
 
 

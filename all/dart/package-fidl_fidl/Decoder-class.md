@@ -12,7 +12,7 @@
    
  
 
-[Decoder.fromRawArgs](../package-fidl_fidl/Decoder/Decoder.fromRawArgs.md) (ByteData data, List&lt;[Handle](../zircon/Handle-class.md)> handles)
+[Decoder.fromRawArgs](../package-fidl_fidl/Decoder/Decoder.fromRawArgs.md) (ByteData data, List&lt;[HandleInfo](../zircon/HandleInfo-class.md)> handleInfos)
 
    
  
@@ -25,7 +25,7 @@
    
 _read / write_
 
-##### [handles](../package-fidl_fidl/Decoder/handles.md) &#8596; List&lt;[Handle](../zircon/Handle-class.md)>
+##### [handleInfos](../package-fidl_fidl/Decoder/handleInfos.md) &#8596; List&lt;[HandleInfo](../zircon/HandleInfo-class.md)>
 
    
 _read / write_
@@ -43,7 +43,7 @@ _read-only, inherited_
 
 ## Methods
 
-##### [claimHandle](../package-fidl_fidl/Decoder/claimHandle.md)() [Handle](../zircon/Handle-class.md)
+##### [claimHandle](../package-fidl_fidl/Decoder/claimHandle.md)() [HandleInfo](../zircon/HandleInfo-class.md)
 
    
 

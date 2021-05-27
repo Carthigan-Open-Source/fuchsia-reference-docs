@@ -15,7 +15,8 @@ _override_
 ```dart
 @override
 InterfaceHandle<T>? decode(Decoder decoder, int offset, int depth) {
-  final Handle? handle = _decodeNullableHandle(decoder, offset);
+  final Handle? handle = _decodeNullableHandle(
+      decoder, offset, ZX.OBJ_TYPE_CHANNEL, ZX.DEFAULT_CHANNEL_RIGHTS);
   return handle == null ? null : InterfaceHandle<T>(Channel(handle));
 }
 ```

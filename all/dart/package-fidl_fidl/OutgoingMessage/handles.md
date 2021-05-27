@@ -5,7 +5,7 @@
 
 List&lt;[Handle](../../zircon/Handle-class.md)> handles
   
-_final, inherited_
+_final_
 
 
 ## Implementation

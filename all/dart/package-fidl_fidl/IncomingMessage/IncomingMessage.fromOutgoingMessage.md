@@ -14,7 +14,11 @@ IncomingMessage.fromOutgoingMessage([OutgoingMessage](../../package-fidl_fidl/Ou
 ```dart
 @visibleForTesting
 IncomingMessage.fromOutgoingMessage(OutgoingMessage outgoingMessage)
-    : super(outgoingMessage.data, outgoingMessage.handles);
+    : handleInfos = outgoingMessage.handles
+          .map((handle) =>
+              HandleInfo(handle, ZX.OBJ_TYPE_NONE, ZX.RIGHT_SAME_RIGHTS))
+          .toList(),
+      super(outgoingMessage.data);
 ```
 
 

@@ -12,6 +12,11 @@
    
 
 
+##### fidlIncorrectHandleType const [FidlErrorCode](../package-fidl_fidl/FidlErrorCode-class.md)
+
+   
+
+
 ##### fidlIntOutOfRange const [FidlErrorCode](../package-fidl_fidl/FidlErrorCode-class.md)
 
    
@@ -38,6 +43,11 @@
 
 
 ##### fidlInvalidPresenceIndicator const [FidlErrorCode](../package-fidl_fidl/FidlErrorCode-class.md)
+
+   
+
+
+##### fidlMissingRequiredHandleRights const [FidlErrorCode](../package-fidl_fidl/FidlErrorCode-class.md)
 
    
 

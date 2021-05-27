@@ -15,7 +15,7 @@ _inherited_
 ```dart
 @override
 W decode(Decoder decoder, int offset, int depth) =>
-    wrap(_decodeHandle(decoder, offset));
+    wrap(_decodeHandle(decoder, offset, objectType, rights));
 ```
 
 

@@ -7,7 +7,7 @@
 
 String toString
 ()
-_inherited_
+_override_
 
 <p>Returns a string representation of this object.</p>
 
@@ -16,7 +16,7 @@ _inherited_
 ```dart
 @override
 String toString() {
-  return 'Message(numBytes=${data.lengthInBytes}, numHandles=${handles.length})';
+  return 'IncomingMessage(numBytes=${data.lengthInBytes}, numHandles=${handleInfos.length})';
 }
 ```
 

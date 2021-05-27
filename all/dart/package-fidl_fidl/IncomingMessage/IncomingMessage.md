@@ -5,13 +5,13 @@
 
 
 
-IncomingMessage(dynamic data, dynamic handles)
+IncomingMessage(dynamic data, List&lt;[HandleInfo](../../zircon/HandleInfo-class.md)> handleInfos)
 
 
 ## Implementation
 
 ```dart
-IncomingMessage(data, handles) : super(data, handles);
+IncomingMessage(data, this.handleInfos) : super(data);
 ```
 
 

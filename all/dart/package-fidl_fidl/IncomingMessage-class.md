@@ -7,7 +7,7 @@
 
 ## Constructors
 
-[IncomingMessage](../package-fidl_fidl/IncomingMessage/IncomingMessage.md) (dynamic data, dynamic handles)
+[IncomingMessage](../package-fidl_fidl/IncomingMessage/IncomingMessage.md) (dynamic data, List&lt;[HandleInfo](../zircon/HandleInfo-class.md)> handleInfos)
 
    
  
@@ -17,7 +17,7 @@
    
  
 
-[IncomingMessage.fromReadResult](../package-fidl_fidl/IncomingMessage/IncomingMessage.fromReadResult.md) ([ReadResult](../zircon/ReadResult-class.md) result)
+[IncomingMessage.fromReadEtcResult](../package-fidl_fidl/IncomingMessage/IncomingMessage.fromReadEtcResult.md) ([ReadEtcResult](../zircon/ReadEtcResult-class.md) result)
 
    
  
@@ -30,10 +30,10 @@
    
 _final, inherited_
 
-##### [handles](../package-fidl_fidl/IncomingMessage/handles.md) &#8594; List&lt;[Handle](../zircon/Handle-class.md)>
+##### [handleInfos](../package-fidl_fidl/IncomingMessage/handleInfos.md) &#8594; List&lt;[HandleInfo](../zircon/HandleInfo-class.md)>
 
    
-_final, inherited_
+_final_
 
 ##### [hashCode](../package-fidl_fidl/IncomingMessage/hashCode.md) &#8594; int
 
@@ -66,7 +66,7 @@ _read-only, inherited_
 ##### [closeHandles](../package-fidl_fidl/IncomingMessage/closeHandles.md)() void
 
    
-_inherited_
+
 
 ##### [hexDump](../package-fidl_fidl/IncomingMessage/hexDump.md)() void
 
@@ -86,7 +86,7 @@ _inherited_
 ##### [toString](../package-fidl_fidl/IncomingMessage/toString.md)() String
 
 Returns a string representation of this object.   
-_inherited_
+_override_
 
 
 ## Operators

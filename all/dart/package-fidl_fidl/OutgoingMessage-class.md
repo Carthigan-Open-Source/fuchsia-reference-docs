@@ -7,7 +7,7 @@
 
 ## Constructors
 
-[OutgoingMessage](../package-fidl_fidl/OutgoingMessage/OutgoingMessage.md) (dynamic data, dynamic handles)
+[OutgoingMessage](../package-fidl_fidl/OutgoingMessage/OutgoingMessage.md) (dynamic data, List&lt;[Handle](../zircon/Handle-class.md)> handles)
 
    
  
@@ -23,7 +23,7 @@ _final, inherited_
 ##### [handles](../package-fidl_fidl/OutgoingMessage/handles.md) &#8594; List&lt;[Handle](../zircon/Handle-class.md)>
 
    
-_final, inherited_
+_final_
 
 ##### [hashCode](../package-fidl_fidl/OutgoingMessage/hashCode.md) &#8594; int
 
@@ -56,7 +56,7 @@ _read / write, inherited-getter_
 ##### [closeHandles](../package-fidl_fidl/OutgoingMessage/closeHandles.md)() void
 
    
-_inherited_
+
 
 ##### [hexDump](../package-fidl_fidl/OutgoingMessage/hexDump.md)() void
 
@@ -76,7 +76,7 @@ _inherited_
 ##### [toString](../package-fidl_fidl/OutgoingMessage/toString.md)() String
 
 Returns a string representation of this object.   
-_inherited_
+_override_
 
 
 ## Operators
