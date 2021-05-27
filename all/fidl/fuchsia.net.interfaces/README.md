@@ -133,7 +133,7 @@ if the property has changed.</li>
 <p>Its value must be greater than 0. A value of <code>ZX_TIME_INFINITE</code>
 indicates that the address will always be valid. The value is derived
 from the monotonic clock.</p>
-<p>As a <code>zx.time</code>, the value has <a href="https://fuchsia.dev/fuchsia-src/concepts/time/monotonic?hl=en">monotonic clock
+<p>As a <code>zx.time</code>, the value has <a href="https://fuchsia.dev/fuchsia-src/concepts/time/monotonic">monotonic clock
 semantics</a>,
 which implies that it has no meaning outside of the host on which it was
 generated and no meaning across host restarts.</p>
