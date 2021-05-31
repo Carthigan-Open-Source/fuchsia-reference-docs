@@ -1209,29 +1209,29 @@ the same meaning.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="EventType.CAPABILITY_READY">
-            <td><code>CAPABILITY_READY</code></td>
-            <td><code>1</code></td>
-            <td><p>A capability exposed to the framework by a component is available.</p>
-</td>
-        </tr><tr id="EventType.CAPABILITY_REQUESTED">
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="EventType.CAPABILITY_REQUESTED">
             <td><code>CAPABILITY_REQUESTED</code></td>
-            <td><code>2</code></td>
+            <td><code>1</code></td>
             <td><p>A capability provided by this component has been requested. The event
 payload carries the request channel.</p>
 </td>
         </tr><tr id="EventType.CAPABILITY_ROUTED">
             <td><code>CAPABILITY_ROUTED</code></td>
-            <td><code>3</code></td>
+            <td><code>2</code></td>
             <td><p>A capability is being requested by a component and its routing
 has also been determined.
 The event propagation system is used to supply the capability being requested.</p>
 </td>
         </tr><tr id="EventType.DESTROYED">
             <td><code>DESTROYED</code></td>
-            <td><code>4</code></td>
+            <td><code>3</code></td>
             <td><p>An instance was destroyed successfully. The instance is stopped and no longer
 exists in the parent's realm.</p>
+</td>
+        </tr><tr id="EventType.DIRECTORY_READY">
+            <td><code>DIRECTORY_READY</code></td>
+            <td><code>4</code></td>
+            <td><p>A directory exposed to the framework by a component is available.</p>
 </td>
         </tr><tr id="EventType.DISCOVERED">
             <td><code>DISCOVERED</code></td>
@@ -1375,54 +1375,6 @@ capability is used to key its isolated storage directory.</p>
 
 
 ## **TABLES**
-
-### CapabilityReadyError {#CapabilityReadyError}
-
-
-*Defined in [fuchsia.sys2/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/events.fidl;l=132)*
-
-<p>Error payload for CapabilityReady events</p>
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr id="CapabilityReadyError.name">
-            <td>1</td>
-            <td><code>name</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
-            </td>
-            <td><p>The name of the capability.</p>
-</td>
-        </tr></table>
-
-### CapabilityReadyPayload {#CapabilityReadyPayload}
-
-
-*Defined in [fuchsia.sys2/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/events.fidl;l=213)*
-
-<p>Payload for CapabilityReady events</p>
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr id="CapabilityReadyPayload.name">
-            <td>1</td>
-            <td><code>name</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
-            </td>
-            <td><p>The name of the capability.</p>
-</td>
-        </tr><tr id="CapabilityReadyPayload.node">
-            <td>2</td>
-            <td><code>node</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Node'>Node</a></code>
-            </td>
-            <td><p>Channel to the node exposed by the event source at <code>path</code>.</p>
-</td>
-        </tr></table>
 
 ### CapabilityRequestedError {#CapabilityRequestedError}
 
@@ -1854,6 +1806,54 @@ https://fuchsia.dev/fuchsia-src/glossary#directory</p>
                 <code><a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#Rights'>Rights</a></code>
             </td>
             <td><p>The maximum rights that can be set by a component using this directory.</p>
+</td>
+        </tr></table>
+
+### DirectoryReadyError {#DirectoryReadyError}
+
+
+*Defined in [fuchsia.sys2/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/events.fidl;l=132)*
+
+<p>Error payload for DirectoryReady events</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="DirectoryReadyError.name">
+            <td>1</td>
+            <td><code>name</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
+            </td>
+            <td><p>The name of the capability.</p>
+</td>
+        </tr></table>
+
+### DirectoryReadyPayload {#DirectoryReadyPayload}
+
+
+*Defined in [fuchsia.sys2/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/events.fidl;l=213)*
+
+<p>Payload for DirectoryReady events</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="DirectoryReadyPayload.name">
+            <td>1</td>
+            <td><code>name</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
+            </td>
+            <td><p>The name of the capability.</p>
+</td>
+        </tr><tr id="DirectoryReadyPayload.node">
+            <td>2</td>
+            <td><code>node</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Node'>Node</a></code>
+            </td>
+            <td><p>Channel to the directory capability.</p>
 </td>
         </tr></table>
 
@@ -3573,14 +3573,7 @@ until it is canceled.</p>
 <p>Encapsulates additional data for some event errors.</p>
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="EventErrorPayload.capability_ready">
-            <td><code>capability_ready</code></td>
-            <td>
-                <code><a class='link' href='#CapabilityReadyError'>CapabilityReadyError</a></code>
-            </td>
-            <td><p>Payload for CapabilityReady events</p>
-</td>
-        </tr><tr id="EventErrorPayload.capability_requested">
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="EventErrorPayload.capability_requested">
             <td><code>capability_requested</code></td>
             <td>
                 <code><a class='link' href='#CapabilityRequestedError'>CapabilityRequestedError</a></code>
@@ -3600,6 +3593,13 @@ until it is canceled.</p>
                 <code><a class='link' href='#DestroyedError'>DestroyedError</a></code>
             </td>
             <td><p>Payload for Destroyed events.</p>
+</td>
+        </tr><tr id="EventErrorPayload.directory_ready">
+            <td><code>directory_ready</code></td>
+            <td>
+                <code><a class='link' href='#DirectoryReadyError'>DirectoryReadyError</a></code>
+            </td>
+            <td><p>Payload for DirectoryReady events</p>
 </td>
         </tr><tr id="EventErrorPayload.discovered">
             <td><code>discovered</code></td>
@@ -3651,14 +3651,7 @@ until it is canceled.</p>
 <p>Encapsulates additional data/protocols for some event types.</p>
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="EventPayload.capability_ready">
-            <td><code>capability_ready</code></td>
-            <td>
-                <code><a class='link' href='#CapabilityReadyPayload'>CapabilityReadyPayload</a></code>
-            </td>
-            <td><p>Payload for CapabilityReady events</p>
-</td>
-        </tr><tr id="EventPayload.capability_requested">
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="EventPayload.capability_requested">
             <td><code>capability_requested</code></td>
             <td>
                 <code><a class='link' href='#CapabilityRequestedPayload'>CapabilityRequestedPayload</a></code>
@@ -3678,6 +3671,13 @@ until it is canceled.</p>
                 <code><a class='link' href='#DestroyedPayload'>DestroyedPayload</a></code>
             </td>
             <td><p>Payload for Destroyed events.</p>
+</td>
+        </tr><tr id="EventPayload.directory_ready">
+            <td><code>directory_ready</code></td>
+            <td>
+                <code><a class='link' href='#DirectoryReadyPayload'>DirectoryReadyPayload</a></code>
+            </td>
+            <td><p>Payload for DirectoryReady events</p>
 </td>
         </tr><tr id="EventPayload.discovered">
             <td><code>discovered</code></td>
