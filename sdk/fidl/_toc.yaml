@@ -659,6 +659,8 @@ toc:
     path: /reference/fidl/fuchsia.ui.pointer.augment
   - title: fuchsia.ui.pointerinjector
     path: /reference/fidl/fuchsia.ui.pointerinjector
+  - title: fuchsia.ui.pointerinjector.configuration
+    path: /reference/fidl/fuchsia.ui.pointerinjector.configuration
   - title: fuchsia.ui.policy
     path: /reference/fidl/fuchsia.ui.policy
   - title: fuchsia.ui.policy.accessibility
