@@ -20,7 +20,8 @@ void sendMessage(OutgoingMessage message) {
         'AsyncProxyController<${$interfaceName}> is closed.'));
     return;
   }
-  final int status = _reader.channel!.write(message.data, message.handles);
+  final int status =
+      _reader.channel!.writeEtc(message.data, message.handleDispositions);
   if (status != ZX.OK) {
     proxyError(FidlError(
         'AsyncProxyController<${$interfaceName}> failed to write to channel: ${_reader.channel} (status: $status)'));

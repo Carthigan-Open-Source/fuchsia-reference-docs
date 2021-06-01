@@ -14,7 +14,7 @@
 ```dart
 OutgoingMessage get message {
   final ByteData trimmed = ByteData.view(data.buffer, 0, _extent);
-  return OutgoingMessage(trimmed, _handles);
+  return OutgoingMessage(trimmed, _handleDispositions);
 }
 ```
 

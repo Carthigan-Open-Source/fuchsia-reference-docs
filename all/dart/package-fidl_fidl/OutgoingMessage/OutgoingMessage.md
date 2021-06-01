@@ -5,13 +5,13 @@
 
 
 
-OutgoingMessage(dynamic data, List&lt;[Handle](../../zircon/Handle-class.md)> handles)
+OutgoingMessage(dynamic data, List&lt;[HandleDisposition](../../zircon/HandleDisposition-class.md)> handleDispositions)
 
 
 ## Implementation
 
 ```dart
-OutgoingMessage(data, this.handles) : super(data);
+OutgoingMessage(data, this.handleDispositions) : super(data);
 ```
 
 

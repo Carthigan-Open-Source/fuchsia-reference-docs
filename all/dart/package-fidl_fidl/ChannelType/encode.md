@@ -15,7 +15,7 @@ _inherited_
 ```dart
 @override
 void encode(Encoder encoder, W value, int offset, int depth) =>
-    _encodeHandle(encoder, unwrap(value), offset, false);
+    _encodeHandle(encoder, _asHandleDisposition(value), offset, false);
 ```
 
 
