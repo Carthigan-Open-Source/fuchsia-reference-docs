@@ -19,7 +19,8 @@ void sendMessage(OutgoingMessage message) {
     proxyError('The proxy is closed.');
     return;
   }
-  final int status = _reader.channel!.write(message.data, message.handles);
+  final int status =
+      _reader.channel!.writeEtc(message.data, message.handleDispositions);
   if (status != ZX.OK)
     proxyError(
         'Failed to write to channel: ${_reader.channel} (status: $status)');

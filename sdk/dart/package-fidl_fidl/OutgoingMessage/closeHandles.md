@@ -13,8 +13,8 @@ void closeHandles
 
 ```dart
 void closeHandles() {
-  for (int i = 0; i < handles.length; ++i) {
-    handles[i].close();
+  for (int i = 0; i < handleDispositions.length; ++i) {
+    handleDispositions[i].handle.close();
   }
 }
 ```

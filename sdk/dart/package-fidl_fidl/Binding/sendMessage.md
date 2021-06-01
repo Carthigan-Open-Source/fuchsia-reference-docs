@@ -20,7 +20,7 @@ void sendMessage(OutgoingMessage response) {
     response.closeHandles();
     return;
   }
-  _reader.channel!.write(response.data, response.handles);
+  _reader.channel!.writeEtc(response.data, response.handleDispositions);
 }
 ```
 

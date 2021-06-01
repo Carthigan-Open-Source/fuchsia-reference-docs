@@ -30,7 +30,8 @@ void sendMessageWithResponse(
     txid = _nextTxid++ & _userspaceTxidMask;
   message.txid = txid;
   _completerMap[message.txid] = completer;
-  final int status = _reader.channel!.write(message.data, message.handles);
+  final int status =
+      _reader.channel!.writeEtc(message.data, message.handleDispositions);
 
   if (status != ZX.OK) {
     proxyError(FidlError(

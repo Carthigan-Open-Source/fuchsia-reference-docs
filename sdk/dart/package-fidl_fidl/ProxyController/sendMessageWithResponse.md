@@ -27,7 +27,8 @@ void sendMessageWithResponse(OutgoingMessage message, Function callback) {
   while (txid == 0 || _callbackMap.containsKey(txid))
     txid = _nextTxid++ & _kUserspaceTxidMask;
   message.txid = txid;
-  final int status = _reader.channel!.write(message.data, message.handles);
+  final int status =
+      _reader.channel!.writeEtc(message.data, message.handleDispositions);
 
   if (status != ZX.OK) {
     proxyError(

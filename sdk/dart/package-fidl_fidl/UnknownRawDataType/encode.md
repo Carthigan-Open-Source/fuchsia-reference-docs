@@ -17,7 +17,8 @@ _override_
 void encode(Encoder encoder, UnknownRawData value, int offset, int depth) {
   _copyUint8(encoder.data, value.data, offset);
   for (int i = 0; i < value.handles.length; i++) {
-    encoder.addHandle(value.handles[i]);
+    encoder.addHandleDisposition(HandleDisposition(ZX.HANDLE_OP_MOVE,
+        value.handles[i], ZX.OBJ_TYPE_NONE, ZX.RIGHT_SAME_RIGHTS));
   }
 }
 ```

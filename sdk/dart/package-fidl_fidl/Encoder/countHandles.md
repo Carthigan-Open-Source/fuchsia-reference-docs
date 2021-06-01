@@ -13,7 +13,7 @@ int countHandles
 
 ```dart
 int countHandles() {
-  return _handles.length;
+  return _handleDispositions.length;
 }
 ```
 

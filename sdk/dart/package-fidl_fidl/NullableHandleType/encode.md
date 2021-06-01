@@ -16,7 +16,10 @@ _override_
 @override
 void encode(Encoder encoder, W? value, int offset, int depth) =>
     _encodeHandle(
-        encoder, value == null ? null : _base.unwrap(value), offset, true);
+        encoder,
+        value == null ? null : _base._asHandleDisposition(value),
+        offset,
+        true);
 ```
 
 

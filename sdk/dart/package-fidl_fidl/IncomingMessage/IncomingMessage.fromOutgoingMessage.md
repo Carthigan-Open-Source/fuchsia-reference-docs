@@ -14,9 +14,9 @@ IncomingMessage.fromOutgoingMessage([OutgoingMessage](../../package-fidl_fidl/Ou
 ```dart
 @visibleForTesting
 IncomingMessage.fromOutgoingMessage(OutgoingMessage outgoingMessage)
-    : handleInfos = outgoingMessage.handles
-          .map((handle) =>
-              HandleInfo(handle, ZX.OBJ_TYPE_NONE, ZX.RIGHT_SAME_RIGHTS))
+    : handleInfos = outgoingMessage.handleDispositions
+          .map((handleDisposition) => HandleInfo(handleDisposition.handle,
+              handleDisposition.type, handleDisposition.rights))
           .toList(),
       super(outgoingMessage.data);
 ```

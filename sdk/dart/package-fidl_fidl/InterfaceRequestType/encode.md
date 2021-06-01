@@ -15,8 +15,17 @@ _override_
 ```dart
 @override
 void encode(
-        Encoder encoder, InterfaceRequest<T> value, int offset, int depth) =>
-    _encodeHandle(encoder, value.channel?.handle, offset, false);
+    Encoder encoder, InterfaceRequest<T> value, int offset, int depth) {
+  final handle = value.channel?.handle;
+  _encodeHandle(
+      encoder,
+      handle == null
+          ? null
+          : HandleDisposition(ZX.HANDLE_OP_MOVE, handle, ZX.OBJ_TYPE_CHANNEL,
+              ZX.DEFAULT_CHANNEL_RIGHTS),
+      offset,
+      false);
+}
 ```
 
 

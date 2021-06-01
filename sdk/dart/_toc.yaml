@@ -329,8 +329,8 @@ toc:
     - title: Encoder
       path: /reference/dart/package-fidl_fidl/Encoder/Encoder.md
     - heading: Methods
-    - title: addHandle
-      path: /reference/dart/package-fidl_fidl/Encoder/addHandle.md
+    - title: addHandleDisposition
+      path: /reference/dart/package-fidl_fidl/Encoder/addHandleDisposition.md
     - title: alloc
       path: /reference/dart/package-fidl_fidl/Encoder/alloc.md
     - title: countHandles
@@ -973,8 +973,8 @@ toc:
     - heading: Properties
     - title: data
       path: /reference/dart/package-fidl_fidl/OutgoingMessage/data.md
-    - title: handles
-      path: /reference/dart/package-fidl_fidl/OutgoingMessage/handles.md
+    - title: handleDispositions
+      path: /reference/dart/package-fidl_fidl/OutgoingMessage/handleDispositions.md
     - title: hashCode
       path: /reference/dart/package-fidl_fidl/OutgoingMessage/hashCode.md
     - title: magic

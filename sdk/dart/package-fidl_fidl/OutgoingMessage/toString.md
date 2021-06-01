@@ -16,7 +16,7 @@ _override_
 ```dart
 @override
 String toString() {
-  return 'OutgoingMessage(numBytes=${data.lengthInBytes}, numHandles=${handles.length})';
+  return 'OutgoingMessage(numBytes=${data.lengthInBytes}, numHandles=${handleDispositions.length})';
 }
 ```
 

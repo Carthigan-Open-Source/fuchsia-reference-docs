@@ -38,7 +38,7 @@ _read-only, inherited_
 
 ## Methods
 
-##### [addHandle](../package-fidl_fidl/Encoder/addHandle.md)([Handle](../zircon/Handle-class.md) value) void
+##### [addHandleDisposition](../package-fidl_fidl/Encoder/addHandleDisposition.md)([HandleDisposition](../zircon/HandleDisposition-class.md) value) void
 
    
 

@@ -7,7 +7,7 @@
 
 ## Constructors
 
-[OutgoingMessage](../package-fidl_fidl/OutgoingMessage/OutgoingMessage.md) (dynamic data, List&lt;[Handle](../zircon/Handle-class.md)> handles)
+[OutgoingMessage](../package-fidl_fidl/OutgoingMessage/OutgoingMessage.md) (dynamic data, List&lt;[HandleDisposition](../zircon/HandleDisposition-class.md)> handleDispositions)
 
    
  
@@ -20,7 +20,7 @@
    
 _final, inherited_
 
-##### [handles](../package-fidl_fidl/OutgoingMessage/handles.md) &#8594; List&lt;[Handle](../zircon/Handle-class.md)>
+##### [handleDispositions](../package-fidl_fidl/OutgoingMessage/handleDispositions.md) &#8594; List&lt;[HandleDisposition](../zircon/HandleDisposition-class.md)>
 
    
 _final_
