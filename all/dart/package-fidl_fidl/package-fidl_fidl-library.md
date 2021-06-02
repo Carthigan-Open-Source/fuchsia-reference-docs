@@ -356,6 +356,26 @@ MemberType.encode() must pass in a concrete type, rather than an element
 popped from a List<fidltype>.</fidltype>   
 
 
+##### [handleCtrlError](../package-fidl_fidl/handleCtrlError.md)(dynamic ctrl, String message) void
+
+Calls close and signals the error on the ctrl.   
+
+
+##### [handleException](../package-fidl_fidl/handleException.md)(String name, dynamic exception, void close()) void
+
+Calls close and prints the exception.   
+
+
+##### [performCtrlWithExceptionHandling](../package-fidl_fidl/performCtrlWithExceptionHandling.md)(String name, dynamic ctrl, void work(), String type) void
+
+Wraps work with common try/catch behaviour and timeline events.   
+
+
+##### [performWithExceptionHandling](../package-fidl_fidl/performWithExceptionHandling.md)(String name, void work(), void close()) void
+
+Wraps work with common try/catch behaviour and timeline events.   
+
+
 
 ## Enums
 
