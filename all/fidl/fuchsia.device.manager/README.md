@@ -991,6 +991,35 @@ interface channel will close instead of returning a result.</p>
             </td>
         </tr></table>
 
+## DeviceWatcher {#DeviceWatcher}
+*Defined in [fuchsia.device.manager/device-watcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/device-watcher.fidl;l=11)*
+
+<p>This protocol represents watching a specific class of devices. Each client
+that connects will be able to poll <code>NextDevice</code> to be able to get all devices.</p>
+
+### NextDevice {#DeviceWatcher.NextDevice}
+
+<p>A Hanging-Get API that returns the next device. This will not return until
+there is a new device available. Call this repeatedly to get all devices.
+If there is already an outstanding request then calling this again will return
+ZX_ERR_ALREADY_BOUND.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#DeviceWatcher_NextDevice_Result'>DeviceWatcher_NextDevice_Result</a></code>
+            </td>
+        </tr></table>
+
 ## DriverHostDevelopment {#DriverHostDevelopment}
 *Defined in [fuchsia.device.manager/driver-host-development.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/driver-host-development.fidl;l=12)*
 
@@ -1490,6 +1519,22 @@ Each time the api is called the termination state is updated and cached.</p>
         </tr>
 </table>
 
+### DeviceWatcher_NextDevice_Response {#DeviceWatcher_NextDevice_Response}
+*Defined in [fuchsia.device.manager/device-watcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/device-watcher.fidl;l=16)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DeviceWatcher_NextDevice_Response.device">
+            <td><code>device</code></td>
+            <td>
+                <code>handle&lt;channel&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### DriverHostDevelopment_RestartDriverHosts_Response {#DriverHostDevelopment_RestartDriverHosts_Response}
 *Defined in [fuchsia.device.manager/driver-host-development.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/driver-host-development.fidl;l=15)*
 
@@ -1879,6 +1924,25 @@ Type: <code>uint32</code>
             </td>
             <td></td>
         </tr><tr id="DeviceController_Unbind_Result.err">
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### DeviceWatcher_NextDevice_Result {#DeviceWatcher_NextDevice_Result}
+*Defined in [fuchsia.device.manager/device-watcher.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/device-watcher.fidl;l=16)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="DeviceWatcher_NextDevice_Result.response">
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#DeviceWatcher_NextDevice_Response'>DeviceWatcher_NextDevice_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr id="DeviceWatcher_NextDevice_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
