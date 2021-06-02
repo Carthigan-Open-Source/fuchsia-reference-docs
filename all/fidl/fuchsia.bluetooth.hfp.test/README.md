@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## HfpTest {#HfpTest}
-*Defined in [fuchsia.bluetooth.hfp.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.hfp.test/test.fidl;l=9)*
+*Defined in [fuchsia.bluetooth.hfp.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.hfp.test/test.fidl;l=16)*
 
 <p>Provides additional methods not in <code>Hfp</code> that are strictly for testing.</p>
 
@@ -28,6 +28,22 @@ range cause the channel to close.</p>
 
 
 
+### SetConnectionBehavior {#HfpTest.SetConnectionBehavior}
+
+<p>Configure the connection behavior when the component discovers new peers.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>behavior</code></td>
+            <td>
+                <code><a class='link' href='#ConnectionBehavior'>ConnectionBehavior</a></code>
+            </td>
+        </tr></table>
+
+
+
 
 
 ## **STRUCTS**
@@ -35,6 +51,29 @@ range cause the channel to close.</p>
 
 
 
+
+## **TABLES**
+
+### ConnectionBehavior {#ConnectionBehavior}
+
+
+*Defined in [fuchsia.bluetooth.hfp.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.hfp.test/test.fidl;l=8)*
+
+<p>Configure behavior for connections to remote peers.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="ConnectionBehavior.autoconnect">
+            <td>1</td>
+            <td><code>autoconnect</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>When true, HFP will immediately conenct to peers when they are
+discovered. Defaults to true if missing.</p>
+</td>
+        </tr></table>
 
 
 
