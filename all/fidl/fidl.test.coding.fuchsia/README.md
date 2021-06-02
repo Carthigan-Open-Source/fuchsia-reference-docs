@@ -73,7 +73,7 @@ instead.</p>
 
 
 ## Example {#Example}
-*Defined in [fidl.test.coding.fuchsia/llcpp.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/llcpp.test.fidl;l=16)*
+*Defined in [fidl.test.coding.fuchsia/llcpp.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/llcpp.test.fidl;l=18)*
 
 
 ### OnEvent {#Example.OnEvent}
@@ -88,6 +88,21 @@ instead.</p>
             <td><code>out</code></td>
             <td>
                 <code>string</code>
+            </td>
+        </tr></table>
+
+### OnResourceEvent {#Example.OnResourceEvent}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>h</code></td>
+            <td>
+                <code>handle&lt;handle&gt;</code>
             </td>
         </tr></table>
 
@@ -264,7 +279,7 @@ instead.</p>
 
 
 ## Llcpp {#Llcpp}
-*Defined in [fidl.test.coding.fuchsia/llcpp.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/llcpp.test.fidl;l=11)*
+*Defined in [fidl.test.coding.fuchsia/llcpp.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/llcpp.test.fidl;l=13)*
 
 
 ### Action {#Llcpp.Action}
@@ -306,7 +321,7 @@ instead.</p>
         </tr></table>
 
 ## Simple {#Simple}
-*Defined in [fidl.test.coding.fuchsia/llcpp.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/llcpp.test.fidl;l=22)*
+*Defined in [fidl.test.coding.fuchsia/llcpp.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/llcpp.test.fidl;l=25)*
 
 
 ### Close {#Simple.Close}
@@ -1132,7 +1147,7 @@ instead.</p>
 ### TestEnum {#TestEnum}
 Type: <code>uint32</code>
 
-*Defined in [fidl.test.coding.fuchsia/llcpp.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/llcpp.test.fidl;l=7)*
+*Defined in [fidl.test.coding.fuchsia/llcpp.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/llcpp.test.fidl;l=9)*
 
 
 

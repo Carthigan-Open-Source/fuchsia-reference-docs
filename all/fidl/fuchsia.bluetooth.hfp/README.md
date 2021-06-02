@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Call {#Call}
-*Defined in [fuchsia.bluetooth.hfp/hfp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.hfp/hfp.fidl;l=277)*
+*Defined in [fuchsia.bluetooth.hfp/hfp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.hfp/hfp.fidl;l=299)*
 
 <p>Controls the lifecycle of a call that has been routed through a headset.</p>
 
@@ -144,7 +144,7 @@ client to limit the number of pending PeerConnected requests.</p>
     </table>
 
 ## HeadsetGain {#HeadsetGain}
-*Defined in [fuchsia.bluetooth.hfp/hfp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.hfp/hfp.fidl;l=187)*
+*Defined in [fuchsia.bluetooth.hfp/hfp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.hfp/hfp.fidl;l=184)*
 
 <p>Control Headset Speaker and Microphone gain and receive reports of current
 values as specified in HFP v1.8, Section 4.29. This protocol is served by the
@@ -451,10 +451,7 @@ peer if it supports AG Indicators.</p>
 
 <p>Hanging get which returns when a new call Client is initiated by the
 call manager or an ongoing call is transferred to the headset.
-<code>RequestOutgoingCall</code> can be called before or after <code>WatchNextCall</code>.
-<code>remote</code> is returned to identify the remote party by Number.
-<code>state</code> is returned so that the Hands Free device can be notified
-immediately without waiting for another FIDL response.</p>
+<code>RequestOutgoingCall</code> can be called before or after <code>WatchNextCall</code>.</p>
 
 #### Request
 <table>
@@ -468,17 +465,7 @@ immediately without waiting for another FIDL response.</p>
     <tr>
             <td><code>call</code></td>
             <td>
-                <code><a class='link' href='#Call'>Call</a></code>
-            </td>
-        </tr><tr>
-            <td><code>remote</code></td>
-            <td>
-                <code><a class='link' href='#Number'>Number</a></code>
-            </td>
-        </tr><tr>
-            <td><code>state</code></td>
-            <td>
-                <code><a class='link' href='#CallState'>CallState</a></code>
+                <code><a class='link' href='#NextCall'>NextCall</a></code>
             </td>
         </tr></table>
 
@@ -487,7 +474,7 @@ immediately without waiting for another FIDL response.</p>
 ## **STRUCTS**
 
 ### Call_SendDtmfCode_Response {#Call_SendDtmfCode_Response}
-*Defined in [fuchsia.bluetooth.hfp/hfp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.hfp/hfp.fidl;l=303)*
+*Defined in [fuchsia.bluetooth.hfp/hfp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.hfp/hfp.fidl;l=325)*
 
 
 
@@ -496,7 +483,7 @@ immediately without waiting for another FIDL response.</p>
 </table>
 
 ### PeerHandler_RequestOutgoingCall_Response {#PeerHandler_RequestOutgoingCall_Response}
-*Defined in [fuchsia.bluetooth.hfp/hfp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.hfp/hfp.fidl;l=132)*
+*Defined in [fuchsia.bluetooth.hfp/hfp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.hfp/hfp.fidl;l=129)*
 
 
 
@@ -505,7 +492,7 @@ immediately without waiting for another FIDL response.</p>
 </table>
 
 ### PeerHandler_SetNrecMode_Response {#PeerHandler_SetNrecMode_Response}
-*Defined in [fuchsia.bluetooth.hfp/hfp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.hfp/hfp.fidl;l=149)*
+*Defined in [fuchsia.bluetooth.hfp/hfp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.hfp/hfp.fidl;l=146)*
 
 
 
@@ -537,10 +524,31 @@ immediately without waiting for another FIDL response.</p>
 
 ## **ENUMS**
 
+### CallDirection {#CallDirection}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.bluetooth.hfp/hfp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.hfp/hfp.fidl;l=238)*
+
+<p>The direction of call initiation.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="CallDirection.MOBILE_ORIGINATED">
+            <td><code>MOBILE_ORIGINATED</code></td>
+            <td><code>1</code></td>
+            <td><p>Call originated on this device. This is also known as an Outgoing call.</p>
+</td>
+        </tr><tr id="CallDirection.MOBILE_TERMINATED">
+            <td><code>MOBILE_TERMINATED</code></td>
+            <td><code>2</code></td>
+            <td><p>Call is terminated on this device. This is also known as an Incoming call.</p>
+</td>
+        </tr></table>
+
 ### CallState {#CallState}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.bluetooth.hfp/hfp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.hfp/hfp.fidl;l=216)*
+*Defined in [fuchsia.bluetooth.hfp/hfp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.hfp/hfp.fidl;l=213)*
 
 <p>Represents the valid states of a call.</p>
 
@@ -596,7 +604,7 @@ tracking its state.</p>
 ### DtmfCode {#DtmfCode}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.bluetooth.hfp/hfp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.hfp/hfp.fidl;l=241)*
+*Defined in [fuchsia.bluetooth.hfp/hfp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.hfp/hfp.fidl;l=263)*
 
 <p>Dual-tone multi-frequency signaling codes.</p>
 
@@ -764,6 +772,55 @@ HFP v1.8, Section 4.6</p>
 </td>
         </tr></table>
 
+### NextCall {#NextCall}
+
+
+*Defined in [fuchsia.bluetooth.hfp/hfp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.hfp/hfp.fidl;l=246)*
+
+<p>Information for the next call reported by a Peer Handler.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="NextCall.call">
+            <td>1</td>
+            <td><code>call</code></td>
+            <td>
+                <code><a class='link' href='#Call'>Call</a></code>
+            </td>
+            <td><p>Channel for this call.
+This field is required.</p>
+</td>
+        </tr><tr id="NextCall.remote">
+            <td>2</td>
+            <td><code>remote</code></td>
+            <td>
+                <code><a class='link' href='#Number'>Number</a></code>
+            </td>
+            <td><p>The Number of the remote party on the call.
+This field is required.</p>
+</td>
+        </tr><tr id="NextCall.state">
+            <td>3</td>
+            <td><code>state</code></td>
+            <td>
+                <code><a class='link' href='#CallState'>CallState</a></code>
+            </td>
+            <td><p>State of the call when it is reported by the Peer Handler.
+This field is required.</p>
+</td>
+        </tr><tr id="NextCall.direction">
+            <td>4</td>
+            <td><code>direction</code></td>
+            <td>
+                <code><a class='link' href='#CallDirection'>CallDirection</a></code>
+            </td>
+            <td><p>Direction of the call's initiation. See <code>CallDirection</code> documentation
+for more information.
+This field is required.</p>
+</td>
+        </tr></table>
+
 
 
 ## **UNIONS**
@@ -811,7 +868,7 @@ place. See HFP v1.8 Section 4.16.</p>
         </tr></table>
 
 ### Call_SendDtmfCode_Result {#Call_SendDtmfCode_Result}
-*Defined in [fuchsia.bluetooth.hfp/hfp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.hfp/hfp.fidl;l=303)*
+*Defined in [fuchsia.bluetooth.hfp/hfp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.hfp/hfp.fidl;l=325)*
 
 
 <table>
@@ -830,7 +887,7 @@ place. See HFP v1.8 Section 4.16.</p>
         </tr></table>
 
 ### PeerHandler_RequestOutgoingCall_Result {#PeerHandler_RequestOutgoingCall_Result}
-*Defined in [fuchsia.bluetooth.hfp/hfp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.hfp/hfp.fidl;l=132)*
+*Defined in [fuchsia.bluetooth.hfp/hfp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.hfp/hfp.fidl;l=129)*
 
 
 <table>
@@ -849,7 +906,7 @@ place. See HFP v1.8 Section 4.16.</p>
         </tr></table>
 
 ### PeerHandler_SetNrecMode_Result {#PeerHandler_SetNrecMode_Result}
-*Defined in [fuchsia.bluetooth.hfp/hfp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.hfp/hfp.fidl;l=149)*
+*Defined in [fuchsia.bluetooth.hfp/hfp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.hfp/hfp.fidl;l=146)*
 
 
 <table>
