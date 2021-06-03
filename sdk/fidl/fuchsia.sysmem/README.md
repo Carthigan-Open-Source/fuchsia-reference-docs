@@ -188,7 +188,7 @@ zx_object_get_info() ZX_INFO_HANDLE_BASIC related_koid.</p>
         </tr></table>
 
 ## BufferCollection {#BufferCollection}
-*Defined in [fuchsia.sysmem/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/collection.fidl;l=220)*
+*Defined in [fuchsia.sysmem/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/collection.fidl;l=215)*
 
 <p>BufferCollection is a connection directly from a participant to sysmem re.
 a logical BufferCollection; typically the logical BufferCollection is shared
@@ -478,18 +478,12 @@ closed this has no effect (idempotent).</p>
 
 <p>Allows getting any aux buffers allocated after using
 SetConstraintsAuxBuffers().</p>
-<p>Sending this message is not permitted until at least one of the
-following has occurred:</p>
-<ul>
-<li>WaitForBuffersAllocated() completing</li>
-<li>OnBuffersAllocated() being received</li>
-</ul>
+<p>Sending this message is not permitted until WaitForBuffersAllocated() completes.</p>
 <p>On failure, status will be a failing status and
 buffer_collection_info_aux_buffers won't be filled out, and won't have
 any handles.</p>
 <p>On success, status will be ZX_OK, and buffer_count will be the same as
-the main buffer_count from WaitForBuffersAllocated() or
-OnBuffersAllocated().</p>
+the main buffer_count from WaitForBuffersAllocated().</p>
 <p>If a participant specified &quot;allow_clear_aux_buffers_for_secure&quot; true but
 &quot;need_clear_aux_buffers_for_secure&quot; false (or not set), the participant
 can determine if aux buffers were allocated by looking at buffer[0].vmo.
@@ -605,31 +599,6 @@ sysmem.</p>
 
 
 
-### SetEventSink {#BufferCollection.SetEventSink}
-
-<p>At least for now, the only way to get events from a BufferCollection is
-to set a reverse BufferCollectionEvents channel.  This can be sent up to
-once at any point during BufferCollection channel lifetime.  All events
-are one-shot events, and will be sent immediately via <code>events</code> if the
-one-shot event's condition has already become true (once true will stay
-true; only goes from false to true once).</p>
-<p><code>events</code> is the client end of a BufferCollectionEvents which will be sent
-one-way messages indicating events relevant to this BufferCollection
-channel (some may be specific to this BufferCollection channel and some
-may be relevant to the overall logical BufferCollection).</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>events</code></td>
-            <td>
-                <code><a class='link' href='#BufferCollectionEvents'>BufferCollectionEvents</a></code>
-            </td>
-        </tr></table>
-
-
-
 ### SetName {#BufferCollection.SetName}
 
 <p>Set a name for VMOs in this buffer collection. The name may be truncated shorter. The name
@@ -679,18 +648,6 @@ must be turned in via BindSharedCollection().</li>
 <li>All BufferCollection(s) of the logical BufferCollection must have had
 SetConstraints() sent to them.</li>
 </ul>
-<p>A caller using C generated FIDL code who wishes not to block a thread in
-a zx_channel_call() for a potentially fairly long duration on this
-message/response can use SetEventSink() and
-BufferCollectionEvents.OnBuffersPopulated() instead.</p>
-<p>This method is still legal to call despite use of OnBuffersPopulated(),
-but in that case the additional BufferCollectionInfo returned here will
-include handles that are redundant with other handles in the
-BufferCollectionInfo delivered via OnBuffersPopulated() (separate handle
-but same underlying VMO objects), so most clients that bother calling
-SetEventSink() will prefer to receive BufferCollectionInfo via
-OnBuffersPopulated().  This method is mostly here for clients that don't
-call SetEventSink().</p>
 <p>Returns <code>ZX_OK</code> if successful.
 Returns <code>ZX_ERR_NO_MEMORY</code> if the request is valid but cannot be
 fulfilled due to resource exhaustion.
@@ -754,105 +711,8 @@ instead.</p>
             </td>
         </tr></table>
 
-## BufferCollectionEvents {#BufferCollectionEvents}
-*Defined in [fuchsia.sysmem/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/collection.fidl;l=550)*
-
-<p>This interface intentionally doesn't include any event for
-OnOldBufferClosed(), because such an event could arrive at a participant too
-soon to be useful.  Instead, such an indication should be made in-band within
-FIDL interfaces that deliver packets to downstream participants.</p>
-
-### OnAllocateSingleBufferDone {#BufferCollectionEvents.OnAllocateSingleBufferDone}
-
-<p>A participant can learn when a new buffer is allocated via this event.
-The only participant that will see a failing status is the participant
-that attempted the single buffer allocation.  Other participants will
-only see successful single buffer allocations.</p>
-<p><code>status</code>:</p>
-<p><code>ZX_OK</code> if successful.  This can be seen by any participant (whether
-sender of AllocateSingleBuffer() or not.)</p>
-<p><code>ZX_ERR_NOT_FOUND</code> if the buffer_index sent via
-CheckSingleBufferAllocated() isn't known to the server.  This can be seen
-by any participant (whether sender of AllocateSingleBuffer() or not.)</p>
-<p>These error codes are only ever seen by the sender of
-AllocateSingleBuffer():</p>
-<p><code>ZX_ERR_NO_MEMORY</code> if the request is valid but cannot be fulfilled due to
-resource exhaustion.
-<code>ZX_ERR_ACCESS_DENIED</code> if the caller is not permitted to obtain the
-buffers it requested.
-<code>ZX_ERR_INVALID_ARGS</code> if the request is malformed.
-<code>ZX_ERR_NOT_SUPPORTED</code> if request is valid but cannot be satisfied,
-perhaps due to hardware limitations.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr><tr>
-            <td><code>buffer_info</code></td>
-            <td>
-                <code><a class='link' href='#SingleBufferInfo'>SingleBufferInfo</a></code>
-            </td>
-        </tr></table>
-
-
-
-### OnBuffersAllocated {#BufferCollectionEvents.OnBuffersAllocated}
-
-<p>This event indicates that buffer allocation is over, whether successful
-or failed.</p>
-<p>This event will eventually be sent by the server (unless the
-BufferCollection channel closes first).</p>
-<p><code>status</code>:
-<code>ZX_OK</code> if successful.
-<code>ZX_ERR_NO_MEMORY</code> if the request is valid but cannot be fulfilled due to
-resource exhaustion.
-<code>ZX_ERR_ACCESS_DENIED</code> if the caller is not permitted to obtain the
-buffers it requested.
-<code>ZX_ERR_INVALID_ARGS</code> if the request is malformed.
-<code>ZX_ERR_NOT_SUPPORTED</code> if request is valid but cannot be satisfied,
-perhaps due to hardware limitations.</p>
-<p><code>buffer_collection_info</code> The buffer information, including VMO handles.
-If <code>status</code> is not <code>ZX_OK</code>, <code>buffer_collection_info</code> is default
-initialized and contains no meaningful information.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr><tr>
-            <td><code>buffer_collection_info</code></td>
-            <td>
-                <code><a class='link' href='#BufferCollectionInfo_2'>BufferCollectionInfo_2</a></code>
-            </td>
-        </tr></table>
-
-
-
-### OnDuplicatedTokensKnownByServer {#BufferCollectionEvents.OnDuplicatedTokensKnownByServer}
-
-<p>See comments on BufferCollectionToken::Sync().</p>
-<p>This message only indicates that the server has reached the point where
-it knows about previously created tokens Duplicate()ed from the token
-used to create this BufferCollection.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-
 ## BufferCollectionToken {#BufferCollectionToken}
-*Defined in [fuchsia.sysmem/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/collection.fidl;l=17)*
+*Defined in [fuchsia.sysmem/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/collection.fidl;l=16)*
 
 <p>A BufferCollectionToken is not a BufferCollection, but rather a way to
 identify a potential shared BufferCollection prior to the BufferCollection
@@ -928,10 +788,7 @@ call can be made on the token, or on the BufferCollection obtained by
 passing this token to BindSharedCollection().  Either will ensure that
 the server knows about the tokens created via Duplicate() before the
 other participant sends the token to the server via separate Allocator
-channel.  If a client is using FIDL C generated code and doesn't want to
-block waiting for a response message, the other option is to notice
-arrival of the BufferCollectionEvents::OnBufferCollectionCreated() event
-after turning in this token for a BufferCollection.</p>
+channel.</p>
 <p>These values for rights_attenuation_mask result in no attenuation:</p>
 <ul>
 <li>ZX_RIGHT_SAME_RIGHTS (preferred)</li>
@@ -1076,8 +933,7 @@ into BindSharedCollection by the other participant.</p>
 <p>Other options include waiting for each Duplicate() to complete
 individually (using separate call to BufferCollectionToken.Sync() after
 each), or calling Sync() on BufferCollection after this token has
-been turned in via BindSharedCollection(), or noticing arrival of
-BufferCollectionEvents::OnDuplicatedTokensKnownByServer().</p>
+been turned in via BindSharedCollection().</p>
 <p>Calling BufferCollectionToken.Sync() on a token that isn't/wasn't a
 valid sysmem token risks the Sync() hanging forever.  See
 ValidateBufferCollectionToken() for one way to mitigate the possibility
@@ -3511,7 +3367,7 @@ buffers.</p>
 </table>
 
 ### VmoBuffer {#VmoBuffer}
-*Defined in [fuchsia.sysmem/constraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.sysmem/constraints.fidl;l=143)*
+*Defined in [fuchsia.sysmem/constraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/constraints.fidl;l=147)*
 
 
 
@@ -3541,7 +3397,7 @@ BufferMemorySettings.size_bytes before the end of the VMO.</p>
 </table>
 
 ### VmoBuffer {#VmoBuffer}
-*Defined in [fuchsia.sysmem/constraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/constraints.fidl;l=147)*
+*Defined in [fuchsia.sysmem/constraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.sysmem/constraints.fidl;l=143)*
 
 
 
