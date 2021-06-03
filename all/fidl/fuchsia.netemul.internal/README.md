@@ -257,27 +257,6 @@ to manage power for this device.</p>
             </td>
         </tr></table>
 
-### GetMacAddressing {#NetworkDeviceInstance.GetMacAddressing}
-
-<p>Connects to the <a class='link' href='#MacAddressing'>MacAddressing</a> implementation.</p>
-<p><code>DeviceInstance</code>s that do not support <code>MacAddressing</code> will have the request immediately
-closed.</p>
-<ul>
-<li>request <code>mac</code> mac handle.</li>
-</ul>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>mac</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.network</a>/<a class='link' href='../fuchsia.hardware.network/#MacAddressing'>MacAddressing</a>&gt;</code>
-            </td>
-        </tr></table>
-
-
-
 ### GetPowerStateMapping {#NetworkDeviceInstance.GetPowerStateMapping}
 
 <p>Get the mapping between system power states to device power states. Used by the system

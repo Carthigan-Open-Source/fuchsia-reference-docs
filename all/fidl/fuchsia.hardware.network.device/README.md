@@ -825,12 +825,12 @@ the <code>TX_ACCEL_n</code> flag.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PortInfo.device_class">
-            <td><code>device_class</code></td>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PortInfo.port_class">
+            <td><code>port_class</code></td>
             <td>
                 <code>uint8</code>
             </td>
-            <td><p>Device class, as defined in <a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.network</a>/<a class='link' href='../fuchsia.hardware.network/#DeviceClass'>DeviceClass</a>.</p>
+            <td><p>Port class, as defined in <a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.network</a>/<a class='link' href='../fuchsia.hardware.network/#PortClass'>PortClass</a>.</p>
 </td>
             <td>No default</td>
         </tr><tr id="PortInfo.rx_types">

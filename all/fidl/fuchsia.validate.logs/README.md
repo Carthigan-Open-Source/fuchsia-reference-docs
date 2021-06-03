@@ -99,6 +99,21 @@ Returns an error if record contains unsupported type</p>
             </td>
         </tr></table>
 
+### StopInterestListener {#LogSinkPuppet.StopInterestListener}
+
+<p>Disables the interest listener</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
 
 
 ## **STRUCTS**
