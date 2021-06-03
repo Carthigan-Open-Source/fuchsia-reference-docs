@@ -59,7 +59,7 @@
 
 
 
-### Bytes {#DangerousMethods.Bytes}
+### Case {#DangerousMethods.Case}
 
 
 #### Request
@@ -69,7 +69,7 @@
 
 
 
-### Char {#DangerousMethods.Char}
+### Char16T {#DangerousMethods.Char16T}
 
 
 #### Request
@@ -79,7 +79,7 @@
 
 
 
-### Clone {#DangerousMethods.Clone}
+### CoAwait {#DangerousMethods.CoAwait}
 
 
 #### Request
@@ -89,7 +89,7 @@
 
 
 
-### CodingTraits {#DangerousMethods.CodingTraits}
+### Compl {#DangerousMethods.Compl}
 
 
 #### Request
@@ -99,7 +99,7 @@
 
 
 
-### ConstCast {#DangerousMethods.ConstCast}
+### Constexpr {#DangerousMethods.Constexpr}
 
 
 #### Request
@@ -109,7 +109,7 @@
 
 
 
-### Covariant {#DangerousMethods.Covariant}
+### Crate {#DangerousMethods.Crate}
 
 
 #### Request
@@ -119,7 +119,7 @@
 
 
 
-### Decoder {#DangerousMethods.Decoder}
+### Default {#DangerousMethods.Default}
 
 
 #### Request
@@ -129,7 +129,7 @@
 
 
 
-### Delete {#DangerousMethods.Delete}
+### Do {#DangerousMethods.Do}
 
 
 #### Request
@@ -139,7 +139,7 @@
 
 
 
-### DynamicCast {#DangerousMethods.DynamicCast}
+### Else {#DangerousMethods.Else}
 
 
 #### Request
@@ -149,7 +149,7 @@
 
 
 
-### EnsureValuesInstantiated {#DangerousMethods.EnsureValuesInstantiated}
+### Enum {#DangerousMethods.Enum}
 
 
 #### Request
@@ -159,7 +159,7 @@
 
 
 
-### Explicit {#DangerousMethods.Explicit}
+### Export {#DangerousMethods.Export}
 
 
 #### Request
@@ -169,7 +169,7 @@
 
 
 
-### External {#DangerousMethods.External}
+### Factory {#DangerousMethods.Factory}
 
 
 #### Request
@@ -179,7 +179,7 @@
 
 
 
-### Fidl {#DangerousMethods.Fidl}
+### FidlType {#DangerousMethods.FidlType}
 
 
 #### Request
@@ -189,7 +189,7 @@
 
 
 
-### Float {#DangerousMethods.Float}
+### Fn {#DangerousMethods.Fn}
 
 
 #### Request
@@ -199,7 +199,7 @@
 
 
 
-### Friend {#DangerousMethods.Friend}
+### Func {#DangerousMethods.Func}
 
 
 #### Request
@@ -209,7 +209,7 @@
 
 
 
-### Get {#DangerousMethods.Get}
+### Go {#DangerousMethods.Go}
 
 
 #### Request
@@ -219,7 +219,7 @@
 
 
 
-### HashCode {#DangerousMethods.HashCode}
+### If {#DangerousMethods.If}
 
 
 #### Request
@@ -229,7 +229,7 @@
 
 
 
-### Import {#DangerousMethods.Import}
+### In {#DangerousMethods.In}
 
 
 #### Request
@@ -239,7 +239,7 @@
 
 
 
-### Int {#DangerousMethods.Int}
+### Int16 {#DangerousMethods.Int16}
 
 
 #### Request
@@ -249,7 +249,7 @@
 
 
 
-### Int8 {#DangerousMethods.Int8}
+### Interface {#DangerousMethods.Interface}
 
 
 #### Request
@@ -259,7 +259,7 @@
 
 
 
-### Let {#DangerousMethods.Let}
+### Lhs {#DangerousMethods.Lhs}
 
 
 #### Request
@@ -269,7 +269,7 @@
 
 
 
-### Long {#DangerousMethods.Long}
+### Loop {#DangerousMethods.Loop}
 
 
 #### Request
@@ -279,7 +279,7 @@
 
 
 
-### Match {#DangerousMethods.Match}
+### Mixin {#DangerousMethods.Mixin}
 
 
 #### Request
@@ -289,7 +289,7 @@
 
 
 
-### Move {#DangerousMethods.Move}
+### Mut {#DangerousMethods.Mut}
 
 
 #### Request
@@ -299,7 +299,7 @@
 
 
 
-### Never {#DangerousMethods.Never}
+### New {#DangerousMethods.New}
 
 
 #### Request
@@ -309,7 +309,7 @@
 
 
 
-### None {#DangerousMethods.None}
+### Not {#DangerousMethods.Not}
 
 
 #### Request
@@ -319,7 +319,7 @@
 
 
 
-### Nullptr {#DangerousMethods.Nullptr}
+### Num {#DangerousMethods.Num}
 
 
 #### Request
@@ -329,7 +329,7 @@
 
 
 
-### Offsetof {#DangerousMethods.Offsetof}
+### Ok {#DangerousMethods.Ok}
 
 
 #### Request
@@ -339,7 +339,7 @@
 
 
 
-### Option {#DangerousMethods.Option}
+### Or {#DangerousMethods.Or}
 
 
 #### Request
@@ -349,7 +349,7 @@
 
 
 
-### Package {#DangerousMethods.Package}
+### Part {#DangerousMethods.Part}
 
 
 #### Request
@@ -359,7 +359,7 @@
 
 
 
-### Proc {#DangerousMethods.Proc}
+### Protected {#DangerousMethods.Protected}
 
 
 #### Request
@@ -369,7 +369,7 @@
 
 
 
-### Public {#DangerousMethods.Public}
+### Pure {#DangerousMethods.Pure}
 
 
 #### Request
@@ -379,7 +379,7 @@
 
 
 
-### Register {#DangerousMethods.Register}
+### ReinterpretCast {#DangerousMethods.ReinterpretCast}
 
 
 #### Request
@@ -389,7 +389,7 @@
 
 
 
-### Rethrow {#DangerousMethods.Rethrow}
+### Return {#DangerousMethods.Return}
 
 
 #### Request
@@ -399,7 +399,7 @@
 
 
 
-### RuntimeType {#DangerousMethods.RuntimeType}
+### Select {#DangerousMethods.Select}
 
 
 #### Request
@@ -409,7 +409,7 @@
 
 
 
-### Set {#DangerousMethods.Set}
+### SetController {#DangerousMethods.SetController}
 
 
 #### Request
@@ -419,7 +419,7 @@
 
 
 
-### Sizeof {#DangerousMethods.Sizeof}
+### Some {#DangerousMethods.Some}
 
 
 #### Request
@@ -429,7 +429,7 @@
 
 
 
-### StaticCast {#DangerousMethods.StaticCast}
+### Stream {#DangerousMethods.Stream}
 
 
 #### Request
@@ -439,7 +439,7 @@
 
 
 
-### Stub {#DangerousMethods.Stub}
+### Super {#DangerousMethods.Super}
 
 
 #### Request
@@ -449,7 +449,7 @@
 
 
 
-### Template {#DangerousMethods.Template}
+### This {#DangerousMethods.This}
 
 
 #### Request
@@ -459,7 +459,7 @@
 
 
 
-### ToString {#DangerousMethods.ToString}
+### Trait {#DangerousMethods.Trait}
 
 
 #### Request
@@ -469,7 +469,7 @@
 
 
 
-### Type {#DangerousMethods.Type}
+### Typedef {#DangerousMethods.Typedef}
 
 
 #### Request
@@ -479,7 +479,7 @@
 
 
 
-### Typeof {#DangerousMethods.Typeof}
+### Uint16 {#DangerousMethods.Uint16}
 
 
 #### Request
@@ -489,7 +489,7 @@
 
 
 
-### Uint8 {#DangerousMethods.Uint8}
+### Union {#DangerousMethods.Union}
 
 
 #### Request
@@ -499,7 +499,7 @@
 
 
 
-### UnknownData {#DangerousMethods.UnknownData}
+### Unsafe {#DangerousMethods.Unsafe}
 
 
 #### Request
@@ -509,7 +509,7 @@
 
 
 
-### Use {#DangerousMethods.Use}
+### Using {#DangerousMethods.Using}
 
 
 #### Request
@@ -519,7 +519,7 @@
 
 
 
-### ValueUnion {#DangerousMethods.ValueUnion}
+### ValuesMap {#DangerousMethods.ValuesMap}
 
 
 #### Request
@@ -529,7 +529,7 @@
 
 
 
-### Virtual {#DangerousMethods.Virtual}
+### Void {#DangerousMethods.Void}
 
 
 #### Request
@@ -539,7 +539,7 @@
 
 
 
-### Where {#DangerousMethods.Where}
+### Which {#DangerousMethods.Which}
 
 
 #### Request
@@ -549,17 +549,7 @@
 
 
 
-### Xor {#DangerousMethods.Xor}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-
-### Zx {#DangerousMethods.Zx}
+### XorEq {#DangerousMethods.XorEq}
 
 
 #### Request

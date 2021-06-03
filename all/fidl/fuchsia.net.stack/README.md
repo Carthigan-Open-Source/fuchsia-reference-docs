@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Log {#Log}
-*Defined in [fuchsia.net.stack/stack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.stack/stack.fidl;l=213)*
+*Defined in [fuchsia.net.stack/stack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.stack/stack.fidl;l=219)*
 
 
 ### SetLogLevel {#Log.SetLogLevel}
@@ -288,7 +288,7 @@ error is returned.</p>
 
 ### DisableIpForwarding {#Stack.DisableIpForwarding}
 
-<p>Disable IP Forwarding.</p>
+<p>Disable IP Forwarding for all interfaces and IP versions.</p>
 
 #### Request
 <table>
@@ -353,7 +353,7 @@ error is returned.</p>
 
 ### EnableIpForwarding {#Stack.EnableIpForwarding}
 
-<p>Enable IP Forwarding.</p>
+<p>Enable IP Forwarding for all interfaces and IP versions.</p>
 
 #### Request
 <table>
@@ -452,6 +452,36 @@ error is returned.</p>
             </td>
         </tr></table>
 
+### GetInterfaceIpForwarding {#Stack.GetInterfaceIpForwarding}
+
+<p>Returns the IP forwarding state for an interface.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>id</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#interface_id'>interface_id</a></code>
+            </td>
+        </tr><tr>
+            <td><code>ip_version</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#IpVersion'>IpVersion</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Stack_GetInterfaceIpForwarding_Result'>Stack_GetInterfaceIpForwarding_Result</a></code>
+            </td>
+        </tr></table>
+
 ### ListInterfaces {#Stack.ListInterfaces}
 
 <p>List all the interfaces available in the network stack.</p>
@@ -469,6 +499,41 @@ error is returned.</p>
             <td><code>ifs</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#InterfaceInfo'>InterfaceInfo</a>&gt;[255]</code>
+            </td>
+        </tr></table>
+
+### SetInterfaceIpForwarding {#Stack.SetInterfaceIpForwarding}
+
+<p>Sets the IP forwarding state for an interface.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>id</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#interface_id'>interface_id</a></code>
+            </td>
+        </tr><tr>
+            <td><code>ip_version</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#IpVersion'>IpVersion</a></code>
+            </td>
+        </tr><tr>
+            <td><code>enabled</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Stack_SetInterfaceIpForwarding_Result'>Stack_SetInterfaceIpForwarding_Result</a></code>
             </td>
         </tr></table>
 
@@ -641,7 +706,7 @@ and destruction of the interface, or in accessing the interface using netdump.</
 </table>
 
 ### Log_SetLogLevel_Response {#Log_SetLogLevel_Response}
-*Defined in [fuchsia.net.stack/stack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.stack/stack.fidl;l=217)*
+*Defined in [fuchsia.net.stack/stack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.stack/stack.fidl;l=223)*
 
 
 
@@ -776,6 +841,31 @@ and destruction of the interface, or in accessing the interface using netdump.</
             <td></td>
             <td>No default</td>
         </tr>
+</table>
+
+### Stack_GetInterfaceIpForwarding_Response {#Stack_GetInterfaceIpForwarding_Response}
+*Defined in [fuchsia.net.stack/stack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.stack/stack.fidl;l=209)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Stack_GetInterfaceIpForwarding_Response.enabled">
+            <td><code>enabled</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Stack_SetInterfaceIpForwarding_Response {#Stack_SetInterfaceIpForwarding_Response}
+*Defined in [fuchsia.net.stack/stack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.stack/stack.fidl;l=212)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
 
@@ -957,7 +1047,7 @@ of the next hop in the route.</p>
         </tr></table>
 
 ### Log_SetLogLevel_Result {#Log_SetLogLevel_Result}
-*Defined in [fuchsia.net.stack/stack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.stack/stack.fidl;l=217)*
+*Defined in [fuchsia.net.stack/stack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.stack/stack.fidl;l=223)*
 
 
 <table>
@@ -1196,6 +1286,44 @@ of the next hop in the route.</p>
             </td>
             <td></td>
         </tr><tr id="Stack_GetInterfaceInfo_Result.err">
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#Error'>Error</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### Stack_GetInterfaceIpForwarding_Result {#Stack_GetInterfaceIpForwarding_Result}
+*Defined in [fuchsia.net.stack/stack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.stack/stack.fidl;l=209)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Stack_GetInterfaceIpForwarding_Result.response">
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Stack_GetInterfaceIpForwarding_Response'>Stack_GetInterfaceIpForwarding_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr id="Stack_GetInterfaceIpForwarding_Result.err">
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#Error'>Error</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### Stack_SetInterfaceIpForwarding_Result {#Stack_SetInterfaceIpForwarding_Result}
+*Defined in [fuchsia.net.stack/stack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.stack/stack.fidl;l=212)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Stack_SetInterfaceIpForwarding_Result.response">
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Stack_SetInterfaceIpForwarding_Response'>Stack_SetInterfaceIpForwarding_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr id="Stack_SetInterfaceIpForwarding_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
