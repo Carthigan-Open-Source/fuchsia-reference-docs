@@ -924,7 +924,7 @@ always have a value this field is provided.</p>
 ### NativeCrashReport {#NativeCrashReport}
 
 
-*Defined in [fuchsia.feedback/crash_reporter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/crash_reporter.fidl;l=126)*
+*Defined in [fuchsia.feedback/crash_reporter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/crash_reporter.fidl;l=129)*
 
 <p>Represents a crash report for a native exception out of which the client has built a minidump.</p>
 
@@ -939,12 +939,44 @@ always have a value this field is provided.</p>
             </td>
             <td><p>The core dump in the Minidump format.</p>
 </td>
+        </tr><tr id="NativeCrashReport.process_name">
+            <td>2</td>
+            <td><code>process_name</code></td>
+            <td>
+                <code>string[64]</code>
+            </td>
+            <td><p>The name of the crashed process.</p>
+</td>
+        </tr><tr id="NativeCrashReport.process_koid">
+            <td>3</td>
+            <td><code>process_koid</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#koid'>koid</a></code>
+            </td>
+            <td><p>The kernel object id of the crashed process.</p>
+</td>
+        </tr><tr id="NativeCrashReport.thread_name">
+            <td>4</td>
+            <td><code>thread_name</code></td>
+            <td>
+                <code>string[64]</code>
+            </td>
+            <td><p>The name of the crashed thread.</p>
+</td>
+        </tr><tr id="NativeCrashReport.thread_koid">
+            <td>5</td>
+            <td><code>thread_koid</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#koid'>koid</a></code>
+            </td>
+            <td><p>The kernel object id of the crashed thread.</p>
+</td>
         </tr></table>
 
 ### RuntimeCrashReport {#RuntimeCrashReport}
 
 
-*Defined in [fuchsia.feedback/crash_reporter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/crash_reporter.fidl;l=135)*
+*Defined in [fuchsia.feedback/crash_reporter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/crash_reporter.fidl;l=150)*
 
 <p>Represents a crash report for a runtime exception, applicable to most languages.</p>
 
@@ -1091,7 +1123,7 @@ attachments for a given type of crashes, e.g., a <code>RuntimeCrashReport</code>
             <td></td>
         </tr>
     <tr id="MAX_EXCEPTION_MESSAGE_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/crash_reporter.fidl;l=132">MAX_EXCEPTION_MESSAGE_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/crash_reporter.fidl;l=147">MAX_EXCEPTION_MESSAGE_LENGTH</a></td>
             <td>
                     <code>2048</code>
                 </td>
@@ -1099,7 +1131,7 @@ attachments for a given type of crashes, e.g., a <code>RuntimeCrashReport</code>
             <td></td>
         </tr>
     <tr id="MAX_EXCEPTION_TYPE_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/crash_reporter.fidl;l=131">MAX_EXCEPTION_TYPE_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/crash_reporter.fidl;l=146">MAX_EXCEPTION_TYPE_LENGTH</a></td>
             <td>
                     <code>128</code>
                 </td>
@@ -1146,10 +1178,26 @@ attachments for a given type of crashes, e.g., a <code>RuntimeCrashReport</code>
                 <td><code>uint32</code></td>
             <td></td>
         </tr>
+    <tr id="MAX_PROCESS_NAME_LENGTH">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/crash_reporter.fidl;l=125">MAX_PROCESS_NAME_LENGTH</a></td>
+            <td>
+                    <code>64</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
     <tr id="MAX_PROGRAM_NAME_LENGTH">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/crash_reporter.fidl;l=20">MAX_PROGRAM_NAME_LENGTH</a></td>
             <td>
                     <code>1024</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="MAX_THREAD_NAME_LENGTH">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.feedback/crash_reporter.fidl;l=126">MAX_THREAD_NAME_LENGTH</a></td>
+            <td>
+                    <code>64</code>
                 </td>
                 <td><code>uint32</code></td>
             <td></td>
