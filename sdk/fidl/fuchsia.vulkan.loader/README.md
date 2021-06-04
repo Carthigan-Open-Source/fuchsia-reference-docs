@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Loader {#Loader}
-*Defined in [fuchsia.vulkan.loader/loader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.vulkan.loader/loader.fidl;l=18)*
+*Defined in [fuchsia.vulkan.loader/loader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.vulkan.loader/loader.fidl;l=26)*
 
 <p>Service to provide Vulkan libraries to the loader.</p>
 
@@ -20,6 +20,32 @@ potentially relevant to ICDs.  /dev/<devname> will be served under
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
+            <td><code>channel</code></td>
+            <td>
+                <code>handle&lt;channel&gt;</code>
+            </td>
+        </tr></table>
+
+
+
+### ConnectToManifestFs {#Loader.ConnectToManifestFs}
+
+<p>Connects to a FS serving fuchsia.io containing all Vulkan ICD manifests.
+See
+https://github.com/KhronosGroup/Vulkan-Loader/blob/master/loader/LoaderAndLayerInterface.md#icd-manifest-file-format
+for a description of the manifest file format.  Manifests will always
+appear in this directory after the relevant device appears in
+ConnectToDeviceFs().</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>options</code></td>
+            <td>
+                <code><a class='link' href='#ConnectToManifestOptions'>ConnectToManifestOptions</a></code>
+            </td>
+        </tr><tr>
             <td><code>channel</code></td>
             <td>
                 <code>handle&lt;channel&gt;</code>
@@ -89,6 +115,22 @@ success, a null handle on failure.</p>
 
 ## **BITS**
 
+### ConnectToManifestOptions {#ConnectToManifestOptions}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.vulkan.loader/loader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.vulkan.loader/loader.fidl;l=18)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ConnectToManifestOptions.WAIT_FOR_IDLE">
+            <td>WAIT_FOR_IDLE</td>
+            <td>1</td>
+            <td><p>Wait for the loader to finish processing current ICD loading/unloading
+operations before completing the connection.</p>
+</td>
+        </tr></table>
+
 ### Features {#Features}
 Type: <code>uint32</code>
 
@@ -106,6 +148,11 @@ Type: <code>uint32</code>
             <td>CONNECT_TO_DEVICE_FS</td>
             <td>2</td>
             <td><p>Implements ConnectToDeviceFs().</p>
+</td>
+        </tr><tr id="Features.CONNECT_TO_MANIFEST_FS">
+            <td>CONNECT_TO_MANIFEST_FS</td>
+            <td>4</td>
+            <td><p>Implements ConnectToManifestFs().</p>
 </td>
         </tr></table>
 
