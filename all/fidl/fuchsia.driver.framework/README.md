@@ -72,7 +72,7 @@
         </tr></table>
 
 ## Node {#Node}
-*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=86)*
+*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=89)*
 
 <p>Protocol through which a driver manages a node that it is bound to.</p>
 
@@ -119,6 +119,17 @@ appropriate driver to bind the child to.</p>
 
 <p>Protocol through which a parent node controls one of its children.</p>
 
+### OnBind {#NodeController.OnBind}
+
+<p>Event that is triggered when the associated <code>Node</code> is bound to a driver.</p>
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
 ### Remove {#NodeController.Remove}
 
 <p>Removes the node and all of its children.</p>
@@ -151,7 +162,7 @@ appropriate driver to bind the child to.</p>
 </table>
 
 ### Node_AddChild_Response {#Node_AddChild_Response}
-*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=94)*
+*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=97)*
 
 
 
@@ -166,7 +177,7 @@ appropriate driver to bind the child to.</p>
 ### NodeError {#NodeError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=65)*
+*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=68)*
 
 <p>Error codes for the Node protocol.</p>
 
@@ -496,7 +507,7 @@ a driver host.</p>
         </tr></table>
 
 ### Node_AddChild_Result {#Node_AddChild_Result}
-*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=94)*
+*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=97)*
 
 
 <table>

@@ -753,6 +753,8 @@ toc:
     path: /reference/fidl/fuchsia.camera.gym
   - title: fuchsia.camera.test
     path: /reference/fidl/fuchsia.camera.test
+  - title: fuchsia.camera.test.virtualcamera
+    path: /reference/fidl/fuchsia.camera.test.virtualcamera
   - title: fuchsia.camera2
     path: /reference/fidl/fuchsia.camera2
   - title: fuchsia.camera2.hal

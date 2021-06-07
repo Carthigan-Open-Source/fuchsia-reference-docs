@@ -1512,6 +1512,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.camera.test.virtualcamera/index">fuchsia.camera.test.virtualcamera</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.camera2/index">fuchsia.camera2</a></td>
     <td></td>
 </tr>

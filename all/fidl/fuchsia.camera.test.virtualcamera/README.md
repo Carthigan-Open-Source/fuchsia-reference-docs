@@ -1,0 +1,94 @@
+[TOC]
+
+# fuchsia.camera.test.virtualcamera
+
+
+## **PROTOCOLS**
+
+## VirtualCameraDevice {#VirtualCameraDevice}
+*Defined in [fuchsia.camera.test.virtualcamera/virtual_camera.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/camera/bin/virtual_camera/virtual_camera.test.fidl;l=16)*
+
+<p>This interface provides a way for test clients to set up fake streams
+using the 'virtual' camera.</p>
+
+### AddToDeviceWatcher {#VirtualCameraDevice.AddToDeviceWatcher}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#VirtualCameraDevice_AddToDeviceWatcher_Result'>VirtualCameraDevice_AddToDeviceWatcher_Result</a></code>
+            </td>
+        </tr></table>
+
+
+
+## **STRUCTS**
+
+### VirtualCameraDevice_AddToDeviceWatcher_Response {#VirtualCameraDevice_AddToDeviceWatcher_Response}
+*Defined in [fuchsia.camera.test.virtualcamera/virtual_camera.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/camera/bin/virtual_camera/virtual_camera.test.fidl;l=21)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+
+
+## **ENUMS**
+
+### Error {#Error}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.camera.test.virtualcamera/virtual_camera.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/camera/bin/virtual_camera/virtual_camera.test.fidl;l=8)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Error.ALREADY_ADDED_TO_DEVICE_WATCHER">
+            <td><code>ALREADY_ADDED_TO_DEVICE_WATCHER</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr></table>
+
+
+
+
+
+## **UNIONS**
+
+### VirtualCameraDevice_AddToDeviceWatcher_Result {#VirtualCameraDevice_AddToDeviceWatcher_Result}
+*Defined in [fuchsia.camera.test.virtualcamera/virtual_camera.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/camera/bin/virtual_camera/virtual_camera.test.fidl;l=21)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="VirtualCameraDevice_AddToDeviceWatcher_Result.response">
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#VirtualCameraDevice_AddToDeviceWatcher_Response'>VirtualCameraDevice_AddToDeviceWatcher_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr id="VirtualCameraDevice_AddToDeviceWatcher_Result.err">
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#Error'>Error</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+
+
+
+
+
+
