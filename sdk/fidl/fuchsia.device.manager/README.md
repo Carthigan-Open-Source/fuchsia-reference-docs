@@ -1116,10 +1116,10 @@ Each time the api is called the termination state is updated and cached.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BindDebugger_GetDeviceProperties_Response.props">
-            <td><code>props</code></td>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BindDebugger_GetDeviceProperties_Response.property_list">
+            <td><code>property_list</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#DeviceProperty'>DeviceProperty</a>&gt;[256]</code>
+                <code><a class='link' href='#DevicePropertyList'>DevicePropertyList</a></code>
             </td>
             <td></td>
             <td>No default</td>
