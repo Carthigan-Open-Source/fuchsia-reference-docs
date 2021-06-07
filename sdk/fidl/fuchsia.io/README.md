@@ -15,7 +15,7 @@
 <p>Adds a new inotify filter for an object relative to this directory object.</p>
 <ul>
 <li>
-<p>'filters` is a mask of different inotify events that need to be watched by the server
+<p>'filter` is a mask of different inotify events that need to be watched by the server
 for a specific file/directory.</p>
 </li>
 <li>
@@ -28,7 +28,7 @@ a leading &quot;/&quot;.</p>
 Server shouldn't trust the client-assigned watch_descriptor. They should just send it
 back to the client in the socket.
 This value is not used by server, but it is returned back as part of InotifyEvent,
-to help the client correlate filters with events on these filters.</p>
+to help the client correlate filter with events on this filter.</p>
 <ul>
 <li><code>socket</code> is shared between different filter objects i.e every new filter will
 have a different server end of the socket and there will be a single client end per
@@ -44,7 +44,7 @@ inotify instance on inotify init.</li>
                 <code><a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#Path'>Path</a></code>
             </td>
         </tr><tr>
-            <td><code>filters</code></td>
+            <td><code>filter</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#InotifyWatchMask'>InotifyWatchMask</a></code>
             </td>
@@ -790,7 +790,7 @@ administrator tasks within the filesystem.</p>
 <p>Adds a new inotify filter for an object relative to this directory object.</p>
 <ul>
 <li>
-<p>'filters` is a mask of different inotify events that need to be watched by the server
+<p>'filter` is a mask of different inotify events that need to be watched by the server
 for a specific file/directory.</p>
 </li>
 <li>
@@ -803,7 +803,7 @@ a leading &quot;/&quot;.</p>
 Server shouldn't trust the client-assigned watch_descriptor. They should just send it
 back to the client in the socket.
 This value is not used by server, but it is returned back as part of InotifyEvent,
-to help the client correlate filters with events on these filters.</p>
+to help the client correlate filter with events on this filter.</p>
 <ul>
 <li><code>socket</code> is shared between different filter objects i.e every new filter will
 have a different server end of the socket and there will be a single client end per
@@ -819,7 +819,7 @@ inotify instance on inotify init.</li>
                 <code><a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#Path'>Path</a></code>
             </td>
         </tr><tr>
-            <td><code>filters</code></td>
+            <td><code>filter</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#InotifyWatchMask'>InotifyWatchMask</a></code>
             </td>
