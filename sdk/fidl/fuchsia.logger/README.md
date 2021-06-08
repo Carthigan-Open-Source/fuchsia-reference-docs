@@ -378,7 +378,7 @@ Listener would be discarded if the limit is not followed.</p>
 ### LogInterestSelector {#LogInterestSelector}
 *Defined in [fuchsia.logger/logger.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.logger/logger.fidl;l=86)*
 
-<p>Conveyance to couple a specified Interest with it's designated target,
+<p>Conveyance to couple a specified Interest with its designated target,
 specified via a ComponentSelector.</p>
 
 
