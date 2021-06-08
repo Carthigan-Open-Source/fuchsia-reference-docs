@@ -53,7 +53,12 @@ size of the VMO is the intended size of dump.  The client must
 transfer the only handle to the VMO (which prevents the VMO being
 resized without the receiver's knowledge), but it might still have the
 VMO mapped in and continue to write data to it.  Code instrumentation
-runtimes use this to deliver large binary trace results.</p>
+runtimes use this to deliver large binary trace results. In such cases,
+the client should use the <code>vmo_token</code> channel to signal when the VMO
+is ready for processing by the recipient.  The receiver will not
+process the VMO until the <code>vmo_token</code> channel is closed. Therefore,
+the client should retain the <code>vmo_token</code> channel until it has
+completed all writes to the VMO.</p>
 
 #### Request
 <table>
@@ -68,9 +73,21 @@ runtimes use this to deliver large binary trace results.</p>
             <td>
                 <code>handle&lt;vmo&gt;</code>
             </td>
+        </tr><tr>
+            <td><code>vmo_token</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#DebugDataVmoToken'>DebugDataVmoToken</a>&gt;</code>
+            </td>
         </tr></table>
 
 
+
+## DebugDataVmoToken {#DebugDataVmoToken}
+*Defined in [fuchsia.debugdata/debugdata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugdata/debugdata.fidl;l=47)*
+
+<p>DebugDataVmoToken is an empty protocol used by a client calling
+<code>DebugData.Publish</code> to indicate when the reciever may begin processing a
+VMO. See <code>DebugData.Publish</code> for more details.</p>
 
 
 
