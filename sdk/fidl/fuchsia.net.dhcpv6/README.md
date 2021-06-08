@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Client {#Client}
-*Defined in [fuchsia.net.dhcpv6/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcpv6/client.fidl;l=139)*
+*Defined in [fuchsia.net.dhcpv6/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcpv6/client.fidl;l=138)*
 
 <p>Provides methods to watch for discovered network configurations.</p>
 <p>The lifetime of the the client is tied to the channel; closing the channel
@@ -108,7 +108,7 @@ cause the <code>DnsServerWatcher</code> channel to be closed.</p>
         </tr></table>
 
 ## ClientProvider {#ClientProvider}
-*Defined in [fuchsia.net.dhcpv6/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcpv6/client.fidl;l=125)*
+*Defined in [fuchsia.net.dhcpv6/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcpv6/client.fidl;l=124)*
 
 <p>Provides a method to create new clients.</p>
 
@@ -144,7 +144,7 @@ with an epitaph explaining the reason.</li>
 ## **STRUCTS**
 
 ### Client_Shutdown_Response {#Client_Shutdown_Response}
-*Defined in [fuchsia.net.dhcpv6/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcpv6/client.fidl;l=171)*
+*Defined in [fuchsia.net.dhcpv6/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcpv6/client.fidl;l=170)*
 
 
 
@@ -161,7 +161,7 @@ with an epitaph explaining the reason.</li>
 ### AddressAssignmentConfig {#AddressAssignmentConfig}
 
 
-*Defined in [fuchsia.net.dhcpv6/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcpv6/client.fidl;l=41)*
+*Defined in [fuchsia.net.dhcpv6/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcpv6/client.fidl;l=40)*
 
 <p>Configuration for negotiating addresses.</p>
 
@@ -214,9 +214,8 @@ addresses are used as hints by DHCPv6 servers, but may be ignored. If
 the DHCPv6 server does not assign the preferred addresses and responds
 with different addresses instead, the DHCPv6 client's behaviour is to
 accept the assigned addresses.</p>
-<p>If the size of <code>preferred_addresses</code> is greater than <code>address_count</code>,
-the client will pick from <code>preferred_addresses</code> until <code>address_count</code>
-addresses are assigned to it.</p>
+<p>The size of <code>preferred_addresses</code> must be less than or equal to
+<code>address_count</code>, otherwise the <code>AddressConfig</code> is invalid.</p>
 <p>Optional field. If not set, or if <code>preferred_addresses</code> is empty, no
 address hints are provided.</p>
 </td>
@@ -225,7 +224,7 @@ address hints are provided.</p>
 ### ClientConfig {#ClientConfig}
 
 
-*Defined in [fuchsia.net.dhcpv6/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcpv6/client.fidl;l=73)*
+*Defined in [fuchsia.net.dhcpv6/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcpv6/client.fidl;l=72)*
 
 <p>Configuration for starting the DHCPv6 client.</p>
 <p>If the configuration requests both addresses and other configuration
@@ -267,7 +266,7 @@ configuration information will be requested).</p>
 ### InformationConfig {#InformationConfig}
 
 
-*Defined in [fuchsia.net.dhcpv6/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcpv6/client.fidl;l=54)*
+*Defined in [fuchsia.net.dhcpv6/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcpv6/client.fidl;l=53)*
 
 <p>Configuration for requesting configuration information.</p>
 
@@ -289,7 +288,7 @@ configuration information will be requested).</p>
 ### NewClientParams {#NewClientParams}
 
 
-*Defined in [fuchsia.net.dhcpv6/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcpv6/client.fidl;l=91)*
+*Defined in [fuchsia.net.dhcpv6/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcpv6/client.fidl;l=90)*
 
 <p>Parameters for calling <a class='link' href='#ClientProvider.NewClient'>ClientProvider.NewClient</a>.</p>
 
@@ -332,7 +331,7 @@ ID).</li>
             </td>
             <td><p>The <a class='link' href='#ClientConfig'>ClientConfig</a> the client starts with.</p>
 <p>Client creation will fail if <code>config</code> is not requesting any
-information.</p>
+information, or if it contains invalid fields.</p>
 <p>Required.</p>
 </td>
         </tr></table>
@@ -342,7 +341,7 @@ information.</p>
 ## **UNIONS**
 
 ### Client_Shutdown_Result {#Client_Shutdown_Result}
-*Defined in [fuchsia.net.dhcpv6/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcpv6/client.fidl;l=171)*
+*Defined in [fuchsia.net.dhcpv6/client.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.dhcpv6/client.fidl;l=170)*
 
 
 <table>
