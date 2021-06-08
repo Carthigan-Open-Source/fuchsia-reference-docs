@@ -6,10 +6,30 @@
 ## **PROTOCOLS**
 
 ## VirtualCameraDevice {#VirtualCameraDevice}
-*Defined in [fuchsia.camera.test.virtualcamera/virtual_camera.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/camera/bin/virtual_camera/virtual_camera.test.fidl;l=16)*
+*Defined in [fuchsia.camera.test.virtualcamera/virtual_camera.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/camera/bin/virtual_camera/virtual_camera.test.fidl;l=22)*
 
 <p>This interface provides a way for test clients to set up fake streams
 using the 'virtual' camera.</p>
+
+### AddStreamConfig {#VirtualCameraDevice.AddStreamConfig}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>index</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr><tr>
+            <td><code>config</code></td>
+            <td>
+                <code><a class='link' href='#StreamConfig'>StreamConfig</a></code>
+            </td>
+        </tr></table>
+
+
 
 ### AddToDeviceWatcher {#VirtualCameraDevice.AddToDeviceWatcher}
 
@@ -35,7 +55,7 @@ using the 'virtual' camera.</p>
 ## **STRUCTS**
 
 ### VirtualCameraDevice_AddToDeviceWatcher_Response {#VirtualCameraDevice_AddToDeviceWatcher_Response}
-*Defined in [fuchsia.camera.test.virtualcamera/virtual_camera.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/camera/bin/virtual_camera/virtual_camera.test.fidl;l=21)*
+*Defined in [fuchsia.camera.test.virtualcamera/virtual_camera.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/camera/bin/virtual_camera/virtual_camera.test.fidl;l=27)*
 
 
 
@@ -63,12 +83,39 @@ Type: <code>uint32</code>
 
 
 
+## **TABLES**
+
+### StreamConfig {#StreamConfig}
+
+
+*Defined in [fuchsia.camera.test.virtualcamera/virtual_camera.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/camera/bin/virtual_camera/virtual_camera.test.fidl;l=14)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="StreamConfig.width">
+            <td>1</td>
+            <td><code>width</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+        </tr><tr id="StreamConfig.height">
+            <td>2</td>
+            <td><code>height</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+        </tr></table>
+
 
 
 ## **UNIONS**
 
 ### VirtualCameraDevice_AddToDeviceWatcher_Result {#VirtualCameraDevice_AddToDeviceWatcher_Result}
-*Defined in [fuchsia.camera.test.virtualcamera/virtual_camera.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/camera/bin/virtual_camera/virtual_camera.test.fidl;l=21)*
+*Defined in [fuchsia.camera.test.virtualcamera/virtual_camera.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/camera/bin/virtual_camera/virtual_camera.test.fidl;l=27)*
 
 
 <table>
