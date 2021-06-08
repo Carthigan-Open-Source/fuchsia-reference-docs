@@ -32,10 +32,10 @@ potentially relevant to ICDs.  /dev/<devname> will be served under
 
 <p>Connects to a FS serving fuchsia.io containing all Vulkan ICD manifests.
 See
-https://github.com/KhronosGroup/Vulkan-Loader/blob/master/loader/LoaderAndLayerInterface.md#icd-manifest-file-format
+<a href="https://github.com/KhronosGroup/Vulkan-Loader/blob/master/loader/LoaderAndLayerInterface.md#icd-manifest-file-format">https://github.com/KhronosGroup/Vulkan-Loader/blob/master/loader/LoaderAndLayerInterface.md#icd-manifest-file-format</a>
 for a description of the manifest file format.  Manifests will always
 appear in this directory after the relevant device appears in
-ConnectToDeviceFs().</p>
+<code>ConnectToDeviceFs()</code>.</p>
 
 #### Request
 <table>

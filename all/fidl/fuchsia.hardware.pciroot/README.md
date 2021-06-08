@@ -254,32 +254,6 @@
             </td>
         </tr></table>
 
-### ConnectSysmem {#Pciroot.ConnectSysmem}
-
-<p>Legacy methods
-Create a sysmem connection - used to implement fuchsia.hardware.sysmem.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>connection</code></td>
-            <td>
-                <code>handle&lt;channel&gt;</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>s</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr></table>
-
 ### DriverShouldProxyConfig {#Pciroot.DriverShouldProxyConfig}
 
 <p>Contemporary methods:
@@ -366,6 +340,7 @@ being &gt;=4GB, or if a requested |in_base| cannot be provided.</p>
 
 ### GetBti {#Pciroot.GetBti}
 
+<p>Legacy methods</p>
 
 #### Request
 <table>
