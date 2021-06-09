@@ -881,6 +881,8 @@ toc:
     path: /reference/fidl/fuchsia.fakeclock.test
   - title: fuchsia.feedback
     path: /reference/fidl/fuchsia.feedback
+  - title: fuchsia.feedback.internal
+    path: /reference/fidl/fuchsia.feedback.internal
   - title: fuchsia.feedback.testing
     path: /reference/fidl/fuchsia.feedback.testing
   - title: fuchsia.ffx.test
