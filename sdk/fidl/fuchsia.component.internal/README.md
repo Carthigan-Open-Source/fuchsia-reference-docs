@@ -256,7 +256,21 @@ with any other properties required by a particular capability type.</p>
                 <code>vector&lt;string&gt;[128]</code>
             </td>
             <td><p>The set of absolute monikers that are allowed to use this specific
-capability.</p>
+capability.
+The monikers that are allowed to use this specific capability. Entries
+can take one of three forms:</p>
+<ol>
+<li>Exact absolute moniker - Most entries should fall under this case,
+where the exact absolute monikers of allowed components are listed.
+For example, &quot;/foo/bar&quot;.</li>
+<li>Realm - Realms can be allowlisted such that any descendant will be
+allowed without being listed explicitly. For example, &quot;/foo/**&quot;
+allows any descendant of &quot;/foo&quot; (but not foo itself).</li>
+<li>Collection - Individual collections can also be allowlisted. For
+example, &quot;/foo/bar:**&quot; will allow any child in foo's &quot;bar&quot;
+collection and any descendant thereof, but not foo or other
+children of foo.</li>
+</ol>
 </td>
         </tr><tr id="CapabilityAllowlistEntry.source">
             <td>5</td>
@@ -271,7 +285,7 @@ capability.</p>
 ### CapabilityPolicyAllowlists {#CapabilityPolicyAllowlists}
 
 
-*Defined in [fuchsia.component.internal/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.internal/config.fidl;l=207)*
+*Defined in [fuchsia.component.internal/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.internal/config.fidl;l=219)*
 
 <p>Defines the total set of capability allowlists. Each
 <code>source_moniker</code> + <code>capability</code> pair must be unique in the vector.</p>
@@ -460,7 +474,7 @@ If not present, interpreted as BuiltinBootResolver.NONE.</p>
 ### DebugRegistrationAllowlistEntry {#DebugRegistrationAllowlistEntry}
 
 
-*Defined in [fuchsia.component.internal/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.internal/config.fidl;l=218)*
+*Defined in [fuchsia.component.internal/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.internal/config.fidl;l=230)*
 
 <p>Defines a capability policy entry in the set of debug capability policy
 allowlists.</p>
@@ -516,7 +530,7 @@ this capability in its environment's debug sction.</p>
 ### DebugRegistrationPolicyAllowlists {#DebugRegistrationPolicyAllowlists}
 
 
-*Defined in [fuchsia.component.internal/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.internal/config.fidl;l=239)*
+*Defined in [fuchsia.component.internal/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.internal/config.fidl;l=251)*
 
 <p>Defines the total set of debug capability allowlists.</p>
 
@@ -708,7 +722,7 @@ their manifest's program object and must be using the ELF runner.</p>
         </tr></table>
 
 ### AllowlistedDebugRegistration {#AllowlistedDebugRegistration}
-*Defined in [fuchsia.component.internal/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.internal/config.fidl;l=212)*
+*Defined in [fuchsia.component.internal/config.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.component.internal/config.fidl;l=224)*
 
 <p>Represents the class of capabilities supported to be allowlisted.</p>
 
