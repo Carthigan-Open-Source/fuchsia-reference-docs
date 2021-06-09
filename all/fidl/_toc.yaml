@@ -1479,8 +1479,6 @@ toc:
     path: /reference/fidl/fuchsia.test.manager
   - title: fuchsia.test.pwrbtn
     path: /reference/fidl/fuchsia.test.pwrbtn
-  - title: fuchsia.test.ui
-    path: /reference/fidl/fuchsia.test.ui
   - title: fuchsia.test.workscheduler
     path: /reference/fidl/fuchsia.test.workscheduler
   - title: fuchsia.testing
@@ -1675,6 +1673,8 @@ toc:
     path: /reference/fidl/test.fidlcodec.examples
   - title: test.fidlcodec.sys
     path: /reference/fidl/test.fidlcodec.sys
+  - title: test.focus
+    path: /reference/fidl/test.focus
   - title: test.inspect.validate
     path: /reference/fidl/test.inspect.validate
   - title: test.log.stdio
@@ -1705,5 +1705,7 @@ toc:
     path: /reference/fidl/test.thermal
   - title: test.time
     path: /reference/fidl/test.time
+  - title: test.touch
+    path: /reference/fidl/test.touch
   - title: zx
     path: /reference/fidl/zx

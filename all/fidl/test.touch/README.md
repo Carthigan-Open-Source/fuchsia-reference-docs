@@ -1,12 +1,12 @@
 [TOC]
 
-# fuchsia.test.ui
+# test.touch
 
 
 ## **PROTOCOLS**
 
 ## ResponseListener {#ResponseListener}
-*Defined in [fuchsia.test.ui/response_listener.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/ui/tests/integration_input_tests/touch/response_listener.test.fidl;l=26)*
+*Defined in [test.touch/response_listener.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/ui/tests/integration_input_tests/touch/response_listener.test.fidl;l=26)*
 
 <p>A test-specific scheme to gather signal from the client-under-test.</p>
 
@@ -39,7 +39,7 @@
 ### PointerData {#PointerData}
 
 
-*Defined in [fuchsia.test.ui/response_listener.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/ui/tests/integration_input_tests/touch/response_listener.test.fidl;l=10)*
+*Defined in [test.touch/response_listener.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/ui/tests/integration_input_tests/touch/response_listener.test.fidl;l=10)*
 
 <p>A set of pointer event-related data that is returned to the test for verification.</p>
 

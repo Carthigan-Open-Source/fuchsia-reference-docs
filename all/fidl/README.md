@@ -2997,10 +2997,6 @@
     <td></td>
 </tr>
 <tr>
-    <td><a href="fuchsia.test.ui/index">fuchsia.test.ui</a></td>
-    <td></td>
-</tr>
-<tr>
     <td><a href="fuchsia.test.workscheduler/index">fuchsia.test.workscheduler</a></td>
     <td></td>
 </tr>
@@ -3424,6 +3420,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="test.focus/index">test.focus</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="test.inspect.validate/index">test.inspect.validate</a></td>
     <td> The Inspect VMO Validator program starts and controls a "puppet" program to
  exercise each Inspect library. This file defines the protocol to exercise
@@ -3486,6 +3486,10 @@
 </tr>
 <tr>
     <td><a href="test.time/index">test.time</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="test.touch/index">test.touch</a></td>
     <td></td>
 </tr>
 <tr>
