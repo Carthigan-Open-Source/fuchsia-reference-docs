@@ -3075,6 +3075,8 @@ toc:
       path: /reference/dart/zircon/Handle/noSuchMethod.md
     - title: operator ==
       path: /reference/dart/zircon/Handle/operator_equals.md
+    - title: replace
+      path: /reference/dart/zircon/Handle/replace.md
     - title: toString
       path: /reference/dart/zircon/Handle/toString.md
     - heading: Properties
