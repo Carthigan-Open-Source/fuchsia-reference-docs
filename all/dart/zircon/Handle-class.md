@@ -53,7 +53,7 @@ _read-only, inherited_
    
 
 
-##### [duplicate](../zircon/Handle/duplicate.md)(int options) [Handle](../zircon/Handle-class.md)
+##### [duplicate](../zircon/Handle/duplicate.md)(int rights) [Handle](../zircon/Handle-class.md)
 
    
 
@@ -62,6 +62,11 @@ _read-only, inherited_
 
 Invoked when a non-existent method or property is accessed. [...](../zircon/Handle/noSuchMethod.md)  
 _inherited_
+
+##### [replace](../zircon/Handle/replace.md)(int rights) [Handle](../zircon/Handle-class.md)
+
+   
+
 
 ##### [toString](../zircon/Handle/toString.md)() String
 
