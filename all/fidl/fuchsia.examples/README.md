@@ -112,7 +112,7 @@
 
 
 ## TicTacToe {#TicTacToe}
-*Defined in [fuchsia.examples/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples/types.test.fidl;l=94)*
+*Defined in [fuchsia.examples/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples/types.test.fidl;l=90)*
 
 
 ### MakeMove {#TicTacToe.MakeMove}
@@ -184,7 +184,7 @@
 ## **STRUCTS**
 
 ### Color {#Color}
-*Defined in [fuchsia.examples/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples/types.test.fidl;l=56)*
+*Defined in [fuchsia.examples/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples/types.test.fidl;l=52)*
 
 
 
@@ -207,7 +207,7 @@
 </table>
 
 ### GameState {#GameState}
-*Defined in [fuchsia.examples/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples/types.test.fidl;l=87)*
+*Defined in [fuchsia.examples/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples/types.test.fidl;l=83)*
 
 
 
@@ -222,7 +222,7 @@
 ### FlexibleLocationType {#FlexibleLocationType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.examples/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples/types.test.fidl;l=48)*
+*Defined in [fuchsia.examples/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples/types.test.fidl;l=44)*
 
 
 
@@ -244,7 +244,7 @@ Type: <code>uint32</code>
 ### LocationType {#LocationType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.examples/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples/types.test.fidl;l=38)*
+*Defined in [fuchsia.examples/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples/types.test.fidl;l=36)*
 
 
 
@@ -270,7 +270,7 @@ Type: <code>uint32</code>
 ### User {#User}
 
 
-*Defined in [fuchsia.examples/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples/types.test.fidl;l=79)*
+*Defined in [fuchsia.examples/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples/types.test.fidl;l=75)*
 
 
 
@@ -304,7 +304,7 @@ Type: <code>uint32</code>
 ## **UNIONS**
 
 ### FlexibleJsonValue {#FlexibleJsonValue}
-*Defined in [fuchsia.examples/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples/types.test.fidl;l=71)*
+*Defined in [fuchsia.examples/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples/types.test.fidl;l=67)*
 
 
 <table>
@@ -329,7 +329,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### JsonValue {#JsonValue}
-*Defined in [fuchsia.examples/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples/types.test.fidl;l=63)*
+*Defined in [fuchsia.examples/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples/types.test.fidl;l=59)*
 
 
 <table>
@@ -382,7 +382,7 @@ Type: <code>uint16</code>
 ### FlexibleFileMode {#FlexibleFileMode}
 Type: <code>uint16</code>
 
-*Defined in [fuchsia.examples/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples/types.test.fidl;l=30)*
+*Defined in [fuchsia.examples/types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:examples/fidl/fuchsia.examples/types.test.fidl;l=28)*
 
 
 

@@ -1265,7 +1265,7 @@ Type: <code>uint32</code>
         </tr><tr id="DaemonError.TARGET_CACHE_EMPTY">
             <td><code>TARGET_CACHE_EMPTY</code></td>
             <td><code>5</code></td>
-            <td><p>When querying for an unspecified target, the cache was empty.</p>
+            <td><p>When querying for a target, the cache was empty.</p>
 </td>
         </tr><tr id="DaemonError.TARGET_AMBIGUOUS">
             <td><code>TARGET_AMBIGUOUS</code></td>
