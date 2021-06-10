@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## BlobIdIterator {#BlobIdIterator}
-*Defined in [fuchsia.pkg/cache.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg/cache.fidl;l=201)*
+*Defined in [fuchsia.pkg/cache.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg/cache.fidl;l=207)*
 
 <p>A chunked iterator of blob IDs, allowing transfer of more blob IDs that can
 fit in a single FIDL message.</p>
@@ -36,7 +36,7 @@ exhausted, responds with an empty vector and closes the connection.</p>
         </tr></table>
 
 ## BlobInfoIterator {#BlobInfoIterator}
-*Defined in [fuchsia.pkg/cache.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg/cache.fidl;l=161)*
+*Defined in [fuchsia.pkg/cache.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg/cache.fidl;l=167)*
 
 <p>A chunked iterator of <a class='link' href='#BlobInfo'>BlobInfo</a>, allowing transfer of more <a class='link' href='#BlobInfo'>BlobInfo</a>s
 that can fit in a single FIDL message.</p>
@@ -259,6 +259,8 @@ the ability to wait for the operation to be torn down.</p>
 <p>Returns an iterator of blobs that are not present on the system that
 must be written using the <code>OpenBlob</code> request before the package will be
 fully cached.</p>
+<p>Client should call <code>OpenMetaBlob</code>, and write it if needed, before
+calling <code>GetMissingBlobs</code>.</p>
 <p>A client should make this request no more than once per <code>NeededBlobs</code>
 connection. Once all blobs yielded by this iterator are written, the
 package open request will complete.</p>
@@ -333,6 +335,8 @@ errors it considers to be fatal.</li>
 <p>Opens the package's metadata blob for writing. <code>GetMissingBlobs()</code>
 should not be called until writing the meta blob or this request
 responds with <code>false</code>.</p>
+<p>If the package was already cached, server will close the channel
+with a <code>ZX_OK</code> epitaph.</p>
 <ul>
 <li>request <code>file</code> resolves to an opened writable file which must be
 truncated to the correct size by the caller and then written from
@@ -539,7 +543,7 @@ successfully cached.</li>
         </tr></table>
 
 ## PackageIndexIterator {#PackageIndexIterator}
-*Defined in [fuchsia.pkg/cache.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg/cache.fidl;l=171)*
+*Defined in [fuchsia.pkg/cache.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg/cache.fidl;l=177)*
 
 <p>A chunk iterator for the package index. This is required because it is possible for the
 package index to be too large to send over in a single request (over 64KiB).</p>
@@ -922,7 +926,7 @@ in-flight downloads may not be interrupted.</p>
         </tr></table>
 
 ## RetainedPackages {#RetainedPackages}
-*Defined in [fuchsia.pkg/cache.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg/cache.fidl;l=186)*
+*Defined in [fuchsia.pkg/cache.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg/cache.fidl;l=192)*
 
 <p>Manages the set of retained packages.</p>
 <p>Retained packages will not be removed from the package cache, even if they
@@ -1046,7 +1050,7 @@ artifact's length in bytes.</p>
 </table>
 
 ### NeededBlobs_OpenBlob_Response {#NeededBlobs_OpenBlob_Response}
-*Defined in [fuchsia.pkg/cache.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg/cache.fidl;l=145)*
+*Defined in [fuchsia.pkg/cache.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg/cache.fidl;l=151)*
 
 
 
@@ -1062,7 +1066,7 @@ artifact's length in bytes.</p>
 </table>
 
 ### NeededBlobs_OpenMetaBlob_Response {#NeededBlobs_OpenMetaBlob_Response}
-*Defined in [fuchsia.pkg/cache.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg/cache.fidl;l=113)*
+*Defined in [fuchsia.pkg/cache.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg/cache.fidl;l=116)*
 
 
 
@@ -1597,7 +1601,7 @@ to be EPHEMERAL.</p>
         </tr></table>
 
 ### NeededBlobs_OpenBlob_Result {#NeededBlobs_OpenBlob_Result}
-*Defined in [fuchsia.pkg/cache.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg/cache.fidl;l=145)*
+*Defined in [fuchsia.pkg/cache.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg/cache.fidl;l=151)*
 
 
 <table>
@@ -1616,7 +1620,7 @@ to be EPHEMERAL.</p>
         </tr></table>
 
 ### NeededBlobs_OpenMetaBlob_Result {#NeededBlobs_OpenMetaBlob_Result}
-*Defined in [fuchsia.pkg/cache.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg/cache.fidl;l=113)*
+*Defined in [fuchsia.pkg/cache.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg/cache.fidl;l=116)*
 
 
 <table>
