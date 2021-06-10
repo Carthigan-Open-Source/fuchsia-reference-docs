@@ -421,7 +421,7 @@ has been successfully cached.</li>
 <ul>
 <li>error a zx_status value indicating failure. One of the following:
 <ul>
-<li><code>ZX_ERR_UNAVAILABLE</code> if the client closed <code>needed_blobs</code> or <code>dir</code> handles before
+<li><code>ZX_ERR_UNAVAILABLE</code> if the client closed <code>needed_blobs</code> handles before
 all the missing blobs were downloaded to the system.</li>
 </ul>
 </li>
