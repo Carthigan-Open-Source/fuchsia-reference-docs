@@ -733,6 +733,8 @@ toc:
     path: /reference/fidl/fuchsia.bluetooth.hfp.test
   - title: fuchsia.bluetooth.host
     path: /reference/fidl/fuchsia.bluetooth.host
+  - title: fuchsia.bluetooth.internal.a2dp
+    path: /reference/fidl/fuchsia.bluetooth.internal.a2dp
   - title: fuchsia.bluetooth.le
     path: /reference/fidl/fuchsia.bluetooth.le
   - title: fuchsia.bluetooth.snoop

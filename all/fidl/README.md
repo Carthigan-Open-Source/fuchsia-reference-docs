@@ -1472,6 +1472,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.bluetooth.internal.a2dp/index">fuchsia.bluetooth.internal.a2dp</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.bluetooth.le/index">fuchsia.bluetooth.le</a></td>
     <td></td>
 </tr>
