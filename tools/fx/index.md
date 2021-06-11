@@ -60,6 +60,7 @@ Command | Category | Description
 [list-products](cmd/list-products.md) | [Build](build) | list products available for building
 [list-usb-disks](cmd/list-usb-disks.md) | [Other](other) | list attached usb disks
 [log](cmd/log.md) | [Run, inspect and debug](run_inspect_and_debug) | listen for logs from the on-device log\_listener
+[mem](cmd/mem.md) | [Diagnostic](diagnostic) | invoke mem tool on target device
 [merge-package-config](cmd/merge-package-config.md) | [Other](other) | 
 [metrics](cmd/metrics.md) | [Other](other) | manage collection of metrics in fx tools
 [mkzedboot](cmd/mkzedboot.md) | [Software delivery](software_delivery) | make a zedboot USB key
@@ -164,7 +165,6 @@ Command | Category | Description
 [iquery](cmd/iquery.md) | [Other](other) | 
 [lint](cmd/lint.md) | [Source tree](source_tree) | runs source linters on modified files
 [make-fuchsia-vol](cmd/make-fuchsia-vol.md) | [Other](other) | build a fuchsia persistent disk
-[make-integration-patch](cmd/make-integration-patch.md) | [Source tree](source_tree) | Creates an integration CL to test other CLs in the global integration commit queue.
 [mkinstaller](cmd/mkinstaller.md) | [Software delivery](software_delivery) | make a Fuchsia installer image
 [overnet](cmd/overnet.md) | [Run, inspect and debug](run_inspect_and_debug) | start an overnet host-pipe to target device
 [pending-commits](cmd/pending-commits.md) | [Source tree](source_tree) | view commits not yet published to global integration

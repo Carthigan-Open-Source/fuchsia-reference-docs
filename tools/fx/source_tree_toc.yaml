@@ -15,8 +15,6 @@ toc:
   path: /reference/tools/fx/cmd/grep.md
 - title: "lint"
   path: /reference/tools/fx/cmd/lint.md
-- title: "make-integration-patch"
-  path: /reference/tools/fx/cmd/make-integration-patch.md
 - title: "pending-commits"
   path: /reference/tools/fx/cmd/pending-commits.md
 - title: "regen-goldens"

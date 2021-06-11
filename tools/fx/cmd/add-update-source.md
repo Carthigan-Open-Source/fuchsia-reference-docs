@@ -10,6 +10,7 @@ Configure target device to use a new update source.
   --name NAME      Name the generated update source config NAME.
   --addr ADDR      Specify the package server address explicitly.
   --port PORT      The port at ADDR on which the package server is running (default: 8083).
+  --[no-]persist   Enable or disable persistence of repo metadata. Disabled by default.
 
 ADDR:
 Any IPv4 / IPv6 address or publicly reachable DNS name.

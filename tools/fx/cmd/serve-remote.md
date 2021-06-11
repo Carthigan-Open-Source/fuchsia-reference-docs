@@ -11,6 +11,8 @@ REMOTE-PATH  defaults to ~/fuchsia. The path on the to FUCHSIA_DIR on the workst
  --no-serve                    only tunnel, do not start a package server
  --no-check-ssh-keys  do not verify that the default SSH
                                credentials are the same before serving.
+ --[no-]persist                enable or disable persistence of repository metadata.
+                               Disabled by default.
  --tunnel-ports=NNN1,NNN2,NNN3 comma-separated list of additional ports to
                                tunnel. This is used for e2e tests running on
                                remote host that needs to reach the local device.

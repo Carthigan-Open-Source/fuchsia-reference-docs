@@ -29,6 +29,8 @@ Usage: fx format-code
    -- PATTERN
             For --all or --git, passes along -- PATTERN to `git ls-files`
             to filter what files are affected.
+
+Supported Languages: C, C++, cml, Dart, FIDL, GN, Go, Python, Rust, JSON
 ```
 
 [format-code source code](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/devshell/contrib/format-code)
