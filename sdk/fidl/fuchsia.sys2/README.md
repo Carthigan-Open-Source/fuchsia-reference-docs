@@ -3206,7 +3206,7 @@ This field is required.</p>
 ### UseDirectoryDecl {#UseDirectoryDecl}
 
 
-*Defined in [fuchsia.sys2/use_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/use_decl.fidl;l=62)*
+*Defined in [fuchsia.sys2/use_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/use_decl.fidl;l=82)*
 
 <p>Declares a directory used by a component, which was offered to it.</p>
 
@@ -3257,12 +3257,26 @@ namespace.</p>
             </td>
             <td><p>The subdirectory of this directory to use instead of the root. Optional.</p>
 </td>
+        </tr><tr id="UseDirectoryDecl.dependency_type">
+            <td>6</td>
+            <td><code>dependency_type</code></td>
+            <td>
+                <code><a class='link' href='#DependencyType'>DependencyType</a></code>
+            </td>
+            <td><p>The dependency type this use represents.</p>
+<p>A component which offers a capability to a child from itself and uses a
+capability from the same child, must mark the dependency as <code>weak</code>.  A
+<code>weak</code> dependency implies that the capability may become unavailable at
+any point. Taking a strong dependency on a child's capability will
+cause this the child to shut down before its parent. When using a weak
+dependency, the parent shuts down before the child.</p>
+</td>
         </tr></table>
 
 ### UseEventDecl {#UseEventDecl}
 
 
-*Defined in [fuchsia.sys2/use_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/use_decl.fidl;l=98)*
+*Defined in [fuchsia.sys2/use_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/use_decl.fidl;l=128)*
 
 <p>Declares an event used by a component, which was offered to it.</p>
 
@@ -3310,12 +3324,26 @@ for some events.</p>
             </td>
             <td><p>The mode that the event can use.</p>
 </td>
+        </tr><tr id="UseEventDecl.dependency_type">
+            <td>6</td>
+            <td><code>dependency_type</code></td>
+            <td>
+                <code><a class='link' href='#DependencyType'>DependencyType</a></code>
+            </td>
+            <td><p>The dependency type this use represents.</p>
+<p>A component which offers a capability to a child from itself and uses a
+capability from the same child, must mark the dependency as <code>weak</code>.  A
+<code>weak</code> dependency implies that the capability may become unavailable at
+any point. Taking a strong dependency on a child's capability will
+cause this the child to shut down before its parent. When using a weak
+dependency, the parent shuts down before the child.</p>
+</td>
         </tr></table>
 
 ### UseEventStreamDecl {#UseEventStreamDecl}
 
 
-*Defined in [fuchsia.sys2/use_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/use_decl.fidl;l=117)*
+*Defined in [fuchsia.sys2/use_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/use_decl.fidl;l=157)*
 
 <p>Declares a static EventStream used by a component.</p>
 
@@ -3344,7 +3372,7 @@ Note: This vector must be non-empty.</p>
 ### UseProtocolDecl {#UseProtocolDecl}
 
 
-*Defined in [fuchsia.sys2/use_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/use_decl.fidl;l=45)*
+*Defined in [fuchsia.sys2/use_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/use_decl.fidl;l=55)*
 
 <p>Declares a protocol used by a component, which was offered to it.</p>
 <p>A protocol is a service with a single instance, provided by a single FIDL
@@ -3380,6 +3408,20 @@ component.</p>
             <td><p>The path where the capability should be installed in the component's
 namespace.</p>
 <p>Must be an absolute path starting with /.</p>
+</td>
+        </tr><tr id="UseProtocolDecl.dependency_type">
+            <td>4</td>
+            <td><code>dependency_type</code></td>
+            <td>
+                <code><a class='link' href='#DependencyType'>DependencyType</a></code>
+            </td>
+            <td><p>The dependency type this use represents.</p>
+<p>A component which offers a capability to a child from itself and uses a
+capability from the same child, must mark the dependency as <code>weak</code>.  A
+<code>weak</code> dependency implies that the capability may become unavailable at
+any point. Taking a strong dependency on a child's capability will
+cause this the child to shut down before its parent. When using a weak
+dependency, the parent shuts down before the child.</p>
 </td>
         </tr></table>
 
@@ -3423,12 +3465,26 @@ component.</p>
 namespace.</p>
 <p>Must be an absolute path starting with /.</p>
 </td>
+        </tr><tr id="UseServiceDecl.dependency_type">
+            <td>4</td>
+            <td><code>dependency_type</code></td>
+            <td>
+                <code><a class='link' href='#DependencyType'>DependencyType</a></code>
+            </td>
+            <td><p>The dependency type this use represents.</p>
+<p>A component which offers a capability to a child from itself and uses a
+capability from the same child, must mark the dependency as <code>weak</code>.  A
+<code>weak</code> dependency implies that the capability may become unavailable at
+any point. Taking a strong dependency on a child's capability will
+cause this the child to shut down before its parent. When using a weak
+dependency, the parent shuts down before the child.</p>
+</td>
         </tr></table>
 
 ### UseStorageDecl {#UseStorageDecl}
 
 
-*Defined in [fuchsia.sys2/use_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/use_decl.fidl;l=85)*
+*Defined in [fuchsia.sys2/use_decl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/decls/use_decl.fidl;l=115)*
 
 <p>Declares storage used by a component, which was offered to it.</p>
 
