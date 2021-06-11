@@ -2,6 +2,11 @@
 
 # fuchsia.developer.bridge
 
+<p>A simple mDNS service for the daemon. Includes an API for subscribing to
+events, as well as inspecting cached info.</p>
+<p>Some more context on how targets are cached: when receiving an mDNS packet,
+there is an additional record section that contains the nodename of the
+target, its TTL (in seconds), and some additional metadata.</p>
 
 ## **PROTOCOLS**
 
@@ -705,6 +710,53 @@ eventually support multi-target log streaming.</li>
             <td><code>result</code></td>
             <td>
                 <code><a class='link' href='#Fastboot_Stage_Result'>Fastboot_Stage_Result</a></code>
+            </td>
+        </tr></table>
+
+## Mdns {#Mdns}
+*Defined in [fuchsia.developer.bridge/mdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/mdns.fidl;l=37)*
+
+
+### GetNextEvent {#Mdns.GetNextEvent}
+
+<p>Gets the next event from the protocol. There is only ever meant to be
+one event ready at a time on the service side, so it is important that
+the client call this frequently.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>event</code></td>
+            <td>
+                <code><a class='link' href='#MdnsEventType'>MdnsEventType</a>?</code>
+            </td>
+        </tr></table>
+
+### GetTargets {#Mdns.GetTargets}
+
+<p>Gets full cache of targets. It is advised to call this before
+<code>GetNextEvent()</code>.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>targets</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#Target'>Target</a>&gt;[512]</code>
             </td>
         </tr></table>
 
@@ -1610,6 +1662,25 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
+### MdnsBindEvent {#MdnsBindEvent}
+
+
+*Defined in [fuchsia.developer.bridge/mdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/mdns.fidl;l=14)*
+
+<p>Contains information about the socket bound during mDNS setup.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="MdnsBindEvent.port">
+            <td>1</td>
+            <td><code>port</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td></td>
+        </tr></table>
+
 ### RepositoryTarget {#RepositoryTarget}
 
 
@@ -2106,6 +2177,48 @@ port number has been set.</p>
                 <code><a class='link' href='#FastbootError'>FastbootError</a></code>
             </td>
             <td></td>
+        </tr></table>
+
+### MdnsEventType {#MdnsEventType}
+*Defined in [fuchsia.developer.bridge/mdns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/mdns.fidl;l=18)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="MdnsEventType.target_found">
+            <td><code>target_found</code></td>
+            <td>
+                <code><a class='link' href='#Target'>Target</a></code>
+            </td>
+            <td><p>Sent to subscribers when a new target is found on the network. This
+is only propagated when the target is either seen for the first time,
+or if the target has previously expired.</p>
+</td>
+        </tr><tr id="MdnsEventType.target_rediscovered">
+            <td><code>target_rediscovered</code></td>
+            <td>
+                <code><a class='link' href='#Target'>Target</a></code>
+            </td>
+            <td><p>Sent to subscribers when a target has been discovered after having
+alreaady been stored in the cache. This can often be treated the same
+as <code>target_found</code>.</p>
+</td>
+        </tr><tr id="MdnsEventType.target_expired">
+            <td><code>target_expired</code></td>
+            <td>
+                <code><a class='link' href='#Target'>Target</a></code>
+            </td>
+            <td><p>Sent to subscribers when a target has expired (the target has not been
+rediscovered after the TTL has been reached). The target can be
+rediscovered later. If this happens a <code>target_found</code> event will be sent.</p>
+</td>
+        </tr><tr id="MdnsEventType.socket_bound">
+            <td><code>socket_bound</code></td>
+            <td>
+                <code><a class='link' href='#MdnsBindEvent'>MdnsBindEvent</a></code>
+            </td>
+            <td><p>An event propagated when the multicast listener is bound. Primarily
+for testing.</p>
+</td>
         </tr></table>
 
 ### Repositories_RegisterTarget_Result {#Repositories_RegisterTarget_Result}
