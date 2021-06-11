@@ -456,6 +456,24 @@ Transform.</p>
 
 
 
+### SetDebugName {#Flatland.SetDebugName}
+
+<p>Set debug name of the current client that can be used by Flatland to print as a prefix
+to logs to help client distinguish what is theirs. |name| can be an arbitrary string, but
+the current process name (see fsl::GetCurrentProcessName()) is a good default.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>name</code></td>
+            <td>
+                <code>string[64]</code>
+            </td>
+        </tr></table>
+
+
+
 ### SetImageDestinationSize {#Flatland.SetImageDestinationSize}
 
 <p>The content size for an Image is the size of the rectangle in the parent's space that the
@@ -659,7 +677,7 @@ presented operations have been executed.</p>
         </tr></table>
 
 ## FlatlandDisplay {#FlatlandDisplay}
-*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl;l=524)*
+*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl;l=529)*
 
 <p>This API connects to the singleton &quot;primary display&quot;, and allows a tree of Flatland content to
 be attached underneath.  Only one FlatlandDisplay client connection is allowed at one time.</p>
