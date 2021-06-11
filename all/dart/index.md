@@ -67,12 +67,6 @@ Common codecs used within the modular system.
 
 ## fuchsia_scenic_flutter
 
-##### [child_view](package-fuchsia_scenic_flutter_child_view/package-fuchsia_scenic_flutter_child_view-library.md)
- 
-
-##### [child_view_connection](package-fuchsia_scenic_flutter_child_view_connection/package-fuchsia_scenic_flutter_child_view_connection-library.md)
- 
-
 ##### [fuchsia_view](package-fuchsia_scenic_flutter_fuchsia_view/package-fuchsia_scenic_flutter_fuchsia_view-library.md)
  
 
