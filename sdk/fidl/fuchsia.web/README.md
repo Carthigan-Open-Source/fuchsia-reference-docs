@@ -778,6 +778,31 @@ should call this method before <a class='link' href='#Frame.GetNavigationControl
 
 
 
+### SetNavigationEventListener2 {#Frame.SetNavigationEventListener2}
+
+<p>Sets the listener for handling page navigation events.</p>
+<ul>
+<li><code>listener</code>: The observer to use. Unregisters any existing listener if null.</li>
+<li><code>flags</code>: Flags for optional features that should be enabled for the listener.</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>listener</code></td>
+            <td>
+                <code><a class='link' href='#NavigationEventListener'>NavigationEventListener</a>?</code>
+            </td>
+        </tr><tr>
+            <td><code>flags</code></td>
+            <td>
+                <code><a class='link' href='#NavigationEventListenerFlags'>NavigationEventListenerFlags</a></code>
+            </td>
+        </tr></table>
+
+
+
 ### SetNavigationPolicyProvider {#Frame.SetNavigationPolicyProvider}
 
 <p>Sets the navigation policy provider for the <a class='link' href='#Frame'>Frame</a>. When set, the <a class='link' href='#Frame'>Frame</a> sends
@@ -928,32 +953,6 @@ callback has been processed. If this happens, the <a class='link' href='#Frame'>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### WatchFavicon {#Frame.WatchFavicon}
-
-<p>Returns the favicon for the main document. The first call returns immediately.
-Subsequent calls will block until the favicon is updated.
-If the page has no favicon or a navigation has not yet completed, the WebImage will be
-an empty table.
-On navigations that change the document, an empty WebImage will be sent when the
-navigation begins. The favicon for the new page will be sent once it is available.
-The favicon may also change between navigations, such as to indicate a notification.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>image</code></td>
-            <td>
-                <code><a class='link' href='#WebImage'>WebImage</a></code>
-            </td>
-        </tr></table>
-
 ## FrameHost {#FrameHost}
 *Defined in [fuchsia.web/context.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/context.fidl;l=267)*
 
@@ -981,7 +980,7 @@ The favicon may also change between navigations, such as to indicate a notificat
 
 
 ## MessagePort {#MessagePort}
-*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=392)*
+*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=379)*
 
 <p>Represents one end of an HTML5 MessageChannel. Can be used to send and exchange Messages with
 the peered MessagePort in the Frame's script context. The port is destroyed when either end of
@@ -1042,7 +1041,7 @@ on the sender's side and bounded by its available resources.</p>
         </tr></table>
 
 ## NavigationController {#NavigationController}
-*Defined in [fuchsia.web/navigation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/navigation.fidl;l=39)*
+*Defined in [fuchsia.web/navigation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/navigation.fidl;l=40)*
 
 <p>Provides methods for controlling and querying the navigation state of a <a class='link' href='#Frame'>Frame</a>.</p>
 
@@ -1157,7 +1156,7 @@ cookies, HTTP headers, etc.)</li>
 
 
 ## NavigationEventListener {#NavigationEventListener}
-*Defined in [fuchsia.web/navigation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/navigation.fidl;l=11)*
+*Defined in [fuchsia.web/navigation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/navigation.fidl;l=12)*
 
 <p>Interface supplied by the embedder for receiving notifications about navigation events in a
 <a class='link' href='#Frame'>Frame</a>.</p>
@@ -1187,7 +1186,7 @@ will be left unset in <code>change</code>.</p>
     </table>
 
 ## NavigationPolicyProvider {#NavigationPolicyProvider}
-*Defined in [fuchsia.web/navigation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/navigation.fidl;l=21)*
+*Defined in [fuchsia.web/navigation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/navigation.fidl;l=22)*
 
 
 ### EvaluateRequestedNavigation {#NavigationPolicyProvider.EvaluateRequestedNavigation}
@@ -1218,7 +1217,7 @@ received. The returned <a class='link' href='#NavigationDecision'>NavigationDeci
         </tr></table>
 
 ## PopupFrameCreationListener {#PopupFrameCreationListener}
-*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=418)*
+*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=405)*
 
 
 ### OnPopupFrameCreated {#PopupFrameCreationListener.OnPopupFrameCreated}
@@ -1312,7 +1311,7 @@ the acknowledgement callback is invoked.</p>
 </table>
 
 ### MessagePort_PostMessage_Response {#MessagePort_PostMessage_Response}
-*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=400)*
+*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=387)*
 
 
 
@@ -1321,7 +1320,7 @@ the acknowledgement callback is invoked.</p>
 </table>
 
 ### NavigationController_LoadUrl_Response {#NavigationController_LoadUrl_Response}
-*Defined in [fuchsia.web/navigation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/navigation.fidl;l=50)*
+*Defined in [fuchsia.web/navigation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/navigation.fidl;l=51)*
 
 
 
@@ -1330,7 +1329,7 @@ the acknowledgement callback is invoked.</p>
 </table>
 
 ### NoArgumentsAction {#NoArgumentsAction}
-*Defined in [fuchsia.web/navigation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/navigation.fidl;l=194)*
+*Defined in [fuchsia.web/navigation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/navigation.fidl;l=199)*
 
 <p>Empty struct used in NavigationDecision for actions that don't hav any arguments.</p>
 
@@ -1469,7 +1468,7 @@ Type: <code>int32</code>
 ### LoadUrlReason {#LoadUrlReason}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.web/navigation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/navigation.fidl;l=119)*
+*Defined in [fuchsia.web/navigation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/navigation.fidl;l=124)*
 
 <p>Characterizes the origin of a <a class='link' href='#NavigationController.LoadUrl'>NavigationController.LoadUrl</a> request.</p>
 
@@ -1490,7 +1489,7 @@ Type: <code>uint32</code>
 ### NavigationControllerError {#NavigationControllerError}
 Type: <code>int32</code>
 
-*Defined in [fuchsia.web/navigation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/navigation.fidl;l=30)*
+*Defined in [fuchsia.web/navigation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/navigation.fidl;l=31)*
 
 <p>Represents the return status of a <a class='link' href='#NavigationController'>NavigationController</a> method.</p>
 
@@ -1511,7 +1510,7 @@ Type: <code>int32</code>
 ### PageType {#PageType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.web/navigation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/navigation.fidl;l=128)*
+*Defined in [fuchsia.web/navigation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/navigation.fidl;l=133)*
 
 <p>Characterizes the page type in a <a class='link' href='#NavigationState'>NavigationState</a>.</p>
 
@@ -1584,7 +1583,7 @@ Type: <code>uint16</code>
 ### ReloadType {#ReloadType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.web/navigation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/navigation.fidl;l=110)*
+*Defined in [fuchsia.web/navigation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/navigation.fidl;l=115)*
 
 <p>Characterizes the type of reload.</p>
 
@@ -1960,10 +1959,49 @@ If set and such filtering is not supported, the <a class='link' href='#Frame'>Fr
 </td>
         </tr></table>
 
+### Favicon {#Favicon}
+
+
+*Defined in [fuchsia.web/navigation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/navigation.fidl;l=214)*
+
+<p>Used to represent a favicon for a page. An empty table (all fields are unset) is used to indicate
+that the page doesn't have a favicon.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="Favicon.data">
+            <td>1</td>
+            <td><code>data</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
+            </td>
+            <td><p>The image content encoded as an RGBA bitmap with premultiplied alpha channel. The data is
+densely packed, so the stride is always <code>4 * width</code> and the total size is
+<code>4 * width * height</code>.</p>
+</td>
+        </tr><tr id="Favicon.width">
+            <td>2</td>
+            <td><code>width</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The width of the image.</p>
+</td>
+        </tr><tr id="Favicon.height">
+            <td>3</td>
+            <td><code>height</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The height of the image.</p>
+</td>
+        </tr></table>
+
 ### LoadUrlParams {#LoadUrlParams}
 
 
-*Defined in [fuchsia.web/navigation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/navigation.fidl;l=70)*
+*Defined in [fuchsia.web/navigation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/navigation.fidl;l=71)*
 
 <p>Additional parameters for modifying the behavior of <a class='link' href='#NavigationController.LoadUrl'>NavigationController.LoadUrl</a>.</p>
 
@@ -2010,7 +2048,7 @@ size of headers.</p>
 ### NavigationPolicyProviderParams {#NavigationPolicyProviderParams}
 
 
-*Defined in [fuchsia.web/navigation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/navigation.fidl;l=157)*
+*Defined in [fuchsia.web/navigation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/navigation.fidl;l=162)*
 
 <p>Used to specify which navigation events should be delegated to <a class='link' href='#NavigationPolicyProvider'>NavigationPolicyProvider</a>.</p>
 
@@ -2038,7 +2076,7 @@ size of headers.</p>
 ### NavigationState {#NavigationState}
 
 
-*Defined in [fuchsia.web/navigation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/navigation.fidl;l=88)*
+*Defined in [fuchsia.web/navigation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/navigation.fidl;l=89)*
 
 <p>Contains information about the <a class='link' href='#Frame'>Frame</a>'s navigation state.</p>
 
@@ -2094,6 +2132,15 @@ TITLE tags not exceed 64 characters in length, there is no actual limit.</p>
             </td>
             <td><p>Indicates that the main document's statically declared resources have been loaded.</p>
 </td>
+        </tr><tr id="NavigationState.favicon">
+            <td>7</td>
+            <td><code>favicon</code></td>
+            <td>
+                <code><a class='link' href='#Favicon'>Favicon</a></code>
+            </td>
+            <td><p>Current favicon for the page. The field is set only when the <code>FAVICON</code> flag is set for the
+<code>NavigationEventListener</code> and the favicon has changed.</p>
+</td>
         </tr></table>
 
 ### PermissionDescriptor {#PermissionDescriptor}
@@ -2118,7 +2165,7 @@ TITLE tags not exceed 64 characters in length, there is no actual limit.</p>
 ### PopupFrameCreationInfo {#PopupFrameCreationInfo}
 
 
-*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=409)*
+*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=396)*
 
 <p>Specifies additional information about a newly created popup frame.</p>
 
@@ -2147,7 +2194,7 @@ link was clicked).</p>
 ### RequestedNavigation {#RequestedNavigation}
 
 
-*Defined in [fuchsia.web/navigation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/navigation.fidl;l=165)*
+*Defined in [fuchsia.web/navigation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/navigation.fidl;l=170)*
 
 
 
@@ -2410,45 +2457,10 @@ Requests are allowed by default.</p>
             <td></td>
         </tr></table>
 
-### WebImage {#WebImage}
-
-
-*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=359)*
-
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr id="WebImage.data">
-            <td>1</td>
-            <td><code>data</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
-            </td>
-            <td><p>The message payload, encoded as an RGBA bitmap. The size will be 4 x width x height.</p>
-</td>
-        </tr><tr id="WebImage.width">
-            <td>2</td>
-            <td><code>width</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>The width of the image.</p>
-</td>
-        </tr><tr id="WebImage.height">
-            <td>3</td>
-            <td><code>height</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>The height of the image.</p>
-</td>
-        </tr></table>
-
 ### WebMessage {#WebMessage}
 
 
-*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=370)*
+*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=357)*
 
 
 
@@ -2580,7 +2592,7 @@ Requests are allowed by default.</p>
         </tr></table>
 
 ### IncomingTransferable {#IncomingTransferable}
-*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=385)*
+*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=372)*
 
 
 <table>
@@ -2593,7 +2605,7 @@ Requests are allowed by default.</p>
         </tr></table>
 
 ### MessagePort_PostMessage_Result {#MessagePort_PostMessage_Result}
-*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=400)*
+*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=387)*
 
 
 <table>
@@ -2612,7 +2624,7 @@ Requests are allowed by default.</p>
         </tr></table>
 
 ### NavigationController_LoadUrl_Result {#NavigationController_LoadUrl_Result}
-*Defined in [fuchsia.web/navigation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/navigation.fidl;l=50)*
+*Defined in [fuchsia.web/navigation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/navigation.fidl;l=51)*
 
 
 <table>
@@ -2631,7 +2643,7 @@ Requests are allowed by default.</p>
         </tr></table>
 
 ### NavigationDecision {#NavigationDecision}
-*Defined in [fuchsia.web/navigation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/navigation.fidl;l=199)*
+*Defined in [fuchsia.web/navigation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/navigation.fidl;l=204)*
 
 <p>Navigation action that should be taken in response to a navigation request. Returned from
 <a class='link' href='#NavigationPolicyProvider.EvaluateRequestedNavigation'>NavigationPolicyProvider.EvaluateRequestedNavigation</a>.</p>
@@ -2654,7 +2666,7 @@ Requests are allowed by default.</p>
         </tr></table>
 
 ### OutgoingTransferable {#OutgoingTransferable}
-*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=381)*
+*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=368)*
 
 
 <table>
@@ -2852,10 +2864,27 @@ Type: <code>uint64</code>
 </td>
         </tr></table>
 
+### NavigationEventListenerFlags {#NavigationEventListenerFlags}
+Type: <code>uint64</code>
+
+*Defined in [fuchsia.web/frame.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/frame.fidl;l=414)*
+
+<p>Flags clients can set when connecting a <a class='link' href='#NavigationEventListener'>NavigationEventListener</a> to indicates interest in
+optional features.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="NavigationEventListenerFlags.FAVICON">
+            <td>FAVICON</td>
+            <td>1</td>
+            <td><p>Enables <code>favicon</code> field in <a class='link' href='#NavigationState'>NavigationState</a>.</p>
+</td>
+        </tr></table>
+
 ### NavigationPhase {#NavigationPhase}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.web/navigation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/navigation.fidl;l=141)*
+*Defined in [fuchsia.web/navigation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/navigation.fidl;l=146)*
 
 <p>Identifies a navigation phase.</p>
 
@@ -2951,7 +2980,7 @@ yet, so it is not too late to cancel it.</p>
                 <code>string</code>[<code><a class='link' href='#MAX'>MAX</a></code>]</td>
             <td></td>
         </tr><tr id="NavigationId">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/navigation.fidl;l=138">NavigationId</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.web/navigation.fidl;l=143">NavigationId</a></td>
             <td>
                 <code>uint64</code></td>
             <td><p>Unique identifier of a navigation. Can be used to correlate different phases for the
