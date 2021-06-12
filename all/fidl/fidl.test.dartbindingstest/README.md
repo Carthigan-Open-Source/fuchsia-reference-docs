@@ -861,6 +861,38 @@
 
 ## **STRUCTS**
 
+### ChannelWithDefaultRights {#ChannelWithDefaultRights}
+*Defined in [fidl.test.dartbindingstest/bindings_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/dart_bindings_test/fidl/bindings_test.test.fidl;l=168)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ChannelWithDefaultRights.c">
+            <td><code>c</code></td>
+            <td>
+                <code>handle&lt;channel&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### ChannelWithReducedRights {#ChannelWithReducedRights}
+*Defined in [fidl.test.dartbindingstest/bindings_test.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/dart_bindings_test/fidl/bindings_test.test.fidl;l=172)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ChannelWithReducedRights.c">
+            <td><code>c</code></td>
+            <td>
+                <code>handle&lt;channel&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### EmptyStruct {#EmptyStruct}
 *Defined in [fidl.test.dartbindingstest/conformance.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/dart_bindings_test/fidl/conformance.test.fidl;l=7)*
 
