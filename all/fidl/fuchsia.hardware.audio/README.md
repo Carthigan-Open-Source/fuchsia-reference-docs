@@ -504,7 +504,7 @@ protocol channel and retry.</p>
         </tr></table>
 
 ## RingBuffer {#RingBuffer}
-*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=73)*
+*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=85)*
 
 <p>For an overview see
 <a href="//docs/concepts/drivers/driver_interfaces/audio_streaming.md">Audio Driver Streaming Interface</a></p>
@@ -1161,7 +1161,7 @@ additional bits will be ignored.</p>
 </table>
 
 ### RingBufferPositionInfo {#RingBufferPositionInfo}
-*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=52)*
+*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=63)*
 
 
 
@@ -1171,9 +1171,10 @@ additional bits will be ignored.</p>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
             </td>
-            <td><p>The driver's best estimate of the time at which the playback/capture pointer reached the
-position indicated by <code>position</code>.
-external_delay impact should not be incorporated into 'timestamp'.</p>
+            <td><p>The driver's best estimate of the time (in the CLOCK_MONOTONIC timeline) at which the
+playback/capture pointer reached the position indicated by <code>position</code>.
+external_delay impact should not be incorporated into 'timestamp'.
+turn_on_delay impact should not be incorporated into 'timestamp'.</p>
 </td>
             <td>No default</td>
         </tr><tr id="RingBufferPositionInfo.position">
@@ -1189,7 +1190,7 @@ external_delay impact should not be incorporated into 'timestamp'.</p>
 </table>
 
 ### RingBuffer_GetVmo_Response {#RingBuffer_GetVmo_Response}
-*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=100)*
+*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=112)*
 
 
 
@@ -1312,7 +1313,7 @@ Type: <code>uint8</code>
 ### GetVmoError {#GetVmoError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=63)*
+*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=75)*
 
 
 
@@ -1562,8 +1563,9 @@ Must be included.</p>
 ### RingBufferProperties {#RingBufferProperties}
 
 
-*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=9)*
+*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=10)*
 
+<p>Properties of the ring buffer. These values don't change once the ring buffer is created.</p>
 
 
 <table>
@@ -1574,9 +1576,9 @@ Must be included.</p>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
             </td>
-            <td><p>The driver's best estimate of the external delay (in nanoseconds) present in the
-presentation pipeline for the chosen format. When precisely synchronizing presentation
-across multiple entities (e.g. devices), the external delay should be taken into account.</p>
+            <td><p>The driver's best estimate of the external delay present in the presentation pipeline for
+the chosen format. When precisely synchronizing presentation across multiple entities
+(e.g. devices), the external delay should be taken into account.</p>
 </td>
         </tr><tr id="RingBufferProperties.fifo_depth">
             <td>2</td>
@@ -1620,6 +1622,21 @@ in this API.</p>
             <td><p>When set to true, indicates that clients need to make sure that their data has been flushed
 all the way to physical memory (in the case of playback) or that their view of the ring
 buffer will need to be invalidated before read (in the case of capture).</p>
+</td>
+        </tr><tr id="RingBufferProperties.turn_on_delay">
+            <td>4</td>
+            <td><code>turn_on_delay</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
+            </td>
+            <td><p>The driver's best estimate of the amount of time it takes the hardware to actually start
+playback/capture after a <code>Start</code> command is completed as defined by the returned
+<code>start_time</code>.
+It may take some time for the hardware to get into fully operational mode, for example due
+a power state change or communication delays within the driver's multiple hardware entities
+as in a Bluetooth driver. This delay must be taken into account if not getting the initial
+audio samples played or captured is not acceptable. If not included, turn_on_delay is
+considered 0.</p>
 </td>
         </tr></table>
 
@@ -1837,7 +1854,7 @@ system wide entity. Must be included.</p>
         </tr></table>
 
 ### RingBuffer_GetVmo_Result {#RingBuffer_GetVmo_Result}
-*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=100)*
+*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=112)*
 
 
 <table>
