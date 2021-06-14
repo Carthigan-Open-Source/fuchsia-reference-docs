@@ -179,9 +179,9 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr id="AddressParameters.intial_properties">
+    <tr id="AddressParameters.initial_properties">
             <td>1</td>
-            <td><code>intial_properties</code></td>
+            <td><code>initial_properties</code></td>
             <td>
                 <code><a class='link' href='#AddressProperties'>AddressProperties</a></code>
             </td>
