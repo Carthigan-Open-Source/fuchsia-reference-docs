@@ -10,7 +10,6 @@ Command | Description
 [gen-cargo](cmd/gen-cargo.md) | generate symlinks to Rust Cargo.toml output files
 [grep](cmd/grep.md) | print lines in the Fuchsia and Zircon sources matching the given pattern
 [lint](cmd/lint.md) | runs source linters on modified files
-[make-integration-patch](cmd/make-integration-patch.md) | Creates an integration CL to test other CLs in the global integration commit queue.
 [pending-commits](cmd/pending-commits.md) | view commits not yet published to global integration
 [regen-goldens](cmd/regen-goldens.md) | regenerates golden files in the source tree
 [rustfmt](cmd/rustfmt.md) | format Rust code
