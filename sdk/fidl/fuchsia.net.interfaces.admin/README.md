@@ -6,11 +6,9 @@
 ## **PROTOCOLS**
 
 ## AddressStateProvider {#AddressStateProvider}
-*Defined in [fuchsia.net.interfaces.admin/address.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces.admin/address.fidl;l=101)*
+*Defined in [fuchsia.net.interfaces.admin/address.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces.admin/address.fidl;l=98)*
 
 <p>Offers state information about an IP address.</p>
-<p>Closing the channel will cause the IP address to be removed from the
-interface.</p>
 
 ### OnAddressRemoved {#AddressStateProvider.OnAddressRemoved}
 
@@ -172,7 +170,7 @@ Type: <code>uint32</code>
 ### AddressParameters {#AddressParameters}
 
 
-*Defined in [fuchsia.net.interfaces.admin/address.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces.admin/address.fidl;l=137)*
+*Defined in [fuchsia.net.interfaces.admin/address.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.net.interfaces.admin/address.fidl;l=134)*
 
 <p>Address assignment parameters.</p>
 
@@ -215,7 +213,9 @@ detailed in
             </td>
             <td><p>A handle to an <code>AddressStateProvider</code> channel.</p>
 <p>Used for exchanging state information about the address.</p>
-<p>Optional field.</p>
+<p>Optional field. If provided, the lifetime of the address is tied to the
+lifetime of the channel; closing the channel causes the address to be
+removed.</p>
 </td>
         </tr></table>
 
