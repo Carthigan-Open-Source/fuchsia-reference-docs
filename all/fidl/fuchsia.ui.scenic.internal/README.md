@@ -260,8 +260,8 @@ contention. Clients may use the timing of this event to begin their
 rendering work, using the information returned to inform their
 scheduling decsisions.</p>
 <ul>
-<li>response <code>present_tokens</code> the number of present tokens returned to the
-client so that the client can call <a class='link' href='#Present'>Present</a> further times.</li>
+<li>response <code>num_presents_returned</code> the number of additional <a class='link' href='#Present'>Present</a> calls allowed to
+the client so that they can call <a class='link' href='#Present'>Present</a> further times.</li>
 <li>response <code>future_presentation_infos</code> information about future
 presentation and latch times.</li>
 </ul>
@@ -277,7 +277,7 @@ presentation and latch times.</li>
                 <code><a class='link' href='#Error'>Error</a></code>
             </td>
         </tr><tr>
-            <td><code>present_tokens</code></td>
+            <td><code>num_presents_returned</code></td>
             <td>
                 <code>uint32</code>
             </td>
@@ -296,14 +296,14 @@ presentation and latch times.</li>
 are ignored and the channel is closed. If the execution is completed successfully,
 <a class='link' href='#OnPresentProcessed'>OnPresentProcessed</a> emits NO_ERROR along with other parameters.</p>
 <p>The client may only call <a class='link' href='#Present'>Present</a> when they have a non-zero number
-of &quot;present tokens&quot;, which are tracked by the server. The server may
+of <code>num_presents_returned</code>, which are tracked by the server. The server may
 increment the counter when it fires the <a class='link' href='#OnPresentProcessed'>OnPresentProcessed</a> event, which
-informs the client when it receives additional tokens. Each <a class='link' href='#Present'>Present</a>
-call uses one &quot;present token&quot; and decrements the server count by one. If
-the client calls <a class='link' href='#Present'>Present</a> when no tokens remain, it will return
+informs the client when it receives additional <a class='link' href='#Present'>Present</a> allowance. Each <a class='link' href='#Present'>Present</a>
+call uses one of <code>num_presents_returned</code> and decrements the server count by one. If
+the client calls <a class='link' href='#Present'>Present</a> when no <a class='link' href='#Present'>Present</a> allowance remain, it will return
 <code>NO_PRESENTS_REMAINING</code>.</p>
 <p>The client should assume that prior to receiving any <a class='link' href='#OnPresentProcessed'>OnPresentProcessed</a>
-events, they have one present token.</p>
+events, they have one <a class='link' href='#Present'>Present</a> allowance.</p>
 <p>Every <a class='link' href='#Present'>Present</a> call results in one <a class='link' href='#OnPresentProcessed'>OnPresentProcessed</a> event, and one
 <a class='link' href='#OnFramePresented'>OnFramePresented</a> event, typically in that order.</p>
 <p>When the commands flushed by <a class='link' href='#Present'>Present</a> make it to display, an
@@ -908,7 +908,7 @@ Flatland channel to be closed.</p>
         </tr><tr id="Error.NO_PRESENTS_REMAINING">
             <td><code>NO_PRESENTS_REMAINING</code></td>
             <td><code>2</code></td>
-            <td><p>Indicates that <code>present_tokens</code> field was not properly processed and the client queued more
+            <td><p>Indicates that <code>num_presents_returned</code> field was not properly processed and the client queued more
 <a class='link' href='#Present'>Present</a>s than allowed.</p>
 </td>
         </tr><tr id="Error.BAD_HANGING_GET">
