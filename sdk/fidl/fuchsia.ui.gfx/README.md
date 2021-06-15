@@ -875,67 +875,6 @@ resource must be a float32, and <code>value</code> is ignored.</p>
         </tr>
 </table>
 
-### Hit {#Hit}
-*Defined in [fuchsia.ui.gfx/hit.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/hit.fidl;l=16)*
-
-<p>Describes where a hit occurred within the content of a node tagged
-by this session.</p>
-<p>To compute the point of intersection within the node's local coordinate
-system, perform the following calculation using the ray which was
-originally passed to <code>Session.HitTest()</code>.</p>
-<p>hit_point = ray.origin + (hit.distance * ray.direction)
-local_point = hit.inverse_transform * hit_point</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Hit.tag_value">
-            <td><code>tag_value</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>The node's tag value.</p>
-</td>
-            <td>No default</td>
-        </tr><tr id="Hit.ray_origin">
-            <td><code>ray_origin</code></td>
-            <td>
-                <code><a class='link' href='#vec4'>vec4</a></code>
-            </td>
-            <td><p>The origin of the ray that was used for the hit test, in the hit
-node's coordinate system.</p>
-</td>
-            <td>No default</td>
-        </tr><tr id="Hit.ray_direction">
-            <td><code>ray_direction</code></td>
-            <td>
-                <code><a class='link' href='#vec4'>vec4</a></code>
-            </td>
-            <td><p>The direction of the ray that was used for the hit test, in the hit
-node's coordinate system.</p>
-</td>
-            <td>No default</td>
-        </tr><tr id="Hit.inverse_transform">
-            <td><code>inverse_transform</code></td>
-            <td>
-                <code><a class='link' href='#mat4'>mat4</a></code>
-            </td>
-            <td><p>The inverse transformation matrix which maps the coordinate system of
-the node at which the hit test was initiated into the local coordinate
-system of the node which was hit.</p>
-</td>
-            <td>No default</td>
-        </tr><tr id="Hit.distance">
-            <td><code>distance</code></td>
-            <td>
-                <code>float32</code>
-            </td>
-            <td><p>The distance from the ray's origin to the closest point of intersection
-in multiples of the ray's direction vector.</p>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### ImageArgs {#ImageArgs}
 *Defined in [fuchsia.ui.gfx/resources.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.gfx/resources.fidl;l=98)*
 
