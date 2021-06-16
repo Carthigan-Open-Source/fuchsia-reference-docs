@@ -1399,10 +1399,6 @@ toc:
     path: /reference/fidl/fuchsia.router.config
   - title: fuchsia.samplertestcontroller
     path: /reference/fidl/fuchsia.samplertestcontroller
-  - title: fuchsia.scenic.allocation
-    path: /reference/fidl/fuchsia.scenic.allocation
-  - title: fuchsia.scenic.scheduling
-    path: /reference/fidl/fuchsia.scenic.scheduling
   - title: fuchsia.scenic.snapshot
     path: /reference/fidl/fuchsia.scenic.snapshot
   - title: fuchsia.scheduler
@@ -1529,6 +1525,8 @@ toc:
     path: /reference/fidl/fuchsia.ui.app
   - title: fuchsia.ui.brightness
     path: /reference/fidl/fuchsia.ui.brightness
+  - title: fuchsia.ui.composition
+    path: /reference/fidl/fuchsia.ui.composition
   - title: fuchsia.ui.display
     path: /reference/fidl/fuchsia.ui.display
   - title: fuchsia.ui.focus

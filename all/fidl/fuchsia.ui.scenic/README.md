@@ -206,7 +206,7 @@ presented simultaenously, and are therefore no longer in flight.</p>
     <tr>
             <td><code>frame_presented_info</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.scenic.scheduling/'>fuchsia.scenic.scheduling</a>/<a class='link' href='../fuchsia.scenic.scheduling/#FramePresentedInfo'>FramePresentedInfo</a></code>
+                <code><a class='link' href='../fuchsia.ui.composition/'>fuchsia.ui.composition</a>/<a class='link' href='../fuchsia.ui.composition/#FramePresentedInfo'>FramePresentedInfo</a></code>
             </td>
         </tr></table>
 
@@ -362,7 +362,7 @@ what arguments are passed in and their role.</p>
     <tr>
             <td><code>request_presentation_times_info</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.scenic.scheduling/'>fuchsia.scenic.scheduling</a>/<a class='link' href='../fuchsia.scenic.scheduling/#FuturePresentationTimes'>FuturePresentationTimes</a></code>
+                <code><a class='link' href='../fuchsia.ui.composition/'>fuchsia.ui.composition</a>/<a class='link' href='../fuchsia.ui.composition/#FuturePresentationTimes'>FuturePresentationTimes</a></code>
             </td>
         </tr></table>
 
@@ -419,7 +419,7 @@ displayed at a given <code>presentation_time</code>, they should aim to have all
     <tr>
             <td><code>request_presentation_times_info</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.scenic.scheduling/'>fuchsia.scenic.scheduling</a>/<a class='link' href='../fuchsia.scenic.scheduling/#FuturePresentationTimes'>FuturePresentationTimes</a></code>
+                <code><a class='link' href='../fuchsia.ui.composition/'>fuchsia.ui.composition</a>/<a class='link' href='../fuchsia.ui.composition/#FuturePresentationTimes'>FuturePresentationTimes</a></code>
             </td>
         </tr></table>
 

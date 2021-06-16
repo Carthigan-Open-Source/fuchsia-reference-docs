@@ -1189,7 +1189,7 @@ driver and device have agreed upon.</p>
         </tr><tr>
             <td><code>scenic_allocator</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.scenic.allocation/'>fuchsia.scenic.allocation</a>/<a class='link' href='../fuchsia.scenic.allocation/#Allocator'>Allocator</a></code>
+                <code><a class='link' href='../fuchsia.ui.composition/'>fuchsia.ui.composition</a>/<a class='link' href='../fuchsia.ui.composition/#Allocator'>Allocator</a></code>
             </td>
         </tr></table>
 

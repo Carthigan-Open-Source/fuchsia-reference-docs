@@ -403,6 +403,9 @@ This is because the surface for the daemon API needs to be slightly different:</
 in the diagnostics bridge) and have different evolution paths - for example, the daemon may
 eventually support multi-target log streaming.</li>
 </ol>
+<p>If the target field is a nodename or log session identifier (e.g. &quot;ffx_daemon&quot;),
+then cached logs will be returned for that target even if the target is
+currently offline.</p>
 
 #### Request
 <table>
@@ -1018,7 +1021,7 @@ bootloader.</p>
 </table>
 
 ### Daemon_ConnectToService_Response {#Daemon_ConnectToService_Response}
-*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=156)*
+*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=160)*
 
 
 
@@ -1061,7 +1064,7 @@ bootloader.</p>
 </table>
 
 ### Daemon_GetTarget_Response {#Daemon_GetTarget_Response}
-*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=142)*
+*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=146)*
 
 
 
@@ -1086,7 +1089,7 @@ bootloader.</p>
 </table>
 
 ### Daemon_StreamDiagnostics_Response {#Daemon_StreamDiagnostics_Response}
-*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=130)*
+*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=134)*
 
 
 
@@ -1395,6 +1398,10 @@ Type: <code>uint32</code>
             <td><code>NO_STREAM_FOR_TARGET</code></td>
             <td><code>5</code></td>
             <td></td>
+        </tr><tr id="DiagnosticsStreamError.NO_MATCHING_OFFLINE_TARGETS">
+            <td><code>NO_MATCHING_OFFLINE_TARGETS</code></td>
+            <td><code>6</code></td>
+            <td></td>
         </tr></table>
 
 ### FastbootError {#FastbootError}
@@ -1622,7 +1629,7 @@ Type: <code>uint32</code>
 ### DaemonDiagnosticsStreamParameters {#DaemonDiagnosticsStreamParameters}
 
 
-*Defined in [fuchsia.developer.bridge/diagnostics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/diagnostics.fidl;l=31)*
+*Defined in [fuchsia.developer.bridge/diagnostics.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/diagnostics.fidl;l=34)*
 
 
 
@@ -1857,7 +1864,7 @@ port number has been set.</p>
         </tr></table>
 
 ### Daemon_ConnectToService_Result {#Daemon_ConnectToService_Result}
-*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=156)*
+*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=160)*
 
 
 <table>
@@ -1933,7 +1940,7 @@ port number has been set.</p>
         </tr></table>
 
 ### Daemon_GetTarget_Result {#Daemon_GetTarget_Result}
-*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=142)*
+*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=146)*
 
 
 <table>
@@ -1971,7 +1978,7 @@ port number has been set.</p>
         </tr></table>
 
 ### Daemon_StreamDiagnostics_Result {#Daemon_StreamDiagnostics_Result}
-*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=130)*
+*Defined in [fuchsia.developer.bridge/daemon.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/daemon.fidl;l=134)*
 
 
 <table>
