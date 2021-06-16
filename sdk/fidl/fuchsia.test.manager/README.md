@@ -110,6 +110,9 @@ controller is also used to control the execution of the test suite.</p>
 
 ### Build {#RunBuilder.Build}
 
+<p>Build and schedule the run.</p>
+<p>This runs all suites added with their respective filters and closes the
+channel once it is done.</p>
 
 #### Request
 <table>
@@ -651,7 +654,7 @@ Test runners will decide how to pass these arguments to tests.</p>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
             </td>
-            <td><p>Timeout for the entire suite.</p>
+            <td><p>Timeout in seconds for the entire suite.</p>
 </td>
         </tr><tr id="RunOptions.case_filters_to_run">
             <td>5</td>
