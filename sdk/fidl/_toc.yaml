@@ -59,6 +59,8 @@ toc:
     path: /reference/fidl/fuchsia.bluetooth.host
   - title: fuchsia.bluetooth.le
     path: /reference/fidl/fuchsia.bluetooth.le
+  - title: fuchsia.bluetooth.rfcomm.test
+    path: /reference/fidl/fuchsia.bluetooth.rfcomm.test
   - title: fuchsia.bluetooth.snoop
     path: /reference/fidl/fuchsia.bluetooth.snoop
   - title: fuchsia.bluetooth.sys
