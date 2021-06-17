@@ -737,6 +737,8 @@ toc:
     path: /reference/fidl/fuchsia.bluetooth.internal.a2dp
   - title: fuchsia.bluetooth.le
     path: /reference/fidl/fuchsia.bluetooth.le
+  - title: fuchsia.bluetooth.rfcomm.test
+    path: /reference/fidl/fuchsia.bluetooth.rfcomm.test
   - title: fuchsia.bluetooth.snoop
     path: /reference/fidl/fuchsia.bluetooth.snoop
   - title: fuchsia.bluetooth.sys

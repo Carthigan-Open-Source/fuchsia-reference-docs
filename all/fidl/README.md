@@ -1480,6 +1480,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.bluetooth.rfcomm.test/index">fuchsia.bluetooth.rfcomm.test</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.bluetooth.snoop/index">fuchsia.bluetooth.snoop</a></td>
     <td></td>
 </tr>
