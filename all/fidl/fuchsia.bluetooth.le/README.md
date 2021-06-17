@@ -64,7 +64,7 @@ stop advertising. If the system internally stops advertising for any reason, the
 closed to communicate this to the client.</p>
 
 ## Central {#Central}
-*Defined in [fuchsia.bluetooth.le/central.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/central.fidl;l=93)*
+*Defined in [fuchsia.bluetooth.le/central.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/central.fidl;l=92)*
 
 
 ### Connect {#Central.Connect}

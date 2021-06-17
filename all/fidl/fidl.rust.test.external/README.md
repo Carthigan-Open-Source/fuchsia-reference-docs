@@ -242,6 +242,52 @@
 
 
 
+## **ENUMS**
+
+### FlexibleAnimal {#FlexibleAnimal}
+Type: <code>int32</code>
+
+*Defined in [fidl.rust.test.external/data_types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/rust/external_tests/data_types.test.fidl;l=25)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="FlexibleAnimal.DOG">
+            <td><code>DOG</code></td>
+            <td><code>0</code></td>
+            <td></td>
+        </tr><tr id="FlexibleAnimal.CAT">
+            <td><code>CAT</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr><tr id="FlexibleAnimal.FROG">
+            <td><code>FROG</code></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr></table>
+
+### StrictAnimal {#StrictAnimal}
+Type: <code>int32</code>
+
+*Defined in [fidl.rust.test.external/data_types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/rust/external_tests/data_types.test.fidl;l=19)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="StrictAnimal.DOG">
+            <td><code>DOG</code></td>
+            <td><code>0</code></td>
+            <td></td>
+        </tr><tr id="StrictAnimal.CAT">
+            <td><code>CAT</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr><tr id="StrictAnimal.FROG">
+            <td><code>FROG</code></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr></table>
+
 
 
 
@@ -268,6 +314,52 @@
         </tr></table>
 
 
+
+## **BITS**
+
+### FlexibleButtons {#FlexibleButtons}
+Type: <code>uint32</code>
+
+*Defined in [fidl.rust.test.external/data_types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/rust/external_tests/data_types.test.fidl;l=13)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="FlexibleButtons.PLAY">
+            <td>PLAY</td>
+            <td>1</td>
+            <td></td>
+        </tr><tr id="FlexibleButtons.PAUSE">
+            <td>PAUSE</td>
+            <td>2</td>
+            <td></td>
+        </tr><tr id="FlexibleButtons.STOP">
+            <td>STOP</td>
+            <td>4</td>
+            <td></td>
+        </tr></table>
+
+### StrictButtons {#StrictButtons}
+Type: <code>uint32</code>
+
+*Defined in [fidl.rust.test.external/data_types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/rust/external_tests/data_types.test.fidl;l=7)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="StrictButtons.PLAY">
+            <td>PLAY</td>
+            <td>1</td>
+            <td></td>
+        </tr><tr id="StrictButtons.PAUSE">
+            <td>PAUSE</td>
+            <td>2</td>
+            <td></td>
+        </tr><tr id="StrictButtons.STOP">
+            <td>STOP</td>
+            <td>4</td>
+            <td></td>
+        </tr></table>
 
 
 
