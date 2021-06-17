@@ -38,7 +38,7 @@ cause both this channel and the Flatland channel to be closed.</p>
         </tr></table>
 
 ## Flatland {#Flatland}
-*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl;l=215)*
+*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl;l=213)*
 
 <p>Each Flatland instance contains a Graph, which consists of a set of objects, and the
 relationships between those objects. The client can specify a subset of those objects
@@ -93,7 +93,7 @@ function will fail unless all clients of the specified BufferCollection have set
 constraints.</p>
 <p>The Image must reference a valid VMO index and must have ImageProperties that fall within
 the constraints specified by the backing BufferCollection (i.e. width and height within a
-valid range, accepted pixel format, etc.)</p>
+valid range, etc.)</p>
 <p>Zero is not a valid Image id. All other values are valid, assuming they are not already in
 use for another piece of Content (see ReleaseImage() for more details).</p>
 
@@ -646,7 +646,7 @@ presented operations have been executed.</p>
         </tr></table>
 
 ## FlatlandDisplay {#FlatlandDisplay}
-*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl;l=512)*
+*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl;l=510)*
 
 <p>This API connects to the singleton &quot;primary display&quot;, and allows a tree of Flatland content to
 be attached underneath.  Only one FlatlandDisplay client connection is allowed at one time.</p>
@@ -768,7 +768,7 @@ with an empty array being returned if no compositors were found at all.</p>
 ## **STRUCTS**
 
 ### ContentId {#ContentId}
-*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl;l=147)*
+*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl;l=145)*
 
 <p>A user-defined identifier for a particular piece of Content. See Content creation functions
 (e.g. CreateLink(), CreateImage()) for more information.</p>
@@ -847,7 +847,7 @@ of lifecycle management.</p>
 </table>
 
 ### TransformId {#TransformId}
-*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl;l=141)*
+*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl;l=139)*
 
 <p>A user-defined identifier for a particular transform. See CreateTransform() and
 ReleaseTransform() for more information.</p>
@@ -980,21 +980,13 @@ uses the backing BufferCollection. See CreateImage() for more information.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr id="ImageProperties.width">
+    <tr id="ImageProperties.size">
             <td>1</td>
-            <td><code>width</code></td>
+            <td><code>size</code></td>
             <td>
-                <code>uint32</code>
+                <code><a class='link' href='../fuchsia.math/'>fuchsia.math</a>/<a class='link' href='../fuchsia.math/#SizeU'>SizeU</a></code>
             </td>
-            <td><p>The width of the Image in pixels.</p>
-</td>
-        </tr><tr id="ImageProperties.height">
-            <td>2</td>
-            <td><code>height</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>The height of the Image in pixels.</p>
+            <td><p>The size of the Image in pixels.</p>
 </td>
         </tr></table>
 
@@ -1057,7 +1049,7 @@ LayoutInfo.</p>
 ### PresentArgs {#PresentArgs}
 
 
-*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl;l=156)*
+*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl;l=154)*
 
 <p>Arguments passed into Present(). All arguments are optional, and if an
 argument is omitted Flatland will use a reasonable default, specified below.</p>
@@ -1130,7 +1122,7 @@ to be shown for at least one vsync interval.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_ACQUIRE_RELEASE_FENCE_COUNT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl;l=152">MAX_ACQUIRE_RELEASE_FENCE_COUNT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl;l=150">MAX_ACQUIRE_RELEASE_FENCE_COUNT</a></td>
             <td>
                     <code>16</code>
                 </td>
@@ -1146,7 +1138,7 @@ to be shown for at least one vsync interval.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="FuturePresentationInfos">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl;l=201">FuturePresentationInfos</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl;l=199">FuturePresentationInfos</a></td>
             <td>
                 <code>vector</code>[<code>8</code>]</td>
             <td><p>A user-defined identifier for future presentation info. A maximum of 8
