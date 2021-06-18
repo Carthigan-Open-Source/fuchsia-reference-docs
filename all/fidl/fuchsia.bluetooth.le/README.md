@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## AdvertisedPeripheral {#AdvertisedPeripheral}
-*Defined in [fuchsia.bluetooth.le/peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peripheral.fidl;l=91)*
+*Defined in [fuchsia.bluetooth.le/peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peripheral.fidl;l=92)*
 
 <p>Protocol that is valid for the duration of advertising. The caller can close
 the protocol to stop advertising. If the system internally stops advertising
@@ -57,14 +57,14 @@ connection and resume advertising (for flow control).</li>
     </table>
 
 ## AdvertisingHandle {#AdvertisingHandle}
-*Defined in [fuchsia.bluetooth.le/peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peripheral.fidl;l=84)*
+*Defined in [fuchsia.bluetooth.le/peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peripheral.fidl;l=85)*
 
 <p>Capability that is valid for the duration of advertising. The caller can close the handle to
 stop advertising. If the system internally stops advertising for any reason, the handle will be
 closed to communicate this to the client.</p>
 
 ## Central {#Central}
-*Defined in [fuchsia.bluetooth.le/central.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/central.fidl;l=92)*
+*Defined in [fuchsia.bluetooth.le/central.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/central.fidl;l=93)*
 
 
 ### Connect {#Central.Connect}
@@ -373,7 +373,7 @@ should generally filter results by at least one of <code>filter.service_uuids</c
 
 
 ## Connection {#Connection}
-*Defined in [fuchsia.bluetooth.le/peer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peer.fidl;l=89)*
+*Defined in [fuchsia.bluetooth.le/peer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peer.fidl;l=90)*
 
 <p>Protocol that represents the connection to a peer. This can be used to interact with GATT
 services and establish L2CAP channels.</p>
@@ -381,7 +381,7 @@ services and establish L2CAP channels.</p>
 channel results in a disconnection if no other clients hold a Connection to the same peer.</p>
 
 ## Peripheral {#Peripheral}
-*Defined in [fuchsia.bluetooth.le/peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peripheral.fidl;l=113)*
+*Defined in [fuchsia.bluetooth.le/peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peripheral.fidl;l=114)*
 
 
 ### Advertise {#Peripheral.Advertise}
@@ -524,7 +524,7 @@ initiated. In this case the <code>handle</code> will be closed.</li>
         </tr></table>
 
 ## ScanResultWatcher {#ScanResultWatcher}
-*Defined in [fuchsia.bluetooth.le/central.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/central.fidl;l=78)*
+*Defined in [fuchsia.bluetooth.le/central.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/central.fidl;l=79)*
 
 <p>Represents an active scan procedure. This protocol remains valid for the
 duration of a scan and can be used to obtain scan results. The client can
@@ -566,7 +566,7 @@ call to Watch().</li>
 ## **STRUCTS**
 
 ### AdvertisingDataDeprecated {#AdvertisingDataDeprecated}
-*Defined in [fuchsia.bluetooth.le/types_deprecated.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/types_deprecated.fidl;l=23)*
+*Defined in [fuchsia.bluetooth.le/types_deprecated.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/types_deprecated.fidl;l=24)*
 
 <p>Represents advertising and scan response data advertised by a broadcaster or peripheral.</p>
 
@@ -642,7 +642,7 @@ These are full URIs (they are encoded/decoded automatically)</p>
 </table>
 
 ### ManufacturerData {#ManufacturerData}
-*Defined in [fuchsia.bluetooth.le/advertising_data.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/advertising_data.fidl;l=31)*
+*Defined in [fuchsia.bluetooth.le/advertising_data.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/advertising_data.fidl;l=32)*
 
 <p>Entry in the <code>manufacturer_data</code> field of a <a class='link' href='#AdvertisingData'>AdvertisingData</a>.</p>
 
@@ -666,7 +666,7 @@ These are full URIs (they are encoded/decoded automatically)</p>
 </table>
 
 ### ManufacturerSpecificDataEntry {#ManufacturerSpecificDataEntry}
-*Defined in [fuchsia.bluetooth.le/types_deprecated.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/types_deprecated.fidl;l=16)*
+*Defined in [fuchsia.bluetooth.le/types_deprecated.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/types_deprecated.fidl;l=17)*
 
 
 
@@ -689,7 +689,7 @@ These are full URIs (they are encoded/decoded automatically)</p>
 </table>
 
 ### Peripheral_Advertise_Response {#Peripheral_Advertise_Response}
-*Defined in [fuchsia.bluetooth.le/peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peripheral.fidl;l=141)*
+*Defined in [fuchsia.bluetooth.le/peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peripheral.fidl;l=142)*
 
 
 
@@ -698,7 +698,7 @@ These are full URIs (they are encoded/decoded automatically)</p>
 </table>
 
 ### Peripheral_StartAdvertising_Response {#Peripheral_StartAdvertising_Response}
-*Defined in [fuchsia.bluetooth.le/peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peripheral.fidl;l=164)*
+*Defined in [fuchsia.bluetooth.le/peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peripheral.fidl;l=165)*
 
 
 
@@ -707,7 +707,7 @@ These are full URIs (they are encoded/decoded automatically)</p>
 </table>
 
 ### RemoteDevice {#RemoteDevice}
-*Defined in [fuchsia.bluetooth.le/types_deprecated.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/types_deprecated.fidl;l=54)*
+*Defined in [fuchsia.bluetooth.le/types_deprecated.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/types_deprecated.fidl;l=55)*
 
 <p>Represents a remote Bluetooth Low Energy device. A RemoteDevice can represent a central,
 broadcaster, or peripheral based on the API from which it was received.</p>
@@ -751,7 +751,7 @@ LE broadcaster role.</p>
 </table>
 
 ### ScanFilter {#ScanFilter}
-*Defined in [fuchsia.bluetooth.le/types_deprecated.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/types_deprecated.fidl;l=73)*
+*Defined in [fuchsia.bluetooth.le/types_deprecated.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/types_deprecated.fidl;l=74)*
 
 <p>Filter parameters for use during a scan. A discovered peripheral or broadcaster will be reported
 to applications only if it satisfies all of the provided filter parameters. Null fields will be
@@ -822,7 +822,7 @@ loss calculation;</li>
 </table>
 
 ### ServiceData {#ServiceData}
-*Defined in [fuchsia.bluetooth.le/advertising_data.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/advertising_data.fidl;l=25)*
+*Defined in [fuchsia.bluetooth.le/advertising_data.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/advertising_data.fidl;l=26)*
 
 <p>Entry in the <code>service_data</code> field of a <a class='link' href='#AdvertisingData'>AdvertisingData</a>.</p>
 
@@ -846,7 +846,7 @@ loss calculation;</li>
 </table>
 
 ### ServiceDataEntry {#ServiceDataEntry}
-*Defined in [fuchsia.bluetooth.le/types_deprecated.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/types_deprecated.fidl;l=10)*
+*Defined in [fuchsia.bluetooth.le/types_deprecated.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/types_deprecated.fidl;l=11)*
 
 
 
@@ -875,7 +875,7 @@ loss calculation;</li>
 ### AdvertisingModeHint {#AdvertisingModeHint}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.bluetooth.le/peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peripheral.fidl;l=35)*
+*Defined in [fuchsia.bluetooth.le/peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peripheral.fidl;l=36)*
 
 <p>A client can indicate the transmission rate of advertising packets by specifying a mode. The
 mode provides a hint to the system when configuring the controller with advertising interval and
@@ -910,7 +910,7 @@ on the coded PHY.</p>
 ### CentralError {#CentralError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.bluetooth.le/central.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/central.fidl;l=10)*
+*Defined in [fuchsia.bluetooth.le/central.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/central.fidl;l=11)*
 
 
 
@@ -940,7 +940,7 @@ Type: <code>uint32</code>
 ### PeripheralError {#PeripheralError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.bluetooth.le/peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peripheral.fidl;l=7)*
+*Defined in [fuchsia.bluetooth.le/peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peripheral.fidl;l=8)*
 
 
 
@@ -985,7 +985,7 @@ parameters.</p>
 ### AdvertisingData {#AdvertisingData}
 
 
-*Defined in [fuchsia.bluetooth.le/advertising_data.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/advertising_data.fidl;l=38)*
+*Defined in [fuchsia.bluetooth.le/advertising_data.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/advertising_data.fidl;l=39)*
 
 <p>Represents advertising and scan response data that are transmitted by a LE peripheral or
 broadcaster.</p>
@@ -1067,7 +1067,7 @@ for code-points used by the system to compress the scheme to save space in the p
 ### AdvertisingParameters {#AdvertisingParameters}
 
 
-*Defined in [fuchsia.bluetooth.le/peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peripheral.fidl;l=51)*
+*Defined in [fuchsia.bluetooth.le/peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peripheral.fidl;l=52)*
 
 <p>Represents the parameters for configuring advertisements.</p>
 
@@ -1129,7 +1129,7 @@ advertising.</p>
 ### ConnectionOptions {#ConnectionOptions}
 
 
-*Defined in [fuchsia.bluetooth.le/connection_options.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/connection_options.fidl;l=11)*
+*Defined in [fuchsia.bluetooth.le/connection_options.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/connection_options.fidl;l=12)*
 
 <p>Represents parameters that are set on a per-connection basis by FIDL protocols that create
 Low Energy connections.</p>
@@ -1162,7 +1162,7 @@ services that match this field. Otherwise, by default all available services are
 ### Filter {#Filter}
 
 
-*Defined in [fuchsia.bluetooth.le/central.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/central.fidl;l=26)*
+*Defined in [fuchsia.bluetooth.le/central.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/central.fidl;l=27)*
 
 <p>Filter parameters for use during a scan. A discovered peer only matches the
 filter if it satisfies all of the present filter parameters.</p>
@@ -1242,7 +1242,7 @@ obtained using the &quot;Path Loss Reporting&quot; feature.</p>
 ### Peer {#Peer}
 
 
-*Defined in [fuchsia.bluetooth.le/peer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peer.fidl;l=40)*
+*Defined in [fuchsia.bluetooth.le/peer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peer.fidl;l=41)*
 
 <p>Represents a Bluetooth Low Energy peer that may act in the broadcaster, peripheral, or central
 role. The peer's role depends on whether it is obtained from the Central or Peripheral protocol.</p>
@@ -1330,7 +1330,7 @@ was last updated (e.g. due to reception of an advertisement).</p>
 ### ScanData {#ScanData}
 
 
-*Defined in [fuchsia.bluetooth.le/peer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peer.fidl;l=11)*
+*Defined in [fuchsia.bluetooth.le/peer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peer.fidl;l=12)*
 
 <p>Information obtained from advertising and scan response data broadcast by a peer.</p>
 
@@ -1396,7 +1396,7 @@ https://www.bluetooth.com/specifications/assigned-numbers/uri-scheme-name-string
 ### ScanOptions {#ScanOptions}
 
 
-*Defined in [fuchsia.bluetooth.le/central.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/central.fidl;l=65)*
+*Defined in [fuchsia.bluetooth.le/central.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/central.fidl;l=66)*
 
 <p>Parameters used during a scan.</p>
 
@@ -1421,7 +1421,7 @@ reported can specify an empty filter.</p>
 ## **UNIONS**
 
 ### Peripheral_Advertise_Result {#Peripheral_Advertise_Result}
-*Defined in [fuchsia.bluetooth.le/peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peripheral.fidl;l=141)*
+*Defined in [fuchsia.bluetooth.le/peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peripheral.fidl;l=142)*
 
 
 <table>
@@ -1440,7 +1440,7 @@ reported can specify an empty filter.</p>
         </tr></table>
 
 ### Peripheral_StartAdvertising_Result {#Peripheral_StartAdvertising_Result}
-*Defined in [fuchsia.bluetooth.le/peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peripheral.fidl;l=164)*
+*Defined in [fuchsia.bluetooth.le/peripheral.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peripheral.fidl;l=165)*
 
 
 <table>
@@ -1466,7 +1466,7 @@ reported can specify an empty filter.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_MANUFACTURER_DATA_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/advertising_data.fidl;l=15">MAX_MANUFACTURER_DATA_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/advertising_data.fidl;l=16">MAX_MANUFACTURER_DATA_LENGTH</a></td>
             <td>
                     <code>252</code>
                 </td>
@@ -1474,7 +1474,7 @@ reported can specify an empty filter.</p>
             <td></td>
         </tr>
     <tr id="MAX_SERVICE_DATA_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/advertising_data.fidl;l=11">MAX_SERVICE_DATA_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/advertising_data.fidl;l=12">MAX_SERVICE_DATA_LENGTH</a></td>
             <td>
                     <code>252</code>
                 </td>
@@ -1482,7 +1482,7 @@ reported can specify an empty filter.</p>
             <td></td>
         </tr>
     <tr id="MAX_URI_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/advertising_data.fidl;l=22">MAX_URI_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/advertising_data.fidl;l=23">MAX_URI_LENGTH</a></td>
             <td>
                     <code>278</code>
                 </td>

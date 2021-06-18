@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## PointerEventListener {#PointerEventListener}
-*Defined in [fuchsia.ui.input.accessibility/accessibility.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input.accessibility/accessibility.fidl;l=62)*
+*Defined in [fuchsia.ui.input.accessibility/accessibility.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input.accessibility/accessibility.fidl;l=63)*
 
 <p>A PointerEventListener receives pointer events and decides to consume them
 or not.
@@ -61,7 +61,7 @@ behavior depends on how it was handled, please see EventHandling above.</p>
         </tr></table>
 
 ## PointerEventRegistry {#PointerEventRegistry}
-*Defined in [fuchsia.ui.input.accessibility/accessibility.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input.accessibility/accessibility.fidl;l=53)*
+*Defined in [fuchsia.ui.input.accessibility/accessibility.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input.accessibility/accessibility.fidl;l=54)*
 
 <p>PointerEventRegistration allows an accessibility service to register a
 pointer event listener, so that it can intercept pointer events before they
@@ -95,7 +95,7 @@ now, only one listener is allowed and the first to register is honored.</p>
 ### EventHandling {#EventHandling}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.input.accessibility/accessibility.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input.accessibility/accessibility.fidl;l=12)*
+*Defined in [fuchsia.ui.input.accessibility/accessibility.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input.accessibility/accessibility.fidl;l=13)*
 
 <p>Possible ways an accessibility listener can process pointer events.</p>
 
@@ -123,7 +123,7 @@ until the next UP event are to be sent for regular input dispatch.</p>
 ### PointerEvent {#PointerEvent}
 
 
-*Defined in [fuchsia.ui.input.accessibility/accessibility.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input.accessibility/accessibility.fidl;l=24)*
+*Defined in [fuchsia.ui.input.accessibility/accessibility.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.input.accessibility/accessibility.fidl;l=25)*
 
 <p>A PointerEvent is a privileged pointer event that has local view and global
 screen coordinates as well as some metadata about the event type.</p>

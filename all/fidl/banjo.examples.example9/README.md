@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Echo {#Echo}
-*Defined in [banjo.examples.example9/example9.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/example9.test.fidl;l=20)*
+*Defined in [banjo.examples.example9/example9.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/example9.test.fidl;l=21)*
 
 
 ### Echo32 {#Echo.Echo32}
@@ -158,7 +158,7 @@
 ## **STRUCTS**
 
 ### EchoMore {#EchoMore}
-*Defined in [banjo.examples.example9/example9.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/example9.test.fidl;l=14)*
+*Defined in [banjo.examples.example9/example9.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/example9.test.fidl;l=15)*
 
 
 
@@ -187,7 +187,7 @@
 ### EchoMe {#EchoMe}
 Type: <code>uint32</code>
 
-*Defined in [banjo.examples.example9/example9.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/example9.test.fidl;l=9)*
+*Defined in [banjo.examples.example9/example9.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/example9.test.fidl;l=10)*
 
 
 
@@ -214,7 +214,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="favorite_echo">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/example9.test.fidl;l=29">favorite_echo</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/example9.test.fidl;l=30">favorite_echo</a></td>
             
             <td></td>
         </tr>

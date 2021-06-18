@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Echo {#Echo}
-*Defined in [test.placeholders/placeholders.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/testing/fidl/placeholders.test.fidl;l=8)*
+*Defined in [test.placeholders/placeholders.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/testing/fidl/placeholders.test.fidl;l=9)*
 
 
 ### EchoString {#Echo.EchoString}

@@ -8,7 +8,7 @@
 ## **STRUCTS**
 
 ### Address {#Address}
-*Defined in [fuchsia.bluetooth/address.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/address.fidl;l=16)*
+*Defined in [fuchsia.bluetooth/address.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/address.fidl;l=17)*
 
 <p>Represents a 48-bit Bluetooth Device Address.</p>
 
@@ -34,7 +34,7 @@
 </table>
 
 ### Bool {#Bool}
-*Defined in [fuchsia.bluetooth/deprecated.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/deprecated.fidl;l=12)*
+*Defined in [fuchsia.bluetooth/deprecated.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/deprecated.fidl;l=13)*
 
 
 
@@ -50,7 +50,7 @@
 </table>
 
 ### DeviceClass {#DeviceClass}
-*Defined in [fuchsia.bluetooth/device_class.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/device_class.fidl;l=14)*
+*Defined in [fuchsia.bluetooth/device_class.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/device_class.fidl;l=15)*
 
 <p>The &quot;Class of Device/Service&quot; is a variable-format field that defines the category of a
 Bluetooth device. The bitfield is divided into segments called &quot;major service class&quot;,
@@ -72,7 +72,7 @@ https://www.bluetooth.com/specifications/assigned-numbers/baseband.</p>
 </table>
 
 ### Error {#Error}
-*Defined in [fuchsia.bluetooth/deprecated.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/deprecated.fidl;l=44)*
+*Defined in [fuchsia.bluetooth/deprecated.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/deprecated.fidl;l=45)*
 
 
 
@@ -102,7 +102,7 @@ https://www.bluetooth.com/specifications/assigned-numbers/baseband.</p>
 </table>
 
 ### HostId {#HostId}
-*Defined in [fuchsia.bluetooth/id.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/id.fidl;l=8)*
+*Defined in [fuchsia.bluetooth/id.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/id.fidl;l=9)*
 
 <p>64-bit unique value used by the system to identify host adapters.</p>
 
@@ -119,7 +119,7 @@ https://www.bluetooth.com/specifications/assigned-numbers/baseband.</p>
 </table>
 
 ### Int8 {#Int8}
-*Defined in [fuchsia.bluetooth/deprecated.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/deprecated.fidl;l=17)*
+*Defined in [fuchsia.bluetooth/deprecated.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/deprecated.fidl;l=18)*
 
 
 
@@ -135,7 +135,7 @@ https://www.bluetooth.com/specifications/assigned-numbers/baseband.</p>
 </table>
 
 ### PeerId {#PeerId}
-*Defined in [fuchsia.bluetooth/id.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/id.fidl;l=13)*
+*Defined in [fuchsia.bluetooth/id.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/id.fidl;l=14)*
 
 <p>64-bit unique value used by the system to identify peer devices.</p>
 
@@ -152,7 +152,7 @@ https://www.bluetooth.com/specifications/assigned-numbers/baseband.</p>
 </table>
 
 ### Status {#Status}
-*Defined in [fuchsia.bluetooth/deprecated.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/deprecated.fidl;l=62)*
+*Defined in [fuchsia.bluetooth/deprecated.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/deprecated.fidl;l=63)*
 
 
 
@@ -168,7 +168,7 @@ https://www.bluetooth.com/specifications/assigned-numbers/baseband.</p>
 </table>
 
 ### UInt16 {#UInt16}
-*Defined in [fuchsia.bluetooth/deprecated.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/deprecated.fidl;l=22)*
+*Defined in [fuchsia.bluetooth/deprecated.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/deprecated.fidl;l=23)*
 
 
 
@@ -184,7 +184,7 @@ https://www.bluetooth.com/specifications/assigned-numbers/baseband.</p>
 </table>
 
 ### Uuid {#Uuid}
-*Defined in [fuchsia.bluetooth/uuid.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/uuid.fidl;l=10)*
+*Defined in [fuchsia.bluetooth/uuid.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/uuid.fidl;l=11)*
 
 <p>Represents a Bluetooth UUID in its 128-bit canonical form. While the Bluetooth standard supports
 16- and 32-bit short form UUIDs over the wire, the Fuchsia FIDL libraries require all UUIDs to
@@ -210,7 +210,7 @@ be represented in their canonical 128-bit form.</p>
 ### AddressType {#AddressType}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.bluetooth/address.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/address.fidl;l=7)*
+*Defined in [fuchsia.bluetooth/address.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/address.fidl;l=8)*
 
 
 
@@ -230,7 +230,7 @@ Type: <code>uint8</code>
 ### Appearance {#Appearance}
 Type: <code>uint16</code>
 
-*Defined in [fuchsia.bluetooth/appearance.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/appearance.fidl;l=13)*
+*Defined in [fuchsia.bluetooth/appearance.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/appearance.fidl;l=14)*
 
 <p>Possible values for the LE Appearance property which describes the external
 appearance of a peer at a high level.
@@ -458,7 +458,7 @@ assigned numbers document may have additional entries.</p>
 ### ConnectionRole {#ConnectionRole}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.bluetooth/connection_role.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/connection_role.fidl;l=10)*
+*Defined in [fuchsia.bluetooth/connection_role.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/connection_role.fidl;l=11)*
 
 <p>Refers to the role of a Bluetooth device (local or peer) in a physical channel piconet. See
 <a href="/src/connectivity/bluetooth/docs/vocabulary.md">Bluetooth Vocabulary Guide</a> for more
@@ -483,7 +483,7 @@ information.</p>
 ### ErrorCode {#ErrorCode}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.bluetooth/deprecated.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/deprecated.fidl;l=27)*
+*Defined in [fuchsia.bluetooth/deprecated.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/deprecated.fidl;l=28)*
 
 
 
@@ -550,7 +550,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAJOR_DEVICE_CLASS_AUDIO_VIDEO">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/device_class.fidl;l=25">MAJOR_DEVICE_CLASS_AUDIO_VIDEO</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/device_class.fidl;l=26">MAJOR_DEVICE_CLASS_AUDIO_VIDEO</a></td>
             <td>
                     <code>1024</code>
                 </td>
@@ -558,7 +558,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
     <tr id="MAJOR_DEVICE_CLASS_COMPUTER">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/device_class.fidl;l=22">MAJOR_DEVICE_CLASS_COMPUTER</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/device_class.fidl;l=23">MAJOR_DEVICE_CLASS_COMPUTER</a></td>
             <td>
                     <code>256</code>
                 </td>
@@ -566,7 +566,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
     <tr id="MAJOR_DEVICE_CLASS_HEALTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/device_class.fidl;l=30">MAJOR_DEVICE_CLASS_HEALTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/device_class.fidl;l=31">MAJOR_DEVICE_CLASS_HEALTH</a></td>
             <td>
                     <code>2304</code>
                 </td>
@@ -574,7 +574,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
     <tr id="MAJOR_DEVICE_CLASS_IMAGING">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/device_class.fidl;l=27">MAJOR_DEVICE_CLASS_IMAGING</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/device_class.fidl;l=28">MAJOR_DEVICE_CLASS_IMAGING</a></td>
             <td>
                     <code>1536</code>
                 </td>
@@ -582,7 +582,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
     <tr id="MAJOR_DEVICE_CLASS_LAN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/device_class.fidl;l=24">MAJOR_DEVICE_CLASS_LAN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/device_class.fidl;l=25">MAJOR_DEVICE_CLASS_LAN</a></td>
             <td>
                     <code>768</code>
                 </td>
@@ -590,7 +590,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
     <tr id="MAJOR_DEVICE_CLASS_MASK">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/device_class.fidl;l=19">MAJOR_DEVICE_CLASS_MASK</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/device_class.fidl;l=20">MAJOR_DEVICE_CLASS_MASK</a></td>
             <td>
                     <code>7936</code>
                 </td>
@@ -599,7 +599,7 @@ Type: <code>uint32</code>
 </td>
         </tr>
     <tr id="MAJOR_DEVICE_CLASS_MISCELLANEOUS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/device_class.fidl;l=21">MAJOR_DEVICE_CLASS_MISCELLANEOUS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/device_class.fidl;l=22">MAJOR_DEVICE_CLASS_MISCELLANEOUS</a></td>
             <td>
                     <code>0</code>
                 </td>
@@ -607,7 +607,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
     <tr id="MAJOR_DEVICE_CLASS_PERIPHERAL">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/device_class.fidl;l=26">MAJOR_DEVICE_CLASS_PERIPHERAL</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/device_class.fidl;l=27">MAJOR_DEVICE_CLASS_PERIPHERAL</a></td>
             <td>
                     <code>1280</code>
                 </td>
@@ -615,7 +615,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
     <tr id="MAJOR_DEVICE_CLASS_PHONE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/device_class.fidl;l=23">MAJOR_DEVICE_CLASS_PHONE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/device_class.fidl;l=24">MAJOR_DEVICE_CLASS_PHONE</a></td>
             <td>
                     <code>512</code>
                 </td>
@@ -623,7 +623,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
     <tr id="MAJOR_DEVICE_CLASS_TOY">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/device_class.fidl;l=29">MAJOR_DEVICE_CLASS_TOY</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/device_class.fidl;l=30">MAJOR_DEVICE_CLASS_TOY</a></td>
             <td>
                     <code>2048</code>
                 </td>
@@ -631,7 +631,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
     <tr id="MAJOR_DEVICE_CLASS_UNCATEGORIZED">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/device_class.fidl;l=31">MAJOR_DEVICE_CLASS_UNCATEGORIZED</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/device_class.fidl;l=32">MAJOR_DEVICE_CLASS_UNCATEGORIZED</a></td>
             <td>
                     <code>7936</code>
                 </td>
@@ -639,7 +639,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
     <tr id="MAJOR_DEVICE_CLASS_WEARABLE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/device_class.fidl;l=28">MAJOR_DEVICE_CLASS_WEARABLE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/device_class.fidl;l=29">MAJOR_DEVICE_CLASS_WEARABLE</a></td>
             <td>
                     <code>1792</code>
                 </td>
@@ -647,7 +647,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
     <tr id="MAX_DEVICE_NAME_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/device_name.fidl;l=9">MAX_DEVICE_NAME_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/device_name.fidl;l=10">MAX_DEVICE_NAME_LENGTH</a></td>
             <td>
                     <code>248</code>
                 </td>
@@ -657,7 +657,7 @@ specifications (v5.2, Vol 4, Part E, 7.3.11 and Vol 3, Part C, 12.1).</p>
 </td>
         </tr>
     <tr id="UUID_STRING_REPRESENTATION_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/deprecated.fidl;l=69">UUID_STRING_REPRESENTATION_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/deprecated.fidl;l=70">UUID_STRING_REPRESENTATION_LENGTH</a></td>
             <td>
                     <code>36</code>
                 </td>
@@ -675,18 +675,18 @@ specifications (v5.2, Vol 4, Part E, 7.3.11 and Vol 3, Part C, 12.1).</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="DeviceName">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/device_name.fidl;l=12">DeviceName</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/device_name.fidl;l=13">DeviceName</a></td>
             <td>
                 <code>string</code>[<code><a class='link' href='#MAX_DEVICE_NAME_LENGTH'>MAX_DEVICE_NAME_LENGTH</a></code>]</td>
             <td><p>Alias for a Bluetooth device name.</p>
 </td>
         </tr><tr id="PeerIdString">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/deprecated.fidl;l=75">PeerIdString</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/deprecated.fidl;l=76">PeerIdString</a></td>
             <td>
                 <code>string</code>[<code>16</code>]</td>
             <td></td>
         </tr><tr id="UuidString">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/deprecated.fidl;l=72">UuidString</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth/deprecated.fidl;l=73">UuidString</a></td>
             <td>
                 <code>string</code>[<code><a class='link' href='#UUID_STRING_REPRESENTATION_LENGTH'>UUID_STRING_REPRESENTATION_LENGTH</a></code>]</td>
             <td></td>

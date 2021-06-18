@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Gpio {#Gpio}
-*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.gpio/gpio.fidl;l=22)*
+*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.gpio/gpio.fidl;l=23)*
 
 
 ### ConfigIn {#Gpio.ConfigIn}
@@ -241,7 +241,7 @@ the interpretation of &quot;function&quot; is platform dependent.</p>
         </tr></table>
 
 ## Gpio {#Gpio}
-*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gpio/gpio.fidl;l=17)*
+*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gpio/gpio.fidl;l=18)*
 
 
 ### ConfigIn {#Gpio.ConfigIn}
@@ -371,7 +371,7 @@ Return error if unable to set drive strength. actual_ds_ua is not set in this ca
 ## **STRUCTS**
 
 ### Gpio_ConfigIn_Response {#Gpio_ConfigIn_Response}
-*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gpio/gpio.fidl;l=19)*
+*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gpio/gpio.fidl;l=20)*
 
 
 
@@ -380,7 +380,7 @@ Return error if unable to set drive strength. actual_ds_ua is not set in this ca
 </table>
 
 ### Gpio_ConfigOut_Response {#Gpio_ConfigOut_Response}
-*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gpio/gpio.fidl;l=22)*
+*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gpio/gpio.fidl;l=23)*
 
 
 
@@ -389,7 +389,7 @@ Return error if unable to set drive strength. actual_ds_ua is not set in this ca
 </table>
 
 ### Gpio_Read_Response {#Gpio_Read_Response}
-*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gpio/gpio.fidl;l=25)*
+*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gpio/gpio.fidl;l=26)*
 
 
 
@@ -405,7 +405,7 @@ Return error if unable to set drive strength. actual_ds_ua is not set in this ca
 </table>
 
 ### Gpio_SetDriveStrength_Response {#Gpio_SetDriveStrength_Response}
-*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gpio/gpio.fidl;l=33)*
+*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gpio/gpio.fidl;l=34)*
 
 
 
@@ -421,7 +421,7 @@ Return error if unable to set drive strength. actual_ds_ua is not set in this ca
 </table>
 
 ### Gpio_Write_Response {#Gpio_Write_Response}
-*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gpio/gpio.fidl;l=28)*
+*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gpio/gpio.fidl;l=29)*
 
 
 
@@ -436,7 +436,7 @@ Return error if unable to set drive strength. actual_ds_ua is not set in this ca
 ### GpioFlags {#GpioFlags}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gpio/gpio.fidl;l=10)*
+*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gpio/gpio.fidl;l=11)*
 
 <p>Flags for <code>ConfigIn</code>.</p>
 
@@ -463,7 +463,7 @@ Type: <code>uint32</code>
 ### GpioPolarity {#GpioPolarity}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.gpio/gpio.fidl;l=16)*
+*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.gpio/gpio.fidl;l=17)*
 
 <p>Values for <code>SetPolarity</code>.</p>
 
@@ -486,7 +486,7 @@ Type: <code>uint32</code>
 ## **UNIONS**
 
 ### Gpio_ConfigIn_Result {#Gpio_ConfigIn_Result}
-*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gpio/gpio.fidl;l=19)*
+*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gpio/gpio.fidl;l=20)*
 
 
 <table>
@@ -505,7 +505,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Gpio_ConfigOut_Result {#Gpio_ConfigOut_Result}
-*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gpio/gpio.fidl;l=22)*
+*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gpio/gpio.fidl;l=23)*
 
 
 <table>
@@ -524,7 +524,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Gpio_Read_Result {#Gpio_Read_Result}
-*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gpio/gpio.fidl;l=25)*
+*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gpio/gpio.fidl;l=26)*
 
 
 <table>
@@ -543,7 +543,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Gpio_SetDriveStrength_Result {#Gpio_SetDriveStrength_Result}
-*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gpio/gpio.fidl;l=33)*
+*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gpio/gpio.fidl;l=34)*
 
 
 <table>
@@ -562,7 +562,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Gpio_Write_Result {#Gpio_Write_Result}
-*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gpio/gpio.fidl;l=28)*
+*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gpio/gpio.fidl;l=29)*
 
 
 <table>
@@ -588,7 +588,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="GPIO_NO_PULL">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.gpio/gpio.fidl;l=12">GPIO_NO_PULL</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.gpio/gpio.fidl;l=13">GPIO_NO_PULL</a></td>
             <td>
                     <code>2</code>
                 </td>
@@ -596,7 +596,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
     <tr id="GPIO_PULL_DOWN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.gpio/gpio.fidl;l=10">GPIO_PULL_DOWN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.gpio/gpio.fidl;l=11">GPIO_PULL_DOWN</a></td>
             <td>
                     <code>0</code>
                 </td>
@@ -605,7 +605,7 @@ Type: <code>uint32</code>
 </td>
         </tr>
     <tr id="GPIO_PULL_MASK">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.gpio/gpio.fidl;l=13">GPIO_PULL_MASK</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.gpio/gpio.fidl;l=14">GPIO_PULL_MASK</a></td>
             <td>
                     <code>3</code>
                 </td>
@@ -613,7 +613,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
     <tr id="GPIO_PULL_UP">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.gpio/gpio.fidl;l=11">GPIO_PULL_UP</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.gpio/gpio.fidl;l=12">GPIO_PULL_UP</a></td>
             <td>
                     <code>1</code>
                 </td>

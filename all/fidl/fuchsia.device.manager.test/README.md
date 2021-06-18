@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Metadata {#Metadata}
-*Defined in [fuchsia.device.manager.test/metadata.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/isolateddevmgr/metadata.test.fidl;l=13)*
+*Defined in [fuchsia.device.manager.test/metadata.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/isolateddevmgr/metadata.test.fidl;l=14)*
 
 <p>Protocol to query a driver's metadata. This is only used to test that the
 isolateddevmgr sends test metadata correctly to drivers.</p>
@@ -54,7 +54,7 @@ isolateddevmgr sends test metadata correctly to drivers.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="METADATA_MAX_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/isolateddevmgr/metadata.test.fidl;l=8">METADATA_MAX_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/isolateddevmgr/metadata.test.fidl;l=9">METADATA_MAX_SIZE</a></td>
             <td>
                     <code>4096</code>
                 </td>

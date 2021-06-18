@@ -33,7 +33,7 @@ https://github.com/llvm/llvm-project/blob/main/compiler-rt/lib/fuzzer/FuzzerRemo
 ## **PROTOCOLS**
 
 ## DataProvider {#DataProvider}
-*Defined in [fuchsia.fuzzer/fuzzer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuzzing/fidl/fuzzer.fidl;l=141)*
+*Defined in [fuchsia.fuzzer/fuzzer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuzzing/fidl/fuzzer.fidl;l=142)*
 
 <p>Splits the engine process's fuzzer test input between multiple remote processes.</p>
 <p>For traditional single-process fuzzers, the fuzzing engine generates a sequence of bytes known
@@ -85,7 +85,7 @@ data is available.</p>
     </table>
 
 ## Proxy {#Proxy}
-*Defined in [fuchsia.fuzzer/fuzzer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuzzing/fidl/fuzzer.fidl;l=65)*
+*Defined in [fuchsia.fuzzer/fuzzer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuzzing/fidl/fuzzer.fidl;l=66)*
 
 <p>Underlying transport for libFuzzer's FuzzerProxy interface on Fuchsia.</p>
 <p>This protocol provides methods that remote processes can use to register themselves, their
@@ -197,7 +197,7 @@ https://github.com/llvm/llvm-project/blob/main/compiler-rt/lib/fuzzer/FuzzerMoni
 
 
 ## RemoteDiagnostics {#RemoteDiagnostics}
-*Defined in [fuchsia.fuzzer/fuzzer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuzzing/fidl/fuzzer.fidl;l=113)*
+*Defined in [fuchsia.fuzzer/fuzzer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuzzing/fidl/fuzzer.fidl;l=114)*
 
 <p>Tear-off protocol for requesting diagnostics from a remote process.</p>
 <p>When handling errors, libFuzzer will request that the remote process print certain types of
@@ -249,7 +249,7 @@ standard output, which is either the engine process's stdout or logfile.</p>
 ### FuzzerError {#FuzzerError}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.fuzzer/fuzzer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuzzing/fidl/fuzzer.fidl;l=48)*
+*Defined in [fuchsia.fuzzer/fuzzer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuzzing/fidl/fuzzer.fidl;l=49)*
 
 
 
@@ -292,7 +292,7 @@ Type: <code>uint8</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_LABEL_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuzzing/fidl/fuzzer.fidl;l=124">MAX_LABEL_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuzzing/fidl/fuzzer.fidl;l=125">MAX_LABEL_SIZE</a></td>
             <td>
                     <code>128</code>
                 </td>
@@ -300,7 +300,7 @@ Type: <code>uint8</code>
             <td></td>
         </tr>
     <tr id="MAX_OPTIONS_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuzzing/fidl/fuzzer.fidl;l=43">MAX_OPTIONS_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuzzing/fidl/fuzzer.fidl;l=44">MAX_OPTIONS_SIZE</a></td>
             <td>
                     <code>64</code>
                 </td>
@@ -320,7 +320,7 @@ https://github.com/llvm/llvm-project/blob/main/compiler-rt/lib/fuzzer/FuzzerRemo
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="FuzzerProxiedOptions">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuzzing/fidl/fuzzer.fidl;l=44">FuzzerProxiedOptions</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuzzing/fidl/fuzzer.fidl;l=45">FuzzerProxiedOptions</a></td>
             <td>
                 <code>vector</code>[<code><a class='link' href='#MAX_OPTIONS_SIZE'>MAX_OPTIONS_SIZE</a></code>]</td>
             <td></td>

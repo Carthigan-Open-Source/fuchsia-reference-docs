@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## CrashReporter {#CrashReporter}
-*Defined in [fuchsia.exception.internal/crash_reporter.internal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/developer/forensics/exceptions/fidl/crash_reporter.internal.fidl;l=12)*
+*Defined in [fuchsia.exception.internal/crash_reporter.internal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/developer/forensics/exceptions/fidl/crash_reporter.internal.fidl;l=13)*
 
 <p>Internal protocol that allows exceptions.cmx to build crash reports and send them to the system
 crash reporter in an isolated process.</p>

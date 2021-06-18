@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## CrashReportsDirectoryMigrator {#CrashReportsDirectoryMigrator}
-*Defined in [fuchsia.feedback.internal/directory_migrator.internal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/developer/forensics/feedback/fidl/directory_migrator.internal.fidl;l=36)*
+*Defined in [fuchsia.feedback.internal/directory_migrator.internal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/developer/forensics/feedback/fidl/directory_migrator.internal.fidl;l=37)*
 
 <p>Protocol for getting handles to &quot;/data&quot; and &quot;/cache&quot; of crash_reports.cmx.</p>
 
@@ -35,7 +35,7 @@
         </tr></table>
 
 ## DirectoryMigrator {#DirectoryMigrator}
-*Defined in [fuchsia.feedback.internal/directory_migrator.internal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/developer/forensics/feedback/fidl/directory_migrator.internal.fidl;l=24)*
+*Defined in [fuchsia.feedback.internal/directory_migrator.internal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/developer/forensics/feedback/fidl/directory_migrator.internal.fidl;l=25)*
 
 <p>Protocol a Feedback protocol can compose so the serving component can expose handles to its
 &quot;/data&quot; and &quot;/cache&quot; for the explicit purpose of migrating data. The returned handles will have
@@ -74,7 +74,7 @@ and will be deleted after the merge has completed.</p>
         </tr></table>
 
 ## FeedbackDataDirectoryMigrator {#FeedbackDataDirectoryMigrator}
-*Defined in [fuchsia.feedback.internal/directory_migrator.internal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/developer/forensics/feedback/fidl/directory_migrator.internal.fidl;l=30)*
+*Defined in [fuchsia.feedback.internal/directory_migrator.internal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/developer/forensics/feedback/fidl/directory_migrator.internal.fidl;l=31)*
 
 <p>Protocol for getting handles to &quot;/data&quot; and &quot;/cache&quot; of feedback_data.cmx.</p>
 
@@ -103,7 +103,7 @@ and will be deleted after the merge has completed.</p>
         </tr></table>
 
 ## LastRebootDirectoryMigrator {#LastRebootDirectoryMigrator}
-*Defined in [fuchsia.feedback.internal/directory_migrator.internal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/developer/forensics/feedback/fidl/directory_migrator.internal.fidl;l=42)*
+*Defined in [fuchsia.feedback.internal/directory_migrator.internal.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/developer/forensics/feedback/fidl/directory_migrator.internal.fidl;l=43)*
 
 <p>Protocol for getting handles to &quot;/data&quot; and &quot;/cache&quot; of last_reboot.cm.</p>
 

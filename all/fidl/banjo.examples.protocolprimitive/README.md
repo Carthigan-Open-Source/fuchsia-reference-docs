@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## AsyncPrimitive {#AsyncPrimitive}
-*Defined in [banjo.examples.protocolprimitive/protocolprimitive.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/protocolprimitive.test.fidl;l=23)*
+*Defined in [banjo.examples.protocolprimitive/protocolprimitive.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/protocolprimitive.test.fidl;l=24)*
 
 
 ### Bool {#AsyncPrimitive.Bool}
@@ -329,7 +329,7 @@
         </tr></table>
 
 ## SynchronousPrimitive {#SynchronousPrimitive}
-*Defined in [banjo.examples.protocolprimitive/protocolprimitive.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/protocolprimitive.test.fidl;l=8)*
+*Defined in [banjo.examples.protocolprimitive/protocolprimitive.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/protocolprimitive.test.fidl;l=9)*
 
 
 ### Bool {#SynchronousPrimitive.Bool}

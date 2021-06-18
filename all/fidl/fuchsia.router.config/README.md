@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## RouterAdmin {#RouterAdmin}
-*Defined in [fuchsia.router.config/services.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.router.config/services.fidl;l=22)*
+*Defined in [fuchsia.router.config/services.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.router.config/services.fidl;l=23)*
 
 <p>RouterAdmin provides APIs for administering the router.</p>
 
@@ -870,7 +870,7 @@
         </tr></table>
 
 ## RouterState {#RouterState}
-*Defined in [fuchsia.router.config/services.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.router.config/services.fidl;l=91)*
+*Defined in [fuchsia.router.config/services.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.router.config/services.fidl;l=92)*
 
 <p>RouterState provide APIs for querying the router state.</p>
 
@@ -1581,7 +1581,7 @@
         </tr></table>
 
 ## RouterSystem {#RouterSystem}
-*Defined in [fuchsia.router.config/services.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.router.config/services.fidl;l=82)*
+*Defined in [fuchsia.router.config/services.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.router.config/services.fidl;l=83)*
 
 <p>RouterSystem provides APIs for managing features that are considered crytical for the system.
 For example, setting filter rules that come into effect on startup.</p>
@@ -1692,7 +1692,7 @@ For example, setting filter rules that come into effect on startup.</p>
 ## **STRUCTS**
 
 ### AddressPool {#AddressPool}
-*Defined in [fuchsia.router.config/lan.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.router.config/lan.fidl;l=20)*
+*Defined in [fuchsia.router.config/lan.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.router.config/lan.fidl;l=21)*
 
 <p>Range of addresses in the interface subnet available for DHCP assignment.</p>
 
@@ -1723,7 +1723,7 @@ For example, setting filter rules that come into effect on startup.</p>
 </table>
 
 ### Channel {#Channel}
-*Defined in [fuchsia.router.config/wireless.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.router.config/wireless.fidl;l=25)*
+*Defined in [fuchsia.router.config/wireless.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.router.config/wireless.fidl;l=26)*
 
 
 
@@ -1747,7 +1747,7 @@ For example, setting filter rules that come into effect on startup.</p>
 </table>
 
 ### DhcpReservation {#DhcpReservation}
-*Defined in [fuchsia.router.config/lan.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.router.config/lan.fidl;l=41)*
+*Defined in [fuchsia.router.config/lan.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.router.config/lan.fidl;l=42)*
 
 <p>DhcpReservation hold a mac to address DHCP association.</p>
 
@@ -1785,7 +1785,7 @@ For example, setting filter rules that come into effect on startup.</p>
 </table>
 
 ### DhcpServerConfig {#DhcpServerConfig}
-*Defined in [fuchsia.router.config/lan.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.router.config/lan.fidl;l=48)*
+*Defined in [fuchsia.router.config/lan.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.router.config/lan.fidl;l=49)*
 
 
 
@@ -1815,7 +1815,7 @@ For example, setting filter rules that come into effect on startup.</p>
 </table>
 
 ### DmzHost {#DmzHost}
-*Defined in [fuchsia.router.config/security.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.router.config/security.fidl;l=110)*
+*Defined in [fuchsia.router.config/security.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.router.config/security.fidl;l=111)*
 
 <p>DmzHost is a LAN host that receives all incoming tcp/udp packets that do not match any other rule.</p>
 
@@ -1853,7 +1853,7 @@ For example, setting filter rules that come into effect on startup.</p>
 </table>
 
 ### DnsForwarder {#DnsForwarder}
-*Defined in [fuchsia.router.config/dns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.router.config/dns.fidl;l=51)*
+*Defined in [fuchsia.router.config/dns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.router.config/dns.fidl;l=52)*
 
 <p>DNSForwarder the device DNS Forwarder configuration.</p>
 
@@ -1887,7 +1887,7 @@ For example, setting filter rules that come into effect on startup.</p>
 </table>
 
 ### DnsForwarderConfig {#DnsForwarderConfig}
-*Defined in [fuchsia.router.config/dns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.router.config/dns.fidl;l=37)*
+*Defined in [fuchsia.router.config/dns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.router.config/dns.fidl;l=38)*
 
 <p>DNSForwarderConfig is the device DNS Forwarder configuration.</p>
 
@@ -1912,7 +1912,7 @@ For example, setting filter rules that come into effect on startup.</p>
 </table>
 
 ### DnsForwarderEntry {#DnsForwarderEntry}
-*Defined in [fuchsia.router.config/dns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.router.config/dns.fidl;l=44)*
+*Defined in [fuchsia.router.config/dns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.router.config/dns.fidl;l=45)*
 
 <p>DNSForwarder entry is a name - address mapping.</p>
 
@@ -1943,7 +1943,7 @@ For example, setting filter rules that come into effect on startup.</p>
 </table>
 
 ### DnsResolverConfig {#DnsResolverConfig}
-*Defined in [fuchsia.router.config/dns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.router.config/dns.fidl;l=28)*
+*Defined in [fuchsia.router.config/dns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.router.config/dns.fidl;l=29)*
 
 <p>DnsResolverConfig is the device DNS Resolver configuration.</p>
 
@@ -1976,7 +1976,7 @@ For example, setting filter rules that come into effect on startup.</p>
 </table>
 
 ### DnsSearch {#DnsSearch}
-*Defined in [fuchsia.router.config/dns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.router.config/dns.fidl;l=9)*
+*Defined in [fuchsia.router.config/dns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.router.config/dns.fidl;l=10)*
 
 <p>DnsSearch is the device DNS search configuration.</p>
 
@@ -2002,7 +2002,7 @@ For example, setting filter rules that come into effect on startup.</p>
 </table>
 
 ### Error {#Error}
-*Defined in [fuchsia.router.config/services.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.router.config/services.fidl;l=15)*
+*Defined in [fuchsia.router.config/services.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.router.config/services.fidl;l=16)*
 
 
 
@@ -2025,7 +2025,7 @@ For example, setting filter rules that come into effect on startup.</p>
 </table>
 
 ### FilterRule {#FilterRule}
-*Defined in [fuchsia.router.config/security.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.router.config/security.fidl;l=57)*
+*Defined in [fuchsia.router.config/security.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.router.config/security.fidl;l=58)*
 
 <p>Filter rule is applied on the LAN side; it allows blocking traffic from LAN to WAN.
 Normally, all traffic from LAN to WAN is allowed. By applying filter rules, it is possible to
@@ -2058,7 +2058,7 @@ selectively block traffic from LAN devices to services on the WAN side.</p>
 </table>
 
 ### Id {#Id}
-*Defined in [fuchsia.router.config/common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.router.config/common.fidl;l=9)*
+*Defined in [fuchsia.router.config/common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.router.config/common.fidl;l=10)*
 
 <p>Represents a unique identifier for each element at specific version.
 eg. LIF, rules, reservations, clients, etc.</p>
@@ -2088,7 +2088,7 @@ value in the database, otherwise the change will be rejected.</p>
 </table>
 
 ### Ipv6PinHoleRule {#Ipv6PinHoleRule}
-*Defined in [fuchsia.router.config/security.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.router.config/security.fidl;l=100)*
+*Defined in [fuchsia.router.config/security.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.router.config/security.fidl;l=101)*
 
 <p>IPv6 firewall pinholes create a hole in the IPv6 firewall.
 It will allow traffic from source_address, destined to the indicated ports to pass
@@ -2142,7 +2142,7 @@ from WAN to LAN.</p>
 </table>
 
 ### Port {#Port}
-*Defined in [fuchsia.router.config/routercfg.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.router.config/routercfg.fidl;l=69)*
+*Defined in [fuchsia.router.config/routercfg.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.router.config/routercfg.fidl;l=70)*
 
 
 
@@ -2172,7 +2172,7 @@ from WAN to LAN.</p>
 </table>
 
 ### PortForwardingRule {#PortForwardingRule}
-*Defined in [fuchsia.router.config/security.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.router.config/security.fidl;l=66)*
+*Defined in [fuchsia.router.config/security.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.router.config/security.fidl;l=67)*
 
 <p>Port Forwarding allows remote (WAN) devices to connect to a service hosted on a LAN device.
 It forwards all WAN packets (or only those from the optional source_address), destined to any of
@@ -2240,7 +2240,7 @@ the incoming ports, to the target address and port. Target address must be on on
 </table>
 
 ### PortRange {#PortRange}
-*Defined in [fuchsia.router.config/security.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.router.config/security.fidl;l=28)*
+*Defined in [fuchsia.router.config/security.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.router.config/security.fidl;l=29)*
 
 
 
@@ -2263,7 +2263,7 @@ the incoming ports, to the target address and port. Target address must be on on
 </table>
 
 ### PortTriggerRule {#PortTriggerRule}
-*Defined in [fuchsia.router.config/security.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.router.config/security.fidl;l=88)*
+*Defined in [fuchsia.router.config/security.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.router.config/security.fidl;l=89)*
 
 <p>Port Triggering provides similar functionality to Port Forwarding. The difference is that it is
 the target device that enables the port forwarding functionality.
@@ -2320,7 +2320,7 @@ port on the target device.</p>
 </table>
 
 ### Radio {#Radio}
-*Defined in [fuchsia.router.config/wireless.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.router.config/wireless.fidl;l=31)*
+*Defined in [fuchsia.router.config/wireless.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.router.config/wireless.fidl;l=32)*
 
 
 
@@ -2350,7 +2350,7 @@ port on the target device.</p>
 </table>
 
 ### Regulatory {#Regulatory}
-*Defined in [fuchsia.router.config/wireless.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.router.config/wireless.fidl;l=47)*
+*Defined in [fuchsia.router.config/wireless.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.router.config/wireless.fidl;l=48)*
 
 
 
@@ -2373,7 +2373,7 @@ port on the target device.</p>
 </table>
 
 ### Route {#Route}
-*Defined in [fuchsia.router.config/route.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.router.config/route.fidl;l=15)*
+*Defined in [fuchsia.router.config/route.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.router.config/route.fidl;l=16)*
 
 <p>Route hold a routeing table entry.</p>
 
@@ -2425,7 +2425,7 @@ port on the target device.</p>
 </table>
 
 ### WlanNetwork {#WlanNetwork}
-*Defined in [fuchsia.router.config/wireless.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.router.config/wireless.fidl;l=39)*
+*Defined in [fuchsia.router.config/wireless.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.router.config/wireless.fidl;l=40)*
 
 
 
@@ -2475,7 +2475,7 @@ port on the target device.</p>
 ### AclAction {#AclAction}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.router.config/security.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.router.config/security.fidl;l=117)*
+*Defined in [fuchsia.router.config/security.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.router.config/security.fidl;l=118)*
 
 
 
@@ -2500,7 +2500,7 @@ Type: <code>uint32</code>
 ### AclType {#AclType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.router.config/security.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.router.config/security.fidl;l=126)*
+*Defined in [fuchsia.router.config/security.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.router.config/security.fidl;l=127)*
 
 
 
@@ -2520,7 +2520,7 @@ Type: <code>uint32</code>
 ### ChannelWidth {#ChannelWidth}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.router.config/wireless.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.router.config/wireless.fidl;l=7)*
+*Defined in [fuchsia.router.config/wireless.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.router.config/wireless.fidl;l=8)*
 
 
 
@@ -2550,7 +2550,7 @@ Type: <code>uint32</code>
 ### DnsPolicy {#DnsPolicy}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.router.config/dns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.router.config/dns.fidl;l=17)*
+*Defined in [fuchsia.router.config/dns.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.router.config/dns.fidl;l=18)*
 
 <p>DnsPolicy is the DNS merge policy to use.</p>
 
@@ -2580,7 +2580,7 @@ Type: <code>uint32</code>
 ### ErrorCode {#ErrorCode}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.router.config/services.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.router.config/services.fidl;l=7)*
+*Defined in [fuchsia.router.config/services.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.router.config/services.fidl;l=8)*
 
 
 
@@ -2610,7 +2610,7 @@ Type: <code>uint32</code>
 ### FilterAction {#FilterAction}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.router.config/security.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.router.config/security.fidl;l=39)*
+*Defined in [fuchsia.router.config/security.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.router.config/security.fidl;l=40)*
 
 
 
@@ -2628,7 +2628,7 @@ Type: <code>uint32</code>
 ### LifType {#LifType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.router.config/routercfg.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.router.config/routercfg.fidl;l=49)*
+*Defined in [fuchsia.router.config/routercfg.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.router.config/routercfg.fidl;l=50)*
 
 
 
@@ -2659,7 +2659,7 @@ configured. A DHCP server can be started or not.</p>
 ### Protocol {#Protocol}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.router.config/security.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.router.config/security.fidl;l=33)*
+*Defined in [fuchsia.router.config/security.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.router.config/security.fidl;l=34)*
 
 
 
@@ -2681,7 +2681,7 @@ Type: <code>uint32</code>
 ### WanAddressMethod {#WanAddressMethod}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.router.config/wan.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.router.config/wan.fidl;l=16)*
+*Defined in [fuchsia.router.config/wan.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.router.config/wan.fidl;l=17)*
 
 
 
@@ -2699,7 +2699,7 @@ Type: <code>uint32</code>
 ### WanConnection {#WanConnection}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.router.config/wan.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.router.config/wan.fidl;l=9)*
+*Defined in [fuchsia.router.config/wan.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.router.config/wan.fidl;l=10)*
 
 
 
@@ -2725,7 +2725,7 @@ Type: <code>uint32</code>
 ### WanIpV6ConnectionMode {#WanIpV6ConnectionMode}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.router.config/wan.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.router.config/wan.fidl;l=21)*
+*Defined in [fuchsia.router.config/wan.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.router.config/wan.fidl;l=22)*
 
 
 
@@ -2751,7 +2751,7 @@ Type: <code>uint32</code>
 ### CidrAddress {#CidrAddress}
 
 
-*Defined in [fuchsia.router.config/wan.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.router.config/wan.fidl;l=31)*
+*Defined in [fuchsia.router.config/wan.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.router.config/wan.fidl;l=32)*
 
 
 
@@ -2776,7 +2776,7 @@ Type: <code>uint32</code>
 ### Credentials {#Credentials}
 
 
-*Defined in [fuchsia.router.config/wan.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.router.config/wan.fidl;l=36)*
+*Defined in [fuchsia.router.config/wan.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.router.config/wan.fidl;l=37)*
 
 
 
@@ -2801,7 +2801,7 @@ Type: <code>uint32</code>
 ### Device {#Device}
 
 
-*Defined in [fuchsia.router.config/routercfg.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.router.config/routercfg.fidl;l=12)*
+*Defined in [fuchsia.router.config/routercfg.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.router.config/routercfg.fidl;l=13)*
 
 <p>Device is comprised of a device topology and the device features.
 The device topology defines the WAN and LAN interfaces provisioned, indicating
@@ -2838,7 +2838,7 @@ configured.</p>
 ### DeviceConfig {#DeviceConfig}
 
 
-*Defined in [fuchsia.router.config/routercfg.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.router.config/routercfg.fidl;l=83)*
+*Defined in [fuchsia.router.config/routercfg.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.router.config/routercfg.fidl;l=84)*
 
 
 
@@ -2926,7 +2926,7 @@ configured.</p>
 ### DhcpServerOptions {#DhcpServerOptions}
 
 
-*Defined in [fuchsia.router.config/lan.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.router.config/lan.fidl;l=26)*
+*Defined in [fuchsia.router.config/lan.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.router.config/lan.fidl;l=27)*
 
 
 
@@ -2972,7 +2972,7 @@ configured.</p>
 ### FlowSelector {#FlowSelector}
 
 
-*Defined in [fuchsia.router.config/security.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.router.config/security.fidl;l=46)*
+*Defined in [fuchsia.router.config/security.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.router.config/security.fidl;l=47)*
 
 <p>FlowSelector is the set of packet selectors defining a traffic flow.
 a not specified selector represents a match all.</p>
@@ -3020,7 +3020,7 @@ a not specified selector represents a match all.</p>
 ### L2tp {#L2tp}
 
 
-*Defined in [fuchsia.router.config/wan.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.router.config/wan.fidl;l=50)*
+*Defined in [fuchsia.router.config/wan.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.router.config/wan.fidl;l=51)*
 
 
 
@@ -3045,7 +3045,7 @@ a not specified selector represents a match all.</p>
 ### LanProperties {#LanProperties}
 
 
-*Defined in [fuchsia.router.config/lan.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.router.config/lan.fidl;l=10)*
+*Defined in [fuchsia.router.config/lan.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.router.config/lan.fidl;l=11)*
 
 <p>LanProperties holds the configuration associated with a LAN interface.</p>
 
@@ -3099,7 +3099,7 @@ a not specified selector represents a match all.</p>
 ### Lif {#Lif}
 
 
-*Defined in [fuchsia.router.config/routercfg.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.router.config/routercfg.fidl;l=40)*
+*Defined in [fuchsia.router.config/routercfg.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.router.config/routercfg.fidl;l=41)*
 
 <p>A logical interface (LIF) is an abstraction that represents an L3 interface
 (hence, you can assign an IP address to it, for example).
@@ -3163,7 +3163,7 @@ or with no port at all (GRE interface, e.g.).</li>
 ### Pppoe {#Pppoe}
 
 
-*Defined in [fuchsia.router.config/wan.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.router.config/wan.fidl;l=41)*
+*Defined in [fuchsia.router.config/wan.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.router.config/wan.fidl;l=42)*
 
 
 
@@ -3181,7 +3181,7 @@ or with no port at all (GRE interface, e.g.).</li>
 ### Pptp {#Pptp}
 
 
-*Defined in [fuchsia.router.config/wan.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.router.config/wan.fidl;l=45)*
+*Defined in [fuchsia.router.config/wan.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.router.config/wan.fidl;l=46)*
 
 
 
@@ -3206,7 +3206,7 @@ or with no port at all (GRE interface, e.g.).</li>
 ### RoutingFeatures {#RoutingFeatures}
 
 
-*Defined in [fuchsia.router.config/route.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.router.config/route.fidl;l=9)*
+*Defined in [fuchsia.router.config/route.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.router.config/route.fidl;l=10)*
 
 
 
@@ -3231,7 +3231,7 @@ or with no port at all (GRE interface, e.g.).</li>
 ### SecurityFeatures {#SecurityFeatures}
 
 
-*Defined in [fuchsia.router.config/security.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.router.config/security.fidl;l=13)*
+*Defined in [fuchsia.router.config/security.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.router.config/security.fidl;l=14)*
 
 <p>Security features define the features enabled or disabled on the router.
 For example, NAT, firewall, passthough for common protocols that need it.</p>
@@ -3328,7 +3328,7 @@ For example, NAT, firewall, passthough for common protocols that need it.</p>
 ### SystemAcl {#SystemAcl}
 
 
-*Defined in [fuchsia.router.config/security.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.router.config/security.fidl;l=134)*
+*Defined in [fuchsia.router.config/security.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.router.config/security.fidl;l=135)*
 
 <p>SystemAcl describes an ACL installed at startup.</p>
 
@@ -3382,7 +3382,7 @@ For example, NAT, firewall, passthough for common protocols that need it.</p>
 ### SystemConfig {#SystemConfig}
 
 
-*Defined in [fuchsia.router.config/routercfg.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.router.config/routercfg.fidl;l=75)*
+*Defined in [fuchsia.router.config/routercfg.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.router.config/routercfg.fidl;l=76)*
 
 
 
@@ -3428,7 +3428,7 @@ For example, NAT, firewall, passthough for common protocols that need it.</p>
 ### Topology {#Topology}
 
 
-*Defined in [fuchsia.router.config/routercfg.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.router.config/routercfg.fidl;l=26)*
+*Defined in [fuchsia.router.config/routercfg.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.router.config/routercfg.fidl;l=27)*
 
 <p>Topology allows indicating which ports are part of a LAN interface and which ports are part of a WAN interface.
 All ports part of a given LAN or WAN are bridged among themselves and an Switch Virtual Interface (SVI)
@@ -3459,7 +3459,7 @@ The LAN ports are bridged together.</p>
 ### WanProperties {#WanProperties}
 
 
-*Defined in [fuchsia.router.config/wan.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.router.config/wan.fidl;l=64)*
+*Defined in [fuchsia.router.config/wan.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.router.config/wan.fidl;l=65)*
 
 <p>WanProperties holds the configuration associated to a WAN interface.
 It holds the type of upstream connection and authentication credentials for that connection,
@@ -3566,7 +3566,7 @@ the mechanism to use to obtain an IP address and control of the interface state.
 ## **UNIONS**
 
 ### ChannelNumber {#ChannelNumber}
-*Defined in [fuchsia.router.config/wireless.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.router.config/wireless.fidl;l=20)*
+*Defined in [fuchsia.router.config/wireless.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.router.config/wireless.fidl;l=21)*
 
 
 <table>
@@ -3585,7 +3585,7 @@ the mechanism to use to obtain an IP address and control of the interface state.
         </tr></table>
 
 ### ConnectionParameters {#ConnectionParameters}
-*Defined in [fuchsia.router.config/wan.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.router.config/wan.fidl;l=55)*
+*Defined in [fuchsia.router.config/wan.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.router.config/wan.fidl;l=56)*
 
 
 <table>
@@ -3610,7 +3610,7 @@ the mechanism to use to obtain an IP address and control of the interface state.
         </tr></table>
 
 ### Event {#Event}
-*Defined in [fuchsia.router.config/event.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.router.config/event.fidl;l=10)*
+*Defined in [fuchsia.router.config/event.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.router.config/event.fidl;l=11)*
 
 <p>Event defines the events the Router Manager will generate based on configuration state changes.
 The event contains only the object that has changed; for example, if a new forwarding rule
@@ -3710,7 +3710,7 @@ is added the event only contains that route, not the full routing table.</p>
         </tr></table>
 
 ### LifProperties {#LifProperties}
-*Defined in [fuchsia.router.config/routercfg.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.router.config/routercfg.fidl;l=61)*
+*Defined in [fuchsia.router.config/routercfg.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.router.config/routercfg.fidl;l=62)*
 
 
 <table>
@@ -3735,7 +3735,7 @@ is added the event only contains that route, not the full routing table.</p>
 ### Band {#Band}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.router.config/wireless.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.router.config/wireless.fidl;l=15)*
+*Defined in [fuchsia.router.config/wireless.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.router.config/wireless.fidl;l=16)*
 
 
 
@@ -3758,7 +3758,7 @@ Type: <code>uint8</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="port_number">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.router.config/security.fidl;l=9">port_number</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.router.config/security.fidl;l=10">port_number</a></td>
             <td>
                 <code>uint16</code></td>
             <td></td>

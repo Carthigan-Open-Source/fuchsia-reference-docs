@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Controller {#Controller}
-*Defined in [fuchsia.ui.keyboard.focus/focus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.keyboard.focus/focus.fidl;l=22)*
+*Defined in [fuchsia.ui.keyboard.focus/focus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.keyboard.focus/focus.fidl;l=23)*
 
 <p>Updates the focus of the keyboard subsystem.</p>
 <h1>Roles</h1>

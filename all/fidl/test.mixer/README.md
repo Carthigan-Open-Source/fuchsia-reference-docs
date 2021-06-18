@@ -8,7 +8,7 @@
 ## **STRUCTS**
 
 ### ExampleHandleStruct {#ExampleHandleStruct}
-*Defined in [test.mixer/mixer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/gidl/mixer/testdata/mixer.test.fidl;l=30)*
+*Defined in [test.mixer/mixer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/gidl/mixer/testdata/mixer.test.fidl;l=31)*
 
 
 
@@ -24,7 +24,7 @@
 </table>
 
 ### ExampleStruct {#ExampleStruct}
-*Defined in [test.mixer/mixer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/gidl/mixer/testdata/mixer.test.fidl;l=13)*
+*Defined in [test.mixer/mixer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/gidl/mixer/testdata/mixer.test.fidl;l=14)*
 
 
 
@@ -46,7 +46,7 @@
 ### ExampleEnum {#ExampleEnum}
 Type: <code>uint8</code>
 
-*Defined in [test.mixer/mixer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/gidl/mixer/testdata/mixer.test.fidl;l=9)*
+*Defined in [test.mixer/mixer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/gidl/mixer/testdata/mixer.test.fidl;l=10)*
 
 
 
@@ -64,7 +64,7 @@ Type: <code>uint8</code>
 ### ExampleTable {#ExampleTable}
 
 
-*Defined in [test.mixer/mixer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/gidl/mixer/testdata/mixer.test.fidl;l=17)*
+*Defined in [test.mixer/mixer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/gidl/mixer/testdata/mixer.test.fidl;l=18)*
 
 
 
@@ -91,7 +91,7 @@ Type: <code>uint8</code>
 ## **UNIONS**
 
 ### ExampleFlexibleUnion {#ExampleFlexibleUnion}
-*Defined in [test.mixer/mixer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/gidl/mixer/testdata/mixer.test.fidl;l=26)*
+*Defined in [test.mixer/mixer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/gidl/mixer/testdata/mixer.test.fidl;l=27)*
 
 
 <table>
@@ -104,7 +104,7 @@ Type: <code>uint8</code>
         </tr></table>
 
 ### ExampleStrictUnion {#ExampleStrictUnion}
-*Defined in [test.mixer/mixer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/gidl/mixer/testdata/mixer.test.fidl;l=22)*
+*Defined in [test.mixer/mixer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/gidl/mixer/testdata/mixer.test.fidl;l=23)*
 
 
 <table>
@@ -123,7 +123,7 @@ Type: <code>uint8</code>
 ### ExampleBits {#ExampleBits}
 Type: <code>uint8</code>
 
-*Defined in [test.mixer/mixer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/gidl/mixer/testdata/mixer.test.fidl;l=5)*
+*Defined in [test.mixer/mixer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/gidl/mixer/testdata/mixer.test.fidl;l=6)*
 
 
 

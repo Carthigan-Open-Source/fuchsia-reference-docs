@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Device {#Device}
-*Defined in [fuchsia.hardware.hidctl/hidctl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.hidctl/hidctl.fidl;l=29)*
+*Defined in [fuchsia.hardware.hidctl/hidctl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.hidctl/hidctl.fidl;l=30)*
 
 <p>Interface for creating a fake HID device.</p>
 <p>The device is controlled through a socket that can Read/Write HID reports. When the socket
@@ -48,7 +48,7 @@ socket that can Read/Write HID reports.</p>
 ## **STRUCTS**
 
 ### HidCtlConfig {#HidCtlConfig}
-*Defined in [fuchsia.hardware.hidctl/hidctl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.hidctl/hidctl.fidl;l=12)*
+*Defined in [fuchsia.hardware.hidctl/hidctl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.hidctl/hidctl.fidl;l=13)*
 
 
 
@@ -97,7 +97,7 @@ hidbus.banjo in the HidDeviceClass enum.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_RPT_DESC_LEN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.hidctl/hidctl.fidl;l=9">MAX_RPT_DESC_LEN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.hidctl/hidctl.fidl;l=10">MAX_RPT_DESC_LEN</a></td>
             <td>
                     <code>8196</code>
                 </td>

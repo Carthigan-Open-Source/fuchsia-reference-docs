@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## AccountManagerPeer {#AccountManagerPeer}
-*Defined in [fuchsia.identity.transfer/account_transfer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/identity/fidl/account_transfer.fidl;l=17)*
+*Defined in [fuchsia.identity.transfer/account_transfer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/identity/fidl/account_transfer.fidl;l=18)*
 
 <p>The control protocol used by two AccountManager components on different
 devices to exchange information.</p>
@@ -39,7 +39,7 @@ on the target device.
 
 
 ## AccountTransfer {#AccountTransfer}
-*Defined in [fuchsia.identity.transfer/account_transfer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/identity/fidl/account_transfer.fidl;l=37)*
+*Defined in [fuchsia.identity.transfer/account_transfer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/identity/fidl/account_transfer.fidl;l=38)*
 
 <p>The control channel through which AccountManager components on different
 devices communicate to execute an account transfer.</p>
@@ -106,7 +106,7 @@ which should be used to encrypt the account data sent through
 ## **STRUCTS**
 
 ### AccountTransfer_CompleteAccountTransfer_Response {#AccountTransfer_CompleteAccountTransfer_Response}
-*Defined in [fuchsia.identity.transfer/account_transfer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/identity/fidl/account_transfer.fidl;l=53)*
+*Defined in [fuchsia.identity.transfer/account_transfer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/identity/fidl/account_transfer.fidl;l=54)*
 
 
 
@@ -123,7 +123,7 @@ which should be used to encrypt the account data sent through
 ## **UNIONS**
 
 ### AccountTransfer_CompleteAccountTransfer_Result {#AccountTransfer_CompleteAccountTransfer_Result}
-*Defined in [fuchsia.identity.transfer/account_transfer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/identity/fidl/account_transfer.fidl;l=53)*
+*Defined in [fuchsia.identity.transfer/account_transfer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/identity/fidl/account_transfer.fidl;l=54)*
 
 
 <table>

@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Buttons {#Buttons}
-*Defined in [fuchsia.buttons/buttons.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.buttons/buttons.fidl;l=24)*
+*Defined in [fuchsia.buttons/buttons.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.buttons/buttons.fidl;l=25)*
 
 <p>Protocol for other devices to get the state of buttons and register for
 notifications of state change.</p>
@@ -97,7 +97,7 @@ in subsequent calls are removed.
 ## **STRUCTS**
 
 ### Buttons_RegisterNotify_Response {#Buttons_RegisterNotify_Response}
-*Defined in [fuchsia.buttons/buttons.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.buttons/buttons.fidl;l=37)*
+*Defined in [fuchsia.buttons/buttons.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.buttons/buttons.fidl;l=38)*
 
 
 
@@ -112,7 +112,7 @@ in subsequent calls are removed.
 ### ButtonType {#ButtonType}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.buttons/buttons.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.buttons/buttons.fidl;l=9)*
+*Defined in [fuchsia.buttons/buttons.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.buttons/buttons.fidl;l=10)*
 
 <p>ButtonType should the same as BUTTONS_ID_... in metadata/buttons.h</p>
 
@@ -163,7 +163,7 @@ Type: <code>uint8</code>
 ## **UNIONS**
 
 ### Buttons_RegisterNotify_Result {#Buttons_RegisterNotify_Result}
-*Defined in [fuchsia.buttons/buttons.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.buttons/buttons.fidl;l=37)*
+*Defined in [fuchsia.buttons/buttons.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.buttons/buttons.fidl;l=38)*
 
 
 <table>

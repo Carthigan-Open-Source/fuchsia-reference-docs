@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Broker {#Broker}
-*Defined in [fuchsia.nand/broker.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.nand/broker.fidl;l=26)*
+*Defined in [fuchsia.nand/broker.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.nand/broker.fidl;l=27)*
 
 <p>The Broker allows for serialized entry to the raw nand, which ensures only a single client is
 ever talking to the nand device, and all higher level clients have disconnected. In addition,
@@ -119,7 +119,7 @@ present.</p>
 ## **STRUCTS**
 
 ### BrokerRequest {#BrokerRequest}
-*Defined in [fuchsia.nand/broker.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.nand/broker.fidl;l=11)*
+*Defined in [fuchsia.nand/broker.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.nand/broker.fidl;l=12)*
 
 
 

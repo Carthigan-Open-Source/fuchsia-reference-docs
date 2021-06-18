@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Controller {#Controller}
-*Defined in [fuchsia.hardware.cpu.insntrace/insntrace.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.cpu.insntrace/insntrace.fidl;l=83)*
+*Defined in [fuchsia.hardware.cpu.insntrace/insntrace.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.cpu.insntrace/insntrace.fidl;l=84)*
 
 
 ### AllocateBuffer {#Controller.AllocateBuffer}
@@ -308,7 +308,7 @@ terminated differently, in which case the error is <code>ZX_ERR_BAD_STATE</code>
 ## **STRUCTS**
 
 ### AddressRange {#AddressRange}
-*Defined in [fuchsia.hardware.cpu.insntrace/insntrace.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.cpu.insntrace/insntrace.fidl;l=40)*
+*Defined in [fuchsia.hardware.cpu.insntrace/insntrace.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.cpu.insntrace/insntrace.fidl;l=41)*
 
 <p>An address range, as [start,end].</p>
 
@@ -332,7 +332,7 @@ terminated differently, in which case the error is <code>ZX_ERR_BAD_STATE</code>
 </table>
 
 ### Allocation {#Allocation}
-*Defined in [fuchsia.hardware.cpu.insntrace/insntrace.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.cpu.insntrace/insntrace.fidl;l=27)*
+*Defined in [fuchsia.hardware.cpu.insntrace/insntrace.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.cpu.insntrace/insntrace.fidl;l=28)*
 
 <p>The allocation configuration of a trace.</p>
 
@@ -356,7 +356,7 @@ terminated differently, in which case the error is <code>ZX_ERR_BAD_STATE</code>
 </table>
 
 ### BufferConfig {#BufferConfig}
-*Defined in [fuchsia.hardware.cpu.insntrace/insntrace.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.cpu.insntrace/insntrace.fidl;l=46)*
+*Defined in [fuchsia.hardware.cpu.insntrace/insntrace.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.cpu.insntrace/insntrace.fidl;l=47)*
 
 <p>A buffer's configuration.</p>
 
@@ -426,7 +426,7 @@ so spell these out individually</p>
 </table>
 
 ### BufferState {#BufferState}
-*Defined in [fuchsia.hardware.cpu.insntrace/insntrace.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.cpu.insntrace/insntrace.fidl;l=73)*
+*Defined in [fuchsia.hardware.cpu.insntrace/insntrace.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.cpu.insntrace/insntrace.fidl;l=74)*
 
 <p>A buffer's runtime state.</p>
 
@@ -447,7 +447,7 @@ wrapped without scanning records.</p>
 </table>
 
 ### Controller_AllocateBuffer_Response {#Controller_AllocateBuffer_Response}
-*Defined in [fuchsia.hardware.cpu.insntrace/insntrace.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.cpu.insntrace/insntrace.fidl;l=104)*
+*Defined in [fuchsia.hardware.cpu.insntrace/insntrace.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.cpu.insntrace/insntrace.fidl;l=105)*
 
 
 
@@ -463,7 +463,7 @@ wrapped without scanning records.</p>
 </table>
 
 ### Controller_AssignThreadBuffer_Response {#Controller_AssignThreadBuffer_Response}
-*Defined in [fuchsia.hardware.cpu.insntrace/insntrace.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.cpu.insntrace/insntrace.fidl;l=107)*
+*Defined in [fuchsia.hardware.cpu.insntrace/insntrace.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.cpu.insntrace/insntrace.fidl;l=108)*
 
 
 
@@ -472,7 +472,7 @@ wrapped without scanning records.</p>
 </table>
 
 ### Controller_Initialize_Response {#Controller_Initialize_Response}
-*Defined in [fuchsia.hardware.cpu.insntrace/insntrace.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.cpu.insntrace/insntrace.fidl;l=87)*
+*Defined in [fuchsia.hardware.cpu.insntrace/insntrace.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.cpu.insntrace/insntrace.fidl;l=88)*
 
 
 
@@ -481,7 +481,7 @@ wrapped without scanning records.</p>
 </table>
 
 ### Controller_ReleaseThreadBuffer_Response {#Controller_ReleaseThreadBuffer_Response}
-*Defined in [fuchsia.hardware.cpu.insntrace/insntrace.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.cpu.insntrace/insntrace.fidl;l=110)*
+*Defined in [fuchsia.hardware.cpu.insntrace/insntrace.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.cpu.insntrace/insntrace.fidl;l=111)*
 
 
 
@@ -490,7 +490,7 @@ wrapped without scanning records.</p>
 </table>
 
 ### Controller_Terminate_Response {#Controller_Terminate_Response}
-*Defined in [fuchsia.hardware.cpu.insntrace/insntrace.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.cpu.insntrace/insntrace.fidl;l=96)*
+*Defined in [fuchsia.hardware.cpu.insntrace/insntrace.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.cpu.insntrace/insntrace.fidl;l=97)*
 
 
 
@@ -505,7 +505,7 @@ wrapped without scanning records.</p>
 ### Mode {#Mode}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.cpu.insntrace/insntrace.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.cpu.insntrace/insntrace.fidl;l=19)*
+*Defined in [fuchsia.hardware.cpu.insntrace/insntrace.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.cpu.insntrace/insntrace.fidl;l=20)*
 
 <p>Tracing modes</p>
 
@@ -528,7 +528,7 @@ Type: <code>uint8</code>
 ## **UNIONS**
 
 ### Controller_AllocateBuffer_Result {#Controller_AllocateBuffer_Result}
-*Defined in [fuchsia.hardware.cpu.insntrace/insntrace.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.cpu.insntrace/insntrace.fidl;l=104)*
+*Defined in [fuchsia.hardware.cpu.insntrace/insntrace.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.cpu.insntrace/insntrace.fidl;l=105)*
 
 
 <table>
@@ -547,7 +547,7 @@ Type: <code>uint8</code>
         </tr></table>
 
 ### Controller_AssignThreadBuffer_Result {#Controller_AssignThreadBuffer_Result}
-*Defined in [fuchsia.hardware.cpu.insntrace/insntrace.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.cpu.insntrace/insntrace.fidl;l=107)*
+*Defined in [fuchsia.hardware.cpu.insntrace/insntrace.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.cpu.insntrace/insntrace.fidl;l=108)*
 
 
 <table>
@@ -566,7 +566,7 @@ Type: <code>uint8</code>
         </tr></table>
 
 ### Controller_Initialize_Result {#Controller_Initialize_Result}
-*Defined in [fuchsia.hardware.cpu.insntrace/insntrace.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.cpu.insntrace/insntrace.fidl;l=87)*
+*Defined in [fuchsia.hardware.cpu.insntrace/insntrace.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.cpu.insntrace/insntrace.fidl;l=88)*
 
 
 <table>
@@ -585,7 +585,7 @@ Type: <code>uint8</code>
         </tr></table>
 
 ### Controller_ReleaseThreadBuffer_Result {#Controller_ReleaseThreadBuffer_Result}
-*Defined in [fuchsia.hardware.cpu.insntrace/insntrace.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.cpu.insntrace/insntrace.fidl;l=110)*
+*Defined in [fuchsia.hardware.cpu.insntrace/insntrace.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.cpu.insntrace/insntrace.fidl;l=111)*
 
 
 <table>
@@ -604,7 +604,7 @@ Type: <code>uint8</code>
         </tr></table>
 
 ### Controller_Terminate_Result {#Controller_Terminate_Result}
-*Defined in [fuchsia.hardware.cpu.insntrace/insntrace.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.cpu.insntrace/insntrace.fidl;l=96)*
+*Defined in [fuchsia.hardware.cpu.insntrace/insntrace.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.cpu.insntrace/insntrace.fidl;l=97)*
 
 
 <table>
@@ -630,7 +630,7 @@ Type: <code>uint8</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="API_VERSION">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.cpu.insntrace/insntrace.fidl;l=9">API_VERSION</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.cpu.insntrace/insntrace.fidl;l=10">API_VERSION</a></td>
             <td>
                     <code>0</code>
                 </td>
@@ -638,7 +638,7 @@ Type: <code>uint8</code>
             <td></td>
         </tr>
     <tr id="MAX_NUM_ADDR_RANGES">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.cpu.insntrace/insntrace.fidl;l=16">MAX_NUM_ADDR_RANGES</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.cpu.insntrace/insntrace.fidl;l=17">MAX_NUM_ADDR_RANGES</a></td>
             <td>
                     <code>2</code>
                 </td>
@@ -647,7 +647,7 @@ Type: <code>uint8</code>
 </td>
         </tr>
     <tr id="MAX_NUM_TRACES">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.cpu.insntrace/insntrace.fidl;l=13">MAX_NUM_TRACES</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.cpu.insntrace/insntrace.fidl;l=14">MAX_NUM_TRACES</a></td>
             <td>
                     <code>64</code>
                 </td>
@@ -665,7 +665,7 @@ A &quot;trace&quot; is the instruction stream for one entity, cpu or thread.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="BufferDescriptor">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.cpu.insntrace/insntrace.fidl;l=81">BufferDescriptor</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.cpu.insntrace/insntrace.fidl;l=82">BufferDescriptor</a></td>
             <td>
                 <code>uint32</code></td>
             <td></td>

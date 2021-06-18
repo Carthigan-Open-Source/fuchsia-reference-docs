@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Hidbus {#Hidbus}
-*Defined in [fuchsia.hardware.hidbus/hidbus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.hidbus/hidbus.fidl;l=56)*
+*Defined in [fuchsia.hardware.hidbus/hidbus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.hidbus/hidbus.fidl;l=57)*
 
 
 ### GetDescriptor {#Hidbus.GetDescriptor}
@@ -286,7 +286,7 @@ already-started hidbus device.</p>
     </table>
 
 ## HidbusIfc {#HidbusIfc}
-*Defined in [fuchsia.hardware.hidbus/hidbus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.hidbus/hidbus.fidl;l=47)*
+*Defined in [fuchsia.hardware.hidbus/hidbus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.hidbus/hidbus.fidl;l=48)*
 
 
 ### IoQueue {#HidbusIfc.IoQueue}
@@ -322,7 +322,7 @@ something like that it should fill this with <code>zx_clock_get_monotonic()</cod
 ## **STRUCTS**
 
 ### HidInfo {#HidInfo}
-*Defined in [fuchsia.hardware.hidbus/hidbus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.hidbus/hidbus.fidl;l=36)*
+*Defined in [fuchsia.hardware.hidbus/hidbus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.hidbus/hidbus.fidl;l=37)*
 
 
 
@@ -379,7 +379,7 @@ something like that it should fill this with <code>zx_clock_get_monotonic()</cod
 ### HidDescriptionType {#HidDescriptionType}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.hidbus/hidbus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.hidbus/hidbus.fidl;l=11)*
+*Defined in [fuchsia.hardware.hidbus/hidbus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.hidbus/hidbus.fidl;l=12)*
 
 
 
@@ -393,7 +393,7 @@ Type: <code>uint8</code>
 ### HidDeviceClass {#HidDeviceClass}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.hidbus/hidbus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.hidbus/hidbus.fidl;l=26)*
+*Defined in [fuchsia.hardware.hidbus/hidbus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.hidbus/hidbus.fidl;l=27)*
 
 
 
@@ -419,7 +419,7 @@ Type: <code>uint8</code>
 ### HidProtocol {#HidProtocol}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.hidbus/hidbus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.hidbus/hidbus.fidl;l=21)*
+*Defined in [fuchsia.hardware.hidbus/hidbus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.hidbus/hidbus.fidl;l=22)*
 
 
 
@@ -437,7 +437,7 @@ Type: <code>uint8</code>
 ### HidReportType {#HidReportType}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.hidbus/hidbus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.hidbus/hidbus.fidl;l=15)*
+*Defined in [fuchsia.hardware.hidbus/hidbus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.hidbus/hidbus.fidl;l=16)*
 
 
 
@@ -468,7 +468,7 @@ Type: <code>uint8</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="HID_DEVICE_CLASS_FIRST">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.hidbus/hidbus.fidl;l=33">HID_DEVICE_CLASS_FIRST</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.hidbus/hidbus.fidl;l=34">HID_DEVICE_CLASS_FIRST</a></td>
             <td>
                     <code>0</code>
                 </td>
@@ -476,7 +476,7 @@ Type: <code>uint8</code>
             <td></td>
         </tr>
     <tr id="HID_DEVICE_CLASS_LAS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.hidbus/hidbus.fidl;l=34">HID_DEVICE_CLASS_LAS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.hidbus/hidbus.fidl;l=35">HID_DEVICE_CLASS_LAS</a></td>
             <td>
                     <code>3</code>
                 </td>
@@ -484,7 +484,7 @@ Type: <code>uint8</code>
             <td></td>
         </tr>
     <tr id="HID_MAX_DESC_LEN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.hidbus/hidbus.fidl;l=9">HID_MAX_DESC_LEN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.hidbus/hidbus.fidl;l=10">HID_MAX_DESC_LEN</a></td>
             <td>
                     <code>8192</code>
                 </td>

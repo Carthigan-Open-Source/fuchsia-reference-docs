@@ -8,7 +8,7 @@
 ## **STRUCTS**
 
 ### ExecuteImmediateCommandsRequest {#ExecuteImmediateCommandsRequest}
-*Defined in [benchmarkfidlgpumagma/benchmarkfidlgpumagma_gpu_magma.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlgpumagma_gpu_magma.test.fidl;l=10)*
+*Defined in [benchmarkfidlgpumagma/benchmarkfidlgpumagma_gpu_magma.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlgpumagma_gpu_magma.test.fidl;l=11)*
 
 
 
@@ -53,7 +53,7 @@
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="koid">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlgpumagma_gpu_magma.test.fidl;l=7">koid</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlgpumagma_gpu_magma.test.fidl;l=8">koid</a></td>
             <td>
                 <code>uint64</code></td>
             <td></td>

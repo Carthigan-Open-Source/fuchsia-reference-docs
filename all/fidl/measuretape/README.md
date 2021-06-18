@@ -8,7 +8,7 @@
 ## **STRUCTS**
 
 ### StructWithAVector {#StructWithAVector}
-*Defined in [measuretape/measuretape.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/measure-tape/testdata/measuretape.test.fidl;l=91)*
+*Defined in [measuretape/measuretape.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/measure-tape/testdata/measuretape.test.fidl;l=92)*
 
 
 
@@ -24,7 +24,7 @@
 </table>
 
 ### StructWithOneHandle {#StructWithOneHandle}
-*Defined in [measuretape/measuretape.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/measure-tape/testdata/measuretape.test.fidl;l=71)*
+*Defined in [measuretape/measuretape.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/measure-tape/testdata/measuretape.test.fidl;l=72)*
 
 
 
@@ -54,7 +54,7 @@
 </table>
 
 ### StructWithOptString {#StructWithOptString}
-*Defined in [measuretape/measuretape.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/measure-tape/testdata/measuretape.test.fidl;l=42)*
+*Defined in [measuretape/measuretape.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/measure-tape/testdata/measuretape.test.fidl;l=43)*
 
 
 
@@ -70,7 +70,7 @@
 </table>
 
 ### StructWithString {#StructWithString}
-*Defined in [measuretape/measuretape.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/measure-tape/testdata/measuretape.test.fidl;l=37)*
+*Defined in [measuretape/measuretape.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/measure-tape/testdata/measuretape.test.fidl;l=38)*
 
 
 
@@ -86,7 +86,7 @@
 </table>
 
 ### StructWithTwoArrays {#StructWithTwoArrays}
-*Defined in [measuretape/measuretape.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/measure-tape/testdata/measuretape.test.fidl;l=65)*
+*Defined in [measuretape/measuretape.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/measure-tape/testdata/measuretape.test.fidl;l=66)*
 
 
 
@@ -109,7 +109,7 @@
 </table>
 
 ### StructWithTwoHandles {#StructWithTwoHandles}
-*Defined in [measuretape/measuretape.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/measure-tape/testdata/measuretape.test.fidl;l=78)*
+*Defined in [measuretape/measuretape.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/measure-tape/testdata/measuretape.test.fidl;l=79)*
 
 
 
@@ -139,7 +139,7 @@
 </table>
 
 ### StructWithTwoVectors {#StructWithTwoVectors}
-*Defined in [measuretape/measuretape.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/measure-tape/testdata/measuretape.test.fidl;l=85)*
+*Defined in [measuretape/measuretape.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/measure-tape/testdata/measuretape.test.fidl;l=86)*
 
 
 
@@ -170,7 +170,7 @@
 ### Table {#Table}
 
 
-*Defined in [measuretape/measuretape.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/measure-tape/testdata/measuretape.test.fidl;l=47)*
+*Defined in [measuretape/measuretape.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/measure-tape/testdata/measuretape.test.fidl;l=48)*
 
 
 
@@ -218,7 +218,7 @@
 ## **UNIONS**
 
 ### FlexibleUnion {#FlexibleUnion}
-*Defined in [measuretape/measuretape.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/measure-tape/testdata/measuretape.test.fidl;l=60)*
+*Defined in [measuretape/measuretape.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/measure-tape/testdata/measuretape.test.fidl;l=61)*
 
 
 <table>
@@ -231,7 +231,7 @@
         </tr></table>
 
 ### TopLevelUnion {#TopLevelUnion}
-*Defined in [measuretape/measuretape.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/measure-tape/testdata/measuretape.test.fidl;l=10)*
+*Defined in [measuretape/measuretape.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/measure-tape/testdata/measuretape.test.fidl;l=11)*
 
 
 <table>
@@ -376,7 +376,7 @@
         </tr></table>
 
 ### Union {#Union}
-*Defined in [measuretape/measuretape.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/measure-tape/testdata/measuretape.test.fidl;l=56)*
+*Defined in [measuretape/measuretape.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/measure-tape/testdata/measuretape.test.fidl;l=57)*
 
 
 <table>

@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Clock {#Clock}
-*Defined in [fuchsia.hardware.clock/clock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.clock/clock.fidl;l=10)*
+*Defined in [fuchsia.hardware.clock/clock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.clock/clock.fidl;l=11)*
 
 
 ### Disable {#Clock.Disable}
@@ -239,7 +239,7 @@ as the index to SetInput.</p>
         </tr></table>
 
 ## Device {#Device}
-*Defined in [fuchsia.hardware.clock/clock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.clock/clock.fidl;l=16)*
+*Defined in [fuchsia.hardware.clock/clock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.clock/clock.fidl;l=17)*
 
 
 ### GetCount {#Device.GetCount}
@@ -290,7 +290,7 @@ as the index to SetInput.</p>
 ## **STRUCTS**
 
 ### FrequencyInfo {#FrequencyInfo}
-*Defined in [fuchsia.hardware.clock/clock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.clock/clock.fidl;l=10)*
+*Defined in [fuchsia.hardware.clock/clock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.clock/clock.fidl;l=11)*
 
 
 
@@ -326,7 +326,7 @@ as the index to SetInput.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="NAME_LEN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.clock/clock.fidl;l=7">NAME_LEN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.clock/clock.fidl;l=8">NAME_LEN</a></td>
             <td>
                     <code>30</code>
                 </td>

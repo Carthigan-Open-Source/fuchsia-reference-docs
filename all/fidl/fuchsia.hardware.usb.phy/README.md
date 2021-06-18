@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## UsbPhy {#UsbPhy}
-*Defined in [fuchsia.hardware.usb.phy/usb-phy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.usb.phy/usb-phy.fidl;l=8)*
+*Defined in [fuchsia.hardware.usb.phy/usb-phy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.usb.phy/usb-phy.fidl;l=9)*
 
 
 ### ConnectStatusChanged {#UsbPhy.ConnectStatusChanged}

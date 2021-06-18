@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Interface {#Interface}
-*Defined in [test.sysmgr/interface.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/sysmgr/integration_tests/interface.test.fidl;l=8)*
+*Defined in [test.sysmgr/interface.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/sysmgr/integration_tests/interface.test.fidl;l=9)*
 
 
 ### Ping {#Interface.Ping}

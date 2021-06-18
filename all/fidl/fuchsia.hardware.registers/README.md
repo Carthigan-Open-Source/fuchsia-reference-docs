@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Device {#Device}
-*Defined in [fuchsia.hardware.registers/register-util.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.registers/register-util.fidl;l=9)*
+*Defined in [fuchsia.hardware.registers/register-util.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.registers/register-util.fidl;l=10)*
 
 
 ### ReadRegister16 {#Device.ReadRegister16}
@@ -278,7 +278,7 @@ bit register, mask should be 0x0000FFFF.
         </tr></table>
 
 ## Registers {#Registers}
-*Defined in [fuchsia.hardware.registers/registers.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.registers/registers.fidl;l=10)*
+*Defined in [fuchsia.hardware.registers/registers.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.registers/registers.fidl;l=11)*
 
 
 ### Connect {#Registers.Connect}
@@ -307,7 +307,7 @@ bit register, mask should be 0x0000FFFF.
 ## **STRUCTS**
 
 ### Device_ReadRegister16_Response {#Device_ReadRegister16_Response}
-*Defined in [fuchsia.hardware.registers/register-util.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.registers/register-util.fidl;l=19)*
+*Defined in [fuchsia.hardware.registers/register-util.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.registers/register-util.fidl;l=20)*
 
 
 
@@ -323,7 +323,7 @@ bit register, mask should be 0x0000FFFF.
 </table>
 
 ### Device_ReadRegister32_Response {#Device_ReadRegister32_Response}
-*Defined in [fuchsia.hardware.registers/register-util.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.registers/register-util.fidl;l=20)*
+*Defined in [fuchsia.hardware.registers/register-util.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.registers/register-util.fidl;l=21)*
 
 
 
@@ -339,7 +339,7 @@ bit register, mask should be 0x0000FFFF.
 </table>
 
 ### Device_ReadRegister64_Response {#Device_ReadRegister64_Response}
-*Defined in [fuchsia.hardware.registers/register-util.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.registers/register-util.fidl;l=21)*
+*Defined in [fuchsia.hardware.registers/register-util.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.registers/register-util.fidl;l=22)*
 
 
 
@@ -355,7 +355,7 @@ bit register, mask should be 0x0000FFFF.
 </table>
 
 ### Device_ReadRegister8_Response {#Device_ReadRegister8_Response}
-*Defined in [fuchsia.hardware.registers/register-util.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.registers/register-util.fidl;l=18)*
+*Defined in [fuchsia.hardware.registers/register-util.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.registers/register-util.fidl;l=19)*
 
 
 
@@ -371,15 +371,6 @@ bit register, mask should be 0x0000FFFF.
 </table>
 
 ### Device_WriteRegister16_Response {#Device_WriteRegister16_Response}
-*Defined in [fuchsia.hardware.registers/register-util.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.registers/register-util.fidl;l=32)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### Device_WriteRegister32_Response {#Device_WriteRegister32_Response}
 *Defined in [fuchsia.hardware.registers/register-util.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.registers/register-util.fidl;l=33)*
 
 
@@ -388,7 +379,7 @@ bit register, mask should be 0x0000FFFF.
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### Device_WriteRegister64_Response {#Device_WriteRegister64_Response}
+### Device_WriteRegister32_Response {#Device_WriteRegister32_Response}
 *Defined in [fuchsia.hardware.registers/register-util.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.registers/register-util.fidl;l=34)*
 
 
@@ -397,8 +388,17 @@ bit register, mask should be 0x0000FFFF.
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
+### Device_WriteRegister64_Response {#Device_WriteRegister64_Response}
+*Defined in [fuchsia.hardware.registers/register-util.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.registers/register-util.fidl;l=35)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
 ### Device_WriteRegister8_Response {#Device_WriteRegister8_Response}
-*Defined in [fuchsia.hardware.registers/register-util.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.registers/register-util.fidl;l=31)*
+*Defined in [fuchsia.hardware.registers/register-util.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.registers/register-util.fidl;l=32)*
 
 
 
@@ -415,7 +415,7 @@ bit register, mask should be 0x0000FFFF.
 ### MaskEntry {#MaskEntry}
 
 
-*Defined in [fuchsia.hardware.registers/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.registers/metadata.fidl;l=16)*
+*Defined in [fuchsia.hardware.registers/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.registers/metadata.fidl;l=17)*
 
 
 
@@ -461,7 +461,7 @@ If absent, interpreted as true.</p>
 ### Metadata {#Metadata}
 
 
-*Defined in [fuchsia.hardware.registers/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.registers/metadata.fidl;l=50)*
+*Defined in [fuchsia.hardware.registers/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.registers/metadata.fidl;l=51)*
 
 
 
@@ -488,7 +488,7 @@ If absent, interpreted as true.</p>
 ### MmioMetadataEntry {#MmioMetadataEntry}
 
 
-*Defined in [fuchsia.hardware.registers/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.registers/metadata.fidl;l=45)*
+*Defined in [fuchsia.hardware.registers/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.registers/metadata.fidl;l=46)*
 
 
 
@@ -507,7 +507,7 @@ If absent, interpreted as true.</p>
 ### RegistersMetadataEntry {#RegistersMetadataEntry}
 
 
-*Defined in [fuchsia.hardware.registers/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.registers/metadata.fidl;l=33)*
+*Defined in [fuchsia.hardware.registers/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.registers/metadata.fidl;l=34)*
 
 
 
@@ -545,7 +545,7 @@ Should be in order starting from base address. Masks should all be of the same t
 ## **UNIONS**
 
 ### Device_ReadRegister16_Result {#Device_ReadRegister16_Result}
-*Defined in [fuchsia.hardware.registers/register-util.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.registers/register-util.fidl;l=19)*
+*Defined in [fuchsia.hardware.registers/register-util.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.registers/register-util.fidl;l=20)*
 
 
 <table>
@@ -564,7 +564,7 @@ Should be in order starting from base address. Masks should all be of the same t
         </tr></table>
 
 ### Device_ReadRegister32_Result {#Device_ReadRegister32_Result}
-*Defined in [fuchsia.hardware.registers/register-util.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.registers/register-util.fidl;l=20)*
+*Defined in [fuchsia.hardware.registers/register-util.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.registers/register-util.fidl;l=21)*
 
 
 <table>
@@ -583,7 +583,7 @@ Should be in order starting from base address. Masks should all be of the same t
         </tr></table>
 
 ### Device_ReadRegister64_Result {#Device_ReadRegister64_Result}
-*Defined in [fuchsia.hardware.registers/register-util.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.registers/register-util.fidl;l=21)*
+*Defined in [fuchsia.hardware.registers/register-util.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.registers/register-util.fidl;l=22)*
 
 
 <table>
@@ -602,7 +602,7 @@ Should be in order starting from base address. Masks should all be of the same t
         </tr></table>
 
 ### Device_ReadRegister8_Result {#Device_ReadRegister8_Result}
-*Defined in [fuchsia.hardware.registers/register-util.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.registers/register-util.fidl;l=18)*
+*Defined in [fuchsia.hardware.registers/register-util.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.registers/register-util.fidl;l=19)*
 
 
 <table>
@@ -621,7 +621,7 @@ Should be in order starting from base address. Masks should all be of the same t
         </tr></table>
 
 ### Device_WriteRegister16_Result {#Device_WriteRegister16_Result}
-*Defined in [fuchsia.hardware.registers/register-util.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.registers/register-util.fidl;l=32)*
+*Defined in [fuchsia.hardware.registers/register-util.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.registers/register-util.fidl;l=33)*
 
 
 <table>
@@ -640,7 +640,7 @@ Should be in order starting from base address. Masks should all be of the same t
         </tr></table>
 
 ### Device_WriteRegister32_Result {#Device_WriteRegister32_Result}
-*Defined in [fuchsia.hardware.registers/register-util.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.registers/register-util.fidl;l=33)*
+*Defined in [fuchsia.hardware.registers/register-util.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.registers/register-util.fidl;l=34)*
 
 
 <table>
@@ -659,7 +659,7 @@ Should be in order starting from base address. Masks should all be of the same t
         </tr></table>
 
 ### Device_WriteRegister64_Result {#Device_WriteRegister64_Result}
-*Defined in [fuchsia.hardware.registers/register-util.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.registers/register-util.fidl;l=34)*
+*Defined in [fuchsia.hardware.registers/register-util.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.registers/register-util.fidl;l=35)*
 
 
 <table>
@@ -678,7 +678,7 @@ Should be in order starting from base address. Masks should all be of the same t
         </tr></table>
 
 ### Device_WriteRegister8_Result {#Device_WriteRegister8_Result}
-*Defined in [fuchsia.hardware.registers/register-util.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.registers/register-util.fidl;l=31)*
+*Defined in [fuchsia.hardware.registers/register-util.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.registers/register-util.fidl;l=32)*
 
 
 <table>
@@ -697,7 +697,7 @@ Should be in order starting from base address. Masks should all be of the same t
         </tr></table>
 
 ### Mask {#Mask}
-*Defined in [fuchsia.hardware.registers/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.registers/metadata.fidl;l=9)*
+*Defined in [fuchsia.hardware.registers/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.registers/metadata.fidl;l=10)*
 
 
 <table>

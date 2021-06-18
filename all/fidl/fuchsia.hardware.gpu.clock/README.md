@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Clock {#Clock}
-*Defined in [fuchsia.hardware.gpu.clock/clock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gpu.clock/clock.fidl;l=10)*
+*Defined in [fuchsia.hardware.gpu.clock/clock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.gpu.clock/clock.fidl;l=11)*
 
 
 ### SetFrequencySource {#Clock.SetFrequencySource}

@@ -8,7 +8,7 @@
 ## **STRUCTS**
 
 ### StructVector {#StructVector}
-*Defined in [benchmarkfidlstructvector/benchmarkfidlstructvector_struct_vector.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlstructvector_struct_vector.test.fidl;l=13)*
+*Defined in [benchmarkfidlstructvector/benchmarkfidlstructvector_struct_vector.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlstructvector_struct_vector.test.fidl;l=14)*
 
 
 
@@ -24,7 +24,7 @@
 </table>
 
 ### StructVectorElement {#StructVectorElement}
-*Defined in [benchmarkfidlstructvector/benchmarkfidlstructvector_struct_vector.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlstructvector_struct_vector.test.fidl;l=7)*
+*Defined in [benchmarkfidlstructvector/benchmarkfidlstructvector_struct_vector.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlstructvector_struct_vector.test.fidl;l=8)*
 
 
 

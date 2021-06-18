@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## ByteVectorEchoCall {#ByteVectorEchoCall}
-*Defined in [benchmarkfidlbytevector/benchmarkfidlbytevector_byte_vector.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlbytevector_byte_vector.test.fidl;l=15)*
+*Defined in [benchmarkfidlbytevector/benchmarkfidlbytevector_byte_vector.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlbytevector_byte_vector.test.fidl;l=16)*
 
 
 ### Echo {#ByteVectorEchoCall.Echo}
@@ -34,7 +34,7 @@
         </tr></table>
 
 ## ByteVectorEventProtocol {#ByteVectorEventProtocol}
-*Defined in [benchmarkfidlbytevector/benchmarkfidlbytevector_byte_vector.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlbytevector_byte_vector.test.fidl;l=11)*
+*Defined in [benchmarkfidlbytevector/benchmarkfidlbytevector_byte_vector.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlbytevector_byte_vector.test.fidl;l=12)*
 
 
 ### Send {#ByteVectorEventProtocol.Send}
@@ -57,7 +57,7 @@
 ## **STRUCTS**
 
 ### ByteVector {#ByteVector}
-*Defined in [benchmarkfidlbytevector/benchmarkfidlbytevector_byte_vector.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlbytevector_byte_vector.test.fidl;l=7)*
+*Defined in [benchmarkfidlbytevector/benchmarkfidlbytevector_byte_vector.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlbytevector_byte_vector.test.fidl;l=8)*
 
 
 

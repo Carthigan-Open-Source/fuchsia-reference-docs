@@ -8,7 +8,7 @@
 ## **STRUCTS**
 
 ### A {#A}
-*Defined in [banjo.examples.tables/tables.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/tables.test.fidl;l=9)*
+*Defined in [banjo.examples.tables/tables.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/tables.test.fidl;l=10)*
 
 
 
@@ -24,7 +24,7 @@
 </table>
 
 ### B {#B}
-*Defined in [banjo.examples.tables/tables.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/tables.test.fidl;l=13)*
+*Defined in [banjo.examples.tables/tables.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/tables.test.fidl;l=14)*
 
 
 
@@ -40,7 +40,7 @@
 </table>
 
 ### C {#C}
-*Defined in [banjo.examples.tables/tables.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/tables.test.fidl;l=17)*
+*Defined in [banjo.examples.tables/tables.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/tables.test.fidl;l=18)*
 
 
 
@@ -56,7 +56,7 @@
 </table>
 
 ### D {#D}
-*Defined in [banjo.examples.tables/tables.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/tables.test.fidl;l=21)*
+*Defined in [banjo.examples.tables/tables.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/tables.test.fidl;l=22)*
 
 
 

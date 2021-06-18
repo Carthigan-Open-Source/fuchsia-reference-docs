@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Paddle {#Paddle}
-*Defined in [fuchsia.game.tennis/tennis.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.game.tennis/tennis.fidl;l=26)*
+*Defined in [fuchsia.game.tennis/tennis.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.game.tennis/tennis.fidl;l=27)*
 
 
 ### Down {#Paddle.Down}
@@ -55,7 +55,7 @@
     </table>
 
 ## TennisService {#TennisService}
-*Defined in [fuchsia.game.tennis/tennis.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.game.tennis/tennis.fidl;l=8)*
+*Defined in [fuchsia.game.tennis/tennis.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.game.tennis/tennis.fidl;l=9)*
 
 
 ### GetState {#TennisService.GetState}
@@ -102,7 +102,7 @@
 ## **STRUCTS**
 
 ### GameState {#GameState}
-*Defined in [fuchsia.game.tennis/tennis.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.game.tennis/tennis.fidl;l=13)*
+*Defined in [fuchsia.game.tennis/tennis.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.game.tennis/tennis.fidl;l=14)*
 
 
 

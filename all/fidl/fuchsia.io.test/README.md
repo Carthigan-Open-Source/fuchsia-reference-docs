@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Io1Harness {#Io1Harness}
-*Defined in [fuchsia.io.test/io.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io.test/io.test.fidl;l=96)*
+*Defined in [fuchsia.io.test/io.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io.test/io.test.fidl;l=97)*
 
 
 ### GetConfig {#Io1Harness.GetConfig}
@@ -104,7 +104,7 @@ GetDirectory and then delete this method.</p>
 
 
 ## Io2Harness {#Io2Harness}
-*Defined in [fuchsia.io.test/io.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io.test/io.test.fidl;l=135)*
+*Defined in [fuchsia.io.test/io.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io.test/io.test.fidl;l=136)*
 
 <p>Stub harness api for the io2.fidl protocol.
 TODO(fxbug.dev/46082): Add separate io2 test harness api once we come up with a
@@ -153,7 +153,7 @@ and directory entires should be read-only.</p>
 ### Directory {#Directory}
 
 
-*Defined in [fuchsia.io.test/io.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io.test/io.test.fidl;l=71)*
+*Defined in [fuchsia.io.test/io.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io.test/io.test.fidl;l=72)*
 
 
 
@@ -180,7 +180,7 @@ and directory entires should be read-only.</p>
 ### File {#File}
 
 
-*Defined in [fuchsia.io.test/io.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io.test/io.test.fidl;l=79)*
+*Defined in [fuchsia.io.test/io.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io.test/io.test.fidl;l=80)*
 
 
 
@@ -205,7 +205,7 @@ and directory entires should be read-only.</p>
 ### Io1Config {#Io1Config}
 
 
-*Defined in [fuchsia.io.test/io.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io.test/io.test.fidl;l=39)*
+*Defined in [fuchsia.io.test/io.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io.test/io.test.fidl;l=40)*
 
 <p>Conformance test harnesses will implement this protocol to setup its
 associated filesystem servers with the described directory layout,
@@ -315,7 +315,7 @@ support mutation.</p>
 ### VmoFile {#VmoFile}
 
 
-*Defined in [fuchsia.io.test/io.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io.test/io.test.fidl;l=84)*
+*Defined in [fuchsia.io.test/io.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io.test/io.test.fidl;l=85)*
 
 
 
@@ -342,7 +342,7 @@ support mutation.</p>
 ## **UNIONS**
 
 ### DirectoryEntry {#DirectoryEntry}
-*Defined in [fuchsia.io.test/io.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io.test/io.test.fidl;l=89)*
+*Defined in [fuchsia.io.test/io.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.io.test/io.test.fidl;l=90)*
 
 
 <table>

@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Pinger {#Pinger}
-*Defined in [fuchsia.modular.test.harness/test_harness_builder.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/lib/modular/testing/cpp/test_harness_builder.test.fidl;l=8)*
+*Defined in [fuchsia.modular.test.harness/test_harness_builder.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/lib/modular/testing/cpp/test_harness_builder.test.fidl;l=9)*
 
 
 ### Ping {#Pinger.Ping}

@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Bus {#Bus}
-*Defined in [fuchsia.hardware.usb.virtual.bus/usb-virtual-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.virtual.bus/usb-virtual-bus.fidl;l=10)*
+*Defined in [fuchsia.hardware.usb.virtual.bus/usb-virtual-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.virtual.bus/usb-virtual-bus.fidl;l=11)*
 
 
 ### Connect {#Bus.Connect}

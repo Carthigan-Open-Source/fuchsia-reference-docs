@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Notification {#Notification}
-*Defined in [fuchsia.zircon.benchmarks/async_loop.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/microbenchmarks/async_loop.fidl;l=8)*
+*Defined in [fuchsia.zircon.benchmarks/async_loop.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/microbenchmarks/async_loop.fidl;l=9)*
 
 
 ### Notify {#Notification.Notify}
@@ -20,7 +20,7 @@
 
 
 ## RoundTripService {#RoundTripService}
-*Defined in [fuchsia.zircon.benchmarks/round_trip_service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/microbenchmarks/round_trip_service.fidl;l=8)*
+*Defined in [fuchsia.zircon.benchmarks/round_trip_service.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/microbenchmarks/round_trip_service.fidl;l=9)*
 
 
 ### RoundTripTest {#RoundTripService.RoundTripTest}

@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## FakeClock {#FakeClock}
-*Defined in [fuchsia.testing/fake_clock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fake-clock/fidl/fake_clock.fidl;l=11)*
+*Defined in [fuchsia.testing/fake_clock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fake-clock/fidl/fake_clock.fidl;l=12)*
 
 <p>Allows access to fake clocks managed by <code>FakeClockControl</code>.</p>
 
@@ -140,7 +140,7 @@ originally registered event through its kernel object identifier.</p>
     </table>
 
 ## FakeClockControl {#FakeClockControl}
-*Defined in [fuchsia.testing/fake_clock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fake-clock/fidl/fake_clock.fidl;l=74)*
+*Defined in [fuchsia.testing/fake_clock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fake-clock/fidl/fake_clock.fidl;l=75)*
 
 <p>Provides control over fake clocks.</p>
 <p><code>FakeClockControl</code> provides complete control of the fake clocks that it provides, and serves
@@ -279,7 +279,7 @@ badly formed RandomRange).</p>
 ## **STRUCTS**
 
 ### FakeClockControl_AddStopPoint_Response {#FakeClockControl_AddStopPoint_Response}
-*Defined in [fuchsia.testing/fake_clock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fake-clock/fidl/fake_clock.fidl;l=102)*
+*Defined in [fuchsia.testing/fake_clock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fake-clock/fidl/fake_clock.fidl;l=103)*
 
 
 
@@ -288,7 +288,7 @@ badly formed RandomRange).</p>
 </table>
 
 ### FakeClockControl_Advance_Response {#FakeClockControl_Advance_Response}
-*Defined in [fuchsia.testing/fake_clock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fake-clock/fidl/fake_clock.fidl;l=78)*
+*Defined in [fuchsia.testing/fake_clock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fake-clock/fidl/fake_clock.fidl;l=79)*
 
 
 
@@ -297,7 +297,7 @@ badly formed RandomRange).</p>
 </table>
 
 ### FakeClockControl_ResumeWithIncrements_Response {#FakeClockControl_ResumeWithIncrements_Response}
-*Defined in [fuchsia.testing/fake_clock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fake-clock/fidl/fake_clock.fidl;l=83)*
+*Defined in [fuchsia.testing/fake_clock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fake-clock/fidl/fake_clock.fidl;l=84)*
 
 
 
@@ -306,7 +306,7 @@ badly formed RandomRange).</p>
 </table>
 
 ### RandomRange {#RandomRange}
-*Defined in [fuchsia.testing/fake_clock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fake-clock/fidl/fake_clock.fidl;l=47)*
+*Defined in [fuchsia.testing/fake_clock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fake-clock/fidl/fake_clock.fidl;l=48)*
 
 <p>A fake clock increment in a uniform random range.</p>
 
@@ -338,7 +338,7 @@ badly formed RandomRange).</p>
 ### DeadlineEventType {#DeadlineEventType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.testing/fake_clock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fake-clock/fidl/fake_clock.fidl;l=39)*
+*Defined in [fuchsia.testing/fake_clock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fake-clock/fidl/fake_clock.fidl;l=40)*
 
 <p>The type of event related to a deadline.</p>
 
@@ -363,7 +363,7 @@ Type: <code>uint32</code>
 ## **UNIONS**
 
 ### FakeClockControl_AddStopPoint_Result {#FakeClockControl_AddStopPoint_Result}
-*Defined in [fuchsia.testing/fake_clock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fake-clock/fidl/fake_clock.fidl;l=102)*
+*Defined in [fuchsia.testing/fake_clock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fake-clock/fidl/fake_clock.fidl;l=103)*
 
 
 <table>
@@ -382,7 +382,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### FakeClockControl_Advance_Result {#FakeClockControl_Advance_Result}
-*Defined in [fuchsia.testing/fake_clock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fake-clock/fidl/fake_clock.fidl;l=78)*
+*Defined in [fuchsia.testing/fake_clock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fake-clock/fidl/fake_clock.fidl;l=79)*
 
 
 <table>
@@ -401,7 +401,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### FakeClockControl_ResumeWithIncrements_Result {#FakeClockControl_ResumeWithIncrements_Result}
-*Defined in [fuchsia.testing/fake_clock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fake-clock/fidl/fake_clock.fidl;l=83)*
+*Defined in [fuchsia.testing/fake_clock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fake-clock/fidl/fake_clock.fidl;l=84)*
 
 
 <table>
@@ -420,7 +420,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Increment {#Increment}
-*Defined in [fuchsia.testing/fake_clock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fake-clock/fidl/fake_clock.fidl;l=55)*
+*Defined in [fuchsia.testing/fake_clock.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fake-clock/fidl/fake_clock.fidl;l=56)*
 
 <p>A fake clock increment step.</p>
 

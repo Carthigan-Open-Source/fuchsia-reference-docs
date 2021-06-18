@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## DotmatrixDisplay {#DotmatrixDisplay}
-*Defined in [fuchsia.hardware.dotmatrixdisplay/dotmatrixdisplay.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.dotmatrixdisplay/dotmatrixdisplay.fidl;l=41)*
+*Defined in [fuchsia.hardware.dotmatrixdisplay/dotmatrixdisplay.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.dotmatrixdisplay/dotmatrixdisplay.fidl;l=42)*
 
 <p>Protocol for Dotmatrix display drivers. A Dotmatrix display is any
 externally connected display that is written to pixel by pixel. These are
@@ -61,7 +61,7 @@ HDMI or DP display.</p>
         </tr></table>
 
 ## DotmatrixDisplay {#DotmatrixDisplay}
-*Defined in [fuchsia.hardware.dotmatrixdisplay/dotmatrixdisplay.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.dotmatrixdisplay/dotmatrixdisplay.fidl;l=44)*
+*Defined in [fuchsia.hardware.dotmatrixdisplay/dotmatrixdisplay.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.dotmatrixdisplay/dotmatrixdisplay.fidl;l=45)*
 
 <p>Protocol for Dotmatrix display drivers. A Dotmatrix display is any
 externally connected display that is written to pixel by pixel. These are
@@ -120,7 +120,7 @@ HDMI or DP display.</p>
 ## **STRUCTS**
 
 ### DotmatrixDisplayConfig {#DotmatrixDisplayConfig}
-*Defined in [fuchsia.hardware.dotmatrixdisplay/dotmatrixdisplay.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.dotmatrixdisplay/dotmatrixdisplay.fidl;l=25)*
+*Defined in [fuchsia.hardware.dotmatrixdisplay/dotmatrixdisplay.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.dotmatrixdisplay/dotmatrixdisplay.fidl;l=26)*
 
 
 
@@ -159,7 +159,7 @@ HDMI or DP display.</p>
 </table>
 
 ### DotmatrixDisplayConfig {#DotmatrixDisplayConfig}
-*Defined in [fuchsia.hardware.dotmatrixdisplay/dotmatrixdisplay.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.dotmatrixdisplay/dotmatrixdisplay.fidl;l=28)*
+*Defined in [fuchsia.hardware.dotmatrixdisplay/dotmatrixdisplay.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.dotmatrixdisplay/dotmatrixdisplay.fidl;l=29)*
 
 
 
@@ -204,7 +204,7 @@ HDMI or DP display.</p>
 ### PixelFormat {#PixelFormat}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.dotmatrixdisplay/dotmatrixdisplay.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.dotmatrixdisplay/dotmatrixdisplay.fidl;l=10)*
+*Defined in [fuchsia.hardware.dotmatrixdisplay/dotmatrixdisplay.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.dotmatrixdisplay/dotmatrixdisplay.fidl;l=11)*
 
 <p>This describes the format for each pixel in the screen.</p>
 
@@ -220,7 +220,7 @@ Type: <code>uint32</code>
 ### PixelFormat {#PixelFormat}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.dotmatrixdisplay/dotmatrixdisplay.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.dotmatrixdisplay/dotmatrixdisplay.fidl;l=12)*
+*Defined in [fuchsia.hardware.dotmatrixdisplay/dotmatrixdisplay.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.dotmatrixdisplay/dotmatrixdisplay.fidl;l=13)*
 
 <p>This describes the format for each pixel in the screen.</p>
 
@@ -236,7 +236,7 @@ Type: <code>uint32</code>
 ### ScreenLayout {#ScreenLayout}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.dotmatrixdisplay/dotmatrixdisplay.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.dotmatrixdisplay/dotmatrixdisplay.fidl;l=16)*
+*Defined in [fuchsia.hardware.dotmatrixdisplay/dotmatrixdisplay.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.dotmatrixdisplay/dotmatrixdisplay.fidl;l=17)*
 
 <p>Describes the layout of the pixels within the screen vector.</p>
 
@@ -259,7 +259,7 @@ are organized into columns that go top-to-bottom.</p>
 ### ScreenLayout {#ScreenLayout}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.dotmatrixdisplay/dotmatrixdisplay.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.dotmatrixdisplay/dotmatrixdisplay.fidl;l=18)*
+*Defined in [fuchsia.hardware.dotmatrixdisplay/dotmatrixdisplay.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.dotmatrixdisplay/dotmatrixdisplay.fidl;l=19)*
 
 <p>Describes the layout of the pixels within the screen vector.</p>
 
@@ -291,7 +291,7 @@ are organized into columns that go top-to-bottom.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_BUFFER_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.dotmatrixdisplay/dotmatrixdisplay.fidl;l=9">MAX_BUFFER_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.dotmatrixdisplay/dotmatrixdisplay.fidl;l=10">MAX_BUFFER_SIZE</a></td>
             <td>
                     <code>4096</code>
                 </td>

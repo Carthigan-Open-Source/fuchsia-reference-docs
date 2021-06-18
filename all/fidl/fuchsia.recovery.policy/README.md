@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Device {#Device}
-*Defined in [fuchsia.recovery.policy/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.recovery.policy/device.fidl;l=12)*
+*Defined in [fuchsia.recovery.policy/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.recovery.policy/device.fidl;l=13)*
 
 <p>A protocol for controlling whether factory reset can be triggered by holding
 the physical button.
@@ -33,7 +33,7 @@ factory reset is allowed by default.</p>
 
 
 ## FactoryReset {#FactoryReset}
-*Defined in [fuchsia.recovery.policy/factoryreset.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.recovery.policy/factoryreset.fidl;l=9)*
+*Defined in [fuchsia.recovery.policy/factoryreset.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.recovery.policy/factoryreset.fidl;l=10)*
 
 <p>A protocol for determining whether factory reset can be triggered.</p>
 

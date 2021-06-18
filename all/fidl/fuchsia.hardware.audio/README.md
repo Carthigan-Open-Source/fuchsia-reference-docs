@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Codec {#Codec}
-*Defined in [fuchsia.hardware.audio/audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.audio/audio.fidl;l=9)*
+*Defined in [fuchsia.hardware.audio/audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.audio/audio.fidl;l=10)*
 
 
 ### Connect {#Codec.Connect}
@@ -36,7 +36,7 @@ control.</p>
         </tr></table>
 
 ## Codec {#Codec}
-*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=55)*
+*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=56)*
 
 <p>For an overview see
 <a href="//docs/concepts/drivers/driver_interfaces/audio_codec.md">Audio Codec Interface</a></p>
@@ -304,7 +304,7 @@ from what was most recently reported.</p>
         </tr></table>
 
 ## Dai {#Dai}
-*Defined in [fuchsia.hardware.audio/audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.audio/audio.fidl;l=16)*
+*Defined in [fuchsia.hardware.audio/audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.audio/audio.fidl;l=17)*
 
 
 ### Connect {#Dai.Connect}
@@ -334,7 +334,7 @@ control.</p>
         </tr></table>
 
 ## Dai {#Dai}
-*Defined in [fuchsia.hardware.audio/dai.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai.fidl;l=25)*
+*Defined in [fuchsia.hardware.audio/dai.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai.fidl;l=26)*
 
 <p>For an overview see
 <a href="//docs/concepts/drivers/driver_interfaces/audio_dai.md">Digital Audio Interface</a></p>
@@ -456,7 +456,7 @@ protocol channel and retry.</p>
     </table>
 
 ## DaiConnect {#DaiConnect}
-*Defined in [fuchsia.hardware.audio/dai_connect.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai_connect.fidl;l=9)*
+*Defined in [fuchsia.hardware.audio/dai_connect.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai_connect.fidl;l=10)*
 
 <p>For an overview of the DAI protocols see
 <a href="//docs/concepts/drivers/driver_architectures/audio_drivers/audio_dai.md">Digital Audio Interface</a></p>
@@ -478,7 +478,7 @@ protocol channel and retry.</p>
 
 
 ## Device {#Device}
-*Defined in [fuchsia.hardware.audio/audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/audio.fidl;l=9)*
+*Defined in [fuchsia.hardware.audio/audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/audio.fidl;l=10)*
 
 <p>For an overview see
 <a href="//docs/concepts/drivers/driver_interfaces/audio_streaming.md">Audio Driver Streaming Interface</a></p>
@@ -504,7 +504,7 @@ protocol channel and retry.</p>
         </tr></table>
 
 ## RingBuffer {#RingBuffer}
-*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=85)*
+*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=86)*
 
 <p>For an overview see
 <a href="//docs/concepts/drivers/driver_interfaces/audio_streaming.md">Audio Driver Streaming Interface</a></p>
@@ -634,7 +634,7 @@ Must be delivered with timestamps that are monotonically increasing.</p>
         </tr></table>
 
 ## StreamConfig {#StreamConfig}
-*Defined in [fuchsia.hardware.audio/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=178)*
+*Defined in [fuchsia.hardware.audio/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=179)*
 
 <p>For an overview see
 <a href="//docs/concepts/drivers/driver_interfaces/audio_streaming.md">Audio Driver Streaming Interface</a></p>
@@ -779,7 +779,7 @@ from what was most recently reported.</p>
 ## **STRUCTS**
 
 ### CodecInfo {#CodecInfo}
-*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=10)*
+*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=11)*
 
 <p>Textual information about the codec.</p>
 
@@ -813,7 +813,7 @@ from what was most recently reported.</p>
 </table>
 
 ### Codec_GetDaiFormats_Response {#Codec_GetDaiFormats_Response}
-*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=88)*
+*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=89)*
 
 
 
@@ -829,7 +829,7 @@ from what was most recently reported.</p>
 </table>
 
 ### DaiFormat {#DaiFormat}
-*Defined in [fuchsia.hardware.audio/dai_format.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai_format.fidl;l=75)*
+*Defined in [fuchsia.hardware.audio/dai_format.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai_format.fidl;l=76)*
 
 <p>DAI format. Frames are made up of <code>number_of_channels</code> samples which have <code>bits_per_sample</code> bits
 of data within <code>bits_per_slot</code> arranged in <code>frame_format</code>. For more detailed information see
@@ -898,7 +898,7 @@ fit.</p>
 </table>
 
 ### DaiFrameFormatCustom {#DaiFrameFormatCustom}
-*Defined in [fuchsia.hardware.audio/dai_format.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai_format.fidl;l=59)*
+*Defined in [fuchsia.hardware.audio/dai_format.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai_format.fidl;l=60)*
 
 <p>Custom Frame format.</p>
 
@@ -942,7 +942,7 @@ For example, for I2S with 32 bits slots set to 32, for TDM usually set to 1.</p>
 </table>
 
 ### DaiSupportedFormats {#DaiSupportedFormats}
-*Defined in [fuchsia.hardware.audio/dai_format.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai_format.fidl;l=100)*
+*Defined in [fuchsia.hardware.audio/dai_format.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai_format.fidl;l=101)*
 
 <p>Formats supported by the DAI. Frames are made up of <code>number_of_channels</code> samples which have
 <code>bits_per_sample</code> bits of data within <code>bits_per_slot</code> bits arranged in <code>frame_formats</code>.
@@ -1006,7 +1006,7 @@ For more detailed information see
 </table>
 
 ### Dai_GetDaiFormats_Response {#Dai_GetDaiFormats_Response}
-*Defined in [fuchsia.hardware.audio/dai.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai.fidl;l=41)*
+*Defined in [fuchsia.hardware.audio/dai.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai.fidl;l=42)*
 
 
 
@@ -1022,7 +1022,7 @@ For more detailed information see
 </table>
 
 ### Dai_GetRingBufferFormats_Response {#Dai_GetRingBufferFormats_Response}
-*Defined in [fuchsia.hardware.audio/dai.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai.fidl;l=48)*
+*Defined in [fuchsia.hardware.audio/dai.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai.fidl;l=49)*
 
 
 
@@ -1038,7 +1038,7 @@ For more detailed information see
 </table>
 
 ### PcmFormat {#PcmFormat}
-*Defined in [fuchsia.hardware.audio/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=74)*
+*Defined in [fuchsia.hardware.audio/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=75)*
 
 <p>Format supporting non-compressed PCM audio. Frames are made up of <code>number_of_channels</code> samples
 which have <code>valid_bits_per_sample</code> bits of left-justified data within <code>bytes_per_channel</code>.
@@ -1103,7 +1103,7 @@ receiver.</p>
 </table>
 
 ### PcmSupportedFormats {#PcmSupportedFormats}
-*Defined in [fuchsia.hardware.audio/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=45)*
+*Defined in [fuchsia.hardware.audio/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=46)*
 
 <p>Format supporting non-compressed PCM audio. Frames are made up of <code>number_of_channels</code> samples
 which have <code>valid_bits_per_sample</code> bits of left-justified data within <code>bytes_per_sample</code>
@@ -1161,7 +1161,7 @@ additional bits will be ignored.</p>
 </table>
 
 ### RingBufferPositionInfo {#RingBufferPositionInfo}
-*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=63)*
+*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=64)*
 
 
 
@@ -1190,7 +1190,7 @@ turn_on_delay impact should not be incorporated into 'timestamp'.</p>
 </table>
 
 ### RingBuffer_GetVmo_Response {#RingBuffer_GetVmo_Response}
-*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=112)*
+*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=113)*
 
 
 
@@ -1219,7 +1219,7 @@ turn_on_delay impact should not be incorporated into 'timestamp'.</p>
 ### DaiFrameFormatStandard {#DaiFrameFormatStandard}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.audio/dai_format.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai_format.fidl;l=38)*
+*Defined in [fuchsia.hardware.audio/dai_format.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai_format.fidl;l=39)*
 
 <p>Standard Frame format.</p>
 
@@ -1262,7 +1262,7 @@ clock cycle.</p>
 ### DaiSampleFormat {#DaiSampleFormat}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.audio/dai_format.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai_format.fidl;l=14)*
+*Defined in [fuchsia.hardware.audio/dai_format.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai_format.fidl;l=15)*
 
 
 
@@ -1292,7 +1292,7 @@ Type: <code>uint8</code>
 ### GainType {#GainType}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=22)*
+*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=23)*
 
 <p>Gain type of representation.</p>
 
@@ -1313,7 +1313,7 @@ Type: <code>uint8</code>
 ### GetVmoError {#GetVmoError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=75)*
+*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=76)*
 
 
 
@@ -1333,7 +1333,7 @@ Type: <code>uint32</code>
 ### PlugDetectCapabilities {#PlugDetectCapabilities}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.audio/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=120)*
+*Defined in [fuchsia.hardware.audio/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=121)*
 
 
 
@@ -1353,7 +1353,7 @@ Type: <code>uint32</code>
 ### SampleFormat {#SampleFormat}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.audio/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=23)*
+*Defined in [fuchsia.hardware.audio/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=24)*
 
 
 
@@ -1382,7 +1382,7 @@ Type: <code>uint8</code>
 ### DaiProperties {#DaiProperties}
 
 
-*Defined in [fuchsia.hardware.audio/dai.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai.fidl;l=12)*
+*Defined in [fuchsia.hardware.audio/dai.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai.fidl;l=13)*
 
 
 
@@ -1417,7 +1417,7 @@ Type: <code>uint8</code>
 ### Format {#Format}
 
 
-*Defined in [fuchsia.hardware.audio/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=65)*
+*Defined in [fuchsia.hardware.audio/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=66)*
 
 
 
@@ -1436,7 +1436,7 @@ Type: <code>uint8</code>
 ### GainFormat {#GainFormat}
 
 
-*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=31)*
+*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=32)*
 
 <p>Gain format/parameters.</p>
 
@@ -1498,7 +1498,7 @@ Must be included.</p>
 ### GainState {#GainState}
 
 
-*Defined in [fuchsia.hardware.audio/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=99)*
+*Defined in [fuchsia.hardware.audio/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=100)*
 
 <p>Gain state requested by the client or returned by the driver.</p>
 
@@ -1534,7 +1534,7 @@ Must be included.</p>
 ### PlugState {#PlugState}
 
 
-*Defined in [fuchsia.hardware.audio/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=111)*
+*Defined in [fuchsia.hardware.audio/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=112)*
 
 <p>Plug state as returned by the driver.</p>
 
@@ -1563,7 +1563,7 @@ Must be included.</p>
 ### RingBufferProperties {#RingBufferProperties}
 
 
-*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=10)*
+*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=11)*
 
 <p>Properties of the ring buffer. These values don't change once the ring buffer is created.</p>
 
@@ -1643,7 +1643,7 @@ considered 0.</p>
 ### StreamProperties {#StreamProperties}
 
 
-*Defined in [fuchsia.hardware.audio/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=128)*
+*Defined in [fuchsia.hardware.audio/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=129)*
 
 
 
@@ -1754,7 +1754,7 @@ system wide entity. Must be included.</p>
 ### SupportedFormats {#SupportedFormats}
 
 
-*Defined in [fuchsia.hardware.audio/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=34)*
+*Defined in [fuchsia.hardware.audio/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=35)*
 
 
 
@@ -1775,7 +1775,7 @@ system wide entity. Must be included.</p>
 ## **UNIONS**
 
 ### Codec_GetDaiFormats_Result {#Codec_GetDaiFormats_Result}
-*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=88)*
+*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=89)*
 
 
 <table>
@@ -1794,7 +1794,7 @@ system wide entity. Must be included.</p>
         </tr></table>
 
 ### DaiFrameFormat {#DaiFrameFormat}
-*Defined in [fuchsia.hardware.audio/dai_format.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai_format.fidl;l=29)*
+*Defined in [fuchsia.hardware.audio/dai_format.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai_format.fidl;l=30)*
 
 <p>Either a standard or custom frame format.</p>
 
@@ -1816,7 +1816,7 @@ system wide entity. Must be included.</p>
         </tr></table>
 
 ### Dai_GetDaiFormats_Result {#Dai_GetDaiFormats_Result}
-*Defined in [fuchsia.hardware.audio/dai.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai.fidl;l=41)*
+*Defined in [fuchsia.hardware.audio/dai.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai.fidl;l=42)*
 
 
 <table>
@@ -1835,7 +1835,7 @@ system wide entity. Must be included.</p>
         </tr></table>
 
 ### Dai_GetRingBufferFormats_Result {#Dai_GetRingBufferFormats_Result}
-*Defined in [fuchsia.hardware.audio/dai.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai.fidl;l=48)*
+*Defined in [fuchsia.hardware.audio/dai.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai.fidl;l=49)*
 
 
 <table>
@@ -1854,7 +1854,7 @@ system wide entity. Must be included.</p>
         </tr></table>
 
 ### RingBuffer_GetVmo_Result {#RingBuffer_GetVmo_Result}
-*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=112)*
+*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl;l=113)*
 
 
 <table>
@@ -1880,7 +1880,7 @@ system wide entity. Must be included.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="CLOCK_DOMAIN_EXTERNAL">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=21">CLOCK_DOMAIN_EXTERNAL</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=22">CLOCK_DOMAIN_EXTERNAL</a></td>
             <td>
                     <code>4294967295</code>
                 </td>
@@ -1888,7 +1888,7 @@ system wide entity. Must be included.</p>
             <td></td>
         </tr>
     <tr id="CLOCK_DOMAIN_MONOTONIC">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=20">CLOCK_DOMAIN_MONOTONIC</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=21">CLOCK_DOMAIN_MONOTONIC</a></td>
             <td>
                     <code>0</code>
                 </td>
@@ -1896,7 +1896,7 @@ system wide entity. Must be included.</p>
             <td></td>
         </tr>
     <tr id="MAX_COUNT_CHANNELS_TO_USE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=11">MAX_COUNT_CHANNELS_TO_USE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=12">MAX_COUNT_CHANNELS_TO_USE</a></td>
             <td>
                     <code>64</code>
                 </td>
@@ -1904,7 +1904,7 @@ system wide entity. Must be included.</p>
             <td></td>
         </tr>
     <tr id="MAX_COUNT_DAI_FORMATS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai.fidl;l=10">MAX_COUNT_DAI_FORMATS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai.fidl;l=11">MAX_COUNT_DAI_FORMATS</a></td>
             <td>
                     <code>64</code>
                 </td>
@@ -1912,7 +1912,7 @@ system wide entity. Must be included.</p>
             <td></td>
         </tr>
     <tr id="MAX_COUNT_DAI_SUPPORTED_BITS_PER_SAMPLE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai_format.fidl;l=12">MAX_COUNT_DAI_SUPPORTED_BITS_PER_SAMPLE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai_format.fidl;l=13">MAX_COUNT_DAI_SUPPORTED_BITS_PER_SAMPLE</a></td>
             <td>
                     <code>8</code>
                 </td>
@@ -1920,7 +1920,7 @@ system wide entity. Must be included.</p>
             <td></td>
         </tr>
     <tr id="MAX_COUNT_DAI_SUPPORTED_BITS_PER_SLOT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai_format.fidl;l=11">MAX_COUNT_DAI_SUPPORTED_BITS_PER_SLOT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai_format.fidl;l=12">MAX_COUNT_DAI_SUPPORTED_BITS_PER_SLOT</a></td>
             <td>
                     <code>8</code>
                 </td>
@@ -1928,7 +1928,7 @@ system wide entity. Must be included.</p>
             <td></td>
         </tr>
     <tr id="MAX_COUNT_DAI_SUPPORTED_FRAME_FORMATS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai_format.fidl;l=9">MAX_COUNT_DAI_SUPPORTED_FRAME_FORMATS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai_format.fidl;l=10">MAX_COUNT_DAI_SUPPORTED_FRAME_FORMATS</a></td>
             <td>
                     <code>64</code>
                 </td>
@@ -1936,7 +1936,7 @@ system wide entity. Must be included.</p>
             <td></td>
         </tr>
     <tr id="MAX_COUNT_DAI_SUPPORTED_NUMBER_OF_CHANNELS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai_format.fidl;l=7">MAX_COUNT_DAI_SUPPORTED_NUMBER_OF_CHANNELS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai_format.fidl;l=8">MAX_COUNT_DAI_SUPPORTED_NUMBER_OF_CHANNELS</a></td>
             <td>
                     <code>64</code>
                 </td>
@@ -1944,7 +1944,7 @@ system wide entity. Must be included.</p>
             <td></td>
         </tr>
     <tr id="MAX_COUNT_DAI_SUPPORTED_RATES">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai_format.fidl;l=10">MAX_COUNT_DAI_SUPPORTED_RATES</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai_format.fidl;l=11">MAX_COUNT_DAI_SUPPORTED_RATES</a></td>
             <td>
                     <code>64</code>
                 </td>
@@ -1952,7 +1952,7 @@ system wide entity. Must be included.</p>
             <td></td>
         </tr>
     <tr id="MAX_COUNT_DAI_SUPPORTED_SAMPLE_FORMATS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai_format.fidl;l=8">MAX_COUNT_DAI_SUPPORTED_SAMPLE_FORMATS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai_format.fidl;l=9">MAX_COUNT_DAI_SUPPORTED_SAMPLE_FORMATS</a></td>
             <td>
                     <code>4</code>
                 </td>
@@ -1960,7 +1960,7 @@ system wide entity. Must be included.</p>
             <td></td>
         </tr>
     <tr id="MAX_COUNT_FORMATS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=17">MAX_COUNT_FORMATS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=18">MAX_COUNT_FORMATS</a></td>
             <td>
                     <code>64</code>
                 </td>
@@ -1968,7 +1968,7 @@ system wide entity. Must be included.</p>
             <td></td>
         </tr>
     <tr id="MAX_COUNT_SUPPORTED_BYTES_PER_SAMPLE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=15">MAX_COUNT_SUPPORTED_BYTES_PER_SAMPLE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=16">MAX_COUNT_SUPPORTED_BYTES_PER_SAMPLE</a></td>
             <td>
                     <code>8</code>
                 </td>
@@ -1976,7 +1976,7 @@ system wide entity. Must be included.</p>
             <td></td>
         </tr>
     <tr id="MAX_COUNT_SUPPORTED_NUMBER_OF_CHANNELS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=12">MAX_COUNT_SUPPORTED_NUMBER_OF_CHANNELS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=13">MAX_COUNT_SUPPORTED_NUMBER_OF_CHANNELS</a></td>
             <td>
                     <code>64</code>
                 </td>
@@ -1984,7 +1984,7 @@ system wide entity. Must be included.</p>
             <td></td>
         </tr>
     <tr id="MAX_COUNT_SUPPORTED_RATES">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=14">MAX_COUNT_SUPPORTED_RATES</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=15">MAX_COUNT_SUPPORTED_RATES</a></td>
             <td>
                     <code>64</code>
                 </td>
@@ -1992,7 +1992,7 @@ system wide entity. Must be included.</p>
             <td></td>
         </tr>
     <tr id="MAX_COUNT_SUPPORTED_SAMPLE_FORMATS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=13">MAX_COUNT_SUPPORTED_SAMPLE_FORMATS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=14">MAX_COUNT_SUPPORTED_SAMPLE_FORMATS</a></td>
             <td>
                     <code>3</code>
                 </td>
@@ -2000,7 +2000,7 @@ system wide entity. Must be included.</p>
             <td></td>
         </tr>
     <tr id="MAX_COUNT_SUPPORTED_VALID_BITS_PER_SAMPLE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=16">MAX_COUNT_SUPPORTED_VALID_BITS_PER_SAMPLE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=17">MAX_COUNT_SUPPORTED_VALID_BITS_PER_SAMPLE</a></td>
             <td>
                     <code>8</code>
                 </td>
@@ -2008,7 +2008,7 @@ system wide entity. Must be included.</p>
             <td></td>
         </tr>
     <tr id="MAX_DAI_UI_STRING_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai.fidl;l=9">MAX_DAI_UI_STRING_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/dai.fidl;l=10">MAX_DAI_UI_STRING_SIZE</a></td>
             <td>
                     <code>256</code>
                 </td>
@@ -2016,7 +2016,7 @@ system wide entity. Must be included.</p>
             <td></td>
         </tr>
     <tr id="MAX_UI_STRING_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=10">MAX_UI_STRING_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=11">MAX_UI_STRING_SIZE</a></td>
             <td>
                     <code>256</code>
                 </td>
@@ -2024,7 +2024,7 @@ system wide entity. Must be included.</p>
             <td></td>
         </tr>
     <tr id="UNIQUE_ID_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=9">UNIQUE_ID_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=10">UNIQUE_ID_SIZE</a></td>
             <td>
                     <code>16</code>
                 </td>
@@ -2040,7 +2040,7 @@ system wide entity. Must be included.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="clock_domain">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=19">clock_domain</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/stream.fidl;l=20">clock_domain</a></td>
             <td>
                 <code>uint32</code></td>
             <td></td>

@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Protocol {#Protocol}
-*Defined in [llcpptest.dispatcher.handle.ownership.test/dispatcher_handle_ownership.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/dispatcher_handle_ownership.test.fidl;l=13)*
+*Defined in [llcpptest.dispatcher.handle.ownership.test/dispatcher_handle_ownership.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/dispatcher_handle_ownership.test.fidl;l=14)*
 
 
 ### GetResource {#Protocol.GetResource}
@@ -71,7 +71,7 @@
 ### Resource {#Resource}
 
 
-*Defined in [llcpptest.dispatcher.handle.ownership.test/dispatcher_handle_ownership.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/dispatcher_handle_ownership.test.fidl;l=9)*
+*Defined in [llcpptest.dispatcher.handle.ownership.test/dispatcher_handle_ownership.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/dispatcher_handle_ownership.test.fidl;l=10)*
 
 
 

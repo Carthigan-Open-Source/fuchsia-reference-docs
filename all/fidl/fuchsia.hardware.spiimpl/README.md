@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## SpiImpl {#SpiImpl}
-*Defined in [fuchsia.hardware.spiimpl/spi-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.spiimpl/spi-impl.fidl;l=17)*
+*Defined in [fuchsia.hardware.spiimpl/spi-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.spiimpl/spi-impl.fidl;l=18)*
 
 <p>Low-level protocol for spi drivers.</p>
 
@@ -292,7 +292,7 @@ permissions used by the implementation when pinning or mapping the VMO.</p>
 ### SpiVmoRight {#SpiVmoRight}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.spiimpl/spi-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.spiimpl/spi-impl.fidl;l=10)*
+*Defined in [fuchsia.hardware.spiimpl/spi-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.spiimpl/spi-impl.fidl;l=11)*
 
 
 

@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## BtHci {#BtHci}
-*Defined in [fuchsia.hardware.bt.hci/bt-hci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.bt.hci/bt-hci.fidl;l=10)*
+*Defined in [fuchsia.hardware.bt.hci/bt-hci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.bt.hci/bt-hci.fidl;l=11)*
 
 
 ### OpenAclDataChannel {#BtHci.OpenAclDataChannel}

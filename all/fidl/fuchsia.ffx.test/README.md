@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Counter {#Counter}
-*Defined in [fuchsia.ffx.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/developer/ffx/lib/services/fidl/test.fidl;l=14)*
+*Defined in [fuchsia.ffx.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/developer/ffx/lib/services/fidl/test.fidl;l=15)*
 
 
 ### AddOne {#Counter.AddOne}
@@ -45,7 +45,7 @@
         </tr></table>
 
 ## Noop {#Noop}
-*Defined in [fuchsia.ffx.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/developer/ffx/lib/services/fidl/test.fidl;l=8)*
+*Defined in [fuchsia.ffx.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/developer/ffx/lib/services/fidl/test.fidl;l=9)*
 
 
 ### DoNoop {#Noop.DoNoop}

@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Controller {#Controller}
-*Defined in [fuchsia.bluetooth.internal.a2dp/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.internal.a2dp/controller.fidl;l=18)*
+*Defined in [fuchsia.bluetooth.internal.a2dp/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.internal.a2dp/controller.fidl;l=19)*
 
 <p>Service provides clients a way to manage the state of media in A2DP.</p>
 
@@ -53,7 +53,7 @@ the <code>token</code> channel with the zx::Status::INTERNAL signal and the meth
     </table>
 
 ## StreamSuspender {#StreamSuspender}
-*Defined in [fuchsia.bluetooth.internal.a2dp/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.internal.a2dp/controller.fidl;l=10)*
+*Defined in [fuchsia.bluetooth.internal.a2dp/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.internal.a2dp/controller.fidl;l=11)*
 
 <p>Represents a hold on a media stream.</p>
 

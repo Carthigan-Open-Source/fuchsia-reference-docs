@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Scenic {#Scenic}
-*Defined in [fuchsia.ui.scenic/scenic.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.scenic/scenic.fidl;l=50)*
+*Defined in [fuchsia.ui.scenic/scenic.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.scenic/scenic.fidl;l=51)*
 
 
 ### CreateSession {#Scenic.CreateSession}
@@ -155,7 +155,7 @@ not contain BGRA data if <code>success</code> is false.</p>
         </tr></table>
 
 ## Session {#Session}
-*Defined in [fuchsia.ui.scenic/session.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.scenic/session.fidl;l=54)*
+*Defined in [fuchsia.ui.scenic/session.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.scenic/session.fidl;l=55)*
 
 <p>Client use Sessions to interact with a Scenic instance by enqueuing commands
 that create or modify resources.</p>
@@ -441,7 +441,7 @@ output in things such as logging and trace events.</p>
 
 
 ## SessionListener {#SessionListener}
-*Defined in [fuchsia.ui.scenic/session.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.scenic/session.fidl;l=231)*
+*Defined in [fuchsia.ui.scenic/session.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.scenic/session.fidl;l=232)*
 
 <p>Listens for events which occur within the session.</p>
 
@@ -479,7 +479,7 @@ Use <code>SetEventMaskCmd</code> to enable event delivery for a resource.</p>
 
 
 ## Snapshot {#Snapshot}
-*Defined in [fuchsia.ui.scenic/snapshot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.scenic/snapshot.fidl;l=9)*
+*Defined in [fuchsia.ui.scenic/snapshot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.scenic/snapshot.fidl;l=10)*
 
 <p>Defines an interface to take view snapshots.</p>
 
@@ -488,7 +488,7 @@ Use <code>SetEventMaskCmd</code> to enable event delivery for a resource.</p>
 ## **STRUCTS**
 
 ### ScreenshotData {#ScreenshotData}
-*Defined in [fuchsia.ui.scenic/scenic.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.scenic/scenic.fidl;l=17)*
+*Defined in [fuchsia.ui.scenic/scenic.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.scenic/scenic.fidl;l=18)*
 
 <p>Scenic.TakeScreenshot() returns a raw BGRA formatted image in
 sRGB color space and with a non-linear transfer function in this
@@ -522,7 +522,7 @@ struct.</p>
 ### Present2Args {#Present2Args}
 
 
-*Defined in [fuchsia.ui.scenic/session.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.scenic/session.fidl;l=13)*
+*Defined in [fuchsia.ui.scenic/session.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.scenic/session.fidl;l=14)*
 
 <p>Arguments passed into Present2(). Note that every argument is mandatory.</p>
 
@@ -588,7 +588,7 @@ least one future time.</p>
 ### SessionEndpoints {#SessionEndpoints}
 
 
-*Defined in [fuchsia.ui.scenic/scenic.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.scenic/scenic.fidl;l=23)*
+*Defined in [fuchsia.ui.scenic/scenic.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.scenic/scenic.fidl;l=24)*
 
 <p>The protocol endpoints used in creating a Scenic Session.</p>
 
@@ -656,7 +656,7 @@ Optional.</p>
 ## **UNIONS**
 
 ### Command {#Command}
-*Defined in [fuchsia.ui.scenic/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.scenic/commands.fidl;l=11)*
+*Defined in [fuchsia.ui.scenic/commands.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.scenic/commands.fidl;l=12)*
 
 
 <table>
@@ -687,7 +687,7 @@ Optional.</p>
         </tr></table>
 
 ### Event {#Event}
-*Defined in [fuchsia.ui.scenic/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.scenic/events.fidl;l=10)*
+*Defined in [fuchsia.ui.scenic/events.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.scenic/events.fidl;l=11)*
 
 
 <table>
@@ -719,7 +719,7 @@ Optional.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="displayNotOwnedSignal">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.scenic/scenic.fidl;l=93">displayNotOwnedSignal</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.scenic/scenic.fidl;l=94">displayNotOwnedSignal</a></td>
             <td>
                     <code>16777216</code>
                 </td>
@@ -727,7 +727,7 @@ Optional.</p>
             <td></td>
         </tr>
     <tr id="displayOwnedSignal">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.scenic/scenic.fidl;l=92">displayOwnedSignal</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.scenic/scenic.fidl;l=93">displayOwnedSignal</a></td>
             <td>
                     <code>33554432</code>
                 </td>

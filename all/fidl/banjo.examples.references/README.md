@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## InOutProtocol {#InOutProtocol}
-*Defined in [banjo.examples.references/references.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/references.test.fidl;l=24)*
+*Defined in [banjo.examples.references/references.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/references.test.fidl;l=25)*
 
 
 ### DoSomeDefaultThing {#InOutProtocol.DoSomeDefaultThing}
@@ -71,7 +71,7 @@
 ## **STRUCTS**
 
 ### MutableField {#MutableField}
-*Defined in [banjo.examples.references/references.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/references.test.fidl;l=17)*
+*Defined in [banjo.examples.references/references.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/references.test.fidl;l=18)*
 
 
 
@@ -101,7 +101,7 @@
 </table>
 
 ### SomeType {#SomeType}
-*Defined in [banjo.examples.references/references.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/references.test.fidl;l=7)*
+*Defined in [banjo.examples.references/references.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/references.test.fidl;l=8)*
 
 
 
@@ -117,7 +117,7 @@
 </table>
 
 ### VectorFieldInStruct {#VectorFieldInStruct}
-*Defined in [banjo.examples.references/references.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/references.test.fidl;l=11)*
+*Defined in [banjo.examples.references/references.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/references.test.fidl;l=12)*
 
 
 

@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Coding {#Coding}
-*Defined in [fidl.test.example.codingtables/coding_tables.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/c/coding_tables_tests/coding_tables.test.fidl;l=96)*
+*Defined in [fidl.test.example.codingtables/coding_tables.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/c/coding_tables_tests/coding_tables.test.fidl;l=97)*
 
 
 ### ForeignXUnions {#Coding.ForeignXUnions}
@@ -218,7 +218,7 @@
 ## **STRUCTS**
 
 ### A {#A}
-*Defined in [fidl.test.example.codingtables/coding_tables.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/c/coding_tables_tests/coding_tables.test.fidl;l=78)*
+*Defined in [fidl.test.example.codingtables/coding_tables.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/c/coding_tables_tests/coding_tables.test.fidl;l=79)*
 
 
 
@@ -227,7 +227,7 @@
 </table>
 
 ### A1 {#A1}
-*Defined in [fidl.test.example.codingtables/coding_tables.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/c/coding_tables_tests/coding_tables.test.fidl;l=81)*
+*Defined in [fidl.test.example.codingtables/coding_tables.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/c/coding_tables_tests/coding_tables.test.fidl;l=82)*
 
 
 
@@ -236,7 +236,7 @@
 </table>
 
 ### NumberCollision {#NumberCollision}
-*Defined in [fidl.test.example.codingtables/coding_tables.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/c/coding_tables_tests/coding_tables.test.fidl;l=84)*
+*Defined in [fidl.test.example.codingtables/coding_tables.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/c/coding_tables_tests/coding_tables.test.fidl;l=85)*
 
 
 
@@ -287,7 +287,7 @@
 </table>
 
 ### PaddingAtEndStruct {#PaddingAtEndStruct}
-*Defined in [fidl.test.example.codingtables/coding_tables.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/c/coding_tables_tests/coding_tables.test.fidl;l=28)*
+*Defined in [fidl.test.example.codingtables/coding_tables.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/c/coding_tables_tests/coding_tables.test.fidl;l=29)*
 
 
 
@@ -310,7 +310,7 @@
 </table>
 
 ### SomeStruct {#SomeStruct}
-*Defined in [fidl.test.example.codingtables/coding_tables.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/c/coding_tables_tests/coding_tables.test.fidl;l=9)*
+*Defined in [fidl.test.example.codingtables/coding_tables.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/c/coding_tables_tests/coding_tables.test.fidl;l=10)*
 
 
 
@@ -333,7 +333,7 @@
 </table>
 
 ### StructWithAllFieldsRemovedFromCodingTables {#StructWithAllFieldsRemovedFromCodingTables}
-*Defined in [fidl.test.example.codingtables/coding_tables.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/c/coding_tables_tests/coding_tables.test.fidl;l=16)*
+*Defined in [fidl.test.example.codingtables/coding_tables.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/c/coding_tables_tests/coding_tables.test.fidl;l=17)*
 
 
 
@@ -363,7 +363,7 @@
 </table>
 
 ### StructWithPadding {#StructWithPadding}
-*Defined in [fidl.test.example.codingtables/coding_tables.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/c/coding_tables_tests/coding_tables.test.fidl;l=23)*
+*Defined in [fidl.test.example.codingtables/coding_tables.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/c/coding_tables_tests/coding_tables.test.fidl;l=24)*
 
 
 
@@ -386,7 +386,7 @@
 </table>
 
 ### StructWithSomeFieldsRemovedFromCodingTables {#StructWithSomeFieldsRemovedFromCodingTables}
-*Defined in [fidl.test.example.codingtables/coding_tables.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/c/coding_tables_tests/coding_tables.test.fidl;l=35)*
+*Defined in [fidl.test.example.codingtables/coding_tables.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/c/coding_tables_tests/coding_tables.test.fidl;l=36)*
 
 
 
@@ -450,7 +450,7 @@
 ### MyEnum {#MyEnum}
 Type: <code>uint32</code>
 
-*Defined in [fidl.test.example.codingtables/coding_tables.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/c/coding_tables_tests/coding_tables.test.fidl;l=72)*
+*Defined in [fidl.test.example.codingtables/coding_tables.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/c/coding_tables_tests/coding_tables.test.fidl;l=73)*
 
 
 
@@ -472,7 +472,7 @@ Type: <code>uint32</code>
 ### MyTable {#MyTable}
 
 
-*Defined in [fidl.test.example.codingtables/coding_tables.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/c/coding_tables_tests/coding_tables.test.fidl;l=59)*
+*Defined in [fidl.test.example.codingtables/coding_tables.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/c/coding_tables_tests/coding_tables.test.fidl;l=60)*
 
 
 
@@ -520,7 +520,7 @@ Type: <code>uint32</code>
 ## **UNIONS**
 
 ### MyStrictXUnion {#MyStrictXUnion}
-*Defined in [fidl.test.example.codingtables/coding_tables.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/c/coding_tables_tests/coding_tables.test.fidl;l=54)*
+*Defined in [fidl.test.example.codingtables/coding_tables.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/c/coding_tables_tests/coding_tables.test.fidl;l=55)*
 
 
 <table>
@@ -539,7 +539,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### MyXUnion {#MyXUnion}
-*Defined in [fidl.test.example.codingtables/coding_tables.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/c/coding_tables_tests/coding_tables.test.fidl;l=49)*
+*Defined in [fidl.test.example.codingtables/coding_tables.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/c/coding_tables_tests/coding_tables.test.fidl;l=50)*
 
 
 <table>
@@ -564,7 +564,7 @@ Type: <code>uint32</code>
 ### MyBits {#MyBits}
 Type: <code>uint8</code>
 
-*Defined in [fidl.test.example.codingtables/coding_tables.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/c/coding_tables_tests/coding_tables.test.fidl;l=67)*
+*Defined in [fidl.test.example.codingtables/coding_tables.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/c/coding_tables_tests/coding_tables.test.fidl;l=68)*
 
 
 

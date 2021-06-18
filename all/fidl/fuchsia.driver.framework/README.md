@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Driver {#Driver}
-*Defined in [fuchsia.driver.framework/driver_host.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_host.fidl;l=67)*
+*Defined in [fuchsia.driver.framework/driver_host.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_host.fidl;l=68)*
 
 <p>Protocol through which a driver's lifecycle can be managed.</p>
 <p>Closing the protocol's channel is used to signal:</p>
@@ -16,7 +16,7 @@
 </ol>
 
 ## DriverHost {#DriverHost}
-*Defined in [fuchsia.driver.framework/driver_host.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_host.fidl;l=72)*
+*Defined in [fuchsia.driver.framework/driver_host.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_host.fidl;l=73)*
 
 <p>Protocol through which a driver host can be managed.</p>
 
@@ -42,7 +42,7 @@
 
 
 ## DriverIndex {#DriverIndex}
-*Defined in [fuchsia.driver.framework/driver_index.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_index.fidl;l=25)*
+*Defined in [fuchsia.driver.framework/driver_index.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_index.fidl;l=26)*
 
 <p>Protocol through which the driver index can be queried.</p>
 
@@ -72,7 +72,7 @@
         </tr></table>
 
 ## Node {#Node}
-*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=89)*
+*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=90)*
 
 <p>Protocol through which a driver manages a node that it is bound to.</p>
 
@@ -115,7 +115,7 @@ appropriate driver to bind the child to.</p>
         </tr></table>
 
 ## NodeController {#NodeController}
-*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=59)*
+*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=60)*
 
 <p>Protocol through which a parent node controls one of its children.</p>
 
@@ -146,7 +146,7 @@ appropriate driver to bind the child to.</p>
 ## **STRUCTS**
 
 ### DriverIndex_MatchDriver_Response {#DriverIndex_MatchDriver_Response}
-*Defined in [fuchsia.driver.framework/driver_index.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_index.fidl;l=27)*
+*Defined in [fuchsia.driver.framework/driver_index.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_index.fidl;l=28)*
 
 
 
@@ -162,7 +162,7 @@ appropriate driver to bind the child to.</p>
 </table>
 
 ### Node_AddChild_Response {#Node_AddChild_Response}
-*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=97)*
+*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=98)*
 
 
 
@@ -177,7 +177,7 @@ appropriate driver to bind the child to.</p>
 ### NodeError {#NodeError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=68)*
+*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=69)*
 
 <p>Error codes for the Node protocol.</p>
 
@@ -231,7 +231,7 @@ in its name.</p>
 ### DriverCapabilities {#DriverCapabilities}
 
 
-*Defined in [fuchsia.driver.framework/driver_host.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_host.fidl;l=16)*
+*Defined in [fuchsia.driver.framework/driver_host.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_host.fidl;l=17)*
 
 <p>Capabilities for a driver.</p>
 
@@ -268,7 +268,7 @@ be accessed through |exposed_dir|.</p>
 ### DriverStartArgs {#DriverStartArgs}
 
 
-*Defined in [fuchsia.driver.framework/driver_host.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_host.fidl;l=29)*
+*Defined in [fuchsia.driver.framework/driver_host.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_host.fidl;l=30)*
 
 <p>Arguments for starting a driver.</p>
 
@@ -348,7 +348,7 @@ driver will be launched in a new driver host.</li>
 ### MatchedDriver {#MatchedDriver}
 
 
-*Defined in [fuchsia.driver.framework/driver_index.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_index.fidl;l=12)*
+*Defined in [fuchsia.driver.framework/driver_index.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_index.fidl;l=13)*
 
 <p>Driver matched by the driver index.</p>
 
@@ -384,7 +384,7 @@ driver will be launched in a new driver host.</li>
 ### NodeAddArgs {#NodeAddArgs}
 
 
-*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=44)*
+*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=45)*
 
 <p>Arguments for adding a node.</p>
 
@@ -428,7 +428,7 @@ driver will be launched in a new driver host.</li>
 ### NodeProperty {#NodeProperty}
 
 
-*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=35)*
+*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=36)*
 
 <p>Definition of a property for a node. A property is commonly used to match a
 node to a driver for driver binding.</p>
@@ -457,7 +457,7 @@ node to a driver for driver binding.</p>
 ### NodeSymbol {#NodeSymbol}
 
 
-*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=25)*
+*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=26)*
 
 <p>Definition of a symbol provided by a driver for a node. A symbol is local to
 a driver host.</p>
@@ -488,7 +488,7 @@ a driver host.</p>
 ## **UNIONS**
 
 ### DriverIndex_MatchDriver_Result {#DriverIndex_MatchDriver_Result}
-*Defined in [fuchsia.driver.framework/driver_index.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_index.fidl;l=27)*
+*Defined in [fuchsia.driver.framework/driver_index.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_index.fidl;l=28)*
 
 
 <table>
@@ -507,7 +507,7 @@ a driver host.</p>
         </tr></table>
 
 ### Node_AddChild_Result {#Node_AddChild_Result}
-*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=97)*
+*Defined in [fuchsia.driver.framework/topology.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=98)*
 
 
 <table>
@@ -533,7 +533,7 @@ a driver host.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_CAPABILITY_COUNT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_host.fidl;l=13">MAX_CAPABILITY_COUNT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/driver_host.fidl;l=14">MAX_CAPABILITY_COUNT</a></td>
             <td>
                     <code>64</code>
                 </td>
@@ -541,7 +541,7 @@ a driver host.</p>
             <td></td>
         </tr>
     <tr id="MAX_NODE_NAME_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=20">MAX_NODE_NAME_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=21">MAX_NODE_NAME_LENGTH</a></td>
             <td>
                     <code>128</code>
                 </td>
@@ -549,7 +549,7 @@ a driver host.</p>
             <td></td>
         </tr>
     <tr id="MAX_OFFER_COUNT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=16">MAX_OFFER_COUNT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=17">MAX_OFFER_COUNT</a></td>
             <td>
                     <code>64</code>
                 </td>
@@ -557,7 +557,7 @@ a driver host.</p>
             <td></td>
         </tr>
     <tr id="MAX_PROPERTY_COUNT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=18">MAX_PROPERTY_COUNT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=19">MAX_PROPERTY_COUNT</a></td>
             <td>
                     <code>64</code>
                 </td>
@@ -565,7 +565,7 @@ a driver host.</p>
             <td></td>
         </tr>
     <tr id="MAX_SYMBOL_COUNT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=17">MAX_SYMBOL_COUNT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=18">MAX_SYMBOL_COUNT</a></td>
             <td>
                     <code>64</code>
                 </td>
@@ -573,7 +573,7 @@ a driver host.</p>
             <td></td>
         </tr>
     <tr id="MAX_SYMBOL_NAME_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=21">MAX_SYMBOL_NAME_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=22">MAX_SYMBOL_NAME_LENGTH</a></td>
             <td>
                     <code>128</code>
                 </td>
@@ -589,27 +589,27 @@ a driver host.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="NodePropertyKey">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=10">NodePropertyKey</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=11">NodePropertyKey</a></td>
             <td>
                 <code>string</code>[<code>256</code>]</td>
             <td></td>
         </tr><tr id="NodePropertyValueBool">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=13">NodePropertyValueBool</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=14">NodePropertyValueBool</a></td>
             <td>
                 <code>bool</code></td>
             <td></td>
         </tr><tr id="NodePropertyValueEnum">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=14">NodePropertyValueEnum</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=15">NodePropertyValueEnum</a></td>
             <td>
                 <code>string</code>[<code>256</code>]</td>
             <td></td>
         </tr><tr id="NodePropertyValueString">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=12">NodePropertyValueString</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=13">NodePropertyValueString</a></td>
             <td>
                 <code>string</code>[<code>256</code>]</td>
             <td></td>
         </tr><tr id="NodePropertyValueUint">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=11">NodePropertyValueUint</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.framework/topology.fidl;l=12">NodePropertyValueUint</a></td>
             <td>
                 <code>uint32</code></td>
             <td></td>

@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## CastProvider {#CastProvider}
-*Defined in [fuchsia.migration/migration.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.migration/migration.fidl;l=27)*
+*Defined in [fuchsia.migration/migration.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.migration/migration.fidl;l=28)*
 
 
 ### Get {#CastProvider.Get}
@@ -35,7 +35,7 @@
 
 
 ## DisplayProvider {#DisplayProvider}
-*Defined in [fuchsia.migration/migration.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.migration/migration.fidl;l=32)*
+*Defined in [fuchsia.migration/migration.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.migration/migration.fidl;l=33)*
 
 
 ### Get {#DisplayProvider.Get}
@@ -64,7 +64,7 @@
 
 
 ## KronkProvider {#KronkProvider}
-*Defined in [fuchsia.migration/migration.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.migration/migration.fidl;l=37)*
+*Defined in [fuchsia.migration/migration.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.migration/migration.fidl;l=38)*
 
 
 ### Get {#KronkProvider.Get}
@@ -93,7 +93,7 @@
 
 
 ## Provider {#Provider}
-*Defined in [fuchsia.migration/migration.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.migration/migration.fidl;l=21)*
+*Defined in [fuchsia.migration/migration.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.migration/migration.fidl;l=22)*
 
 
 ### Get {#Provider.Get}
@@ -122,7 +122,7 @@
 
 
 ## State {#State}
-*Defined in [fuchsia.migration/migration.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.migration/migration.fidl;l=48)*
+*Defined in [fuchsia.migration/migration.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.migration/migration.fidl;l=49)*
 
 <p>Protocol to watch for changes when a migration of system data is started.</p>
 
@@ -148,7 +148,7 @@ and then on change after that.</p>
         </tr></table>
 
 ## UltrasoundProvider {#UltrasoundProvider}
-*Defined in [fuchsia.migration/migration.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.migration/migration.fidl;l=42)*
+*Defined in [fuchsia.migration/migration.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.migration/migration.fidl;l=43)*
 
 
 ### Get {#UltrasoundProvider.Get}
@@ -187,7 +187,7 @@ and then on change after that.</p>
 ### MigrationStatus {#MigrationStatus}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.migration/migration.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.migration/migration.fidl;l=8)*
+*Defined in [fuchsia.migration/migration.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.migration/migration.fidl;l=9)*
 
 
 
@@ -217,7 +217,7 @@ Type: <code>uint32</code>
 ### MigrationState {#MigrationState}
 
 
-*Defined in [fuchsia.migration/migration.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.migration/migration.fidl;l=16)*
+*Defined in [fuchsia.migration/migration.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.migration/migration.fidl;l=17)*
 
 <p>Table for state of migration operations.</p>
 

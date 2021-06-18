@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Shadertoy {#Shadertoy}
-*Defined in [fuchsia.examples.shadertoy/shadertoy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/ui/examples/shadertoy/service/services/shadertoy.fidl;l=24)*
+*Defined in [fuchsia.examples.shadertoy/shadertoy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/ui/examples/shadertoy/service/services/shadertoy.fidl;l=25)*
 
 
 ### SetImage {#Shadertoy.SetImage}
@@ -104,7 +104,7 @@
         </tr></table>
 
 ## ShadertoyFactory {#ShadertoyFactory}
-*Defined in [fuchsia.examples.shadertoy/shadertoy_factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/ui/examples/shadertoy/service/services/shadertoy_factory.fidl;l=13)*
+*Defined in [fuchsia.examples.shadertoy/shadertoy_factory.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/ui/examples/shadertoy/service/services/shadertoy_factory.fidl;l=14)*
 
 
 ### NewImagePipeShadertoy {#ShadertoyFactory.NewImagePipeShadertoy}

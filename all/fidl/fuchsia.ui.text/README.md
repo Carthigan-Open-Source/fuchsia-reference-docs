@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## EditableTextField {#EditableTextField}
-*Defined in [fuchsia.ui.text/text_field.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.text/text_field.fidl;l=45)*
+*Defined in [fuchsia.ui.text/text_field.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.text/text_field.fidl;l=46)*
 
 <p>Editing capabilities of the <code>TextField</code>.
 This protocol should not be used directly by clients, <code>TextField</code> should be used instead.
@@ -43,7 +43,7 @@ As a result of calling this method text field content is updated as well as
 
 
 ## ReadableTextField {#ReadableTextField}
-*Defined in [fuchsia.ui.text/text_field.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.text/text_field.fidl;l=58)*
+*Defined in [fuchsia.ui.text/text_field.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.text/text_field.fidl;l=59)*
 
 <p>Text retrieving and state monitoring capabilities of the <code>TextField</code>.
 This protocol should not be used directly by clients, <code>TextField</code> should be used instead.</p>
@@ -104,7 +104,7 @@ number of <code>TextInputState</code> changes.</p>
         </tr></table>
 
 ## TextField {#TextField}
-*Defined in [fuchsia.ui.text/text_field.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.text/text_field.fidl;l=74)*
+*Defined in [fuchsia.ui.text/text_field.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.text/text_field.fidl;l=75)*
 
 <p>Represents a text field or other kind of editing interface that can receive and present
 text input.
@@ -193,7 +193,7 @@ number of <code>TextInputState</code> changes.</p>
         </tr></table>
 
 ## TextFieldLegacy {#TextFieldLegacy}
-*Defined in [fuchsia.ui.text/text_field_legacy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.text/text_field_legacy.fidl;l=80)*
+*Defined in [fuchsia.ui.text/text_field_legacy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.text/text_field_legacy.fidl;l=81)*
 
 <p>Represents a text field or other kind of editing interface that wants to receive text input
 from the operating system. This interface is also what is passed to a keyboard to allow it
@@ -493,7 +493,7 @@ see TextState's comments.</p>
 
 
 ## TextInputContext {#TextInputContext}
-*Defined in [fuchsia.ui.text/text_input_context.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.text/text_input_context.fidl;l=10)*
+*Defined in [fuchsia.ui.text/text_input_context.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.text/text_input_context.fidl;l=11)*
 
 <p>Allows clients to receive a <code>TextField</code> interface for the currently focused text field.</p>
 
@@ -522,7 +522,7 @@ When the text field loses focus, the <code>TextField</code> handle will be close
         </tr></table>
 
 ## TextInputContextLegacy {#TextInputContextLegacy}
-*Defined in [fuchsia.ui.text/text_manager_legacy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.text/text_manager_legacy.fidl;l=15)*
+*Defined in [fuchsia.ui.text/text_manager_legacy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.text/text_manager_legacy.fidl;l=16)*
 
 <p>A service provided to keyboard apps that allows them to access a TextField
 interface for the currently focused text field. Requests to this TextField
@@ -599,7 +599,7 @@ as the routing for keyboard events and keymaps evolves.</p>
         </tr></table>
 
 ## TextInputContextManager {#TextInputContextManager}
-*Defined in [fuchsia.ui.text/text_input_context.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.text/text_input_context.fidl;l=22)*
+*Defined in [fuchsia.ui.text/text_input_context.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.text/text_input_context.fidl;l=23)*
 
 <p>Allows clients to manage currently focused <code>TextField</code> interface.
 When the focused text field changes, <code>TextInputContext</code> clients receive a notification.</p>
@@ -649,7 +649,7 @@ this protocol.</p>
 ## **STRUCTS**
 
 ### Position {#Position}
-*Defined in [fuchsia.ui.text/primitives.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.text/primitives.fidl;l=19)*
+*Defined in [fuchsia.ui.text/primitives.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.text/primitives.fidl;l=20)*
 
 <p>Indicates a character position in a text field, either between two unicode code points
 or at the very edge of the document. This is an opaque identifier generated and
@@ -675,7 +675,7 @@ revisions.</p>
 </table>
 
 ### Range {#Range}
-*Defined in [fuchsia.ui.text/primitives.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.text/primitives.fidl;l=27)*
+*Defined in [fuchsia.ui.text/primitives.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.text/primitives.fidl;l=28)*
 
 <p>A range is the unicode code points between <code>start</code> and <code>end</code>. When sending
 ranges to clients, TextField must ensure <code>start</code> is always upstream of
@@ -702,7 +702,7 @@ ranges to clients, TextField must ensure <code>start</code> is always upstream o
 </table>
 
 ### ReadableTextField_GetContents_Response {#ReadableTextField_GetContents_Response}
-*Defined in [fuchsia.ui.text/text_field.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.text/text_field.fidl;l=63)*
+*Defined in [fuchsia.ui.text/text_field.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.text/text_field.fidl;l=64)*
 
 
 
@@ -718,7 +718,7 @@ ranges to clients, TextField must ensure <code>start</code> is always upstream o
 </table>
 
 ### Selection {#Selection}
-*Defined in [fuchsia.ui.text/primitives.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.text/primitives.fidl;l=61)*
+*Defined in [fuchsia.ui.text/primitives.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.text/primitives.fidl;l=62)*
 
 <p>A selection is the current range of the text that is selected by the user,
 or the current position of the input caret.</p>
@@ -761,7 +761,7 @@ special code is needed to handle crossing the boundary in the model.</p>
 ### Affinity {#Affinity}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.text/primitives.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.text/primitives.fidl;l=47)*
+*Defined in [fuchsia.ui.text/primitives.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.text/primitives.fidl;l=48)*
 
 <p>Whether a Position is visually upstream or downstream when ambiguous.</p>
 <p>For example, when a position exists at a soft line break, a single offset has
@@ -784,7 +784,7 @@ cases. (Something similar happens with between runs of bidirectional text.)</p>
 ### Error {#Error}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.text/text_field.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.text/text_field.fidl;l=33)*
+*Defined in [fuchsia.ui.text/text_field.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.text/text_field.fidl;l=34)*
 
 <p>Indicates errors that can occur with various TextField methods.</p>
 
@@ -805,7 +805,7 @@ Type: <code>uint32</code>
 ### ErrorLegacy {#ErrorLegacy}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.text/text_field_legacy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.text/text_field_legacy.fidl;l=46)*
+*Defined in [fuchsia.ui.text/text_field_legacy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.text/text_field_legacy.fidl;l=47)*
 
 <p>Indicates errors that can occur with various TextFieldLegacy methods. Until FIDL supports
 result return types, if Error has any value except OK, the client must ignore
@@ -847,7 +847,7 @@ two position is unknowably large.</p>
 ### SelectionAnchor {#SelectionAnchor}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.text/primitives.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.text/primitives.fidl;l=36)*
+*Defined in [fuchsia.ui.text/primitives.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.text/primitives.fidl;l=37)*
 
 <p>Selection anchor states which edge of the selection is the anchor, and which
 is the focus. While holding down shift and using the arrow keys, or while
@@ -873,7 +873,7 @@ place, and the focus is the edge that moves around.</p>
 ### TextFieldState {#TextFieldState}
 
 
-*Defined in [fuchsia.ui.text/text_field.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.text/text_field.fidl;l=16)*
+*Defined in [fuchsia.ui.text/text_field.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.text/text_field.fidl;l=17)*
 
 <p>Current state of the <code>TextField</code>.
 Lists current revision number for the content. Any time the revision number is
@@ -920,7 +920,7 @@ Required.</p>
 ### TextFieldStateLegacy {#TextFieldStateLegacy}
 
 
-*Defined in [fuchsia.ui.text/text_field_legacy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.text/text_field_legacy.fidl;l=11)*
+*Defined in [fuchsia.ui.text/text_field_legacy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.text/text_field_legacy.fidl;l=12)*
 
 <p>Lists the Positions for selection and other related ranges, at a particular
 revision number. Any time the revision number is incremented, all these Positions
@@ -995,7 +995,7 @@ if the selection is changed, or if anything else about the state is changed.</p>
 ## **UNIONS**
 
 ### ReadableTextField_GetContents_Result {#ReadableTextField_GetContents_Result}
-*Defined in [fuchsia.ui.text/text_field.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.text/text_field.fidl;l=63)*
+*Defined in [fuchsia.ui.text/text_field.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.text/text_field.fidl;l=64)*
 
 
 <table>

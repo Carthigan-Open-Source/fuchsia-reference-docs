@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Util {#Util}
-*Defined in [test.processbuilder/test_util.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/process_builder/test_util.test.fidl;l=13)*
+*Defined in [test.processbuilder/test_util.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/process_builder/test_util.test.fidl;l=14)*
 
 
 ### DumpNamespace {#Util.DumpNamespace}
@@ -152,7 +152,7 @@
 ## **STRUCTS**
 
 ### EnvVar {#EnvVar}
-*Defined in [test.processbuilder/test_util.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/process_builder/test_util.test.fidl;l=7)*
+*Defined in [test.processbuilder/test_util.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/process_builder/test_util.test.fidl;l=8)*
 
 
 

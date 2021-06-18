@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## View {#View}
-*Defined in [banjo.examples.view/view.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/view.test.fidl;l=10)*
+*Defined in [banjo.examples.view/view.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/view.test.fidl;l=11)*
 
 
 ### MoveTo {#View.MoveTo}

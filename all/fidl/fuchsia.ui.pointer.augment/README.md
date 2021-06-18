@@ -42,7 +42,7 @@ would be reasonable to mint a new augmentation.</li>
 ## **PROTOCOLS**
 
 ## GlobalMouse {#GlobalMouse}
-*Defined in [fuchsia.ui.pointer.augment/augment.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer.augment/augment.fidl;l=63)*
+*Defined in [fuchsia.ui.pointer.augment/augment.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer.augment/augment.fidl;l=64)*
 
 <p>A method for a client to receive view-global visibility for mouse behavior.</p>
 <ul>
@@ -84,7 +84,7 @@ the <code>error</code> carries back <code>original</code> for the client's use, 
         </tr></table>
 
 ## LocalHit {#LocalHit}
-*Defined in [fuchsia.ui.pointer.augment/augment.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer.augment/augment.fidl;l=112)*
+*Defined in [fuchsia.ui.pointer.augment/augment.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer.augment/augment.fidl;l=113)*
 
 <p>A method for a client to upgrade its touch event protocol to additionally
 receive local-hit data for touch events.</p>
@@ -124,7 +124,7 @@ the <code>error</code> carries back <code>original</code> for the client's use, 
         </tr></table>
 
 ## MouseSourceWithGlobalMouse {#MouseSourceWithGlobalMouse}
-*Defined in [fuchsia.ui.pointer.augment/augment.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer.augment/augment.fidl;l=76)*
+*Defined in [fuchsia.ui.pointer.augment/augment.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer.augment/augment.fidl;l=77)*
 
 <p>Like <a class='link' href='#fuchsia.ui.pointer.MouseSource'>fuchsia.ui.pointer.MouseSource</a>, but with additional information
 about the global position of mouse events, and otherwise identical in
@@ -153,7 +153,7 @@ augmented data.</p>
         </tr></table>
 
 ## TouchSourceWithLocalHit {#TouchSourceWithLocalHit}
-*Defined in [fuchsia.ui.pointer.augment/augment.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer.augment/augment.fidl;l=125)*
+*Defined in [fuchsia.ui.pointer.augment/augment.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer.augment/augment.fidl;l=126)*
 
 <p>Like <a class='link' href='#fuchsia.ui.pointer.TouchSource'>fuchsia.ui.pointer.TouchSource</a>, but with additional information
 about the local-hit position of touch events, and otherwise identical in
@@ -216,7 +216,7 @@ augmented data.</p>
 ## **STRUCTS**
 
 ### ErrorForGlobalMouse {#ErrorForGlobalMouse}
-*Defined in [fuchsia.ui.pointer.augment/augment.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer.augment/augment.fidl;l=53)*
+*Defined in [fuchsia.ui.pointer.augment/augment.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer.augment/augment.fidl;l=54)*
 
 <p>Abnormal return for global mouse.</p>
 
@@ -242,7 +242,7 @@ augmented data.</p>
 </table>
 
 ### ErrorForLocalHit {#ErrorForLocalHit}
-*Defined in [fuchsia.ui.pointer.augment/augment.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer.augment/augment.fidl;l=102)*
+*Defined in [fuchsia.ui.pointer.augment/augment.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer.augment/augment.fidl;l=103)*
 
 
 
@@ -267,7 +267,7 @@ augmented data.</p>
 </table>
 
 ### TouchEventWithLocalHit {#TouchEventWithLocalHit}
-*Defined in [fuchsia.ui.pointer.augment/augment.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer.augment/augment.fidl;l=144)*
+*Defined in [fuchsia.ui.pointer.augment/augment.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer.augment/augment.fidl;l=145)*
 
 <p>An augmentation of <a class='link' href='#fuchsia.ui.pointer.TouchEvent'>fuchsia.ui.pointer.TouchEvent</a> to provide local-hit
 data for a touch event.</p>
@@ -313,7 +313,7 @@ the coordinate space for <code>local_viewref_koid</code>.</p>
 ### ErrorReason {#ErrorReason}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.pointer.augment/augment.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer.augment/augment.fidl;l=45)*
+*Defined in [fuchsia.ui.pointer.augment/augment.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer.augment/augment.fidl;l=46)*
 
 <p>Abnormal conditions for augmentation protocols.</p>
 
@@ -333,7 +333,7 @@ Type: <code>uint32</code>
 ### MouseEventWithGlobalMouse {#MouseEventWithGlobalMouse}
 
 
-*Defined in [fuchsia.ui.pointer.augment/augment.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer.augment/augment.fidl;l=85)*
+*Defined in [fuchsia.ui.pointer.augment/augment.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer.augment/augment.fidl;l=86)*
 
 <p>An augmentation of <a class='link' href='#fuchsia.ui.pointer.MouseEvent'>fuchsia.ui.pointer.MouseEvent</a> to provide view-global
 visibility for mouse behavior.</p>
@@ -385,7 +385,7 @@ the client's view.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Point2">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer.augment/augment.fidl;l=135">Point2</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer.augment/augment.fidl;l=136">Point2</a></td>
             <td>
                 <code>array</code>[<code>2</code>]</td>
             <td><p>A floating point two-dimensional point.</p>

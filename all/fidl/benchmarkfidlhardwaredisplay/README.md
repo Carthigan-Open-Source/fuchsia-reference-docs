@@ -8,7 +8,7 @@
 ## **STRUCTS**
 
 ### OnVsyncEvent {#OnVsyncEvent}
-*Defined in [benchmarkfidlhardwaredisplay/benchmarkfidlhardwaredisplay_hardware_display.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlhardwaredisplay_hardware_display.test.fidl;l=8)*
+*Defined in [benchmarkfidlhardwaredisplay/benchmarkfidlhardwaredisplay_hardware_display.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlhardwaredisplay_hardware_display.test.fidl;l=9)*
 
 
 

@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## ExampleEventMonitor {#ExampleEventMonitor}
-*Defined in [test.pkg.eventqueue/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/pkg/lib/event-queue/test.fidl;l=8)*
+*Defined in [test.pkg.eventqueue/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/pkg/lib/event-queue/test.fidl;l=9)*
 
 
 ### OnEvent {#ExampleEventMonitor.OnEvent}

@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## ElementPing {#ElementPing}
-*Defined in [fuchsia.session.examples/element_ping.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/session/fidl/element_ping.fidl;l=10)*
+*Defined in [fuchsia.session.examples/element_ping.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/session/fidl/element_ping.fidl;l=11)*
 
 <p>A protocol which is used by an example element to ping the session it was
 added to.</p>

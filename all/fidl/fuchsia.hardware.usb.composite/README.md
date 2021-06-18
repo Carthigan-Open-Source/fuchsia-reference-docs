@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## UsbComposite {#UsbComposite}
-*Defined in [fuchsia.hardware.usb.composite/usb-composite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.usb.composite/usb-composite.fidl;l=11)*
+*Defined in [fuchsia.hardware.usb.composite/usb-composite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.usb.composite/usb-composite.fidl;l=12)*
 
 
 ### ClaimInterface {#UsbComposite.ClaimInterface}

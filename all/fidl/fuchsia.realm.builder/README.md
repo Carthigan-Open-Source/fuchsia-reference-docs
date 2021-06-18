@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## FrameworkIntermediary {#FrameworkIntermediary}
-*Defined in [fuchsia.realm.builder/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuchsia-component-test/fidl/realm_builder.fidl;l=150)*
+*Defined in [fuchsia.realm.builder/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuchsia-component-test/fidl/realm_builder.fidl;l=151)*
 
 <p>This stateful protocol can be used to construct a new component realm at
 runtime. This new realm is built iteratively by calling the methods on this
@@ -282,7 +282,7 @@ then it is replaced.</p>
 ## **STRUCTS**
 
 ### AboveRoot {#AboveRoot}
-*Defined in [fuchsia.realm.builder/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuchsia-component-test/fidl/realm_builder.fidl;l=138)*
+*Defined in [fuchsia.realm.builder/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuchsia-component-test/fidl/realm_builder.fidl;l=139)*
 
 <p>The capability route's endpoint exists above the constructed realm, and is
 offered to the realm's collection or will be accessed by the parent using
@@ -294,7 +294,7 @@ offered to the realm's collection or will be accessed by the parent using
 </table>
 
 ### FrameworkIntermediary_Commit_Response {#FrameworkIntermediary_Commit_Response}
-*Defined in [fuchsia.realm.builder/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuchsia-component-test/fidl/realm_builder.fidl;l=195)*
+*Defined in [fuchsia.realm.builder/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuchsia-component-test/fidl/realm_builder.fidl;l=196)*
 
 
 
@@ -310,7 +310,7 @@ offered to the realm's collection or will be accessed by the parent using
 </table>
 
 ### FrameworkIntermediary_GetComponentDecl_Response {#FrameworkIntermediary_GetComponentDecl_Response}
-*Defined in [fuchsia.realm.builder/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuchsia-component-test/fidl/realm_builder.fidl;l=174)*
+*Defined in [fuchsia.realm.builder/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuchsia-component-test/fidl/realm_builder.fidl;l=175)*
 
 
 
@@ -326,7 +326,7 @@ offered to the realm's collection or will be accessed by the parent using
 </table>
 
 ### FrameworkIntermediary_Init_Response {#FrameworkIntermediary_Init_Response}
-*Defined in [fuchsia.realm.builder/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuchsia-component-test/fidl/realm_builder.fidl;l=158)*
+*Defined in [fuchsia.realm.builder/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuchsia-component-test/fidl/realm_builder.fidl;l=159)*
 
 
 
@@ -335,7 +335,7 @@ offered to the realm's collection or will be accessed by the parent using
 </table>
 
 ### FrameworkIntermediary_MarkAsEager_Response {#FrameworkIntermediary_MarkAsEager_Response}
-*Defined in [fuchsia.realm.builder/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuchsia-component-test/fidl/realm_builder.fidl;l=187)*
+*Defined in [fuchsia.realm.builder/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuchsia-component-test/fidl/realm_builder.fidl;l=188)*
 
 
 
@@ -344,7 +344,7 @@ offered to the realm's collection or will be accessed by the parent using
 </table>
 
 ### FrameworkIntermediary_RouteCapability_Response {#FrameworkIntermediary_RouteCapability_Response}
-*Defined in [fuchsia.realm.builder/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuchsia-component-test/fidl/realm_builder.fidl;l=183)*
+*Defined in [fuchsia.realm.builder/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuchsia-component-test/fidl/realm_builder.fidl;l=184)*
 
 
 
@@ -353,7 +353,7 @@ offered to the realm's collection or will be accessed by the parent using
 </table>
 
 ### FrameworkIntermediary_SetComponent_Response {#FrameworkIntermediary_SetComponent_Response}
-*Defined in [fuchsia.realm.builder/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuchsia-component-test/fidl/realm_builder.fidl;l=167)*
+*Defined in [fuchsia.realm.builder/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuchsia-component-test/fidl/realm_builder.fidl;l=168)*
 
 
 
@@ -368,7 +368,7 @@ offered to the realm's collection or will be accessed by the parent using
 ### RealmBuilderError {#RealmBuilderError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.realm.builder/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuchsia-component-test/fidl/realm_builder.fidl;l=14)*
+*Defined in [fuchsia.realm.builder/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuchsia-component-test/fidl/realm_builder.fidl;l=15)*
 
 
 
@@ -478,7 +478,7 @@ only supported source for storage capabilities.</p>
 ### CapabilityRoute {#CapabilityRoute}
 
 
-*Defined in [fuchsia.realm.builder/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuchsia-component-test/fidl/realm_builder.fidl;l=97)*
+*Defined in [fuchsia.realm.builder/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuchsia-component-test/fidl/realm_builder.fidl;l=98)*
 
 <p>A capability route, denoting where a capability comes from and where it goes
 to.</p>
@@ -512,7 +512,7 @@ to.</p>
 ### DirectoryCapability {#DirectoryCapability}
 
 
-*Defined in [fuchsia.realm.builder/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuchsia-component-test/fidl/realm_builder.fidl;l=116)*
+*Defined in [fuchsia.realm.builder/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuchsia-component-test/fidl/realm_builder.fidl;l=117)*
 
 <p>A directory capability</p>
 
@@ -545,7 +545,7 @@ to.</p>
 ### MockComponentStartInfo {#MockComponentStartInfo}
 
 
-*Defined in [fuchsia.realm.builder/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuchsia-component-test/fidl/realm_builder.fidl;l=81)*
+*Defined in [fuchsia.realm.builder/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuchsia-component-test/fidl/realm_builder.fidl;l=82)*
 
 <p>The handles a mock component uses to consume capabilities from and provide
 capabilities to the framework.</p>
@@ -572,7 +572,7 @@ capabilities to the framework.</p>
 ### ProtocolCapability {#ProtocolCapability}
 
 
-*Defined in [fuchsia.realm.builder/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuchsia-component-test/fidl/realm_builder.fidl;l=111)*
+*Defined in [fuchsia.realm.builder/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuchsia-component-test/fidl/realm_builder.fidl;l=112)*
 
 <p>A protocol capability</p>
 
@@ -591,7 +591,7 @@ capabilities to the framework.</p>
 ### StorageCapability {#StorageCapability}
 
 
-*Defined in [fuchsia.realm.builder/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuchsia-component-test/fidl/realm_builder.fidl;l=123)*
+*Defined in [fuchsia.realm.builder/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuchsia-component-test/fidl/realm_builder.fidl;l=124)*
 
 <p>A storage capability</p>
 
@@ -619,7 +619,7 @@ capabilities to the framework.</p>
 ## **UNIONS**
 
 ### Capability {#Capability}
-*Defined in [fuchsia.realm.builder/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuchsia-component-test/fidl/realm_builder.fidl;l=104)*
+*Defined in [fuchsia.realm.builder/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuchsia-component-test/fidl/realm_builder.fidl;l=105)*
 
 <p>A capability to be routed</p>
 
@@ -645,7 +645,7 @@ capabilities to the framework.</p>
         </tr></table>
 
 ### Component {#Component}
-*Defined in [fuchsia.realm.builder/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuchsia-component-test/fidl/realm_builder.fidl;l=89)*
+*Defined in [fuchsia.realm.builder/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuchsia-component-test/fidl/realm_builder.fidl;l=90)*
 
 <p>A component to be added to the realm, which is either a component
 declaration that RealmBuilder should provide or an external URL that should
@@ -673,7 +673,7 @@ be referenced in a child decl.</p>
         </tr></table>
 
 ### FrameworkIntermediary_Commit_Result {#FrameworkIntermediary_Commit_Result}
-*Defined in [fuchsia.realm.builder/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuchsia-component-test/fidl/realm_builder.fidl;l=195)*
+*Defined in [fuchsia.realm.builder/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuchsia-component-test/fidl/realm_builder.fidl;l=196)*
 
 
 <table>
@@ -692,7 +692,7 @@ be referenced in a child decl.</p>
         </tr></table>
 
 ### FrameworkIntermediary_GetComponentDecl_Result {#FrameworkIntermediary_GetComponentDecl_Result}
-*Defined in [fuchsia.realm.builder/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuchsia-component-test/fidl/realm_builder.fidl;l=174)*
+*Defined in [fuchsia.realm.builder/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuchsia-component-test/fidl/realm_builder.fidl;l=175)*
 
 
 <table>
@@ -711,7 +711,7 @@ be referenced in a child decl.</p>
         </tr></table>
 
 ### FrameworkIntermediary_Init_Result {#FrameworkIntermediary_Init_Result}
-*Defined in [fuchsia.realm.builder/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuchsia-component-test/fidl/realm_builder.fidl;l=158)*
+*Defined in [fuchsia.realm.builder/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuchsia-component-test/fidl/realm_builder.fidl;l=159)*
 
 
 <table>
@@ -730,7 +730,7 @@ be referenced in a child decl.</p>
         </tr></table>
 
 ### FrameworkIntermediary_MarkAsEager_Result {#FrameworkIntermediary_MarkAsEager_Result}
-*Defined in [fuchsia.realm.builder/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuchsia-component-test/fidl/realm_builder.fidl;l=187)*
+*Defined in [fuchsia.realm.builder/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuchsia-component-test/fidl/realm_builder.fidl;l=188)*
 
 
 <table>
@@ -749,7 +749,7 @@ be referenced in a child decl.</p>
         </tr></table>
 
 ### FrameworkIntermediary_RouteCapability_Result {#FrameworkIntermediary_RouteCapability_Result}
-*Defined in [fuchsia.realm.builder/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuchsia-component-test/fidl/realm_builder.fidl;l=183)*
+*Defined in [fuchsia.realm.builder/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuchsia-component-test/fidl/realm_builder.fidl;l=184)*
 
 
 <table>
@@ -768,7 +768,7 @@ be referenced in a child decl.</p>
         </tr></table>
 
 ### FrameworkIntermediary_SetComponent_Result {#FrameworkIntermediary_SetComponent_Result}
-*Defined in [fuchsia.realm.builder/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuchsia-component-test/fidl/realm_builder.fidl;l=167)*
+*Defined in [fuchsia.realm.builder/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuchsia-component-test/fidl/realm_builder.fidl;l=168)*
 
 
 <table>
@@ -787,7 +787,7 @@ be referenced in a child decl.</p>
         </tr></table>
 
 ### RouteEndpoint {#RouteEndpoint}
-*Defined in [fuchsia.realm.builder/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuchsia-component-test/fidl/realm_builder.fidl;l=130)*
+*Defined in [fuchsia.realm.builder/realm_builder.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuchsia-component-test/fidl/realm_builder.fidl;l=131)*
 
 <p>The endpoint of a capability route, describing either the provider or
 consumer of a capability.</p>
@@ -815,7 +815,7 @@ consumer of a capability.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_LEN_ROUTE_ENDPOINTS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuchsia-component-test/fidl/realm_builder.fidl;l=77">MAX_LEN_ROUTE_ENDPOINTS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuchsia-component-test/fidl/realm_builder.fidl;l=78">MAX_LEN_ROUTE_ENDPOINTS</a></td>
             <td>
                     <code>100</code>
                 </td>
@@ -823,7 +823,7 @@ consumer of a capability.</p>
             <td></td>
         </tr>
     <tr id="MAX_MOCK_ID_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuchsia-component-test/fidl/realm_builder.fidl;l=76">MAX_MOCK_ID_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fuchsia-component-test/fidl/realm_builder.fidl;l=77">MAX_MOCK_ID_LENGTH</a></td>
             <td>
                     <code>1000</code>
                 </td>

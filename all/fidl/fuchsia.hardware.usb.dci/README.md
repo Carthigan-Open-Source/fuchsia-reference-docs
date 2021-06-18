@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## UsbDci {#UsbDci}
-*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.usb.dci/usb-dci.fidl;l=12)*
+*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.usb.dci/usb-dci.fidl;l=13)*
 
 
 ### CancelAll {#UsbDci.CancelAll}
@@ -211,7 +211,7 @@ HCI driver.</p>
         </tr></table>
 
 ## UsbDciInterface {#UsbDciInterface}
-*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.usb.dci/usb-dci.fidl;l=36)*
+*Defined in [fuchsia.hardware.usb.dci/usb-dci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.usb.dci/usb-dci.fidl;l=37)*
 
 <p>Interface for use by the DCI controller to call into the USB peripheral driver.</p>
 

@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## GoldfishAddressSpace {#GoldfishAddressSpace}
-*Defined in [fuchsia.hardware.goldfish.addressspace/goldfish-address-space.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.goldfish.addressspace/goldfish-address-space.fidl;l=18)*
+*Defined in [fuchsia.hardware.goldfish.addressspace/goldfish-address-space.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.goldfish.addressspace/goldfish-address-space.fidl;l=19)*
 
 <p>Interface for the Goldfish address space driver.
 See //sdk/fidl/fuchsia.hardware.goldfish for details.</p>
@@ -51,7 +51,7 @@ See //sdk/fidl/fuchsia.hardware.goldfish for details.</p>
 ### AddressSpaceChildDriverType {#AddressSpaceChildDriverType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.goldfish.addressspace/goldfish-address-space.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.goldfish.addressspace/goldfish-address-space.fidl;l=9)*
+*Defined in [fuchsia.hardware.goldfish.addressspace/goldfish-address-space.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.goldfish.addressspace/goldfish-address-space.fidl;l=10)*
 
 
 

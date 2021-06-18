@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Vreg {#Vreg}
-*Defined in [fuchsia.hardware.vreg/vreg.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.vreg/vreg.fidl;l=28)*
+*Defined in [fuchsia.hardware.vreg/vreg.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.vreg/vreg.fidl;l=29)*
 
 
 ### GetRegulatorParams {#Vreg.GetRegulatorParams}
@@ -76,7 +76,7 @@
 ## **STRUCTS**
 
 ### VregParams {#VregParams}
-*Defined in [fuchsia.hardware.vreg/vreg.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.vreg/vreg.fidl;l=16)*
+*Defined in [fuchsia.hardware.vreg/vreg.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.vreg/vreg.fidl;l=17)*
 
 
 
@@ -114,7 +114,7 @@
 ### Metadata {#Metadata}
 
 
-*Defined in [fuchsia.hardware.vreg/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.vreg/metadata.fidl;l=27)*
+*Defined in [fuchsia.hardware.vreg/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.vreg/metadata.fidl;l=28)*
 
 
 
@@ -133,7 +133,7 @@
 ### PwmVregMetadataEntry {#PwmVregMetadataEntry}
 
 
-*Defined in [fuchsia.hardware.vreg/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.vreg/metadata.fidl;l=7)*
+*Defined in [fuchsia.hardware.vreg/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.vreg/metadata.fidl;l=8)*
 
 
 

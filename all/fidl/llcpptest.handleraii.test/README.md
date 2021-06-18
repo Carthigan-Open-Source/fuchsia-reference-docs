@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## HandleProvider {#HandleProvider}
-*Defined in [llcpptest.handleraii.test/handle_raii.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/handle_raii.test.fidl;l=57)*
+*Defined in [llcpptest.handleraii.test/handle_raii.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/handle_raii.test.fidl;l=58)*
 
 
 ### GetArrayOfArrayOfArrayOfHandle {#HandleProvider.GetArrayOfArrayOfArrayOfHandle}
@@ -753,7 +753,7 @@
 ## **STRUCTS**
 
 ### ArrayStruct {#ArrayStruct}
-*Defined in [llcpptest.handleraii.test/handle_raii.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/handle_raii.test.fidl;l=31)*
+*Defined in [llcpptest.handleraii.test/handle_raii.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/handle_raii.test.fidl;l=32)*
 
 
 
@@ -769,7 +769,7 @@
 </table>
 
 ### HandleStruct {#HandleStruct}
-*Defined in [llcpptest.handleraii.test/handle_raii.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/handle_raii.test.fidl;l=9)*
+*Defined in [llcpptest.handleraii.test/handle_raii.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/handle_raii.test.fidl;l=10)*
 
 
 
@@ -785,7 +785,7 @@
 </table>
 
 ### HandleStructOptionalStruct {#HandleStructOptionalStruct}
-*Defined in [llcpptest.handleraii.test/handle_raii.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/handle_raii.test.fidl;l=23)*
+*Defined in [llcpptest.handleraii.test/handle_raii.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/handle_raii.test.fidl;l=24)*
 
 
 
@@ -801,7 +801,7 @@
 </table>
 
 ### HandleStructStruct {#HandleStructStruct}
-*Defined in [llcpptest.handleraii.test/handle_raii.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/handle_raii.test.fidl;l=13)*
+*Defined in [llcpptest.handleraii.test/handle_raii.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/handle_raii.test.fidl;l=14)*
 
 
 
@@ -817,7 +817,7 @@
 </table>
 
 ### HandleTableStruct {#HandleTableStruct}
-*Defined in [llcpptest.handleraii.test/handle_raii.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/handle_raii.test.fidl;l=53)*
+*Defined in [llcpptest.handleraii.test/handle_raii.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/handle_raii.test.fidl;l=54)*
 
 
 
@@ -833,7 +833,7 @@
 </table>
 
 ### HandleUnionOptionalStruct {#HandleUnionOptionalStruct}
-*Defined in [llcpptest.handleraii.test/handle_raii.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/handle_raii.test.fidl;l=44)*
+*Defined in [llcpptest.handleraii.test/handle_raii.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/handle_raii.test.fidl;l=45)*
 
 
 
@@ -849,7 +849,7 @@
 </table>
 
 ### HandleUnionStruct {#HandleUnionStruct}
-*Defined in [llcpptest.handleraii.test/handle_raii.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/handle_raii.test.fidl;l=40)*
+*Defined in [llcpptest.handleraii.test/handle_raii.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/handle_raii.test.fidl;l=41)*
 
 
 
@@ -865,7 +865,7 @@
 </table>
 
 ### MultiFieldStruct {#MultiFieldStruct}
-*Defined in [llcpptest.handleraii.test/handle_raii.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/handle_raii.test.fidl;l=17)*
+*Defined in [llcpptest.handleraii.test/handle_raii.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/handle_raii.test.fidl;l=18)*
 
 
 
@@ -895,7 +895,7 @@
 </table>
 
 ### VectorStruct {#VectorStruct}
-*Defined in [llcpptest.handleraii.test/handle_raii.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/handle_raii.test.fidl;l=27)*
+*Defined in [llcpptest.handleraii.test/handle_raii.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/handle_raii.test.fidl;l=28)*
 
 
 
@@ -919,7 +919,7 @@
 ### HandleTable {#HandleTable}
 
 
-*Defined in [llcpptest.handleraii.test/handle_raii.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/handle_raii.test.fidl;l=48)*
+*Defined in [llcpptest.handleraii.test/handle_raii.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/handle_raii.test.fidl;l=49)*
 
 
 
@@ -946,7 +946,7 @@
 ## **UNIONS**
 
 ### HandleUnion {#HandleUnion}
-*Defined in [llcpptest.handleraii.test/handle_raii.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/handle_raii.test.fidl;l=35)*
+*Defined in [llcpptest.handleraii.test/handle_raii.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/handle_raii.test.fidl;l=36)*
 
 
 <table>

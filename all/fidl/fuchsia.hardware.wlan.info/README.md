@@ -8,7 +8,7 @@
 ## **STRUCTS**
 
 ### WlanAssocCtx {#WlanAssocCtx}
-*Defined in [fuchsia.hardware.wlan.info/info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.info/info.fidl;l=222)*
+*Defined in [fuchsia.hardware.wlan.info/info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.info/info.fidl;l=223)*
 
 
 
@@ -152,7 +152,7 @@ the peer can receive at from this device, considering this device's Tx capabilit
 </table>
 
 ### WlanBssConfig {#WlanBssConfig}
-*Defined in [fuchsia.hardware.wlan.info/info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.info/info.fidl;l=169)*
+*Defined in [fuchsia.hardware.wlan.info/info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.info/info.fidl;l=170)*
 
 
 
@@ -184,7 +184,7 @@ the peer can receive at from this device, considering this device's Tx capabilit
 </table>
 
 ### WlanChannel {#WlanChannel}
-*Defined in [fuchsia.hardware.wlan.info/info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.info/info.fidl;l=92)*
+*Defined in [fuchsia.hardware.wlan.info/info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.info/info.fidl;l=93)*
 
 
 
@@ -216,7 +216,7 @@ the peer can receive at from this device, considering this device's Tx capabilit
 </table>
 
 ### WlanHtOp {#WlanHtOp}
-*Defined in [fuchsia.hardware.wlan.info/info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.info/info.fidl;l=25)*
+*Defined in [fuchsia.hardware.wlan.info/info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.info/info.fidl;l=26)*
 
 
 
@@ -291,7 +291,7 @@ the peer can receive at from this device, considering this device's Tx capabilit
 </table>
 
 ### WlanSsid {#WlanSsid}
-*Defined in [fuchsia.hardware.wlan.info/info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.info/info.fidl;l=18)*
+*Defined in [fuchsia.hardware.wlan.info/info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.info/info.fidl;l=19)*
 
 
 
@@ -314,7 +314,7 @@ the peer can receive at from this device, considering this device's Tx capabilit
 </table>
 
 ### WlanVhtOp {#WlanVhtOp}
-*Defined in [fuchsia.hardware.wlan.info/info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.info/info.fidl;l=58)*
+*Defined in [fuchsia.hardware.wlan.info/info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.info/info.fidl;l=59)*
 
 
 
@@ -351,7 +351,7 @@ the peer can receive at from this device, considering this device's Tx capabilit
 </table>
 
 ### WlanWmmAcParams {#WlanWmmAcParams}
-*Defined in [fuchsia.hardware.wlan.info/info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.info/info.fidl;l=195)*
+*Defined in [fuchsia.hardware.wlan.info/info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.info/info.fidl;l=196)*
 
 <p>WFA WMM v1.2, 2.2.2</p>
 
@@ -405,7 +405,7 @@ is different for each standard (e.g. 9 microseconds, 13 microseconds, etc.)</p>
 </table>
 
 ### WlanWmmParams {#WlanWmmParams}
-*Defined in [fuchsia.hardware.wlan.info/info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.info/info.fidl;l=186)*
+*Defined in [fuchsia.hardware.wlan.info/info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.info/info.fidl;l=187)*
 
 
 
@@ -455,7 +455,7 @@ is different for each standard (e.g. 9 microseconds, 13 microseconds, etc.)</p>
 ### WlanAc {#WlanAc}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.wlan.info/info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.info/info.fidl;l=179)*
+*Defined in [fuchsia.hardware.wlan.info/info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.info/info.fidl;l=180)*
 
 <p>Access category
 WFA WMM v1.2, 2.2.2 Table 6</p>
@@ -483,7 +483,7 @@ WFA WMM v1.2, 2.2.2 Table 6</p>
 ### WlanBssType {#WlanBssType}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.wlan.info/info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.info/info.fidl;l=134)*
+*Defined in [fuchsia.hardware.wlan.info/info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.info/info.fidl;l=135)*
 
 
 
@@ -514,7 +514,7 @@ Type: <code>uint8</code>
 ### WlanChannelBandwidth {#WlanChannelBandwidth}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.wlan.info/info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.info/info.fidl;l=67)*
+*Defined in [fuchsia.hardware.wlan.info/info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.info/info.fidl;l=68)*
 
 <p>Channel Bandwidth. See IEEE 802.11-2016 21.2.4 Table 21-2
 VHT notation</p>
@@ -553,7 +553,7 @@ VHT notation</p>
 ### WlanGi {#WlanGi}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.wlan.info/info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.info/info.fidl;l=113)*
+*Defined in [fuchsia.hardware.wlan.info/info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.info/info.fidl;l=114)*
 
 <p>Guard Interval</p>
 
@@ -589,7 +589,7 @@ Type: <code>uint8</code>
 ### WlanKeyType {#WlanKeyType}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.wlan.info/info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.info/info.fidl;l=10)*
+*Defined in [fuchsia.hardware.wlan.info/info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.info/info.fidl;l=11)*
 
 
 
@@ -615,7 +615,7 @@ Type: <code>uint8</code>
 ### WlanPhyType {#WlanPhyType}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.wlan.info/info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.info/info.fidl;l=143)*
+*Defined in [fuchsia.hardware.wlan.info/info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.info/info.fidl;l=144)*
 
 
 
@@ -655,7 +655,7 @@ Type: <code>uint8</code>
 ### WlanRxInfoValid {#WlanRxInfoValid}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.wlan.info/info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.info/info.fidl;l=102)*
+*Defined in [fuchsia.hardware.wlan.info/info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.info/info.fidl;l=103)*
 
 
 
@@ -699,7 +699,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="WLAN_CHANNEL_BANDWIDTH__160">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.info/info.fidl;l=89">WLAN_CHANNEL_BANDWIDTH__160</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.info/info.fidl;l=90">WLAN_CHANNEL_BANDWIDTH__160</a></td>
             <td>
                     <code>4</code>
                 </td>
@@ -707,7 +707,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
     <tr id="WLAN_CHANNEL_BANDWIDTH__20">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.info/info.fidl;l=84">WLAN_CHANNEL_BANDWIDTH__20</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.info/info.fidl;l=85">WLAN_CHANNEL_BANDWIDTH__20</a></td>
             <td>
                     <code>0</code>
                 </td>
@@ -715,7 +715,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
     <tr id="WLAN_CHANNEL_BANDWIDTH__40">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.info/info.fidl;l=85">WLAN_CHANNEL_BANDWIDTH__40</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.info/info.fidl;l=86">WLAN_CHANNEL_BANDWIDTH__40</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -723,7 +723,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
     <tr id="WLAN_CHANNEL_BANDWIDTH__40ABOVE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.info/info.fidl;l=86">WLAN_CHANNEL_BANDWIDTH__40ABOVE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.info/info.fidl;l=87">WLAN_CHANNEL_BANDWIDTH__40ABOVE</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -731,7 +731,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
     <tr id="WLAN_CHANNEL_BANDWIDTH__40BELOW">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.info/info.fidl;l=87">WLAN_CHANNEL_BANDWIDTH__40BELOW</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.info/info.fidl;l=88">WLAN_CHANNEL_BANDWIDTH__40BELOW</a></td>
             <td>
                     <code>2</code>
                 </td>
@@ -739,7 +739,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
     <tr id="WLAN_CHANNEL_BANDWIDTH__80">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.info/info.fidl;l=88">WLAN_CHANNEL_BANDWIDTH__80</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.info/info.fidl;l=89">WLAN_CHANNEL_BANDWIDTH__80</a></td>
             <td>
                     <code>3</code>
                 </td>
@@ -747,7 +747,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
     <tr id="WLAN_CHANNEL_BANDWIDTH__80P80">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.info/info.fidl;l=90">WLAN_CHANNEL_BANDWIDTH__80P80</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.info/info.fidl;l=91">WLAN_CHANNEL_BANDWIDTH__80P80</a></td>
             <td>
                     <code>5</code>
                 </td>
@@ -755,7 +755,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
     <tr id="WLAN_GI__1600NS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.info/info.fidl;l=132">WLAN_GI__1600NS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.info/info.fidl;l=133">WLAN_GI__1600NS</a></td>
             <td>
                     <code>32</code>
                 </td>
@@ -763,7 +763,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
     <tr id="WLAN_GI__200NS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.info/info.fidl;l=130">WLAN_GI__200NS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.info/info.fidl;l=131">WLAN_GI__200NS</a></td>
             <td>
                     <code>4</code>
                 </td>
@@ -771,7 +771,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
     <tr id="WLAN_GI__3200NS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.info/info.fidl;l=131">WLAN_GI__3200NS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.info/info.fidl;l=132">WLAN_GI__3200NS</a></td>
             <td>
                     <code>16</code>
                 </td>
@@ -779,7 +779,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
     <tr id="WLAN_GI__400NS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.info/info.fidl;l=129">WLAN_GI__400NS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.info/info.fidl;l=130">WLAN_GI__400NS</a></td>
             <td>
                     <code>2</code>
                 </td>
@@ -787,7 +787,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
     <tr id="WLAN_GI__800NS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.info/info.fidl;l=128">WLAN_GI__800NS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.info/info.fidl;l=129">WLAN_GI__800NS</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -795,7 +795,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
     <tr id="WLAN_MAC_MAX_EXT_RATES">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.info/info.fidl;l=219">WLAN_MAC_MAX_EXT_RATES</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.info/info.fidl;l=220">WLAN_MAC_MAX_EXT_RATES</a></td>
             <td>
                     <code>255</code>
                 </td>
@@ -803,7 +803,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
     <tr id="WLAN_MAC_MAX_RATES">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.info/info.fidl;l=220">WLAN_MAC_MAX_RATES</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.info/info.fidl;l=221">WLAN_MAC_MAX_RATES</a></td>
             <td>
                     <code>263</code>
                 </td>
@@ -811,7 +811,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
     <tr id="WLAN_MAC_MAX_SUPP_RATES">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.info/info.fidl;l=218">WLAN_MAC_MAX_SUPP_RATES</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.info/info.fidl;l=219">WLAN_MAC_MAX_SUPP_RATES</a></td>
             <td>
                     <code>8</code>
                 </td>
@@ -825,7 +825,7 @@ Some parameters are distinctively for Rx only, and some are Tx only.</p>
 </td>
         </tr>
     <tr id="WLAN_PHY_TYPE_OFDM">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.info/info.fidl;l=167">WLAN_PHY_TYPE_OFDM</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.wlan.info/info.fidl;l=168">WLAN_PHY_TYPE_OFDM</a></td>
             <td>
                     <code>4</code>
                 </td>

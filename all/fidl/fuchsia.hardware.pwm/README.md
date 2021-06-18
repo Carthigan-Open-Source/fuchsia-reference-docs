@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Pwm {#Pwm}
-*Defined in [fuchsia.hardware.pwm/pwm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.pwm/pwm.fidl;l=37)*
+*Defined in [fuchsia.hardware.pwm/pwm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.pwm/pwm.fidl;l=38)*
 
 
 ### Disable {#Pwm.Disable}
@@ -106,7 +106,7 @@
         </tr></table>
 
 ## PwmImpl {#PwmImpl}
-*Defined in [fuchsia.hardware.pwm/pwm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.pwm/pwm.fidl;l=58)*
+*Defined in [fuchsia.hardware.pwm/pwm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.pwm/pwm.fidl;l=59)*
 
 
 ### Disable {#PwmImpl.Disable}
@@ -234,7 +234,7 @@
 ## **STRUCTS**
 
 ### PwmConfig {#PwmConfig}
-*Defined in [fuchsia.hardware.pwm/pwm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.pwm/pwm.fidl;l=9)*
+*Defined in [fuchsia.hardware.pwm/pwm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.pwm/pwm.fidl;l=10)*
 
 
 

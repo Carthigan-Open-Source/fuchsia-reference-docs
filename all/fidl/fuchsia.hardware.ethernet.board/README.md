@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## EthBoard {#EthBoard}
-*Defined in [fuchsia.hardware.ethernet.board/ethernet-board.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.ethernet.board/ethernet-board.fidl;l=10)*
+*Defined in [fuchsia.hardware.ethernet.board/ethernet-board.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.ethernet.board/ethernet-board.fidl;l=11)*
 
 
 ### ResetPhy {#EthBoard.ResetPhy}

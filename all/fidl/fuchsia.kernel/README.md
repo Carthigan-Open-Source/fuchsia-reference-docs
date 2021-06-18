@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Counter {#Counter}
-*Defined in [fuchsia.kernel/kernel-counter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.kernel/kernel-counter.fidl;l=12)*
+*Defined in [fuchsia.kernel/kernel-counter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.kernel/kernel-counter.fidl;l=13)*
 
 <p>Protocol for retrieving kcounter information.</p>
 
@@ -59,7 +59,7 @@ limited to an unspecified rate, but approximately every few seconds).</p>
         </tr></table>
 
 ## DebugBroker {#DebugBroker}
-*Defined in [fuchsia.kernel/kernel-debug.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.kernel/kernel-debug.fidl;l=14)*
+*Defined in [fuchsia.kernel/kernel-debug.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.kernel/kernel-debug.fidl;l=15)*
 
 <p>Acts on behalf of the caller to interact with privileged debug system calls.</p>
 
@@ -115,7 +115,7 @@ Look at zx_debug_send_command syscall handling to find valid values.</p>
         </tr></table>
 
 ## DebugResource {#DebugResource}
-*Defined in [fuchsia.kernel/debug-resource.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.kernel/debug-resource.fidl;l=12)*
+*Defined in [fuchsia.kernel/debug-resource.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.kernel/debug-resource.fidl;l=13)*
 
 <p>Protocol for providing a <code>ZX_RSRC_KIND_SYSTEM</code> with base
 <code>ZX_RSRC_SYSTEM_DEBUG_BASE</code>.</p>
@@ -141,7 +141,7 @@ Look at zx_debug_send_command syscall handling to find valid values.</p>
         </tr></table>
 
 ## HypervisorResource {#HypervisorResource}
-*Defined in [fuchsia.kernel/hypervisor-resource.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.kernel/hypervisor-resource.fidl;l=11)*
+*Defined in [fuchsia.kernel/hypervisor-resource.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.kernel/hypervisor-resource.fidl;l=12)*
 
 <p>Protocol for providing the hypervisor resource.</p>
 
@@ -166,7 +166,7 @@ Look at zx_debug_send_command syscall handling to find valid values.</p>
         </tr></table>
 
 ## InfoResource {#InfoResource}
-*Defined in [fuchsia.kernel/info-resource.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.kernel/info-resource.fidl;l=12)*
+*Defined in [fuchsia.kernel/info-resource.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.kernel/info-resource.fidl;l=13)*
 
 <p>Protocol for providing a <code>ZX_RSRC_KIND_SYSTEM</code> with base
 <code>ZX_RSRC_SYSTEM_INFO_BASE</code>.</p>
@@ -192,7 +192,7 @@ Look at zx_debug_send_command syscall handling to find valid values.</p>
         </tr></table>
 
 ## IoportResource {#IoportResource}
-*Defined in [fuchsia.kernel/ioport-resource.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.kernel/ioport-resource.fidl;l=11)*
+*Defined in [fuchsia.kernel/ioport-resource.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.kernel/ioport-resource.fidl;l=12)*
 
 <p>Protocol for providing an IO Port resource with access to all valid ranges.</p>
 
@@ -217,7 +217,7 @@ Look at zx_debug_send_command syscall handling to find valid values.</p>
         </tr></table>
 
 ## IrqResource {#IrqResource}
-*Defined in [fuchsia.kernel/irq-resource.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.kernel/irq-resource.fidl;l=11)*
+*Defined in [fuchsia.kernel/irq-resource.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.kernel/irq-resource.fidl;l=12)*
 
 <p>Protocol for providing an IRQ resource with access to all valid ranges.</p>
 
@@ -242,7 +242,7 @@ Look at zx_debug_send_command syscall handling to find valid values.</p>
         </tr></table>
 
 ## MmioResource {#MmioResource}
-*Defined in [fuchsia.kernel/mmio-resource.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.kernel/mmio-resource.fidl;l=11)*
+*Defined in [fuchsia.kernel/mmio-resource.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.kernel/mmio-resource.fidl;l=12)*
 
 <p>Protocol for providing an MMIO resource with access to all valid ranges.</p>
 
@@ -267,7 +267,7 @@ Look at zx_debug_send_command syscall handling to find valid values.</p>
         </tr></table>
 
 ## RootJob {#RootJob}
-*Defined in [fuchsia.kernel/root-job.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.kernel/root-job.fidl;l=13)*
+*Defined in [fuchsia.kernel/root-job.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.kernel/root-job.fidl;l=14)*
 
 <p>Protocol for providing the root job.</p>
 <p>TODO(fxbug.dev/33856): Do not use this without first consulting the Zircon team.</p>
@@ -293,7 +293,7 @@ Look at zx_debug_send_command syscall handling to find valid values.</p>
         </tr></table>
 
 ## RootJobForInspect {#RootJobForInspect}
-*Defined in [fuchsia.kernel/root-job.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.kernel/root-job.fidl;l=21)*
+*Defined in [fuchsia.kernel/root-job.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.kernel/root-job.fidl;l=22)*
 
 <p>Protocol for providing the root job with restricted rights, specifically:
 INSPECT | ENUMERATE | DUPLICATE | TRANSFER</p>
@@ -319,7 +319,7 @@ INSPECT | ENUMERATE | DUPLICATE | TRANSFER</p>
         </tr></table>
 
 ## SmcResource {#SmcResource}
-*Defined in [fuchsia.kernel/smc-resource.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.kernel/smc-resource.fidl;l=11)*
+*Defined in [fuchsia.kernel/smc-resource.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.kernel/smc-resource.fidl;l=12)*
 
 <p>Protocol for providing an SMC resource with access to all valid ranges.</p>
 
@@ -344,7 +344,7 @@ INSPECT | ENUMERATE | DUPLICATE | TRANSFER</p>
         </tr></table>
 
 ## Stats {#Stats}
-*Defined in [fuchsia.kernel/kernel-stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.kernel/kernel-stats.fidl;l=77)*
+*Defined in [fuchsia.kernel/kernel-stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.kernel/kernel-stats.fidl;l=78)*
 
 <p>Protocol for providing kernel stats. This is roughly a wrapper around zx_object_get_info for
 the ZX_INFO_KMEM_STATS, ZX_INFO_KMEM_STATS_EXTENDED and ZX_INFO_CPU_STATS topics, which today
@@ -439,7 +439,7 @@ PerCpuStats) over a time duration.</p>
         </tr></table>
 
 ## VmexResource {#VmexResource}
-*Defined in [fuchsia.kernel/vmex-resource.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.kernel/vmex-resource.fidl;l=13)*
+*Defined in [fuchsia.kernel/vmex-resource.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.kernel/vmex-resource.fidl;l=14)*
 
 <p>Protocol for providing a <code>ZX_RSRC_KIND_SYSTEM</code> with base
 <code>ZX_SYS_RSRC_BASE_VMEX</code> to programs that should be able to mark VMOs as
@@ -470,7 +470,7 @@ executable.</p>
 ## **STRUCTS**
 
 ### CpuStats {#CpuStats}
-*Defined in [fuchsia.kernel/kernel-stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.kernel/kernel-stats.fidl;l=62)*
+*Defined in [fuchsia.kernel/kernel-stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.kernel/kernel-stats.fidl;l=63)*
 
 
 
@@ -504,7 +504,7 @@ for all CPUs.</p>
 ### MemoryStats {#MemoryStats}
 
 
-*Defined in [fuchsia.kernel/kernel-stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.kernel/kernel-stats.fidl;l=11)*
+*Defined in [fuchsia.kernel/kernel-stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.kernel/kernel-stats.fidl;l=12)*
 
 
 
@@ -578,7 +578,7 @@ for all CPUs.</p>
 ### MemoryStatsExtended {#MemoryStatsExtended}
 
 
-*Defined in [fuchsia.kernel/kernel-stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.kernel/kernel-stats.fidl;l=25)*
+*Defined in [fuchsia.kernel/kernel-stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.kernel/kernel-stats.fidl;l=26)*
 
 
 
@@ -687,7 +687,7 @@ for all CPUs.</p>
 ### PerCpuStats {#PerCpuStats}
 
 
-*Defined in [fuchsia.kernel/kernel-stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.kernel/kernel-stats.fidl;l=44)*
+*Defined in [fuchsia.kernel/kernel-stats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.kernel/kernel-stats.fidl;l=45)*
 
 
 
@@ -810,7 +810,7 @@ for all CPUs.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="DEBUG_COMMAND_MAX">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.kernel/kernel-debug.fidl;l=10">DEBUG_COMMAND_MAX</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.kernel/kernel-debug.fidl;l=11">DEBUG_COMMAND_MAX</a></td>
             <td>
                     <code>1024</code>
                 </td>

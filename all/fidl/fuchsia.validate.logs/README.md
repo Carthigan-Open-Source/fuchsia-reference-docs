@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## EncodingPuppet {#EncodingPuppet}
-*Defined in [fuchsia.validate.logs/validate_logs.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/diagnostics/validator/logs/encoding/fidl/validate_logs.test.fidl;l=15)*
+*Defined in [fuchsia.validate.logs/validate_logs.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/diagnostics/validator/logs/encoding/fidl/validate_logs.test.fidl;l=16)*
 
 
 ### Encode {#EncodingPuppet.Encode}
@@ -36,7 +36,7 @@ Returns an error if record contains unsupported type</p>
         </tr></table>
 
 ## LogSinkPuppet {#LogSinkPuppet}
-*Defined in [fuchsia.validate.logs/sink-puppet.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/diagnostics/validator/logs/sink/fidl/sink-puppet.test.fidl;l=40)*
+*Defined in [fuchsia.validate.logs/sink-puppet.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/diagnostics/validator/logs/sink/fidl/sink-puppet.test.fidl;l=41)*
 
 
 ### EmitLog {#LogSinkPuppet.EmitLog}
@@ -119,7 +119,7 @@ Returns an error if record contains unsupported type</p>
 ## **STRUCTS**
 
 ### EncodingPuppet_Encode_Response {#EncodingPuppet_Encode_Response}
-*Defined in [fuchsia.validate.logs/validate_logs.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/diagnostics/validator/logs/encoding/fidl/validate_logs.test.fidl;l=18)*
+*Defined in [fuchsia.validate.logs/validate_logs.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/diagnostics/validator/logs/encoding/fidl/validate_logs.test.fidl;l=19)*
 
 
 
@@ -135,7 +135,7 @@ Returns an error if record contains unsupported type</p>
 </table>
 
 ### PrintfRecordSpec {#PrintfRecordSpec}
-*Defined in [fuchsia.validate.logs/sink-puppet.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/diagnostics/validator/logs/sink/fidl/sink-puppet.test.fidl;l=33)*
+*Defined in [fuchsia.validate.logs/sink-puppet.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/diagnostics/validator/logs/sink/fidl/sink-puppet.test.fidl;l=34)*
 
 
 
@@ -165,7 +165,7 @@ Returns an error if record contains unsupported type</p>
 </table>
 
 ### PuppetInfo {#PuppetInfo}
-*Defined in [fuchsia.validate.logs/sink-puppet.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/diagnostics/validator/logs/sink/fidl/sink-puppet.test.fidl;l=14)*
+*Defined in [fuchsia.validate.logs/sink-puppet.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/diagnostics/validator/logs/sink/fidl/sink-puppet.test.fidl;l=15)*
 
 
 
@@ -195,7 +195,7 @@ Returns an error if record contains unsupported type</p>
 </table>
 
 ### RecordSpec {#RecordSpec}
-*Defined in [fuchsia.validate.logs/sink-puppet.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/diagnostics/validator/logs/sink/fidl/sink-puppet.test.fidl;l=27)*
+*Defined in [fuchsia.validate.logs/sink-puppet.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/diagnostics/validator/logs/sink/fidl/sink-puppet.test.fidl;l=28)*
 
 
 
@@ -231,7 +231,7 @@ Returns an error if record contains unsupported type</p>
 ### PuppetError {#PuppetError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.validate.logs/validate_logs.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/diagnostics/validator/logs/encoding/fidl/validate_logs.test.fidl;l=10)*
+*Defined in [fuchsia.validate.logs/validate_logs.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/diagnostics/validator/logs/encoding/fidl/validate_logs.test.fidl;l=11)*
 
 
 
@@ -249,7 +249,7 @@ Type: <code>uint32</code>
 ## **UNIONS**
 
 ### EncodingPuppet_Encode_Result {#EncodingPuppet_Encode_Result}
-*Defined in [fuchsia.validate.logs/validate_logs.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/diagnostics/validator/logs/encoding/fidl/validate_logs.test.fidl;l=18)*
+*Defined in [fuchsia.validate.logs/validate_logs.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/diagnostics/validator/logs/encoding/fidl/validate_logs.test.fidl;l=19)*
 
 
 <table>
@@ -268,7 +268,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### PrintfValue {#PrintfValue}
-*Defined in [fuchsia.validate.logs/sink-puppet.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/diagnostics/validator/logs/sink/fidl/sink-puppet.test.fidl;l=20)*
+*Defined in [fuchsia.validate.logs/sink-puppet.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/diagnostics/validator/logs/sink/fidl/sink-puppet.test.fidl;l=21)*
 
 
 <table>
@@ -306,7 +306,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_ARG_NAME_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/diagnostics/validator/logs/sink/fidl/sink-puppet.test.fidl;l=12">MAX_ARG_NAME_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/diagnostics/validator/logs/sink/fidl/sink-puppet.test.fidl;l=13">MAX_ARG_NAME_LENGTH</a></td>
             <td>
                     <code>256</code>
                 </td>

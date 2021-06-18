@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## DebugData {#DebugData}
-*Defined in [fuchsia.debugdata/debugdata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugdata/debugdata.fidl;l=16)*
+*Defined in [fuchsia.debugdata/debugdata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugdata/debugdata.fidl;l=17)*
 
 <p>DebugData defines the interface for instrumentation configuration and data
 publishing.</p>
@@ -83,7 +83,7 @@ completed all writes to the VMO.</p>
 
 
 ## DebugDataVmoToken {#DebugDataVmoToken}
-*Defined in [fuchsia.debugdata/debugdata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugdata/debugdata.fidl;l=47)*
+*Defined in [fuchsia.debugdata/debugdata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugdata/debugdata.fidl;l=48)*
 
 <p>DebugDataVmoToken is an empty protocol used by a client calling
 <code>DebugData.Publish</code> to indicate when the reciever may begin processing a
@@ -107,7 +107,7 @@ VMO. See <code>DebugData.Publish</code> for more details.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_NAME">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugdata/debugdata.fidl;l=11">MAX_NAME</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.debugdata/debugdata.fidl;l=12">MAX_NAME</a></td>
             <td>
                     <code>1024</code>
                 </td>

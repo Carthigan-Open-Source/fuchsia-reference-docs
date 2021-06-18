@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## TestDevice {#TestDevice}
-*Defined in [fuchsia.device.restarttest/driver.host.restart.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/bin/driver_host/driver.host.restart.fidl;l=10)*
+*Defined in [fuchsia.device.restarttest/driver.host.restart.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/bin/driver_host/driver.host.restart.fidl;l=11)*
 
 <p>Interface for communication between tests and the test device.</p>
 
@@ -35,7 +35,7 @@
 ## **STRUCTS**
 
 ### TestDevice_GetPid_Response {#TestDevice_GetPid_Response}
-*Defined in [fuchsia.device.restarttest/driver.host.restart.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/bin/driver_host/driver.host.restart.fidl;l=12)*
+*Defined in [fuchsia.device.restarttest/driver.host.restart.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/bin/driver_host/driver.host.restart.fidl;l=13)*
 
 
 
@@ -59,7 +59,7 @@
 ## **UNIONS**
 
 ### TestDevice_GetPid_Result {#TestDevice_GetPid_Result}
-*Defined in [fuchsia.device.restarttest/driver.host.restart.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/bin/driver_host/driver.host.restart.fidl;l=12)*
+*Defined in [fuchsia.device.restarttest/driver.host.restart.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/bin/driver_host/driver.host.restart.fidl;l=13)*
 
 
 <table>

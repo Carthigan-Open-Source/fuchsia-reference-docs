@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## VolumePolicyController {#VolumePolicyController}
-*Defined in [fuchsia.settings.policy/volume_policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings.policy/volume_policy.fidl;l=17)*
+*Defined in [fuchsia.settings.policy/volume_policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings.policy/volume_policy.fidl;l=18)*
 
 <p>Provides access to enumerating and modifying policies for the
 fuchsia.settings.Audio API.</p>
@@ -106,7 +106,7 @@ and active policies for the property.</p>
 ## **STRUCTS**
 
 ### VolumePolicyController_AddPolicy_Response {#VolumePolicyController_AddPolicy_Response}
-*Defined in [fuchsia.settings.policy/volume_policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings.policy/volume_policy.fidl;l=38)*
+*Defined in [fuchsia.settings.policy/volume_policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings.policy/volume_policy.fidl;l=39)*
 
 
 
@@ -122,7 +122,7 @@ and active policies for the property.</p>
 </table>
 
 ### VolumePolicyController_RemovePolicy_Response {#VolumePolicyController_RemovePolicy_Response}
-*Defined in [fuchsia.settings.policy/volume_policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings.policy/volume_policy.fidl;l=43)*
+*Defined in [fuchsia.settings.policy/volume_policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings.policy/volume_policy.fidl;l=44)*
 
 
 
@@ -137,7 +137,7 @@ and active policies for the property.</p>
 ### Error {#Error}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.settings.policy/error.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings.policy/error.fidl;l=8)*
+*Defined in [fuchsia.settings.policy/error.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings.policy/error.fidl;l=9)*
 
 <p>Common error code used across policies.</p>
 
@@ -167,7 +167,7 @@ and an AddPolicy call.</p>
 ### Transform {#Transform}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.settings.policy/volume_policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings.policy/volume_policy.fidl;l=72)*
+*Defined in [fuchsia.settings.policy/volume_policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings.policy/volume_policy.fidl;l=73)*
 
 <p>Possible transforms for a policy target.</p>
 <p>A transform is an operation that is applied to a policy property when the
@@ -218,7 +218,7 @@ documentation of the MAX volume transform for more information.</p>
 ### Policy {#Policy}
 
 
-*Defined in [fuchsia.settings.policy/volume_policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings.policy/volume_policy.fidl;l=109)*
+*Defined in [fuchsia.settings.policy/volume_policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings.policy/volume_policy.fidl;l=110)*
 
 <p>Definition for a policy that is applied to the fuchsia.settings.Audio API.</p>
 
@@ -247,7 +247,7 @@ documentation of the MAX volume transform for more information.</p>
 ### Property {#Property}
 
 
-*Defined in [fuchsia.settings.policy/volume_policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings.policy/volume_policy.fidl;l=48)*
+*Defined in [fuchsia.settings.policy/volume_policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings.policy/volume_policy.fidl;l=49)*
 
 <p>A controllable property of the fuchsia.settings.Audio API that can have
 transforms applied to it.</p>
@@ -285,7 +285,7 @@ transforms applied to it.</p>
 ### Volume {#Volume}
 
 
-*Defined in [fuchsia.settings.policy/volume_policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings.policy/volume_policy.fidl;l=133)*
+*Defined in [fuchsia.settings.policy/volume_policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings.policy/volume_policy.fidl;l=134)*
 
 
 
@@ -306,7 +306,7 @@ transforms applied to it.</p>
 ## **UNIONS**
 
 ### PolicyParameters {#PolicyParameters}
-*Defined in [fuchsia.settings.policy/volume_policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings.policy/volume_policy.fidl;l=123)*
+*Defined in [fuchsia.settings.policy/volume_policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings.policy/volume_policy.fidl;l=124)*
 
 <p>Specifies the type of policy transform and its arguments.</p>
 <p>The chosen union field implies the type of transform that the arguments
@@ -332,7 +332,7 @@ the volume level to clamp the audio stream to.</p>
         </tr></table>
 
 ### Target {#Target}
-*Defined in [fuchsia.settings.policy/volume_policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings.policy/volume_policy.fidl;l=62)*
+*Defined in [fuchsia.settings.policy/volume_policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings.policy/volume_policy.fidl;l=63)*
 
 <p>Specifies what aspect of the settings a property controls.</p>
 
@@ -347,7 +347,7 @@ the volume level to clamp the audio stream to.</p>
         </tr></table>
 
 ### VolumePolicyController_AddPolicy_Result {#VolumePolicyController_AddPolicy_Result}
-*Defined in [fuchsia.settings.policy/volume_policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings.policy/volume_policy.fidl;l=38)*
+*Defined in [fuchsia.settings.policy/volume_policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings.policy/volume_policy.fidl;l=39)*
 
 
 <table>
@@ -366,7 +366,7 @@ the volume level to clamp the audio stream to.</p>
         </tr></table>
 
 ### VolumePolicyController_RemovePolicy_Result {#VolumePolicyController_RemovePolicy_Result}
-*Defined in [fuchsia.settings.policy/volume_policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings.policy/volume_policy.fidl;l=43)*
+*Defined in [fuchsia.settings.policy/volume_policy.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings.policy/volume_policy.fidl;l=44)*
 
 
 <table>
@@ -394,7 +394,7 @@ the volume level to clamp the audio stream to.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="PolicyId">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings.policy/volume_policy.fidl;l=9">PolicyId</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings.policy/volume_policy.fidl;l=10">PolicyId</a></td>
             <td>
                 <code>uint32</code></td>
             <td></td>

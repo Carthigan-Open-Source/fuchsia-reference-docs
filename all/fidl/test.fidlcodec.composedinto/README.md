@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## ComposedParamProtocol {#ComposedParamProtocol}
-*Defined in [test.fidlcodec.composedinto/composed_into.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl_codec/testdata/composed_into.test.fidl;l=16)*
+*Defined in [test.fidlcodec.composedinto/composed_into.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl_codec/testdata/composed_into.test.fidl;l=17)*
 
 
 ### Method {#ComposedParamProtocol.Method}

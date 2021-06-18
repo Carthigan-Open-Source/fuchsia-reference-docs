@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## UsbHci {#UsbHci}
-*Defined in [fuchsia.hardware.usb.hci/usb-hci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.usb.hci/usb-hci.fidl;l=14)*
+*Defined in [fuchsia.hardware.usb.hci/usb-hci.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.usb.hci/usb-hci.fidl;l=15)*
 
 
 ### CancelAll {#UsbHci.CancelAll}

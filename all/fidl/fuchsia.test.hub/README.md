@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## HubReport {#HubReport}
-*Defined in [fuchsia.test.hub/hub.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/component_manager/tests/fidl/hub.fidl;l=16)*
+*Defined in [fuchsia.test.hub/hub.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/component_manager/tests/fidl/hub.fidl;l=17)*
 
 <p>A protocol used in testing by a component instance to propagate its view of
 hub directory to the integration test.</p>
@@ -80,7 +80,7 @@ provided path.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_NUM_ENTRIES">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/component_manager/tests/fidl/hub.fidl;l=11">MAX_NUM_ENTRIES</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/component_manager/tests/fidl/hub.fidl;l=12">MAX_NUM_ENTRIES</a></td>
             <td>
                     <code>100</code>
                 </td>

@@ -8,7 +8,7 @@ preferences related to keymap choice.</p>
 ## **PROTOCOLS**
 
 ## Configuration {#Configuration}
-*Defined in [fuchsia.input.keymap/keymap.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.keymap/keymap.fidl;l=22)*
+*Defined in [fuchsia.input.keymap/keymap.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.keymap/keymap.fidl;l=23)*
 
 <p>Mutator interface to the keymap configuration.</p>
 
@@ -44,7 +44,7 @@ If a keymap has never been set before, &quot;US_QWERTY&quot; is the assumed defa
 ### Id {#Id}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.input.keymap/keymap.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.keymap/keymap.fidl;l=12)*
+*Defined in [fuchsia.input.keymap/keymap.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.keymap/keymap.fidl;l=13)*
 
 <p>Keymaps that should always be present and selectable.  The fallback keymaps
 may be useful on their own but are mainly here to ensure that at least some

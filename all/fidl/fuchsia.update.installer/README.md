@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Installer {#Installer}
-*Defined in [fuchsia.update.installer/installer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/pkg/fidl/fuchsia.update.installer/installer.fidl;l=16)*
+*Defined in [fuchsia.update.installer/installer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/pkg/fidl/fuchsia.update.installer/installer.fidl;l=17)*
 
 <p>Updates the system.</p>
 <p>This protocol is intended to be consumed by a component capable of
@@ -172,7 +172,7 @@ attempts that start post-reboot.</li>
         </tr></table>
 
 ## Monitor {#Monitor}
-*Defined in [fuchsia.update.installer/progress.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/pkg/fidl/fuchsia.update.installer/progress.fidl;l=12)*
+*Defined in [fuchsia.update.installer/progress.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/pkg/fidl/fuchsia.update.installer/progress.fidl;l=13)*
 
 <p>Monitors a single update installation attempt.</p>
 <p>Clients interested in receiving progress information for an update attempt
@@ -219,7 +219,7 @@ manner.</p>
     </table>
 
 ## RebootController {#RebootController}
-*Defined in [fuchsia.update.installer/installer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/pkg/fidl/fuchsia.update.installer/installer.fidl;l=79)*
+*Defined in [fuchsia.update.installer/installer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/pkg/fidl/fuchsia.update.installer/installer.fidl;l=80)*
 
 <p>Controls the timing of the reboot into the updated system.</p>
 <p>If the client end of a <a class='link' href='#RebootController'>RebootController</a> is closed without calling
@@ -259,7 +259,7 @@ timing of the reboot, behaving as if the update attempt was not given a
 ## **STRUCTS**
 
 ### Installer_StartUpdate_Response {#Installer_StartUpdate_Response}
-*Defined in [fuchsia.update.installer/installer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/pkg/fidl/fuchsia.update.installer/installer.fidl;l=56)*
+*Defined in [fuchsia.update.installer/installer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/pkg/fidl/fuchsia.update.installer/installer.fidl;l=57)*
 
 
 
@@ -281,7 +281,7 @@ timing of the reboot, behaving as if the update attempt was not given a
 ### FetchFailureReason {#FetchFailureReason}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.update.installer/progress.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/pkg/fidl/fuchsia.update.installer/progress.fidl;l=236)*
+*Defined in [fuchsia.update.installer/progress.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/pkg/fidl/fuchsia.update.installer/progress.fidl;l=237)*
 
 <p>The set of values provided when an installation attempt fails on <a class='link' href='#State.fetch'>State.fetch</a>.</p>
 
@@ -302,7 +302,7 @@ Type: <code>uint32</code>
 ### Initiator {#Initiator}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.update.installer/installer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/pkg/fidl/fuchsia.update.installer/installer.fidl;l=130)*
+*Defined in [fuchsia.update.installer/installer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/pkg/fidl/fuchsia.update.installer/installer.fidl;l=131)*
 
 <p>Who or what initiated the update installation.</p>
 
@@ -324,7 +324,7 @@ otherwise blocked and waiting for the result of this update.</p>
 ### PrepareFailureReason {#PrepareFailureReason}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.update.installer/progress.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/pkg/fidl/fuchsia.update.installer/progress.fidl;l=221)*
+*Defined in [fuchsia.update.installer/progress.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/pkg/fidl/fuchsia.update.installer/progress.fidl;l=222)*
 
 <p>The set of values provided when an installation attempt fails on <a class='link' href='#State.prepare'>State.prepare</a>.</p>
 
@@ -353,7 +353,7 @@ more context, see <a href="/docs/contribute/governance/rfcs/0071_ota_backstop.md
 ### UpdateNotStartedReason {#UpdateNotStartedReason}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.update.installer/installer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/pkg/fidl/fuchsia.update.installer/installer.fidl;l=140)*
+*Defined in [fuchsia.update.installer/installer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/pkg/fidl/fuchsia.update.installer/installer.fidl;l=141)*
 
 <p>The set of values that are returned by an request to start an update.</p>
 
@@ -374,7 +374,7 @@ made.  A new update attempt will not be started.</p>
 ### CompleteData {#CompleteData}
 
 
-*Defined in [fuchsia.update.installer/progress.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/pkg/fidl/fuchsia.update.installer/progress.fidl;l=178)*
+*Defined in [fuchsia.update.installer/progress.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/pkg/fidl/fuchsia.update.installer/progress.fidl;l=179)*
 
 <p>Data associated with <a class='link' href='#State.complete'>State.complete</a>.</p>
 
@@ -400,7 +400,7 @@ made.  A new update attempt will not be started.</p>
 ### DeferRebootData {#DeferRebootData}
 
 
-*Defined in [fuchsia.update.installer/progress.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/pkg/fidl/fuchsia.update.installer/progress.fidl;l=172)*
+*Defined in [fuchsia.update.installer/progress.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/pkg/fidl/fuchsia.update.installer/progress.fidl;l=173)*
 
 <p>Data associated with <a class='link' href='#State.defer_reboot'>State.defer_reboot</a>.</p>
 
@@ -426,7 +426,7 @@ made.  A new update attempt will not be started.</p>
 ### FailFetchData {#FailFetchData}
 
 
-*Defined in [fuchsia.update.installer/progress.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/pkg/fidl/fuchsia.update.installer/progress.fidl;l=189)*
+*Defined in [fuchsia.update.installer/progress.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/pkg/fidl/fuchsia.update.installer/progress.fidl;l=190)*
 
 <p>Data associated with <a class='link' href='#State.fail_fetch'>State.fail_fetch</a>.</p>
 
@@ -459,7 +459,7 @@ made.  A new update attempt will not be started.</p>
 ### FailPrepareData {#FailPrepareData}
 
 
-*Defined in [fuchsia.update.installer/progress.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/pkg/fidl/fuchsia.update.installer/progress.fidl;l=184)*
+*Defined in [fuchsia.update.installer/progress.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/pkg/fidl/fuchsia.update.installer/progress.fidl;l=185)*
 
 <p>Data associated with <a class='link' href='#State.fail_prepare'>State.fail_prepare</a>.</p>
 
@@ -478,7 +478,7 @@ made.  A new update attempt will not be started.</p>
 ### FailStageData {#FailStageData}
 
 
-*Defined in [fuchsia.update.installer/progress.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/pkg/fidl/fuchsia.update.installer/progress.fidl;l=196)*
+*Defined in [fuchsia.update.installer/progress.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/pkg/fidl/fuchsia.update.installer/progress.fidl;l=197)*
 
 <p>Data associated with <a class='link' href='#State.fail_stage'>State.fail_stage</a>.</p>
 
@@ -504,7 +504,7 @@ made.  A new update attempt will not be started.</p>
 ### FetchData {#FetchData}
 
 
-*Defined in [fuchsia.update.installer/progress.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/pkg/fidl/fuchsia.update.installer/progress.fidl;l=148)*
+*Defined in [fuchsia.update.installer/progress.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/pkg/fidl/fuchsia.update.installer/progress.fidl;l=149)*
 
 <p>Data associated with <a class='link' href='#State.fetch'>State.fetch</a>.</p>
 
@@ -530,7 +530,7 @@ made.  A new update attempt will not be started.</p>
 ### InstallationProgress {#InstallationProgress}
 
 
-*Defined in [fuchsia.update.installer/progress.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/pkg/fidl/fuchsia.update.installer/progress.fidl;l=210)*
+*Defined in [fuchsia.update.installer/progress.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/pkg/fidl/fuchsia.update.installer/progress.fidl;l=211)*
 
 <p>Current progress for an installation attempt.</p>
 
@@ -560,7 +560,7 @@ field is also present.</p>
 ### Options {#Options}
 
 
-*Defined in [fuchsia.update.installer/installer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/pkg/fidl/fuchsia.update.installer/installer.fidl;l=112)*
+*Defined in [fuchsia.update.installer/installer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/pkg/fidl/fuchsia.update.installer/installer.fidl;l=113)*
 
 <p>Configuration options for an update attempt.</p>
 
@@ -602,7 +602,7 @@ update is available.  Defaults to true.</p>
 ### PrepareData {#PrepareData}
 
 
-*Defined in [fuchsia.update.installer/progress.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/pkg/fidl/fuchsia.update.installer/progress.fidl;l=144)*
+*Defined in [fuchsia.update.installer/progress.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/pkg/fidl/fuchsia.update.installer/progress.fidl;l=145)*
 
 <p>Data associated with <a class='link' href='#State.prepare'>State.prepare</a>.</p>
 
@@ -614,7 +614,7 @@ update is available.  Defaults to true.</p>
 ### RebootData {#RebootData}
 
 
-*Defined in [fuchsia.update.installer/progress.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/pkg/fidl/fuchsia.update.installer/progress.fidl;l=166)*
+*Defined in [fuchsia.update.installer/progress.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/pkg/fidl/fuchsia.update.installer/progress.fidl;l=167)*
 
 <p>Data associated with <a class='link' href='#State.reboot'>State.reboot</a>.</p>
 
@@ -640,7 +640,7 @@ update is available.  Defaults to true.</p>
 ### StageData {#StageData}
 
 
-*Defined in [fuchsia.update.installer/progress.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/pkg/fidl/fuchsia.update.installer/progress.fidl;l=154)*
+*Defined in [fuchsia.update.installer/progress.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/pkg/fidl/fuchsia.update.installer/progress.fidl;l=155)*
 
 <p>Data associated with <a class='link' href='#State.stage'>State.stage</a>.</p>
 
@@ -666,7 +666,7 @@ update is available.  Defaults to true.</p>
 ### UpdateInfo {#UpdateInfo}
 
 
-*Defined in [fuchsia.update.installer/progress.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/pkg/fidl/fuchsia.update.installer/progress.fidl;l=203)*
+*Defined in [fuchsia.update.installer/progress.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/pkg/fidl/fuchsia.update.installer/progress.fidl;l=204)*
 
 <p>Metadata for an update.  Once a field is populated during an installation
 attempt, the value will not change.</p>
@@ -688,7 +688,7 @@ Optional, the installer may not be able to provide this value.</p>
 ### UpdateResult {#UpdateResult}
 
 
-*Defined in [fuchsia.update.installer/installer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/pkg/fidl/fuchsia.update.installer/installer.fidl;l=95)*
+*Defined in [fuchsia.update.installer/installer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/pkg/fidl/fuchsia.update.installer/installer.fidl;l=96)*
 
 <p>Metadata about a prior update attempt.</p>
 
@@ -734,7 +734,7 @@ failed. None if the update succeeded.</p>
 ### WaitToRebootData {#WaitToRebootData}
 
 
-*Defined in [fuchsia.update.installer/progress.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/pkg/fidl/fuchsia.update.installer/progress.fidl;l=160)*
+*Defined in [fuchsia.update.installer/progress.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/pkg/fidl/fuchsia.update.installer/progress.fidl;l=161)*
 
 <p>Data associated with <a class='link' href='#State.wait_to_reboot'>State.wait_to_reboot</a>.</p>
 
@@ -762,7 +762,7 @@ failed. None if the update succeeded.</p>
 ## **UNIONS**
 
 ### Installer_StartUpdate_Result {#Installer_StartUpdate_Result}
-*Defined in [fuchsia.update.installer/installer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/pkg/fidl/fuchsia.update.installer/installer.fidl;l=56)*
+*Defined in [fuchsia.update.installer/installer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/pkg/fidl/fuchsia.update.installer/installer.fidl;l=57)*
 
 
 <table>
@@ -781,7 +781,7 @@ failed. None if the update succeeded.</p>
         </tr></table>
 
 ### State {#State}
-*Defined in [fuchsia.update.installer/progress.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/pkg/fidl/fuchsia.update.installer/progress.fidl;l=72)*
+*Defined in [fuchsia.update.installer/progress.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/pkg/fidl/fuchsia.update.installer/progress.fidl;l=73)*
 
 <p>The set of states that a <a class='link' href='#Monitor'>Monitor</a> can receive during an update
 installation attempt.</p>
@@ -929,7 +929,7 @@ still required to complete the update.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="AttemptId">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/pkg/fidl/fuchsia.update.installer/installer.fidl;l=9">AttemptId</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/pkg/fidl/fuchsia.update.installer/installer.fidl;l=10">AttemptId</a></td>
             <td>
                 <code>string</code>[<code>36</code>]</td>
             <td></td>

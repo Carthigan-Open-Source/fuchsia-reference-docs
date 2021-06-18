@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## InteractionHandler {#InteractionHandler}
-*Defined in [fuchsia.castwindow/window.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.castwindow/window.fidl;l=14)*
+*Defined in [fuchsia.castwindow/window.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.castwindow/window.fidl;l=15)*
 
 <p>Routes interaction requests to the application instance identified
 by |session_id|.</p>
@@ -42,7 +42,7 @@ by |session_id|.</p>
 ### Interaction {#Interaction}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.castwindow/window.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.castwindow/window.fidl;l=7)*
+*Defined in [fuchsia.castwindow/window.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.castwindow/window.fidl;l=8)*
 
 
 

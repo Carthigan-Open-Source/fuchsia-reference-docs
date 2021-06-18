@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Ping {#Ping}
-*Defined in [test.ping/ping.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/base-resolver/tests/ping.test.fidl;l=11)*
+*Defined in [test.ping/ping.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/base-resolver/tests/ping.test.fidl;l=12)*
 
 
 ### Ping {#Ping.Ping}
@@ -55,12 +55,12 @@ a space and the string &quot;pong&quot;.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="PingString">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/base-resolver/tests/ping.test.fidl;l=7">PingString</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/base-resolver/tests/ping.test.fidl;l=8">PingString</a></td>
             <td>
                 <code>string</code>[<code>100</code>]</td>
             <td></td>
         </tr><tr id="PongString">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/base-resolver/tests/ping.test.fidl;l=8">PongString</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/base-resolver/tests/ping.test.fidl;l=9">PongString</a></td>
             <td>
                 <code>string</code>[<code>105</code>]</td>
             <td></td>

@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## ReceiveFlexibleEnvelope {#ReceiveFlexibleEnvelope}
-*Defined in [llcpptest.flexible.test/flexible.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/flexible.test.fidl;l=23)*
+*Defined in [llcpptest.flexible.test/flexible.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/flexible.test.fidl;l=24)*
 
 <p>The server will be implemented manually to purposefully return xunion/tables
 with an unknown ordinal.</p>
@@ -98,7 +98,7 @@ count.</p>
         </tr></table>
 
 ## ReceiveStrictEnvelope {#ReceiveStrictEnvelope}
-*Defined in [llcpptest.flexible.test/flexible.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/flexible.test.fidl;l=56)*
+*Defined in [llcpptest.flexible.test/flexible.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/flexible.test.fidl;l=57)*
 
 <p>Test that the response to GetBoundedXUnion could be allocated on the stack,
 while that to GetUnboundedXUnion is allocated on the heap, through
@@ -155,7 +155,7 @@ compile-time assertions.</p>
 ### FlexibleTable {#FlexibleTable}
 
 
-*Defined in [llcpptest.flexible.test/flexible.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/flexible.test.fidl;l=16)*
+*Defined in [llcpptest.flexible.test/flexible.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/flexible.test.fidl;l=17)*
 
 <p>Only one of the fields will be set by the server. This allows
 the transaction to infer which field is present. See flexible_test.cc.</p>
@@ -184,7 +184,7 @@ the transaction to infer which field is present. See flexible_test.cc.</p>
 ## **UNIONS**
 
 ### FlexibleXUnion {#FlexibleXUnion}
-*Defined in [llcpptest.flexible.test/flexible.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/flexible.test.fidl;l=9)*
+*Defined in [llcpptest.flexible.test/flexible.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/flexible.test.fidl;l=10)*
 
 
 <table>
@@ -203,7 +203,7 @@ the transaction to infer which field is present. See flexible_test.cc.</p>
         </tr></table>
 
 ### StrictBoundedXUnion {#StrictBoundedXUnion}
-*Defined in [llcpptest.flexible.test/flexible.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/flexible.test.fidl;l=43)*
+*Defined in [llcpptest.flexible.test/flexible.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/flexible.test.fidl;l=44)*
 
 
 <table>
@@ -216,7 +216,7 @@ the transaction to infer which field is present. See flexible_test.cc.</p>
         </tr></table>
 
 ### StrictUnboundedXUnion {#StrictUnboundedXUnion}
-*Defined in [llcpptest.flexible.test/flexible.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/flexible.test.fidl;l=47)*
+*Defined in [llcpptest.flexible.test/flexible.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/llcpp/tests/integration/flexible.test.fidl;l=48)*
 
 
 <table>

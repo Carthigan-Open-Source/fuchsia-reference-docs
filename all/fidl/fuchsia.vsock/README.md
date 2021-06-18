@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Acceptor {#Acceptor}
-*Defined in [fuchsia.vsock/connector.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.vsock/connector.fidl;l=33)*
+*Defined in [fuchsia.vsock/connector.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.vsock/connector.fidl;l=34)*
 
 <p>Interface presented by a listener to accept or reject connections</p>
 
@@ -37,7 +37,7 @@ is accepted, or none to indicate that it should be rejected.</p>
         </tr></table>
 
 ## Connection {#Connection}
-*Defined in [fuchsia.vsock/connector.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.vsock/connector.fidl;l=22)*
+*Defined in [fuchsia.vsock/connector.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.vsock/connector.fidl;l=23)*
 
 <p>Interface for manipulating the state of an active connection.</p>
 
@@ -91,7 +91,7 @@ queued sends will complete, but any additional sends will generate errors</p>
 
 
 ## Connector {#Connector}
-*Defined in [fuchsia.vsock/connector.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.vsock/connector.fidl;l=43)*
+*Defined in [fuchsia.vsock/connector.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.vsock/connector.fidl;l=44)*
 
 <p>Exposed by a service that can act as a bridge to the underlying vsock driver and
 provides the ability for listeners to be multiplexed by port and manages dynamic
@@ -174,7 +174,7 @@ a single port at a time.</p>
 ## **STRUCTS**
 
 ### ConnectionTransport {#ConnectionTransport}
-*Defined in [fuchsia.vsock/connector.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.vsock/connector.fidl;l=11)*
+*Defined in [fuchsia.vsock/connector.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.vsock/connector.fidl;l=12)*
 
 <p>Collection of objects that represent an open connection.</p>
 

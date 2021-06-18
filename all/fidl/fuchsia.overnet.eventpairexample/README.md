@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Example {#Example}
-*Defined in [fuchsia.overnet.eventpairexample/event_pair.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/overnet/examples/event_pair/service/event_pair.test.fidl;l=10)*
+*Defined in [fuchsia.overnet.eventpairexample/event_pair.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/overnet/examples/event_pair/service/event_pair.test.fidl;l=11)*
 
 
 ### Pass {#Example.Pass}

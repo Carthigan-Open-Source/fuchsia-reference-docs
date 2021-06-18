@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Device {#Device}
-*Defined in [fuchsia.hardware.virtioconsole/virtioconsole.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.virtioconsole/virtioconsole.fidl;l=9)*
+*Defined in [fuchsia.hardware.virtioconsole/virtioconsole.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.virtioconsole/virtioconsole.fidl;l=10)*
 
 
 ### GetChannel {#Device.GetChannel}

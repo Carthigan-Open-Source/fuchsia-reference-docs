@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## VirtualCameraDevice {#VirtualCameraDevice}
-*Defined in [fuchsia.camera.test.virtualcamera/virtual_camera.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/camera/bin/virtual_camera/virtual_camera.test.fidl;l=22)*
+*Defined in [fuchsia.camera.test.virtualcamera/virtual_camera.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/camera/bin/virtual_camera/virtual_camera.test.fidl;l=23)*
 
 <p>This interface provides a way for test clients to set up fake streams
 using the 'virtual' camera.</p>
@@ -55,7 +55,7 @@ using the 'virtual' camera.</p>
 ## **STRUCTS**
 
 ### VirtualCameraDevice_AddToDeviceWatcher_Response {#VirtualCameraDevice_AddToDeviceWatcher_Response}
-*Defined in [fuchsia.camera.test.virtualcamera/virtual_camera.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/camera/bin/virtual_camera/virtual_camera.test.fidl;l=27)*
+*Defined in [fuchsia.camera.test.virtualcamera/virtual_camera.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/camera/bin/virtual_camera/virtual_camera.test.fidl;l=28)*
 
 
 
@@ -70,7 +70,7 @@ using the 'virtual' camera.</p>
 ### Error {#Error}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.camera.test.virtualcamera/virtual_camera.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/camera/bin/virtual_camera/virtual_camera.test.fidl;l=8)*
+*Defined in [fuchsia.camera.test.virtualcamera/virtual_camera.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/camera/bin/virtual_camera/virtual_camera.test.fidl;l=9)*
 
 
 
@@ -88,7 +88,7 @@ Type: <code>uint32</code>
 ### StreamConfig {#StreamConfig}
 
 
-*Defined in [fuchsia.camera.test.virtualcamera/virtual_camera.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/camera/bin/virtual_camera/virtual_camera.test.fidl;l=14)*
+*Defined in [fuchsia.camera.test.virtualcamera/virtual_camera.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/camera/bin/virtual_camera/virtual_camera.test.fidl;l=15)*
 
 
 
@@ -115,7 +115,7 @@ Type: <code>uint32</code>
 ## **UNIONS**
 
 ### VirtualCameraDevice_AddToDeviceWatcher_Result {#VirtualCameraDevice_AddToDeviceWatcher_Result}
-*Defined in [fuchsia.camera.test.virtualcamera/virtual_camera.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/camera/bin/virtual_camera/virtual_camera.test.fidl;l=27)*
+*Defined in [fuchsia.camera.test.virtualcamera/virtual_camera.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/camera/bin/virtual_camera/virtual_camera.test.fidl;l=28)*
 
 
 <table>

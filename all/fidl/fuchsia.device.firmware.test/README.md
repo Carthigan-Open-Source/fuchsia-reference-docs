@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## TestDevice {#TestDevice}
-*Defined in [fuchsia.device.firmware.test/firmware.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/ddk-firmware-test/firmware.test.fidl;l=9)*
+*Defined in [fuchsia.device.firmware.test/firmware.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/ddk-firmware-test/firmware.test.fidl;l=10)*
 
 
 ### LoadFirmware {#TestDevice.LoadFirmware}
@@ -64,7 +64,7 @@
 ## **STRUCTS**
 
 ### TestDevice_LoadFirmwareAsync_Response {#TestDevice_LoadFirmwareAsync_Response}
-*Defined in [fuchsia.device.firmware.test/firmware.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/ddk-firmware-test/firmware.test.fidl;l=13)*
+*Defined in [fuchsia.device.firmware.test/firmware.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/ddk-firmware-test/firmware.test.fidl;l=14)*
 
 
 
@@ -73,7 +73,7 @@
 </table>
 
 ### TestDevice_LoadFirmware_Response {#TestDevice_LoadFirmware_Response}
-*Defined in [fuchsia.device.firmware.test/firmware.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/ddk-firmware-test/firmware.test.fidl;l=11)*
+*Defined in [fuchsia.device.firmware.test/firmware.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/ddk-firmware-test/firmware.test.fidl;l=12)*
 
 
 
@@ -90,7 +90,7 @@
 ## **UNIONS**
 
 ### TestDevice_LoadFirmwareAsync_Result {#TestDevice_LoadFirmwareAsync_Result}
-*Defined in [fuchsia.device.firmware.test/firmware.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/ddk-firmware-test/firmware.test.fidl;l=13)*
+*Defined in [fuchsia.device.firmware.test/firmware.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/ddk-firmware-test/firmware.test.fidl;l=14)*
 
 
 <table>
@@ -109,7 +109,7 @@
         </tr></table>
 
 ### TestDevice_LoadFirmware_Result {#TestDevice_LoadFirmware_Result}
-*Defined in [fuchsia.device.firmware.test/firmware.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/ddk-firmware-test/firmware.test.fidl;l=11)*
+*Defined in [fuchsia.device.firmware.test/firmware.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tests/ddk-firmware-test/firmware.test.fidl;l=12)*
 
 
 <table>

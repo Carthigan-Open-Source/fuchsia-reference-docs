@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## WorkSchedulerDispatchReporter {#WorkSchedulerDispatchReporter}
-*Defined in [fuchsia.test.workscheduler/fuchsia.test.workscheduler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/component_manager/tests/fidl/fuchsia.test.workscheduler.fidl;l=21)*
+*Defined in [fuchsia.test.workscheduler/fuchsia.test.workscheduler.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/component_manager/tests/fidl/fuchsia.test.workscheduler.fidl;l=22)*
 
 <p>A protocol used in testing by a component instance to report that work has been dispatched.</p>
 <p>For example:</p>

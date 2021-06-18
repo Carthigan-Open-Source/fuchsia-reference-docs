@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Foo {#Foo}
-*Defined in [fidl.test.handles/fidl_test_handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/testing/fidl/fidl_test_handles.test.fidl;l=9)*
+*Defined in [fidl.test.handles/fidl_test_handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/testing/fidl/fidl_test_handles.test.fidl;l=10)*
 
 
 ### Bar {#Foo.Bar}
@@ -25,7 +25,7 @@
 
 
 ## SomeProtocol {#SomeProtocol}
-*Defined in [fidl.test.handles/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/handles.test.fidl;l=48)*
+*Defined in [fidl.test.handles/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/handles.test.fidl;l=49)*
 
 
 
@@ -33,7 +33,7 @@
 ## **STRUCTS**
 
 ### Handles {#Handles}
-*Defined in [fidl.test.handles/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/handles.test.fidl;l=55)*
+*Defined in [fidl.test.handles/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/handles.test.fidl;l=56)*
 
 
 
@@ -279,7 +279,7 @@
 ### obj_type {#obj_type}
 Type: <code>uint32</code>
 
-*Defined in [fidl.test.handles/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/handles.test.fidl;l=8)*
+*Defined in [fidl.test.handles/handles.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/handles.test.fidl;l=9)*
 
 
 
@@ -420,17 +420,17 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="aliased_plain_handle">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/handles.test.fidl;l=51">aliased_plain_handle</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/handles.test.fidl;l=52">aliased_plain_handle</a></td>
             <td>
                 <code>handle</code></td>
             <td></td>
         </tr><tr id="aliased_rights_handle">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/handles.test.fidl;l=53">aliased_rights_handle</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/handles.test.fidl;l=54">aliased_rights_handle</a></td>
             <td>
                 <code>handle</code></td>
             <td></td>
         </tr><tr id="aliased_subtype_handle">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/handles.test.fidl;l=52">aliased_subtype_handle</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/fidlc/testdata/handles.test.fidl;l=53">aliased_subtype_handle</a></td>
             <td>
                 <code>handle</code></td>
             <td></td>

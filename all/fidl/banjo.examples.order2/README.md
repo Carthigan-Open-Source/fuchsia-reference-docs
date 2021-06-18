@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Bar {#Bar}
-*Defined in [banjo.examples.order2/order2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/order2.test.fidl;l=13)*
+*Defined in [banjo.examples.order2/order2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/order2.test.fidl;l=14)*
 
 
 ### World {#Bar.World}
@@ -29,7 +29,7 @@
     </table>
 
 ## Foo {#Foo}
-*Defined in [banjo.examples.order2/order2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/order2.test.fidl;l=8)*
+*Defined in [banjo.examples.order2/order2.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/tools/fidlgen_banjo/tests/fidl/order2.test.fidl;l=9)*
 
 
 ### Hello {#Foo.Hello}

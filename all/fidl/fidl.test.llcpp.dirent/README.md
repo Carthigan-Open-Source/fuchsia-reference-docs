@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## DirEntTestInterface {#DirEntTestInterface}
-*Defined in [fidl.test.llcpp.dirent/dirent.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/c/llcpp_interop_tests/dirent.test.fidl;l=22)*
+*Defined in [fidl.test.llcpp.dirent/dirent.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/c/llcpp_interop_tests/dirent.test.fidl;l=23)*
 
 <p>Test interface implemented by LLCPP, with a manually written server,
 since types with more than one level of indirections are not handled by the C binding.</p>
@@ -119,7 +119,7 @@ But here we send an eventpair which the server will signal upon receipt of messa
 ## **STRUCTS**
 
 ### DirEnt {#DirEnt}
-*Defined in [fidl.test.llcpp.dirent/dirent.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/c/llcpp_interop_tests/dirent.test.fidl;l=12)*
+*Defined in [fidl.test.llcpp.dirent/dirent.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/c/llcpp_interop_tests/dirent.test.fidl;l=13)*
 
 <p>Fake dirent structure to exercise linearization codepaths.</p>
 
@@ -163,7 +163,7 @@ But here we send an eventpair which the server will signal upon receipt of messa
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="SMALL_DIR_VECTOR_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/c/llcpp_interop_tests/dirent.test.fidl;l=18">SMALL_DIR_VECTOR_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/c/llcpp_interop_tests/dirent.test.fidl;l=19">SMALL_DIR_VECTOR_SIZE</a></td>
             <td>
                     <code>3</code>
                 </td>
@@ -171,7 +171,7 @@ But here we send an eventpair which the server will signal upon receipt of messa
             <td></td>
         </tr>
     <tr id="TEST_MAX_PATH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/c/llcpp_interop_tests/dirent.test.fidl;l=9">TEST_MAX_PATH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/c/llcpp_interop_tests/dirent.test.fidl;l=10">TEST_MAX_PATH</a></td>
             <td>
                     <code>10</code>
                 </td>

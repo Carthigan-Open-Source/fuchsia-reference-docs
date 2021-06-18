@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## RfcommTest {#RfcommTest}
-*Defined in [fuchsia.bluetooth.rfcomm.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.rfcomm.test/test.fidl;l=23)*
+*Defined in [fuchsia.bluetooth.rfcomm.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.rfcomm.test/test.fidl;l=24)*
 
 <p>Provides additional methods to initiate RFCOMM protocol behavior. These methods
 are strictly for testing.</p>
@@ -74,7 +74,7 @@ are strictly for testing.</p>
 ### Status {#Status}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.bluetooth.rfcomm.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.rfcomm.test/test.fidl;l=13)*
+*Defined in [fuchsia.bluetooth.rfcomm.test/test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.rfcomm.test/test.fidl;l=14)*
 
 <p>The status of the line.</p>
 <p>These are defined in GSM 07.10 Section 5.4.6.3.10.</p>

@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## ListTypefacesIterator {#ListTypefacesIterator}
-*Defined in [fuchsia.fonts.experimental/provider.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts.experimental/provider.test.fidl;l=57)*
+*Defined in [fuchsia.fonts.experimental/provider.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts.experimental/provider.test.fidl;l=58)*
 
 
 ### GetNext {#ListTypefacesIterator.GetNext}
@@ -32,7 +32,7 @@ results remain.</p>
         </tr></table>
 
 ## Provider {#Provider}
-*Defined in [fuchsia.fonts.experimental/provider.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts.experimental/provider.test.fidl;l=24)*
+*Defined in [fuchsia.fonts.experimental/provider.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts.experimental/provider.test.fidl;l=25)*
 
 <p>Experimental additions to <code>Provider</code>.</p>
 
@@ -138,7 +138,7 @@ list of fonts matching <code>request</code>.</p>
 ## **STRUCTS**
 
 ### Provider_GetTypefaceById_Response {#Provider_GetTypefaceById_Response}
-*Defined in [fuchsia.fonts.experimental/provider.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts.experimental/provider.test.fidl;l=35)*
+*Defined in [fuchsia.fonts.experimental/provider.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts.experimental/provider.test.fidl;l=36)*
 
 
 
@@ -154,7 +154,7 @@ list of fonts matching <code>request</code>.</p>
 </table>
 
 ### Provider_GetTypefacesByFamily_Response {#Provider_GetTypefacesByFamily_Response}
-*Defined in [fuchsia.fonts.experimental/provider.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts.experimental/provider.test.fidl;l=54)*
+*Defined in [fuchsia.fonts.experimental/provider.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts.experimental/provider.test.fidl;l=55)*
 
 
 
@@ -170,7 +170,7 @@ list of fonts matching <code>request</code>.</p>
 </table>
 
 ### Provider_ListTypefaces_Response {#Provider_ListTypefaces_Response}
-*Defined in [fuchsia.fonts.experimental/provider.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts.experimental/provider.test.fidl;l=42)*
+*Defined in [fuchsia.fonts.experimental/provider.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts.experimental/provider.test.fidl;l=43)*
 
 
 
@@ -179,7 +179,7 @@ list of fonts matching <code>request</code>.</p>
 </table>
 
 ### SlantRange {#SlantRange}
-*Defined in [fuchsia.fonts.experimental/provider.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts.experimental/provider.test.fidl;l=109)*
+*Defined in [fuchsia.fonts.experimental/provider.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts.experimental/provider.test.fidl;l=110)*
 
 <p>Represents a range of acceptable <code>Slant</code>s. Both bounds are inclusive.</p>
 
@@ -203,7 +203,7 @@ list of fonts matching <code>request</code>.</p>
 </table>
 
 ### WeightRange {#WeightRange}
-*Defined in [fuchsia.fonts.experimental/provider.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts.experimental/provider.test.fidl;l=115)*
+*Defined in [fuchsia.fonts.experimental/provider.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts.experimental/provider.test.fidl;l=116)*
 
 <p>Represents a range of acceptable <code>Weight</code>s. Both bounds are inclusive.</p>
 
@@ -227,7 +227,7 @@ list of fonts matching <code>request</code>.</p>
 </table>
 
 ### WidthRange {#WidthRange}
-*Defined in [fuchsia.fonts.experimental/provider.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts.experimental/provider.test.fidl;l=121)*
+*Defined in [fuchsia.fonts.experimental/provider.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts.experimental/provider.test.fidl;l=122)*
 
 <p>Represents a range of acceptable <code>Width</code>s. Both bounds are inclusive.</p>
 
@@ -257,7 +257,7 @@ list of fonts matching <code>request</code>.</p>
 ### Error {#Error}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.fonts.experimental/provider.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts.experimental/provider.test.fidl;l=17)*
+*Defined in [fuchsia.fonts.experimental/provider.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts.experimental/provider.test.fidl;l=18)*
 
 
 
@@ -279,7 +279,7 @@ Type: <code>uint32</code>
 ### ListTypefacesRequest {#ListTypefacesRequest}
 
 
-*Defined in [fuchsia.fonts.experimental/provider.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts.experimental/provider.test.fidl;l=66)*
+*Defined in [fuchsia.fonts.experimental/provider.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts.experimental/provider.test.fidl;l=67)*
 
 <p>Query parameters for <code>ListTypefaces</code>. Results must match all included
 fields. All fields are optional; omitted fields will match any font.</p>
@@ -363,7 +363,7 @@ set. However, omitting this field will still cause it to match any font.</p>
 ### TypefaceInfo {#TypefaceInfo}
 
 
-*Defined in [fuchsia.fonts.experimental/provider.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts.experimental/provider.test.fidl;l=132)*
+*Defined in [fuchsia.fonts.experimental/provider.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts.experimental/provider.test.fidl;l=133)*
 
 <p>Collection of typeface metadata that should be sufficient for clients to
 perform some kind of selection (likely via human) and request an exact font.</p>
@@ -423,7 +423,7 @@ with <code>asset_id</code> to directly request this font.</p>
 ### TypefaceInfoResponse {#TypefaceInfoResponse}
 
 
-*Defined in [fuchsia.fonts.experimental/provider.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts.experimental/provider.test.fidl;l=126)*
+*Defined in [fuchsia.fonts.experimental/provider.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts.experimental/provider.test.fidl;l=127)*
 
 
 
@@ -443,7 +443,7 @@ with <code>asset_id</code> to directly request this font.</p>
 ## **UNIONS**
 
 ### Provider_GetTypefaceById_Result {#Provider_GetTypefaceById_Result}
-*Defined in [fuchsia.fonts.experimental/provider.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts.experimental/provider.test.fidl;l=35)*
+*Defined in [fuchsia.fonts.experimental/provider.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts.experimental/provider.test.fidl;l=36)*
 
 
 <table>
@@ -462,7 +462,7 @@ with <code>asset_id</code> to directly request this font.</p>
         </tr></table>
 
 ### Provider_GetTypefacesByFamily_Result {#Provider_GetTypefacesByFamily_Result}
-*Defined in [fuchsia.fonts.experimental/provider.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts.experimental/provider.test.fidl;l=54)*
+*Defined in [fuchsia.fonts.experimental/provider.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts.experimental/provider.test.fidl;l=55)*
 
 
 <table>
@@ -481,7 +481,7 @@ with <code>asset_id</code> to directly request this font.</p>
         </tr></table>
 
 ### Provider_ListTypefaces_Result {#Provider_ListTypefaces_Result}
-*Defined in [fuchsia.fonts.experimental/provider.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts.experimental/provider.test.fidl;l=42)*
+*Defined in [fuchsia.fonts.experimental/provider.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts.experimental/provider.test.fidl;l=43)*
 
 
 <table>
@@ -506,7 +506,7 @@ with <code>asset_id</code> to directly request this font.</p>
 ### ListTypefacesFlags {#ListTypefacesFlags}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.fonts.experimental/provider.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts.experimental/provider.test.fidl;l=99)*
+*Defined in [fuchsia.fonts.experimental/provider.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts.experimental/provider.test.fidl;l=100)*
 
 
 
@@ -527,7 +527,7 @@ matches <code>FamilyName</code>.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_TYPEFACE_RESULTS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts.experimental/provider.test.fidl;l=15">MAX_TYPEFACE_RESULTS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fonts.experimental/provider.test.fidl;l=16">MAX_TYPEFACE_RESULTS</a></td>
             <td>
                     <code>16</code>
                 </td>

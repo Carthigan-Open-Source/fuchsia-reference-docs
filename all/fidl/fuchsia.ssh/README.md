@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## AuthorizedKeys {#AuthorizedKeys}
-*Defined in [fuchsia.ssh/ssh.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ssh/ssh.fidl;l=19)*
+*Defined in [fuchsia.ssh/ssh.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ssh/ssh.fidl;l=20)*
 
 <p>Protocol for managing SSH keys on a device.</p>
 
@@ -77,7 +77,7 @@
 
 
 ## KeyWatcher {#KeyWatcher}
-*Defined in [fuchsia.ssh/ssh.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ssh/ssh.fidl;l=50)*
+*Defined in [fuchsia.ssh/ssh.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ssh/ssh.fidl;l=51)*
 
 <p>Used to send updates about the authorized key list from server to client.</p>
 
@@ -106,7 +106,7 @@
 ## **STRUCTS**
 
 ### AuthorizedKeys_AddKey_Response {#AuthorizedKeys_AddKey_Response}
-*Defined in [fuchsia.ssh/ssh.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ssh/ssh.fidl;l=21)*
+*Defined in [fuchsia.ssh/ssh.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ssh/ssh.fidl;l=22)*
 
 
 
@@ -115,7 +115,7 @@
 </table>
 
 ### AuthorizedKeys_RemoveKey_Response {#AuthorizedKeys_RemoveKey_Response}
-*Defined in [fuchsia.ssh/ssh.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ssh/ssh.fidl;l=27)*
+*Defined in [fuchsia.ssh/ssh.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ssh/ssh.fidl;l=28)*
 
 
 
@@ -124,7 +124,7 @@
 </table>
 
 ### KeyEvent {#KeyEvent}
-*Defined in [fuchsia.ssh/ssh.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ssh/ssh.fidl;l=42)*
+*Defined in [fuchsia.ssh/ssh.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ssh/ssh.fidl;l=43)*
 
 <p>Event for an SSH key being added or removed.</p>
 
@@ -150,7 +150,7 @@
 </table>
 
 ### SshAuthorizedKeyEntry {#SshAuthorizedKeyEntry}
-*Defined in [fuchsia.ssh/ssh.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ssh/ssh.fidl;l=12)*
+*Defined in [fuchsia.ssh/ssh.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ssh/ssh.fidl;l=13)*
 
 
 
@@ -173,7 +173,7 @@
 ### KeyEventType {#KeyEventType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ssh/ssh.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ssh/ssh.fidl;l=30)*
+*Defined in [fuchsia.ssh/ssh.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ssh/ssh.fidl;l=31)*
 
 
 
@@ -207,7 +207,7 @@ Type: <code>uint32</code>
 ## **UNIONS**
 
 ### AuthorizedKeys_AddKey_Result {#AuthorizedKeys_AddKey_Result}
-*Defined in [fuchsia.ssh/ssh.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ssh/ssh.fidl;l=21)*
+*Defined in [fuchsia.ssh/ssh.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ssh/ssh.fidl;l=22)*
 
 
 <table>
@@ -226,7 +226,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### AuthorizedKeys_RemoveKey_Result {#AuthorizedKeys_RemoveKey_Result}
-*Defined in [fuchsia.ssh/ssh.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ssh/ssh.fidl;l=27)*
+*Defined in [fuchsia.ssh/ssh.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ssh/ssh.fidl;l=28)*
 
 
 <table>
@@ -252,7 +252,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_SSH_KEY_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ssh/ssh.fidl;l=10">MAX_SSH_KEY_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ssh/ssh.fidl;l=11">MAX_SSH_KEY_LENGTH</a></td>
             <td>
                     <code>8192</code>
                 </td>

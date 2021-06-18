@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Manager {#Manager}
-*Defined in [fuchsia.space/space.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.space/space.fidl;l=17)*
+*Defined in [fuchsia.space/space.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.space/space.fidl;l=18)*
 
 
 ### Gc {#Manager.Gc}
@@ -34,7 +34,7 @@
 ## **STRUCTS**
 
 ### Manager_Gc_Response {#Manager_Gc_Response}
-*Defined in [fuchsia.space/space.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.space/space.fidl;l=19)*
+*Defined in [fuchsia.space/space.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.space/space.fidl;l=20)*
 
 
 
@@ -49,7 +49,7 @@
 ### ErrorCode {#ErrorCode}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.space/space.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.space/space.fidl;l=7)*
+*Defined in [fuchsia.space/space.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.space/space.fidl;l=8)*
 
 
 
@@ -75,7 +75,7 @@ when the commit completes.</p>
 ## **UNIONS**
 
 ### Manager_Gc_Result {#Manager_Gc_Result}
-*Defined in [fuchsia.space/space.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.space/space.fidl;l=19)*
+*Defined in [fuchsia.space/space.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.space/space.fidl;l=20)*
 
 
 <table>

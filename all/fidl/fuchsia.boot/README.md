@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Arguments {#Arguments}
-*Defined in [fuchsia.boot/arguments.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.boot/arguments.fidl;l=20)*
+*Defined in [fuchsia.boot/arguments.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.boot/arguments.fidl;l=21)*
 
 <p>Protocol for retrieving boot arguments.</p>
 
@@ -148,7 +148,7 @@ or return <code>keys.defaultval</code> for each if not present.</p>
         </tr></table>
 
 ## FactoryItems {#FactoryItems}
-*Defined in [fuchsia.boot/factory-items.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.boot/factory-items.fidl;l=11)*
+*Defined in [fuchsia.boot/factory-items.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.boot/factory-items.fidl;l=12)*
 
 <p>Protocol for retrieving factory boot item payloads.</p>
 
@@ -185,7 +185,7 @@ extra field set to <code>extra</code>.</p>
         </tr></table>
 
 ## Items {#Items}
-*Defined in [fuchsia.boot/items.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.boot/items.fidl;l=13)*
+*Defined in [fuchsia.boot/items.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.boot/items.fidl;l=14)*
 
 <p>Protocol for retrieving boot item payloads.</p>
 
@@ -255,7 +255,7 @@ Note: ZX_PROP_VMO_CONTENT_SIZE will be set to the actual file content size</p>
         </tr></table>
 
 ## ReadOnlyLog {#ReadOnlyLog}
-*Defined in [fuchsia.boot/log.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.boot/log.fidl;l=11)*
+*Defined in [fuchsia.boot/log.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.boot/log.fidl;l=12)*
 
 <p>Protocol for providing the kernel log, readable.</p>
 
@@ -280,7 +280,7 @@ Note: ZX_PROP_VMO_CONTENT_SIZE will be set to the actual file content size</p>
         </tr></table>
 
 ## RootResource {#RootResource}
-*Defined in [fuchsia.boot/root-resource.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.boot/root-resource.fidl;l=11)*
+*Defined in [fuchsia.boot/root-resource.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.boot/root-resource.fidl;l=12)*
 
 <p>Protocol for providing the root resource.</p>
 
@@ -305,7 +305,7 @@ Note: ZX_PROP_VMO_CONTENT_SIZE will be set to the actual file content size</p>
         </tr></table>
 
 ## WriteOnlyLog {#WriteOnlyLog}
-*Defined in [fuchsia.boot/log.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.boot/log.fidl;l=18)*
+*Defined in [fuchsia.boot/log.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.boot/log.fidl;l=19)*
 
 <p>Protocol for providing the kernel log, writable.</p>
 
@@ -334,7 +334,7 @@ Note: ZX_PROP_VMO_CONTENT_SIZE will be set to the actual file content size</p>
 ## **STRUCTS**
 
 ### BoolPair {#BoolPair}
-*Defined in [fuchsia.boot/arguments.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.boot/arguments.fidl;l=13)*
+*Defined in [fuchsia.boot/arguments.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.boot/arguments.fidl;l=14)*
 
 
 
@@ -370,7 +370,7 @@ Note: ZX_PROP_VMO_CONTENT_SIZE will be set to the actual file content size</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_ARGS_COLLECT_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.boot/arguments.fidl;l=10">MAX_ARGS_COLLECT_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.boot/arguments.fidl;l=11">MAX_ARGS_COLLECT_LENGTH</a></td>
             <td>
                     <code>193</code>
                 </td>
@@ -378,7 +378,7 @@ Note: ZX_PROP_VMO_CONTENT_SIZE will be set to the actual file content size</p>
             <td></td>
         </tr>
     <tr id="MAX_ARGS_NAME_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.boot/arguments.fidl;l=7">MAX_ARGS_NAME_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.boot/arguments.fidl;l=8">MAX_ARGS_NAME_LENGTH</a></td>
             <td>
                     <code>64</code>
                 </td>
@@ -386,7 +386,7 @@ Note: ZX_PROP_VMO_CONTENT_SIZE will be set to the actual file content size</p>
             <td></td>
         </tr>
     <tr id="MAX_ARGS_VALUE_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.boot/arguments.fidl;l=8">MAX_ARGS_VALUE_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.boot/arguments.fidl;l=9">MAX_ARGS_VALUE_LENGTH</a></td>
             <td>
                     <code>128</code>
                 </td>
@@ -394,7 +394,7 @@ Note: ZX_PROP_VMO_CONTENT_SIZE will be set to the actual file content size</p>
             <td></td>
         </tr>
     <tr id="MAX_ARGS_VECTOR_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.boot/arguments.fidl;l=11">MAX_ARGS_VECTOR_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.boot/arguments.fidl;l=12">MAX_ARGS_VECTOR_LENGTH</a></td>
             <td>
                     <code>32</code>
                 </td>
@@ -402,7 +402,7 @@ Note: ZX_PROP_VMO_CONTENT_SIZE will be set to the actual file content size</p>
             <td></td>
         </tr>
     <tr id="MAX_FILE_NAME_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.boot/items.fidl;l=9">MAX_FILE_NAME_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.boot/items.fidl;l=10">MAX_FILE_NAME_LENGTH</a></td>
             <td>
                     <code>255</code>
                 </td>

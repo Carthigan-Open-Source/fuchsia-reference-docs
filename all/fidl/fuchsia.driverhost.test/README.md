@@ -6,11 +6,11 @@
 ## **PROTOCOLS**
 
 ## Incoming {#Incoming}
-*Defined in [fuchsia.driverhost.test/driver_host.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/bin/driver_host2/driver_host.test.fidl;l=8)*
+*Defined in [fuchsia.driverhost.test/driver_host.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/bin/driver_host2/driver_host.test.fidl;l=9)*
 
 
 ## Outgoing {#Outgoing}
-*Defined in [fuchsia.driverhost.test/driver_host.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/bin/driver_host2/driver_host.test.fidl;l=12)*
+*Defined in [fuchsia.driverhost.test/driver_host.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/devices/bin/driver_host2/driver_host.test.fidl;l=13)*
 
 
 

@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## CommandListener {#CommandListener}
-*Defined in [fuchsia.netemul.guest/fuchsia.netemul.guest_interaction.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/virtualization/lib/guest_interaction/fidl/fuchsia.netemul.guest_interaction.fidl;l=30)*
+*Defined in [fuchsia.netemul.guest/fuchsia.netemul.guest_interaction.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/virtualization/lib/guest_interaction/fidl/fuchsia.netemul.guest_interaction.fidl;l=31)*
 
 
 ### OnStarted {#CommandListener.OnStarted}
@@ -48,7 +48,7 @@ or not the subprocess was successfully started.</p>
         </tr></table>
 
 ## GuestDiscovery {#GuestDiscovery}
-*Defined in [fuchsia.netemul.guest/fuchsia.netemul.guest_interaction.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/virtualization/lib/guest_interaction/fidl/fuchsia.netemul.guest_interaction.fidl;l=15)*
+*Defined in [fuchsia.netemul.guest/fuchsia.netemul.guest_interaction.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/virtualization/lib/guest_interaction/fidl/fuchsia.netemul.guest_interaction.fidl;l=16)*
 
 <p>Enables discovery of guest VM's for control in tests.</p>
 
@@ -81,7 +81,7 @@ used instead.</p>
 
 
 ## GuestInteraction {#GuestInteraction}
-*Defined in [fuchsia.netemul.guest/fuchsia.netemul.guest_interaction.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/virtualization/lib/guest_interaction/fidl/fuchsia.netemul.guest_interaction.fidl;l=39)*
+*Defined in [fuchsia.netemul.guest/fuchsia.netemul.guest_interaction.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/virtualization/lib/guest_interaction/fidl/fuchsia.netemul.guest_interaction.fidl;l=40)*
 
 
 ### ExecuteCommand {#GuestInteraction.ExecuteCommand}
@@ -193,7 +193,7 @@ location on the guest under test.</p>
 ## **STRUCTS**
 
 ### EnvironmentVariable {#EnvironmentVariable}
-*Defined in [fuchsia.netemul.guest/fuchsia.netemul.guest_interaction.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/virtualization/lib/guest_interaction/fidl/fuchsia.netemul.guest_interaction.fidl;l=25)*
+*Defined in [fuchsia.netemul.guest/fuchsia.netemul.guest_interaction.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/virtualization/lib/guest_interaction/fidl/fuchsia.netemul.guest_interaction.fidl;l=26)*
 
 <p>Represents a key/value pair to be injected into an environment where a command is executed.</p>
 
@@ -230,13 +230,13 @@ location on the guest under test.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="DEFAULT_REALM">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/virtualization/lib/guest_interaction/fidl/fuchsia.netemul.guest_interaction.fidl;l=11">DEFAULT_REALM</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/virtualization/lib/guest_interaction/fidl/fuchsia.netemul.guest_interaction.fidl;l=12">DEFAULT_REALM</a></td>
             <td><code>gis_default</code></td>
                     <td><code>String</code></td>
             <td></td>
         </tr>
     <tr id="GUEST_INTERACTION_MAX_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/virtualization/lib/guest_interaction/fidl/fuchsia.netemul.guest_interaction.fidl;l=10">GUEST_INTERACTION_MAX_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:src/virtualization/lib/guest_interaction/fidl/fuchsia.netemul.guest_interaction.fidl;l=11">GUEST_INTERACTION_MAX_LENGTH</a></td>
             <td>
                     <code>1024</code>
                 </td>

@@ -7,7 +7,7 @@
 ## **PROTOCOLS**
 
 ## WlanBaseStationWatcher {#WlanBaseStationWatcher}
-*Defined in [fuchsia.location.sensor/sensor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.location.sensor/sensor.fidl;l=12)*
+*Defined in [fuchsia.location.sensor/sensor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.location.sensor/sensor.fidl;l=13)*
 
 <p>Passively accepts WLAN scan results.</p>
 
