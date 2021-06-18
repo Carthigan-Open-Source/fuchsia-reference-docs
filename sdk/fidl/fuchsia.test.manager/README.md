@@ -5,18 +5,39 @@
 
 ## **PROTOCOLS**
 
-## Harness {#Harness}
-*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=68)*
+## CaseIterator {#CaseIterator}
+*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=52)*
 
-<p>Launches a test that implements the <code>fuchsia.test.Suite</code> protocol
-(either directly or via a runner adapter). The test must be a
-v2 component test.</p>
-<p>Designed to be used by run_test_suite to execute v2 tests.</p>
-<p>If test suite doesn't expose <code>fuchsia.test.Suite</code> protocol, this
-call will suceed but call on suite protocol will fail with <code>PEER_CLOSED</code> error.</p>
+<p>Iterator for listing available test cases.</p>
 
-### LaunchSuite {#Harness.LaunchSuite}
+### GetNext {#CaseIterator.GetNext}
 
+<p>Returns the next batch of test cases. 
+Empty vector if no more test cases.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>cases</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#Case'>Case</a>&gt;</code>
+            </td>
+        </tr></table>
+
+## Query {#Query}
+*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=60)*
+
+
+### Enumerate {#Query.Enumerate}
+
+<p>Enumerates test cases.</p>
 
 #### Request
 <table>
@@ -27,19 +48,9 @@ call will suceed but call on suite protocol will fail with <code>PEER_CLOSED</co
                 <code><a class='link' href='../fuchsia.url/'>fuchsia.url</a>/<a class='link' href='../fuchsia.url/#Url'>Url</a></code>
             </td>
         </tr><tr>
-            <td><code>options</code></td>
+            <td><code>iterator</code></td>
             <td>
-                <code><a class='link' href='#LaunchOptions'>LaunchOptions</a></code>
-            </td>
-        </tr><tr>
-            <td><code>suite</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='../fuchsia.test/'>fuchsia.test</a>/<a class='link' href='../fuchsia.test/#Suite'>Suite</a>&gt;</code>
-            </td>
-        </tr><tr>
-            <td><code>controller</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='#LegacySuiteController'>LegacySuiteController</a>&gt;</code>
+                <code>request&lt;<a class='link' href='#CaseIterator'>CaseIterator</a>&gt;</code>
             </td>
         </tr></table>
 
@@ -50,31 +61,12 @@ call will suceed but call on suite protocol will fail with <code>PEER_CLOSED</co
     <tr>
             <td><code>result</code></td>
             <td>
-                <code><a class='link' href='#Harness_LaunchSuite_Result'>Harness_LaunchSuite_Result</a></code>
+                <code><a class='link' href='#Query_Enumerate_Result'>Query_Enumerate_Result</a></code>
             </td>
         </tr></table>
 
-## LegacySuiteController {#LegacySuiteController}
-*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=54)*
-
-<p>Controller for running suite. Suite would be destroyed when client end of
-this protocol is closed.
-Note: Plan to deprecate and remove this as soon as all the clients are moved
-to new protocol.</p>
-
-### Kill {#LegacySuiteController.Kill}
-
-<p>Destroys running suite.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-
 ## RunBuilder {#RunBuilder}
-*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=77)*
+*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=68)*
 
 <p>This is the entry point of running test suites. A test &quot;run&quot; consists of
 multiple test &quot;suites&quot; which consists of running multiple &quot;test cases&quot;.</p>
@@ -127,7 +119,7 @@ channel once it is done.</p>
 
 
 ## RunController {#RunController}
-*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=132)*
+*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=123)*
 
 <p>The server end will disconnect after all the suite runs have finished and
 the events are drained.
@@ -181,7 +173,7 @@ but will prevent starting new tests.</p>
 
 
 ## SuiteController {#SuiteController}
-*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=156)*
+*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=147)*
 
 <p>The server end will disconnect after all the suite run has finished and
 all events are drained. If the client disconnects, the suite will be
@@ -239,7 +231,7 @@ all resources are released and all the events in this controller are drained.</p
 ## **STRUCTS**
 
 ### CaseArtifact {#CaseArtifact}
-*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=306)*
+*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=294)*
 
 
 
@@ -262,7 +254,7 @@ all resources are released and all the events in this controller are drained.</p
 </table>
 
 ### CaseFinished {#CaseFinished}
-*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=277)*
+*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=265)*
 
 
 
@@ -278,7 +270,7 @@ all resources are released and all the events in this controller are drained.</p
 </table>
 
 ### CaseFound {#CaseFound}
-*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=218)*
+*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=206)*
 
 
 
@@ -303,7 +295,7 @@ all resources are released and all the events in this controller are drained.</p
 </table>
 
 ### CaseStarted {#CaseStarted}
-*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=226)*
+*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=214)*
 
 
 
@@ -319,7 +311,7 @@ all resources are released and all the events in this controller are drained.</p
 </table>
 
 ### CaseStopped {#CaseStopped}
-*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=272)*
+*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=260)*
 
 
 
@@ -341,8 +333,8 @@ all resources are released and all the events in this controller are drained.</p
         </tr>
 </table>
 
-### Harness_LaunchSuite_Response {#Harness_LaunchSuite_Response}
-*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=70)*
+### Query_Enumerate_Response {#Query_Enumerate_Response}
+*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=62)*
 
 
 
@@ -351,7 +343,7 @@ all resources are released and all the events in this controller are drained.</p
 </table>
 
 ### Stderr {#Stderr}
-*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=295)*
+*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=283)*
 
 
 
@@ -367,7 +359,7 @@ all resources are released and all the events in this controller are drained.</p
 </table>
 
 ### Stdout {#Stdout}
-*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=291)*
+*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=279)*
 
 
 
@@ -383,7 +375,7 @@ all resources are released and all the events in this controller are drained.</p
 </table>
 
 ### SuiteArtifact {#SuiteArtifact}
-*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=311)*
+*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=299)*
 
 
 
@@ -399,7 +391,7 @@ all resources are released and all the events in this controller are drained.</p
 </table>
 
 ### SuiteController_GetEvents_Response {#SuiteController_GetEvents_Response}
-*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=169)*
+*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=160)*
 
 
 
@@ -415,7 +407,7 @@ all resources are released and all the events in this controller are drained.</p
 </table>
 
 ### SuiteFinished {#SuiteFinished}
-*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=281)*
+*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=269)*
 
 
 
@@ -437,7 +429,7 @@ all resources are released and all the events in this controller are drained.</p
 ### CaseStatus {#CaseStatus}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=231)*
+*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=219)*
 
 <p>Represent status of a test case run execution.</p>
 
@@ -473,7 +465,7 @@ Type: <code>uint32</code>
 ### LaunchError {#LaunchError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=28)*
+*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=21)*
 
 <p>Error for <code>LaunchSuite</code> call.</p>
 
@@ -516,7 +508,7 @@ Check logs and report bug.</p>
 ### LogsIteratorOption {#LogsIteratorOption}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=122)*
+*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=113)*
 
 <p>Option which specifies which kind of iterator the client supports</p>
 
@@ -535,7 +527,7 @@ Type: <code>uint32</code>
 ### SuiteStatus {#SuiteStatus}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=252)*
+*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=240)*
 
 <p>Represents status of a suite run. This ordering is the explicit ordering of
 preference, from lowest priority to highest priority.
@@ -579,30 +571,30 @@ whole suite will be FAILED.</p>
 
 ## **TABLES**
 
-### LaunchOptions {#LaunchOptions}
+### Case {#Case}
 
 
-*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=22)*
+*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=46)*
 
-<p>Options to run particular test suite.</p>
+<p>Information about the enumerated test case.</p>
 
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr id="LaunchOptions.logs_iterator">
+    <tr id="Case.name">
             <td>1</td>
-            <td><code>logs_iterator</code></td>
+            <td><code>name</code></td>
             <td>
-                <code><a class='link' href='#LogsIterator'>LogsIterator</a></code>
+                <code><a class='link' href='#CaseName'>CaseName</a></code>
             </td>
-            <td><p>Isolated logs from the test component will be streamed through this iterator.</p>
+            <td><p>Name of the test case.</p>
 </td>
         </tr></table>
 
 ### RunEvent {#RunEvent}
 
 
-*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=149)*
+*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=140)*
 
 
 
@@ -613,7 +605,7 @@ whole suite will be FAILED.</p>
 ### RunOptions {#RunOptions}
 
 
-*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=92)*
+*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=83)*
 
 <p>Optional additional instructions for executing a test suite.</p>
 
@@ -682,7 +674,7 @@ Batch iterator.</p>
 ### SuiteEvent {#SuiteEvent}
 
 
-*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=172)*
+*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=163)*
 
 
 
@@ -709,7 +701,7 @@ Batch iterator.</p>
 ## **UNIONS**
 
 ### Artifact {#Artifact}
-*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=285)*
+*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=273)*
 
 
 <table>
@@ -733,27 +725,8 @@ Batch iterator.</p>
             <td></td>
         </tr></table>
 
-### Harness_LaunchSuite_Result {#Harness_LaunchSuite_Result}
-*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=70)*
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Harness_LaunchSuite_Result.response">
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#Harness_LaunchSuite_Response'>Harness_LaunchSuite_Response</a></code>
-            </td>
-            <td></td>
-        </tr><tr id="Harness_LaunchSuite_Result.err">
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='#LaunchError'>LaunchError</a></code>
-            </td>
-            <td></td>
-        </tr></table>
-
 ### LogsIterator {#LogsIterator}
-*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=14)*
+*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=13)*
 
 <p>Holds the server end of an iterator over the isolated logs of a test.</p>
 
@@ -774,8 +747,27 @@ Batch iterator.</p>
 </td>
         </tr></table>
 
+### Query_Enumerate_Result {#Query_Enumerate_Result}
+*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=62)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Query_Enumerate_Result.response">
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Query_Enumerate_Response'>Query_Enumerate_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr id="Query_Enumerate_Result.err">
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#LaunchError'>LaunchError</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
 ### SuiteController_GetEvents_Result {#SuiteController_GetEvents_Result}
-*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=169)*
+*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=160)*
 
 
 <table>
@@ -794,7 +786,7 @@ Batch iterator.</p>
         </tr></table>
 
 ### SuiteEventPayload {#SuiteEventPayload}
-*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=186)*
+*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=177)*
 
 <p>Various events for test execution.</p>
 <p>First event for a test case will always be <code>case_found</code> and last will be
@@ -860,7 +852,7 @@ client.</p>
         </tr></table>
 
 ### Syslog {#Syslog}
-*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=299)*
+*Defined in [fuchsia.test.manager/test_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=287)*
 
 
 <table>
@@ -890,13 +882,13 @@ client.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="CaseName">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=213">CaseName</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=43">CaseName</a></td>
             <td>
                 <code>string</code>[<code>512</code>]</td>
             <td><p>Human-readable name for a test case.</p>
 </td>
         </tr><tr id="TestCaseId">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=216">TestCaseId</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test.manager/test_manager.fidl;l=204">TestCaseId</a></td>
             <td>
                 <code>uint32</code></td>
             <td><p>Test case identifier. Unique in a suite run.</p>
