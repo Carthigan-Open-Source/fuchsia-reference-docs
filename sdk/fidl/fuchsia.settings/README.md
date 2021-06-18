@@ -1597,7 +1597,7 @@ SetAccessibilityInfo to fail with INVALID_VALUE.</p>
 ### DeviceSettings {#DeviceSettings}
 
 
-*Defined in [fuchsia.settings/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/device.fidl;l=25)*
+*Defined in [fuchsia.settings/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.settings/device.fidl;l=26)*
 
 <p>Information about the device.</p>
 
