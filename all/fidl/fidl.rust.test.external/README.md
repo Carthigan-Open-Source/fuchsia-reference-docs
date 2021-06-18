@@ -313,6 +313,82 @@ Type: <code>int32</code>
             <td></td>
         </tr></table>
 
+### FlexibleResourceThing {#FlexibleResourceThing}
+*Defined in [fidl.rust.test.external/data_types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/rust/external_tests/data_types.test.fidl;l=46)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="FlexibleResourceThing.number">
+            <td><code>number</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+        </tr><tr id="FlexibleResourceThing.name">
+            <td><code>name</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### FlexibleValueThing {#FlexibleValueThing}
+*Defined in [fidl.rust.test.external/data_types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/rust/external_tests/data_types.test.fidl;l=36)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="FlexibleValueThing.number">
+            <td><code>number</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+        </tr><tr id="FlexibleValueThing.name">
+            <td><code>name</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### StrictResourceThing {#StrictResourceThing}
+*Defined in [fidl.rust.test.external/data_types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/rust/external_tests/data_types.test.fidl;l=41)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="StrictResourceThing.number">
+            <td><code>number</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+        </tr><tr id="StrictResourceThing.name">
+            <td><code>name</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### StrictValueThing {#StrictValueThing}
+*Defined in [fidl.rust.test.external/data_types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/rust/external_tests/data_types.test.fidl;l=31)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="StrictValueThing.number">
+            <td><code>number</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+        </tr><tr id="StrictValueThing.name">
+            <td><code>name</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td></td>
+        </tr></table>
+
 
 
 ## **BITS**
