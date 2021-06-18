@@ -41,9 +41,8 @@ System options:
    --symbol-path=<path>  An extra location where fidlcat can find debug symbols.
    --fidl-ir-path=<path> An extra location where fidlcat can find FIDL compiled files.
    --gdb                 Launch fidlcat using gdb. This is only useful to be able to debug
-                         fidlcat. When this option is used, the string you have to type within
-                         gdb to launch fidlcat is printed and then, gdb is launched.
-                         This option only works if you have the unstripped version of fidlcat.
+                         fidlcat. This option only works if you have the unstripped version of
+                         fidlcat.
 
 Input options:
    --from=<source>    This option must be used at most once.
@@ -53,6 +52,10 @@ Input options:
                                     At least one of '--remote-pid', '--remote-name',
                                     '--remote-job-id', --'remote-job-name', 'run' must be
                                     specified.
+                      --from=dump   The input comes from stdin which is the log output of one
+                                    or several programs. The lines in the log which dump
+                                    syscalls are decoded and replaced by the decoded version.
+                                    All other lines are unchanged.
                       --from=<path> Playback. Used to replay a session previously recorded with
                                     --to=<path> (protobuf format). Path gives the name of the
                                     file to read. If path is '-' then the standard input is used.

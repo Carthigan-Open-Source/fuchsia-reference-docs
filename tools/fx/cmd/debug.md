@@ -16,7 +16,7 @@ TROUBLESHOOTING TIPS:
   is in $PATH and that it works.
 
 Usage: fx debug [(--core|-c) <CORE>] [--no-agent] [(--port|-p) <PORT>]
-                [--unwind=(aosp|ng|fuchsia)] [(--verbose-agent|-va)]
+                [--unwind=(aosp|ng|fuchsia)] [(--verbose-agent|-va)] [--gdb]
 
    --core            Load a minidump file into zxdb.
    --no-agent        Don't start a Debug Agent.
@@ -31,6 +31,8 @@ Usage: fx debug [(--core|-c) <CORE>] [--no-agent] [(--port|-p) <PORT>]
                      Defaults to "aosp".
    --verbose-agent   Whether the debug agent's stdout/stderr should be shown.
                      Useful for debugging the debugger. Yo' dawg.
+   --gdb             Launch zxdb using gdb. This is only useful to be able to debug zxdb. This
+                     option only works if you have the unstripped version of zxdb.
 
 Flags after -- are parsed by zxdb.  See zxdb's documentation for more
 details.
