@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## PointerEventRegistry {#PointerEventRegistry}
-*Defined in [fuchsia.ui.policy.accessibility/accessibility.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.policy.accessibility/accessibility.fidl;l=10)*
+*Defined in [fuchsia.ui.policy.accessibility/accessibility.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.policy.accessibility/accessibility.fidl;l=11)*
 
 
 ### Register {#PointerEventRegistry.Register}

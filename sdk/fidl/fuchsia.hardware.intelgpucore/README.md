@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## IntelGpuCore {#IntelGpuCore}
-*Defined in [fuchsia.hardware.intelgpucore/intel-gpu-core.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.intelgpucore/intel-gpu-core.fidl;l=19)*
+*Defined in [fuchsia.hardware.intelgpucore/intel-gpu-core.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.intelgpucore/intel-gpu-core.fidl;l=20)*
 
 
 ### GetPciBti {#IntelGpuCore.GetPciBti}
@@ -319,7 +319,7 @@ matching |interrupt_mask|.</p>
         </tr></table>
 
 ## IntelGpuCoreInterrupt {#IntelGpuCoreInterrupt}
-*Defined in [fuchsia.hardware.intelgpucore/intel-gpu-core.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.intelgpucore/intel-gpu-core.fidl;l=14)*
+*Defined in [fuchsia.hardware.intelgpucore/intel-gpu-core.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.intelgpucore/intel-gpu-core.fidl;l=15)*
 
 
 ### Callback {#IntelGpuCoreInterrupt.Callback}
@@ -364,7 +364,7 @@ matching |interrupt_mask|.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="IMAGE_TYPE_X_TILED">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.intelgpucore/intel-gpu-core.fidl;l=9">IMAGE_TYPE_X_TILED</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.intelgpucore/intel-gpu-core.fidl;l=10">IMAGE_TYPE_X_TILED</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -372,7 +372,7 @@ matching |interrupt_mask|.</p>
             <td></td>
         </tr>
     <tr id="IMAGE_TYPE_YF_TILED">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.intelgpucore/intel-gpu-core.fidl;l=11">IMAGE_TYPE_YF_TILED</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.intelgpucore/intel-gpu-core.fidl;l=12">IMAGE_TYPE_YF_TILED</a></td>
             <td>
                     <code>3</code>
                 </td>
@@ -380,7 +380,7 @@ matching |interrupt_mask|.</p>
             <td></td>
         </tr>
     <tr id="IMAGE_TYPE_Y_LEGACY_TILED">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.intelgpucore/intel-gpu-core.fidl;l=10">IMAGE_TYPE_Y_LEGACY_TILED</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.intelgpucore/intel-gpu-core.fidl;l=11">IMAGE_TYPE_Y_LEGACY_TILED</a></td>
             <td>
                     <code>2</code>
                 </td>

@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Provider {#Provider}
-*Defined in [fuchsia.update.channel/channel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.update.channel/channel.fidl;l=9)*
+*Defined in [fuchsia.update.channel/channel.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.update.channel/channel.fidl;l=10)*
 
 <p>Information about the state of the update system.</p>
 

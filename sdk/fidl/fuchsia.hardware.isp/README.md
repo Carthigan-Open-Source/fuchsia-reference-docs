@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Isp {#Isp}
-*Defined in [fuchsia.hardware.isp/isp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.isp/isp.fidl;l=42)*
+*Defined in [fuchsia.hardware.isp/isp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.isp/isp.fidl;l=43)*
 
 
 ### CreateOutputStream {#Isp.CreateOutputStream}
@@ -123,7 +123,7 @@ or if |data| is invalid for the given |mode|.</p>
         </tr></table>
 
 ## IspStreamShutdownCallback {#IspStreamShutdownCallback}
-*Defined in [fuchsia.hardware.isp/isp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.isp/isp.fidl;l=20)*
+*Defined in [fuchsia.hardware.isp/isp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.isp/isp.fidl;l=21)*
 
 
 ### ShutdownComplete {#IspStreamShutdownCallback.ShutdownComplete}
@@ -142,7 +142,7 @@ or if |data| is invalid for the given |mode|.</p>
 
 
 ## OutputStream {#OutputStream}
-*Defined in [fuchsia.hardware.isp/isp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.isp/isp.fidl;l=26)*
+*Defined in [fuchsia.hardware.isp/isp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.isp/isp.fidl;l=27)*
 
 
 ### ReleaseFrame {#OutputStream.ReleaseFrame}
@@ -242,7 +242,7 @@ or if |data| is invalid for the given |mode|.</p>
 ### StreamType {#StreamType}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.isp/isp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.isp/isp.fidl;l=12)*
+*Defined in [fuchsia.hardware.isp/isp.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.isp/isp.fidl;l=13)*
 
 
 

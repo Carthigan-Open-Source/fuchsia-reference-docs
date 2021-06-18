@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Controller {#Controller}
-*Defined in [fuchsia.diagnostics.test/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/diagnostics/archivist/fidl/controller.fidl;l=10)*
+*Defined in [fuchsia.diagnostics.test/controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/diagnostics/archivist/fidl/controller.fidl;l=11)*
 
 <p>Controller for an embedded Archivist.
 This is only to be used from tests.</p>

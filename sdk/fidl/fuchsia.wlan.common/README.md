@@ -8,7 +8,7 @@
 ## **STRUCTS**
 
 ### WlanChan {#WlanChan}
-*Defined in [fuchsia.wlan.common/wlan_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=41)*
+*Defined in [fuchsia.wlan.common/wlan_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=42)*
 
 
 
@@ -44,7 +44,7 @@
 ### Band {#Band}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.wlan.common/wlan_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=47)*
+*Defined in [fuchsia.wlan.common/wlan_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=48)*
 
 
 
@@ -66,7 +66,7 @@ Type: <code>uint8</code>
 ### CBW {#CBW}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.wlan.common/wlan_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=31)*
+*Defined in [fuchsia.wlan.common/wlan_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=32)*
 
 
 
@@ -100,7 +100,7 @@ Type: <code>uint32</code>
 ### DriverFeature {#DriverFeature}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.wlan.common/wlan_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=60)*
+*Defined in [fuchsia.wlan.common/wlan_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=61)*
 
 
 
@@ -153,7 +153,7 @@ TODO(fxbug.dev/41640): Remove this flag once FullMAC drivers no longer use SME.<
 ### GuardInterval {#GuardInterval}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.wlan.common/wlan_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=78)*
+*Defined in [fuchsia.wlan.common/wlan_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=79)*
 
 <p>HT and VHT guard interval.
 See IEEE 802.11-2016 Table 19-1 and Table 21-1.</p>
@@ -173,7 +173,7 @@ See IEEE 802.11-2016 Table 19-1 and Table 21-1.</p>
 ### PHY {#PHY}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.wlan.common/wlan_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=18)*
+*Defined in [fuchsia.wlan.common/wlan_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=19)*
 
 
 
@@ -208,7 +208,7 @@ Type: <code>uint32</code>
 ### RequestStatus {#RequestStatus}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.wlan.common/wlan_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=7)*
+*Defined in [fuchsia.wlan.common/wlan_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=8)*
 
 
 
@@ -238,7 +238,7 @@ Type: <code>uint32</code>
 ### ScanType {#ScanType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.wlan.common/wlan_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=55)*
+*Defined in [fuchsia.wlan.common/wlan_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.common/wlan_common.fidl;l=56)*
 
 
 

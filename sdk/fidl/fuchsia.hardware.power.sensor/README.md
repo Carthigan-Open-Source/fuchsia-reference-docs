@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## PowerSensor {#PowerSensor}
-*Defined in [fuchsia.hardware.power.sensor/sensor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.power.sensor/sensor.fidl;l=9)*
+*Defined in [fuchsia.hardware.power.sensor/sensor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.power.sensor/sensor.fidl;l=10)*
 
 
 ### ConnectServer {#PowerSensor.ConnectServer}

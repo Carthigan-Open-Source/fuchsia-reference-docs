@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## EthMac {#EthMac}
-*Defined in [fuchsia.hardware.ethernet.mac/ethernet-mac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.ethernet.mac/ethernet-mac.fidl;l=17)*
+*Defined in [fuchsia.hardware.ethernet.mac/ethernet-mac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.ethernet.mac/ethernet-mac.fidl;l=18)*
 
 
 ### MdioRead {#EthMac.MdioRead}
@@ -92,7 +92,7 @@
         </tr></table>
 
 ## EthMacCallbacks {#EthMacCallbacks}
-*Defined in [fuchsia.hardware.ethernet.mac/ethernet-mac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.ethernet.mac/ethernet-mac.fidl;l=12)*
+*Defined in [fuchsia.hardware.ethernet.mac/ethernet-mac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.ethernet.mac/ethernet-mac.fidl;l=13)*
 
 
 ### ConfigPhy {#EthMacCallbacks.ConfigPhy}
@@ -137,7 +137,7 @@
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAC_ARRAY_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.ethernet.mac/ethernet-mac.fidl;l=9">MAC_ARRAY_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.ethernet.mac/ethernet-mac.fidl;l=10">MAC_ARRAY_LENGTH</a></td>
             <td>
                     <code>6</code>
                 </td>

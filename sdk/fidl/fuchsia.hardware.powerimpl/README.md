@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## PowerImpl {#PowerImpl}
-*Defined in [fuchsia.hardware.powerimpl/power-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.powerimpl/power-impl.fidl;l=11)*
+*Defined in [fuchsia.hardware.powerimpl/power-impl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.powerimpl/power-impl.fidl;l=12)*
 
 
 ### DisablePowerDomain {#PowerImpl.DisablePowerDomain}

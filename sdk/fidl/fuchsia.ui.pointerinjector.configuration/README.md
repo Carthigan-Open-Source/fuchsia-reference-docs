@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Setup {#Setup}
-*Defined in [fuchsia.ui.pointerinjector.configuration/setup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointerinjector.configuration/setup.fidl;l=14)*
+*Defined in [fuchsia.ui.pointerinjector.configuration/setup.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointerinjector.configuration/setup.fidl;l=15)*
 
 <p>A service used by an input pipeline to set up pointer injection into Scenic.
 This should be implemented by the component that configures the scene

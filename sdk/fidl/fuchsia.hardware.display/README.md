@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Controller {#Controller}
-*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=248)*
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=249)*
 
 <p>Interface for accessing the display hardware.</p>
 <p>A display configuration can be separated into two parts: the layer layout and
@@ -973,7 +973,7 @@ Returns ZX_ERR_NOT_SUPPORTED if controller does not support capture</p>
         </tr></table>
 
 ## Provider {#Provider}
-*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=210)*
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=211)*
 
 <p>Provider for display controllers.</p>
 <p>The driver supports two simultaneous clients - a primary client and a virtcon
@@ -1058,7 +1058,7 @@ will return <code>ZX_ERR_ALREADY_BOUND</code>.</p>
 ## **STRUCTS**
 
 ### ClientCompositionOp {#ClientCompositionOp}
-*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=177)*
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=178)*
 
 
 
@@ -1092,7 +1092,7 @@ conversion and gamma tables.</p>
 </table>
 
 ### Controller_ImportImageForCapture_Response {#Controller_ImportImageForCapture_Response}
-*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=601)*
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=602)*
 
 
 
@@ -1108,7 +1108,7 @@ conversion and gamma tables.</p>
 </table>
 
 ### Controller_IsCaptureSupported_Response {#Controller_IsCaptureSupported_Response}
-*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=592)*
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=593)*
 
 
 
@@ -1124,7 +1124,7 @@ conversion and gamma tables.</p>
 </table>
 
 ### Controller_ReleaseCapture_Response {#Controller_ReleaseCapture_Response}
-*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=612)*
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=613)*
 
 
 
@@ -1133,7 +1133,7 @@ conversion and gamma tables.</p>
 </table>
 
 ### Controller_SetMinimumRgb_Response {#Controller_SetMinimumRgb_Response}
-*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=621)*
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=622)*
 
 
 
@@ -1142,7 +1142,7 @@ conversion and gamma tables.</p>
 </table>
 
 ### Controller_StartCapture_Response {#Controller_StartCapture_Response}
-*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=608)*
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=609)*
 
 
 
@@ -1151,7 +1151,7 @@ conversion and gamma tables.</p>
 </table>
 
 ### CursorInfo {#CursorInfo}
-*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=37)*
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=38)*
 
 
 
@@ -1181,7 +1181,7 @@ conversion and gamma tables.</p>
 </table>
 
 ### DisplayFence {#DisplayFence}
-*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=187)*
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=188)*
 
 
 
@@ -1208,7 +1208,7 @@ elsewhere (e.g. for ApplyConfig2(), the array is <code>display_ids</code>.)</p>
 </table>
 
 ### Frame {#Frame}
-*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=121)*
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=122)*
 
 
 
@@ -1245,7 +1245,7 @@ elsewhere (e.g. for ApplyConfig2(), the array is <code>display_ids</code>.)</p>
 </table>
 
 ### ImageConfig {#ImageConfig}
-*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=82)*
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=83)*
 
 
 
@@ -1282,7 +1282,7 @@ elsewhere (e.g. for ApplyConfig2(), the array is <code>display_ids</code>.)</p>
 </table>
 
 ### Info {#Info}
-*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=48)*
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=49)*
 
 
 
@@ -1367,7 +1367,7 @@ to actual values reported by the display.</p>
 </table>
 
 ### Mode {#Mode}
-*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=20)*
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=21)*
 
 
 
@@ -1410,7 +1410,7 @@ to actual values reported by the display.</p>
 ### AlphaMode {#AlphaMode}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=112)*
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=113)*
 
 
 
@@ -1432,7 +1432,7 @@ Type: <code>uint8</code>
 ### ClientCompositionOpcode {#ClientCompositionOpcode}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=130)*
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=131)*
 
 
 
@@ -1478,7 +1478,7 @@ Type: <code>uint8</code>
 ### ConfigResult {#ConfigResult}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=163)*
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=164)*
 
 
 
@@ -1508,7 +1508,7 @@ Type: <code>uint32</code>
 ### Transform {#Transform}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=101)*
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=102)*
 
 
 
@@ -1550,7 +1550,7 @@ Type: <code>uint8</code>
 ### VirtconMode {#VirtconMode}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=13)*
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=14)*
 
 
 
@@ -1576,7 +1576,7 @@ Type: <code>uint8</code>
 ## **UNIONS**
 
 ### Controller_ImportImageForCapture_Result {#Controller_ImportImageForCapture_Result}
-*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=601)*
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=602)*
 
 
 <table>
@@ -1595,7 +1595,7 @@ Type: <code>uint8</code>
         </tr></table>
 
 ### Controller_IsCaptureSupported_Result {#Controller_IsCaptureSupported_Result}
-*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=592)*
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=593)*
 
 
 <table>
@@ -1614,7 +1614,7 @@ Type: <code>uint8</code>
         </tr></table>
 
 ### Controller_ReleaseCapture_Result {#Controller_ReleaseCapture_Result}
-*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=612)*
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=613)*
 
 
 <table>
@@ -1633,7 +1633,7 @@ Type: <code>uint8</code>
         </tr></table>
 
 ### Controller_SetMinimumRgb_Result {#Controller_SetMinimumRgb_Result}
-*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=621)*
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=622)*
 
 
 <table>
@@ -1652,7 +1652,7 @@ Type: <code>uint8</code>
         </tr></table>
 
 ### Controller_StartCapture_Result {#Controller_StartCapture_Result}
-*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=608)*
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=609)*
 
 
 <table>
@@ -1678,7 +1678,7 @@ Type: <code>uint8</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="APPLY_CONFIG_MAX_DISPLAYS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=198">APPLY_CONFIG_MAX_DISPLAYS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=199">APPLY_CONFIG_MAX_DISPLAYS</a></td>
             <td>
                     <code>32</code>
                 </td>
@@ -1687,7 +1687,7 @@ Type: <code>uint8</code>
 </td>
         </tr>
     <tr id="APPLY_CONFIG_MAX_SIGNAL_FENCES">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=201">APPLY_CONFIG_MAX_SIGNAL_FENCES</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=202">APPLY_CONFIG_MAX_SIGNAL_FENCES</a></td>
             <td>
                     <code>32</code>
                 </td>
@@ -1696,7 +1696,7 @@ Type: <code>uint8</code>
 </td>
         </tr>
     <tr id="IDENTIFIER_MAX_LEN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=45">IDENTIFIER_MAX_LEN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=46">IDENTIFIER_MAX_LEN</a></td>
             <td>
                     <code>128</code>
                 </td>
@@ -1704,7 +1704,7 @@ Type: <code>uint8</code>
             <td></td>
         </tr>
     <tr id="INVALID_DISP_ID">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=11">INVALID_DISP_ID</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=12">INVALID_DISP_ID</a></td>
             <td>
                     <code>0</code>
                 </td>
@@ -1712,7 +1712,7 @@ Type: <code>uint8</code>
             <td></td>
         </tr>
     <tr id="MODE_INTERLACED">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=34">MODE_INTERLACED</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=35">MODE_INTERLACED</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -1720,7 +1720,7 @@ Type: <code>uint8</code>
             <td></td>
         </tr>
     <tr id="TYPE_CAPTURE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=98">TYPE_CAPTURE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=99">TYPE_CAPTURE</a></td>
             <td>
                     <code>10</code>
                 </td>
@@ -1728,7 +1728,7 @@ Type: <code>uint8</code>
             <td></td>
         </tr>
     <tr id="TYPE_SIMPLE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=96">TYPE_SIMPLE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.display/display-controller.fidl;l=97">TYPE_SIMPLE</a></td>
             <td>
                     <code>0</code>
                 </td>

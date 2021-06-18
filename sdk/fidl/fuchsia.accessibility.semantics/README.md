@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## SemanticListener {#SemanticListener}
-*Defined in [fuchsia.accessibility.semantics/semantics_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.semantics/semantics_manager.fidl;l=107)*
+*Defined in [fuchsia.accessibility.semantics/semantics_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.semantics/semantics_manager.fidl;l=108)*
 
 <p>A semantic provider is the client-side interface that the manager can use to enable or disable
 semantic updates, and to ask clients to perform accessibility actions.</p>
@@ -91,7 +91,7 @@ current semantic tree.</p>
     </table>
 
 ## SemanticTree {#SemanticTree}
-*Defined in [fuchsia.accessibility.semantics/semantics_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.semantics/semantics_manager.fidl;l=71)*
+*Defined in [fuchsia.accessibility.semantics/semantics_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.semantics/semantics_manager.fidl;l=72)*
 
 <p>Interface to update the semantic tree for a particular view. Nodes can be added, updated or
 deleted. Because the size of an update may exceed FIDL transfer limits, clients are responsible
@@ -181,7 +181,7 @@ The return callback is invoked to acknowledge that the event was received.</p>
 
 
 ## SemanticsManager {#SemanticsManager}
-*Defined in [fuchsia.accessibility.semantics/semantics_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.semantics/semantics_manager.fidl;l=36)*
+*Defined in [fuchsia.accessibility.semantics/semantics_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.semantics/semantics_manager.fidl;l=37)*
 
 <p>An interface to manage connections with views for the purposes of gathering semantic information
 about their current UI state.</p>
@@ -226,7 +226,7 @@ channel, delete any associated data and rely on the client to re-register.</p>
 ### Action {#Action}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.accessibility.semantics/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.semantics/node.fidl;l=13)*
+*Defined in [fuchsia.accessibility.semantics/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.semantics/node.fidl;l=14)*
 
 <p>Represents actions that can be applied to Nodes.</p>
 
@@ -279,7 +279,7 @@ want to skip 30 seconds each step change.</p>
 ### CheckedState {#CheckedState}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.accessibility.semantics/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.semantics/node.fidl;l=206)*
+*Defined in [fuchsia.accessibility.semantics/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.semantics/node.fidl;l=207)*
 
 <p>Represents the state of a UI checkbox.</p>
 
@@ -310,7 +310,7 @@ Type: <code>uint32</code>
 ### LabelOrigin {#LabelOrigin}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.accessibility.semantics/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.semantics/node.fidl;l=96)*
+*Defined in [fuchsia.accessibility.semantics/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.semantics/node.fidl;l=97)*
 
 <p>The possible origins of a label.</p>
 
@@ -377,7 +377,7 @@ as if from a <title> html tag.</p>
 ### Role {#Role}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.accessibility.semantics/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.semantics/node.fidl;l=38)*
+*Defined in [fuchsia.accessibility.semantics/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.semantics/node.fidl;l=39)*
 
 <p>Represents a role of an element on a UI.</p>
 
@@ -491,7 +491,7 @@ the html tag <th>.</p>
 ### ToggledState {#ToggledState}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.accessibility.semantics/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.semantics/node.fidl;l=218)*
+*Defined in [fuchsia.accessibility.semantics/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.semantics/node.fidl;l=219)*
 
 <p>Represents the state of a UI toggle switch.</p>
 
@@ -521,7 +521,7 @@ Type: <code>uint32</code>
 ### AnnounceEvent {#AnnounceEvent}
 
 
-*Defined in [fuchsia.accessibility.semantics/semantics_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.semantics/semantics_manager.fidl;l=51)*
+*Defined in [fuchsia.accessibility.semantics/semantics_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.semantics/semantics_manager.fidl;l=52)*
 
 <p>An announce event is one where a message is sent to a Semantic Tree,
 informing a change of some global state in the application. Because this
@@ -544,7 +544,7 @@ sparingly.</p>
 ### Attributes {#Attributes}
 
 
-*Defined in [fuchsia.accessibility.semantics/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.semantics/node.fidl;l=163)*
+*Defined in [fuchsia.accessibility.semantics/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.semantics/node.fidl;l=164)*
 
 <p>An attribute is an essential property to describe an element. Unlike states, attributes do not
 change over the life of an element.
@@ -654,7 +654,7 @@ on an onscreen keyboard.</p>
 ### Hit {#Hit}
 
 
-*Defined in [fuchsia.accessibility.semantics/semantics_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.semantics/semantics_manager.fidl;l=95)*
+*Defined in [fuchsia.accessibility.semantics/semantics_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.semantics/semantics_manager.fidl;l=96)*
 
 <p>Results of hit testing on a view's semantic tree which is implemented by
 Runtimes(like Flutter/Chrome) and sent to Accessibility.</p>
@@ -685,7 +685,7 @@ node_id will not be filled when there is no hit.</p>
 ### Node {#Node}
 
 
-*Defined in [fuchsia.accessibility.semantics/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.semantics/node.fidl;l=278)*
+*Defined in [fuchsia.accessibility.semantics/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.semantics/node.fidl;l=279)*
 
 <p>The Node represents a semantic element on an interface. This may
 be a button, a text field, a checkbox or any element that has a relevant
@@ -783,7 +783,7 @@ If not present, this is interpreted as this node's parent.</p>
 ### RangeAttributes {#RangeAttributes}
 
 
-*Defined in [fuchsia.accessibility.semantics/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.semantics/node.fidl;l=129)*
+*Defined in [fuchsia.accessibility.semantics/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.semantics/node.fidl;l=130)*
 
 <p>Slider / range control attributes.</p>
 
@@ -820,7 +820,7 @@ INCREMENT are invoked.</p>
 ### SetAttributes {#SetAttributes}
 
 
-*Defined in [fuchsia.accessibility.semantics/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.semantics/node.fidl;l=142)*
+*Defined in [fuchsia.accessibility.semantics/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.semantics/node.fidl;l=143)*
 
 <p>Set attributes that control how an element is connected to others in the
 same set. For example, a group of radio buttons in html containing the same
@@ -858,7 +858,7 @@ name attribute are part of the same set.</p>
 ### States {#States}
 
 
-*Defined in [fuchsia.accessibility.semantics/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.semantics/node.fidl;l=230)*
+*Defined in [fuchsia.accessibility.semantics/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.semantics/node.fidl;l=231)*
 
 <p>A state is a dynamic property of an element that may change in response to
 user action or automated processes. Thus, they are different from attributes
@@ -960,7 +960,7 @@ undetermined if more than one node sets this value to 'true'.</p>
 ### TableAttributes {#TableAttributes}
 
 
-*Defined in [fuchsia.accessibility.semantics/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.semantics/node.fidl;l=152)*
+*Defined in [fuchsia.accessibility.semantics/node.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.semantics/node.fidl;l=153)*
 
 <p>Attributes that control how a cell inside of a table behaves.</p>
 
@@ -990,7 +990,7 @@ undetermined if more than one node sets this value to 'true'.</p>
 ## **UNIONS**
 
 ### SemanticEvent {#SemanticEvent}
-*Defined in [fuchsia.accessibility.semantics/semantics_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.semantics/semantics_manager.fidl;l=43)*
+*Defined in [fuchsia.accessibility.semantics/semantics_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.semantics/semantics_manager.fidl;l=44)*
 
 <p>Represents a Semantic Event that is fired on a Semantic Tree.</p>
 
@@ -1011,7 +1011,7 @@ undetermined if more than one node sets this value to 'true'.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_FAN_OUT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.semantics/semantics_manager.fidl;l=14">MAX_FAN_OUT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.semantics/semantics_manager.fidl;l=15">MAX_FAN_OUT</a></td>
             <td>
                     <code>20000</code>
                 </td>
@@ -1020,7 +1020,7 @@ undetermined if more than one node sets this value to 'true'.</p>
 </td>
         </tr>
     <tr id="MAX_LABEL_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.semantics/semantics_manager.fidl;l=20">MAX_LABEL_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.semantics/semantics_manager.fidl;l=21">MAX_LABEL_SIZE</a></td>
             <td>
                     <code>16384</code>
                 </td>
@@ -1029,7 +1029,7 @@ undetermined if more than one node sets this value to 'true'.</p>
 </td>
         </tr>
     <tr id="MAX_MESSAGE_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.semantics/semantics_manager.fidl;l=26">MAX_MESSAGE_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.semantics/semantics_manager.fidl;l=27">MAX_MESSAGE_SIZE</a></td>
             <td>
                     <code>16384</code>
                 </td>
@@ -1038,7 +1038,7 @@ undetermined if more than one node sets this value to 'true'.</p>
 </td>
         </tr>
     <tr id="MAX_NODES_PER_UPDATE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.semantics/semantics_manager.fidl;l=17">MAX_NODES_PER_UPDATE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.semantics/semantics_manager.fidl;l=18">MAX_NODES_PER_UPDATE</a></td>
             <td>
                     <code>2048</code>
                 </td>
@@ -1047,7 +1047,7 @@ undetermined if more than one node sets this value to 'true'.</p>
 </td>
         </tr>
     <tr id="MAX_SET_ELEMENTS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.semantics/node.fidl;l=10">MAX_SET_ELEMENTS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.semantics/node.fidl;l=11">MAX_SET_ELEMENTS</a></td>
             <td>
                     <code>100</code>
                 </td>
@@ -1056,7 +1056,7 @@ undetermined if more than one node sets this value to 'true'.</p>
 </td>
         </tr>
     <tr id="MAX_TREE_DEPTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.semantics/semantics_manager.fidl;l=11">MAX_TREE_DEPTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.semantics/semantics_manager.fidl;l=12">MAX_TREE_DEPTH</a></td>
             <td>
                     <code>256</code>
                 </td>
@@ -1065,7 +1065,7 @@ undetermined if more than one node sets this value to 'true'.</p>
 </td>
         </tr>
     <tr id="MAX_VALUE_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.semantics/semantics_manager.fidl;l=23">MAX_VALUE_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.semantics/semantics_manager.fidl;l=24">MAX_VALUE_SIZE</a></td>
             <td>
                     <code>16384</code>
                 </td>

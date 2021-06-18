@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Registry {#Registry}
-*Defined in [fuchsia.ui.annotation/annotation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.annotation/annotation.fidl;l=13)*
+*Defined in [fuchsia.ui.annotation/annotation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.annotation/annotation.fidl;l=14)*
 
 <p>Annotation allows a privileged client service to create an &quot;annotation&quot;
 <code>ViewHolder</code>, linked with an annotation <code>View</code> drawn within the View-space

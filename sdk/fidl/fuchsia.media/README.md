@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## ActivityReporter {#ActivityReporter}
-*Defined in [fuchsia.media/activity_reporter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/activity_reporter.fidl;l=11)*
+*Defined in [fuchsia.media/activity_reporter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/activity_reporter.fidl;l=12)*
 
 <p>A protocol for monitoring the usage activity of the AudioRenderers and AudioCapturers.</p>
 
@@ -53,7 +53,7 @@ It returns immediately the first time that it is called.</p>
         </tr></table>
 
 ## Audio {#Audio}
-*Defined in [fuchsia.media/audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio.fidl;l=8)*
+*Defined in [fuchsia.media/audio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio.fidl;l=9)*
 
 
 ### CreateAudioCapturer {#Audio.CreateAudioCapturer}
@@ -145,7 +145,7 @@ device based on value passed for the loopback flag.</p>
         </tr></table>
 
 ## AudioCapturer {#AudioCapturer}
-*Defined in [fuchsia.media/audio_capturer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_capturer.fidl;l=273)*
+*Defined in [fuchsia.media/audio_capturer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_capturer.fidl;l=274)*
 
 <p>AudioCapturer</p>
 <p>An AudioCapturer is an interface returned from an fuchsia.media.Audio's
@@ -648,7 +648,7 @@ that may be used by the client if explicit synchronization is needed.</p>
 
 
 ## AudioConsumer {#AudioConsumer}
-*Defined in [fuchsia.media/audio_consumer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_consumer.fidl;l=23)*
+*Defined in [fuchsia.media/audio_consumer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_consumer.fidl;l=24)*
 
 <p>Interface for playing and controlling audio</p>
 
@@ -816,7 +816,7 @@ and thereafter with respect to the previously-reported status value.</p>
         </tr></table>
 
 ## AudioCore {#AudioCore}
-*Defined in [fuchsia.media/audio_core.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=82)*
+*Defined in [fuchsia.media/audio_core.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=83)*
 
 
 ### BindUsageVolumeControl {#AudioCore.BindUsageVolumeControl}
@@ -1095,7 +1095,7 @@ Subsequent events will be sent when these Gain|Mute values change.</p>
         </tr></table>
 
 ## AudioDeviceEnumerator {#AudioDeviceEnumerator}
-*Defined in [fuchsia.media/audio_device_enumerator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_device_enumerator.fidl;l=40)*
+*Defined in [fuchsia.media/audio_device_enumerator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_device_enumerator.fidl;l=41)*
 
 
 ### AddDeviceByChannel {#AudioDeviceEnumerator.AddDeviceByChannel}
@@ -1327,7 +1327,7 @@ device change.</p>
 
 
 ## AudioRenderer {#AudioRenderer}
-*Defined in [fuchsia.media/audio_renderer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_renderer.fidl;l=26)*
+*Defined in [fuchsia.media/audio_renderer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_renderer.fidl;l=27)*
 
 <p>AudioRenderers can be in one of two states at any time: <em>configurable</em> or <em>operational</em>. A
 renderer is considered operational whenever it has packets queued to be rendered; otherwise it
@@ -1929,7 +1929,7 @@ this as the stream's reference clock, then rate-adjust it subsequently as needed
 
 
 ## ProfileProvider {#ProfileProvider}
-*Defined in [fuchsia.media/profile_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/profile_provider.fidl;l=10)*
+*Defined in [fuchsia.media/profile_provider.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/profile_provider.fidl;l=11)*
 
 
 ### RegisterHandler {#ProfileProvider.RegisterHandler}
@@ -2034,7 +2034,7 @@ Returns 0 if no deadline profile was selected.</p>
         </tr></table>
 
 ## SessionAudioConsumerFactory {#SessionAudioConsumerFactory}
-*Defined in [fuchsia.media/audio_consumer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_consumer.fidl;l=12)*
+*Defined in [fuchsia.media/audio_consumer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_consumer.fidl;l=13)*
 
 <p>Interface for creating audio consumers bound to a session</p>
 
@@ -2062,7 +2062,7 @@ for which audio is to be rendered.</p>
 
 
 ## SimpleStreamSink {#SimpleStreamSink}
-*Defined in [fuchsia.media/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream.fidl;l=96)*
+*Defined in [fuchsia.media/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream.fidl;l=97)*
 
 <p>A StreamSink that uses StreamBufferSet for buffer management.</p>
 
@@ -2195,7 +2195,7 @@ will close the connection.</p>
 
 
 ## StreamBufferSet {#StreamBufferSet}
-*Defined in [fuchsia.media/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream.fidl;l=16)*
+*Defined in [fuchsia.media/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream.fidl;l=17)*
 
 <p>Manages a set of payload buffers for a stream. This interface is typically
 inherited along with <code>StreamSink</code> or <code>StreamSource</code> to enable the transport
@@ -2246,7 +2246,7 @@ invoked, otherwise the service will will close the connection.</p>
 
 
 ## StreamProcessor {#StreamProcessor}
-*Defined in [fuchsia.media/stream_processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_processor.fidl;l=508)*
+*Defined in [fuchsia.media/stream_processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_processor.fidl;l=509)*
 
 <p>Overview of operation:</p>
 <ol>
@@ -3089,7 +3089,7 @@ channel itself gets too far behind.</p>
     </table>
 
 ## StreamSink {#StreamSink}
-*Defined in [fuchsia.media/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream.fidl;l=36)*
+*Defined in [fuchsia.media/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream.fidl;l=37)*
 
 <p>Consumes a stream of packets. This interface is typically inherited along
 with <code>StreamBufferSet</code> to enable the transport of elementary streams from
@@ -3180,7 +3180,7 @@ will close the connection.</p>
 
 
 ## StreamSource {#StreamSource}
-*Defined in [fuchsia.media/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream.fidl;l=69)*
+*Defined in [fuchsia.media/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream.fidl;l=70)*
 
 <p>Produces a stream of packets. This interface is typically inherited along
 with <code>StreamBufferSet</code> to enable the transport of elementary streams from
@@ -3257,7 +3257,7 @@ via <code>OnPacketProduced</code>.</p>
 
 
 ## UsageGainListener {#UsageGainListener}
-*Defined in [fuchsia.media/usage_reporter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/usage_reporter.fidl;l=80)*
+*Defined in [fuchsia.media/usage_reporter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/usage_reporter.fidl;l=81)*
 
 <p>A protocol for watching changes to usage gain settings.</p>
 <p>The channel will close when the device is not present.</p>
@@ -3292,7 +3292,7 @@ events will eventually be disconnected.</p>
     </table>
 
 ## UsageGainReporter {#UsageGainReporter}
-*Defined in [fuchsia.media/usage_reporter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/usage_reporter.fidl;l=54)*
+*Defined in [fuchsia.media/usage_reporter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/usage_reporter.fidl;l=55)*
 
 <p>A protocol for setting up watchers of usage gain.</p>
 
@@ -3332,7 +3332,7 @@ an id at runtime.</p>
 
 
 ## UsageReporter {#UsageReporter}
-*Defined in [fuchsia.media/usage_reporter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/usage_reporter.fidl;l=46)*
+*Defined in [fuchsia.media/usage_reporter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/usage_reporter.fidl;l=47)*
 
 <p>A protocol for setting up watchers of audio usages.</p>
 
@@ -3357,7 +3357,7 @@ an id at runtime.</p>
 
 
 ## UsageWatcher {#UsageWatcher}
-*Defined in [fuchsia.media/usage_reporter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/usage_reporter.fidl;l=34)*
+*Defined in [fuchsia.media/usage_reporter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/usage_reporter.fidl;l=35)*
 
 <p>A protocol for listening to changes to the policy state of an audio usage.</p>
 <p>User actions, such as lowering the volume or muting a stream, are not reflected in this
@@ -3397,7 +3397,7 @@ events will eventually be disconnected.</p>
 ## **STRUCTS**
 
 ### AacConstantBitRate {#AacConstantBitRate}
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=530)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=531)*
 
 
 
@@ -3414,7 +3414,7 @@ events will eventually be disconnected.</p>
 </table>
 
 ### AacEncoderSettings {#AacEncoderSettings}
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=559)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=560)*
 
 
 
@@ -3451,7 +3451,7 @@ events will eventually be disconnected.</p>
 </table>
 
 ### AacTransportAdts {#AacTransportAdts}
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=516)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=517)*
 
 <p>AAC inside ADTS</p>
 
@@ -3461,7 +3461,7 @@ events will eventually be disconnected.</p>
 </table>
 
 ### AacTransportLatm {#AacTransportLatm}
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=510)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=511)*
 
 <p>AAC inside LATM</p>
 
@@ -3479,7 +3479,7 @@ events will eventually be disconnected.</p>
 </table>
 
 ### AacTransportRaw {#AacTransportRaw}
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=506)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=507)*
 
 <p>Raw AAC access units.</p>
 
@@ -3489,7 +3489,7 @@ events will eventually be disconnected.</p>
 </table>
 
 ### AudioCompressedFormatAac {#AudioCompressedFormatAac}
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=98)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=99)*
 
 
 
@@ -3498,7 +3498,7 @@ events will eventually be disconnected.</p>
 </table>
 
 ### AudioCompressedFormatSbc {#AudioCompressedFormatSbc}
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=101)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=102)*
 
 
 
@@ -3507,7 +3507,7 @@ events will eventually be disconnected.</p>
 </table>
 
 ### AudioDeviceInfo {#AudioDeviceInfo}
-*Defined in [fuchsia.media/audio_device_enumerator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_device_enumerator.fidl;l=20)*
+*Defined in [fuchsia.media/audio_device_enumerator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_device_enumerator.fidl;l=21)*
 
 
 
@@ -3558,7 +3558,7 @@ events will eventually be disconnected.</p>
 </table>
 
 ### AudioGainInfo {#AudioGainInfo}
-*Defined in [fuchsia.media/audio_device_enumerator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_device_enumerator.fidl;l=15)*
+*Defined in [fuchsia.media/audio_device_enumerator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_device_enumerator.fidl;l=16)*
 
 
 
@@ -3581,7 +3581,7 @@ events will eventually be disconnected.</p>
 </table>
 
 ### AudioStreamType {#AudioStreamType}
-*Defined in [fuchsia.media/stream_type.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_type.fidl;l=83)*
+*Defined in [fuchsia.media/stream_type.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_type.fidl;l=84)*
 
 <p>Describes the type of an audio elementary stream.</p>
 
@@ -3612,7 +3612,7 @@ events will eventually be disconnected.</p>
 </table>
 
 ### Compression {#Compression}
-*Defined in [fuchsia.media/stream_type.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_type.fidl;l=66)*
+*Defined in [fuchsia.media/stream_type.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_type.fidl;l=67)*
 
 <p>Describes the compression applied to a stream. This type can be used in conjunction with
 <code>AudioStreamType</code> or <code>VideoStreamType</code> to represent a medium-specific compressed type.</p>
@@ -3641,7 +3641,7 @@ because those encodings are regarded as uncompressed.</p>
 </table>
 
 ### EncryptionPattern {#EncryptionPattern}
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=374)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=375)*
 
 <p>EncryptionPattern</p>
 <p>Pattern encryption utilizes a pattern of encrypted and clear 16 byte blocks
@@ -3669,7 +3669,7 @@ blocks followed by the number of clear data blocks.</p>
 </table>
 
 ### Metadata {#Metadata}
-*Defined in [fuchsia.media/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/metadata.fidl;l=8)*
+*Defined in [fuchsia.media/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/metadata.fidl;l=9)*
 
 
 
@@ -3685,7 +3685,7 @@ blocks followed by the number of clear data blocks.</p>
 </table>
 
 ### Parameter {#Parameter}
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=34)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=35)*
 
 <p>Parameter</p>
 <p>Generic parameter.</p>
@@ -3719,7 +3719,7 @@ defining as many stream-specific parameter semantics as we can.</p>
 </table>
 
 ### PcmFormat {#PcmFormat}
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=160)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=161)*
 
 <p>PcmFormat</p>
 <p>PCM audio format details.</p>
@@ -3758,7 +3758,7 @@ defining as many stream-specific parameter semantics as we can.</p>
 </table>
 
 ### Property {#Property}
-*Defined in [fuchsia.media/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/metadata.fidl;l=12)*
+*Defined in [fuchsia.media/metadata.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/metadata.fidl;l=13)*
 
 
 
@@ -3781,7 +3781,7 @@ defining as many stream-specific parameter semantics as we can.</p>
 </table>
 
 ### SbcEncoderSettings {#SbcEncoderSettings}
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=496)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=497)*
 
 <p>Settings for an SBC Encoder.</p>
 <p>SBC Encoders take signed little endian 16 bit linear PCM samples and
@@ -3832,7 +3832,7 @@ zero-padded to make a full batch for encoding.</p>
 </table>
 
 ### StreamPacket {#StreamPacket}
-*Defined in [fuchsia.media/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream.fidl;l=102)*
+*Defined in [fuchsia.media/stream.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream.fidl;l=103)*
 
 <p>Describes a packet consumed by <code>StreamSink</code> or produced by <code>StreamSource</code>.</p>
 
@@ -3918,7 +3918,7 @@ encoding) may differ from segment to segment.</p>
 </table>
 
 ### StreamType {#StreamType}
-*Defined in [fuchsia.media/stream_type.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_type.fidl;l=14)*
+*Defined in [fuchsia.media/stream_type.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_type.fidl;l=15)*
 
 <p>Describes the type of an elementary stream.</p>
 
@@ -3957,7 +3957,7 @@ stream.</p>
 </table>
 
 ### SubpictureStreamType {#SubpictureStreamType}
-*Defined in [fuchsia.media/stream_type.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_type.fidl;l=153)*
+*Defined in [fuchsia.media/stream_type.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_type.fidl;l=154)*
 
 <p>Describes the type of a subpicture elementary stream.</p>
 
@@ -3967,7 +3967,7 @@ stream.</p>
 </table>
 
 ### SubsampleEntry {#SubsampleEntry}
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=363)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=364)*
 
 <p>SubsampleEntry</p>
 <p>A subsample is a byte range within a sample consisting of a clear byte range
@@ -3994,7 +3994,7 @@ each range in the subsample.</p>
 </table>
 
 ### TextStreamType {#TextStreamType}
-*Defined in [fuchsia.media/stream_type.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_type.fidl;l=145)*
+*Defined in [fuchsia.media/stream_type.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_type.fidl;l=146)*
 
 <p>Describes the type of a text elementary stream.</p>
 
@@ -4004,7 +4004,7 @@ each range in the subsample.</p>
 </table>
 
 ### TimelineFunction {#TimelineFunction}
-*Defined in [fuchsia.media/timeline_function.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/timeline_function.fidl;l=42)*
+*Defined in [fuchsia.media/timeline_function.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/timeline_function.fidl;l=43)*
 
 <p>A TimelineFunction represents a relationship between a subject timeline and a
 reference timeline with a linear relation.</p>
@@ -4071,7 +4071,7 @@ Cannot be zero.</p>
 </table>
 
 ### VideoStreamType {#VideoStreamType}
-*Defined in [fuchsia.media/stream_type.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_type.fidl;l=109)*
+*Defined in [fuchsia.media/stream_type.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_type.fidl;l=110)*
 
 <p>Describes the type of a video elementary stream.</p>
 
@@ -4150,7 +4150,7 @@ displayed.</p>
 </table>
 
 ### VideoUncompressedFormat {#VideoUncompressedFormat}
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=241)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=242)*
 
 <p>VideoUncompressedFormat</p>
 <p>Uncompressed video format details.</p>
@@ -4301,7 +4301,7 @@ displayed.</p>
 </table>
 
 ### Void {#Void}
-*Defined in [fuchsia.media/audio_consumer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_consumer.fidl;l=131)*
+*Defined in [fuchsia.media/audio_consumer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_consumer.fidl;l=132)*
 
 
 
@@ -4316,7 +4316,7 @@ displayed.</p>
 ### AacAudioObjectType {#AacAudioObjectType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=552)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=553)*
 
 
 
@@ -4336,7 +4336,7 @@ Type: <code>uint32</code>
 ### AacChannelMode {#AacChannelMode}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=525)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=526)*
 
 
 
@@ -4354,7 +4354,7 @@ Type: <code>uint32</code>
 ### AacVariableBitRate {#AacVariableBitRate}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=539)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=540)*
 
 <p>Variable bit rate modes. The actual resulting bitrate
 varies based on input signal and other encoding settings.</p>
@@ -4387,7 +4387,7 @@ varies based on input signal and other encoding settings.</p>
 ### AudioBitrateMode {#AudioBitrateMode}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=88)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=89)*
 
 
 
@@ -4409,7 +4409,7 @@ Type: <code>uint32</code>
 ### AudioCaptureUsage {#AudioCaptureUsage}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.media/audio_core.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=40)*
+*Defined in [fuchsia.media/audio_core.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=41)*
 
 <p>Usages annotating the purpose of the stream being used to capture audio. The
 AudioCaptureUsage is used by audio policy to dictate how audio streams
@@ -4451,7 +4451,7 @@ communication. Voice/Video chat should use this.</p>
 ### AudioChannelId {#AudioChannelId}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=132)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=133)*
 
 <p>AudioChannelId</p>
 <p>Used in specifying which audio channel is for which speaker location / type.</p>
@@ -4516,7 +4516,7 @@ Type: <code>uint32</code>
 ### AudioOutputRoutingPolicy {#AudioOutputRoutingPolicy}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.media/audio_core.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=190)*
+*Defined in [fuchsia.media/audio_core.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=191)*
 
 
 
@@ -4534,7 +4534,7 @@ Type: <code>uint32</code>
 ### AudioPcmMode {#AudioPcmMode}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=108)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=109)*
 
 <p>AudioPcmMode</p>
 
@@ -4557,7 +4557,7 @@ Type: <code>uint32</code>
 ### AudioRenderUsage {#AudioRenderUsage}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.media/audio_core.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=13)*
+*Defined in [fuchsia.media/audio_core.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=14)*
 
 <p>Usage annotating the purpose of the stream being used to render audio.
 An AudioRenderer's usage cannot be changed after creation.  The
@@ -4602,7 +4602,7 @@ communication. Voice/Video chat should use this.</p>
 ### AudioSampleFormat {#AudioSampleFormat}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.media/stream_type.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_type.fidl;l=91)*
+*Defined in [fuchsia.media/stream_type.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_type.fidl;l=92)*
 
 <p>Enumerates the supported audio sample formats.</p>
 
@@ -4633,7 +4633,7 @@ Type: <code>uint32</code>
 ### Behavior {#Behavior}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.media/audio_core.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=65)*
+*Defined in [fuchsia.media/audio_core.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=66)*
 
 <p>The behaviors applied to streams when multiple are active.</p>
 
@@ -4659,7 +4659,7 @@ Type: <code>uint32</code>
 ### ColorSpace {#ColorSpace}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.media/stream_type.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_type.fidl;l=133)*
+*Defined in [fuchsia.media/stream_type.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_type.fidl;l=134)*
 
 
 
@@ -4689,7 +4689,7 @@ Type: <code>uint32</code>
 ### SbcAllocation {#SbcAllocation}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=477)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=478)*
 
 
 
@@ -4707,7 +4707,7 @@ Type: <code>uint32</code>
 ### SbcBlockCount {#SbcBlockCount}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=470)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=471)*
 
 
 
@@ -4733,7 +4733,7 @@ Type: <code>uint32</code>
 ### SbcChannelMode {#SbcChannelMode}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=482)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=483)*
 
 
 
@@ -4759,7 +4759,7 @@ Type: <code>uint32</code>
 ### SbcSubBands {#SbcSubBands}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=465)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=466)*
 
 
 
@@ -4777,7 +4777,7 @@ Type: <code>uint32</code>
 ### StreamError {#StreamError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=48)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=49)*
 
 <p>StreamError</p>
 <p>This error code encapsulates various errors that might emanate from a
@@ -4843,7 +4843,7 @@ client may try again later if that key becomes available.</p>
 ### VideoColorSpace {#VideoColorSpace}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=229)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=230)*
 
 
 
@@ -4861,7 +4861,7 @@ Type: <code>uint32</code>
 ### AudioConsumerStatus {#AudioConsumerStatus}
 
 
-*Defined in [fuchsia.media/audio_consumer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_consumer.fidl;l=105)*
+*Defined in [fuchsia.media/audio_consumer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_consumer.fidl;l=106)*
 
 <p>Represents the status of the consumer. In the initial status, <code>error</code> and
 <code>presentation_timeline</code> are absent. The lead time fields are always present.</p>
@@ -4917,7 +4917,7 @@ packet can be. Values outside this range will be clipped.</p>
 ### DecryptedFormat {#DecryptedFormat}
 
 
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=440)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=441)*
 
 <p>DecryptedFormat</p>
 <p>This describes the format of the decrypted content. It is required to be
@@ -4939,7 +4939,7 @@ Currently, there is no additional format details for decrypted output.</p>
 ### EncryptedFormat {#EncryptedFormat}
 
 
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=385)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=386)*
 
 <p>EncryptedFormat</p>
 <p>The stream format details payload of a decrypting stream processor. This is
@@ -5055,7 +5055,7 @@ a decryptor.</li>
 ### FormatDetails {#FormatDetails}
 
 
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=661)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=662)*
 
 <p>FormatDetails</p>
 <p>This describes/details the format on input or output of a StreamProcessor
@@ -5132,7 +5132,7 @@ needed or known to be acceptable to the client.</p>
 ### H264EncoderSettings {#H264EncoderSettings}
 
 
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=590)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=591)*
 
 <p>Settings for H264 Encoders.</p>
 
@@ -5209,7 +5209,7 @@ change from encoder defaults is made.</p>
 ### H264QuantizationParameters {#H264QuantizationParameters}
 
 
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=574)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=575)*
 
 <p>Customization of h264 encoder parameters for macroblock quantization. The values
 can range from 0 to 51, with lower numbers indicating higher
@@ -5276,7 +5276,7 @@ the requested bitrate.</p>
 ### HevcEncoderSettings {#HevcEncoderSettings}
 
 
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=617)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=618)*
 
 <p>Settings for HEVC/H265 Encoders.</p>
 
@@ -5313,7 +5313,7 @@ omitted.</p>
 ### InputAudioCapturerConfiguration {#InputAudioCapturerConfiguration}
 
 
-*Defined in [fuchsia.media/audio_capturer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_capturer.fidl;l=17)*
+*Defined in [fuchsia.media/audio_capturer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_capturer.fidl;l=18)*
 
 <p>Configuration for a capturer which will receive a stream from an
 input device.</p>
@@ -5333,7 +5333,7 @@ input device.</p>
 ### LoopbackAudioCapturerConfiguration {#LoopbackAudioCapturerConfiguration}
 
 
-*Defined in [fuchsia.media/audio_capturer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_capturer.fidl;l=12)*
+*Defined in [fuchsia.media/audio_capturer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_capturer.fidl;l=13)*
 
 <p>Configuration for a capturer which will receive a loopback stream
 a system output.</p>
@@ -5346,7 +5346,7 @@ a system output.</p>
 ### Packet {#Packet}
 
 
-*Defined in [fuchsia.media/stream_processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_processor.fidl;l=302)*
+*Defined in [fuchsia.media/stream_processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_processor.fidl;l=303)*
 
 <p>A Packet represents a chunk of input or output data to or from a stream
 processor.</p>
@@ -5523,7 +5523,7 @@ true, indicates the packet is part of a key frame.</p>
 ### PacketHeader {#PacketHeader}
 
 
-*Defined in [fuchsia.media/stream_processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_processor.fidl;l=249)*
+*Defined in [fuchsia.media/stream_processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_processor.fidl;l=250)*
 
 <p>PacketHeader</p>
 <p>When referring to a free packet, we use PacketHeader alone instead of
@@ -5576,7 +5576,7 @@ behavior.</p>
 ### StreamBufferConstraints {#StreamBufferConstraints}
 
 
-*Defined in [fuchsia.media/stream_processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_processor.fidl;l=21)*
+*Defined in [fuchsia.media/stream_processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_processor.fidl;l=22)*
 
 <p>This struct conveys the buffer_constraints_version_ordinal.</p>
 <p>Historically this table conveyed more fields than it currently does, but
@@ -5699,7 +5699,7 @@ stale, so there would be no benefit to disallowing even values).</p>
 ### StreamBufferPartialSettings {#StreamBufferPartialSettings}
 
 
-*Defined in [fuchsia.media/stream_processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_processor.fidl;l=196)*
+*Defined in [fuchsia.media/stream_processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_processor.fidl;l=197)*
 
 
 
@@ -5776,7 +5776,7 @@ BufferCollectionEvents.OnDuplicatedTokensKnownByServer()).</p>
 ### StreamBufferSettings {#StreamBufferSettings}
 
 
-*Defined in [fuchsia.media/stream_processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_processor.fidl;l=1088)*
+*Defined in [fuchsia.media/stream_processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_processor.fidl;l=1089)*
 
 <p>Deprecated.  Use SetStreamBufferPartialSettings() and
 StreamBufferPartialSettings instead.</p>
@@ -5831,7 +5831,7 @@ StreamBufferPartialSettings instead.</p>
 ### StreamOutputConstraints {#StreamOutputConstraints}
 
 
-*Defined in [fuchsia.media/stream_processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_processor.fidl;l=72)*
+*Defined in [fuchsia.media/stream_processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_processor.fidl;l=73)*
 
 <p>The stream-processor-controlled output configuration, including both
 StreamBufferConstraints for the output and FormatDetails for the output.</p>
@@ -5901,7 +5901,7 @@ deliver more output data until after output buffers have been configured
 ### StreamOutputFormat {#StreamOutputFormat}
 
 
-*Defined in [fuchsia.media/stream_processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_processor.fidl;l=120)*
+*Defined in [fuchsia.media/stream_processor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_processor.fidl;l=121)*
 
 
 
@@ -5989,7 +5989,7 @@ have a mid-stream format change.</p>
 ### UsageStateDucked {#UsageStateDucked}
 
 
-*Defined in [fuchsia.media/usage_reporter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/usage_reporter.fidl;l=15)*
+*Defined in [fuchsia.media/usage_reporter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/usage_reporter.fidl;l=16)*
 
 <p>A state of audio usages in which a policy decision has been made to temporarily
 lower the volume of all streams with this usage.</p>
@@ -6002,7 +6002,7 @@ lower the volume of all streams with this usage.</p>
 ### UsageStateMuted {#UsageStateMuted}
 
 
-*Defined in [fuchsia.media/usage_reporter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/usage_reporter.fidl;l=20)*
+*Defined in [fuchsia.media/usage_reporter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/usage_reporter.fidl;l=21)*
 
 <p>A state of audio usages in which a policy decision has been made to temporarily
 mute the volume of all streams with this usage.</p>
@@ -6015,7 +6015,7 @@ mute the volume of all streams with this usage.</p>
 ### UsageStateUnadjusted {#UsageStateUnadjusted}
 
 
-*Defined in [fuchsia.media/usage_reporter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/usage_reporter.fidl;l=10)*
+*Defined in [fuchsia.media/usage_reporter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/usage_reporter.fidl;l=11)*
 
 <p>A state of audio usages in which no policy actions are taken on any streams with the usage.</p>
 
@@ -6029,7 +6029,7 @@ mute the volume of all streams with this usage.</p>
 ## **UNIONS**
 
 ### AacBitRate {#AacBitRate}
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=547)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=548)*
 
 
 <table>
@@ -6048,7 +6048,7 @@ mute the volume of all streams with this usage.</p>
         </tr></table>
 
 ### AacTransport {#AacTransport}
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=519)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=520)*
 
 
 <table>
@@ -6073,7 +6073,7 @@ mute the volume of all streams with this usage.</p>
         </tr></table>
 
 ### AudioCapturerConfiguration {#AudioCapturerConfiguration}
-*Defined in [fuchsia.media/audio_capturer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_capturer.fidl;l=22)*
+*Defined in [fuchsia.media/audio_capturer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_capturer.fidl;l=23)*
 
 <p>Configuration for an audio Capturer.</p>
 
@@ -6093,7 +6093,7 @@ mute the volume of all streams with this usage.</p>
         </tr></table>
 
 ### AudioCompressedFormat {#AudioCompressedFormat}
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=83)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=84)*
 
 
 <table>
@@ -6112,7 +6112,7 @@ mute the volume of all streams with this usage.</p>
         </tr></table>
 
 ### AudioConsumerError {#AudioConsumerError}
-*Defined in [fuchsia.media/audio_consumer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_consumer.fidl;l=135)*
+*Defined in [fuchsia.media/audio_consumer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_consumer.fidl;l=136)*
 
 <p>Represents a <code>AudioConsumer</code> error condition.</p>
 
@@ -6126,7 +6126,7 @@ mute the volume of all streams with this usage.</p>
         </tr></table>
 
 ### AudioFormat {#AudioFormat}
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=208)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=209)*
 
 <p>AudioFormat</p>
 
@@ -6146,7 +6146,7 @@ mute the volume of all streams with this usage.</p>
         </tr></table>
 
 ### AudioUncompressedFormat {#AudioUncompressedFormat}
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=201)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=202)*
 
 <p>AudioUncompressedFormat</p>
 
@@ -6160,7 +6160,7 @@ mute the volume of all streams with this usage.</p>
         </tr></table>
 
 ### CryptoFormat {#CryptoFormat}
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=449)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=450)*
 
 <p>CryptoFormat</p>
 <p>Crypto (encrypted or decrypted) format details.</p>
@@ -6181,7 +6181,7 @@ mute the volume of all streams with this usage.</p>
         </tr></table>
 
 ### DomainFormat {#DomainFormat}
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=457)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=458)*
 
 <p>DomainFormat</p>
 
@@ -6207,7 +6207,7 @@ mute the volume of all streams with this usage.</p>
         </tr></table>
 
 ### EncoderSettings {#EncoderSettings}
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=629)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=630)*
 
 <p>Settings for encoders that tell them how to encode raw
 formats.</p>
@@ -6240,7 +6240,7 @@ formats.</p>
         </tr></table>
 
 ### MediumSpecificStreamType {#MediumSpecificStreamType}
-*Defined in [fuchsia.media/stream_type.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_type.fidl;l=31)*
+*Defined in [fuchsia.media/stream_type.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_type.fidl;l=32)*
 
 <p>A union of all medium-specific stream type structs.</p>
 
@@ -6272,7 +6272,7 @@ formats.</p>
         </tr></table>
 
 ### Usage {#Usage}
-*Defined in [fuchsia.media/audio_core.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=76)*
+*Defined in [fuchsia.media/audio_core.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=77)*
 
 
 <table>
@@ -6291,7 +6291,7 @@ formats.</p>
         </tr></table>
 
 ### UsageState {#UsageState}
-*Defined in [fuchsia.media/usage_reporter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/usage_reporter.fidl;l=24)*
+*Defined in [fuchsia.media/usage_reporter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/usage_reporter.fidl;l=25)*
 
 <p>The state of audio policy enforcement on a stream or set of streams.</p>
 
@@ -6317,7 +6317,7 @@ formats.</p>
         </tr></table>
 
 ### Value {#Value}
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=16)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=17)*
 
 <p>Value</p>
 <p>Generic &quot;value&quot; for use within generic &quot;Parameter&quot; struct.</p>
@@ -6356,7 +6356,7 @@ formats.</p>
         </tr></table>
 
 ### VideoCompressedFormat {#VideoCompressedFormat}
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=220)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=221)*
 
 <p>VideoCompressedFormat</p>
 <p>Compressed video format details.</p>
@@ -6371,7 +6371,7 @@ formats.</p>
         </tr></table>
 
 ### VideoFormat {#VideoFormat}
-*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=339)*
+*Defined in [fuchsia.media/stream_common.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=340)*
 
 <p>VideoFormat</p>
 <p>Video (compress or uncompressed) format details.  In this context,
@@ -6400,7 +6400,7 @@ permit fairly fast random access to image data.</p>
 ### AudioConsumerStartFlags {#AudioConsumerStartFlags}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.media/audio_consumer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_consumer.fidl;l=92)*
+*Defined in [fuchsia.media/audio_consumer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_consumer.fidl;l=93)*
 
 <p>Flags passed to <code>AudioConsumer.Start</code>.</p>
 
@@ -6424,7 +6424,7 @@ flag is not set, packets arrive on demand.</p>
 ### AudioGainInfoFlags {#AudioGainInfoFlags}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.media/audio_device_enumerator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_device_enumerator.fidl;l=9)*
+*Defined in [fuchsia.media/audio_device_enumerator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_device_enumerator.fidl;l=10)*
 
 
 
@@ -6446,7 +6446,7 @@ Type: <code>uint32</code>
 ### AudioGainValidFlags {#AudioGainValidFlags}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.media/audio_device_enumerator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_device_enumerator.fidl;l=33)*
+*Defined in [fuchsia.media/audio_device_enumerator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_device_enumerator.fidl;l=34)*
 
 
 
@@ -6471,92 +6471,92 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="AUDIO_ENCODING_AAC">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_type.fidl;l=39">AUDIO_ENCODING_AAC</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_type.fidl;l=40">AUDIO_ENCODING_AAC</a></td>
             <td><code>fuchsia.media.aac</code></td>
                     <td><code>String</code></td>
             <td><p>Audio encodings.</p>
 </td>
         </tr>
     <tr id="AUDIO_ENCODING_AACLATM">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_type.fidl;l=40">AUDIO_ENCODING_AACLATM</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_type.fidl;l=41">AUDIO_ENCODING_AACLATM</a></td>
             <td><code>fuchsia.media.aaclatm</code></td>
                     <td><code>String</code></td>
             <td></td>
         </tr>
     <tr id="AUDIO_ENCODING_AMRNB">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_type.fidl;l=41">AUDIO_ENCODING_AMRNB</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_type.fidl;l=42">AUDIO_ENCODING_AMRNB</a></td>
             <td><code>fuchsia.media.amrnb</code></td>
                     <td><code>String</code></td>
             <td></td>
         </tr>
     <tr id="AUDIO_ENCODING_AMRWB">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_type.fidl;l=42">AUDIO_ENCODING_AMRWB</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_type.fidl;l=43">AUDIO_ENCODING_AMRWB</a></td>
             <td><code>fuchsia.media.amrwb</code></td>
                     <td><code>String</code></td>
             <td></td>
         </tr>
     <tr id="AUDIO_ENCODING_APTX">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_type.fidl;l=43">AUDIO_ENCODING_APTX</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_type.fidl;l=44">AUDIO_ENCODING_APTX</a></td>
             <td><code>fuchsia.media.aptx</code></td>
                     <td><code>String</code></td>
             <td></td>
         </tr>
     <tr id="AUDIO_ENCODING_FLAC">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_type.fidl;l=44">AUDIO_ENCODING_FLAC</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_type.fidl;l=45">AUDIO_ENCODING_FLAC</a></td>
             <td><code>fuchsia.media.flac</code></td>
                     <td><code>String</code></td>
             <td></td>
         </tr>
     <tr id="AUDIO_ENCODING_GSMMS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_type.fidl;l=45">AUDIO_ENCODING_GSMMS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_type.fidl;l=46">AUDIO_ENCODING_GSMMS</a></td>
             <td><code>fuchsia.media.gsmms</code></td>
                     <td><code>String</code></td>
             <td></td>
         </tr>
     <tr id="AUDIO_ENCODING_LPCM">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_type.fidl;l=46">AUDIO_ENCODING_LPCM</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_type.fidl;l=47">AUDIO_ENCODING_LPCM</a></td>
             <td><code>fuchsia.media.lpcm</code></td>
                     <td><code>String</code></td>
             <td></td>
         </tr>
     <tr id="AUDIO_ENCODING_MP3">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_type.fidl;l=47">AUDIO_ENCODING_MP3</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_type.fidl;l=48">AUDIO_ENCODING_MP3</a></td>
             <td><code>fuchsia.media.mp3</code></td>
                     <td><code>String</code></td>
             <td></td>
         </tr>
     <tr id="AUDIO_ENCODING_OPUS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_type.fidl;l=52">AUDIO_ENCODING_OPUS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_type.fidl;l=53">AUDIO_ENCODING_OPUS</a></td>
             <td><code>fuchsia.media.opus</code></td>
                     <td><code>String</code></td>
             <td></td>
         </tr>
     <tr id="AUDIO_ENCODING_PCMALAW">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_type.fidl;l=48">AUDIO_ENCODING_PCMALAW</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_type.fidl;l=49">AUDIO_ENCODING_PCMALAW</a></td>
             <td><code>fuchsia.media.pcmalaw</code></td>
                     <td><code>String</code></td>
             <td></td>
         </tr>
     <tr id="AUDIO_ENCODING_PCMMULAW">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_type.fidl;l=49">AUDIO_ENCODING_PCMMULAW</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_type.fidl;l=50">AUDIO_ENCODING_PCMMULAW</a></td>
             <td><code>fuchsia.media.pcmmulaw</code></td>
                     <td><code>String</code></td>
             <td></td>
         </tr>
     <tr id="AUDIO_ENCODING_SBC">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_type.fidl;l=50">AUDIO_ENCODING_SBC</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_type.fidl;l=51">AUDIO_ENCODING_SBC</a></td>
             <td><code>fuchsia.media.sbc</code></td>
                     <td><code>String</code></td>
             <td></td>
         </tr>
     <tr id="AUDIO_ENCODING_VORBIS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_type.fidl;l=51">AUDIO_ENCODING_VORBIS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_type.fidl;l=52">AUDIO_ENCODING_VORBIS</a></td>
             <td><code>fuchsia.media.vorbis</code></td>
                     <td><code>String</code></td>
             <td></td>
         </tr>
     <tr id="CAPTURE_USAGE_COUNT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=62">CAPTURE_USAGE_COUNT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=63">CAPTURE_USAGE_COUNT</a></td>
             <td>
                     <code>4</code>
                 </td>
@@ -6564,37 +6564,37 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
     <tr id="ENCRYPTION_SCHEME_CBC1">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=351">ENCRYPTION_SCHEME_CBC1</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=352">ENCRYPTION_SCHEME_CBC1</a></td>
             <td><code>cbc1</code></td>
                     <td><code>String</code></td>
             <td></td>
         </tr>
     <tr id="ENCRYPTION_SCHEME_CBCS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=353">ENCRYPTION_SCHEME_CBCS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=354">ENCRYPTION_SCHEME_CBCS</a></td>
             <td><code>cbcs</code></td>
                     <td><code>String</code></td>
             <td></td>
         </tr>
     <tr id="ENCRYPTION_SCHEME_CENC">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=350">ENCRYPTION_SCHEME_CENC</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=351">ENCRYPTION_SCHEME_CENC</a></td>
             <td><code>cenc</code></td>
                     <td><code>String</code></td>
             <td></td>
         </tr>
     <tr id="ENCRYPTION_SCHEME_CENS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=352">ENCRYPTION_SCHEME_CENS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=353">ENCRYPTION_SCHEME_CENS</a></td>
             <td><code>cens</code></td>
                     <td><code>String</code></td>
             <td></td>
         </tr>
     <tr id="ENCRYPTION_SCHEME_UNENCRYPTED">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=349">ENCRYPTION_SCHEME_UNENCRYPTED</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=350">ENCRYPTION_SCHEME_UNENCRYPTED</a></td>
             <td><code>unencrypted</code></td>
                     <td><code>String</code></td>
             <td></td>
         </tr>
     <tr id="MAX_ENCRYPTION_SCHEME_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=11">MAX_ENCRYPTION_SCHEME_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=12">MAX_ENCRYPTION_SCHEME_SIZE</a></td>
             <td>
                     <code>100</code>
                 </td>
@@ -6602,7 +6602,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
     <tr id="MAX_FRAMES_PER_RENDERER_PACKET">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_renderer.fidl;l=11">MAX_FRAMES_PER_RENDERER_PACKET</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_renderer.fidl;l=12">MAX_FRAMES_PER_RENDERER_PACKET</a></td>
             <td>
                     <code>262143</code>
                 </td>
@@ -6611,7 +6611,7 @@ Type: <code>uint32</code>
 </td>
         </tr>
     <tr id="MAX_INIT_VECTOR_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=10">MAX_INIT_VECTOR_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=11">MAX_INIT_VECTOR_SIZE</a></td>
             <td>
                     <code>16</code>
                 </td>
@@ -6619,7 +6619,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
     <tr id="MAX_KEY_ID_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=9">MAX_KEY_ID_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=10">MAX_KEY_ID_SIZE</a></td>
             <td>
                     <code>16</code>
                 </td>
@@ -6627,7 +6627,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
     <tr id="MAX_PCM_CHANNEL_COUNT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio.fidl;l=35">MAX_PCM_CHANNEL_COUNT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio.fidl;l=36">MAX_PCM_CHANNEL_COUNT</a></td>
             <td>
                     <code>8</code>
                 </td>
@@ -6635,7 +6635,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
     <tr id="MAX_PCM_FRAMES_PER_SECOND">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio.fidl;l=37">MAX_PCM_FRAMES_PER_SECOND</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio.fidl;l=38">MAX_PCM_FRAMES_PER_SECOND</a></td>
             <td>
                     <code>192000</code>
                 </td>
@@ -6643,79 +6643,79 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
     <tr id="METADATA_LABEL_ALBUM">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/metadata.fidl;l=19">METADATA_LABEL_ALBUM</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/metadata.fidl;l=20">METADATA_LABEL_ALBUM</a></td>
             <td><code>fuchsia.media.album</code></td>
                     <td><code>String</code></td>
             <td></td>
         </tr>
     <tr id="METADATA_LABEL_ARTIST">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/metadata.fidl;l=18">METADATA_LABEL_ARTIST</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/metadata.fidl;l=19">METADATA_LABEL_ARTIST</a></td>
             <td><code>fuchsia.media.artist</code></td>
                     <td><code>String</code></td>
             <td></td>
         </tr>
     <tr id="METADATA_LABEL_COMPOSER">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/metadata.fidl;l=23">METADATA_LABEL_COMPOSER</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/metadata.fidl;l=24">METADATA_LABEL_COMPOSER</a></td>
             <td><code>fuchsia.media.composer</code></td>
                     <td><code>String</code></td>
             <td></td>
         </tr>
     <tr id="METADATA_LABEL_EPISODE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/metadata.fidl;l=26">METADATA_LABEL_EPISODE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/metadata.fidl;l=27">METADATA_LABEL_EPISODE</a></td>
             <td><code>fuchsia.media.episode</code></td>
                     <td><code>String</code></td>
             <td></td>
         </tr>
     <tr id="METADATA_LABEL_GENRE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/metadata.fidl;l=22">METADATA_LABEL_GENRE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/metadata.fidl;l=23">METADATA_LABEL_GENRE</a></td>
             <td><code>fuchsia.media.genre</code></td>
                     <td><code>String</code></td>
             <td></td>
         </tr>
     <tr id="METADATA_LABEL_PUBLISHER">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/metadata.fidl;l=21">METADATA_LABEL_PUBLISHER</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/metadata.fidl;l=22">METADATA_LABEL_PUBLISHER</a></td>
             <td><code>fuchsia.media.publisher</code></td>
                     <td><code>String</code></td>
             <td></td>
         </tr>
     <tr id="METADATA_LABEL_RELEASE_DATE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/metadata.fidl;l=25">METADATA_LABEL_RELEASE_DATE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/metadata.fidl;l=26">METADATA_LABEL_RELEASE_DATE</a></td>
             <td><code>fuchsia.media.release_date</code></td>
                     <td><code>String</code></td>
             <td></td>
         </tr>
     <tr id="METADATA_LABEL_SEASON">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/metadata.fidl;l=27">METADATA_LABEL_SEASON</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/metadata.fidl;l=28">METADATA_LABEL_SEASON</a></td>
             <td><code>fuchsia.media.season</code></td>
                     <td><code>String</code></td>
             <td></td>
         </tr>
     <tr id="METADATA_LABEL_STUDIO">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/metadata.fidl;l=28">METADATA_LABEL_STUDIO</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/metadata.fidl;l=29">METADATA_LABEL_STUDIO</a></td>
             <td><code>fuchsia.media.studio</code></td>
                     <td><code>String</code></td>
             <td></td>
         </tr>
     <tr id="METADATA_LABEL_SUBTITLE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/metadata.fidl;l=24">METADATA_LABEL_SUBTITLE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/metadata.fidl;l=25">METADATA_LABEL_SUBTITLE</a></td>
             <td><code>fuchsia.media.subtitle</code></td>
                     <td><code>String</code></td>
             <td></td>
         </tr>
     <tr id="METADATA_LABEL_TITLE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/metadata.fidl;l=17">METADATA_LABEL_TITLE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/metadata.fidl;l=18">METADATA_LABEL_TITLE</a></td>
             <td><code>fuchsia.media.title</code></td>
                     <td><code>String</code></td>
             <td></td>
         </tr>
     <tr id="METADATA_LABEL_TRACK_NUMBER">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/metadata.fidl;l=20">METADATA_LABEL_TRACK_NUMBER</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/metadata.fidl;l=21">METADATA_LABEL_TRACK_NUMBER</a></td>
             <td><code>fuchsia.media.track_number</code></td>
                     <td><code>String</code></td>
             <td></td>
         </tr>
     <tr id="METADATA_SOURCE_TITLE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/metadata.fidl;l=32">METADATA_SOURCE_TITLE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/metadata.fidl;l=33">METADATA_SOURCE_TITLE</a></td>
             <td><code>fuchsia.media.source_title</code></td>
                     <td><code>String</code></td>
             <td><p>The title of the source of the media, e.g. a player, streaming service, or
@@ -6723,7 +6723,7 @@ website.</p>
 </td>
         </tr>
     <tr id="MIN_PCM_CHANNEL_COUNT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio.fidl;l=34">MIN_PCM_CHANNEL_COUNT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio.fidl;l=35">MIN_PCM_CHANNEL_COUNT</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -6732,7 +6732,7 @@ website.</p>
 </td>
         </tr>
     <tr id="MIN_PCM_FRAMES_PER_SECOND">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio.fidl;l=36">MIN_PCM_FRAMES_PER_SECOND</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio.fidl;l=37">MIN_PCM_FRAMES_PER_SECOND</a></td>
             <td>
                     <code>1000</code>
                 </td>
@@ -6740,7 +6740,7 @@ website.</p>
             <td></td>
         </tr>
     <tr id="NO_TIMESTAMP">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream.fidl;l=151">NO_TIMESTAMP</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream.fidl;l=152">NO_TIMESTAMP</a></td>
             <td>
                     <code>9223372036854775807</code>
                 </td>
@@ -6751,7 +6751,7 @@ packet depends on the context in which the <code>StreamPacket</code> is used.</p
 </td>
         </tr>
     <tr id="RENDER_USAGE_COUNT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=35">RENDER_USAGE_COUNT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/audio_core.fidl;l=36">RENDER_USAGE_COUNT</a></td>
             <td>
                     <code>5</code>
                 </td>
@@ -6759,7 +6759,7 @@ packet depends on the context in which the <code>StreamPacket</code> is used.</p
             <td></td>
         </tr>
     <tr id="STREAM_PACKET_FLAG_DISCONTINUITY">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream.fidl;l=169">STREAM_PACKET_FLAG_DISCONTINUITY</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream.fidl;l=170">STREAM_PACKET_FLAG_DISCONTINUITY</a></td>
             <td>
                     <code>4</code>
                 </td>
@@ -6770,7 +6770,7 @@ the <code>StreamPacket</code> is used.</p>
 </td>
         </tr>
     <tr id="STREAM_PACKET_FLAG_DROPPABLE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream.fidl;l=164">STREAM_PACKET_FLAG_DROPPABLE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream.fidl;l=165">STREAM_PACKET_FLAG_DROPPABLE</a></td>
             <td>
                     <code>2</code>
                 </td>
@@ -6782,7 +6782,7 @@ other frames.</p>
 </td>
         </tr>
     <tr id="STREAM_PACKET_FLAG_KEY_FRAME">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream.fidl;l=158">STREAM_PACKET_FLAG_KEY_FRAME</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream.fidl;l=159">STREAM_PACKET_FLAG_KEY_FRAME</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -6793,56 +6793,56 @@ identify packets that contain key frames.</p>
 </td>
         </tr>
     <tr id="VIDEO_ENCODING_H263">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_type.fidl;l=55">VIDEO_ENCODING_H263</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_type.fidl;l=56">VIDEO_ENCODING_H263</a></td>
             <td><code>fuchsia.media.h263</code></td>
                     <td><code>String</code></td>
             <td><p>Video encodings.</p>
 </td>
         </tr>
     <tr id="VIDEO_ENCODING_H264">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_type.fidl;l=56">VIDEO_ENCODING_H264</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_type.fidl;l=57">VIDEO_ENCODING_H264</a></td>
             <td><code>fuchsia.media.h264</code></td>
                     <td><code>String</code></td>
             <td></td>
         </tr>
     <tr id="VIDEO_ENCODING_MPEG4">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_type.fidl;l=57">VIDEO_ENCODING_MPEG4</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_type.fidl;l=58">VIDEO_ENCODING_MPEG4</a></td>
             <td><code>fuchsia.media.mpeg4</code></td>
                     <td><code>String</code></td>
             <td></td>
         </tr>
     <tr id="VIDEO_ENCODING_THEORA">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_type.fidl;l=58">VIDEO_ENCODING_THEORA</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_type.fidl;l=59">VIDEO_ENCODING_THEORA</a></td>
             <td><code>fuchsia.media.theora</code></td>
                     <td><code>String</code></td>
             <td></td>
         </tr>
     <tr id="VIDEO_ENCODING_UNCOMPRESSED">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_type.fidl;l=59">VIDEO_ENCODING_UNCOMPRESSED</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_type.fidl;l=60">VIDEO_ENCODING_UNCOMPRESSED</a></td>
             <td><code>fuchsia.media.uncompressed_video</code></td>
                     <td><code>String</code></td>
             <td></td>
         </tr>
     <tr id="VIDEO_ENCODING_VP3">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_type.fidl;l=60">VIDEO_ENCODING_VP3</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_type.fidl;l=61">VIDEO_ENCODING_VP3</a></td>
             <td><code>fuchsia.media.vp3</code></td>
                     <td><code>String</code></td>
             <td></td>
         </tr>
     <tr id="VIDEO_ENCODING_VP8">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_type.fidl;l=61">VIDEO_ENCODING_VP8</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_type.fidl;l=62">VIDEO_ENCODING_VP8</a></td>
             <td><code>fuchsia.media.vp8</code></td>
                     <td><code>String</code></td>
             <td></td>
         </tr>
     <tr id="VIDEO_ENCODING_VP9">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_type.fidl;l=62">VIDEO_ENCODING_VP9</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_type.fidl;l=63">VIDEO_ENCODING_VP9</a></td>
             <td><code>fuchsia.media.vp9</code></td>
                     <td><code>String</code></td>
             <td></td>
         </tr>
     <tr id="kMaxOobBytesSize">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=463">kMaxOobBytesSize</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=464">kMaxOobBytesSize</a></td>
             <td>
                     <code>8192</code>
                 </td>
@@ -6858,23 +6858,23 @@ identify packets that contain key frames.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="CompressionType">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_type.fidl;l=77">CompressionType</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_type.fidl;l=78">CompressionType</a></td>
             <td>
                 <code>string</code>[<code>256</code>]</td>
             <td><p>An identifier for compression types.</p>
 </td>
         </tr><tr id="EncryptionScheme">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=348">EncryptionScheme</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=349">EncryptionScheme</a></td>
             <td>
                 <code>string</code>[<code><a class='link' href='#MAX_ENCRYPTION_SCHEME_SIZE'>MAX_ENCRYPTION_SCHEME_SIZE</a></code>]</td>
             <td></td>
         </tr><tr id="InitVector">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=356">InitVector</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=357">InitVector</a></td>
             <td>
                 <code>vector</code>[<code><a class='link' href='#MAX_INIT_VECTOR_SIZE'>MAX_INIT_VECTOR_SIZE</a></code>]</td>
             <td></td>
         </tr><tr id="KeyId">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=355">KeyId</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media/stream_common.fidl;l=356">KeyId</a></td>
             <td>
                 <code>vector</code>[<code><a class='link' href='#MAX_KEY_ID_SIZE'>MAX_KEY_ID_SIZE</a></code>]</td>
             <td></td>

@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## UsbHubInterface {#UsbHubInterface}
-*Defined in [fuchsia.hardware.usb.hub/usb-hub.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.usb.hub/usb-hub.fidl;l=10)*
+*Defined in [fuchsia.hardware.usb.hub/usb-hub.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.usb.hub/usb-hub.fidl;l=11)*
 
 
 ### ResetPort {#UsbHubInterface.ResetPort}

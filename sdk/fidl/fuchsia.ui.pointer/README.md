@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## MouseSource {#MouseSource}
-*Defined in [fuchsia.ui.pointer/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/mouse.fidl;l=26)*
+*Defined in [fuchsia.ui.pointer/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/mouse.fidl;l=27)*
 
 <p>A method for a client to receive mouse pointer events.</p>
 <p>The position of a pointer event is defined in the context of a viewport,
@@ -60,7 +60,7 @@ parameters apply to successive |MousePointerSample|s until the next
         </tr></table>
 
 ## TouchSource {#TouchSource}
-*Defined in [fuchsia.ui.pointer/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/touch.fidl;l=26)*
+*Defined in [fuchsia.ui.pointer/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/touch.fidl;l=27)*
 
 <p>A method for a client to receive touch events and respond in a global
 gesture disambiguation protocol.</p>
@@ -172,7 +172,7 @@ unfortunately does not admit an idiomatic matching of response to event.</p>
 ## **STRUCTS**
 
 ### MouseEventStreamInfo {#MouseEventStreamInfo}
-*Defined in [fuchsia.ui.pointer/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/mouse.fidl;l=139)*
+*Defined in [fuchsia.ui.pointer/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/mouse.fidl;l=140)*
 
 <p>The status of a mouse event stream, sent from server to client.</p>
 <p>Invariant: a client's mouse events are bracketed by
@@ -203,7 +203,7 @@ instead of a property of the mouse device.</p>
 </table>
 
 ### Rectangle {#Rectangle}
-*Defined in [fuchsia.ui.pointer/view.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/view.fidl;l=17)*
+*Defined in [fuchsia.ui.pointer/view.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/view.fidl;l=18)*
 
 <p>An axis-aligned rectangle. It is defined by its minimal and maximal extents
 in a coordinate system.</p>
@@ -238,7 +238,7 @@ coordinates.</li>
 </table>
 
 ### TouchInteractionId {#TouchInteractionId}
-*Defined in [fuchsia.ui.pointer/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/touch.fidl;l=147)*
+*Defined in [fuchsia.ui.pointer/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/touch.fidl;l=148)*
 
 <p>A unique identifier for a &quot;interaction&quot; of touch events in an event stream.
 Touch events are observed as a succession of interactions, as fingers engage
@@ -291,7 +291,7 @@ most one open interaction at a time.</p>
 </table>
 
 ### TouchInteractionResult {#TouchInteractionResult}
-*Defined in [fuchsia.ui.pointer/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/touch.fidl;l=177)*
+*Defined in [fuchsia.ui.pointer/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/touch.fidl;l=178)*
 
 <p>The result of gesture disambiguation for a interaction of touch events, sent
 from server to client.</p>
@@ -318,7 +318,7 @@ from server to client.</p>
 </table>
 
 ### ViewParameters {#ViewParameters}
-*Defined in [fuchsia.ui.pointer/view.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/view.fidl;l=39)*
+*Defined in [fuchsia.ui.pointer/view.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/view.fidl;l=40)*
 
 <p>The parameters of the associated view and viewport, sufficient to correctly
 interpret the position and scale of pointer events dispatched to this view.</p>
@@ -373,7 +373,7 @@ coordinate system to its position in the view's coordinate system.</p>
 ### EventPhase {#EventPhase}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.pointer/state.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/state.fidl;l=37)*
+*Defined in [fuchsia.ui.pointer/state.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/state.fidl;l=38)*
 
 <p>The possible states of a pointer event. These phases of events in a stream
 follow a state machine that starts with the <code>ADD</code> phase, followed by zero or
@@ -428,7 +428,7 @@ talk about a stream or interaction interchangeably.</p>
 ### MouseViewStatus {#MouseViewStatus}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.pointer/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/mouse.fidl;l=148)*
+*Defined in [fuchsia.ui.pointer/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/mouse.fidl;l=149)*
 
 <p>A description of mouse event stream's relationship to this view.</p>
 
@@ -449,7 +449,7 @@ Type: <code>uint32</code>
 ### TouchInteractionStatus {#TouchInteractionStatus}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.pointer/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/touch.fidl;l=186)*
+*Defined in [fuchsia.ui.pointer/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/touch.fidl;l=187)*
 
 <p>A description of the interaction's relationship to this client.</p>
 
@@ -470,7 +470,7 @@ Type: <code>uint32</code>
 ### TouchResponseType {#TouchResponseType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.pointer/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/touch.fidl;l=214)*
+*Defined in [fuchsia.ui.pointer/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/touch.fidl;l=215)*
 
 <p>The possible interaction dispositions that a client can respond with to a
 given |TouchPointerSample|. Used as part of a gesture disambiguation scheme.</p>
@@ -562,7 +562,7 @@ priority over lower-priority &quot;yes&quot; claims.</p>
 ### MouseDeviceInfo {#MouseDeviceInfo}
 
 
-*Defined in [fuchsia.ui.pointer/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/mouse.fidl;l=92)*
+*Defined in [fuchsia.ui.pointer/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/mouse.fidl;l=93)*
 
 <p>Information about a device that issues a mouse event stream.</p>
 
@@ -607,7 +607,7 @@ Required.</p>
 ### MouseEvent {#MouseEvent}
 
 
-*Defined in [fuchsia.ui.pointer/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/mouse.fidl;l=56)*
+*Defined in [fuchsia.ui.pointer/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/mouse.fidl;l=57)*
 
 <p>The self-sufficient, self-consistent collection of pointer-related data,
 sent from server to client.</p>
@@ -688,7 +688,7 @@ component boundaries or abstraction layers.</p>
 ### MousePointerSample {#MousePointerSample}
 
 
-*Defined in [fuchsia.ui.pointer/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/mouse.fidl;l=108)*
+*Defined in [fuchsia.ui.pointer/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/mouse.fidl;l=109)*
 
 <p>A description of each sampled data point in a mouse event stream.</p>
 
@@ -751,7 +751,7 @@ Required.</p>
 ### TouchDeviceInfo {#TouchDeviceInfo}
 
 
-*Defined in [fuchsia.ui.pointer/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/touch.fidl;l=119)*
+*Defined in [fuchsia.ui.pointer/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/touch.fidl;l=120)*
 
 <p>Information about a device that issues touch event streams.</p>
 
@@ -774,7 +774,7 @@ Required.</p>
 ### TouchEvent {#TouchEvent}
 
 
-*Defined in [fuchsia.ui.pointer/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/touch.fidl;l=88)*
+*Defined in [fuchsia.ui.pointer/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/touch.fidl;l=89)*
 
 <p>The self-sufficient, self-consistent collection of pointer-related data,
 sent from server to client.</p>
@@ -853,7 +853,7 @@ component boundaries or abstraction layers.</p>
 ### TouchPointerSample {#TouchPointerSample}
 
 
-*Defined in [fuchsia.ui.pointer/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/touch.fidl;l=164)*
+*Defined in [fuchsia.ui.pointer/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/touch.fidl;l=165)*
 
 <p>A description of each sampled data point in a touch event stream.
 All fields are required.</p>
@@ -890,7 +890,7 @@ All fields are required.</p>
 ### TouchResponse {#TouchResponse}
 
 
-*Defined in [fuchsia.ui.pointer/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/touch.fidl;l=198)*
+*Defined in [fuchsia.ui.pointer/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/touch.fidl;l=199)*
 
 <p>A feedback event per |Event|, sent from client to server.</p>
 <p>Only |TouchPointerSample| requires a |TouchResponseType|; for other events,
@@ -929,7 +929,7 @@ component boundaries or abstraction layers.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MOUSE_MAX_EVENT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/mouse.fidl;l=10">MOUSE_MAX_EVENT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/mouse.fidl;l=11">MOUSE_MAX_EVENT</a></td>
             <td>
                     <code>128</code>
                 </td>
@@ -937,7 +937,7 @@ component boundaries or abstraction layers.</p>
             <td></td>
         </tr>
     <tr id="TOUCH_MAX_EVENT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/touch.fidl;l=9">TOUCH_MAX_EVENT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/touch.fidl;l=10">TOUCH_MAX_EVENT</a></td>
             <td>
                     <code>128</code>
                 </td>
@@ -953,7 +953,7 @@ component boundaries or abstraction layers.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Mat3">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/view.fidl;l=9">Mat3</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/view.fidl;l=10">Mat3</a></td>
             <td>
                 <code>array</code>[<code>9</code>]</td>
             <td><p>A floating-point 3x3 matrix.</p>
@@ -962,7 +962,7 @@ component boundaries or abstraction layers.</p>
 </ul>
 </td>
         </tr><tr id="Point2">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/view.fidl;l=13">Point2</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/view.fidl;l=14">Point2</a></td>
             <td>
                 <code>array</code>[<code>2</code>]</td>
             <td><p>A floating-point two-dimensional point.</p>

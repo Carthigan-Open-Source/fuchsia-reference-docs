@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Listener {#Listener}
-*Defined in [fuchsia.accessibility.gesture/gesture_listener.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.gesture/gesture_listener.fidl;l=38)*
+*Defined in [fuchsia.accessibility.gesture/gesture_listener.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.gesture/gesture_listener.fidl;l=39)*
 
 <p>An interface to listen for accessibility gestures.</p>
 <p>Accessibility services offer a set of gestures defined in Type above, which
@@ -59,7 +59,7 @@ necessary to describe the result of the action.</p>
         </tr></table>
 
 ## ListenerRegistry {#ListenerRegistry}
-*Defined in [fuchsia.accessibility.gesture/gesture_listener.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.gesture/gesture_listener.fidl;l=52)*
+*Defined in [fuchsia.accessibility.gesture/gesture_listener.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.gesture/gesture_listener.fidl;l=53)*
 
 <p>An interface for registering a listener of accessibility gestures.</p>
 
@@ -100,7 +100,7 @@ epitaph.</p>
 ### Type {#Type}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.accessibility.gesture/gesture_listener.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.gesture/gesture_listener.fidl;l=14)*
+*Defined in [fuchsia.accessibility.gesture/gesture_listener.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.gesture/gesture_listener.fidl;l=15)*
 
 <p>Gestures types that accessibility offers to a UI component for listening.</p>
 
@@ -140,7 +140,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_UTTERANCE_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.gesture/gesture_listener.fidl;l=11">MAX_UTTERANCE_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.accessibility.gesture/gesture_listener.fidl;l=12">MAX_UTTERANCE_SIZE</a></td>
             <td>
                     <code>16384</code>
                 </td>

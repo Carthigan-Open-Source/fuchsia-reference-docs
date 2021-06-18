@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Device {#Device}
-*Defined in [fuchsia.hardware.midi/midi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.midi/midi.fidl;l=19)*
+*Defined in [fuchsia.hardware.midi/midi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.midi/midi.fidl;l=20)*
 
 
 ### GetInfo {#Device.GetInfo}
@@ -81,7 +81,7 @@ is_sink.</p>
 ## **STRUCTS**
 
 ### Device_Read_Response {#Device_Read_Response}
-*Defined in [fuchsia.hardware.midi/midi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.midi/midi.fidl;l=25)*
+*Defined in [fuchsia.hardware.midi/midi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.midi/midi.fidl;l=26)*
 
 
 
@@ -97,7 +97,7 @@ is_sink.</p>
 </table>
 
 ### Device_Write_Response {#Device_Write_Response}
-*Defined in [fuchsia.hardware.midi/midi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.midi/midi.fidl;l=29)*
+*Defined in [fuchsia.hardware.midi/midi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.midi/midi.fidl;l=30)*
 
 
 
@@ -106,7 +106,7 @@ is_sink.</p>
 </table>
 
 ### Info {#Info}
-*Defined in [fuchsia.hardware.midi/midi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.midi/midi.fidl;l=10)*
+*Defined in [fuchsia.hardware.midi/midi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.midi/midi.fidl;l=11)*
 
 <p>Describes what type of MIDI device an implementation of Device represents</p>
 
@@ -140,7 +140,7 @@ is_sink.</p>
 ## **UNIONS**
 
 ### Device_Read_Result {#Device_Read_Result}
-*Defined in [fuchsia.hardware.midi/midi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.midi/midi.fidl;l=25)*
+*Defined in [fuchsia.hardware.midi/midi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.midi/midi.fidl;l=26)*
 
 
 <table>
@@ -159,7 +159,7 @@ is_sink.</p>
         </tr></table>
 
 ### Device_Write_Result {#Device_Write_Result}
-*Defined in [fuchsia.hardware.midi/midi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.midi/midi.fidl;l=29)*
+*Defined in [fuchsia.hardware.midi/midi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.midi/midi.fidl;l=30)*
 
 
 <table>
@@ -185,7 +185,7 @@ is_sink.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="READ_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.midi/midi.fidl;l=17">READ_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.midi/midi.fidl;l=18">READ_SIZE</a></td>
             <td>
                     <code>3</code>
                 </td>

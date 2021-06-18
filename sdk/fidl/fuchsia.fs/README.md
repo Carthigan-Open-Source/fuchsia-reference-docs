@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Admin {#Admin}
-*Defined in [fuchsia.fs/admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fs/admin.fidl;l=11)*
+*Defined in [fuchsia.fs/admin.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fs/admin.fidl;l=12)*
 
 <p>Administration functionality for filesystems.</p>
 
@@ -48,7 +48,7 @@ closes this channel.</p>
     </table>
 
 ## Query {#Query}
-*Defined in [fuchsia.fs/query.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fs/query.fidl;l=13)*
+*Defined in [fuchsia.fs/query.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fs/query.fidl;l=14)*
 
 <p><code>Query</code> exposes objective filesystem information independent of specific
 files and directories.</p>
@@ -116,7 +116,7 @@ representing a connection to that node.</p>
 ## **STRUCTS**
 
 ### Query_GetInfo_Response {#Query_GetInfo_Response}
-*Defined in [fuchsia.fs/query.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fs/query.fidl;l=20)*
+*Defined in [fuchsia.fs/query.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fs/query.fidl;l=21)*
 
 
 
@@ -138,7 +138,7 @@ representing a connection to that node.</p>
 ### FsType {#FsType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.fs/query.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fs/query.fidl;l=113)*
+*Defined in [fuchsia.fs/query.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fs/query.fidl;l=114)*
 
 <p>The type of the filesystem.</p>
 <p>This enum should be flexible, to accommodate future additions.</p>
@@ -174,7 +174,7 @@ Type: <code>uint32</code>
 ### FilesystemInfo {#FilesystemInfo}
 
 
-*Defined in [fuchsia.fs/query.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fs/query.fidl;l=31)*
+*Defined in [fuchsia.fs/query.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fs/query.fidl;l=32)*
 
 <p>Information about a filesystem.</p>
 <p>If a particular field is not applicable or not supported, implementations
@@ -281,7 +281,7 @@ volume manager. Note that this value may change in the mean time.</p>
 ## **UNIONS**
 
 ### Query_GetInfo_Result {#Query_GetInfo_Result}
-*Defined in [fuchsia.fs/query.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fs/query.fidl;l=20)*
+*Defined in [fuchsia.fs/query.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fs/query.fidl;l=21)*
 
 
 <table>
@@ -306,7 +306,7 @@ volume manager. Note that this value may change in the mean time.</p>
 ### FilesystemInfoQuery {#FilesystemInfoQuery}
 Type: <code>uint64</code>
 
-*Defined in [fuchsia.fs/query.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fs/query.fidl;l=72)*
+*Defined in [fuchsia.fs/query.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fs/query.fidl;l=73)*
 
 <p>When calling <a class='link' href='#Query.GetInfo'>Query.GetInfo</a>, set the corresponding bit to one
 to query a particular field.
@@ -377,7 +377,7 @@ The elements here correspond one-to-one with <a class='link' href='#FilesystemIn
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_FS_NAME_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fs/query.fidl;l=108">MAX_FS_NAME_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.fs/query.fidl;l=109">MAX_FS_NAME_LENGTH</a></td>
             <td>
                     <code>32</code>
                 </td>

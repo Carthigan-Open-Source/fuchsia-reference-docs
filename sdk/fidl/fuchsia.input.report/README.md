@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## InputDevice {#InputDevice}
-*Defined in [fuchsia.input.report/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/device.fidl;l=29)*
+*Defined in [fuchsia.input.report/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/device.fidl;l=30)*
 
 <p>An <code>InputDevice</code> driver represents a single physical input device.
 The InputDevice maintains an internal FIFO of <code>MAX_DEVICE_REPORT_COUNT</code>
@@ -125,7 +125,7 @@ the device's features.</p>
         </tr></table>
 
 ## InputReportsReader {#InputReportsReader}
-*Defined in [fuchsia.input.report/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/device.fidl;l=15)*
+*Defined in [fuchsia.input.report/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/device.fidl;l=16)*
 
 <p>Each <code>InputReportsReader</code> has its own FIFO of InputReports that it maintains.
 When ReadInputReports is called it drains the InputReports FIFO.
@@ -161,7 +161,7 @@ again will return ZX_ERR_ALREADY_BOUND.</p>
 ## **STRUCTS**
 
 ### Axis {#Axis}
-*Defined in [fuchsia.input.report/units.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/units.fidl;l=68)*
+*Defined in [fuchsia.input.report/units.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/units.fidl;l=69)*
 
 <p>An <code>Axis</code> is defined as a <code>range</code> and a <code>unit</code>.</p>
 
@@ -185,7 +185,7 @@ again will return ZX_ERR_ALREADY_BOUND.</p>
 </table>
 
 ### DeviceInfo {#DeviceInfo}
-*Defined in [fuchsia.input.report/descriptor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/descriptor.fidl;l=13)*
+*Defined in [fuchsia.input.report/descriptor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/descriptor.fidl;l=14)*
 
 <p>DeviceInfo provides more information about the device and lets a client
 distinguish between devices (e.g between two touchscreens that come from
@@ -221,7 +221,7 @@ assign sensible ids.</p>
 </table>
 
 ### InputDevice_GetFeatureReport_Response {#InputDevice_GetFeatureReport_Response}
-*Defined in [fuchsia.input.report/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/device.fidl;l=43)*
+*Defined in [fuchsia.input.report/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/device.fidl;l=44)*
 
 
 
@@ -237,7 +237,7 @@ assign sensible ids.</p>
 </table>
 
 ### InputDevice_SendOutputReport_Response {#InputDevice_SendOutputReport_Response}
-*Defined in [fuchsia.input.report/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/device.fidl;l=39)*
+*Defined in [fuchsia.input.report/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/device.fidl;l=40)*
 
 
 
@@ -246,7 +246,7 @@ assign sensible ids.</p>
 </table>
 
 ### InputDevice_SetFeatureReport_Response {#InputDevice_SetFeatureReport_Response}
-*Defined in [fuchsia.input.report/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/device.fidl;l=47)*
+*Defined in [fuchsia.input.report/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/device.fidl;l=48)*
 
 
 
@@ -255,7 +255,7 @@ assign sensible ids.</p>
 </table>
 
 ### InputReportsReader_ReadInputReports_Response {#InputReportsReader_ReadInputReports_Response}
-*Defined in [fuchsia.input.report/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/device.fidl;l=21)*
+*Defined in [fuchsia.input.report/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/device.fidl;l=22)*
 
 
 
@@ -271,7 +271,7 @@ assign sensible ids.</p>
 </table>
 
 ### Range {#Range}
-*Defined in [fuchsia.input.report/units.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/units.fidl;l=62)*
+*Defined in [fuchsia.input.report/units.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/units.fidl;l=63)*
 
 <p>Describe a <code>Range</code> of values.</p>
 
@@ -295,7 +295,7 @@ assign sensible ids.</p>
 </table>
 
 ### SensorAxis {#SensorAxis}
-*Defined in [fuchsia.input.report/sensor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/sensor.fidl;l=44)*
+*Defined in [fuchsia.input.report/sensor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/sensor.fidl;l=45)*
 
 <p>A <code>SensorAxis</code> is a normal <code>Axis</code> with an additional <code>SensorType</code> to describe what the
 axis is measuring.</p>
@@ -320,7 +320,7 @@ axis is measuring.</p>
 </table>
 
 ### Unit {#Unit}
-*Defined in [fuchsia.input.report/units.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/units.fidl;l=56)*
+*Defined in [fuchsia.input.report/units.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/units.fidl;l=57)*
 
 <p>Describes a given unit by giving the unit and the unit's exponent.
 E.g: Nanometers would have type METERS and exponent -9.</p>
@@ -351,7 +351,7 @@ E.g: Nanometers would have type METERS and exponent -9.</p>
 ### ConsumerControlButton {#ConsumerControlButton}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.input.report/consumer_control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/consumer_control.fidl;l=13)*
+*Defined in [fuchsia.input.report/consumer_control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/consumer_control.fidl;l=14)*
 
 <p>These ControlButtons represent on/off buttons whose purpose is to change
 the host's configuration.</p>
@@ -398,7 +398,7 @@ the host's configuration.</p>
 ### LedType {#LedType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.input.report/led.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/led.fidl;l=11)*
+*Defined in [fuchsia.input.report/led.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/led.fidl;l=12)*
 
 <p>An LedType represents an LED on a device that can be turned on or off.
 When applicable, the definition of each LED is derived from one of the
@@ -444,7 +444,7 @@ Corresponds to USB HID page 0x0008 usage 0x0005</p>
 ### SensorReportingState {#SensorReportingState}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.input.report/sensor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/sensor.fidl;l=58)*
+*Defined in [fuchsia.input.report/sensor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/sensor.fidl;l=59)*
 
 <p><code>SensorReportingState</code> determines when a sensor will send reports.</p>
 
@@ -471,7 +471,7 @@ frequency can be set by <code>report_interval</code>.</p>
 ### SensorType {#SensorType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.input.report/sensor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/sensor.fidl;l=13)*
+*Defined in [fuchsia.input.report/sensor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/sensor.fidl;l=14)*
 
 <p>Each sensor value has a corresponding SensorType, which explains what the
 value is measuring in the world.</p>
@@ -548,7 +548,7 @@ value is measuring in the world.</p>
 ### TouchType {#TouchType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.input.report/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/touch.fidl;l=13)*
+*Defined in [fuchsia.input.report/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/touch.fidl;l=14)*
 
 <p>The device type from which the touch originated.</p>
 
@@ -569,7 +569,7 @@ Type: <code>uint32</code>
 ### UnitType {#UnitType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.input.report/units.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/units.fidl;l=13)*
+*Defined in [fuchsia.input.report/units.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/units.fidl;l=14)*
 
 <p>This provides an easy, standardized way to specify units. New units can
 be added as needed. Each UnitType should be named after a specific unit that
@@ -648,7 +648,7 @@ System of Units).</p>
 ### VendorGoogleProductId {#VendorGoogleProductId}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.input.report/device_ids.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/device_ids.fidl;l=20)*
+*Defined in [fuchsia.input.report/device_ids.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/device_ids.fidl;l=21)*
 
 <p>Below are ProductIds which represents which product this Input device represents. If the
 Input device is a HID device, the ProductId maps directly to the HID
@@ -671,7 +671,7 @@ will be greater than 0xFFFF, which is the max HID ProductId.</p>
 ### VendorId {#VendorId}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.input.report/device_ids.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/device_ids.fidl;l=11)*
+*Defined in [fuchsia.input.report/device_ids.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/device_ids.fidl;l=12)*
 
 <p>The VendorId represents the vendor that created this Input device. If the
 Input device is a HID device, the VendorId maps directly to the HID
@@ -694,7 +694,7 @@ will be greater than 0xFFFF, which is the max HID VendorId.</p>
 ### ConsumerControlDescriptor {#ConsumerControlDescriptor}
 
 
-*Defined in [fuchsia.input.report/consumer_control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/consumer_control.fidl;l=46)*
+*Defined in [fuchsia.input.report/consumer_control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/consumer_control.fidl;l=47)*
 
 <p>A Fuchsia ConsumerControl represents a device thats purpose is to change
 values on the host. Typical controls are Volume, Power, Media Playback.
@@ -715,7 +715,7 @@ values on the host. Typical controls are Volume, Power, Media Playback.
 ### ConsumerControlInputDescriptor {#ConsumerControlInputDescriptor}
 
 
-*Defined in [fuchsia.input.report/consumer_control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/consumer_control.fidl;l=38)*
+*Defined in [fuchsia.input.report/consumer_control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/consumer_control.fidl;l=39)*
 
 <p>Describes the format of the input report that will be sent from the
 ConsumerControl device to the host.</p>
@@ -736,7 +736,7 @@ ConsumerControl device to the host.</p>
 ### ConsumerControlInputReport {#ConsumerControlInputReport}
 
 
-*Defined in [fuchsia.input.report/consumer_control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/consumer_control.fidl;l=51)*
+*Defined in [fuchsia.input.report/consumer_control.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/consumer_control.fidl;l=52)*
 
 <p>A single report created by a ConsumerControl device.</p>
 
@@ -756,7 +756,7 @@ ConsumerControl device to the host.</p>
 ### ContactInputDescriptor {#ContactInputDescriptor}
 
 
-*Defined in [fuchsia.input.report/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/touch.fidl;l=21)*
+*Defined in [fuchsia.input.report/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/touch.fidl;l=22)*
 
 <p><code>ContactInputDescriptor</code> describes the fields associated with a touch on a touch device.</p>
 
@@ -808,7 +808,7 @@ ConsumerControl device to the host.</p>
 ### ContactInputReport {#ContactInputReport}
 
 
-*Defined in [fuchsia.input.report/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/touch.fidl;l=60)*
+*Defined in [fuchsia.input.report/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/touch.fidl;l=61)*
 
 <p><code>ContactInputReport</code> describes one touch on a touch device.</p>
 
@@ -874,7 +874,7 @@ and they should be in the same units as <code>position_x</code> and <code>positi
 ### DeviceDescriptor {#DeviceDescriptor}
 
 
-*Defined in [fuchsia.input.report/descriptor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/descriptor.fidl;l=22)*
+*Defined in [fuchsia.input.report/descriptor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/descriptor.fidl;l=23)*
 
 <p><code>DeviceDescriptor</code> describes a physical input device. Some physical devices may
 send multiple types of reports (E.g: a physical touchscreen can send touch and
@@ -938,7 +938,7 @@ device.</p>
 ### FeatureReport {#FeatureReport}
 
 
-*Defined in [fuchsia.input.report/report.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/report.fidl;l=40)*
+*Defined in [fuchsia.input.report/report.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/report.fidl;l=41)*
 
 <p>A single report containing the feature information for an input device.
 Feature reports obtained from the device show the current state of the
@@ -960,7 +960,7 @@ state.</p>
 ### InputReport {#InputReport}
 
 
-*Defined in [fuchsia.input.report/report.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/report.fidl;l=10)*
+*Defined in [fuchsia.input.report/report.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/report.fidl;l=11)*
 
 <p><code>InputReport</code> is a single report that is created by an input device.</p>
 
@@ -1029,7 +1029,7 @@ ConsumerControl device.</p>
 ### KeyboardDescriptor {#KeyboardDescriptor}
 
 
-*Defined in [fuchsia.input.report/keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/keyboard.fidl;l=32)*
+*Defined in [fuchsia.input.report/keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/keyboard.fidl;l=33)*
 
 <p>The capabilities of a keyboard device.</p>
 
@@ -1055,7 +1055,7 @@ ConsumerControl device.</p>
 ### KeyboardInputDescriptor {#KeyboardInputDescriptor}
 
 
-*Defined in [fuchsia.input.report/keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/keyboard.fidl;l=17)*
+*Defined in [fuchsia.input.report/keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/keyboard.fidl;l=18)*
 
 <p>Describes the format of the input report that will be sent from the keyboard
 to the device.</p>
@@ -1083,7 +1083,7 @@ to the device.</p>
 ### KeyboardInputReport {#KeyboardInputReport}
 
 
-*Defined in [fuchsia.input.report/keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/keyboard.fidl;l=38)*
+*Defined in [fuchsia.input.report/keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/keyboard.fidl;l=39)*
 
 <p>A single report created by a keyboard device.</p>
 
@@ -1110,7 +1110,7 @@ to the device.</p>
 ### KeyboardOutputDescriptor {#KeyboardOutputDescriptor}
 
 
-*Defined in [fuchsia.input.report/keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/keyboard.fidl;l=26)*
+*Defined in [fuchsia.input.report/keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/keyboard.fidl;l=27)*
 
 <p>Describes the format of the output report that can be sent to the keyboard..</p>
 
@@ -1130,7 +1130,7 @@ to the device.</p>
 ### KeyboardOutputReport {#KeyboardOutputReport}
 
 
-*Defined in [fuchsia.input.report/keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/keyboard.fidl;l=47)*
+*Defined in [fuchsia.input.report/keyboard.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/keyboard.fidl;l=48)*
 
 <p>A single report containing output information for a keyboard.</p>
 
@@ -1151,7 +1151,7 @@ turned off.</p>
 ### MouseDescriptor {#MouseDescriptor}
 
 
-*Defined in [fuchsia.input.report/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/mouse.fidl;l=39)*
+*Defined in [fuchsia.input.report/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/mouse.fidl;l=40)*
 
 <p>The capabilities of a mouse device.</p>
 
@@ -1170,7 +1170,7 @@ turned off.</p>
 ### MouseInputDescriptor {#MouseInputDescriptor}
 
 
-*Defined in [fuchsia.input.report/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/mouse.fidl;l=13)*
+*Defined in [fuchsia.input.report/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/mouse.fidl;l=14)*
 
 <p>Describes the format of the input report that will be sent from the mouse
 to the device.</p>
@@ -1241,7 +1241,7 @@ The main use of position is from virtual mice like over VNC.</p>
 ### MouseInputReport {#MouseInputReport}
 
 
-*Defined in [fuchsia.input.report/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/mouse.fidl;l=47)*
+*Defined in [fuchsia.input.report/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/mouse.fidl;l=48)*
 
 <p><code>MouseReport</code> gives the relative movement of the mouse and currently
 pressed buttons. Relative means the movement seen between the previous
@@ -1314,7 +1314,7 @@ The main use of position is from virtual mice like over VNC.</p>
 ### OutputDescriptor {#OutputDescriptor}
 
 
-*Defined in [fuchsia.input.report/descriptor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/descriptor.fidl;l=47)*
+*Defined in [fuchsia.input.report/descriptor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/descriptor.fidl;l=48)*
 
 <p>Describes the output reports that a physical input device will accept.
 Output information typically represents device output to the user
@@ -1335,7 +1335,7 @@ Output information typically represents device output to the user
 ### OutputReport {#OutputReport}
 
 
-*Defined in [fuchsia.input.report/report.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/report.fidl;l=32)*
+*Defined in [fuchsia.input.report/report.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/report.fidl;l=33)*
 
 <p>A single report containing output information for an input device.
 Output information typically represents device output to the user
@@ -1356,7 +1356,7 @@ Output information typically represents device output to the user
 ### SensorDescriptor {#SensorDescriptor}
 
 
-*Defined in [fuchsia.input.report/sensor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/sensor.fidl;l=86)*
+*Defined in [fuchsia.input.report/sensor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/sensor.fidl;l=87)*
 
 <p>The capabilities of a sensor device.</p>
 
@@ -1382,7 +1382,7 @@ Output information typically represents device output to the user
 ### SensorFeatureDescriptor {#SensorFeatureDescriptor}
 
 
-*Defined in [fuchsia.input.report/sensor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/sensor.fidl;l=70)*
+*Defined in [fuchsia.input.report/sensor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/sensor.fidl;l=71)*
 
 <p>Describes the format of the sensor's feature report. Feature reports can be
 requested from the sensor, or sent to the sensor.</p>
@@ -1437,7 +1437,7 @@ SensorReportingState.</p>
 ### SensorFeatureReport {#SensorFeatureReport}
 
 
-*Defined in [fuchsia.input.report/sensor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/sensor.fidl;l=102)*
+*Defined in [fuchsia.input.report/sensor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/sensor.fidl;l=103)*
 
 <p>A SensorFeatureReport describes the features of a given sensor. If a
 FeatureReport is sent to the Input Device it sets the configuration of the device.
@@ -1495,7 +1495,7 @@ the order of the descriptor's <code>threshold_low</code> vector.</p>
 ### SensorInputDescriptor {#SensorInputDescriptor}
 
 
-*Defined in [fuchsia.input.report/sensor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/sensor.fidl;l=51)*
+*Defined in [fuchsia.input.report/sensor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/sensor.fidl;l=52)*
 
 <p>Describes the format of the input report that will be sent from the sensor
 to the device.</p>
@@ -1517,7 +1517,7 @@ These will directly correspond to the values in <code>SensorReport</code>.</p>
 ### SensorInputReport {#SensorInputReport}
 
 
-*Defined in [fuchsia.input.report/sensor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/sensor.fidl;l=92)*
+*Defined in [fuchsia.input.report/sensor.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/sensor.fidl;l=93)*
 
 <p><code>SensorReport</code> gives the values measured by a sensor at a given point in time.</p>
 
@@ -1538,7 +1538,7 @@ the values in <code>SensorDescriptor</code>.</p>
 ### TouchDescriptor {#TouchDescriptor}
 
 
-*Defined in [fuchsia.input.report/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/touch.fidl;l=55)*
+*Defined in [fuchsia.input.report/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/touch.fidl;l=56)*
 
 <p>The capabilities of a touch device.</p>
 
@@ -1557,7 +1557,7 @@ the values in <code>SensorDescriptor</code>.</p>
 ### TouchInputDescriptor {#TouchInputDescriptor}
 
 
-*Defined in [fuchsia.input.report/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/touch.fidl;l=40)*
+*Defined in [fuchsia.input.report/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/touch.fidl;l=41)*
 
 <p>Describes the format of the input report that will be sent from the keyboard
 to the device.</p>
@@ -1602,7 +1602,7 @@ to the device.</p>
 ### TouchInputReport {#TouchInputReport}
 
 
-*Defined in [fuchsia.input.report/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/touch.fidl;l=87)*
+*Defined in [fuchsia.input.report/touch.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/touch.fidl;l=88)*
 
 <p><code>TouchInputReport</code> describes the current contacts recorded by the touchscreen.</p>
 
@@ -1632,7 +1632,7 @@ to the device.</p>
 ## **UNIONS**
 
 ### InputDevice_GetFeatureReport_Result {#InputDevice_GetFeatureReport_Result}
-*Defined in [fuchsia.input.report/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/device.fidl;l=43)*
+*Defined in [fuchsia.input.report/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/device.fidl;l=44)*
 
 
 <table>
@@ -1651,7 +1651,7 @@ to the device.</p>
         </tr></table>
 
 ### InputDevice_SendOutputReport_Result {#InputDevice_SendOutputReport_Result}
-*Defined in [fuchsia.input.report/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/device.fidl;l=39)*
+*Defined in [fuchsia.input.report/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/device.fidl;l=40)*
 
 
 <table>
@@ -1670,7 +1670,7 @@ to the device.</p>
         </tr></table>
 
 ### InputDevice_SetFeatureReport_Result {#InputDevice_SetFeatureReport_Result}
-*Defined in [fuchsia.input.report/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/device.fidl;l=47)*
+*Defined in [fuchsia.input.report/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/device.fidl;l=48)*
 
 
 <table>
@@ -1689,7 +1689,7 @@ to the device.</p>
         </tr></table>
 
 ### InputReportsReader_ReadInputReports_Result {#InputReportsReader_ReadInputReports_Result}
-*Defined in [fuchsia.input.report/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/device.fidl;l=21)*
+*Defined in [fuchsia.input.report/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/device.fidl;l=22)*
 
 
 <table>
@@ -1715,7 +1715,7 @@ to the device.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="CONSUMER_CONTROL_MAX_NUM_BUTTONS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/consumer_control.fidl;l=9">CONSUMER_CONTROL_MAX_NUM_BUTTONS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/consumer_control.fidl;l=10">CONSUMER_CONTROL_MAX_NUM_BUTTONS</a></td>
             <td>
                     <code>255</code>
                 </td>
@@ -1725,7 +1725,7 @@ if we ever see a device with more objects than can be represented.</p>
 </td>
         </tr>
     <tr id="KEYBOARD_MAX_NUM_KEYS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/keyboard.fidl;l=11">KEYBOARD_MAX_NUM_KEYS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/keyboard.fidl;l=12">KEYBOARD_MAX_NUM_KEYS</a></td>
             <td>
                     <code>256</code>
                 </td>
@@ -1735,7 +1735,7 @@ if we ever see keyboards with more objects than can be represented.</p>
 </td>
         </tr>
     <tr id="KEYBOARD_MAX_NUM_LEDS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/keyboard.fidl;l=12">KEYBOARD_MAX_NUM_LEDS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/keyboard.fidl;l=13">KEYBOARD_MAX_NUM_LEDS</a></td>
             <td>
                     <code>256</code>
                 </td>
@@ -1743,7 +1743,7 @@ if we ever see keyboards with more objects than can be represented.</p>
             <td></td>
         </tr>
     <tr id="KEYBOARD_MAX_PRESSED_KEYS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/keyboard.fidl;l=13">KEYBOARD_MAX_PRESSED_KEYS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/keyboard.fidl;l=14">KEYBOARD_MAX_PRESSED_KEYS</a></td>
             <td>
                     <code>256</code>
                 </td>
@@ -1751,7 +1751,7 @@ if we ever see keyboards with more objects than can be represented.</p>
             <td></td>
         </tr>
     <tr id="MAX_DEVICE_REPORT_COUNT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/device.fidl;l=9">MAX_DEVICE_REPORT_COUNT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/device.fidl;l=10">MAX_DEVICE_REPORT_COUNT</a></td>
             <td>
                     <code>50</code>
                 </td>
@@ -1759,7 +1759,7 @@ if we ever see keyboards with more objects than can be represented.</p>
             <td></td>
         </tr>
     <tr id="MOUSE_MAX_NUM_BUTTONS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/mouse.fidl;l=9">MOUSE_MAX_NUM_BUTTONS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/mouse.fidl;l=10">MOUSE_MAX_NUM_BUTTONS</a></td>
             <td>
                     <code>32</code>
                 </td>
@@ -1769,7 +1769,7 @@ if we ever see mice with more buttons.</p>
 </td>
         </tr>
     <tr id="SENSOR_MAX_VALUES">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/sensor.fidl;l=9">SENSOR_MAX_VALUES</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/sensor.fidl;l=10">SENSOR_MAX_VALUES</a></td>
             <td>
                     <code>100</code>
                 </td>
@@ -1779,7 +1779,7 @@ if we ever see a sensor with more values.</p>
 </td>
         </tr>
     <tr id="TOUCH_MAX_CONTACTS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/touch.fidl;l=9">TOUCH_MAX_CONTACTS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/touch.fidl;l=10">TOUCH_MAX_CONTACTS</a></td>
             <td>
                     <code>10</code>
                 </td>
@@ -1789,7 +1789,7 @@ we see devices with more than the max amount.</p>
 </td>
         </tr>
     <tr id="TOUCH_MAX_NUM_BUTTONS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/touch.fidl;l=10">TOUCH_MAX_NUM_BUTTONS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.input.report/touch.fidl;l=11">TOUCH_MAX_NUM_BUTTONS</a></td>
             <td>
                     <code>10</code>
                 </td>

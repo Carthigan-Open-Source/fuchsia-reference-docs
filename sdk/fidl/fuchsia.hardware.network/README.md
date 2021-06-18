@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Device {#Device}
-*Defined in [fuchsia.hardware.network/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/device.fidl;l=86)*
+*Defined in [fuchsia.hardware.network/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/device.fidl;l=87)*
 
 <p>A Network Device.</p>
 
@@ -124,7 +124,7 @@ information.</li>
         </tr></table>
 
 ## DeviceInstance {#DeviceInstance}
-*Defined in [fuchsia.hardware.network/instance.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/instance.fidl;l=15)*
+*Defined in [fuchsia.hardware.network/instance.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/instance.fidl;l=16)*
 
 <p>An instance of a network device exposed on devfs.</p>
 
@@ -148,7 +148,7 @@ information.</li>
 
 
 ## MacAddressing {#MacAddressing}
-*Defined in [fuchsia.hardware.network/mac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/mac.fidl;l=21)*
+*Defined in [fuchsia.hardware.network/mac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/mac.fidl;l=22)*
 
 
 ### AddMulticastAddress {#MacAddressing.AddMulticastAddress}
@@ -285,7 +285,7 @@ than the one requested.</li>
         </tr></table>
 
 ## Port {#Port}
-*Defined in [fuchsia.hardware.network/port.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/port.fidl;l=90)*
+*Defined in [fuchsia.hardware.network/port.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/port.fidl;l=91)*
 
 <p>A logical port belonging to a <a class='link' href='#Device'>Device</a>.</p>
 
@@ -387,7 +387,7 @@ new ones.</li>
 
 
 ## PortWatcher {#PortWatcher}
-*Defined in [fuchsia.hardware.network/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/device.fidl;l=117)*
+*Defined in [fuchsia.hardware.network/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/device.fidl;l=118)*
 
 <p>Provides iteration over and updates for ports attached to a device.</p>
 
@@ -423,7 +423,7 @@ condition.</p>
         </tr></table>
 
 ## Session {#Session}
-*Defined in [fuchsia.hardware.network/session.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/session.fidl;l=28)*
+*Defined in [fuchsia.hardware.network/session.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/session.fidl;l=29)*
 
 <p>Represents a session with a Network device.</p>
 <p>A session has a data plane and a control plane. The <code>Session</code> protocol represents the control
@@ -532,7 +532,7 @@ removed from the device, doing so causes <code>ZX_ERR_NOT_FOUND</code> to be ret
         </tr></table>
 
 ## StatusWatcher {#StatusWatcher}
-*Defined in [fuchsia.hardware.network/port.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/port.fidl;l=51)*
+*Defined in [fuchsia.hardware.network/port.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/port.fidl;l=52)*
 
 <p>Provides a way to receive updates on port status changes.</p>
 
@@ -570,7 +570,7 @@ queued status change, depending on how many status changed happened since the la
 ## **STRUCTS**
 
 ### Device_OpenSession_Response {#Device_OpenSession_Response}
-*Defined in [fuchsia.hardware.network/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/device.fidl;l=102)*
+*Defined in [fuchsia.hardware.network/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/device.fidl;l=103)*
 
 
 
@@ -593,7 +593,7 @@ queued status change, depending on how many status changed happened since the la
 </table>
 
 ### Empty {#Empty}
-*Defined in [fuchsia.hardware.network/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/device.fidl;l=134)*
+*Defined in [fuchsia.hardware.network/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/device.fidl;l=135)*
 
 
 
@@ -602,7 +602,7 @@ queued status change, depending on how many status changed happened since the la
 </table>
 
 ### Fifos {#Fifos}
-*Defined in [fuchsia.hardware.network/session.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/session.fidl;l=87)*
+*Defined in [fuchsia.hardware.network/session.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/session.fidl;l=88)*
 
 <p>Data-plane FIFOs.</p>
 
@@ -631,7 +631,7 @@ frames.</p>
 </table>
 
 ### FrameTypeSupport {#FrameTypeSupport}
-*Defined in [fuchsia.hardware.network/frames.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/frames.fidl;l=49)*
+*Defined in [fuchsia.hardware.network/frames.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/frames.fidl;l=50)*
 
 <p>Specifies a frame type and features and supported flags associated with that type.</p>
 <p>This is used by clients to read the supported frames on the tx path for a given
@@ -672,7 +672,7 @@ that do not perform parsing are encouraged to just use the <a class='link' href=
 </table>
 
 ### Session_Attach_Response {#Session_Attach_Response}
-*Defined in [fuchsia.hardware.network/session.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/session.fidl;l=39)*
+*Defined in [fuchsia.hardware.network/session.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/session.fidl;l=40)*
 
 
 
@@ -681,7 +681,7 @@ that do not perform parsing are encouraged to just use the <a class='link' href=
 </table>
 
 ### Session_Detach_Response {#Session_Detach_Response}
-*Defined in [fuchsia.hardware.network/session.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/session.fidl;l=48)*
+*Defined in [fuchsia.hardware.network/session.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/session.fidl;l=49)*
 
 
 
@@ -696,7 +696,7 @@ that do not perform parsing are encouraged to just use the <a class='link' href=
 ### DeviceClass {#DeviceClass}
 Type: <code>uint16</code>
 
-*Defined in [fuchsia.hardware.network/port.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/port.fidl;l=19)*
+*Defined in [fuchsia.hardware.network/port.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/port.fidl;l=20)*
 
 <p>Network device class.</p>
 
@@ -727,7 +727,7 @@ Type: <code>uint16</code>
 ### FrameType {#FrameType}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.network/frames.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/frames.fidl;l=8)*
+*Defined in [fuchsia.hardware.network/frames.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/frames.fidl;l=9)*
 
 <p>Types of frames.</p>
 
@@ -750,7 +750,7 @@ Type: <code>uint8</code>
 ### InfoType {#InfoType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.network/frames.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/frames.fidl;l=62)*
+*Defined in [fuchsia.hardware.network/frames.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/frames.fidl;l=63)*
 
 <p>The type of metadata information appended to a frame.</p>
 
@@ -766,7 +766,7 @@ Type: <code>uint32</code>
 ### MacFilterMode {#MacFilterMode}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.network/mac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/mac.fidl;l=11)*
+*Defined in [fuchsia.hardware.network/mac.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/mac.fidl;l=12)*
 
 <p>The address filtering mode supported by MAC devices.</p>
 
@@ -793,7 +793,7 @@ that are part of the multicast address filter list.</p>
 ### RxAcceleration {#RxAcceleration}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.network/frames.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/frames.fidl;l=71)*
+*Defined in [fuchsia.hardware.network/frames.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/frames.fidl;l=72)*
 
 <p>Available rx acceleration features.</p>
 <p>Features are mapped to the <code>RX_ACCEL_*</code> bits in descriptors by the available values reported in
@@ -826,7 +826,7 @@ Type: <code>uint8</code>
 ### TxAcceleration {#TxAcceleration}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.network/frames.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/frames.fidl;l=86)*
+*Defined in [fuchsia.hardware.network/frames.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/frames.fidl;l=87)*
 
 <p>Available tx acceleration features.</p>
 <p>Features are mapped to the <code>TX_ACCEL_*</code> bits in descriptors by the available values reported in
@@ -863,7 +863,7 @@ Type: <code>uint8</code>
 ### DeviceInfo {#DeviceInfo}
 
 
-*Defined in [fuchsia.hardware.network/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/device.fidl;l=28)*
+*Defined in [fuchsia.hardware.network/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/device.fidl;l=29)*
 
 <p>Network device information.</p>
 
@@ -997,7 +997,7 @@ the <code>TX_ACCEL_n</code> flag.</p>
 ### PortInfo {#PortInfo}
 
 
-*Defined in [fuchsia.hardware.network/port.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/port.fidl;l=67)*
+*Defined in [fuchsia.hardware.network/port.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/port.fidl;l=68)*
 
 <p>Logical port information.</p>
 
@@ -1049,7 +1049,7 @@ frame.</p>
 ### PortStatus {#PortStatus}
 
 
-*Defined in [fuchsia.hardware.network/port.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/port.fidl;l=40)*
+*Defined in [fuchsia.hardware.network/port.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/port.fidl;l=41)*
 
 <p>Dynamic port information.</p>
 
@@ -1079,7 +1079,7 @@ whatever protocols this port supports.</p>
 ### SessionInfo {#SessionInfo}
 
 
-*Defined in [fuchsia.hardware.network/session.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/session.fidl;l=100)*
+*Defined in [fuchsia.hardware.network/session.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/session.fidl;l=101)*
 
 <p>Session configuration.</p>
 
@@ -1150,7 +1150,7 @@ byte offsets in <code>descriptors</code> given a descriptor index passed through
 ## **UNIONS**
 
 ### DevicePortEvent {#DevicePortEvent}
-*Defined in [fuchsia.hardware.network/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/device.fidl;l=140)*
+*Defined in [fuchsia.hardware.network/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/device.fidl;l=141)*
 
 <p>Port creation and destruction events.</p>
 
@@ -1186,7 +1186,7 @@ byte offsets in <code>descriptors</code> given a descriptor index passed through
         </tr></table>
 
 ### Device_OpenSession_Result {#Device_OpenSession_Result}
-*Defined in [fuchsia.hardware.network/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/device.fidl;l=102)*
+*Defined in [fuchsia.hardware.network/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/device.fidl;l=103)*
 
 
 <table>
@@ -1205,7 +1205,7 @@ byte offsets in <code>descriptors</code> given a descriptor index passed through
         </tr></table>
 
 ### Session_Attach_Result {#Session_Attach_Result}
-*Defined in [fuchsia.hardware.network/session.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/session.fidl;l=39)*
+*Defined in [fuchsia.hardware.network/session.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/session.fidl;l=40)*
 
 
 <table>
@@ -1224,7 +1224,7 @@ byte offsets in <code>descriptors</code> given a descriptor index passed through
         </tr></table>
 
 ### Session_Detach_Result {#Session_Detach_Result}
-*Defined in [fuchsia.hardware.network/session.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/session.fidl;l=48)*
+*Defined in [fuchsia.hardware.network/session.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/session.fidl;l=49)*
 
 
 <table>
@@ -1249,7 +1249,7 @@ byte offsets in <code>descriptors</code> given a descriptor index passed through
 ### EthernetFeatures {#EthernetFeatures}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.network/frames.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/frames.fidl;l=21)*
+*Defined in [fuchsia.hardware.network/frames.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/frames.fidl;l=22)*
 
 <p>Ethernet frame sub-types and features.</p>
 
@@ -1288,7 +1288,7 @@ traffic.</p>
 ### RxFlags {#RxFlags}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.network/frames.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/frames.fidl;l=101)*
+*Defined in [fuchsia.hardware.network/frames.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/frames.fidl;l=102)*
 
 <p>Flags set by a Device when handing a buffer to a client on the rx path.</p>
 <p>Set by devices on the <code>inbound_flags</code> field of an rx descriptor.</p>
@@ -1391,7 +1391,7 @@ session.</p>
 ### SessionFlags {#SessionFlags}
 Type: <code>uint16</code>
 
-*Defined in [fuchsia.hardware.network/session.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/session.fidl;l=59)*
+*Defined in [fuchsia.hardware.network/session.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/session.fidl;l=60)*
 
 <p>Additional session options.</p>
 
@@ -1434,7 +1434,7 @@ in contrast, will NEVER receive an rx frame with the <code>RX_VALIDATION_ERROR</
 ### StatusFlags {#StatusFlags}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.network/port.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/port.fidl;l=33)*
+*Defined in [fuchsia.hardware.network/port.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/port.fidl;l=34)*
 
 <p>Port status bits, reported in <a class='link' href='#PortStatus.flags'>PortStatus.flags</a>.</p>
 
@@ -1451,7 +1451,7 @@ frames.</p>
 ### TxFlags {#TxFlags}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.network/frames.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/frames.fidl;l=148)*
+*Defined in [fuchsia.hardware.network/frames.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/frames.fidl;l=149)*
 
 <p>Flags set by a Client when handing a buffer to a client on the tx path.</p>
 <p>Set by Clients on the <code>inbound_flags</code> field of a tx descriptor.</p>
@@ -1530,7 +1530,7 @@ Type: <code>uint32</code>
 ### TxReturnFlags {#TxReturnFlags}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.network/frames.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/frames.fidl;l=174)*
+*Defined in [fuchsia.hardware.network/frames.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/frames.fidl;l=175)*
 
 <p>Flags set by a Device when returning a tx buffer back to a client.</p>
 <p>Set by Devices on the <code>return_flags</code> field of a tx descriptor.</p>
@@ -1567,7 +1567,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="FRAME_FEATURES_RAW">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/frames.fidl;l=18">FRAME_FEATURES_RAW</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/frames.fidl;l=19">FRAME_FEATURES_RAW</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -1578,7 +1578,7 @@ Type: <code>uint32</code>
 </td>
         </tr>
     <tr id="MAX_ACCEL_FLAGS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/device.fidl;l=25">MAX_ACCEL_FLAGS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/device.fidl;l=26">MAX_ACCEL_FLAGS</a></td>
             <td>
                     <code>16</code>
                 </td>
@@ -1592,7 +1592,7 @@ acceleration flags bitfield.</p>
 </td>
         </tr>
     <tr id="MAX_DESCRIPTOR_CHAIN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/frames.fidl;l=59">MAX_DESCRIPTOR_CHAIN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/frames.fidl;l=60">MAX_DESCRIPTOR_CHAIN</a></td>
             <td>
                     <code>4</code>
                 </td>
@@ -1601,7 +1601,7 @@ acceleration flags bitfield.</p>
 </td>
         </tr>
     <tr id="MAX_FRAME_TYPES">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/device.fidl;l=13">MAX_FRAME_TYPES</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/device.fidl;l=14">MAX_FRAME_TYPES</a></td>
             <td>
                     <code>4</code>
                 </td>
@@ -1610,7 +1610,7 @@ acceleration flags bitfield.</p>
 </td>
         </tr>
     <tr id="MAX_PORTS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/port.fidl;l=11">MAX_PORTS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/port.fidl;l=12">MAX_PORTS</a></td>
             <td>
                     <code>32</code>
                 </td>
@@ -1619,7 +1619,7 @@ acceleration flags bitfield.</p>
 </td>
         </tr>
     <tr id="MAX_SESSION_NAME">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/device.fidl;l=16">MAX_SESSION_NAME</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/device.fidl;l=17">MAX_SESSION_NAME</a></td>
             <td>
                     <code>64</code>
                 </td>
@@ -1628,7 +1628,7 @@ acceleration flags bitfield.</p>
 </td>
         </tr>
     <tr id="MAX_STATUS_BUFFER">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/port.fidl;l=8">MAX_STATUS_BUFFER</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/port.fidl;l=9">MAX_STATUS_BUFFER</a></td>
             <td>
                     <code>50</code>
                 </td>
@@ -1645,13 +1645,13 @@ acceleration flags bitfield.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="PortClass">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/port.fidl;l=30">PortClass</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/port.fidl;l=31">PortClass</a></td>
             <td>
                 <code>fuchsia.hardware.network/DeviceClass</code></td>
             <td><p>Network port class.</p>
 </td>
         </tr><tr id="port_id">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/port.fidl;l=14">port_id</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.network/port.fidl;l=15">port_id</a></td>
             <td>
                 <code>uint8</code></td>
             <td><p>The identifier of a port within a device. Always less than <a class='link' href='#MAX_PORTS'>MAX_PORTS</a>.</p>

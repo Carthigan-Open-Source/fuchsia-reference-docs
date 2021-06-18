@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## FocuserRegistry {#FocuserRegistry}
-*Defined in [fuchsia.ui.views.accessibility/accessibility.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.views.accessibility/accessibility.fidl;l=23)*
+*Defined in [fuchsia.ui.views.accessibility/accessibility.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.views.accessibility/accessibility.fidl;l=24)*
 
 <p>A protocol for registering a 'fuchsia.ui.views.Focuser' to be used by an
 accessibility service.</p>

@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Device {#Device}
-*Defined in [fuchsia.hardware.cpu.ctrl/ctrl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.cpu.ctrl/ctrl.fidl;l=24)*
+*Defined in [fuchsia.hardware.cpu.ctrl/ctrl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.cpu.ctrl/ctrl.fidl;l=25)*
 
 
 ### GetLogicalCoreId {#Device.GetLogicalCoreId}
@@ -88,7 +88,7 @@ domain.</p>
 ## **STRUCTS**
 
 ### CpuPerformanceStateInfo {#CpuPerformanceStateInfo}
-*Defined in [fuchsia.hardware.cpu.ctrl/ctrl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.cpu.ctrl/ctrl.fidl;l=16)*
+*Defined in [fuchsia.hardware.cpu.ctrl/ctrl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.cpu.ctrl/ctrl.fidl;l=17)*
 
 <p>A collection of some basic information for a given performance state.</p>
 
@@ -113,7 +113,7 @@ domain.</p>
 </table>
 
 ### Device_GetPerformanceStateInfo_Response {#Device_GetPerformanceStateInfo_Response}
-*Defined in [fuchsia.hardware.cpu.ctrl/ctrl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.cpu.ctrl/ctrl.fidl;l=27)*
+*Defined in [fuchsia.hardware.cpu.ctrl/ctrl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.cpu.ctrl/ctrl.fidl;l=28)*
 
 
 
@@ -137,7 +137,7 @@ domain.</p>
 ## **UNIONS**
 
 ### Device_GetPerformanceStateInfo_Result {#Device_GetPerformanceStateInfo_Result}
-*Defined in [fuchsia.hardware.cpu.ctrl/ctrl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.cpu.ctrl/ctrl.fidl;l=27)*
+*Defined in [fuchsia.hardware.cpu.ctrl/ctrl.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.cpu.ctrl/ctrl.fidl;l=28)*
 
 
 <table>
@@ -163,7 +163,7 @@ domain.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="FREQUENCY_UNKNOWN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.cpu.ctrl/ctrl.fidl;l=12">FREQUENCY_UNKNOWN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.cpu.ctrl/ctrl.fidl;l=13">FREQUENCY_UNKNOWN</a></td>
             <td>
                     <code>-1</code>
                 </td>
@@ -174,7 +174,7 @@ are unknown respectively.</p>
 </td>
         </tr>
     <tr id="VOLTAGE_UNKNOWN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.cpu.ctrl/ctrl.fidl;l=13">VOLTAGE_UNKNOWN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.cpu.ctrl/ctrl.fidl;l=14">VOLTAGE_UNKNOWN</a></td>
             <td>
                     <code>-1</code>
                 </td>

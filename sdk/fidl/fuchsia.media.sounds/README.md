@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Player {#Player}
-*Defined in [fuchsia.media.sounds/sound_player.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.sounds/sound_player.fidl;l=14)*
+*Defined in [fuchsia.media.sounds/sound_player.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.sounds/sound_player.fidl;l=15)*
 
 <p>Allows clients to play fire-and-forget sounds.</p>
 
@@ -155,7 +155,7 @@ or if the sound is not currently playing, this method does nothing. If more than
 ## **STRUCTS**
 
 ### Player_AddSoundFromFile_Response {#Player_AddSoundFromFile_Response}
-*Defined in [fuchsia.media.sounds/sound_player.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.sounds/sound_player.fidl;l=21)*
+*Defined in [fuchsia.media.sounds/sound_player.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.sounds/sound_player.fidl;l=22)*
 
 
 
@@ -171,7 +171,7 @@ or if the sound is not currently playing, this method does nothing. If more than
 </table>
 
 ### Player_PlaySound_Response {#Player_PlaySound_Response}
-*Defined in [fuchsia.media.sounds/sound_player.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.sounds/sound_player.fidl;l=48)*
+*Defined in [fuchsia.media.sounds/sound_player.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.sounds/sound_player.fidl;l=49)*
 
 
 
@@ -186,7 +186,7 @@ or if the sound is not currently playing, this method does nothing. If more than
 ### PlaySoundError {#PlaySoundError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.media.sounds/sound_player.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.sounds/sound_player.fidl;l=59)*
+*Defined in [fuchsia.media.sounds/sound_player.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.sounds/sound_player.fidl;l=60)*
 
 <p>Error type for <code>Player.PlaySound</code>.</p>
 
@@ -216,7 +216,7 @@ Type: <code>uint32</code>
 ## **UNIONS**
 
 ### Player_AddSoundFromFile_Result {#Player_AddSoundFromFile_Result}
-*Defined in [fuchsia.media.sounds/sound_player.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.sounds/sound_player.fidl;l=21)*
+*Defined in [fuchsia.media.sounds/sound_player.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.sounds/sound_player.fidl;l=22)*
 
 
 <table>
@@ -235,7 +235,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Player_PlaySound_Result {#Player_PlaySound_Result}
-*Defined in [fuchsia.media.sounds/sound_player.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.sounds/sound_player.fidl;l=48)*
+*Defined in [fuchsia.media.sounds/sound_player.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.media.sounds/sound_player.fidl;l=49)*
 
 
 <table>

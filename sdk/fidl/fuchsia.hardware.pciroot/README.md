@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Pciroot {#Pciroot}
-*Defined in [fuchsia.hardware.pciroot/pciroot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.pciroot/pciroot.fidl;l=67)*
+*Defined in [fuchsia.hardware.pciroot/pciroot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.pciroot/pciroot.fidl;l=68)*
 
 
 ### AllocateMsi {#Pciroot.AllocateMsi}
@@ -403,7 +403,7 @@ being &gt;=4GB, or if a requested |in_base| cannot be provided.</p>
 ## **STRUCTS**
 
 ### PciBdf {#PciBdf}
-*Defined in [fuchsia.hardware.pciroot/pciroot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.pciroot/pciroot.fidl;l=8)*
+*Defined in [fuchsia.hardware.pciroot/pciroot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.pciroot/pciroot.fidl;l=9)*
 
 
 
@@ -433,7 +433,7 @@ being &gt;=4GB, or if a requested |in_base| cannot be provided.</p>
 </table>
 
 ### PciIrqRoutingEntry {#PciIrqRoutingEntry}
-*Defined in [fuchsia.hardware.pciroot/pciroot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.pciroot/pciroot.fidl;l=30)*
+*Defined in [fuchsia.hardware.pciroot/pciroot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.pciroot/pciroot.fidl;l=31)*
 
 <p>A protocol representation of a routing entry.
 It is intentionally very similar to an ACPI _PRT entry to reduce the complexity of
@@ -476,7 +476,7 @@ bridges their upstream port address will be contained in these fields.</p>
 </table>
 
 ### PciLegacyIrq {#PciLegacyIrq}
-*Defined in [fuchsia.hardware.pciroot/pciroot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.pciroot/pciroot.fidl;l=41)*
+*Defined in [fuchsia.hardware.pciroot/pciroot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.pciroot/pciroot.fidl;l=42)*
 
 <p>This represents one of the vectors wired up for PCI legacy interrupts. How
 the bus driver uses them depends on the irq routing table provided to them.
@@ -503,7 +503,7 @@ zx_get_object_info.</p>
 </table>
 
 ### PciPlatformInfo {#PciPlatformInfo}
-*Defined in [fuchsia.hardware.pciroot/pciroot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.pciroot/pciroot.fidl;l=51)*
+*Defined in [fuchsia.hardware.pciroot/pciroot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.pciroot/pciroot.fidl;l=52)*
 
 <p>This structure is the primary means of passing PCI platform information from
 the platform bus implementation to the PCI bus driver. If an ecam is found
@@ -572,7 +572,7 @@ the bus number specified by |start_bus_num|.</p>
 ### PciAddressSpace {#PciAddressSpace}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.pciroot/pciroot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.pciroot/pciroot.fidl;l=61)*
+*Defined in [fuchsia.hardware.pciroot/pciroot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.pciroot/pciroot.fidl;l=62)*
 
 
 
@@ -599,7 +599,7 @@ Type: <code>uint8</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="DEVICES_PER_BUS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.pciroot/pciroot.fidl;l=14">DEVICES_PER_BUS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.pciroot/pciroot.fidl;l=15">DEVICES_PER_BUS</a></td>
             <td>
                     <code>64</code>
                 </td>
@@ -607,7 +607,7 @@ Type: <code>uint8</code>
             <td></td>
         </tr>
     <tr id="FUNCTIONS_PER_DEVICE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.pciroot/pciroot.fidl;l=15">FUNCTIONS_PER_DEVICE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.pciroot/pciroot.fidl;l=16">FUNCTIONS_PER_DEVICE</a></td>
             <td>
                     <code>8</code>
                 </td>
@@ -615,7 +615,7 @@ Type: <code>uint8</code>
             <td></td>
         </tr>
     <tr id="PCI_IRQ_ROUTING_ALL_FUNCTIONS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.pciroot/pciroot.fidl;l=22">PCI_IRQ_ROUTING_ALL_FUNCTIONS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.pciroot/pciroot.fidl;l=23">PCI_IRQ_ROUTING_ALL_FUNCTIONS</a></td>
             <td>
                     <code>15</code>
                 </td>
@@ -624,7 +624,7 @@ Type: <code>uint8</code>
 </td>
         </tr>
     <tr id="PCI_IRQ_ROUTING_NO_PARENT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.pciroot/pciroot.fidl;l=20">PCI_IRQ_ROUTING_NO_PARENT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.pciroot/pciroot.fidl;l=21">PCI_IRQ_ROUTING_NO_PARENT</a></td>
             <td>
                     <code>255</code>
                 </td>
@@ -634,7 +634,7 @@ device, it is connected directly at the root.</p>
 </td>
         </tr>
     <tr id="PINS_PER_FUNCTION">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.pciroot/pciroot.fidl;l=16">PINS_PER_FUNCTION</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.pciroot/pciroot.fidl;l=17">PINS_PER_FUNCTION</a></td>
             <td>
                     <code>4</code>
                 </td>

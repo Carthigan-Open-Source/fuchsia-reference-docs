@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## ComponentIndex {#ComponentIndex}
-*Defined in [fuchsia.sys.index/index.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/component_index/fidl/index.fidl;l=14)*
+*Defined in [fuchsia.sys.index/index.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/component_index/fidl/index.fidl;l=15)*
 
 <p>ComponentIndex provides search and indexing interfaces for components.</p>
 
@@ -47,7 +47,7 @@ segments. Period '.' is also allowed, to match file extensions.</p>
 ## **STRUCTS**
 
 ### ComponentIndex_FuzzySearch_Response {#ComponentIndex_FuzzySearch_Response}
-*Defined in [fuchsia.sys.index/index.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/component_index/fidl/index.fidl;l=26)*
+*Defined in [fuchsia.sys.index/index.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/component_index/fidl/index.fidl;l=27)*
 
 
 
@@ -69,7 +69,7 @@ segments. Period '.' is also allowed, to match file extensions.</p>
 ### FuzzySearchError {#FuzzySearchError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.sys.index/index.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/component_index/fidl/index.fidl;l=8)*
+*Defined in [fuchsia.sys.index/index.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/component_index/fidl/index.fidl;l=9)*
 
 <p>Errors that the FuzzySearch interface presents.</p>
 
@@ -88,7 +88,7 @@ Type: <code>uint32</code>
 ## **UNIONS**
 
 ### ComponentIndex_FuzzySearch_Result {#ComponentIndex_FuzzySearch_Result}
-*Defined in [fuchsia.sys.index/index.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/component_index/fidl/index.fidl;l=26)*
+*Defined in [fuchsia.sys.index/index.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/sys/component_index/fidl/index.fidl;l=27)*
 
 
 <table>

@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## AnnotationController {#AnnotationController}
-*Defined in [fuchsia.element/annotations.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/annotations.fidl;l=68)*
+*Defined in [fuchsia.element/annotations.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/annotations.fidl;l=69)*
 
 <p>An interface to create, read, update, and delete annotations,
 typically on an element or its view.</p>
@@ -84,7 +84,7 @@ in more than <code>MAX_ANNOTATIONS_PER_ELEMENT</code> annotations existing.</li>
         </tr></table>
 
 ## Controller {#Controller}
-*Defined in [fuchsia.element/element_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/element_manager.fidl;l=94)*
+*Defined in [fuchsia.element/element_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/element_manager.fidl;l=95)*
 
 <p>An interface that gives clients of <code>Manager</code> (element proposers) control
 over the proposed element's lifecycle and annotations.</p>
@@ -167,7 +167,7 @@ in more than <code>MAX_ANNOTATIONS_PER_ELEMENT</code> annotations existing.</li>
         </tr></table>
 
 ## GraphicalPresenter {#GraphicalPresenter}
-*Defined in [fuchsia.element/graphical_presenter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/graphical_presenter.fidl;l=17)*
+*Defined in [fuchsia.element/graphical_presenter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/graphical_presenter.fidl;l=18)*
 
 <p>An interface used to present graphical views.</p>
 <p>The <code>GraphicalPresenter</code> protocol is typically implemented by a session component or
@@ -233,7 +233,7 @@ annotations</li>
         </tr></table>
 
 ## Manager {#Manager}
-*Defined in [fuchsia.element/element_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/element_manager.fidl;l=26)*
+*Defined in [fuchsia.element/element_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/element_manager.fidl;l=27)*
 
 <p>An interface used to add elements to a session.</p>
 <p>An <em>element</em> is a component that is expected to be instantiated as a child
@@ -319,7 +319,7 @@ if <code>spec.additional_services</code>:
         </tr></table>
 
 ## ViewController {#ViewController}
-*Defined in [fuchsia.element/graphical_presenter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/graphical_presenter.fidl;l=96)*
+*Defined in [fuchsia.element/graphical_presenter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/graphical_presenter.fidl;l=97)*
 
 <p>An interface that gives clients of <code>GraphicalPresenter</code> control over a view
 that was presented.</p>
@@ -367,7 +367,7 @@ instance serving the view can be terminated.</p>
 ## **STRUCTS**
 
 ### Annotation {#Annotation}
-*Defined in [fuchsia.element/annotations.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/annotations.fidl;l=52)*
+*Defined in [fuchsia.element/annotations.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/annotations.fidl;l=53)*
 
 <p>An annotation defined dynamically by key/value pair.</p>
 <p>The Session Framework does not constrain the contents of <code>key</code> and <code>value</code>
@@ -396,7 +396,7 @@ and validate annotation entries based on their own conventions.</p>
 </table>
 
 ### AnnotationController_GetAnnotations_Response {#AnnotationController_GetAnnotations_Response}
-*Defined in [fuchsia.element/annotations.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/annotations.fidl;l=96)*
+*Defined in [fuchsia.element/annotations.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/annotations.fidl;l=97)*
 
 
 
@@ -412,7 +412,7 @@ and validate annotation entries based on their own conventions.</p>
 </table>
 
 ### AnnotationController_UpdateAnnotations_Response {#AnnotationController_UpdateAnnotations_Response}
-*Defined in [fuchsia.element/annotations.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/annotations.fidl;l=91)*
+*Defined in [fuchsia.element/annotations.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/annotations.fidl;l=92)*
 
 
 
@@ -421,7 +421,7 @@ and validate annotation entries based on their own conventions.</p>
 </table>
 
 ### AnnotationKey {#AnnotationKey}
-*Defined in [fuchsia.element/annotations.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/annotations.fidl;l=17)*
+*Defined in [fuchsia.element/annotations.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/annotations.fidl;l=18)*
 
 <p>The key of an <a class='link' href='#Annotation'>Annotation</a>.</p>
 
@@ -457,7 +457,7 @@ within <code>namespace</code>.</p>
 </table>
 
 ### GraphicalPresenter_PresentView_Response {#GraphicalPresenter_PresentView_Response}
-*Defined in [fuchsia.element/graphical_presenter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/graphical_presenter.fidl;l=46)*
+*Defined in [fuchsia.element/graphical_presenter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/graphical_presenter.fidl;l=47)*
 
 
 
@@ -466,7 +466,7 @@ within <code>namespace</code>.</p>
 </table>
 
 ### Manager_ProposeElement_Response {#Manager_ProposeElement_Response}
-*Defined in [fuchsia.element/element_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/element_manager.fidl;l=61)*
+*Defined in [fuchsia.element/element_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/element_manager.fidl;l=62)*
 
 
 
@@ -481,7 +481,7 @@ within <code>namespace</code>.</p>
 ### GetAnnotationsError {#GetAnnotationsError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.element/annotations.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/annotations.fidl;l=110)*
+*Defined in [fuchsia.element/annotations.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/annotations.fidl;l=111)*
 
 <p>An error returned from <code>ElementController/GetAnnotations</code>.</p>
 
@@ -497,7 +497,7 @@ Type: <code>uint32</code>
 ### PresentViewError {#PresentViewError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.element/graphical_presenter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/graphical_presenter.fidl;l=50)*
+*Defined in [fuchsia.element/graphical_presenter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/graphical_presenter.fidl;l=51)*
 
 <p>An error returned when <code>GraphicalPresenter</code> fails to present a view.</p>
 
@@ -513,7 +513,7 @@ Type: <code>uint32</code>
 ### ProposeElementError {#ProposeElementError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.element/element_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/element_manager.fidl;l=77)*
+*Defined in [fuchsia.element/element_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/element_manager.fidl;l=78)*
 
 <p>Errors that can be returned when attempting to add elements to a session.</p>
 
@@ -534,7 +534,7 @@ Type: <code>uint32</code>
 ### UpdateAnnotationsError {#UpdateAnnotationsError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.element/annotations.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/annotations.fidl;l=100)*
+*Defined in [fuchsia.element/annotations.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/annotations.fidl;l=101)*
 
 <p>An error returned from <code>AnnotationController/UpdateAnnotations</code></p>
 
@@ -560,7 +560,7 @@ as a result of updating the annotations.</p>
 ### Spec {#Spec}
 
 
-*Defined in [fuchsia.element/element_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/element_manager.fidl;l=65)*
+*Defined in [fuchsia.element/element_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/element_manager.fidl;l=66)*
 
 <p>Description of an element to be added to a session.</p>
 
@@ -596,7 +596,7 @@ as a result of updating the annotations.</p>
 ### ViewSpec {#ViewSpec}
 
 
-*Defined in [fuchsia.element/graphical_presenter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/graphical_presenter.fidl;l=56)*
+*Defined in [fuchsia.element/graphical_presenter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/graphical_presenter.fidl;l=57)*
 
 <p>A description of a view that can be presented by a <code>GraphicalPresenter</code>.</p>
 
@@ -642,7 +642,7 @@ an annotation, the presenter can expect that annotation to be passed back in
 ## **UNIONS**
 
 ### AnnotationController_GetAnnotations_Result {#AnnotationController_GetAnnotations_Result}
-*Defined in [fuchsia.element/annotations.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/annotations.fidl;l=96)*
+*Defined in [fuchsia.element/annotations.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/annotations.fidl;l=97)*
 
 
 <table>
@@ -661,7 +661,7 @@ an annotation, the presenter can expect that annotation to be passed back in
         </tr></table>
 
 ### AnnotationController_UpdateAnnotations_Result {#AnnotationController_UpdateAnnotations_Result}
-*Defined in [fuchsia.element/annotations.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/annotations.fidl;l=91)*
+*Defined in [fuchsia.element/annotations.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/annotations.fidl;l=92)*
 
 
 <table>
@@ -680,7 +680,7 @@ an annotation, the presenter can expect that annotation to be passed back in
         </tr></table>
 
 ### AnnotationValue {#AnnotationValue}
-*Defined in [fuchsia.element/annotations.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/annotations.fidl;l=42)*
+*Defined in [fuchsia.element/annotations.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/annotations.fidl;l=43)*
 
 <p>The value of an <a class='link' href='#Annotation'>Annotation</a>.</p>
 <p>The actual field used depends on the type of annotation.</p>
@@ -701,7 +701,7 @@ an annotation, the presenter can expect that annotation to be passed back in
         </tr></table>
 
 ### GraphicalPresenter_PresentView_Result {#GraphicalPresenter_PresentView_Result}
-*Defined in [fuchsia.element/graphical_presenter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/graphical_presenter.fidl;l=46)*
+*Defined in [fuchsia.element/graphical_presenter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/graphical_presenter.fidl;l=47)*
 
 
 <table>
@@ -720,7 +720,7 @@ an annotation, the presenter can expect that annotation to be passed back in
         </tr></table>
 
 ### Manager_ProposeElement_Result {#Manager_ProposeElement_Result}
-*Defined in [fuchsia.element/element_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/element_manager.fidl;l=61)*
+*Defined in [fuchsia.element/element_manager.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/element_manager.fidl;l=62)*
 
 
 <table>
@@ -746,7 +746,7 @@ an annotation, the presenter can expect that annotation to be passed back in
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_ANNOTATIONS_PER_ELEMENT">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/annotations.fidl;l=14">MAX_ANNOTATIONS_PER_ELEMENT</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/annotations.fidl;l=15">MAX_ANNOTATIONS_PER_ELEMENT</a></td>
             <td>
                     <code>1024</code>
                 </td>
@@ -755,7 +755,7 @@ an annotation, the presenter can expect that annotation to be passed back in
 </td>
         </tr>
     <tr id="MAX_ANNOTATION_KEY_NAMESPACE_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/annotations.fidl;l=10">MAX_ANNOTATION_KEY_NAMESPACE_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/annotations.fidl;l=11">MAX_ANNOTATION_KEY_NAMESPACE_SIZE</a></td>
             <td>
                     <code>128</code>
                 </td>
@@ -764,7 +764,7 @@ an annotation, the presenter can expect that annotation to be passed back in
 </td>
         </tr>
     <tr id="MAX_ANNOTATION_KEY_VALUE_SIZE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/annotations.fidl;l=12">MAX_ANNOTATION_KEY_VALUE_SIZE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/annotations.fidl;l=13">MAX_ANNOTATION_KEY_VALUE_SIZE</a></td>
             <td>
                     <code>128</code>
                 </td>
@@ -781,13 +781,13 @@ an annotation, the presenter can expect that annotation to be passed back in
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="AnnotationKeys">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/annotations.fidl;l=64">AnnotationKeys</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/annotations.fidl;l=65">AnnotationKeys</a></td>
             <td>
                 <code>vector</code>[<code><a class='link' href='#MAX_ANNOTATIONS_PER_ELEMENT'>MAX_ANNOTATIONS_PER_ELEMENT</a></code>]</td>
             <td><p>A list of annotation keys.</p>
 </td>
         </tr><tr id="Annotations">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/annotations.fidl;l=61">Annotations</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.element/annotations.fidl;l=62">Annotations</a></td>
             <td>
                 <code>vector</code>[<code><a class='link' href='#MAX_ANNOTATIONS_PER_ELEMENT'>MAX_ANNOTATIONS_PER_ELEMENT</a></code>]</td>
             <td><p>A list of annotations on an element.</p>

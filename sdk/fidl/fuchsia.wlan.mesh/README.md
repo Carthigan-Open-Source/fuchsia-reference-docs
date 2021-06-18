@@ -8,7 +8,7 @@
 ## **STRUCTS**
 
 ### MeshPath {#MeshPath}
-*Defined in [fuchsia.wlan.mesh/wlan_mesh.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.mesh/wlan_mesh.fidl;l=9)*
+*Defined in [fuchsia.wlan.mesh/wlan_mesh.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.mesh/wlan_mesh.fidl;l=10)*
 
 
 
@@ -38,7 +38,7 @@
 </table>
 
 ### MeshPathTable {#MeshPathTable}
-*Defined in [fuchsia.wlan.mesh/wlan_mesh.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.mesh/wlan_mesh.fidl;l=15)*
+*Defined in [fuchsia.wlan.mesh/wlan_mesh.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.wlan.mesh/wlan_mesh.fidl;l=16)*
 
 
 

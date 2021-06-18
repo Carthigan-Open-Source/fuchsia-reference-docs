@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Allocator {#Allocator}
-*Defined in [fuchsia.ui.composition/allocator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/allocator.fidl;l=76)*
+*Defined in [fuchsia.ui.composition/allocator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/allocator.fidl;l=77)*
 
 
 ### RegisterBufferCollection {#Allocator.RegisterBufferCollection}
@@ -42,7 +42,7 @@ BufferCollection as their backing memory.</p>
 ## **STRUCTS**
 
 ### Allocator_RegisterBufferCollection_Response {#Allocator_RegisterBufferCollection_Response}
-*Defined in [fuchsia.ui.composition/allocator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/allocator.fidl;l=83)*
+*Defined in [fuchsia.ui.composition/allocator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/allocator.fidl;l=84)*
 
 
 
@@ -51,7 +51,7 @@ BufferCollection as their backing memory.</p>
 </table>
 
 ### BufferCollectionExportToken {#BufferCollectionExportToken}
-*Defined in [fuchsia.ui.composition/allocator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/allocator.fidl;l=16)*
+*Defined in [fuchsia.ui.composition/allocator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/allocator.fidl;l=17)*
 
 <p>A typed wrapper for an eventpair, representing the registry endpoint of a buffer collection.</p>
 
@@ -68,7 +68,7 @@ BufferCollection as their backing memory.</p>
 </table>
 
 ### BufferCollectionImportToken {#BufferCollectionImportToken}
-*Defined in [fuchsia.ui.composition/allocator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/allocator.fidl;l=22)*
+*Defined in [fuchsia.ui.composition/allocator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/allocator.fidl;l=23)*
 
 <p>A typed wrapper for an eventpair, representing the Image import endpoint of a buffer
 collection.</p>
@@ -86,7 +86,7 @@ collection.</p>
 </table>
 
 ### FramePresentedInfo {#FramePresentedInfo}
-*Defined in [fuchsia.ui.composition/prediction_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/prediction_info.fidl;l=55)*
+*Defined in [fuchsia.ui.composition/prediction_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/prediction_info.fidl;l=56)*
 
 
 
@@ -122,7 +122,7 @@ content of this frame. These are ordered by present submission order.</p>
 </table>
 
 ### FuturePresentationTimes {#FuturePresentationTimes}
-*Defined in [fuchsia.ui.composition/prediction_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/prediction_info.fidl;l=37)*
+*Defined in [fuchsia.ui.composition/prediction_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/prediction_info.fidl;l=38)*
 
 <p>The data type returned in <code>fuchsia.ui.scenic::RequestPresentationTimes</code>. See
 that method description for more information.</p>
@@ -163,7 +163,7 @@ OnFramePresented() event.</p>
 ### RegisterBufferCollectionError {#RegisterBufferCollectionError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.composition/allocator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/allocator.fidl;l=11)*
+*Defined in [fuchsia.ui.composition/allocator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/allocator.fidl;l=12)*
 
 <p>The set of error codes returned by Allocator::RegisterBufferCollection().</p>
 
@@ -178,7 +178,7 @@ Type: <code>uint32</code>
 ### RegisterBufferCollectionUsage {#RegisterBufferCollectionUsage}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.composition/allocator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/allocator.fidl;l=27)*
+*Defined in [fuchsia.ui.composition/allocator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/allocator.fidl;l=28)*
 
 <p>The possible usages for registered buffer collection.</p>
 
@@ -206,7 +206,7 @@ screenshotting purposes.</p>
 ### PresentReceivedInfo {#PresentReceivedInfo}
 
 
-*Defined in [fuchsia.ui.composition/prediction_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/prediction_info.fidl;l=26)*
+*Defined in [fuchsia.ui.composition/prediction_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/prediction_info.fidl;l=27)*
 
 <p>The times we record for each Present2, expressed in nanoseconds in the
 <code>CLOCK_MONOTONIC</code> timebase.</p>
@@ -236,7 +236,7 @@ greater than the <code>present_received_time</code>.</p>
 ### PresentationInfo {#PresentationInfo}
 
 
-*Defined in [fuchsia.ui.composition/prediction_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/prediction_info.fidl;l=11)*
+*Defined in [fuchsia.ui.composition/prediction_info.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/prediction_info.fidl;l=12)*
 
 <p>The times we predict for a future presentation, expressed in nanoseconds in
 the <code>CLOCK_MONOTONIC</code> timebase.</p>
@@ -270,7 +270,7 @@ take visible effect. This time is usually but not necessarily vsync.</p>
 ### RegisterBufferCollectionArgs {#RegisterBufferCollectionArgs}
 
 
-*Defined in [fuchsia.ui.composition/allocator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/allocator.fidl;l=41)*
+*Defined in [fuchsia.ui.composition/allocator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/allocator.fidl;l=42)*
 
 <p>The table of arguments for <a class='link' href='#RegisterBufferCollection'>RegisterBufferCollection</a>. Note that some
 fields below are REQUIRED.</p>
@@ -326,7 +326,7 @@ it has the DEFAULT option.</p>
 ## **UNIONS**
 
 ### Allocator_RegisterBufferCollection_Result {#Allocator_RegisterBufferCollection_Result}
-*Defined in [fuchsia.ui.composition/allocator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/allocator.fidl;l=83)*
+*Defined in [fuchsia.ui.composition/allocator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.composition/allocator.fidl;l=84)*
 
 
 <table>

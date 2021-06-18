@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Device {#Device}
-*Defined in [fuchsia.hardware.usb.fwloader/usb-fwloader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.fwloader/usb-fwloader.fidl;l=20)*
+*Defined in [fuchsia.hardware.usb.fwloader/usb-fwloader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.fwloader/usb-fwloader.fidl;l=21)*
 
 
 ### LoadFirmware {#Device.LoadFirmware}
@@ -70,7 +70,7 @@
 ### PrebuiltType {#PrebuiltType}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.usb.fwloader/usb-fwloader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.fwloader/usb-fwloader.fidl;l=10)*
+*Defined in [fuchsia.hardware.usb.fwloader/usb-fwloader.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.usb.fwloader/usb-fwloader.fidl;l=11)*
 
 
 

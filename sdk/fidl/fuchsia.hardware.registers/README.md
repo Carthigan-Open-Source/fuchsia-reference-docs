@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Registers {#Registers}
-*Defined in [fuchsia.hardware.registers/registers.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.registers/registers.fidl;l=10)*
+*Defined in [fuchsia.hardware.registers/registers.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.registers/registers.fidl;l=11)*
 
 
 ### Connect {#Registers.Connect}

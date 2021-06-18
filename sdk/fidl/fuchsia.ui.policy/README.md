@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## DeviceListenerRegistry {#DeviceListenerRegistry}
-*Defined in [fuchsia.ui.policy/device_listener.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.policy/device_listener.fidl;l=11)*
+*Defined in [fuchsia.ui.policy/device_listener.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.policy/device_listener.fidl;l=12)*
 
 <p>Service for exposing state and events of devices, such as media buttons.</p>
 
@@ -51,7 +51,7 @@ changes from volume buttons and mute switches.</p>
 
 
 ## DisplayBacklight {#DisplayBacklight}
-*Defined in [fuchsia.ui.policy/display_backlight.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.policy/display_backlight.fidl;l=22)*
+*Defined in [fuchsia.ui.policy/display_backlight.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.policy/display_backlight.fidl;l=23)*
 
 <p>Manipulates global policy for display backlight. Serves as the main &quot;front
 end&quot; interface for usage by UX components; other protocols (such as
@@ -90,7 +90,7 @@ acknowledgment returns. Non-compliance results in channel closure.</p>
     </table>
 
 ## MediaButtonsListener {#MediaButtonsListener}
-*Defined in [fuchsia.ui.policy/device_listener.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.policy/device_listener.fidl;l=29)*
+*Defined in [fuchsia.ui.policy/device_listener.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.policy/device_listener.fidl;l=30)*
 
 <p>A listener for media buttons events. <code>DeviceListenerRegistry.RegisterMediaButtonsListener</code>
 will consume this listener interface and call <code>OnMediaButtonsEvent</code> when the
@@ -131,7 +131,7 @@ registered media buttons event occurs.</p>
 
 
 ## PointerCaptureListenerHACK {#PointerCaptureListenerHACK}
-*Defined in [fuchsia.ui.policy/presentation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.policy/presentation.fidl;l=11)*
+*Defined in [fuchsia.ui.policy/presentation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.policy/presentation.fidl;l=12)*
 
 <p><code>Presentation.CapturePointerEvent</code> will consume this listener interface and
 call <code>OnEvent</code> when a pointer event occurs.</p>
@@ -152,7 +152,7 @@ call <code>OnEvent</code> when a pointer event occurs.</p>
 
 
 ## Presentation {#Presentation}
-*Defined in [fuchsia.ui.policy/presentation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.policy/presentation.fidl;l=18)*
+*Defined in [fuchsia.ui.policy/presentation.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.policy/presentation.fidl;l=19)*
 
 <p>Allows clients of Presenter.Present() to control a presentation.
 Experimental.</p>
@@ -174,7 +174,7 @@ Experimental.</p>
 
 
 ## Presenter {#Presenter}
-*Defined in [fuchsia.ui.policy/presenter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.policy/presenter.fidl;l=13)*
+*Defined in [fuchsia.ui.policy/presenter.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.policy/presenter.fidl;l=14)*
 
 <p>The Presenter service provides a way for applications to ask that a view be
 added to a view tree, leaving any window management concerns up to the
@@ -263,7 +263,7 @@ Each call to <code>PresentView</code> creates a new <code>Presentation</code>. H
 ### DisplayUsage {#DisplayUsage}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.policy/display_usage.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.policy/display_usage.fidl;l=8)*
+*Defined in [fuchsia.ui.policy/display_usage.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.policy/display_usage.fidl;l=9)*
 
 <p>Describes the intended usage of the display.</p>
 

@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## FocusChainListener {#FocusChainListener}
-*Defined in [fuchsia.ui.focus/focus_chain.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.focus/focus_chain.fidl;l=39)*
+*Defined in [fuchsia.ui.focus/focus_chain.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.focus/focus_chain.fidl;l=40)*
 
 <p>A FocusChainListener receives an updated FocusChain when focus changes.</p>
 
@@ -33,7 +33,7 @@ if its contents are not immediately useful.</p>
     </table>
 
 ## FocusChainListenerRegistry {#FocusChainListenerRegistry}
-*Defined in [fuchsia.ui.focus/focus_chain.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.focus/focus_chain.fidl;l=48)*
+*Defined in [fuchsia.ui.focus/focus_chain.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.focus/focus_chain.fidl;l=49)*
 
 <p>A FocusChainListenerRegistry allows listening to FocusChain updates.</p>
 
@@ -65,7 +65,7 @@ if its contents are not immediately useful.</p>
 ### FocusChain {#FocusChain}
 
 
-*Defined in [fuchsia.ui.focus/focus_chain.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.focus/focus_chain.fidl;l=13)*
+*Defined in [fuchsia.ui.focus/focus_chain.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.focus/focus_chain.fidl;l=14)*
 
 <p>A FocusChain tracks the status of the View hierarchy as View focus changes.</p>
 <p>Reception. Only certain components may receive a FocusChain, as it

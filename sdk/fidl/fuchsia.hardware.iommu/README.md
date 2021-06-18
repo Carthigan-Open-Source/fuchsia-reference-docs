@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Iommu {#Iommu}
-*Defined in [fuchsia.hardware.iommu/iommu.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.iommu/iommu.fidl;l=10)*
+*Defined in [fuchsia.hardware.iommu/iommu.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.iommu/iommu.fidl;l=11)*
 
 
 ### GetBti {#Iommu.GetBti}

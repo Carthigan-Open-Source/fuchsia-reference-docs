@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Ramdisk {#Ramdisk}
-*Defined in [fuchsia.hardware.ramdisk/ramdisk.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ramdisk/ramdisk.fidl;l=34)*
+*Defined in [fuchsia.hardware.ramdisk/ramdisk.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ramdisk/ramdisk.fidl;l=35)*
 
 <p>The protocol for interacting with a instance of a ramdisk.</p>
 
@@ -138,7 +138,7 @@ be awoken (if RESUME_ON_WAKE has been set), or begin failing immediately.</p>
         </tr></table>
 
 ## RamdiskController {#RamdiskController}
-*Defined in [fuchsia.hardware.ramdisk/ramdisk.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ramdisk/ramdisk.fidl;l=75)*
+*Defined in [fuchsia.hardware.ramdisk/ramdisk.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ramdisk/ramdisk.fidl;l=76)*
 
 
 ### Create {#RamdiskController.Create}
@@ -252,7 +252,7 @@ and derives the block count from the size of the VMO.</p>
 ## **STRUCTS**
 
 ### BlockWriteCounts {#BlockWriteCounts}
-*Defined in [fuchsia.hardware.ramdisk/ramdisk.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ramdisk/ramdisk.fidl;l=26)*
+*Defined in [fuchsia.hardware.ramdisk/ramdisk.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ramdisk/ramdisk.fidl;l=27)*
 
 <p>Counters for the number of write requests since the last call to either
 &quot;SleepAfter&quot; or &quot;Wake&quot;. All units are in individual blocks.</p>
@@ -284,7 +284,7 @@ and derives the block count from the size of the VMO.</p>
 </table>
 
 ### GUID {#GUID}
-*Defined in [fuchsia.hardware.ramdisk/ramdisk.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ramdisk/ramdisk.fidl;l=68)*
+*Defined in [fuchsia.hardware.ramdisk/ramdisk.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ramdisk/ramdisk.fidl;l=69)*
 
 <p>An array of bytes interpreted as a GUID. Wrapped in a struct to
 allow optional GUIDs.</p>
@@ -315,7 +315,7 @@ allow optional GUIDs.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="GUID_LEN">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ramdisk/ramdisk.fidl;l=63">GUID_LEN</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ramdisk/ramdisk.fidl;l=64">GUID_LEN</a></td>
             <td>
                     <code>16</code>
                 </td>
@@ -324,7 +324,7 @@ allow optional GUIDs.</p>
 </td>
         </tr>
     <tr id="MAX_NAME_LENGTH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ramdisk/ramdisk.fidl;l=72">MAX_NAME_LENGTH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ramdisk/ramdisk.fidl;l=73">MAX_NAME_LENGTH</a></td>
             <td>
                     <code>32</code>
                 </td>
@@ -332,7 +332,7 @@ allow optional GUIDs.</p>
             <td></td>
         </tr>
     <tr id="RAMDISK_FLAG_DISCARD_NOT_FLUSHED_ON_WAKE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ramdisk/ramdisk.fidl;l=16">RAMDISK_FLAG_DISCARD_NOT_FLUSHED_ON_WAKE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ramdisk/ramdisk.fidl;l=17">RAMDISK_FLAG_DISCARD_NOT_FLUSHED_ON_WAKE</a></td>
             <td>
                     <code>2</code>
                 </td>
@@ -340,7 +340,7 @@ allow optional GUIDs.</p>
             <td></td>
         </tr>
     <tr id="RAMDISK_FLAG_DISCARD_RANDOM">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ramdisk/ramdisk.fidl;l=21">RAMDISK_FLAG_DISCARD_RANDOM</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ramdisk/ramdisk.fidl;l=22">RAMDISK_FLAG_DISCARD_RANDOM</a></td>
             <td>
                     <code>4</code>
                 </td>
@@ -348,7 +348,7 @@ allow optional GUIDs.</p>
             <td></td>
         </tr>
     <tr id="RAMDISK_FLAG_RESUME_ON_WAKE">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ramdisk/ramdisk.fidl;l=12">RAMDISK_FLAG_RESUME_ON_WAKE</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.ramdisk/ramdisk.fidl;l=13">RAMDISK_FLAG_RESUME_ON_WAKE</a></td>
             <td>
                     <code>1</code>
                 </td>
