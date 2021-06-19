@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Heap {#Heap}
-*Defined in [fuchsia.sysmem2/heap.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/heap.fidl;l=33)*
+*Defined in [fuchsia.sysmem2/heap.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem2/heap.fidl;l=36)*
 
 <p>Manages resources on a specific sysmem heap.</p>
 
@@ -901,6 +901,15 @@ on which sysmem can select the correct Heap to use.</p>
                 <code>bool</code>
             </td>
             <td><p>Indicates whether sysmem needs to clear VMOs allocated by the Heap.</p>
+</td>
+        </tr><tr id="HeapProperties.need_flush">
+            <td>3</td>
+            <td><code>need_flush</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Some heaps provide pre-cleared allocations, but haven't flushed the
+zeroes to RAM yet.  Flush is also performed if need_clear is true.</p>
 </td>
         </tr></table>
 
