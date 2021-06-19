@@ -975,7 +975,7 @@ the image resource.</p>
         </tr><tr id="ImageArgs3.import_token">
             <td><code>import_token</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.ui.composition/'>fuchsia.ui.composition</a>/<a class='link' href='../fuchsia.ui.composition/#BufferCollectionImportToken'>BufferCollectionImportToken</a></code>
+                <code><a class='link' href='../fuchsia.scenic.allocation/'>fuchsia.scenic.allocation</a>/<a class='link' href='../fuchsia.scenic.allocation/#BufferCollectionImportToken'>BufferCollectionImportToken</a></code>
             </td>
             <td><p>Image creation requires an allocated <code>BufferCollection</code> registered with Allocator.
 <code>import_token</code> should be the other end of a BufferCollectionExportToken that is
