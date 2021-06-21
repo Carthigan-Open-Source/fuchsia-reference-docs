@@ -649,6 +649,8 @@ toc:
     path: /reference/fidl/fidl.test.protocols
   - title: fidl.test.requestflexibleenvelope
     path: /reference/fidl/fidl.test.requestflexibleenvelope
+  - title: fidl.test.schema
+    path: /reference/fidl/fidl.test.schema
   - title: fidl.test.service
     path: /reference/fidl/fidl.test.service
   - title: fidl.test.simple

@@ -290,6 +290,58 @@ Type: <code>int32</code>
 
 
 
+## **TABLES**
+
+### ResourceRecord {#ResourceRecord}
+
+
+*Defined in [fidl.rust.test.external/data_types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/rust/external_tests/data_types.test.fidl;l=57)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="ResourceRecord.name">
+            <td>1</td>
+            <td><code>name</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td></td>
+        </tr><tr id="ResourceRecord.age">
+            <td>2</td>
+            <td><code>age</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### ValueRecord {#ValueRecord}
+
+
+*Defined in [fidl.rust.test.external/data_types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/rust/external_tests/data_types.test.fidl;l=52)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="ValueRecord.name">
+            <td>1</td>
+            <td><code>name</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td></td>
+        </tr><tr id="ValueRecord.age">
+            <td>2</td>
+            <td><code>age</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+            <td></td>
+        </tr></table>
+
 
 
 ## **UNIONS**

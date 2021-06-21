@@ -1304,6 +1304,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fidl.test.schema/index">fidl.test.schema</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fidl.test.service/index">fidl.test.service</a></td>
     <td></td>
 </tr>

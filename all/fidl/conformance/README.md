@@ -3733,7 +3733,7 @@
 </table>
 
 ### SimpleTableThenUint64 {#SimpleTableThenUint64}
-*Defined in [conformance/tables.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/tables.test.fidl;l=32)*
+*Defined in [conformance/tables.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/tables.test.fidl;l=39)*
 
 
 
@@ -4371,8 +4371,24 @@
         </tr>
 </table>
 
+### StructOfEmptyTable {#StructOfEmptyTable}
+*Defined in [conformance/tables.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/tables.test.fidl;l=11)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StructOfEmptyTable.table">
+            <td><code>table</code></td>
+            <td>
+                <code><a class='link' href='#EmptyTable'>EmptyTable</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### StructOfReverseOrdinalTable {#StructOfReverseOrdinalTable}
-*Defined in [conformance/tables.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/tables.test.fidl;l=54)*
+*Defined in [conformance/tables.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/tables.test.fidl;l=61)*
 
 
 
@@ -4388,7 +4404,7 @@
 </table>
 
 ### StructOfSimpleResourceTable {#StructOfSimpleResourceTable}
-*Defined in [conformance/tables.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/tables.test.fidl;l=28)*
+*Defined in [conformance/tables.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/tables.test.fidl;l=35)*
 
 
 
@@ -4404,7 +4420,7 @@
 </table>
 
 ### StructOfSimpleTable {#StructOfSimpleTable}
-*Defined in [conformance/tables.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/tables.test.fidl;l=16)*
+*Defined in [conformance/tables.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/tables.test.fidl;l=23)*
 
 
 
@@ -4419,8 +4435,24 @@
         </tr>
 </table>
 
+### StructOfTableWithGaps {#StructOfTableWithGaps}
+*Defined in [conformance/tables.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/tables.test.fidl;l=72)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="StructOfTableWithGaps.table">
+            <td><code>table</code></td>
+            <td>
+                <code><a class='link' href='#TableWithGaps'>TableWithGaps</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### StructOfTableWithStringAndVector {#StructOfTableWithStringAndVector}
-*Defined in [conformance/tables.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/tables.test.fidl;l=43)*
+*Defined in [conformance/tables.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/tables.test.fidl;l=50)*
 
 
 
@@ -5865,6 +5897,17 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
+### EmptyTable {#EmptyTable}
+
+
+*Defined in [conformance/tables.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/tables.test.fidl;l=8)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    </table>
+
 ### FidlvizTable {#FidlvizTable}
 
 
@@ -6096,7 +6139,7 @@ Type: <code>uint32</code>
 ### ReverseOrdinalTable {#ReverseOrdinalTable}
 
 
-*Defined in [conformance/tables.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/tables.test.fidl;l=47)*
+*Defined in [conformance/tables.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/tables.test.fidl;l=54)*
 
 
 
@@ -6135,7 +6178,7 @@ Type: <code>uint32</code>
 ### SimpleResourceTable {#SimpleResourceTable}
 
 
-*Defined in [conformance/tables.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/tables.test.fidl;l=20)*
+*Defined in [conformance/tables.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/tables.test.fidl;l=27)*
 
 
 
@@ -6181,7 +6224,7 @@ Type: <code>uint32</code>
 ### SimpleTable {#SimpleTable}
 
 
-*Defined in [conformance/tables.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/tables.test.fidl;l=8)*
+*Defined in [conformance/tables.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/tables.test.fidl;l=15)*
 
 
 
@@ -6299,10 +6342,49 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
+### TableWithGaps {#TableWithGaps}
+
+
+*Defined in [conformance/tables.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/tables.test.fidl;l=65)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="TableWithGaps.">
+            <td>1</td>
+            <td><code>RESERVED</code></td>
+            <td>
+                <code></code>
+            </td>
+            <td></td>
+        </tr><tr id="TableWithGaps.second">
+            <td>2</td>
+            <td><code>second</code></td>
+            <td>
+                <code>int32</code>
+            </td>
+            <td></td>
+        </tr><tr id="TableWithGaps.">
+            <td>3</td>
+            <td><code>RESERVED</code></td>
+            <td>
+                <code></code>
+            </td>
+            <td></td>
+        </tr><tr id="TableWithGaps.fourth">
+            <td>4</td>
+            <td><code>fourth</code></td>
+            <td>
+                <code>int32</code>
+            </td>
+            <td></td>
+        </tr></table>
+
 ### TableWithStringAndVector {#TableWithStringAndVector}
 
 
-*Defined in [conformance/tables.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/tables.test.fidl;l=37)*
+*Defined in [conformance/tables.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/tests/fidl/conformance_suite/tables.test.fidl;l=44)*
 
 
 
