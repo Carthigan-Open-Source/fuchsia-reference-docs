@@ -188,7 +188,7 @@ zx_object_get_info() ZX_INFO_HANDLE_BASIC related_koid.</p>
         </tr></table>
 
 ## BufferCollection {#BufferCollection}
-*Defined in [fuchsia.sysmem/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/collection.fidl;l=216)*
+*Defined in [fuchsia.sysmem/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/collection.fidl;l=213)*
 
 <p>BufferCollection is a connection directly from a participant to sysmem re.
 a logical BufferCollection; typically the logical BufferCollection is shared
@@ -712,7 +712,7 @@ instead.</p>
         </tr></table>
 
 ## BufferCollectionToken {#BufferCollectionToken}
-*Defined in [fuchsia.sysmem/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/collection.fidl;l=17)*
+*Defined in [fuchsia.sysmem/collection.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/collection.fidl;l=18)*
 
 <p>A BufferCollectionToken is not a BufferCollection, but rather a way to
 identify a potential shared BufferCollection prior to the BufferCollection
@@ -739,26 +739,20 @@ logical buffer collection failure.</p>
 
 ### Duplicate {#BufferCollectionToken.Duplicate}
 
-<p>The initiator or a participant can send Duplicate() as part of creating
-another participant-side handle to the same logical
-BufferCollectionToken.</p>
-<p>This method is used to hand the logical token to all participants so all
-participants can provide constraints to sysmem for the overall
-BufferCollection to achieve the goal of allocating buffers compatible
-with all participants.</p>
-<p>The Duplicate() message is intentionally available only on
-BufferCollectionToken not BufferCollection.</p>
-<p>The token is separate from BufferCollection so that participants contact
-sysmem directly, so that participants are only trusting their environment
-for who sysmem is (fake token mitigation), not an initiator.  Only after
-successful BindSharedCollection does a participant know that the token
-was a real sysmem token.  In contrast, if we had Duplicate() directly on
-BufferCollection, an initiator could attempt to serve the
-BufferCollection channel itself, which would allow for some problematic
-possibilities.</p>
-<p>All the BufferCollectionToken channels of a logical token must be turned
-in via BindSharedCollection() for a BufferCollection to be successfully
-created.  Else the BufferCollection channel will close.</p>
+<p>This method can be used to add a participant prior to creating a shared
+BufferCollection. It should only be used instead of DuplicateSync in
+performance sensitive cases where it would be undesireable to wait for
+sysmem to respond as part of each duplicate.</p>
+<p>After sending one or more Duplicate() messages, and before sending the
+created tokens to other participants (or to other Allocator channels),
+the client should send a Sync() and wait for its response.  The Sync()
+call can be made on the token, or on the BufferCollection obtained by
+passing this token to BindSharedCollection().  Either will ensure that
+the server knows about the tokens created via Duplicate() before the
+other participant sends the token to the server via separate Allocator
+channel.</p>
+<p>All tokens must be turned in via BindSharedCollection() or Close() for a
+BufferCollection to be successfully created.</p>
 <p>When a client calls BindSharedCollection() to turn in a
 BufferCollectionToken, the server will process all Duplicate() messages
 before closing down the BufferCollectionToken.  This allows the client
@@ -768,33 +762,20 @@ to another participant - the server will notice the existence of the
 token_request before considering this BufferCollectionToken fully closed.</p>
 <p><code>rights_attenuation_mask</code> rights bits that are zero in this mask will be
 absent in the buffer VMO rights obtainable via the client end of
-token_request.  This allows an initiator or intermediary participant
-to attenuate the rights available to a participant.  This may not be the
-only mechanism that attenuates rights on the VMO handles obtainable via
-the client end of token_request.  This does not allow a participant
-to gain rights that the participant doesn't already have.  The value
-ZX_RIGHT_SAME_RIGHTS can be used to specify that no attenuation should
-be applied.</p>
-<p><code>token_request</code> is the server end of a BufferCollectionToken channel.
-The client end of this channel acts as another handle to the same logical
-BufferCollectionToken.  Typically the sender of Duplicate() will transfer
-the client end corresponding to collection_request to a/another
-participant running in a separate process, but it's also fine for the
-additional logical participant to be in the same process.</p>
-<p>After sending one or more Duplicate() messages, and before sending the
-created tokens to other participants (or to other Allocator channels),
-the client should send a Sync() and wait for its response.  The Sync()
-call can be made on the token, or on the BufferCollection obtained by
-passing this token to BindSharedCollection().  Either will ensure that
-the server knows about the tokens created via Duplicate() before the
-other participant sends the token to the server via separate Allocator
-channel.</p>
+token_request. This allows an initiator or intermediary participant to
+attenuate the rights available to a participant. This does not allow a
+participant to gain rights that the participant doesn't already have.
+The value ZX_RIGHT_SAME_RIGHTS can be used to specify that no
+attenuation should be applied.</p>
 <p>These values for rights_attenuation_mask result in no attenuation:</p>
 <ul>
 <li>ZX_RIGHT_SAME_RIGHTS (preferred)</li>
 <li>0xFFFFFFFF (this is reasonable when an attenuation mask is computed)</li>
 <li>0 (deprecated - do not use 0 - an ERROR will go to the log)</li>
 </ul>
+<p><code>token_request</code> is the server end of a BufferCollectionToken channel.
+The client end of this channel acts as another participant in creating the
+shared BufferCollection.</p>
 
 #### Request
 <table>
@@ -812,6 +793,45 @@ channel.</p>
         </tr></table>
 
 
+
+### DuplicateSync {#BufferCollectionToken.DuplicateSync}
+
+<p>This method can be used to add more participants prior to creating a
+shared BufferCollection. A new token will be returned for each entry in
+the <code>rights_attenuation_masks</code> array. The return value is the client
+ends of each new participant token.</p>
+<p>In contrast to Duplicate(), no Sync() is needed after calling this
+method.</p>
+<p>All tokens must be turned in via BindSharedCollection() or Close() for a
+BufferCollection to be successfully created.</p>
+<p>In each entry of <code>rights_attenuation_masks</code>, rights bits that are zero
+will be absent in the buffer VMO rights obtainable via the corresponding
+returned token. This allows an initiator or intermediary participant to
+attenuate the rights available to a participant. This does not allow a
+participant to gain rights that the participant doesn't already have.
+The value ZX_RIGHT_SAME_RIGHTS can be used to specify that no
+attenuation should be applied.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>rights_attenuation_masks</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#rights'>rights</a>&gt;[64]</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>tokens</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#BufferCollectionToken'>BufferCollectionToken</a>&gt;[64]</code>
+            </td>
+        </tr></table>
 
 ### SetDebugClientInfo {#BufferCollectionToken.SetDebugClientInfo}
 
@@ -4303,6 +4323,14 @@ Compatible with ZX_PIXEL_FORMAT_ABGR_2_10_10_10.</p>
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/constraints.fidl;l=11">MAX_COUNT_BUFFER_MEMORY_CONSTRAINTS_HEAP_PERMITTED</a></td>
             <td>
                     <code>32</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="MAX_COUNT_DUPLICATES">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/collection.fidl;l=9">MAX_COUNT_DUPLICATES</a></td>
+            <td>
+                    <code>64</code>
                 </td>
                 <td><code>uint32</code></td>
             <td></td>
