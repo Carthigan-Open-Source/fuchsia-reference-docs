@@ -224,6 +224,29 @@
 
 ## **STRUCTS**
 
+### Coordinate {#Coordinate}
+*Defined in [fidl.rust.test.external/data_types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/rust/external_tests/data_types.test.fidl;l=32)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Coordinate.x">
+            <td><code>x</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="Coordinate.y">
+            <td><code>y</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### ErrorSyntaxProtocol_TestErrorSyntax_Response {#ErrorSyntaxProtocol_TestErrorSyntax_Response}
 *Defined in [fidl.rust.test.external/handle_rights.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/rust/external_tests/handle_rights.test.fidl;l=31)*
 
@@ -295,7 +318,7 @@ Type: <code>int32</code>
 ### ResourceRecord {#ResourceRecord}
 
 
-*Defined in [fidl.rust.test.external/data_types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/rust/external_tests/data_types.test.fidl;l=57)*
+*Defined in [fidl.rust.test.external/data_types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/rust/external_tests/data_types.test.fidl;l=62)*
 
 
 
@@ -320,7 +343,7 @@ Type: <code>int32</code>
 ### ValueRecord {#ValueRecord}
 
 
-*Defined in [fidl.rust.test.external/data_types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/rust/external_tests/data_types.test.fidl;l=52)*
+*Defined in [fidl.rust.test.external/data_types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/rust/external_tests/data_types.test.fidl;l=57)*
 
 
 
@@ -366,7 +389,7 @@ Type: <code>int32</code>
         </tr></table>
 
 ### FlexibleResourceThing {#FlexibleResourceThing}
-*Defined in [fidl.rust.test.external/data_types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/rust/external_tests/data_types.test.fidl;l=47)*
+*Defined in [fidl.rust.test.external/data_types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/rust/external_tests/data_types.test.fidl;l=52)*
 
 
 <table>
@@ -385,7 +408,7 @@ Type: <code>int32</code>
         </tr></table>
 
 ### FlexibleValueThing {#FlexibleValueThing}
-*Defined in [fidl.rust.test.external/data_types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/rust/external_tests/data_types.test.fidl;l=37)*
+*Defined in [fidl.rust.test.external/data_types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/rust/external_tests/data_types.test.fidl;l=42)*
 
 
 <table>
@@ -404,7 +427,7 @@ Type: <code>int32</code>
         </tr></table>
 
 ### StrictResourceThing {#StrictResourceThing}
-*Defined in [fidl.rust.test.external/data_types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/rust/external_tests/data_types.test.fidl;l=42)*
+*Defined in [fidl.rust.test.external/data_types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/rust/external_tests/data_types.test.fidl;l=47)*
 
 
 <table>
@@ -423,7 +446,7 @@ Type: <code>int32</code>
         </tr></table>
 
 ### StrictValueThing {#StrictValueThing}
-*Defined in [fidl.rust.test.external/data_types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/rust/external_tests/data_types.test.fidl;l=32)*
+*Defined in [fidl.rust.test.external/data_types.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/lib/fidl/rust/external_tests/data_types.test.fidl;l=37)*
 
 
 <table>
