@@ -2,11 +2,6 @@
 
 # fuchsia.developer.bridge
 
-<p>A simple mDNS service for the daemon. Includes an API for subscribing to
-events, as well as inspecting cached info.</p>
-<p>Some more context on how targets are cached: when receiving an mDNS packet,
-there is an additional record section that contains the nodename of the
-target, its TTL (in seconds), and some additional metadata.</p>
 
 ## **PROTOCOLS**
 
@@ -947,6 +942,68 @@ bootloader.</p>
             </td>
         </tr></table>
 
+## Tracing {#Tracing}
+*Defined in [fuchsia.developer.bridge/tracing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/tracing.fidl;l=32)*
+
+
+### StartRecording {#Tracing.StartRecording}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>target_query</code></td>
+            <td>
+                <code>string[255]?</code>
+            </td>
+        </tr><tr>
+            <td><code>output_file</code></td>
+            <td>
+                <code>string[255]</code>
+            </td>
+        </tr><tr>
+            <td><code>config</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.tracing.controller/'>fuchsia.tracing.controller</a>/<a class='link' href='../fuchsia.tracing.controller/#TraceConfig'>TraceConfig</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Tracing_StartRecording_Result'>Tracing_StartRecording_Result</a></code>
+            </td>
+        </tr></table>
+
+### StopRecording {#Tracing.StopRecording}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>output_file</code></td>
+            <td>
+                <code>string[255]</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Tracing_StopRecording_Result'>Tracing_StopRecording_Result</a></code>
+            </td>
+        </tr></table>
+
 ## UploadProgressListener {#UploadProgressListener}
 *Defined in [fuchsia.developer.bridge/fastboot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/fastboot.fidl;l=20)*
 
@@ -1288,6 +1345,24 @@ bootloader.</p>
         </tr>
 </table>
 
+### Tracing_StartRecording_Response {#Tracing_StartRecording_Response}
+*Defined in [fuchsia.developer.bridge/tracing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/tracing.fidl;l=36)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### Tracing_StopRecording_Response {#Tracing_StopRecording_Response}
+*Defined in [fuchsia.developer.bridge/tracing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/tracing.fidl;l=38)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
 
 
 ## **ENUMS**
@@ -1436,6 +1511,40 @@ Type: <code>uint32</code>
             <td><code>REBOOT_FAILED</code></td>
             <td><code>6</code></td>
             <td></td>
+        </tr></table>
+
+### RecordingError {#RecordingError}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.developer.bridge/tracing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/tracing.fidl;l=15)*
+
+<p>This covers erorr from using the <code>Tracing</code> protocol below (specifically
+trace recording errors).</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="RecordingError.TARGET_PROXY_OPEN">
+            <td><code>TARGET_PROXY_OPEN</code></td>
+            <td><code>0</code></td>
+            <td><p>Error encountered when opening the proxy to the target.</p>
+</td>
+        </tr><tr id="RecordingError.RECORDING_START">
+            <td><code>RECORDING_START</code></td>
+            <td><code>1</code></td>
+            <td><p>This is a general error when starting a trace.</p>
+</td>
+        </tr><tr id="RecordingError.RECORDING_ALREADY_STARTED">
+            <td><code>RECORDING_ALREADY_STARTED</code></td>
+            <td><code>2</code></td>
+            <td><p>An error encountered if a trace recording has already been started.</p>
+</td>
+        </tr><tr id="RecordingError.RECORDING_STOP">
+            <td><code>RECORDING_STOP</code></td>
+            <td><code>3</code></td>
+            <td><p>An error encountered when attempting to stop a trace. This causes an
+immediate termination of the client channel, so the user should not
+attempt to run <code>StopRecording</code> again.</p>
+</td>
         </tr></table>
 
 ### RemoteControlState {#RemoteControlState}
@@ -2294,6 +2403,44 @@ for testing.</p>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#TargetRebootError'>TargetRebootError</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### Tracing_StartRecording_Result {#Tracing_StartRecording_Result}
+*Defined in [fuchsia.developer.bridge/tracing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/tracing.fidl;l=36)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Tracing_StartRecording_Result.response">
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Tracing_StartRecording_Response'>Tracing_StartRecording_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr id="Tracing_StartRecording_Result.err">
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#RecordingError'>RecordingError</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### Tracing_StopRecording_Result {#Tracing_StopRecording_Result}
+*Defined in [fuchsia.developer.bridge/tracing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/tracing.fidl;l=38)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Tracing_StopRecording_Result.response">
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Tracing_StopRecording_Response'>Tracing_StopRecording_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr id="Tracing_StopRecording_Result.err">
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#RecordingError'>RecordingError</a></code>
             </td>
             <td></td>
         </tr></table>
