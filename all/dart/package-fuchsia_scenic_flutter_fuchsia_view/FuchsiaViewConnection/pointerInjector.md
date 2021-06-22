@@ -14,8 +14,8 @@ _@visibleForTesting_
 
 ```dart
 @visibleForTesting
-PointerInjector get pointerInjector =>
-    _pointerInjector ??= PointerInjector.fromSvcPath();
+PointerInjector get pointerInjector => _pointerInjector ??=
+    PointerInjector.fromSvcPath(onError: onPointerInjectionError);
 ```
 
 

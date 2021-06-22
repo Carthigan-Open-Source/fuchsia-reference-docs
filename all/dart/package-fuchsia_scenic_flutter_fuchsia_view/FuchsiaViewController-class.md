@@ -100,7 +100,8 @@ Disconnects the view from the <code>ViewHolderToken</code>. [...](../package-fuc
 
 ##### [dispatchPointerEvent](../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/dispatchPointerEvent.md)(dynamic event) Future&lt;void>
 
-Dispatch pointer events for the child view.   
+Dispatch pointer events for the child view. This MUST NOT be called
+directly.   
 
 
 ##### [dispose](../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/dispose.md)() Future&lt;void>

@@ -12,7 +12,7 @@ Future&lt;void> disconnect
 <p>This should not be called in <a href="../../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/onViewDisconnected.md">onViewDisconnected</a> callback. The need to
 disconnect, without exiting the underlying component is rare. Most views
 are closed by first exiting their component, in which case the callback
-<code>onViewDisconnect</code> is invoked.</p>
+<code>onViewDisconnect</code> is invoked.  This MUST NOT be called directly.</p>
 
 ## Implementation
 
