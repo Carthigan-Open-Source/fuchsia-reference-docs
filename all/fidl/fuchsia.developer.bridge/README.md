@@ -943,11 +943,14 @@ bootloader.</p>
         </tr></table>
 
 ## Tracing {#Tracing}
-*Defined in [fuchsia.developer.bridge/tracing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/tracing.fidl;l=32)*
+*Defined in [fuchsia.developer.bridge/tracing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/tracing.fidl;l=44)*
 
 
 ### StartRecording {#Tracing.StartRecording}
 
+<p>Starts a trace recording. If the target behind the query is already
+running a trace, or some trace is actively writing to the output file,
+this will</p>
 
 #### Request
 <table>
@@ -963,7 +966,12 @@ bootloader.</p>
                 <code>string[255]</code>
             </td>
         </tr><tr>
-            <td><code>config</code></td>
+            <td><code>options</code></td>
+            <td>
+                <code><a class='link' href='#TraceOptions'>TraceOptions</a></code>
+            </td>
+        </tr><tr>
+            <td><code>target_config</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.tracing.controller/'>fuchsia.tracing.controller</a>/<a class='link' href='../fuchsia.tracing.controller/#TraceConfig'>TraceConfig</a></code>
             </td>
@@ -982,6 +990,8 @@ bootloader.</p>
 
 ### StopRecording {#Tracing.StopRecording}
 
+<p>Stops the trace recording, flushing the remaining contents to the output
+file.</p>
 
 #### Request
 <table>
@@ -1346,7 +1356,7 @@ bootloader.</p>
 </table>
 
 ### Tracing_StartRecording_Response {#Tracing_StartRecording_Response}
-*Defined in [fuchsia.developer.bridge/tracing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/tracing.fidl;l=36)*
+*Defined in [fuchsia.developer.bridge/tracing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/tracing.fidl;l=52)*
 
 
 
@@ -1355,7 +1365,7 @@ bootloader.</p>
 </table>
 
 ### Tracing_StopRecording_Response {#Tracing_StopRecording_Response}
-*Defined in [fuchsia.developer.bridge/tracing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/tracing.fidl;l=38)*
+*Defined in [fuchsia.developer.bridge/tracing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/tracing.fidl;l=56)*
 
 
 
@@ -1917,6 +1927,31 @@ port number has been set.</p>
 </td>
         </tr></table>
 
+### TraceOptions {#TraceOptions}
+
+
+*Defined in [fuchsia.developer.bridge/tracing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/tracing.fidl;l=32)*
+
+<p>Covers how a trace will be run when invoking <code>StartRecording</code>.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="TraceOptions.duration">
+            <td>1</td>
+            <td><code>duration</code></td>
+            <td>
+                <code>float64</code>
+            </td>
+            <td><p>Determines how long a trace recording will run before terminating in
+fractional seconds. This is an &quot;at-least&quot; duration, with the actual
+runtime terminating likely a few dozen milliseconds longer.</p>
+<p>If this is not set, a trace will run indefinitely and must be stopped
+using <code>StopRecording</code>. Or by cleanly shutting down the daemon via
+<code>ffx daemon stop</code> or by using the Deamon proxy itself.</p>
+</td>
+        </tr></table>
+
 ### VersionInfo {#VersionInfo}
 
 
@@ -2408,7 +2443,7 @@ for testing.</p>
         </tr></table>
 
 ### Tracing_StartRecording_Result {#Tracing_StartRecording_Result}
-*Defined in [fuchsia.developer.bridge/tracing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/tracing.fidl;l=36)*
+*Defined in [fuchsia.developer.bridge/tracing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/tracing.fidl;l=52)*
 
 
 <table>
@@ -2427,7 +2462,7 @@ for testing.</p>
         </tr></table>
 
 ### Tracing_StopRecording_Result {#Tracing_StopRecording_Result}
-*Defined in [fuchsia.developer.bridge/tracing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/tracing.fidl;l=38)*
+*Defined in [fuchsia.developer.bridge/tracing.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/tracing.fidl;l=56)*
 
 
 <table>
