@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## ChildIterator {#ChildIterator}
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=115)*
+*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=117)*
 
 <p>A protocol to iterate over the list of children in a realm.</p>
 
@@ -356,6 +356,8 @@ of the collection. <code>decl</code> must not set <code>environment</code>.</p>
 is not a valid declaration.</li>
 <li><code>COLLECTION_NOT_FOUND</code>: <code>collection</code> does not exist.</li>
 <li><code>INSTANCE_ALREADY_EXISTS</code>: <code>decl.name</code> already exists in <code>collection</code>.</li>
+<li><code>INSTANCE_CANNOT_RESOLVE</code>: <code>child</code>'s component declaration failed to resolve
+in a <code>SingleRun</code> collection.</li>
 <li><code>NO_SPACE</code>: Could not allocate storage for the new instance.</li>
 <li><code>INSTANCE_DIED</code>: This realm no longer exists.</li>
 </ul>
@@ -976,7 +978,7 @@ Keys must be unique and sorted in lexicographically increasing order.</p>
 </table>
 
 ### Realm_CreateChild_Response {#Realm_CreateChild_Response}
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=81)*
+*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=83)*
 
 
 
@@ -985,7 +987,7 @@ Keys must be unique and sorted in lexicographically increasing order.</p>
 </table>
 
 ### Realm_DestroyChild_Response {#Realm_DestroyChild_Response}
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=95)*
+*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=97)*
 
 
 
@@ -994,7 +996,7 @@ Keys must be unique and sorted in lexicographically increasing order.</p>
 </table>
 
 ### Realm_ListChildren_Response {#Realm_ListChildren_Response}
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=110)*
+*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=112)*
 
 
 
@@ -1151,6 +1153,12 @@ Type: <code>uint32</code>
             <td><code>2</code></td>
             <td><p>An instance exists until either its parent instance is stopped
 or it is explicitly destroyed.</p>
+</td>
+        </tr><tr id="Durability.SINGLE_RUN">
+            <td><code>SINGLE_RUN</code></td>
+            <td><code>3</code></td>
+            <td><p>An instance is started upon creation and is immediately destroyed when
+it stops.</p>
 </td>
         </tr></table>
 
@@ -4010,7 +4018,7 @@ itself, or one of its other children.</p>
         </tr></table>
 
 ### Realm_CreateChild_Result {#Realm_CreateChild_Result}
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=81)*
+*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=83)*
 
 
 <table>
@@ -4029,7 +4037,7 @@ itself, or one of its other children.</p>
         </tr></table>
 
 ### Realm_DestroyChild_Result {#Realm_DestroyChild_Result}
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=95)*
+*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=97)*
 
 
 <table>
@@ -4048,7 +4056,7 @@ itself, or one of its other children.</p>
         </tr></table>
 
 ### Realm_ListChildren_Result {#Realm_ListChildren_Result}
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=110)*
+*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=112)*
 
 
 <table>
