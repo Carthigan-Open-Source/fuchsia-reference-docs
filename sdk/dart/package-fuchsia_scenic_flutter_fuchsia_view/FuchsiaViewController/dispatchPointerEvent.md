@@ -9,7 +9,8 @@ Future&lt;void> dispatchPointerEvent
 (dynamic event)
 
 
-<p>Dispatch pointer events for the child view.</p>
+<p>Dispatch pointer events for the child view. This MUST NOT be called
+directly.</p>
 
 ## Implementation
 

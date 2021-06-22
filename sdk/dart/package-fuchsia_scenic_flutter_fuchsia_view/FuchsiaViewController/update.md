@@ -10,7 +10,8 @@ Future&lt;void> update
 
 <p>Updates properties on the platform view given it's <a href="../../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/viewId.md">viewId</a>.</p>
 <p>Called by <a href="../../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaView-class.md">FuchsiaView</a> when the <code>focusable</code> or <code>hitTestable</code> or
-<code>viewOcclusionHint</code> properties are changed.</p>
+<code>viewOcclusionHint</code> properties are changed.  This MUST NOT be called
+directly.</p>
 
 ## Implementation
 

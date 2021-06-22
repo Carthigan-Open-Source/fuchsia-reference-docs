@@ -10,7 +10,7 @@ Future&lt;void> connect
 
 <p>Connects to the platform view given it's <a href="../../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/viewId.md">viewId</a>.</p>
 <p>Called by <a href="../../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaView-class.md">FuchsiaView</a> when the platform view is ready to be initialized
-and should not be called directly.</p>
+and should not be called directly. This MUST NOT be called directly.</p>
 
 ## Implementation
 

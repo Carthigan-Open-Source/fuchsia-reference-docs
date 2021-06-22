@@ -45,6 +45,11 @@ _@visibleForTesting, read-only, inherited_
 The hash code for this object. [...](../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/hashCode.md)  
 _read-only, inherited_
 
+##### [hostViewRef](../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewConnection/hostViewRef.md) &#8594; dynamic
+
+   
+_@visibleForTesting, read-only_
+
 ##### [onPointerEvent](../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/onPointerEvent.md) &#8594; [FuchsiaPointerEventsCallback](../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaPointerEventsCallback.md)?
 
 Callback when pointer events are dispatched on top of child view.   
@@ -126,7 +131,8 @@ _inherited_
 
 ##### [dispatchPointerEvent](../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/dispatchPointerEvent.md)(dynamic event) Future&lt;void>
 
-Dispatch pointer events for the child view.   
+Dispatch pointer events for the child view. This MUST NOT be called
+directly.   
 _inherited_
 
 ##### [dispose](../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/dispose.md)() Future&lt;void>
@@ -138,6 +144,11 @@ _inherited_
 
 Invoked when a non-existent method or property is accessed. [...](../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/noSuchMethod.md)  
 _inherited_
+
+##### [onPointerInjectionError](../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewConnection/onPointerInjectionError.md)() void
+
+   
+_@visibleForTesting_
 
 ##### [requestFocus](../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewConnection/requestFocus.md)([int _ = 0]) Future&lt;void>
 
