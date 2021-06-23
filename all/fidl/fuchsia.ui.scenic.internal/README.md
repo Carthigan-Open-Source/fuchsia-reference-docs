@@ -38,7 +38,7 @@ cause both this channel and the Flatland channel to be closed.</p>
         </tr></table>
 
 ## Flatland {#Flatland}
-*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl;l=214)*
+*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl;l=226)*
 
 <p>Each Flatland instance contains a Graph, which consists of a set of objects, and the
 relationships between those objects. The client can specify a subset of those objects
@@ -264,12 +264,17 @@ event.</p>
 <p>This event is fired when clients should expect minimal resource
 contention. Clients may use the timing of this event to begin their
 rendering work, using the information returned to inform their
-scheduling decsisions.</p>
+scheduling decisions.</p>
 <ul>
-<li>response <code>num_presents_returned</code> the number of additional <a class='link' href='#Present'>Present</a> calls allowed to
-the client so that they can call <a class='link' href='#Present'>Present</a> further times.</li>
-<li>response <code>future_presentation_infos</code> information about future
-presentation and latch times.</li>
+<li>
+<p>response <code>values</code> the table of information a client needs to produce
+its next frame. See <a class='link' href='#OnPresentProcessedValues'>OnPresentProcessedValues</a> for more information.</p>
+</li>
+<li>
+<p>response <code>error</code> the error a client may receive after performing some
+invalid operations. If there is an <code>error</code>, then <code>values</code> is not
+guaranteed to hold any valid fields.</p>
+</li>
 </ul>
 
 
@@ -278,19 +283,14 @@ presentation and latch times.</li>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
+            <td><code>values</code></td>
+            <td>
+                <code><a class='link' href='#OnPresentProcessedValues'>OnPresentProcessedValues</a></code>
+            </td>
+        </tr><tr>
             <td><code>error</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
-            </td>
-        </tr><tr>
-            <td><code>num_presents_returned</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-        </tr><tr>
-            <td><code>future_presentation_infos</code></td>
-            <td>
-                <code><a class='link' href='#FuturePresentationInfos'>FuturePresentationInfos</a></code>
             </td>
         </tr></table>
 
@@ -681,7 +681,7 @@ presented operations have been executed.</p>
         </tr></table>
 
 ## FlatlandDisplay {#FlatlandDisplay}
-*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl;l=531)*
+*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl;l=544)*
 
 <p>This API connects to the singleton &quot;primary display&quot;, and allows a tree of Flatland content to
 be attached underneath.  Only one FlatlandDisplay client connection is allowed at one time.</p>
@@ -1078,6 +1078,38 @@ Transforms, will be used to compute the LayoutInfo for the child of the Link.</p
             </td>
             <td><p>The size of the Link in logical pixels. This maps directly to the logical_size field in
 LayoutInfo.</p>
+</td>
+        </tr></table>
+
+### OnPresentProcessedValues {#OnPresentProcessedValues}
+
+
+*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl;l=205)*
+
+<p>Fields that a client needs in order to produce its next frame, returned in
+<a class='link' href='#OnPresentProcessed'>OnPresentProcessed</a>. For a non-error case, each field is guaranteed to be
+set and contain valid information.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="OnPresentProcessedValues.num_presents_returned">
+            <td>1</td>
+            <td><code>num_presents_returned</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>the number of additional <a class='link' href='#Present'>Present</a> calls allowed to
+the client so that they can call <a class='link' href='#Present'>Present</a> further times.</p>
+</td>
+        </tr><tr id="OnPresentProcessedValues.future_presentation_infos">
+            <td>2</td>
+            <td><code>future_presentation_infos</code></td>
+            <td>
+                <code><a class='link' href='#FuturePresentationInfos'>FuturePresentationInfos</a></code>
+            </td>
+            <td><p>information about future presentation and latch times that a client may
+aim for for precise scheduling behavior.</p>
 </td>
         </tr></table>
 
