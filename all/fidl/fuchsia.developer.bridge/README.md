@@ -775,7 +775,7 @@ bootloader.</p>
 
 
 ## Repositories {#Repositories}
-*Defined in [fuchsia.developer.bridge/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=25)*
+*Defined in [fuchsia.developer.bridge/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=31)*
 
 
 ### Add {#Repositories.Add}
@@ -892,7 +892,7 @@ bootloader.</p>
         </tr></table>
 
 ## RepositoryIterator {#RepositoryIterator}
-*Defined in [fuchsia.developer.bridge/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=46)*
+*Defined in [fuchsia.developer.bridge/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=52)*
 
 
 ### Next {#RepositoryIterator.Next}
@@ -1262,7 +1262,7 @@ file.</p>
 </table>
 
 ### Repositories_RegisterTarget_Response {#Repositories_RegisterTarget_Response}
-*Defined in [fuchsia.developer.bridge/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=38)*
+*Defined in [fuchsia.developer.bridge/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=44)*
 
 
 
@@ -1271,7 +1271,7 @@ file.</p>
 </table>
 
 ### RepositoryConfig {#RepositoryConfig}
-*Defined in [fuchsia.developer.bridge/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=41)*
+*Defined in [fuchsia.developer.bridge/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=47)*
 
 
 
@@ -1583,7 +1583,7 @@ Type: <code>uint32</code>
 ### RepositoryError {#RepositoryError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.developer.bridge/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=60)*
+*Defined in [fuchsia.developer.bridge/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=66)*
 
 
 
@@ -1807,10 +1807,30 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
+### PmRepositorySpec {#PmRepositorySpec}
+
+
+*Defined in [fuchsia.developer.bridge/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=25)*
+
+<p>[PmRepositorySpec] describes a TUF repository created by pm found on the local filesystem.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="PmRepositorySpec.path">
+            <td>1</td>
+            <td><code>path</code></td>
+            <td>
+                <code>string[4095]</code>
+            </td>
+            <td><p>File system path to the location of the pm repository.</p>
+</td>
+        </tr></table>
+
 ### RepositoryTarget {#RepositoryTarget}
 
 
-*Defined in [fuchsia.developer.bridge/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=50)*
+*Defined in [fuchsia.developer.bridge/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=56)*
 
 
 
@@ -2373,7 +2393,7 @@ for testing.</p>
         </tr></table>
 
 ### Repositories_RegisterTarget_Result {#Repositories_RegisterTarget_Result}
-*Defined in [fuchsia.developer.bridge/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=38)*
+*Defined in [fuchsia.developer.bridge/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=44)*
 
 
 <table>
@@ -2392,7 +2412,7 @@ for testing.</p>
         </tr></table>
 
 ### RepositorySpec {#RepositorySpec}
-*Defined in [fuchsia.developer.bridge/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=16)*
+*Defined in [fuchsia.developer.bridge/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=15)*
 
 
 <table>
@@ -2400,6 +2420,12 @@ for testing.</p>
             <td><code>filesystem</code></td>
             <td>
                 <code><a class='link' href='#FileSystemRepositorySpec'>FileSystemRepositorySpec</a></code>
+            </td>
+            <td></td>
+        </tr><tr id="RepositorySpec.pm">
+            <td><code>pm</code></td>
+            <td>
+                <code><a class='link' href='#PmRepositorySpec'>PmRepositorySpec</a></code>
             </td>
             <td></td>
         </tr></table>
@@ -2488,7 +2514,7 @@ for testing.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_ALIASES">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=14">MAX_ALIASES</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=13">MAX_ALIASES</a></td>
             <td>
                     <code>32</code>
                 </td>
@@ -2512,7 +2538,7 @@ for testing.</p>
             <td></td>
         </tr>
     <tr id="MAX_NAME">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=11">MAX_NAME</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=10">MAX_NAME</a></td>
             <td>
                     <code>255</code>
                 </td>
@@ -2520,7 +2546,7 @@ for testing.</p>
             <td></td>
         </tr>
     <tr id="MAX_PATH">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=12">MAX_PATH</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=11">MAX_PATH</a></td>
             <td>
                     <code>4095</code>
                 </td>
@@ -2528,7 +2554,7 @@ for testing.</p>
             <td></td>
         </tr>
     <tr id="MAX_REPOS">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=13">MAX_REPOS</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=12">MAX_REPOS</a></td>
             <td>
                     <code>512</code>
                 </td>
