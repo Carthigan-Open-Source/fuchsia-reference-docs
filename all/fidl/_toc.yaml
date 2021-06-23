@@ -213,6 +213,8 @@ toc:
     path: /reference/fidl/fidl.test.coding.fuchsia
   - title: fidl.test.collision
     path: /reference/fidl/fidl.test.collision
+  - title: fidl.test.compatibility
+    path: /reference/fidl/fidl.test.compatibility
   - title: fidl.test.components
     path: /reference/fidl/fidl.test.components
   - title: fidl.test.constants
