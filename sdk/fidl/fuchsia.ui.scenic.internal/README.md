@@ -238,8 +238,14 @@ When the ContentLinkToken dies, this GraphLink channel is destroyed.</p>
 ### OnFramePresented {#Flatland.OnFramePresented}
 
 <p>This event is fired whenever a set of one or more <a class='link' href='#Present'>Present</a>s are
-presented simultaneously, and are therefore no longer in flight.
-TODO(fxbug.dev/63305): remove <code>num_presents_allowed</code> from this event.</p>
+presented simultaneously, and are therefore no longer in flight.</p>
+<p>This event signifies that the commands enqueued before the <a class='link' href='#Present'>Present</a>
+have taken effect in the scene graph, and are globally visible.</p>
+<p>Clients do NOT have to implement a handler for this event for basic
+frame scheduling, unless they explicitly want feedback on prior frame
+presentation. All future frame information is given in the <a class='link' href='#OnPresentProcessed'>OnPresentProcessed</a>
+event.</p>
+<p>TODO(fxbug.dev/63305): remove <code>num_presents_allowed</code> from this event.</p>
 
 
 
@@ -675,7 +681,7 @@ presented operations have been executed.</p>
         </tr></table>
 
 ## FlatlandDisplay {#FlatlandDisplay}
-*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl;l=522)*
+*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl;l=531)*
 
 <p>This API connects to the singleton &quot;primary display&quot;, and allows a tree of Flatland content to
 be attached underneath.  Only one FlatlandDisplay client connection is allowed at one time.</p>
