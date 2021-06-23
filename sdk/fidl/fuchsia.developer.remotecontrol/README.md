@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## ArchiveIterator {#ArchiveIterator}
-*Defined in [fuchsia.developer.remotecontrol/diagnostics-bridge.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/diagnostics-bridge.fidl;l=41)*
+*Defined in [fuchsia.developer.remotecontrol/diagnostics-bridge.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/diagnostics-bridge.fidl;l=52)*
 
 
 ### GetNext {#ArchiveIterator.GetNext}
@@ -148,7 +148,7 @@
         </tr></table>
 
 ## RemoteDiagnosticsBridge {#RemoteDiagnosticsBridge}
-*Defined in [fuchsia.developer.remotecontrol/diagnostics-bridge.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/diagnostics-bridge.fidl;l=46)*
+*Defined in [fuchsia.developer.remotecontrol/diagnostics-bridge.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/diagnostics-bridge.fidl;l=57)*
 
 
 ### Hello {#RemoteDiagnosticsBridge.Hello}
@@ -199,7 +199,7 @@
 ## **STRUCTS**
 
 ### ArchiveIterator_GetNext_Response {#ArchiveIterator_GetNext_Response}
-*Defined in [fuchsia.developer.remotecontrol/diagnostics-bridge.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/diagnostics-bridge.fidl;l=42)*
+*Defined in [fuchsia.developer.remotecontrol/diagnostics-bridge.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/diagnostics-bridge.fidl;l=53)*
 
 
 
@@ -208,6 +208,29 @@
             <td><code>entry</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#ArchiveIteratorEntry'>ArchiveIteratorEntry</a>&gt;[1]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### InlineData {#InlineData}
+*Defined in [fuchsia.developer.remotecontrol/diagnostics-bridge.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/diagnostics-bridge.fidl;l=36)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="InlineData.data">
+            <td><code>data</code></td>
+            <td>
+                <code>string[32768]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="InlineData.truncated_chars">
+            <td><code>truncated_chars</code></td>
+            <td>
+                <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -272,7 +295,7 @@
 </table>
 
 ### RemoteDiagnosticsBridge_StreamDiagnostics_Response {#RemoteDiagnosticsBridge_StreamDiagnostics_Response}
-*Defined in [fuchsia.developer.remotecontrol/diagnostics-bridge.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/diagnostics-bridge.fidl;l=48)*
+*Defined in [fuchsia.developer.remotecontrol/diagnostics-bridge.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/diagnostics-bridge.fidl;l=59)*
 
 
 
@@ -317,7 +340,7 @@
 ### ArchiveIteratorError {#ArchiveIteratorError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.developer.remotecontrol/diagnostics-bridge.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/diagnostics-bridge.fidl;l=35)*
+*Defined in [fuchsia.developer.remotecontrol/diagnostics-bridge.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/diagnostics-bridge.fidl;l=46)*
 
 
 
@@ -423,7 +446,7 @@ Type: <code>uint32</code>
 ### StreamError {#StreamError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.developer.remotecontrol/diagnostics-bridge.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/diagnostics-bridge.fidl;l=13)*
+*Defined in [fuchsia.developer.remotecontrol/diagnostics-bridge.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/diagnostics-bridge.fidl;l=14)*
 
 
 
@@ -453,24 +476,17 @@ Type: <code>uint32</code>
 ### ArchiveIteratorEntry {#ArchiveIteratorEntry}
 
 
-*Defined in [fuchsia.developer.remotecontrol/diagnostics-bridge.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/diagnostics-bridge.fidl;l=30)*
+*Defined in [fuchsia.developer.remotecontrol/diagnostics-bridge.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/diagnostics-bridge.fidl;l=32)*
 
 
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr id="ArchiveIteratorEntry.data">
+    <tr id="ArchiveIteratorEntry.diagnostics_data">
             <td>1</td>
-            <td><code>data</code></td>
+            <td><code>diagnostics_data</code></td>
             <td>
-                <code>string[32768]</code>
-            </td>
-            <td></td>
-        </tr><tr id="ArchiveIteratorEntry.truncated_chars">
-            <td>2</td>
-            <td><code>truncated_chars</code></td>
-            <td>
-                <code>uint32</code>
+                <code><a class='link' href='#DiagnosticsData'>DiagnosticsData</a></code>
             </td>
             <td></td>
         </tr></table>
@@ -478,7 +494,7 @@ Type: <code>uint32</code>
 ### BridgeStreamParameters {#BridgeStreamParameters}
 
 
-*Defined in [fuchsia.developer.remotecontrol/diagnostics-bridge.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/diagnostics-bridge.fidl;l=24)*
+*Defined in [fuchsia.developer.remotecontrol/diagnostics-bridge.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/diagnostics-bridge.fidl;l=25)*
 
 
 
@@ -496,6 +512,20 @@ Type: <code>uint32</code>
             <td><code>data_type</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.diagnostics/'>fuchsia.diagnostics</a>/<a class='link' href='../fuchsia.diagnostics/#DataType'>DataType</a></code>
+            </td>
+            <td></td>
+        </tr><tr id="BridgeStreamParameters.client_selector_configuration">
+            <td>3</td>
+            <td><code>client_selector_configuration</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.diagnostics/'>fuchsia.diagnostics</a>/<a class='link' href='../fuchsia.diagnostics/#ClientSelectorConfiguration'>ClientSelectorConfiguration</a></code>
+            </td>
+            <td></td>
+        </tr><tr id="BridgeStreamParameters.accessor_path">
+            <td>4</td>
+            <td><code>accessor_path</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.io2/'>fuchsia.io2</a>/<a class='link' href='../fuchsia.io2/#Path'>Path</a></code>
             </td>
             <td></td>
         </tr></table>
@@ -565,7 +595,7 @@ Type: <code>uint32</code>
 ## **UNIONS**
 
 ### ArchiveIterator_GetNext_Result {#ArchiveIterator_GetNext_Result}
-*Defined in [fuchsia.developer.remotecontrol/diagnostics-bridge.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/diagnostics-bridge.fidl;l=42)*
+*Defined in [fuchsia.developer.remotecontrol/diagnostics-bridge.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/diagnostics-bridge.fidl;l=53)*
 
 
 <table>
@@ -579,6 +609,25 @@ Type: <code>uint32</code>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#ArchiveIteratorError'>ArchiveIteratorError</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### DiagnosticsData {#DiagnosticsData}
+*Defined in [fuchsia.developer.remotecontrol/diagnostics-bridge.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/diagnostics-bridge.fidl;l=41)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="DiagnosticsData.inline">
+            <td><code>inline</code></td>
+            <td>
+                <code><a class='link' href='#InlineData'>InlineData</a></code>
+            </td>
+            <td></td>
+        </tr><tr id="DiagnosticsData.socket">
+            <td><code>socket</code></td>
+            <td>
+                <code>handle&lt;socket&gt;</code>
             </td>
             <td></td>
         </tr></table>
@@ -660,7 +709,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### RemoteDiagnosticsBridge_StreamDiagnostics_Result {#RemoteDiagnosticsBridge_StreamDiagnostics_Result}
-*Defined in [fuchsia.developer.remotecontrol/diagnostics-bridge.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/diagnostics-bridge.fidl;l=48)*
+*Defined in [fuchsia.developer.remotecontrol/diagnostics-bridge.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/diagnostics-bridge.fidl;l=59)*
 
 
 <table>
@@ -702,7 +751,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
     <tr id="MAX_ENTRIES">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/diagnostics-bridge.fidl;l=11">MAX_ENTRIES</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.remotecontrol/diagnostics-bridge.fidl;l=12">MAX_ENTRIES</a></td>
             <td>
                     <code>1</code>
                 </td>
