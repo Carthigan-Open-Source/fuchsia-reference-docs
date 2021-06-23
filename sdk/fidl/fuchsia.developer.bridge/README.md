@@ -775,11 +775,12 @@ bootloader.</p>
 
 
 ## Repositories {#Repositories}
-*Defined in [fuchsia.developer.bridge/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=31)*
+*Defined in [fuchsia.developer.bridge/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=34)*
 
 
 ### Add {#Repositories.Add}
 
+<p>Add a repository named <code>name</code> that has the following [RepositorySpec].</p>
 
 #### Request
 <table>
@@ -839,6 +840,8 @@ bootloader.</p>
 
 ### Remove {#Repositories.Remove}
 
+<p>Returns true if the repository was removed, or false if there is no
+repository named <code>name</code>.</p>
 
 #### Request
 <table>
@@ -892,7 +895,7 @@ bootloader.</p>
         </tr></table>
 
 ## RepositoryIterator {#RepositoryIterator}
-*Defined in [fuchsia.developer.bridge/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=52)*
+*Defined in [fuchsia.developer.bridge/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=58)*
 
 
 ### Next {#RepositoryIterator.Next}
@@ -1262,7 +1265,7 @@ file.</p>
 </table>
 
 ### Repositories_RegisterTarget_Response {#Repositories_RegisterTarget_Response}
-*Defined in [fuchsia.developer.bridge/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=44)*
+*Defined in [fuchsia.developer.bridge/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=50)*
 
 
 
@@ -1271,7 +1274,7 @@ file.</p>
 </table>
 
 ### RepositoryConfig {#RepositoryConfig}
-*Defined in [fuchsia.developer.bridge/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=47)*
+*Defined in [fuchsia.developer.bridge/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=53)*
 
 
 
@@ -1583,7 +1586,7 @@ Type: <code>uint32</code>
 ### RepositoryError {#RepositoryError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.developer.bridge/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=66)*
+*Defined in [fuchsia.developer.bridge/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=72)*
 
 
 
@@ -1773,8 +1776,9 @@ Type: <code>uint32</code>
 ### FileSystemRepositorySpec {#FileSystemRepositorySpec}
 
 
-*Defined in [fuchsia.developer.bridge/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=20)*
+*Defined in [fuchsia.developer.bridge/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=22)*
 
+<p>[FileSystemRepositorySpec] describes a TUF repository found on the local filesystem.</p>
 
 
 <table>
@@ -1785,7 +1789,8 @@ Type: <code>uint32</code>
             <td>
                 <code>string[4095]</code>
             </td>
-            <td></td>
+            <td><p>File system path to the location of the repository.</p>
+</td>
         </tr></table>
 
 ### MdnsBindEvent {#MdnsBindEvent}
@@ -1810,7 +1815,7 @@ Type: <code>uint32</code>
 ### PmRepositorySpec {#PmRepositorySpec}
 
 
-*Defined in [fuchsia.developer.bridge/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=25)*
+*Defined in [fuchsia.developer.bridge/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=28)*
 
 <p>[PmRepositorySpec] describes a TUF repository created by pm found on the local filesystem.</p>
 
@@ -1830,7 +1835,7 @@ Type: <code>uint32</code>
 ### RepositoryTarget {#RepositoryTarget}
 
 
-*Defined in [fuchsia.developer.bridge/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=56)*
+*Defined in [fuchsia.developer.bridge/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=62)*
 
 
 
@@ -2393,7 +2398,7 @@ for testing.</p>
         </tr></table>
 
 ### Repositories_RegisterTarget_Result {#Repositories_RegisterTarget_Result}
-*Defined in [fuchsia.developer.bridge/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=44)*
+*Defined in [fuchsia.developer.bridge/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=50)*
 
 
 <table>
@@ -2412,12 +2417,13 @@ for testing.</p>
         </tr></table>
 
 ### RepositorySpec {#RepositorySpec}
-*Defined in [fuchsia.developer.bridge/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=15)*
+*Defined in [fuchsia.developer.bridge/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=16)*
 
+<p>Describes all the possible repositories that could be managed by this service.</p>
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="RepositorySpec.filesystem">
-            <td><code>filesystem</code></td>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="RepositorySpec.file_system">
+            <td><code>file_system</code></td>
             <td>
                 <code><a class='link' href='#FileSystemRepositorySpec'>FileSystemRepositorySpec</a></code>
             </td>
