@@ -798,6 +798,15 @@ bootloader.</p>
         </tr></table>
 
 
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Repositories_Add_Result'>Repositories_Add_Result</a></code>
+            </td>
+        </tr></table>
 
 ### List {#Repositories.List}
 
@@ -895,7 +904,7 @@ repository named <code>name</code>.</p>
         </tr></table>
 
 ## RepositoryIterator {#RepositoryIterator}
-*Defined in [fuchsia.developer.bridge/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=58)*
+*Defined in [fuchsia.developer.bridge/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=56)*
 
 
 ### Next {#RepositoryIterator.Next}
@@ -1264,8 +1273,17 @@ file.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
+### Repositories_Add_Response {#Repositories_Add_Response}
+*Defined in [fuchsia.developer.bridge/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=40)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
 ### Repositories_RegisterTarget_Response {#Repositories_RegisterTarget_Response}
-*Defined in [fuchsia.developer.bridge/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=50)*
+*Defined in [fuchsia.developer.bridge/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=48)*
 
 
 
@@ -1274,7 +1292,7 @@ file.</p>
 </table>
 
 ### RepositoryConfig {#RepositoryConfig}
-*Defined in [fuchsia.developer.bridge/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=53)*
+*Defined in [fuchsia.developer.bridge/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=51)*
 
 
 
@@ -1586,7 +1604,7 @@ Type: <code>uint32</code>
 ### RepositoryError {#RepositoryError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.developer.bridge/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=72)*
+*Defined in [fuchsia.developer.bridge/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=70)*
 
 
 
@@ -1629,6 +1647,16 @@ errors from the underlying API.</p>
             <td><code>MISSING_REPOSITORY_SPEC_FIELD</code></td>
             <td><code>7</code></td>
             <td><p>Repository spec is missing a required field.</p>
+</td>
+        </tr><tr id="RepositoryError.IO_ERROR">
+            <td><code>IO_ERROR</code></td>
+            <td><code>8</code></td>
+            <td><p>Some unspecified error occurred during I/O.</p>
+</td>
+        </tr><tr id="RepositoryError.INTERNAL_ERROR">
+            <td><code>INTERNAL_ERROR</code></td>
+            <td><code>9</code></td>
+            <td><p>Some unspecified internal error occurred.</p>
 </td>
         </tr></table>
 
@@ -1845,7 +1873,7 @@ Type: <code>uint32</code>
 ### RepositoryTarget {#RepositoryTarget}
 
 
-*Defined in [fuchsia.developer.bridge/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=62)*
+*Defined in [fuchsia.developer.bridge/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=60)*
 
 
 
@@ -2407,8 +2435,27 @@ for testing.</p>
 </td>
         </tr></table>
 
+### Repositories_Add_Result {#Repositories_Add_Result}
+*Defined in [fuchsia.developer.bridge/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=40)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Repositories_Add_Result.response">
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Repositories_Add_Response'>Repositories_Add_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr id="Repositories_Add_Result.err">
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#RepositoryError'>RepositoryError</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
 ### Repositories_RegisterTarget_Result {#Repositories_RegisterTarget_Result}
-*Defined in [fuchsia.developer.bridge/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=50)*
+*Defined in [fuchsia.developer.bridge/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=48)*
 
 
 <table>
