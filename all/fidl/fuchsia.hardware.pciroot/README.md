@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Pciroot {#Pciroot}
-*Defined in [fuchsia.hardware.pciroot/pciroot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.pciroot/pciroot.fidl;l=68)*
+*Defined in [fuchsia.hardware.pciroot/pciroot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.pciroot/pciroot.fidl;l=73)*
 
 
 ### AllocateMsi {#Pciroot.AllocateMsi}
@@ -562,6 +562,17 @@ the bus number specified by |start_bus_num|.</p>
             </td>
             <td></td>
             <td>No default</td>
+        </tr><tr id="PciPlatformInfo.acpi_bdfs">
+            <td><code>acpi_bdfs</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#PciBdf'>PciBdf</a>&gt;</code>
+            </td>
+            <td><p>A vector of PciBdfs that are known to ACPI.
+For each BDF in this list, the composite device published by the PCI bus
+driver will bind to an ACPI device with ACPI_BUS_TYPE == PCI and a
+matching PCI_BIND_TOPO.</p>
+</td>
+            <td>No default</td>
         </tr>
 </table>
 
@@ -572,7 +583,7 @@ the bus number specified by |start_bus_num|.</p>
 ### PciAddressSpace {#PciAddressSpace}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.pciroot/pciroot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.pciroot/pciroot.fidl;l=62)*
+*Defined in [fuchsia.hardware.pciroot/pciroot.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.pciroot/pciroot.fidl;l=67)*
 
 
 

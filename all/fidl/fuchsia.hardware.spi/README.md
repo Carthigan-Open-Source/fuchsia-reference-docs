@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Device {#Device}
-*Defined in [fuchsia.hardware.spi/spi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spi/spi.fidl;l=13)*
+*Defined in [fuchsia.hardware.spi/spi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spi/spi.fidl;l=52)*
 
 
 ### Exchange {#Device.Exchange}
@@ -358,7 +358,140 @@ buffer.</p>
 
 
 
+## **ENUMS**
 
+### SpiClockPhase {#SpiClockPhase}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.hardware.spi/spi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spi/spi.fidl;l=14)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="SpiClockPhase.CLOCK_PHASE_FIRST">
+            <td><code>CLOCK_PHASE_FIRST</code></td>
+            <td><code>0</code></td>
+            <td></td>
+        </tr><tr id="SpiClockPhase.CLOCK_PHASE_SECOND">
+            <td><code>CLOCK_PHASE_SECOND</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr></table>
+
+
+
+## **TABLES**
+
+### SpiBusMetadata {#SpiBusMetadata}
+
+
+*Defined in [fuchsia.hardware.spi/spi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spi/spi.fidl;l=48)*
+
+<p>Passed to the spi driver in metadata as DEVICE_METADATA_SPI_CHANNELS.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="SpiBusMetadata.channels">
+            <td>1</td>
+            <td><code>channels</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#SpiChannel'>SpiChannel</a>&gt;[32]</code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### SpiChannel {#SpiChannel}
+
+
+*Defined in [fuchsia.hardware.spi/spi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spi/spi.fidl;l=20)*
+
+<p>Represents a single device on a SPI bus.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="SpiChannel.bus_id">
+            <td>1</td>
+            <td><code>bus_id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>ID of the bus that this device is on.</p>
+</td>
+        </tr><tr id="SpiChannel.cs">
+            <td>2</td>
+            <td><code>cs</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Chip select number for the device.</p>
+</td>
+        </tr><tr id="SpiChannel.vid">
+            <td>3</td>
+            <td><code>vid</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Vendor ID. Used when binding via platform bus device IDs.</p>
+</td>
+        </tr><tr id="SpiChannel.pid">
+            <td>4</td>
+            <td><code>pid</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Product ID. Used when binding via platform bus device IDs.</p>
+</td>
+        </tr><tr id="SpiChannel.did">
+            <td>5</td>
+            <td><code>did</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Device ID. Used when binding via platform bus device IDs.</p>
+</td>
+        </tr><tr id="SpiChannel.cs_polarity_high">
+            <td>6</td>
+            <td><code>cs_polarity_high</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Chip select polarity: true == high, false == low.</p>
+</td>
+        </tr><tr id="SpiChannel.word_length_bits">
+            <td>7</td>
+            <td><code>word_length_bits</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+            <td><p>Size in bits of a single word on the SPI bus.</p>
+</td>
+        </tr><tr id="SpiChannel.is_bus_controller">
+            <td>8</td>
+            <td><code>is_bus_controller</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Are we in charge of the bus?</p>
+</td>
+        </tr><tr id="SpiChannel.clock_polarity_high">
+            <td>9</td>
+            <td><code>clock_polarity_high</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Clock polarity. true == high, false == low.</p>
+</td>
+        </tr><tr id="SpiChannel.clock_phase">
+            <td>10</td>
+            <td><code>clock_phase</code></td>
+            <td>
+                <code><a class='link' href='#SpiClockPhase'>SpiClockPhase</a></code>
+            </td>
+            <td><p>Clock phase.</p>
+</td>
+        </tr></table>
 
 
 
@@ -369,7 +502,15 @@ buffer.</p>
 ## **CONSTANTS**
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_TRANSFER_SIZE">
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_SPI_CHANNEL">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spi/spi.fidl;l=12">MAX_SPI_CHANNEL</a></td>
+            <td>
+                    <code>32</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="MAX_TRANSFER_SIZE">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.spi/spi.fidl;l=11">MAX_TRANSFER_SIZE</a></td>
             <td>
                     <code>8196</code>
