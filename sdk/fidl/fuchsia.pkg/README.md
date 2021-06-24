@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## BlobIdIterator {#BlobIdIterator}
-*Defined in [fuchsia.pkg/cache.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg/cache.fidl;l=216)*
+*Defined in [fuchsia.pkg/cache.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg/cache.fidl;l=221)*
 
 <p>A chunked iterator of blob IDs, allowing transfer of more blob IDs that can
 fit in a single FIDL message.</p>
@@ -36,7 +36,7 @@ exhausted, responds with an empty vector and closes the connection.</p>
         </tr></table>
 
 ## BlobInfoIterator {#BlobInfoIterator}
-*Defined in [fuchsia.pkg/cache.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg/cache.fidl;l=176)*
+*Defined in [fuchsia.pkg/cache.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg/cache.fidl;l=175)*
 
 <p>A chunked iterator of <a class='link' href='#BlobInfo'>BlobInfo</a>, allowing transfer of more <a class='link' href='#BlobInfo'>BlobInfo</a>s
 that can fit in a single FIDL message.</p>
@@ -220,7 +220,7 @@ will receive an OnOpen with <code>Status::NOT_FOUND</code>.</li>
         </tr></table>
 
 ## NeededBlobs {#NeededBlobs}
-*Defined in [fuchsia.pkg/cache.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg/cache.fidl;l=105)*
+*Defined in [fuchsia.pkg/cache.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg/cache.fidl;l=104)*
 
 <p>Represents the transaction for caching a particular package.</p>
 <p>Server expects client to follow the normal operation sequence defined below.
@@ -387,7 +387,7 @@ errors it considers to be fatal.</li>
         </tr></table>
 
 ## PackageCache {#PackageCache}
-*Defined in [fuchsia.pkg/cache.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg/cache.fidl;l=16)*
+*Defined in [fuchsia.pkg/cache.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg/cache.fidl;l=15)*
 
 <p>This manages the system package cache.</p>
 <p>This is intended to be implemented by the package manager component and used by
@@ -552,7 +552,7 @@ successfully cached.</li>
         </tr></table>
 
 ## PackageIndexIterator {#PackageIndexIterator}
-*Defined in [fuchsia.pkg/cache.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg/cache.fidl;l=186)*
+*Defined in [fuchsia.pkg/cache.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg/cache.fidl;l=185)*
 
 <p>A chunk iterator for the package index. This is required because it is possible for the
 package index to be too large to send over in a single request (over 64KiB).</p>
@@ -935,13 +935,16 @@ in-flight downloads may not be interrupted.</p>
         </tr></table>
 
 ## RetainedPackages {#RetainedPackages}
-*Defined in [fuchsia.pkg/cache.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg/cache.fidl;l=201)*
+*Defined in [fuchsia.pkg/cache.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg/cache.fidl;l=204)*
 
 <p>Manages the set of retained packages.</p>
 <p>Retained packages will not be removed from the package cache, even if they
 aren't fully present. There is only a single set active at once, and the
 provided APIs for configuring the set atomically replace that set. On boot,
-the retained package set is always initialized to the empty set.</p>
+the retained package set is always initialized to the empty set.
+Documentation on <a href="https://fuchsia.dev/fuchsia-src/concepts/packages/garbage_collection">garbage collection</a> contains
+details on various types of package indexes (static, retained, etc) and
+describes when a package will be garbage collected or retained.</p>
 
 ### Clear {#RetainedPackages.Clear}
 
@@ -961,8 +964,9 @@ retained packages.</p>
 
 ### Replace {#RetainedPackages.Replace}
 
-<p>Atomically replace the retained package set with the package blob IDs
-provided by the given iterator.</p>
+<p>Atomically replace the retained package set with the <a href="https://fuchsia.dev/fuchsia-src/concepts/packages/package_url?hl=en#package-hash">package hashes</a>
+provided by the given iterator.
+Duplicate IDs provided will be merged and processed as a single one.</p>
 <ul>
 <li>request <code>iterator</code> an iterator of package blob IDs that should be
 retained.</li>
@@ -1059,7 +1063,7 @@ artifact's length in bytes.</p>
 </table>
 
 ### NeededBlobs_OpenBlob_Response {#NeededBlobs_OpenBlob_Response}
-*Defined in [fuchsia.pkg/cache.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg/cache.fidl;l=160)*
+*Defined in [fuchsia.pkg/cache.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg/cache.fidl;l=159)*
 
 
 
@@ -1075,7 +1079,7 @@ artifact's length in bytes.</p>
 </table>
 
 ### NeededBlobs_OpenMetaBlob_Response {#NeededBlobs_OpenMetaBlob_Response}
-*Defined in [fuchsia.pkg/cache.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg/cache.fidl;l=125)*
+*Defined in [fuchsia.pkg/cache.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg/cache.fidl;l=124)*
 
 
 
@@ -1091,7 +1095,7 @@ artifact's length in bytes.</p>
 </table>
 
 ### PackageCache_Get_Response {#PackageCache_Get_Response}
-*Defined in [fuchsia.pkg/cache.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg/cache.fidl;l=41)*
+*Defined in [fuchsia.pkg/cache.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg/cache.fidl;l=40)*
 
 
 
@@ -1100,7 +1104,7 @@ artifact's length in bytes.</p>
 </table>
 
 ### PackageCache_Open_Response {#PackageCache_Open_Response}
-*Defined in [fuchsia.pkg/cache.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg/cache.fidl;l=55)*
+*Defined in [fuchsia.pkg/cache.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg/cache.fidl;l=54)*
 
 
 
@@ -1109,7 +1113,7 @@ artifact's length in bytes.</p>
 </table>
 
 ### PackageCache_Sync_Response {#PackageCache_Sync_Response}
-*Defined in [fuchsia.pkg/cache.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg/cache.fidl;l=67)*
+*Defined in [fuchsia.pkg/cache.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg/cache.fidl;l=66)*
 
 
 
@@ -1295,7 +1299,7 @@ does not necessarily) indicate the metadata directory does not exist.</p>
 ### OpenBlobError {#OpenBlobError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.pkg/cache.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg/cache.fidl;l=71)*
+*Defined in [fuchsia.pkg/cache.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg/cache.fidl;l=70)*
 
 <p>Error type for <a class='link' href='#NeededBlobs.OpenMetaBlob'>NeededBlobs.OpenMetaBlob</a> and <a class='link' href='#NeededBlobs.OpenBlob'>NeededBlobs.OpenBlob</a>.</p>
 
@@ -1610,7 +1614,7 @@ to be EPHEMERAL.</p>
         </tr></table>
 
 ### NeededBlobs_OpenBlob_Result {#NeededBlobs_OpenBlob_Result}
-*Defined in [fuchsia.pkg/cache.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg/cache.fidl;l=160)*
+*Defined in [fuchsia.pkg/cache.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg/cache.fidl;l=159)*
 
 
 <table>
@@ -1629,7 +1633,7 @@ to be EPHEMERAL.</p>
         </tr></table>
 
 ### NeededBlobs_OpenMetaBlob_Result {#NeededBlobs_OpenMetaBlob_Result}
-*Defined in [fuchsia.pkg/cache.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg/cache.fidl;l=125)*
+*Defined in [fuchsia.pkg/cache.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg/cache.fidl;l=124)*
 
 
 <table>
@@ -1648,7 +1652,7 @@ to be EPHEMERAL.</p>
         </tr></table>
 
 ### PackageCache_Get_Result {#PackageCache_Get_Result}
-*Defined in [fuchsia.pkg/cache.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg/cache.fidl;l=41)*
+*Defined in [fuchsia.pkg/cache.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg/cache.fidl;l=40)*
 
 
 <table>
@@ -1667,7 +1671,7 @@ to be EPHEMERAL.</p>
         </tr></table>
 
 ### PackageCache_Open_Result {#PackageCache_Open_Result}
-*Defined in [fuchsia.pkg/cache.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg/cache.fidl;l=55)*
+*Defined in [fuchsia.pkg/cache.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg/cache.fidl;l=54)*
 
 
 <table>
@@ -1686,7 +1690,7 @@ to be EPHEMERAL.</p>
         </tr></table>
 
 ### PackageCache_Sync_Result {#PackageCache_Sync_Result}
-*Defined in [fuchsia.pkg/cache.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg/cache.fidl;l=67)*
+*Defined in [fuchsia.pkg/cache.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.pkg/cache.fidl;l=66)*
 
 
 <table>

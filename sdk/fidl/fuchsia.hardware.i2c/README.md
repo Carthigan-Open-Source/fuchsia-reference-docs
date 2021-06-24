@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Device {#Device}
-*Defined in [fuchsia.hardware.i2c/i2c.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.i2c/i2c.fidl;l=32)*
+*Defined in [fuchsia.hardware.i2c/i2c.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.i2c/i2c.fidl;l=64)*
 
 
 ### SubordinateTransfer {#Device.SubordinateTransfer}
@@ -40,7 +40,7 @@
         </tr></table>
 
 ## Device2 {#Device2}
-*Defined in [fuchsia.hardware.i2c/i2c.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.i2c/i2c.fidl;l=40)*
+*Defined in [fuchsia.hardware.i2c/i2c.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.i2c/i2c.fidl;l=72)*
 
 
 ### Transfer {#Device2.Transfer}
@@ -189,7 +189,7 @@ The cookie parameter can be used to pass your own private data to the transact_c
 ## **STRUCTS**
 
 ### Device2_Transfer_Response {#Device2_Transfer_Response}
-*Defined in [fuchsia.hardware.i2c/i2c.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.i2c/i2c.fidl;l=59)*
+*Defined in [fuchsia.hardware.i2c/i2c.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.i2c/i2c.fidl;l=91)*
 
 
 
@@ -236,7 +236,7 @@ The cookie parameter can be used to pass your own private data to the transact_c
 </table>
 
 ### Segment {#Segment}
-*Defined in [fuchsia.hardware.i2c/i2c.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.i2c/i2c.fidl;l=26)*
+*Defined in [fuchsia.hardware.i2c/i2c.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.i2c/i2c.fidl;l=58)*
 
 <p>Segment header for a serialized SubordinateTransfer.
 TODO(fxbug.dev/32864): Avoid requiring serialization and have SubordinateTransfer take an argument of
@@ -268,7 +268,7 @@ TODO(fxbug.dev/32864): Avoid requiring serialization and have SubordinateTransfe
 ### SegmentType {#SegmentType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.i2c/i2c.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.i2c/i2c.fidl;l=13)*
+*Defined in [fuchsia.hardware.i2c/i2c.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.i2c/i2c.fidl;l=14)*
 
 
 
@@ -292,12 +292,118 @@ Type: <code>uint32</code>
 
 
 
+## **TABLES**
+
+### I2CBusMetadata {#I2CBusMetadata}
+
+
+*Defined in [fuchsia.hardware.i2c/i2c.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.i2c/i2c.fidl;l=50)*
+
+<p>Passed to the i2c driver in metadata as DEVICE_METADATA_I2C_CHANNELS.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="I2CBusMetadata.channels">
+            <td>1</td>
+            <td><code>channels</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#I2CChannel'>I2CChannel</a>&gt;[128]</code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### I2CChannel {#I2CChannel}
+
+
+*Defined in [fuchsia.hardware.i2c/i2c.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.i2c/i2c.fidl;l=24)*
+
+<p>Used to inform the i2c driver about an attached i2c device.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="I2CChannel.bus_id">
+            <td>1</td>
+            <td><code>bus_id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>ID of the bus that this device is on.</p>
+</td>
+        </tr><tr id="I2CChannel.address">
+            <td>2</td>
+            <td><code>address</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td><p>Adress of the device.</p>
+</td>
+        </tr><tr id="I2CChannel.i2c_class">
+            <td>3</td>
+            <td><code>i2c_class</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Class of the device.
+TODO(fxbug.dev/78198): remove this once x86 uses ACPI properly.</p>
+</td>
+        </tr><tr id="I2CChannel.vid">
+            <td>4</td>
+            <td><code>vid</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Vendor ID. Used when binding via platform bus device IDs.</p>
+</td>
+        </tr><tr id="I2CChannel.pid">
+            <td>5</td>
+            <td><code>pid</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Product ID. Used when binding via platform bus device IDs.</p>
+</td>
+        </tr><tr id="I2CChannel.did">
+            <td>6</td>
+            <td><code>did</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Device ID. Used when binding via platform bus device IDs.</p>
+</td>
+        </tr><tr id="I2CChannel.is_bus_controller">
+            <td>7</td>
+            <td><code>is_bus_controller</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Are we in charge of the bus?</p>
+</td>
+        </tr><tr id="I2CChannel.is_ten_bit">
+            <td>8</td>
+            <td><code>is_ten_bit</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Is this device using 10-bit addressing mode (if false, use 7-bit).</p>
+</td>
+        </tr><tr id="I2CChannel.bus_speed">
+            <td>9</td>
+            <td><code>bus_speed</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Speed of the bus.</p>
+</td>
+        </tr></table>
+
 
 
 ## **UNIONS**
 
 ### Device2_Transfer_Result {#Device2_Transfer_Result}
-*Defined in [fuchsia.hardware.i2c/i2c.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.i2c/i2c.fidl;l=59)*
+*Defined in [fuchsia.hardware.i2c/i2c.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.i2c/i2c.fidl;l=91)*
 
 
 <table>
@@ -350,6 +456,14 @@ Type: <code>uint32</code>
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.i2c/i2c.fidl;l=11">MAX_COUNT_SEGMENTS</a></td>
             <td>
                     <code>8</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="MAX_I2C_CHANNEL">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.i2c/i2c.fidl;l=12">MAX_I2C_CHANNEL</a></td>
+            <td>
+                    <code>128</code>
                 </td>
                 <td><code>uint32</code></td>
             <td></td>
