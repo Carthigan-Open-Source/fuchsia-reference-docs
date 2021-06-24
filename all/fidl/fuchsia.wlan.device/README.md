@@ -260,8 +260,8 @@ alpha2 is ISO 3166-1 code to indicate a country. eg. AF for Afghanistan.</p>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr id="CreateIfaceRequest.sme_channel">
-            <td><code>sme_channel</code></td>
+        </tr><tr id="CreateIfaceRequest.mlme_channel">
+            <td><code>mlme_channel</code></td>
             <td>
                 <code>handle&lt;channel&gt;?</code>
             </td>

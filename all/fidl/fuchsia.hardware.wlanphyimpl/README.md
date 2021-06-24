@@ -183,12 +183,12 @@ country directly from the firmware, where possible.</p>
 but an interface is instantiated with a single role.</p>
 </td>
             <td>No default</td>
-        </tr><tr id="WlanphyImplCreateIfaceReq.sme_channel">
-            <td><code>sme_channel</code></td>
+        </tr><tr id="WlanphyImplCreateIfaceReq.mlme_channel">
+            <td><code>mlme_channel</code></td>
             <td>
                 <code>handle&lt;channel&gt;</code>
             </td>
-            <td><p>A handle to the direct SME channel, if supported by the driver.</p>
+            <td><p>A handle to the direct MLME channel, if supported by the driver.</p>
 </td>
             <td>No default</td>
         </tr><tr id="WlanphyImplCreateIfaceReq.has_init_mac_addr">
