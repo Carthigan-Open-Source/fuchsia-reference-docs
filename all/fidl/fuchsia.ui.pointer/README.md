@@ -172,14 +172,11 @@ unfortunately does not admit an idiomatic matching of response to event.</p>
 ## **STRUCTS**
 
 ### MouseEventStreamInfo {#MouseEventStreamInfo}
-*Defined in [fuchsia.ui.pointer/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/mouse.fidl;l=140)*
+*Defined in [fuchsia.ui.pointer/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/mouse.fidl;l=133)*
 
 <p>The status of a mouse event stream, sent from server to client.</p>
 <p>Invariant: a client's mouse events are bracketed by
 <a class='link' href='#MouseViewStatus.ENTERED'>MouseViewStatus.ENTERED</a> and <a class='link' href='#MouseViewStatus.EXITED'>MouseViewStatus.EXITED</a>.</p>
-<p>This information is provided separately from the EventPhase state machine,
-because it is a property of the event stream interacting with the scene,
-instead of a property of the mouse device.</p>
 
 
 <table>
@@ -373,7 +370,7 @@ coordinate system to its position in the view's coordinate system.</p>
 ### EventPhase {#EventPhase}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.pointer/state.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/state.fidl;l=38)*
+*Defined in [fuchsia.ui.pointer/state.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/state.fidl;l=34)*
 
 <p>The possible states of a pointer event. These phases of events in a stream
 follow a state machine that starts with the <code>ADD</code> phase, followed by zero or
@@ -395,11 +392,7 @@ an <strong>interaction id</strong> that is unique in that pointer stream. This c
 reference makes it possible to operate on a closed interaction, as well as
 an open interaction.</p>
 <p>For example, touch events are typically observed as a succession of
-interactions, as fingers engage and disengage with the display. In contrast,
-mouse events are typically observed as just one open interaction: the stream
-starts with the <code>ADD</code> event (when it is connected), and movements are
-represented as <code>CHANGE</code> events. As a result, in the context of mouse, we
-talk about a stream or interaction interchangeably.</p>
+interactions, as fingers engage and disengage with the display.</p>
 
 
 <table>
@@ -428,7 +421,7 @@ talk about a stream or interaction interchangeably.</p>
 ### MouseViewStatus {#MouseViewStatus}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.pointer/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/mouse.fidl;l=149)*
+*Defined in [fuchsia.ui.pointer/mouse.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.pointer/mouse.fidl;l=142)*
 
 <p>A description of mouse event stream's relationship to this view.</p>
 
@@ -704,17 +697,8 @@ component boundaries or abstraction layers.</p>
             <td><p>An identifier for the mouse device that issues a mouse event stream.
 Required.</p>
 </td>
-        </tr><tr id="MousePointerSample.phase">
-            <td>2</td>
-            <td><code>phase</code></td>
-            <td>
-                <code><a class='link' href='#EventPhase'>EventPhase</a></code>
-            </td>
-            <td><p>The state of this event in the mouse event stream's state machine.
-Required.</p>
-</td>
         </tr><tr id="MousePointerSample.position_in_viewport">
-            <td>3</td>
+            <td>2</td>
             <td><code>position_in_viewport</code></td>
             <td>
                 <code><a class='link' href='#Point2'>Point2</a></code>
@@ -723,7 +707,7 @@ Required.</p>
 Required.</p>
 </td>
         </tr><tr id="MousePointerSample.scroll_v">
-            <td>4</td>
+            <td>3</td>
             <td><code>scroll_v</code></td>
             <td>
                 <code>int64</code>
@@ -731,7 +715,7 @@ Required.</p>
             <td><p>Relative vertical scrolling displacement.</p>
 </td>
         </tr><tr id="MousePointerSample.scroll_h">
-            <td>5</td>
+            <td>4</td>
             <td><code>scroll_h</code></td>
             <td>
                 <code>int64</code>
@@ -739,7 +723,7 @@ Required.</p>
             <td><p>Relative horizontal scrolling displacement.</p>
 </td>
         </tr><tr id="MousePointerSample.pressed_buttons">
-            <td>6</td>
+            <td>5</td>
             <td><code>pressed_buttons</code></td>
             <td>
                 <code>vector&lt;uint8&gt;[32]</code>

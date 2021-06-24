@@ -1087,7 +1087,7 @@ HOST_NAME_MAX as defined by &lt;limits.h&gt;.</p>
     <tr id="DEVICE_SIGNAL_ERROR">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device/controller.fidl;l=38">DEVICE_SIGNAL_ERROR</a></td>
             <td>
-                    <code>134217728</code>
+                    <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#DEVICE_SIGNAL_ERROR'>DEVICE_SIGNAL_ERROR</a></code>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>Signal that will be active on a device event handle if the device has encountered an error.
@@ -1097,7 +1097,7 @@ This is primarily used by the PTY support.</p>
     <tr id="DEVICE_SIGNAL_HANGUP">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device/controller.fidl;l=41">DEVICE_SIGNAL_HANGUP</a></td>
             <td>
-                    <code>268435456</code>
+                    <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#DEVICE_SIGNAL_HANGUP'>DEVICE_SIGNAL_HANGUP</a></code>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>Signal that will be active on a device event handle if the device has been disconnected.
@@ -1107,7 +1107,7 @@ This is primarily used by the PTY support.</p>
     <tr id="DEVICE_SIGNAL_OOB">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device/controller.fidl;l=32">DEVICE_SIGNAL_OOB</a></td>
             <td>
-                    <code>33554432</code>
+                    <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#DEVICE_SIGNAL_OOB'>DEVICE_SIGNAL_OOB</a></code>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>Signal that will be active on a device event handle if the device has some out-of-band
@@ -1118,7 +1118,7 @@ This is primarily used by the PTY support.</p>
     <tr id="DEVICE_SIGNAL_READABLE">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device/controller.fidl;l=28">DEVICE_SIGNAL_READABLE</a></td>
             <td>
-                    <code>16777216</code>
+                    <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#DEVICE_SIGNAL_READABLE'>DEVICE_SIGNAL_READABLE</a></code>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>Signal that will be active on a device event handle if the device's read() method
@@ -1128,7 +1128,7 @@ will return data.</p>
     <tr id="DEVICE_SIGNAL_WRITABLE">
             <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device/controller.fidl;l=35">DEVICE_SIGNAL_WRITABLE</a></td>
             <td>
-                    <code>67108864</code>
+                    <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#DEVICE_SIGNAL_WRITABLE'>DEVICE_SIGNAL_WRITABLE</a></code>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>Signal that will be active on a device event handle if the device's write() method
