@@ -1620,6 +1620,16 @@ errors from the underlying API.</p>
             <td><code>5</code></td>
             <td><p>There was a error from fuchsia.pkg.rewrite.Engine.</p>
 </td>
+        </tr><tr id="RepositoryError.UNKNOWN_REPOSITORY_SPEC">
+            <td><code>UNKNOWN_REPOSITORY_SPEC</code></td>
+            <td><code>6</code></td>
+            <td><p>Unknown repository spec type.</p>
+</td>
+        </tr><tr id="RepositoryError.MISSING_REPOSITORY_SPEC_FIELD">
+            <td><code>MISSING_REPOSITORY_SPEC_FIELD</code></td>
+            <td><code>7</code></td>
+            <td><p>Repository spec is missing a required field.</p>
+</td>
         </tr></table>
 
 ### StreamMode {#StreamMode}
