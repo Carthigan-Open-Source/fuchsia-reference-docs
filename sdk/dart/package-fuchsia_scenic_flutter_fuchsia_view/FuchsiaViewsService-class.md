@@ -18,7 +18,7 @@ _read-only, inherited_
 ##### [platformViewChannel](../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewsService/platformViewChannel.md) &#8594; dynamic
 
 The <code>MethodChannel</code> used to communicate with Flutter Embedder.   
-_@visibleForTesting, read-only_
+_@internal, read-only_
 
 ##### [runtimeType](../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewsService/runtimeType.md) &#8594; Type
 
