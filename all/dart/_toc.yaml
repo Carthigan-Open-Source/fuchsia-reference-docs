@@ -2264,6 +2264,27 @@ toc:
   path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/package-fuchsia_scenic_flutter_fuchsia_view-library.md
   section:
   - heading: Classes
+  - title: FocusState
+    path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FocusState-class.md
+    section:
+    - heading: Methods
+    - title: isFocused
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FocusState/isFocused.md
+    - title: noSuchMethod
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FocusState/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FocusState/operator_equals.md
+    - title: stream
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FocusState/stream.md
+    - title: toString
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FocusState/toString.md
+    - heading: Properties
+    - title: hashCode
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FocusState/hashCode.md
+    - title: instance
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FocusState/instance.md
+    - title: runtimeType
+      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FocusState/runtimeType.md
   - title: FuchsiaView
     path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaView-class.md
     section:

@@ -6,6 +6,10 @@
 
 ## Classes
 
+##### [FocusState](../package-fuchsia_scenic_flutter_fuchsia_view/FocusState-class.md)
+
+ 
+
 ##### [FuchsiaView](../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaView-class.md)
 
 A widget that is replaced by content from another process. 

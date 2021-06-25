@@ -6,14 +6,14 @@
 
 dynamic platformViewChannel
   
-_@visibleForTesting_
+_@internal_
 
 <p>The <code>MethodChannel</code> used to communicate with Flutter Embedder.</p>
 
 ## Implementation
 
 ```dart
-@visibleForTesting
+@internal
 MethodChannel get platformViewChannel => _platformViewChannel;
 ```
 
