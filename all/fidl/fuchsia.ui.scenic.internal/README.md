@@ -19,7 +19,7 @@ such as whether or not the child has successfully presented content through this
 <p>This hanging get will only fire when the ContentLinkStatus is different than the previously
 returned ContentLinkStatus.</p>
 <p>It is invalid to call <code>GetStatus</code> while a previous call is still pending. Doing so will
-cause both this channel and the Flatland channel to be closed.</p>
+cause both this channel and the Flatland channel that handed out ContentLink to be closed.</p>
 
 #### Request
 <table>
@@ -38,7 +38,7 @@ cause both this channel and the Flatland channel to be closed.</p>
         </tr></table>
 
 ## Flatland {#Flatland}
-*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl;l=224)*
+*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl;l=226)*
 
 <p>Each Flatland instance contains a Graph, which consists of a set of objects, and the
 relationships between those objects. The client can specify a subset of those objects
@@ -48,7 +48,7 @@ content to some kind of output -- usually, a display.</p>
 may be linked together, allowing multiple processes to be involved in authoring content for a
 particular output.</p>
 <p>All functions in this protocol are feed-forward. The operations they represent are not fully
-executed until Present() is called.</p>
+executed until <a class='link' href='#Present'>Present</a> is called.</p>
 
 ### AddChild {#Flatland.AddChild}
 
@@ -95,7 +95,7 @@ constraints.</p>
 the constraints specified by the backing BufferCollection (i.e. width and height within a
 valid range, etc.)</p>
 <p>Zero is not a valid Image id. All other values are valid, assuming they are not already in
-use for another piece of Content (see ReleaseImage() for more details).</p>
+use for another piece of Content (see <a class='link' href='#ReleaseImage'>ReleaseImage</a> for more details).</p>
 
 #### Request
 <table>
@@ -136,7 +136,7 @@ layout of the child. The logical_size is also used as the default Content size, 
 subsequent changes to the logical_size will have no effect on the Content size.</p>
 <p>The logical_size must have positive X and Y components.</p>
 <p>Zero is not a valid Link id. All other values are valid, assuming they are not already
-in use for another piece of Content (see ReleaseLink() for more details).</p>
+in use for another piece of Content (see <a class='link' href='#ReleaseLink'>ReleaseLink</a> for more details).</p>
 <p>Lifecycle note. The lifetime of the ContentLink channel is bound by the peer GraphLinkToken.
 When the GraphLinkToken dies, this ContentLink channel is destroyed.</p>
 
@@ -180,9 +180,9 @@ bitmaps, asynchronous streams of images, and links to Transforms in other proces
 parents. Content attached to a Transform is also affected by that Transform's attributes.</p>
 <p>When a sub-graph of Transforms is rendered, Content will be rendered back-to-front, starting
 with the Content on the root transform, and continuing recursively through all of its child
-Transforms in the order the children were added. See AddChild() for more information.</p>
+Transforms in the order the children were added. See <a class='link' href='#AddChild'>AddChild</a> for more information.</p>
 <p>Zero is not a valid transform id. All other values are valid, assuming they are not already
-in use (see ReleaseTransform() for more details).</p>
+in use (see <a class='link' href='#ReleaseTransform'>ReleaseTransform</a> for more details).</p>
 
 #### Request
 <table>
@@ -201,18 +201,18 @@ in use (see ReleaseTransform() for more details).</p>
 <p>A Link is a connection between the objects authored in this Graph, and the objects in
 the Graph of another process. The parent process has control over how the linked content is
 integrated into their Graph.</p>
-<p>A link starts with a pair of eventpair objects: a ContentLinkToken and GraphLinkToken.
-Out-of-band protocols pass the ContentLinkToken to the parent, which calls CreateLink(), and
-the GraphLinkToken to the child, which calls LinkToParent().</p>
+<p>A link starts with two endpoints of channel objects: a ContentLinkToken and GraphLinkToken.
+Out-of-band protocols pass the ContentLinkToken to the parent, which calls <a class='link' href='#CreateLink'>CreateLink</a>, and
+the GraphLinkToken to the child, which calls <a class='link' href='#LinkToParent'>LinkToParent</a>.</p>
 <p>Only nodes connected to the Root Transform in this Flatland instance will be rendered as
 part of the parent's Graph.</p>
-<p>Calling LinkToParent() a second time will disconnect the Root Transform from the existing
-parent's Graph, and attach it to a new parent's Graph.</p>
-<p>This function is feed-forward, meaning that the Root Transform will not be attached to the
-parent Graph until Present() is called. However, Clients will receive information through
+<p>Calling <a class='link' href='#LinkToParent'>LinkToParent</a> a second time will disconnect the Root Transform from the existing
+parent's Graph, and attach it to a new parent's Graph. Each Graph can only have one parent.</p>
+<p>This function is queued, meaning that the Root Transform will not be attached to the
+parent Graph until <a class='link' href='#Present'>Present</a> is called. However, clients will receive information through
 their GraphLink (e.g., LayoutInfo) immediately after calling this function, even if they
-have not called Present() or SetRoot(). This allows clients to wait for layout information
-from their parent before calling Present().</p>
+have not called <a class='link' href='#Present'>Present</a> or <a class='link' href='#SetRootTransform'>SetRootTransform</a>. This allows clients to wait for layout
+information from their parent before calling <a class='link' href='#Present'>Present</a>.</p>
 <p>Any illegal operations on GraphLink will cause both GraphLink channel and this Flatland
 channel to be torn down.</p>
 <p>Lifecycle note. The lifetime of the GraphLink channel is bound by the peer ContentLinkToken.
@@ -272,8 +272,8 @@ its next frame. See <a class='link' href='#OnPresentProcessedValues'>OnPresentPr
 </li>
 <li>
 <p>response <code>error</code> the error a client may receive after performing some
-invalid operations. If there is an <code>error</code>, then <code>values</code> is not
-guaranteed to hold any valid fields.</p>
+invalid operations. If there is an <code>error</code> with a positive int value, then
+<code>values</code> is not guaranteed to hold any valid fields.</p>
 </li>
 </ul>
 
@@ -299,15 +299,16 @@ guaranteed to hold any valid fields.</p>
 <p>Complete execution of all feed-forward operations.</p>
 <p>If executing an operation produces an error (e.g., CreateTransform(0)),
 <a class='link' href='#OnPresentProcessed'>OnPresentProcessed</a> emits a non-success Error type. Operations that produce errors
-are ignored and the channel is closed. If the execution is completed successfully,
-<a class='link' href='#OnPresentProcessed'>OnPresentProcessed</a> emits NO_ERROR along with other parameters.</p>
+are ignored and the channel is closed.</p>
+<p>If the execution is completed successfully, <a class='link' href='#OnPresentProcessed'>OnPresentProcessed</a> emits NO_ERROR along
+with other valid fields.</p>
 <p>The client may only call <a class='link' href='#Present'>Present</a> when they have a non-zero number
 of <code>num_presents_returned</code>, which are tracked by the server. The server may
 increment the counter when it fires the <a class='link' href='#OnPresentProcessed'>OnPresentProcessed</a> event, which
 informs the client when it receives additional <a class='link' href='#Present'>Present</a> allowance. Each <a class='link' href='#Present'>Present</a>
 call uses one of <code>num_presents_returned</code> and decrements the server count by one. If
 the client calls <a class='link' href='#Present'>Present</a> when no <a class='link' href='#Present'>Present</a> allowance remain, it will return
-<code>NO_PRESENTS_REMAINING</code>.</p>
+<code>NO_PRESENTS_REMAINING</code> error.</p>
 <p>The client should assume that prior to receiving any <a class='link' href='#OnPresentProcessed'>OnPresentProcessed</a>
 events, they have one <a class='link' href='#Present'>Present</a> allowance.</p>
 <p>Every <a class='link' href='#Present'>Present</a> call results in one <a class='link' href='#OnPresentProcessed'>OnPresentProcessed</a> event, and one
@@ -359,11 +360,11 @@ construct a new Image).</p>
 
 <p>Releasing a Link removes the attached sub-Graph from the scene, even if the Link is still
 connected to a Transform. Unlike other resources, Links are garbage collected by the system
-during the next Present() because a released Link is guaranteed to provide no renderable
+during the next <a class='link' href='#Present'>Present</a> because a released Link is guaranteed to provide no renderable
 content.</p>
 <p>Use SetContent(transform_id, 0) to clean up references to deleted Links.</p>
-<p>Despite having a return type, this function is still feed-forward like LinkToParent() and
-requires a call to Present() to be executed. The ContentLinkToken will be returned after the
+<p>Despite having a return type, this function is still feed-forward like <a class='link' href='#LinkToParent'>LinkToParent</a> and
+requires a call to <a class='link' href='#Present'>Present</a> to be executed. The ContentLinkToken will be returned after the
 presented operations have been executed.</p>
 
 #### Request
@@ -437,6 +438,7 @@ long as the Transform is visible from the root Transform. The Content will be re
 before, and therefore &quot;behind&quot;, any Content attached to the descendants of the Transform.</p>
 <p>Because each Transform can have, at most, a single piece of Content on it, calling this
 function on a Transform that already has Content will replace that Content.</p>
+<p>A Content may be set on more than one Transform.</p>
 <p>Calling this function with a Content id of 0 will remove any Content currently on the
 Transform.</p>
 
@@ -582,7 +584,7 @@ node, or if a child is added to an existing leaf node with an opacity value &lt;
 ### SetOrientation {#Flatland.SetOrientation}
 
 <p>Sets the orientation on a Transform. The order of geometric attribute application is
-addressed in the documentation for SetTranslation().</p>
+addressed in the documentation for <a class='link' href='#SetTranslation'>SetTranslation</a>.</p>
 
 #### Request
 <table>
@@ -605,11 +607,11 @@ addressed in the documentation for SetTranslation().</p>
 
 <p>Sets the Root Transform for the graph.</p>
 <p>The sub-graph defined by the Root Transform and its children will be rendered as Content
-in the linked parent Graph (see LinkToParent()). Any parents of the Root Transform in this
+in the linked parent Graph (see <a class='link' href='#LinkToParent'>LinkToParent</a>). Any parents of the Root Transform in this
 Graph will be ignored.</p>
 <p>The Root Transform, and all children of the Root Transform, are kept alive if they are
-released (see ReleaseTransform() for more details).</p>
-<p>There is only ever one Root. Since 0 is not a valid transform id (see CreateTransform()),
+released (see <a class='link' href='#ReleaseTransform'>ReleaseTransform</a> for more details).</p>
+<p>There is only ever one Root. Since 0 is not a valid transform id (see <a class='link' href='#CreateTransform'>CreateTransform</a>),
 calling SetRootTransform(0) clears the current Root, destroying any previously released
 objects that are not referenced by the new root.</p>
 
@@ -660,8 +662,8 @@ establish the link. This token can then be used to establish a new link with the
 graph.</p>
 <p>To clear the existing content from the screen without unlinking the current Graph, use
 SetRootTransform(0) instead.</p>
-<p>Despite having a return type, this function is still feed-forward Like LinkToParent() and
-requires a call to Present() to be executed. The GraphLinkToken will be returned after the
+<p>Despite having a return type, this function is still feed-forward Like <a class='link' href='#LinkToParent'>LinkToParent</a> and
+requires a call to <a class='link' href='#Present'>Present</a> to be executed. The GraphLinkToken will be returned after the
 presented operations have been executed.</p>
 
 #### Request
@@ -681,7 +683,7 @@ presented operations have been executed.</p>
         </tr></table>
 
 ## FlatlandDisplay {#FlatlandDisplay}
-*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl;l=542)*
+*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl;l=544)*
 
 <p>This API connects to the singleton &quot;primary display&quot;, and allows a tree of Flatland content to
 be attached underneath.  Only one FlatlandDisplay client connection is allowed at one time.</p>
@@ -720,14 +722,14 @@ one protocol may receive certain updates.</p>
 
 <p>A hanging get for receiving layout information. Clients may receive layout information
 before the GraphLink operation has been presented. This allows children to layout their
-content before their first call to Present(). In transition cases where two GraphLink
+content before their first call to <a class='link' href='#Present'>Present</a>. In transition cases where two GraphLink
 channels exist at the same time, both protocol instances will be receiving different layout
 information.</p>
 <p>This hanging get will only fire when the LayoutInfo is different than the previously
 returned LayoutInfo. Note that, since LayoutInfo is a table, only some fields may have
 changed.</p>
 <p>It is invalid to call <code>GetLayout</code> while a previous call is still pending. Doing so will
-cause both this channel and the Flatland channel to be closed.</p>
+cause both this channel and the Flatland channel that handed out GraphLink to be closed.</p>
 
 #### Request
 <table>
@@ -752,7 +754,7 @@ information to the child.</p>
 <p>This hanging get will only fire when the GraphLinkStatus is different than the previously
 returned GraphLinkStatus.</p>
 <p>It is invalid to call <code>GetStatus</code> while a previous call is still pending. Doing so will
-cause both this channel and the Flatland channel to be closed.</p>
+cause both this channel and the Flatland channel that handed out GraphLink to be closed.</p>
 
 #### Request
 <table>
@@ -806,7 +808,7 @@ with an empty array being returned if no compositors were found at all.</p>
 *Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl;l=144)*
 
 <p>A user-defined identifier for a particular piece of Content. See Content creation functions
-(e.g. CreateLink(), CreateImage()) for more information.</p>
+(e.g. <a class='link' href='#CreateLink'>CreateLink</a>, <a class='link' href='#CreateImage'>CreateImage</a>) for more information.</p>
 
 
 <table>
@@ -882,8 +884,8 @@ sent over this channel, because it is only used as an unclonable object with pee
 ### TransformId {#TransformId}
 *Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl;l=138)*
 
-<p>A user-defined identifier for a particular transform. See CreateTransform() and
-ReleaseTransform() for more information.</p>
+<p>A user-defined identifier for a particular transform. See <a class='link' href='#CreateTransform'>CreateTransform</a> and
+<a class='link' href='#ReleaseTransform'>ReleaseTransform</a> for more information.</p>
 
 
 <table>
@@ -912,8 +914,8 @@ Type: <code>uint32</code>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ContentLinkStatus.CONTENT_HAS_PRESENTED">
             <td><code>CONTENT_HAS_PRESENTED</code></td>
             <td><code>1</code></td>
-            <td><p>The underlying Graph has connected its Link, called Present(), and the acquisition fences
-of the Present() call have all be reached, indicating that it has some content ready to be
+            <td><p>The underlying Graph has connected its Link, called <a class='link' href='#Present'>Present</a>, and the acquisition fences
+of the <a class='link' href='#Present'>Present</a> call have all be reached, indicating that it has some content ready to be
 displayed.</p>
 </td>
         </tr></table>
@@ -941,8 +943,8 @@ Flatland channel to be closed.</p>
         </tr><tr id="Error.NO_PRESENTS_REMAINING">
             <td><code>NO_PRESENTS_REMAINING</code></td>
             <td><code>2</code></td>
-            <td><p>Indicates that <code>num_presents_returned</code> field was not properly processed and the client queued more
-<a class='link' href='#Present'>Present</a>s than allowed.</p>
+            <td><p>Indicates that <code>num_presents_returned</code> field was not properly processed and the client
+queued more <a class='link' href='#Present'>Present</a>s than allowed.</p>
 </td>
         </tr><tr id="Error.BAD_HANGING_GET">
             <td><code>BAD_HANGING_GET</code></td>
@@ -1008,7 +1010,7 @@ Type: <code>uint32</code>
 *Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl;l=131)*
 
 <p>The properties of an Image as defined by the client. These properties determine how an Image
-uses the backing BufferCollection. See CreateImage() for more information.</p>
+uses the backing BufferCollection. See <a class='link' href='#CreateImage'>CreateImage</a> for more information.</p>
 
 
 <table>
@@ -1028,10 +1030,10 @@ uses the backing BufferCollection. See CreateImage() for more information.</p>
 
 *Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl;l=37)*
 
-<p>The return type of GraphLink::GetLayout(). This table contains most of the information necessary
+<p>The return type of <a class='link' href='#GetLayout'>GetLayout</a>. This table contains most of the information necessary
 for a client to decide how to layout their content in a Flatland instance. This data may be
 provided to the client before the command that creates the Link is presented, so that the client
-may lay out content properly before their first call to Present().</p>
+may lay out content properly before their first call to <a class='link' href='#Present'>Present</a>.</p>
 
 
 <table>
@@ -1043,7 +1045,7 @@ may lay out content properly before their first call to Present().</p>
                 <code><a class='link' href='../fuchsia.math/'>fuchsia.math</a>/<a class='link' href='../fuchsia.math/#SizeU'>SizeU</a></code>
             </td>
             <td><p>The layout size of a Graph in logical pixels, defined by the parent's call to
-SetLinkProperties(). Clients should re-layout their content when this value changes.</p>
+<a class='link' href='#SetLinkProperties'>SetLinkProperties</a>. Clients should re-layout their content when this value changes.</p>
 </td>
         </tr><tr id="LayoutInfo.pixel_scale">
             <td>2</td>
@@ -1082,7 +1084,7 @@ LayoutInfo.</p>
 ### OnPresentProcessedValues {#OnPresentProcessedValues}
 
 
-*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl;l=203)*
+*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl;l=205)*
 
 <p>Fields that a client needs in order to produce its next frame, returned in
 <a class='link' href='#OnPresentProcessed'>OnPresentProcessed</a>. For a non-error case, each field is guaranteed to be
@@ -1097,8 +1099,8 @@ set and contain valid information.</p>
             <td>
                 <code>uint32</code>
             </td>
-            <td><p>the number of additional <a class='link' href='#Present'>Present</a> calls allowed to
-the client so that they can call <a class='link' href='#Present'>Present</a> further times.</p>
+            <td><p>The number of additional <a class='link' href='#Present'>Present</a> calls allowed to the client so that they
+can call <a class='link' href='#Present'>Present</a> further times.</p>
 </td>
         </tr><tr id="OnPresentProcessedValues.future_presentation_infos">
             <td>2</td>
@@ -1106,8 +1108,8 @@ the client so that they can call <a class='link' href='#Present'>Present</a> fur
             <td>
                 <code><a class='link' href='#FuturePresentationInfos'>FuturePresentationInfos</a></code>
             </td>
-            <td><p>information about future presentation and latch times that a client may
-aim for for precise scheduling behavior.</p>
+            <td><p>Information about future presentation and latch times that a client may aim for
+precise scheduling behavior.</p>
 </td>
         </tr></table>
 
@@ -1116,7 +1118,7 @@ aim for for precise scheduling behavior.</p>
 
 *Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl;l=153)*
 
-<p>Arguments passed into Present(). All arguments are optional, and if an
+<p>Arguments passed into <a class='link' href='#Present'>Present</a>. All arguments are optional, and if an
 argument is omitted Flatland will use a reasonable default, specified below.</p>
 
 
@@ -1138,7 +1140,7 @@ operations to take visible effect as soon as possible, during the next frame to 
 take visible effect on or as closely as possible after the stated time, but no earlier.</p>
 <p>Each rendered frame has a target presentation time. This is when Flatland aims to have the
 frame presented to the user. Before rendering a frame, Flatland applies all
-enqueued operations associated with all squashable calls to Present() whose
+enqueued operations associated with all squashable calls to <a class='link' href='#Present'>Present</a> whose
 <code>requested_presentation_time</code> is on or before the frame's target presentation time.</p>
 </td>
         </tr><tr id="PresentArgs.acquire_fences">
@@ -1148,7 +1150,8 @@ enqueued operations associated with all squashable calls to Present() whose
                 <code>vector&lt;event&gt;[16]</code>
             </td>
             <td><p>Flatland will wait until all of a session's <code>acquire_fences</code> are ready before it will
-execute the presented commands.</p>
+execute the presented commands. Not signaling <code>acquire_fences</code> will block the current <a class='link' href='#Present'>Present</a>
+as well as the following ones even if their <code>acquire_fences</code> are signaled.</p>
 <p>The default <code>acquire_fences</code> value is the empty vector.</p>
 </td>
         </tr><tr id="PresentArgs.release_fences">
@@ -1158,7 +1161,7 @@ execute the presented commands.</p>
                 <code>vector&lt;event&gt;[16]</code>
             </td>
             <td><p>Flatland will signal all <code>release_fences</code> when the resources and shared buffers from this
-Present() are no longer in use. Callers should not modify shared resources, such as
+<a class='link' href='#Present'>Present</a> are no longer in use. Callers should not modify shared resources, such as
 BufferCollections, until after these fences are signaled.</p>
 <p>If an error occurrs, release fences are not necessarily fired as Flatland can close the
 client's instance at any point.</p>
@@ -1173,7 +1176,7 @@ client's instance at any point.</p>
             <td><p>If <code>squashable</code> is true, then an update can be combined with those that
 come after it. If <code>squashable</code> is false, then the update is guaranteed
 to be shown for at least one vsync interval.</p>
-<p>The default <code>squashable</code> value is true.</p>
+<p>If absent, <code>squashable</code> is true.</p>
 </td>
         </tr></table>
 
@@ -1203,7 +1206,7 @@ to be shown for at least one vsync interval.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="FuturePresentationInfos">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl;l=198">FuturePresentationInfos</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl;l=200">FuturePresentationInfos</a></td>
             <td>
                 <code>vector</code>[<code>8</code>]</td>
             <td><p>A user-defined identifier for future presentation info. A maximum of 8
