@@ -36,7 +36,7 @@ control.</p>
         </tr></table>
 
 ## Codec {#Codec}
-*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=56)*
+*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=70)*
 
 <p>For an overview see
 <a href="//docs/concepts/drivers/driver_interfaces/audio_codec.md">Audio Codec Interface</a></p>
@@ -200,9 +200,9 @@ then the function may return an error status.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>status</code></td>
+            <td><code>result</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code><a class='link' href='#Codec_SetDaiFormat_Result'>Codec_SetDaiFormat_Result</a></code>
             </td>
         </tr></table>
 
@@ -225,9 +225,13 @@ then the function may return an error status.</p>
 ### Start {#Codec.Start}
 
 <p>Start/Re-start the codec operation.
-<code>Start</code> returns when starting the codec is completed. If the driver can't successfully start
-the codec it will close the codec protocol channel, in this case the client may obtain a new
-codec protocol channel and retry.</p>
+<code>Start</code> returns when configuring the codec to start is completed but it does not wait for
+the hardware to actually start playback/capture, i.e. <code>turn_on_delay</code> impact is not
+taken into account to return from <code>Start</code>.
+The <code>start_time</code> value (in the CLOCK_MONOTONIC timeline) indicates when when configuring
+the codec to start is completed.
+If the driver can't successfully start the codec it will close the codec protocol channel,
+in this case the client may obtain a new codec protocol channel and retry.</p>
 
 #### Request
 <table>
@@ -238,7 +242,12 @@ codec protocol channel and retry.</p>
 #### Response
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    </table>
+    <tr>
+            <td><code>start_time</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
+            </td>
+        </tr></table>
 
 ### Stop {#Codec.Stop}
 
@@ -779,7 +788,7 @@ from what was most recently reported.</p>
 ## **STRUCTS**
 
 ### CodecInfo {#CodecInfo}
-*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=11)*
+*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=10)*
 
 <p>Textual information about the codec.</p>
 
@@ -813,7 +822,7 @@ from what was most recently reported.</p>
 </table>
 
 ### Codec_GetDaiFormats_Response {#Codec_GetDaiFormats_Response}
-*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=89)*
+*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=107)*
 
 
 
@@ -822,6 +831,22 @@ from what was most recently reported.</p>
             <td><code>formats</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#DaiSupportedFormats'>DaiSupportedFormats</a>&gt;[64]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Codec_SetDaiFormat_Response {#Codec_SetDaiFormat_Response}
+*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=113)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Codec_SetDaiFormat_Response.state">
+            <td><code>state</code></td>
+            <td>
+                <code><a class='link' href='#CodecFormatInfo'>CodecFormatInfo</a></code>
             </td>
             <td></td>
             <td>No default</td>
@@ -1292,7 +1317,7 @@ Type: <code>uint8</code>
 ### GainType {#GainType}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=23)*
+*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=22)*
 
 <p>Gain type of representation.</p>
 
@@ -1379,6 +1404,40 @@ Type: <code>uint8</code>
 
 ## **TABLES**
 
+### CodecFormatInfo {#CodecFormatInfo}
+
+
+*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=54)*
+
+<p>Codec format information.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="CodecFormatInfo.external_delay">
+            <td>1</td>
+            <td><code>external_delay</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
+            </td>
+            <td><p>The driver's best estimate of the external delay (in nanoseconds) present in the pipeline
+for the chosen format. When precisely synchronizing presentation across multiple entities
+(e.g. devices), the external delay should be taken into account. Optional.</p>
+</td>
+        </tr><tr id="CodecFormatInfo.turn_on_delay">
+            <td>2</td>
+            <td><code>turn_on_delay</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
+            </td>
+            <td><p>The driver's best estimate of the amount of time (in nanoseconds) it takes the hardware to
+actually start playback/capture after a <code>Start</code> command is issued.
+It may take some time for the hardware to get into fully operational mode, for example due
+a power state change. This delay must be taken into account if not getting the initial audio
+samples played or captured is not acceptable. Optional.</p>
+</td>
+        </tr></table>
+
 ### DaiProperties {#DaiProperties}
 
 
@@ -1436,7 +1495,7 @@ Type: <code>uint8</code>
 ### GainFormat {#GainFormat}
 
 
-*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=32)*
+*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=31)*
 
 <p>Gain format/parameters.</p>
 
@@ -1775,7 +1834,7 @@ system wide entity. Must be included.</p>
 ## **UNIONS**
 
 ### Codec_GetDaiFormats_Result {#Codec_GetDaiFormats_Result}
-*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=89)*
+*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=107)*
 
 
 <table>
@@ -1786,6 +1845,25 @@ system wide entity. Must be included.</p>
             </td>
             <td></td>
         </tr><tr id="Codec_GetDaiFormats_Result.err">
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### Codec_SetDaiFormat_Result {#Codec_SetDaiFormat_Result}
+*Defined in [fuchsia.hardware.audio/codec.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.audio/codec.fidl;l=113)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Codec_SetDaiFormat_Result.response">
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Codec_SetDaiFormat_Response'>Codec_SetDaiFormat_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr id="Codec_SetDaiFormat_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
