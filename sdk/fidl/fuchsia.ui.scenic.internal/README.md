@@ -38,7 +38,7 @@ cause both this channel and the Flatland channel that handed out ContentLink to 
         </tr></table>
 
 ## Flatland {#Flatland}
-*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl;l=226)*
+*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl;l=228)*
 
 <p>Each Flatland instance contains a Graph, which consists of a set of objects, and the
 relationships between those objects. The client can specify a subset of those objects
@@ -683,7 +683,7 @@ presented operations have been executed.</p>
         </tr></table>
 
 ## FlatlandDisplay {#FlatlandDisplay}
-*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl;l=544)*
+*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl;l=546)*
 
 <p>This API connects to the singleton &quot;primary display&quot;, and allows a tree of Flatland content to
 be attached underneath.  Only one FlatlandDisplay client connection is allowed at one time.</p>
@@ -1084,7 +1084,7 @@ LayoutInfo.</p>
 ### OnPresentProcessedValues {#OnPresentProcessedValues}
 
 
-*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl;l=205)*
+*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl;l=207)*
 
 <p>Fields that a client needs in order to produce its next frame, returned in
 <a class='link' href='#OnPresentProcessed'>OnPresentProcessed</a>. For a non-error case, each field is guaranteed to be
@@ -1167,16 +1167,17 @@ BufferCollections, until after these fences are signaled.</p>
 client's instance at any point.</p>
 <p>The default <code>release_fences</code> value is the empty vector.</p>
 </td>
-        </tr><tr id="PresentArgs.squashable">
+        </tr><tr id="PresentArgs.unsquashable">
             <td>4</td>
-            <td><code>squashable</code></td>
+            <td><code>unsquashable</code></td>
             <td>
                 <code>bool</code>
             </td>
-            <td><p>If <code>squashable</code> is true, then an update can be combined with those that
-come after it. If <code>squashable</code> is false, then the update is guaranteed
-to be shown for at least one vsync interval.</p>
-<p>If absent, <code>squashable</code> is true.</p>
+            <td><p>If <code>unsquashable</code> is true, then the update is guaranteed to be uniquely shown for at
+least one vsync interval.</p>
+<p>If <code>unsquashable</code> is false, then the update can be combined with those that come after
+it.</p>
+<p>If absent, <code>unsquashable</code> is false.</p>
 </td>
         </tr></table>
 
@@ -1206,7 +1207,7 @@ to be shown for at least one vsync interval.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="FuturePresentationInfos">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl;l=200">FuturePresentationInfos</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl;l=202">FuturePresentationInfos</a></td>
             <td>
                 <code>vector</code>[<code>8</code>]</td>
             <td><p>A user-defined identifier for future presentation info. A maximum of 8
