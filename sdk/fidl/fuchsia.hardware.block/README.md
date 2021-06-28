@@ -1201,7 +1201,7 @@ the end of the device, ZX_ERR_OUT_OF_RANGE is returned.</p>
                     <code>0</code>
                 </td>
                 <td><code>uint16</code></td>
-            <td><p>Dummy value reserved for &quot;invalid&quot; VmoId. Will never be allocated by the server,
+            <td><p>Value reserved for &quot;invalid&quot; VmoId. Will never be allocated by the server,
 and may be utilized as a local value for an unallocated ID.</p>
 </td>
         </tr>
