@@ -38,7 +38,7 @@ cause both this channel and the Flatland channel that handed out ContentLink to 
         </tr></table>
 
 ## Flatland {#Flatland}
-*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl;l=228)*
+*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl;l=229)*
 
 <p>Each Flatland instance contains a Graph, which consists of a set of objects, and the
 relationships between those objects. The client can specify a subset of those objects
@@ -303,14 +303,14 @@ are ignored and the channel is closed.</p>
 <p>If the execution is completed successfully, <a class='link' href='#OnPresentProcessed'>OnPresentProcessed</a> emits NO_ERROR along
 with other valid fields.</p>
 <p>The client may only call <a class='link' href='#Present'>Present</a> when they have a non-zero number
-of <code>num_presents_returned</code>, which are tracked by the server. The server may
-increment the counter when it fires the <a class='link' href='#OnPresentProcessed'>OnPresentProcessed</a> event, which
-informs the client when it receives additional <a class='link' href='#Present'>Present</a> allowance. Each <a class='link' href='#Present'>Present</a>
-call uses one of <code>num_presents_returned</code> and decrements the server count by one. If
-the client calls <a class='link' href='#Present'>Present</a> when no <a class='link' href='#Present'>Present</a> allowance remain, it will return
+of present credits, which are tracked by the server. The server may
+increment the number of credits when it fires the <a class='link' href='#OnPresentProcessed'>OnPresentProcessed</a> event, which
+informs the client when it receives additional present credits. Each <a class='link' href='#Present'>Present</a>
+call uses one present credit and decrements the server count by one. If
+the client calls <a class='link' href='#Present'>Present</a> with no present credits, the server will return a
 <code>NO_PRESENTS_REMAINING</code> error.</p>
 <p>The client should assume that prior to receiving any <a class='link' href='#OnPresentProcessed'>OnPresentProcessed</a>
-events, they have one <a class='link' href='#Present'>Present</a> allowance.</p>
+events, they have one present credit.</p>
 <p>Every <a class='link' href='#Present'>Present</a> call results in one <a class='link' href='#OnPresentProcessed'>OnPresentProcessed</a> event, and one
 <a class='link' href='#OnFramePresented'>OnFramePresented</a> event, typically in that order.</p>
 <p>When the commands flushed by <a class='link' href='#Present'>Present</a> make it to display, an
@@ -683,7 +683,7 @@ presented operations have been executed.</p>
         </tr></table>
 
 ## FlatlandDisplay {#FlatlandDisplay}
-*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl;l=546)*
+*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl;l=547)*
 
 <p>This API connects to the singleton &quot;primary display&quot;, and allows a tree of Flatland content to
 be attached underneath.  Only one FlatlandDisplay client connection is allowed at one time.</p>
@@ -943,7 +943,7 @@ Flatland channel to be closed.</p>
         </tr><tr id="Error.NO_PRESENTS_REMAINING">
             <td><code>NO_PRESENTS_REMAINING</code></td>
             <td><code>2</code></td>
-            <td><p>Indicates that <code>num_presents_returned</code> field was not properly processed and the client
+            <td><p>Indicates that <code>additional_present_credits</code> field was not properly processed and the client
 queued more <a class='link' href='#Present'>Present</a>s than allowed.</p>
 </td>
         </tr><tr id="Error.BAD_HANGING_GET">
@@ -1093,14 +1093,15 @@ set and contain valid information.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr id="OnPresentProcessedValues.num_presents_returned">
+    <tr id="OnPresentProcessedValues.additional_present_credits">
             <td>1</td>
-            <td><code>num_presents_returned</code></td>
+            <td><code>additional_present_credits</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td><p>The number of additional <a class='link' href='#Present'>Present</a> calls allowed to the client so that they
-can call <a class='link' href='#Present'>Present</a> further times.</p>
+            <td><p>The number of <em>additional</em> <a class='link' href='#Present'>Present</a> calls allowed to the client so that they
+can call <a class='link' href='#Present'>Present</a> further times. This is a delta in the present
+credit budget, not the absolute number of present credits.</p>
 </td>
         </tr><tr id="OnPresentProcessedValues.future_presentation_infos">
             <td>2</td>
