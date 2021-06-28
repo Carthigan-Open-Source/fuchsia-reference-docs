@@ -1130,7 +1130,7 @@ server propagation of zx_status_t failures</li>
 ## **STRUCTS**
 
 ### BufferCollectionConstraints {#BufferCollectionConstraints}
-*Defined in [fuchsia.sysmem/constraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.sysmem/constraints.fidl;l=20)*
+*Defined in [fuchsia.sysmem/constraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/constraints.fidl;l=25)*
 
 <p>Constraints on BufferCollection parameters.  These constraints can be
 specified per-participant.  The sysmem service implements aggregation of
@@ -1274,7 +1274,7 @@ BufferCollectionConstraints) are retained.</p>
 </table>
 
 ### BufferCollectionConstraints {#BufferCollectionConstraints}
-*Defined in [fuchsia.sysmem/constraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/constraints.fidl;l=25)*
+*Defined in [fuchsia.sysmem/constraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.sysmem/constraints.fidl;l=20)*
 
 <p>Constraints on BufferCollection parameters.  These constraints can be
 specified per-participant.  The sysmem service implements aggregation of
@@ -1665,90 +1665,6 @@ no other value is correct.</p>
 </table>
 
 ### BufferMemoryConstraints {#BufferMemoryConstraints}
-*Defined in [fuchsia.sysmem/constraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.sysmem/constraints.fidl;l=231)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BufferMemoryConstraints.min_size_bytes">
-            <td><code>min_size_bytes</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td></td>
-            <td>0</td>
-        </tr><tr id="BufferMemoryConstraints.max_size_bytes">
-            <td><code>max_size_bytes</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>0 is treated as 0xFFFFFFFF.</p>
-</td>
-            <td>4294967295</td>
-        </tr><tr id="BufferMemoryConstraints.physically_contiguous_required">
-            <td><code>physically_contiguous_required</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td></td>
-            <td>false</td>
-        </tr><tr id="BufferMemoryConstraints.secure_required">
-            <td><code>secure_required</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td><p>If true, at least one participant requires secure memory.</p>
-<p>When aggregating BufferCollectionConstraints, these values boolean-OR.</p>
-</td>
-            <td>false</td>
-        </tr><tr id="BufferMemoryConstraints.ram_domain_supported">
-            <td><code>ram_domain_supported</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td><p>By default, participants must ensure the CPU can read or write data to
-the buffer without cache operations. If they support using the RAM
-domain, data must be available in RAM (with CPU cache state such that
-the RAM data won't get corrupted by a dirty CPU cache line writing
-incorrect data to RAM), and a consumer reading using the CPU must
-invalidate CPU cache before reading (the producer doesn't guarantee
-zero stale &quot;clean&quot; cache lines)</p>
-</td>
-            <td>false</td>
-        </tr><tr id="BufferMemoryConstraints.cpu_domain_supported">
-            <td><code>cpu_domain_supported</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td></td>
-            <td>true</td>
-        </tr><tr id="BufferMemoryConstraints.inaccessible_domain_supported">
-            <td><code>inaccessible_domain_supported</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td></td>
-            <td>false</td>
-        </tr><tr id="BufferMemoryConstraints.heap_permitted_count">
-            <td><code>heap_permitted_count</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>Optional heap constraints. Participants that don't care which heap
-memory is allocated on should leave this field 0.</p>
-</td>
-            <td>No default</td>
-        </tr><tr id="BufferMemoryConstraints.heap_permitted">
-            <td><code>heap_permitted</code></td>
-            <td>
-                <code>[32]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### BufferMemoryConstraints {#BufferMemoryConstraints}
 *Defined in [fuchsia.sysmem/constraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/constraints.fidl;l=234)*
 
 
@@ -1832,8 +1748,92 @@ memory is allocated on should leave this field 0.</p>
         </tr>
 </table>
 
+### BufferMemoryConstraints {#BufferMemoryConstraints}
+*Defined in [fuchsia.sysmem/constraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.sysmem/constraints.fidl;l=231)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BufferMemoryConstraints.min_size_bytes">
+            <td><code>min_size_bytes</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>0</td>
+        </tr><tr id="BufferMemoryConstraints.max_size_bytes">
+            <td><code>max_size_bytes</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>0 is treated as 0xFFFFFFFF.</p>
+</td>
+            <td>4294967295</td>
+        </tr><tr id="BufferMemoryConstraints.physically_contiguous_required">
+            <td><code>physically_contiguous_required</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td></td>
+            <td>false</td>
+        </tr><tr id="BufferMemoryConstraints.secure_required">
+            <td><code>secure_required</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>If true, at least one participant requires secure memory.</p>
+<p>When aggregating BufferCollectionConstraints, these values boolean-OR.</p>
+</td>
+            <td>false</td>
+        </tr><tr id="BufferMemoryConstraints.ram_domain_supported">
+            <td><code>ram_domain_supported</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>By default, participants must ensure the CPU can read or write data to
+the buffer without cache operations. If they support using the RAM
+domain, data must be available in RAM (with CPU cache state such that
+the RAM data won't get corrupted by a dirty CPU cache line writing
+incorrect data to RAM), and a consumer reading using the CPU must
+invalidate CPU cache before reading (the producer doesn't guarantee
+zero stale &quot;clean&quot; cache lines)</p>
+</td>
+            <td>false</td>
+        </tr><tr id="BufferMemoryConstraints.cpu_domain_supported">
+            <td><code>cpu_domain_supported</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td></td>
+            <td>true</td>
+        </tr><tr id="BufferMemoryConstraints.inaccessible_domain_supported">
+            <td><code>inaccessible_domain_supported</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td></td>
+            <td>false</td>
+        </tr><tr id="BufferMemoryConstraints.heap_permitted_count">
+            <td><code>heap_permitted_count</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Optional heap constraints. Participants that don't care which heap
+memory is allocated on should leave this field 0.</p>
+</td>
+            <td>No default</td>
+        </tr><tr id="BufferMemoryConstraints.heap_permitted">
+            <td><code>heap_permitted</code></td>
+            <td>
+                <code>[32]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### BufferMemorySettings {#BufferMemorySettings}
-*Defined in [fuchsia.sysmem/constraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.sysmem/constraints.fidl;l=275)*
+*Defined in [fuchsia.sysmem/constraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/constraints.fidl;l=277)*
 
 
 
@@ -1879,7 +1879,7 @@ See above in this file for heap identifier values.</p>
 </table>
 
 ### BufferMemorySettings {#BufferMemorySettings}
-*Defined in [fuchsia.sysmem/constraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/constraints.fidl;l=277)*
+*Defined in [fuchsia.sysmem/constraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.sysmem/constraints.fidl;l=275)*
 
 
 
@@ -2013,25 +2013,6 @@ See above in this file for heap identifier values.</p>
 </table>
 
 ### ColorSpace {#ColorSpace}
-*Defined in [fuchsia.sysmem/image_formats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.sysmem/image_formats.fidl;l=110)*
-
-<p>Describes how the pixels within an image are meant to be presented.
-Simple color spaces need only a type.
-Parametric color spaces may require additional properties.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ColorSpace.type">
-            <td><code>type</code></td>
-            <td>
-                <code><a class='link' href='#ColorSpaceType'>ColorSpaceType</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### ColorSpace {#ColorSpace}
 *Defined in [fuchsia.sysmem/image_formats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/image_formats.fidl;l=120)*
 
 <p>Describes how the pixels within an image are meant to be presented.
@@ -2050,8 +2031,27 @@ Parametric color spaces may require additional properties.</p>
         </tr>
 </table>
 
+### ColorSpace {#ColorSpace}
+*Defined in [fuchsia.sysmem/image_formats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.sysmem/image_formats.fidl;l=110)*
+
+<p>Describes how the pixels within an image are meant to be presented.
+Simple color spaces need only a type.
+Parametric color spaces may require additional properties.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ColorSpace.type">
+            <td><code>type</code></td>
+            <td>
+                <code><a class='link' href='#ColorSpaceType'>ColorSpaceType</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### FormatModifier {#FormatModifier}
-*Defined in [fuchsia.sysmem/format_modifier.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.sysmem/format_modifier.fidl;l=9)*
+*Defined in [fuchsia.sysmem/format_modifier.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=9)*
 
 
 
@@ -2071,7 +2071,7 @@ compatibility reasons.</p>
 </table>
 
 ### FormatModifier {#FormatModifier}
-*Defined in [fuchsia.sysmem/format_modifier.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/format_modifier.fidl;l=9)*
+*Defined in [fuchsia.sysmem/format_modifier.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.sysmem/format_modifier.fidl;l=9)*
 
 
 
@@ -2200,254 +2200,6 @@ Defaults to 1 if not specified.</p>
             <td><code>planes</code></td>
             <td>
                 <code>[4]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### ImageFormatConstraints {#ImageFormatConstraints}
-*Defined in [fuchsia.sysmem/constraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.sysmem/constraints.fidl;l=288)*
-
-<p>Describes constraints on layout of image data in buffers.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ImageFormatConstraints.pixel_format">
-            <td><code>pixel_format</code></td>
-            <td>
-                <code><a class='link' href='#PixelFormat'>PixelFormat</a></code>
-            </td>
-            <td><p>The PixelFormat for which the following constraints apply.  A
-participant may have more than one PixelFormat that's supported, in
-which case that participant can use a list of ImageFormatConstraints
-with an entry per PixelFormat.  It's not uncommon for the other fields
-of ImageFormatConstraints to vary by PixelFormat - for example for a
-linear format to support smaller max size than a tiled format.</p>
-</td>
-            <td>No default</td>
-        </tr><tr id="ImageFormatConstraints.color_spaces_count">
-            <td><code>color_spaces_count</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>Empty is an error.  Redundant entries are an error.  Arbitrary ordering
-is not an error.</p>
-</td>
-            <td>No default</td>
-        </tr><tr id="ImageFormatConstraints.color_space">
-            <td><code>color_space</code></td>
-            <td>
-                <code>[32]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr id="ImageFormatConstraints.min_coded_width">
-            <td><code>min_coded_width</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>Minimum permitted width in pixels.</p>
-<p>For example a video decoder participant may set this field to the
-minimum coded_width that might potentially be specified by a stream.  In
-contrast, required_min_coded_width would be set to the current
-coded_width specified by the stream.  While min_coded_width aggregates
-by taking the max, required_min_coded_width aggregates by taking the
-min.</p>
-<p>See also required_min_coded_width.</p>
-</td>
-            <td>No default</td>
-        </tr><tr id="ImageFormatConstraints.max_coded_width">
-            <td><code>max_coded_width</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>Maximum width in pixels.  For example Scenic may set this field
-(directly or via sub-participants) to the maximum width that can be
-composited.
-0 is treated as 0xFFFFFFFF.</p>
-</td>
-            <td>No default</td>
-        </tr><tr id="ImageFormatConstraints.min_coded_height">
-            <td><code>min_coded_height</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>Minimum height in pixels.  For example a video decoder participant may
-set this field to the coded_height specified by a stream.</p>
-</td>
-            <td>No default</td>
-        </tr><tr id="ImageFormatConstraints.max_coded_height">
-            <td><code>max_coded_height</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>Maximum height in pixels.  For example Scenic may set this field
-(directly or via sub-participants) to the maximum height that can be
-composited.
-0 is treated as 0xFFFFFFFF.</p>
-</td>
-            <td>No default</td>
-        </tr><tr id="ImageFormatConstraints.min_bytes_per_row">
-            <td><code>min_bytes_per_row</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>Must be &gt;= the value implied by min_coded_width for plane 0.</p>
-</td>
-            <td>No default</td>
-        </tr><tr id="ImageFormatConstraints.max_bytes_per_row">
-            <td><code>max_bytes_per_row</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>Must be &gt;= the value implied by max_coded_width for plane 0.
-0 is treated as 0xFFFFFFFF.</p>
-</td>
-            <td>No default</td>
-        </tr><tr id="ImageFormatConstraints.max_coded_width_times_coded_height">
-            <td><code>max_coded_width_times_coded_height</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>The max image area in pixels is limited indirectly via
-BufferSettings.size_bytes, and can also be enforced directly via this
-field.
-0 is treated as 0xFFFFFFFF.</p>
-</td>
-            <td>4294967295</td>
-        </tr><tr id="ImageFormatConstraints.layers">
-            <td><code>layers</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>Number of layers within a multi-layered image.
-0 is treated as 1.</p>
-</td>
-            <td>1</td>
-        </tr><tr id="ImageFormatConstraints.coded_width_divisor">
-            <td><code>coded_width_divisor</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>coded_width % width_divisor must be 0.
-0 is treated as 1.</p>
-</td>
-            <td>1</td>
-        </tr><tr id="ImageFormatConstraints.coded_height_divisor">
-            <td><code>coded_height_divisor</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>coded_height % height_divisor must be 0.
-0 is treated as 1.</p>
-</td>
-            <td>1</td>
-        </tr><tr id="ImageFormatConstraints.bytes_per_row_divisor">
-            <td><code>bytes_per_row_divisor</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>bytes_per_row % bytes_per_row_divisor must be 0.
-0 is treated as 1.</p>
-</td>
-            <td>1</td>
-        </tr><tr id="ImageFormatConstraints.start_offset_divisor">
-            <td><code>start_offset_divisor</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>vmo_usable_start % start_offset_divisor must be 0.
-0 is treated as 1.</p>
-</td>
-            <td>1</td>
-        </tr><tr id="ImageFormatConstraints.display_width_divisor">
-            <td><code>display_width_divisor</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>display_width % display_width_divisor must be 0.
-0 is treated as 1.</p>
-</td>
-            <td>1</td>
-        </tr><tr id="ImageFormatConstraints.display_height_divisor">
-            <td><code>display_height_divisor</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>display_height % display_height_divisor must be 0.
-0 is treated as 1.</p>
-</td>
-            <td>1</td>
-        </tr><tr id="ImageFormatConstraints.required_min_coded_width">
-            <td><code>required_min_coded_width</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>required_ dimension bounds.</p>
-<p>In contrast to the corresponding fields without &quot;required_&quot; at the
-start, these fields (when set to non-zero values) express a requirement
-that the resulting aggregated non-required_ fields specify a space that
-fully contain the space expressed by each participant's required_
-fields.</p>
-<p>For example, a producer video decoder is perfectly happy for the
-consumer to be willing to accept anything, and the video decoder doesn't
-really want to constrain the potential space of dimensions that might be
-seen in a stream and may be acceptable to the consumer, but the video
-decoder needs to ensure that the resulting dimension ranges contain
-at least the current dimensions decoded from the stream.</p>
-<p>Similarly, an initiator with a particular dynamic-dimension scenario in
-mind may wish to require up front that participants agree to handle at
-least the range of dimensions expected by the initiator in that
-scenario (else fail earlier rather than later, maybe trying again with
-smaller required_ space).</p>
-<p>It's much more common for a producer or initiator to set these fields
-than for a consumer to set these fields.</p>
-<p>While the non-required_ fields aggregate by taking the intersection, the
-required_ fields aggregate by taking the union.</p>
-<p>If set, the required_max_coded_width and required_max_coded_height will
-cause the allocated buffers to be large enough to hold an image that is
-required_max_coded_width * required_max_coded_height.</p>
-<p>TODO(dustingreen): Make it easier to allocate buffers of minimal size
-that can (optionally) also handle 90 degree rotated version of the max
-dimensions / alternate required bounds for another main aspect ratio.
-0 is treated as 0xFFFFFFFF.</p>
-</td>
-            <td>No default</td>
-        </tr><tr id="ImageFormatConstraints.required_max_coded_width">
-            <td><code>required_max_coded_width</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr id="ImageFormatConstraints.required_min_coded_height">
-            <td><code>required_min_coded_height</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>0 is treated as 0xFFFFFFFF.</p>
-</td>
-            <td>No default</td>
-        </tr><tr id="ImageFormatConstraints.required_max_coded_height">
-            <td><code>required_max_coded_height</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr id="ImageFormatConstraints.required_min_bytes_per_row">
-            <td><code>required_min_bytes_per_row</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>0 is treated as 0xFFFFFFFF.</p>
-</td>
-            <td>No default</td>
-        </tr><tr id="ImageFormatConstraints.required_max_bytes_per_row">
-            <td><code>required_max_bytes_per_row</code></td>
-            <td>
-                <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -2702,8 +2454,256 @@ dimensions / alternate required bounds for another main aspect ratio.
         </tr>
 </table>
 
+### ImageFormatConstraints {#ImageFormatConstraints}
+*Defined in [fuchsia.sysmem/constraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.sysmem/constraints.fidl;l=288)*
+
+<p>Describes constraints on layout of image data in buffers.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="ImageFormatConstraints.pixel_format">
+            <td><code>pixel_format</code></td>
+            <td>
+                <code><a class='link' href='#PixelFormat'>PixelFormat</a></code>
+            </td>
+            <td><p>The PixelFormat for which the following constraints apply.  A
+participant may have more than one PixelFormat that's supported, in
+which case that participant can use a list of ImageFormatConstraints
+with an entry per PixelFormat.  It's not uncommon for the other fields
+of ImageFormatConstraints to vary by PixelFormat - for example for a
+linear format to support smaller max size than a tiled format.</p>
+</td>
+            <td>No default</td>
+        </tr><tr id="ImageFormatConstraints.color_spaces_count">
+            <td><code>color_spaces_count</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Empty is an error.  Redundant entries are an error.  Arbitrary ordering
+is not an error.</p>
+</td>
+            <td>No default</td>
+        </tr><tr id="ImageFormatConstraints.color_space">
+            <td><code>color_space</code></td>
+            <td>
+                <code>[32]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="ImageFormatConstraints.min_coded_width">
+            <td><code>min_coded_width</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Minimum permitted width in pixels.</p>
+<p>For example a video decoder participant may set this field to the
+minimum coded_width that might potentially be specified by a stream.  In
+contrast, required_min_coded_width would be set to the current
+coded_width specified by the stream.  While min_coded_width aggregates
+by taking the max, required_min_coded_width aggregates by taking the
+min.</p>
+<p>See also required_min_coded_width.</p>
+</td>
+            <td>No default</td>
+        </tr><tr id="ImageFormatConstraints.max_coded_width">
+            <td><code>max_coded_width</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Maximum width in pixels.  For example Scenic may set this field
+(directly or via sub-participants) to the maximum width that can be
+composited.
+0 is treated as 0xFFFFFFFF.</p>
+</td>
+            <td>No default</td>
+        </tr><tr id="ImageFormatConstraints.min_coded_height">
+            <td><code>min_coded_height</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Minimum height in pixels.  For example a video decoder participant may
+set this field to the coded_height specified by a stream.</p>
+</td>
+            <td>No default</td>
+        </tr><tr id="ImageFormatConstraints.max_coded_height">
+            <td><code>max_coded_height</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Maximum height in pixels.  For example Scenic may set this field
+(directly or via sub-participants) to the maximum height that can be
+composited.
+0 is treated as 0xFFFFFFFF.</p>
+</td>
+            <td>No default</td>
+        </tr><tr id="ImageFormatConstraints.min_bytes_per_row">
+            <td><code>min_bytes_per_row</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Must be &gt;= the value implied by min_coded_width for plane 0.</p>
+</td>
+            <td>No default</td>
+        </tr><tr id="ImageFormatConstraints.max_bytes_per_row">
+            <td><code>max_bytes_per_row</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Must be &gt;= the value implied by max_coded_width for plane 0.
+0 is treated as 0xFFFFFFFF.</p>
+</td>
+            <td>No default</td>
+        </tr><tr id="ImageFormatConstraints.max_coded_width_times_coded_height">
+            <td><code>max_coded_width_times_coded_height</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The max image area in pixels is limited indirectly via
+BufferSettings.size_bytes, and can also be enforced directly via this
+field.
+0 is treated as 0xFFFFFFFF.</p>
+</td>
+            <td>4294967295</td>
+        </tr><tr id="ImageFormatConstraints.layers">
+            <td><code>layers</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Number of layers within a multi-layered image.
+0 is treated as 1.</p>
+</td>
+            <td>1</td>
+        </tr><tr id="ImageFormatConstraints.coded_width_divisor">
+            <td><code>coded_width_divisor</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>coded_width % width_divisor must be 0.
+0 is treated as 1.</p>
+</td>
+            <td>1</td>
+        </tr><tr id="ImageFormatConstraints.coded_height_divisor">
+            <td><code>coded_height_divisor</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>coded_height % height_divisor must be 0.
+0 is treated as 1.</p>
+</td>
+            <td>1</td>
+        </tr><tr id="ImageFormatConstraints.bytes_per_row_divisor">
+            <td><code>bytes_per_row_divisor</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>bytes_per_row % bytes_per_row_divisor must be 0.
+0 is treated as 1.</p>
+</td>
+            <td>1</td>
+        </tr><tr id="ImageFormatConstraints.start_offset_divisor">
+            <td><code>start_offset_divisor</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>vmo_usable_start % start_offset_divisor must be 0.
+0 is treated as 1.</p>
+</td>
+            <td>1</td>
+        </tr><tr id="ImageFormatConstraints.display_width_divisor">
+            <td><code>display_width_divisor</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>display_width % display_width_divisor must be 0.
+0 is treated as 1.</p>
+</td>
+            <td>1</td>
+        </tr><tr id="ImageFormatConstraints.display_height_divisor">
+            <td><code>display_height_divisor</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>display_height % display_height_divisor must be 0.
+0 is treated as 1.</p>
+</td>
+            <td>1</td>
+        </tr><tr id="ImageFormatConstraints.required_min_coded_width">
+            <td><code>required_min_coded_width</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>required_ dimension bounds.</p>
+<p>In contrast to the corresponding fields without &quot;required_&quot; at the
+start, these fields (when set to non-zero values) express a requirement
+that the resulting aggregated non-required_ fields specify a space that
+fully contain the space expressed by each participant's required_
+fields.</p>
+<p>For example, a producer video decoder is perfectly happy for the
+consumer to be willing to accept anything, and the video decoder doesn't
+really want to constrain the potential space of dimensions that might be
+seen in a stream and may be acceptable to the consumer, but the video
+decoder needs to ensure that the resulting dimension ranges contain
+at least the current dimensions decoded from the stream.</p>
+<p>Similarly, an initiator with a particular dynamic-dimension scenario in
+mind may wish to require up front that participants agree to handle at
+least the range of dimensions expected by the initiator in that
+scenario (else fail earlier rather than later, maybe trying again with
+smaller required_ space).</p>
+<p>It's much more common for a producer or initiator to set these fields
+than for a consumer to set these fields.</p>
+<p>While the non-required_ fields aggregate by taking the intersection, the
+required_ fields aggregate by taking the union.</p>
+<p>If set, the required_max_coded_width and required_max_coded_height will
+cause the allocated buffers to be large enough to hold an image that is
+required_max_coded_width * required_max_coded_height.</p>
+<p>TODO(dustingreen): Make it easier to allocate buffers of minimal size
+that can (optionally) also handle 90 degree rotated version of the max
+dimensions / alternate required bounds for another main aspect ratio.
+0 is treated as 0xFFFFFFFF.</p>
+</td>
+            <td>No default</td>
+        </tr><tr id="ImageFormatConstraints.required_max_coded_width">
+            <td><code>required_max_coded_width</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="ImageFormatConstraints.required_min_coded_height">
+            <td><code>required_min_coded_height</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>0 is treated as 0xFFFFFFFF.</p>
+</td>
+            <td>No default</td>
+        </tr><tr id="ImageFormatConstraints.required_max_coded_height">
+            <td><code>required_max_coded_height</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="ImageFormatConstraints.required_min_bytes_per_row">
+            <td><code>required_min_bytes_per_row</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>0 is treated as 0xFFFFFFFF.</p>
+</td>
+            <td>No default</td>
+        </tr><tr id="ImageFormatConstraints.required_max_bytes_per_row">
+            <td><code>required_max_bytes_per_row</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### ImageFormat_2 {#ImageFormat_2}
-*Defined in [fuchsia.sysmem/constraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.sysmem/constraints.fidl;l=417)*
+*Defined in [fuchsia.sysmem/constraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/constraints.fidl;l=418)*
 
 <p>Describes how an image is represented.</p>
 
@@ -2810,7 +2810,7 @@ consumer may determine the actual pixel_aspect_ratio by OOB means.</p>
 </table>
 
 ### ImageFormat_2 {#ImageFormat_2}
-*Defined in [fuchsia.sysmem/constraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/constraints.fidl;l=418)*
+*Defined in [fuchsia.sysmem/constraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.sysmem/constraints.fidl;l=417)*
 
 <p>Describes how an image is represented.</p>
 
@@ -3129,41 +3129,6 @@ Defaults to 1 if not specified.</p>
 </table>
 
 ### PixelFormat {#PixelFormat}
-*Defined in [fuchsia.sysmem/image_formats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.sysmem/image_formats.fidl;l=13)*
-
-<p>Describes how the pixels within an image are represented.
-Simple formats need only a type.
-Parametric pixel formats may require additional properties.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PixelFormat.type">
-            <td><code>type</code></td>
-            <td>
-                <code><a class='link' href='#PixelFormatType'>PixelFormatType</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr id="PixelFormat.has_format_modifier">
-            <td><code>has_format_modifier</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td><p>This bool effectively makes format_modifier optional, to satisfy
-'ForDeprecatedCBindings', to satisify &quot;FIDL Simple C Bindings&quot;.</p>
-</td>
-            <td>No default</td>
-        </tr><tr id="PixelFormat.format_modifier">
-            <td><code>format_modifier</code></td>
-            <td>
-                <code><a class='link' href='#FormatModifier'>FormatModifier</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### PixelFormat {#PixelFormat}
 *Defined in [fuchsia.sysmem/image_formats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/image_formats.fidl;l=13)*
 
 <p>Describes how the pixels within an image are represented.
@@ -3186,6 +3151,41 @@ Parametric pixel formats may require additional properties.</p>
             </td>
             <td><p>This bool effectively makes format_modifier optional, to satisfy
 'ForDeprecatedCBindings', to satisfy &quot;FIDL Simple C Bindings&quot;.</p>
+</td>
+            <td>No default</td>
+        </tr><tr id="PixelFormat.format_modifier">
+            <td><code>format_modifier</code></td>
+            <td>
+                <code><a class='link' href='#FormatModifier'>FormatModifier</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### PixelFormat {#PixelFormat}
+*Defined in [fuchsia.sysmem/image_formats.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.sysmem/image_formats.fidl;l=13)*
+
+<p>Describes how the pixels within an image are represented.
+Simple formats need only a type.
+Parametric pixel formats may require additional properties.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="PixelFormat.type">
+            <td><code>type</code></td>
+            <td>
+                <code><a class='link' href='#PixelFormatType'>PixelFormatType</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="PixelFormat.has_format_modifier">
+            <td><code>has_format_modifier</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>This bool effectively makes format_modifier optional, to satisfy
+'ForDeprecatedCBindings', to satisify &quot;FIDL Simple C Bindings&quot;.</p>
 </td>
             <td>No default</td>
         </tr><tr id="PixelFormat.format_modifier">
@@ -3270,7 +3270,7 @@ Parametric pixel formats may require additional properties.</p>
 </table>
 
 ### SingleBufferSettings {#SingleBufferSettings}
-*Defined in [fuchsia.sysmem/constraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/constraints.fidl;l=201)*
+*Defined in [fuchsia.sysmem/constraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.sysmem/constraints.fidl;l=198)*
 
 <p>After the initial buffer allocation, it's allowed to close old buffers and
 allocate new buffers.  When a new buffer is allocated its settings can
@@ -3310,7 +3310,7 @@ buffers.</p>
 </table>
 
 ### SingleBufferSettings {#SingleBufferSettings}
-*Defined in [fuchsia.sysmem/constraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.sysmem/constraints.fidl;l=198)*
+*Defined in [fuchsia.sysmem/constraints.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sysmem/constraints.fidl;l=201)*
 
 <p>After the initial buffer allocation, it's allowed to close old buffers and
 allocate new buffers.  When a new buffer is allocated its settings can

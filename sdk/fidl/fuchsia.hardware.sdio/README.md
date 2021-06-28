@@ -1010,50 +1010,6 @@ TODO(fxbug.dev/64166): Remove this when the SDIO issues have been investigated.<
 </table>
 
 ### SdioFuncHwInfo {#SdioFuncHwInfo}
-*Defined in [fuchsia.hardware.sdio/sdio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.sdio/sdio.fidl;l=16)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SdioFuncHwInfo.manufacturer_id">
-            <td><code>manufacturer_id</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr id="SdioFuncHwInfo.product_id">
-            <td><code>product_id</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr id="SdioFuncHwInfo.max_blk_size">
-            <td><code>max_blk_size</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr id="SdioFuncHwInfo.max_tran_speed">
-            <td><code>max_tran_speed</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr id="SdioFuncHwInfo.fn_intf_code">
-            <td><code>fn_intf_code</code></td>
-            <td>
-                <code>uint8</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SdioFuncHwInfo {#SdioFuncHwInfo}
 *Defined in [fuchsia.hardware.sdio/sdio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdio/sdio.fidl;l=13)*
 
 
@@ -1097,30 +1053,44 @@ TODO(fxbug.dev/64166): Remove this when the SDIO issues have been investigated.<
         </tr>
 </table>
 
-### SdioHwInfo {#SdioHwInfo}
-*Defined in [fuchsia.hardware.sdio/sdio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.sdio/sdio.fidl;l=52)*
+### SdioFuncHwInfo {#SdioFuncHwInfo}
+*Defined in [fuchsia.hardware.sdio/sdio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.sdio/sdio.fidl;l=16)*
 
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SdioHwInfo.dev_hw_info">
-            <td><code>dev_hw_info</code></td>
-            <td>
-                <code><a class='link' href='#SdioDeviceHwInfo'>SdioDeviceHwInfo</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr id="SdioHwInfo.funcs_hw_info">
-            <td><code>funcs_hw_info</code></td>
-            <td>
-                <code>[8]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr id="SdioHwInfo.host_max_transfer_size">
-            <td><code>host_max_transfer_size</code></td>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SdioFuncHwInfo.manufacturer_id">
+            <td><code>manufacturer_id</code></td>
             <td>
                 <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="SdioFuncHwInfo.product_id">
+            <td><code>product_id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="SdioFuncHwInfo.max_blk_size">
+            <td><code>max_blk_size</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="SdioFuncHwInfo.max_tran_speed">
+            <td><code>max_tran_speed</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="SdioFuncHwInfo.fn_intf_code">
+            <td><code>fn_intf_code</code></td>
+            <td>
+                <code>uint8</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -1157,70 +1127,32 @@ TODO(fxbug.dev/64166): Remove this when the SDIO issues have been investigated.<
         </tr>
 </table>
 
-### SdioRwTxn {#SdioRwTxn}
-*Defined in [fuchsia.hardware.sdio/sdio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdio/sdio.fidl;l=55)*
+### SdioHwInfo {#SdioHwInfo}
+*Defined in [fuchsia.hardware.sdio/sdio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.sdio/sdio.fidl;l=52)*
 
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SdioRwTxn.addr">
-            <td><code>addr</code></td>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SdioHwInfo.dev_hw_info">
+            <td><code>dev_hw_info</code></td>
+            <td>
+                <code><a class='link' href='#SdioDeviceHwInfo'>SdioDeviceHwInfo</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="SdioHwInfo.funcs_hw_info">
+            <td><code>funcs_hw_info</code></td>
+            <td>
+                <code>[8]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="SdioHwInfo.host_max_transfer_size">
+            <td><code>host_max_transfer_size</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
-            <td>No default</td>
-        </tr><tr id="SdioRwTxn.data_size">
-            <td><code>data_size</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr id="SdioRwTxn.incr">
-            <td><code>incr</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr id="SdioRwTxn.write">
-            <td><code>write</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr id="SdioRwTxn.use_dma">
-            <td><code>use_dma</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr id="SdioRwTxn.dma_vmo">
-            <td><code>dma_vmo</code></td>
-            <td>
-                <code>handle&lt;vmo&gt;?</code>
-            </td>
-            <td><p>Used if use_dma is true</p>
-</td>
-            <td>No default</td>
-        </tr><tr id="SdioRwTxn.virt">
-            <td><code>virt</code></td>
-            <td>
-                <code>vector&lt;uint8&gt;[2097152]?</code>
-            </td>
-            <td><p>Used if use_dma is false</p>
-</td>
-            <td>No default</td>
-        </tr><tr id="SdioRwTxn.buf_offset">
-            <td><code>buf_offset</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td><p>offset into dma_vmo or virt</p>
-</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1278,6 +1210,74 @@ TODO(fxbug.dev/64166): Remove this when the SDIO issues have been investigated.<
             <td><code>virt</code></td>
             <td>
                 <code>vector&lt;uint8&gt;</code>
+            </td>
+            <td><p>Used if use_dma is false</p>
+</td>
+            <td>No default</td>
+        </tr><tr id="SdioRwTxn.buf_offset">
+            <td><code>buf_offset</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>offset into dma_vmo or virt</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### SdioRwTxn {#SdioRwTxn}
+*Defined in [fuchsia.hardware.sdio/sdio.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.sdio/sdio.fidl;l=55)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="SdioRwTxn.addr">
+            <td><code>addr</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="SdioRwTxn.data_size">
+            <td><code>data_size</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="SdioRwTxn.incr">
+            <td><code>incr</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="SdioRwTxn.write">
+            <td><code>write</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="SdioRwTxn.use_dma">
+            <td><code>use_dma</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="SdioRwTxn.dma_vmo">
+            <td><code>dma_vmo</code></td>
+            <td>
+                <code>handle&lt;vmo&gt;?</code>
+            </td>
+            <td><p>Used if use_dma is true</p>
+</td>
+            <td>No default</td>
+        </tr><tr id="SdioRwTxn.virt">
+            <td><code>virt</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;[2097152]?</code>
             </td>
             <td><p>Used if use_dma is false</p>
 </td>

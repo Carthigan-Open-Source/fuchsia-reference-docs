@@ -515,6 +515,55 @@ before the queue() method returns.</p>
 </table>
 
 ### BlockInfo {#BlockInfo}
+*Defined in [fuchsia.hardware.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.block/block.fidl;l=24)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BlockInfo.block_count">
+            <td><code>block_count</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>The number of blocks in this block device.</p>
+</td>
+            <td>No default</td>
+        </tr><tr id="BlockInfo.block_size">
+            <td><code>block_size</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The size of a single block.</p>
+</td>
+            <td>No default</td>
+        </tr><tr id="BlockInfo.max_transfer_size">
+            <td><code>max_transfer_size</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Max size in bytes per transfer.
+May be BLOCK_MAX_TRANSFER_UNBOUNDED if there
+is no restriction.</p>
+</td>
+            <td>No default</td>
+        </tr><tr id="BlockInfo.flags">
+            <td><code>flags</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="BlockInfo.reserved">
+            <td><code>reserved</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### BlockInfo {#BlockInfo}
 *Defined in [fuchsia.hardware.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.block/block.fidl;l=28)*
 
 <p>Describes metatadata about a block device.</p>
@@ -553,55 +602,6 @@ Set to MAX_TRANSFER_UNBOUNDED if no such maximum exists.</p>
             </td>
             <td><p>Identifiers about the device; refer to the &quot;FLAG_*&quot; documentation above.</p>
 </td>
-            <td>No default</td>
-        </tr><tr id="BlockInfo.reserved">
-            <td><code>reserved</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### BlockInfo {#BlockInfo}
-*Defined in [fuchsia.hardware.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.block/block.fidl;l=24)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BlockInfo.block_count">
-            <td><code>block_count</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td><p>The number of blocks in this block device.</p>
-</td>
-            <td>No default</td>
-        </tr><tr id="BlockInfo.block_size">
-            <td><code>block_size</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>The size of a single block.</p>
-</td>
-            <td>No default</td>
-        </tr><tr id="BlockInfo.max_transfer_size">
-            <td><code>max_transfer_size</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>Max size in bytes per transfer.
-May be BLOCK_MAX_TRANSFER_UNBOUNDED if there
-is no restriction.</p>
-</td>
-            <td>No default</td>
-        </tr><tr id="BlockInfo.flags">
-            <td><code>flags</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td></td>
             <td>No default</td>
         </tr><tr id="BlockInfo.reserved">
             <td><code>reserved</code></td>
@@ -672,6 +672,59 @@ is no restriction.</p>
 </table>
 
 ### BlockStats {#BlockStats}
+*Defined in [fuchsia.hardware.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.block/block.fidl;l=40)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BlockStats.total_ops">
+            <td><code>total_ops</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>Total number of block ops processed</p>
+</td>
+            <td>No default</td>
+        </tr><tr id="BlockStats.total_blocks">
+            <td><code>total_blocks</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>Total number of blocks processed</p>
+</td>
+            <td>No default</td>
+        </tr><tr id="BlockStats.total_reads">
+            <td><code>total_reads</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="BlockStats.total_blocks_read">
+            <td><code>total_blocks_read</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="BlockStats.total_writes">
+            <td><code>total_writes</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="BlockStats.total_blocks_written">
+            <td><code>total_blocks_written</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### BlockStats {#BlockStats}
 *Defined in [fuchsia.hardware.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.block/block.fidl;l=49)*
 
 <p>Describes statistics about the operations on the block device since boot.
@@ -727,59 +780,6 @@ to be transferred.</p>
             </td>
             <td><p>The stats about barrier after commands.</p>
 </td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### BlockStats {#BlockStats}
-*Defined in [fuchsia.hardware.block/block.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.block/block.fidl;l=40)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="BlockStats.total_ops">
-            <td><code>total_ops</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td><p>Total number of block ops processed</p>
-</td>
-            <td>No default</td>
-        </tr><tr id="BlockStats.total_blocks">
-            <td><code>total_blocks</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td><p>Total number of blocks processed</p>
-</td>
-            <td>No default</td>
-        </tr><tr id="BlockStats.total_reads">
-            <td><code>total_reads</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr id="BlockStats.total_blocks_read">
-            <td><code>total_blocks_read</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr id="BlockStats.total_writes">
-            <td><code>total_writes</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr id="BlockStats.total_blocks_written">
-            <td><code>total_blocks_written</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td></td>
             <td>No default</td>
         </tr>
 </table>
