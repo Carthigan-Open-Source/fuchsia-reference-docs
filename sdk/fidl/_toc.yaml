@@ -547,6 +547,8 @@ toc:
     path: /reference/fidl/fuchsia.posix.socket
   - title: fuchsia.power.manager
     path: /reference/fidl/fuchsia.power.manager
+  - title: fuchsia.power.profile
+    path: /reference/fidl/fuchsia.power.profile
   - title: fuchsia.process
     path: /reference/fidl/fuchsia.process
   - title: fuchsia.process.lifecycle

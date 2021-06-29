@@ -1123,6 +1123,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.power.profile/index">fuchsia.power.profile</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.process/index">fuchsia.process</a></td>
     <td></td>
 </tr>
