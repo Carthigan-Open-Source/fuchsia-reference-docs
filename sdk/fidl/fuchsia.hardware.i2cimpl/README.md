@@ -10,8 +10,29 @@
 
 <p>Low-level protocol for i2c drivers.</p>
 
+### GetBusBase {#I2cImpl.GetBusBase}
+
+<p>First bus ID that this I2cImpl controls, zero-indexed.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>base</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr></table>
+
 ### GetBusCount {#I2cImpl.GetBusCount}
 
+<p>Number of buses that this I2cImpl supports.</p>
 
 #### Request
 <table>
