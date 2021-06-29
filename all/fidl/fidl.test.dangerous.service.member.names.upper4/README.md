@@ -1,0 +1,35 @@
+[TOC]
+
+# fidl.test.dangerous.service.member.names.upper4
+
+
+## **PROTOCOLS**
+
+## SampleProtocol {#SampleProtocol}
+*Defined in [fidl.test.dangerous.service.member.names.upper4/fidl.test.dangerous.service.member.names.upper4.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:fidling/gen/src/tests/fidl/dangerous_identifiers/fidl.test.dangerous.service.member.names.upper4.test.fidl;l=6)*
+
+
+### Method {#SampleProtocol.Method}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

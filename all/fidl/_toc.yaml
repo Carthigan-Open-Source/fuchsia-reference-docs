@@ -413,6 +413,78 @@ toc:
     path: /reference/fidl/fidl.test.dangerous.protocol.names.upper3
   - title: fidl.test.dangerous.protocol.names.upper4
     path: /reference/fidl/fidl.test.dangerous.protocol.names.upper4
+  - title: fidl.test.dangerous.service.member.names.camel1
+    path: /reference/fidl/fidl.test.dangerous.service.member.names.camel1
+  - title: fidl.test.dangerous.service.member.names.camel2
+    path: /reference/fidl/fidl.test.dangerous.service.member.names.camel2
+  - title: fidl.test.dangerous.service.member.names.camel3
+    path: /reference/fidl/fidl.test.dangerous.service.member.names.camel3
+  - title: fidl.test.dangerous.service.member.names.camel4
+    path: /reference/fidl/fidl.test.dangerous.service.member.names.camel4
+  - title: fidl.test.dangerous.service.member.names.lower1
+    path: /reference/fidl/fidl.test.dangerous.service.member.names.lower1
+  - title: fidl.test.dangerous.service.member.names.lower2
+    path: /reference/fidl/fidl.test.dangerous.service.member.names.lower2
+  - title: fidl.test.dangerous.service.member.names.lower3
+    path: /reference/fidl/fidl.test.dangerous.service.member.names.lower3
+  - title: fidl.test.dangerous.service.member.names.lower4
+    path: /reference/fidl/fidl.test.dangerous.service.member.names.lower4
+  - title: fidl.test.dangerous.service.member.names.upper1
+    path: /reference/fidl/fidl.test.dangerous.service.member.names.upper1
+  - title: fidl.test.dangerous.service.member.names.upper2
+    path: /reference/fidl/fidl.test.dangerous.service.member.names.upper2
+  - title: fidl.test.dangerous.service.member.names.upper3
+    path: /reference/fidl/fidl.test.dangerous.service.member.names.upper3
+  - title: fidl.test.dangerous.service.member.names.upper4
+    path: /reference/fidl/fidl.test.dangerous.service.member.names.upper4
+  - title: fidl.test.dangerous.service.member.types.camel1
+    path: /reference/fidl/fidl.test.dangerous.service.member.types.camel1
+  - title: fidl.test.dangerous.service.member.types.camel2
+    path: /reference/fidl/fidl.test.dangerous.service.member.types.camel2
+  - title: fidl.test.dangerous.service.member.types.camel3
+    path: /reference/fidl/fidl.test.dangerous.service.member.types.camel3
+  - title: fidl.test.dangerous.service.member.types.camel4
+    path: /reference/fidl/fidl.test.dangerous.service.member.types.camel4
+  - title: fidl.test.dangerous.service.member.types.lower1
+    path: /reference/fidl/fidl.test.dangerous.service.member.types.lower1
+  - title: fidl.test.dangerous.service.member.types.lower2
+    path: /reference/fidl/fidl.test.dangerous.service.member.types.lower2
+  - title: fidl.test.dangerous.service.member.types.lower3
+    path: /reference/fidl/fidl.test.dangerous.service.member.types.lower3
+  - title: fidl.test.dangerous.service.member.types.lower4
+    path: /reference/fidl/fidl.test.dangerous.service.member.types.lower4
+  - title: fidl.test.dangerous.service.member.types.upper1
+    path: /reference/fidl/fidl.test.dangerous.service.member.types.upper1
+  - title: fidl.test.dangerous.service.member.types.upper2
+    path: /reference/fidl/fidl.test.dangerous.service.member.types.upper2
+  - title: fidl.test.dangerous.service.member.types.upper3
+    path: /reference/fidl/fidl.test.dangerous.service.member.types.upper3
+  - title: fidl.test.dangerous.service.member.types.upper4
+    path: /reference/fidl/fidl.test.dangerous.service.member.types.upper4
+  - title: fidl.test.dangerous.service.names.camel1
+    path: /reference/fidl/fidl.test.dangerous.service.names.camel1
+  - title: fidl.test.dangerous.service.names.camel2
+    path: /reference/fidl/fidl.test.dangerous.service.names.camel2
+  - title: fidl.test.dangerous.service.names.camel3
+    path: /reference/fidl/fidl.test.dangerous.service.names.camel3
+  - title: fidl.test.dangerous.service.names.camel4
+    path: /reference/fidl/fidl.test.dangerous.service.names.camel4
+  - title: fidl.test.dangerous.service.names.lower1
+    path: /reference/fidl/fidl.test.dangerous.service.names.lower1
+  - title: fidl.test.dangerous.service.names.lower2
+    path: /reference/fidl/fidl.test.dangerous.service.names.lower2
+  - title: fidl.test.dangerous.service.names.lower3
+    path: /reference/fidl/fidl.test.dangerous.service.names.lower3
+  - title: fidl.test.dangerous.service.names.lower4
+    path: /reference/fidl/fidl.test.dangerous.service.names.lower4
+  - title: fidl.test.dangerous.service.names.upper1
+    path: /reference/fidl/fidl.test.dangerous.service.names.upper1
+  - title: fidl.test.dangerous.service.names.upper2
+    path: /reference/fidl/fidl.test.dangerous.service.names.upper2
+  - title: fidl.test.dangerous.service.names.upper3
+    path: /reference/fidl/fidl.test.dangerous.service.names.upper3
+  - title: fidl.test.dangerous.service.names.upper4
+    path: /reference/fidl/fidl.test.dangerous.service.names.upper4
   - title: fidl.test.dangerous.struct.names.camel1
     path: /reference/fidl/fidl.test.dangerous.struct.names.camel1
   - title: fidl.test.dangerous.struct.names.camel2
