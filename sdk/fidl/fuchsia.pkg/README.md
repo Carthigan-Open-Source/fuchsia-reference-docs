@@ -964,7 +964,7 @@ retained packages.</p>
 
 ### Replace {#RetainedPackages.Replace}
 
-<p>Atomically replace the retained package set with the <a href="https://fuchsia.dev/fuchsia-src/concepts/packages/package_url?hl=en#package-hash">package hashes</a>
+<p>Atomically replace the retained package set with the <a href="https://fuchsia.dev/fuchsia-src/concepts/packages/package_url#package-hash">package hashes</a>
 provided by the given iterator.
 Duplicate IDs provided will be merged and processed as a single one.</p>
 <ul>
