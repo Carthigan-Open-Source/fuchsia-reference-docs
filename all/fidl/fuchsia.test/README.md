@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## CaseIterator {#CaseIterator}
-*Defined in [fuchsia.test/suite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test/suite.fidl;l=94)*
+*Defined in [fuchsia.test/suite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test/suite.fidl;l=103)*
 
 <p>Iterator for listing available test cases.</p>
 
@@ -53,7 +53,7 @@ available.</p>
 
 
 ## RunListener {#RunListener}
-*Defined in [fuchsia.test/suite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test/suite.fidl;l=85)*
+*Defined in [fuchsia.test/suite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test/suite.fidl;l=94)*
 
 <p>Listens to updates from test runs.</p>
 
@@ -81,9 +81,9 @@ available.</p>
                 <code><a class='link' href='#Invocation'>Invocation</a></code>
             </td>
         </tr><tr>
-            <td><code>primary_log</code></td>
+            <td><code>std_handles</code></td>
             <td>
-                <code>handle&lt;socket&gt;</code>
+                <code><a class='link' href='#StdHandles'>StdHandles</a></code>
             </td>
         </tr><tr>
             <td><code>listener</code></td>
@@ -95,7 +95,7 @@ available.</p>
 
 
 ## Suite {#Suite}
-*Defined in [fuchsia.test/suite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test/suite.fidl;l=100)*
+*Defined in [fuchsia.test/suite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test/suite.fidl;l=109)*
 
 
 ### GetTests {#Suite.GetTests}
@@ -304,6 +304,34 @@ implementation.</p>
                 <code>vector&lt;string&gt;</code>
             </td>
             <td><p>Optional arguments to pass to the test.</p>
+</td>
+        </tr></table>
+
+### StdHandles {#StdHandles}
+
+
+*Defined in [fuchsia.test/suite.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.test/suite.fidl;l=85)*
+
+<p>Standard out/err handles from test case.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="StdHandles.out">
+            <td>1</td>
+            <td><code>out</code></td>
+            <td>
+                <code>handle&lt;socket&gt;</code>
+            </td>
+            <td><p>stdout handle.</p>
+</td>
+        </tr><tr id="StdHandles.err">
+            <td>2</td>
+            <td><code>err</code></td>
+            <td>
+                <code>handle&lt;socket&gt;</code>
+            </td>
+            <td><p>stderr handle.</p>
 </td>
         </tr></table>
 
