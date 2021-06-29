@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## ChildIterator {#ChildIterator}
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=117)*
+*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=132)*
 
 <p>A protocol to iterate over the list of children in a realm.</p>
 
@@ -285,7 +285,7 @@ operation fails.</p>
         </tr></table>
 
 ## Realm {#Realm}
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=17)*
+*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=20)*
 
 <p>A protocol used by a component instance to manage its own realm, such as for
 binding to its children.</p>
@@ -374,6 +374,11 @@ in a <code>SingleRun</code> collection.</li>
             <td><code>decl</code></td>
             <td>
                 <code><a class='link' href='#ChildDecl'>ChildDecl</a></code>
+            </td>
+        </tr><tr>
+            <td><code>args</code></td>
+            <td>
+                <code><a class='link' href='#CreateChildArgs'>CreateChildArgs</a></code>
             </td>
         </tr></table>
 
@@ -969,7 +974,7 @@ Keys must be unique and sorted in lexicographically increasing order.</p>
 </table>
 
 ### Realm_BindChild_Response {#Realm_BindChild_Response}
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=44)*
+*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=47)*
 
 
 
@@ -978,7 +983,7 @@ Keys must be unique and sorted in lexicographically increasing order.</p>
 </table>
 
 ### Realm_CreateChild_Response {#Realm_CreateChild_Response}
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=83)*
+*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=86)*
 
 
 
@@ -987,7 +992,7 @@ Keys must be unique and sorted in lexicographically increasing order.</p>
 </table>
 
 ### Realm_DestroyChild_Response {#Realm_DestroyChild_Response}
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=97)*
+*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=100)*
 
 
 
@@ -996,7 +1001,7 @@ Keys must be unique and sorted in lexicographically increasing order.</p>
 </table>
 
 ### Realm_ListChildren_Response {#Realm_ListChildren_Response}
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=112)*
+*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=115)*
 
 
 
@@ -1005,7 +1010,7 @@ Keys must be unique and sorted in lexicographically increasing order.</p>
 </table>
 
 ### Realm_OpenExposedDir_Response {#Realm_OpenExposedDir_Response}
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=66)*
+*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=69)*
 
 
 
@@ -1712,6 +1717,30 @@ runtime.</p>
                 <code><a class='link' href='#Object'>Object</a></code>
             </td>
             <td><p>Additional metadata about the component.</p>
+</td>
+        </tr></table>
+
+### CreateChildArgs {#CreateChildArgs}
+
+
+*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=119)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="CreateChildArgs.numbered_handles">
+            <td>1</td>
+            <td><code>numbered_handles</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='../fuchsia.process/'>fuchsia.process</a>/<a class='link' href='../fuchsia.process/#HandleInfo'>HandleInfo</a>&gt;[128]</code>
+            </td>
+            <td><p>The numbered handles to pass to the component instance.</p>
+<p>Only PA_FD and PA_USER* handles are valid arguments, and inclusion of any other
+handles will result in an error. This argument is only supported for components
+in a collection with <code>SingleRun</code> durability.</p>
+<p>If the runner for the component does not support the numbered handles it is
+expected to close the handles.</p>
 </td>
         </tr></table>
 
@@ -3999,7 +4028,7 @@ itself, or one of its other children.</p>
         </tr></table>
 
 ### Realm_BindChild_Result {#Realm_BindChild_Result}
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=44)*
+*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=47)*
 
 
 <table>
@@ -4018,7 +4047,7 @@ itself, or one of its other children.</p>
         </tr></table>
 
 ### Realm_CreateChild_Result {#Realm_CreateChild_Result}
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=83)*
+*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=86)*
 
 
 <table>
@@ -4037,7 +4066,7 @@ itself, or one of its other children.</p>
         </tr></table>
 
 ### Realm_DestroyChild_Result {#Realm_DestroyChild_Result}
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=97)*
+*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=100)*
 
 
 <table>
@@ -4056,7 +4085,7 @@ itself, or one of its other children.</p>
         </tr></table>
 
 ### Realm_ListChildren_Result {#Realm_ListChildren_Result}
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=112)*
+*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=115)*
 
 
 <table>
@@ -4075,7 +4104,7 @@ itself, or one of its other children.</p>
         </tr></table>
 
 ### Realm_OpenExposedDir_Result {#Realm_OpenExposedDir_Result}
-*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=66)*
+*Defined in [fuchsia.sys2/realm.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=69)*
 
 
 <table>
@@ -4393,6 +4422,15 @@ This value is currently set arbitrarily.</p>
                 </td>
                 <td><code>uint64</code></td>
             <td><p>The maximum string length of an error description.</p>
+</td>
+        </tr>
+    <tr id="MAX_HANDLE_COUNT">
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.sys2/realm.fidl;l=12">MAX_HANDLE_COUNT</a></td>
+            <td>
+                    <code>128</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><p>The maximum number of handles that can be passed to a created component.</p>
 </td>
         </tr>
     <tr id="MAX_WORK_ID_LENGTH">
