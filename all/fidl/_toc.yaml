@@ -1457,6 +1457,8 @@ toc:
     path: /reference/fidl/fuchsia.power
   - title: fuchsia.power.manager
     path: /reference/fidl/fuchsia.power.manager
+  - title: fuchsia.power.profile
+    path: /reference/fidl/fuchsia.power.profile
   - title: fuchsia.power.test
     path: /reference/fidl/fuchsia.power.test
   - title: fuchsia.process

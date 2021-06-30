@@ -2953,6 +2953,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.power.profile/index">fuchsia.power.profile</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.power.test/index">fuchsia.power.test</a></td>
     <td></td>
 </tr>
