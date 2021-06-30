@@ -89,10 +89,6 @@
     <td></td>
 </tr>
 <tr>
-    <td><a href="fuchsia.bluetooth.control/index">fuchsia.bluetooth.control</a></td>
-    <td></td>
-</tr>
-<tr>
     <td><a href="fuchsia.bluetooth.gatt/index">fuchsia.bluetooth.gatt</a></td>
     <td></td>
 </tr>
