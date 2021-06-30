@@ -2993,10 +2993,6 @@
     <td></td>
 </tr>
 <tr>
-    <td><a href="fuchsia.scenic.allocation/index">fuchsia.scenic.allocation</a></td>
-    <td></td>
-</tr>
-<tr>
     <td><a href="fuchsia.scenic.scheduling/index">fuchsia.scenic.scheduling</a></td>
     <td></td>
 </tr>
@@ -3251,6 +3247,10 @@
 </tr>
 <tr>
     <td><a href="fuchsia.ui.brightness/index">fuchsia.ui.brightness</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.ui.composition/index">fuchsia.ui.composition</a></td>
     <td></td>
 </tr>
 <tr>
