@@ -775,7 +775,7 @@ bootloader.</p>
 
 
 ## RepositoryIterator {#RepositoryIterator}
-*Defined in [fuchsia.developer.bridge/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=51)*
+*Defined in [fuchsia.developer.bridge/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=54)*
 
 
 ### Next {#RepositoryIterator.Next}
@@ -794,6 +794,29 @@ bootloader.</p>
             <td><code>repos</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#RepositoryConfig'>RepositoryConfig</a>&gt;[512]</code>
+            </td>
+        </tr></table>
+
+## RepositoryPackagesIterator {#RepositoryPackagesIterator}
+*Defined in [fuchsia.developer.bridge/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=58)*
+
+
+### Next {#RepositoryPackagesIterator.Next}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>packages</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#RepositoryPackage'>RepositoryPackage</a>&gt;</code>
             </td>
         </tr></table>
 
@@ -828,6 +851,36 @@ bootloader.</p>
             <td><code>result</code></td>
             <td>
                 <code><a class='link' href='#RepositoryRegistry_AddRepository_Result'>RepositoryRegistry_AddRepository_Result</a></code>
+            </td>
+        </tr></table>
+
+### ListPackages {#RepositoryRegistry.ListPackages}
+
+<p>List the packages in the repository named <code>name</code>.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>name</code></td>
+            <td>
+                <code>string[255]</code>
+            </td>
+        </tr><tr>
+            <td><code>iterator</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#RepositoryPackagesIterator'>RepositoryPackagesIterator</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#RepositoryRegistry_ListPackages_Result'>RepositoryRegistry_ListPackages_Result</a></code>
             </td>
         </tr></table>
 
@@ -1244,7 +1297,7 @@ file.</p>
 </table>
 
 ### RepositoryConfig {#RepositoryConfig}
-*Defined in [fuchsia.developer.bridge/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=46)*
+*Defined in [fuchsia.developer.bridge/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=49)*
 
 
 
@@ -1268,6 +1321,15 @@ file.</p>
 
 ### RepositoryRegistry_AddRepository_Response {#RepositoryRegistry_AddRepository_Response}
 *Defined in [fuchsia.developer.bridge/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=35)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### RepositoryRegistry_ListPackages_Response {#RepositoryRegistry_ListPackages_Response}
+*Defined in [fuchsia.developer.bridge/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=46)*
 
 
 
@@ -1574,7 +1636,7 @@ Type: <code>uint32</code>
 ### RepositoryError {#RepositoryError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.developer.bridge/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=65)*
+*Defined in [fuchsia.developer.bridge/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=82)*
 
 
 
@@ -1840,10 +1902,45 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
+### RepositoryPackage {#RepositoryPackage}
+
+
+*Defined in [fuchsia.developer.bridge/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=62)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="RepositoryPackage.name">
+            <td>1</td>
+            <td><code>name</code></td>
+            <td>
+                <code>string[2048]</code>
+            </td>
+            <td><p>Package name</p>
+</td>
+        </tr><tr id="RepositoryPackage.hash">
+            <td>2</td>
+            <td><code>hash</code></td>
+            <td>
+                <code>string[2048]</code>
+            </td>
+            <td><p>Package's merkle hash</p>
+</td>
+        </tr><tr id="RepositoryPackage.size">
+            <td>3</td>
+            <td><code>size</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>Size in bytes of all blobs in this package.</p>
+</td>
+        </tr></table>
+
 ### RepositoryTarget {#RepositoryTarget}
 
 
-*Defined in [fuchsia.developer.bridge/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=55)*
+*Defined in [fuchsia.developer.bridge/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=72)*
 
 
 
@@ -2417,6 +2514,25 @@ for testing.</p>
             </td>
             <td></td>
         </tr><tr id="RepositoryRegistry_AddRepository_Result.err">
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#RepositoryError'>RepositoryError</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### RepositoryRegistry_ListPackages_Result {#RepositoryRegistry_ListPackages_Result}
+*Defined in [fuchsia.developer.bridge/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=46)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="RepositoryRegistry_ListPackages_Result.response">
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#RepositoryRegistry_ListPackages_Response'>RepositoryRegistry_ListPackages_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr id="RepositoryRegistry_ListPackages_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#RepositoryError'>RepositoryError</a></code>
