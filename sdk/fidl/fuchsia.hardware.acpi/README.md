@@ -6,8 +6,30 @@
 ## **PROTOCOLS**
 
 ## Acpi {#Acpi}
-*Defined in [fuchsia.hardware.acpi/acpi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.acpi/acpi.fidl;l=19)*
+*Defined in [fuchsia.hardware.acpi/acpi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.acpi/acpi.fidl;l=18)*
 
+
+### ConnectServer {#Acpi.ConnectServer}
+
+<p>Tells the ACPI driver to start listening for fuchsia.hardware.acpi
+messages on server.
+See //sdk/fidl/fuchsia.hardware.acpi/device.fidl.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>server</code></td>
+            <td>
+                <code>handle&lt;channel&gt;</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
 
 ### ConnectSysmem {#Acpi.ConnectSysmem}
 
@@ -251,7 +273,7 @@ which instance of the named table to return. A value of |n| returns the
         </tr></table>
 
 ## AcpiDevice {#AcpiDevice}
-*Defined in [fuchsia.hardware.acpi/acpi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.acpi/acpi.fidl;l=32)*
+*Defined in [fuchsia.hardware.acpi/acpi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.acpi/acpi.fidl;l=35)*
 
 <p>A generic ACPI device. This will allow devices to query information directly
 from ACPI, removing the need for them to be implemented directly in the
@@ -274,12 +296,38 @@ clearer.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
+## Device {#Device}
+*Defined in [fuchsia.hardware.acpi/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.acpi/device.fidl;l=9)*
+
+<p>Provides access to an ACPI device.</p>
+
+### GetBusId {#Device.GetBusId}
+
+<p>If ACPI has determined this device is a bus, returns the bus ID.
+Otherwise returns ZX_ERR_BAD_STATE.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Device_GetBusId_Result'>Device_GetBusId_Result</a></code>
+            </td>
+        </tr></table>
+
 
 
 ## **STRUCTS**
 
 ### AcpiMmio {#AcpiMmio}
-*Defined in [fuchsia.hardware.acpi/acpi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.acpi/acpi.fidl;l=10)*
+*Defined in [fuchsia.hardware.acpi/acpi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.acpi/acpi.fidl;l=9)*
 
 
 
@@ -334,6 +382,22 @@ clearer.</p>
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Acpi_ReadNamedTable_Response.size">
             <td><code>size</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Device_GetBusId_Response {#Device_GetBusId_Response}
+*Defined in [fuchsia.hardware.acpi/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.acpi/device.fidl;l=12)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Device_GetBusId_Response.bus_id">
+            <td><code>bus_id</code></td>
             <td>
                 <code>uint32</code>
             </td>
@@ -407,6 +471,25 @@ clearer.</p>
             </td>
             <td></td>
         </tr><tr id="Acpi_ReadNamedTable_Result.err">
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### Device_GetBusId_Result {#Device_GetBusId_Result}
+*Defined in [fuchsia.hardware.acpi/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.acpi/device.fidl;l=12)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Device_GetBusId_Result.response">
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Device_GetBusId_Response'>Device_GetBusId_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr id="Device_GetBusId_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
