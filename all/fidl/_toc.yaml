@@ -885,6 +885,8 @@ toc:
     path: /reference/fidl/fuchsia.device.environment.test
   - title: fuchsia.device.firmware.test
     path: /reference/fidl/fuchsia.device.firmware.test
+  - title: fuchsia.device.fs
+    path: /reference/fidl/fuchsia.device.fs
   - title: fuchsia.device.inspect.test
     path: /reference/fidl/fuchsia.device.inspect.test
   - title: fuchsia.device.instancelifecycle.test
