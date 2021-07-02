@@ -373,7 +373,7 @@ should generally filter results by at least one of <code>filter.service_uuids</c
 
 
 ## Connection {#Connection}
-*Defined in [fuchsia.bluetooth.le/peer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peer.fidl;l=90)*
+*Defined in [fuchsia.bluetooth.le/peer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peer.fidl;l=92)*
 
 <p>Protocol that represents the connection to a peer. This can be used to interact with GATT
 services and establish L2CAP channels.</p>
@@ -1242,7 +1242,7 @@ obtained using the &quot;Path Loss Reporting&quot; feature.</p>
 ### Peer {#Peer}
 
 
-*Defined in [fuchsia.bluetooth.le/peer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peer.fidl;l=41)*
+*Defined in [fuchsia.bluetooth.le/peer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peer.fidl;l=43)*
 
 <p>Represents a Bluetooth Low Energy peer that may act in the broadcaster, peripheral, or central
 role. The peer's role depends on whether it is obtained from the Central or Peripheral protocol.</p>
@@ -1330,7 +1330,7 @@ was last updated (e.g. due to reception of an advertisement).</p>
 ### ScanData {#ScanData}
 
 
-*Defined in [fuchsia.bluetooth.le/peer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peer.fidl;l=12)*
+*Defined in [fuchsia.bluetooth.le/peer.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.bluetooth.le/peer.fidl;l=11)*
 
 <p>Information obtained from advertising and scan response data broadcast by a peer.</p>
 
@@ -1390,6 +1390,14 @@ Each entry should be a UTF-8 string including the scheme. For more information, 
 https://www.iana.org/assignments/uri-schemes/uri-schemes.xhtml for allowed schemes;
 NOTE: Bluetooth advertising compresses schemas over the air to save space. See
 https://www.bluetooth.com/specifications/assigned-numbers/uri-scheme-name-string-mapping.</p>
+</td>
+        </tr><tr id="ScanData.timestamp">
+            <td>7</td>
+            <td><code>timestamp</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
+            </td>
+            <td><p>The monotonic time when this scan data was received.</p>
 </td>
         </tr></table>
 
