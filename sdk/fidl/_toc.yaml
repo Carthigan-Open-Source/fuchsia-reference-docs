@@ -133,6 +133,8 @@ toc:
     path: /reference/fidl/fuchsia.diagnostics.test
   - title: fuchsia.diagnostics.types
     path: /reference/fidl/fuchsia.diagnostics.types
+  - title: fuchsia.driver.development
+    path: /reference/fidl/fuchsia.driver.development
   - title: fuchsia.driver.framework
     path: /reference/fidl/fuchsia.driver.framework
   - title: fuchsia.driver.registrar
