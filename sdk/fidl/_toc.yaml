@@ -113,6 +113,8 @@ toc:
     path: /reference/fidl/fuchsia.developer.tiles
   - title: fuchsia.device
     path: /reference/fidl/fuchsia.device
+  - title: fuchsia.device.fs
+    path: /reference/fidl/fuchsia.device.fs
   - title: fuchsia.device.manager
     path: /reference/fidl/fuchsia.device.manager
   - title: fuchsia.device.test
