@@ -8,7 +8,7 @@
 ## **STRUCTS**
 
 ### ExampleHandleStruct {#ExampleHandleStruct}
-*Defined in [test.mixer/mixer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/gidl/mixer/testdata/mixer.test.fidl;l=31)*
+*Defined in [test.mixer/mixer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/gidl/mixer/testdata/mixer.test.fidl;l=39)*
 
 
 
@@ -24,7 +24,7 @@
 </table>
 
 ### ExampleStruct {#ExampleStruct}
-*Defined in [test.mixer/mixer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/gidl/mixer/testdata/mixer.test.fidl;l=14)*
+*Defined in [test.mixer/mixer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/gidl/mixer/testdata/mixer.test.fidl;l=22)*
 
 
 
@@ -43,15 +43,29 @@
 
 ## **ENUMS**
 
-### ExampleEnum {#ExampleEnum}
+### ExampleFlexibleEnum {#ExampleFlexibleEnum}
 Type: <code>uint8</code>
 
-*Defined in [test.mixer/mixer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/gidl/mixer/testdata/mixer.test.fidl;l=10)*
+*Defined in [test.mixer/mixer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/gidl/mixer/testdata/mixer.test.fidl;l=14)*
 
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ExampleEnum.E">
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ExampleFlexibleEnum.E">
+            <td><code>E</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr></table>
+
+### ExampleStrictEnum {#ExampleStrictEnum}
+Type: <code>uint8</code>
+
+*Defined in [test.mixer/mixer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/gidl/mixer/testdata/mixer.test.fidl;l=18)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ExampleStrictEnum.E">
             <td><code>E</code></td>
             <td><code>1</code></td>
             <td></td>
@@ -64,7 +78,7 @@ Type: <code>uint8</code>
 ### ExampleTable {#ExampleTable}
 
 
-*Defined in [test.mixer/mixer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/gidl/mixer/testdata/mixer.test.fidl;l=18)*
+*Defined in [test.mixer/mixer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/gidl/mixer/testdata/mixer.test.fidl;l=26)*
 
 
 
@@ -91,7 +105,7 @@ Type: <code>uint8</code>
 ## **UNIONS**
 
 ### ExampleFlexibleUnion {#ExampleFlexibleUnion}
-*Defined in [test.mixer/mixer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/gidl/mixer/testdata/mixer.test.fidl;l=27)*
+*Defined in [test.mixer/mixer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/gidl/mixer/testdata/mixer.test.fidl;l=35)*
 
 
 <table>
@@ -104,7 +118,7 @@ Type: <code>uint8</code>
         </tr></table>
 
 ### ExampleStrictUnion {#ExampleStrictUnion}
-*Defined in [test.mixer/mixer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/gidl/mixer/testdata/mixer.test.fidl;l=23)*
+*Defined in [test.mixer/mixer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/gidl/mixer/testdata/mixer.test.fidl;l=31)*
 
 
 <table>
@@ -120,7 +134,7 @@ Type: <code>uint8</code>
 
 ## **BITS**
 
-### ExampleBits {#ExampleBits}
+### ExampleFlexibleBits {#ExampleFlexibleBits}
 Type: <code>uint8</code>
 
 *Defined in [test.mixer/mixer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/gidl/mixer/testdata/mixer.test.fidl;l=6)*
@@ -128,7 +142,21 @@ Type: <code>uint8</code>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ExampleBits.B">
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ExampleFlexibleBits.B">
+            <td>B</td>
+            <td>1</td>
+            <td></td>
+        </tr></table>
+
+### ExampleStrictBits {#ExampleStrictBits}
+Type: <code>uint8</code>
+
+*Defined in [test.mixer/mixer.test.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:tools/fidl/gidl/mixer/testdata/mixer.test.fidl;l=10)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ExampleStrictBits.B">
             <td>B</td>
             <td>1</td>
             <td></td>

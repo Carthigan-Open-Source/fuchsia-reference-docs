@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Netstack {#Netstack}
-*Defined in [fuchsia.netstack/netstack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.netstack/netstack.fidl;l=93)*
+*Defined in [fuchsia.netstack/netstack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.netstack/netstack.fidl;l=51)*
 
 
 ### AddEthernetDevice {#Netstack.AddEthernetDevice}
@@ -101,26 +101,6 @@ error if the creation fails.</p>
             <td><code>result</code></td>
             <td>
                 <code><a class='link' href='#Netstack_GetDhcpClient_Result'>Netstack_GetDhcpClient_Result</a></code>
-            </td>
-        </tr></table>
-
-### GetInterfaces {#Netstack.GetInterfaces}
-
-<p>Returns the list of registered network interfaces.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>interfaces</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#NetInterface'>NetInterface</a>&gt;</code>
             </td>
         </tr></table>
 
@@ -295,7 +275,7 @@ currently in progress.</p>
         </tr></table>
 
 ## RouteTableTransaction {#RouteTableTransaction}
-*Defined in [fuchsia.netstack/netstack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.netstack/netstack.fidl;l=136)*
+*Defined in [fuchsia.netstack/netstack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.netstack/netstack.fidl;l=89)*
 
 
 ### AddRoute {#RouteTableTransaction.AddRoute}
@@ -351,7 +331,7 @@ currently in progress.</p>
 ## **STRUCTS**
 
 ### InterfaceConfig {#InterfaceConfig}
-*Defined in [fuchsia.netstack/netstack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.netstack/netstack.fidl;l=28)*
+*Defined in [fuchsia.netstack/netstack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.netstack/netstack.fidl;l=27)*
 
 
 
@@ -383,7 +363,7 @@ and destruction of the interface, or in accessing the interface using netdump.</
 </table>
 
 ### NetErr {#NetErr}
-*Defined in [fuchsia.netstack/netstack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.netstack/netstack.fidl;l=23)*
+*Defined in [fuchsia.netstack/netstack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.netstack/netstack.fidl;l=22)*
 
 
 
@@ -405,106 +385,8 @@ and destruction of the interface, or in accessing the interface using netdump.</
         </tr>
 </table>
 
-### NetInterface {#NetInterface}
-*Defined in [fuchsia.netstack/netstack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.netstack/netstack.fidl;l=51)*
-
-<p>https://linux.die.net/man/7/netdevice</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="NetInterface.id">
-            <td><code>id</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr id="NetInterface.flags">
-            <td><code>flags</code></td>
-            <td>
-                <code><a class='link' href='#Flags'>Flags</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr id="NetInterface.features">
-            <td><code>features</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.hardware.ethernet/'>fuchsia.hardware.ethernet</a>/<a class='link' href='../fuchsia.hardware.ethernet/#Features'>Features</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr id="NetInterface.configuration">
-            <td><code>configuration</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr id="NetInterface.metric">
-            <td><code>metric</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr id="NetInterface.name">
-            <td><code>name</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#interface_name'>interface_name</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr id="NetInterface.addr">
-            <td><code>addr</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#IpAddress'>IpAddress</a></code>
-            </td>
-            <td><p>addr is one of the interface's IPv4 addresses, even if the interface
-holds multiple. No guarantees are made about which address is used when
-an interface has multiple IPv4 addresses.</p>
-<p>If the interface does not have an IPv4 address, addr is the unspecified
-IPv4 address (0.0.0.0).</p>
-</td>
-            <td>No default</td>
-        </tr><tr id="NetInterface.netmask">
-            <td><code>netmask</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#IpAddress'>IpAddress</a></code>
-            </td>
-            <td><p>netmask is addr's corresponding network mask.</p>
-<p>If the interface does not have an IPv4 address, netmask is the 0 netmask
-(0.0.0.0).</p>
-</td>
-            <td>No default</td>
-        </tr><tr id="NetInterface.broadaddr">
-            <td><code>broadaddr</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#IpAddress'>IpAddress</a></code>
-            </td>
-            <td><p>netmask is addr's corresponding network's broadcast address.</p>
-<p>If the interface does not have an IPv4 address, broadaddr is the
-unspecified IPv4 address (0.0.0.0).</p>
-</td>
-            <td>No default</td>
-        </tr><tr id="NetInterface.ipv6addrs">
-            <td><code>ipv6addrs</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#Subnet'>Subnet</a>&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr id="NetInterface.hwaddr">
-            <td><code>hwaddr</code></td>
-            <td>
-                <code>vector&lt;uint8&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### Netstack_AddEthernetDevice_Response {#Netstack_AddEthernetDevice_Response}
-*Defined in [fuchsia.netstack/netstack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.netstack/netstack.fidl;l=121)*
+*Defined in [fuchsia.netstack/netstack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.netstack/netstack.fidl;l=74)*
 
 
 
@@ -520,7 +402,7 @@ unspecified IPv4 address (0.0.0.0).</p>
 </table>
 
 ### Netstack_GetDhcpClient_Response {#Netstack_GetDhcpClient_Response}
-*Defined in [fuchsia.netstack/netstack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.netstack/netstack.fidl;l=126)*
+*Defined in [fuchsia.netstack/netstack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.netstack/netstack.fidl;l=79)*
 
 
 
@@ -529,7 +411,7 @@ unspecified IPv4 address (0.0.0.0).</p>
 </table>
 
 ### RouteTableEntry {#RouteTableEntry}
-*Defined in [fuchsia.netstack/netstack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.netstack/netstack.fidl;l=79)*
+*Defined in [fuchsia.netstack/netstack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.netstack/netstack.fidl;l=37)*
 
 
 
@@ -573,7 +455,7 @@ unspecified IPv4 address (0.0.0.0).</p>
 </table>
 
 ### SocketAddress {#SocketAddress}
-*Defined in [fuchsia.netstack/netstack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.netstack/netstack.fidl;l=87)*
+*Defined in [fuchsia.netstack/netstack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.netstack/netstack.fidl;l=45)*
 
 
 
@@ -602,7 +484,7 @@ unspecified IPv4 address (0.0.0.0).</p>
 ### Status {#Status}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.netstack/netstack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.netstack/netstack.fidl;l=14)*
+*Defined in [fuchsia.netstack/netstack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.netstack/netstack.fidl;l=13)*
 
 
 
@@ -640,7 +522,7 @@ Type: <code>uint32</code>
 ## **UNIONS**
 
 ### Netstack_AddEthernetDevice_Result {#Netstack_AddEthernetDevice_Result}
-*Defined in [fuchsia.netstack/netstack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.netstack/netstack.fidl;l=121)*
+*Defined in [fuchsia.netstack/netstack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.netstack/netstack.fidl;l=74)*
 
 
 <table>
@@ -659,7 +541,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Netstack_GetDhcpClient_Result {#Netstack_GetDhcpClient_Result}
-*Defined in [fuchsia.netstack/netstack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.netstack/netstack.fidl;l=126)*
+*Defined in [fuchsia.netstack/netstack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.netstack/netstack.fidl;l=79)*
 
 
 <table>
@@ -678,28 +560,6 @@ Type: <code>uint32</code>
         </tr></table>
 
 
-
-## **BITS**
-
-### Flags {#Flags}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.netstack/netstack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.netstack/netstack.fidl;l=41)*
-
-<p>Flags describe an interface's runtime configuration.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Flags.UP">
-            <td>UP</td>
-            <td>1</td>
-            <td><p>Set if the interface is up.</p>
-</td>
-        </tr><tr id="Flags.DHCP">
-            <td>DHCP</td>
-            <td>2</td>
-            <td></td>
-        </tr></table>
 
 
 
