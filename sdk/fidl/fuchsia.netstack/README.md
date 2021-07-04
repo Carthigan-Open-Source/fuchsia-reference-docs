@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Netstack {#Netstack}
-*Defined in [fuchsia.netstack/netstack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.netstack/netstack.fidl;l=51)*
+*Defined in [fuchsia.netstack/netstack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.netstack/netstack.fidl;l=50)*
 
 
 ### AddEthernetDevice {#Netstack.AddEthernetDevice}
@@ -275,7 +275,7 @@ currently in progress.</p>
         </tr></table>
 
 ## RouteTableTransaction {#RouteTableTransaction}
-*Defined in [fuchsia.netstack/netstack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.netstack/netstack.fidl;l=89)*
+*Defined in [fuchsia.netstack/netstack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.netstack/netstack.fidl;l=88)*
 
 
 ### AddRoute {#RouteTableTransaction.AddRoute}
@@ -386,7 +386,7 @@ and destruction of the interface, or in accessing the interface using netdump.</
 </table>
 
 ### Netstack_AddEthernetDevice_Response {#Netstack_AddEthernetDevice_Response}
-*Defined in [fuchsia.netstack/netstack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.netstack/netstack.fidl;l=74)*
+*Defined in [fuchsia.netstack/netstack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.netstack/netstack.fidl;l=73)*
 
 
 
@@ -402,7 +402,7 @@ and destruction of the interface, or in accessing the interface using netdump.</
 </table>
 
 ### Netstack_GetDhcpClient_Response {#Netstack_GetDhcpClient_Response}
-*Defined in [fuchsia.netstack/netstack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.netstack/netstack.fidl;l=79)*
+*Defined in [fuchsia.netstack/netstack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.netstack/netstack.fidl;l=78)*
 
 
 
@@ -419,14 +419,7 @@ and destruction of the interface, or in accessing the interface using netdump.</
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="RouteTableEntry.destination">
             <td><code>destination</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#IpAddress'>IpAddress</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr id="RouteTableEntry.netmask">
-            <td><code>netmask</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#IpAddress'>IpAddress</a></code>
+                <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#Subnet'>Subnet</a></code>
             </td>
             <td></td>
             <td>No default</td>
@@ -455,7 +448,7 @@ and destruction of the interface, or in accessing the interface using netdump.</
 </table>
 
 ### SocketAddress {#SocketAddress}
-*Defined in [fuchsia.netstack/netstack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.netstack/netstack.fidl;l=45)*
+*Defined in [fuchsia.netstack/netstack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.netstack/netstack.fidl;l=44)*
 
 
 
@@ -522,7 +515,7 @@ Type: <code>uint32</code>
 ## **UNIONS**
 
 ### Netstack_AddEthernetDevice_Result {#Netstack_AddEthernetDevice_Result}
-*Defined in [fuchsia.netstack/netstack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.netstack/netstack.fidl;l=74)*
+*Defined in [fuchsia.netstack/netstack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.netstack/netstack.fidl;l=73)*
 
 
 <table>
@@ -541,7 +534,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Netstack_GetDhcpClient_Result {#Netstack_GetDhcpClient_Result}
-*Defined in [fuchsia.netstack/netstack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.netstack/netstack.fidl;l=79)*
+*Defined in [fuchsia.netstack/netstack.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.netstack/netstack.fidl;l=78)*
 
 
 <table>
