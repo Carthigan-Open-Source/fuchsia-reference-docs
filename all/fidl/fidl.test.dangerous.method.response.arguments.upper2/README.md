@@ -193,7 +193,7 @@
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>FIDL_TYPE</code></td>
+            <td><code>FINAL</code></td>
             <td>
                 <code><a class='link' href='#argtype'>argtype</a></code>
             </td>
@@ -212,7 +212,7 @@
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>FN</code></td>
+            <td><code>FOR</code></td>
             <td>
                 <code><a class='link' href='#argtype'>argtype</a></code>
             </td>
@@ -231,7 +231,7 @@
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>FUNC</code></td>
+            <td><code>FUTURE</code></td>
             <td>
                 <code><a class='link' href='#argtype'>argtype</a></code>
             </td>
@@ -269,7 +269,7 @@
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>GO</code></td>
+            <td><code>GOTO</code></td>
             <td>
                 <code><a class='link' href='#argtype'>argtype</a></code>
             </td>
@@ -288,7 +288,7 @@
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>IF</code></td>
+            <td><code>IMPL</code></td>
             <td>
                 <code><a class='link' href='#argtype'>argtype</a></code>
             </td>
@@ -307,7 +307,7 @@
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>IN</code></td>
+            <td><code>INDEX</code></td>
             <td>
                 <code><a class='link' href='#argtype'>argtype</a></code>
             </td>
@@ -326,7 +326,7 @@
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>INT16</code></td>
+            <td><code>INT32</code></td>
             <td>
                 <code><a class='link' href='#argtype'>argtype</a></code>
             </td>
@@ -345,7 +345,7 @@
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>INTERFACE</code></td>
+            <td><code>INTERNAL_TAG</code></td>
             <td>
                 <code><a class='link' href='#argtype'>argtype</a></code>
             </td>
@@ -364,7 +364,7 @@
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>LHS</code></td>
+            <td><code>LIBRARY</code></td>
             <td>
                 <code><a class='link' href='#argtype'>argtype</a></code>
             </td>
@@ -383,7 +383,7 @@
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>LOOP</code></td>
+            <td><code>MACRO</code></td>
             <td>
                 <code><a class='link' href='#argtype'>argtype</a></code>
             </td>
@@ -402,7 +402,7 @@
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>MIXIN</code></td>
+            <td><code>MOD</code></td>
             <td>
                 <code><a class='link' href='#argtype'>argtype</a></code>
             </td>
@@ -421,7 +421,7 @@
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>MUT</code></td>
+            <td><code>MUTABLE</code></td>
             <td>
                 <code><a class='link' href='#argtype'>argtype</a></code>
             </td>
@@ -440,7 +440,7 @@
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>NEW</code></td>
+            <td><code>NO_SUCH_METHOD</code></td>
             <td>
                 <code><a class='link' href='#argtype'>argtype</a></code>
             </td>
@@ -478,7 +478,7 @@
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>NOT</code></td>
+            <td><code>NOT_EQ</code></td>
             <td>
                 <code><a class='link' href='#argtype'>argtype</a></code>
             </td>
@@ -497,7 +497,7 @@
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>NUM</code></td>
+            <td><code>OBJECT</code></td>
             <td>
                 <code><a class='link' href='#argtype'>argtype</a></code>
             </td>
@@ -516,7 +516,7 @@
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>OK</code></td>
+            <td><code>ON_OPEN</code></td>
             <td>
                 <code><a class='link' href='#argtype'>argtype</a></code>
             </td>
@@ -535,7 +535,7 @@
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>OR</code></td>
+            <td><code>OR_EQ</code></td>
             <td>
                 <code><a class='link' href='#argtype'>argtype</a></code>
             </td>
@@ -554,7 +554,7 @@
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>PART</code></td>
+            <td><code>PRIV</code></td>
             <td>
                 <code><a class='link' href='#argtype'>argtype</a></code>
             </td>
@@ -573,7 +573,7 @@
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>PROTECTED</code></td>
+            <td><code>PROXY</code></td>
             <td>
                 <code><a class='link' href='#argtype'>argtype</a></code>
             </td>
@@ -592,7 +592,7 @@
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>PURE</code></td>
+            <td><code>RANGE</code></td>
             <td>
                 <code><a class='link' href='#argtype'>argtype</a></code>
             </td>
@@ -611,7 +611,7 @@
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>REINTERPRET_CAST</code></td>
+            <td><code>REQUIRES</code></td>
             <td>
                 <code><a class='link' href='#argtype'>argtype</a></code>
             </td>
@@ -630,7 +630,7 @@
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>RETURN</code></td>
+            <td><code>RHS</code></td>
             <td>
                 <code><a class='link' href='#argtype'>argtype</a></code>
             </td>
@@ -649,7 +649,7 @@
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>SELECT</code></td>
+            <td><code>SELF</code></td>
             <td>
                 <code><a class='link' href='#argtype'>argtype</a></code>
             </td>
@@ -687,7 +687,7 @@
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>SET_CONTROLLER</code></td>
+            <td><code>SHORT</code></td>
             <td>
                 <code><a class='link' href='#argtype'>argtype</a></code>
             </td>
@@ -706,7 +706,7 @@
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>SOME</code></td>
+            <td><code>STATIC</code></td>
             <td>
                 <code><a class='link' href='#argtype'>argtype</a></code>
             </td>
@@ -725,7 +725,7 @@
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>STREAM</code></td>
+            <td><code>STRING</code></td>
             <td>
                 <code><a class='link' href='#argtype'>argtype</a></code>
             </td>
@@ -744,7 +744,7 @@
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>SUPER</code></td>
+            <td><code>SWITCH</code></td>
             <td>
                 <code><a class='link' href='#argtype'>argtype</a></code>
             </td>
@@ -763,7 +763,7 @@
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>THIS</code></td>
+            <td><code>THREAD_LOCAL</code></td>
             <td>
                 <code><a class='link' href='#argtype'>argtype</a></code>
             </td>
@@ -782,7 +782,7 @@
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>TRAIT</code></td>
+            <td><code>TRY</code></td>
             <td>
                 <code><a class='link' href='#argtype'>argtype</a></code>
             </td>
@@ -801,7 +801,7 @@
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>TYPEDEF</code></td>
+            <td><code>TYPENAME</code></td>
             <td>
                 <code><a class='link' href='#argtype'>argtype</a></code>
             </td>
@@ -820,7 +820,7 @@
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>UINT16</code></td>
+            <td><code>UINT64</code></td>
             <td>
                 <code><a class='link' href='#argtype'>argtype</a></code>
             </td>
@@ -839,7 +839,7 @@
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>UNION</code></td>
+            <td><code>UNKNOWN_BYTES</code></td>
             <td>
                 <code><a class='link' href='#argtype'>argtype</a></code>
             </td>
@@ -858,7 +858,7 @@
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>UNSAFE</code></td>
+            <td><code>UNSIZED</code></td>
             <td>
                 <code><a class='link' href='#argtype'>argtype</a></code>
             </td>
@@ -896,7 +896,7 @@
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>USING</code></td>
+            <td><code>VALUE_OF</code></td>
             <td>
                 <code><a class='link' href='#argtype'>argtype</a></code>
             </td>
@@ -915,7 +915,7 @@
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>VALUES_MAP</code></td>
+            <td><code>VEC</code></td>
             <td>
                 <code><a class='link' href='#argtype'>argtype</a></code>
             </td>
@@ -934,7 +934,7 @@
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>VOID</code></td>
+            <td><code>WCHAR_T</code></td>
             <td>
                 <code><a class='link' href='#argtype'>argtype</a></code>
             </td>
@@ -953,7 +953,7 @@
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>WHICH</code></td>
+            <td><code>WITH</code></td>
             <td>
                 <code><a class='link' href='#argtype'>argtype</a></code>
             </td>
@@ -972,7 +972,7 @@
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>XOR_EQ</code></td>
+            <td><code>YIELD</code></td>
             <td>
                 <code><a class='link' href='#argtype'>argtype</a></code>
             </td>

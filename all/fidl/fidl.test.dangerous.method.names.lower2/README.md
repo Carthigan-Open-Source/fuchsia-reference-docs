@@ -179,7 +179,7 @@
 
 
 
-### fidl_type {#DangerousMethods.fidl_type}
+### final {#DangerousMethods.final}
 
 
 #### Request
@@ -189,7 +189,7 @@
 
 
 
-### fn {#DangerousMethods.fn}
+### for {#DangerousMethods.for}
 
 
 #### Request
@@ -199,7 +199,7 @@
 
 
 
-### func {#DangerousMethods.func}
+### future {#DangerousMethods.future}
 
 
 #### Request
@@ -209,7 +209,7 @@
 
 
 
-### go {#DangerousMethods.go}
+### goto {#DangerousMethods.goto}
 
 
 #### Request
@@ -219,7 +219,7 @@
 
 
 
-### if {#DangerousMethods.if}
+### impl {#DangerousMethods.impl}
 
 
 #### Request
@@ -229,7 +229,7 @@
 
 
 
-### in {#DangerousMethods.in}
+### index {#DangerousMethods.index}
 
 
 #### Request
@@ -239,7 +239,7 @@
 
 
 
-### int16 {#DangerousMethods.int16}
+### int32 {#DangerousMethods.int32}
 
 
 #### Request
@@ -249,7 +249,7 @@
 
 
 
-### interface {#DangerousMethods.interface}
+### internal_tag {#DangerousMethods.internal_tag}
 
 
 #### Request
@@ -259,7 +259,7 @@
 
 
 
-### lhs {#DangerousMethods.lhs}
+### library {#DangerousMethods.library}
 
 
 #### Request
@@ -269,7 +269,7 @@
 
 
 
-### loop {#DangerousMethods.loop}
+### macro {#DangerousMethods.macro}
 
 
 #### Request
@@ -279,7 +279,7 @@
 
 
 
-### mixin {#DangerousMethods.mixin}
+### mod {#DangerousMethods.mod}
 
 
 #### Request
@@ -289,7 +289,7 @@
 
 
 
-### mut {#DangerousMethods.mut}
+### mutable {#DangerousMethods.mutable}
 
 
 #### Request
@@ -299,7 +299,7 @@
 
 
 
-### new {#DangerousMethods.new}
+### no_such_method {#DangerousMethods.no_such_method}
 
 
 #### Request
@@ -309,7 +309,7 @@
 
 
 
-### not {#DangerousMethods.not}
+### not_eq {#DangerousMethods.not_eq}
 
 
 #### Request
@@ -319,7 +319,7 @@
 
 
 
-### num {#DangerousMethods.num}
+### object {#DangerousMethods.object}
 
 
 #### Request
@@ -329,7 +329,7 @@
 
 
 
-### ok {#DangerousMethods.ok}
+### on_open {#DangerousMethods.on_open}
 
 
 #### Request
@@ -339,7 +339,7 @@
 
 
 
-### or {#DangerousMethods.or}
+### or_eq {#DangerousMethods.or_eq}
 
 
 #### Request
@@ -349,7 +349,7 @@
 
 
 
-### part {#DangerousMethods.part}
+### priv {#DangerousMethods.priv}
 
 
 #### Request
@@ -359,7 +359,7 @@
 
 
 
-### protected {#DangerousMethods.protected}
+### proxy {#DangerousMethods.proxy}
 
 
 #### Request
@@ -369,7 +369,7 @@
 
 
 
-### pure {#DangerousMethods.pure}
+### range {#DangerousMethods.range}
 
 
 #### Request
@@ -379,7 +379,7 @@
 
 
 
-### reinterpret_cast {#DangerousMethods.reinterpret_cast}
+### requires {#DangerousMethods.requires}
 
 
 #### Request
@@ -389,7 +389,7 @@
 
 
 
-### return {#DangerousMethods.return}
+### rhs {#DangerousMethods.rhs}
 
 
 #### Request
@@ -399,7 +399,7 @@
 
 
 
-### select {#DangerousMethods.select}
+### self {#DangerousMethods.self}
 
 
 #### Request
@@ -409,7 +409,7 @@
 
 
 
-### set_controller {#DangerousMethods.set_controller}
+### short {#DangerousMethods.short}
 
 
 #### Request
@@ -419,7 +419,7 @@
 
 
 
-### some {#DangerousMethods.some}
+### static {#DangerousMethods.static}
 
 
 #### Request
@@ -429,7 +429,7 @@
 
 
 
-### stream {#DangerousMethods.stream}
+### string {#DangerousMethods.string}
 
 
 #### Request
@@ -439,7 +439,7 @@
 
 
 
-### super {#DangerousMethods.super}
+### switch {#DangerousMethods.switch}
 
 
 #### Request
@@ -449,7 +449,7 @@
 
 
 
-### this {#DangerousMethods.this}
+### thread_local {#DangerousMethods.thread_local}
 
 
 #### Request
@@ -459,7 +459,7 @@
 
 
 
-### trait {#DangerousMethods.trait}
+### try {#DangerousMethods.try}
 
 
 #### Request
@@ -469,7 +469,7 @@
 
 
 
-### typedef {#DangerousMethods.typedef}
+### typename {#DangerousMethods.typename}
 
 
 #### Request
@@ -479,7 +479,7 @@
 
 
 
-### uint16 {#DangerousMethods.uint16}
+### uint64 {#DangerousMethods.uint64}
 
 
 #### Request
@@ -489,7 +489,7 @@
 
 
 
-### union {#DangerousMethods.union}
+### unknown_bytes {#DangerousMethods.unknown_bytes}
 
 
 #### Request
@@ -499,7 +499,7 @@
 
 
 
-### unsafe {#DangerousMethods.unsafe}
+### unsized {#DangerousMethods.unsized}
 
 
 #### Request
@@ -509,7 +509,7 @@
 
 
 
-### using {#DangerousMethods.using}
+### value_of {#DangerousMethods.value_of}
 
 
 #### Request
@@ -519,7 +519,7 @@
 
 
 
-### values_map {#DangerousMethods.values_map}
+### vec {#DangerousMethods.vec}
 
 
 #### Request
@@ -529,7 +529,7 @@
 
 
 
-### void {#DangerousMethods.void}
+### wchar_t {#DangerousMethods.wchar_t}
 
 
 #### Request
@@ -539,7 +539,7 @@
 
 
 
-### which {#DangerousMethods.which}
+### with {#DangerousMethods.with}
 
 
 #### Request
@@ -549,7 +549,7 @@
 
 
 
-### xor_eq {#DangerousMethods.xor_eq}
+### yield {#DangerousMethods.yield}
 
 
 #### Request
