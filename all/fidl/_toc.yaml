@@ -931,6 +931,8 @@ toc:
     path: /reference/fidl/fuchsia.driverhost.test
   - title: fuchsia.element
     path: /reference/fidl/fuchsia.element
+  - title: fuchsia.elf.test
+    path: /reference/fidl/fuchsia.elf.test
   - title: fuchsia.example.fostr
     path: /reference/fidl/fuchsia.example.fostr
   - title: fuchsia.examples

@@ -1873,6 +1873,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.elf.test/index">fuchsia.elf.test</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.example.fostr/index">fuchsia.example.fostr</a></td>
     <td></td>
 </tr>
