@@ -1636,7 +1636,7 @@ Type: <code>uint32</code>
 ### RepositoryError {#RepositoryError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.developer.bridge/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=82)*
+*Defined in [fuchsia.developer.bridge/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=96)*
 
 
 
@@ -1689,6 +1689,29 @@ errors from the underlying API.</p>
             <td><code>INTERNAL_ERROR</code></td>
             <td><code>9</code></td>
             <td><p>Some unspecified internal error occurred.</p>
+</td>
+        </tr></table>
+
+### RepositoryStorageType {#RepositoryStorageType}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.developer.bridge/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=86)*
+
+<p>Where the repository storage is written to.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="RepositoryStorageType.EPHEMERAL">
+            <td><code>EPHEMERAL</code></td>
+            <td><code>1</code></td>
+            <td><p>Ephemeral, or in-memory storage. This repository metadata will be lost
+when the process or device is restarted. The default type.</p>
+</td>
+        </tr><tr id="RepositoryStorageType.PERSISTENT">
+            <td><code>PERSISTENT</code></td>
+            <td><code>2</code></td>
+            <td><p>Persistent, where the repository metadata is written to mutable storage
+and is available after a reboot.</p>
 </td>
         </tr></table>
 
@@ -1970,6 +1993,15 @@ Type: <code>uint32</code>
             </td>
             <td><p>An optional list of hostnames. A rewrite rule will be added
 for each hostname in this list to resolve to this repository.</p>
+</td>
+        </tr><tr id="RepositoryTarget.storage_type">
+            <td>4</td>
+            <td><code>storage_type</code></td>
+            <td>
+                <code><a class='link' href='#RepositoryStorageType'>RepositoryStorageType</a></code>
+            </td>
+            <td><p>Controls how repository metadata is persisted across reboots. Optional, if absent presumed
+to be EPHEMERAL.</p>
 </td>
         </tr></table>
 
