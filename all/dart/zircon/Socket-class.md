@@ -82,27 +82,7 @@ _inherited_
 
 ## Constants
 
-##### [CONTROL](../zircon/Socket/CONTROL-constant.md) const int
-
-   
-
-
-##### [CONTROL_READABLE](../zircon/Socket/CONTROL_READABLE-constant.md) const int
-
-   
-
-
-##### [CONTROL_WRITABLE](../zircon/Socket/CONTROL_WRITABLE-constant.md) const int
-
-   
-
-
 ##### [DATAGRAM](../zircon/Socket/DATAGRAM-constant.md) const int
-
-   
-
-
-##### [HAS_CONTROL](../zircon/Socket/HAS_CONTROL-constant.md) const int
 
    
 
@@ -112,7 +92,7 @@ _inherited_
    
 
 
-##### [READ_DISABLED](../zircon/Socket/READ_DISABLED-constant.md) const int
+##### [PEER_WRITE_DISABLED](../zircon/Socket/PEER_WRITE_DISABLED-constant.md) const int
 
    
 
