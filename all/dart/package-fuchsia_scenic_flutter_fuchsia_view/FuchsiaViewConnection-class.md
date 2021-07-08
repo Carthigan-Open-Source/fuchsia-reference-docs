@@ -35,6 +35,11 @@ Constructor.
 Returns true when platform view is connected.   
 _read-only, inherited_
 
+##### [focusState](../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/focusState.md) &#8594; [FocusState](../package-fuchsia_scenic_flutter_fuchsia_view/FocusState-class.md)
+
+Returns the <a href="../package-fuchsia_scenic_flutter_fuchsia_view/FocusState-class.md">FocusState</a> used to communicated with the embedder.   
+_@visibleForTesting, read-only, inherited_
+
 ##### [fuchsiaViewsService](../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController/fuchsiaViewsService.md) &#8594; [FuchsiaViewsService](../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewsService-class.md)
 
 Returns the <a href="../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewsService-class.md">FuchsiaViewsService</a> used to communicated with the embedder.   

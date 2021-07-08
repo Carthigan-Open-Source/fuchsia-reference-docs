@@ -31,6 +31,12 @@ Gets the current focus state of the root viewRef.
 Invoked when a non-existent method or property is accessed. [...](../package-fuchsia_scenic_flutter_fuchsia_view/FocusState/noSuchMethod.md)  
 _inherited_
 
+##### [requestFocus](../package-fuchsia_scenic_flutter_fuchsia_view/FocusState/requestFocus.md)(int viewRef) Future&lt;void>
+
+Requests that focus be transferred to the remote Scene represented by
+this connection.   
+
+
 ##### [stream](../package-fuchsia_scenic_flutter_fuchsia_view/FocusState/stream.md)() Stream&lt;bool>
 
 Listen for focus state events on the host viewRef. When listening, users

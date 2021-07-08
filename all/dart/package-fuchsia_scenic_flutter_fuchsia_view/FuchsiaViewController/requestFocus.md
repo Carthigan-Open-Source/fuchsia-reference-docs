@@ -15,7 +15,7 @@ this connection.</p>
 
 ```dart
 Future<void> requestFocus(int viewRef) async {
-  return fuchsiaViewsService.requestFocus(viewRef);
+  return focusState.requestFocus(viewRef);
 }
 ```
 
