@@ -2993,10 +2993,6 @@
     <td></td>
 </tr>
 <tr>
-    <td><a href="fuchsia.router.config/index">fuchsia.router.config</a></td>
-    <td></td>
-</tr>
-<tr>
     <td><a href="fuchsia.samplertestcontroller/index">fuchsia.samplertestcontroller</a></td>
     <td></td>
 </tr>
