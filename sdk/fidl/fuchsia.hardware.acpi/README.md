@@ -147,35 +147,6 @@ See //sdk/fidl/fuchsia.hardware.acpi/device.fidl.</p>
             </td>
         </tr></table>
 
-### MapInterrupt {#Acpi.MapInterrupt}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>index</code></td>
-            <td>
-                <code>int64</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>s</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr><tr>
-            <td><code>handle</code></td>
-            <td>
-                <code>handle&lt;interrupt&gt;</code>
-            </td>
-        </tr></table>
-
 ### RegisterSysmemHeap {#Acpi.RegisterSysmemHeap}
 
 
@@ -273,7 +244,7 @@ which instance of the named table to return. A value of |n| returns the
         </tr></table>
 
 ## AcpiDevice {#AcpiDevice}
-*Defined in [fuchsia.hardware.acpi/acpi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.acpi/acpi.fidl;l=35)*
+*Defined in [fuchsia.hardware.acpi/acpi.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.acpi/acpi.fidl;l=34)*
 
 <p>A generic ACPI device. This will allow devices to query information directly
 from ACPI, removing the need for them to be implemented directly in the
@@ -362,6 +333,31 @@ Otherwise returns ZX_ERR_BAD_STATE.</p>
             </td>
         </tr></table>
 
+### MapInterrupt {#Device.MapInterrupt}
+
+<p>Get the &quot;index&quot;th interrupt for this device.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>index</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Device_MapInterrupt_Result'>Device_MapInterrupt_Result</a></code>
+            </td>
+        </tr></table>
+
 
 
 ## **STRUCTS**
@@ -431,7 +427,7 @@ Otherwise returns ZX_ERR_BAD_STATE.</p>
 </table>
 
 ### Device_EvaluateObject_Response {#Device_EvaluateObject_Response}
-*Defined in [fuchsia.hardware.acpi/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.acpi/device.fidl;l=285)*
+*Defined in [fuchsia.hardware.acpi/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.acpi/device.fidl;l=288)*
 
 
 
@@ -456,6 +452,22 @@ Otherwise returns ZX_ERR_BAD_STATE.</p>
             <td><code>bus_id</code></td>
             <td>
                 <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Device_MapInterrupt_Response {#Device_MapInterrupt_Response}
+*Defined in [fuchsia.hardware.acpi/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.acpi/device.fidl;l=280)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="Device_MapInterrupt_Response.irq">
+            <td><code>irq</code></td>
+            <td>
+                <code>handle&lt;interrupt&gt;</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -1177,7 +1189,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Device_EvaluateObject_Result {#Device_EvaluateObject_Result}
-*Defined in [fuchsia.hardware.acpi/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.acpi/device.fidl;l=285)*
+*Defined in [fuchsia.hardware.acpi/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.acpi/device.fidl;l=288)*
 
 
 <table>
@@ -1207,6 +1219,25 @@ Type: <code>uint32</code>
             </td>
             <td></td>
         </tr><tr id="Device_GetBusId_Result.err">
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### Device_MapInterrupt_Result {#Device_MapInterrupt_Result}
+*Defined in [fuchsia.hardware.acpi/device.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.hardware.acpi/device.fidl;l=280)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="Device_MapInterrupt_Result.response">
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Device_MapInterrupt_Response'>Device_MapInterrupt_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr id="Device_MapInterrupt_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
