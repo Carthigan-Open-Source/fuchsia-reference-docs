@@ -109,20 +109,9 @@ Typed wrapper around a Zircon vmo object.
 
  
 
-##### [ZX](../zircon/ZX-class.md)
-
- 
 
 
 
-
-
-
-## Functions
-
-##### [getStringForStatus](../zircon/getStringForStatus.md)(int status) String
-
-   
 
 
 
