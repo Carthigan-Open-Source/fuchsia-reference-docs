@@ -1881,6 +1881,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.example.fostr2/index">fuchsia.example.fostr2</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.examples/index">fuchsia.examples</a></td>
     <td></td>
 </tr>

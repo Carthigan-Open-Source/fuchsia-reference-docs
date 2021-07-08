@@ -935,6 +935,8 @@ toc:
     path: /reference/fidl/fuchsia.elf.test
   - title: fuchsia.example.fostr
     path: /reference/fidl/fuchsia.example.fostr
+  - title: fuchsia.example.fostr2
+    path: /reference/fidl/fuchsia.example.fostr2
   - title: fuchsia.examples
     path: /reference/fidl/fuchsia.examples
   - title: fuchsia.examples.docs
