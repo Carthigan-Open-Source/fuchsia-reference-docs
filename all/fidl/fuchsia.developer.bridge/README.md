@@ -775,7 +775,7 @@ bootloader.</p>
 
 
 ## RepositoryIterator {#RepositoryIterator}
-*Defined in [fuchsia.developer.bridge/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=54)*
+*Defined in [fuchsia.developer.bridge/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=63)*
 
 
 ### Next {#RepositoryIterator.Next}
@@ -798,7 +798,7 @@ bootloader.</p>
         </tr></table>
 
 ## RepositoryPackagesIterator {#RepositoryPackagesIterator}
-*Defined in [fuchsia.developer.bridge/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=58)*
+*Defined in [fuchsia.developer.bridge/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=67)*
 
 
 ### Next {#RepositoryPackagesIterator.Next}
@@ -851,6 +851,38 @@ bootloader.</p>
             <td><code>result</code></td>
             <td>
                 <code><a class='link' href='#RepositoryRegistry_AddRepository_Result'>RepositoryRegistry_AddRepository_Result</a></code>
+            </td>
+        </tr></table>
+
+### DeregisterTarget {#RepositoryRegistry.DeregisterTarget}
+
+<p>Deregisters a repository from a target.</p>
+<p><code>repo_name</code>: The configured name of the repository.
+<code>target_identifier</code>: The target from which to deregister this repository.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>repository_name</code></td>
+            <td>
+                <code>string[255]</code>
+            </td>
+        </tr><tr>
+            <td><code>target_identifier</code></td>
+            <td>
+                <code>string[255]?</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#RepositoryRegistry_DeregisterTarget_Result'>RepositoryRegistry_DeregisterTarget_Result</a></code>
             </td>
         </tr></table>
 
@@ -1297,7 +1329,7 @@ file.</p>
 </table>
 
 ### RepositoryConfig {#RepositoryConfig}
-*Defined in [fuchsia.developer.bridge/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=49)*
+*Defined in [fuchsia.developer.bridge/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=58)*
 
 
 
@@ -1328,8 +1360,17 @@ file.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
+### RepositoryRegistry_DeregisterTarget_Response {#RepositoryRegistry_DeregisterTarget_Response}
+*Defined in [fuchsia.developer.bridge/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=52)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
 ### RepositoryRegistry_ListPackages_Response {#RepositoryRegistry_ListPackages_Response}
-*Defined in [fuchsia.developer.bridge/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=46)*
+*Defined in [fuchsia.developer.bridge/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=55)*
 
 
 
@@ -1636,7 +1677,7 @@ Type: <code>uint32</code>
 ### RepositoryError {#RepositoryError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.developer.bridge/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=96)*
+*Defined in [fuchsia.developer.bridge/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=105)*
 
 
 
@@ -1695,7 +1736,7 @@ errors from the underlying API.</p>
 ### RepositoryStorageType {#RepositoryStorageType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.developer.bridge/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=86)*
+*Defined in [fuchsia.developer.bridge/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=95)*
 
 <p>Where the repository storage is written to.</p>
 
@@ -1928,7 +1969,7 @@ Type: <code>uint32</code>
 ### RepositoryPackage {#RepositoryPackage}
 
 
-*Defined in [fuchsia.developer.bridge/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=62)*
+*Defined in [fuchsia.developer.bridge/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=71)*
 
 
 
@@ -1963,7 +2004,7 @@ Type: <code>uint32</code>
 ### RepositoryTarget {#RepositoryTarget}
 
 
-*Defined in [fuchsia.developer.bridge/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=72)*
+*Defined in [fuchsia.developer.bridge/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=81)*
 
 
 
@@ -2553,8 +2594,27 @@ for testing.</p>
             <td></td>
         </tr></table>
 
+### RepositoryRegistry_DeregisterTarget_Result {#RepositoryRegistry_DeregisterTarget_Result}
+*Defined in [fuchsia.developer.bridge/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=52)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="RepositoryRegistry_DeregisterTarget_Result.response">
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#RepositoryRegistry_DeregisterTarget_Response'>RepositoryRegistry_DeregisterTarget_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr id="RepositoryRegistry_DeregisterTarget_Result.err">
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#RepositoryError'>RepositoryError</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
 ### RepositoryRegistry_ListPackages_Result {#RepositoryRegistry_ListPackages_Result}
-*Defined in [fuchsia.developer.bridge/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=46)*
+*Defined in [fuchsia.developer.bridge/repo.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.developer.bridge/repo.fidl;l=55)*
 
 
 <table>
