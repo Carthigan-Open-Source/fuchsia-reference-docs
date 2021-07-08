@@ -1071,22 +1071,6 @@
     <td></td>
 </tr>
 <tr>
-    <td><a href="fuchsia.netemul.environment/index">fuchsia.netemul.environment</a></td>
-    <td></td>
-</tr>
-<tr>
-    <td><a href="fuchsia.netemul.network/index">fuchsia.netemul.network</a></td>
-    <td></td>
-</tr>
-<tr>
-    <td><a href="fuchsia.netemul.sandbox/index">fuchsia.netemul.sandbox</a></td>
-    <td></td>
-</tr>
-<tr>
-    <td><a href="fuchsia.netemul.sync/index">fuchsia.netemul.sync</a></td>
-    <td></td>
-</tr>
-<tr>
     <td><a href="fuchsia.netstack/index">fuchsia.netstack</a></td>
     <td></td>
 </tr>
@@ -1152,10 +1136,6 @@
 </tr>
 <tr>
     <td><a href="fuchsia.recovery.ui/index">fuchsia.recovery.ui</a></td>
-    <td></td>
-</tr>
-<tr>
-    <td><a href="fuchsia.router.config/index">fuchsia.router.config</a></td>
     <td></td>
 </tr>
 <tr>
