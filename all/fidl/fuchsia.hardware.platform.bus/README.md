@@ -6,17 +6,17 @@
 ## **PROTOCOLS**
 
 ## PBus {#PBus}
-*Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.platform.bus/platform-bus.fidl;l=96)*
+*Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.platform.bus/platform-bus.fidl;l=95)*
 
 
 ### CompositeDeviceAdd {#PBus.CompositeDeviceAdd}
 
 <p>Adds a composite platform device to the bus. The platform device specified by |dev|
 is the zeroth fragment and the |fragments| array specifies fragments 1 through n.
-The composite device is started in a the devhost of the fragment with index
-|coresident_device_index|, or a new devhost if |coresident_device_index| is UINT32_MAX.
-|coresident_device_index| is not allowed to be zero, since we don't want platform device
-drivers running in the platform bus's devhost.</p>
+The composite device is started in a the driver host of the
+|primary_fragment| if it is specified, or a new driver host if it is is
+NULL. It is not possible to set the primary fragment to &quot;pdev&quot; as that
+would cause the driver to spawn in the platform bus's driver host.</p>
 
 #### Request
 <table>
@@ -37,9 +37,9 @@ drivers running in the platform bus's devhost.</p>
                 <code>uint64</code>
             </td>
         </tr><tr>
-            <td><code>coresident_device_index</code></td>
+            <td><code>primary_fragment</code></td>
             <td>
-                <code>uint32</code>
+                <code>string</code>
             </td>
         </tr></table>
 
@@ -249,7 +249,7 @@ Platform device drivers can access this via <code>pdev_get_board_info()</code>.<
         </tr></table>
 
 ## PbusSysSuspend {#PbusSysSuspend}
-*Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.platform.bus/platform-bus.fidl;l=90)*
+*Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.platform.bus/platform-bus.fidl;l=89)*
 
 
 ### Callback {#PbusSysSuspend.Callback}
@@ -296,7 +296,7 @@ Platform device drivers can access this via <code>pdev_get_board_info()</code>.<
 ## **STRUCTS**
 
 ### PbusBoardInfo {#PbusBoardInfo}
-*Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.platform.bus/platform-bus.fidl;l=77)*
+*Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.platform.bus/platform-bus.fidl;l=76)*
 
 <p>Subset of pdev_board_info_t to be set by the board driver.</p>
 
@@ -323,7 +323,7 @@ Platform device drivers can access this via <code>pdev_get_board_info()</code>.<
 </table>
 
 ### PbusBootMetadata {#PbusBootMetadata}
-*Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.platform.bus/platform-bus.fidl;l=49)*
+*Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.platform.bus/platform-bus.fidl;l=48)*
 
 <p>Device metadata to be passed from bootloader via a ZBI record.</p>
 
@@ -350,7 +350,7 @@ Used in cases where bootloader provides multiple metadata records of the same ty
 </table>
 
 ### PbusBootloaderInfo {#PbusBootloaderInfo}
-*Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.platform.bus/platform-bus.fidl;l=85)*
+*Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.platform.bus/platform-bus.fidl;l=84)*
 
 
 
@@ -366,7 +366,7 @@ Used in cases where bootloader provides multiple metadata records of the same ty
 </table>
 
 ### PbusBti {#PbusBti}
-*Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.platform.bus/platform-bus.fidl;l=26)*
+*Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.platform.bus/platform-bus.fidl;l=25)*
 
 
 
@@ -389,7 +389,7 @@ Used in cases where bootloader provides multiple metadata records of the same ty
 </table>
 
 ### PbusDev {#PbusDev}
-*Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.platform.bus/platform-bus.fidl;l=57)*
+*Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.platform.bus/platform-bus.fidl;l=56)*
 
 
 
@@ -480,7 +480,7 @@ Used in cases where bootloader provides multiple metadata records of the same ty
 </table>
 
 ### PbusIrq {#PbusIrq}
-*Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.platform.bus/platform-bus.fidl;l=20)*
+*Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.platform.bus/platform-bus.fidl;l=19)*
 
 
 
@@ -504,7 +504,7 @@ Used in cases where bootloader provides multiple metadata records of the same ty
 </table>
 
 ### PbusMetadata {#PbusMetadata}
-*Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.platform.bus/platform-bus.fidl;l=41)*
+*Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.platform.bus/platform-bus.fidl;l=40)*
 
 <p>Device metadata.</p>
 
@@ -530,7 +530,7 @@ Used in cases where bootloader provides multiple metadata records of the same ty
 </table>
 
 ### PbusMmio {#PbusMmio}
-*Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.platform.bus/platform-bus.fidl;l=11)*
+*Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.platform.bus/platform-bus.fidl;l=10)*
 
 
 
@@ -557,7 +557,7 @@ Does not need to be page aligned.</p>
 </table>
 
 ### PbusSmc {#PbusSmc}
-*Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.platform.bus/platform-bus.fidl;l=31)*
+*Defined in [fuchsia.hardware.platform.bus/platform-bus.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/banjo/fuchsia.hardware.platform.bus/platform-bus.fidl;l=30)*
 
 
 

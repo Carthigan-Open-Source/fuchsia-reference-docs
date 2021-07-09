@@ -67,7 +67,7 @@ will immediatetly return.</p>
         </tr></table>
 
 ## Coordinator {#Coordinator}
-*Defined in [fuchsia.device.manager/coordinator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/coordinator.fidl;l=235)*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/coordinator.fidl;l=228)*
 
 <p>Interface for the devices in devhosts to coordinate with the devcoordinator.</p>
 
@@ -572,7 +572,7 @@ and bytes <code>available</code> to write.</p>
         </tr></table>
 
 ## DevhostController {#DevhostController}
-*Defined in [fuchsia.device.manager/coordinator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/coordinator.fidl;l=191)*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/coordinator.fidl;l=184)*
 
 <p>Protocol for controlling a devhost process from the devcoordinator</p>
 
@@ -738,7 +738,7 @@ rebinds them once the Driver Host has restarted.</p>
         </tr></table>
 
 ## DeviceController {#DeviceController}
-*Defined in [fuchsia.device.manager/coordinator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/coordinator.fidl;l=142)*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/coordinator.fidl;l=135)*
 
 <p>Protocol for controlling devices in a devhost process from the devcoordinator</p>
 
@@ -1034,7 +1034,7 @@ Each time the api is called the termination state is updated and cached.</p>
 </table>
 
 ### CompositeDeviceDescriptor {#CompositeDeviceDescriptor}
-*Defined in [fuchsia.device.manager/coordinator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/coordinator.fidl;l=122)*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/coordinator.fidl;l=114)*
 
 <p>Composite device parts and properties</p>
 
@@ -1061,10 +1061,17 @@ Each time the api is called the termination state is updated and cached.</p>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr id="CompositeDeviceDescriptor.coresident_device_index">
-            <td><code>coresident_device_index</code></td>
+        </tr><tr id="CompositeDeviceDescriptor.primary_fragment_index">
+            <td><code>primary_fragment_index</code></td>
             <td>
                 <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr id="CompositeDeviceDescriptor.spawn_colocated">
+            <td><code>spawn_colocated</code></td>
+            <td>
+                <code>bool</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -1079,7 +1086,7 @@ Each time the api is called the termination state is updated and cached.</p>
 </table>
 
 ### Coordinator_AddCompositeDevice_Response {#Coordinator_AddCompositeDevice_Response}
-*Defined in [fuchsia.device.manager/coordinator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/coordinator.fidl;l=303)*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/coordinator.fidl;l=296)*
 
 
 
@@ -1088,7 +1095,7 @@ Each time the api is called the termination state is updated and cached.</p>
 </table>
 
 ### Coordinator_AddDevice_Response {#Coordinator_AddDevice_Response}
-*Defined in [fuchsia.device.manager/coordinator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/coordinator.fidl;l=250)*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/coordinator.fidl;l=243)*
 
 
 
@@ -1104,7 +1111,7 @@ Each time the api is called the termination state is updated and cached.</p>
 </table>
 
 ### Coordinator_AddMetadata_Response {#Coordinator_AddMetadata_Response}
-*Defined in [fuchsia.device.manager/coordinator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/coordinator.fidl;l=289)*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/coordinator.fidl;l=282)*
 
 
 
@@ -1113,7 +1120,7 @@ Each time the api is called the termination state is updated and cached.</p>
 </table>
 
 ### Coordinator_BindDevice_Response {#Coordinator_BindDevice_Response}
-*Defined in [fuchsia.device.manager/coordinator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/coordinator.fidl;l=267)*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/coordinator.fidl;l=260)*
 
 
 
@@ -1122,7 +1129,7 @@ Each time the api is called the termination state is updated and cached.</p>
 </table>
 
 ### Coordinator_GetMetadataSize_Response {#Coordinator_GetMetadataSize_Response}
-*Defined in [fuchsia.device.manager/coordinator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/coordinator.fidl;l=282)*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/coordinator.fidl;l=275)*
 
 
 
@@ -1138,7 +1145,7 @@ Each time the api is called the termination state is updated and cached.</p>
 </table>
 
 ### Coordinator_GetMetadata_Response {#Coordinator_GetMetadata_Response}
-*Defined in [fuchsia.device.manager/coordinator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/coordinator.fidl;l=278)*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/coordinator.fidl;l=271)*
 
 
 
@@ -1154,7 +1161,7 @@ Each time the api is called the termination state is updated and cached.</p>
 </table>
 
 ### Coordinator_GetTopologicalPath_Response {#Coordinator_GetTopologicalPath_Response}
-*Defined in [fuchsia.device.manager/coordinator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/coordinator.fidl;l=270)*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/coordinator.fidl;l=263)*
 
 
 
@@ -1170,7 +1177,7 @@ Each time the api is called the termination state is updated and cached.</p>
 </table>
 
 ### Coordinator_LoadFirmware_Response {#Coordinator_LoadFirmware_Response}
-*Defined in [fuchsia.device.manager/coordinator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/coordinator.fidl;l=274)*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/coordinator.fidl;l=267)*
 
 
 
@@ -1193,7 +1200,7 @@ Each time the api is called the termination state is updated and cached.</p>
 </table>
 
 ### Coordinator_MakeVisible_Response {#Coordinator_MakeVisible_Response}
-*Defined in [fuchsia.device.manager/coordinator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/coordinator.fidl;l=261)*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/coordinator.fidl;l=254)*
 
 
 
@@ -1202,7 +1209,7 @@ Each time the api is called the termination state is updated and cached.</p>
 </table>
 
 ### Coordinator_PublishMetadata_Response {#Coordinator_PublishMetadata_Response}
-*Defined in [fuchsia.device.manager/coordinator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/coordinator.fidl;l=297)*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/coordinator.fidl;l=290)*
 
 
 
@@ -1211,7 +1218,7 @@ Each time the api is called the termination state is updated and cached.</p>
 </table>
 
 ### Coordinator_RunCompatibilityTests_Response {#Coordinator_RunCompatibilityTests_Response}
-*Defined in [fuchsia.device.manager/coordinator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/coordinator.fidl;l=310)*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/coordinator.fidl;l=303)*
 
 
 
@@ -1220,7 +1227,7 @@ Each time the api is called the termination state is updated and cached.</p>
 </table>
 
 ### DeviceController_CompleteRemoval_Response {#DeviceController_CompleteRemoval_Response}
-*Defined in [fuchsia.device.manager/coordinator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/coordinator.fidl;l=165)*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/coordinator.fidl;l=158)*
 
 
 
@@ -1229,7 +1236,7 @@ Each time the api is called the termination state is updated and cached.</p>
 </table>
 
 ### DeviceController_Unbind_Response {#DeviceController_Unbind_Response}
-*Defined in [fuchsia.device.manager/coordinator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/coordinator.fidl;l=160)*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/coordinator.fidl;l=153)*
 
 
 
@@ -1238,7 +1245,7 @@ Each time the api is called the termination state is updated and cached.</p>
 </table>
 
 ### DeviceFragment {#DeviceFragment}
-*Defined in [fuchsia.device.manager/coordinator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/coordinator.fidl;l=106)*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/coordinator.fidl;l=102)*
 
 <p>A piece of a composite device</p>
 
@@ -1251,17 +1258,10 @@ Each time the api is called the termination state is updated and cached.</p>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr id="DeviceFragment.parts_count">
-            <td><code>parts_count</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td></td>
-            <td>No default</td>
         </tr><tr id="DeviceFragment.parts">
             <td><code>parts</code></td>
             <td>
-                <code>[16]</code>
+                <code>vector&lt;<a class='link' href='#DeviceFragmentPart'>DeviceFragmentPart</a>&gt;[16]</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -1275,17 +1275,10 @@ Each time the api is called the termination state is updated and cached.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DeviceFragmentPart.match_program_count">
-            <td><code>match_program_count</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr id="DeviceFragmentPart.match_program">
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DeviceFragmentPart.match_program">
             <td><code>match_program</code></td>
             <td>
-                <code>[32]</code>
+                <code>vector&lt;<a class='link' href='#BindInstruction'>BindInstruction</a>&gt;[32]</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -1293,7 +1286,7 @@ Each time the api is called the termination state is updated and cached.</p>
 </table>
 
 ### DeviceMetadata {#DeviceMetadata}
-*Defined in [fuchsia.device.manager/coordinator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/coordinator.fidl;l=116)*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/coordinator.fidl;l=108)*
 
 <p>Metadata that can be added to a device</p>
 
@@ -1410,7 +1403,7 @@ Each time the api is called the termination state is updated and cached.</p>
 </table>
 
 ### Fragment {#Fragment}
-*Defined in [fuchsia.device.manager/coordinator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/coordinator.fidl;l=185)*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/coordinator.fidl;l=178)*
 
 
 
@@ -1448,7 +1441,7 @@ Each time the api is called the termination state is updated and cached.</p>
 ### CompatibilityTestStatus {#CompatibilityTestStatus}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.device.manager/coordinator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/coordinator.fidl;l=131)*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/coordinator.fidl;l=124)*
 
 <p>A enum of CompatibilityTestStatus</p>
 
@@ -1491,7 +1484,7 @@ Type: <code>uint32</code>
 ## **UNIONS**
 
 ### Coordinator_AddCompositeDevice_Result {#Coordinator_AddCompositeDevice_Result}
-*Defined in [fuchsia.device.manager/coordinator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/coordinator.fidl;l=303)*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/coordinator.fidl;l=296)*
 
 
 <table>
@@ -1510,7 +1503,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Coordinator_AddDevice_Result {#Coordinator_AddDevice_Result}
-*Defined in [fuchsia.device.manager/coordinator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/coordinator.fidl;l=250)*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/coordinator.fidl;l=243)*
 
 
 <table>
@@ -1529,7 +1522,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Coordinator_AddMetadata_Result {#Coordinator_AddMetadata_Result}
-*Defined in [fuchsia.device.manager/coordinator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/coordinator.fidl;l=289)*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/coordinator.fidl;l=282)*
 
 
 <table>
@@ -1548,7 +1541,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Coordinator_BindDevice_Result {#Coordinator_BindDevice_Result}
-*Defined in [fuchsia.device.manager/coordinator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/coordinator.fidl;l=267)*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/coordinator.fidl;l=260)*
 
 
 <table>
@@ -1567,7 +1560,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Coordinator_GetMetadataSize_Result {#Coordinator_GetMetadataSize_Result}
-*Defined in [fuchsia.device.manager/coordinator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/coordinator.fidl;l=282)*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/coordinator.fidl;l=275)*
 
 
 <table>
@@ -1586,7 +1579,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Coordinator_GetMetadata_Result {#Coordinator_GetMetadata_Result}
-*Defined in [fuchsia.device.manager/coordinator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/coordinator.fidl;l=278)*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/coordinator.fidl;l=271)*
 
 
 <table>
@@ -1605,7 +1598,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Coordinator_GetTopologicalPath_Result {#Coordinator_GetTopologicalPath_Result}
-*Defined in [fuchsia.device.manager/coordinator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/coordinator.fidl;l=270)*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/coordinator.fidl;l=263)*
 
 
 <table>
@@ -1624,7 +1617,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Coordinator_LoadFirmware_Result {#Coordinator_LoadFirmware_Result}
-*Defined in [fuchsia.device.manager/coordinator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/coordinator.fidl;l=274)*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/coordinator.fidl;l=267)*
 
 
 <table>
@@ -1643,7 +1636,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Coordinator_MakeVisible_Result {#Coordinator_MakeVisible_Result}
-*Defined in [fuchsia.device.manager/coordinator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/coordinator.fidl;l=261)*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/coordinator.fidl;l=254)*
 
 
 <table>
@@ -1662,7 +1655,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Coordinator_PublishMetadata_Result {#Coordinator_PublishMetadata_Result}
-*Defined in [fuchsia.device.manager/coordinator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/coordinator.fidl;l=297)*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/coordinator.fidl;l=290)*
 
 
 <table>
@@ -1681,7 +1674,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Coordinator_RunCompatibilityTests_Result {#Coordinator_RunCompatibilityTests_Result}
-*Defined in [fuchsia.device.manager/coordinator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/coordinator.fidl;l=310)*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/coordinator.fidl;l=303)*
 
 
 <table>
@@ -1700,7 +1693,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### DeviceController_CompleteRemoval_Result {#DeviceController_CompleteRemoval_Result}
-*Defined in [fuchsia.device.manager/coordinator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/coordinator.fidl;l=165)*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/coordinator.fidl;l=158)*
 
 
 <table>
@@ -1719,7 +1712,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### DeviceController_Unbind_Result {#DeviceController_Unbind_Result}
-*Defined in [fuchsia.device.manager/coordinator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/coordinator.fidl;l=160)*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/coordinator.fidl;l=153)*
 
 
 <table>
@@ -1898,7 +1891,7 @@ Type: <code>uint32</code>
 </td>
         </tr>
     <tr id="FRAGMENT_NAME_MAX">
-            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/coordinator.fidl;l=182">FRAGMENT_NAME_MAX</a></td>
+            <td><a href="https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/coordinator.fidl;l=175">FRAGMENT_NAME_MAX</a></td>
             <td>
                     <code>32</code>
                 </td>
