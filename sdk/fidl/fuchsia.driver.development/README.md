@@ -6,43 +6,18 @@
 ## **PROTOCOLS**
 
 ## DriverDevelopment {#DriverDevelopment}
-*Defined in [fuchsia.driver.development/development.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/development.fidl;l=21)*
+*Defined in [fuchsia.driver.development/development.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/development.fidl;l=102)*
 
 <p>Interface for developing and debugging drivers.
 This interface should only be used for development and disabled in release builds.</p>
 
-### GetBindRules {#DriverDevelopment.GetBindRules}
+### GetDeviceInfo {#DriverDevelopment.GetDeviceInfo}
 
-<p>Returns the bind program of the given driver.
-ZX_ERR_NOT_FOUND indicates that there is no driver matching the given path.
-ZX_ERR_BUFFER_TOO_SMALL indicates that the driver's bind program is longer than the
-maximum number of instructions (BIND_PROGRAM_INSTRUCTIONS_MAX).</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>driver_path</code></td>
-            <td>
-                <code>string[1024]</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#DriverDevelopment_GetBindRules_Result'>DriverDevelopment_GetBindRules_Result</a></code>
-            </td>
-        </tr></table>
-
-### GetDeviceProperties {#DriverDevelopment.GetDeviceProperties}
-
-<p>Returns the list of properties of the given device.
-ZX_ERR_NOT_FOUND indicates that there is no device matching the given path.
+<p>Returns the list of devices that are running on the system.
+If a |device_filter| is provided, the returned list will be filtered to
+only include devices specified in the filter.
+ZX_ERR_NOT_FOUND indicates that there is no device matching the given path for at least one
+device in |device_filter|.
 ZX_ERR_BAD_PATH indicates that the given path is not valid.
 ZX_ERR_BUFFER_TOO_SMALL indicates either that the given path is too long,
 or that the device has more than the maximum number of properties (PROPERTIES_MAX).</p>
@@ -51,9 +26,9 @@ or that the device has more than the maximum number of properties (PROPERTIES_MA
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>device_path</code></td>
+            <td><code>device_filter</code></td>
             <td>
-                <code>string[1024]</code>
+                <code>vector&lt;string&gt;</code>
             </td>
         </tr></table>
 
@@ -64,7 +39,38 @@ or that the device has more than the maximum number of properties (PROPERTIES_MA
     <tr>
             <td><code>result</code></td>
             <td>
-                <code><a class='link' href='#DriverDevelopment_GetDeviceProperties_Result'>DriverDevelopment_GetDeviceProperties_Result</a></code>
+                <code><a class='link' href='#DriverDevelopment_GetDeviceInfo_Result'>DriverDevelopment_GetDeviceInfo_Result</a></code>
+            </td>
+        </tr></table>
+
+### GetDriverInfo {#DriverDevelopment.GetDriverInfo}
+
+<p>Returns a list of all drivers that are known to the system.
+If a |driver_filter| is provided, the returned list will be filtered to
+only include drivers specified in the filter.
+ZX_ERR_NOT_FOUND indicates that there is no driver matching the given path for at least
+one driver in |driver_filter|.
+ZX_ERR_BUFFER_TOO_SMALL indicates that the driver's bind program is longer than the
+maximum number of instructions (BIND_PROGRAM_INSTRUCTIONS_MAX).</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>driver_filter</code></td>
+            <td>
+                <code>vector&lt;string&gt;</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#DriverDevelopment_GetDriverInfo_Result'>DriverDevelopment_GetDriverInfo_Result</a></code>
             </td>
         </tr></table>
 
@@ -98,32 +104,32 @@ ZX_ERR_NOT_FOUND indicates that there is no driver matching the given path.</p>
 
 ## **STRUCTS**
 
-### DriverDevelopment_GetBindRules_Response {#DriverDevelopment_GetBindRules_Response}
-*Defined in [fuchsia.driver.development/development.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/development.fidl;l=31)*
+### DriverDevelopment_GetDeviceInfo_Response {#DriverDevelopment_GetDeviceInfo_Response}
+*Defined in [fuchsia.driver.development/development.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/development.fidl;l=127)*
 
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DriverDevelopment_GetBindRules_Response.bind_rules">
-            <td><code>bind_rules</code></td>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DriverDevelopment_GetDeviceInfo_Response.devices">
+            <td><code>devices</code></td>
             <td>
-                <code><a class='link' href='#BindRulesBytecode'>BindRulesBytecode</a></code>
+                <code>vector&lt;<a class='link' href='#DeviceInfo'>DeviceInfo</a>&gt;</code>
             </td>
             <td></td>
             <td>No default</td>
         </tr>
 </table>
 
-### DriverDevelopment_GetDeviceProperties_Response {#DriverDevelopment_GetDeviceProperties_Response}
-*Defined in [fuchsia.driver.development/development.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/development.fidl;l=40)*
+### DriverDevelopment_GetDriverInfo_Response {#DriverDevelopment_GetDriverInfo_Response}
+*Defined in [fuchsia.driver.development/development.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/development.fidl;l=116)*
 
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DriverDevelopment_GetDeviceProperties_Response.property_list">
-            <td><code>property_list</code></td>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr id="DriverDevelopment_GetDriverInfo_Response.drivers">
+            <td><code>drivers</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.device.manager/'>fuchsia.device.manager</a>/<a class='link' href='../fuchsia.device.manager/#DevicePropertyList'>DevicePropertyList</a></code>
+                <code>vector&lt;<a class='link' href='#DriverInfo'>DriverInfo</a>&gt;</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -131,7 +137,7 @@ ZX_ERR_NOT_FOUND indicates that there is no driver matching the given path.</p>
 </table>
 
 ### DriverDevelopment_RestartDriverHosts_Response {#DriverDevelopment_RestartDriverHosts_Response}
-*Defined in [fuchsia.driver.development/development.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/development.fidl;l=24)*
+*Defined in [fuchsia.driver.development/development.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/development.fidl;l=106)*
 
 
 
@@ -143,12 +149,143 @@ ZX_ERR_NOT_FOUND indicates that there is no driver matching the given path.</p>
 
 
 
+## **TABLES**
+
+### DeviceInfo {#DeviceInfo}
+
+
+*Defined in [fuchsia.driver.development/development.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/development.fidl;l=71)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="DeviceInfo.id">
+            <td>1</td>
+            <td><code>id</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>Unique ID identifying the device.</p>
+</td>
+        </tr><tr id="DeviceInfo.parent_ids">
+            <td>2</td>
+            <td><code>parent_ids</code></td>
+            <td>
+                <code>vector&lt;uint64&gt;</code>
+            </td>
+            <td><p>List of ids representing parents. If more than one, this device is a
+composite device node.</p>
+</td>
+        </tr><tr id="DeviceInfo.child_ids">
+            <td>3</td>
+            <td><code>child_ids</code></td>
+            <td>
+                <code>vector&lt;uint64&gt;</code>
+            </td>
+            <td><p>List of ids representing children.</p>
+</td>
+        </tr><tr id="DeviceInfo.driver_host_koid">
+            <td>4</td>
+            <td><code>driver_host_koid</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#koid'>koid</a></code>
+            </td>
+            <td><p>The process KOID of the driver host the driver resides within.</p>
+</td>
+        </tr><tr id="DeviceInfo.topological_path">
+            <td>5</td>
+            <td><code>topological_path</code></td>
+            <td>
+                <code>string[1024]</code>
+            </td>
+            <td><p>The topological path of the driver. Once drivers are components, this
+will also be the collection relative moniker.</p>
+</td>
+        </tr><tr id="DeviceInfo.bound_driver_libname">
+            <td>6</td>
+            <td><code>bound_driver_libname</code></td>
+            <td>
+                <code>string[1024]</code>
+            </td>
+            <td><p>Path to the driver shared library.</p>
+</td>
+        </tr><tr id="DeviceInfo.bound_driver_url">
+            <td>7</td>
+            <td><code>bound_driver_url</code></td>
+            <td>
+                <code>string[4096]</code>
+            </td>
+            <td></td>
+        </tr><tr id="DeviceInfo.property_list">
+            <td>8</td>
+            <td><code>property_list</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.device.manager/'>fuchsia.device.manager</a>/<a class='link' href='../fuchsia.device.manager/#DevicePropertyList'>DevicePropertyList</a></code>
+            </td>
+            <td></td>
+        </tr><tr id="DeviceInfo.flags">
+            <td>9</td>
+            <td><code>flags</code></td>
+            <td>
+                <code><a class='link' href='#DeviceFlags'>DeviceFlags</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### DriverInfo {#DriverInfo}
+
+
+*Defined in [fuchsia.driver.development/development.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/development.fidl;l=19)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr id="DriverInfo.libname">
+            <td>1</td>
+            <td><code>libname</code></td>
+            <td>
+                <code>string[1024]</code>
+            </td>
+            <td><p>Path to the driver shared library.</p>
+</td>
+        </tr><tr id="DriverInfo.name">
+            <td>2</td>
+            <td><code>name</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td><p>Name of the driver, taken from the first field of the <code>ZIRCON_DRIVER</code>
+macro in the driver.</p>
+</td>
+        </tr><tr id="DriverInfo.url">
+            <td>3</td>
+            <td><code>url</code></td>
+            <td>
+                <code>string[4096]</code>
+            </td>
+            <td><p>URL of the driver component's manifest. This will only be populated if
+the driver is a component.</p>
+</td>
+        </tr><tr id="DriverInfo.bind_rules">
+            <td>4</td>
+            <td><code>bind_rules</code></td>
+            <td>
+                <code><a class='link' href='#BindRulesBytecode'>BindRulesBytecode</a></code>
+            </td>
+            <td><p>Bind rules which declare set of constraints to evaluate in order to
+determine whether the driver indexer should bind this driver to a
+device.</p>
+</td>
+        </tr></table>
+
 
 
 ## **UNIONS**
 
 ### BindRulesBytecode {#BindRulesBytecode}
-*Defined in [fuchsia.driver.development/development.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/development.fidl;l=10)*
+*Defined in [fuchsia.driver.development/development.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/development.fidl;l=11)*
 
 
 <table>
@@ -168,18 +305,18 @@ ZX_ERR_NOT_FOUND indicates that there is no driver matching the given path.</p>
 </td>
         </tr></table>
 
-### DriverDevelopment_GetBindRules_Result {#DriverDevelopment_GetBindRules_Result}
-*Defined in [fuchsia.driver.development/development.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/development.fidl;l=31)*
+### DriverDevelopment_GetDeviceInfo_Result {#DriverDevelopment_GetDeviceInfo_Result}
+*Defined in [fuchsia.driver.development/development.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/development.fidl;l=127)*
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="DriverDevelopment_GetBindRules_Result.response">
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="DriverDevelopment_GetDeviceInfo_Result.response">
             <td><code>response</code></td>
             <td>
-                <code><a class='link' href='#DriverDevelopment_GetBindRules_Response'>DriverDevelopment_GetBindRules_Response</a></code>
+                <code><a class='link' href='#DriverDevelopment_GetDeviceInfo_Response'>DriverDevelopment_GetDeviceInfo_Response</a></code>
             </td>
             <td></td>
-        </tr><tr id="DriverDevelopment_GetBindRules_Result.err">
+        </tr><tr id="DriverDevelopment_GetDeviceInfo_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -187,18 +324,18 @@ ZX_ERR_NOT_FOUND indicates that there is no driver matching the given path.</p>
             <td></td>
         </tr></table>
 
-### DriverDevelopment_GetDeviceProperties_Result {#DriverDevelopment_GetDeviceProperties_Result}
-*Defined in [fuchsia.driver.development/development.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/development.fidl;l=40)*
+### DriverDevelopment_GetDriverInfo_Result {#DriverDevelopment_GetDriverInfo_Result}
+*Defined in [fuchsia.driver.development/development.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/development.fidl;l=116)*
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="DriverDevelopment_GetDeviceProperties_Result.response">
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr id="DriverDevelopment_GetDriverInfo_Result.response">
             <td><code>response</code></td>
             <td>
-                <code><a class='link' href='#DriverDevelopment_GetDeviceProperties_Response'>DriverDevelopment_GetDeviceProperties_Response</a></code>
+                <code><a class='link' href='#DriverDevelopment_GetDriverInfo_Response'>DriverDevelopment_GetDriverInfo_Response</a></code>
             </td>
             <td></td>
-        </tr><tr id="DriverDevelopment_GetDeviceProperties_Result.err">
+        </tr><tr id="DriverDevelopment_GetDriverInfo_Result.err">
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
@@ -207,7 +344,7 @@ ZX_ERR_NOT_FOUND indicates that there is no driver matching the given path.</p>
         </tr></table>
 
 ### DriverDevelopment_RestartDriverHosts_Result {#DriverDevelopment_RestartDriverHosts_Result}
-*Defined in [fuchsia.driver.development/development.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/development.fidl;l=24)*
+*Defined in [fuchsia.driver.development/development.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/development.fidl;l=106)*
 
 
 <table>
@@ -226,6 +363,68 @@ ZX_ERR_NOT_FOUND indicates that there is no driver matching the given path.</p>
         </tr></table>
 
 
+
+## **BITS**
+
+### DeviceFlags {#DeviceFlags}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.driver.development/development.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.driver.development/development.fidl;l=37)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="DeviceFlags.IMMORTAL">
+            <td>IMMORTAL</td>
+            <td>1</td>
+            <td></td>
+        </tr><tr id="DeviceFlags.MUST_ISOLATE">
+            <td>MUST_ISOLATE</td>
+            <td>2</td>
+            <td><p>This device requires that children are created in a
+new driver_host attached to a proxy device</p>
+</td>
+        </tr><tr id="DeviceFlags.MULTI_BIND">
+            <td>MULTI_BIND</td>
+            <td>4</td>
+            <td><p>This device may be bound multiple times</p>
+</td>
+        </tr><tr id="DeviceFlags.BOUND">
+            <td>BOUND</td>
+            <td>8</td>
+            <td><p>This device is bound and not eligible for binding
+again until unbound.  Not allowed on MULTI_BIND ctx.</p>
+</td>
+        </tr><tr id="DeviceFlags.DEAD">
+            <td>DEAD</td>
+            <td>16</td>
+            <td><p>Device has been remove()'d</p>
+</td>
+        </tr><tr id="DeviceFlags.ALLOW_MULTI_COMPOSITE">
+            <td>ALLOW_MULTI_COMPOSITE</td>
+            <td>32</td>
+            <td><p>This device is a fragment of a composite device and
+can be part of multiple composite devices.</p>
+</td>
+        </tr><tr id="DeviceFlags.PROXY">
+            <td>PROXY</td>
+            <td>64</td>
+            <td><p>Device is a proxy -- its &quot;parent&quot; is the device it's
+a proxy to.</p>
+</td>
+        </tr><tr id="DeviceFlags.INVISIBLE">
+            <td>INVISIBLE</td>
+            <td>128</td>
+            <td><p>Device is not visible in devfs or bindable.
+Devices may be created in this state, but may not
+return to this state once made visible.</p>
+</td>
+        </tr><tr id="DeviceFlags.SKIP_AUTOBIND">
+            <td>SKIP_AUTOBIND</td>
+            <td>256</td>
+            <td><p>Device should not go through auto-bind process.</p>
+</td>
+        </tr></table>
 
 
 
