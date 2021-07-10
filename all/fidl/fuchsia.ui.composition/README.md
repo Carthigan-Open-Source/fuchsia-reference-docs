@@ -1152,7 +1152,7 @@ LayoutInfo.</p>
 
 <p>Fields that a client needs in order to produce its next frame, returned in
 <a class='link' href='#OnPresentProcessed'>OnPresentProcessed</a>. For a non-error case, each field is guaranteed to be
-set and contain valid information.</p>
+set and contain valid information.  Otherwise, no field will be set.</p>
 
 
 <table>
