@@ -69,7 +69,8 @@ will immediatetly return.</p>
 ## Coordinator {#Coordinator}
 *Defined in [fuchsia.device.manager/coordinator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/coordinator.fidl;l=233)*
 
-<p>Interface for the devices in devhosts to coordinate with the devcoordinator.</p>
+<p>Interface for drivers in driver host to coordinate with the driver
+manager.</p>
 
 ### AddCompositeDevice {#Coordinator.AddCompositeDevice}
 
@@ -571,172 +572,6 @@ and bytes <code>available</code> to write.</p>
             </td>
         </tr></table>
 
-## DevhostController {#DevhostController}
-*Defined in [fuchsia.device.manager/coordinator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/coordinator.fidl;l=189)*
-
-<p>Protocol for controlling a devhost process from the devcoordinator</p>
-
-### CreateCompositeDevice {#DevhostController.CreateCompositeDevice}
-
-<p>Introduce a composite device that has the given name and properties.
-<code>fragments</code> will be a list of all of the composite's fragments,
-described using devhost local device ids.  The order of the fragments
-will match the original composite creation request.  The new device will
-communicate with devcoordinator via <code>rpc</code>.</p>
-<p><code>local_device_id</code> will be a unique value within the device's devhost, identifying
-the resulting composite device.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>coordinator_rpc</code></td>
-            <td>
-                <code><a class='link' href='#Coordinator'>Coordinator</a></code>
-            </td>
-        </tr><tr>
-            <td><code>device_controller_rpc</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='#DeviceController'>DeviceController</a>&gt;</code>
-            </td>
-        </tr><tr>
-            <td><code>fragments</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#Fragment'>Fragment</a>&gt;[16]</code>
-            </td>
-        </tr><tr>
-            <td><code>name</code></td>
-            <td>
-                <code>string[31]</code>
-            </td>
-        </tr><tr>
-            <td><code>local_device_id</code></td>
-            <td>
-                <code><a class='link' href='#LocalDeviceId'>LocalDeviceId</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr></table>
-
-### CreateDevice {#DevhostController.CreateDevice}
-
-<p>Create a device in the devhost representing the shadowed half of device
-in another devhost.  This new device will communicate with the devcoordinator
-via <code>rpc</code>, and with its other half via <code>parent_proxy</code>.</p>
-<p>The new device will have the given driver responsible for running its half
-of the driver's cross-process protocol.  It's create() method will be invoked,
-giving it access to <code>parent_proxy</code> and <code>proxy_args</code>.</p>
-<p>parent_proxy, if present, will usually be a channel to the upper half of
-a shadowed device.  The one exception is when this method is used
-to create the Platform Bus, in which case it will be a channel to a
-fuchsia.boot.Items protocol.</p>
-<p><code>local_device_id</code> will be a unique value within the device's devhost</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>coordinator_rpc</code></td>
-            <td>
-                <code><a class='link' href='#Coordinator'>Coordinator</a></code>
-            </td>
-        </tr><tr>
-            <td><code>device_controller_rpc</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='#DeviceController'>DeviceController</a>&gt;</code>
-            </td>
-        </tr><tr>
-            <td><code>driver_path</code></td>
-            <td>
-                <code>string[1024]</code>
-            </td>
-        </tr><tr>
-            <td><code>driver</code></td>
-            <td>
-                <code>handle&lt;vmo&gt;</code>
-            </td>
-        </tr><tr>
-            <td><code>parent_proxy</code></td>
-            <td>
-                <code>handle&lt;handle&gt;?</code>
-            </td>
-        </tr><tr>
-            <td><code>proxy_args</code></td>
-            <td>
-                <code>string[1024]?</code>
-            </td>
-        </tr><tr>
-            <td><code>local_device_id</code></td>
-            <td>
-                <code><a class='link' href='#LocalDeviceId'>LocalDeviceId</a></code>
-            </td>
-        </tr></table>
-
-
-
-### CreateDeviceStub {#DevhostController.CreateDeviceStub}
-
-<p>Create a device in the devhost that only implements the device protocol
-and claims to support the given <code>protocol_id</code>.  This device will communicate
-with the devcoordinator via <code>coordinator</code>. Implements DeviceController on device_controller_rpc</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>coordinator_rpc</code></td>
-            <td>
-                <code><a class='link' href='#Coordinator'>Coordinator</a></code>
-            </td>
-        </tr><tr>
-            <td><code>device_controller_rpc</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='#DeviceController'>DeviceController</a>&gt;</code>
-            </td>
-        </tr><tr>
-            <td><code>protocol_id</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-        </tr><tr>
-            <td><code>local_device_id</code></td>
-            <td>
-                <code><a class='link' href='#LocalDeviceId'>LocalDeviceId</a></code>
-            </td>
-        </tr></table>
-
-
-
-### Restart {#DevhostController.Restart}
-
-<p>Request to restart the driver host. Also restarts all children devices and drivers and
-rebinds them once the Driver Host has restarted.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr></table>
-
 ## DeviceController {#DeviceController}
 *Defined in [fuchsia.device.manager/coordinator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/coordinator.fidl;l=136)*
 
@@ -986,6 +821,172 @@ ZX_ERR_ALREADY_BOUND.</p>
             <td><code>result</code></td>
             <td>
                 <code><a class='link' href='#DeviceWatcher_NextDevice_Result'>DeviceWatcher_NextDevice_Result</a></code>
+            </td>
+        </tr></table>
+
+## DriverHostController {#DriverHostController}
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/coordinator.fidl;l=188)*
+
+<p>Protocol for controlling a driver host process from the driver manager</p>
+
+### CreateCompositeDevice {#DriverHostController.CreateCompositeDevice}
+
+<p>Introduce a composite device that has the given name and properties.
+<code>fragments</code> will be a list of all of the composite's fragments,
+described using devhost local device ids.  The order of the fragments
+will match the original composite creation request.  The new device will
+communicate with devcoordinator via <code>rpc</code>.</p>
+<p><code>local_device_id</code> will be a unique value within the device's devhost, identifying
+the resulting composite device.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>coordinator_rpc</code></td>
+            <td>
+                <code><a class='link' href='#Coordinator'>Coordinator</a></code>
+            </td>
+        </tr><tr>
+            <td><code>device_controller_rpc</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#DeviceController'>DeviceController</a>&gt;</code>
+            </td>
+        </tr><tr>
+            <td><code>fragments</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#Fragment'>Fragment</a>&gt;[16]</code>
+            </td>
+        </tr><tr>
+            <td><code>name</code></td>
+            <td>
+                <code>string[31]</code>
+            </td>
+        </tr><tr>
+            <td><code>local_device_id</code></td>
+            <td>
+                <code><a class='link' href='#LocalDeviceId'>LocalDeviceId</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr></table>
+
+### CreateDevice {#DriverHostController.CreateDevice}
+
+<p>Create a device in the devhost representing the shadowed half of device
+in another devhost.  This new device will communicate with the devcoordinator
+via <code>rpc</code>, and with its other half via <code>parent_proxy</code>.</p>
+<p>The new device will have the given driver responsible for running its half
+of the driver's cross-process protocol.  It's create() method will be invoked,
+giving it access to <code>parent_proxy</code> and <code>proxy_args</code>.</p>
+<p>parent_proxy, if present, will usually be a channel to the upper half of
+a shadowed device.  The one exception is when this method is used
+to create the Platform Bus, in which case it will be a channel to a
+fuchsia.boot.Items protocol.</p>
+<p><code>local_device_id</code> will be a unique value within the device's devhost</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>coordinator_rpc</code></td>
+            <td>
+                <code><a class='link' href='#Coordinator'>Coordinator</a></code>
+            </td>
+        </tr><tr>
+            <td><code>device_controller_rpc</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#DeviceController'>DeviceController</a>&gt;</code>
+            </td>
+        </tr><tr>
+            <td><code>driver_path</code></td>
+            <td>
+                <code>string[1024]</code>
+            </td>
+        </tr><tr>
+            <td><code>driver</code></td>
+            <td>
+                <code>handle&lt;vmo&gt;</code>
+            </td>
+        </tr><tr>
+            <td><code>parent_proxy</code></td>
+            <td>
+                <code>handle&lt;handle&gt;?</code>
+            </td>
+        </tr><tr>
+            <td><code>proxy_args</code></td>
+            <td>
+                <code>string[1024]?</code>
+            </td>
+        </tr><tr>
+            <td><code>local_device_id</code></td>
+            <td>
+                <code><a class='link' href='#LocalDeviceId'>LocalDeviceId</a></code>
+            </td>
+        </tr></table>
+
+
+
+### CreateDeviceStub {#DriverHostController.CreateDeviceStub}
+
+<p>Create a device in the devhost that only implements the device protocol
+and claims to support the given <code>protocol_id</code>.  This device will communicate
+with the devcoordinator via <code>coordinator</code>. Implements DeviceController on device_controller_rpc</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>coordinator_rpc</code></td>
+            <td>
+                <code><a class='link' href='#Coordinator'>Coordinator</a></code>
+            </td>
+        </tr><tr>
+            <td><code>device_controller_rpc</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#DeviceController'>DeviceController</a>&gt;</code>
+            </td>
+        </tr><tr>
+            <td><code>protocol_id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr><tr>
+            <td><code>local_device_id</code></td>
+            <td>
+                <code><a class='link' href='#LocalDeviceId'>LocalDeviceId</a></code>
+            </td>
+        </tr></table>
+
+
+
+### Restart {#DriverHostController.Restart}
+
+<p>Request to restart the driver host. Also restarts all children devices and drivers and
+rebinds them once the Driver Host has restarted.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
         </tr></table>
 
@@ -1434,7 +1435,7 @@ Each time the api is called the termination state is updated and cached.</p>
 </table>
 
 ### Fragment {#Fragment}
-*Defined in [fuchsia.device.manager/coordinator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/coordinator.fidl;l=183)*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.device.manager/coordinator.fidl;l=182)*
 
 
 
