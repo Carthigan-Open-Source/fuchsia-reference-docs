@@ -14,6 +14,8 @@ the same metadata that is used to create the output of `fx help`
                                 same time.
     --toc-prefix URL_PREFIX   use URL_PREFIX instead of "/reference/tools/fx"
                                 as an URL prefix in generated _toc.yaml files.
+    --escape-jinja            escape jinja tags in fx help text to avoid
+                                parsing errors in fuchsia.dev.
     --no-deprecated           do not create docs for deprecated subcommands
     --no-contrib              do not create docs for contrib scripts in //tools/devshell/contrib/*
 ```

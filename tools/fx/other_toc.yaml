@@ -75,6 +75,8 @@ toc:
   path: /reference/tools/fx/cmd/setup-usb-ethernet.md
 - title: "smoke-test"
   path: /reference/tools/fx/cmd/smoke-test.md
+- title: "sniff.py"
+  path: /reference/tools/fx/cmd/sniff.py.md
 - title: "test-stats"
   path: /reference/tools/fx/cmd/test-stats.md
 - title: "test-stats.py"

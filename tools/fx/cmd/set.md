@@ -13,11 +13,10 @@ BOARD is an entry from `//boards` or `//vendor/*/boards`. Use the
 possible products and boards (respectively). See the README.md in those
 directories for a description of the various options.
 
-BUILDDIR is the directory where the build output goes.
-If it begins with `//` or `out/` then it's taken as relative to FUCHSIA_DIR.
-Otherwise it should be an absolute path or a path relative to the current
-working directory that winds up in `FUCHSIA_DIR/out`.
-It defaults to `out/default`.
+Use `fx --dir BUILD_DIR set` to specify the build directory. If it begins with
+`//` or `out/` then it's taken as relative to FUCHSIA_DIR. Otherwise it should
+be an absolute path or a path relative to the current working directory that
+winds up in `FUCHSIA_DIR/out`. It defaults to `out/default`.
 
 This command stores the location of the build directory in the //.fx-build-dir
 file, which causes subsequent `fx` commands to use that build directory. Use
@@ -25,7 +24,7 @@ file, which causes subsequent `fx` commands to use that build directory. Use
 
 Ensures Goma is ready (if Goma is enabled).
 
-This is a wrapper around running `gn gen --check=system BUILDDIR --args ...`.
+This is a wrapper around running `gn gen --check=system BUILD_DIR --args ...`.
 If GN fails with an error, `fx set` does not change anything.
 
 optional arguments:
@@ -54,6 +53,10 @@ optional arguments:
                         attempts to make builds faster using remote build
                         servers. Defaults to detecting whether goma has been
                         set up via `fx goma`.
+  --rbe                 If set, use the remote backend (RBE) service during
+                        the build.  RBE offloads work onto remote servers and
+                        offers caching benefits to accelerate builds.
+                        Default: disabled
   --ide                 Pass --ide=VALUE to gn when generating to create project
                         files usable with that IDE. Useful values include "vs"
                         for Visual Studio or "xcode" for Xcode.

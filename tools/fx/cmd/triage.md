@@ -41,7 +41,7 @@ If no --tag values or --exclude-tag values are included then all of the
   For this path, 'fx triage' will analyze all supported filetypes.
   Currently, the only supported filetype is inspect.json.
   Future versions will add support for different files.
-  If no --data is given,`fx snapshot` will be invoked and analyzed.
+  If no --data is given,`ffx target snapshot` will be invoked and analyzed.
 
 0 or more --select strings may be given. --select changes the
 operation of the program: it generates all selectors for all

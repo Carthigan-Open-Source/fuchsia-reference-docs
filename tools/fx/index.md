@@ -194,6 +194,7 @@ Command | Category | Description
 [smoke-test](cmd/smoke-test.md) | [Build](build) | Finds and runs tests affected by the current change.
 [snapshot](cmd/snapshot.md) | [Run, inspect and debug](run_inspect_and_debug) | Obtain and parse a snapshot from a connected target.
 [sniff](cmd/sniff.md) | [Run, inspect and debug](run_inspect_and_debug) | packet capture and display tool
+[sniff.py](cmd/sniff.py.md) | [Other](other) | 
 [symbol-index](cmd/symbol-index.md) | [Build](build) | manipulate the symbol-index file
 [sync-from-stem](cmd/sync-from-stem.md) | [Source tree](source_tree) | sync integration and deps to a state matching fuchsia.git state
 [test-stats](cmd/test-stats.md) | [Other](other) | Query and calculate test stats.

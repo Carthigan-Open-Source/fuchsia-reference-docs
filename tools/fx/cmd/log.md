@@ -5,10 +5,6 @@ listen for logs from the on-device log\_listener
 ```none
 usage: fx log [-h | --help] [--raw] [-r | --remote-symbols] LOG_LISTENER_FLAGS
 
-   --experimental          use the experimental C++ symbolizer
-
-   --legacy                use the legacy Go symbolizer
-
    --raw                   do not attempt to symbolize the log
 
    --remote-symbols|-r     attempt to resolve symbols using predefined remote

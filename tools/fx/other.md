@@ -40,6 +40,7 @@ Command | Description
 [setup-go](cmd/setup-go.md) | Set up the checkout for Go development.
 [setup-usb-ethernet](cmd/setup-usb-ethernet.md) | Setup udev rules for USB CDC ethernet
 [smoke-test](cmd/smoke-test.md) | Runs a Python helper script inside the fx environment
+[sniff.py](cmd/sniff.py.md) | 
 [test-stats](cmd/test-stats.md) | Query and calculate test stats.
 [test-stats.py](cmd/test-stats.py.md) | Query and calculate test stats.
 [wipe-partition-tables](cmd/wipe-partition-tables.md) | run bootserver for wiping partition tables
