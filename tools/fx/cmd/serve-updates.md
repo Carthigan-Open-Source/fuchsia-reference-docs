@@ -3,7 +3,8 @@
 start the update server and attach to a running fuchsia device
 
 ```none
-usage: fx serve-updates [-v] [-l host[:port]] [-c version] [--no-auto-config]
+usage: fx serve-updates [-v] [-l host[:port]] [-c version] [--no-auto-config] [--name NAME]
+
   -l host:port       host and port that "pm serve" will listen on
   -c version         configuration format version for the served config.json
                      that "pm" will serve. Valid choices: 1 or 2.
@@ -12,6 +13,7 @@ usage: fx serve-updates [-v] [-l host[:port]] [-c version] [--no-auto-config]
                      Choosing `2` will serve a file which cannot be processed by
                      `amberctl` but by `pkgctl repo ...` without the `-f 1` switch.
   --no-auto-config   do not configure this host as a package server on the device
+  --name NAME        Name the generated update source config NAME.
   --[no-]persist     enable or disable persistence of repository metadata. Disabled
                      by default.
   -v                 verbose mode, shows info and debug messages from "pm"
