@@ -1,11 +1,22 @@
 
+
+
 # queryAndRead method
 
-    *<Null safety>*
+
+
+
+
+
 
 
 [ReadResult](../../zircon/ReadResult-class.md) queryAndRead
 ()
+
+
+
+
+
 
 
 
@@ -19,5 +30,10 @@ ReadResult queryAndRead() {
   return System.channelQueryAndRead(handle!);
 }
 ```
+
+
+
+
+
 
 

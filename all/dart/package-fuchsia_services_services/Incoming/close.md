@@ -1,14 +1,26 @@
 
+
+
 # close method
 
-    *<Null safety>*
+
+
+
+    *[<Null safety>](https://dart.dev/null-safety)*
+
+
 
 
 Future&lt;int> close
 ()
 
 
+
+
+
 <p>Terminates connection and return Zircon status.</p>
+
+
 
 ## Implementation
 
@@ -19,5 +31,10 @@ Future<int> close() async {
   return status;
 }
 ```
+
+
+
+
+
 
 

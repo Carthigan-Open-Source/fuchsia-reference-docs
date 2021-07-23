@@ -1,11 +1,21 @@
 
+
+
 # $fields property
 
-    *<Null safety>*
 
 
-List&lt;Object?> $fields
+
+
+
+
+
+List&lt;Object> $fields
   
+
+
+
+
 
 
 
@@ -14,5 +24,11 @@ List&lt;Object?> $fields
 ```dart
 List<Object?> get $fields;
 ```
+
+
+
+
+
+
 
 

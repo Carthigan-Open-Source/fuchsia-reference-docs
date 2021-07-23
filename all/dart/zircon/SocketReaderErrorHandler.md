@@ -1,11 +1,22 @@
 
+
+
 # SocketReaderErrorHandler typedef
 
-    *<Null safety>*
 
 
-void SocketReaderErrorHandler
-([SocketReaderError](../zircon/SocketReaderError-class.md)? error)
+
+
+
+
+
+
+
+    void SocketReaderErrorHandler = void Function([SocketReaderError](../zircon/SocketReaderError-class.md) error)
+
+
+
+
 
 
 ## Implementation
@@ -13,4 +24,9 @@ void SocketReaderErrorHandler
 ```dart
 typedef SocketReaderErrorHandler = void Function(SocketReaderError? error);
 ```
+
+
+
+
+
 

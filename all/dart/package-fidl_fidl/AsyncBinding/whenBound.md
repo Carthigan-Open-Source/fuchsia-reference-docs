@@ -1,14 +1,24 @@
 
+
+
 # whenBound property
 
-    *<Null safety>*
+
+
+
+
+
 
 
 Future&lt;void> whenBound
   
 _inherited_
 
+
+
 <p>A future that completes when the interface becomes bound.</p>
+
+
 
 ## Implementation
 
@@ -24,5 +34,11 @@ Future<void> get whenBound {
       FidlStateException('Interface will never become bound'));
 }
 ```
+
+
+
+
+
+
 
 

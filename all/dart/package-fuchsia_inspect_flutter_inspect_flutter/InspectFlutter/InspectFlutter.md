@@ -1,11 +1,24 @@
 
+
+
 # InspectFlutter constructor
 
-    *<Null safety>*
+
+
+
+    *[<Null safety>](https://dart.dev/null-safety)*
 
 
 
 InspectFlutter()
+
+
+
+
+
+
+
+
 
 
 

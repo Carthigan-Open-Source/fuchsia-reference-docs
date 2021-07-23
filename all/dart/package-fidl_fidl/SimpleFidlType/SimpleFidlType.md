@@ -1,18 +1,30 @@
 
+
+
 # SimpleFidlType&lt;T> constructor
 
-    *<Null safety>*
+
+
+
 
 
 const
-SimpleFidlType&lt;T>({required int inlineSize})
+SimpleFidlType&lt;T>({required int inlineSizeV1, required int inlineSizeV2})
+
+
+
 
 
 ## Implementation
 
 ```dart
-const SimpleFidlType({required int inlineSize})
-    : super(inlineSize: inlineSize);
+const SimpleFidlType({required int inlineSizeV1, required int inlineSizeV2})
+    : super(inlineSizeV1: inlineSizeV1, inlineSizeV2: inlineSizeV2);
 ```
+
+
+
+
+
 
 

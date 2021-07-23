@@ -1,11 +1,21 @@
 
+
+
 # byteDataProperty method
 
-    *<Null safety>*
+
+
+
+    *[<Null safety>](https://dart.dev/null-safety)*
+
+
 
 
 [ByteDataProperty](../../package-fuchsia_inspect_inspect/ByteDataProperty-class.md)? byteDataProperty
 (String name)
+
+
+
 
 
 <p>Returns a <a href="../../package-fuchsia_inspect_inspect/ByteDataProperty-class.md">ByteDataProperty</a> with <code>name</code> on this node.</p>
@@ -15,6 +25,8 @@ this method returns it.</p>
 byte data container.</p>
 <p>Throws <a href="../../package-fuchsia_inspect_inspect/InspectStateError-class.md">InspectStateError</a> if a non-deleted property with <code>name</code> already exists
 but it is not a <a href="../../package-fuchsia_inspect_inspect/ByteDataProperty-class.md">ByteDataProperty</a>.</p>
+
+
 
 ## Implementation
 
@@ -33,5 +45,10 @@ ByteDataProperty? byteDataProperty(String name) {
   return _properties[name] = ByteDataProperty._(name, this, _writer!);
 }
 ```
+
+
+
+
+
 
 

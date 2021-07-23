@@ -1,11 +1,22 @@
 
+
+
 # channelCreate method
 
-    *<Null safety>*
+
+
+
+
+
 
 
 [HandlePairResult](../../zircon/HandlePairResult-class.md) channelCreate
 ([int options = 0])
+
+
+
+
+
 
 
 
@@ -17,5 +28,10 @@ static HandlePairResult channelCreate([int options = 0]) {
       'System.channelCreate() is not implemented on this platform.');
 }
 ```
+
+
+
+
+
 
 

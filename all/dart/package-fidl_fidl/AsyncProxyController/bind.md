@@ -1,11 +1,20 @@
 
+
+
 # bind method
 
-    *<Null safety>*
+
+
+
+
+
 
 
 void bind
 ([InterfaceHandle](../../package-fidl_fidl/InterfaceHandle-class.md)&lt;T> interfaceHandle)
+
+
+
 
 
 <p>Binds the proxy to the given interface handle.</p>
@@ -14,6 +23,8 @@ underlying the given interface handle.</p>
 <p>This object must not already be bound.</p>
 <p>The <code>interfaceHandle</code> parameter must not be null. The <code>channel</code> property
 of the given <code>interfaceHandle</code> must not be null.</p>
+
+
 
 ## Implementation
 
@@ -34,5 +45,10 @@ void bind(InterfaceHandle<T> interfaceHandle) {
   state = InterfaceState.bound;
 }
 ```
+
+
+
+
+
 
 

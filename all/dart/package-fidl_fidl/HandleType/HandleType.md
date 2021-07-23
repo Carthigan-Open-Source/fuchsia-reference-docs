@@ -1,11 +1,18 @@
 
+
+
 # HandleType constructor
 
-    *<Null safety>*
+
+
+
 
 
 const
-HandleType({required dynamic objectType, required dynamic rights})
+HandleType({dynamic objectType, dynamic rights})
+
+
+
 
 
 ## Implementation
@@ -14,5 +21,10 @@ HandleType({required dynamic objectType, required dynamic rights})
 const HandleType({required objectType, required rights})
     : super(objectType: objectType, rights: rights);
 ```
+
+
+
+
+
 
 

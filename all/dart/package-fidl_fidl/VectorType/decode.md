@@ -1,13 +1,24 @@
 
+
+
 # decode method
 
-    *<Null safety>*
+
+
+
+
+
 
 - @override
 
 I decode
 ([Decoder](../../package-fidl_fidl/Decoder-class.md) decoder, int offset, int depth)
+
 _override_
+
+
+
+
 
 
 ## Implementation
@@ -23,5 +34,10 @@ I decode(Decoder decoder, int offset, int depth) {
   return value;
 }
 ```
+
+
+
+
+
 
 

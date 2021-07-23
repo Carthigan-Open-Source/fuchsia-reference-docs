@@ -1,11 +1,22 @@
 
+
+
 # getUnknownBits method
 
-    *<Null safety>*
+
+
+
+
+
 
 
 int getUnknownBits
 ()
+
+
+
+
+
 
 
 
@@ -14,5 +25,10 @@ int getUnknownBits
 ```dart
 int getUnknownBits();
 ```
+
+
+
+
+
 
 

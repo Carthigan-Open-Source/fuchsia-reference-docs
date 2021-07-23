@@ -1,11 +1,23 @@
 
+
+
 # nextInstanceWithName method
 
-    *<Null safety>*
+
+
+
+    *[<Null safety>](https://dart.dev/null-safety)*
+
+
 
 
 String nextInstanceWithName
 (String name)
+
+
+
+
+
 
 
 
@@ -24,5 +36,10 @@ static String nextInstanceWithName(String name) {
   }
 }
 ```
+
+
+
+
+
 
 

@@ -1,11 +1,22 @@
 
+
+
 # passRequest method
 
-    *<Null safety>*
 
 
-[InterfaceRequest](../../package-fidl_fidl/InterfaceRequest-class.md)&lt;T>? passRequest
+
+
+
+
+
+[InterfaceRequest](../../package-fidl_fidl/InterfaceRequest-class.md)&lt;T> passRequest
 ()
+
+
+
+
+
 
 
 
@@ -18,5 +29,10 @@ InterfaceRequest<T>? passRequest() {
   return result;
 }
 ```
+
+
+
+
+
 
 

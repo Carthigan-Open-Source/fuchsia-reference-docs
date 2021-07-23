@@ -1,19 +1,34 @@
 
+
+
 # metadata property
 
-    *<Null safety>*
+
+
+
+    *[<Null safety>](https://dart.dev/null-safety)*
+
 
 METADATA metadata
   
 _final_
 
 
+
+
+
+
 ## Implementation
 
 ```dart
-final METADATA metadata
+final METADATA metadata;
 
 
 ```
+
+
+
+
+
 
 

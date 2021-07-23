@@ -1,12 +1,18 @@
 
+
+
 # IncomingMessage.fromOutgoingMessage constructor
 
-    *<Null safety>*
 
-- @visibleForTesting
+
+
+
 
 
 IncomingMessage.fromOutgoingMessage([OutgoingMessage](../../package-fidl_fidl/OutgoingMessage-class.md) outgoingMessage)
+
+
+
 
 
 ## Implementation
@@ -20,5 +26,10 @@ IncomingMessage.fromOutgoingMessage(OutgoingMessage outgoingMessage)
           .toList(),
       super(outgoingMessage.data);
 ```
+
+
+
+
+
 
 

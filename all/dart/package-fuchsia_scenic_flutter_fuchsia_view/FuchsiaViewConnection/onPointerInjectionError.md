@@ -1,13 +1,24 @@
 
+
+
 # onPointerInjectionError method
 
-    *<Null safety>*
 
-- @visibleForTesting
+
+
+    *[<Null safety>](https://dart.dev/null-safety)*
+
+
+
 
 void onPointerInjectionError
 ()
-_@visibleForTesting_
+
+
+
+
+
+
 
 
 ## Implementation
@@ -21,5 +32,10 @@ void onPointerInjectionError() {
   _pointerInjector = null;
 }
 ```
+
+
+
+
+
 
 

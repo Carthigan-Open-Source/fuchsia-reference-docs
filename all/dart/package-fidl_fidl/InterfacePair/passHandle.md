@@ -1,11 +1,22 @@
 
+
+
 # passHandle method
 
-    *<Null safety>*
 
 
-[InterfaceHandle](../../package-fidl_fidl/InterfaceHandle-class.md)&lt;T>? passHandle
+
+
+
+
+
+[InterfaceHandle](../../package-fidl_fidl/InterfaceHandle-class.md)&lt;T> passHandle
 ()
+
+
+
+
+
 
 
 
@@ -18,5 +29,10 @@ InterfaceHandle<T>? passHandle() {
   return result;
 }
 ```
+
+
+
+
+
 
 

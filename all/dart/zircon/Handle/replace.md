@@ -1,11 +1,22 @@
 
+
+
 # replace method
 
-    *<Null safety>*
+
+
+
+
+
 
 
 [Handle](../../zircon/Handle-class.md) replace
 (int rights)
+
+
+
+
+
 
 
 
@@ -17,5 +28,10 @@ Handle replace(int rights) {
       'Handle.replace() is not implemented on this platform.');
 }
 ```
+
+
+
+
+
 
 

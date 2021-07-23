@@ -1,11 +1,22 @@
 
+
+
 # XUnionFactory&lt;T> typedef
 
-    *<Null safety>*
 
 
-T XUnionFactory
-(int index, Object data)
+
+
+
+
+
+
+
+    T XUnionFactory&lt;{T}> = T Function(int index, Object data)
+
+
+
+
 
 
 ## Implementation
@@ -13,4 +24,9 @@ T XUnionFactory
 ```dart
 typedef XUnionFactory<T> = T Function(int index, Object data);
 ```
+
+
+
+
+
 

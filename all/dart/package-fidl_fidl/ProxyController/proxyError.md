@@ -1,14 +1,25 @@
 
+
+
 # proxyError method
 
-    *<Null safety>*
+
+
+
+
+
 
 
 void proxyError
 (String message)
 
 
+
+
+
 <p>Complete the <a href="../../package-fidl_fidl/ProxyController/error.md">error</a> future with the given message.</p>
+
+
 
 ## Implementation
 
@@ -26,5 +37,10 @@ void proxyError(String message) {
   }
 }
 ```
+
+
+
+
+
 
 

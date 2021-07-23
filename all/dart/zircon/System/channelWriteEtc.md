@@ -1,11 +1,22 @@
 
+
+
 # channelWriteEtc method
 
-    *<Null safety>*
+
+
+
+
+
 
 
 int channelWriteEtc
 ([Handle](../../zircon/Handle-class.md) channel, ByteData data, List&lt;[HandleDisposition](../../zircon/HandleDisposition-class.md)> handles)
+
+
+
+
+
 
 
 
@@ -18,5 +29,10 @@ static int channelWriteEtc(
       'System.channelWriteEtc() is not implemented on this platform.');
 }
 ```
+
+
+
+
+
 
 

@@ -1,11 +1,18 @@
 
+
+
 # IncomingMessage.fromReadEtcResult constructor
 
-    *<Null safety>*
+
+
+
 
 
 
 IncomingMessage.fromReadEtcResult([ReadEtcResult](../../zircon/ReadEtcResult-class.md) result)
+
+
+
 
 
 ## Implementation
@@ -16,5 +23,10 @@ IncomingMessage.fromReadEtcResult(ReadEtcResult result)
       handleInfos = result.handleInfos,
       super(result.bytes);
 ```
+
+
+
+
+
 
 

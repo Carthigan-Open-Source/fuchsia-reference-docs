@@ -1,11 +1,18 @@
 
+
+
 # Socket constructor
 
-    *<Null safety>*
 
 
 
-Socket([Handle](../../zircon/Handle-class.md)? handle)
+
+
+
+Socket([Handle](../../zircon/Handle-class.md) handle)
+
+
+
 
 
 ## Implementation
@@ -13,5 +20,10 @@ Socket([Handle](../../zircon/Handle-class.md)? handle)
 ```dart
 Socket(Handle? handle) : super(handle);
 ```
+
+
+
+
+
 
 

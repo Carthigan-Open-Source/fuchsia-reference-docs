@@ -1,7 +1,16 @@
 
+
+
 # Uint32Type class
 
-    *<Null safety>*
+
+
+
+
+
+
+
+
 
 
 **Inheritance**
@@ -19,77 +28,128 @@
 
 [Uint32Type](../package-fidl_fidl/Uint32Type/Uint32Type.md) ()
 
-   
-_const_ 
+   _const_ 
 
 
 ## Properties
 
 ##### [hashCode](../package-fidl_fidl/FidlType/hashCode.md) &#8594; int
 
+
+
 The hash code for this object. [...](../package-fidl_fidl/FidlType/hashCode.md)  
 _read-only, inherited_
 
-##### [inlineSize](../package-fidl_fidl/FidlType/inlineSize.md) &#8594; int
+
+
+##### [inlineSizeV1](../package-fidl_fidl/FidlType/inlineSizeV1.md) &#8594; int
+
+
 
    
 _final, inherited_
 
+
+
+##### [inlineSizeV2](../package-fidl_fidl/FidlType/inlineSizeV2.md) &#8594; int
+
+
+
+   
+_final, inherited_
+
+
+
 ##### [runtimeType](../package-fidl_fidl/FidlType/runtimeType.md) &#8594; Type
+
+
 
 A representation of the runtime type of the object.   
 _read-only, inherited_
+
+
 
 
 ## Methods
 
 ##### [decode](../package-fidl_fidl/Uint32Type/decode.md)([Decoder](../package-fidl_fidl/Decoder-class.md) decoder, int offset, int depth) int
 
+
+
    
 _override_
+
+
 
 ##### [decodeArray](../package-fidl_fidl/Uint32Type/decodeArray.md)([Decoder](../package-fidl_fidl/Decoder-class.md) decoder, int count, int offset, int depth) Uint32List
 
+
+
    
 _override_
 
-##### [decodingInlineSize](../package-fidl_fidl/FidlType/decodingInlineSize.md)() int
 
-   
-_inherited_
 
 ##### [encode](../package-fidl_fidl/Uint32Type/encode.md)([Encoder](../package-fidl_fidl/Encoder-class.md) encoder, int value, int offset, int depth) void
 
+
+
    
 _override_
+
+
 
 ##### [encodeArray](../package-fidl_fidl/Uint32Type/encodeArray.md)([Encoder](../package-fidl_fidl/Encoder-class.md) encoder, Iterable&lt;int> value, int offset, int depth) void
 
+
+
    
 _override_
 
-##### [encodingInlineSize](../package-fidl_fidl/FidlType/encodingInlineSize.md)() int
+
+
+##### [inlineSize](../package-fidl_fidl/FidlType/inlineSize.md)([WireFormat](../package-fidl_fidl/WireFormat-class.md) wireFormat) int
+
+
 
    
 _inherited_
 
+
+
 ##### [noSuchMethod](../package-fidl_fidl/FidlType/noSuchMethod.md)(Invocation invocation) dynamic
+
+
 
 Invoked when a non-existent method or property is accessed. [...](../package-fidl_fidl/FidlType/noSuchMethod.md)  
 _inherited_
 
+
+
 ##### [toString](../package-fidl_fidl/FidlType/toString.md)() String
 
-Returns a string representation of this object.   
+
+
+A string representation of this object. [...](../package-fidl_fidl/FidlType/toString.md)  
 _inherited_
+
+
 
 
 ## Operators
 
 ##### [operator ==](../package-fidl_fidl/FidlType/operator_equals.md)(Object other) bool
 
+
+
 The equality operator. [...](../package-fidl_fidl/FidlType/operator_equals.md)  
 _inherited_
+
+
+
+
+
+
 
 
 

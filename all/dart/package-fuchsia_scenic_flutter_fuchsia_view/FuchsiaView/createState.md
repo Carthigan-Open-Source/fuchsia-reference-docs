@@ -1,12 +1,24 @@
 
+
+
 # createState method
 
-    *<Null safety>*
+
+
+
+    *[<Null safety>](https://dart.dev/null-safety)*
+
+
 
 - @override
 
 _FuchsiaViewState createState
 ()
+
+
+
+
+
 
 
 
@@ -16,5 +28,10 @@ _FuchsiaViewState createState
 @override
 _FuchsiaViewState createState() => _FuchsiaViewState();
 ```
+
+
+
+
+
 
 

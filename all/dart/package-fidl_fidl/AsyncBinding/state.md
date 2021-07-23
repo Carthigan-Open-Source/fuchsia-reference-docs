@@ -1,14 +1,24 @@
 
+
+
 # state property
 
-    *<Null safety>*
+
+
+
+
+
 
 
 [InterfaceState](../../package-fidl_fidl/InterfaceState-class.md) state
   
 _inherited_
 
+
+
 <p>Gets the current state.</p>
+
+
 
 ## Implementation
 
@@ -16,11 +26,18 @@ _inherited_
 InterfaceState get state => _currentState;
 ```
 
+
+
+
 state=
 ([InterfaceState](../../package-fidl_fidl/InterfaceState-class.md) newState)  
-_@protected, inherited_
+_inherited_
+
+
 
 <p>Change the state.</p>
+
+
 
 ## Implementation
 
@@ -39,4 +56,10 @@ set state(InterfaceState newState) {
   _streamController.add(newState);
 }
 ```
+
+
+
+
+
+
 

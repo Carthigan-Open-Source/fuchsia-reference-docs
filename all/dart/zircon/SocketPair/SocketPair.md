@@ -1,11 +1,18 @@
 
+
+
 # SocketPair constructor
 
-    *<Null safety>*
+
+
+
 
 
 
 SocketPair([int options = Socket.STREAM])
+
+
+
 
 
 ## Implementation
@@ -21,5 +28,10 @@ factory SocketPair([int options = Socket.STREAM]) {
   }
 }
 ```
+
+
+
+
+
 
 

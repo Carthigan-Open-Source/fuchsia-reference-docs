@@ -1,11 +1,18 @@
 
+
+
 # FidlRangeCheckError constructor
 
-    *<Null safety>*
+
+
+
 
 
 
 FidlRangeCheckError(int value, int min, int max)
+
+
+
 
 
 ## Implementation
@@ -13,5 +20,10 @@ FidlRangeCheckError(int value, int min, int max)
 ```dart
 FidlRangeCheckError(this.value, this.min, this.max);
 ```
+
+
+
+
+
 
 

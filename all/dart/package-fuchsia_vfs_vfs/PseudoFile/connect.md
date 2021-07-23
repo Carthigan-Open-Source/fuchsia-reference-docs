@@ -1,22 +1,34 @@
 
+
+
 # connect method
 
-    *<Null safety>*
+
+
+
+    *[<Null safety>](https://dart.dev/null-safety)*
+
+
 
 - @override
 
 int connect
-(int flags, int mode, [InterfaceRequest](../../package-fidl_fidl/InterfaceRequest-class.md) request, [int parentFlags = Flags.fsRights])
+(int flags, int mode, [InterfaceRequest](../../package-fidl_fidl/InterfaceRequest-class.md) request, [int parentFlags = Flags.fsRightsDefault])
+
 _override_
 
+
+
 <p>Connects to this instance of <a href="../../package-fuchsia_vfs_vfs/PseudoFile-class.md">PseudoFile</a> and serves <code>fushsia.io.File</code> over fidl.</p>
+
+
 
 ## Implementation
 
 ```dart
 @override
 int connect(int flags, int mode, fidl.InterfaceRequest<Node> request,
-    [int parentFlags = Flags.fsRights]) {
+    [int parentFlags = Flags.fsRightsDefault]) {
   if (_isClosed) {
     sendErrorEvent(flags, ZX.ERR_NOT_SUPPORTED, request);
     return ZX.ERR_NOT_SUPPORTED;
@@ -47,5 +59,10 @@ int connect(int flags, int mode, fidl.InterfaceRequest<Node> request,
   return ZX.OK;
 }
 ```
+
+
+
+
+
 
 

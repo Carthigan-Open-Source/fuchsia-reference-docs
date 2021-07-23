@@ -1,11 +1,22 @@
 
+
+
 # encodingResponseInlineSize method
 
-    *<Null safety>*
+
+
+
+
+
 
 
 int encodingResponseInlineSize
 ()
+
+
+
+
+
 
 
 
@@ -16,5 +27,10 @@ int encodingResponseInlineSize() {
   return responseInlineSize;
 }
 ```
+
+
+
+
+
 
 

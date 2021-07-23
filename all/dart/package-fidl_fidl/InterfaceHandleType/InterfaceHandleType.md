@@ -1,17 +1,29 @@
 
+
+
 # InterfaceHandleType&lt;T> constructor
 
-    *<Null safety>*
+
+
+
 
 
 const
 InterfaceHandleType&lt;T>()
 
 
+
+
+
 ## Implementation
 
 ```dart
-const InterfaceHandleType() : super(inlineSize: 4);
+const InterfaceHandleType() : super(inlineSizeV1: 4, inlineSizeV2: 4);
 ```
+
+
+
+
+
 
 

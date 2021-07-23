@@ -1,16 +1,28 @@
 
+
+
 # addServiceForName&lt;T> method
 
-    *<Null safety>*
+
+
+
+    *[<Null safety>](https://dart.dev/null-safety)*
+
+
 
 
 void addServiceForName
 &lt;T>(void connector([InterfaceRequest](../../package-fidl_fidl/InterfaceRequest-class.md)&lt;T>), String serviceName)
 
 
+
+
+
 <p>Registers the <code>connector</code> function with the given <code>serviceName</code>. The
 <code>connector</code> function is invoked when the service provider is asked by
 the framework to connect to the service in the <a href="../../package-fuchsia_services_services/ServiceProviderImpl/connectToService.md">connectToService</a> method.</p>
+
+
 
 ## Implementation
 
@@ -22,5 +34,10 @@ void addServiceForName<T>(
   };
 }
 ```
+
+
+
+
+
 
 

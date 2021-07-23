@@ -1,16 +1,28 @@
 
+
+
 # property method
 
-    *<Null safety>*
+
+
+
+    *[<Null safety>](https://dart.dev/null-safety)*
+
+
 
 
 [PropertyMatcher](../../package-fuchsia_inspect_testing/PropertyMatcher-class.md) property
 (String name)
 
 
+
+
+
 <p>Get a PropertyMatcher for a property on this node.</p>
 <p>If the property cannot be found or is not a value type, an invalid
 PropertyMatcher is returned.</p>
+
+
 
 ## Implementation
 
@@ -38,5 +50,10 @@ PropertyMatcher property(String name) {
   return PropertyMatcher._valid(_parent, valueIndex);
 }
 ```
+
+
+
+
+
 
 

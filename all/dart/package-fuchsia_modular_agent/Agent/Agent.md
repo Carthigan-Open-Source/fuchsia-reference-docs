@@ -1,13 +1,21 @@
 
+
+
 # Agent constructor
 
-    *<Null safety>*
+
+
+
+    *[<Null safety>](https://dart.dev/null-safety)*
 
 
 
 Agent()
 
+
 <p>Initializes the shared <a href="../../package-fuchsia_modular_agent/Agent-class.md">Agent</a> instance.</p>
+
+
 
 ## Implementation
 
@@ -16,5 +24,10 @@ factory Agent() {
   return _agent ??= AgentImpl();
 }
 ```
+
+
+
+
+
 
 

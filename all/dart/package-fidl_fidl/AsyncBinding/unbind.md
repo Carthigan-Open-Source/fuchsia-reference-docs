@@ -1,11 +1,20 @@
 
+
+
 # unbind method
 
-    *<Null safety>*
+
+
+
+
+
 
 
 [InterfaceRequest](../../package-fidl_fidl/InterfaceRequest-class.md)&lt;T> unbind
 ()
+
+
+
 
 
 <p>Unbinds <a href="../../package-fidl_fidl/AsyncBinding/impl.md">impl</a> and returns the unbound channel as an interface request.</p>
@@ -13,6 +22,8 @@
 interface request of the appropriate type, and returns that interface
 request.</p>
 <p>The object must have previously been bound (e.g., using <a href="../../package-fidl_fidl/AsyncBinding/bind.md">bind</a>).</p>
+
+
 
 ## Implementation
 
@@ -29,5 +40,10 @@ InterfaceRequest<T> unbind() {
   return result;
 }
 ```
+
+
+
+
+
 
 

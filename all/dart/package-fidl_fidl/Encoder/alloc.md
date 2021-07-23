@@ -1,11 +1,22 @@
 
+
+
 # alloc method
 
-    *<Null safety>*
+
+
+
+
+
 
 
 int alloc
 (int size, int nextOutOfLineDepth)
+
+
+
+
+
 
 
 
@@ -22,5 +33,10 @@ int alloc(int size, int nextOutOfLineDepth) {
   return offset;
 }
 ```
+
+
+
+
+
 
 

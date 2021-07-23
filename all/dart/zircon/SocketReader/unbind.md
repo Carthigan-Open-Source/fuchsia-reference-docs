@@ -1,11 +1,22 @@
 
+
+
 # unbind method
 
-    *<Null safety>*
 
 
-[Socket](../../zircon/Socket-class.md)? unbind
+
+
+
+
+
+[Socket](../../zircon/Socket-class.md) unbind
 ()
+
+
+
+
+
 
 
 
@@ -22,5 +33,10 @@ Socket? unbind() {
   return result;
 }
 ```
+
+
+
+
+
 
 

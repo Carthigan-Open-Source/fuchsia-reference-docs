@@ -1,11 +1,18 @@
 
+
+
 # Decoder constructor
 
-    *<Null safety>*
+
+
+
 
 
 
 Decoder([IncomingMessage](../../package-fidl_fidl/IncomingMessage-class.md) message)
+
+
+
 
 
 ## Implementation
@@ -13,7 +20,13 @@ Decoder([IncomingMessage](../../package-fidl_fidl/IncomingMessage-class.md) mess
 ```dart
 Decoder(IncomingMessage message)
     : data = message.data,
-      handleInfos = message.handleInfos;
+      handleInfos = message.handleInfos,
+      wireFormat = message.wireFormat;
 ```
+
+
+
+
+
 
 

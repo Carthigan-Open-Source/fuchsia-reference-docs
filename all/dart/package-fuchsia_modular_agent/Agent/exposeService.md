@@ -1,11 +1,21 @@
 
+
+
 # exposeService&lt;T extends Service> method
 
-    *<Null safety>*
+
+
+
+    *[<Null safety>](https://dart.dev/null-safety)*
+
+
 
 
 void exposeService
 &lt;T extends Service>(FutureOr&lt;T> serviceImpl)
+
+
+
 
 
 <p>Associate <code>serviceImpl</code> to this <a href="../../package-fuchsia_modular_agent/Agent-class.md">Agent</a> and exposes it to the rest of the
@@ -28,10 +38,17 @@ void main(List&lt;String&gt; args) {
 class FooServiceImpl extends fidl.FooService { ... }
 </code></pre>
 
+
+
 ## Implementation
 
 ```dart
 void exposeService<T extends Service>(FutureOr<T> serviceImpl);
 ```
+
+
+
+
+
 
 

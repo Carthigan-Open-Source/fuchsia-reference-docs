@@ -1,11 +1,18 @@
 
+
+
 # GetSizeResult constructor
 
-    *<Null safety>*
+
+
+
 
 
 const
-GetSizeResult(int status, [int? _size])
+GetSizeResult(int status, [int _size])
+
+
+
 
 
 ## Implementation
@@ -13,5 +20,10 @@ GetSizeResult(int status, [int? _size])
 ```dart
 const GetSizeResult(final int status, [this._size]) : super(status);
 ```
+
+
+
+
+
 
 

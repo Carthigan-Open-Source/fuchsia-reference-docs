@@ -1,11 +1,22 @@
 
+
+
 # cancel method
 
-    *<Null safety>*
+
+
+
+
+
 
 
 void cancel
 ()
+
+
+
+
+
 
 
 
@@ -14,5 +25,10 @@ void cancel
 ```dart
 void cancel() {}
 ```
+
+
+
+
+
 
 

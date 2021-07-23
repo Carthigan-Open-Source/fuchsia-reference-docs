@@ -1,11 +1,22 @@
 
+
+
 # ChannelReaderReadableHandler typedef
 
-    *<Null safety>*
 
 
-void ChannelReaderReadableHandler
-()
+
+
+
+
+
+
+
+    void ChannelReaderReadableHandler = void Function()
+
+
+
+
 
 
 ## Implementation
@@ -13,4 +24,9 @@ void ChannelReaderReadableHandler
 ```dart
 typedef ChannelReaderReadableHandler = void Function();
 ```
+
+
+
+
+
 

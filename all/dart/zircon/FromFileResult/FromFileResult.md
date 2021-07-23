@@ -1,11 +1,18 @@
 
+
+
 # FromFileResult constructor
 
-    *<Null safety>*
+
+
+
 
 
 const
-FromFileResult(int status, [[Handle](../../zircon/Handle-class.md)? _handle, int? _numBytes])
+FromFileResult(int status, [[Handle](../../zircon/Handle-class.md) _handle, int _numBytes])
+
+
+
 
 
 ## Implementation
@@ -14,5 +21,10 @@ FromFileResult(int status, [[Handle](../../zircon/Handle-class.md)? _handle, int
 const FromFileResult(final int status, [this._handle, this._numBytes])
     : super(status);
 ```
+
+
+
+
+
 
 

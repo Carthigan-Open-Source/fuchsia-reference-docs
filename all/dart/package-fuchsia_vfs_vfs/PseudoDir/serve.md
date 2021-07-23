@@ -1,16 +1,28 @@
 
+
+
 # serve method
 
-    *<Null safety>*
+
+
+
+    *[<Null safety>](https://dart.dev/null-safety)*
+
+
 
 
 int serve
-([InterfaceRequest](../../package-fidl_fidl/InterfaceRequest-class.md) request, {int rights: openRightReadable | openRightWritable})
+([InterfaceRequest](../../package-fidl_fidl/InterfaceRequest-class.md) request, {int rights = openRightReadable | openRightWritable})
+
+
+
 
 
 <p>Serves this <code>request</code> directory over request channel.
 Caller may specify the rights granted to the <code>request</code> connection.
 If <code>rights</code> is omitted, it defaults to readable and writable.</p>
+
+
 
 ## Implementation
 
@@ -21,5 +33,10 @@ int serve(fidl.InterfaceRequest<Node> request,
   return connect(openFlagDirectory | rights, 0, request);
 }
 ```
+
+
+
+
+
 
 

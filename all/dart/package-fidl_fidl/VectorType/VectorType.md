@@ -1,11 +1,18 @@
 
+
+
 # VectorType&lt;T, I extends Iterable&lt;T>> constructor
 
-    *<Null safety>*
+
+
+
 
 
 const
-VectorType&lt;T, I extends Iterable&lt;T>>({required [FidlType](../../package-fidl_fidl/FidlType-class.md)&lt;T, I> element, required int? maybeElementCount})
+VectorType&lt;T, I extends Iterable&lt;T>>({dynamic element, dynamic maybeElementCount})
+
+
+
 
 
 ## Implementation
@@ -14,7 +21,12 @@ VectorType&lt;T, I extends Iterable&lt;T>>({required [FidlType](../../package-fi
 const VectorType({
   required this.element,
   required this.maybeElementCount,
-}) : super(inlineSize: 16);
+}) : super(inlineSizeV1: 16, inlineSizeV2: 16);
 ```
+
+
+
+
+
 
 

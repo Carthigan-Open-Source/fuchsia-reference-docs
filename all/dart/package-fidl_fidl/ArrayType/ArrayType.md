@@ -1,11 +1,18 @@
 
+
+
 # ArrayType&lt;T, I extends Iterable&lt;T>> constructor
 
-    *<Null safety>*
+
+
+
 
 
 const
-ArrayType&lt;T, I extends Iterable&lt;T>>({required [FidlType](../../package-fidl_fidl/FidlType-class.md)&lt;T, I> element, required int elementCount})
+ArrayType&lt;T, I extends Iterable&lt;T>>({dynamic element, dynamic elementCount})
+
+
+
 
 
 ## Implementation
@@ -14,7 +21,14 @@ ArrayType&lt;T, I extends Iterable&lt;T>>({required [FidlType](../../package-fid
 const ArrayType({
   required this.element,
   required this.elementCount,
-}) : super(inlineSize: 0);
+}) : super(
+          inlineSizeV1: 0,
+          inlineSizeV2: 0);
 ```
+
+
+
+
+
 
 

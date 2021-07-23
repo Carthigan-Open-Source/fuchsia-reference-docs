@@ -1,13 +1,25 @@
 
+
+
 # buildMetadata method
 
-    *<Null safety>*
+
+
+
+    *[<Null safety>](https://dart.dev/null-safety)*
+
+
 
 - @override
 
 [InspectMetadata](../../package-fuchsia_inspect_reader/InspectMetadata-class.md) buildMetadata
 (Map&lt;String, dynamic>? metadataSource)
+
 _override_
+
+
+
+
 
 
 ## Implementation
@@ -22,5 +34,10 @@ InspectMetadata buildMetadata(Map<String, dynamic>? metadataSource) =>
       timeStamp: metadataSource?['timestamp'] ?? 0,
     );
 ```
+
+
+
+
+
 
 

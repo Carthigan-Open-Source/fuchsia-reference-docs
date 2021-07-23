@@ -1,17 +1,29 @@
 
+
+
 # NullableInterfaceHandleType&lt;T> constructor
 
-    *<Null safety>*
+
+
+
 
 
 const
 NullableInterfaceHandleType&lt;T>()
 
 
+
+
+
 ## Implementation
 
 ```dart
-const NullableInterfaceHandleType() : super(inlineSize: 4);
+const NullableInterfaceHandleType() : super(inlineSizeV1: 4, inlineSizeV2: 4);
 ```
+
+
+
+
+
 
 

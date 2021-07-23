@@ -1,7 +1,14 @@
 
+
+
 # beginWork method
 
-    *<Null safety>*
+
+
+
+    *[<Null safety>](https://dart.dev/null-safety)*
+
+
 
 - @override
 
@@ -9,7 +16,12 @@ void beginWork
 ()
 
 
+
+
+
 <p>Starts an update.</p>
+
+
 
 ## Implementation
 
@@ -17,5 +29,10 @@ void beginWork
 @override
 void beginWork() {}
 ```
+
+
+
+
+
 
 

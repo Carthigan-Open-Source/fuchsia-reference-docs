@@ -1,11 +1,22 @@
 
+
+
 # bind method
 
-    *<Null safety>*
+
+
+
+
+
 
 
 void bind
 ([Channel](../../zircon/Channel-class.md) channel)
+
+
+
+
+
 
 
 
@@ -20,5 +31,10 @@ void bind(Channel channel) {
   _asyncWait();
 }
 ```
+
+
+
+
+
 
 

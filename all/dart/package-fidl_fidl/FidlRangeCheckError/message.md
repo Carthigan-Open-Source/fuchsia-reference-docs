@@ -1,12 +1,22 @@
 
+
+
 # message property
 
-    *<Null safety>*
+
+
+
+
+
 
 
 String message
   
 _override_
+
+
+
+
 
 
 ## Implementation
@@ -15,5 +25,11 @@ _override_
 @override
 String get message => 'FidlRangeCheckError: $value < $min or $value > $max';
 ```
+
+
+
+
+
+
 
 

@@ -1,11 +1,22 @@
 
+
+
 # isUnknown method
 
-    *<Null safety>*
+
+
+
+
+
 
 
 bool isUnknown
 ()
+
+
+
+
+
 
 
 
@@ -14,5 +25,10 @@ bool isUnknown
 ```dart
 bool isUnknown();
 ```
+
+
+
+
+
 
 

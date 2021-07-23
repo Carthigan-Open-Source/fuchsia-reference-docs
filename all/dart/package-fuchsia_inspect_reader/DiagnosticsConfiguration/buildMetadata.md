@@ -1,11 +1,23 @@
 
+
+
 # buildMetadata method
 
-    *<Null safety>*
+
+
+
+    *[<Null safety>](https://dart.dev/null-safety)*
+
+
 
 
 METADATA buildMetadata
 (Map&lt;String, dynamic>? metadataSource)
+
+
+
+
+
 
 
 
@@ -14,5 +26,10 @@ METADATA buildMetadata
 ```dart
 METADATA buildMetadata(Map<String, dynamic>? metadataSource);
 ```
+
+
+
+
+
 
 

@@ -1,11 +1,22 @@
 
+
+
 # AsyncWaitCallback typedef
 
-    *<Null safety>*
 
 
-void AsyncWaitCallback
-(int status, int pending)
+
+
+
+
+
+
+
+    void AsyncWaitCallback = void Function(int status, int pending)
+
+
+
+
 
 
 ## Implementation
@@ -13,4 +24,9 @@ void AsyncWaitCallback
 ```dart
 typedef AsyncWaitCallback = void Function(int status, int pending);
 ```
+
+
+
+
+
 

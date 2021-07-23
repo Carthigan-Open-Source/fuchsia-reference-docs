@@ -1,15 +1,27 @@
 
+
+
 # ctrlDir method
 
-    *<Null safety>*
+
+
+
+    *[<Null safety>](https://dart.dev/null-safety)*
+
+
 
 
 [PseudoDir](../../package-fuchsia_vfs_vfs/PseudoDir-class.md) ctrlDir
 ()
 
 
+
+
+
 <p>return ctrl directory which can be used to publish control information
 for /hub and system.</p>
+
+
 
 ## Implementation
 
@@ -19,5 +31,10 @@ vfs.PseudoDir ctrlDir() {
   return _ctrl;
 }
 ```
+
+
+
+
+
 
 

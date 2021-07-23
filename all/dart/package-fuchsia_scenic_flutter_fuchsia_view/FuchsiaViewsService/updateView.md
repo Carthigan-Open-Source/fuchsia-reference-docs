@@ -1,14 +1,26 @@
 
+
+
 # updateView method
 
-    *<Null safety>*
+
+
+
+    *[<Null safety>](https://dart.dev/null-safety)*
+
+
 
 
 Future&lt;void> updateView
-(int viewId, {bool hitTestable: true, bool focusable: true, dynamic viewOcclusionHint: Rect.zero})
+(int viewId, {bool hitTestable = true, bool focusable = true, dynamic viewOcclusionHint = Rect.zero})
+
+
+
 
 
 <p>Updates view properties of the platform view associated with <code>viewId</code>.</p>
+
+
 
 ## Implementation
 
@@ -33,5 +45,10 @@ Future<void> updateView(
   return platformViewChannel.invokeMethod('View.update', args);
 }
 ```
+
+
+
+
+
 
 

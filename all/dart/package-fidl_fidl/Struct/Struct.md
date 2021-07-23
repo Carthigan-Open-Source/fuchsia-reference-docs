@@ -1,11 +1,18 @@
 
+
+
 # Struct constructor
 
-    *<Null safety>*
+
+
+
 
 
 const
 Struct()
+
+
+
 
 
 ## Implementation
@@ -13,5 +20,10 @@ Struct()
 ```dart
 const Struct();
 ```
+
+
+
+
+
 
 

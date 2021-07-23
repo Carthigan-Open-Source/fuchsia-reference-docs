@@ -1,11 +1,22 @@
 
+
+
 # queryAndReadEtc method
 
-    *<Null safety>*
+
+
+
+
+
 
 
 [ReadEtcResult](../../zircon/ReadEtcResult-class.md) queryAndReadEtc
 ()
+
+
+
+
+
 
 
 
@@ -19,5 +30,10 @@ ReadEtcResult queryAndReadEtc() {
   return System.channelQueryAndReadEtc(handle!);
 }
 ```
+
+
+
+
+
 
 

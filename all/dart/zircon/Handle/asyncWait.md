@@ -1,11 +1,22 @@
 
+
+
 # asyncWait method
 
-    *<Null safety>*
+
+
+
+
+
 
 
 [HandleWaiter](../../zircon/HandleWaiter-class.md) asyncWait
 (int signals, [AsyncWaitCallback](../../zircon/AsyncWaitCallback.md) callback)
+
+
+
+
+
 
 
 
@@ -17,5 +28,10 @@ HandleWaiter asyncWait(int signals, AsyncWaitCallback callback) {
       'Handle.asyncWait() is not implemented on this platform.');
 }
 ```
+
+
+
+
+
 
 

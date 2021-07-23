@@ -1,16 +1,28 @@
 
+
+
 # removeNode method
 
-    *<Null safety>*
+
+
+
+    *[<Null safety>](https://dart.dev/null-safety)*
+
+
 
 
 int removeNode
 (String name)
 
 
+
+
+
 <p>Removes a directory entry with the given <code>name</code>.</p>
 <p>Returns <code>ZX.OK</code> on success.
 Returns <code>ZX.RR_NOT_FOUND</code> if there is no node with the given name.</p>
+
+
 
 ## Implementation
 
@@ -24,5 +36,10 @@ int removeNode(String name) {
   return ZX.OK;
 }
 ```
+
+
+
+
+
 
 

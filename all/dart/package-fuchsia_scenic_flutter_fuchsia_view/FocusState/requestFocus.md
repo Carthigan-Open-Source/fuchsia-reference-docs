@@ -1,15 +1,27 @@
 
+
+
 # requestFocus method
 
-    *<Null safety>*
+
+
+
+    *[<Null safety>](https://dart.dev/null-safety)*
+
+
 
 
 Future&lt;void> requestFocus
 (int viewRef)
 
 
+
+
+
 <p>Requests that focus be transferred to the remote Scene represented by
 this connection.</p>
+
+
 
 ## Implementation
 
@@ -20,7 +32,7 @@ Future<void> requestFocus(int viewRef) async {
   };
 
   final result = await FuchsiaViewsService.instance.platformViewChannel
-      .invokeMethod('View.requestFocus', args);
+      .invokeMethod('View.focus.request', args);
   // Throw OSError if result is non-zero.
   if (result != 0) {
     throw OSError(
@@ -30,5 +42,10 @@ Future<void> requestFocus(int viewRef) async {
   }
 }
 ```
+
+
+
+
+
 
 

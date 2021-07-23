@@ -1,11 +1,21 @@
 
+
+
 # isBound property
 
-    *<Null safety>*
+
+
+
+
+
 
 
 bool isBound
   
+
+
+
+
 
 
 
@@ -14,5 +24,11 @@ bool isBound
 ```dart
 bool get isBound => _socket != null;
 ```
+
+
+
+
+
+
 
 

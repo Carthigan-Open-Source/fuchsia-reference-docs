@@ -1,11 +1,21 @@
 
+
+
 # type property
 
-    *<Null safety>*
+
+
+
+
+
 
 
 int type
   
+
+
+
+
 
 
 
@@ -14,5 +24,11 @@ int type
 ```dart
 int get type => -1;
 ```
+
+
+
+
+
+
 
 

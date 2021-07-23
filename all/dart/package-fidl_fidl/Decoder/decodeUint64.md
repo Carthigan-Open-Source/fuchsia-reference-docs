@@ -1,11 +1,22 @@
 
+
+
 # decodeUint64 method
 
-    *<Null safety>*
+
+
+
+
+
 
 
 int decodeUint64
 (int offset)
+
+
+
+
+
 
 
 
@@ -14,5 +25,10 @@ int decodeUint64
 ```dart
 int decodeUint64(int offset) => data.getUint64(offset, Endian.little);
 ```
+
+
+
+
+
 
 

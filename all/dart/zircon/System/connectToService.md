@@ -1,11 +1,22 @@
 
+
+
 # connectToService method
 
-    *<Null safety>*
+
+
+
+
+
 
 
 int connectToService
 (String path, [Handle](../../zircon/Handle-class.md) channel)
+
+
+
+
+
 
 
 
@@ -17,5 +28,10 @@ static int connectToService(String path, Handle channel) {
       'System.connectToService() is not implemented on this platform.');
 }
 ```
+
+
+
+
+
 
 

@@ -1,11 +1,18 @@
 
+
+
 # Enum constructor
 
-    *<Null safety>*
+
+
+
 
 
 const
 Enum()
+
+
+
 
 
 ## Implementation
@@ -13,5 +20,10 @@ Enum()
 ```dart
 const Enum();
 ```
+
+
+
+
+
 
 

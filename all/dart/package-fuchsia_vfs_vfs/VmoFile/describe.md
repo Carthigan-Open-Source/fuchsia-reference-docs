@@ -1,15 +1,27 @@
 
+
+
 # describe method
 
-    *<Null safety>*
+
+
+
+    *[<Null safety>](https://dart.dev/null-safety)*
+
+
 
 - @override
 
 dynamic describe
 ()
+
 _override_
 
+
+
 <p>Describes this node. Returns null on error.</p>
+
+
 
 ## Implementation
 
@@ -29,5 +41,10 @@ NodeInfo describe() {
   return NodeInfo.withFile(FileObject(event: null));
 }
 ```
+
+
+
+
+
 
 

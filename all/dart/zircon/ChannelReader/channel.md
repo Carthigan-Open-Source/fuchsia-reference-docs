@@ -1,11 +1,21 @@
 
+
+
 # channel property
 
-    *<Null safety>*
 
 
-[Channel](../../zircon/Channel-class.md)? channel
+
+
+
+
+
+[Channel](../../zircon/Channel-class.md) channel
   
+
+
+
+
 
 
 
@@ -14,5 +24,11 @@
 ```dart
 Channel? get channel => _channel;
 ```
+
+
+
+
+
+
 
 

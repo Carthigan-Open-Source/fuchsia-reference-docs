@@ -1,20 +1,36 @@
 
+
+
 # size property
 
-    *<Null safety>*
+
+
+
+    *[<Null safety>](https://dart.dev/null-safety)*
+
 
 int size
   
 _final_
 
+
+
 <p>Size of the "VMO".</p>
+
+
 
 ## Implementation
 
 ```dart
-final int size
+@override
+final int size;
 
 
 ```
+
+
+
+
+
 
 

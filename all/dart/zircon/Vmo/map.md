@@ -1,17 +1,28 @@
 
+
+
 # map method
 
-    *<Null safety>*
+
+
+
+
+
 
 
 Uint8List map
 ()
 
 
+
+
+
 <p>Maps the Vmo into the process's root vmar, and returns it as a typed data
 array.</p>
 <p>The returned <code>Uint8List</code> is read-only. Attempts to write to it will
 result in an UnsupportedError exception.</p>
+
+
 
 ## Implementation
 
@@ -28,5 +39,10 @@ Uint8List map() {
   return UnmodifiableUint8ListView(r.data);
 }
 ```
+
+
+
+
+
 
 

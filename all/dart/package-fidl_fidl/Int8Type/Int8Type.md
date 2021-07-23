@@ -1,17 +1,29 @@
 
+
+
 # Int8Type constructor
 
-    *<Null safety>*
+
+
+
 
 
 const
 Int8Type()
 
 
+
+
+
 ## Implementation
 
 ```dart
-const Int8Type() : super(inlineSize: 1);
+const Int8Type() : super(inlineSizeV1: 1, inlineSizeV2: 1);
 ```
+
+
+
+
+
 
 

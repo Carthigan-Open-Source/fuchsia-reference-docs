@@ -1,17 +1,29 @@
 
+
+
 # FidlType&lt;T, I extends Iterable&lt;T>> constructor
 
-    *<Null safety>*
+
+
+
 
 
 const
-FidlType&lt;T, I extends Iterable&lt;T>>({required int inlineSize})
+FidlType&lt;T, I extends Iterable&lt;T>>({dynamic inlineSizeV1, dynamic inlineSizeV2})
+
+
+
 
 
 ## Implementation
 
 ```dart
-const FidlType({required this.inlineSize});
+const FidlType({required this.inlineSizeV1, required this.inlineSizeV2});
 ```
+
+
+
+
+
 
 

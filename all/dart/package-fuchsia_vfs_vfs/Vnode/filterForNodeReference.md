@@ -1,15 +1,27 @@
 
+
+
 # filterForNodeReference method
 
-    *<Null safety>*
+
+
+
+    *[<Null safety>](https://dart.dev/null-safety)*
+
+
 
 
 int filterForNodeReference
 (int flags)
 
 
+
+
+
 <p>Filter flags when <code>openFlagNodeReference</code> is passed.
 This will maintain compatibility with c++ layer.</p>
+
+
 
 ## Implementation
 
@@ -22,5 +34,10 @@ int filterForNodeReference(int flags) {
   return flags;
 }
 ```
+
+
+
+
+
 
 

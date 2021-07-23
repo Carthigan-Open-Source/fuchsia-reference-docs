@@ -1,17 +1,29 @@
 
+
+
 # Float64Type constructor
 
-    *<Null safety>*
+
+
+
 
 
 const
 Float64Type()
 
 
+
+
+
 ## Implementation
 
 ```dart
-const Float64Type() : super(inlineSize: 8);
+const Float64Type() : super(inlineSizeV1: 8, inlineSizeV2: 8);
 ```
+
+
+
+
+
 
 

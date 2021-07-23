@@ -1,11 +1,22 @@
 
+
+
 # ChannelReaderErrorHandler typedef
 
-    *<Null safety>*
 
 
-void ChannelReaderErrorHandler
-([ChannelReaderError](../zircon/ChannelReaderError-class.md) error)
+
+
+
+
+
+
+
+    void ChannelReaderErrorHandler = void Function([ChannelReaderError](../zircon/ChannelReaderError-class.md) error)
+
+
+
+
 
 
 ## Implementation
@@ -13,4 +24,9 @@ void ChannelReaderErrorHandler
 ```dart
 typedef ChannelReaderErrorHandler = void Function(ChannelReaderError error);
 ```
+
+
+
+
+
 

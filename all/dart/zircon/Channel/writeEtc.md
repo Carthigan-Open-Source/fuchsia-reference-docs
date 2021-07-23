@@ -1,11 +1,22 @@
 
+
+
 # writeEtc method
 
-    *<Null safety>*
+
+
+
+
+
 
 
 int writeEtc
-(ByteData data, [List&lt;[HandleDisposition](../../zircon/HandleDisposition-class.md)>? handleDispositions])
+(ByteData data, [List&lt;[HandleDisposition](../../zircon/HandleDisposition-class.md)> handleDispositions])
+
+
+
+
+
 
 
 
@@ -20,5 +31,10 @@ int writeEtc(ByteData data, [List<HandleDisposition>? handleDispositions]) {
   return System.channelWriteEtc(handle!, data, handleDispositions ?? []);
 }
 ```
+
+
+
+
+
 
 

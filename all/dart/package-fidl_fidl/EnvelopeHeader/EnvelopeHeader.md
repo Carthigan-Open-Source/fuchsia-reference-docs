@@ -1,11 +1,18 @@
 
+
+
 # EnvelopeHeader constructor
 
-    *<Null safety>*
+
+
+
 
 
 
 EnvelopeHeader(int numBytes, int numHandles, int fieldPresent)
+
+
+
 
 
 ## Implementation
@@ -13,5 +20,10 @@ EnvelopeHeader(int numBytes, int numHandles, int fieldPresent)
 ```dart
 EnvelopeHeader(this.numBytes, this.numHandles, this.fieldPresent);
 ```
+
+
+
+
+
 
 

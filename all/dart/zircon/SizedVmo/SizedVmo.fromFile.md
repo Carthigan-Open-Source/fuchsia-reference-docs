@@ -1,15 +1,22 @@
 
+
+
 # SizedVmo.fromFile constructor
 
-    *<Null safety>*
+
+
+
 
 
 
 SizedVmo.fromFile(String path)
 
+
 <p>Uses fdio_get_vmo_clone() to get a VMO for the file at <code>path</code> in the
 current Isolate's namespace.</p>
 <p>The returned Vmo is read-only.</p>
+
+
 
 ## Implementation
 
@@ -22,5 +29,10 @@ factory SizedVmo.fromFile(String path) {
   return SizedVmo(r.handle, r.numBytes);
 }
 ```
+
+
+
+
+
 
 

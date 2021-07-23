@@ -1,7 +1,14 @@
 
+
+
 # read method
 
-    *<Null safety>*
+
+
+
+    *[<Null safety>](https://dart.dev/null-safety)*
+
+
 
 - @override
 
@@ -9,7 +16,12 @@ ByteData read
 (int offset, int size)
 
 
+
+
+
 <p>Reads from the "VMO".</p>
+
+
 
 ## Implementation
 
@@ -23,5 +35,10 @@ ByteData read(int offset, int size) {
   return reading;
 }
 ```
+
+
+
+
+
 
 

@@ -1,17 +1,29 @@
 
+
+
 # describe method
 
-    *<Null safety>*
+
+
+
+    *[<Null safety>](https://dart.dev/null-safety)*
+
+
 
 - @override
 
 dynamic describe
 ()
+
 _override_
+
+
 
 <p>Describes this node and exposes a duplicate of the underlying Vmo.</p>
 <p>Returns null when vmoFn returns null or duplicate fails.</p>
 <p>The function calls the passed callback.</p>
+
+
 
 ## Implementation
 
@@ -29,5 +41,10 @@ NodeInfo describe() {
       vmo: duplicatedVmo, offset: 0, length: duplicatedVmo.getSize().size));
 }
 ```
+
+
+
+
+
 
 

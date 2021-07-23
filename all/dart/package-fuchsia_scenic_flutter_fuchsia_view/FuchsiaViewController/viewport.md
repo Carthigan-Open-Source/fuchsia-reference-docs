@@ -1,11 +1,20 @@
 
+
+
 # viewport property
 
-    *<Null safety>*
+
+
+
+    *[<Null safety>](https://dart.dev/null-safety)*
+
+
 
 
 dynamic viewport
   
+
+
 
 
 <p>Returns the viewport rect of the child view in parent's coordinates.</p>
@@ -13,6 +22,8 @@ dynamic viewport
 set to <code>GlobalObjectKey</code> using this constroller's instance. <a href="../../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaView-class.md">FuchsiaView</a>
 set's its <code>key</code> to the controller instance passed to it.</p>
 <p>Returns <code>null</code> if the child view has not been rendered.</p>
+
+
 
 ## Implementation
 
@@ -27,5 +38,11 @@ Rect? get viewport {
   return null;
 }
 ```
+
+
+
+
+
+
 
 

@@ -1,17 +1,29 @@
 
+
+
 # Encoder constructor
 
-    *<Null safety>*
 
 
 
-Encoder()
+
+
+
+Encoder([WireFormat](../../package-fidl_fidl/WireFormat-class.md) wireFormat)
+
+
+
 
 
 ## Implementation
 
 ```dart
-Encoder();
+Encoder(this.wireFormat);
 ```
+
+
+
+
+
 
 

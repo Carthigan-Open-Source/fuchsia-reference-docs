@@ -1,11 +1,18 @@
 
+
+
 # Channel constructor
 
-    *<Null safety>*
 
 
 
-Channel([Handle](../../zircon/Handle-class.md)? handle)
+
+
+
+Channel([Handle](../../zircon/Handle-class.md) handle)
+
+
+
 
 
 ## Implementation
@@ -13,5 +20,10 @@ Channel([Handle](../../zircon/Handle-class.md)? handle)
 ```dart
 Channel(Handle? handle) : super(handle);
 ```
+
+
+
+
+
 
 

@@ -1,11 +1,22 @@
 
+
+
 # unbind method
 
-    *<Null safety>*
 
 
-[Channel](../../zircon/Channel-class.md)? unbind
+
+
+
+
+
+[Channel](../../zircon/Channel-class.md) unbind
 ()
+
+
+
+
+
 
 
 
@@ -22,5 +33,10 @@ Channel? unbind() {
   return result;
 }
 ```
+
+
+
+
+
 
 

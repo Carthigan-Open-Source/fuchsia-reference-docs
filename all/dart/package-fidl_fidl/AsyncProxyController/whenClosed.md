@@ -1,14 +1,24 @@
 
+
+
 # whenClosed property
 
-    *<Null safety>*
+
+
+
+
+
 
 
 Future&lt;void> whenClosed
   
 _inherited_
 
+
+
 <p>A future that completes when the interface is closed.</p>
+
+
 
 ## Implementation
 
@@ -20,5 +30,11 @@ Future<void> get whenClosed {
   return stateChanges.firstWhere((s) => s == InterfaceState.closed);
 }
 ```
+
+
+
+
+
+
 
 

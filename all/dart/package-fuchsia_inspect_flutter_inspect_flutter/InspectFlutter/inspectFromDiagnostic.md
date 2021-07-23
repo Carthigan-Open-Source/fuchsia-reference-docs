@@ -1,18 +1,29 @@
 
+
+
 # inspectFromDiagnostic method
 
-    *<Null safety>*
 
-- @visibleForTesting
+
+
+    *[<Null safety>](https://dart.dev/null-safety)*
+
+
+
 
 void inspectFromDiagnostic
 (dynamic diagnostics, [Node](../../package-fuchsia_inspect_inspect/Node-class.md)? parent)
-_@visibleForTesting_
+
+
+
+
 
 <p>Converts an diagnostics tree into a Node tree
 Creates a Node with Inspect data based on what
 information was in the DiagnosticsNode and attaches
 it to the parent</p>
+
+
 
 ## Implementation
 
@@ -57,5 +68,10 @@ static void inspectFromDiagnostic(DiagnosticsNode diagnostics, Node? parent) {
   }
 }
 ```
+
+
+
+
+
 
 

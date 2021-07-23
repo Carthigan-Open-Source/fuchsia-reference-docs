@@ -1,7 +1,14 @@
 
+
+
 # write method
 
-    *<Null safety>*
+
+
+
+    *[<Null safety>](https://dart.dev/null-safety)*
+
+
 
 - @override
 
@@ -9,7 +16,12 @@ void write
 (int offset, ByteData data)
 
 
+
+
+
 <p>Writes to the "VMO".</p>
+
+
 
 ## Implementation
 
@@ -20,5 +32,10 @@ void write(int offset, ByteData data) {
       data.buffer.asUint8List(data.offsetInBytes, data.lengthInBytes));
 }
 ```
+
+
+
+
+
 
 

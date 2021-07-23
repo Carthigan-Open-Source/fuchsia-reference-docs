@@ -1,14 +1,26 @@
 
+
+
 # isEmpty method
 
-    *<Null safety>*
+
+
+
+    *[<Null safety>](https://dart.dev/null-safety)*
+
+
 
 
 bool isEmpty
 ()
 
 
+
+
+
 <p>Checks if directory is empty.</p>
+
+
 
 ## Implementation
 
@@ -17,5 +29,10 @@ bool isEmpty() {
   return _entries.isEmpty;
 }
 ```
+
+
+
+
+
 
 

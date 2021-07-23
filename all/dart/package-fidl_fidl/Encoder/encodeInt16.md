@@ -1,11 +1,22 @@
 
+
+
 # encodeInt16 method
 
-    *<Null safety>*
+
+
+
+
+
 
 
 void encodeInt16
 (int value, int offset)
+
+
+
+
+
 
 
 
@@ -17,5 +28,10 @@ void encodeInt16(int value, int offset) {
   data.setInt16(offset, value, Endian.little);
 }
 ```
+
+
+
+
+
 
 

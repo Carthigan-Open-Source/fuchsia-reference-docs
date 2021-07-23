@@ -1,12 +1,23 @@
 
+
+
 # hexDump method
 
-    *<Null safety>*
+
+
+
+
+
 
 
 void hexDump
 ()
+
 _inherited_
+
+
+
+
 
 
 ## Implementation
@@ -43,5 +54,10 @@ void hexDump() {
       '==================================================');
 }
 ```
+
+
+
+
+
 
 

@@ -1,16 +1,27 @@
 
+
+
 # sendMessageWithResponse method
 
-    *<Null safety>*
+
+
+
+
+
 
 
 void sendMessageWithResponse
 ([OutgoingMessage](../../package-fidl_fidl/OutgoingMessage-class.md) message, Completer completer)
 
 
+
+
+
 <p>Sends the given messages over the bound channel and registers a Completer
 to handle the response.</p>
 <p>Used by subclasses of <a href="../../package-fidl_fidl/AsyncProxy-class.md">AsyncProxy&lt;T&gt;</a> to send encoded messages.</p>
+
+
 
 ## Implementation
 
@@ -40,5 +51,10 @@ void sendMessageWithResponse(
   }
 }
 ```
+
+
+
+
+
 
 

@@ -1,19 +1,33 @@
 
+
+
 # onError property
 
-    *<Null safety>*
 
-[SocketReaderErrorHandler](../../zircon/SocketReaderErrorHandler.md)? onError
+
+
+
+
+[SocketReaderErrorHandler](../../zircon/SocketReaderErrorHandler.md) onError
   
 _read / write_
+
+
+
+
 
 
 ## Implementation
 
 ```dart
-SocketReaderErrorHandler? onError
+SocketReaderErrorHandler? onError;
 
 
 ```
+
+
+
+
+
 
 

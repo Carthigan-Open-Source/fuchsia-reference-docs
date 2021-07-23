@@ -1,23 +1,35 @@
 
+
+
 # connect method
 
-    *<Null safety>*
+
+
+
+    *[<Null safety>](https://dart.dev/null-safety)*
+
+
 
 - @override
 
 int connect
-(int flags, int mode, [InterfaceRequest](../../package-fidl_fidl/InterfaceRequest-class.md) request, [int parentFlags = Flags.fsRights])
+(int flags, int mode, [InterfaceRequest](../../package-fidl_fidl/InterfaceRequest-class.md) request, [int parentFlags = Flags.fsRightsDefault])
+
 _override_
+
+
 
 <p>Connects to this instance of <a href="../../package-fuchsia_vfs_vfs/PseudoDir-class.md">PseudoDir</a> and serves
 <code>fushsia.io.Directory</code> over fidl.</p>
+
+
 
 ## Implementation
 
 ```dart
 @override
 int connect(int flags, int mode, fidl.InterfaceRequest<Node> request,
-    [int parentFlags = Flags.fsRights]) {
+    [int parentFlags = Flags.fsRightsDefault]) {
   if (_isClosed) {
     sendErrorEvent(flags, ZX.ERR_NOT_SUPPORTED, request);
     return ZX.ERR_NOT_SUPPORTED;
@@ -33,11 +45,9 @@ int connect(int flags, int mode, fidl.InterfaceRequest<Node> request,
 
   if (Flags.isPosix(connectFlags)) {
     // grant POSIX clients additional rights
-    var parentRights = parentFlags & Flags.fsRights;
+    var parentRights = parentFlags & Flags.fsRightsDefault;
     connectFlags |= parentRights;
     connectFlags &= ~openFlagPosix;
-    // Mounting is not supported
-    connectFlags &= ~openRightAdmin;
   }
 
   var status = _validateFlags(connectFlags);
@@ -51,5 +61,10 @@ int connect(int flags, int mode, fidl.InterfaceRequest<Node> request,
   return ZX.OK;
 }
 ```
+
+
+
+
+
 
 

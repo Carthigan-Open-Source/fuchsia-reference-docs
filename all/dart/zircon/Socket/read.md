@@ -1,11 +1,22 @@
 
+
+
 # read method
 
-    *<Null safety>*
+
+
+
+
+
 
 
 [ReadResult](../../zircon/ReadResult-class.md) read
 (int numBytes)
+
+
+
+
+
 
 
 
@@ -20,5 +31,10 @@ ReadResult read(int numBytes) {
   return System.socketRead(handle!, numBytes);
 }
 ```
+
+
+
+
+
 
 

@@ -1,11 +1,21 @@
 
+
+
 # connect method
 
-    *<Null safety>*
+
+
+
+    *[<Null safety>](https://dart.dev/null-safety)*
+
+
 
 
 int connect
-(int flags, int mode, [InterfaceRequest](../../package-fidl_fidl/InterfaceRequest-class.md) request, [int parentFlags = Flags.fsRights])
+(int flags, int mode, [InterfaceRequest](../../package-fidl_fidl/InterfaceRequest-class.md) request, [int parentFlags = Flags.fsRightsDefault])
+
+
+
 
 
 <p>Connect to this vnode.
@@ -15,11 +25,18 @@ All flags and modes are defined in
 all rights requested on the incoming <code>request</code>.
 This param is used by clone to restrict cloning.</p>
 
+
+
 ## Implementation
 
 ```dart
 int connect(int flags, int mode, InterfaceRequest<Node> request,
-    [int parentFlags = Flags.fsRights]);
+    [int parentFlags = Flags.fsRightsDefault]);
 ```
+
+
+
+
+
 
 

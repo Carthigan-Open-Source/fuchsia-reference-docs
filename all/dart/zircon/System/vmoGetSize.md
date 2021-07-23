@@ -1,11 +1,22 @@
 
+
+
 # vmoGetSize method
 
-    *<Null safety>*
+
+
+
+
+
 
 
 [GetSizeResult](../../zircon/GetSizeResult-class.md) vmoGetSize
-([Handle](../../zircon/Handle-class.md)? vmo)
+([Handle](../../zircon/Handle-class.md) vmo)
+
+
+
+
+
 
 
 
@@ -17,5 +28,10 @@ static GetSizeResult vmoGetSize(Handle? vmo) {
       'System.vmoGetSize() is not implemented on this platform.');
 }
 ```
+
+
+
+
+
 
 

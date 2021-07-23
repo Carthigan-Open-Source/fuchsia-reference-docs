@@ -1,11 +1,21 @@
 
+
+
 # decodeMessageWithCallback&lt;A> function
 
-    *<Null safety>*
+
+
+
+
+
+
+
 
 
 A decodeMessageWithCallback
 &lt;A>([IncomingMessage](../package-fidl_fidl/IncomingMessage-class.md) message, int inlineSize, A f([Decoder](../package-fidl_fidl/Decoder-class.md) decoder))
+
+
 
 <p>Decodes a FIDL message with multiple parameters.  The callback parameter
 provides a decoder that is initialized on the provided Message, which
@@ -17,6 +27,8 @@ list would be insufficient: the list would be of type List<fidltype>,
 whereas we want to retain concrete types of each decoded parameter.  The
 only way to accomplish this in Dart is to pass in a function that collects
 these multiple values into a bespoke, properly typed class.</fidltype></p>
+
+
 
 ## Implementation
 
@@ -30,5 +42,10 @@ A decodeMessageWithCallback<A>(
   return out;
 }
 ```
+
+
+
+
+
 
 

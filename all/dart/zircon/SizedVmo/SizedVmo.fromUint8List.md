@@ -1,13 +1,20 @@
 
+
+
 # SizedVmo.fromUint8List constructor
 
-    *<Null safety>*
+
+
+
 
 
 
 SizedVmo.fromUint8List(Uint8List bytes)
 
+
 <p>Constructs a VMO using the given <code>bytes</code>. The returned Vmo is read-only.</p>
+
+
 
 ## Implementation
 
@@ -20,5 +27,10 @@ factory SizedVmo.fromUint8List(Uint8List bytes) {
   return SizedVmo(r.handle, bytes.length)..write(bytes.buffer.asByteData());
 }
 ```
+
+
+
+
+
 
 

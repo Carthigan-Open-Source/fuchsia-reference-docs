@@ -1,12 +1,23 @@
 
+
+
 # close method
 
-    *<Null safety>*
+
+
+
+
+
 
 
 void close
 ()
+
 _inherited_
+
+
+
+
 
 
 ## Implementation
@@ -17,5 +28,10 @@ void close() {
   _handle = null;
 }
 ```
+
+
+
+
+
 
 

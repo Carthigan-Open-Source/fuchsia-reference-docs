@@ -1,11 +1,23 @@
 
+
+
 # WriteFn typedef
 
-    *<Null safety>*
 
 
-int WriteFn
-(Uint8List)
+
+
+
+    *[<Null safety>](https://dart.dev/null-safety)*
+
+
+
+
+    int WriteFn = int Function(Uint8List)
+
+
+
+
 
 
 ## Implementation
@@ -13,4 +25,9 @@ int WriteFn
 ```dart
 typedef WriteFn = int Function(Uint8List);
 ```
+
+
+
+
+
 

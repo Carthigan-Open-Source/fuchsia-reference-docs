@@ -1,11 +1,18 @@
 
+
+
 # IncomingMessage constructor
 
-    *<Null safety>*
+
+
+
 
 
 
 IncomingMessage(dynamic data, List&lt;[HandleInfo](../../zircon/HandleInfo-class.md)> handleInfos)
+
+
+
 
 
 ## Implementation
@@ -13,5 +20,10 @@ IncomingMessage(dynamic data, List&lt;[HandleInfo](../../zircon/HandleInfo-class
 ```dart
 IncomingMessage(data, this.handleInfos) : super(data);
 ```
+
+
+
+
+
 
 

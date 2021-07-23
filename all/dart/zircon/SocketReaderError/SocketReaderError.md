@@ -1,11 +1,18 @@
 
+
+
 # SocketReaderError constructor
 
-    *<Null safety>*
 
 
 
-SocketReaderError(Object error, StackTrace? stacktrace)
+
+
+
+SocketReaderError(Object error, StackTrace stacktrace)
+
+
+
 
 
 ## Implementation
@@ -13,5 +20,10 @@ SocketReaderError(Object error, StackTrace? stacktrace)
 ```dart
 SocketReaderError(this.error, this.stacktrace);
 ```
+
+
+
+
+
 
 

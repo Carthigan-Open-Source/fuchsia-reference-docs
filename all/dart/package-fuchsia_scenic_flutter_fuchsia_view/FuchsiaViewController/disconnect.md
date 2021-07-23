@@ -1,11 +1,21 @@
 
+
+
 # disconnect method
 
-    *<Null safety>*
+
+
+
+    *[<Null safety>](https://dart.dev/null-safety)*
+
+
 
 
 Future&lt;void> disconnect
 ()
+
+
+
 
 
 <p>Disconnects the view from the <code>ViewHolderToken</code>.</p>
@@ -13,6 +23,8 @@ Future&lt;void> disconnect
 disconnect, without exiting the underlying component is rare. Most views
 are closed by first exiting their component, in which case the callback
 <code>onViewDisconnect</code> is invoked.  This MUST NOT be called directly.</p>
+
+
 
 ## Implementation
 
@@ -23,5 +35,10 @@ Future<void> disconnect() async {
   onViewDisconnected?.call(this);
 }
 ```
+
+
+
+
+
 
 

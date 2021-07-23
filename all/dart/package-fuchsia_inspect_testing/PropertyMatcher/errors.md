@@ -1,14 +1,25 @@
 
+
+
 # errors property
 
-    *<Null safety>*
+
+
+
+    *[<Null safety>](https://dart.dev/null-safety)*
+
+
 
 
 List&lt;String> errors
   
 
 
+
+
 <p>Gets the list of errors.</p>
+
+
 
 ## Implementation
 
@@ -16,5 +27,11 @@ List&lt;String> errors
 @override
 List<String> get errors => _parent._errors;
 ```
+
+
+
+
+
+
 
 

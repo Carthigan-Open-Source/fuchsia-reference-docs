@@ -1,11 +1,18 @@
 
+
+
 # ChannelReaderError constructor
 
-    *<Null safety>*
 
 
 
-ChannelReaderError(Object error, StackTrace? stacktrace)
+
+
+
+ChannelReaderError(Object error, StackTrace stacktrace)
+
+
+
 
 
 ## Implementation
@@ -13,5 +20,10 @@ ChannelReaderError(Object error, StackTrace? stacktrace)
 ```dart
 ChannelReaderError(this.error, this.stacktrace);
 ```
+
+
+
+
+
 
 

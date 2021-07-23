@@ -1,11 +1,22 @@
 
+
+
 # close method
 
-    *<Null safety>*
+
+
+
+
+
 
 
 void close
 ()
+
+
+
+
+
 
 
 
@@ -21,5 +32,10 @@ void close() {
   _channel = null;
 }
 ```
+
+
+
+
+
 
 

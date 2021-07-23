@@ -1,14 +1,26 @@
 
+
+
 # publicDir method
 
-    *<Null safety>*
+
+
+
+    *[<Null safety>](https://dart.dev/null-safety)*
+
+
 
 
 [PseudoDir](../../package-fuchsia_vfs_vfs/PseudoDir-class.md) publicDir
 ()
 
 
+
+
+
 <p>return public directory which usually contains all published services.</p>
+
+
 
 ## Implementation
 
@@ -18,5 +30,10 @@ vfs.PseudoDir publicDir() {
   return _public;
 }
 ```
+
+
+
+
+
 
 

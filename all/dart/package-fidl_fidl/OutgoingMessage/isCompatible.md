@@ -1,12 +1,23 @@
 
+
+
 # isCompatible method
 
-    *<Null safety>*
+
+
+
+
+
 
 
 bool isCompatible
 ()
+
 _inherited_
+
+
+
+
 
 
 ## Implementation
@@ -14,5 +25,10 @@ _inherited_
 ```dart
 bool isCompatible() => magic == kMagicNumberInitial;
 ```
+
+
+
+
+
 
 

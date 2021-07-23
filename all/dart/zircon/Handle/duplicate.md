@@ -1,11 +1,22 @@
 
+
+
 # duplicate method
 
-    *<Null safety>*
+
+
+
+
+
 
 
 [Handle](../../zircon/Handle-class.md) duplicate
 (int rights)
+
+
+
+
+
 
 
 
@@ -17,5 +28,10 @@ Handle duplicate(int rights) {
       'Handle.duplicate() is not implemented on this platform.');
 }
 ```
+
+
+
+
+
 
 

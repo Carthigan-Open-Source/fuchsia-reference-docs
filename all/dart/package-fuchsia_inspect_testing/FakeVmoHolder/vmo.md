@@ -1,14 +1,25 @@
 
+
+
 # vmo property
 
-    *<Null safety>*
+
+
+
+    *[<Null safety>](https://dart.dev/null-safety)*
+
+
 
 
 [Vmo](../../zircon/Vmo-class.md) vmo
   
 
 
+
+
 <p>The raw VMO</p>
+
+
 
 ## Implementation
 
@@ -16,5 +27,11 @@
 @override
 Vmo get vmo => Vmo(null);
 ```
+
+
+
+
+
+
 
 

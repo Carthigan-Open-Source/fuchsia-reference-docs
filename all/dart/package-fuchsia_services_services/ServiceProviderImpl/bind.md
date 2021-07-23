@@ -1,14 +1,26 @@
 
+
+
 # bind method
 
-    *<Null safety>*
+
+
+
+    *[<Null safety>](https://dart.dev/null-safety)*
+
+
 
 
 void bind
 ([InterfaceRequest](../../package-fidl_fidl/InterfaceRequest-class.md) interfaceRequest)
 
 
+
+
+
 <p>Binds this object to the <code>interfaceRequest</code>.</p>
+
+
 
 ## Implementation
 
@@ -17,5 +29,10 @@ void bind(InterfaceRequest<fidl.ServiceProvider> interfaceRequest) {
   _binding.bind(this, interfaceRequest);
 }
 ```
+
+
+
+
+
 
 

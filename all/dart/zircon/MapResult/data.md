@@ -1,11 +1,21 @@
 
+
+
 # data property
 
-    *<Null safety>*
+
+
+
+
+
 
 
 Uint8List data
   
+
+
+
+
 
 
 
@@ -14,5 +24,11 @@ Uint8List data
 ```dart
 Uint8List get data => _data!;
 ```
+
+
+
+
+
+
 
 

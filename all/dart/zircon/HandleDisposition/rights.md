@@ -1,11 +1,21 @@
 
+
+
 # rights property
 
-    *<Null safety>*
+
+
+
+
+
 
 
 int rights
   
+
+
+
+
 
 
 
@@ -14,5 +24,11 @@ int rights
 ```dart
 int get rights => -1;
 ```
+
+
+
+
+
+
 
 

@@ -1,11 +1,23 @@
 
+
+
 # hostViewRef method
 
-    *<Null safety>*
+
+
+
+    *[<Null safety>](https://dart.dev/null-safety)*
+
+
 
 
 dynamic hostViewRef
 ()
+
+
+
+
+
 
 
 
@@ -16,5 +28,10 @@ static ViewRef hostViewRef() => ViewRef(
     reference: EventPair((_raw ??= MxStartupInfo.takeViewRef())
         .duplicate(ZX.RIGHT_SAME_RIGHTS)));
 ```
+
+
+
+
+
 
 

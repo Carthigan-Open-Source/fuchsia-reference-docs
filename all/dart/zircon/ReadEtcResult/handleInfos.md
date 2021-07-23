@@ -1,11 +1,21 @@
 
+
+
 # handleInfos property
 
-    *<Null safety>*
+
+
+
+
+
 
 
 List&lt;[HandleInfo](../../zircon/HandleInfo-class.md)> handleInfos
   
+
+
+
+
 
 
 
@@ -14,5 +24,11 @@ List&lt;[HandleInfo](../../zircon/HandleInfo-class.md)> handleInfos
 ```dart
 List<HandleInfo> get handleInfos => _handleInfos!;
 ```
+
+
+
+
+
+
 
 

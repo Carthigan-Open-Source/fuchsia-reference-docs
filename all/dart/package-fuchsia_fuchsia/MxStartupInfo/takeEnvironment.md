@@ -1,11 +1,22 @@
 
+
+
 # takeEnvironment method
 
-    *<Null safety>*
+
+
+
+
+
 
 
 [Handle](../../zircon/Handle-class.md) takeEnvironment
 ()
+
+
+
+
+
 
 
 
@@ -14,5 +25,10 @@
 ```dart
 static Handle takeEnvironment() => Handle.invalid();
 ```
+
+
+
+
+
 
 

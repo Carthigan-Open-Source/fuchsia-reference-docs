@@ -1,15 +1,27 @@
 
+
+
 # inodeNumber method
 
-    *<Null safety>*
+
+
+
+    *[<Null safety>](https://dart.dev/null-safety)*
+
+
 
 - @override
 
 int inodeNumber
 ()
+
 _override_
 
+
+
 <p>Inode number as defined in io.fidl.</p>
+
+
 
 ## Implementation
 
@@ -19,5 +31,10 @@ int inodeNumber() {
   return inoUnknown;
 }
 ```
+
+
+
+
+
 
 

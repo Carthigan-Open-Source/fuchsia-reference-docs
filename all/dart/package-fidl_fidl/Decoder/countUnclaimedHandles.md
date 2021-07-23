@@ -1,11 +1,22 @@
 
+
+
 # countUnclaimedHandles method
 
-    *<Null safety>*
+
+
+
+
+
 
 
 int countUnclaimedHandles
 ()
+
+
+
+
+
 
 
 
@@ -16,5 +27,10 @@ int countUnclaimedHandles() {
   return handleInfos.length - _nextHandle;
 }
 ```
+
+
+
+
+
 
 

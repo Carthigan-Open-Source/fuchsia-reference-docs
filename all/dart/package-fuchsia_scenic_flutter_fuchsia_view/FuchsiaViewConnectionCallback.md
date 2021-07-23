@@ -1,13 +1,25 @@
 
+
+
 # FuchsiaViewConnectionCallback typedef
 
-    *<Null safety>*
 
 
-void FuchsiaViewConnectionCallback
-([FuchsiaViewController](../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController-class.md) connection)
+
+
+
+    *[<Null safety>](https://dart.dev/null-safety)*
+
+
+
+
+    void FuchsiaViewConnectionCallback = void Function([FuchsiaViewController](../package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewController-class.md) connection)
+
+
 
 <p>Defines a callback to receive view connected and disconnected event.</p>
+
+
 
 ## Implementation
 
@@ -15,4 +27,9 @@ void FuchsiaViewConnectionCallback
 typedef FuchsiaViewConnectionCallback = void Function(
     FuchsiaViewController connection);
 ```
+
+
+
+
+
 

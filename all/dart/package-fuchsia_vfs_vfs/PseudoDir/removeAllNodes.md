@@ -1,14 +1,26 @@
 
+
+
 # removeAllNodes method
 
-    *<Null safety>*
+
+
+
+    *[<Null safety>](https://dart.dev/null-safety)*
+
+
 
 
 void removeAllNodes
 ()
 
 
+
+
+
 <p>Removes all directory entries.</p>
+
+
 
 ## Implementation
 
@@ -18,5 +30,10 @@ void removeAllNodes() {
   _treeEntries.clear();
 }
 ```
+
+
+
+
+
 
 

@@ -1,13 +1,21 @@
 
+
+
 # FakeVmoHolder.fromVmo constructor
 
-    *<Null safety>*
 
 
 
-FakeVmoHolder.fromVmo([Vmo](../../zircon/Vmo-class.md) vmo, {int retries: 1024})
+    *[<Null safety>](https://dart.dev/null-safety)*
+
+
+
+FakeVmoHolder.fromVmo([Vmo](../../zircon/Vmo-class.md) vmo, {int retries = 1024})
+
 
 <p>Snapshots and loads a real VMO in this holder.</p>
+
+
 
 ## Implementation
 
@@ -50,5 +58,10 @@ factory FakeVmoHolder.fromVmo(Vmo vmo, {int retries = 1024}) {
   throw AssertionError('Failed to load a real VMO in this holder');
 }
 ```
+
+
+
+
+
 
 

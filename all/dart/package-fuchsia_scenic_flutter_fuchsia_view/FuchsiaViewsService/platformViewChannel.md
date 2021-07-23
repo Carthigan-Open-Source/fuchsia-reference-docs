@@ -1,14 +1,25 @@
 
+
+
 # platformViewChannel property
 
-    *<Null safety>*
+
+
+
+    *[<Null safety>](https://dart.dev/null-safety)*
+
+
 
 
 dynamic platformViewChannel
   
-_@internal_
+
+
+
 
 <p>The <code>MethodChannel</code> used to communicate with Flutter Embedder.</p>
+
+
 
 ## Implementation
 
@@ -16,5 +27,11 @@ _@internal_
 @internal
 MethodChannel get platformViewChannel => _platformViewChannel;
 ```
+
+
+
+
+
+
 
 

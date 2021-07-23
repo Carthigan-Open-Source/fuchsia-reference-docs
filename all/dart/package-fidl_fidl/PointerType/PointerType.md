@@ -1,17 +1,30 @@
 
+
+
 # PointerType&lt;T> constructor
 
-    *<Null safety>*
+
+
+
 
 
 const
-PointerType&lt;T>({required [FidlType](../../package-fidl_fidl/FidlType-class.md)&lt;dynamic, Iterable> element})
+PointerType&lt;T>({dynamic element})
+
+
+
 
 
 ## Implementation
 
 ```dart
-const PointerType({required this.element}) : super(inlineSize: 8);
+const PointerType({required this.element})
+    : super(inlineSizeV1: 8, inlineSizeV2: 8);
 ```
+
+
+
+
+
 
 

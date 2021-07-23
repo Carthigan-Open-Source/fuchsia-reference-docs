@@ -1,11 +1,21 @@
 
+
+
 # $ordinal property
 
-    *<Null safety>*
+
+
+
+
+
 
 
 int $ordinal
   
+
+
+
+
 
 
 
@@ -14,5 +24,11 @@ int $ordinal
 ```dart
 int get $ordinal;
 ```
+
+
+
+
+
+
 
 

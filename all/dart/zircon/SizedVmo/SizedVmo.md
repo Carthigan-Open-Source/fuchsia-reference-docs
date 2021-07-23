@@ -1,11 +1,18 @@
 
+
+
 # SizedVmo constructor
 
-    *<Null safety>*
 
 
 
-SizedVmo([Handle](../../zircon/Handle-class.md)? handle, int? _size)
+
+
+
+SizedVmo([Handle](../../zircon/Handle-class.md) handle, int _size)
+
+
+
 
 
 ## Implementation
@@ -13,5 +20,10 @@ SizedVmo([Handle](../../zircon/Handle-class.md)? handle, int? _size)
 ```dart
 SizedVmo(Handle? handle, this._size) : super(handle);
 ```
+
+
+
+
+
 
 

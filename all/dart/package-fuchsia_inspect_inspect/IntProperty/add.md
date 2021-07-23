@@ -1,14 +1,26 @@
 
+
+
 # add method
 
-    *<Null safety>*
+
+
+
+    *[<Null safety>](https://dart.dev/null-safety)*
+
+
 
 
 void add
 (int delta)
+
 _inherited_
 
+
+
 <p>Adds <code>delta</code> to the value of this metric.</p>
+
+
 
 ## Implementation
 
@@ -17,5 +29,10 @@ void add(T delta) {
   _writer?.addMetric(index, delta);
 }
 ```
+
+
+
+
+
 
 

@@ -1,13 +1,21 @@
 
+
+
 # Module constructor
 
-    *<Null safety>*
+
+
+
+    *[<Null safety>](https://dart.dev/null-safety)*
 
 
 
 Module()
 
+
 <p>returns a shared instance of this.</p>
+
+
 
 ## Implementation
 
@@ -16,5 +24,10 @@ factory Module() {
   return _module ??= ModuleImpl();
 }
 ```
+
+
+
+
+
 
 

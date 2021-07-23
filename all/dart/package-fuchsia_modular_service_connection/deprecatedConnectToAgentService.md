@@ -1,17 +1,30 @@
 
+
+
 # deprecatedConnectToAgentService&lt;T> function
 
-    *<Null safety>*
+
+
+
+
+
+    *[<Null safety>](https://dart.dev/null-safety)*
+
+
 
 
 void deprecatedConnectToAgentService
 &lt;T>(String? agentUrl, [AsyncProxy](../package-fidl_fidl/AsyncProxy-class.md)&lt;T>? serviceProxy, {dynamic componentContextProxy})
+
+
 
 <p>Connect to the service specified by <code>serviceProxy</code> and implemented by the
 agent with <code>agentUrl</code>. Optionally, provide a <code>componentContextProxy</code> which
 will be used to connect to the agent. If <code>agentUrl</code> is null then the framework
 will attempt to automatically resolve an appropriate agent for the service.</p>
 <p>The agent will be launched if it's not already running.</p>
+
+
 
 ## Implementation
 
@@ -59,5 +72,10 @@ void deprecatedConnectToAgentService<T>(
   });
 }
 ```
+
+
+
+
+
 
 

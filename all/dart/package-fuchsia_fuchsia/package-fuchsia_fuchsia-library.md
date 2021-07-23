@@ -1,14 +1,27 @@
 
+
+
 # fuchsia library
 
-    *<Null safety>*
+
+
+
+
+
+
+
+
+<p>Fakes exported for the fuchsia system.</p>
 
 
 ## Classes
 
 ##### [MxStartupInfo](../package-fuchsia_fuchsia/MxStartupInfo-class.md)
 
+
+
  
+
 
 
 
@@ -19,7 +32,15 @@
 
 ##### [exit](../package-fuchsia_fuchsia/exit.md)(int returnCode) void
 
+
+
    
+
+
+
+
+
+
 
 
 

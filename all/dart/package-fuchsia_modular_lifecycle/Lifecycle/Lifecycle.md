@@ -1,13 +1,21 @@
 
+
+
 # Lifecycle constructor
 
-    *<Null safety>*
+
+
+
+    *[<Null safety>](https://dart.dev/null-safety)*
 
 
 
 Lifecycle()
 
+
 <p>Obtains an instance of the shared <a href="../../package-fuchsia_modular_lifecycle/Lifecycle-class.md">Lifecycle</a> instance.</p>
+
+
 
 ## Implementation
 
@@ -21,5 +29,10 @@ factory Lifecycle() {
   return _singleton!;
 }
 ```
+
+
+
+
+
 
 

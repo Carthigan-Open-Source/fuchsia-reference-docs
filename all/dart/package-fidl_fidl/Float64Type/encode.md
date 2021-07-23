@@ -1,13 +1,24 @@
 
+
+
 # encode method
 
-    *<Null safety>*
+
+
+
+
+
 
 - @override
 
 void encode
 ([Encoder](../../package-fidl_fidl/Encoder-class.md) encoder, double value, int offset, int depth)
+
 _override_
+
+
+
+
 
 
 ## Implementation
@@ -18,5 +29,10 @@ void encode(Encoder encoder, double value, int offset, int depth) {
   encoder.encodeFloat64(value, offset);
 }
 ```
+
+
+
+
+
 
 

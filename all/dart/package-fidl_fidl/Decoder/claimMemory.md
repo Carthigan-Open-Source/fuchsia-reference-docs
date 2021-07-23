@@ -1,11 +1,22 @@
 
+
+
 # claimMemory method
 
-    *<Null safety>*
+
+
+
+
+
 
 
 int claimMemory
 (int size, int nextOutOfLineDepth)
+
+
+
+
+
 
 
 
@@ -25,5 +36,10 @@ int claimMemory(int size, int nextOutOfLineDepth) {
   return result;
 }
 ```
+
+
+
+
+
 
 

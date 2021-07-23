@@ -1,8 +1,14 @@
 
+
+
 # stackTrace property
 
-[view source](https://github.com/dart-lang/sdk/blob/1a18fff9ad2ee79095f8b92d76f714cb666a3384/sdk/lib/core/errors.dart#L92)
-    *<Null safety>*
+
+
+
+    *[<Null safety>](https://dart.dev/null-safety)*
+
+
 
 
 StackTrace? stackTrace
@@ -10,10 +16,24 @@ StackTrace? stackTrace
 _inherited_
 
 
+
+<p>The stack trace at the point where this error was first thrown.</p>
+<p>Classes which <em>extend</em> <code>Error</code> will automatically have a stack
+trace filled in the first time they are thrown by a <code>throw</code>
+expression.</p>
+
+
+
 ## Implementation
 
 ```dart
 external StackTrace? get stackTrace;
 ```
+
+
+
+
+
+
 
 

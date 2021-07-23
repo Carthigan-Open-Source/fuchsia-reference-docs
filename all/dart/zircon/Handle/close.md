@@ -1,11 +1,22 @@
 
+
+
 # close method
 
-    *<Null safety>*
+
+
+
+
+
 
 
 int close
 ()
+
+
+
+
+
 
 
 
@@ -16,5 +27,10 @@ int close() {
   return 0;
 }
 ```
+
+
+
+
+
 
 

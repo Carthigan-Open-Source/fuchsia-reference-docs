@@ -1,11 +1,18 @@
 
+
+
 # Vmo constructor
 
-    *<Null safety>*
 
 
 
-Vmo([Handle](../../zircon/Handle-class.md)? handle)
+
+
+
+Vmo([Handle](../../zircon/Handle-class.md) handle)
+
+
+
 
 
 ## Implementation
@@ -13,5 +20,10 @@ Vmo([Handle](../../zircon/Handle-class.md)? handle)
 ```dart
 Vmo(Handle? handle) : super(handle);
 ```
+
+
+
+
+
 
 

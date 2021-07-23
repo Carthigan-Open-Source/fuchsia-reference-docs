@@ -1,11 +1,22 @@
 
+
+
 # BitsFactory&lt;T> typedef
 
-    *<Null safety>*
 
 
-T BitsFactory
-(int value)
+
+
+
+
+
+
+
+    T BitsFactory&lt;{T}> = T Function(int value)
+
+
+
+
 
 
 ## Implementation
@@ -13,4 +24,9 @@ T BitsFactory
 ```dart
 typedef BitsFactory<T> = T Function(int value);
 ```
+
+
+
+
+
 

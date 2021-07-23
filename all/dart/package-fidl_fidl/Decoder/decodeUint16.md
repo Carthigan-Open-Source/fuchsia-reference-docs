@@ -1,11 +1,22 @@
 
+
+
 # decodeUint16 method
 
-    *<Null safety>*
+
+
+
+
+
 
 
 int decodeUint16
 (int offset)
+
+
+
+
+
 
 
 
@@ -14,5 +25,10 @@ int decodeUint16
 ```dart
 int decodeUint16(int offset) => data.getUint16(offset, Endian.little);
 ```
+
+
+
+
+
 
 

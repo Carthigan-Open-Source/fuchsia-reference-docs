@@ -1,11 +1,21 @@
 
+
+
 # snapshot method
 
-    *<Null safety>*
+
+
+
+    *[<Null safety>](https://dart.dev/null-safety)*
+
+
 
 
 Future&lt;List&lt;[DiagnosticsData](../../package-fuchsia_inspect_reader/DiagnosticsData-class.md)&lt;METADATA>>> snapshot
-({bool acceptSnapshot(List&lt;[DiagnosticsData](../../package-fuchsia_inspect_reader/DiagnosticsData-class.md)&lt;METADATA>> snapshot), Duration attemptDelay: const Duration(milliseconds: 100), int? maxAttempts: 200})
+({bool acceptSnapshot(List&lt;[DiagnosticsData](../../package-fuchsia_inspect_reader/DiagnosticsData-class.md)&lt;METADATA>> snapshot)?, Duration attemptDelay = const Duration(milliseconds: 100), int? maxAttempts = 200})
+
+
+
 
 
 <p>Obtain a snapshot of the current inspect data as constrained by
@@ -16,6 +26,8 @@ parsed by <code>jsonDecode</code>.</p>
 <code>acceptSnapshot</code> returns true.  If <code>maxAttempts</code> is not null, at most
 <code>maxAttempts</code> are made to obtain a snapshot.  <code>delay</code> controls the delay
 between snapshot attempts.</p>
+
+
 
 ## Implementation
 
@@ -36,5 +48,10 @@ Future<List<DiagnosticsData<METADATA>>> snapshot(
   throw Exception('snapshot failed');
 }
 ```
+
+
+
+
+
 
 

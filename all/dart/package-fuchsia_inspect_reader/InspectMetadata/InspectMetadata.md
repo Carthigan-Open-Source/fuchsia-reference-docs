@@ -1,11 +1,19 @@
 
+
+
 # InspectMetadata constructor
 
-    *<Null safety>*
+
+
+
+    *[<Null safety>](https://dart.dev/null-safety)*
 
 
 
 InspectMetadata({required List&lt;String> errors, required String filename, required String componentUrl, required int timeStamp})
+
+
+
 
 
 ## Implementation
@@ -18,5 +26,10 @@ InspectMetadata({
   required this.timeStamp,
 });
 ```
+
+
+
+
+
 
 

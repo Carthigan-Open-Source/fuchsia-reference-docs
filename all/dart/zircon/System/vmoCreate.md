@@ -1,11 +1,22 @@
 
+
+
 # vmoCreate method
 
-    *<Null safety>*
+
+
+
+
+
 
 
 [HandleResult](../../zircon/HandleResult-class.md) vmoCreate
 (int size, [int options = 0])
+
+
+
+
+
 
 
 
@@ -17,5 +28,10 @@ static HandleResult vmoCreate(int size, [int options = 0]) {
       'System.vmoCreate() is not implemented on this platform.');
 }
 ```
+
+
+
+
+
 
 

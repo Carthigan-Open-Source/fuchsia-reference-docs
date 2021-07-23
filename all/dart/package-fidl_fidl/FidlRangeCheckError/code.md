@@ -1,12 +1,22 @@
 
+
+
 # code property
 
-    *<Null safety>*
+
+
+
+
+
 
 
 [FidlErrorCode](../../package-fidl_fidl/FidlErrorCode-class.md) code
   
 _override_
+
+
+
+
 
 
 ## Implementation
@@ -15,5 +25,11 @@ _override_
 @override
 FidlErrorCode get code => FidlErrorCode.fidlIntOutOfRange;
 ```
+
+
+
+
+
+
 
 

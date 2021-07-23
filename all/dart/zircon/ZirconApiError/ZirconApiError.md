@@ -1,11 +1,18 @@
 
+
+
 # ZirconApiError constructor
 
-    *<Null safety>*
+
+
+
 
 
 
 ZirconApiError(String message)
+
+
+
 
 
 ## Implementation
@@ -13,5 +20,10 @@ ZirconApiError(String message)
 ```dart
 ZirconApiError(this.message) : super();
 ```
+
+
+
+
+
 
 

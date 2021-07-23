@@ -1,11 +1,21 @@
 
+
+
 # type method
 
-    *<Null safety>*
+
+
+
+    *[<Null safety>](https://dart.dev/null-safety)*
+
+
 
 
 int type
 ()
+
+
+
 
 
 <p>Should be one of</p>
@@ -17,10 +27,17 @@ direntTypeSocket
 direntTypeService</p>
 <p>These are defined in io.fidl.</p>
 
+
+
 ## Implementation
 
 ```dart
 int type();
 ```
+
+
+
+
+
 
 

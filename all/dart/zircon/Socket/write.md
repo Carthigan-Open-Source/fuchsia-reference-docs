@@ -1,11 +1,22 @@
 
+
+
 # write method
 
-    *<Null safety>*
+
+
+
+
+
 
 
 [WriteResult](../../zircon/WriteResult-class.md) write
 (ByteData data, [int options = 0])
+
+
+
+
+
 
 
 
@@ -20,5 +31,10 @@ WriteResult write(ByteData data, [int options = 0]) {
   return System.socketWrite(handle!, data, options);
 }
 ```
+
+
+
+
+
 
 

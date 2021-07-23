@@ -1,11 +1,22 @@
 
+
+
 # channelQueryAndReadEtc method
 
-    *<Null safety>*
+
+
+
+
+
 
 
 [ReadEtcResult](../../zircon/ReadEtcResult-class.md) channelQueryAndReadEtc
 ([Handle](../../zircon/Handle-class.md) channel)
+
+
+
+
+
 
 
 
@@ -17,5 +28,10 @@ static ReadEtcResult channelQueryAndReadEtc(Handle channel) {
       'System.channelQueryAndReadEtc() is not implemented on this platform.');
 }
 ```
+
+
+
+
+
 
 

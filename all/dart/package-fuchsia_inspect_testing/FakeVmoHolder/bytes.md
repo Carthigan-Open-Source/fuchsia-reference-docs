@@ -1,20 +1,35 @@
 
+
+
 # bytes property
 
-    *<Null safety>*
+
+
+
+    *[<Null safety>](https://dart.dev/null-safety)*
+
 
 ByteData bytes
   
 _final_
 
+
+
 <p>The memory contents of this "VMO".</p>
+
+
 
 ## Implementation
 
 ```dart
-final ByteData bytes
+final ByteData bytes;
 
 
 ```
+
+
+
+
+
 
 

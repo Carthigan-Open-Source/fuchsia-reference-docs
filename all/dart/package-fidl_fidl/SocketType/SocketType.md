@@ -1,11 +1,18 @@
 
+
+
 # SocketType constructor
 
-    *<Null safety>*
+
+
+
 
 
 const
-SocketType({required dynamic objectType, required dynamic rights})
+SocketType({dynamic objectType, dynamic rights})
+
+
+
 
 
 ## Implementation
@@ -14,5 +21,10 @@ SocketType({required dynamic objectType, required dynamic rights})
 const SocketType({required objectType, required rights})
     : super(objectType: objectType, rights: rights);
 ```
+
+
+
+
+
 
 

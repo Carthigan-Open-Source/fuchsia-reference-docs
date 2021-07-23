@@ -1,19 +1,34 @@
 
+
+
 # version property
 
-    *<Null safety>*
+
+
+
+    *[<Null safety>](https://dart.dev/null-safety)*
+
 
 int version
   
 _final_
 
 
+
+
+
+
 ## Implementation
 
 ```dart
-final int version
+final int version;
 
 
 ```
+
+
+
+
+
 
 

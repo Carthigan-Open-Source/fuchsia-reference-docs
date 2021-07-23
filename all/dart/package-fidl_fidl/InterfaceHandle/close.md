@@ -1,14 +1,25 @@
 
+
+
 # close method
 
-    *<Null safety>*
+
+
+
+
+
 
 
 void close
 ()
 
 
+
+
+
 <p>Closes the underlying channel.</p>
+
+
 
 ## Implementation
 
@@ -18,5 +29,10 @@ void close() {
   _channel = null;
 }
 ```
+
+
+
+
+
 
 

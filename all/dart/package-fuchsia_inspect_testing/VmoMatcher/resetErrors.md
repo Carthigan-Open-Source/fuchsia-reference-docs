@@ -1,7 +1,14 @@
 
+
+
 # resetErrors method
 
-    *<Null safety>*
+
+
+
+    *[<Null safety>](https://dart.dev/null-safety)*
+
+
 
 - @override
 
@@ -9,7 +16,12 @@ void resetErrors
 ()
 
 
+
+
+
 <p>Resets the recorded errors from this VmoMatcher.</p>
+
+
 
 ## Implementation
 
@@ -19,5 +31,10 @@ void resetErrors() {
   _errors = [];
 }
 ```
+
+
+
+
+
 
 

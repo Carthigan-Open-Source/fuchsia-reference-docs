@@ -1,11 +1,21 @@
 
+
+
 # socket property
 
-    *<Null safety>*
 
 
-[Socket](../../zircon/Socket-class.md)? socket
+
+
+
+
+
+[Socket](../../zircon/Socket-class.md) socket
   
+
+
+
+
 
 
 
@@ -14,5 +24,11 @@
 ```dart
 Socket? get socket => _socket;
 ```
+
+
+
+
+
+
 
 

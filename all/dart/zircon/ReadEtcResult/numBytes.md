@@ -1,11 +1,21 @@
 
+
+
 # numBytes property
 
-    *<Null safety>*
+
+
+
+
+
 
 
 int numBytes
   
+
+
+
+
 
 
 
@@ -14,5 +24,11 @@ int numBytes
 ```dart
 int get numBytes => _numBytes!;
 ```
+
+
+
+
+
+
 
 

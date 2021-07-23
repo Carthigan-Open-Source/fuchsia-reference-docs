@@ -1,17 +1,29 @@
 
+
+
 # Uint64Type constructor
 
-    *<Null safety>*
+
+
+
 
 
 const
 Uint64Type()
 
 
+
+
+
 ## Implementation
 
 ```dart
-const Uint64Type() : super(inlineSize: 8);
+const Uint64Type() : super(inlineSizeV1: 8, inlineSizeV2: 8);
 ```
+
+
+
+
+
 
 

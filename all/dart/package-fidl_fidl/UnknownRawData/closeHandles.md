@@ -1,14 +1,25 @@
 
+
+
 # closeHandles method
 
-    *<Null safety>*
+
+
+
+
+
 
 
 void closeHandles
 ()
 
 
+
+
+
 <p>Attempts to close all stored handles, ignoring any errors.</p>
+
+
 
 ## Implementation
 
@@ -24,5 +35,10 @@ void closeHandles() {
   }
 }
 ```
+
+
+
+
+
 
 
