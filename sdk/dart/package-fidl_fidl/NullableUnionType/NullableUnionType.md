@@ -1,11 +1,18 @@
 
+
+
 # NullableUnionType&lt;T extends XUnion> constructor
 
-    *<Null safety>*
+
+
+
 
 
 const
-NullableUnionType&lt;T extends XUnion>({required Map&lt;int, [FidlType](../../package-fidl_fidl/FidlType-class.md)&lt;dynamic, Iterable>> members, required [XUnionFactory](../../package-fidl_fidl/XUnionFactory.md)&lt;T> ctor, required bool flexible, required bool resource})
+NullableUnionType&lt;T extends XUnion>({dynamic members, dynamic ctor, dynamic flexible, dynamic resource})
+
+
+
 
 
 ## Implementation
@@ -16,7 +23,12 @@ const NullableUnionType(
     required this.ctor,
     required this.flexible,
     required this.resource})
-    : super(inlineSize: 24);
+    : super(inlineSizeV1: 24, inlineSizeV2: 16);
 ```
+
+
+
+
+
 
 

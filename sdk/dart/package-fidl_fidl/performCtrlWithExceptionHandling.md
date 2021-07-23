@@ -1,13 +1,25 @@
 
+
+
 # performCtrlWithExceptionHandling function
 
-    *<Null safety>*
+
+
+
+
+
+
+
 
 
 void performCtrlWithExceptionHandling
 (String name, dynamic ctrl, void work(), String type)
 
+
+
 <p>Wraps work with common try/catch behaviour and timeline events.</p>
+
+
 
 ## Implementation
 
@@ -25,5 +37,10 @@ void performCtrlWithExceptionHandling(
   }
 }
 ```
+
+
+
+
+
 
 

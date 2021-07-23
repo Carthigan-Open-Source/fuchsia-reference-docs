@@ -1,11 +1,22 @@
 
+
+
 # countHandles method
 
-    *<Null safety>*
+
+
+
+
+
 
 
 int countHandles
 ()
+
+
+
+
+
 
 
 
@@ -16,5 +27,10 @@ int countHandles() {
   return _handleDispositions.length;
 }
 ```
+
+
+
+
+
 
 

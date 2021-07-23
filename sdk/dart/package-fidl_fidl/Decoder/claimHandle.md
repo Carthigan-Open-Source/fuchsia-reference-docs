@@ -1,11 +1,22 @@
 
+
+
 # claimHandle method
 
-    *<Null safety>*
+
+
+
+
+
 
 
 [HandleInfo](../../zircon/HandleInfo-class.md) claimHandle
 ()
+
+
+
+
+
 
 
 
@@ -20,5 +31,10 @@ HandleInfo claimHandle() {
   return handleInfos[_nextHandle++];
 }
 ```
+
+
+
+
+
 
 

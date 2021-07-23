@@ -1,11 +1,22 @@
 
+
+
 # SocketReaderReadableHandler typedef
 
-    *<Null safety>*
 
 
-void SocketReaderReadableHandler
-()
+
+
+
+
+
+
+
+    void SocketReaderReadableHandler = void Function()
+
+
+
+
 
 
 ## Implementation
@@ -13,4 +24,9 @@ void SocketReaderReadableHandler
 ```dart
 typedef SocketReaderReadableHandler = void Function();
 ```
+
+
+
+
+
 

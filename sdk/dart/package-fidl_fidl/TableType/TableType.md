@@ -1,11 +1,18 @@
 
+
+
 # TableType&lt;T extends Table> constructor
 
-    *<Null safety>*
+
+
+
 
 
 const
-TableType&lt;T extends Table>({required int inlineSize, required List&lt;[FidlType](../../package-fidl_fidl/FidlType-class.md)&lt;dynamic, Iterable>?> members, required [TableFactory](../../package-fidl_fidl/TableFactory.md)&lt;T> ctor, required bool resource})
+TableType&lt;T extends Table>({required int inlineSize, dynamic members, dynamic ctor, dynamic resource})
+
+
+
 
 
 ## Implementation
@@ -16,7 +23,12 @@ const TableType({
   required this.members,
   required this.ctor,
   required this.resource,
-}) : super(inlineSize: inlineSize);
+}) : super(inlineSizeV1: inlineSize, inlineSizeV2: inlineSize);
 ```
+
+
+
+
+
 
 

@@ -1,11 +1,22 @@
 
+
+
 # EnumFactory&lt;T> typedef
 
-    *<Null safety>*
 
 
-T EnumFactory
-(int value)
+
+
+
+
+
+
+
+    T EnumFactory&lt;{T}> = T Function(int value)
+
+
+
+
 
 
 ## Implementation
@@ -13,4 +24,9 @@ T EnumFactory
 ```dart
 typedef EnumFactory<T> = T Function(int value);
 ```
+
+
+
+
+
 

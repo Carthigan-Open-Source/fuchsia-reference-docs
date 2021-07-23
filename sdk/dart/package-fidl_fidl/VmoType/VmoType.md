@@ -1,11 +1,18 @@
 
+
+
 # VmoType constructor
 
-    *<Null safety>*
+
+
+
 
 
 const
-VmoType({required dynamic objectType, required dynamic rights})
+VmoType({dynamic objectType, dynamic rights})
+
+
+
 
 
 ## Implementation
@@ -14,5 +21,10 @@ VmoType({required dynamic objectType, required dynamic rights})
 const VmoType({required objectType, required rights})
     : super(objectType: objectType, rights: rights);
 ```
+
+
+
+
+
 
 

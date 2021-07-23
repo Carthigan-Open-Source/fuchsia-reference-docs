@@ -1,11 +1,21 @@
 
+
+
 # stringProperty method
 
-    *<Null safety>*
+
+
+
+    *[<Null safety>](https://dart.dev/null-safety)*
+
+
 
 
 [StringProperty](../../package-fuchsia_inspect_inspect/StringProperty-class.md)? stringProperty
 (String name)
+
+
+
 
 
 <p>Returns a <a href="../../package-fuchsia_inspect_inspect/StringProperty-class.md">StringProperty</a> with <code>name</code> on this node.</p>
@@ -14,6 +24,8 @@ this method returns it.</p>
 <p>Otherwise, it creates a new property initialized to the empty string.</p>
 <p>Throws <a href="../../package-fuchsia_inspect_inspect/InspectStateError-class.md">InspectStateError</a> if a non-deleted property with <code>name</code> already
 exists but it is not a <a href="../../package-fuchsia_inspect_inspect/StringProperty-class.md">StringProperty</a>.</p>
+
+
 
 ## Implementation
 
@@ -32,5 +44,10 @@ StringProperty? stringProperty(String name) {
   return _properties[name] = StringProperty._(name, this, _writer!);
 }
 ```
+
+
+
+
+
 
 

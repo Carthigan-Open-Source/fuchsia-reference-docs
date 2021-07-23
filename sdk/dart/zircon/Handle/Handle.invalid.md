@@ -1,11 +1,18 @@
 
+
+
 # Handle.invalid constructor
 
-    *<Null safety>*
+
+
+
 
 
 
 Handle.invalid()
+
+
+
 
 
 ## Implementation
@@ -13,5 +20,10 @@ Handle.invalid()
 ```dart
 Handle.invalid();
 ```
+
+
+
+
+
 
 

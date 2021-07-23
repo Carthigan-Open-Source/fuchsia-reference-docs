@@ -1,12 +1,23 @@
 
+
+
 # wrap method
 
-    *<Null safety>*
+
+
+
+
+
 
 - @override
 
 [Socket](../../zircon/Socket-class.md) wrap
 ([Handle](../../zircon/Handle-class.md) handle)
+
+
+
+
+
 
 
 
@@ -16,5 +27,10 @@
 @override
 Socket wrap(Handle handle) => Socket(handle);
 ```
+
+
+
+
+
 
 

@@ -1,11 +1,22 @@
 
+
+
 # StructDecode&lt;T> typedef
 
-    *<Null safety>*
 
 
-T StructDecode
-([Decoder](../package-fidl_fidl/Decoder-class.md) decoder, int offset, int depth)
+
+
+
+
+
+
+
+    T StructDecode&lt;{T}> = T Function([Decoder](../package-fidl_fidl/Decoder-class.md) decoder, int offset, int depth)
+
+
+
+
 
 
 ## Implementation
@@ -13,4 +24,9 @@ T StructDecode
 ```dart
 typedef StructDecode<T> = T Function(Decoder decoder, int offset, int depth);
 ```
+
+
+
+
+
 

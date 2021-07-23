@@ -1,14 +1,26 @@
 
+
+
 # destroyView method
 
-    *<Null safety>*
+
+
+
+    *[<Null safety>](https://dart.dev/null-safety)*
+
+
 
 
 Future&lt;void> destroyView
 (int viewId)
 
 
+
+
+
 <p>Destroys the platform view associated with <code>viewId</code>.</p>
+
+
 
 ## Implementation
 
@@ -20,5 +32,10 @@ Future<void> destroyView(int viewId) async {
   return platformViewChannel.invokeMethod('View.dispose', args);
 }
 ```
+
+
+
+
+
 
 

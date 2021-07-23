@@ -1,11 +1,18 @@
 
+
+
 # StatusType constructor
 
-    *<Null safety>*
+
+
+
 
 
 const
 StatusType()
+
+
+
 
 
 ## Implementation
@@ -13,5 +20,10 @@ StatusType()
 ```dart
 const StatusType();
 ```
+
+
+
+
+
 
 

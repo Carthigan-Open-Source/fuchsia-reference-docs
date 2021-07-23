@@ -1,11 +1,21 @@
 
+
+
 # stream method
 
-    *<Null safety>*
+
+
+
+    *[<Null safety>](https://dart.dev/null-safety)*
+
+
 
 
 Stream&lt;bool> stream
 ()
+
+
+
 
 
 <p>Listen for focus state events on the host viewRef. When listening, users
@@ -14,6 +24,8 @@ The returned stream instance should be cancelled whenever users are done
 listening to prevent memory leaks.</p>
 <p>See //sdk/fidl/fuchsia.ui.views/view_ref_focused.fidl for additional
 documentation on what certain focus state transitions mean.</p>
+
+
 
 ## Implementation
 
@@ -30,5 +42,10 @@ Stream<bool> stream() {
   return controller.stream;
 }
 ```
+
+
+
+
+
 
 

@@ -1,11 +1,19 @@
 
+
+
 # DiagnosticsData&lt;METADATA> constructor
 
-    *<Null safety>*
+
+
+
+    *[<Null safety>](https://dart.dev/null-safety)*
 
 
 
 DiagnosticsData&lt;METADATA>({required dynamic dataType, required METADATA metadata, required String moniker, required Map&lt;String, dynamic> payload, required int version})
+
+
+
 
 
 ## Implementation
@@ -19,5 +27,10 @@ DiagnosticsData({
   required this.version,
 });
 ```
+
+
+
+
+
 
 

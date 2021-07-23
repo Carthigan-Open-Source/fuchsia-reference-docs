@@ -1,19 +1,34 @@
 
+
+
 # moniker property
 
-    *<Null safety>*
+
+
+
+    *[<Null safety>](https://dart.dev/null-safety)*
+
 
 String moniker
   
 _final_
 
 
+
+
+
+
 ## Implementation
 
 ```dart
-final String moniker
+final String moniker;
 
 
 ```
+
+
+
+
+
 
 

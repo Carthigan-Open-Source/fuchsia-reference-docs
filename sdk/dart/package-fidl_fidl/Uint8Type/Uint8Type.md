@@ -1,17 +1,29 @@
 
+
+
 # Uint8Type constructor
 
-    *<Null safety>*
+
+
+
 
 
 const
 Uint8Type()
 
 
+
+
+
 ## Implementation
 
 ```dart
-const Uint8Type() : super(inlineSize: 1);
+const Uint8Type() : super(inlineSizeV1: 1, inlineSizeV2: 1);
 ```
+
+
+
+
+
 
 

@@ -1,11 +1,21 @@
 
+
+
 # $fields property
 
-    *<Null safety>*
+
+
+
+
+
 
 
 Map&lt;int, dynamic> $fields
   
+
+
+
+
 
 
 
@@ -14,5 +24,11 @@ Map&lt;int, dynamic> $fields
 ```dart
 Map<int, dynamic> get $fields;
 ```
+
+
+
+
+
+
 
 

@@ -1,7 +1,14 @@
 
+
+
 # connectToService method
 
-    *<Null safety>*
+
+
+
+    *[<Null safety>](https://dart.dev/null-safety)*
+
+
 
 - @override
 
@@ -9,7 +16,12 @@ Future&lt;void> connectToService
 (String serviceName, [Channel](../../zircon/Channel-class.md)? channel)
 
 
+
+
+
 <p>See <code>fidl.ServiceProvider#connectToService</code>.</p>
+
+
 
 ## Implementation
 
@@ -24,5 +36,10 @@ Future<void> connectToService(String serviceName, Channel? channel) async {
   }
 }
 ```
+
+
+
+
+
 
 

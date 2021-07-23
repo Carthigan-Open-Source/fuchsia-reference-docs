@@ -1,19 +1,34 @@
 
+
+
 # dataType property
 
-    *<Null safety>*
+
+
+
+    *[<Null safety>](https://dart.dev/null-safety)*
+
 
 dynamic dataType
   
 _final_
 
 
+
+
+
+
 ## Implementation
 
 ```dart
-final DataType dataType
+final DataType dataType;
 
 
 ```
+
+
+
+
+
 
 

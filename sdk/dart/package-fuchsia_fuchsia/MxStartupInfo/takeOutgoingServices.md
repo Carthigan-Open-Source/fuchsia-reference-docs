@@ -1,11 +1,22 @@
 
+
+
 # takeOutgoingServices method
 
-    *<Null safety>*
+
+
+
+
+
 
 
 [Handle](../../zircon/Handle-class.md) takeOutgoingServices
 ()
+
+
+
+
+
 
 
 
@@ -14,5 +25,10 @@
 ```dart
 static Handle takeOutgoingServices() => Handle.invalid();
 ```
+
+
+
+
+
 
 

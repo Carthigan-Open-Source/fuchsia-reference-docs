@@ -1,11 +1,22 @@
 
+
+
 # validateEncoded method
 
-    *<Null safety>*
+
+
+
+
+
 
 
 void validateEncoded
 (int encoded)
+
+
+
+
+
 
 
 
@@ -18,5 +29,10 @@ void validateEncoded(int encoded) {
   }
 }
 ```
+
+
+
+
+
 
 

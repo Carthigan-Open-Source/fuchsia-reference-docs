@@ -1,11 +1,22 @@
 
+
+
 # encodeMessageHeader method
 
-    *<Null safety>*
+
+
+
+
+
 
 
 void encodeMessageHeader
 (int ordinal, int txid)
+
+
+
+
+
 
 
 
@@ -15,12 +26,17 @@ void encodeMessageHeader
 void encodeMessageHeader(int ordinal, int txid) {
   alloc(kMessageHeaderSize, 0);
   encodeUint32(txid, kMessageTxidOffset);
-  encodeUint8(_kUnionAsXUnionFlag, kMessageFlagOffset);
+  encodeUint8(0, kMessageFlagOffset);
   encodeUint8(0, kMessageFlagOffset + 1);
   encodeUint8(0, kMessageFlagOffset + 2);
   encodeUint8(kMagicNumberInitial, kMessageMagicOffset);
   encodeUint64(ordinal, kMessageOrdinalOffset);
 }
 ```
+
+
+
+
+
 
 

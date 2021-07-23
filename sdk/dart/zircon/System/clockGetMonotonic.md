@@ -1,11 +1,22 @@
 
+
+
 # clockGetMonotonic method
 
-    *<Null safety>*
+
+
+
+
+
 
 
 int clockGetMonotonic
 ()
+
+
+
+
+
 
 
 
@@ -17,5 +28,10 @@ static int clockGetMonotonic() {
       'System.clockGetMonotonic() is not implemented on this platform.');
 }
 ```
+
+
+
+
+
 
 

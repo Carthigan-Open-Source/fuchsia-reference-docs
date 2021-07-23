@@ -1,11 +1,17 @@
 
+
+
 # ComponentContext.create constructor
 
-    *<Null safety>*
+
+
+
+    *[<Null safety>](https://dart.dev/null-safety)*
 
 
 
 ComponentContext.create()
+
 
 <p>Creates the component context. Users need to make sure that they call
 serve after they have finished adding all their public services.</p>
@@ -19,6 +25,8 @@ serve after they have finished adding all their public services.</p>
   context.outgoing.serveFromStartupInfo();
 }
 </code></pre>
+
+
 
 ## Implementation
 
@@ -34,5 +42,10 @@ factory ComponentContext.create() {
   );
 }
 ```
+
+
+
+
+
 
 

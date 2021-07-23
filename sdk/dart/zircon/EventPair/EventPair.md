@@ -1,11 +1,18 @@
 
+
+
 # EventPair constructor
 
-    *<Null safety>*
 
 
 
-EventPair([Handle](../../zircon/Handle-class.md)? handle)
+
+
+
+EventPair([Handle](../../zircon/Handle-class.md) handle)
+
+
+
 
 
 ## Implementation
@@ -13,5 +20,10 @@ EventPair([Handle](../../zircon/Handle-class.md)? handle)
 ```dart
 EventPair(Handle? handle) : super(handle);
 ```
+
+
+
+
+
 
 

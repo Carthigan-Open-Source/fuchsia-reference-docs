@@ -1,7 +1,14 @@
 
+
+
 # commit method
 
-    *<Null safety>*
+
+
+
+    *[<Null safety>](https://dart.dev/null-safety)*
+
+
 
 - @override
 
@@ -9,7 +16,12 @@ void commit
 ()
 
 
+
+
+
 <p>/ Finishes an update</p>
+
+
 
 ## Implementation
 
@@ -17,5 +29,10 @@ void commit
 @override
 void commit() {}
 ```
+
+
+
+
+
 
 

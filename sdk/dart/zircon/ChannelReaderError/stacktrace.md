@@ -1,19 +1,33 @@
 
+
+
 # stacktrace property
 
-    *<Null safety>*
 
-StackTrace? stacktrace
+
+
+
+
+StackTrace stacktrace
   
 _final_
+
+
+
+
 
 
 ## Implementation
 
 ```dart
-final StackTrace? stacktrace
+final StackTrace? stacktrace;
 
 
 ```
+
+
+
+
+
 
 

@@ -1,14 +1,26 @@
 
+
+
 # close method
 
-    *<Null safety>*
+
+
+
+    *[<Null safety>](https://dart.dev/null-safety)*
+
+
 
 
 void close
 ()
 
 
+
+
+
 <p>Closes the connection to the underlying binding.</p>
+
+
 
 ## Implementation
 
@@ -17,5 +29,10 @@ void close() {
   _binding.close();
 }
 ```
+
+
+
+
+
 
 

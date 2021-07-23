@@ -1,11 +1,21 @@
 
+
+
 # second property
 
-    *<Null safety>*
+
+
+
+
+
 
 
 [Handle](../../zircon/Handle-class.md) second
   
+
+
+
+
 
 
 
@@ -14,5 +24,11 @@
 ```dart
 Handle get second => _second!;
 ```
+
+
+
+
+
+
 
 

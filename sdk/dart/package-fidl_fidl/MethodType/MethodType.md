@@ -1,11 +1,18 @@
 
+
+
 # MethodType constructor
 
-    *<Null safety>*
+
+
+
 
 
 const
-MethodType({required List&lt;[MemberType](../../package-fidl_fidl/MemberType-class.md)>? request, required List&lt;[MemberType](../../package-fidl_fidl/MemberType-class.md)>? response, required String name, required int requestInlineSize, required int responseInlineSize})
+MethodType({dynamic request, dynamic response, dynamic name, dynamic requestInlineSize, dynamic responseInlineSize})
+
+
+
 
 
 ## Implementation
@@ -19,5 +26,10 @@ const MethodType({
   required this.responseInlineSize,
 });
 ```
+
+
+
+
+
 
 

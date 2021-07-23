@@ -1,11 +1,21 @@
 
+
+
 # message property
 
-    *<Null safety>*
+
+
+
+
+
 
 
 [OutgoingMessage](../../package-fidl_fidl/OutgoingMessage-class.md) message
   
+
+
+
+
 
 
 
@@ -17,5 +27,11 @@ OutgoingMessage get message {
   return OutgoingMessage(trimmed, _handleDispositions);
 }
 ```
+
+
+
+
+
+
 
 

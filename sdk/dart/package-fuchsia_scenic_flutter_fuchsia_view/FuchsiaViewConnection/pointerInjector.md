@@ -1,14 +1,25 @@
 
+
+
 # pointerInjector property
 
-    *<Null safety>*
+
+
+
+    *[<Null safety>](https://dart.dev/null-safety)*
+
+
 
 
 PointerInjector pointerInjector
   
-_@visibleForTesting_
+
+
+
 
 <p>Returns the <code>PointerInjector</code> instance used by this connection.</p>
+
+
 
 ## Implementation
 
@@ -17,5 +28,11 @@ _@visibleForTesting_
 PointerInjector get pointerInjector => _pointerInjector ??=
     PointerInjector.fromSvcPath(onError: onPointerInjectionError);
 ```
+
+
+
+
+
+
 
 

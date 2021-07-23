@@ -1,14 +1,27 @@
 
+
+
 # connectToAgentService&lt;T> function
 
-    *<Null safety>*
+
+
+
+
+
+    *[<Null safety>](https://dart.dev/null-safety)*
+
+
 
 
 void connectToAgentService
 &lt;T>(String agentUrl, [AsyncProxy](../package-fidl_fidl/AsyncProxy-class.md)&lt;T> serviceProxy, {dynamic componentContextProxy})
 
+
+
 <p>TODO(fxbug.dev/49976): Remove this once clients have been migrated
 to use deprecatedConnectToAgentService().</p>
+
+
 
 ## Implementation
 
@@ -19,5 +32,10 @@ void connectToAgentService<T>(String agentUrl, AsyncProxy<T> serviceProxy,
       componentContextProxy: componentContextProxy);
 }
 ```
+
+
+
+
+
 
 

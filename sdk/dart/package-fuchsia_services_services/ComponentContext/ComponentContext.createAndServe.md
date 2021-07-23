@@ -1,11 +1,17 @@
 
+
+
 # ComponentContext.createAndServe constructor
 
-    *<Null safety>*
+
+
+
+    *[<Null safety>](https://dart.dev/null-safety)*
 
 
 
 ComponentContext.createAndServe()
+
 
 <p>Creates a ComponentContext and immediately serves the outgoing. This
 method is useful for simple programs who do not have to do any complicated
@@ -18,6 +24,8 @@ setup.</p>
 }
 </code></pre>
 
+
+
 ## Implementation
 
 ```dart
@@ -25,5 +33,10 @@ factory ComponentContext.createAndServe() {
   return ComponentContext.create()..outgoing.serveFromStartupInfo();
 }
 ```
+
+
+
+
+
 
 

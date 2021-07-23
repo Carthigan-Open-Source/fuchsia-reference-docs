@@ -1,12 +1,23 @@
 
+
+
 # dataType property
 
-    *<Null safety>*
+
+
+
+    *[<Null safety>](https://dart.dev/null-safety)*
+
+
 
 
 dynamic dataType
   
 _override_
+
+
+
+
 
 
 ## Implementation
@@ -15,5 +26,11 @@ _override_
 @override
 DataType get dataType => DataType.inspect;
 ```
+
+
+
+
+
+
 
 

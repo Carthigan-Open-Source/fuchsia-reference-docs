@@ -1,11 +1,21 @@
 
+
+
 # size property
 
-    *<Null safety>*
+
+
+
+
+
 
 
 int size
   
+
+
+
+
 
 
 
@@ -14,5 +24,11 @@ int size
 ```dart
 int get size => _size!;
 ```
+
+
+
+
+
+
 
 

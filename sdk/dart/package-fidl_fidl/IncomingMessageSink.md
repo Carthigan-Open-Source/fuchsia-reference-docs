@@ -1,11 +1,22 @@
 
+
+
 # IncomingMessageSink typedef
 
-    *<Null safety>*
 
 
-void IncomingMessageSink
-([IncomingMessage](../package-fidl_fidl/IncomingMessage-class.md) message)
+
+
+
+
+
+
+
+    void IncomingMessageSink = void Function([IncomingMessage](../package-fidl_fidl/IncomingMessage-class.md) message)
+
+
+
+
 
 
 ## Implementation
@@ -13,4 +24,9 @@ void IncomingMessageSink
 ```dart
 typedef IncomingMessageSink = void Function(IncomingMessage message);
 ```
+
+
+
+
+
 

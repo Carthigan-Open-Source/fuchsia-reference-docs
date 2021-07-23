@@ -1,11 +1,18 @@
 
+
+
 # WriteResult constructor
 
-    *<Null safety>*
+
+
+
 
 
 const
-WriteResult(int status, [int? _numBytes])
+WriteResult(int status, [int _numBytes])
+
+
+
 
 
 ## Implementation
@@ -13,5 +20,10 @@ WriteResult(int status, [int? _numBytes])
 ```dart
 const WriteResult(final int status, [this._numBytes]) : super(status);
 ```
+
+
+
+
+
 
 

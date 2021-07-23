@@ -1,11 +1,18 @@
 
+
+
 # EventPairType constructor
 
-    *<Null safety>*
+
+
+
 
 
 const
-EventPairType({required dynamic objectType, required dynamic rights})
+EventPairType({dynamic objectType, dynamic rights})
+
+
+
 
 
 ## Implementation
@@ -14,5 +21,10 @@ EventPairType({required dynamic objectType, required dynamic rights})
 const EventPairType({required objectType, required rights})
     : super(objectType: objectType, rights: rights);
 ```
+
+
+
+
+
 
 

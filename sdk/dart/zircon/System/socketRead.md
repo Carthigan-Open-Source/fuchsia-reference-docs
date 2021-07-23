@@ -1,11 +1,22 @@
 
+
+
 # socketRead method
 
-    *<Null safety>*
+
+
+
+
+
 
 
 [ReadResult](../../zircon/ReadResult-class.md) socketRead
-([Handle](../../zircon/Handle-class.md)? socket, int size)
+([Handle](../../zircon/Handle-class.md) socket, int size)
+
+
+
+
+
 
 
 
@@ -17,5 +28,10 @@ static ReadResult socketRead(Handle? socket, int size) {
       'System.socketRead() is not implemented on this platform.');
 }
 ```
+
+
+
+
+
 
 

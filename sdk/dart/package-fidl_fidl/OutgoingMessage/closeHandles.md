@@ -1,11 +1,22 @@
 
+
+
 # closeHandles method
 
-    *<Null safety>*
+
+
+
+
+
 
 
 void closeHandles
 ()
+
+
+
+
+
 
 
 
@@ -18,5 +29,10 @@ void closeHandles() {
   }
 }
 ```
+
+
+
+
+
 
 

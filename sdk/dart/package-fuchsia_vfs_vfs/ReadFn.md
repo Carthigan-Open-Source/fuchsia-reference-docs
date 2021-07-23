@@ -1,11 +1,23 @@
 
+
+
 # ReadFn typedef
 
-    *<Null safety>*
 
 
-Uint8List ReadFn
-()
+
+
+
+    *[<Null safety>](https://dart.dev/null-safety)*
+
+
+
+
+    Uint8List ReadFn = Uint8List Function()
+
+
+
+
 
 
 ## Implementation
@@ -13,4 +25,9 @@ Uint8List ReadFn
 ```dart
 typedef ReadFn = Uint8List Function();
 ```
+
+
+
+
+
 

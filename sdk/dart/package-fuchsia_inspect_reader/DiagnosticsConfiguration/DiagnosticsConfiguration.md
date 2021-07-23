@@ -1,11 +1,24 @@
 
+
+
 # DiagnosticsConfiguration&lt;METADATA> constructor
 
-    *<Null safety>*
+
+
+
+    *[<Null safety>](https://dart.dev/null-safety)*
 
 
 
 DiagnosticsConfiguration&lt;METADATA>()
+
+
+
+
+
+
+
+
 
 
 

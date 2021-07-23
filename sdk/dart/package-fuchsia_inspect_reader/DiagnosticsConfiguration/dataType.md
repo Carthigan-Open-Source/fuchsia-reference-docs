@@ -1,11 +1,22 @@
 
+
+
 # dataType property
 
-    *<Null safety>*
+
+
+
+    *[<Null safety>](https://dart.dev/null-safety)*
+
+
 
 
 dynamic dataType
   
+
+
+
+
 
 
 
@@ -14,5 +25,11 @@ dynamic dataType
 ```dart
 DataType get dataType;
 ```
+
+
+
+
+
+
 
 

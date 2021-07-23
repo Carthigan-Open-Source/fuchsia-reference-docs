@@ -1,19 +1,34 @@
 
+
+
 # filename property
 
-    *<Null safety>*
+
+
+
+    *[<Null safety>](https://dart.dev/null-safety)*
+
 
 String filename
   
 _read / write_
 
 
+
+
+
+
 ## Implementation
 
 ```dart
-String filename
+String filename;
 
 
 ```
+
+
+
+
+
 
 

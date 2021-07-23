@@ -1,11 +1,21 @@
 
+
+
 # operation property
 
-    *<Null safety>*
+
+
+
+
+
 
 
 int operation
   
+
+
+
+
 
 
 
@@ -14,5 +24,11 @@ int operation
 ```dart
 int get operation => -1;
 ```
+
+
+
+
+
+
 
 

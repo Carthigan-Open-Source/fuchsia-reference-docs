@@ -1,13 +1,24 @@
 
+
+
 # decode method
 
-    *<Null safety>*
+
+
+
+
+
 
 - @override
 
 [UnknownRawData](../../package-fidl_fidl/UnknownRawData-class.md) decode
 ([Decoder](../../package-fidl_fidl/Decoder-class.md) decoder, int offset, int depth)
+
 _override_
+
+
+
+
 
 
 ## Implementation
@@ -25,5 +36,10 @@ UnknownRawData decode(Decoder decoder, int offset, int depth) {
       data, handleInfos.map((handleInfo) => handleInfo.handle).toList());
 }
 ```
+
+
+
+
+
 
 

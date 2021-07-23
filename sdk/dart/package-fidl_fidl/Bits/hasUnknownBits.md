@@ -1,11 +1,22 @@
 
+
+
 # hasUnknownBits method
 
-    *<Null safety>*
+
+
+
+
+
 
 
 bool hasUnknownBits
 ()
+
+
+
+
+
 
 
 
@@ -14,5 +25,10 @@ bool hasUnknownBits
 ```dart
 bool hasUnknownBits();
 ```
+
+
+
+
+
 
 

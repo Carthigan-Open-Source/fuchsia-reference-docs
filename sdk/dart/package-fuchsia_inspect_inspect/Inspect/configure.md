@@ -1,11 +1,21 @@
 
+
+
 # configure method
 
-    *<Null safety>*
+
+
+
+    *[<Null safety>](https://dart.dev/null-safety)*
+
+
 
 
 void configure
 ({int? vmoSizeBytes})
+
+
+
 
 
 <p>Optionally configure global settings for inspection.</p>
@@ -15,6 +25,8 @@ used to store inspection data for this program.
 Must be at least 64 bytes.</p>
 <p>Throws <a href="../../package-fuchsia_inspect_inspect/InspectStateError-class.md">InspectStateError</a> if called after Inspect(), or <code>ArgumentError</code>
 if called with an invalid vmoSizeBytes.</p>
+
+
 
 ## Implementation
 
@@ -32,5 +44,10 @@ static void configure({int? vmoSizeBytes}) {
   }
 }
 ```
+
+
+
+
+
 
 

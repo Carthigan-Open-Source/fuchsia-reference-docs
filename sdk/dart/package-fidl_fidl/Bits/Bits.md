@@ -1,11 +1,18 @@
 
+
+
 # Bits constructor
 
-    *<Null safety>*
+
+
+
 
 
 const
 Bits()
+
+
+
 
 
 ## Implementation
@@ -13,5 +20,10 @@ Bits()
 ```dart
 const Bits();
 ```
+
+
+
+
+
 
 

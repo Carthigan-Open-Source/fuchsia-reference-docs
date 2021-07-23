@@ -1,12 +1,23 @@
 
+
+
 # passHandle method
 
-    *<Null safety>*
 
 
-[Handle](../../zircon/Handle-class.md)? passHandle
+
+
+
+
+
+[Handle](../../zircon/Handle-class.md) passHandle
 ()
+
 _inherited_
+
+
+
+
 
 
 ## Implementation
@@ -18,5 +29,10 @@ Handle? passHandle() {
   return result;
 }
 ```
+
+
+
+
+
 
 

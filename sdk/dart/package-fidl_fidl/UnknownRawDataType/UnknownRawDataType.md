@@ -1,18 +1,30 @@
 
+
+
 # UnknownRawDataType constructor
 
-    *<Null safety>*
+
+
+
 
 
 const
-UnknownRawDataType({required int numBytes, required int numHandles})
+UnknownRawDataType({dynamic numBytes, dynamic numHandles})
+
+
+
 
 
 ## Implementation
 
 ```dart
 const UnknownRawDataType({required this.numBytes, required this.numHandles})
-    : super(inlineSize: numBytes);
+    : super(inlineSizeV1: numBytes, inlineSizeV2: numBytes);
 ```
+
+
+
+
+
 
 

@@ -1,11 +1,22 @@
 
+
+
 # encode method
 
-    *<Null safety>*
+
+
+
+
+
 
 
 void encode
 ([Encoder](../../package-fidl_fidl/Encoder-class.md) encoder, T value, int offset, int depth)
+
+
+
+
+
 
 
 
@@ -14,5 +25,10 @@ void encode
 ```dart
 void encode(Encoder encoder, T value, int offset, int depth);
 ```
+
+
+
+
+
 
 

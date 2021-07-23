@@ -1,16 +1,27 @@
 
+
+
 # sendMessageWithResponse method
 
-    *<Null safety>*
+
+
+
+
+
 
 
 void sendMessageWithResponse
 ([OutgoingMessage](../../package-fidl_fidl/OutgoingMessage-class.md) message, Function callback)
 
 
+
+
+
 <p>Sends the given messages over the bound channel and registers a callback
 to handle the response.</p>
 <p>Used by subclasses of <a href="../../package-fidl_fidl/Proxy-class.md">Proxy&lt;T&gt;</a> to send encoded messages.</p>
+
+
 
 ## Implementation
 
@@ -40,5 +51,10 @@ void sendMessageWithResponse(OutgoingMessage message, Function callback) {
   _pendingResponsesCount++;
 }
 ```
+
+
+
+
+
 
 

@@ -1,11 +1,22 @@
 
+
+
 # countClaimedHandles method
 
-    *<Null safety>*
+
+
+
+
+
 
 
 int countClaimedHandles
 ()
+
+
+
+
+
 
 
 
@@ -16,5 +27,10 @@ int countClaimedHandles() {
   return _nextHandle;
 }
 ```
+
+
+
+
+
 
 

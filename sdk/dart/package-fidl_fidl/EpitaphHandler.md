@@ -1,11 +1,22 @@
 
+
+
 # EpitaphHandler typedef
 
-    *<Null safety>*
 
 
-void EpitaphHandler
-(int statusCode)
+
+
+
+
+
+
+
+    void EpitaphHandler = void Function(int statusCode)
+
+
+
+
 
 
 ## Implementation
@@ -13,4 +24,9 @@ void EpitaphHandler
 ```dart
 typedef EpitaphHandler = void Function(int statusCode);
 ```
+
+
+
+
+
 

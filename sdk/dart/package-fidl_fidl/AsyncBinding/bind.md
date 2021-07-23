@@ -1,11 +1,20 @@
 
+
+
 # bind method
 
-    *<Null safety>*
+
+
+
+
+
 
 
 void bind
 (T impl, [InterfaceRequest](../../package-fidl_fidl/InterfaceRequest-class.md) interfaceRequest)
+
+
+
 
 
 <p>Binds the given implementation to the given interface request.</p>
@@ -20,6 +29,8 @@ Since concrete classes of <code>AsyncBinding</code> are code generated, the type
 parameter <code>T</code> will always be precise, even when used in a generic context.
 As a result, we cannot type-bound <code>interfaceRequest</code> statically, and
 should instead rely on dynamic behavior.</p>
+
+
 
 ## Implementation
 
@@ -45,5 +56,10 @@ void bind(T impl, InterfaceRequest<dynamic> interfaceRequest) {
   state = InterfaceState.bound;
 }
 ```
+
+
+
+
+
 
 

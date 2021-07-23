@@ -1,11 +1,22 @@
 
+
+
 # encodeInt32 method
 
-    *<Null safety>*
+
+
+
+
+
 
 
 void encodeInt32
 (int value, int offset)
+
+
+
+
+
 
 
 
@@ -17,5 +28,10 @@ void encodeInt32(int value, int offset) {
   data.setInt32(offset, value, Endian.little);
 }
 ```
+
+
+
+
+
 
 

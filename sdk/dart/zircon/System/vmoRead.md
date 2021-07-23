@@ -1,11 +1,22 @@
 
+
+
 # vmoRead method
 
-    *<Null safety>*
+
+
+
+
+
 
 
 [ReadResult](../../zircon/ReadResult-class.md) vmoRead
-([Handle](../../zircon/Handle-class.md)? vmo, int offset, int size)
+([Handle](../../zircon/Handle-class.md) vmo, int offset, int size)
+
+
+
+
+
 
 
 
@@ -17,5 +28,10 @@ static ReadResult vmoRead(Handle? vmo, int offset, int size) {
       'System.vmoRead() is not implemented on this platform.');
 }
 ```
+
+
+
+
+
 
 

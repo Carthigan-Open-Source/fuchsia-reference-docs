@@ -1,11 +1,21 @@
 
+
+
 # koid property
 
-    *<Null safety>*
+
+
+
+
+
 
 
 int koid
   
+
+
+
+
 
 
 
@@ -14,5 +24,11 @@ int koid
 ```dart
 int get koid => -1;
 ```
+
+
+
+
+
+
 
 

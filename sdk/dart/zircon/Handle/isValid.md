@@ -1,11 +1,21 @@
 
+
+
 # isValid property
 
-    *<Null safety>*
+
+
+
+
+
 
 
 bool isValid
   
+
+
+
+
 
 
 
@@ -14,5 +24,11 @@ bool isValid
 ```dart
 bool get isValid => false;
 ```
+
+
+
+
+
+
 
 

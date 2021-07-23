@@ -1,14 +1,26 @@
 
+
+
 # createView method
 
-    *<Null safety>*
+
+
+
+    *[<Null safety>](https://dart.dev/null-safety)*
+
+
 
 
 Future&lt;void> createView
-(int viewId, {bool hitTestable: true, bool focusable: true, dynamic viewOcclusionHint: Rect.zero})
+(int viewId, {bool hitTestable = true, bool focusable = true, dynamic viewOcclusionHint = Rect.zero})
+
+
+
 
 
 <p>Creates a platform view with <code>viewId</code> and given properties.</p>
+
+
 
 ## Implementation
 
@@ -33,5 +45,10 @@ Future<void> createView(
   return platformViewChannel.invokeMethod('View.create', args);
 }
 ```
+
+
+
+
+
 
 

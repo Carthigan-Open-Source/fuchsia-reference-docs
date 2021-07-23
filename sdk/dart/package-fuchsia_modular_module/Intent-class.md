@@ -1,7 +1,16 @@
 
+
+
 # Intent class
 
-    *<Null safety>*
+
+
+
+
+
+    *[<Null safety>](https://dart.dev/null-safety)*
+
+
 
 <p>An <a href="../package-fuchsia_modular_module/Intent-class.md">Intent</a> is a fundamental building block of module development.
 Modules will either be started with an intent or will receive an
@@ -43,6 +52,7 @@ system launcher in which case the action will be an empty string.</p>
 </code></pre>
 
 
+
 ## Constructors
 
 [Intent](../package-fuchsia_modular_module/Intent/Intent.md) ({required String? action, String? handler})
@@ -50,42 +60,65 @@ system launcher in which case the action will be an empty string.</p>
 Creates an <a href="../package-fuchsia_modular_module/Intent-class.md">Intent</a> that is used to start
 a module which can handle the specified action.
 If an explicit handler is not set the modular framework
-will search for an appropriate handler for the given action.   
- 
+will search for an appropriate handler for the given action.    
 
 
 ## Properties
 
 ##### [hashCode](../package-fuchsia_modular_module/Intent/hashCode.md) &#8594; int
 
+
+
 The hash code for this object. [...](../package-fuchsia_modular_module/Intent/hashCode.md)  
 _read-only, inherited_
 
+
+
 ##### [runtimeType](../package-fuchsia_modular_module/Intent/runtimeType.md) &#8594; Type
+
+
 
 A representation of the runtime type of the object.   
 _read-only, inherited_
+
+
 
 
 ## Methods
 
 ##### [noSuchMethod](../package-fuchsia_modular_module/Intent/noSuchMethod.md)(Invocation invocation) dynamic
 
+
+
 Invoked when a non-existent method or property is accessed. [...](../package-fuchsia_modular_module/Intent/noSuchMethod.md)  
 _inherited_
 
+
+
 ##### [toString](../package-fuchsia_modular_module/Intent/toString.md)() String
 
-Returns a string representation of this object.   
+
+
+A string representation of this object. [...](../package-fuchsia_modular_module/Intent/toString.md)  
 _inherited_
+
+
 
 
 ## Operators
 
 ##### [operator ==](../package-fuchsia_modular_module/Intent/operator_equals.md)(Object other) bool
 
+
+
 The equality operator. [...](../package-fuchsia_modular_module/Intent/operator_equals.md)  
 _inherited_
+
+
+
+
+
+
 
 
 

@@ -1,11 +1,18 @@
 
+
+
 # ChannelPair constructor
 
-    *<Null safety>*
+
+
+
 
 
 
 ChannelPair()
+
+
+
 
 
 ## Implementation
@@ -21,5 +28,10 @@ factory ChannelPair() {
   }
 }
 ```
+
+
+
+
+
 
 

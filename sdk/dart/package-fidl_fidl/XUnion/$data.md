@@ -1,11 +1,21 @@
 
+
+
 # $data property
 
-    *<Null safety>*
+
+
+
+
+
 
 
 Object $data
   
+
+
+
+
 
 
 
@@ -14,5 +24,11 @@ Object $data
 ```dart
 Object get $data;
 ```
+
+
+
+
+
+
 
 

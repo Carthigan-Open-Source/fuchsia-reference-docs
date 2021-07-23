@@ -1,16 +1,24 @@
 
+
+
 # PseudoFile.readWriteStr constructor
 
-    *<Null safety>*
+
+
+
+    *[<Null safety>](https://dart.dev/null-safety)*
 
 
 
 PseudoFile.readWriteStr(int _capacity, [ReadFnStr](../../package-fuchsia_vfs_vfs/ReadFnStr.md) rfn, [WriteFnStr](../../package-fuchsia_vfs_vfs/WriteFnStr.md) wfn)
 
+
 <p>See <code>#readWrite()</code>.  Wraps the read callback, allowing it to return a <code>String</code> instead of a
 <code>Uint8List</code>.  Wraps the write callback, only allowing valid UTF-8 content to be written into
 the file.  Written bytes are converted into a string instance, and the passed to the handler.
 In every other aspect behaves just like <code>#readWrite()</code>.</p>
+
+
 
 ## Implementation
 
@@ -23,5 +31,10 @@ PseudoFile.readWriteStr(this._capacity, ReadFnStr rfn, WriteFnStr wfn)
   _writeFn = _getWriteFn(wfn);
 }
 ```
+
+
+
+
+
 
 

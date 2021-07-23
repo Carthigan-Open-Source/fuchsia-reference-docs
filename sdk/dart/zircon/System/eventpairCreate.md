@@ -1,11 +1,22 @@
 
+
+
 # eventpairCreate method
 
-    *<Null safety>*
+
+
+
+
+
 
 
 [HandlePairResult](../../zircon/HandlePairResult-class.md) eventpairCreate
 ([int options = 0])
+
+
+
+
+
 
 
 
@@ -17,5 +28,10 @@ static HandlePairResult eventpairCreate([int options = 0]) {
       'System.eventpairCreate() is not implemented on this platform.');
 }
 ```
+
+
+
+
+
 
 

@@ -1,12 +1,24 @@
 
+
+
 # clearFocus method
 
-    *<Null safety>*
+
+
+
+    *[<Null safety>](https://dart.dev/null-safety)*
+
+
 
 - @override
 
 Future&lt;void> clearFocus
 ()
+
+
+
+
+
 
 
 
@@ -16,5 +28,10 @@ Future&lt;void> clearFocus
 @override
 Future<void> clearFocus() async {}
 ```
+
+
+
+
+
 
 

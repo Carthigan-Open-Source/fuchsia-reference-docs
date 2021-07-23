@@ -1,11 +1,18 @@
 
+
+
 # InterfacePair&lt;T> constructor
 
-    *<Null safety>*
+
+
+
 
 
 
 InterfacePair&lt;T>()
+
+
+
 
 
 ## Implementation
@@ -17,5 +24,10 @@ InterfacePair() {
   handle = InterfaceHandle<T>(pair.second);
 }
 ```
+
+
+
+
+
 
 

@@ -1,11 +1,18 @@
 
+
+
 # XUnion constructor
 
-    *<Null safety>*
+
+
+
 
 
 const
 XUnion()
+
+
+
 
 
 ## Implementation
@@ -13,5 +20,10 @@ XUnion()
 ```dart
 const XUnion();
 ```
+
+
+
+
+
 
 

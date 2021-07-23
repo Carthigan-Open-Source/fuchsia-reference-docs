@@ -1,11 +1,18 @@
 
+
+
 # MapResult constructor
 
-    *<Null safety>*
+
+
+
 
 
 const
-MapResult(int status, [Uint8List? _data])
+MapResult(int status, [Uint8List _data])
+
+
+
 
 
 ## Implementation
@@ -13,5 +20,10 @@ MapResult(int status, [Uint8List? _data])
 ```dart
 const MapResult(final int status, [this._data]) : super(status);
 ```
+
+
+
+
+
 
 

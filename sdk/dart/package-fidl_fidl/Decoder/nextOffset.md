@@ -1,11 +1,22 @@
 
+
+
 # nextOffset method
 
-    *<Null safety>*
+
+
+
+
+
 
 
 int nextOffset
 ()
+
+
+
+
+
 
 
 
@@ -16,5 +27,10 @@ int nextOffset() {
   return _nextOffset;
 }
 ```
+
+
+
+
+
 
 

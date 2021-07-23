@@ -1,13 +1,24 @@
 
+
+
 # decode method
 
-    *<Null safety>*
+
+
+
+
+
 
 - @override
 
-T? decode
+T decode
 ([Decoder](../../package-fidl_fidl/Decoder-class.md) decoder, int offset, int depth)
+
 _override_
+
+
+
+
 
 
 ## Implementation
@@ -20,10 +31,17 @@ T? decode(Decoder decoder, int offset, int depth) {
   if (data == kAllocAbsent) {
     return null;
   }
-  T? decoded = element.decode(decoder,
-      decoder.claimMemory(element.decodingInlineSize(), depth), depth + 1);
+  T? decoded = element.decode(
+      decoder,
+      decoder.claimMemory(element.inlineSize(decoder.wireFormat), depth),
+      depth + 1);
   return decoded;
 }
 ```
+
+
+
+
+
 
 

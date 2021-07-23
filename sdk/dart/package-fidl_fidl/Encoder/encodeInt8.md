@@ -1,11 +1,22 @@
 
+
+
 # encodeInt8 method
 
-    *<Null safety>*
+
+
+
+
+
 
 
 void encodeInt8
 (int value, int offset)
+
+
+
+
+
 
 
 
@@ -17,5 +28,10 @@ void encodeInt8(int value, int offset) {
   data.setInt8(offset, value);
 }
 ```
+
+
+
+
+
 
 

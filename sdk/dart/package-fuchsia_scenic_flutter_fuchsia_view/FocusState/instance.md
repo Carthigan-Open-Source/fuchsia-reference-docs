@@ -1,19 +1,34 @@
 
+
+
 # instance property
 
-    *<Null safety>*
+
+
+
+    *[<Null safety>](https://dart.dev/null-safety)*
+
 
 [FocusState](../../package-fuchsia_scenic_flutter_fuchsia_view/FocusState-class.md) instance
   
 _final_
 
 
+
+
+
+
 ## Implementation
 
 ```dart
-static final FocusState instance = FocusState._()
+static final FocusState instance = FocusState._();
 
 
 ```
+
+
+
+
+
 
 

@@ -1,11 +1,21 @@
 
+
+
 # exposeServiceProvider&lt;T extends Service> method
 
-    *<Null safety>*
+
+
+
+    *[<Null safety>](https://dart.dev/null-safety)*
+
+
 
 
 void exposeServiceProvider
 &lt;T extends Service>([ServiceProvider](../../package-fuchsia_modular_agent/ServiceProvider.md)&lt;T> serviceProvider, [ServiceData](../../package-fidl_fidl/ServiceData-class.md)&lt;T> serviceData)
+
+
+
 
 
 <p>Similar to <code>#exposeService</code> but instead of passing the service
@@ -40,11 +50,18 @@ FutureOr&lt;FooServiceImpl&gt; getService() {
 class FooServiceImpl extends fidl.FooService { ... }
 </code></pre>
 
+
+
 ## Implementation
 
 ```dart
 void exposeServiceProvider<T extends Service>(
     ServiceProvider<T> serviceProvider, ServiceData<T> serviceData);
 ```
+
+
+
+
+
 
 

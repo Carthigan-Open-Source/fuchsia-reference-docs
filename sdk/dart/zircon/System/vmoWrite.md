@@ -1,11 +1,22 @@
 
+
+
 # vmoWrite method
 
-    *<Null safety>*
+
+
+
+
+
 
 
 int vmoWrite
-([Handle](../../zircon/Handle-class.md)? vmo, int offset, ByteData bytes)
+([Handle](../../zircon/Handle-class.md) vmo, int offset, ByteData bytes)
+
+
+
+
+
 
 
 
@@ -17,5 +28,10 @@ static int vmoWrite(Handle? vmo, int offset, ByteData bytes) {
       'System.vmoWrite() is not implemented on this platform.');
 }
 ```
+
+
+
+
+
 
 

@@ -1,12 +1,22 @@
 
+
+
 # txid property
 
-    *<Null safety>*
+
+
+
+
+
 
 
 int txid
   
 _inherited_
+
+
+
+
 
 
 ## Implementation
@@ -15,8 +25,15 @@ _inherited_
 int get txid => data.getUint32(kMessageTxidOffset, Endian.little);
 ```
 
+
+
+
 txid=
 (int value)  
+
+
+
+
 
 
 
@@ -26,4 +43,10 @@ txid=
 set txid(int value) =>
     data.setUint32(kMessageTxidOffset, value, Endian.little);
 ```
+
+
+
+
+
+
 

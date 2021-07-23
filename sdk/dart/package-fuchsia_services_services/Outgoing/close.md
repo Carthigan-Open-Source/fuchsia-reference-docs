@@ -1,14 +1,26 @@
 
+
+
 # close method
 
-    *<Null safety>*
+
+
+
+    *[<Null safety>](https://dart.dev/null-safety)*
+
+
 
 
 void close
 ()
 
 
+
+
+
 <p>Closes root directory</p>
+
+
 
 ## Implementation
 
@@ -21,5 +33,10 @@ void close() {
   _isClosed = true;
 }
 ```
+
+
+
+
+
 
 

@@ -1,11 +1,21 @@
 
+
+
 # bytes property
 
-    *<Null safety>*
+
+
+
+
+
 
 
 ByteData bytes
   
+
+
+
+
 
 
 
@@ -14,5 +24,11 @@ ByteData bytes
 ```dart
 ByteData get bytes => _bytes!;
 ```
+
+
+
+
+
+
 
 

@@ -1,7 +1,15 @@
 
+
+
 # InterfaceRequest&lt;T> class
 
-    *<Null safety>*
+
+
+
+
+
+
+
 
 <p>A channel over which messages from interface T can be received.</p>
 <p>An interface request holds a <a href="../package-fidl_fidl/InterfaceRequest/channel.md">channel</a> whose peer expects to be able to send
@@ -34,62 +42,98 @@ InterfaceRequest&lt;T&gt; request = foo.ctrl.request();
 </code></pre>
 
 
+
 ## Constructors
 
-[InterfaceRequest](../package-fidl_fidl/InterfaceRequest/InterfaceRequest.md) ([Channel](../zircon/Channel-class.md)? _channel)
+[InterfaceRequest](../package-fidl_fidl/InterfaceRequest/InterfaceRequest.md) ([Channel](../zircon/Channel-class.md) _channel)
 
-Creates an interface request that wraps the given channel.   
- 
+Creates an interface request that wraps the given channel.    
 
 
 ## Properties
 
-##### [channel](../package-fidl_fidl/InterfaceRequest/channel.md) &#8594; [Channel](../zircon/Channel-class.md)?
+##### [channel](../package-fidl_fidl/InterfaceRequest/channel.md) &#8594; [Channel](../zircon/Channel-class.md)
+
+
 
 The underlying channel messages will be received over when the interface
 handle is bound to <a href="../package-fidl_fidl/Binding-class.md">Binding</a>. [...](../package-fidl_fidl/InterfaceRequest/channel.md)  
 _read-only_
 
+
+
 ##### [hashCode](../package-fidl_fidl/InterfaceRequest/hashCode.md) &#8594; int
+
+
 
 The hash code for this object. [...](../package-fidl_fidl/InterfaceRequest/hashCode.md)  
 _read-only, inherited_
 
+
+
 ##### [runtimeType](../package-fidl_fidl/InterfaceRequest/runtimeType.md) &#8594; Type
+
+
 
 A representation of the runtime type of the object.   
 _read-only, inherited_
+
+
 
 
 ## Methods
 
 ##### [close](../package-fidl_fidl/InterfaceRequest/close.md)() void
 
+
+
 Closes the underlying channel.   
+
+
 
 
 ##### [noSuchMethod](../package-fidl_fidl/InterfaceRequest/noSuchMethod.md)(Invocation invocation) dynamic
 
+
+
 Invoked when a non-existent method or property is accessed. [...](../package-fidl_fidl/InterfaceRequest/noSuchMethod.md)  
 _inherited_
 
-##### [passChannel](../package-fidl_fidl/InterfaceRequest/passChannel.md)() [Channel](../zircon/Channel-class.md)?
+
+
+##### [passChannel](../package-fidl_fidl/InterfaceRequest/passChannel.md)() [Channel](../zircon/Channel-class.md)
+
+
 
 Returns <a href="../package-fidl_fidl/InterfaceRequest/channel.md">channel</a> and sets <a href="../package-fidl_fidl/InterfaceRequest/channel.md">channel</a> to <code>null</code>. [...](../package-fidl_fidl/InterfaceRequest/passChannel.md)  
 
 
+
+
 ##### [toString](../package-fidl_fidl/InterfaceRequest/toString.md)() String
 
-Returns a string representation of this object.   
+
+
+A string representation of this object. [...](../package-fidl_fidl/InterfaceRequest/toString.md)  
 _inherited_
+
+
 
 
 ## Operators
 
 ##### [operator ==](../package-fidl_fidl/InterfaceRequest/operator_equals.md)(Object other) bool
 
+
+
 The equality operator. [...](../package-fidl_fidl/InterfaceRequest/operator_equals.md)  
 _inherited_
+
+
+
+
+
+
 
 
 

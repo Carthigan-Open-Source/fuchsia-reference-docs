@@ -1,11 +1,20 @@
 
+
+
 # request method
 
-    *<Null safety>*
+
+
+
+
+
 
 
 [InterfaceRequest](../../package-fidl_fidl/InterfaceRequest-class.md)&lt;T> request
 ()
+
+
+
 
 
 <p>Creates an interface request whose peer is bound to this interface proxy.</p>
@@ -13,6 +22,8 @@
 returns the other channel. Calls to the proxy will be encoded as messages
 and sent to the returned channel.</p>
 <p>The proxy must not already have been bound.</p>
+
+
 
 ## Implementation
 
@@ -32,5 +43,10 @@ InterfaceRequest<T> request() {
   return InterfaceRequest<T>(pair.second);
 }
 ```
+
+
+
+
+
 
 

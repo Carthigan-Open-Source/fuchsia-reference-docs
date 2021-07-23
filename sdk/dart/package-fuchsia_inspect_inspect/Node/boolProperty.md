@@ -1,11 +1,21 @@
 
+
+
 # boolProperty method
 
-    *<Null safety>*
+
+
+
+    *[<Null safety>](https://dart.dev/null-safety)*
+
+
 
 
 [BoolProperty](../../package-fuchsia_inspect_inspect/BoolProperty-class.md)? boolProperty
 (String name)
+
+
+
 
 
 <p>Returns an <a href="../../package-fuchsia_inspect_inspect/BoolProperty-class.md">BoolProperty</a> with <code>name</code> on this node.</p>
@@ -14,6 +24,8 @@ deleted, this method returns it.</p>
 <p>Otherwise, it creates a new property initialized to false.</p>
 <p>Throws <a href="../../package-fuchsia_inspect_inspect/InspectStateError-class.md">InspectStateError</a> if a non-deleted property with <code>name</code>
 already exists but it is not a <a href="../../package-fuchsia_inspect_inspect/BoolProperty-class.md">BoolProperty</a>.</p>
+
+
 
 ## Implementation
 
@@ -32,5 +44,10 @@ BoolProperty? boolProperty(String name) {
   return _properties[name] = BoolProperty._(name, this, _writer!);
 }
 ```
+
+
+
+
+
 
 

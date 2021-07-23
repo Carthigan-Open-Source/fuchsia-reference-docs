@@ -1,14 +1,26 @@
 
+
+
 # sendErrorEvent method
 
-    *<Null safety>*
+
+
+
+    *[<Null safety>](https://dart.dev/null-safety)*
+
+
 
 
 void sendErrorEvent
 (int flags, int status, [InterfaceRequest](../../package-fidl_fidl/InterfaceRequest-class.md) request)
 
 
+
+
+
 <p>Create a error node to send onOpen event with failure status.</p>
+
+
 
 ## Implementation
 
@@ -22,5 +34,10 @@ void sendErrorEvent(int flags, int status, InterfaceRequest<Node> request) {
   }
 }
 ```
+
+
+
+
+
 
 

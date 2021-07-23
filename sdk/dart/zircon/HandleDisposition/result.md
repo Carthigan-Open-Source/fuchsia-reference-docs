@@ -1,11 +1,21 @@
 
+
+
 # result property
 
-    *<Null safety>*
+
+
+
+
+
 
 
 int result
   
+
+
+
+
 
 
 
@@ -14,5 +24,11 @@ int result
 ```dart
 int get result => -1;
 ```
+
+
+
+
+
+
 
 

@@ -1,11 +1,22 @@
 
+
+
 # addHandleDisposition method
 
-    *<Null safety>*
+
+
+
+
+
 
 
 void addHandleDisposition
 ([HandleDisposition](../../zircon/HandleDisposition-class.md) value)
+
+
+
+
+
 
 
 
@@ -16,5 +27,10 @@ void addHandleDisposition(HandleDisposition value) {
   _handleDispositions.add(value);
 }
 ```
+
+
+
+
+
 
 

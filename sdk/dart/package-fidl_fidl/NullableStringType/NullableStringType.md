@@ -1,11 +1,18 @@
 
+
+
 # NullableStringType constructor
 
-    *<Null safety>*
+
+
+
 
 
 const
-NullableStringType({int? maybeElementCount})
+NullableStringType({int maybeElementCount})
+
+
+
 
 
 ## Implementation
@@ -13,7 +20,12 @@ NullableStringType({int? maybeElementCount})
 ```dart
 const NullableStringType({
   this.maybeElementCount,
-}) : super(inlineSize: 16);
+}) : super(inlineSizeV1: 16, inlineSizeV2: 16);
 ```
+
+
+
+
+
 
 

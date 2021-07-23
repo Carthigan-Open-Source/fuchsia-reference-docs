@@ -1,11 +1,22 @@
 
+
+
 # vmoFromFile method
 
-    *<Null safety>*
+
+
+
+
+
 
 
 [FromFileResult](../../zircon/FromFileResult-class.md) vmoFromFile
 (String path)
+
+
+
+
+
 
 
 
@@ -17,5 +28,10 @@ static FromFileResult vmoFromFile(String path) {
       'System.vmoFromFile() is not implemented on this platform.');
 }
 ```
+
+
+
+
+
 
 

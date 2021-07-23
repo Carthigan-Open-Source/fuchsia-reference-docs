@@ -1,16 +1,23 @@
 
+
+
 # AsyncProxyController&lt;T> constructor
 
-    *<Null safety>*
 
 
 
-AsyncProxyController&lt;T>({String? $serviceName, String? $interfaceName})
+
+
+
+AsyncProxyController&lt;T>({String $serviceName, String $interfaceName})
+
 
 <p>Creates proxy controller.</p>
 <p>Proxy controllers are not typically created directly. Instead, you
 typically obtain an <a href="../../package-fidl_fidl/AsyncProxyController-class.md">AsyncProxyController&lt;T&gt;</a> object as the <code>AsyncProxy&lt;T&gt;.ctrl</code>
 property of a <code>TProxy</code> object.</p>
+
+
 
 ## Implementation
 
@@ -32,5 +39,10 @@ AsyncProxyController({this.$serviceName, this.$interfaceName}) {
   });
 }
 ```
+
+
+
+
+
 
 

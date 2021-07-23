@@ -1,11 +1,21 @@
 
+
+
 # intProperty method
 
-    *<Null safety>*
+
+
+
+    *[<Null safety>](https://dart.dev/null-safety)*
+
+
 
 
 [IntProperty](../../package-fuchsia_inspect_inspect/IntProperty-class.md)? intProperty
 (String name)
+
+
+
 
 
 <p>Returns an <a href="../../package-fuchsia_inspect_inspect/IntProperty-class.md">IntProperty</a> with <code>name</code> on this node.</p>
@@ -14,6 +24,8 @@ deleted, this method returns it.</p>
 <p>Otherwise, it creates a new property initialized to 0.</p>
 <p>Throws <a href="../../package-fuchsia_inspect_inspect/InspectStateError-class.md">InspectStateError</a> if a non-deleted property with <code>name</code>
 already exists but it is not an <a href="../../package-fuchsia_inspect_inspect/IntProperty-class.md">IntProperty</a>.</p>
+
+
 
 ## Implementation
 
@@ -32,5 +44,10 @@ IntProperty? intProperty(String name) {
   return _properties[name] = IntProperty._(name, this, _writer!);
 }
 ```
+
+
+
+
+
 
 

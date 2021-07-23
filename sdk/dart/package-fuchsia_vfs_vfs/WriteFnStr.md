@@ -1,11 +1,23 @@
 
+
+
 # WriteFnStr typedef
 
-    *<Null safety>*
 
 
-int WriteFnStr
-(String)
+
+
+
+    *[<Null safety>](https://dart.dev/null-safety)*
+
+
+
+
+    int WriteFnStr = int Function(String)
+
+
+
+
 
 
 ## Implementation
@@ -13,4 +25,9 @@ int WriteFnStr
 ```dart
 typedef WriteFnStr = int Function(String);
 ```
+
+
+
+
+
 

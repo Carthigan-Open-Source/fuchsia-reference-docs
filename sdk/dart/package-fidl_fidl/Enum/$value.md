@@ -1,11 +1,21 @@
 
+
+
 # $value property
 
-    *<Null safety>*
+
+
+
+
+
 
 
 int $value
   
+
+
+
+
 
 
 
@@ -14,5 +24,11 @@ int $value
 ```dart
 int get $value;
 ```
+
+
+
+
+
+
 
 

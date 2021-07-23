@@ -1,13 +1,25 @@
 
+
+
 # performWithExceptionHandling function
 
-    *<Null safety>*
+
+
+
+
+
+
+
 
 
 void performWithExceptionHandling
 (String name, void work(), void close())
 
+
+
 <p>Wraps work with common try/catch behaviour and timeline events.</p>
+
+
 
 ## Implementation
 
@@ -25,5 +37,10 @@ void performWithExceptionHandling(
   }
 }
 ```
+
+
+
+
+
 
 

@@ -1,16 +1,24 @@
 
+
+
 # Outgoing constructor
 
-    *<Null safety>*
+
+
+
+    *[<Null safety>](https://dart.dev/null-safety)*
 
 
 
 Outgoing()
 
+
 <p>This will setup outgoing directory and add required
 directories to root of this class.</p>
 <p>This class will throw an Exception if its methods are called
 after it is closed. Calling close twice doesn't cause exception.</p>
+
+
 
 ## Implementation
 
@@ -25,5 +33,10 @@ Outgoing() {
     ..addNode('ctrl', _ctrl);
 }
 ```
+
+
+
+
+
 
 

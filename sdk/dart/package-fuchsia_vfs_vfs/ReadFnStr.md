@@ -1,11 +1,23 @@
 
+
+
 # ReadFnStr typedef
 
-    *<Null safety>*
 
 
-String? ReadFnStr
-()
+
+
+
+    *[<Null safety>](https://dart.dev/null-safety)*
+
+
+
+
+    String? ReadFnStr = String? Function()
+
+
+
+
 
 
 ## Implementation
@@ -13,4 +25,9 @@ String? ReadFnStr
 ```dart
 typedef ReadFnStr = String? Function();
 ```
+
+
+
+
+
 

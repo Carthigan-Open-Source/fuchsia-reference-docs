@@ -1,12 +1,23 @@
 
+
+
 # hostViewRef property
 
-    *<Null safety>*
+
+
+
+    *[<Null safety>](https://dart.dev/null-safety)*
+
+
 
 
 dynamic hostViewRef
   
-_@visibleForTesting_
+
+
+
+
+
 
 
 ## Implementation
@@ -15,5 +26,11 @@ _@visibleForTesting_
 @visibleForTesting
 ViewRef get hostViewRef => ScenicContext.hostViewRef();
 ```
+
+
+
+
+
+
 
 

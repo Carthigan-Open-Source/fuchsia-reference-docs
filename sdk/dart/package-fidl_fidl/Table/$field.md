@@ -1,11 +1,22 @@
 
+
+
 # $field method
 
-    *<Null safety>*
+
+
+
+
+
 
 
 dynamic $field
 (int index)
+
+
+
+
+
 
 
 
@@ -14,5 +25,10 @@ dynamic $field
 ```dart
 dynamic $field(int index);
 ```
+
+
+
+
+
 
 

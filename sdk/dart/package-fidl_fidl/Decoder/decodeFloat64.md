@@ -1,11 +1,22 @@
 
+
+
 # decodeFloat64 method
 
-    *<Null safety>*
+
+
+
+
+
 
 
 double decodeFloat64
 (int offset)
+
+
+
+
+
 
 
 
@@ -14,5 +25,10 @@ double decodeFloat64
 ```dart
 double decodeFloat64(int offset) => data.getFloat64(offset, Endian.little);
 ```
+
+
+
+
+
 
 

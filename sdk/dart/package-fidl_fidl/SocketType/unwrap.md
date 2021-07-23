@@ -1,12 +1,23 @@
 
+
+
 # unwrap method
 
-    *<Null safety>*
+
+
+
+
+
 
 - @override
 
-[Handle](../../zircon/Handle-class.md)? unwrap
+[Handle](../../zircon/Handle-class.md) unwrap
 ([Socket](../../zircon/Socket-class.md) wrapper)
+
+
+
+
+
 
 
 
@@ -16,5 +27,10 @@
 @override
 Handle? unwrap(Socket wrapper) => wrapper.handle;
 ```
+
+
+
+
+
 
 

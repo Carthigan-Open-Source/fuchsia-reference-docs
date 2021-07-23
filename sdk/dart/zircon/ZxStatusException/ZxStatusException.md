@@ -1,11 +1,18 @@
 
+
+
 # ZxStatusException constructor
 
-    *<Null safety>*
 
 
 
-ZxStatusException(int status, [String? message])
+
+
+
+ZxStatusException(int status, [String message])
+
+
+
 
 
 ## Implementation
@@ -13,5 +20,10 @@ ZxStatusException(int status, [String? message])
 ```dart
 ZxStatusException(this.status, [this.message]);
 ```
+
+
+
+
+
 
 

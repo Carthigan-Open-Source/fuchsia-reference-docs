@@ -1,11 +1,22 @@
 
+
+
 # write method
 
-    *<Null safety>*
+
+
+
+
+
 
 
 int write
 (ByteData data, [int vmoOffset = 0])
+
+
+
+
+
 
 
 
@@ -20,5 +31,10 @@ int write(ByteData data, [int vmoOffset = 0]) {
   return System.vmoWrite(handle!, vmoOffset, data);
 }
 ```
+
+
+
+
+
 
 

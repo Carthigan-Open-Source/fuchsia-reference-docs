@@ -1,17 +1,29 @@
 
+
+
 # Float32Type constructor
 
-    *<Null safety>*
+
+
+
 
 
 const
 Float32Type()
 
 
+
+
+
 ## Implementation
 
 ```dart
-const Float32Type() : super(inlineSize: 4);
+const Float32Type() : super(inlineSizeV1: 4, inlineSizeV2: 4);
 ```
+
+
+
+
+
 
 

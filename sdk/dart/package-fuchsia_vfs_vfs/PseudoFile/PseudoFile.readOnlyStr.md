@@ -1,14 +1,22 @@
 
+
+
 # PseudoFile.readOnlyStr constructor
 
-    *<Null safety>*
+
+
+
+    *[<Null safety>](https://dart.dev/null-safety)*
 
 
 
 PseudoFile.readOnlyStr([ReadFnStr](../../package-fuchsia_vfs_vfs/ReadFnStr.md) fn)
 
+
 <p>See <code>#readOnly()</code>.  Wraps the callback, allowing it to return a String instead of a Uint8List,
 but otherwise behaves identical to <code>#readOnly()</code>.</p>
+
+
 
 ## Implementation
 
@@ -19,5 +27,10 @@ PseudoFile.readOnlyStr(ReadFnStr fn)
   _readFn = _getReadFn(fn);
 }
 ```
+
+
+
+
+
 
 

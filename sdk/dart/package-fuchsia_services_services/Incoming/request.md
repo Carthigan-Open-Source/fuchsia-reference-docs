@@ -1,11 +1,21 @@
 
+
+
 # request method
 
-    *<Null safety>*
+
+
+
+    *[<Null safety>](https://dart.dev/null-safety)*
+
+
 
 
 [InterfaceRequest](../../package-fidl_fidl/InterfaceRequest-class.md) request
 ()
+
+
+
 
 
 <p>Takes ownership of the Directory's request object for binding
@@ -14,11 +24,18 @@ to another processes outgoing services.</p>
 an object which can bind the directory.</p>
 <p>Subsequent calls to this method throw a FidlStateException</p>
 
+
+
 ## Implementation
 
 ```dart
 InterfaceRequest<Node> request() =>
     InterfaceRequest(_dirProxy.ctrl.request().passChannel());
 ```
+
+
+
+
+
 
 

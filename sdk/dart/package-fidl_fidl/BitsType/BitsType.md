@@ -1,11 +1,18 @@
 
+
+
 # BitsType&lt;T extends Bits> constructor
 
-    *<Null safety>*
+
+
+
 
 
 const
-BitsType&lt;T extends Bits>({required [FidlType](../../package-fidl_fidl/FidlType-class.md)&lt;int, dynamic> type, required [BitsFactory](../../package-fidl_fidl/BitsFactory.md)&lt;T> ctor})
+BitsType&lt;T extends Bits>({dynamic type, dynamic ctor})
+
+
+
 
 
 ## Implementation
@@ -14,7 +21,14 @@ BitsType&lt;T extends Bits>({required [FidlType](../../package-fidl_fidl/FidlTyp
 const BitsType({
   required this.type,
   required this.ctor,
-}) : super(inlineSize: 0);
+}) : super(
+          inlineSizeV1: 0,
+          inlineSizeV2: 0);
 ```
+
+
+
+
+
 
 

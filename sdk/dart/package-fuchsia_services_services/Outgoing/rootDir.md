@@ -1,15 +1,27 @@
 
+
+
 # rootDir method
 
-    *<Null safety>*
+
+
+
+    *[<Null safety>](https://dart.dev/null-safety)*
+
+
 
 
 [PseudoDir](../../package-fuchsia_vfs_vfs/PseudoDir-class.md) rootDir
 ()
 
 
+
+
+
 <p>return root directory which can be used to host other directories
 and extend this class.</p>
+
+
 
 ## Implementation
 
@@ -19,5 +31,10 @@ vfs.PseudoDir rootDir() {
   return _root;
 }
 ```
+
+
+
+
+
 
 

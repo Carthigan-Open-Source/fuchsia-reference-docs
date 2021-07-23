@@ -1,11 +1,22 @@
 
+
+
 # decodeInt32 method
 
-    *<Null safety>*
+
+
+
+
+
 
 
 int decodeInt32
 (int offset)
+
+
+
+
+
 
 
 
@@ -14,5 +25,10 @@ int decodeInt32
 ```dart
 int decodeInt32(int offset) => data.getInt32(offset, Endian.little);
 ```
+
+
+
+
+
 
 

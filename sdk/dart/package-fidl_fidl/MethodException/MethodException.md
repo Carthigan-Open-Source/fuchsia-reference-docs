@@ -1,11 +1,18 @@
 
+
+
 # MethodException&lt;T> constructor
 
-    *<Null safety>*
+
+
+
 
 
 
 MethodException&lt;T>(T value)
+
+
+
 
 
 ## Implementation
@@ -13,5 +20,10 @@ MethodException&lt;T>(T value)
 ```dart
 MethodException(this.value);
 ```
+
+
+
+
+
 
 

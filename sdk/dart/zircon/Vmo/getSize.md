@@ -1,11 +1,22 @@
 
+
+
 # getSize method
 
-    *<Null safety>*
+
+
+
+
+
 
 
 [GetSizeResult](../../zircon/GetSizeResult-class.md) getSize
 ()
+
+
+
+
+
 
 
 
@@ -20,5 +31,10 @@ GetSizeResult getSize() {
   return System.vmoGetSize(handle!);
 }
 ```
+
+
+
+
+
 
 

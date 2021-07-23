@@ -1,11 +1,22 @@
 
+
+
 # read method
 
-    *<Null safety>*
+
+
+
+
+
 
 
 [ReadResult](../../zircon/ReadResult-class.md) read
 (int numBytes, [int vmoOffset = 0])
+
+
+
+
+
 
 
 
@@ -20,5 +31,10 @@ ReadResult read(int numBytes, [int vmoOffset = 0]) {
   return System.vmoRead(handle!, vmoOffset, numBytes);
 }
 ```
+
+
+
+
+
 
 

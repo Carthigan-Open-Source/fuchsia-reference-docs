@@ -1,11 +1,22 @@
 
+
+
 # write method
 
-    *<Null safety>*
+
+
+
+
+
 
 
 int write
-(ByteData data, [List&lt;[Handle](../../zircon/Handle-class.md)>? handles])
+(ByteData data, [List&lt;[Handle](../../zircon/Handle-class.md)> handles])
+
+
+
+
+
 
 
 
@@ -20,5 +31,10 @@ int write(ByteData data, [List<Handle>? handles]) {
   return System.channelWrite(handle!, data, handles ?? []);
 }
 ```
+
+
+
+
+
 
 

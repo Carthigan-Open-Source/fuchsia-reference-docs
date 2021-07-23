@@ -1,11 +1,22 @@
 
+
+
 # setSize method
 
-    *<Null safety>*
+
+
+
+
+
 
 
 int setSize
 (int size)
+
+
+
+
+
 
 
 
@@ -20,5 +31,10 @@ int setSize(int size) {
   return System.vmoSetSize(handle!, size);
 }
 ```
+
+
+
+
+
 
 

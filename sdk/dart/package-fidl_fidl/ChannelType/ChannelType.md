@@ -1,11 +1,18 @@
 
+
+
 # ChannelType constructor
 
-    *<Null safety>*
+
+
+
 
 
 const
-ChannelType({required dynamic objectType, required dynamic rights})
+ChannelType({dynamic objectType, dynamic rights})
+
+
+
 
 
 ## Implementation
@@ -14,5 +21,10 @@ ChannelType({required dynamic objectType, required dynamic rights})
 const ChannelType({required objectType, required rights})
     : super(objectType: objectType, rights: rights);
 ```
+
+
+
+
+
 
 

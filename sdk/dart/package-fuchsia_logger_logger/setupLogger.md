@@ -1,11 +1,22 @@
 
+
+
 # setupLogger function
 
-    *<Null safety>*
+
+
+
+
+
+    *[<Null safety>](https://dart.dev/null-safety)*
+
+
 
 
 void setupLogger
 ({String? name, Level? level, List&lt;String>? globalTags, bool? forceShowCodeLocation})
+
+
 
 <p>Sets up the default logger for the current Dart application.</p>
 <p>Every Dart application should call this <a href="../package-fuchsia_logger_logger/setupLogger.md">setupLogger</a> function in their main
@@ -25,6 +36,8 @@ that the system is allowed to receive will be dropped.</p>
 and not in production mode, because it is relatively expensive to calculate
 the code location. If <code>forceShowCodeLocation</code> is set to true, the location
 will be added in production mode as well.</p>
+
+
 
 ## Implementation
 
@@ -66,5 +79,10 @@ void setupLogger({
     ..forceShowCodeLocation = forceShowCodeLocation ?? inCheckedMode;
 }
 ```
+
+
+
+
+
 
 

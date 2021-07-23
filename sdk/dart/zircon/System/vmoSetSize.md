@@ -1,11 +1,22 @@
 
+
+
 # vmoSetSize method
 
-    *<Null safety>*
+
+
+
+
+
 
 
 int vmoSetSize
-([Handle](../../zircon/Handle-class.md)? vmo, int size)
+([Handle](../../zircon/Handle-class.md) vmo, int size)
+
+
+
+
+
 
 
 
@@ -17,5 +28,10 @@ static int vmoSetSize(Handle? vmo, int size) {
       'System.vmoSetSize() is not implemented on this platform.');
 }
 ```
+
+
+
+
+
 
 

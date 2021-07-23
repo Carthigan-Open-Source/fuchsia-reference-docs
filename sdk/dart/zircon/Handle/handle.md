@@ -1,11 +1,21 @@
 
+
+
 # handle property
 
-    *<Null safety>*
+
+
+
+
+
 
 
 int handle
   
+
+
+
+
 
 
 
@@ -14,5 +24,11 @@ int handle
 ```dart
 int get handle => -1;
 ```
+
+
+
+
+
+
 
 

@@ -25,8 +25,10 @@ toc:
       path: /reference/dart/package-fidl_fidl/ArrayType/element.md
     - title: elementCount
       path: /reference/dart/package-fidl_fidl/ArrayType/elementCount.md
-    - title: inlineSize
-      path: /reference/dart/package-fidl_fidl/ArrayType/inlineSize.md
+    - title: inlineSizeV1
+      path: /reference/dart/package-fidl_fidl/ArrayType/inlineSizeV1.md
+    - title: inlineSizeV2
+      path: /reference/dart/package-fidl_fidl/ArrayType/inlineSizeV2.md
   - title: AsyncBinding
     path: /reference/dart/package-fidl_fidl/AsyncBinding-class.md
     section:
@@ -231,8 +233,10 @@ toc:
     - heading: Properties
     - title: ctor
       path: /reference/dart/package-fidl_fidl/BitsType/ctor.md
-    - title: inlineSize
-      path: /reference/dart/package-fidl_fidl/BitsType/inlineSize.md
+    - title: inlineSizeV1
+      path: /reference/dart/package-fidl_fidl/BitsType/inlineSizeV1.md
+    - title: inlineSizeV2
+      path: /reference/dart/package-fidl_fidl/BitsType/inlineSizeV2.md
     - title: type
       path: /reference/dart/package-fidl_fidl/BitsType/type.md
   - title: BoolType
@@ -322,6 +326,8 @@ toc:
       path: /reference/dart/package-fidl_fidl/Decoder/hashCode.md
     - title: runtimeType
       path: /reference/dart/package-fidl_fidl/Decoder/runtimeType.md
+    - title: wireFormat
+      path: /reference/dart/package-fidl_fidl/Decoder/wireFormat.md
   - title: Encoder
     path: /reference/dart/package-fidl_fidl/Encoder-class.md
     section:
@@ -376,6 +382,8 @@ toc:
       path: /reference/dart/package-fidl_fidl/Encoder/message.md
     - title: runtimeType
       path: /reference/dart/package-fidl_fidl/Encoder/runtimeType.md
+    - title: wireFormat
+      path: /reference/dart/package-fidl_fidl/Encoder/wireFormat.md
   - title: Enum
     path: /reference/dart/package-fidl_fidl/Enum-class.md
     section:
@@ -412,8 +420,10 @@ toc:
     - heading: Properties
     - title: ctor
       path: /reference/dart/package-fidl_fidl/EnumType/ctor.md
-    - title: inlineSize
-      path: /reference/dart/package-fidl_fidl/EnumType/inlineSize.md
+    - title: inlineSizeV1
+      path: /reference/dart/package-fidl_fidl/EnumType/inlineSizeV1.md
+    - title: inlineSizeV2
+      path: /reference/dart/package-fidl_fidl/EnumType/inlineSizeV2.md
     - title: type
       path: /reference/dart/package-fidl_fidl/EnumType/type.md
     - title: values
@@ -521,14 +531,12 @@ toc:
       path: /reference/dart/package-fidl_fidl/FidlType/decode.md
     - title: decodeArray
       path: /reference/dart/package-fidl_fidl/FidlType/decodeArray.md
-    - title: decodingInlineSize
-      path: /reference/dart/package-fidl_fidl/FidlType/decodingInlineSize.md
     - title: encode
       path: /reference/dart/package-fidl_fidl/FidlType/encode.md
     - title: encodeArray
       path: /reference/dart/package-fidl_fidl/FidlType/encodeArray.md
-    - title: encodingInlineSize
-      path: /reference/dart/package-fidl_fidl/FidlType/encodingInlineSize.md
+    - title: inlineSize
+      path: /reference/dart/package-fidl_fidl/FidlType/inlineSize.md
     - title: noSuchMethod
       path: /reference/dart/package-fidl_fidl/FidlType/noSuchMethod.md
     - title: operator ==
@@ -538,8 +546,10 @@ toc:
     - heading: Properties
     - title: hashCode
       path: /reference/dart/package-fidl_fidl/FidlType/hashCode.md
-    - title: inlineSize
-      path: /reference/dart/package-fidl_fidl/FidlType/inlineSize.md
+    - title: inlineSizeV1
+      path: /reference/dart/package-fidl_fidl/FidlType/inlineSizeV1.md
+    - title: inlineSizeV2
+      path: /reference/dart/package-fidl_fidl/FidlType/inlineSizeV2.md
     - title: runtimeType
       path: /reference/dart/package-fidl_fidl/FidlType/runtimeType.md
   - title: Float32Type
@@ -630,6 +640,8 @@ toc:
       path: /reference/dart/package-fidl_fidl/IncomingMessage/runtimeType.md
     - title: txid
       path: /reference/dart/package-fidl_fidl/IncomingMessage/txid.md
+    - title: wireFormat
+      path: /reference/dart/package-fidl_fidl/IncomingMessage/wireFormat.md
   - title: Int16Type
     path: /reference/dart/package-fidl_fidl/Int16Type-class.md
     section:
@@ -985,6 +997,8 @@ toc:
       path: /reference/dart/package-fidl_fidl/OutgoingMessage/runtimeType.md
     - title: txid
       path: /reference/dart/package-fidl_fidl/OutgoingMessage/txid.md
+    - title: wireFormat
+      path: /reference/dart/package-fidl_fidl/OutgoingMessage/wireFormat.md
   - title: PointerType
     path: /reference/dart/package-fidl_fidl/PointerType-class.md
     section:
@@ -1473,6 +1487,21 @@ toc:
       path: /reference/dart/package-fidl_fidl/InterfaceState/hashCode.md
     - title: runtimeType
       path: /reference/dart/package-fidl_fidl/InterfaceState/runtimeType.md
+  - title: WireFormat
+    path: /reference/dart/package-fidl_fidl/WireFormat-class.md
+    section:
+    - heading: Methods
+    - title: noSuchMethod
+      path: /reference/dart/package-fidl_fidl/WireFormat/noSuchMethod.md
+    - title: operator ==
+      path: /reference/dart/package-fidl_fidl/WireFormat/operator_equals.md
+    - title: toString
+      path: /reference/dart/package-fidl_fidl/WireFormat/toString.md
+    - heading: Properties
+    - title: hashCode
+      path: /reference/dart/package-fidl_fidl/WireFormat/hashCode.md
+    - title: runtimeType
+      path: /reference/dart/package-fidl_fidl/WireFormat/runtimeType.md
   - heading: Functions
   - title: decodeMessage
     path: /reference/dart/package-fidl_fidl/decodeMessage.md
@@ -1513,6 +1542,10 @@ toc:
     path: /reference/dart/package-fidl_fidl/kMessageOrdinalOffset-constant.md
   - title: kMessageTxidOffset
     path: /reference/dart/package-fidl_fidl/kMessageTxidOffset-constant.md
+  - title: kWireFormatDefault
+    path: /reference/dart/package-fidl_fidl/kWireFormatDefault-constant.md
+  - title: kWireFormatV2FlagMask
+    path: /reference/dart/package-fidl_fidl/kWireFormatV2FlagMask-constant.md
   - heading: Typedefs
   - title: BitsFactory
     path: /reference/dart/package-fidl_fidl/BitsFactory.md
@@ -2073,6 +2106,13 @@ toc:
 - heading: fuchsia_logger
 - title: logger
   path: /reference/dart/package-fuchsia_logger_logger/package-fuchsia_logger_logger-library.md
+  section:
+  - heading: Functions
+  - title: setupLogger
+    path: /reference/dart/package-fuchsia_logger_logger/setupLogger.md
+  - heading: Top-level Properties
+  - title: log
+    path: /reference/dart/package-fuchsia_logger_logger/log.md
 - heading: fuchsia_modular
 - title: agent
   path: /reference/dart/package-fuchsia_modular_agent/package-fuchsia_modular_agent-library.md
@@ -2135,13 +2175,6 @@ toc:
       path: /reference/dart/package-fuchsia_modular_lifecycle/Lifecycle/runtimeType.md
 - title: logger
   path: /reference/dart/package-fuchsia_modular_logger/package-fuchsia_modular_logger-library.md
-  section:
-  - heading: Functions
-  - title: setupLogger
-    path: /reference/dart/package-fuchsia_logger_logger/setupLogger.md
-  - heading: Top-level Properties
-  - title: log
-    path: /reference/dart/package-fuchsia_logger_logger/log.md
 - title: module
   path: /reference/dart/package-fuchsia_modular_module/package-fuchsia_modular_module-library.md
   section:
@@ -2405,8 +2438,6 @@ toc:
       path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewsService/operator_equals.md
     - title: register
       path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewsService/register.md
-    - title: requestFocus
-      path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewsService/requestFocus.md
     - title: toString
       path: /reference/dart/package-fuchsia_scenic_flutter_fuchsia_view/FuchsiaViewsService/toString.md
     - title: updateView

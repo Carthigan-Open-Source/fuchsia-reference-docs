@@ -1,11 +1,23 @@
 
+
+
 # exit function
 
-    *<Null safety>*
+
+
+
+
+
+
+
 
 
 void exit
 (int returnCode)
+
+
+
+
 
 
 ## Implementation
@@ -15,5 +27,10 @@ void exit(int returnCode) {
   io.exit(returnCode);
 }
 ```
+
+
+
+
+
 
 

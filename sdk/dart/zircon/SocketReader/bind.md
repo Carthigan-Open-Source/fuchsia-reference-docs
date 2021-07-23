@@ -1,11 +1,22 @@
 
+
+
 # bind method
 
-    *<Null safety>*
+
+
+
+
+
 
 
 void bind
 ([Socket](../../zircon/Socket-class.md) socket)
+
+
+
+
+
 
 
 
@@ -20,5 +31,10 @@ void bind(Socket socket) {
   _asyncWait();
 }
 ```
+
+
+
+
+
 
 

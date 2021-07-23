@@ -1,11 +1,18 @@
 
+
+
 # Table constructor
 
-    *<Null safety>*
+
+
+
 
 
 const
 Table()
+
+
+
 
 
 ## Implementation
@@ -13,5 +20,10 @@ Table()
 ```dart
 const Table();
 ```
+
+
+
+
+
 
 

@@ -1,12 +1,23 @@
 
+
+
 # unwrap method
 
-    *<Null safety>*
+
+
+
+
+
 
 - @override
 
-[Handle](../../zircon/Handle-class.md)? unwrap
+[Handle](../../zircon/Handle-class.md) unwrap
 ([Channel](../../zircon/Channel-class.md) wrapper)
+
+
+
+
+
 
 
 
@@ -16,5 +27,10 @@
 @override
 Handle? unwrap(Channel wrapper) => wrapper.handle;
 ```
+
+
+
+
+
 
 

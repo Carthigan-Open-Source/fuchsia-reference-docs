@@ -1,11 +1,22 @@
 
+
+
 # decodeUint8 method
 
-    *<Null safety>*
+
+
+
+
+
 
 
 int decodeUint8
 (int offset)
+
+
+
+
+
 
 
 
@@ -14,5 +25,10 @@ int decodeUint8
 ```dart
 int decodeUint8(int offset) => data.getUint8(offset);
 ```
+
+
+
+
+
 
 

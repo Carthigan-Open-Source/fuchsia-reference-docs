@@ -1,11 +1,22 @@
 
+
+
 # channelWrite method
 
-    *<Null safety>*
+
+
+
+
+
 
 
 int channelWrite
-([Handle](../../zircon/Handle-class.md)? channel, ByteData data, List&lt;[Handle](../../zircon/Handle-class.md)>? handles)
+([Handle](../../zircon/Handle-class.md) channel, ByteData data, List&lt;[Handle](../../zircon/Handle-class.md)> handles)
+
+
+
+
+
 
 
 
@@ -18,5 +29,10 @@ static int channelWrite(
       'System.channelWrite() is not implemented on this platform.');
 }
 ```
+
+
+
+
+
 
 

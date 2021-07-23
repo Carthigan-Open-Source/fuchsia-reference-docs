@@ -1,14 +1,21 @@
 
+
+
 # Channel.fromFile constructor
 
-    *<Null safety>*
+
+
+
 
 
 
 Channel.fromFile(String path)
 
+
 <p>Gets a Channel for accessing the file at <code>path</code>.</p>
 <p>The returned Channel supports read-only fdio operations on the file.</p>
+
+
 
 ## Implementation
 
@@ -21,5 +28,10 @@ factory Channel.fromFile(String path) {
   return Channel(r.handle);
 }
 ```
+
+
+
+
+
 
 

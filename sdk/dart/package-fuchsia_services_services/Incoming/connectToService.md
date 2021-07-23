@@ -1,16 +1,28 @@
 
+
+
 # connectToService&lt;T> method
 
-    *<Null safety>*
+
+
+
+    *[<Null safety>](https://dart.dev/null-safety)*
+
+
 
 
 void connectToService
 &lt;T>([AsyncProxy](../../package-fidl_fidl/AsyncProxy-class.md)&lt;T>? serviceProxy)
 
 
+
+
+
 <p>Connects to the incoming service specified by <code>serviceProxy</code>.</p>
 <p>If this object is not bound via the <a href="../../package-fuchsia_services_services/Incoming/request.md">request</a> method before
 this method is called an <a href="../../package-fuchsia_services_services/IncomingStateException-class.md">IncomingStateException</a> will be thrown.</p>
+
+
 
 ## Implementation
 
@@ -35,5 +47,10 @@ void connectToService<T>(AsyncProxy<T>? serviceProxy) {
       serviceName, serviceProxyRequest.passChannel());
 }
 ```
+
+
+
+
+
 
 

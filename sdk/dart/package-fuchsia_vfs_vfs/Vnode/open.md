@@ -1,11 +1,21 @@
 
+
+
 # open method
 
-    *<Null safety>*
+
+
+
+    *[<Null safety>](https://dart.dev/null-safety)*
+
+
 
 
 void open
-(int flags, int mode, String path, [InterfaceRequest](../../package-fidl_fidl/InterfaceRequest-class.md) request, [int parentFlags = Flags.fsRights])
+(int flags, int mode, String path, [InterfaceRequest](../../package-fidl_fidl/InterfaceRequest-class.md) request, [int parentFlags = Flags.fsRightsDefault])
+
+
+
 
 
 <p>This function is called from <code>fuchsia.io.Directory#open</code>.
@@ -15,11 +25,13 @@ Behavior:
 For directory types, it will throw UnimplementedError error.
 For non empty path it will fail with <code>ERR_NOT_DIR</code>.</p>
 
+
+
 ## Implementation
 
 ```dart
 void open(int flags, int mode, String path, InterfaceRequest<Node> request,
-    [int parentFlags = Flags.fsRights]) {
+    [int parentFlags = Flags.fsRightsDefault]) {
   if (type() == direntTypeDirectory) {
     // dir types should implement this function
     throw UnimplementedError();
@@ -27,5 +39,10 @@ void open(int flags, int mode, String path, InterfaceRequest<Node> request,
   sendErrorEvent(flags, ZX.ERR_NOT_DIR, request);
 }
 ```
+
+
+
+
+
 
 

@@ -1,13 +1,24 @@
 
+
+
 # decode method
 
-    *<Null safety>*
+
+
+
+
+
 
 - @override
 
-W? decode
+W decode
 ([Decoder](../../package-fidl_fidl/Decoder-class.md) decoder, int offset, int depth)
+
 _override_
+
+
+
+
 
 
 ## Implementation
@@ -20,5 +31,10 @@ W? decode(Decoder decoder, int offset, int depth) {
   return handle == null ? null : _base.wrap(handle);
 }
 ```
+
+
+
+
+
 
 

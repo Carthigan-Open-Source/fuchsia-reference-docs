@@ -1,13 +1,24 @@
 
+
+
 # decode method
 
-    *<Null safety>*
+
+
+
+
+
 
 - @override
 
-[InterfaceRequest](../../package-fidl_fidl/InterfaceRequest-class.md)&lt;T>? decode
+[InterfaceRequest](../../package-fidl_fidl/InterfaceRequest-class.md)&lt;T> decode
 ([Decoder](../../package-fidl_fidl/Decoder-class.md) decoder, int offset, int depth)
+
 _override_
+
+
+
+
 
 
 ## Implementation
@@ -20,5 +31,10 @@ InterfaceRequest<T>? decode(Decoder decoder, int offset, int depth) {
   return handle == null ? null : InterfaceRequest<T>(Channel(handle));
 }
 ```
+
+
+
+
+
 
 

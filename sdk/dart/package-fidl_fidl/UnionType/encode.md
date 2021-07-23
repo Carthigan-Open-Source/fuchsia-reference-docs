@@ -1,13 +1,24 @@
 
+
+
 # encode method
 
-    *<Null safety>*
+
+
+
+
+
 
 - @override
 
 void encode
 ([Encoder](../../package-fidl_fidl/Encoder-class.md) encoder, T value, int offset, int depth)
+
 _override_
+
+
+
+
 
 
 ## Implementation
@@ -17,5 +28,10 @@ _override_
 void encode(Encoder encoder, T value, int offset, int depth) =>
     _encodeUnion(encoder, value, offset, depth, members, flexible, resource);
 ```
+
+
+
+
+
 
 

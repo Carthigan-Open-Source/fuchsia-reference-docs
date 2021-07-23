@@ -1,16 +1,27 @@
 
+
+
 # getCallback method
 
-    *<Null safety>*
 
 
-Function? getCallback
+
+
+
+
+
+Function getCallback
 (int txid)
+
+
+
 
 
 <p>Returns the callback associated with the given response message.</p>
 <p>Used by subclasses of <a href="../../package-fidl_fidl/Proxy-class.md">Proxy&lt;T&gt;</a> to retrieve registered callbacks when
 handling response messages.</p>
+
+
 
 ## Implementation
 
@@ -24,5 +35,10 @@ Function? getCallback(int txid) {
   return result;
 }
 ```
+
+
+
+
+
 
 

@@ -1,12 +1,24 @@
 
+
+
 # clearCookies method
 
-    *<Null safety>*
+
+
+
+    *[<Null safety>](https://dart.dev/null-safety)*
+
+
 
 - @override
 
 Future&lt;bool> clearCookies
 ()
+
+
+
+
+
 
 
 
@@ -17,5 +29,10 @@ Future&lt;bool> clearCookies
 Future<bool> clearCookies() =>
     FuchsiaWebViewPlatformController.clearCookies();
 ```
+
+
+
+
+
 
 

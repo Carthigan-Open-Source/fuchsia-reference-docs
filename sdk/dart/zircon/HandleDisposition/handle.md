@@ -1,11 +1,21 @@
 
+
+
 # handle property
 
-    *<Null safety>*
+
+
+
+
+
 
 
 [Handle](../../zircon/Handle-class.md) handle
   
+
+
+
+
 
 
 
@@ -14,5 +24,11 @@
 ```dart
 Handle get handle => Handle.invalid();
 ```
+
+
+
+
+
+
 
 

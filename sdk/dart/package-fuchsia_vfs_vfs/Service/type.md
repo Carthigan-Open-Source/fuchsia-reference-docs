@@ -1,13 +1,23 @@
 
+
+
 # type method
 
-    *<Null safety>*
+
+
+
+    *[<Null safety>](https://dart.dev/null-safety)*
+
+
 
 - @override
 
 int type
 ()
+
 _override_
+
+
 
 <p>Should be one of</p>
 <p>direntTypeUnknown
@@ -18,6 +28,8 @@ direntTypeSocket
 direntTypeService</p>
 <p>These are defined in io.fidl.</p>
 
+
+
 ## Implementation
 
 ```dart
@@ -26,5 +38,10 @@ int type() {
   return direntTypeService;
 }
 ```
+
+
+
+
+
 
 

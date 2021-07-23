@@ -1,20 +1,45 @@
 
+
+
 # toString method
 
-[view source](https://github.com/dart-lang/sdk/blob/1a18fff9ad2ee79095f8b92d76f714cb666a3384/sdk/lib/core/errors.dart#L568)
-    *<Null safety>*
+
+
+
+    *[<Null safety>](https://dart.dev/null-safety)*
+
+
 
 
 String toString
 ()
+
 _inherited_
 
-<p>Returns a string representation of this object.</p>
+
+
+<p>A string representation of this object.</p>
+<p>Some classes have a default textual representation,
+often paired with a static <code>parse</code> function (like <code>int.parse</code>).
+These classes will provide the textual representation as
+their string represetion.</p>
+<p>Other classes have no meaningful textual representation
+that a program will care about.
+Such classes will typically override <code>toString</code> to provide
+useful information when inspecting the object,
+mainly for debugging or logging.</p>
+
+
 
 ## Implementation
 
 ```dart
 String toString() => "Bad state: $message";
 ```
+
+
+
+
+
 
 
